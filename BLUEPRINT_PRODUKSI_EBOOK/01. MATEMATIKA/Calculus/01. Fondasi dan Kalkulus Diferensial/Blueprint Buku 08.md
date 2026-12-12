@@ -1190,7 +1190,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik potong kedua fungsi, lalu susun fungsi bantu dari selisihnya, kemudian periksa tanda turunannya, misalnya sin x ≤ x pada [0, π/2] karena turunan x − sin x adalah 1 − cos x ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada [0, π/2] berlaku sin x ≤ x dengan kesamaan hanya di x = 0, dan pada selang yang sama x ≤ tan x. Latihan: bandingkan ln x dan √x pada [1, 4].</p>
+  <p>Contoh: pada [0, π/2] berlaku sin x ≤ x dengan kesamaan hanya di x = 0, dan pada [0, π/2) berlaku x ≤ tan x. Latihan: bandingkan ln x dan √x pada [1, 4].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berbatas pada dua fungsi yang berpapasan di satu titik; perbandingan yang berpapasan di beberapa titik diperiksa per penggal dan tidak dirinci di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1691,7 +1691,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung f⁗, lalu tentukan batas M pada selang, kemudian susun batasnya, misalnya sin x mempunyai |f⁗| ≤ 1 sehingga batas galatnya |x|⁴/24.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada |x| ≤ 0,2 batas galat pendekatan kubik sin x sekitar 6,7 × 10⁻⁵, sedangkan galat sebenarnya sekitar 2,6 × 10⁻⁶. Latihan: batasi galat pendekatan kubik cos x pada |x| ≤ 0,2.</p>
+  <p>Contoh: pada |x| ≤ 0,2 batas galat pendekatan kubik sin x sekitar 6,7 × 10⁻⁵, sedangkan galat sebenarnya sekitar 2,66 × 10⁻⁶. Latihan: batasi galat pendekatan kubik cos x pada |x| ≤ 0,2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai orde tiga; bentuk sisa umum untuk sembarang orde menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2566,14 +2566,14 @@
   <ul>
     <li>dx sebagai perubahan kecil yang dipakai dalam diferensial</li>
     <li>Δx sebagai perubahan sebenarnya yang berhingga</li>
-    <li>Contoh y = x² dengan dx = 0,02 dan Δy = 0,1204</li>
+    <li>Contoh y = √x di x = 4 dengan dx = Δx = 0,05 yang memberi dy = 0,0125 dan Δy ≈ 0,01246</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>dx adalah perubahan kecil yang dipakai di dalam rumus diferensial, sedangkan Δx adalah perubahan sebenarnya yang dapat berhingga. Pada perhitungan nyata keduanya sering bernilai sama, tetapi perannya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan apakah perubahan itu dipakai sebagai masukan rumus atau sebagai selisih terukur, lalu pilih lambangnya, kemudian periksa hasilnya, misalnya dy = f′(x)dx tetapi Δy dihitung dari nilai fungsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada y = x² dengan perubahan 0,02 diperoleh dy = 0,12 dan Δy = 0,1204, sehingga selisihnya 0,0004 adalah galat hampirannya. Latihan: hitung dy dan Δy untuk y = x³ dari 2 ke 2,01.</p>
+  <p>Contoh: pada y = √x di titik awal x = 4 dengan dx = Δx = 0,05 diperoleh dy = 0,0125 dan Δy = √4,05 − 2 ≈ 0,01246, sehingga selisihnya sekitar 0,00004 adalah galat hampirannya. Latihan: hitung dy dan Δy untuk y = 1/x dari x = 2 ke x = 2,02.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dx sebagai bentuk diferensial dalam integral; pemakaian itu berada di buku lanjutan dan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
