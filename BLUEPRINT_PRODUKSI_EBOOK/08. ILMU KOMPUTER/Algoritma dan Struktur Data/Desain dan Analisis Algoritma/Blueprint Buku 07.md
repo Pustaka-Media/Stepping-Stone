@@ -10,11 +10,11 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memodelkan masalah komputasi ke tiga tahap eksplisit: Divide, Conquer, dan Combine.</p>
 <h4>Poin bahasan</h4><ul><li>Divide: memecah masukan berukuran n jadi a submasalah berukuran n/b.</li><li>Conquer: menyelesaikan submasalah rekursif hingga menyentuh kasus dasar.</li><li>Combine: menyatukan hasil submasalah jadi solusi masalah awal dalam biaya f(n).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Algoritma Divide and Conquer (D&amp;C) ialah skema rekursif yang mempartisi instans masalah P(n) jadi a instans lebih kecil P₁(n/b), ..., P_a(n/b) dengan b &gt; 1 dan menggabungkan solusinya lewat fungsi C(n).</p>
+<h4>Definisi &amp; notasi</h4><p>Algoritma Divide and Conquer (D&amp;C) ialah skema rekursif yang mempartisi instans masalah P(n) jadi a instans lebih kecil P₁(n/b), ..., P_a(n/b) dengan b &gt; 1 dan gabungkan solusinya lewat fungsi C(n).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Uji kondisi dasar n ≤ n₀, kembalikan solusi langsung. 2) Bagi masukan jadi a bagian beririsan kosong (atau terkontrol). 3) Panggil rekursi pada tiap bagian. 4) Jalankan prosedur Combine(S₁, ..., S_a) berbiaya f(n).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada pencarian nilai maksimum larik A[1..8] = [14, 3, 27, 9, 42, 18, 5, 31]: Divide membelah jadi [14, 3, 27, 9] dan [42, 18, 5, 31]; Conquer memberi maks_kiri = 27 dan maks_kanan = 42; Combine memilih max(27, 42) = 42 dalam 1 perbandingan. Total perbandingan ialah 7 (= n - 1). Latihan: Rancang tahap Divide-Conquer-Combine mencari nilai minimum dan maksimum serentak pada n = 8 elemen dengan 10 perbandingan (3n/2 - 2).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pencarian nilai maksimum larik A[1..8] = [14, 3, 27, 9, 42, 18, 5, 31]: Divide membelah jadi [14, 3, 27, 9] dan [42, 18, 5, 31]; Conquer memberi maks_kiri = 27 dan maks_kanan = 42; Combine memilih max(27, 42) = 42 dalam 1 perbandingan. Total perbandingan ialah 7 (= n - 1). Latihan: Rancang tahap Divide-Conquer-Combine untuk mencari nilai minimum dan maksimum serentak pada n = 8 elemen dengan 10 perbandingan (3n/2 - 2).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada arsitektur desain tiga tahap.</p>
-<h4>Keterkaitan</h4><p>Menyambung analisis rekurensi Buku 06, memetakan anatomi D&C sebagai dasar pemisahan 1.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4; Dasgupta, Papadimitriou, &amp; Vazirani, Algorithms (2008) §2.2.</p>
+<h4>Keterkaitan</h4><p>Menyambung analisis rekurensi Buku 06, memetakan anatomi D&C dasar pemisahan 1.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4; Dasgupta, Papadimitriou, &amp; Vazirani, Algorithms (2008) §2.2.</p>
 <h4>Kesalahan umum</h4><p>Menganggap semua biaya algoritma berasal dari fase Divide padahal pada Merge Sort dan Closest Pair fase Combine justru menentukan kompleksitas.</p>
 </details>
 <details>
@@ -25,7 +25,7 @@
 <h4>Poin bahasan</h4><ul><li>Syarat submasalah saling lepas (disjoint) pada pohon rekursi D&amp;C.</li><li>Perbandingan pohon rekursi Merge Sort vs pohon rekursi Fibonacci naif.</li><li>Kapan D&amp;C mengalami pemanggilan berulang pada instans identik.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Dua submasalah bersifat independen jika himpunan indeks atau parameter keadaannya tidak beririsan, hingga solusi tiap submasalah bisa dihitung tanpa membaca atau menyimpan hasil submasalah saudara.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Gambarkan graf ketergantungan submasalah. 2) Hitung jumlah simpul unik vs total simpul pohon rekursi. 3) Jika jumlah simpul unik jauh lebih kecil dari total pemanggilan (rasio eksponensial), gunakan Dynamic Programming; jika tidak, D&amp;C memadai.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada Merge Sort untuk n = 8, semua 15 simpul pohon rekursi mengolah irisan indeks larik yang berbeda (submasalah unik = 15). Sebaliknya pada Fibonacci naif F(6), F(2) dipanggil 5 kali dan total pemanggilan mencapai 2·F(7) - 1 = 25 untuk hanya 7 submasalah unik. Latihan: Periksa apakah penghitungan koefisien binomial C(n, k) = C(n-1, k-1) + C(n-1, k) cocok memakai D&amp;C murni untuk n = 30, k = 15.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Merge Sort untuk n = 8, semua 15 simpul pohon rekursi mengolah irisan indeks larik yang berbeda (submasalah unik = 15). Sebaliknya pada Fibonacci naif F(6), F(2) dipanggil 5 kali dan total pemanggilan mencapai 2·F(7) - 1 = 25 untuk hanya 7 submasalah unik. Latihan: Periksa apakah hitungan koefisien binomial C(n, k) = C(n-1, k-1) + C(n-1, k) cocok memakai D&amp;C murni untuk n = 30, k = 15.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada kriteria pemilihan paradigma.</p>
 <h4>Keterkaitan</h4><p>Menyambung kerangka 1.A, membedakan submasalah lepas vs DP (Buku 08) sebelum kasus dasar 1.C. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.1 &amp; §6.1; Erickson, Algorithms (2019) Bab 1 &amp; Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Menerapkan D&amp;C murni tanpa tabel pada relasi yang punya tumpang tindih submasalah hingga waktu eksekusi membengkak dari polinomial ke eksponensial.</p>
@@ -40,8 +40,8 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Jumlah daun pohon biner ukuran n dengan cutoff n₀ berkurang dari n jadi ≈ n/n₀. 2) Proporsi simpul internal yang dihilangkan ialah sekitar (n₀ - 1)/n₀ dari total panggilan. 3) Pilih n₀ di bawah titik impas antara biaya kuadratik lokal dan overhead rekursi.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada larik n = 1.024, Merge Sort murni (cutoff 1) melakukan 2·1.024 - 1 = 2.047 pemanggilan fungsi. Dengan cutoff n₀ = 32 memakai Insertion Sort, pohon rekursi berhenti pada 1.024 / 32 = 32 daun, hingga total pemanggilan fungsi turun jadi 2·32 - 1 = 63 kali (penghematan 96,9% panggilan fungsi!). Latihan: Hitung jumlah pemanggilan fungsi tersisa untuk n = 4.096 jika cutoff ditetapkan n₀ = 16.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada desain kondisi dasar rekursif.</p>
-<h4>Keterkaitan</h4><p>Berangkat dari 1.B, cutoff kasus dasar mengoptimalkan konstanta sebelum uji keseimbangan 1.D. Sumber: Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2 &amp; §2.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 soal 2.3-7.</p>
-<h4>Kesalahan umum</h4><p>Pakai cutoff terlalu besar (misalnya n₀ = 1.000) yang justru memunculkan perilaku kuadratik Θ(n₀²) yang mendominasi waktu eksekusi.</p>
+<h4>Keterkaitan</h4><p>Berangkat dari 1.B, cutoff kasus dasar mengoptimalkan konstanta menuju uji keseimbangan 1.D. Sumber: Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2 &amp; §2.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 soal 2.3-7.</p>
+<h4>Kesalahan umum</h4><p>Memakai cutoff terlalu besar (misalnya n₀ = 1.000) yang justru memunculkan perilaku kuadratik Θ(n₀²) yang mendominasi waktu eksekusi.</p>
 </details>
 <details>
 <summary><h3>D. Dekomposisi Seimbang vs Tidak Seimbang</h3></summary>
@@ -81,20 +81,20 @@
 <h4>Poin bahasan</h4><ul><li>Konvensi interval tertutup [lo, hi] vs setengah-terbuka [lo, hi).</li><li>Penghitungan titik tengah bebas integer overflow: mid = lo + (hi - lo) // 2.</li><li>Pemeliharaan invarian bahwa target (jika ada) selalu berada di rentang aktif.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Binary Search ialah algoritma pencarian pada larik terurut menaik A[0..n-1] yang membuang setengah ruang pencarian pada tiap iterasi lewat perbandingan elemen tengah A[mid] atas target x.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan lo = 0, hi = n - 1 (interval tertutup). 2) Selama lo ≤ hi: hitung mid = lo + (hi - lo) // 2. 3) Jika A[mid] == x, kembalikan mid; jika A[mid] &lt; x, set lo = mid + 1; selainnya set hi = mid - 1. 4) Kembalikan -1 jika loop berakhir.</p>
-<h4>Contoh &amp; latihan</h4><p>Mencari x = 23 pada A = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] (n = 10): Iterasi 1: lo=0, hi=9, mid=4, A[4]=16 &lt; 23 → lo=5. Iterasi 2: lo=5, hi=9, mid=7, A[7]=56 &gt; 23 → hi=6. Iterasi 3: lo=5, hi=6, mid=5, A[5]=23 == 23 → ditemukan pada indeks 5 dalam 3 perbandingan. Latihan: Lacak nilai (lo, hi, mid) mencari x = 20 yang tiada pada larik yang sama hingga loop berhenti.</p>
+<h4>Contoh &amp; latihan</h4><p>Mencari x = 23 pada A = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] (n = 10): Iterasi 1: lo=0, hi=9, mid=4, A[4]=16 &lt; 23 → lo=5. Iterasi 2: lo=5, hi=9, mid=7, A[7]=56 &gt; 23 → hi=6. Iterasi 3: lo=5, hi=6, mid=5, A[5]=23 == 23 → ditemukan pada indeks 5 dalam 3 perbandingan. Latihan: Lacak nilai (lo, hi, mid) untuk mencari x = 20 yang tidak ada pada larik yang sama hingga loop berhenti.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada larik terurut satu dimensi di memori utama.</p>
 <h4>Keterkaitan</h4><p>Menerapkan induksi 1.E pada satu cabang aktif, invarian ini diperluas ke pencarian rentang 2.B. Sumber: Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §1.1; Bentley, Programming Pearls Ed. 2 (2000) Kolom 4 &amp; 9.</p>
 <h4>Kesalahan umum</h4><p>Menulis mid = (lo + hi) // 2 yang rentan integer overflow pada larik besar, atau menulis lo = mid (tanpa +1) pada interval tertutup hingga loop macet saat hi = lo + 1.</p>
 </details>
 <details>
 <summary><h3>B. Lower Bound, Upper Bound, dan Pencarian Rentang</h3></summary>
-<p><strong>Catatan:</strong> Pakai predikat monotonik untuk menemukan indeks kemunculan pertama, kemunculan terakhir, dan frekuensi elemen pada larik berduplikat.</p>
+<p><strong>Catatan:</strong> Memakai predikat monotonik untuk menemukan indeks kemunculan pertama, kemunculan terakhir, dan frekuensi elemen pada larik berduplikat.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengimplementasikan lower_bound dan upper_bound menghitung rentang kemunculan elemen dalam waktu Θ(log n).</p>
+<h4>Tujuan</h4><p>Mampu mengimplementasikan lower_bound dan upper_bound untuk menghitung rentang kemunculan elemen dalam waktu Θ(log n).</p>
 <h4>Poin bahasan</h4><ul><li>Definisi lower_bound(x): indeks terkecil i hingga A[i] ≥ x.</li><li>Definisi upper_bound(x): indeks terkecil i hingga A[i] &gt; x.</li><li>Penghitungan jumlah kemunculan x jadi upper_bound(x) - lower_bound(x).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada larik terurut A[0..n-1], lower_bound(x) mengembalikan min({i ∈ [0, n-1] : A[i] ≥ x} ∪ {n}), sementara upper_bound(x) mengembalikan min({i ∈ [0, n-1] : A[i] &gt; x} ∪ {n}).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Set lo = 0, hi = n (interval setengah-terbuka [lo, hi)). 2) Selama lo &lt; hi: mid = lo + (hi - lo) // 2. 3) Untuk lower_bound: jika A[mid] &lt; x maka lo = mid + 1, else hi = mid. 4) Untuk upper_bound: jika A[mid] ≤ x maka lo = mid + 1, else hi = mid.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada A = [1, 3, 3, 3, 5, 7, 9] (n = 7), mencari x = 3: lower_bound(3) menyempitkan [0, 7) → [0, 3) → [0, 1) → [1, 1) → lo = 1 (A[1] = 3). upper_bound(3) menyempitkan [0, 7) → [4, 7) → [4, 5) → [4, 4) → lo = 4 (A[4] = 5). Frekuensi angka 3 ialah 4 - 1 = 3 kali. Latihan: Gunakan lower_bound dan upper_bound mencari banyaknya elemen pada rentang [4, 8] di A.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [1, 3, 3, 3, 5, 7, 9] (n = 7), mencari x = 3: lower_bound(3) menyempitkan [0, 7) → [0, 3) → [0, 1) → [1, 1) → lo = 1 (A[1] = 3). upper_bound(3) menyempitkan [0, 7) → [4, 7) → [4, 5) → [4, 4) → lo = 4 (A[4] = 5). Frekuensi angka 3 ialah 4 - 1 = 3 kali. Latihan: Gunakan lower_bound dan upper_bound untuk mencari banyaknya elemen pada rentang [4, 8] di A.</p>
 <h4>Batas Cakupan</h4><p>Hanya membahas pencarian rentang pada larik statis terurut.</p>
 <h4>Keterkaitan</h4><p>Memperluas invarian 2.A untuk duplikat, menjadi dasar pencarian larik terputar/bitonik di 2.C. Sumber: Skiena, Algorithm Design Manual Ed. 3 (2020) §4.9; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 soal 2.3-6.</p>
 <h4>Kesalahan umum</h4><p>Melakukan linear scan ke kiri dan kanan setelah menemukan satu kemunculan x, yang merusak kompleksitas dari O(log n) jadi O(n) saat semua elemen larik bernilai sama.</p>
@@ -116,7 +116,7 @@
 <summary><h3>D. Binary Search on Answer (Parametric Search)</h3></summary>
 <p><strong>Catatan:</strong> Mengubah masalah optimasi min-max atau max-min jadi fungsi keputusan monotonik yang dicari batas transisinya lewat Binary Search.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu merumuskan fungsi predikat check(mid) yang bersifat monotonik menyelesaikan masalah optimasi pada domain nilai jawaban.</p>
+<h4>Tujuan</h4><p>Mampu merumuskan fungsi predikat check(mid) yang bersifat monotonik untuk menyelesaikan masalah optimasi pada domain nilai jawaban.</p>
 <h4>Poin bahasan</h4><ul><li>Syarat monotonisitas predikat: False, ..., False, True, ..., True.</li><li>Pemisahan antara ruang jawaban [L, R] dan fungsi verifikasi O(n).</li><li>Kompleksitas total Θ(n log(R - L)) pada instans alokasi kapasitas.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Binary Search on Answer (Parametric Search) ialah teknik mencari nilai optimal v* dengan melakukan Binary Search pada rentang nilai jawaban [L, R] sambil mengevaluasi predikat keputusan P(v) pada setiap kandidat v.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan batas bawah L dan batas atas R dari nilai jawaban yang mungkin. 2) Rancang fungsi P(v) berbiaya O(n) yang mengembalikan True jika v layak. 3) Jika P(mid) True (mencari nilai minimum yang layak), simpan ans = mid dan geser hi = mid - 1; selainnya lo = mid + 1.</p>
@@ -135,7 +135,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Pada Ternary Search (mencari maksimum): jika f(m₁) &lt; f(m₂), geser lo = m₁; selainnya hi = m₂. 2) Untuk domain kontinu dengan toleransi ε, jalankan iterasi sebanyak ⌈log_{3/2}((R - L)/ε)⌉ kali (atau tetap 100 iterasi). 3) Exponential Search: gandakan indeks i = 1, 2, 4, ... hingga A[i] ≥ x, lalu Binary Search pada [i/2, min(i, n-1)].</p>
 <h4>Contoh &amp; latihan</h4><p>Mencari nilai minimum f(x) = x² - 6x + 13 pada selang [0, 10]: Iterasi 1: m₁ = 3,33 (f = 4,11), m₂ = 6,67 (f = 17,44). Karena f(m₁) &lt; f(m₂), buang [6,67, 10] hingga selang menyusut jadi [0, 6,67]. Setelah 50 iterasi, panjang selang jadi 10·(2/3)⁵⁰ ≈ 1,56·10⁻⁸ dan x konvergen ke 3,0000000 (f = 4). Latihan: Hitung jumlah iterasi Ternary Search untuk mencapai presisi 10⁻⁹ pada selang [0, 1000].</p>
 <h4>Batas Cakupan</h4><p>Ternary Search gagal jika fungsi punya bagian datar (plateau) di mana f(m₁) == f(m₂) di luar titik ekstremum.</p>
-<h4>Keterkaitan</h4><p>Melengkapi 2.D dengan pencarian tiga-bagian dan eksponensial sebelum masuk Merge Sort Bab 3. Sumber: Bentley &amp; Yao, Information Processing Letters 5(3) (1976) untuk Unbounded Binary Search; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4.</p>
+<h4>Keterkaitan</h4><p>Melengkapi 2.D dengan pencarian tiga-bagian dan eksponensial menuju Merge Sort Bab 3. Sumber: Bentley &amp; Yao, Information Processing Letters 5(3) (1976) untuk Unbounded Binary Search; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4.</p>
 <h4>Kesalahan umum</h4><p>Memakai Ternary Search pada fungsi diskret berduplikat datar di mana f(m₁) == f(m₂) bisa membuang bagian yang sebenarnya memuat nilai optimal.</p>
 </details>
 </details>
@@ -144,20 +144,20 @@
 <p><strong>Catatan:</strong> Mengurai mekanisme Merge Sort rekursif, bukti stabilitas pengurutan, varian bottom-up iteratif bebas rekursi, Natural Merge Sort, serta External K-Way Merge Sort.</p>
 <details>
 <summary><h3>A. Mekanisme Divide dan Merge Dua Arah</h3></summary>
-<p><strong>Catatan:</strong> Merinci proses pembelahan larik jadi dua bagian seimbang dan penggabungan linear dua sub-larik terurut pakai buffer sementara.</p>
+<p><strong>Catatan:</strong> Merinci proses pembelahan larik jadi dua bagian seimbang dan gabungan linear dua sub-larik terurut pakai buffer sementara.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menelusuri eksekusi Merge Sort langkah demi langkah serta menghitung biaya waktu dan ruangnya.</p>
 <h4>Poin bahasan</h4><ul><li>Pembelahan rekursif pada titik tengah q = ⌊(p + r) / 2⌋.</li><li>Prosedur Merge(A, p, q, r) memakai dua pointer i dan j pada larik bantu L dan R.</li><li>Kompleksitas waktu Θ(n log n) di semua kasus dan ruang tambahan Θ(n).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Merge Sort ialah algoritma pengurutan berbasis D&amp;C yang membagi A[p..r] jadi A[p..q] dan A[q+1..r], mengurutkan keduanya rekursif, lalu menggabungkan keduanya dalam waktu Θ(n).</p>
+<h4>Definisi &amp; notasi</h4><p>Merge Sort ialah algoritma pengurutan berbasis D&amp;C yang membagi A[p..r] jadi A[p..q] dan A[q+1..r], mengurutkan keduanya rekursif, lalu gabungkan keduanya dalam waktu Θ(n).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Jika p ≥ r, kembali. 2) q = p + (r - p) // 2. 3) MergeSort(A, p, q) dan MergeSort(A, q+1, r). 4) Salin kedua sub-larik ke L[1..n₁] dan R[1..n₂], lalu pilih elemen terkecil di antara L[i] dan R[j] ke A[k] untuk setiap k = p..r.</p>
-<h4>Contoh &amp; latihan</h4><p>Mengurutkan A = [38, 27, 43, 3, 9, 82, 10]: Pembelahan kiri memberi [38, 27] → [27, 38] dan [43, 3] → [3, 43], digabung jadi [3, 27, 38, 43]. Paruh kanan [9, 82, 10] → [9, 82] dan [10], digabung jadi [9, 10, 82]. Penggabungan akhir memberi [3, 9, 10, 27, 38, 43, 82] dalam 14 perbandingan total (5 di kiri + 3 di kanan + 6 saat penggabungan akhir = 14). Latihan: Hitung jumlah perbandingan maksimal dan minimal saat menggabungkan dua larik terurut tiap berukuran 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Mengurutkan A = [38, 27, 43, 3, 9, 82, 10]: Pembelahan kiri memberi [38, 27] → [27, 38] dan [43, 3] → [3, 43], digabung jadi [3, 27, 38, 43]. Paruh kanan [9, 82, 10] → [9, 82] dan [10], digabung jadi [9, 10, 82]. Penggabungan akhir memberi [3, 9, 10, 27, 38, 43, 82] dalam 14 perbandingan total (5 di kiri + 3 di kanan + 6 saat gabungan akhir = 14). Latihan: Hitung jumlah perbandingan maksimal dan minimal saat gabungkan dua larik terurut tiap berukuran 4.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada Merge Sort standar berbasis larik.</p>
-<h4>Keterkaitan</h4><p>Berbeda dari Bab 2, Merge Sort menggabung dua cabang penuh sebagai dasar bukti stabilitas 3.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3.1; Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2.</p>
+<h4>Keterkaitan</h4><p>Berbeda dari Bab 2, Merge Sort menggabung dua cabang penuh dasar bukti stabilitas 3.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3.1; Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2.</p>
 <h4>Kesalahan umum</h4><p>Mengalokasikan larik sementara di fungsi Merge pada setiap panggilan rekursif alih-alih satu kali di awal, yang memicu overhead alokasi memori O(n log n).</p>
 </details>
 <details>
 <summary><h3>B. Bukti Kebenaran dan Stabilitas Merge Sort</h3></summary>
-<p><strong>Catatan:</strong> Membuktikan invariansi penggabungan serta syarat ketaksamaan L[i] ≤ R[j] yang menjamin sifat pengurutan stabil.</p>
+<p><strong>Catatan:</strong> Membuktikan invariansi gabungan serta syarat ketaksamaan L[i] ≤ R[j] yang menjamin sifat pengurutan stabil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan kebenaran prosedur Merge dan menjaga stabilitas urutan relatif elemen bernilai sama.</p>
 <h4>Poin bahasan</h4><ul><li>Invarian loop pada Merge: A[p..k-1] memuat k - p elemen terkecil terurut.</li><li>Syarat stabilitas: saat L[i] == R[j], wajib mengambil L[i] dulu.</li><li>Penggunaan elemen sentinel (∞) vs pemeriksaan batas indeks eksplisit.</li></ul>
@@ -166,61 +166,61 @@
 <h4>Contoh &amp; latihan</h4><p>Mengurutkan catatan [(2, 'A'), (1, 'B'), (2, 'C'), (1, 'D')] lewat kunci angka: sub-larik kiri jadi [(1, 'B'), (2, 'A')] dan kanan [(1, 'D'), (2, 'C')]. Saat Merge membandingkan (1, 'B') dan (1, 'D'), syarat `≤` memilih (1, 'B') lebih dulu. Hasil akhir [(1, 'B'), (1, 'D'), (2, 'A'), (2, 'C')] mempertahankan B sebelum D dan A sebelum C. Latihan: Tunjukkan urutan akhir yang rusak stabilitasnya jika syarat diubah jadi `&lt;`.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada stabilitas pengurutan di memori utama.</p>
 <h4>Keterkaitan</h4><p>Mengukuhkan merge 3.A lewat bukti stabilitas, memungkinkan varian iteratif hemat-memori di 3.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3.1 &amp; §8.1; Knuth, TAOCP Vol. 3 Ed. 2 (1998) §5.2.4.</p>
-<h4>Kesalahan umum</h4><p>Memakai perbandingan ketat L[i] &lt; R[j] saat menggabungkan objek komposit (misalnya saat mengurutkan tabel lewat dua kolom berurutan), hingga stabilitas rusak.</p>
+<h4>Kesalahan umum</h4><p>Memakai perbandingan ketat L[i] &lt; R[j] saat gabungkan objek komposit (misalnya saat mengurutkan tabel lewat dua kolom berurutan), hingga stabilitas rusak.</p>
 </details>
 <details>
 <summary><h3>C. Merge Sort Bottom-Up Iteratif dan Optimasi Memori</h3></summary>
-<p><strong>Catatan:</strong> Menghilangkan rekursi dengan menggabungkan blok berukuran 1, 2, 4, 8 iteratif serta mengurangi penyalinan lewat pertukaran peran buffer.</p>
+<p><strong>Catatan:</strong> Menghilangkan rekursi dengan gabungkan blok berukuran 1, 2, 4, 8 iteratif serta mengurangi penyalinan lewat pertukaran peran buffer.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengimplementasikan Merge Sort bottom-up dan teknik ping-pong buffer untuk menghilangkan separuh operasi salin.</p>
 <h4>Poin bahasan</h4><ul><li>Loop luar menggandakan ukuran sub-larik sz = 1, 2, 4, ..., &lt; n.</li><li>Penghindaran overhead call stack rekursif (ruang stack jadi O(1)).</li><li>Optimasi ping-pong buffer dan pemeriksaan A[mid] ≤ A[mid+1] untuk melewati Merge.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Merge Sort bottom-up ialah implementasi iteratif yang menganggap larik jadi n sub-larik terurut berukuran 1, lalu berulang kali menggabungkan pasangan sub-larik bersebelahan berukuran sz hingga sz ≥ n.</p>
+<h4>Definisi &amp; notasi</h4><p>Merge Sort bottom-up ialah implementasi iteratif yang menganggap larik jadi n sub-larik terurut berukuran 1, lalu berulang kali gabungkan pasangan sub-larik bersebelahan berukuran sz hingga sz ≥ n.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Untuk sz = 1, 2, 4, ... sementara sz &lt; n: untuk lo = 0, lo + 2·sz, ... sementara lo &lt; n - sz: tetapkan mid = lo + sz - 1 dan hi = min(lo + 2·sz - 1, n - 1). 2) Jika A[mid] ≤ A[mid+1], lewati Merge. 3) Selain itu panggil Merge(A, aux, lo, mid, hi).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada A = [5, 2, 4, 7, 1, 3, 2, 6] (n = 8): Pass sz=1 memberi [2,5 | 4,7 | 1,3 | 2,6]. Pass sz=2 memberi [2,4,5,7 | 1,2,3,6]. Pass sz=4 menggabungkan keduanya jadi [1,2,2,3,4,5,6,7]. Jika A sudah terurut [1..8], syarat A[mid] ≤ A[mid+1] melewatkan semua 7 pemanggilan Merge hingga waktu jadi Θ(n)! Latihan: Lacak indeks (lo, mid, hi) pada setiap pass untuk n = 7.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [5, 2, 4, 7, 1, 3, 2, 6] (n = 8): Pass sz=1 memberi [2,5 | 4,7 | 1,3 | 2,6]. Pass sz=2 memberi [2,4,5,7 | 1,2,3,6]. Pass sz=4 gabungkan keduanya jadi [1,2,2,3,4,5,6,7]. Jika A sudah terurut [1..8], syarat A[mid] ≤ A[mid+1] melewatkan semua 7 pemanggilan Merge hingga waktu jadi Θ(n)! Latihan: Lacak indeks (lo, mid, hi) pada setiap pass untuk n = 7.</p>
 <h4>Batas Cakupan</h4><p>Hanya membahas pengurutan di RAM; varian paralel GPU/multicore dibahas pada Bab 18.</p>
 <h4>Keterkaitan</h4><p>Mengubah rekursi 3.B menjadi iterasi bottom-up, diadaptasi untuk mendeteksi run alami di 3.D. Sumber: Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §4.5.</p>
 <h4>Kesalahan umum</h4><p>Lupa membungkus batas atas `hi` dengan `min(lo + 2*sz - 1, n - 1)` ketika n bukan pangkat dua, yang memicu akses indeks di luar batas larik.</p>
 </details>
 <details>
 <summary><h3>D. Natural Merge Sort dan Timsort-Style Run Merging</h3></summary>
-<p><strong>Catatan:</strong> Memanfaatkan urutan parsial (runs) yang sudah ada pada data nyata untuk memangkas jumlah pass penggabungan hingga O(n) pada data hampir terurut.</p>
+<p><strong>Catatan:</strong> Memanfaatkan urutan parsial (runs) yang sudah ada pada data nyata untuk memangkas jumlah pass gabungan hingga O(n) pada data hampir terurut.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengidentifikasi monotonic runs dan menjelaskan strategi penggabungan seimbang ala Timsort.</p>
-<h4>Poin bahasan</h4><ul><li>Ekstraksi natural runs terurut (termasuk membalikkan run menurun ketat).</li><li>Penjaminan panjang minimum run (minrun) lewat Binary Insertion Sort.</li><li>Invarian tumpukan panjang run (X &gt; Y + Z dan Y &gt; Z) agar penggabungan tetap seimbang.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Natural Merge Sort mendeteksi segmen-segmen maksimal yang sudah terurut (runs) pada masukan awal, lalu menggabungkan runs itu bertahap hingga tersisa satu run tunggal.</p>
+<h4>Tujuan</h4><p>Mampu mengidentifikasi monotonic runs dan menjelaskan strategi gabungan seimbang ala Timsort.</p>
+<h4>Poin bahasan</h4><ul><li>Ekstraksi natural runs terurut (termasuk membalikkan run menurun ketat).</li><li>Penjaminan panjang minimum run (minrun) lewat Binary Insertion Sort.</li><li>Invarian tumpukan panjang run (X &gt; Y + Z dan Y &gt; Z) agar gabungan tetap seimbang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Natural Merge Sort mendeteksi segmen-segmen maksimal yang sudah terurut (runs) pada masukan awal, lalu gabungkan runs itu bertahap hingga tersisa satu run tunggal.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pindai masukan untuk mendeteksi run terurut; jika run menurun ketat, balikkan elemennya. 2) Perpanjang run pendek hingga mencapai minrun ∈ [32, 64]. 3) Dorong panjang run ke stack; selama invarian A &gt; B + C atau B &gt; C dilanggar untuk 3 run teratas (A, B, C), gabungkan B dengan min(A, C).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada larik hampir terurut [10, 20, 30, 5, 15, 25, 40, 50, 35, 30] (n = 10), deteksi run menemukan 3 run alami: [10, 20, 30], [5, 15, 25, 40, 50], dan [35, 30] (dibalik jadi [30, 35]). Alih-alih 4 pass dari ukuran 1, hanya dibutuhkan 2 kali penggabungan untuk menyatukan semua 10 elemen. Latihan: Tunjukkan barisan panjang run yang memaksa skema naif menggabungkan run tak seimbang jika invarian tumpukan diabaikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada larik hampir terurut [10, 20, 30, 5, 15, 25, 40, 50, 35, 30] (n = 10), deteksi run menemukan 3 run alami: [10, 20, 30], [5, 15, 25, 40, 50], dan [35, 30] (dibalik jadi [30, 35]). Alih-alih 4 pass dari ukuran 1, hanya dibutuhkan 2 kali gabungan untuk menyatukan semua 10 elemen. Latihan: Tunjukkan barisan panjang run yang memaksa skema naif gabungkan run tak seimbang jika invarian tumpukan diabaikan.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada prinsip deteksi run dan keseimbangan merge.</p>
 <h4>Keterkaitan</h4><p>Memanfaatkan penggabungan 3.C pada run terurut, gagasannya diskalakan ke berkas eksternal di 3.E. Sumber: Knuth, TAOCP Vol. 3 Ed. 2 (1998) §5.2.4; Peters, Timsort Description (Python Core, 2002) &amp; Auger dkk., ESA (2018).</p>
 <h4>Kesalahan umum</h4><p>Membalikkan run yang menurun tidak ketat (memuat elemen sama) yang justru melanggar sifat stabilitas pengurutan.</p>
 </details>
 <details>
 <summary><h3>E. External Merge Sort K-Way untuk Data Melebihi RAM</h3></summary>
-<p><strong>Catatan:</strong> Merancang strategi pengurutan berkas raksasa di disk pakai fase pembentukan run di RAM dan penggabungan K-arah dengan Min-Heap.</p>
+<p><strong>Catatan:</strong> Merancang strategi pengurutan berkas raksasa di disk pakai fase pembentukan run di RAM dan gabungan K-arah dengan Min-Heap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menghitung jumlah pass I/O disk pada External Merge Sort serta merancang K-Way Merge memakai Min-Heap.</p>
 <h4>Poin bahasan</h4><ul><li>Pemecahan berkas ukuran N halaman jadi ⌈N/M⌉ sorted runs di RAM berkapasitas M.</li><li>Penggabungan K = B - 1 run serentak (1 halaman buffer keluaran) memakai Min-Heap.</li><li>Kompleksitas I/O disk: 2N · (1 + ⌈log_{B-1}(N/M)⌉) transfer halaman.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>External K-Way Merge Sort ialah perluasan Merge Sort ketika ukuran data N melebihi kapasitas memori utama M, hingga fase Combine dilakukan multi-arah dengan meminimalkan baca-tulis blok disk B.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Baca M halaman sekaligus, urutkan di RAM, tulis jadi R = ⌈N/M⌉ runs ke disk. 2) Pada tiap pass, gabungkan hingga K = B - 1 runs pakai Min-Heap berukuran K yang menyimpan elemen terdepan tiap run. 3) Jumlah pass penggabungan ialah ⌈log_K(R)⌉.</p>
-<h4>Contoh &amp; latihan</h4><p>Mengurutkan berkas N = 1.000.000 halaman dengan RAM M = 1.000 halaman dan buffer penggabungan K = 100 jalur: Fase 1 memberi R = 1.000.000 / 1.000 = 1.000 sorted runs (2 juta I/O). Fase 2 menggabungkan 1.000 runs dengan fan-in K = 100 butuh ⌈log₁₀₀(1.000)⌉ = 2 pass penggabungan (tiap 2 juta I/O), total = 6 juta I/O halaman. Latihan: Hitung pengurangan jumlah pass penggabungan jika kapasitas buffer ditingkatkan jadi K = 1.000.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Baca M halaman sekaligus, urutkan di RAM, tulis jadi R = ⌈N/M⌉ runs ke disk. 2) Pada tiap pass, gabungkan hingga K = B - 1 runs pakai Min-Heap berukuran K yang menyimpan elemen terdepan tiap run. 3) Jumlah pass gabungan ialah ⌈log_K(R)⌉.</p>
+<h4>Contoh &amp; latihan</h4><p>Mengurutkan berkas N = 1.000.000 halaman dengan RAM M = 1.000 halaman dan buffer gabungan K = 100 jalur: Fase 1 memberi R = 1.000.000 / 1.000 = 1.000 sorted runs (2 juta I/O). Fase 2 gabungkan 1.000 runs dengan fan-in K = 100 butuh ⌈log₁₀₀(1.000)⌉ = 2 pass gabungan (tiap 2 juta I/O), total = 6 juta I/O halaman. Latihan: Hitung pengurangan jumlah pass gabungan jika kapasitas buffer ditingkatkan jadi K = 1.000.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada model I/O eksternal satu disk.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 3 dengan penskalaan run 3.D ke k-way, membuka hitung inversi di Bab 4. Sumber: Silberschatz, Korth, &amp; Sudarshan, Database System Concepts Ed. 7 (2019, McGraw-Hill) §15.4; Aggarwal &amp; Vitter, Communications of the ACM 31(9) (1988).</p>
-<h4>Kesalahan umum</h4><p>Melakukan penggabungan 2-arah (2-way) di disk yang memicu ⌈log₂(1.000)⌉ = 10 pass alih-alih 2 pass pada K = 100, hingga waktu I/O melambung 5 kali lipat.</p>
+<h4>Kesalahan umum</h4><p>Melakukan gabungan 2-arah (2-way) di disk yang memicu ⌈log₂(1.000)⌉ = 10 pass alih-alih 2 pass pada K = 100, hingga waktu I/O melambung 5 kali lipat.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 4: Aplikasi Merge Sort: Menghitung Inversi dan Penggabungan Terstruktur</h2></summary>
-<p><strong>Catatan:</strong> Memanfaatkan fase Combine pada Merge Sort untuk memecahkan masalah penghitungan inversi, pasangan terbalik terbobot, kontur Skyline 2D, dan query rentang statis.</p>
+<p><strong>Catatan:</strong> Memanfaatkan fase Combine pada Merge Sort untuk memecahkan masalah hitungan inversi, pasangan terbalik terbobot, kontur Skyline 2D, dan query rentang statis.</p>
 <details>
 <summary><h3>A. Definisi Pasangan Inversi dan Reduksi via Merge</h3></summary>
-<p><strong>Catatan:</strong> Memformalkan ukuran ketidakterurutan larik jadi jumlah pasangan inversi dan menghitungnya akurat saat penggabungan dua sub-larik terurut.</p>
+<p><strong>Catatan:</strong> Memformalkan ukuran ketidakterurutan larik jadi jumlah pasangan inversi dan menghitungnya akurat saat gabungan dua sub-larik terurut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mempartisi inversi jadi inversi kiri, inversi kanan, dan split inversions, lalu menghitung split inversions dalam waktu linear.</p>
 <h4>Poin bahasan</h4><ul><li>Definisi inversi: pasangan indeks (i, j) dengan i &lt; j dan A[i] &gt; A[j].</li><li>Batas maksimum inversi: n(n - 1)/2 pada larik terurut menurun.</li><li>Mekanisme hitung saat R[j] dipilih lebih dulu: tambahkan (n₁ - i) ke pencacah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan barisan A[0..n-1], pasangan (i, j) disebut inversi jika i &lt; j namun A[i] &gt; A[j]. Jumlah inversi mengukur jarak larik dari keadaan terurut (jumlah pertukaran elemen bersebelahan minimal pada Insertion Sort).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Inv(A) = Inv(L) + Inv(R) + SplitInv(L, R). 2) Saat prosedur Merge menyalin L[0..n₁-1] dan R[0..n₂-1] yang keduanya sudah terurut, setiap kali R[j] &lt; L[i], maka R[j] lebih kecil daripada semua elemen tersisa L[i..n₁-1], hingga menambah (n₁ - i) inversi.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 4, 1, 3, 5]: paruh kiri [2, 4] punya 0 inversi, paruh kanan [1, 3, 5] punya 0 inversi. Saat menggabungkan L = [2, 4] (n₁ = 2) dan R = [1, 3, 5]: 1 &lt; 2 → pilih 1, tambah (2 - 0) = 2 inversi; pilih 2 (i=1); 3 &lt; 4 → pilih 3, tambah (2 - 1) = 1 inversi; pilih 4, pilih 5. Total inversi = 0 + 0 + 3 = 3, yaitu (2,1), (4,1), dan (4,3). Latihan: Hitung jumlah inversi pada permutasi [5, 3, 2, 4, 1] dengan penelusuran Merge.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada penghitungan inversi via D&amp;C.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 4, 1, 3, 5]: paruh kiri [2, 4] punya 0 inversi, paruh kanan [1, 3, 5] punya 0 inversi. Saat gabungkan L = [2, 4] (n₁ = 2) dan R = [1, 3, 5]: 1 &lt; 2 → pilih 1, tambah (2 - 0) = 2 inversi; pilih 2 (i=1); 3 &lt; 4 → pilih 3, tambah (2 - 1) = 1 inversi; pilih 4, pilih 5. Total inversi = 0 + 0 + 3 = 3, yaitu (2,1), (4,1), dan (4,3). Latihan: Hitung jumlah inversi pada permutasi [5, 3, 2, 4, 1] dengan penelusuran Merge.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada hitungan inversi via D&amp;C.</p>
 <h4>Keterkaitan</h4><p>Memodifikasi langkah Combine 3.A untuk menghitung inversi, diperluas ke inversi lokal di 4.B. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 soal 2-4.</p>
 <h4>Kesalahan umum</h4><p>Menambahkan hanya 1 (bukan n₁ - i) saat R[j] &lt; L[i], atau memakai kondisi R[j] ≤ L[i] yang salah menghitung elemen bernilai sama jadi inversi.</p>
 </details>
@@ -228,33 +228,33 @@
 <summary><h3>B. Penghitungan Inversi Global vs Inversi Lokal dan Aplikasi Pemeringkatan</h3></summary>
 <p><strong>Catatan:</strong> Membedakan inversi global dari inversi lokal bersebelahan serta menerapkan metrik korelasi peringkat Kendall tau.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu memodelkan kesamaan dua daftar peringkat pengguna (collaborative filtering) jadi masalah penghitungan inversi.</p>
+<h4>Tujuan</h4><p>Mampu memodelkan kesamaan dua daftar peringkat pengguna (collaborative filtering) jadi masalah hitungan inversi.</p>
 <h4>Poin bahasan</h4><ul><li>Inversi lokal: indeks i dengan A[i] &gt; A[i+1] (hanya O(n) pengecekan).</li><li>Relasi antara jarak Kendall tau dan jumlah inversi permutasi komposisi.</li><li>Kapan semua inversi global tepat sama dengan inversi lokal (syarat |A[i] - i| ≤ 1).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jarak Kendall tau antara dua permutasi peringkat π₁ dan π₂ atas n objek ialah jumlah pasangan objek yang urutan relatifnya berlawanan, yang setara dengan jumlah inversi setelah memetakan elemen sesuai urutan π₁.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Petakan setiap nilai di π₂ jadi indeks posisinya di π₁ hingga memberi larik indeks B. 2) Hitung jumlah inversi pada B memakai Merge Sort dalam Θ(n log n). 3) Normalisasi jarak Kendall tau: τ_dist = Inv(B) / [n(n - 1)/2].</p>
-<h4>Contoh &amp; latihan</h4><p>Pengguna 1 memberi peringkat film [A, B, C, D, E] (0, 1, 2, 3, 4) dan Pengguna 2 memberi [B, A, D, E, C] → larik indeks B = [1, 0, 3, 4, 2]. Split &amp; Merge memberi 3 inversi: (1,0), (3,2), dan (4,2). Jarak ketidakcocokan ternormalisasi ialah 3 / (5·4/2) = 3/10 = 0,30. Latihan: Buktikan bahwa pada permutasi [0..n-1], jumlah inversi global sama dengan inversi lokal jika dan hanya jika tiada elemen yang bergeser lebih dari 1 posisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengguna 1 memberi peringkat film [A, B, C, D, E] (0, 1, 2, 3, 4) dan Pengguna 2 memberi [B, A, D, E, C] → larik indeks B = [1, 0, 3, 4, 2]. Split &amp; Merge memberi 3 inversi: (1,0), (3,2), dan (4,2). Jarak ketidakcocokan ternormalisasi ialah 3 / (5·4/2) = 3/10 = 0,30. Latihan: Buktikan bahwa pada permutasi [0..n-1], jumlah inversi global sama dengan inversi lokal jika dan hanya jika tidak ada elemen yang bergeser lebih dari 1 posisi.</p>
 <h4>Batas Cakupan</h4><p>Hanya membahas pemeringkatan penuh tanpa nilai seri (ties).</p>
 <h4>Keterkaitan</h4><p>Mengontraskan inversi global 4.A dan lokal, syaratnya diperumum ke Reverse Pairs pada 4.C. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.3; Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.5.</p>
 <h4>Kesalahan umum</h4><p>Mengira dua daftar dengan jumlah inversi lokal yang sama pasti punya tingkat kemiripan urutan global yang sama.</p>
 </details>
 <details>
 <summary><h3>C. Reverse Pairs dan Kondisi Ketaksamaan Terbobot</h3></summary>
-<p><strong>Catatan:</strong> Memisahkan langkah penghitungan kondisi ketaksamaan A[i] &gt; 2·A[j] dari langkah penggabungan terurut agar tetap berjalan dalam Θ(n log n).</p>
+<p><strong>Catatan:</strong> Memisahkan langkah hitungan kondisi ketaksamaan A[i] &gt; 2·A[j] dari langkah gabungan terurut agar tetap berjalan dalam Θ(n log n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memecah fase Combine jadi dua sapuan linear terpisah ketika kondisi hitung berbeda dari kondisi pengurutan.</p>
 <h4>Poin bahasan</h4><ul><li>Mengapa kondisi A[i] &gt; 2·A[j] tak bisa digabung langsung ke loop perbandingan Merge.</li><li>Sapuan Two-Pointer linear pada L dan R yang sudah terurut sebelum Merge.</li><li>Penanganan bilangan negatif dan pencegahan integer overflow saat mengalikan 2·A[j].</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Reverse Pair ialah pasangan indeks (i, j) dengan i &lt; j dan A[i] &gt; 2·A[j]. Karena A[i] ≤ 2·A[j] tidak menjamin A[i] ≤ A[j], penghitungan harus dipisahkan dari pengurutan.</p>
+<h4>Definisi &amp; notasi</h4><p>Reverse Pair ialah pasangan indeks (i, j) dengan i &lt; j dan A[i] &gt; 2·A[j]. Karena A[i] ≤ 2·A[j] tidak menjamin A[i] ≤ A[j], hitungan harus dipisahkan dari pengurutan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Rekursi ke kiri dan kanan hingga keduanya terurut. 2) Sapuan hitung: set j = 0; untuk setiap i di L, majukan j selama j &lt; n₂ dan L[i] &gt; 2·R[j], lalu tambahkan j ke total. 3) Jalankan Merge standar lewat L[i] ≤ R[j] agar sub-larik tetap terurut untuk tingkat atas.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 4, 3, 5, 1]: paruh kiri [2, 4, 3] → terurut [2, 3, 4] (0 reverse pair), paruh kanan [5, 1] → terurut [1, 5] (5 &gt; 2·1 → 1 reverse pair). Pada penggabungan [2, 3, 4] dan [1, 5]: untuk 2 (2 ≤ 2·1 → +0), untuk 3 (3 &gt; 2·1 → j=1, +1), untuk 4 (4 &gt; 2·1 → +1). Total reverse pairs = 1 + 0 + 2 = 3, yaitu (5,1), (3,1), dan (4,1). Latihan: Lacak kasus dengan bilangan negatif [-5, -5] untuk membuktikan mengapa pengecekan harus memakai 64-bit integer.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada ketaksamaan linear monotonik A[i] &gt; c·A[j] + d dengan c &gt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 4, 3, 5, 1]: paruh kiri [2, 4, 3] → terurut [2, 3, 4] (0 reverse pair), paruh kanan [5, 1] → terurut [1, 5] (5 &gt; 2·1 → 1 reverse pair). Pada gabungan [2, 3, 4] dan [1, 5]: untuk 2 (2 ≤ 2·1 → +0), untuk 3 (3 &gt; 2·1 → j=1, +1), untuk 4 (4 &gt; 2·1 → +1). Total reverse pairs = 1 + 0 + 2 = 3, yaitu (5,1), (3,1), dan (4,1). Latihan: Lacak kasus dengan bilangan negatif [-5, -5] untuk membuktikan mengapa pengecekan harus memakai 64-bit integer.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada ketaksamaan linear monotonik A[i] &gt; c·A[j] + d dengan c &gt; 0; ketaksamaan non-monotonik di luar metode ini.</p>
 <h4>Keterkaitan</h4><p>Menggeneralisasi syarat 4.B menjadi ketaksamaan berbobot, lalu diterapkan ke Skyline 2D di 4.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4; Laaksonen, Competitive Programmer's Handbook (2018) Bab 3 &amp; Bab 9.</p>
 <h4>Kesalahan umum</h4><p>Mencoba menghitung A[i] &gt; 2·A[j] sambil melakukan Merge dalam satu loop yang sama, hingga elemen R[j] di antara A[i]/2 dan A[i] terlewat atau terhitung ganda.</p>
 </details>
 <details>
 <summary><h3>D. Skyline Problem: Penggabungan Kontur Bangunan 2D</h3></summary>
-<p><strong>Catatan:</strong> Memecah himpunan gedung persegi panjang jadi dua bagian dan menggabungkan dua garis kontur (skyline) dalam waktu linear seperti Merge Sort.</p>
+<p><strong>Catatan:</strong> Memecah himpunan gedung persegi panjang jadi dua bagian dan gabungkan dua garis kontur (skyline) dalam waktu linear seperti Merge Sort.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu memodelkan masalah geometri Skyline 2D dengan paradigma D&amp;C dan menulis prosedur penggabungan kontur O(n).</p>
+<h4>Tujuan</h4><p>Mampu memodelkan masalah geometri Skyline 2D dengan paradigma D&amp;C dan menulis prosedur gabungan kontur O(n).</p>
 <h4>Poin bahasan</h4><ul><li>Representasi gedung (L_i, R_i, H_i) dan format titik kunci kontur (x, h).</li><li>Kasus dasar 1 gedung: [(L, H), (R, 0)].</li><li>Prosedur Merge Skyline: melacak tinggi aktif terkini h₁ dan h₂ lalu mengambil max(h₁, h₂).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Masalah Skyline menerima daftar n bangunan berbentuk persegi panjang yang bertumpu pada sumbu-x dengan koordinat [L_i, R_i] dan tinggi H_i, lalu memberi daftar titik sudut minimum yang membentuk siluet luar gabungan semua bangunan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Jika n == 1, kembalikan [(L, H), (R, 0)]. 2) Bagi daftar jadi paruh kiri dan kanan, hitung S₁ dan S₂ rekursif. 3) Gabungkan S₁ dan S₂ dengan pointer i, j serta tinggi aktif h₁ = 0, h₂ = 0: pilih titik dengan x terkecil, perbarui h₁ atau h₂, hitung tinggi baru max_h = max(h₁, h₂), dan tambahkan (x, max_h) hanya jika max_h berbeda dari tinggi titik sebelumnya.</p>
@@ -286,7 +286,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Buat larik pasangan P[i] = (A[i], i). 2) Pada prosedur Merge(P, lo, mid, hi): inisialisasi right_smaller = 0. 3) Jika R[j].val &lt; L[i].val: ambil R[j] dan naikkan right_smaller += 1. 4) Jika L[i].val ≤ R[j].val: ambil L[i] dan tambahkan count[L[i].idx] += right_smaller. 5) Saat R habis dan L bersisa, tambahkan right_smaller ke semua sisa L.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A = [5, 2, 6, 1] → P = [(5,0), (2,1), (6,2), (1,3)]: Paruh kiri [(5,0), (2,1)] jadi [(2,1), (5,0)] dengan count[0] += 1 (dari 2). Paruh kanan [(6,2), (1,3)] jadi [(1,3), (6,2)] dengan count[2] += 1 (dari 1). Penggabungan akhir [(2,1), (5,0)] dan [(1,3), (6,2)]: ambil (1,3) (right_smaller=1); ambil (2,1) → count[1] += 1; ambil (5,0) → count[0] += 1; ambil (6,2). Hasil akhir count = [2, 1, 1, 0]. Latihan: Telusuri proses untuk A = [4, 3, 2, 1].</p>
 <h4>Batas Cakupan</h4><p>Membatasi solusi pada metode Merge Sort dengan indeks asli Θ(n log n).</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 4 dari query 4.E dengan indeks asli, sebelum beralih ke partisi in-place Bab 5. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.3; Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2 &amp; §2.5.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 4 dari query 4.E dengan indeks asli, menuju partisi in-place Bab 5. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.3; Sedgewick &amp; Wayne, Algorithms Ed. 4 (2011) §2.2 &amp; §2.5.</p>
 <h4>Kesalahan umum</h4><p>Memakai syarat R[j].val ≤ L[i].val alih-alih `&lt;` saat menaikkan right_smaller, hingga elemen bernilai sama di sebelah kanan ikut terhitung jadi lebih kecil.</p>
 </details>
 </details>
@@ -301,7 +301,7 @@
 <h4>Poin bahasan</h4><ul><li>Pemilihan pivot x = A[hi] dan pemeliharaan indeks batas i.</li><li>Empat daerah invarian: ≤ x di [lo..i], &gt; x di [i+1..j-1], belum diproses [j..hi-1], pivot di [hi].</li><li>Degradasi Θ(n²) jika semua elemen larik bernilai sama.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Partisi Lomuto memindahkan elemen-elemen A[lo..hi] di sekitar pivot x = A[hi] pakai satu penunjuk batas i hingga pada akhir loop, x ditempatkan pada posisi final q = i + 1 dengan A[lo..q-1] ≤ x &lt; A[q+1..hi].</p>
 <h4>Rumus &amp; prosedur</h4><p>1) x = A[hi], i = lo - 1. 2) Untuk j = lo hingga hi - 1: jika A[j] ≤ x, maka i += 1 dan tukar A[i] ↔ A[j]. 3) Tukar A[i+1] ↔ A[hi], lalu kembalikan i + 1.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 8, 7, 1, 3, 5, 6, 4] (pivot x = 4): i=-1. j=0 (2≤4): i=0, [2,8,7,1,3,5,6,4]. j=1,2 (8,7&gt;4). j=3 (1≤4): i=1, tukar A[1]↔A[3] → [2,1,7,8,3,5,6,4]. j=4 (3≤4): i=2, tukar A[2]↔A[4] → [2,1,3,8,7,5,6,4]. j=5,6 (&gt;4). Akhir: tukar A[3]↔A[7] → [2,1,3,4,7,5,6,8], q = 3 dalam 4 pertukaran. Latihan: Hitung jumlah pertukaran yang dilakukan partisi Lomuto pada larik identik [5, 5, 5, 5, 5].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [2, 8, 7, 1, 3, 5, 6, 4] (pivot x = 4): i=-1. j=0 (2≤4): i=0, tukar A[0]↔A[0] (self-swap) → [2,8,7,1,3,5,6,4]. j=1,2 (8,7&gt;4). j=3 (1≤4): i=1, tukar A[1]↔A[3] → [2,1,7,8,3,5,6,4]. j=4 (3≤4): i=2, tukar A[2]↔A[4] → [2,1,3,8,7,5,6,4]. j=5,6 (&gt;4). Akhir: tukar A[3]↔A[7] → [2,1,3,4,7,5,6,8], q = 3 dalam 4 pertukaran. Latihan: Hitung jumlah pertukaran yang dilakukan partisi Lomuto pada larik identik [5, 5, 5, 5, 5].</p>
 <h4>Batas Cakupan</h4><p>Fokus pada mekanisme partisi in-place Lomuto.</p>
 <h4>Keterkaitan</h4><p>Berkebalikan dengan Bab 3, Quicksort memindahkan kerja ke partisi Lomuto sebelum Hoare di 5.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §7.1; Bentley, Programming Pearls Ed. 2 (2000) Kolom 11.</p>
 <h4>Kesalahan umum</h4><p>Memakai partisi Lomuto pada data yang sudah terurut atau penuh elemen identik tanpa pengacakan/tiga-arah hingga kedalaman rekursi mencapai n.</p>
@@ -355,7 +355,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan depth_limit = 2·⌊log₂ n⌋. 2) Jika ukuran sub-larik ≤ 16, jalankan Insertion Sort. 3) Jika depth_limit == 0, jalankan Heapsort pada sub-larik aktif. 4) Selainnya pilih pivot Median-of-Three, partisi, dan rekursi dengan depth_limit - 1 (lakukan tail-call optimization pada paruh terbesar).</p>
 <h4>Contoh &amp; latihan</h4><p>Pada C++ std::sort untuk n = 1.024.000 elemen, depth_limit = 2·⌊log₂(1.024.000)⌋ = 2·19 = 38. Pada masukan biasa, kedalaman rekursi Quicksort rata-rata hanya ~20 hingga Heapsort tidak pernah dipanggil; namun pada masukan jahat (killer sequence) yang memicu partisi 1:n-1, pada tingkat ke-38 Introsort langsung beralih ke Heapsort hingga total waktu tetap terjaga di O(n log n). Latihan: Hitung batas kedalaman Introsort untuk n = 10⁶ dan jelaskan mengapa tail-call pada sub-larik lebih kecil menjaga stack ruang di O(log n).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada desain arsitektur Dual-Pivot dan Introsort.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 5 dengan pengaman Introsort 5.D, membuka partisi yang sama untuk seleksi Bab 6. Sumber: Musser, Software—Practice and Experience 27(8) (1997) untuk Introsort; Wild &amp; Nebel, ESA (2012) &amp; Sedgewick &amp; Wayne Ed. 4 §2.3.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 5 dengan pengaman Introsort yang melengkapi partisi 5.D, membuka seleksi Bab 6. Sumber: Musser, Software—Practice and Experience 27(8) (1997) untuk Introsort; Wild &amp; Nebel, ESA (2012) &amp; Sedgewick &amp; Wayne Ed. 4 §2.3.</p>
 <h4>Kesalahan umum</h4><p>Melakukan rekursi biasa pada kedua cabang tanpa tail-call elimination pada cabang terbesar, yang memungkinkan penggunaan stack frame membengkak hingga O(n).</p>
 </details>
 </details>
@@ -383,8 +383,8 @@
 <h4>Poin bahasan</h4><ul><li>Rekurensi kasus seimbang: T(n) = T(n/2) + c·n = 2c·n = Θ(n) (deret geometri).</li><li>Analisis formal via fase: peluang pivot mendarat di seperempat tengah [n/4, 3n/4] ialah 1/2.</li><li>Kasus terburuk Θ(n²) jika pivot selalu minimum atau maksimum.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Dengan pivot acak, ukuran submasalah pada Quickselect menyusut minimal oleh faktor 3/4 dengan peluang 1/2 pada setiap langkah, memberi ekspektasi jumlah operasi linear 4c·n.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Deret geometri ideal: n + n/2 + n/4 + ... = 2n. 2) Untuk analisis acak ketat: bagi eksekusi ke fase k saat ukuran berada di [(3/4)^(k+1) n, (3/4)^k n]. Ekspektasi langkah dalam satu fase ialah 2, hingga E[T(n)] ≤ Σ_{k=0}^∞ 2·c·(3/4)^k n = 8c·n = O(n) (dan analisis lebih ketat memberi 3,39n).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada n = 1.000.000 elemen, Quicksort melakukan rata-rata ~27,7 juta perbandingan, sementara Quickselect rata-rata hanya butuh sekitar 3,4 juta perbandingan (tidak lebih dari ~4n). Namun pada larik terurut tanpa pengacakan dengan memilih ujung kanan mencari elemen terkecil (k=1), perbandingan membengkak jadi 10⁶·10⁶/2 ≈ 5·10¹¹! Latihan: Buktikan dengan substitusi bahwa T(n) ≤ (1/n)·Σ_{q=1}^n T(max(q-1, n-q)) + c·n berorde O(n).</p>
-<h4>Batas Cakupan</h4><p>Membatasi analisis pada kunci unik atau penanganan duplikat via 3-way partition.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada n = 1.000.000 elemen, Quicksort melakukan rata-rata ~27,7 juta perbandingan, sementara Quickselect rata-rata hanya butuh sekitar 3,4 juta perbandingan (tidak lebih dari ~4n). Namun pada larik terurut tanpa pengacakan dengan memilih ujung kanan untuk mencari elemen terkecil (k=1), perbandingan membengkak jadi 10⁶·10⁶/2 ≈ 5·10¹¹! Latihan: Buktikan dengan substitusi bahwa T(n) ≤ (1/n)·Σ_{q=1}^n T(max(q-1, n-q)) + c·n berorde O(n).</p>
+<h4>Batas Cakupan</h4><p>Membatasi analisis pada kunci unik atau penanganan duplikat via 3-way partition; analisis orde variansi tingkat tinggi tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Menjelaskan celah O(n) vs O(n²) Quickselect 6.A, mendorong pivot deterministik BFPRT di 6.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9.2; Kleinberg &amp; Tardos, Algorithm Design (2005) §13.5.</p>
 <h4>Kesalahan umum</h4><p>Mengira T(n) = T(n/2) + n juga memberi O(n log n) seperti T(n) = 2T(n/2) + n, padahal hanya ada 1 cabang hingga jumlah kerja per tingkat menyusut geometris.</p>
 </details>
@@ -397,7 +397,7 @@
 <h4>Definisi &amp; notasi</h4><p>Algoritma BFPRT (Blum, Floyd, Pratt, Rivest, Tarjan, 1973) ialah prosedur seleksi deterministik yang memilih pivot x* jadi median dari median kelompok-kelompok berukuran 5 agar partisi dijamin tidak pernah ekstrem.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Bagi n elemen jadi ⌊n/5⌋ grup penuh beranggota 5 (dan sisa ≤ 4). 2) Urutkan tiap grup untuk mendapatkan ⌈n/5⌉ nilai median. 3) Panggil rekursif x* = Select(medians, ⌈⌈n/5⌉ / 2⌉). 4) Partisi larik awal di sekitar x* hingga x* berada di indeks m. 5) Rekursi pada sisi kiri atau kanan lewat nilai k vs m.</p>
 <h4>Contoh &amp; latihan</h4><p>Diberikan 15 elemen: Grup 1=[12, 3, 7, 9, 1] (median=7), Grup 2=[15, 8, 2, 14, 6] (median=8), Grup 3=[11, 4, 10, 13, 5] (median=10). Kumpulan median = [7, 8, 10] memberi pivot x* = 8. Partisi atas x* = 8 menempatkan 7 elemen &lt; 8 di kiri ([1, 3, 7, 2, 6, 4, 5]), pivot 8 di tengah (indeks ke-8), dan 7 elemen &gt; 8 di kanan. Jika dicari k = 5, hanya sub-larik kiri (7 elemen) yang diteruskan. Latihan: Mengapa ukuran grup 3 gagal memberi waktu linear O(n) sementara grup 5 dan 7 berhasil?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada grup standar berukuran 5; varian optimasi konstanta seperti Alexandrescu (Adaptive Quickselect) di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada grup standar berukuran 5.</p>
 <h4>Keterkaitan</h4><p>Menggantikan pivot acak 6.B dengan grup-5 BFPRT, jaminan keseimbangannya dibuktikan di 6.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9.3; Blum dkk., Journal of Computer and System Sciences 7(4) (1973).</p>
 <h4>Kesalahan umum</h4><p>Mengurutkan semua larik median dengan Quicksort O(n log n) alih-alih memanggil fungsi Select rekursif, yang merusak jaminan waktu linear kasus terburuk.</p>
 </details>
@@ -422,10 +422,10 @@
 <h4>Poin bahasan</h4><ul><li>Definisi Weighted Median x_k: Σ_{x_i &lt; x_k} w_i &lt; 1/2 dan Σ_{x_i &gt; x_k} w_i ≤ 1/2.</li><li>Pencarian Weighted Median via D&amp;C: temukan median tak berbobot, jumlahkan bobot kiri/kanan, lalu buang separuh.</li><li>K-Closest Points to Origin / Target dalam Θ(n) dengan Quickselect atas jarak kuadrat.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan n titik x₁, ..., x_n dengan bobot positif w₁, ..., w_n (Σ w_i = 1), Weighted Median ialah nilai x_k yang membagi bobot total tepat di ambang 1/2 dan ialah solusi optimal fasilitas lokasi 1D (Post Office Problem).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Jika n ≤ 2, pilih langsung. 2) Cari median x_m (lewat nilai x) memakai Select Θ(n). 3) Partisi jadi L (&lt; x_m) dan R (&gt; x_m); hitung W_L = Σ_{x ∈ L} w dan W_R = Σ_{x ∈ R} w. 4) Jika W_L &lt; 1/2 dan W_R ≤ 1/2, kembalikan x_m. 5) Jika W_L ≥ 1/2, tambahkan w_m ke x_m atau buang R dan rekursi pada L (dengan target bobot tetap); selainnya tambahkan W_L + w_m ke elemen batas R atau kurangi ambang bobot dan rekursi pada R.</p>
-<h4>Contoh &amp; latihan</h4><p>Titik x = [10, 35, 5, 20] dengan bobot w = [0,1, 0,3, 0,2, 0,4]: Median x ialah 20 (atau 10); pada x_m = 20: W_L (untuk 5, 10) = 0,2 + 0,1 = 0,3 &lt; 0,5 dan W_R (untuk 35) = 0,3 ≤ 0,5. Kedua syarat terpenuhi, hingga Weighted Median ialah x = 20 (total jarak berbobot: 0,2·15 + 0,1·10 + 0,4·0 + 0,3·15 = 8,5, minimum di antara semua titik). Latihan: Rancang algoritma Θ(n) mencari K elemen terdekat atas suatu target T di larik tak terurut.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada dimensi 1D untuk Weighted Median (yang identik dengan Post Office 1D).</p>
+<h4>Contoh &amp; latihan</h4><p>Titik x = [10, 35, 5, 20] dengan bobot w = [0,1, 0,3, 0,2, 0,4]: Median x ialah 20 (atau 10); pada x_m = 20: W_L (untuk 5, 10) = 0,2 + 0,1 = 0,3 &lt; 0,5 dan W_R (untuk 35) = 0,3 ≤ 0,5. Kedua syarat terpenuhi, hingga Weighted Median ialah x = 20 (total jarak berbobot: 0,2·15 + 0,1·10 + 0,4·0 + 0,3·15 = 8,5, minimum di antara semua titik). Latihan: Rancang algoritma Θ(n) untuk mencari K elemen terdekat atas suatu target T di larik tak terurut.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada dimensi 1D untuk Weighted Median (yang identik dengan Post Office 1D); masalah 2D geometric median (titik Fermat-Weber) butuh metode iteratif Weiszfeld.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 6 dengan aplikasi seleksi 6.D, beralih ke D&C aljabar perpangkatan di Bab 7. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9 soal 9-2 (Weighted Median); Skiena, Algorithm Design Manual Ed. 3 (2020) §4.10.</p>
-<h4>Kesalahan umum</h4><p>Membuang bobot elemen median w_m begitu saja saat membuang separuh elemen pada Weighted Median tanpa menggabungkan bobotnya ke elemen pivot, yang menggeser titik keseimbangan 0,5.</p>
+<h4>Kesalahan umum</h4><p>Membuang bobot elemen median w_m begitu saja saat membuang separuh elemen pada Weighted Median tanpa gabungkan bobotnya ke elemen pivot, yang menggeser titik keseimbangan 0,5.</p>
 </details>
 </details>
 <details>
@@ -433,13 +433,13 @@
 <p><strong>Catatan:</strong> Memangkas kompleksitas perpangkatan skalar, perpangkatan modular, serta perpangkatan matriks persegi dari linear O(n) jadi logaritmik O(log n) memakai Binary Exponentiation.</p>
 <details>
 <summary><h3>A. Binary Exponentiation (Exponentiation by Squaring) Iteratif dan Rekursif</h3></summary>
-<p><strong>Catatan:</strong> Mengurai representasi biner eksponen n menghitung xⁿ dalam tepat ⌊log₂ n⌋ pengkuadratan dan paling banyak popcount(n) perkalian.</p>
+<p><strong>Catatan:</strong> Mengurai representasi biner eksponen n untuk menghitung xⁿ dalam tepat ⌊log₂ n⌋ pengkuadratan dan paling banyak popcount(n) perkalian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengimplementasikan Binary Exponentiation baik rekursif maupun iteratif dengan ruang tambahan O(1).</p>
 <h4>Poin bahasan</h4><ul><li>Dekomposisi eksponen: xⁿ = (x^(n/2))² untuk n genap dan x·(x^((n-1)/2))² untuk n ganjil.</li><li>Versi iteratif berdasar bit LSB dari n (n &amp; 1 dan n &gt;&gt;= 1).</li><li>Kompleksitas jumlah operasi aritmetika Θ(log n).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Binary Exponentiation (Exponentiation by Squaring) ialah teknik D&amp;C yang menghitung aⁿ dengan menguadratkan basis berulang dan mengalikan hasil akumulator hanya pada bit eksponen bernilai 1.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Set res = 1, base = a. 2) Selama n &gt; 0: jika (n &amp; 1) == 1, set res = res · base. 3) Set base = base · base dan n = n &gt;&gt; 1. 4) Kembalikan res.</p>
-<h4>Contoh &amp; latihan</h4><p>Menghitung 3¹³ (13 = 1101₂): Awal res=1, base=3, n=13. Bit 0 (1): res=1·3=3, base=3²=9, n=6. Bit 1 (0): res=3, base=9²=81, n=3. Bit 2 (1): res=3·81=243, base=81²=6.561, n=1. Bit 3 (1): res=243·6.561=1.594.323, n=0. Total hanya 3 pengkuadratan + 3 perkalian hasil (6 operasi) alih-alih 12 perkalian beruntun. Latihan: Lacak nilai (res, base, n) menghitung 2¹⁹ (19 = 10011₂).</p>
+<h4>Contoh &amp; latihan</h4><p>Menghitung 3¹³ (13 = 1101₂): Awal res=1, base=3, n=13. Bit 0 (1): res=1·3=3, base=3²=9, n=6. Bit 1 (0): res=3, base=9²=81, n=3. Bit 2 (1): res=3·81=243, base=81²=6.561, n=1. Bit 3 (1): res=243·6.561=1.594.323, n=0. Total hanya 3 pengkuadratan + 3 perkalian hasil (6 operasi) alih-alih 12 perkalian beruntun. Latihan: Lacak nilai (res, base, n) untuk menghitung 2¹⁹ (19 = 10011₂).</p>
 <h4>Batas Cakupan</h4><p>Mengasumsikan perkalian dua skalar berbiaya O(1) (fixed-width integer).</p>
 <h4>Keterkaitan</h4><p>Mengubah pola bagi-dua Bab 2 menjadi pemangkatan biner, langsung diterapkan ke modulo di 7.B. Sumber: Knuth, TAOCP Vol. 2 Ed. 3 (1997) §4.6.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §31.6.</p>
 <h4>Kesalahan umum</h4><p>Menulis pemanggilan rekursif `pow(x, n//2) * pow(x, n//2)` dua kali tanpa menyimpannya ke variabel sementara `half`, yang mengubah kompleksitas dari O(log n) kembali jadi O(n).</p>
@@ -461,7 +461,7 @@
 <summary><h3>C. Matrix Exponentiation untuk Relasi Rekurensi Linear</h3></summary>
 <p><strong>Catatan:</strong> Mengubah relasi rekurensi linear berkoefisien konstan berorde k jadi perkalian matriks k×k berpangkat n dalam waktu O(k³ log n).</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menyusun matriks transisi M berukuran k×k menghitung suku ke-n relasi rekurensi linear seperti Fibonacci dalam O(log n).</p>
+<h4>Tujuan</h4><p>Mampu menyusun matriks transisi M berukuran k×k untuk menghitung suku ke-n relasi rekurensi linear seperti Fibonacci dalam O(log n).</p>
 <h4>Poin bahasan</h4><ul><li>Konstruksi matriks transisi pendamping (companion matrix) dari persamaan rekurensi.</li><li>Penerapan Binary Exponentiation pada perkalian matriks asosiatif.</li><li>Kompleksitas O(k³ log n) untuk orde k (jauh lebih cepat daripada O(n) saat n = 10¹⁸).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk rekurensi linear homogen f(n) = c₁f(n-1) + c₂f(n-2) + ... + c_k f(n-k), vektor keadaan V_n = [f(n), ..., f(n-k+1)]ᵀ memenuhi V_n = M^(n-k+1) · V_{k-1} dengan M berdimensi k×k.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Susun baris ke-1 matriks M dari koefisien [c₁, c₂, ..., c_k], dan letakkan 1 pada sub-diagonal M[i][i-1] = 1 (baris i ≥ 2). 2) Hitung P = M^(n-1) memakai Binary Exponentiation matriks dengan identitas I_k. 3) Kalikan P dengan vektor basis V₀.</p>
@@ -472,14 +472,14 @@
 </details>
 <details>
 <summary><h3>D. Aplikasi Eksponensiasi Matriks pada Keterjangkauan Graf Berbobot-Unit</h3></summary>
-<p><strong>Catatan:</strong> Memanfaatkan sifat aljabar matriks ketetanggaan A yang dipangkatkan k menghitung banyaknya jalur tepat sepanjang k langkah pada graf berarah.</p>
+<p><strong>Catatan:</strong> Memanfaatkan sifat aljabar matriks ketetanggaan A yang dipangkatkan k untuk menghitung banyaknya jalur tepat sepanjang k langkah pada graf berarah.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu memodelkan masalah penghitungan lintasan sepanjang k langkah dan lintasan terpendek k-langkah memakai semiring (min, +).</p>
+<h4>Tujuan</h4><p>Mampu memodelkan masalah hitungan lintasan sepanjang k langkah dan lintasan terpendek k-langkah memakai semiring (min, +).</p>
 <h4>Poin bahasan</h4><ul><li>Makna entri (A^k)[u][v]: jumlah tepat walk sepanjang k dari simpul u ke v.</li><li>Generalisasi ke semiring min-plus: C[i][j] = min_m(A[i][m] + B[m][j]).</li><li>Kompleksitas O(V³ log k) untuk k hingga 10¹⁸ pada graf berukuran V ≤ 100.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan matriks ketetanggaan A berukuran V×V pada graf berarah, hasil pangkat A^k lewat perkalian matriks standar menghitung banyaknya lintasan sepanjang tepat k, sementara lewat perkalian semiring (min, +) menghitung bobot lintasan minimum tepat k sisi.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Untuk menghitung jumlah jalur tepat k langkah: hitung A^k mod p dengan Binary Exponentiation matriks dalam O(V³ log k). 2) Untuk bobot minimum tepat k sisi: ganti operasi (×, +) dengan (+, min) dan matriks identitasnya dengan diagonal 0 serta entri lain +∞.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf berarah 3 simpul (1→2, 2→3, 3→1, 1→3) punya A = [[0,1,1],[0,0,1],[1,0,0]]. Hitung banyaknya walk tepat k = 4 langkah dari simpul 1 ke simpul 3: A² = [[1,0,1],[1,0,0],[0,1,1]], lalu A⁴ = A²·A² = [[1,1,2],[1,0,1],[1,1,1]]. Entri A⁴[1][3] = 2 (yakni 1→2→3→1→3 dan 1→3→1→2→3). Latihan: Gunakan semiring (min, +) pada graf berbobot positif 3 simpul mencari biaya minimum tepat 4 langkah dari simpul 1 ke 3.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada graf berjumlah simpul kecil (V ≤ 200) dengan panjang langkah k besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Graf berarah 3 simpul (1→2, 2→3, 3→1, 1→3) punya A = [[0,1,1],[0,0,1],[1,0,0]]. Hitung banyaknya walk tepat k = 4 langkah dari simpul 1 ke simpul 3: A² = [[1,0,1],[1,0,0],[0,1,1]], lalu A⁴ = A²·A² = [[1,1,2],[1,0,1],[1,1,1]]. Entri A⁴[1][3] = 2 (yakni 1→2→3→1→3 dan 1→3→1→2→3). Latihan: Gunakan semiring (min, +) pada graf berbobot positif 3 simpul untuk mencari biaya minimum tepat 4 langkah dari simpul 1 ke 3.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada graf berjumlah simpul kecil (V ≤ 200) dengan panjang langkah k besar; algoritma graf umum (Dijkstra/Bellman-Ford) dibahas di Buku 11.</p>
 <h4>Keterkaitan</h4><p>Memakai pangkat matriks 7.C pada graf (melengkapi Buku 11), lalu diperumum ke permutasi 7.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §23.1 (All-Pairs Shortest Paths via Repeated Squaring); Laaksonen (2018) Bab 23.</p>
 <h4>Kesalahan umum</h4><p>Memakai matriks identitas standar (diagonal 1, lainnya 0) pada semiring (min, +) padahal elemen netral penjumlahan pada semiring (min, +) ialah +∞, bukan 0.</p>
 </details>
@@ -522,7 +522,7 @@
 <h4>Definisi &amp; notasi</h4><p>Algoritma Karatsuba (1962) mengalikan dua bilangan bulat n-digit dengan memecah tiap bilangan jadi 2 blok setengah panjang, lalu menghitung 3 produk rekursif alih-alih 4 dan menyusun kembali hasilnya dengan pergeseran digit dan penjumlahan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Bagi X = x₁·10^m + x₀ dan Y = y₁·10^m + y₀ (m = ⌊n/2⌋). 2) z₂ = Karatsuba(x₁, y₁). 3) z₀ = Karatsuba(x₀, y₀). 4) z_mid = Karatsuba(x₁ + x₀, y₁ + y₀); z₁ = z_mid - z₂ - z₀. 5) Kembalikan z₂·10^(2m) + z₁·10^m + z₀.</p>
 <h4>Contoh &amp; latihan</h4><p>Mengalikan X = 1234 dan Y = 5678 (n = 4, m = 2, B^m = 100): x₁=12, x₀=34, y₁=56, y₀=78. z₂ = 12·56 = 672; z₀ = 34·78 = 2.652; z_mid = (12+34)(56+78) = 46·134 = 6.164; z₁ = 6.164 - 672 - 2.652 = 2.840. Gabungkan: 672·10.000 + 2.840·100 + 2.652 = 6.720.000 + 284.000 + 2.652 = 7.006.652 (eksak sama dengan 1234 × 5678). Latihan: Lakukan 1 tingkat rekursi Karatsuba untuk mengalikan bilangan biner 1011₂ × 1101₂.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada algoritma Karatsuba standar; perkalian asimtotik lebih cepat via FFT dibahas pada Bab 16.E.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada algoritma Karatsuba standar.</p>
 <h4>Keterkaitan</h4><p>Merealisasikan trik 8.A pada bilangan 2-bagian, lalu ditangani panjang tak-sama dan carry 8.C. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.5; Dasgupta, Papadimitriou, &amp; Vazirani, Algorithms (2008) §2.1.</p>
 <h4>Kesalahan umum</h4><p>Lupa bahwa (x₁ + x₀) dan (y₁ + y₀) bisa memberi bilangan dengan (m + 1) digit akibat carry, yang jika diabaikan bisa merusak pembelahan rekursif berikut.</p>
 </details>
@@ -531,7 +531,7 @@
 <p><strong>Catatan:</strong> Mengatasi kasus praktis saat panjang kedua bilangan berbeda, menjaga pergeseran radix dalam basis 2³² atau 10⁹, serta merapikan carry berantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu merancang representasi larik limb (digit besar) yang aman atas panjang masukan berbeda dan propagasi carry.</p>
-<h4>Poin bahasan</h4><ul><li>Pemilihan m = ⌊max(len(X), len(Y)) / 2⌋ dengan zero-padding implisit pada bilangan lebih pendek.</li><li>Pemakaian basis besar (10⁹ atau 2³⁰) per elemen larik (limb) untuk menghemat iterasi.</li><li>Penundaan normalisasi carry hingga penggabungan akhir z₂·B^(2m) + z₁·B^m + z₀.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Pemilihan m = ⌊max(len(X), len(Y)) / 2⌋ dengan zero-padding implisit pada bilangan lebih pendek.</li><li>Pemakaian basis besar (10⁹ atau 2³⁰) per elemen larik (limb) untuk menghemat iterasi.</li><li>Penundaan normalisasi carry hingga gabungan akhir z₂·B^(2m) + z₁·B^m + z₀.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Limb ialah satu unit kata mesin (misalnya 30-bit atau 9-digit desimal) dalam representasi bilangan bulat presisi sembarang. Zero-padding implisit menyelaraskan kedua bilangan pada titik belah m tanpa mengalokasikan nol fisik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan m = max(len(X), len(Y)) // 2. 2) Potong x₀ = X[0..min(m, len(X))-1], x₁ = X[m..] (kosong → [0]). 3) Jalankan 3 panggilan rekursif. 4) Kurangi z_mid dengan z₂ + z₀ aman (dijamin non-negatif sebab (x₁+x₀)(y₁+y₀) ≥ x₁y₁ + x₀y₀). 5) Lakukan normalisasi carry satu sapuan linear.</p>
 <h4>Contoh &amp; latihan</h4><p>Mengalikan X = 123456 (6 digit) dan Y = 78 (2 digit): m = ⌊6/2⌋ = 3. Maka x₁ = 123, x₀ = 456, y₁ = 0, y₀ = 78. Langsung terlihat z₂ = 123·0 = 0, z₀ = 456·78 = 35.568, z_mid = (123+456)·(0+78) = 579·78 = 45.162, z₁ = 45.162 - 0 - 35.568 = 9.594. Hasil = 9.594·1000 + 35.568 = 9.629.568 (= 123456 × 78). Latihan: Rancang prosedur pengurangan dua larik limb tanpa memberi nilai negatif pada z_mid - z₂ - z₀.</p>
@@ -550,7 +550,7 @@
 <h4>Contoh &amp; latihan</h4><p>Perbandingan jumlah perkalian rekursif untuk n = 3¹⁰ = 59.049 digit: perkalian sekolah butuh (3¹⁰)² ≈ 3,49·10⁹ langkah; Karatsuba butuh ≈ 3¹⁵,⁸⁵ ≈ 3,66·10⁷ langkah; sementara Toom-3 butuh 5¹⁰ = 9.765.625 langkah (3,7× lebih sedikit dari Karatsuba dan 357× lebih sedikit dari metode sekolah sebelum menghitung overhead interpolasi). Latihan: Turunkan matriks evaluasi Toom-3 untuk t ∈ {0, 1, -1, -2, ∞} dan verifikasi bahwa determinannya tak nol.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada Toom-3; Toom-4 ke atas jarang dipakai terpisah sebab konstanta interpolasi yang cepat membesar sebelum digantikan FFT.</p>
 <h4>Keterkaitan</h4><p>Memperluas evaluasi-interpolasi 8.C ke Toom-3, lalu dibandingkan ambang crossover-nya di 8.E. Sumber: Knuth, TAOCP Vol. 2 Ed. 3 (1997) §4.3.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30 (pengantar polinomial).</p>
-<h4>Kesalahan umum</h4><p>Pakai pembagian floating-point pada tahap interpolasi Toom-3 (pembagian oleh 3 atau 6), yang bisa merusak ketepatan bilangan bulat; pembagian harus dilakukan jadi pembagian bilangan bulat eksak.</p>
+<h4>Kesalahan umum</h4><p>Memakai pembagian floating-point pada tahap interpolasi Toom-3 (pembagian oleh 3 atau 6), yang bisa merusak ketepatan bilangan bulat; pembagian harus dilakukan jadi pembagian bilangan bulat eksak.</p>
 </details>
 <details>
 <summary><h3>E. Ambang Crossover Karatsuba vs Perkalian Sekolah</h3></summary>
@@ -606,7 +606,7 @@
 <h4>Contoh &amp; latihan</h4><p>Misalkan perkalian kubik memakai 2n³ operasi (n³ perkalian + n³ penjumlahan), sementara Strassen murni (tanpa cutoff) memakai 7n^(2,807) - 6n² ≈ 7n^2,807 operasi. Titik impas teoritis 2n³ = 7n^2,807 tercapai di n^(0,193) ≈ 3,5 ⇒ n ≈ 660! Dengan cutoff ke perkalian kubik di n₀ = 64, titik impas nyata di CPU modern turun ke n ≈ 128–512. Latihan: Hitung penghematan persentase operasi skalar Strassen dengan cutoff n₀ = 64 pada matriks n = 2.048.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada algoritma Strassen dan varian Winograd.</p>
 <h4>Keterkaitan</h4><p>Menganalisis O(n^2,807) dari 7 produk 9.B, sebelum menangani matriks non-pangkat-dua di 9.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.2; Higham, Accuracy and Stability of Numerical Algorithms Ed. 2 (2002, SIAM) Bab 23.</p>
-<h4>Kesalahan umum</h4><p>Pakai Strassen pada matriks kecil n = 16 atau n = 32, di mana biaya 18 penjumlahan matriks dan alokasi memori jauh lebih lambat daripada perkalian kubik bervektorisasi AVX.</p>
+<h4>Kesalahan umum</h4><p>Memakai Strassen pada matriks kecil n = 16 atau n = 32, di mana biaya 18 penjumlahan matriks dan alokasi memori jauh lebih lambat daripada perkalian kubik bervektorisasi AVX.</p>
 </details>
 <details>
 <summary><h3>D. Penanganan Ukuran Matriks Non-Pangkat-Dua (Padding vs Peeling)</h3></summary>
@@ -645,7 +645,7 @@
 <h4>Tujuan</h4><p>Mampu mendefinisikan masalah Closest Pair 2D dan menjelaskan mengapa jarak 1D tidak cukup untuk mengurutkan jarak 2D.</p>
 <h4>Poin bahasan</h4><ul><li>Brute force memeriksa semua n(n - 1)/2 pasangan dalam Θ(n²).</li><li>Masalah 1D mudah diselesaikan dalam Θ(n log n) hanya dengan mengurutkan dan cek tetangga bersebelahan.</li><li>Mengapa pada 2D, dua titik yang berdekatan di sumbu-x bisa terpisah jauh di sumbu-y (dan sebaliknya).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan himpunan P = {p₁, ..., p_n} di ℝ², masalah Closest Pair meminta pasangan titik berbeda (p_i, p_j) yang meminimalkan jarak Euclidean d(p_i, p_j) = √((x_i - x_j)² + (y_i - y_j)²).</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Pada kasus 1D: urutkan x₁ ≤ ... ≤ x_n, lalu ambil min_{i} (x_{i+1} - x_i). 2) Pada kasus 2D: bisa terjadi n titik tersusun vertikal pada garis x = 0 dengan y = 1..n hingga jarak x mereka 0 semua, atau tersebar di sumbu x dan y hingga tiada satu urutan proyeksi 1D yang mempertahankan ketetanggaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pada kasus 1D: urutkan x₁ ≤ ... ≤ x_n, lalu ambil min_{i} (x_{i+1} - x_i). 2) Pada kasus 2D: bisa terjadi n titik tersusun vertikal pada garis x = 0 dengan y = 1..n hingga jarak x mereka 0 semua, atau tersebar di sumbu x dan y hingga tidak ada satu urutan proyeksi 1D yang mempertahankan ketetanggaan.</p>
 <h4>Contoh &amp; latihan</h4><p>Diberikan 4 titik: A=(0, 100), B=(0, 200), C=(0, 300), D=(0,1, 100). Jika hanya diurutkan menurut x, urutannya A, B, C, D dengan jarak x antara A dan D bernilai 0,1, namun A dan D terpisah 3 indeks di larik (melewati B dan C) meskipun A dan D ialah pasangan terdekat (d = 0,1). Pada kasus n titik di x = 0 yang diselingi titik di x = ε, dua titik terdekat di y bisa terpisah sejauh Ω(n) posisi pada proyeksi x. Latihan: Berikan contoh 6 titik di mana pasangan terdekatnya bukan tetangga bersebelahan baik pada urutan x maupun urutan y.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada metrik jarak Euclidean L₂ di bidang 2D.</p>
 <h4>Keterkaitan</h4><p>Memindahkan D&C dari aljabar Bab 9 ke geometri 2D, menunjukkan gagalnya proyeksi 1D ke 10.B. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.4; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §33.4.</p>
@@ -685,7 +685,7 @@
 <h4>Poin bahasan</h4><ul><li>Jebakan umum: memanggil sort(S, key=y) di setiap rekursi memberi T(n) = 2T(n/2) + O(n log n) = O(n log² n).</li><li>Solusi presorting: urutkan Px (lewat x) dan Py (lewat y) satu kali di awal.</li><li>Pemeliharaan Py_L dan Py_R linear O(n) saat membelah di x_mid.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Presorting Y-Coordinate ialah teknik menyiapkan larik Px (terurut x) dan Py (terurut y) sebelum rekursi dimulai, lalu memecah Py jadi Py_L dan Py_R dalam waktu Θ(n) pada tiap simpul pohon rekursi hingga fase Combine hanya berbiaya Θ(n).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Di awal: Px = sort(P, x), Py = sort(P, y) dalam O(n log n). 2) Di tiap panggilan rekursif: pisahkan Py jadi Py_L (titik yang masuk Q) dan Py_R (titik yang masuk R) pakai himpunan atau indeks urutan Px dalam O(n). 3) Bangun strip Sy langsung dari Py dengan menyaring |p.x - x_mid| &lt; δ hingga Sy otomatis terurut y! 4) Rekurensi T(n) = 2T(n/2) + O(n) = O(n log n).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada n = 1.048.576 titik (2²⁰): mengurutkan ulang strip di tiap simpul rekursi memakan ~400 juta operasi (faktor log² n = 400), sementara memelihara Py linear (atau melakukan Merge Sort menurut y di fase naik) hanya memakan ~20 juta operasi (faktor log n = 20) — 20 kali lebih cepat teoretis! Latihan: Tunjukkan cara alternatif menggabungkan Py_L dan Py_R bottom-up saat kembali dari rekursi (mirip Merge Sort) tanpa perlu himpunan penanda Q.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada n = 1.048.576 titik (2²⁰): mengurutkan ulang strip di tiap simpul rekursi memakan ~400 juta operasi (faktor log² n = 400), sementara memelihara Py linear (atau melakukan Merge Sort menurut y di fase naik) hanya memakan ~20 juta operasi (faktor log n = 20) — 20 kali lebih cepat teoretis! Latihan: Tunjukkan cara alternatif gabungkan Py_L dan Py_R bottom-up saat kembali dari rekursi (mirip Merge Sort) tanpa perlu himpunan penanda Q.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada implementasi deterministik O(n log n).</p>
 <h4>Keterkaitan</h4><p>Menghilangkan sort ulang 10.C lewat presorting Y, sebelum menganalisis dimensi d ≥ 3 di 10.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §33.4; Kleinberg &amp; Tardos, Algorithm Design (2005) §5.4.</p>
 <h4>Kesalahan umum</h4><p>Memisahkan Py hanya dengan uji `p.x ≤ x_mid` ketika beberapa titik punya koordinat x tepat sama dengan x_mid, yang memicu ketidakcocokan ukuran antara Px_L dan Py_L.</p>
@@ -701,7 +701,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada ruang 3D (d = 3) dengan kubus sisi δ/2: slab 2δ × δ × δ terbagi jadi 4 × 2 × 2 = 16 kubus di sisi kiri dan 16 kubus di kanan (di atas z_i), hingga ada paling banyak 31 kandidat di atas z_i (atau ~15 titik dalam bola jarak δ). Namun untuk d = 20, jumlah sub-kubus sisi δ/√20 tumbuh eksponensial ~ (2√20)^20, membuat brute force O(d·n²) jauh lebih cepat daripada D&amp;C untuk n ≤ 10⁶! Latihan: Hitung diagonal sub-kubus sisi δ/2 di ruang 4D (d = 4) dan periksa apakah masih &lt; δ.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada dimensi d kecil dan tetap (d = 2 atau 3).</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan perluasan 10.D ke dimensi tinggi, melanjutkan geometri ke Convex Hull Bab 11. Sumber: Bentley &amp; Shamos, Proceedings of the 8th STOC (1976) (Divide-and-Conquer in Multidimensional Space); Preparata &amp; Shamos, Computational Geometry (1985) §5.4.</p>
-<h4>Kesalahan umum</h4><p>Pakai pembagian sub-kubus sisi δ/2 pada dimensi d = 4 tanpa memeriksa diagonalnya: (δ/2)√4 = δ, yang berarti dua titik berjarak tepat δ di sudut berlawanan bisa berada di satu kubus!</p>
+<h4>Kesalahan umum</h4><p>Memakai pembagian sub-kubus sisi δ/2 pada dimensi d = 4 tanpa memeriksa diagonalnya: (δ/2)√4 = δ, yang berarti dua titik berjarak tepat δ di sudut berlawanan bisa berada di satu kubus!</p>
 </details>
 </details>
 <details>
@@ -709,7 +709,7 @@
 <p><strong>Catatan:</strong> Merancang algoritma Convex Hull berbasis D&amp;C lewat Quickhull serta Merge Hull (Upper dan Lower Tangent), lengkap dengan Rotating Calipers dan Half-Plane Intersection.</p>
 <details>
 <summary><h3>A. Masalah Convex Hull dan Strategi Quickhull</h3></summary>
-<p><strong>Catatan:</strong> Pakai pendekatan mirip Quicksort pada bidang 2D dengan memilih titik ekstrem, membentuk segitiga pemisah, dan membuang titik-titik interior.</p>
+<p><strong>Catatan:</strong> Memakai pendekatan mirip Quicksort pada bidang 2D dengan memilih titik ekstrem, membentuk segitiga pemisah, dan membuang titik-titik interior.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menelusuri algoritma Quickhull untuk membangun Convex Hull 2D serta membedakan kasus rata-rata dan kasus terburuknya.</p>
 <h4>Poin bahasan</h4><ul><li>Pemilihan titik kiri-terjauh A dan kanan-terjauh B jadi garis pembagi awal.</li><li>Pencarian titik C terjauh dari garis AB memakai luas bertanda (cross product).</li><li>Pembuangan semua titik di segitiga ABC dan rekursi pada sisi luar AC dan CB.</li></ul>
@@ -724,12 +724,12 @@
 <summary><h3>B. Penggabungan Dua Convex Hull Terurut (Upper dan Lower Tangent)</h3></summary>
 <p><strong>Catatan:</strong> Mempelajari tahap Combine pada Merge Hull (Preparata-Hong) untuk menemukan garis singgung atas dan bawah antara dua poligon cembung terpisah dalam waktu O(n).</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengimplementasikan prosedur walking tangent untuk menggabungkan Convex Hull kiri dan kanan linear.</p>
+<h4>Tujuan</h4><p>Mampu mengimplementasikan prosedur walking tangent untuk gabungkan Convex Hull kiri dan kanan linear.</p>
 <h4>Poin bahasan</h4><ul><li>Prasyarat: titik diurutkan menurut x hingga hull kiri H_L dan kanan H_R terpisah vertikal.</li><li>Penemuan Upper Tangent (u_L, u_R) dengan menaikkan sisi kanan searah jarum jam dan kiri berlawanan jarum jam.</li><li>Penemuan Lower Tangent (l_L, l_R) simetris, lalu membuang rantai simpul interior.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Garis singgung atas (Upper Tangent) antara dua selubung cembung terpisah H_L dan H_R ialah garis yang lewat satu simpul u_L ∈ H_L dan satu simpul u_R ∈ H_R sedemikian hingga semua titik H_L ∪ H_R terletak di bawah atau pada garis itu.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari titik kanan-terjauh i di H_L dan kiri-terjauh j di H_R. 2) Selama sisi (H_L[i], H_R[j], H_R[j-1]) berbelok ke kiri (atau di atas garis): majukan j searah jarum jam di H_R; selama sisi berbelok ke kanan atas H_L[i+1]: majukan i berlawanan jarum jam di H_L. Ulangi sampai kedua pointer berhenti. 3) Lakukan prosedur simetris untuk Lower Tangent.</p>
 <h4>Contoh &amp; latihan</h4><p>Misalkan H_L = [(0,0), (2,2), (1,4)] (kanan-terjauh i=(2,2)) dan H_R = [(4,1), (6,3), (5,0)] (kiri-terjauh j=(4,1)). Cek garis (2,2)–(4,1): titik berikut di H_R (di atas) ialah (6,3) di atas garis (2,2)–(4,1) → geser j ke (6,3). Sekarang cek (2,2)–(6,3): titik (1,4) di H_L berada di atas garis (6,3)–(2,2) → geser i ke (1,4). Kini semua titik H_L dan H_R di bawah garis (1,4)–(6,3) → Upper Tangent ditemukan! Latihan: Lanjutkan langkah mencari Lower Tangent untuk pasangan H_L dan H_R yang sama.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan kedua selubung cembung H_L dan H_R terpisah linear lewat koordinat x.</p>
+<h4>Batas Cakupan</h4><p>Mengasumsikan kedua selubung cembung H_L dan H_R terpisah linear lewat koordinat x; kasus gabungan dua hull yang saling tumpang tindih butuh metode berbeda.</p>
 <h4>Keterkaitan</h4><p>Mengganti partisi 11.A dengan merge dua hull via tangent, yang kompleksitasnya dikaji di 11.C. Sumber: Preparata &amp; Hong, Communications of the ACM 20(2) (1977); O'Rourke, Computational Geometry in C Ed. 2 (1998, Cambridge University Press) §3.8.</p>
 <h4>Kesalahan umum</h4><p>Menangani titik kolinear pada garis singgung tanpa membuang titik antara yang tepat pada segmen garis singgung, hingga menyisakan simpul redundan.</p>
 </details>
@@ -738,13 +738,13 @@
 <p><strong>Catatan:</strong> Membandingkan jaminan batas terburuk O(n log n) pada Merge Hull atas kompleksitas keluaran-sensitif O(nh) dan kasus terburuk O(n²) pada Quickhull.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membandingkan efisiensi Merge Hull dan Quickhull pada distribusi titik berbentuk lingkaran vs titik di persegi.</p>
-<h4>Poin bahasan</h4><ul><li>Rekurensi Merge Hull: T(n) = 2T(n/2) + Θ(n) → dijamin Θ(n log n) di semua kasus.</li><li>Analisis Quickhull: O(n log n) rata-rata pada titik acak seragam, namun Θ(n²) jika semua titik di busur konveks.</li><li>Perbandingan dengan Chan's Algorithm O(n log h) yang menggabungkan D&amp;C dengan Jarvis March.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Rekurensi Merge Hull: T(n) = 2T(n/2) + Θ(n) → dijamin Θ(n log n) di semua kasus.</li><li>Analisis Quickhull: O(n log n) rata-rata pada titik acak seragam, namun Θ(n²) jika semua titik di busur konveks.</li><li>Perbandingan dengan Chan's Algorithm O(n log h) yang gabungkan D&amp;C dengan Jarvis March.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Merge Hull menjamin kompleksitas kasus terburuk Θ(n log n) sebab setiap pointer tangent hanya berjalan mengelilingi keliling H_L dan H_R paling banyak sekali per tahap penggabungan. Quickhull bersifat sensitif atas jumlah simpul hull h namun rentan degradasi jika partisi tak seimbang.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Pada Merge Hull: pengurutan awal x memakan O(n log n); tiap tingkat pohon rekursi menggabungkan total n simpul dalam Θ(n) pada kedalaman log₂ n. 2) Pada Quickhull: jika semua n titik berada pada setengah lingkaran dan setiap pemilihan titik terjauh C membagi S jadi 1 dan n - 2, maka T(n) = T(n - 2) + O(n) = Θ(n²).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pada Merge Hull: pengurutan awal x memakan O(n log n); tiap tingkat pohon rekursi gabungkan total n simpul dalam Θ(n) pada kedalaman log₂ n. 2) Pada Quickhull: jika semua n titik berada pada setengah lingkaran dan setiap pemilihan titik terjauh C membagi S jadi 1 dan n - 2, maka T(n) = T(n - 2) + O(n) = Θ(n²).</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk n = 100.000 titik yang tersebar seragam di persegi satuan, hampir 99,9% titik terbuang pada 2 tingkat pertama Quickhull (sebab h ≈ O(log n) ≈ 17 simpul), hingga Quickhull sering berjalan hanya dalam ~2n langkah (lebih cepat dari Merge Hull!). Namun jika 100.000 titik berada pada keliling lingkaran (h = 100.000), Merge Hull tetap selesai dalam ~1,7·10⁶ langkah sementara Quickhull dengan partisi buruk bisa melambat drastis. Latihan: Jelaskan bagaimana Chan's Algorithm membagi n titik jadi ⌈n/m⌉ grup berukuran m lalu menggabungkannya.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada analisis kompleksitas 2D; algoritma Quickhull 3D punya kompleksitas kasus terburuk O(n²) sebab ukuran hull 3D bisa O(n).</p>
-<h4>Keterkaitan</h4><p>Membandingkan O(n log n) Merge Hull 11.B vs O(nh) Quickhull, sebelum mencari diameter di 11.D. Sumber: de Berg dkk., Comp. Geometry Ed. 3 (2008) §1.1 &amp; §11; Chan, Discrete &amp; Computational Geometry 16(4) (1996).</p>
-<h4>Kesalahan umum</h4><p>Pakai Quickhull pada input terstruktur yang semua titiknya terletak di batas kurva cembung dalam aplikasi kritis waktu-nyata tanpa jaminan batas terburuk.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada analisis 2D; Quickhull 3D berisiko kasus terburuk O(n²) akibat partisi tak seimbang pada titik permukaan cembung.</p>
+<h4>Keterkaitan</h4><p>Membandingkan O(n log n) Merge Hull 11.B vs O(nh) Quickhull, menuju diameter di 11.D. Sumber: de Berg dkk., Comp. Geometry Ed. 3 (2008) §1.1 &amp; §11; Chan, Discrete &amp; Computational Geometry 16(4) (1996).</p>
+<h4>Kesalahan umum</h4><p>Memakai Quickhull pada input terstruktur yang semua titiknya terletak di batas kurva cembung dalam aplikasi kritis waktu-nyata tanpa jaminan batas terburuk.</p>
 </details>
 <details>
 <summary><h3>D. Titik Terjauh (Diameter Convex Hull) dengan Rotating Calipers Pasca-Hull</h3></summary>
@@ -761,7 +761,7 @@
 </details>
 <details>
 <summary><h3>E. Perpotongan Setengah-Bidang (Half-Plane Intersection) via Divide and Conquer</h3></summary>
-<p><strong>Catatan:</strong> Memecah himpunan n pertidaksamaan linear 2D (a_i x + b_i y ≤ c_i) jadi dua bagian dan menggabungkan dua poligon cembung perpotongannya dalam O(n).</p>
+<p><strong>Catatan:</strong> Memecah himpunan n pertidaksamaan linear 2D (a_i x + b_i y ≤ c_i) jadi dua bagian dan gabungkan dua poligon cembung perpotongannya dalam O(n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memodelkan irisan n setengah-bidang 2D jadi masalah D&amp;C berbiaya Θ(n log n).</p>
 <h4>Poin bahasan</h4><ul><li>Representasi setengah-bidang jadi daerah sebelah kiri garis berarah.</li><li>Irisan dua poligon cembung berjumlah m dan k sisi selalu berupa poligon cembung dengan ≤ m + k sisi.</li><li>Algoritma irisan dua poligon cembung dalam waktu O(m + k) lewat pemindaian garis horizontal atau advancing edges.</li></ul>
@@ -769,13 +769,13 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Bagi n setengah-bidang jadi H₁ dan H₂ tiap berukuran n/2. 2) Rekursi memberi dua daerah cembung C₁ = ∩ H₁ dan C₂ = ∩ H₂. 3) Hitung irisan C₁ ∩ C₂ dalam waktu O(|C₁| + |C₂|) dengan dua pointer menyusuri batas poligon (atau dua sapuan horizontal). 4) Rekurensi T(n) = 2T(n/2) + O(n) = Θ(n log n).</p>
 <h4>Contoh &amp; latihan</h4><p>Diberikan 4 pertidaksamaan membentuk kotak: x ≥ 0, x ≤ 5, y ≥ 0, y ≤ 4. Paruh pertama {x ≥ 0, x ≤ 5} memberi pita vertikal 0 ≤ x ≤ 5; paruh kedua {y ≥ 0, y ≤ 4} memberi pita horizontal 0 ≤ y ≤ 4. Penggabungan memotong keempat sisi pada titik sudut (0,0), (5,0), (5,4), dan (0,4) membentuk persegi panjang 5×4 dalam waktu linear. Latihan: Tunjukkan bagaimana mendeteksi bahwa irisan dua setengah-bidang memberi himpunan kosong (infeasible).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada dimensi 2D; pemrograman linear 2D berwaktu O(n) acak (Seidel) tidak dibahas di sini.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 11 lewat dualitas half-plane dari 11.D, sebelum masuk dekomposisi pohon di Bab 12. Sumber: de Berg dkk., Comp. Geometry Ed. 3 (2008) §4.2; Preparata &amp; Shamos, Computational Geometry (1985) §7.2.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 lewat dualitas half-plane dari 11.D, menuju dekomposisi pohon di Bab 12. Sumber: de Berg dkk., Comp. Geometry Ed. 3 (2008) §4.2; Preparata &amp; Shamos, Computational Geometry (1985) §7.2.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan batas daerah tak terbatas (unbounded) pada paruh rekursi awal; sebaiknya bungkus semua bidang dengan bounding box raksasa [-M, M]² di awal agar semua poligon selalu tertutup.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 12: Divide and Conquer pada Pohon dan Struktur Hierarkis</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan paradigma pemecahan-dan-penggabungan pada struktur pohon biner maupun pohon umum, mulai dari rekonstruksi pohon, Cartesian Tree, RMQ Sparse Table, hingga Centroid Decomposition.</p>
+<p><strong>Catatan:</strong> Menerapkan paradigma pemecahan-dan-gabungan pada struktur pohon biner maupun pohon umum, mulai dari rekonstruksi pohon, Cartesian Tree, RMQ Sparse Table, hingga Centroid Decomposition.</p>
 <details>
 <summary><h3>A. Konstruksi Balanced BST dari Larik Terurut</h3></summary>
 <p><strong>Catatan:</strong> Mengubah larik terurut A[0..n-1] jadi Binary Search Tree seimbang sempurna dengan memilih elemen tengah jadi akar rekursif.</p>
@@ -832,7 +832,7 @@
 <summary><h3>E. Centroid Decomposition pada Pohon Tak-Berarah untuk Query Jarak</h3></summary>
 <p><strong>Catatan:</strong> Mengeneralisasi pemecahan tengah larik ke pohon umum dengan mencari Centroid (simpul pemisah yang menjamin tiap komponen tersisa berukuran ≤ n/2).</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menemukan Centroid pohon dalam Θ(n) dan pakai pohon dekomposisi berdiameter ≤ log₂ n menghitung jumlah lintasan berjarak K.</p>
+<h4>Tujuan</h4><p>Mampu menemukan Centroid pohon dalam Θ(n) dan pakai pohon dekomposisi berdiameter ≤ log₂ n untuk menghitung jumlah lintasan berjarak K.</p>
 <h4>Poin bahasan</h4><ul><li>Definisi Centroid: simpul c yang bila dihapus menyisakan semua sub-pohon beranggota ≤ ⌊n/2⌋.</li><li>Algoritma pencarian Centroid dengan menghitung ukuran sub-pohon dan berjalan menuju anak terberat.</li><li>Tinggi Centroid Tree paling banyak ⌊log₂ n⌋, memberi kompleksitas total O(n log n) atau O(n log² n).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Centroid Decomposition ialah D&amp;C pada pohon tak-berarah T beranggota n simpul yang memilih centroid c (setiap komponen T \ {c} berukuran ≤ n/2), memproses semua lintasan yang melewati c, lalu menghapus c dan merekursi pada tiap komponen tersisa.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Hitung `sz[u]` pada komponen aktif. 2) Mulai dari akar komponen, jika ada anak v dengan `sz[v] &gt; n/2`, pindah ke v; jika tidak ada, simpul saat ini ialah centroid c. 3) Untuk menghitung pasangan simpul berjarak K: kumpulkan jarak semua simpul di sub-pohon anak c satu per satu, cocokkan dengan peta frekuensi jarak dari anak-anak c sebelumnya, lalu tandai c telah dihapus dan rekursi ke tetangga c.</p>
@@ -844,7 +844,7 @@
 </details>
 <details>
 <summary><h2>Bab 13: Masalah Sub-Larik Maksimum dan Divide-on-Interval</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan pemecahan berbasis titik tengah dan titik minimum pada larik satu dimensi serta ekspresi menyelesaikan Maximum Subarray, Segment Tree Merging, Histogram, dan Pemecahan String.</p>
+<p><strong>Catatan:</strong> Menerapkan pemecahan berbasis titik tengah dan titik minimum pada larik satu dimensi serta ekspresi untuk menyelesaikan Maximum Subarray, Segment Tree Merging, Histogram, dan Pemecahan String.</p>
 <details>
 <summary><h3>A. Maximum Subarray Sum (Divide and Conquer O(n log n) vs Kadane)</h3></summary>
 <p><strong>Catatan:</strong> Memecah pencarian jumlah sub-larik kontigu maksimum ke kasus kiri, kanan, dan melintasi titik tengah (crossing midpoint) dalam Θ(n log n).</p>
@@ -860,16 +860,16 @@
 </details>
 <details>
 <summary><h3>B. Generalisasi Crossing-Midpoint untuk Query Rentang (Segment Tree Node Merging)</h3></summary>
-<p><strong>Catatan:</strong> Mengangkat logika penggabungan Maximum Subarray D&amp;C jadi empat atribut simpul Segment Tree agar query sub-larik maksimum rentang [L, R] berjalan dalam O(log n).</p>
+<p><strong>Catatan:</strong> Mengangkat logika gabungan Maximum Subarray D&amp;C jadi empat atribut simpul Segment Tree agar query sub-larik maksimum rentang [L, R] berjalan dalam O(log n).</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu merancang struktur simpul Segment Tree yang menggabungkan dua blok bersebelahan dalam O(1).</p>
-<h4>Poin bahasan</h4><ul><li>Empat atribut per simpul: total_sum, max_prefix, max_suffix, max_subarray.</li><li>Aturan penggabungan node L dan R asosiatif dalam O(1).</li><li>Aplikasi langsung untuk query rentang dinamis dengan pembaruan titik.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simpul penggabungan rentang menyimpan tupel (sum, pref, suff, best) untuk interval A[l..r], yang memungkinkan penggabungan dua interval bersebelahan asosiatif dalam O(1) tanpa memindai ulang elemen.</p>
+<h4>Tujuan</h4><p>Mampu merancang struktur simpul Segment Tree yang gabungkan dua blok bersebelahan dalam O(1).</p>
+<h4>Poin bahasan</h4><ul><li>Empat atribut per simpul: total_sum, max_prefix, max_suffix, max_subarray.</li><li>Aturan gabungan node L dan R asosiatif dalam O(1).</li><li>Aplikasi langsung untuk query rentang dinamis dengan pembaruan titik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simpul gabungan rentang menyimpan tupel (sum, pref, suff, best) untuk interval A[l..r], yang memungkinkan gabungan dua interval bersebelahan asosiatif dalam O(1) tanpa memindai ulang elemen.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Daun tunggal A[i] dengan nilai v: (sum=v, pref=v, suff=v, best=v). 2) Gabungan L dan R: res.sum = L.sum + R.sum; res.pref = max(L.pref, L.sum + R.pref); res.suff = max(R.suff, R.sum + L.suff); res.best = max(L.best, R.best, L.suff + R.pref).</p>
 <h4>Contoh &amp; latihan</h4><p>Gabungkan blok kiri L = [4, -1] → (sum=3, pref=4, suff=3, best=4) dengan blok kanan R = [2, 1, -5] → (sum=-2, pref=3, suff=-2, best=3): res.sum = 3 + (-2) = 1; res.pref = max(4, 3 + 3) = 6; res.suff = max(-2, -2 + 3) = 1; res.best = max(4, 3, 3 + 3) = 6! Semua atribut konsisten dengan sub-larik [4, -1, 2, 1]. Latihan: Terapkan rumus yang sama jika elemen ke-3 diubah dari 2 jadi -10.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada mekanisme penggabungan asosiatif D&amp;C.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada mekanisme gabungan asosiatif D&amp;C.</p>
 <h4>Keterkaitan</h4><p>Memperluas node merging crossing-midpoint 13.A ke Segment Tree, sebelum min-index split di 13.C. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) Bab 9; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.</p>
-<h4>Kesalahan umum</h4><p>Hanya menyimpan `best` dan `sum` tanpa `pref` dan `suff`, hingga tiada informasi tentang bagian yang menyentuh batas sambungan antara L dan R.</p>
+<h4>Kesalahan umum</h4><p>Hanya menyimpan `best` dan `sum` tanpa `pref` dan `suff`, hingga tidak ada informasi tentang bagian yang menyentuh batas sambungan antara L dan R.</p>
 </details>
 <details>
 <summary><h3>C. Largest Rectangle in Histogram via Divide and Conquer (Min-Index Split)</h3></summary>
@@ -889,17 +889,17 @@
 <p><strong>Catatan:</strong> Memecah string ekspresi aritmetika pada setiap posisi operator (+, -, *) untuk memberi semua kemungkinan nilai tanda kurung lewat kombinasi Cartesian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memodelkan enumerasi hasil pengelompokan tanda kurung jadi D&amp;C atas titik belah operator.</p>
-<h4>Poin bahasan</h4><ul><li>Setiap operator di posisi k jadi operator akar terakhir yang dievaluasi.</li><li>Rekursi memberi himpunan nilai kiri L dan kanan R, lalu menggabungkan semua pasangan (l op r).</li><li>Jumlah total cara pengelompokan mengikuti bilangan Catalan C_m = (2m)! / ((m+1)! m!).</li></ul>
+<h4>Poin bahasan</h4><ul><li>Setiap operator di posisi k jadi operator akar terakhir yang dievaluasi.</li><li>Rekursi memberi himpunan nilai kiri L dan kanan R, lalu gabungkan semua pasangan (l op r).</li><li>Jumlah total cara pengelompokan mengikuti bilangan Catalan C_m = (2m)! / ((m+1)! m!).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan ekspresi aritmetika dengan m operator biner, membelah ekspresi di setiap operator memberi semua pohon sintaks ekspresi (expression trees) yang valid tanpa membuang duplikasi hasil.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Jika ekspresi hanya berisi angka, kembalikan [int(expr)]. 2) Untuk tiap indeks i dengan expr[i] ∈ {'+', '-', '*'}: hitung L = diffWays(expr[0..i-1]) dan R = diffWays(expr[i+1..end]). 3) Untuk setiap l ∈ L dan r ∈ R, tambahkan hasil (l op r) ke daftar jawaban.</p>
 <h4>Contoh &amp; latihan</h4><p>Ekspresi "2*3-4*5" (3 operator): Belah di '*' pertama → L=[2], R=eval("3-4*5")={-17, -5} → {2·(-17), 2·(-5)} = {-34, -10}. Belah di '-' → L={6}, R={20} → {-14}. Belah di '*' terakhir → L=eval("2*3-4")={2, -2}, R=[5] → {10, -10}. Gabungan semua 5 cara (C₃ = 5): [-34, -14, -10, -10, 10]. Latihan: Tambahkan memoization (peta substring → daftar nilai) dan hitung jumlah submasalah unik untuk m = 10 operator.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada prinsip dekomposisi operator D&amp;C.</p>
 <h4>Keterkaitan</h4><p>Mengadaptasi belah-operator 13.C untuk tanda kurung (terkait DP Buku 08), berlanjut ke string 13.E. Sumber: Erickson, Algorithms (2019) Bab 1 &amp; Bab 3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §14.2 (Matrix-Chain sebagai pembanding DP).</p>
-<h4>Kesalahan umum</h4><p>Pakai set untuk menyimpan hasil antara di tiap level rekursi (yang menghilangkan jumlah kemunculan nilai sama dari dua cara pengelompokan berbeda).</p>
+<h4>Kesalahan umum</h4><p>Memakai set untuk menyimpan hasil antara di tiap level rekursi (yang menghilangkan jumlah kemunculan nilai sama dari dua cara pengelompokan berbeda).</p>
 </details>
 <details>
 <summary><h3>E. Longest Substring with At Least K Repeating Characters</h3></summary>
-<p><strong>Catatan:</strong> Pakai karakter yang frekuensi kemunculannya kurang dari K jadi pemisah wajib (split points) dalam strategi D&amp;C pada string.</p>
+<p><strong>Catatan:</strong> Memakai karakter yang frekuensi kemunculannya kurang dari K jadi pemisah wajib (split points) dalam strategi D&amp;C pada string.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan mengapa karakter berfrekuensi &lt; K tidak mungkin muncul di substring valid mana pun dan menyelesaikan masalah dalam O(26·n) = O(n).</p>
 <h4>Poin bahasan</h4><ul><li>Hitung frekuensi semua huruf (maksimal 26 karakter alfabet) di interval [lo, hi].</li><li>Karakter dengan frekuensi ∈ [1, K-1] membelah string jadi segmen-segmen kandidat.</li><li>Kedalaman rekursi terbatas maksimal 26 tingkat sebab setiap tingkat menghilangkan ≥ 1 huruf unik!</li></ul>
@@ -923,7 +923,7 @@
 <h4>Definisi &amp; notasi</h4><p>Polinomial berderajat &lt; n bisa dinyatakan unik baik oleh vektor n koefisiennya (a₀, ..., a_{n-1}) maupun oleh n pasangan titik-nilai {(x_k, A(x_k))}_{k=0}^{n-1} untuk n nilai x_k yang berlainan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi tunggal via skema Horner: A(x₀) = a₀ + x₀(a₁ + x₀(a₂ + ...)) dalam Θ(n). 2) Perkalian dua polinomial berderajat &lt; n memberi polinomial berderajat &lt; 2n - 1, hingga butuh minimal 2n titik pada representasi point-value: C(x_k) = A(x_k)·B(x_k) dalam Θ(n).</p>
 <h4>Contoh &amp; latihan</h4><p>Misalkan A(x) = 1 + 2x dan B(x) = 3 + 4x (n = 2, hasil derajat 2 butuh ≥ 3 titik, ambil x ∈ {0, 1, 2}): A → {(0, 1), (1, 3), (2, 5)} dan B → {(0, 3), (1, 7), (2, 11)}. Perkalian point-wise C → {(0, 3), (1, 21), (2, 55)}. Cocok dengan C(x) = (1+2x)(3+4x) = 3 + 10x + 8x²: C(2) = 3 + 20 + 32 = 55! Latihan: Mengapa memakai hanya 2 titik {0, 1} gagal merepresentasikan hasil perkalian dua polinomial linear?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada polinomial satu peubah atas lapangan riil/kompleks atau medan hingga.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada polinomial satu peubah atas lapangan riil/kompleks atau medan hingga; polinomial multivariabel di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Membuka jalur FFT lewat dualitas koefisien dan point-value yang dijamin interpolasi di 14.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.1; Dasgupta, Papadimitriou, &amp; Vazirani, Algorithms (2008) §2.6.</p>
 <h4>Kesalahan umum</h4><p>Mengevaluasi A(x) dan B(x) hanya pada n titik (bukan 2n titik) sebelum mengalikan point-wise, hingga derajat hasil perkalian 2n - 2 tak bisa diinterpolasi kembali unik.</p>
 </details>
@@ -938,13 +938,13 @@
 <h4>Contoh &amp; latihan</h4><p>Dari hasil C → {(0, 3), (1, 21), (2, 55)} pada subbab 14.A: L₀(x) = (x-1)(x-2)/((0-1)(0-2)) = (x²-3x+2)/2; L₁(x) = x(x-2)/((1-0)(1-2)) = -(x²-2x); L₂(x) = x(x-1)/2 = (x²-x)/2. Maka C(x) = 3·L₀ + 21·L₁ + 55·L₂ = (3/2 - 21 + 55/2)x² + (-9/2 + 42 - 55/2)x + 3 = 8x² + 10x + 3. Latihan: Hitung determinan matriks Vandermonde 3×3 untuk titik {0, 1, 2} guna membuktikan keterbalikan sistem persamaan linearnya.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada metode interpolasi eksak pada titik umum.</p>
 <h4>Keterkaitan</h4><p>Membuktikan keunikan interpolasi 14.A berbiaya O(n²), yang perkaliannya menjadi konvolusi di 14.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.1; Burden &amp; Faires, Numerical Analysis Ed. 10 (2015) §3.1.</p>
-<h4>Kesalahan umum</h4><p>Pakai titik evaluasi sembarang (seperti x = 0, 1, 2, ..., n-1) dalam skema perkalian polinomial dengan harapan mendapat O(n log n), padahal konversi koefisien ↔ point-value pada titik umum tetap Θ(n²).</p>
+<h4>Kesalahan umum</h4><p>Memakai titik evaluasi sembarang (seperti x = 0, 1, 2, ..., n-1) dalam skema perkalian polinomial dengan harapan mendapat O(n log n), padahal konversi koefisien ↔ point-value pada titik umum tetap Θ(n²).</p>
 </details>
 <details>
 <summary><h3>C. Konvolusi Diskret untuk Perkalian Polinomial dan Sinyal</h3></summary>
 <p><strong>Catatan:</strong> Menunjukkan kesetaraan antara perkalian koefisien dua polinomial dengan operasi konvolusi diskret (a * b)[k] pada pemrosesan sinyal dan probabilitas.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu memformalkan perkalian polinomial jadi konvolusi linear dan menggunakannya menghitung distribusi jumlah dua peubah acak.</p>
+<h4>Tujuan</h4><p>Mampu memformalkan perkalian polinomial jadi konvolusi linear dan menggunakannya untuk menghitung distribusi jumlah dua peubah acak.</p>
 <h4>Poin bahasan</h4><ul><li>Definisi konvolusi diskret: c_k = Σ_{j=0}^k a_j · b_{k-j}.</li><li>Visualisasi pergeseran dan perkalian silang (flip-and-slide) dua barisan.</li><li>Aplikasi pada penjumlahan dua peubah acak diskret independen Z = X + Y.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Konvolusi diskret dari dua vektor a = (a₀, ..., a_{n-1}) dan b = (b₀, ..., b_{m-1}) ialah vektor c berukuran n + m - 1 dengan komponen c_k = Σ_{i+j=k} a_i b_j.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Bentuk fungsi pembangkit (generating function) A(x) = Σ a_i x^i dan B(x) = Σ b_j x^j. 2) Koefisien x^k pada hasil kali C(x) = A(x)·B(x) tepat sama dengan c_k = (a * b)[k]. 3) Secara naif butuh Θ(nm) operasi, namun lewat transformasi cepat (Bab 16) turun jadi Θ((n+m) log(n+m)).</p>
@@ -1005,7 +1005,7 @@
 <h4>Definisi &amp; notasi</h4><p>Discrete Fourier Transform (DFT) dari vektor koefisien a = (a₀, ..., a_{n-1})ᵀ ialah vektor nilai y = DFT_n(a) = V_n · a yang merepresentasikan evaluasi polinomial A(x) pada ke-n akar kesatuan kompleks.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) DFT Maju: y_k = Σ_{j=0}^{n-1} a_j · ω_n^{kj}. 2) Inverse DFT (IDFT): a_j = (1/n) · Σ_{k=0}^{n-1} y_k · ω_n^{-kj}. 3) Sifat uniter berskala: (1/√n)·V_n ialah matriks uniter (V_n · V_n* = n·I_n).</p>
 <h4>Contoh &amp; latihan</h4><p>Hitung DFT_4 dari vektor a = [1, 2, 0, 0] (polinomial 1 + 2x) dengan ω₄ = i: y₀ = 1 + 2(1) = 3; y₁ = 1 + 2(i) = 1 + 2i; y₂ = 1 + 2(-1) = -1; y₃ = 1 + 2(-i) = 1 - 2i. Jadi DFT_4([1, 2, 0, 0]) = [3, 1 + 2i, -1, 1 - 2i]. Cek IDFT untuk a₁: (1/4)·(3·1 + (1+2i)(-i) + (-1)(-1) + (1-2i)(i)) = (1/4)·(3 + 2 - i + 1 + i + 2) = 8/4 = 2 (eksak!). Latihan: Hitung DFT_4 dari vektor [0, 1, 0, -1] dengan perkalian matriks V₄.</p>
-<h4>Batas Cakupan</h4><p>Pakai konvensi normalisasi 1/n penuh di Inverse DFT (konvensi CLRS).</p>
+<h4>Batas Cakupan</h4><p>Memakai konvensi normalisasi 1/n penuh di Inverse DFT (konvensi CLRS).</p>
 <h4>Keterkaitan</h4><p>Menyusun titik 15.A ke matriks Vandermonde untuk DFT dan inversnya, lalu Teorema Konvolusi 15.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.2; Strang, Introduction to Linear Algebra Ed. 5 (2016) §8.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa faktor pembagi 1/n atau salah arah tanda eksponen (memakai +kj bukan -kj) saat melakukan Inverse DFT.</p>
 </details>
@@ -1033,7 +1033,7 @@
 <h4>Contoh &amp; latihan</h4><p>Uji Summation Lemma pada n = 4, k = 1: 1 + i + (-1) + (-i) = 0. Uji pada n = 4, k = 2: 1 + (-1) + 1 + (-1) = 0. Uji pada n = 4, k = 3: 1 + (-i) + (-1) + i = 0. Uji pada n = 4, k = 4: 1 + 1 + 1 + 1 = 4. Oleh sebab itu hanya elemen diagonal (j' = j) dari V₄⁻¹·V₄ yang bernilai (1/4)·4 = 1, sementara semua elemen di luar diagonal bernilai 0. Latihan: Buktikan bahwa untuk setiap polinomial berkoefisien riil, hasil DFT-nya memenuhi simetri konjugat y_{n-k} = conj(y_k).</p>
 <h4>Batas Cakupan</h4><p>Membatasi bukti pada DFT berukuran n berhingga.</p>
 <h4>Keterkaitan</h4><p>Melengkapi 15.C dengan bukti invers DFT via deret geometri, sebelum cek galat pembulatan 15.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.2 (Teorema 30.7 &amp; Lemma 30.6); Oppenheim &amp; Schafer, Discrete-Time Signal Processing Ed. 3 (2009) Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Pakai rumus deret geometri (xⁿ - 1)/(x - 1) tanpa memisahkan kasus x = 1 (n | k), yang memicu pembagian 0/0.</p>
+<h4>Kesalahan umum</h4><p>Memakai rumus deret geometri (xⁿ - 1)/(x - 1) tanpa memisahkan kasus x = 1 (n | k), yang memicu pembagian 0/0.</p>
 </details>
 <details>
 <summary><h3>E. Presisi Floating-Point Kompleks dan Kesalahan Pembulatan</h3></summary>
@@ -1058,7 +1058,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menuliskan dekomposisi rekursif Cooley-Tukey FFT dan membuktikan kompleksitas Θ(n log n).</p>
 <h4>Poin bahasan</h4><ul><li>Pemisahan A(x) = A^[0](x²) + x · A^[1](x²).</li><li>Evaluasi serentak untuk y_k dan y_{k + n/2} dari nilai A^[0](ω_{n/2}^k) dan A^[1](ω_{n/2}^k).</li><li>Rekurensi T(n) = 2T(n/2) + Θ(n) = Θ(n log n).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Algoritma FFT Cooley-Tukey (1965, Decimation-in-Time) mempartisi vektor koefisien a berukuran n (pangkat 2) jadi subvektor elemen genap a_even dan ganjil a_odd, menghitung DFT_{n/2} keduanya rekursif, lalu menggabungkan dengan faktor twiddle ω_n^k.</p>
+<h4>Definisi &amp; notasi</h4><p>Algoritma FFT Cooley-Tukey (1965, Decimation-in-Time) mempartisi vektor koefisien a berukuran n (pangkat 2) jadi subvektor elemen genap a_even dan ganjil a_odd, menghitung DFT_{n/2} keduanya rekursif, lalu gabungkan dengan faktor twiddle ω_n^k.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Jika n == 1, kembalikan [a₀]. 2) Hitung y^[0] = FFT(a_even) dan y^[1] = FFT(a_odd). 3) Tetapkan ω_n = e^(2πi/n) dan ω = 1. 4) Untuk k = 0..(n/2 - 1): y[k] = y^[0][k] + ω · y^[1][k]; y[k + n/2] = y^[0][k] - ω · y^[1][k]; ω = ω · ω_n.</p>
 <h4>Contoh &amp; latihan</h4><p>Hitung FFT_4 dari a = [1, 2, 3, 4]: a_even = [1, 3] → FFT_2([1, 3]) = [1+3, 1-3] = [4, -2]. a_odd = [2, 4] → FFT_2([2, 4]) = [2+4, 2-4] = [6, -2]. Gabungkan dengan ω₄ = i: k=0 (ω=1): y[0]=4+1·6=10, y[2]=4-1·6=-2. k=1 (ω=i): y[1]=-2+i(-2)=-2-2i, y[3]=-2-i(-2)=-2+2i. Hasil = [10, -2-2i, -2, -2+2i]. Verifikasi y[0] = 1+2+3+4 = 10, y[2] = 1-2+3-4 = -2 (eksak!). Latihan: Hitung FFT_4 dari a = [1, 0, -1, 0] memakai rekursi Cooley-Tukey.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada Radix-2 Cooley-Tukey (n = 2^k).</p>
@@ -1076,7 +1076,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada n = 8 (3 tahap): setiap tahap menjalankan 8/2 = 4 butterfly (total 12 butterfly = 12 perkalian kompleks dan 24 penjumlahan kompleks). Pada DFT matriks naif untuk n = 8, dibutuhkan 8² = 64 perkalian dan 56 penjumlahan. Untuk n = 2²⁰ = 1.048.576, DFT matriks butuh ~1,1·10¹² operasi sementara FFT hanya butuh ~10,5·10⁶ perkalian kompleks (percepatan lebih dari 100.000×!). Latihan: Gambar diagram aliran sinyal butterfly 3 tahap untuk n = 8 dan lacak jalur data dari a₅ ke y₃.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada butterfly Radix-2 Decimation-in-Time.</p>
 <h4>Keterkaitan</h4><p>Mengurangi rekursi 16.A ke Θ(n log n) via butterfly, yang pengaksesannya diratakan bit-reversal 16.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.3; Oppenheim &amp; Schafer, Discrete-Time Signal Processing Ed. 3 (2009) §9.3.</p>
-<h4>Kesalahan umum</h4><p>Menimpa A[k + j] dengan u + t sebelum membaca nilai A[k + j] lama menghitung u - t (lupa menyimpan nilai lama dalam variabel sementara `u` dan `t`).</p>
+<h4>Kesalahan umum</h4><p>Menimpa A[k + j] dengan u + t sebelum membaca nilai A[k + j] lama untuk menghitung u - t (lupa menyimpan nilai lama dalam variabel sementara `u` dan `t`).</p>
 </details>
 <details>
 <summary><h3>C. Permutasi Bit-Reversal dan FFT Iteratif In-Place</h3></summary>
@@ -1086,14 +1086,14 @@
 <h4>Poin bahasan</h4><ul><li>Mengapa urutan daun pada pohon rekursi genap-ganjil tepat sama dengan pembalikan bit indeks biner.</li><li>Penghitungan larik `rev[i]` dalam O(n): `rev[i] = (rev[i >> 1] >> 1) | ((i & 1) << (log_n - 1))`.</li><li>Tiga loop bersarang FFT iteratif: tahap panjang len = 2, 4, ..., n; blok k; offset j.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Permutasi Bit-Reversal memetakan setiap indeks i ∈ [0, 2^s - 1] dalam biner s-bit ke indeks rev(i) yang diperoleh dengan membalik urutan bit-nya. Menyusun ulang larik masukan menurut rev(i) memungkinkan semua tahap butterfly dijalankan in-place dari bawah ke atas.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Susun `rev[0] = 0`; untuk i = 1..n-1: `rev[i] = (rev[i >> 1] >> 1) | ((i & 1) << (s - 1))`. 2) Untuk tiap i &lt; rev[i], tukar A[i] ↔ A[rev[i]]. 3) Untuk s = 1..log₂ n (m = 2^s): untuk k = 0, m, 2m, ... &lt; n: ω = 1; untuk j = 0..(m/2 - 1): lakukan butterfly pada (k+j, k+j+m/2) dan perbarui ω = ω · ω_m.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk n = 8 (3 bit): 0(000)→0(000), 1(001)→4(100), 2(010)→2(010), 3(011)→6(110), 4(100)→1(001), 5(101)→5(101), 6(110)→3(011), 7(111)→7(111). Urutan daun jadi [a₀, a₄, a₂, a₆, a₁, a₅, a₃, a₇]! Tahap 1 (m=2) menggabungkan pasangan (a₀,a₄), (a₂,a₆), (a₁,a₅), (a₃,a₇); Tahap 2 (m=4) menggabungkan blok ukuran 4; Tahap 3 (m=8) menggabungkan semua larik. Latihan: Tentukan permutasi bit-reversal untuk n = 16 dan buktikan rumus DP `rev[i]` berbiaya Θ(n).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk n = 8 (3 bit): 0(000)→0(000), 1(001)→4(100), 2(010)→2(010), 3(011)→6(110), 4(100)→1(001), 5(101)→5(101), 6(110)→3(011), 7(111)→7(111). Urutan daun jadi [a₀, a₄, a₂, a₆, a₁, a₅, a₃, a₇]! Tahap 1 (m=2) gabungkan pasangan (a₀,a₄), (a₂,a₆), (a₁,a₅), (a₃,a₇); Tahap 2 (m=4) gabungkan blok ukuran 4; Tahap 3 (m=8) gabungkan semua larik. Latihan: Tentukan permutasi bit-reversal untuk n = 16 dan buktikan rumus DP `rev[i]` berbiaya Θ(n).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada FFT iteratif single-thread in-place.</p>
 <h4>Keterkaitan</h4><p>Mengubah butterfly 16.B menjadi loop in-place bit-reversal, sebelum membalik ke Inverse FFT 16.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.3 (Iterative-FFT); Press dkk., Numerical Recipes Ed. 3 (2007) §12.2.</p>
 <h4>Kesalahan umum</h4><p>Menukar A[i] dan A[rev[i]] untuk semua i dari 0 hingga n - 1 tanpa syarat `if i &lt; rev[i]`, yang membatalkan pertukaran sebab tiap pasangan tertukar dua kali!</p>
 </details>
 <details>
 <summary><h3>D. Inverse FFT dan Normalisasi 1/n untuk Rekonstruksi Polinomial</h3></summary>
-<p><strong>Catatan:</strong> Pakai kembali fungsi FFT yang sama menghitung Inverse FFT cukup dengan membalik tanda sudut (atau mengambil konjugat kompleks) lalu membagi n.</p>
+<p><strong>Catatan:</strong> Memakai kembali fungsi FFT yang sama untuk menghitung Inverse FFT cukup dengan membalik tanda sudut (atau mengambil konjugat kompleks) lalu membagi n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengimplementasikan FFT dan IFFT dalam satu fungsi terpadu berparameter `invert = True/False`.</p>
 <h4>Poin bahasan</h4><ul><li>Kesamaan struktural IFFT dan FFT: cukup ganti sudut +2π/m jadi -2π/m.</li><li>Alternatif via konjugat kompleks: IFFT(y) = (1/n) · conj(FFT(conj(y))).</li><li>Pembagian 1/n di akhir setelah semua tahap butterfly selesai.</li></ul>
@@ -1152,11 +1152,11 @@
 <p><strong>Catatan:</strong> Menyusun kode iteratif NTT yang identik strukturnya dengan FFT Cooley-Tukey dan menguji kebenarannya pada contoh numerik modulo prima.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengimplementasikan fungsi `ntt(a, invert)` in-place dan mengalikan dua polinomial modulo 998244353 dalam Θ(n log n).</p>
-<h4>Poin bahasan</h4><ul><li>Penggantian fungsi trigonometri `cos/sin` dengan `mod_pow(g, (p-1)/len, p)`.</li><li>Butterfly modular: `u = a[i+j]`, `v = a[i+j+len/2] * w % p`, `a[i+j] = (u+v)%p`, `a[i+j+len/2] = (u-v+p)%p`.</li><li>Aplikasi pada konvolusi binomial, penghitungan koefisien ekspansi, dan operasi deret pangkat formal.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Penggantian fungsi trigonometri `cos/sin` dengan `mod_pow(g, (p-1)/len, p)`.</li><li>Butterfly modular: `u = a[i+j]`, `v = a[i+j+len/2] * w % p`, `a[i+j] = (u+v)%p`, `a[i+j+len/2] = (u-v+p)%p`.</li><li>Aplikasi pada konvolusi binomial, hitungan koefisien ekspansi, dan operasi deret pangkat formal.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Perkalian polinomial modulo p memakai NTT mengikuti pola evaluasi-perkalian-interpolasi yang identik dengan FFT kompleks, mengganti semua operasi aritmetika ℂ dengan operasi di ℤ_p.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pada tiap tahap `len = 2, 4, ..., N`: hitung `wlen = pow_mod(g, (p-1)/len, p)`, dan jika `invert`, ambil `wlen = pow_mod(wlen, p-2, p)`. 2) Lakukan butterfly modular untuk tiap blok dan offset. 3) Jika `invert`, kalikan semua entri dengan `inv_n = pow_mod(N, p-2, p)`.</p>
 <h4>Contoh &amp; latihan</h4><p>Mengalikan A(x) = 1 + 2x dan B(x) = 3 + 4x di ℤ₁₇ dengan N = 4, ω₄ = 13 (ω₄⁻¹ = 4, 4⁻¹ mod 17 = 13): NTT(a) = [3, 1+2·13, 1+2·16, 1+2·4] mod 17 = [3, 10, 16, 9]. NTT(b) = [7, 3+4·13, 3+4·16, 3+4·4] mod 17 = [7, 4, 16, 2]. Perkalian titik: [21, 40, 256, 18] mod 17 = [4, 6, 1, 1]. INTT mengembalikan [3, 10, 8, 0] mod 17 (yakni 3 + 10x + 8x²). Latihan: Hitung hasil kuadrat (1 + x + x²)² mod 17 memakai N = 8 pada ℤ₁₇.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada perkalian polinomial biasa; invers polinomial dan eksponensial polinomial via Newton's method + NTT hanya disinggung jadi aplikasi lanjutan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada perkalian polinomial biasa.</p>
 <h4>Keterkaitan</h4><p>Mengubah konvolusi FFT Bab 16 memakai prima 17.B, lalu dibandingkan dengan aplikasi DSP di 17.D. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) Bab 23 &amp; Bab 29; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa menambahkan `+ p` sebelum `% p` pada pengurangan `(u - v + p) % p` di bahasa seperti C++/Java yang mengembalikan sisa bagi negatif untuk angka negatif.</p>
 </details>
@@ -1178,13 +1178,13 @@
 <p><strong>Catatan:</strong> Menjelaskan bagaimana standar kriptografi pasca-kuantum (seperti ML-KEM / Kyber dan ML-DSA / Dilithium) mengandalkan NTT untuk perkalian polinomial di gelanggang R_q = ℤ_q[x]/(xⁿ + 1).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memahami alasan pemakaian gelanggang negacyclic xⁿ + 1 dan cara NTT mempercepat perkalian polinomial pada kriptografi pasca-kuantum.</p>
-<h4>Poin bahasan</h4><ul><li>Perkalian polinomial dalam Ring-LWE atas gelanggang modulo xⁿ + 1 (negacyclic convolution).</li><li>Prima standar ML-KEM (Kyber): q = 3329 = 13·2⁸ + 1, n = 256 (punya akar ke-256? Tidak, akar primitif ke-256 = akar ke-512 tiada penuh, hingga dipakai incomplete NTT 7-lapis!).</li><li>Keunggulan NTT: waktu konstan (tahan side-channel timing attack) dan sangat cepat di perangkat tersemat.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Perkalian polinomial dalam Ring-LWE atas gelanggang modulo xⁿ + 1 (negacyclic convolution).</li><li>Prima standar ML-KEM (Kyber): q = 3329 = 13·2⁸ + 1, n = 256 punya akar primitif ke-256 (ψ = 17), tetapi tidak punya akar primitif ke-512 (sebab 512 ∤ 3328), hingga digunakan incomplete NTT 7-lapis.</li><li>Keunggulan NTT: waktu konstan (tahan side-channel timing attack) dan sangat cepat di perangkat tersemat.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada kriptografi berbasis kisi (Lattice-Based Cryptography), operasi terberat ialah mengalikan dua polinomial berderajat &lt; n di gelanggang R_q = ℤ_q[x]/(xⁿ + 1). Negacyclic NTT memakai akar ke-2n (ψ dengan ψ² = ω_n) untuk melakukan perkalian langsung modulo xⁿ + 1 tanpa zero-padding 2n.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Kalikan koefisien a_j dengan ψ^j (pre-twisting) hingga perkalian di ℤ_q[x]/(xⁿ + 1) tereduksi jadi konvolusi siklis biasa di ℤ_q[x]/(xⁿ - 1). 2) Pada ML-KEM (q = 3329, n = 256): sebab 256 | (3329 - 1) namun 512 ∤ 3328, NTT dihentikan pada polinomial kuadratik linear (7 tingkat butterfly, menyisakan 128 polinomial derajat 1).</p>
 <h4>Contoh &amp; latihan</h4><p>Pada standar NIST FIPS 203 (ML-KEM / Kyber), n = 256 dan q = 3329 (3328 = 2⁸ · 13). Perkalian sekolah dua polinomial derajat 255 butuh 256² = 65.536 perkalian modular. Dengan NTT 7-lapis, transformasi hanya memakan 7 × 128 = 896 butterfly (~900 perkalian), ditambah 128 perkalian derajat-1 (640 perkalian), memangkas biaya komputasi hingga ~25× lebih cepat dan berjalan dalam waktu konstan! Latihan: Verifikasi bahwa 17 ialah akar primitif ke-256 modulo 3329 (17²⁵⁶ ≡ 1 mod 3329 dan 17¹²⁸ ≡ -1 mod 3329).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada peran algoritmik NTT di Ring-LWE.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 17 dengan peran NTT 17.C pada kriptografi Ring-LWE, membuka D&C paralel di Bab 18. Sumber: NIST FIPS 203 (ML-KEM Standard, 2024); Lyubashevsky, Peikert, &amp; Regev, EUROCRYPT (2010) &amp; JACM 60(6) (2013).</p>
-<h4>Kesalahan umum</h4><p>Pakai konvolusi siklis biasa (modulo xⁿ - 1) alih-alih negacyclic (modulo xⁿ + 1) dalam implementasi Ring-LWE, yang memicu dekripsi kunci publik gagal total.</p>
+<h4>Kesalahan umum</h4><p>Memakai konvolusi siklis biasa (modulo xⁿ - 1) alih-alih negacyclic (modulo xⁿ + 1) dalam implementasi Ring-LWE, yang memicu dekripsi kunci publik gagal total.</p>
 </details>
 </details>
 <details>
@@ -1200,7 +1200,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Pada dua cabang paralel berukuran n/2: T₁(n) = 2·T₁(n/2) + Work_combine(n); T_∞(n) = T_∞(n/2) + Span_combine(n) (pakai `max` alih-alih `2×` pada cabang!). 2) Hukum Brent menjamin penjadwal rakus pada P prosesor selesai dalam T_P ≤ T₁/P + T_∞.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada Merge Sort paralel dengan fungsi Merge sekuensial: T₁(n) = 2T₁(n/2) + Θ(n) = Θ(n log n). Namun sebab Merge sekuensial punya Span Θ(n), maka T_∞(n) = T_∞(n/2) + Θ(n) = Θ(n)! Paralelismenya hanya T₁ / T_∞ = Θ(log n): meskipun diberi 1.000 CPU, Merge Sort ini maksimal hanya bisa dipercepat ~log₂ n kali sebab bottleneck tahap Merge terakhir! Latihan: Hitung Work dan Span untuk penjumlahan elemen larik berukuran n memakai pohon biner paralel.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada model DAG Fork-Join abstrak (Cilk/OpenMP/TBB).</p>
-<h4>Keterkaitan</h4><p>Memformalkan model paralel Fork-Join (Work/Span) sebagai kerangka analisis P-MergeSort di 18.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §26.1 (Multithreaded Algorithms); Blelloch, ACM Computing Surveys (1996).</p>
+<h4>Keterkaitan</h4><p>Memformalkan model paralel Fork-Join (Work/Span) kerangka analisis P-MergeSort di 18.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §26.1 (Multithreaded Algorithms); Blelloch, ACM Computing Surveys (1996).</p>
 <h4>Kesalahan umum</h4><p>Memparalelkan panggilan rekursif Merge Sort namun tetap menjalankan prosedur `Merge` sekuensial, lalu mengira program akan mendapat speedup P× di P core CPU.</p>
 </details>
 <details>
@@ -1209,7 +1209,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu merancang algoritma P-Merge berbasis D&amp;C dengan Span O(log² n) dan menerapkannya ke Parallel Merge Sort.</p>
 <h4>Poin bahasan</h4><ul><li>Ide P-Merge(A, B): pilih elemen tengah x = A[mid₁] dari larik terpanjang A.</li><li>Cari posisi sisip x di larik kedua B memakai Binary Search (mid₂ = lower_bound(B, x)).</li><li>Tulis x ke output[mid₁ + mid₂], lalu `spawn` P-Merge(A_kiri, B_kiri) dan P-Merge(A_kanan, B_kanan) paralel!</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Parallel Merge (P-Merge) menggabungkan dua larik terurut berukuran total n dengan membelah larik lebih panjang di tengah, membelah larik kedua lewat Binary Search O(log n), dan menggabungkan kedua pasang bagian lebih kecil paralel.</p>
+<h4>Definisi &amp; notasi</h4><p>Parallel Merge (P-Merge) gabungkan dua larik terurut berukuran total n dengan membelah larik lebih panjang di tengah, membelah larik kedua lewat Binary Search O(log n), dan gabungkan kedua pasang bagian lebih kecil paralel.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pastikan |A| ≥ |B| (tukar jika perlu); jika |A| == 0 kembali. 2) mid₁ = |A| // 2, x = A[mid₁], mid₂ = lower_bound(B, x). 3) Tulis C[mid₁ + mid₂] = x. 4) Jalankan paralel P-Merge(A[0..mid₁-1], B[0..mid₂-1]) dan P-Merge(A[mid₁+1..], B[mid₂..]). 5) Span P-Merge: T_∞^merge(n) ≤ T_∞^merge(3n/4) + O(log n) = Θ(log² n); Work tetap Θ(n). 6) Span P-MergeSort: T_∞(n) = T_∞(n/2) + Θ(log² n) = Θ(log³ n)!</p>
 <h4>Contoh &amp; latihan</h4><p>Pada n = 1.048.576 (log₂ n = 20): dengan Merge sekuensial, paralelisme maksimal ialah ~20. Dengan P-Merge, Work tetap Θ(n log n) namun Span turun jadi ~log³(n) = 8.000, memberi paralelisme Θ(n / log² n) ≈ 2.600! Pada 64 atau 128 core CPU, percepatan mendekati linear jadi mungkin sebab setiap tingkat Merge terpecah bebas. Latihan: Buktikan bahwa ukuran submasalah terbesar pada P-Merge tidak pernah melebihi 3n/4 hingga Span-nya tepat Θ(log² n).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada P-Merge klasik di memori bersama.</p>
@@ -1220,10 +1220,10 @@
 <summary><h3>C. CDQ Divide and Conquer untuk Query 3-Dimensi Offline</h3></summary>
 <p><strong>Catatan:</strong> Memecah masalah dominasi parsial 3-dimensi (x_i ≤ x_j, y_i ≤ y_j, z_i ≤ z_j) memakai pengurutan x, D&amp;C atas waktu/indeks (CDQ), pengurutan y, dan Fenwick Tree di sumbu z.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menerapkan teknik CDQ Divide and Conquer (Chen Danqi) menyelesaikan masalah 3D partial order dan query offline dalam O(n log² n).</p>
+<h4>Tujuan</h4><p>Mampu menerapkan teknik CDQ Divide and Conquer (Chen Danqi) untuk menyelesaikan masalah 3D partial order dan query offline dalam O(n log² n).</p>
 <h4>Poin bahasan</h4><ul><li>Urutkan semua titik menurut koordinat pertama x global.</li><li>Pada CDQ(lo, hi): selesaikan [lo, mid] dan [mid+1, hi], lalu hitung pengaruh titik kiri (x lebih kecil) ke titik kanan (x lebih besar).</li><li>Saat fase Combine: urutkan kiri dan kanan menurut y, sapu dengan Two-Pointer sambil memakai Fenwick Tree atas koordinat z.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>CDQ Divide and Conquer (dinamai dari Chen Danqi, 2008) ialah teknik D&amp;C offline yang mengeliminasi satu dimensi (atau waktu pembaruan) dengan hanya memperhitungkan kontribusi paruh kiri [lo, mid] atas paruh kanan [mid+1, hi] pada fase Combine.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Urutkan tupel menurut (x, y, z) dan gabungkan tupel identik dengan bobot frekuensi. 2) Pada CDQ(lo, hi): panggil CDQ(lo, mid) dan CDQ(mid+1, hi). 3) Kedua paruh kini terurut menurut y (atau diurutkan ulang). 4) Pakai pointer i pada kiri dan j pada kanan: selama y_L[i] ≤ y_R[j], tambahkan bobot L[i] ke Fenwick Tree di z_L[i]; lalu tambahkan query_prefix(z_R[j]) ke jawaban R[j]. 5) Bersihkan perubahan Fenwick Tree dari L tanpa memset penuh!</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Urutkan tupel menurut (x, y, z) dan gabungkan tupel identik dengan bobot frekuensi. 2) Pada CDQ(lo, hi): panggil CDQ(lo, mid) dan CDQ(mid+1, hi). 3) Kedua paruh kini terurut menurut y (atau diurutkan ulang). 4) Memakai pointer i pada kiri dan j pada kanan: selama y_L[i] ≤ y_R[j], tambahkan bobot L[i] ke Fenwick Tree di z_L[i]; lalu tambahkan query_prefix(z_R[j]) ke jawaban R[j]. 5) Bersihkan perubahan Fenwick Tree dari L tanpa memset penuh!</p>
 <h4>Contoh &amp; latihan</h4><p>Diberikan 4 titik (x, y, z): A=(1, 2, 3), B=(2, 1, 4), C=(2, 3, 4), D=(3, 4, 5). Setelah urut x: [A, B | C, D]. Pada Combine: L=[A(1,2,3), B(2,1,4)] terurut y → [B(2,1,4), A(1,2,3)]; R=[C(2,3,4), D(3,4,5)]. Sapu y: untuk C(y=3), B(y=1≤3) masukkan z=4 (+1) dan A(y=2≤3) masukkan z=3 (+1); query Fenwick(z≤4) = 2 (A dan B mendominasi C!). Untuk D(y=4): query Fenwick(z≤5) = 2 (ditambah C dari rekursi R sendiri = 3). Total biaya O(n log² n) dan ruang hanya O(n)! Latihan: Tunjukkan cara mengonversi masalah Dynamic Point Update + Range Sum 2D jadi masalah 3D (waktu, x, y) yang diselesaikan CDQ.</p>
 <h4>Batas Cakupan</h4><p>Hanya berlaku untuk masalah offline (semua query diketahui di muka) atau operasi yang bisa didekomposisi independen atas urutan pembaruan.</p>
 <h4>Keterkaitan</h4><p>Memakai gagasan sort parsial 18.B dan Bab 4 untuk query 3D CDQ, berlanjut ke optimasi DP di 18.D. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) Bab 9 &amp; Bab 29; Chen Danqi, IOI China National Team Essay (2008).</p>
@@ -1247,11 +1247,11 @@
 <p><strong>Catatan:</strong> Menyusun peta keputusan terpadu untuk memilih Divide and Conquer, membedakannya dari Brute Force, Greedy, maupun Dynamic Programming pada masalah dunia nyata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengaudit suatu masalah baru dan memutuskan apakah struktur masalah cocok diselesaikan dengan Divide and Conquer beserta batas efisiensinya.</p>
-<h4>Poin bahasan</h4><ul><li>Tiga sinyal kuat kecocokan D&amp;C: submasalah saling lepas, bisa digabung cepat (O(n) atau O(log n)), dan ukuran menyusut proporsional.</li><li>Tabel pemetaan 18 teknik inti Buku 07 (Binary Search, Merge Sort, Quicksort, BFPRT, Karatsuba, Strassen, Closest Pair, FFT/NTT).</li><li>Sinyal peringatan beralih: submasalah berulang (→ DP Buku 08) atau pilihan lokal tanpa penggabungan (→ Greedy Buku 09).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pemilihan paradigma algoritmik menuntut analisis struktur submasalah: D&amp;C unggul ketika masalah terpecah jadi bagian independen berukuran proporsional dengan biaya penggabungan jauh di bawah biaya kombinasi semua pasangan brute force.</p>
+<h4>Poin bahasan</h4><ul><li>Tiga sinyal kuat kecocokan D&amp;C: submasalah saling lepas, bisa digabung cepat (O(n) atau O(log n)), dan ukuran menyusut proporsional.</li><li>Tabel pemetaan 18 teknik inti Buku 07 (Binary Search, Merge Sort, Quicksort, BFPRT, Karatsuba, Strassen, Closest Pair, FFT/NTT).</li><li>Sinyal peringatan beralih: submasalah berulang (→ DP Buku 08) atau pilihan lokal tanpa gabungan (→ Greedy Buku 09).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemilihan paradigma algoritmik menuntut analisis struktur submasalah: D&amp;C unggul ketika masalah terpecah jadi bagian independen berukuran proporsional dengan biaya gabungan jauh di bawah biaya kombinasi semua pasangan brute force.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Cek apakah masukan terurut/unimodal → Binary/Ternary Search O(log n). 2) Cek apakah perlu pengurutan/inversi/geometri 2D → Merge Sort / Closest Pair / Merge Hull O(n log n). 3) Cek apakah melibatkan perkalian berderajat tinggi atau konvolusi → Karatsuba / Strassen / FFT / NTT. 4) Cek apakah submasalah beririsan berulang → beralih ke DP (Buku 08).</p>
 <h4>Contoh &amp; latihan</h4><p>Perbandingan keputusan pada 3 kasus berbeda untuk n = 100.000: (a) Mengalikan dua polinomial derajat 100.000 → konvolusi saling bebas → FFT O(n log n) (~3·10⁶ op vs 10¹⁰ brute force). (b) Mencari pasangan titik terdekat di peta 2D → dekomposisi strip vertikal → Closest Pair O(n log n) (~2·10⁶ op vs 5·10⁹ brute force). (c) Mencari jarak edit dua string panjang 10.000 → submasalah (i, j) tumpang tindih masif → tolak D&amp;C murni dan gunakan DP (Buku 08). Latihan: Klasifikasikan 5 masalah berikut ke paradigma paling tepat (D&amp;C, DP, atau Greedy): (1) Strassen, (2) Knapsack 0/1, (3) Closest Pair 2D, (4) Huffman Coding, (5) Penghitungan Inversi.</p>
-<h4>Batas Cakupan</h4><p>Menutup bahasan Divide and Conquer; perancangan lengkap Dynamic Programming, Greedy, Backtracking, dan Graf dilanjutkan berturut-turut pada Buku 08, 09, 10, dan 11.</p>
+<h4>Batas Cakupan</h4><p>Menutup bahasan Divide and Conquer.</p>
 <h4>Keterkaitan</h4><p>Menutup Buku 07 dengan sintesis keunggulan D&C Bab 1–18 atas Brute Force, DP (Buku 08), dan Greedy (Buku 09). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4 &amp; §30; Kleinberg &amp; Tardos, Algorithm Design (2005) §5–§6.</p>
 <h4>Kesalahan umum</h4><p>Memaksakan D&amp;C pada masalah optimasi dengan ketergantungan tumpang tindih hanya demi menghindari tabel DP, atau sebaliknya memakai tabel DP pada masalah geometri/konvolusi yang sebenarnya murni D&amp;C.</p>
 </details>
