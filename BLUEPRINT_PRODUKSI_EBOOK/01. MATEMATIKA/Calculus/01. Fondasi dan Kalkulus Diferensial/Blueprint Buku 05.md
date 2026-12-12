@@ -1200,7 +1200,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih pembukaan yang memuat kedua titik, gambarkan, lalu hitung jarak dengan Pythagoras: kubus bersisi 1 dari titik sudut alas (0, 0, 0) ke titik sudut atas berseberangan (1, 1, 1) melalui dua sisi memberi √(2² + 1²) = √5 ≈ 2,236.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kubus bersisi 1, jarak terpendek dari titik sudut alas (0, 0, 0) ke titik sudut atas berseberangan (1, 1, 1) adalah √(2² + 1²) = √5 ≈ 2,236 satuan melalui pembukaan dua sisi (sedangkan antara dua titik tengah rusuk (0,5; 0; 0) dan (1; 1; 0,5) berjarak √(1,5² + 0,5²) = √2,5 ≈ 1,581). Latihan: tentukan jarak terpendek sepanjang selimut silinder berjari-jari 3 cm dan tinggi 8 cm dari titik di tepi alas ke titik di tepi atas yang berseberangan.</p>
+<p>Contoh: pada kubus bersisi 1, jarak terpendek dari titik sudut alas (0, 0, 0) ke titik sudut atas berseberangan (1, 1, 1) adalah √(2² + 1²) = √5 ≈ 2,236 satuan melalui pembukaan dua sisi (sedangkan dua titik tengah rusuk (0,5; 0; 0) dan (1; 1; 0,5) melalui pembukaan alas–kanan berjarak terpendek √(1² + 1²) = √2 ≈ 1,414). Latihan: tentukan jarak terpendek sepanjang selimut silinder berjari-jari 3 cm dan tinggi 8 cm dari titik di tepi alas ke titik di tepi atas yang berseberangan.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya bangun yang permukaannya dapat dibuka menjadi bidang; bola memerlukan geometri diferensial di luar rumpun ini.</p>
 <h4>Keterkaitan</h4>
@@ -2386,7 +2386,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tetapkan ε dan jumlah langkah maksimum; ulangi sampai syarat terpenuhi, lalu laporkan hasil dan jumlah langkah. Contoh: akar x² − 2 dengan ε = 10⁻⁶ berhenti setelah empat langkah pada x ≈ 1,414214.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada pencarian akar x² − 2 dengan ε = 10⁻⁶, perulangan berhenti di x₄ ≈ 1,414214 dengan selisih langkah terakhir sekitar 4 × 10⁻⁷, dan galat terhadap √2 hanya sekitar 3 × 10⁻⁷. Latihan: tentukan banyaknya langkah yang diperlukan bila ε = 10⁻³ pada soal yang sama.</p>
+<p>Contoh: pada pencarian akar x² − 2 dari x₀ = 1 dengan ε = 10⁻⁶, selisih |x₄ − x₃| ≈ 2,1 × 10⁻⁶ masih melebihi ε sehingga perulangan berhenti di x₅ ≈ 1,414214 dengan selisih |x₅ − x₄| ≈ 1,6 × 10⁻¹² dan galat terhadap √2 di bawah 10⁻¹². Latihan: tentukan banyaknya langkah yang diperlukan bila ε = 10⁻³ pada soal yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Galat dibahas praktis; batas formal dan orde konvergensi di analisis numerik lanjut, galat pembulatan di Buku 08 Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -2538,7 +2538,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Titik pelana bergradien nol, bukan maksimum/minimum. Gradien menurun berhenti karena tak mendeteksi arah turun, meski nilainya bukan terbaik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Cek gradien di titik berhenti; bila nol, uji jenis titik via turunan kedua; jika pelana, ubah titik awal. Contoh f(x, y) = x² − y², dari (0,1; 0,1): menjauh dari sumbu y, tetap mendekati titik pelana pada arah x.</p>
+<p>Cek gradien di titik berhenti; bila nol, uji jenis titik via turunan kedua; jika pelana, ubah titik awal. Contoh f(x, y) = x² − y², dari (0,1; 0,1): menjauh dari sumbu x pada arah y, tetapi mendekati sumbu y (menuju titik pelana) pada arah x.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: f(x, y) = x² − y² mempunyai gradien nol di (0, 0) sehingga perulangan berhenti di sana, padahal titik itu bukan optimum karena nilainya dapat dibesarkan dengan menambah y. Latihan: jelaskan mengapa titik awal (0, 0) pada fungsi itu membuat metode gradien berhenti seketika.</p>
 <h4>Batas Cakupan</h4>
@@ -2569,7 +2569,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tulis titik optimum sebagai fungsi parameter, lalu turunkan terhadap parameter, kemudian hitung nilainya pada parameter yang berlaku, misalnya meminimumkan A = 2s² + 4V/s memberi s* = V^{1/3} sehingga ds*/dV = (1/3)V^{−2/3}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kemasan bervolume V, titik optimum s* = V^{1/3}; bila V = 1.000 cm³ maka s* = 10 cm dan kenaikan volume sebesar 1 cm³ hanya menaikkan s<em> sekitar 0,033 cm. Latihan: hitung kepekaan s</em> terhadap V pada V = 512 cm³.</p>
+<p>Contoh: pada kemasan bervolume V, titik optimum s* = V^(1/3); bila V = 1.000 cm³ maka s* = 10 cm dan kenaikan volume sebesar 1 cm³ hanya menaikkan s* sekitar 0,0033 cm. Latihan: hitung kepekaan s* terhadap V pada V = 512 cm³.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada satu parameter dan fungsi sederhana; banyak parameter, matriks, dan ketidakpastian dibahas di Statistika dan Buku 18 Bab 8.</p>
 <h4>Keterkaitan</h4>
