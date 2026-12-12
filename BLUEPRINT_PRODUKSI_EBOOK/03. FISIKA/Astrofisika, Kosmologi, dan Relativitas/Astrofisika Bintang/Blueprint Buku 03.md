@@ -60,7 +60,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan massa hidrogen yang tersedia di inti: M_H,core = f_core × X × M. 2) Hitung energi nuklir total E_nuc = η M_H,core c². 3) Bagi dengan luminositas: τ_nuc = E_nuc / L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan f_core = 0,10 dan X = 0,71 (atau total 10% massa bintang terbakar efektif sebagai hidrogen), energi tersedia di Matahari adalah E_nuc = 0,00712 × 0,10 × 1,989×10³⁰ × (2,998×10⁸)² = 1,274 × 10⁴⁴ J. Maka τ_nuc = 1,274×10⁴⁴ / 3,828×10²⁶ = 3,33 × 10¹⁷ s ≈ 10,5 miliar tahun! Angka ini melampaui umur Tata Surya (4,57 miliar tahun) dan menempatkan Matahari di paruh baya. Latihan: Jika fraksi bahan bakar inti hanya 0,071 (X = 0,71 × f_core = 0,10), hitung ulang τ_nuc Matahari.</p>
+  <p>Contoh: Dengan f_core ≈ 0,14 dan X = 0,71 (sehingga f_core × X ≈ 0,14 × 0,71 ≈ 0,10, atau 10% massa bintang berupa hidrogen yang terbakar), energi tersedia di Matahari adalah E_nuc = 0,00712 × 0,10 × 1,989×10³⁰ × (2,998×10⁸)² = 1,274 × 10⁴⁴ J. Maka τ_nuc = 1,274×10⁴⁴ / 3,828×10²⁶ = 3,33 × 10¹⁷ s ≈ 10,5 miliar tahun! Angka ini melampaui umur Tata Surya (4,57 miliar tahun) dan menempatkan Matahari di paruh baya. Latihan: Jika fraksi bahan bakar inti hanya 0,071 (X = 0,71 × f_core = 0,10), hitung ulang τ_nuc Matahari.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mengasumsikan L konstan; evolusi kenaikan luminositas ~30% selama deret utama dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -1376,7 +1376,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: rincian model denyut termal (thermal pulses) bintang AGB dibahas lebih lengkap di Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal-usul pasokan neutron di bintang AGB pada Subbab 13.C. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 15 (§15.5) dan Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.6.1).</p>
+  <p>Menjelaskan asal-usul pasokan neutron di bintang AGB pada Subbab 13.C. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 15 (§15.3) dan Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.6.1).</p>
   </details>
   <details>
   <summary><h3>C. Sumber Neutron Proses-s: ¹³C(α,n)¹⁶O dan ²²Ne(α,n)²⁵Mg</h3></summary>
@@ -1452,7 +1452,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: hanya pengenalan p-nuclei untuk melengkapi peta unsur berat; detail jaringan reaksi proses-rp pada semburan sinar-X Tipe I milik Objek Kompak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian nukleosintesis dan beralih ke fisika kuantum inti padat (tekanan degenerasi dan batas Chandrasekhar) pada Bab 14–15. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.6.3) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.5).</p>
+  <p>Menutup seluruh rangkaian nukleosintesis dan beralih ke fisika kuantum inti padat (tekanan degenerasi dan batas Chandrasekhar) pada Bab 14–15. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.6.3) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.3).</p>
   </details>
 
 </details>
@@ -1658,7 +1658,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas pemicu energi nuklir dan peran M_Ch; rincian hidrodinamika deflagrasi-ke-detonasi dan skenario penggabungan ganda milik Objek Kompak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjernihkan perbedaan dua batas terkenal bernama Chandrasekhar pada Subbab 15.F. Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 18 (§18.1, §18.4) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 17 (§17.2) &amp; Bab 18.</p>
+  <p>Menjernihkan perbedaan dua batas terkenal bernama Chandrasekhar pada Subbab 15.F. Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 18 (§18.1, §18.4) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.2) &amp; Bab 18 (§18.5).</p>
   </details>
   <details>
   <summary><h3>F. Perbedaan Tegas: Batas Chandrasekhar vs Batas Schönberg–Chandrasekhar</h3></summary>
@@ -1780,7 +1780,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: tinjauan makroskopik pengayaan kimia hasil nukleosintesis; model evolusi kimia galaksi (GCE) terperinci milik Astrofisika Galaksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dan menyiapkan studi kasus kuantitatif lintas massa bintang pada Bab 17. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 1 (§1.3) &amp; Bab 5 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.5) &amp; Bab 24.</p>
+  <p>Menutup Bab 16 dan menyiapkan studi kasus kuantitatif lintas massa bintang pada Bab 17. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 1 (§1.3) &amp; Bab 5 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2), Bab 15 (§15.3) &amp; Bab 24.</p>
   </details>
 
 </details>
@@ -1879,11 +1879,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung massa ejeksi total M_ej = M_ZAMS − M_remnant. 2) Identifikasi unsur dominan yang tersimpan di lapisan bawang di luar inti sisa. 3) Bandingkan kontribusi O dan Fe bintang 25 M☉ vs bintang 5 M☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah bintang 25 M☉ yang menyisakan objek kompak ~2 M☉ mengembalikan ~23 M☉ materi ke ruang antarbintang—yang menurut model Woosley &amp; Weaver mengandung ~3 M☉ oksigen murni (¹⁶O), ~0,5 M☉ karbon, ~0,4 M☉ neon, ~0,3 M☉ silikon/belerang, dan ~0,1 M☉ besi! Itu berarti satu bintang 25 M☉ tunggal memproduksi oksigen setara ~10⁶ kali massa seluruh lautan di Bumi! Latihan: Jika sebuah bintang 25 M☉ menyumbang 3,0 M☉ oksigen, berapa bintang 25 M☉ yang setara dengan total massa oksigen di sebuah nebula bermassa 1.000 M☉ ber-metalisitas Tata Surya (fraksi massa O ≈ 0,006)?</p>
+  <p>Contoh: Sebuah bintang 25 M☉ yang menyisakan objek kompak ~2 M☉ mengembalikan ~23 M☉ materi ke ruang antarbintang—yang menurut model Woosley &amp; Weaver mengandung ~3 M☉ oksigen murni (¹⁶O), ~0,5 M☉ karbon, ~0,4 M☉ neon, ~0,3 M☉ silikon/belerang, dan ~0,1 M☉ besi! Itu berarti satu bintang 25 M☉ tunggal memproduksi oksigen setara ~10⁶ kali massa seluruh planet Bumi (atau ~4 × 10⁹ kali massa seluruh lautan di Bumi)! Latihan: Jika sebuah bintang 25 M☉ menyumbang 3,0 M☉ oksigen, berapa bintang 25 M☉ yang setara dengan total massa oksigen di sebuah nebula bermassa 1.000 M☉ ber-metalisitas Tata Surya (fraksi massa O ≈ 0,006)?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: memakai angka representatif model nukleosintesis bintang tunggal tanpa efek sistem ganda berinteraksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan audit konsistensi energi total lintas seluruh tahap fusi pada Subbab 17.F. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.5–§5.6) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1, §15.5).</p>
+  <p>Menyiapkan audit konsistensi energi total lintas seluruh tahap fusi pada Subbab 17.F. Rujukan: Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.5–§5.6) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 15 (§15.1, §15.3).</p>
   </details>
   <details>
   <summary><h3>F. Audit Konsistensi Energi Total Bintang (H → He vs He → Fe)</h3></summary>
