@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: auditor-ai-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   audit-gemini-4-hydrogen:
     runs-on: ubuntu-latest
@@ -33,6 +37,7 @@ jobs:
       - name: Jalankan Auditor AI (Gemini 4 Hydrogen)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_BEFORE: ${{ github.event.before }}
           INPUT_FILE_PATH: ${{ github.event.inputs.file_path }}
           GEMINI_API_KEY_01: ${{ secrets.GEMINI_API_KEY_01 }}
           GEMINI_API_KEY_02: ${{ secrets.GEMINI_API_KEY_02 }}

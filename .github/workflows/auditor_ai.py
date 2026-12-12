@@ -32,11 +32,20 @@ def collect_api_keys() -> list[tuple[str, str]]:
     return keys[start:] + keys[:start]
 
 
+def get_diff_range() -> tuple[str, str]:
+    before = os.environ.get("GITHUB_BEFORE", "").strip()
+    sha = os.environ.get("GITHUB_SHA", "").strip() or "HEAD"
+    if before and set(before) != {"0"}:
+        return before, sha
+    return "HEAD~1", "HEAD"
+
+
 def find_target_files() -> list[str]:
     manual = os.environ.get("INPUT_FILE_PATH", "").strip()
     if manual:
         return [manual]
-    rc, out = run_cmd(["git", "diff", "--name-only", "HEAD~1", "HEAD"])
+    base_ref, head_ref = get_diff_range()
+    rc, out = run_cmd(["git", "diff", "--name-only", base_ref, head_ref])
     if rc == 0 and out:
         return [
             f.strip()
@@ -122,9 +131,14 @@ def main() -> int:
     panduan = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md").read_text(encoding="utf-8", errors="replace")
     reports: list[str] = []
     for target in targets[:3]:
-        rc_py, audit_py_out = run_cmd(["python3", ".github/workflows/audit_blueprint.py", target])
-        _, diff_out = run_cmd(["git", "diff", "HEAD~1", "HEAD", "--", target])
+        rc_py, audit_py_out = run_cmd([
+            "python3", ".github/workflows/audit_blueprint.py", target,
+            "--gerbang", "--config", ".github/workflows/audit_rules.json",
+        ])
+        base_ref, head_ref = get_diff_range()
+        _, diff_out = run_cmd(["git", "diff", base_ref, head_ref, "--", target])
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
+        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 220.000 karakter dan terpotong.]" if len(full_text) > 220000 else ""
         prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** (model `{MODEL_ID}`) untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
 
@@ -147,7 +161,7 @@ Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objekt
 ### 4. Isi Lengkap Berkas Target
 ```markdown
 {full_text[:220000]}
-```
+```{trunc_note}
 
 ### Tugas Audit Wajib (Tiga Lensa + Kepatuhan Panduan)
 Periksa seluruh berkas target berdasarkan:

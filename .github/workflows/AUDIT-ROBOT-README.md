@@ -1,6 +1,6 @@
 # Robot Penjaga Gerbang Blueprint
 
-**Satu robot, empat berkas, satu folder.** Tugasnya satu: menolak commit yang menyentuh
+**Dua workflow (`Gerbang Blueprint` & `Auditor AI`), enam berkas, satu folder.** Tugasnya satu: menolak commit yang menyentuh
 `BLUEPRINT_PRODUKSI_EBOOK` bila berkasnya tidak sesuai
 `PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md` (Aturan 1–6 dan Larangan tumpang tindih /
 duplikat / generik).
@@ -32,6 +32,8 @@ utang lama dilunasi bertahap.
 | `audit_rules.json` | Semua angka, daftar label, ambang kemiripan, daftar frasa terlarang |
 | `validasi_panduan.py` | Memeriksa bentuk panduan: HTML, 1 H1, 3 H2 (Tujuan/Aturan/Larangan) |
 | `audit-blueprint.yml` | Rangkaian GitHub Actions: `panduan` → `gerbang` → `laporan` |
+| `auditor-ai.yml` | Workflow Auditor AI (`gemini-4-hydrogen`) pada `push` ke `main` |
+| `auditor_ai.py` | Skrip pemanggil Gemini API & pembuat komentar commit |
 | `AUDIT-ROBOT-README.md` | Dokumen ini |
 
 ---
