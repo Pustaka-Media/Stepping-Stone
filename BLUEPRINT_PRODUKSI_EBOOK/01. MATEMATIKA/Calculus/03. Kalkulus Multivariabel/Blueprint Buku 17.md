@@ -1337,7 +1337,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f(x, y, z) = x²y + z³ memiliki ∇f = (2xy, x², 3z²), sehingga di (2, 1, 2) nilainya ∇f(2, 1, 2) = (2·2·1, 2², 3·2²) = (4, 4, 12). Latihan: hitung ∇f dari x y z di (1, 2, 3). Kunci: (6, 3, 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan vektor gradien secara menyeluruh; medan itu menjadi bahan Buku 21.</p>
+  <p>Pembahasan tidak membahas medan vektor gradien secara menyeluruh; medan itu menjadi bahan Buku 22–23.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai gradien Bab 1 dan turunan parsial Buku 16 Bab 12. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.6 turunan berarah dan vektor gradien; Pembanding: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §4.6 turunan berarah dan gradien.</p>
   <h4>Kesalahan umum</h4>
@@ -1629,7 +1629,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan Umum Gradien, Turunan Berarah, dan Bidang Singgung</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa pembahasan kekeliruan pada optimasi dan medan vektor; keduanya dibahas pada Buku 18 dan Buku 21.</p>
+<p><strong>Batas bab:</strong> Tanpa pembahasan kekeliruan pada optimasi dan medan vektor; keduanya dibahas pada Buku 18 dan Buku 22–23.</p>
 
 <p><strong>Catatan:</strong> Bab ini menghimpun kekeliruan yang paling sering muncul pada gradien, turunan berarah, dan bidang singgung. Setiap kekeliruan disertai pemeriksa sederhana agar dapat ditemukan sebelum jawaban dikumpulkan.</p>
 
@@ -2213,14 +2213,14 @@
   <ul>
     <li>Kesamaan koefisien kedua cara</li>
     <li>Pemeriksaan satu titik sebagai bukti</li>
-    <li>Contoh f(x, y) = x³ − y² di (1, 2) dengan Δx = Δy = 0,1 memberi −2,9 lewat kedua cara</li>
+    <li>Contoh f(x, y) = x³ − y² di (1, 2) dengan Δx = Δy = 0,1 memberi −3,1 lewat kedua cara</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Estimasi linear dan diferensial total memakai koefisien yang sama, yaitu turunan parsial di titik kerja. Karena itu hasil keduanya identik bila titik dan perubahannya sama.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Dua bentuk setara estimasi linear: (1) cara linearisasi L(x₀ + Δx, y₀ + Δy); (2) cara diferensial total f(x₀, y₀) + f_x(x₀, y₀)Δx + f_y(x₀, y₀)Δy; keduanya selalu menghasilkan bilangan identik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x³ − y² di (1, 2) dengan Δx = 0,1 dan Δy = 0,1: lewat L(x, y) = 3x − 4y + 2 diperoleh L(1,1; 2,1) = −2,9, dan lewat diferensial diperoleh −3 + 3(0,1) − 4(0,1) = −2,9. Latihan: hitung kedua cara untuk f(x, y) = x² + y² di (1, 1) dengan Δx = Δy = 0,1. Kunci: kedua cara memberi 2,4.</p>
+  <p>Contoh: pada f(x, y) = x³ − y² di (1, 2) dengan Δx = 0,1 dan Δy = 0,1: lewat L(x, y) = 3x − 4y + 2 diperoleh L(1,1; 2,1) = −3,1, dan lewat diferensial diperoleh −3 + 3(0,1) − 4(0,1) = −3,1. Latihan: hitung kedua cara untuk f(x, y) = x² + y² di (1, 1) dengan Δx = Δy = 0,1. Kunci: kedua cara memberi 2,4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbedaan penulisan; keduanya hanya berbeda dalam cara menyusun suku.</p>
   <h4>Keterkaitan</h4>
@@ -2583,7 +2583,7 @@
 <details>
 <summary><h2>Bab 17: Latihan Aplikasi Lintas Topik: Gradien, Singgung, dan Normal Permukaan</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa soal optimasi dan tanpa medan vektor; keduanya menjadi bahan Buku 18 dan Buku 21.</p>
+<p><strong>Batas bab:</strong> Tanpa soal optimasi dan tanpa medan vektor; keduanya menjadi bahan Buku 18 dan Buku 22–23.</p>
 
 <p><strong>Catatan:</strong> Bab ini menyajikan soal yang menuntut pemilihan cepat antara gradien, turunan berarah, bidang singgung, dan garis normal. Setiap butir memuat petunjuk bentuk keluaran yang mempersempit pilihan alat.</p>
 
@@ -2727,7 +2727,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemeriksa akhir soal berjenjang: (1) cek titik awal berada pada permukaan; (2) cek ‖u‖ = 1 dan |D_u f| ≤ ‖∇f‖; (3) cek titik singgung memenuhi bidang singgung; (4) cek normal tegak lurus bidang singgung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paket soal yang memuat x² + y², x³ − y, x² + 2y², dan 2x² + y² + 3z² = 9 diperiksa serempak dengan cek titik singgung dan keortogonalan sehingga seluruh bagian konsisten. Latihan: periksa apakah bidang singgung x + 8y + 2z = 21 pada elipsoida x² + 4y² + z² = 21 melalui (1, 2, 2) dan normalnya sejajar (1, 8, 2). Kunci: 1 + 8(2) + 2(2) = 21 (memenuhi) dan normal (2, 16, 4) = 2(1, 8, 2) (sejajar).</p>
+  <p>Contoh: paket soal berisi g(x, y) = x²y di (2, 1) (∇g = (4, 4), bidang singgung z = 4x + 4y − 8 bernilai 4 di (2, 1)) dan 2x² + y² + 3z² = 9 di (1, 2, 1) (normal (4, 4, 6) tegak lurus arah singgung (−1, 1, 0) dengan hasil kali titik 0) lulus pemeriksaan silang. Latihan: periksa apakah bidang singgung x + 8y + 2z = 21 pada elipsoida x² + 4y² + z² = 21 melalui (1, 2, 2) dan normalnya sejajar (1, 8, 2). Kunci: 1 + 8(2) + 2(2) = 21 (memenuhi) dan normal (2, 16, 4) = 2(1, 8, 2) (sejajar).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian otomatis; daftar periksa dipakai sendiri oleh pembaca.</p>
   <h4>Keterkaitan</h4>
