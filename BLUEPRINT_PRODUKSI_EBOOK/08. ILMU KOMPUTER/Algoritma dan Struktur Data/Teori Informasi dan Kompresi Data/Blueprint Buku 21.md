@@ -175,7 +175,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Dari kandidat p(x), hitung p(y) = ∑_x p(x)p(y|x). 2) Untuk tiap x ∈ X, hitung D_x = ∑_y p(y|x) log₂(p(y|x)/p(y)). 3) Verifikasi semua x aktif (p(x) &gt; 0) bernilai D_x sama (= C) dan x non-aktif memenuhi D_x ≤ C.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Uji p = (0,5; 0,5) pada Z-Channel(e = 0,5): p(Y=0) = 0,5(1) + 0,5(0,5) = 0,75 dan p(Y=1) = 0,25. Hitung D₀ = 1·log₂(1/0,75) ≈ 0,4150, sedangkan D₁ = 0,5·log₂(0,5/0,75) + 0,5·log₂(0,5/0,25) = 0,5(−0,5850 + 1) = 0,2075 ≠ D₀! Karena D₀ ≠ D₁, p = (0,5; 0,5) bukan optimal (optimalnya p*(1) = 0,4 memberi D₀ = D₁ ≈ 0,1699). Latihan: Verifikasi syarat KKT pada BEC(ε = 0,3) dengan p = (0,5; 0,5).</p>
+<p>Uji p = (0,5; 0,5) pada Z-Channel(e = 0,5): p(Y=0) = 0,5(1) + 0,5(0,5) = 0,75 dan p(Y=1) = 0,25. Hitung D₀ = 1·log₂(1/0,75) ≈ 0,4150, sedangkan D₁ = 0,5·log₂(0,5/0,75) + 0,5·log₂(0,5/0,25) = 0,5(−0,5850 + 1) = 0,2075 ≠ D₀! Karena D₀ ≠ D₁, p = (0,5; 0,5) bukan optimal (optimalnya p*(1) = 0,4 memberi D₀ = D₁ = log₂(1,25) ≈ 0,3219). Latihan: Verifikasi syarat KKT pada BEC(ε = 0,3) dengan p = (0,5; 0,5).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada syarat KKT untuk DMC berhingga tanpa kendala biaya; kendala daya kontinu memakai pengali Lagrange pada Bab 10 &amp; 13.</p>
 <h4>Keterkaitan</h4>
@@ -2177,7 +2177,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung SNR dan INR tiap penerima. 2) Jika INR kecil, evaluasi TIN: log₂(1 + SNR/(1 + INR)). 3) Jika INR sangat besar, cek syarat dekode interferensi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dua tautan SNR = 100: pada INR = 0,2, TIN memberi log₂(1 + 100/1,2) ≈ 6,39 bps/Hz per tautan (mengalahkan TDMA 3,33 bps/Hz); pada INR = 100, TIN runtuh ke 0,99 bps/Hz. Latihan: Mengapa interferensi sangat kuat lebih mudah ditangani daripada interferensi sedang?</p>
+<p>Dua tautan SNR = 100: pada INR = 0,2, TIN memberi log₂(1 + 100/1,2) ≈ 6,40 bps/Hz per tautan (mengalahkan TDMA 3,33 bps/Hz); pada INR = 100, TIN runtuh ke 0,99 bps/Hz. Latihan: Mengapa interferensi sangat kuat lebih mudah ditangani daripada interferensi sedang?</p>
 <h4>Batas Cakupan</h4>
 <p>Kapasitas eksak IC umum masih terbuka; fokus pada rezim ekstrem dan batas 1-bit.</p>
 <h4>Keterkaitan</h4>
