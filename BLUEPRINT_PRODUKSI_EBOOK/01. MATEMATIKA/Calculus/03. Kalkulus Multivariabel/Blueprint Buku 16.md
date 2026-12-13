@@ -1105,7 +1105,7 @@
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada fungsi dua peubah; diferensial total fungsi tiga peubah dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan fungsi tiga peubah Bab 12 Buku 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
+  <p>Subbab ini memakai Subbab A serta turunan parsial fungsi akar dan hasil bagi pada Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih titik acuan (a, b) yang tidak menghasilkan nilai akar atau pecahan bulat sehingga taksiran justru sulit dihitung.</p>
 
@@ -1257,7 +1257,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hasil bagi z = x/y dengan galat relatif x = 2,5% dan y = 2% memiliki galat relatif maks 2,5% + 2% = 4,5%. Latihan: hitung batas galat relatif luas lingkaran L = πr² bila r punya galat 1,5%. Kunci: 2 × 1,5% = 3%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas galat relatif pada pangkat; bentuk itu hanya disebut sebagai pengali pangkat.</p>
+  <p>Pembahasan dibatasi pada bentuk perkalian, pembagian, dan pangkat tetap (c·xᵐyⁿ); galat relatif untuk fungsi berpangkat variabel atau fungsi transenden di luar cakupan.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B dan C serta galat relatif Subbab A. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
@@ -1380,7 +1380,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cara 1: hitung (∂z/∂x)x' + (∂z/∂y)y'; Cara 2: substitusi x(t), y(t) ke z lalu turunkan terhadap t; cocokkan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: z = x³y dengan x = 2t, y = t + 1; aturan rantai memberi 3x²y(2) + x³(1) = 24t²(t + 1) + 8t³ = 32t³ + 24t², sama dengan turunan langsung 8t³(t + 1) = 8t⁴ + 8t³. Latihan: uji z = xy untuk x = t², y = 3t dengan kedua cara. Kunci: keduanya memberi 9t².</p>
+  <p>Contoh: z = x³y dengan x = 2t, y = t + 1; aturan rantai memberi 3x²y(2) + x³(1) = 24t²(t + 1) + 8t³ = 32t³ + 24t², sama dengan turunan langsung dari z(t) = 8t³(t + 1) = 8t⁴ + 8t³, yaitu dz/dt = 32t³ + 24t². Latihan: uji z = xy untuk x = t², y = 3t dengan kedua cara. Kunci: keduanya memberi 9t².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang tidak dapat disubstitusi secara eksplisit; bentuk itu dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -2025,7 +2025,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Keberadaan f_x(a, b) dan f_y(a, b) hanyalah syarat perlu; perlu pula Δf − (f_x h + f_y k) = o(√(h² + k²)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = xy/(x² + y²) (f(0,0)=0) punya f_x(0,0) = 0 dan f_y(0,0) = 0, namun sepanjang y = x nilainya ½ ≠ 0 sehingga tak kontinu dan tak terdiferensialkan. Latihan: cek g(x, y) = ³√(xy) di (0, 0). Kunci: g_x(0,0) = g_y(0,0) = 0, tetapi sepanjang y = x memberi |x|^{2/3}/|x| → ∞ (gagal diferensial penuh).</p>
+  <p>Contoh: f(x, y) = xy/(x² + y²) (f(0,0)=0) punya f_x(0,0) = 0 dan f_y(0,0) = 0, namun sepanjang y = x nilainya ½ ≠ 0 sehingga tak kontinu dan tak terdiferensialkan. Latihan: cek g(x, y) = ³√(xy) di (0, 0). Kunci: g_x(0,0) = g_y(0,0) = 0, tetapi sepanjang y = x memberi |x|^{2/3}/(√2|x|) → ∞ (gagal diferensial penuh).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pendekatan linear orde dua; bentuk itu menjadi bahan Buku 18.</p>
   <h4>Keterkaitan</h4>
@@ -3132,7 +3132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Audit kembali: (1) apakah peubah terikat lupa diikat, (2) apakah titik substitusi tertukar (x, y), (3) apakah koefisien suku keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju ∂P/∂x = 250 pada model P = 20x + 15y + 2xy di (10, 5) langsung mencurigakan karena 20 + 2(5) = 30 (terjadi salah substitusi). Latihan: temukan kesalahan bila luas 4 × 5 bersisi ±0,1 dilaporkan punya batas galat 0,1. Kunci: penjumlahan 0,5 − 0,4 salah tanda (seharusnya 0,5 + 0,4 = 0,9).</p>
+  <p>Contoh: laju ∂P/∂x = 250 pada model P = 20x + 15y + 2xy di (10, 5) langsung mencurigakan karena 20 + 2(5) = 30 (terjadi salah substitusi). Latihan: temukan kesalahan bila luas 6 × 7 bersisi ±0,1 dilaporkan punya batas galat 0,1. Kunci: penjumlahan 0,7 − 0,6 salah tanda (seharusnya 0,7 + 0,6 = 1,3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai perangkat lunak pemeriksa; penelusuran dikerjakan dengan tangan pada tiap langkah.</p>
   <h4>Keterkaitan</h4>
@@ -3263,7 +3263,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai propagasi galat Bab 8 dan pemeriksaan Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan galat relatif pada luas, padahal jumlah galat relatif berlaku pada perkalian.</p>
+  <p>Menjumlahkan galat mutlak secara langsung pada rumus luas (|Δp| + |Δq|), padahal penjumlahan galat mutlak hanya berlaku pada operasi penjumlahan, sedangkan pada perkalian L = p·q berlaku penjumlahan galat relatif atau diferensial total bernilai mutlak.</p>
 
   </details>
 
