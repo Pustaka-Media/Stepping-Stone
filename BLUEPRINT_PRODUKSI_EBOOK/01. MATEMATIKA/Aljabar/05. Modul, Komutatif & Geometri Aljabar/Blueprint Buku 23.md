@@ -482,7 +482,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Di ℤ, 2ℤ ∪ 3ℤ bukan submodul karena 2 + 3 = 5 ∉ 2ℤ ∪ 3ℤ, sedangkan jumlahnya 2ℤ + 3ℤ = gcd(2, 3)ℤ = ℤ. Latihan: Di ℤ², diberikan N₁ = ℤ(2, 0) dan N₂ = ℤ(0, 3). Tentukan apakah (4, 6) ∈ N₁ ∪ N₂ dan apakah (4, 6) ∈ N₁ + N₂. (Kunci: (4, 6) ∉ N₁ ∪ N₂, tetapi (4, 6) = 2(2, 0) + 2(0, 3) ∈ N₁ + N₂.)</p>
 <h4>Batas Cakupan</h4>
-<p>Untuk tiga submodul atau lebih, gabungan N₁ ∪ N₂ ∪ N₃ dapat berupa submodul jika hanya perlu tertutup atas medan tertentu? Tidak, atas gelanggang atau medan tak-berhingga, atau bahkan tiga garis di 𝔽₂² (gabungan 3 garis non-nol adalah seluruh 𝔽₂² yang adalah submodul!). Jadi kriteria 'salah satu termuat dalam yang lain' khusus untuk 2 submodul.</p>
+<p>Kriteria bahwa salah satu submodul termuat dalam yang lain hanya berlaku untuk gabungan dua submodul; untuk tiga submodul atau lebih, gabungannya dapat membentuk submodul meski tidak saling memuat (misalnya gabungan tiga subruang 1-dimensi berbeda di 𝔽₂² sama dengan seluruh 𝔽₂²).</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B23-04A; Pemakai: B23-04C, B23-04D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Proposisi 4); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Operations on submodules).</p>
 <h4>Kesalahan umum</h4>
@@ -1056,7 +1056,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Jika M = ∑_{i=1}^n Rsᵢ, maka M = ∑_{i=1}^n Ssᵢ karena R ⊆ S. 2. Sebaliknya, jika S sendiri tidak terbangkit berhingga sebagai R-modul, maka S sebagai S-modul (dibangkitkan oleh 1) tidak terbangkit berhingga sebagai R-modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: k[x] sebagai k[x]-modul dibangkitkan oleh 1 unsur ({1}), tetapi sebagai k-modul (ruang vektor) ia berdimensi tak-berhingga dengan basis {1, x, x², …}. Demikian pula ℤ[1/2] atas ℤ[1/2] dibangkitkan oleh 1 unsur, tetapi atas ℤ ia tidak terbangkit berhingga. Latihan: Tentukan apakah ℝ[x] terbangkit berhingga atas ℂ? Tidak terdefinisi langsung tanpa aksi; bagaimana dengan ℂ[x] atas ℝ[x]? (Kunci: ℂ[x] dibangkitkan oleh 2 unsur {1, i} atas ℝ[x], jadi terbangkit berhingga atas ℝ[x], tetapi tidak atas ℝ.)</p>
+<p>Contoh: k[x] sebagai k[x]-modul dibangkitkan oleh 1 unsur ({1}), tetapi sebagai k-modul (ruang vektor) ia berdimensi tak-berhingga dengan basis {1, x, x², …}. Demikian pula ℤ[1/2] atas ℤ[1/2] dibangkitkan oleh 1 unsur, tetapi atas ℤ ia tidak terbangkit berhingga. Latihan: Tentukan apakah ℂ[x] terbangkit berhingga sebagai ℝ[x]-modul dan sebagai ℝ-modul. (Kunci: ℂ[x] dibangkitkan oleh 2 unsur {1, i} atas ℝ[x] sehingga terbangkit berhingga sebagai ℝ[x]-modul, tetapi tidak terbangkit berhingga sebagai ℝ-modul karena berdimensi tak-berhingga atas ℝ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Transisi sistematis antara modul atas k dan atas k[x] melalui operator linear menjadi topik utama Bab 18.</p>
 <h4>Keterkaitan</h4>
@@ -1088,7 +1088,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pandang M = ℤ/12ℤ atas R = ℤ dan m = [4]₁₂. Submodul siklik ℤ·[4]₁₂ = {[0], [4], [8]}. Pemetaan φ(r) = r[4]₁₂ memiliki ker(φ) = {r ∈ ℤ | 12 | 4r} = 3ℤ, sehingga ℤ·[4]₁₂ ≅ ℤ/3ℤ. Latihan: Untuk R = ℝ[x] dan M = ℝ[x]/(x² − 1), tentukan submodul siklik yang dibangkitkan oleh m = (x − 1) + (x² − 1) beserta ideal anihilatornya. (Kunci: Ann_{ℝ[x]}(m) = (x + 1), sehingga Rm ≅ ℝ[x]/(x + 1) ≅ ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ketunggalan ideal I (bahwa R/I ≅ R/J sebagai R-modul memaksa I = J) dibahas pada B23-09C; tidak berlaku bila R/I dan R/J hanya dibandingkan sebagai gelanggang? Sebaliknya, sebagai R-modul I = Ann_R(R/I) memang tunggal!</p>
+<p>Ketunggalan ideal I (bahwa R/I ≅ R/J sebagai R-modul memaksa I = J karena I = Ann_R(R/I)) dibahas pada B23-09C; perlu dicatat bahwa isomorfisma gelanggang R/I ≅ R/J saja tidak menjamin I = J.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B23-03D, B23-06B; Pemakai: B23-09B–E, B23-10A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 &amp; §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
@@ -1158,7 +1158,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Pilih gelanggang R yang memuat ideal bukan-utama J (misalnya ℤ[x] atau k[x, y]). 2. Pandang R sebagai R-modul siklik (dibangkitkan oleh 1). 3. Submodul J ⊂ R tidak dapat dibangkitkan oleh 1 unsur.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul M = k[x, y] adalah k[x, y]-modul siklik (M = k[x, y]·1). Namun submodul N = (x, y) ⊂ M tidak siklik: andaikan (x, y) = k[x, y]·g, maka g membagi x dan y, memaksa g ∈ k×, padahal 1 ∉ (x, y). Latihan: Berikan contoh submodul sejati tak-siklik dari k[x, y]/(x²). (Kunci: Ambil N = (x, y)/(x²); pembangun x̄ dan ȳ tidak bisa direduksi menjadi 1 pembangun karena bila (x, y) = (g, x²) maka g membagi y modulo x², memaksa konstanta tak-nol.)</p>
+<p>Contoh: Modul M = k[x, y] adalah k[x, y]-modul siklik (M = k[x, y]·1). Namun submodul N = (x, y) ⊂ M tidak siklik: andaikan (x, y) = k[x, y]·g, maka g membagi x dan y, memaksa g ∈ k×, padahal 1 ∉ (x, y). Latihan: Berikan contoh submodul sejati tak-siklik dari k[x, y]/(x²). (Kunci: Ambil N = (x, y)/(x²); pembangun x̄ dan ȳ tidak bisa direduksi menjadi 1 pembangun karena bila (x, y) = (g, x²), ruang vektor hasil bagi (x, y)/(x², xy, y²) atas k berdimensi 2 dengan basis x̄ dan ȳ, sedangkan citra (g, x²) modulo (x², xy, y²) hanya direntang oleh satu unsur ḡ sehingga berdimensi paling banyak 1 — kontradiksi.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pembuktian bahwa atas PID setiap submodul dari modul bebas/siklik berperingkat hingga selalu bebas/siklik dibahas pada teori PID (Buku 26 atau lanjutan).</p>
 <h4>Keterkaitan</h4>
@@ -1638,7 +1638,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. (⇒) Jika AB = Iₙ, maka det(A)det(B) = det(Iₙ) = 1, sehingga det(A) ∈ R×. 2. (⇐) Jika d = det(A) ∈ R×, maka matriks B = d⁻¹ adj(A) mempunyai entri di R dan memenuhi AB = BA = d⁻¹(d Iₙ) = Iₙ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Matriks A = [[2, 1], [1, 1]] ∈ M₂(ℤ) memiliki det(A) = 2 − 1 = 1 ∈ ℤ× = {±1}, sehingga A ∈ GL₂(ℤ) dengan A⁻¹ = [[1, −1], [−1, 2]]. Sebaliknya, B = [[2, 0], [0, 1]] ∈ M₂(ℤ) memiliki det(B) = 2 ≠ ±1 sehingga B ∉ GL₂(ℤ) (padahal B ∈ GL₂(ℚ)!). Atas ℤ/6ℤ, matriks C = [[2, 1], [1, 2]] memiliki det(C) = [3] ∉ (ℤ/6ℤ)× = {[1], [5]}, sehingga C tidak dapat dibalik. Latihan: Tentukan apakah M = [[3, 2], [1, 3]] dapat dibalik di M₂(ℤ/7ℤ) dan hitung inversnya bila ada. (Kunci: det(M) = 9 − 2 = [7] = [0] ∈ ℤ/7ℤ, sehingga tidak dapat dibalik. Bagaimana dengan M' = [[3, 2], [1, 4]]? det(M') = 12 − 2 = 10 ≡ [3] ∈ (ℤ/7ℤ)× dengan [3]⁻¹ = [5], sehingga M'⁻¹ = 5[[4, −2], [−1, 3]] = [[6, 4], [2, 1]] mod 7.)</p>
+<p>Contoh: Matriks A = [[2, 1], [1, 1]] ∈ M₂(ℤ) memiliki det(A) = 2 − 1 = 1 ∈ ℤ× = {±1}, sehingga A ∈ GL₂(ℤ) dengan A⁻¹ = [[1, −1], [−1, 2]]. Sebaliknya, B = [[2, 0], [0, 1]] ∈ M₂(ℤ) memiliki det(B) = 2 ≠ ±1 sehingga B ∉ GL₂(ℤ) (padahal B ∈ GL₂(ℚ)!). Atas ℤ/6ℤ, matriks C = [[2, 1], [1, 2]] memiliki det(C) = [3] ∉ (ℤ/6ℤ)× = {[1], [5]}, sehingga C tidak dapat dibalik. Latihan: Tentukan apakah M = [[3, 2], [1, 3]] dan M' = [[3, 2], [1, 4]] dapat dibalik di M₂(ℤ/7ℤ), lalu hitung inversnya bila ada. (Kunci: det(M) = 9 − 2 = [7] = [0] ∈ ℤ/7ℤ sehingga M tidak dapat dibalik; sebaliknya det(M') = 12 − 2 = 10 ≡ [3] ∈ (ℤ/7ℤ)× dengan [3]⁻¹ = [5], sehingga M'⁻¹ = 5[[4, −2], [−1, 3]] = [[6, 4], [2, 1]] mod 7.)</p>
 <h4>Batas Cakupan</h4>
 <p>Identitas kofaktor/adjugat berlaku untuk sebarang gelanggang komutatif beridentitas R tanpa syarat domain integral maupun medan.</p>
 <h4>Keterkaitan</h4>
@@ -1938,11 +1938,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Setiap b₂ ∈ B₂ ditulis tunggal sebagai kombinasi linear berhingga unsur-unsur B₁ pada himpunan berhingga S(b₂) ⊆ B₁. 2. Karena B₂ membangkitkan semua b₁ ∈ B₁, setiap b₁ harus muncul pada minimal satu S(b₂), jadi B₁ = ⋃_{b₂ ∈ B₂} S(b₂). 3. Karena tiap S(b₂) berhingga dan B₂ tak-berhingga, |B₁| ≤ ℵ₀·|B₂| = |B₂|; dengan simetri diperoleh |B₁| = |B₂|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gelanggang polinomial ℝ[x] dengan basis {1, x, x², …} berperingkat ℵ₀ tidak mungkin isomorfik dengan ℝ^(ℝ) (modul bebas berbasis tak-terhitung) karena |ℕ₀| = ℵ₀ &lt; |ℝ|. Latihan: Tentukan mengapa argumen |B₁| ≤ ℵ₀·|B₂| = |B₂| TIDAK bisa dipakai jika B₂ berhingga untuk membuktikan B₁ berhingga? Sebaliknya, jika B₂ berhingga (katakan berukuran n), maka gabungan berhingga dari himpunan berhingga S(b₂) tetap berhingga! Jadi jika F punya basis berhingga, setiap basis lain juga berhingga — namun argumen ini saja tidak membuktikan |B₁| = |B₂| saat keduanya berhingga (itulah mengapa Bab 15A diperlukan!). (Kunci: Untuk basis berhingga, |⋃_{b₂ ∈ B₂} S(b₂)| hanya memberi batas atas berhingga, bukan kesamaan m = n.)</p>
+<p>Contoh: Gelanggang polinomial ℝ[x] dengan basis {1, x, x², …} berperingkat ℵ₀ tidak mungkin isomorfik dengan ℝ^(ℝ) (modul bebas berbasis tak-terhitung) karena |ℕ₀| = ℵ₀ &lt; |ℝ|. Latihan: Jelaskan mengapa argumen penopang berhingga tetap membuktikan B₁ berhingga jika B₂ berhingga, tetapi tidak cukup untuk membuktikan |B₁| = |B₂| pada kasus berhingga. (Kunci: Jika B₂ berhingga, maka B₁ = ⋃_{b₂ ∈ B₂} S(b₂) adalah gabungan berhingga dari himpunan berhingga sehingga B₁ pasti berhingga; namun batas kardinalitas ini tidak mengunci kesamaan |B₁| = |B₂| tanpa reduksi ke ruang vektor atas medan residu R/𝔪 sebagaimana pada Bab 15A.)</p>
 <h4>Batas Cakupan</h4>
 <p>Argumen kardinalitas ini mengasumsikan Aksioma Pemilihan; detail teori himpunan kardinal berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B23-12A, B23-15A; Pemakai: —. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
+<p>Alat: B23-12A, B23-15A; Pemakai: tidak ada (pengayaan penutup Bab 15). Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira argumen penopang berhingga sudah cukup untuk membuktikan m = n ketika kedua basis berhingga (padahal hanya membuktikan bahwa basis tak-berhingga dan berhingga tidak dapat hidup bersama di modul yang sama).</p>
 </details>
@@ -2062,7 +2062,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk dua epimorfisme π₁: F₁ ↠ M dan π₂: F₂ ↠ M dengan F₁, F₂ modul bebas dan K₁ = ker(π₁), K₂ = ker(π₂), Lema Schanuel menyatakan K₁ ⊕ F₂ ≅ K₂ ⊕ F₁.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Karena F₁ bebas dan π₂ surjektif, angkat π₁ ke f: F₁ → F₂ dengan π₂ ∘ f = π₁ (B23-12B). 2. Bentuk pemetaan Φ: F₁ ⊕ F₂ → F₂? Lebih sederhana: bentuk K_pullback = {(x, y) ∈ F₁ ⊕ F₂ | π₁(x) = π₂(y)}; proyeksi ke F₁ surjektif dengan kernel {0} × K₂ ≅ K₂ dan terbelah (B23-12D) ⇒ K_pullback ≅ F₁ ⊕ K₂; proyeksi ke F₂ memberi K_pullback ≅ F₂ ⊕ K₁. 3. Jadi F₁ ⊕ K₂ ≅ F₂ ⊕ K₁! Jika K₁, F₁, F₂ terbangkit berhingga, maka F₁ ⊕ K₂ terbangkit berhingga, sehingga hasil bagi/komponennya K₂ juga terbangkit berhingga.</p>
+<p>1. Karena F₁ bebas dan π₂ surjektif, angkat π₁ ke f: F₁ → F₂ dengan π₂ ∘ f = π₁ (B23-12B). 2. Bentuk submodul pullback K_pullback = {(x, y) ∈ F₁ ⊕ F₂ | π₁(x) = π₂(y)}; proyeksi ke F₁ bersifat surjektif dengan kernel {0} × K₂ ≅ K₂ dan terbelah (B23-12D) sehingga K_pullback ≅ F₁ ⊕ K₂, sedangkan proyeksi ke F₂ memberikan K_pullback ≅ F₂ ⊕ K₁. 3. Dengan demikian F₁ ⊕ K₂ ≅ F₂ ⊕ K₁. Jika K₁, F₁, F₂ terbangkit berhingga, maka F₁ ⊕ K₂ terbangkit berhingga, sehingga hasil bagi/komponennya K₂ juga terbangkit berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk M = ℤ/6ℤ, presentasi 1 pembangun (ℤ ↠ ℤ/6ℤ) memberi K₁ = 6ℤ (terbangkit oleh 1 unsur), sedangkan presentasi 2 pembangun (ℤ² ↠ ℤ/6ℤ via (a,b) ↦ [2a+3b]₆) memberi K₂ = ℤ(3,0) ⊕ ℤ(0,2) (terbangkit oleh 2 unsur); Lema Schanuel mengonfirmasi 6ℤ ⊕ ℤ² ≅ K₂ ⊕ ℤ (keduanya ≅ ℤ³!). Latihan: Gunakan Lema Schanuel pada π₁: ℤ ↠ ℤ/4ℤ (K₁ = 4ℤ) dan π₂: ℤ² ↠ ℤ/4ℤ, π₂(a, b) = [a + 2b]₄ (K₂ = ⟨(2, 1), (4, 0)⟩). Periksa peringkat bebas dari K₁ ⊕ ℤ² dan K₂ ⊕ ℤ. (Kunci: K₁ ≅ ℤ sehingga K₁ ⊕ ℤ² ≅ ℤ³; K₂ bebas berperingkat 2 (det = −4 ≠ 0) sehingga K₂ ⊕ ℤ ≅ ℤ³.)</p>
 <h4>Batas Cakupan</h4>
@@ -2194,7 +2194,7 @@
 <h4>Batas Cakupan</h4>
 <p>Klasifikasi presentasi modul atas PID secara lengkap (Bentuk Normal Smith dan teorema struktur) serta resolusi bebas atas gelanggang polinomial banyak peubah berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B23-11E, B23-17D; Pemakai: —. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-11E, B23-17D; Pemakai: tidak ada (penutup Bab 17; lanjutan ke Buku 24). Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira setiap matriks atas gelanggang komutatif sebarang dapat didiagonalkan dengan Bentuk Normal Smith seperti atas ℤ atau k[x].</p>
 </details>
