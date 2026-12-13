@@ -107,7 +107,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bentuk r = 2a cos θ dan r = 2a sin θ</li>
-    <li>Pemeriksaan di θ = 0 dan θ = π</li>
+    <li>Pemeriksaan di θ = 0 dan θ = π/2</li>
     <li>Contoh (x − 1)² + y² = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -290,7 +290,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Luas antara dua kurva kutub sama dengan integral setengah selisih kuadrat kedua jari-jarinya. Batas sudutnya ditentukan oleh titik potong kedua kurva.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama cari titik potongnya, lalu susun selisih kuadratnya, kemudian integralkan pada selang itu, misalnya r = 1 dan r = 2 cos θ.</p>
+  <p>Pertama cari titik potongnya untuk menentukan batas sudut α dan β, lalu susun rumus L = ½ ∫_α^β ([r_luar(θ)]² − [r_dalam(θ)]²) dθ, kemudian integralkan pada selang itu, misalnya r = 1 dan r = 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: daerah di dalam r = 2 cos θ dan di luar r = 1 pada −π/3 ≤ θ ≤ π/3 memiliki luas ∫₀^{π/3} (4 cos² θ − 1) dθ = π/3 + √3/2 ≈ 1,913. Latihan: tentukan titik potong r = 2 dan r = 4 cos θ. Kunci: 4 cos θ = 2 memberi cos θ = 1/2, sehingga θ = ±π/3 dan titik potongnya (2, π/3) serta (2, −π/3).</p>
   <h4>Batas Cakupan</h4>
@@ -495,7 +495,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil integral kutub diperiksa dengan mengalikan luas domainnya dengan nilai integran terkecil dan terbesarnya. Hasil di luar selang itu pasti salah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung luas domainnya, lalu tentukan nilai integran terkecil dan terbesarnya, kemudian apit hasilnya, misalnya r² pada cakram satuan.</p>
+  <p>Pertama hitung luas domain L(D), lalu tentukan nilai integran terkecil m dan terbesar M pada D, kemudian apit hasilnya dengan m · L(D) ≤ ∬_D f(r, θ) r dr dθ ≤ M · L(D), misalnya r² pada cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hasil π/2 untuk r² pada cakram satuan terletak antara 0 dan π, sehingga masuk akal. Latihan: periksa apakah hasil 12 masuk akal untuk integran r² pada cakram berjari-jari 2 (luas 4π). Kunci: karena 0 ≤ r² ≤ 4, nilainya harus di [0, 16π] ≈ [0, 50,27], dan nilai eksaknya 8π ≈ 25,13, sehingga 12 terlalu kecil (salah hitung).</p>
   <h4>Batas Cakupan</h4>
@@ -877,7 +877,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik pada sumbu z memiliki jari-jari nol sehingga sudutnya tidak menentukan letak. Semua pasangan (0, θ, z) menunjuk titik yang sama pada sumbu itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa jari-jarinya, lalu simpulkan sudutnya bebas, kemudian tuliskan wakil yang dipakai, misalnya (0; θ; 2).</p>
+  <p>Pertama periksa jari-jarinya, lalu simpulkan sudutnya bebas, kemudian tuliskan wakil yang dipakai, misalnya (0, θ, 2).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: titik (0, 0, 2) dan (0, π/2, 2) menunjuk titik yang sama (0, 0, 2) pada sumbu z. Latihan: periksa apakah titik silinder (1, π, 3) berada pada sumbu z. Kunci: tidak, karena r = 1 ≠ 0; letak kartesiusnya (−1, 0, 3).</p>
   <h4>Batas Cakupan</h4>
@@ -1112,14 +1112,14 @@
   <p>Pembaca mampu menuliskan hubungan koordinat bola dengan kartesius, lalu memakainya pada satu titik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus x, y, dan z dalam ρ, θ, φ</li>
-    <li>Rumus balik ρ dan φ</li>
+    <li>Rumus x = ρ sin φ cos θ, y = ρ sin φ sin θ, dan z = ρ cos φ</li>
+    <li>Rumus balik ρ² = x² + y² + z² dan cos φ = z/ρ</li>
     <li>Contoh titik dengan ρ = 2, θ = π/2, φ = π/2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hubungan koordinat bola dengan kartesius memuat hasil kali ρ dengan sinus kolatitud. Suku sinus itu membuat jari-jari lingkaran lintang mengecil mendekati kutub.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung ρ sin φ, lalu kalikan dengan kosinus dan sinus azimutnya, kemudian tentukan z, misalnya titik dengan ρ = 2, θ = π/2, dan φ = π/2.</p>
+  <p>Pertama hitung x = ρ sin φ cos θ dan y = ρ sin φ sin θ, lalu tentukan z = ρ cos φ (dengan rumus balik ρ² = x² + y² + z² dan cos φ = z/ρ), misalnya titik dengan ρ = 2, θ = π/2, dan φ = π/2.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: titik dengan ρ = 2, θ = π/2, dan φ = π/2 berada di (0, 2, 0) karena ρ sin φ = 2. Latihan: ubah titik bola dengan ρ = 3, θ = 0, dan φ = π menjadi kartesius. Kunci: x = 3 sin π cos 0 = 0, y = 3 sin π sin 0 = 0, z = 3 cos π = −3, yaitu (0, 0, −3).</p>
   <h4>Batas Cakupan</h4>
@@ -1934,14 +1934,14 @@
   <ul>
     <li>Perbandingan jumlah batas bergantung</li>
     <li>Pemeriksaan pada satu contoh</li>
-    <li>Contoh tabung berjari-jari 1 dan tinggi 2</li>
+    <li>Contoh kerucut z = √3 r dengan 0 ≤ z ≤ 3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian soal dapat diselesaikan hampir sama mudah pada dua sistem. Pilihan akhir ditentukan oleh jumlah batas yang masih memuat peubah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sedikit, misalnya tabung berjari-jari 1 dan tinggi 2.</p>
+  <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sedikit, misalnya kerucut z = √3 r dengan 0 ≤ z ≤ 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 2 memakai tiga batas konstan di silinder, tetapi batas bergantung di bola. Latihan: bandingkan kedua sistem untuk kerucut z = r dengan 0 ≤ z ≤ 2. Kunci: di silinder 0 ≤ r ≤ 2, r ≤ z ≤ 2 (lebih ringkas); di bola 0 ≤ φ ≤ π/4, 0 ≤ ρ ≤ 2 sec φ; keduanya memberi volume 8π/3.</p>
+  <p>Contoh: kerucut z = √3 r (0 ≤ z ≤ 3) memakai dua batas konstan dan satu batas bergantung baik di silinder (0 ≤ r ≤ √3, √3 r ≤ z ≤ 3) maupun di bola (0 ≤ φ ≤ π/6, 0 ≤ ρ ≤ 3 sec φ), tetapi silinder menghindari fungsi sekan. Latihan: bandingkan kedua sistem untuk kerucut z = r dengan 0 ≤ z ≤ 2. Kunci: di silinder 0 ≤ r ≤ 2, r ≤ z ≤ 2 (lebih ringkas); di bola 0 ≤ φ ≤ π/4, 0 ≤ ρ ≤ 2 sec φ; keduanya memberi volume 8π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan waktu hitung; pilihan didasarkan pada bentuk batasnya.</p>
   <h4>Keterkaitan</h4>
@@ -2004,7 +2004,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Turunan parsial peta kutub menghasilkan determinan r cos² θ + r sin² θ yang mengecil menjadi r. Faktor itu sama dengan hasil pembacaan luas juring kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun matriks turunannya, lalu sederhanakan memakai identitas Pythagoras, kemudian periksa dengan luas juring, misalnya cakram satuan.</p>
+  <p>Pertama susun matriks turunannya dan hitung determinan ∂(x, y)/∂(r, θ) = det [[cos θ, −r sin θ], [sin θ, r cos θ]] = r(cos² θ + sin² θ) = r, lalu periksa dengan luas juring, misalnya cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: peta elips x = 2r cos θ, y = 3r sin θ memiliki determinan Jacobian det [[2 cos θ, −2r sin θ], [3 sin θ, 3r cos θ]] = 6r, sehingga luas x²/4 + y²/9 ≤ 1 adalah ∫₀²π∫₀¹ 6r dr dθ = 6π. Latihan: hitung determinan Jacobian peta kutub baku x = r cos θ, y = r sin θ. Kunci: det [[cos θ, −r sin θ], [sin θ, r cos θ]] = r(cos² θ + sin² θ) = r.</p>
   <h4>Batas Cakupan</h4>
@@ -2032,7 +2032,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jacobian koordinat silinder sama dengan Jacobian kutub karena peubah z tidak berubah. Karena itu unsur volumenya menjadi r dz dr dθ tanpa faktor tambahan dari z.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa bahwa z tidak muncul, misalnya tabung berjari-jari 1 dan tinggi 1.</p>
+  <p>Pertama susun matriks turunannya berukuran 3×3 dan hitung determinan ∂(x, y, z)/∂(r, θ, z) = r(cos² θ + sin² θ)·1 = r, lalu periksa bahwa z tidak menambah faktor baru pada unsur volume r dz dr dθ, misalnya tabung berjari-jari 1 dan tinggi 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: determinan matriks turunan 3×3 untuk x = r cos θ, y = r sin θ, z = z bernilai r(cos² θ + sin² θ)·1 = r. Latihan: hitung Jacobian peta silinder berskala x = 2r cos θ, y = 2r sin θ, z = 3z. Kunci: det = 4r·3 = 12r.</p>
   <h4>Batas Cakupan</h4>
@@ -2060,7 +2060,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jacobian koordinat bola bernilai ρ² sin φ. Faktor ρ² muncul dari dua sisi baji yang keduanya sebanding jari-jari, sedangkan sin φ muncul dari lingkaran lintang yang mengecil mendekati kutub.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa hasilnya dengan volume bola, misalnya bola satuan.</p>
+  <p>Pertama susun matriks turunannya berukuran 3×3 dan hitung determinan ∂(x, y, z)/∂(ρ, φ, θ) = ρ² sin φ, lalu periksa hasilnya pada unsur volume ρ² sin φ dρ dφ dθ dengan volume bola, misalnya bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: determinan 3×3 peta bola x = ρ sin φ cos θ, y = ρ sin φ sin θ, z = ρ cos φ adalah ρ² sin φ, yang di titik (ρ, φ, θ) = (2, π/6, 0) bernilai 2² sin(π/6) = 2. Latihan: hitung nilai faktor Jacobian bola pada titik (3, π/3, π/4). Kunci: ρ² sin φ = 3² sin(π/3) = 9√3/2 ≈ 7,794.</p>
   <h4>Batas Cakupan</h4>
@@ -2176,12 +2176,12 @@
   <ul>
     <li>Batas r dan z pada koordinat silinder</li>
     <li>Pembandingan dengan metode cakram Buku 13</li>
-    <li>Contoh benda antara z = r² dan z = 4</li>
+    <li>Contoh benda antara z = 2r² dan z = 8</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Volume benda putar terhadap sumbu z dihitung dalam koordinat silinder dengan batas z dari permukaan bawah ke atas. Hasilnya diperiksa dengan metode cakram dari Buku 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun batas z dan r, lalu integralkan, kemudian periksa dengan metode cakram, misalnya benda antara z = r² dan z = 4.</p>
+  <p>Pertama susun batas z dan r, lalu integralkan, kemudian periksa dengan metode cakram, misalnya benda antara z = 2r² dan z = 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: benda antara z = 2r² dan z = 8 (0 ≤ r ≤ 2) bervolume 2π∫₀² r(8 − 2r²) dr = 16π, sama dengan metode cakram π∫₀⁸ (z/2) dz = 16π. Latihan: hitung volume benda antara z = 1 + r² dan z = 5 dengan kedua cara. Kunci: cara silinder 2π∫₀² r(4 − r²) dr = 8π; cara cakram π∫₁⁵ (z − 1) dz = 8π.</p>
   <h4>Batas Cakupan</h4>
@@ -2267,7 +2267,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pembandingnya, lalu hitung dengan rumusnya, kemudian bandingkan hasilnya, misalnya tutup bola bervolume 5π/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup bola 5π/3 lebih kecil daripada volume setengah bola berjari-jari 2 sebesar 16π/3. Latihan: periksa apakah volume irisan φ = π/4 pada bola berjari-jari 2 lebih kecil dari setengah bolanya. Kunci: ya, 2π(8/3 − 4√2/3) ≈ 4,91 < 16π/3 ≈ 16,76.</p>
+  <p>Contoh: tutup bola 5π/3 lebih kecil daripada volume setengah bola berjari-jari 2 sebesar 16π/3. Latihan: periksa apakah volume irisan φ = π/3 pada bola berjari-jari 4 lebih kecil dari setengah bolanya. Kunci: ya, (128π/3)(1 − 1/2) = 64π/3 ≈ 67,02 &lt; 128π/3 ≈ 134,04 (tepat separuh volume setengah bola).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bangun tanpa rumus dasar; pemeriksaan memakai taksiran selang.</p>
   <h4>Keterkaitan</h4>
@@ -2707,12 +2707,12 @@
   <ul>
     <li>Batas z dari permukaan lengkung</li>
     <li>Batas r dari alas benda</li>
-    <li>Contoh benda antara z = r² dan z = 9</li>
+    <li>Contoh benda antara z = 3r² dan z = 12</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan volume silinder memakai batas z dari permukaan lengkung ke batas atasnya. Hasilnya diperiksa dengan rumus bangun yang sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun batas z-nya, lalu susun batas r, kemudian periksa hasilnya, misalnya benda antara z = r² dan z = 9.</p>
+  <p>Pertama susun batas z-nya, lalu susun batas r, kemudian periksa hasilnya, misalnya benda antara z = 3r² dan z = 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: benda antara z = 3r² dan z = 12 (0 ≤ r ≤ 2) memiliki volume 2π∫₀² r(12 − 3r²) dr = 24π. Latihan: hitung volume benda antara z = r² dan z = 16. Kunci: perpotongan r² = 16 memberi r = 4, sehingga ∫₀²π∫₀⁴∫_{r²}^{16} r dz dr dθ = 2π∫₀⁴ (16r − r³) dr = 2π(128 − 64) = 128π.</p>
   <h4>Batas Cakupan</h4>
@@ -3040,7 +3040,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah sisi bawah wilayahnya, lalu sisi atasnya, kemudian periksa peubah yang tersisa, misalnya batas z dari r² sampai 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah di atas z = x² + y² dan di bawah z = 4 berubah menjadi batas silinder r² ≤ z ≤ 4 dengan 0 ≤ r ≤ 2. Latihan: ubah batas wilayah di atas z = x² + y² dan di bawah z = 9 ke silinder. Kunci: r² ≤ z ≤ 9, 0 ≤ r ≤ 3, dan 0 ≤ θ ≤ 2π.</p>
+  <p>Contoh: wilayah di atas z = x² + y² dan di bawah z = 4 berubah menjadi batas silinder r² ≤ z ≤ 4 dengan 0 ≤ r ≤ 2. Latihan: ubah batas wilayah di dalam bola x² + y² + z² = 6 dan di atas paraboloid z = x² + y² ke silinder. Kunci: perpotongan r² + z² = 6 dan z = r² memberi z = 2 (r = √2), sehingga r² ≤ z ≤ √(6 − r²), 0 ≤ r ≤ √2, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas yang memerlukan penggantian peubah umum; bentuk itu ada pada Buku 19 Bab 8.</p>
   <h4>Keterkaitan</h4>
@@ -3124,7 +3124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan wilayahnya, lalu alasannya, kemudian batasnya, dan terakhir hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan integral ∫∫∫ ρ dV pada irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 9, φ ≤ π/3, batas ρ dan φ, serta hasil 81π/4 ≈ 63,62. Latihan: susun ringkasan hasil volume tabung berjari-jari 1 tinggi 1 dengan tutup setengah bola berjari-jari 1. Kunci: V_total = V_tabung + V_tutup = π + 2π/3 = 5π/3 ≈ 5,236.</p>
+  <p>Contoh: laporan integral ∫∫∫ ρ dV pada irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 9, φ ≤ π/3, batas ρ dan φ, serta hasil 81π/4 ≈ 63,62. Latihan: susun ringkasan hasil volume belahan bola berongga 1 ≤ ρ ≤ 2 pada z ≥ 0. Kunci: batas bola 1 ≤ ρ ≤ 2, 0 ≤ φ ≤ π/2, dan 0 ≤ θ ≤ 2π memberi V = 2π·(1)·(8/3 − 1/3) = 14π/3 ≈ 14,66.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunan laporan dibatasi pada empat bagian itu.</p>
   <h4>Keterkaitan</h4>
@@ -3294,12 +3294,12 @@
   <ul>
     <li>Bagian berbentuk tabung dan bagian berbentuk bola</li>
     <li>Pemecahan pada bidang pertemuan</li>
-    <li>Contoh tabung dengan tutup bola</li>
+    <li>Contoh kerucut bertutup setengah bola</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian wilayah tidak efisien dihitung dengan satu sistem karena terdiri atas bagian berbentuk tabung dan bagian berbentuk bola. Wilayah seperti itu dipecah pada bidang pertemuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kenali bagian-bagiannya, lalu pilih sistem tiap bagian, kemudian jumlahkan hasilnya, misalnya tabung dengan tutup bola.</p>
+  <p>Pertama kenali bagian-bagiannya, lalu pilih sistem tiap bagian, kemudian jumlahkan hasilnya, misalnya kerucut bertutup setengah bola.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kerucut berjari-jari alas 2 dan tinggi 3 (V = 4π lewat silinder) bertutup setengah bola berjari-jari 2 (V = 16π/3 lewat bola) bervolume total 28π/3 ≈ 29,32. Latihan: hitung volume tabung berjari-jari 3 dan tinggi 2 dengan tutup setengah bola berjari-jari 3. Kunci: V_tabung = π(3²)(2) = 18π dan V_tutup = (2/3)π(3³) = 18π, sehingga V_total = 36π ≈ 113,10.</p>
   <h4>Batas Cakupan</h4>
