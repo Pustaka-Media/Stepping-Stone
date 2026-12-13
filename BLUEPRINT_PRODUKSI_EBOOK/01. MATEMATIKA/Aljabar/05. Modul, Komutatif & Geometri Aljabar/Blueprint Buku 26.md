@@ -563,7 +563,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemetaan pasangan ini aditif tiap slot dan seimbang: f(rm)⊗g(n)=rf(m)⊗g(n)=f(m)⊗rg(n). Sifat universal memberi pemetaan linear unik. Pemetaan id_M⊗id_N adalah identitas pada tensor murni. Juga, (f′⊗g′)∘(f⊗g)=(f′∘f)⊗(g′∘g), sebab kedua ruas sama pada tensor murni.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil f:ℤ→ℤ, f(a)=2a, dan g:id pada ℤ/2ℤ. Pada ℤ⊗ℤ(ℤ/2ℤ)≅ℤ/2ℤ, f⊗g mengirim [a] ke [2a], jadi pemetaan nol. Latihan: Hitung (f⊗g)(1⊗[1]). (Kunci: 0.)</p>
+<p>Ambil f: ℤ → ℤ, f(a) = 2a, dan g = id pada ℤ/6ℤ, g([x]) = [x]. Pada ℤ ⊗_ℤ (ℤ/6ℤ) ≅ ℤ/6ℤ, pemetaan f ⊗ g mengirim a ⊗ [x] ke 2a ⊗ [x] = a ⊗ [2x], sehingga tidak nol. Latihan: Hitung (f ⊗ g)(1 ⊗ [1]) pada ℤ ⊗_ℤ (ℤ/6ℤ). (Kunci: 2 ⊗ [1] = 1 ⊗ [2], yang bersesuaian dengan [2] ≠ [0] di ℤ/6ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Ini membahas sifat funktorial tensor pada pemetaan modul, bukan Tor. Tensor tidak otomatis mempertahankan keeksakan semua barisan.</p>
 <h4>Keterkaitan</h4>
@@ -651,7 +651,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemetaan seimbang N × T → (N/im f) ⊗ T, (n,t) ↦ (n+im f) ⊗ t, menginduksi pemetaan dari (N ⊗ T)/im(f ⊗ id_T). Arah balik diinduksi oleh n ⊗ t ↦ (n ⊗ t)+im(f ⊗ id_T). Kedua komposisinya identitas pada tensor murni, yang membangkitkan modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk f: ℤ → ℤ berupa perkalian 6 dan T = ℤ/8ℤ, (coker f) ⊗ T ≅ (ℤ/6ℤ) ⊗ (ℤ/8ℤ) ≅ ℤ/2ℤ. Latihan: Hitung T/6T untuk T = ℤ/8ℤ. (Kunci: T/6T ≅ ℤ/2ℤ, karena 6(ℤ/8ℤ) = {0, 2, 4, 6} berorde 4 sehingga hasil baginya berorde 8/4 = 2.)</p>
+<p>Untuk f: ℤ → ℤ berupa perkalian 6 dan T = ℤ/8ℤ, (coker f) ⊗ T ≅ (ℤ/6ℤ) ⊗ (ℤ/8ℤ) ≅ ℤ/2ℤ. Latihan: Hitung T/6T untuk T = ℤ/8ℤ. (Kunci: T/6T ≅ ℤ/2ℤ, karena 6(ℤ/8ℤ) = {[0], [2], [4], [6]} berorde 4 sehingga hasil baginya berorde 8/4 = 2.)</p>
 <h4>Batas Cakupan</h4>
 <p>f tidak harus injektif. Hasil ini mengidentifikasi hasil bagi, bukan menyatakan tensor mempertahankan kernel.</p>
 <h4>Keterkaitan</h4>
@@ -1185,7 +1185,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-08A, B26-03B, B26-06E; Pemakai: B26-10E, B26-13D; Orientasi: tidak dinyatakan; Catatan: B26-08A, B26-03B, B26-06E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan prakomposisikan h dengan pemetaan berdomain selain D_{i+1}; periksa domain dan kodomain k. Kesalahan tanda pada δk+kδ dapat mengubah hasil α−β.</p>
+<p>Jangan prakomposisikan h_{i−1}: C_{i−1} → D_i dengan pemetaan berdomain selain D_i (atau h_i: C_i → D_{i+1} dengan pemetaan berdomain selain D_{i+1}); selalu periksa kesesuaian domain dan kodomain k^i. Kesalahan tanda pada δk+kδ dapat mengubah hasil α−β.</p>
 </details>
 
 </details>
@@ -1623,7 +1623,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa apakah citra setiap pemetaan sama dengan kernel pemetaan berikutnya. Setelah ditensor dengan N, diperoleh kompleks N → N berpemetaan ×m, yang belum tentu eksak.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk m = 6 dan N = ℤ/4ℤ, ℤ/6ℤ ⊗ N ≅ N/6N ≅ ℤ/2ℤ, sedangkan Tor₁(ℤ/6ℤ, N) = ker(×6) = {0, 2} ≅ ℤ/2ℤ. Latihan: untuk m = 8 dan N = ℤ/6ℤ, tentukan Tor₀ dan Tor₁ kompleks ×8. (Kunci: Tor₀ ≅ ℤ/2ℤ dan Tor₁ = {0, 3} ≅ ℤ/2ℤ.)</p>
+<p>Contoh: untuk m = 6 dan N = ℤ/4ℤ, ℤ/6ℤ ⊗ N ≅ N/6N ≅ ℤ/2ℤ, sedangkan Tor₁(ℤ/6ℤ, N) = ker(×6) = {[0], [2]} ≅ ℤ/2ℤ. Latihan: untuk m = 8 dan N = ℤ/6ℤ, tentukan Tor₀ dan Tor₁ kompleks ×8. (Kunci: Tor₀ ≅ ℤ/2ℤ dan Tor₁ = {[0], [3]} ≅ ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Resolusi ini berlaku untuk m > 0; kasus m = 0 tidak menggunakannya.</p>
 <h4>Keterkaitan</h4>
@@ -1649,7 +1649,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tensor resolusi 0 → ℤ → ℤ → ℤ/mℤ → 0 dengan N, lalu hitung ker(×m: N → N). N tidak harus berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tor₁^ℤ(ℤ/2ℤ, ℤ) ≅ ℤ[2] = {0}, jadi Tor₁ = 0. Latihan: hitung Tor₁^ℤ(ℤ/4ℤ, ℤ/10ℤ) memakai N[m]. (Kunci: (ℤ/10ℤ)[4] = {0, 5} ≅ ℤ/2ℤ.)</p>
+<p>Contoh: Tor₁^ℤ(ℤ/2ℤ, ℤ) ≅ ℤ[2] = {0}, jadi Tor₁ = 0. Latihan: hitung Tor₁^ℤ(ℤ/4ℤ, ℤ/10ℤ) memakai N[m]. (Kunci: (ℤ/10ℤ)[4] = {[0], [5]} ≅ ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus berlaku untuk modul atas ℤ dan m > 0; Tor₁ dapat tidak nol untuk target tak berhingga.</p>
 <h4>Keterkaitan</h4>
@@ -1673,15 +1673,15 @@
 <h4>Definisi &amp; notasi</h4>
 <p>N[m] = ker(×m: N → N). FPB(m, n) adalah pembagi persekutuan terbesar m dan n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk wakil a ∈ ℤ, ma ≡ 0 (mod n) setara dengan n ∣ ma, lalu (n/d) ∣ a. Kelas solusi adalah kelipatan kelas n/d; pemetaan ℤ/dℤ → (ℤ/nℤ)[m] yang mengirim 1 ke n/d merupakan isomorfisme.</p>
+<p>Untuk wakil a ∈ ℤ, ma ≡ 0 (mod n) setara dengan n ∣ ma, lalu (n/d) ∣ a. Kelas solusi adalah kelipatan kelas n/d; pemetaan ℤ/dℤ → (ℤ/nℤ)[m] yang mengirim [1] ke [n/d] merupakan isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: m = 6 dan n = 4 memberi d = 2 serta (ℤ/4ℤ)[6] = {0, 2} ≅ ℤ/2ℤ. Latihan: tentukan (ℤ/9ℤ)[6]. (Kunci: FPB(6, 9) = 3 dan (ℤ/9ℤ)[6] = {0, 3, 6} ≅ ℤ/3ℤ.)</p>
+<p>Contoh: m = 6 dan n = 4 memberi d = 2 serta (ℤ/4ℤ)[6] = {[0], [2]} ≅ ℤ/2ℤ. Latihan: tentukan (ℤ/9ℤ)[6]. (Kunci: FPB(6, 9) = 3 dan (ℤ/9ℤ)[6] = {[0], [3], [6]} ≅ ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan menyatakan isomorfisme grup, bukan kesamaan himpunan kelas residu dengan ℤ/dℤ.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-12B; Pemakai: B26-19A; Orientasi: tidak dinyatakan; Catatan: B26-12B; keterbagian bilangan bulat Buku 19. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3; D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
-<p>Dari n ∣ ma tidak langsung diperoleh n ∣ a; syarat yang benar melibatkan n/d. Generator kernel adalah kelas n/d, bukan selalu kelas 1.</p>
+<p>Dari n ∣ ma tidak langsung diperoleh n ∣ a; syarat yang benar melibatkan n/d. Generator kernel adalah kelas n/d, bukan selalu kelas [1].</p>
 </details>
 
 <details>
@@ -1695,9 +1695,9 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan Torᵢ^ℤ(ℤ/mℤ, N) = 0 untuk i ≥ 2, m > 0, dan modul ℤ, N.</p>
 <h4>Poin bahasan</h4>
-<p>Resolusi B26-12A memiliki suku proyektif hanya pada derajat 0 dan 1. Setelah ditensor dengan N, tidak ada suku berderajat ≥ 2, sehingga homologi derajat tersebut nol.</p>
+<p>Resolusi B26-12A memiliki suku bebas hanya pada derajat 0 dan 1. Setelah ditensor dengan N, tidak ada suku berderajat ≥ 2, sehingga homologi derajat tersebut nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Torᵢ^ℤ(ℤ/mℤ, N) adalah homologi derajat i dari tensor resolusi proyektif ℤ/mℤ dengan N.</p>
+<p>Torᵢ^ℤ(ℤ/mℤ, N) adalah homologi derajat i dari tensor resolusi bebas ℤ/mℤ dengan N.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tensor resolusi 0 → ℤ → ℤ → ℤ/mℤ → 0 dengan N, lalu hitung homologi. Untuk i ≥ 2, suku kompleks dan homologi terkait nol.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1707,7 +1707,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-12A, B26-11A; Pemakai: B26-19B; Orientasi: tidak dinyatakan; Catatan: B26-12A, B26-11A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3; D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
-<p>Lenyapnya Tor derajat ≥ 2 bergantung pada panjang resolusi proyektif atas ℤ; hal ini tidak otomatis berlaku di gelanggang lain.</p>
+<p>Lenyapnya Tor derajat ≥ 2 bergantung pada panjang resolusi bebas atas ℤ; hal ini tidak otomatis berlaku di gelanggang lain.</p>
 </details>
 
 <details>
@@ -1721,7 +1721,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung Torᵢ^R(k, k) ≅ k untuk semua i ≥ 0, dengan R = k[ε]/(ε²).</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan resolusi proyektif berkala k atas R dengan diferensial ×ε. Karena k ≅ R/(ε), tensor resolusi dengan k membuat semua diferensial nol. Tiap suku hasilnya isomorfik dengan k, demikian pula homologi setiap derajat.</p>
+<p>Gunakan resolusi bebas berkala k atas R dengan diferensial ×ε. Karena k ≅ R/(ε), tensor resolusi dengan k membuat semua diferensial nol. Tiap suku hasilnya isomorfik dengan k, demikian pula homologi setiap derajat.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>R = k[ε]/(ε²), dengan ε² = 0. Pada modul k = R/(ε), ε bertindak sebagai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1753,7 +1753,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung citra dan kernel ×m secara terpisah untuk menentukan Tor₀ dan Tor₁. Pada N berhingga, keduanya dapat berjenis sama, tetapi berasal dari konstruksi berbeda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk N = ℤ/4ℤ dan m = 6, 6N = {0, 2} dan N[6] = {0, 2}; maka Tor₀ ≅ ℤ/2ℤ dan Tor₁ ≅ ℤ/2ℤ, masing-masing dari kuosien dan kernel. Latihan: untuk N = ℤ/8ℤ dan m = 4, tentukan Tor₀ dan Tor₁. (Kunci: Tor₀ = (ℤ/8ℤ)/{0, 4} ≅ ℤ/4ℤ dan Tor₁ = {0, 2, 4, 6} ≅ ℤ/4ℤ.)</p>
+<p>Contoh: untuk N = ℤ/4ℤ dan m = 6, 6N = {[0], [2]} dan N[6] = {[0], [2]}; maka Tor₀ ≅ ℤ/2ℤ dan Tor₁ ≅ ℤ/2ℤ, masing-masing dari kuosien dan kernel. Latihan: untuk N = ℤ/8ℤ dan m = 4, tentukan Tor₀ dan Tor₁. (Kunci: Tor₀ = (ℤ/8ℤ)/{[0], [4]} ≅ ℤ/4ℤ dan Tor₁ = {[0], [2], [4], [6]} ≅ ℤ/4ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kesamaan jenis isomorfisme pada contoh berhingga tidak berarti kuosien N/mN dan kernel N[m] adalah himpunan yang sama.</p>
 <h4>Keterkaitan</h4>
@@ -1809,17 +1809,17 @@
   <p><strong>Catatan:</strong> Definisi mengikuti pemberian derajat pada kompleks korantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan Ext_Rⁱ(M,N) sebagai kohomologi Hom dari resolusi proyektif M.</p>
+<p>Pembaca mampu mendefinisikan Ext_Rⁱ(M,N) sebagai kohomologi Hom dari resolusi bebas M.</p>
 <h4>Poin bahasan</h4>
-<p>Pilih resolusi proyektif F• → M, bentuk Hom_R(F•,N), lalu ambil siklus modulo batas pada derajat i. Kelasnya bebas dari pilihan resolusi melalui pemetaan rantai pengangkat dan homotopi rantai.</p>
+<p>Pilih resolusi bebas F• → M, bentuk Hom_R(F•,N), lalu ambil siklus modulo batas pada derajat i. Kelasnya bebas dari pilihan resolusi melalui pemetaan rantai pengangkat dan homotopi rantai.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk i ≥ 0, Ext_Rⁱ(M,N) = Hⁱ(Hom_R(F•,N)). Jika δᵢ diferensialnya, Zⁱ = ker δᵢ, Bⁱ = im δᵢ₋₁, dan Hⁱ = Zⁱ/Bⁱ. Hingga isomorfisme kanonis, hasilnya tidak bergantung pada resolusi proyektif.</p>
+<p>Untuk i ≥ 0, Ext_Rⁱ(M,N) = Hⁱ(Hom_R(F•,N)). Jika δᵢ diferensialnya, Zⁱ = ker δᵢ, Bⁱ = im δᵢ₋₁, dan Hⁱ = Zⁱ/Bⁱ. Hingga isomorfisme kanonis, hasilnya tidak bergantung pada resolusi bebas.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan δᵢ:Hom_R(Fᵢ,N) → Hom_R(Fᵢ₊₁,N), lalu hitung Zⁱ = {φ | φdᵢ₊₁ = 0} dan Bⁱ = {ψdᵢ | ψ ∈ Hom_R(Fᵢ₋₁,N)}. Ambil Zⁱ/Bⁱ; untuk i = 0, B⁰ = 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Resolusi 0 → ℤ ⟶×4 ℤ → ℤ/4ℤ → 0 memberi Ext_ℤ¹(ℤ/4ℤ,ℤ/6ℤ) ≅ (ℤ/6ℤ)/4(ℤ/6ℤ) ≅ ℤ/2ℤ. Latihan: Tentukan Ext_ℤ¹(ℤ/4ℤ,ℤ/8ℤ) dari resolusi itu. (Kunci: (ℤ/8ℤ)/4(ℤ/8ℤ) ≅ ℤ/4ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Definisi berlaku untuk i ≥ 0 dengan resolusi proyektif. Ext bukan hanya kernel derajat i jika citra diferensial yang masuk tidak nol.</p>
+<p>Definisi berlaku untuk i ≥ 0 dengan resolusi bebas. Ext bukan hanya kernel derajat i jika citra diferensial yang masuk tidak nol.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-13A, B26-10E, B26-07E; Pemakai: B26-13C, B26-13D, B26-13E, B26-14A, B26-14E; Orientasi: tidak dinyatakan; Catatan: B26-13A, B26-10E, B26-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3; D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
@@ -1839,7 +1839,7 @@
 <h4>Poin bahasan</h4>
 <p>Pada derajat nol, pemetaan F₀ → N harus lenyap setelah diprakomposisikan dengan d₁. Karena M = F₀/im d₁, pemetaan itu turun secara tunggal menjadi M → N.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil resolusi proyektif F• → M dengan M = coker d₁. Maka Ext_R⁰(M,N) = ker δ₀, dengan δ₀(φ) = φd₁. Syarat φd₁ = 0 berarti φ lenyap pada im d₁, sehingga unik terdapat f:M → N dengan φ = f ∘ π, π:F₀ → M pemetaan kuosien.</p>
+<p>Ambil resolusi bebas F• → M dengan M = coker d₁. Maka Ext_R⁰(M,N) = ker δ₀, dengan δ₀(φ) = φd₁. Syarat φd₁ = 0 berarti φ lenyap pada im d₁, sehingga unik terdapat f:M → N dengan φ = f ∘ π, π:F₀ → M pemetaan kuosien.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemetaan Hom_R(M,N) → ker δ₀ mengirim f ke f ∘ π. Sebaliknya, φ ∈ ker δ₀ menentukan f(π(x)) = φ(x); φd₁ = 0 menjamin definisi bebas wakil. Keduanya saling invers, jadi Ext_R⁰(M,N) ≅ Hom_R(M,N).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1863,9 +1863,9 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun Ext_Rⁱ(f,N):Ext_Rⁱ(M′,N) → Ext_Rⁱ(M,N) untuk f:M → M′.</p>
 <h4>Poin bahasan</h4>
-<p>Angkat f menjadi pemetaan rantai antarkompleks resolusi proyektif; prakomposisi memberi pemetaan Hom berarah terbalik. Pengangkatan berbeda homotopik rantai, sehingga peta kohomologi tidak bergantung pada pilihan.</p>
+<p>Angkat f menjadi pemetaan rantai antarkompleks resolusi bebas; prakomposisi memberi pemetaan Hom berarah terbalik. Pengangkatan berbeda homotopik rantai, sehingga peta kohomologi tidak bergantung pada pilihan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan F• → M dan G• → M′ resolusi proyektif, dan α:F• → G• mengangkat f. Prakomposisi φ ↦ φ ∘ αᵢ memberi Hom_R(Gᵢ,N) → Hom_R(Fᵢ,N), yang bersesuaian dengan Ext_Rⁱ(f,N).</p>
+<p>Misalkan F• → M dan G• → M′ resolusi bebas, dan α:F• → G• mengangkat f. Prakomposisi φ ↦ φ ∘ αᵢ memberi Hom_R(Gᵢ,N) → Hom_R(Fᵢ,N), yang bersesuaian dengan Ext_Rⁱ(f,N).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pastikan α pemetaan rantai; prakomposisinya lalu menjadi pemetaan kompleks. Pengangkatan f saling homotopi rantai, sehingga menginduksi peta kohomologi yang sama. Untuk f:M → M′ dan g:M′ → M″, Extⁱ(g ∘ f,N) = Extⁱ(f,N) ∘ Extⁱ(g,N).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1891,7 +1891,7 @@
 <h4>Poin bahasan</h4>
 <p>Menerapkan g pada nilai pemetaan Hom menghasilkan peta kompleks searah dengan g, yang menginduksi peta kohomologi kovarian pada argumen kedua.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk resolusi proyektif F• → M, g:N → N′ menentukan Hom_R(Fᵢ,g):Hom_R(Fᵢ,N) → Hom_R(Fᵢ,N′), φ ↦ g ∘ φ. Pascakomposisi ini menginduksi Ext_Rⁱ(M,g):Ext_Rⁱ(M,N) → Ext_Rⁱ(M,N′).</p>
+<p>Untuk resolusi bebas F• → M, g:N → N′ menentukan Hom_R(Fᵢ,g):Hom_R(Fᵢ,N) → Hom_R(Fᵢ,N′), φ ↦ g ∘ φ. Pascakomposisi ini menginduksi Ext_Rⁱ(M,g):Ext_Rⁱ(M,N) → Ext_Rⁱ(M,N′).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>δᵢ(g ∘ φ) = (g ∘ φ) ∘ dᵢ₊₁ = g ∘ (φ ∘ dᵢ₊₁). Jadi peta Hom berkomutasi dengan diferensial dan menginduksi peta kohomologi. Untuk g′:N′ → N″, Extⁱ(M,g′ ∘ g) = Extⁱ(M,g′) ∘ Extⁱ(M,g).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1979,7 +1979,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan Ext<sub>ℤ</sub>ⁱ(ℤ/mℤ, N) = 0 untuk i ≥ 2, m &gt; 0, dan setiap ℤ-modul N.</p>
 <h4>Poin bahasan</h4>
-<p>ℤ/mℤ memiliki resolusi proyektif berpanjang satu. Setelah menerapkan Hom<sub>ℤ</sub>(−, N), tidak ada suku berderajat lebih dari satu; hasil Ext tidak bergantung pada pilihan resolusi.</p>
+<p>ℤ/mℤ memiliki resolusi bebas berpanjang satu. Setelah menerapkan Hom<sub>ℤ</sub>(−, N), tidak ada suku berderajat lebih dari satu; hasil Ext tidak bergantung pada pilihan resolusi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Resolusi 0 → ℤ → ℤ → ℤ/mℤ → 0 hanya memiliki suku bebas pada derajat 0 dan 1. Karena itu Hom<sub>ℤ</sub>(ℤ, N) pada derajat i ≥ 2 adalah nol.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1987,7 +1987,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Walaupun Ext<sub>ℤ</sub>¹(ℤ/5ℤ, ℤ/10ℤ) ≅ ℤ/5ℤ tidak nol, Ext<sub>ℤ</sub>²(ℤ/5ℤ, ℤ/10ℤ) = 0. Latihan: Tentukan Ext<sub>ℤ</sub>³(ℤ/7ℤ, ℤ/14ℤ). (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku khusus untuk ℤ dan ℤ/mℤ dengan m &gt; 0; ini tidak berarti semua modul atas semua gelanggang berdimensi proyektif paling banyak satu.</p>
+<p>Berlaku khusus untuk ℤ dan ℤ/mℤ dengan m &gt; 0; ini tidak berarti semua modul atas semua gelanggang mempunyai resolusi bebas berpanjang paling banyak satu.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-14A, B26-12A, B26-10E; Pemakai: B26-19B; Orientasi: tidak dinyatakan; Catatan: B26-14A, B26-12A, B26-10E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3; D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
@@ -2277,15 +2277,15 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun bagian barisan eksak panjang Tor dari barisan eksak pendek pada argumen kedua.</p>
 <h4>Poin bahasan</h4>
-<p>Ambil resolusi proyektif F• → M dan tensorkan di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks; homologinya memberikan homomorfisme penghubung dan barisan eksak panjang Tor.</p>
+<p>Ambil resolusi bebas F• → M dan tensorkan di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks; homologinya memberikan homomorfisme penghubung dan barisan eksak panjang Tor.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk 0 → N′ → N → N″ → 0 dan resolusi proyektif F• → M, diperoleh 0 → F• ⊗ᵣ N′ → F• ⊗ᵣ N → F• ⊗ᵣ N″ → 0. Definisikan Torᵢᴿ(M, N) = Hᵢ(F• ⊗ᵣ N).</p>
+<p>Untuk 0 → N′ → N → N″ → 0 dan resolusi bebas F• → M, diperoleh 0 → F• ⊗ᵣ N′ → F• ⊗ᵣ N → F• ⊗ᵣ N″ → 0. Definisikan Torᵢᴿ(M, N) = Hᵢ(F• ⊗ᵣ N).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Terapkan teorema barisan eksak panjang homologi. Untuk i ≥ 1, bagian terkait ialah Torᵢᴿ(M, N′) → Torᵢᴿ(M, N) → Torᵢᴿ(M, N″) → Torᵢ₋₁ᴿ(M, N′). Karena H₀(F• ⊗ᵣ X) ≅ M ⊗ᵣ X, ekornya M ⊗ᵣ N′ → M ⊗ᵣ N → M ⊗ᵣ N″ → 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk R = ℤ, M = ℤ/2ℤ, dan 0 → ℤ → ℤ → ℤ/2ℤ → 0 dengan pemetaan pertama perkalian 2, Tor₁ℤ(ℤ/2ℤ, ℤ/2ℤ) ≅ ℤ/2ℤ. Latihan: Tentukan Tor₁ℤ(ℤ/2ℤ, ℤ). (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Barisan eksak panjang dibangun dari barisan eksak pendek kompleks menggunakan resolusi proyektif M. Ekor derajat nol berakhir dengan pemetaan surjektif ke M ⊗ᵣ N″; suku nol di kiri memerlukan bukti keeksakan tersendiri.</p>
+<p>Barisan eksak panjang dibangun dari barisan eksak pendek kompleks menggunakan resolusi bebas M. Ekor derajat nol berakhir dengan pemetaan surjektif ke M ⊗ᵣ N″; suku nol di kiri memerlukan bukti keeksakan tersendiri.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-16A, B26-15F, B26-11B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-16A, B26-15F, B26-11B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2303,7 +2303,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun barisan eksak panjang Ext dari barisan eksak pendek pada argumen kedua.</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan resolusi proyektif F• → M dan terapkan Hom di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks korantai, lalu homomorfisme penghubung dan barisan eksak panjang kohomologi.</p>
+<p>Gunakan resolusi bebas F• → M dan terapkan Hom di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks korantai, lalu homomorfisme penghubung dan barisan eksak panjang kohomologi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk 0 → N′ → N → N″ → 0, projektivitas setiap Fᵢ memberi 0 → Homᵣ(F•, N′) → Homᵣ(F•, N) → Homᵣ(F•, N″) → 0. Extⁱᵣ(M, X) adalah kohomologi derajat i dari Homᵣ(F•, X).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2315,7 +2315,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-16B, B26-15F, B26-13C; Pemakai: B26-16E; Orientasi: tidak dinyatakan; Catatan: B26-16B, B26-15F, B26-13C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Homᵣ(Fᵢ, −) mempertahankan keeksakan barisan target karena Fᵢ proyektif; sifat kiri-eksak saja tak menjamin surjektivitas. Pemetaan target tidak membalik arah saat dikenai Hom.</p>
+<p>Homᵣ(Fᵢ, −) mempertahankan keeksakan barisan target karena Fᵢ bebas; sifat kiri-eksak saja tak menjamin surjektivitas. Pemetaan target tidak membalik arah saat dikenai Hom.</p>
 </details>
 
 <details>
@@ -2409,7 +2409,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Mulai dari 0→M′→M→M″→0. Pilih Fᵢ=Fᵢ′⊕Fᵢ″ memakai konstruksi inti B26-17B.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih penutup proyektif kedua ujung, bentuk penutup suku tengah, lalu ulangi pada inti. Diferensial dapat memiliki komponen silang.</p>
+<p>Pilih penutup bebas kedua ujung, bentuk penutup suku tengah, lalu ulangi pada inti. Diferensial dapat memiliki komponen silang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk 0→2ℤ→ℤ→ℤ/2ℤ→0, ambil F₀′=ℤ→2ℤ dan F₀″=ℤ→ℤ/2ℤ; maka K=ker(F₀→ℤ)≅ℤ. Latihan: Tuliskan K. (Kunci: { (−t,2t) : t∈ℤ }.)</p>
 <h4>Batas Cakupan</h4>
@@ -2529,7 +2529,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>ℤ adalah suku langsung dirinya, jadi proyektif atas ℤ. Latihan: Apakah 2ℤ proyektif atas ℤ, mengingat 2ℤ ≅ ℤ? (Kunci: Ya, karena ℤ bebas dan proyektif.)</p>
 <h4>Batas Cakupan</h4>
-<p>Surjeksi modul bebas ke P tersedia melalui konstruksi umum modul bebas. Tidak setiap submodul modul proyektif harus proyektif.</p>
+<p>Surjeksi modul bebas ke P tersedia melalui konstruksi umum modul bebas. Tidak setiap submodul modul proyektif harus proyektif. Seluruh konstruksi Tor dan Ext pada Bab 11–17 tetap berlaku umum apabila resolusi bebas diganti dengan resolusi proyektif.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-18A, B26-02B, B23-12E; Pemakai: B26-18E; Orientasi: tidak dinyatakan; Catatan: B26-18A, B26-02B; B23-12E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
