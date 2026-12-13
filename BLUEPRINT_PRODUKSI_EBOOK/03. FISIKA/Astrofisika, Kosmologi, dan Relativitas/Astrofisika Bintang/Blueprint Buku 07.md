@@ -657,9 +657,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Variasi elipsoidal adalah modulasi fotometrik kontinu berfrekuensi 2/P (dua puncak per orbit) yang muncul bahkan pada biner rapat tanpa gerhana akibat perubahan proyeksi luas permukaan bintang yang terdeformasi pasang surut.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio radius terhadap separasi (R/a) dan rasio massa q = M_comp / M_*. 2) Taksir amplitudo variasi elipsoidal pendekatan: ΔF_ell ≈ (3/20) (15 + u) / (3 − u) · (1 + τ_g) q (R/a)³ sin² i cos(4π φ), dengan u koefisien limb darkening dan τ_g eksponen gravity darkening. 3) Cek puncak maksimum di φ = 0,25 dan 0,75.</p>
+<p>1) Hitung rasio radius terhadap separasi (R/a) dan rasio massa q = M_comp / M_*. 2) Taksir variasi elipsoidal pendekatan: ΔF_ell ≈ −(3/20) [(15 + u) / (3 − u)] (1 + τ_g) q (R/a)³ sin² i cos(4π φ), dengan u koefisien limb darkening dan τ_g eksponen penggelapan gravitasi monokromatik (sekitar 0,25–1,0 bergantung suhu dan panjang gelombang). 3) Cek puncak maksimum di φ = 0,25 dan 0,75.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika komponen utama sebuah biner rapat memiliki R/a = 0,30 dan rasio massa pasangannya q = 0,80 pada i = 90°, faktor pasang surut (R/a)³ bernilai 0,30³ = 0,027, yang bersama faktor limb &amp; gravity darkening menghasilkan variasi elipsoidal sekitar ~4–5% di antara dua gerhana—cukup besar untuk langsung terdeteksi oleh fotometri dasar! Latihan: Mengapa variasi elipsoidal mencapai maksimumnya tepat pada fase φ = 0,25 dan 0,75, bukan pada φ = 0,0 atau 0,5?</p>
+<p>Contoh: Untuk komponen bintang dengan u = 0,6, τ_g = 0,4, q = 0,80, R/a = 0,30, dan i = 90°, faktor pasang surut (R/a)³ = 0,027 menghasilkan semi-amplitudo A_ellip = (3/20)(15,6/2,4)(1,4)(0,80)(0,027) ≈ 0,0295 (2,95%), sehingga variasi puncak-ke-lembah antara konjungsi (φ = 0: ΔF_ell = −2,95%) dan kuadratur (φ = 0,25: ΔF_ell = +2,95%) mencapai ~5,9%! Latihan: Mengapa variasi elipsoidal mencapai maksimumnya tepat pada fase φ = 0,25 dan 0,75, bukan pada φ = 0,0 atau 0,5?</p>
 <h4>Batas Cakupan</h4>
 <p>Modulasi elipsoidal pada biner rapat normal; deteksi planet masif via variasi elipsoidal dibahas di Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -1055,7 +1055,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jari-jari sirkularisasi (r_min) adalah jarak minimum pendekatan aliran gas dari L₁ terhadap pusat bintang akretor; bila R_acc &gt; r_min, aliran menghantam permukaan bintang langsung (kasus Algol), sedangkan bila R_acc ≪ r_min, terbentuk piringan akresi Keplerian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio radius akretor r_acc = R_acc / a dan bandingkan dengan aproksimasi jarak pendekatan minimum Lubow–Shu r_min / a ≈ 0,0488 q⁻⁰,⁴⁶⁴ (untuk 0,05 < q = M_donor/M_acc < 1). 2) Jika r_acc &gt; r_min, sistem hanya membentuk cincin sementara/titik panas tumbukan di fotosfer bintang normal. 3) Alihkan kajian piringan akresi di sekitar katai putih, bintang neutron, dan lubang hitam ke rumpun Bintang Kompak.</p>
+<p>1) Hitung rasio radius akretor r_acc = R_acc / a dan bandingkan dengan aproksimasi jarak pendekatan minimum Lubow–Shu r_min / a ≈ 0,0488 q⁻⁰,⁴⁶⁴ (untuk 0,05 &lt; q = M_donor/M_acc &lt; 1). 2) Jika r_acc &gt; r_min, sistem hanya membentuk cincin sementara/titik panas tumbukan di fotosfer bintang normal. 3) Alihkan kajian piringan akresi di sekitar katai putih, bintang neutron, dan lubang hitam ke rumpun Bintang Kompak.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada Algol (M_donor = 0,70 M☉, M_acc = 3,17 M☉ → q = 0,221, a ≈ 14,0 R☉), jarak pendekatan minimumnya r_min / a ≈ 0,0488 × (0,221)⁻⁰,⁴⁶⁴ ≈ 0,099 (1,38 R☉). Karena jari-jari bintang B8V akretornya R_acc ≈ 2,73 R☉ lebih besar daripada 1,38 R☉, aliran gas langsung menghantam sisi samping bintang B8V alih-alih membentuk piringan akresi stasioner penuh! Latihan: Mengapa pada biner dengan akretor seukuran Bumi (katai putih), aliran gas dari L₁ selalu membentuk piringan akresi besar, bukan tumbukan langsung?</p>
 <h4>Batas Cakupan</h4>
@@ -1209,7 +1209,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Definisikan fraksi akresi β_mass = |dM₂ / dM₁| dan momentum sudut spesifik gas keluar α_J dalam satuan J_orb / M_tot. 2) Gunakan persamaan umum da/a = [−2 + 2β_mass (M₁/M₂) + (1 − β_mass)(M₁/(M₁+M₂) + 2α_J)] (dM₁ / M₁). 3) Bandingkan laju perubahan periode pengamatan dengan prediksi konservatif untuk menaksir β_mass.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada sistem tipe Algol yang mengalami transfer massa konservatif penuh (β_mass = 1), periode seharusnya selalu bertambah secara sekuler (Ṗ &gt; 0). Namun banyak sistem Algol menunjukkan periode yang kadang menyusut atau bertambah jauh lebih lambat dari prediksi konservatif—bukti langsung adanya kehilangan massa dan momentum sudut melalui angin magnetik bintang dingin K2IV! Latihan: Apa dampak hilangnya massa isotropis (angin bintang simetris membawa momentum sudut spesifik bintang induknya saja) terhadap separasi orbit a?</p>
+<p>Contoh: Pada sistem mirip Algol (M₁ = 0,70 M☉, M₂ = 3,17 M☉) dengan laju transfer massa Ṁ₁ = −1,0 × 10⁻⁸ M☉/tahun (dM₁/M₁ = −1,43 × 10⁻⁸ tahun⁻¹): jika setengah massa terbuang (β_mass = 0,50, α_J = 1,0), koefisien kurung bernilai −2 + 2(0,50)(0,70/3,17) + 0,50(0,70/3,87 + 2,0) = −0,689 sehingga da/a = +9,84 × 10⁻⁹ tahun⁻¹ dan dP/P = (3/2)(da/a) − (1/2)(dM_tot/M_tot) ≈ +1,54 × 10⁻⁸ tahun⁻¹—lebih dari separuh lebih lambat dibanding kasus konservatif penuh (β_mass = 1, di mana dP/P ≈ +3,34 × 10⁻⁸ tahun⁻¹)! Latihan: Apa dampak hilangnya massa isotropis (angin bintang simetris membawa momentum sudut spesifik bintang induknya saja) terhadap separasi orbit a?</p>
 <h4>Batas Cakupan</h4>
 <p>Evolusi orbit non-konservatif pada biner non-kompak; angin pulsar dan akresi sinar-X dibahas di rumpun Bintang Kompak.</p>
 <h4>Keterkaitan</h4>
@@ -1401,7 +1401,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Kumpulkan sampel DEBS + SB2 dengan galat M dan R di bawah 1–2% serta biner visual dekat dengan paralaks presisi. 2) Plot titik-titik (T_eff, L) atau (T_eff, log g) di Diagram HR. 3) Gunakan nilai massa mutlak yang terikat pada tiap titik untuk mengkalibrasi jejak evolusi sepanjang deret utama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebelum pengamatan biner sistematis abad ke-20, para astronom tidak dapat memastikan apakah bintang raksasa merah beradius besar bermassa jauh lebih berat atau justru bermassa serupa Matahari yang mengembang. Penimbangan langsung pada DEBS subraksasa dan raksasa seperti AI Phoenicis (M = 1,24 M☉) dan Capella (M ≈ 2,5 M☉) membuktikan bahwa posisi di cabang raksasa mencerminkan fase evolusi pasca-deret utama, bukan massa ekstrem! Latihan: Mengapa kombinasi data biner visual (untuk bintang katai sangat redup berperiode panjang) dan DEBS (untuk bintang hangat hingga masif berperiode singkat) saling melengkapi di Diagram HR?</p>
+<p>Contoh: Sebelum pengamatan biner sistematis abad ke-20, para astronom tidak dapat memastikan apakah bintang raksasa merah beradius besar bermassa jauh lebih berat atau justru bermassa serupa Matahari yang mengembang. Penimbangan langsung pada AI Phoenicis membuktikan hal ini secara kuantitatif: kedua komponennya bermassa hampir identik (1,20 M☉ dan 1,24 M☉, selisih hanya 3,3%), tetapi karena komponen 1,24 M☉ telah mengembang ke cabang subraksasa (R = 2,93 R☉ vs 1,82 R☉), kerapatan rata-ratanya ρ̄ = M/R³ anjlok empat kali lipat (0,049 ρ̄_☉ vs 0,199 ρ̄_☉)—membuktikan posisi raksasa di Diagram HR adalah efek fase evolusi, bukan massa ekstrem! Latihan: Mengapa kombinasi data biner visual (untuk bintang katai sangat redup berperiode panjang) dan DEBS (untuk bintang hangat hingga masif berperiode singkat) saling melengkapi di Diagram HR?</p>
 <h4>Batas Cakupan</h4>
 <p>Peran biner dalam kalibrasi Diagram HR; fisika reaksi fusi inti dan jejak evolusi Henyey–Hayashi dibahas di Buku 04.</p>
 <h4>Keterkaitan</h4>
@@ -1613,7 +1613,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Lipat fase kurva cahaya pada periode P dengan φ = 0 di konjungsi inferior. 2) Cocokkan model ΔF/F = A_beam sin(2πφ) − A_ellip cos(4πφ) − A_refl cos(2πφ). 3) Gunakan rasio amplitudo untuk membatasi rasio massa q dan inklinasi i.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada biner berorbit lingkaran dengan φ = 0 di konjungsi inferior, pada kuadratur φ = 0,25 bintang primer bergerak mendekat sehingga fluks <em>beaming</em> mencapai maksimum (+A_beam), variasi elipsoidal mencapai maksimum dua kali per orbit pada φ = 0,25 dan 0,75, sedangkan refleksi memuncak pada φ = 0,50 saat belahan panas bintang sekunder menghadap penuh ke Bumi. Latihan: Mengapa variasi elipsoidal menghasilkan dua puncak kecerlangan identik dalam satu periode orbit, sedangkan refleksi hanya satu puncak?</p>
+<p>Contoh: Misalkan sebuah biner memiliki A_beam = 400 ppm, A_ellip = 600 ppm, dan A_refl = 300 ppm dalam model ΔF/F = A_beam sin(2πφ) − A_ellip cos(4πφ) − A_refl cos(2πφ). Pada kuadratur pertama (φ = 0,25), ΔF/F = +400 + 600 − 0 = +1.000 ppm; sebaliknya pada kuadratur kedua (φ = 0,75), ΔF/F = −400 + 600 − 0 = +200 ppm; sedangkan di konjungsi superior (φ = 0,50) menjadi 0 − 600 + 300 = −300 ppm—memperlihatkan asimetri antar-kuadratur akibat superposisi ketiga komponen. Latihan: Mengapa variasi elipsoidal menghasilkan dua puncak kecerlangan identik dalam satu periode orbit, sedangkan refleksi hanya satu puncak?</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis fotometri luar-gerhana pada bintang normal dan katai putih tanpa akresi; tidak membahas piringan akresi biner kompak.</p>
 <h4>Keterkaitan</h4>
@@ -1756,7 +1756,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Modulus jarak DEBS adalah μ = m_V,0 − M_V = 5 log₁₀(d / 10 pc), dengan M_V diturunkan langsung dari L_bol = 4πσ(R₁² T_eff,1⁴ + R₂² T_eff,2⁴) tanpa bergantung pada kalibrasi variabel Cepheid.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung L_i / L☉ = (R_i / R☉)² (T_eff,i / 5.772 K)⁴ untuk kedua komponen lalu jumlahkan. 2) Hitung M_bol = 4,74 − 2,5 log₁₀(L_tot / L☉) dan M_V = M_bol − BC_V. 3) Tentukan jarak d = 10^((m_V,0 − M_V + 5)/5) pc.</p>
+<p>1) Turunkan M_bol dan M_V kedua komponen dari R_i dan T_eff,i memakai prosedur dasar Subbab 8.D, lalu terapkan koreksi ekstingsi diferensial A_V = R_V E(B − V) per garis pandang di LMC/SMC. 2) Rambatkan anggaran galat σ_μ dari ketidakpastian T_eff (ΔL/L ≈ 4 ΔT_eff/T_eff), BC_V, dan A_V. 3) Lakukan perataan terbobot atas N sistem DEBS (σ_mean ∝ 1/√N) untuk mengunci modulus jarak galaksi hingga presisi ~1%.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Sistem DEBS raksasa merah identik di LMC memiliki R₁ = R₂ = 25 R☉ dan T_eff = 4.600 K, menghasilkan L₁ = 625 × (4.600/5.772)⁴ ≈ 252,1 L☉ dan L_tot ≈ 504,2 L☉. Maka M_bol = 4,74 − 2,5 log₁₀(504,2) = −2,017 mag; dengan BC_V = −0,45 mag diperoleh M_V = −1,567 mag. Jika m_V,0 = 16,91 mag, maka μ = 18,477 mag dan d ≈ 49,59 kpc. Latihan: Jika ketidakpastian T_eff pada DEBS tersebut adalah ±50 K (~1,1%), berapa persen ketidakpastian yang ditimbulkannya pada L ∝ T_eff⁴ dan pada jarak d?</p>
 <h4>Batas Cakupan</h4>
