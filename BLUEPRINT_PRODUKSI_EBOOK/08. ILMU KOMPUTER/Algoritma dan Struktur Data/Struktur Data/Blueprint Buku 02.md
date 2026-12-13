@@ -1428,7 +1428,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada tata letak memori cache line untuk ring buffer; NUMA-aware memory allocation berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Memperdalam efisiensi perangkat keras ring buffer dari Bab 2 dan Subbab 13.C sebelum membahas manajemen beban lebih di Subbab 13.E. Sumber: Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 9 (False Sharing); Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §6.4.</p>
+<p>Memperdalam efisiensi perangkat keras ring buffer dari Buku 01 dan Bab 1.C serta melengkapi Subbab 13.C sebelum membahas manajemen beban lebih di Subbab 13.E. Sumber: Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 9 (False Sharing); Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §6.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun field head, tail, dan capacity berdempetan dalam satu struct karena mengira pemisahan logis variabel sudah bebas kontensi.</p>
 </details>
@@ -1473,7 +1473,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada varian Push O(n): push(10) -&gt; Q1=[10]; push(20) -&gt; masukkan ke Q2=[20], pindah 10 -&gt; Q1=[20,10]; push(30) -&gt; masukkan ke Q2=[30], pindah 20,10 -&gt; Q1=[30,20,10]. Total perpindahan untuk 3 push adalah 0+1+2 = 3, dan pop() langsung mengembalikan 30 dalam O(1). Latihan: Hitung total operasi dequeue+enqueue untuk 5 push berurutan diikuti 5 pop pada varian Push O(1) vs Push O(n).</p>
 <h4>Batas Cakupan</h4>
-<p>Simulasi konseptual antrean FIFO standar; optimasi ring buffer dibahas pada Bab 2.</p>
+<p>Simulasi konseptual antrean FIFO standar; optimasi ring buffer dibahas pada Buku 01 dan Bab 1.C.</p>
 <h4>Keterkaitan</h4>
 <p>Memanfaatkan primitif FIFO Bab 1 untuk membentuk semantik LIFO dan disederhanakan menjadi satu antrean pada Subbab 14.B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-7); Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1–§6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1716,7 +1716,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Hashed Timing Wheel satu lapis (single-level); hierarchical timing wheel multi-lapis adalah perluasan lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Mengoptimalkan pengelolaan timer dari Delay Queue Subbab 16.A menggunakan prinsip ring buffer Bab 2, sebelum membahas agregasi throughput di Subbab 16.C. Sumber: Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5; James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §3.5 (Timer Management).</p>
+<p>Mengoptimalkan pengelolaan timer dari Delay Queue Subbab 16.A menggunakan prinsip ring buffer dari Buku 01 dan Bab 1.C, sebelum membahas agregasi throughput di Subbab 16.C. Sumber: Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5; James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §3.5 (Timer Management).</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih resolusi Δt terlalu kecil (misal 1 µs) tanpa batas sehingga CPU habis hanya untuk memajukan jarum tick meskipun ember kosong.</p>
 </details>
