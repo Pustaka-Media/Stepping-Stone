@@ -8,16 +8,12 @@
 
 <details>
 <summary><h2>Bab 1: Pengantar Besaran Kumulatif: Dari Laju Menuju Total</h2></summary>
-
 <p><strong>Catatan:</strong> Buku ini mengubah laju menjadi total, dan total menjadi besaran fisis. Bab pembuka menetapkan pola itu pada besaran sederhana sebelum masuk ke kerja, massa, dan nilai rata-rata.</p>
 
 <details>
 <summary><h3>A. Pola laju menjadi total</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa bagaimana besaran kumulatif dibangun dengan mengalikan laju sesaat dengan selang kecil peubah bebas lalu menjumlahkannya sebagai integral tentu.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan pola laju menjadi total, lalu menerapkannya pada satu besaran sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -35,7 +31,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas laju yang berubah secara acak; bentuk itu memerlukan model statistik.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Buku 10 Bab 9 dan menjadi pola dasar buku ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.4.</p>
+<p>Subbab ini memakai Buku 10 Bab 9 dan menjadi pola dasar buku ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §5.4 (pola laju menjadi total). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.4 (pola laju menjadi total).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan laju pada satu saat dengan seluruh selang, padahal lajunya berubah.</p>
 
@@ -43,11 +39,8 @@
 
 <details>
 <summary><h3>B. Satuan hasil integral besaran fisis</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa keselarasan satuan antara integran, diferensial, dan hasil integral besaran fisis.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa satuan hasil integral besaran fisis, lalu menemukan sumber ketidaksesuaiannya.</p>
 <h4>Poin bahasan</h4>
@@ -65,7 +58,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sistem satuan non-SI; konversinya mengikuti faktor baku.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi keterampilan satuan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.4.</p>
+<p>Subbab ini memakai Subbab A dan menjadi keterampilan satuan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §5.4 (satuan hasil integral besaran fisis). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.4 (satuan hasil integral besaran fisis).</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan hasil tanpa satuan, sehingga angkanya tidak dapat ditafsirkan.</p>
 
@@ -73,11 +66,8 @@
 
 <details>
 <summary><h3>C. Gagasan potongan pada besaran fisis</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa cara memotong objek fisis menjadi elemen tipis agar besaran pada tiap potongan dapat dianggap seragam.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan gagasan potongan pada besaran fisis, lalu menyusun integralnya dari potongan itu.</p>
 <h4>Poin bahasan</h4>
@@ -95,7 +85,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas potongan yang tidak seragam arahnya; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi gagasan pokok buku ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.4.</p>
+<p>Subbab ini memakai Subbab A dan menjadi gagasan pokok buku ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §5.4 (gagasan potongan pada besaran fisis). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.4 (gagasan potongan pada besaran fisis).</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan potongan tanpa memperhatikan bahwa sumbangannya berbeda-beda.</p>
 
@@ -103,11 +93,8 @@
 
 <details>
 <summary><h3>D. Membaca besaran dari soal cerita</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penerjemahan informasi verbal dalam soal cerita menjadi fungsi integran, batas integrasi, dan satuan baku.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilah laju, selang, dan satuan pada soal cerita, lalu menyusun integral yang sesuai.</p>
 <h4>Poin bahasan</h4>
@@ -125,7 +112,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas soal dengan data yang tidak lengkap; bentuk itu memerlukan asumsi yang dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan C dan menjadi keterampilan pembacaan soal. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.4.</p>
+<p>Subbab ini memakai Subbab A dan C dan menjadi keterampilan pembacaan soal. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §5.4 (membaca besaran dari soal cerita). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.4 (membaca besaran dari soal cerita).</p>
 <h4>Kesalahan umum</h4>
 <p>Menukar laju dengan total pada pembacaan soal, sehingga integralnya disusun dari besaran yang salah.</p>
 
@@ -133,11 +120,8 @@
 
 <details>
 <summary><h3>E. Batas cakupan buku ini</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa batas cakupan Buku 14 terhadap buku lain dalam rumpun Kalkulus Integral dan cabang terkait.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyebutkan batas cakupan buku ini, lalu mengarahkan persoalan di luarnya ke buku yang sesuai.</p>
 <h4>Poin bahasan</h4>
@@ -155,7 +139,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas besaran multivariabel; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 1 dan menetapkan batas cakupan buku. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.4.</p>
+<p>Subbab ini menutup Bab 1 dan menetapkan batas cakupan buku. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §5.4 (batas cakupan buku ini). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.4 (batas cakupan buku ini).</p>
 <h4>Kesalahan umum</h4>
 <p>Mencari pembahasan probabilitas di buku ini, sehingga waktu terpakai pada bagian yang disediakan cabang lain.</p>
 
@@ -165,16 +149,12 @@
 
 <details>
 <summary><h2>Bab 2: Kerja oleh Gaya Tetap dan Gaya yang Berubah</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini mengubah gaya menjadi kerja. Pada gaya tetap, kerja cukup dihitung dengan perkalian, tetapi pada gaya yang berubah kerja menuntut integral, dan peralihan itulah yang dibangun bab ini.</p>
 
 <details>
 <summary><h3>A. Kerja oleh gaya tetap</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa definisi dasar kerja mekanis oleh gaya tetap sepanjang lintasan lurus.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja oleh gaya tetap, lalu menjelaskan mengapa perkalian sederhana sudah memadai.</p>
 <h4>Poin bahasan</h4>
@@ -192,7 +172,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya yang arahnya berbeda dari perpindahan; bentuk itu memerlukan sudut.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab B dan menjadi kasus sederhana. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 1 Subbab B dan menjadi kasus sederhana. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja oleh gaya tetap). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kerja oleh gaya tetap).</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan gaya dan jarak, padahal kerjanya adalah hasil kali keduanya.</p>
 
@@ -200,11 +180,8 @@
 
 <details>
 <summary><h3>B. Gagasan gaya yang berubah dan potongan jarak</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa cara menghampiri kerja gaya yang berubah melalui partisi selang jarak dan jumlah Riemann.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa gaya yang berubah menuntut integral, lalu menyusun potongan kerjanya.</p>
 <h4>Poin bahasan</h4>
@@ -222,7 +199,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya yang berubah terhadap waktu saja; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 1 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (gagasan gaya yang berubah dan potongan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (gagasan gaya yang berubah dan potongan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan gaya pada satu titik dengan seluruh jarak, padahal gayanya berubah.</p>
 
@@ -230,11 +207,8 @@
 
 <details>
 <summary><h3>C. Rumus kerja dan penerapannya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penerapan rumus integral kerja untuk fungsi gaya kontinu terhadap posisi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan rumus kerja, lalu menghitungnya untuk beberapa fungsi gaya sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -252,7 +226,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya yang berbalik arah; bentuk itu memerlukan pemecahan selang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab B dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (rumus kerja dan penerapannya). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (rumus kerja dan penerapannya).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai batas waktu sebagai batas integral, sehingga hasilnya tidak bersatuan kerja.</p>
 
@@ -260,11 +234,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan hasil melalui gaya rata-rata</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kewajaran hasil integral kerja menggunakan gaya rata-rata pada selang perpindahan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa hasil kerja melalui gaya rata-rata, lalu menafsirkan selisihnya.</p>
 <h4>Poin bahasan</h4>
@@ -282,7 +253,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemeriksaan melalui grafik gaya; cara itu menjadi bahan Buku 13 Bab 1.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab C dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (pemeriksaan hasil melalui gaya rata-rata). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (pemeriksaan hasil melalui gaya rata-rata).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai gaya terbesar sebagai gaya rata-rata, sehingga hasil pemeriksaannya terlalu besar.</p>
 
@@ -290,11 +261,8 @@
 
 <details>
 <summary><h3>E. Kerja dengan arah gaya yang berubah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kerja total ketika fungsi gaya berganti tanda di dalam selang perpindahan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani gaya yang arahnya berubah, lalu memecah integralnya dengan benar.</p>
 <h4>Poin bahasan</h4>
@@ -312,7 +280,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya gesek; bentuk itu menjadi bahan pelajaran fisika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi peringatan tanda. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab C dan menjadi peringatan tanda. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja dengan arah gaya yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kerja dengan arah gaya yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan kerja bertanda tanpa memecah selang, sehingga hasilnya tidak sesuai pekerjaan nyata.</p>
 
@@ -320,11 +288,8 @@
 
 <details>
 <summary><h3>F. Kasus batas: gaya yang hanya diketahui pada titik pengukuran</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penaksiran kerja ketika gaya hanya diketahui pada sejumlah titik diskret hasil pengukuran.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani gaya yang hanya diketahui pada beberapa titik, lalu memilih pendekatan yang sesuai.</p>
 <h4>Poin bahasan</h4>
@@ -336,13 +301,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Gaya yang hanya diketahui pada beberapa titik tidak dapat diintegralkan secara eksak. Kerjanya ditaksir dengan aturan numerik, misalnya trapesium, dan ketelitiannya dinyatakan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Aturan trapesium: W ≈ (Δx/2)[F(x<sub>0</sub>) + 2F(x<sub>1</sub>) + ... + 2F(x<sub>n−1</sub>) + F(x<sub>n</sub>)] untuk jarak titik seragam Δx = (b − a)/n. Prosedur: pastikan jarak antar-pengukuran seragam (atau hitung tiap trapesium terpisah), lalu jumlahkan luasnya.</p>
+<p>Aturan trapesium tak seragam: W ≈ Σ<sub>i=1</sub><sup>n</sup> ½[F(x<sub>i−1</sub>) + F(x<sub>i</sub>)](x<sub>i</sub> − x<sub>i−1</sub>). Prosedur: hitung lebar selang Δx<sub>i</sub> = x<sub>i</sub> − x<sub>i−1</sub> pada setiap pasangan titik berurutan, kalikan dengan rata-rata gaya pada selang tersebut, lalu jumlahkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk F = [0, 4, 8, 12, 16] N pada x = [0, 1, 2, 3, 4] m (Δx = 1 m), W ≈ (1/2)[0 + 2(4) + 2(8) + 2(12) + 16] = 32 J. Latihan: taksir kerja untuk F = [2, 6, 10, 14] N pada x = [0, 1, 2, 3] m. Kunci singkat: W ≈ (1/2)[2 + 2(6) + 2(10) + 14] = 24 J.</p>
+<p>Contoh: data tak seragam F = [2, 6, 10, 14] N pada x = [0, 1, 3, 6] m memberi W ≈ ½(2+6)(1) + ½(6+10)(2) + ½(10+14)(3) = 4 + 16 + 36 = 56 J. Latihan: taksir kerja untuk F = [3, 9, 15] N pada x = [0, 2, 5] m. Kunci singkat: W ≈ ½(3+9)(2) + ½(9+15)(3) = 12 + 36 = 48 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pencocokan kurva melalui regresi; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 20. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 20. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kasus batas: gaya yang hanya diketahui). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: gaya yang hanya diketahui).</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap gaya di antara titik pengukuran sama dengan titik terdekat, sehingga taksirannya menyimpang.</p>
 
@@ -352,16 +317,12 @@
 
 <details>
 <summary><h2>Bab 3: Kerja Pegas dan Gaya Pemulih</h2></summary>
-
 <p><strong>Catatan:</strong> Pegas memberi contoh gaya yang berubah secara linear terhadap simpangan. Bab ini memakai pegas untuk membangun kebiasaan membaca konstanta dan satuan sebelum mengintegralkan.</p>
 
 <details>
 <summary><h3>A. Hukum Hooke dan gaya pemulih</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa Hukum Hooke dan pembedaan tanda antara gaya pemulih pegas dan gaya luar yang melawannya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan hukum Hooke, lalu menuliskan gaya pemulih sebuah pegas.</p>
 <h4>Poin bahasan</h4>
@@ -379,7 +340,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pegas yang melewati batas elastisnya; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 2 Subbab C dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 2 Subbab C dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (hukum hooke dan gaya pemulih). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (hukum hooke dan gaya pemulih).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan arah pemulih, sehingga tanda kerja pada penarikan dan pelepasan tertukar.</p>
 
@@ -387,11 +348,8 @@
 
 <details>
 <summary><h3>B. Kerja untuk menarik pegas</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan kerja untuk meregangkan atau menekan pegas dari posisi setimbang ke simpangan tertentu.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja penarikan pegas, lalu memeriksa hasilnya melalui gaya rata-rata.</p>
 <h4>Poin bahasan</h4>
@@ -409,7 +367,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kehilangan energi karena gesekan; bentuk itu diabaikan pada model sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 2 Subbab C. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan Bab 2 Subbab C. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja untuk menarik pegas). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kerja untuk menarik pegas).</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kerja sebanding simpangan, sehingga hasilnya menjadi setengah dari nilai yang benar.</p>
 
@@ -417,11 +375,8 @@
 
 <details>
 <summary><h3>C. Kerja dari satu simpangan ke simpangan lain</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kerja tambahan untuk meregangkan pegas dari satu simpangan awal tak nol ke simpangan akhir yang lebih besar.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja pegas antara dua simpangan, lalu menjelaskan mengapa batas nol tidak perlu.</p>
 <h4>Poin bahasan</h4>
@@ -439,7 +394,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kerja yang dikembalikan pegas; bentuk itu bertanda berlawanan dengan penarikan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi perluasan batas. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab B dan menjadi perluasan batas. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja dari satu simpangan ke simpangan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kerja dari satu simpangan ke simpangan).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai simpangan awal nol padahal pegas sudah tertarik, sehingga kerjanya terlalu besar.</p>
 
@@ -447,11 +402,8 @@
 
 <details>
 <summary><h3>D. Membaca konstanta pegas dari data</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa cara menentukan konstanta pegas k dari data gaya atau kerja sebelum menghitung kerja pada selang lain.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan konstanta pegas dari data pengukuran, lalu memakainya pada perhitungan kerja.</p>
 <h4>Poin bahasan</h4>
@@ -469,7 +421,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pencocokan garis melalui regresi; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi keterampilan data. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan menjadi keterampilan data. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (membaca konstanta pegas dari data). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (membaca konstanta pegas dari data).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi simpangan dengan gaya, sehingga satuannya terbalik dan hasil kerjanya keliru.</p>
 
@@ -477,11 +429,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: pegas yang sudah tertarik sebelum diukur</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus pegas yang sudah berada dalam keadaan teregang saat pengukuran dimulai sehingga posisi setimbangnya bergeser.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani pegas yang sudah tertarik pada awal pengukuran, lalu menyesuaikan batas integralnya.</p>
 <h4>Poin bahasan</h4>
@@ -499,7 +448,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pegas yang dipasang miring; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi peringatan titik acuan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab C dan menjadi peringatan titik acuan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kasus batas: pegas yang sudah tertarik). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: pegas yang sudah tertarik).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengukur simpangan dari posisi awal pengamatan, sehingga batas integralnya tidak sesuai posisi setimbang.</p>
 
@@ -509,16 +458,12 @@
 
 <details>
 <summary><h2>Bab 4: Kerja pada Gerak Satu Dimensi dan Kaitan Energi</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menghubungkan kerja dengan perubahan energi. Hubungan itu memberi pemeriksaan bebas terhadap hasil integral, karena energi awal dan akhir dapat dihitung tanpa integral.</p>
 
 <details>
 <summary><h3>A. Kerja total dan perubahan energi kinetik</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa hubungan antara kerja total oleh gaya resultan dan perubahan energi kinetik benda pada gerak satu dimensi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan hubungan kerja total dengan perubahan energi kinetik, lalu memakainya untuk menaksir hasil.</p>
 <h4>Poin bahasan</h4>
@@ -536,7 +481,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas arah gerak dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 2 Subbab C dan menjadi jembatan ke energi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 2 Subbab C dan menjadi jembatan ke energi. Sumber: Halliday, Resnick, &amp; Walker, <em>Fundamentals of Physics</em> 11e, §7.2–§7.4 (kerja total dan perubahan energi kinetik). Pembanding: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja total dan perubahan energi kinetik).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan kerja dengan energi kinetik akhir, padahal yang dipakai adalah selisihnya.</p>
 
@@ -544,11 +489,8 @@
 
 <details>
 <summary><h3>B. Kerja oleh resultan gaya yang bergantung pada posisi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penggabungan beberapa gaya searah menjadi gaya resultan sebelum menghitung kerja totalnya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja resultan gaya yang bergantung pada posisi, lalu membandingkannya dengan perubahan energi.</p>
 <h4>Poin bahasan</h4>
@@ -566,7 +508,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya gesek yang bergantung pada kecepatan; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 2 Subbab C. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan Bab 2 Subbab C. Sumber: Halliday, Resnick, &amp; Walker, <em>Fundamentals of Physics</em> 11e, §7.2–§7.4 (kerja oleh resultan gaya yang bergantung). Pembanding: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja oleh resultan gaya yang bergantung).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan hanya satu gaya, sehingga hasilnya tidak sesuai perubahan energinya.</p>
 
@@ -574,11 +516,8 @@
 
 <details>
 <summary><h3>C. Kerja melawan gravitasi pada gerak tegak</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kerja melawan gravitasi pada gerak vertikal dengan massa tetap maupun benda yang massanya berkurang selama naik.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja melawan gravitasi, lalu memeriksanya dengan perubahan energi potensial.</p>
 <h4>Poin bahasan</h4>
@@ -596,7 +535,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perubahan g terhadap ketinggian; bentuk itu memerlukan model gravitasi umum.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan potensial. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan potensial. Sumber: Halliday, Resnick, &amp; Walker, <em>Fundamentals of Physics</em> 11e, §7.2–§7.4 (kerja melawan gravitasi pada gerak tegak). Pembanding: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kerja melawan gravitasi pada gerak tegak).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan g pada gaya berat, sehingga kerja yang dilaporkan terlalu kecil sebesar faktor 9,8.</p>
 
@@ -604,11 +543,8 @@
 
 <details>
 <summary><h3>D. Membaca grafik gaya terhadap posisi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa cara membaca kerja langsung dari luas bertanda di bawah grafik gaya terhadap posisi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu membaca kerja dari grafik gaya terhadap posisi, lalu memeriksa hasil integral dengan luas daerah.</p>
 <h4>Poin bahasan</h4>
@@ -626,7 +562,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pembacaan grafik berskala tidak seragam; bentuk itu jarang dan harus diperiksa lebih dahulu.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan Buku 10 Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A sampai C dan Buku 10 Bab 13. Sumber: Halliday, Resnick, &amp; Walker, <em>Fundamentals of Physics</em> 11e, §7.2–§7.4 (membaca grafik gaya terhadap posisi). Pembanding: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (membaca grafik gaya terhadap posisi).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung luas tanpa tanda, sehingga kerja negatif ikut dijumlahkan sebagai positif.</p>
 
@@ -634,11 +570,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: gaya yang bergantung pada kecepatan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas gaya yang bergantung pada kecepatan sehingga tidak dapat diintegralkan langsung terhadap posisi tanpa persamaan gerak.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali gaya yang bergantung pada kecepatan, lalu menyatakan bahwa integral terhadap posisi tidak langsung berlaku.</p>
 <h4>Poin bahasan</h4>
@@ -650,13 +583,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Gaya yang bergantung pada kecepatan tidak dapat diintegralkan langsung terhadap posisi tanpa hubungan antara keduanya. Tanpa hubungan itu, modelnya berada di luar cakupan buku ini.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Batas model: F = F(v) tidak dapat ditulis sebagai ∫ F(v) dx tanpa mengetahui v(x) atau menyelesaikan persamaan diferensial m dv/dt = F(v). Prosedur: kenali peubah bebas fungsi gaya; jika hanya bergantung pada v atau t, alihkan ke Buku 17–18 (Persamaan Diferensial).</p>
+<p>Batas model: F = F(v) tidak dapat ditulis sebagai ∫ F(v) dx tanpa mengetahui v(x) atau menyelesaikan persamaan diferensial m dv/dt = F(v). Prosedur: kenali peubah bebas fungsi gaya; jika hanya bergantung pada v atau t, alihkan ke Buku 35 (Persamaan Diferensial).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: gaya hambat F(v) = −3v memerlukan pemecahan m dv/dt = −3v sebelum kerja pada selang waktu/jarak tertentu dapat dihitung. Latihan: tentukan peubah bebas dari gaya hambat F = 3v² dan apakah dapat langsung diintegralkan terhadap x. Kunci singkat: peubah bebasnya kecepatan v; perlu relasi v(x) atau persamaan diferensial terlebih dahulu.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas persamaan diferensial gerak; bentuk itu menjadi bahan Buku 35.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Halliday, Resnick, &amp; Walker, <em>Fundamentals of Physics</em> 11e, §7.2–§7.4 (kasus batas: gaya yang bergantung pada). Pembanding: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kasus batas: gaya yang bergantung pada).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan gaya berpeubah kecepatan terhadap posisi, sehingga hasilnya tidak sah.</p>
 
@@ -666,16 +599,12 @@
 
 <details>
 <summary><h2>Bab 5: Massa Kawat dan Kepadatan Linear</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini mengubah kepadatan linear menjadi massa. Kawat tipis diperlakukan sebagai garis, dan massa setiap potongan adalah kepadatan pada potongan itu dikali panjangnya.</p>
 
 <details>
 <summary><h3>A. Gagasan kepadatan linear dan potongan kawat</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa definisi kepadatan linear dan penyusunan potongan massa pada kawat atau batang tipis satu dimensi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan kepadatan linear, lalu menyusun potongan massa pada kawat tipis.</p>
 <h4>Poin bahasan</h4>
@@ -693,7 +622,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kawat yang sangat tebal sehingga kepadatannya berubah pada penampang; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab C dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Bab 1 Subbab C dan menjadi dasar bab ini. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (gagasan kepadatan linear dan potongan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (gagasan kepadatan linear dan potongan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan kepadatan dengan panjang total padahal kepadatannya berubah sepanjang kawat.</p>
 
@@ -701,18 +630,15 @@
 
 <details>
 <summary><h3>B. Massa kawat dengan kepadatan yang berubah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan massa kawat lurus dengan fungsi kepadatan linear yang berubah terhadap posisi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa kawat dengan kepadatan yang berubah, lalu memeriksa hasilnya dengan kepadatan rata-rata.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Massa total sebagai integral kepadatan</li>
 <li>Kepadatan rata-rata sebagai pembanding</li>
-<li>Contoh kepadatan 1 + 0,1x pada [0, 2]</li>
+<li>Contoh kepadatan 1 + 0,1x pada [0, 20] cm</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Massa kawat dengan kepadatan berubah dihitung dengan mengintegralkan kepadatannya sepanjang kawat. Hasilnya dapat diperiksa dengan mengalikan kepadatan rata-rata dengan panjangnya.</p>
@@ -723,7 +649,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perubahan satuan panjang; bentuk itu harus diseragamkan lebih dahulu.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (massa kawat dengan kepadatan yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (massa kawat dengan kepadatan yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan satuan panjang yang berbeda antara kepadatan dan batas integral.</p>
 
@@ -731,11 +657,8 @@
 
 <details>
 <summary><h3>C. Massa kawat yang berbentuk kurva</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perluasan integral massa pada kawat melengkung menggunakan elemen panjang busur ds.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa kawat yang berbentuk kurva, lalu mengganti diferensial panjangnya dengan unsur busur.</p>
 <h4>Poin bahasan</h4>
@@ -753,7 +676,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penurunan rumus unsur panjang; rumus itu sudah dibahas pada Buku 13 Bab 7.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Buku 13 Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan Buku 13 Bab 7. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.1 &amp; §16.2 (massa kawat yang berbentuk kurva). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.2–§6.3 (massa kawat yang berbentuk kurva).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai dx sebagai panjang potongan pada kawat melengkung, sehingga massanya terlalu kecil.</p>
 
@@ -761,11 +684,8 @@
 
 <details>
 <summary><h3>D. Kepadatan rata-rata dan tafsirannya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa tafsiran kepadatan rata-rata kawat sebagai hasil bagi massa total dengan panjang totalnya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kepadatan rata-rata kawat, lalu menafsirkan artinya pada bahan.</p>
 <h4>Poin bahasan</h4>
@@ -783,7 +703,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sebaran kepadatan secara statistik; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi tafsiran hasil. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab B dan menjadi tafsiran hasil. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (kepadatan rata-rata dan tafsirannya). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kepadatan rata-rata dan tafsirannya).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut kepadatan pada satu titik sebagai kepadatan rata-rata seluruh kawat.</p>
 
@@ -791,11 +711,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: kawat dengan kepadatan yang meledak di satu ujung</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas kawat yang kepadatannya membesar tanpa batas di satu ujung sehingga integralnya menjadi tak wajar.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali kawat dengan kepadatan yang meledak di satu ujung, lalu menyatakan bahwa integralnya menjadi tak wajar.</p>
 <h4>Poin bahasan</h4>
@@ -813,7 +730,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penilaian integral tak wajar secara rinci; cara itu sudah dibahas pada Buku 12 Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Buku 12. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Buku 12. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (kasus batas: kawat dengan kepadatan yang). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: kawat dengan kepadatan yang).</p>
 <h4>Kesalahan umum</h4>
 <p>Menilai integral biasa pada kepadatan yang meledak, sehingga hasilnya tidak sah.</p>
 
@@ -823,16 +740,12 @@
 
 <details>
 <summary><h2>Bab 6: Massa Pelat Tipis dan Kepadatan Permukaan</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menaikkan kepadatan dari garis ke bidang. Pelat tipis diperlakukan sebagai daerah datar, dan massanya dijumlahkan dari potongan yang kepadatannya dapat berubah menurut satu arah.</p>
 
 <details>
 <summary><h3>A. Kepadatan permukaan dan potongan pelat</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa konsep kepadatan permukaan (massa per satuan luas) dan penyusunan potongan jalur pada pelat tipis.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan kepadatan permukaan, lalu menyusun potongan massa pada pelat tipis.</p>
 <h4>Poin bahasan</h4>
@@ -850,7 +763,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pelat yang tebalnya berubah; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 Subbab A dan menjadi pola dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Bab 5 Subbab A dan menjadi pola dasar bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (kepadatan permukaan dan potongan pelat). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (kepadatan permukaan dan potongan pelat).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan kepadatan dengan keliling pelat, sehingga satuannya tidak sesuai massa.</p>
 
@@ -858,11 +771,8 @@
 
 <details>
 <summary><h3>B. Pelat dengan kepadatan yang berubah menurut satu arah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan massa pelat tipis ketika kepadatan permukaannya hanya berubah menurut satu arah koordinat.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa pelat yang kepadatannya berubah menurut satu arah, lalu memeriksa hasilnya.</p>
 <h4>Poin bahasan</h4>
@@ -880,7 +790,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kepadatan yang berubah pada dua arah; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pelat dengan kepadatan yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pelat dengan kepadatan yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan panjang jalur, sehingga massanya hanya menjumlahkan kepadatan tanpa luas.</p>
 
@@ -888,11 +798,8 @@
 
 <details>
 <summary><h3>C. Pelat dengan batas berbentuk kurva</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa massa pelat tipis yang dibatasi oleh dua kurva pada bidang.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa pelat yang batasnya berbentuk kurva, lalu menyusun panjang jalurnya dari selisih kurva.</p>
 <h4>Poin bahasan</h4>
@@ -910,7 +817,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pelat yang batasnya berpotongan di dalam selang; bentuk itu memerlukan pemecahan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Buku 13 Bab 1. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab B dan Buku 13 Bab 1. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pelat dengan batas berbentuk kurva). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pelat dengan batas berbentuk kurva).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu kurva sebagai panjang jalur, sehingga massa pelat terlalu besar.</p>
 
@@ -918,11 +825,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan melalui massa jenis dan ketebalan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penurunan kepadatan permukaan dari massa jenis tiga dimensi dan ketebalan pelat seragam.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghubungkan kepadatan permukaan dengan massa jenis dan ketebalan, lalu memeriksa konsistensinya.</p>
 <h4>Poin bahasan</h4>
@@ -940,7 +844,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pelat berlapis; bentuk itu dijumlahkan dari beberapa lapisan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan satuan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan satuan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pemeriksaan melalui massa jenis dan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pemeriksaan melalui massa jenis dan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan massa jenis dengan luas tanpa ketebalan, sehingga satuannya tidak sesuai massa.</p>
 
@@ -948,11 +852,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: pelat yang berlubang</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penentuan massa pelat berlubang menggunakan sifat keaditifan (pengurangan massa bagian lubang).</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa pelat berlubang, lalu mengurangi bagian lubangnya dengan benar.</p>
 <h4>Poin bahasan</h4>
@@ -970,7 +871,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas lubang yang jumlahnya banyak; polanya sama dan diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (kasus batas: pelat yang berlubang). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (kasus batas: pelat yang berlubang).</p>
 <h4>Kesalahan umum</h4>
 <p>Menambahkan massa lubang, sehingga massa pelat berlubang menjadi lebih besar daripada pelat utuh.</p>
 
@@ -980,16 +881,12 @@
 
 <details>
 <summary><h2>Bab 7: Pusat Massa Kawat dan Pelat</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini mencari titik tempat benda dapat dianggap seimbang. Pusat massa dihitung sebagai momen dibagi massa, dan kedua besaran itu dibangun dari integral yang sudah dikenal.</p>
 
 <details>
 <summary><h3>A. Gagasan momen dan pusat massa</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa konsep momen dan pusat massa untuk sistem massa diskret sebagai dasar perumuman integral.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan momen sebagai hasil kali massa dan jarak, lalu menyusun pusat massa dari momen itu.</p>
 <h4>Poin bahasan</h4>
@@ -1007,7 +904,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas benda tiga dimensi; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 Subbab A dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Bab 5 Subbab A dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (gagasan momen dan pusat massa). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (gagasan momen dan pusat massa).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi momen dengan panjang benda, padahal pembaginya adalah massa total.</p>
 
@@ -1015,11 +912,8 @@
 
 <details>
 <summary><h3>B. Pusat massa kawat dengan kepadatan berubah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan pusat massa kawat satu dimensi yang kepadatan linearnya berubah terhadap posisi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung pusat massa kawat, lalu memeriksa letaknya terhadap sebaran kepadatannya.</p>
 <h4>Poin bahasan</h4>
@@ -1037,7 +931,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kawat melengkung; bentuk itu memakai unsur panjang busur seperti Bab 5 Subbab C.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pusat massa kawat dengan kepadatan berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pusat massa kawat dengan kepadatan berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung pusat massa sebagai titik tengah, padahal kepadatannya tidak seragam.</p>
 
@@ -1045,11 +939,8 @@
 
 <details>
 <summary><h3>C. Pusat massa pelat dengan batas kurva</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan koordinat pusat massa (x̄, ȳ) lamina datar dengan kepadatan seragam yang dibatasi kurva.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung koordinat pusat massa pelat, lalu menjelaskan peran kuadrat pada momennya.</p>
 <h4>Poin bahasan</h4>
@@ -1067,7 +958,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pelat yang batasnya berpotongan di dalam selang; bentuk itu memerlukan pemecahan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 6 Subbab C. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A dan Bab 6 Subbab C. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pusat massa pelat dengan batas kurva). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pusat massa pelat dengan batas kurva).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan faktor setengah pada momen terhadap sumbu x, sehingga ordinat pusat massanya dua kali lipat.</p>
 
@@ -1075,11 +966,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan letak pusat massa</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kewajaran letak pusat massa menggunakan prinsip simetri dan batas kotak pembungkus daerah.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa letak pusat massa melalui simetri dan sebaran massa, lalu menyimpulkan kewajarannya.</p>
 <h4>Poin bahasan</h4>
@@ -1097,7 +985,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pusat massa benda tiga dimensi; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab C dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pemeriksaan letak pusat massa). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pemeriksaan letak pusat massa).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima absis pusat massa yang tidak nol pada pelat simetris terhadap sumbu y.</p>
 
@@ -1105,11 +993,8 @@
 
 <details>
 <summary><h3>E. Pusat massa dan titik berat</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perbedaan konseptual antara pusat massa dan titik berat ketika medan gravitasi seragam maupun tidak seragam.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan pusat massa dari titik berat, lalu menjelaskan kapan keduanya berimpit.</p>
 <h4>Poin bahasan</h4>
@@ -1127,7 +1012,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas medan gravitasi tidak seragam secara rinci; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai D dan menjadi pembedaan istilah. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini memakai Subbab A sampai D dan menjadi pembedaan istilah. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pusat massa dan titik berat). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (pusat massa dan titik berat).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai istilah titik berat pada medan yang tidak seragam, sehingga pernyataannya tidak sah.</p>
 
@@ -1135,11 +1020,8 @@
 
 <details>
 <summary><h3>F. Kasus batas: pusat massa di luar benda</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas ketika pusat massa berada di ruang kosong di luar badan kawat atau pelat.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan bagaimana pusat massa dapat berada di luar bendanya, lalu memberi contohnya.</p>
 <h4>Poin bahasan</h4>
@@ -1157,7 +1039,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kestabilan benda; bentuk itu menjadi bahan pelajaran fisika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 7 dan menjadi peringatan tafsiran. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.6.</p>
+<p>Subbab ini menutup Bab 7 dan menjadi peringatan tafsiran. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (kasus batas: pusat massa di luar benda). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.6 (kasus batas: pusat massa di luar benda).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan hasilnya salah karena pusat massanya di luar benda, padahal keadaan itu wajar.</p>
 
@@ -1167,16 +1049,12 @@
 
 <details>
 <summary><h2>Bab 8: Nilai Rata-Rata Fungsi pada Selang Tertutup</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini memindahkan gagasan rata-rata dari daftar angka ke fungsi. Pada fungsi kontinu, rata-rata dihitung dari integral dan dibagi panjang selangnya.</p>
 
 <details>
 <summary><h3>A. Gagasan rata-rata pada fungsi kontinu</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa gagasan nilai rata-rata fungsi kontinu pada selang tertutup sebagai perumuman rata-rata diskret.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan gagasan rata-rata fungsi, lalu membedakannya dari rata-rata daftar angka.</p>
 <h4>Poin bahasan</h4>
@@ -1194,7 +1072,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu dibahas pada Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Buku 10 Bab 17 dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Buku 10 Bab 17 dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (gagasan rata-rata pada fungsi kontinu). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.2 (gagasan rata-rata pada fungsi kontinu).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi integral dengan banyaknya titik sampel, padahal pembaginya adalah panjang selang.</p>
 
@@ -1202,11 +1080,8 @@
 
 <details>
 <summary><h3>B. Rumus nilai rata-rata dan penerapannya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penerapan rumus nilai rata-rata integral untuk fungsi polinomial dan fungsi non-linear.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan rumus nilai rata-rata, lalu menghitungnya untuk beberapa fungsi sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -1224,7 +1099,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas selang yang batasnya tak berhingga; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (rumus nilai rata-rata dan penerapannya). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.2 (rumus nilai rata-rata dan penerapannya).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai panjang selang yang salah, sehingga hasilnya keliru sebanding kekeliruan panjangnya.</p>
 
@@ -1232,11 +1107,8 @@
 
 <details>
 <summary><h3>C. Rata-rata fungsi trigonometri</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan nilai rata-rata fungsi trigonometri serta pengaruh panjang selang terhadap pembatalan bagian positif dan negatif.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung rata-rata fungsi trigonometri pada satu periode, lalu menafsirkan hasilnya.</p>
 <h4>Poin bahasan</h4>
@@ -1254,7 +1126,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas rata-rata fungsi trigonometri bersumbu geser; bentuk itu dihitung dengan cara yang sama.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi penerapan trigonometri. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab B dan menjadi penerapan trigonometri. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (rata-rata fungsi trigonometri). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.2 (rata-rata fungsi trigonometri).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan rata-rata nol pada sembarang selang karena fungsinya trigonometri.</p>
 
@@ -1262,11 +1134,8 @@
 
 <details>
 <summary><h3>D. Rata-rata sebagai laju tetap yang setara</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa tafsiran fisis nilai rata-rata sebagai laju tetap setara yang menghasilkan akumulasi total yang sama.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan rata-rata fungsi sebagai laju tetap yang setara, lalu memakainya pada soal laju.</p>
 <h4>Poin bahasan</h4>
@@ -1284,7 +1153,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas laju yang berubah secara acak; bentuk itu memerlukan model statistik.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (rata-rata sebagai laju tetap yang setara). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.2 (rata-rata sebagai laju tetap yang setara).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil laju pada awal selang sebagai rata-ratanya, sehingga totalnya tidak sesuai.</p>
 
@@ -1292,11 +1161,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi yang tidak kontinu pada selang</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan nilai rata-rata pada fungsi kontinu sepotong-sepotong yang memiliki lompatan berhingga.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani fungsi yang tidak kontinu pada selang, lalu memecah integralnya sebelum merata-ratakan.</p>
 <h4>Poin bahasan</h4>
@@ -1314,7 +1180,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi dengan lompatan tak terhingga banyaknya; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Buku 10 Bab 12. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab B dan Buku 10 Bab 12. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (kasus batas: fungsi yang tidak kontinu). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.2 (kasus batas: fungsi yang tidak kontinu).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi integral hanya pada satu bagian selang, sehingga rata-ratanya terlalu besar.</p>
 
@@ -1324,16 +1190,12 @@
 
 <details>
 <summary><h2>Bab 9: Sifat Nilai Rata-Rata dan Teorema Nilai Rata-Rata Integral</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menetapkan jaminan atas nilai rata-rata: pada fungsi kontinu, ada titik yang nilainya sama dengan rata-rata. Jaminan itu dipakai untuk menaksir dan untuk memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Pernyataan teorema nilai rata-rata integral</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pernyataan formal Teorema Nilai Rata-Rata Integral beserta syarat kekontinuannya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyatakan teorema nilai rata-rata integral, lalu menjelaskan syaratnya.</p>
 <h4>Poin bahasan</h4>
@@ -1351,7 +1213,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas bukti teorema; bukti itu memakai sifat kekontinuan pada selang tertutup.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab B dan menjadi pernyataan utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Bab 8 Subbab B dan menjadi pernyataan utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (pernyataan teorema nilai rata-rata). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.3 (pernyataan teorema nilai rata-rata).</p>
 <h4>Kesalahan umum</h4>
 <p>Mencari titik c di luar selang, sehingga hasilnya tidak memenuhi teorema.</p>
 
@@ -1359,11 +1221,8 @@
 
 <details>
 <summary><h3>B. Menentukan titik yang mencapai rata-rata</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa cara menentukan seluruh titik c di dalam selang [a, b] yang memenuhi f(c) = f<sub>rata</sub>.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan titik yang mencapai nilai rata-rata, lalu memeriksa hasilnya pada grafik fungsi.</p>
 <h4>Poin bahasan</h4>
@@ -1381,7 +1240,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyelesaian numerik untuk persamaan yang tidak tertutup; bentuk itu ditaksir.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (menentukan titik yang mencapai rata-rata). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.3 (menentukan titik yang mencapai rata-rata).</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan hanya satu titik padahal ada dua, sehingga gambarannya tidak lengkap.</p>
 
@@ -1389,11 +1248,8 @@
 
 <details>
 <summary><h3>C. Rata-rata fungsi yang terbatas antara dua nilai</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penaksiran batas bawah dan batas atas nilai rata-rata dari nilai minimum dan maksimum fungsi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menunjukkan bahwa rata-rata fungsi kontinu terletak di antara nilai terkecil dan terbesarnya, lalu memakainya untuk menaksir.</p>
 <h4>Poin bahasan</h4>
@@ -1411,7 +1267,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas batas yang lebih tajam melalui turunan; bentuk itu menjadi bahan Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (rata-rata fungsi yang terbatas antara dua). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.3 (rata-rata fungsi yang terbatas antara dua).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima rata-rata di luar batas nilai fungsinya tanpa memeriksa kembali.</p>
 
@@ -1419,11 +1275,8 @@
 
 <details>
 <summary><h3>D. Rata-rata dan nilai yang dijamin muncul</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesimpulan eksistensi nilai fungsi berdasarkan tanda atau nilai rata-rata pada suatu selang.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghubungkan rata-rata dengan nilai yang dijamin muncul pada fungsi kontinu, lalu menjelaskan kegunaannya pada penaksiran.</p>
 <h4>Poin bahasan</h4>
@@ -1441,7 +1294,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas teorema nilai antara; kaitannya dipakai sebagai perbandingan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi tafsiran teorema. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi tafsiran teorema. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (rata-rata dan nilai yang dijamin muncul). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.3 (rata-rata dan nilai yang dijamin muncul).</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap teorema menunjukkan letak titiknya, sehingga pencariannya dilewati.</p>
 
@@ -1449,11 +1302,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi yang tidak kontinu</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kegagalan jaminan titik c pada Teorema Nilai Rata-Rata Integral apabila fungsi tidak kontinu.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menunjukkan teorema yang gagal pada fungsi tidak kontinu, lalu menjelaskan penyebabnya.</p>
 <h4>Poin bahasan</h4>
@@ -1467,11 +1317,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat kekontinuan: f<sub>rata</sub> tetap ada bagi fungsi kontinu sepotong-sepotong, tetapi persamaan f(c) = f<sub>rata</sub> tidak wajib memiliki penyelesaian di [a, b]. Prosedur: hitung f<sub>rata</sub> terlebih dahulu, lalu uji apakah nilai tersebut ada dalam daerah hasil f pada [a, b].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: fungsi f(x) = 1 pada [0, 1) dan f(x) = 3 pada [1, 2] memiliki f<sub>rata</sub> = 2, namun tidak ada c ∈ [0, 2] dengan f(c) = 2. Latihan: periksa apakah fungsi bernilai 0 pada [0, 1) dan 4 pada [1, 2] mencapai nilai rata-ratanya. Kunci singkat: f<sub>rata</sub> = 2, tetapi f(x) hanya bernilai 0 atau 4 sehingga c tidak ada.</p>
+<p>Contoh: fungsi f(x) = 2 pada [0, 2) dan f(x) = 6 pada [2, 3] memiliki f<sub>rata</sub> = (1/3)[∫<sub>0</sub><sup>2</sup> 2 dx + ∫<sub>2</sub><sup>3</sup> 6 dx] = (4 + 6)/3 = 10/3 ≈ 3,33, yang tidak pernah dicapai f. Latihan: periksa apakah f(x) = −1 pada [0, 1) dan f(x) = 5 pada [1, 3] mencapai rata-ratanya. Kunci singkat: f<sub>rata</sub> = (−1 + 10)/3 = 3, namun f hanya bernilai −1 atau 5 sehingga c tidak ada.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi dengan lompatan yang dapat diisi; bentuk itu menjadi fungsi kontinu setelah didefinisikan ulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 9 dan menjadi peringatan syarat teorema. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §1.2.</p>
+<p>Subbab ini menutup Bab 9 dan menjadi peringatan syarat teorema. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.5 (kasus batas: fungsi yang tidak kontinu). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §1.3 (kasus batas: fungsi yang tidak kontinu).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai teorema pada fungsi tidak kontinu, sehingga jaminan yang dikutip tidak berlaku.</p>
 
@@ -1481,16 +1331,12 @@
 
 <details>
 <summary><h2>Bab 10: Nilai Rata-Rata pada Model Ekonomi dan Sosial</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini memakai nilai rata-rata pada model ekonomi dan sosial. Yang ditekankan adalah pemilihan fungsi yang tepat dan penafsiran hasilnya, bukan teori ekonominya.</p>
 
 <details>
 <summary><h3>A. Rata-rata laju produksi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penerapan nilai rata-rata fungsi pada laju produksi pabrik atau aliran barang dalam selang waktu tertentu.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung rata-rata laju produksi, lalu menafsirkannya sebagai kapasitas tetap yang setara.</p>
 <h4>Poin bahasan</h4>
@@ -1508,7 +1354,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perencanaan produksi secara rinci; bentuk itu menjadi bahan pelajaran manajemen.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab D dan menjadi penerapan pertama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.4 &amp; §6.5. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.6 &amp; §5.3.</p>
+<p>Subbab ini memakai Bab 8 Subbab D dan menjadi penerapan pertama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.4 &amp; §6.5 (rata-rata laju produksi). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.6 &amp; §5.3 (rata-rata laju produksi).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil laju pada akhir selang sebagai rata-ratanya, sehingga angkanya terlalu tinggi.</p>
 
@@ -1516,11 +1362,8 @@
 
 <details>
 <summary><h3>B. Rata-rata biaya per satuan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan biaya rata-rata per satuan produksi dari fungsi biaya marginal.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung rata-rata biaya per satuan, lalu membandingkannya dengan biaya pada satu titik.</p>
 <h4>Poin bahasan</h4>
@@ -1538,7 +1381,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas biaya tetap; bentuk itu ditambahkan di luar integral.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan biaya. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.4 &amp; §6.5. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.6 &amp; §5.3.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan biaya. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.4 &amp; §6.5 (rata-rata biaya per satuan). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.6 &amp; §5.3 (rata-rata biaya per satuan).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut biaya marginal pada satu titik sebagai rata-rata biaya per satuan.</p>
 
@@ -1546,11 +1389,8 @@
 
 <details>
 <summary><h3>C. Rata-rata pada data penduduk dan kepadatan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa nilai rata-rata fungsi kepadatan penduduk atau kepadatan lalu lintas sepanjang suatu koridor satu dimensi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung rata-rata kepadatan penduduk, lalu menafsirkannya pada wilayah memanjang.</p>
 <h4>Poin bahasan</h4>
@@ -1568,7 +1408,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas wilayah dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan B dan menjadi penerapan sosial. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.4 &amp; §6.5. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.6 &amp; §5.3.</p>
+<p>Subbab ini memakai Subbab A dan B dan menjadi penerapan sosial. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.4 &amp; §6.5 (rata-rata pada data penduduk dan kepadatan). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.6 &amp; §5.3 (rata-rata pada data penduduk dan kepadatan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan kepadatan rata-rata dengan panjang wilayah tanpa memeriksa satuannya.</p>
 
@@ -1576,11 +1416,8 @@
 
 <details>
 <summary><h3>D. Rata-rata pada fungsi yang naik tajam</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perbandingan antara nilai rata-rata fungsi yang naik tajam (cekung ke atas) dengan nilai di titik tengah selang.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan rata-rata pada fungsi yang naik tajam, lalu menjelaskan mengapa rata-rata lebih dekat ke nilai rendah.</p>
 <h4>Poin bahasan</h4>
@@ -1598,7 +1435,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sebaran nilai fungsi; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi tafsiran hati-hati. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.4 &amp; §6.5. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.6 &amp; §5.3.</p>
+<p>Subbab ini memakai Subbab A dan menjadi tafsiran hati-hati. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.4 &amp; §6.5 (rata-rata pada fungsi yang naik tajam). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.6 &amp; §5.3 (rata-rata pada fungsi yang naik tajam).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut rata-rata sebagai nilai tengah selang, sehingga tafsirannya menyesatkan.</p>
 
@@ -1606,11 +1443,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: rata-rata pada selang yang dipilih sembarang</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa sensitivitas nilai rata-rata terhadap pemilihan batas selang pengamatan yang sembarang.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menunjukkan bagaimana rata-rata berubah ketika selangnya diubah, lalu menjelaskan akibatnya pada laporan.</p>
 <h4>Poin bahasan</h4>
@@ -1628,7 +1462,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemilihan selang yang sah secara statistik; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 10 dan menjadi peringatan pelaporan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.4 &amp; §6.5. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.6 &amp; §5.3.</p>
+<p>Subbab ini menutup Bab 10 dan menjadi peringatan pelaporan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.4 &amp; §6.5 (kasus batas: rata-rata pada selang yang). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.6 &amp; §5.3 (kasus batas: rata-rata pada selang yang).</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan rata-rata tanpa selangnya, sehingga angkanya tidak dapat diperiksa.</p>
 
@@ -1638,16 +1472,12 @@
 
 <details>
 <summary><h2>Bab 11: Media dengan Kepadatan Tidak Seragam</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menangani bahan yang kepadatannya berubah menurut posisi. Polanya sama dengan bab sebelumnya, tetapi fungsinya berubah dan pemeriksaan satuannya menjadi lebih menuntut.</p>
 
 <details>
 <summary><h3>A. Kepadatan sebagai fungsi posisi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pemodelan media padat satu dimensi dengan kepadatan yang berubah kontinu sebagai fungsi posisi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun kepadatan sebagai fungsi posisi, lalu menjelaskan akibatnya pada besaran total.</p>
 <h4>Poin bahasan</h4>
@@ -1665,7 +1495,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kepadatan yang berubah pada dua arah; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 Subbab B dan menjadi pola dasar bab ini. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 5 Subbab B dan menjadi pola dasar bab ini. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (kepadatan sebagai fungsi posisi). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kepadatan sebagai fungsi posisi).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai kepadatan pada satu titik sebagai kepadatan seluruh bahan.</p>
 
@@ -1673,11 +1503,8 @@
 
 <details>
 <summary><h3>B. Batang dengan kepadatan yang mengecil</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa batang dengan fungsi kepadatan yang menurun terhadap posisi dan syarat kepadatan tak negatif.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung besaran pada batang yang kepadatannya mengecil, lalu memeriksanya dengan rata-rata.</p>
 <h4>Poin bahasan</h4>
@@ -1695,7 +1522,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kepadatan yang menjadi negatif; bentuk itu menandakan model yang tidak sah.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan model. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan model. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (batang dengan kepadatan yang mengecil). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (batang dengan kepadatan yang mengecil).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima kepadatan negatif di sebagian selang tanpa memeriksa keberlakuan modelnya.</p>
 
@@ -1703,11 +1530,8 @@
 
 <details>
 <summary><h3>C. Bahan dengan kepadatan yang berubah menurut ketinggian</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan massa kolom bahan berlapis yang kepadatannya berubah menurut kedalaman atau ketinggian.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung besaran pada bahan yang kepadatannya berubah menurut ketinggian, lalu menyesuaikan peubah integralnya.</p>
 <h4>Poin bahasan</h4>
@@ -1725,7 +1549,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas lapisan dengan kepadatan yang melompat; bentuk itu dipecah pada titik lompatnya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 6 Subbab A. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan Bab 6 Subbab A. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (bahan dengan kepadatan yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (bahan dengan kepadatan yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan terhadap panjang mendatar padahal kepadatannya berubah menurut ketinggian.</p>
 
@@ -1733,11 +1557,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan satuan pada media tidak seragam</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyelarasan satuan panjang, luas, dan volume sebelum mengintegralkan fungsi kepadatan media tidak seragam.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa satuan pada media tidak seragam, lalu menemukan sumber ketidaksesuaiannya.</p>
 <h4>Poin bahasan</h4>
@@ -1755,7 +1576,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas satuan nonmetrik; penyelarasan mengikuti faktor baku.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan satuan. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan satuan. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (pemeriksaan satuan pada media tidak). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (pemeriksaan satuan pada media tidak).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan satuan yang berbeda tanpa penyelarasan, sehingga hasilnya keliru sebesar faktor konversi.</p>
 
@@ -1763,11 +1584,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: kepadatan yang berubah secara mendadak</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas media berlapis yang kepadatannya melompat secara mendadak pada batas antar-lapisan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani kepadatan yang berubah mendadak, lalu memecah integralnya di titik perubahan itu.</p>
 <h4>Poin bahasan</h4>
@@ -1785,7 +1603,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perubahan yang berlapis banyak; polanya sama dan diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 15. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 15. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3 (kasus batas: kepadatan yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: kepadatan yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Memaksakan satu fungsi pada kepadatan yang melompat, sehingga salah satu lapisan terhitung keliru.</p>
 
@@ -1795,16 +1613,12 @@
 
 <details>
 <summary><h2>Bab 12: Tekanan dan Gaya Hidrostatis pada Permukaan Tegak</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menghitung gaya yang ditimbulkan fluida pada dinding tegak. Tekanan bertambah dengan kedalaman, sehingga gaya total menuntut integral, bukan satu perkalian.</p>
 
 <details>
 <summary><h3>A. Tekanan hidrostatis dan kedalaman</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa hukum tekanan hidrostatis sebagai fungsi kedalaman dari permukaan bebas fluida.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan tekanan hidrostatis, lalu menyusun gaya pada potongan dinding.</p>
 <h4>Poin bahasan</h4>
@@ -1822,7 +1636,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas tekanan atmosfer di atas permukaan; bentuk itu ditambahkan bila diperlukan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4.</p>
+<p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (tekanan hidrostatis dan kedalaman). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4 (tekanan hidrostatis dan kedalaman).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai tekanan pada dasar untuk seluruh dinding, sehingga gayanya terlalu besar.</p>
 
@@ -1830,11 +1644,8 @@
 
 <details>
 <summary><h3>B. Gaya pada dinding tegak berbentuk persegi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan gaya hidrostatis total pada dinding tegak berbentuk persegi panjang yang terendam.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gaya hidrostatis pada dinding persegi, lalu memeriksanya dengan tekanan rata-rata.</p>
 <h4>Poin bahasan</h4>
@@ -1852,7 +1663,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas dinding miring; bentuk itu menuntut lebar sebagai fungsi kedalaman.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan pertama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan pertama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (gaya pada dinding tegak berbentuk persegi). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4 (gaya pada dinding tegak berbentuk persegi).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan tekanan dasar dengan seluruh luas dinding tanpa integral.</p>
 
@@ -1860,11 +1671,8 @@
 
 <details>
 <summary><h3>C. Gaya pada dinding dengan lebar yang berubah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyusunan integral gaya hidrostatis pada dinding tegak yang lebarnya berubah terhadap kedalaman.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gaya hidrostatis pada dinding yang lebarnya berubah, lalu menyatakan lebarnya sebagai fungsi kedalaman.</p>
 <h4>Poin bahasan</h4>
@@ -1882,7 +1690,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas dinding yang lebarnya berubah tidak linear; bentuk itu memakai fungsi yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi perluasan lebar. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4.</p>
+<p>Subbab ini memakai Subbab B dan menjadi perluasan lebar. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (gaya pada dinding dengan lebar yang). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4 (gaya pada dinding dengan lebar yang).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai lebar dasar untuk seluruh dinding, sehingga gayanya terlalu kecil.</p>
 
@@ -1890,11 +1698,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan melalui tekanan pada kedalaman rata-rata</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa verifikasi cepat gaya hidrostatis menggunakan tekanan pada kedalaman rata-rata (pusat massa pelat).</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa hasil gaya hidrostatis melalui tekanan pada kedalaman rata-rata, lalu menjelaskan keterbatasannya.</p>
 <h4>Poin bahasan</h4>
@@ -1908,11 +1713,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan pemeriksaan cepat: F = P(ȳ) · A = ρg ȳ A, dengan ȳ kedalaman pusat massa daerah terendam dan A luasnya. Prosedur: untuk persegi atau bangun simetris, tentukan kedalaman tengah ȳ, hitung P(ȳ), lalu kalikan dengan luas A untuk mencocokkan hasil integral.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dinding persegi 4 m × 3 m (A = 12 m²) memiliki pusat di kedalaman ȳ = 1,5 m, sehingga F = (1.000 × 9,8 × 1,5) × 12 = 14.700 × 12 = 176.400 N (sama dengan hasil integral). Latihan: periksa gaya dinding 2 m × 5 m dengan cara yang sama. Kunci singkat: A = 10 m², ȳ = 2,5 m, F = 9.800(2,5)(10) = 245.000 N.</p>
+<p>Contoh: dinding persegi 5 m × 4 m (A = 20 m²) memiliki pusat di kedalaman ȳ = 2 m, sehingga F = (1.000 × 9,8 × 2) × 20 = 392.000 N (sama dengan hasil integral). Latihan: periksa gaya dinding 3 m × 6 m terisi penuh air memakai tekanan pada kedalaman rata-rata. Kunci singkat: A = 18 m², ȳ = 3 m, F = 9.800(3)(18) = 529.200 N.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kedalaman rata-rata pada dinding melebar; bentuk itu memerlukan integral langsung.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4.</p>
+<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (pemeriksaan melalui tekanan pada). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4 (pemeriksaan melalui tekanan pada).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai pemeriksaan kedalaman rata-rata pada dinding melebar, sehingga hasilnya tidak sesuai.</p>
 
@@ -1920,11 +1725,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: dinding yang hanya terisi sebagian</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyesuaian batas integral dan kedalaman acuan ketika dinding tegak hanya terisi fluida sebagian.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gaya hidrostatis pada dinding yang terisi sebagian, lalu menyesuaikan batas integralnya.</p>
 <h4>Poin bahasan</h4>
@@ -1942,7 +1744,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fluida berbeda lapisan; bentuk itu dijumlahkan dari beberapa bagian.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4.</p>
+<p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 15. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §8.3 (kasus batas: dinding yang hanya terisi). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.4 (kasus batas: dinding yang hanya terisi).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai tinggi dinding sebagai batas integral walaupun isinya kurang, sehingga gayanya terlalu besar.</p>
 
@@ -1952,16 +1754,12 @@
 
 <details>
 <summary><h2>Bab 13: Kerja Memompa Fluida dari Tangki</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menghitung kerja untuk mengangkat fluida keluar dari tangki. Setiap lapisan fluida diangkat dengan jarak yang berbeda, sehingga kerja total menuntut integral.</p>
 
 <details>
 <summary><h3>A. Gagasan lapisan fluida dan jarak angkatnya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pemodelan lapisan fluida tipis horizontal dan penentuan jarak angkatnya ke titik pembuangan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun kerja untuk satu lapisan fluida, lalu menjelaskan mengapa jaraknya berbeda setiap lapisan.</p>
 <h4>Poin bahasan</h4>
@@ -1979,7 +1777,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kebocoran atau gesekan pompa; bentuk itu diabaikan pada model sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 2 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 2 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (gagasan lapisan fluida dan jarak angkatnya). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (gagasan lapisan fluida dan jarak angkatnya).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu jarak angkat untuk seluruh lapisan, sehingga kerjanya keliru.</p>
 
@@ -1987,11 +1785,8 @@
 
 <details>
 <summary><h3>B. Rumus kerja memompa dan penerapannya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penerapan integral kerja memompa fluida untuk tangki berpenampang tetap seperti silinder atau balok.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan rumus kerja memompa, lalu menghitungnya untuk tangki silinder.</p>
 <h4>Poin bahasan</h4>
@@ -2009,7 +1804,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pompa yang mengangkat fluida melewati ketinggian tertentu; bentuk itu menambah jarak angkat tetap.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (rumus kerja memompa dan penerapannya). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (rumus kerja memompa dan penerapannya).</p>
 <h4>Kesalahan umum</h4>
 <p>Menukar luas lapisan dengan volume total, sehingga integrannya tidak berdimensi kerja per ketinggian.</p>
 
@@ -2017,11 +1812,8 @@
 
 <details>
 <summary><h3>C. Tangki dengan penampang yang berubah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyusunan luas penampang A(y) yang berubah terhadap ketinggian pada tangki kerucut atau bola.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja memompa pada tangki yang penampangnya berubah, lalu menyatakan luas lapisannya.</p>
 <h4>Poin bahasan</h4>
@@ -2039,7 +1831,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas bentuk tangki yang tidak sebangun; bentuk itu memerlukan fungsi luas tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Buku 13 Bab 12. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab B dan Buku 13 Bab 12. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (tangki dengan penampang yang berubah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (tangki dengan penampang yang berubah).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai jari-jari puncak untuk seluruh lapisan, sehingga kerjanya terlalu besar.</p>
 
@@ -2047,11 +1839,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan melalui energi potensial</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesesuaian hasil integral kerja memompa dengan energi potensial total berdasarkan pusat massa fluida.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa hasil kerja memompa melalui energi potensial, lalu menjelaskan asumsinya.</p>
 <h4>Poin bahasan</h4>
@@ -2061,15 +1850,15 @@
 <li>Contoh tangki silinder</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kerja memompa dapat diperiksa dengan energi potensial jika seluruh fluida dianggap terkumpul pada satu ketinggian. Pemeriksaan itu memberi batas kasar, bukan kesamaan persis.</p>
+<p>Kerja memompa dapat diperiksa dengan energi potensial jika seluruh fluida dianggap terkumpul pada satu ketinggian. Karena seluruh berat fluida dapat dipusatkan pada ketinggian pusat massanya ȳ, hasil Mg(H − ȳ) sama persis dengan integral kerja memompa (tanpa rugi gesekan).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Identitas pusat massa–kerja pompa: W = ∫<sub>a</sub><sup>b</sup> ρg A(y)(H − y) dy = M g (H − ȳ), dengan M massa total fluida dan ȳ ketinggian pusat massanya. Prosedur: hitung M dan ȳ (bila simetris), kalikan Mg(H − ȳ), lalu cocokkan nilainya dengan integral pompa (tanpa rugi gesekan).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: silinder r = 1 m, tinggi 4 m penuh air bermassa M = 4.000π kg dengan pusat massa di ȳ = 2 m, sehingga M g (4 − 2) = 4.000π × 9,8 × 2 = 78.400π ≈ 246.301 J, tepat sama dengan hasil integral. Latihan: periksa kerja pompa silinder r = 2 m dan tinggi 3 m memakai M dan ȳ. Kunci singkat: M = 12.000π kg, ȳ = 1,5 m, sehingga W = 12.000π × 9,8 × 1,5 = 176.400π ≈ 554.177 J.</p>
+<p>Contoh: silinder r = 1,5 m dan tinggi 5 m penuh air bermassa M = 1.000π(2,25)(5) = 11.250π kg dengan pusat massa ȳ = 2,5 m, sehingga Mg(5 − 2,5) = 11.250π × 9,8 × 2,5 = 275.625π ≈ 865.901 J, tepat sama dengan integralnya. Latihan: periksa kerja pompa tangki balok 2 × 3 × 4 m penuh air memakai M dan ȳ. Kunci singkat: M = 24.000 kg, ȳ = 2 m, sehingga W = 24.000 × 9,8 × 2 = 470.400 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemeriksaan melalui daya pompa; bentuk itu menjadi bahan pelajaran fisika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Bab 7 Subbab C. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab B dan Bab 7 Subbab C. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (pemeriksaan melalui energi potensial). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (pemeriksaan melalui energi potensial).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan kerja pompa dengan energi potensial pada satu titik tanpa memeriksa jarak angkatnya.</p>
 
@@ -2077,11 +1866,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: tangki yang dipompa melewati bibir atas</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyesuaian fungsi jarak angkat D(y) apabila fluida harus dipompa melewati pipa di atas bibir tangki.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani tangki yang dipompa melewati bibir atas, lalu menambahkan jarak angkat tetap.</p>
 <h4>Poin bahasan</h4>
@@ -2099,7 +1885,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pipa dengan gesekan; bentuk itu menjadi bahan pelajaran teknik.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 14. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kasus batas: tangki yang dipompa melewati). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: tangki yang dipompa melewati).</p>
 <h4>Kesalahan umum</h4>
 <p>Menambahkan jarak tetap pada hasil akhir, sehingga kesalahannya tidak tampak pada satuan.</p>
 
@@ -2109,16 +1895,12 @@
 
 <details>
 <summary><h2>Bab 14: Kerja Memompa dan Pemilihan Sumbu Acuan</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini membahas satu keputusan yang paling sering menimbulkan kekeliruan: penempatan sumbu acuan. Letak sumbu mengubah bentuk fungsi jarak angkat, tetapi tidak mengubah hasil akhirnya bila disusun dengan benar.</p>
 
 <details>
 <summary><h3>A. Dua pilihan sumbu acuan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa dua pilihan penempatan sumbu koordinat vertikal (di dasar tangki vs di permukaan atas/bibir) pada masalah memompa.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih sumbu acuan pada perhitungan kerja memompa, lalu menjelaskan akibatnya pada fungsi jarak.</p>
 <h4>Poin bahasan</h4>
@@ -2136,7 +1918,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sumbu acuan di luar tangki; bentuk itu hanya menggeser fungsi jaraknya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 13 Subbab B dan menjadi pokok bab ini. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Bab 13 Subbab B dan menjadi pokok bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (dua pilihan sumbu acuan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (dua pilihan sumbu acuan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mencampur sumbu acuan dengan batas integral, sehingga jarak angkatnya menjadi negatif.</p>
 
@@ -2144,11 +1926,8 @@
 
 <details>
 <summary><h3>B. Kesetaraan hasil pada dua sumbu</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesetaraan nilai integral kerja memompa di bawah pergeseran atau pembalikan sumbu koordinat.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menunjukkan kesetaraan hasil pada dua pilihan sumbu, lalu memeriksa perhitungannya.</p>
 <h4>Poin bahasan</h4>
@@ -2162,11 +1941,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Invariansi substitusi linear: jika u = H − y maka du = −dy, sehingga ∫<sub>0</sub><sup>h</sup> A(y)(H − y) dy = ∫<sub>H−h</sub><sup>H</sup> A(H − u) u du. Prosedur: hitung kerja dengan kedua pilihan sumbu pada tangki sederhana untuk memastikan tidak ada kesalahan tanda atau batas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: silinder r = 1 m, tinggi 4 m memberi W<sub>dasar</sub> = 9.800π ∫<sub>0</sub><sup>4</sup> (4 − y) dy = 78.400π J dan W<sub>atas</sub> = 9.800π ∫<sub>0</sub><sup>4</sup> y dy = 78.400π J (≈ 246.301 J). Latihan: bandingkan kedua integral untuk silinder r = 2 m dan tinggi 3 m. Kunci singkat: keduanya menghasilkan 39.200π(4,5) = 176.400π ≈ 554.177 J.</p>
+<p>Contoh: tangki balok berluas alas A = 5 m² dan tinggi H = 4 m penuh air memberi W<sub>dasar</sub> = 9.800(5) ∫<sub>0</sub><sup>4</sup> (4 − y) dy = 392.000 J dan W<sub>atas</sub> = 49.000 ∫<sub>0</sub><sup>4</sup> y dy = 392.000 J. Latihan: bandingkan kedua integral untuk tangki silinder r = 3 m dan tinggi H = 2 m penuh air. Kunci singkat: keduanya menghasilkan 9.800(9π) ∫<sub>0</sub><sup>2</sup> y dy = 176.400π ≈ 554.177 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pembuktian formal kesetaraan; kesetaraan itu dipakai sebagai sifat.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kesetaraan hasil pada dua sumbu). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kesetaraan hasil pada dua sumbu).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan salah satu pilihan salah karena bentuk integralnya berbeda.</p>
 
@@ -2174,11 +1953,8 @@
 
 <details>
 <summary><h3>C. Sumbu acuan pada tangki yang tertanam</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penentuan batas integral dan jarak angkat ketika tangki tertanam di bawah permukaan tanah tempat fluida dibuang.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani tangki yang tertanam di bawah permukaan tanah, lalu memilih sumbu yang paling sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -2196,7 +1972,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas tanah yang tidak rata; bentuk itu memerlukan acuan tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi penerapan acuan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan menjadi penerapan acuan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (sumbu acuan pada tangki yang tertanam). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (sumbu acuan pada tangki yang tertanam).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai dasar tangki sebagai acuan lalu menambahkan kedalaman secara terpisah, sehingga jaraknya terhitung dua kali.</p>
 
@@ -2204,11 +1980,8 @@
 
 <details>
 <summary><h3>D. Memeriksa jarak angkat pada beberapa titik</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa validasi fungsi jarak angkat D(y) dengan mengevaluasinya pada dasar, tengah, dan permukaan fluida.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa fungsi jarak angkat pada beberapa titik, lalu menangkap kekeliruan tanda lebih awal.</p>
 <h4>Poin bahasan</h4>
@@ -2226,7 +1999,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemeriksaan melalui grafik; dua titik uji sudah cukup untuk menangkap kekeliruan tanda.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan B dan menjadi pemeriksaan cepat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini memakai Subbab A dan B dan menjadi pemeriksaan cepat. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (memeriksa jarak angkat pada beberapa titik). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (memeriksa jarak angkat pada beberapa titik).</p>
 <h4>Kesalahan umum</h4>
 <p>Melewati pemeriksaan tanda, sehingga jarak negatif di sebagian selang tidak terdeteksi.</p>
 
@@ -2234,11 +2007,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: sumbu acuan yang membuat integrannya rumit</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pemilihan sumbu acuan yang paling menyederhanakan aljabar integran pada tangki kerucut dan setengah bola.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali sumbu acuan yang membuat integrannya rumit, lalu memilih sumbu lain yang lebih sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -2256,7 +2026,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemilihan acuan melalui perangkat lunak; pilihan tetap dibuat oleh perancang soal.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5.</p>
+<p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4 (kasus batas: sumbu acuan yang membuat). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5 (kasus batas: sumbu acuan yang membuat).</p>
 <h4>Kesalahan umum</h4>
 <p>Mempertahankan acuan yang membuat integrannya rumit hanya karena sudah terlanjur dipakai.</p>
 
@@ -2266,16 +2036,12 @@
 
 <details>
 <summary><h2>Bab 15: Kesalahan Umum Model, Satuan, dan Batas Integral</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini mengumpulkan kekeliruan yang paling sering muncul pada besaran kumulatif. Setiap kekeliruan dikaitkan dengan pemeriksaan yang dapat menangkapnya sebelum hasil dilaporkan.</p>
 
 <details>
 <summary><h3>A. Satuan yang tidak diselaraskan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kekeliruan pencampuran satuan (seperti g/cm dengan meter atau N/cm dengan meter) dalam satu integral.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi satuan yang tidak diselaraskan, lalu menyelaraskannya sebelum mengintegralkan.</p>
 <h4>Poin bahasan</h4>
@@ -2293,7 +2059,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas satuan nonmetrik; penyelarasan mengikuti faktor baku.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 11 Subbab D dan menjadi kekeliruan pertama. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 11 Subbab D dan menjadi kekeliruan pertama. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (satuan yang tidak diselaraskan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (satuan yang tidak diselaraskan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan satuan yang berbeda, sehingga hasilnya meleset sebesar faktor konversi.</p>
 
@@ -2301,11 +2067,8 @@
 
 <details>
 <summary><h3>B. Memakai gaya pada satu titik untuk seluruh jarak</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesalahan menganggap gaya yang berubah sebagai gaya tetap di titik ujung sehingga mengabaikan integrasi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi pemakaian gaya pada satu titik, lalu menggantinya dengan integral gaya.</p>
 <h4>Poin bahasan</h4>
@@ -2323,7 +2086,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas gaya yang berubah tidak linear; bentuk itu tetap memakai integral.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 2 Subbab B dan menjadi kekeliruan kedua. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 2 Subbab B dan menjadi kekeliruan kedua. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (memakai gaya pada satu titik untuk). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (memakai gaya pada satu titik untuk).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan gaya terbesar dengan jarak, sehingga kerja yang dilaporkan dua kali nilai sebenarnya pada gaya linear.</p>
 
@@ -2331,11 +2094,8 @@
 
 <details>
 <summary><h3>C. Jarak angkat yang dipakai seragam</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesalahan memakai jarak angkat seragam untuk seluruh fluida pada masalah memompa tangki.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi jarak angkat yang dipakai seragam, lalu menyusunnya sebagai fungsi ketinggian.</p>
 <h4>Poin bahasan</h4>
@@ -2353,7 +2113,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas tangki yang dipompa melewati bibir atas; bentuk itu menambah jarak tetap.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 13 Subbab A dan menjadi kekeliruan ketiga. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 13 Subbab A dan menjadi kekeliruan ketiga. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (jarak angkat yang dipakai seragam). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (jarak angkat yang dipakai seragam).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai jarak angkat lapisan bawah untuk seluruh lapisan, sehingga kerjanya terlalu besar.</p>
 
@@ -2361,11 +2121,8 @@
 
 <details>
 <summary><h3>D. Momen yang dihitung tanpa lengan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesalahan menghitung momen pertama tanpa mengalikan elemen massa dengan lengan momennya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi momen yang dihitung tanpa lengan, lalu memperbaikinya.</p>
 <h4>Poin bahasan</h4>
@@ -2383,7 +2140,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas momen inersia; bentuk itu menjadi bahan buku lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 7 Subbab A dan menjadi kekeliruan keempat. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 7 Subbab A dan menjadi kekeliruan keempat. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (momen yang dihitung tanpa lengan). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (momen yang dihitung tanpa lengan).</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan massa sebagai momen, sehingga pusat massanya selalu berada di titik tengah.</p>
 
@@ -2391,11 +2148,8 @@
 
 <details>
 <summary><h3>E. Batas integral yang tidak mengikuti benda</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kesalahan memakai dimensi penuh wadah sebagai batas integral padahal benda atau fluida hanya mengisi sebagian.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi batas integral yang tidak mengikuti benda, lalu menyesuaikannya dengan bentuk nyata.</p>
 <h4>Poin bahasan</h4>
@@ -2409,11 +2163,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontrol batas terisi: batas integral [a, b] harus mengikuti rentang fisik benda atau fluida yang benar-benar ada, bukan tinggi total dinding atau tangki. Prosedur: pisahkan parameter tinggi wadah H<sub>wadah</sub> dan tinggi isi h<sub>isi</sub> di awal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dinding 4 m × 3 m yang hanya terisi air 2 m memberi gaya F = 9.800 × 4 ∫<sub>0</sub><sup>2</sup> y dy = 78.400 N (bukan 176.400 N). Latihan: hitung gaya pada dinding lebar 3 m dan tinggi 4 m yang hanya terisi air 2 m. Kunci singkat: F = 9.800 × 3 ∫<sub>0</sub><sup>2</sup> y dy = 29.400 × 2 = 58.800 N.</p>
+<p>Contoh: dinding 6 m × 5 m yang hanya terisi air 3 m menerima gaya F = 9.800 × 6 ∫<sub>0</sub><sup>3</sup> y dy = 58.800(4,5) = 264.600 N (bukan 735.000 N untuk dinding penuh). Latihan: hitung gaya pada dinding lebar 5 m dan tinggi 4 m yang hanya terisi air 1,5 m. Kunci singkat: F = 9.800 × 5 ∫<sub>0</sub><sup>1,5</sup> y dy = 49.000(1,125) = 55.125 N.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas benda yang terisi dua fluida; bentuk itu dijumlahkan dari dua bagian.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 12 Subbab E dan menjadi kekeliruan kelima. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 12 Subbab E dan menjadi kekeliruan kelima. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (batas integral yang tidak mengikuti benda). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (batas integral yang tidak mengikuti benda).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai tinggi benda sebagai batas integral walaupun hanya sebagian yang terlibat.</p>
 
@@ -2421,11 +2175,8 @@
 
 <details>
 <summary><h3>F. Rata-rata yang dibagi panjang yang salah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kekeliruan membagi integral dengan b atau dengan bilangan sembarang alih-alih panjang selang (b − a) saat menghitung nilai rata-rata.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi pembagi yang salah pada nilai rata-rata, lalu memperbaikinya.</p>
 <h4>Poin bahasan</h4>
@@ -2443,7 +2194,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu dibahas pada Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab B dan menjadi kekeliruan keenam. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 8 Subbab B dan menjadi kekeliruan keenam. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (rata-rata yang dibagi panjang yang salah). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (rata-rata yang dibagi panjang yang salah).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi integral dengan banyak titik sampel, sehingga hasilnya tidak berdimensi fungsi.</p>
 
@@ -2451,11 +2202,8 @@
 
 <details>
 <summary><h3>G. Kasus batas: dua kekeliruan yang saling menutupi</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa jebakan kasus batas ketika dua kesalahan yang berlawanan arah kebetulan saling meniadakan sehingga angka akhir tampak benar.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali dua kekeliruan yang saling menutupi, lalu memeriksa setiap komponen secara terpisah.</p>
 <h4>Poin bahasan</h4>
@@ -2473,7 +2221,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemeriksaan otomatis; pola ini dirancang untuk perhitungan tangan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 15 dan menjadi jembatan ke Bab 16. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini menutup Bab 15 dan menjadi jembatan ke Bab 16. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus batas: dua kekeliruan yang saling). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (kasus batas: dua kekeliruan yang saling).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima hasil karena angkanya tampak wajar, tanpa memeriksa komponennya satu per satu.</p>
 
@@ -2483,16 +2231,12 @@
 
 <details>
 <summary><h2>Bab 16: Peta Keputusan Pemilihan Model Integral</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menyusun seluruh model besaran menjadi satu peta keputusan. Pertanyaan pertama bukan rumus mana yang dipakai, melainkan besaran apa yang diminta dan laju apa yang tersedia.</p>
 
 <details>
 <summary><h3>A. Dua pertanyaan pembuka</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa dua pertanyaan pembuka untuk mengklasifikasikan soal aplikasi menjadi model kerja, massa/pusat massa, gaya hidrostatis, atau nilai rata-rata.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menetapkan dua pertanyaan pembuka pada soal besaran, lalu memakainya untuk memilih model.</p>
 <h4>Poin bahasan</h4>
@@ -2506,11 +2250,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dua pertanyaan pembuka: (1) Besaran apa yang diakumulasikan atau dirata-ratakan? (2) Unsur infinitesimal apa yang dianggap konstan pada satu potongan (gaya × jarak, kepadatan × ukuran, tekanan × luas, atau fungsi × lebar selang)? Prosedur: jawab kedua pertanyaan sebelum menulis lambang integral.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: soal kerja menyediakan gaya F(x) sepanjang jarak, sedangkan soal rata-rata menyediakan fungsi f(x) pada [a, b] untuk dibagi (b − a). Latihan: terapkan dua pertanyaan pembuka untuk soal massa pelat tipis. Kunci singkat: (1) massa total; (2) unsur luas jalur w(x) dx dengan kepadatan permukaan σ(x) konstan pada jalur.</p>
+<p>Contoh: gaya F(x) = 3x² N pada [0, 2] m menghasilkan kerja W = ∫<sub>0</sub><sup>2</sup> 3x² dx = 8 J, sedangkan fungsi f(x) = 3x² pada [0, 2] memiliki nilai rata-rata f<sub>rata</sub> = (1/2) ∫<sub>0</sub><sup>2</sup> 3x² dx = 4. Latihan: terapkan dua pertanyaan pembuka lalu hitung massa pelat berlebar w(x) = 2x pada [0, 3] m dengan kepadatan tetap σ = 5 kg/m². Kunci singkat: akumulasi massa dengan elemen luas 2x dx; M = ∫<sub>0</sub><sup>3</sup> 10x dx = 45 kg.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas soal yang menyediakan dua besaran sekaligus; bentuk itu dipecah menjadi dua bagian.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab A dan menjadi dasar bab ini. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 1 Subbab A dan menjadi dasar bab ini. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (dua pertanyaan pembuka). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (dua pertanyaan pembuka).</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih rumus lebih dahulu, lalu mencocokkan soal dengan rumus itu, sehingga modelnya sering tidak sesuai.</p>
 
@@ -2518,11 +2262,8 @@
 
 <details>
 <summary><h3>B. Peta model kerja</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pohon keputusan untuk memilih model kerja yang tepat: gaya langsung, Hukum Hooke, atau pemompaan fluida.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih bentuk integral kerja yang sesuai, lalu menuliskan unsur gaya dan jaraknya.</p>
 <h4>Poin bahasan</h4>
@@ -2536,11 +2277,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Peta model kerja: (a) gaya F(x) diketahui → W = ∫ F(x) dx; (b) pegas dengan k dan simpangan dari setimbang → W = ∫ kx dx; (c) memompa fluida berpotongan A(y) sejauh D(y) → W = ∫ ρg A(y) D(y) dy. Prosedur: cocokan mekanisme fisik soal dengan salah satu dari tiga cabang tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: menarik pegas memakai F(x) = kx dari panjang alami, sedangkan mengosongkan tangki air memakai lapisan fluida ρg A(y) D(y) dy. Latihan: pilih model yang tepat untuk soal menarik rantai/tali bermassa seragam yang menggantung. Kunci singkat: tiap potongan tali sepanjang Δy bermassa λ Δy diangkat sejauh D(y) = y, sehingga W = ∫<sub>0</sub><sup>L</sup> λg y dy.</p>
+<p>Contoh: menarik pegas k = 150 N/m sejauh 0,2 m memakai W = ∫<sub>0</sub><sup>0,2</sup> 150x dx = 3 J, sedangkan memompa tangki balok 2 × 2 × 3 m penuh air memakai W = 9.800(4) ∫<sub>0</sub><sup>3</sup> (3 − y) dy = 176.400 J. Latihan: hitung kerja mengangkat rantai menggantung bermassa λ = 2 kg/m sepanjang L = 5 m ke puncak. Kunci singkat: W = ∫<sub>0</sub><sup>5</sup> 2(9,8)y dy = [9,8y²]<sub>0</sub><sup>5</sup> = 245 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kerja oleh gaya gesek; bentuk itu menjadi bahan pelajaran fisika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 2 sampai Bab 4 serta Bab 13. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A dan Bab 2 sampai Bab 4 serta Bab 13. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (peta model kerja). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (peta model kerja).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai bentuk gaya terhadap perpindahan pada soal tangki, sehingga unsur lapisannya hilang.</p>
 
@@ -2548,11 +2289,8 @@
 
 <details>
 <summary><h3>C. Peta model massa dan pusat massa</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pohon keputusan untuk membedakan model kawat 1D, pelat 2D, dan penentuan titik pusat massanya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih model massa dan pusat massa, lalu menuliskan unsur kepadatan serta lengannya.</p>
 <h4>Poin bahasan</h4>
@@ -2566,11 +2304,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Peta model massa & pusat massa: (a) benda 1D → M = ∫ ρ(x) dx, M<sub>0</sub> = ∫ x ρ(x) dx; (b) pelat 2D antara dua kurva → M = ∫ σ(x)[f(x) − g(x)] dx, M<sub>y</sub> = ∫ x dm, M<sub>x</sub> = ∫ y<sub>tengah</sub> dm. Prosedur: identifikasi dimensi benda dan apakah pusat massa ikut ditanyakan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kawat memakai unsur panjang dx (atau ds bila melengkung), sedangkan pelat memakai luas jalur [f(x) − g(x)] dx. Latihan: pilih model untuk kolom media berlapis dengan kepadatan berubah menurut kedalaman y dan penampang A tetap. Kunci singkat: model media 1D/kolom M = ∫<sub>a</sub><sup>b</sup> A ρ(y) dy.</p>
+<p>Contoh: batang 1D ρ(x) = 4 + x kg/m pada [0, 2] m bermassa M = ∫<sub>0</sub><sup>2</sup> (4 + x) dx = 10 kg, sedangkan pelat 2D di antara y = x dan y = x² (σ = 1 g/cm²) bermassa M = ∫<sub>0</sub><sup>1</sup> (x − x²) dx = 1/6 g. Latihan: hitung massa kolom media berlapis A = 0,5 m² dengan ρ(y) = 10 + 2y kg/m³ pada y ∈ [0, 4] m. Kunci singkat: M = 0,5 ∫<sub>0</sub><sup>4</sup> (10 + 2y) dy = 0,5[10y + y²]<sub>0</sub><sup>4</sup> = 28 kg.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas bahan tiga dimensi; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 5 sampai Bab 7 serta Bab 11. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A dan Bab 5 sampai Bab 7 serta Bab 11. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (peta model massa dan pusat massa). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (peta model massa dan pusat massa).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai unsur panjang pada pelat, sehingga massanya tidak memperhitungkan lebar jalurnya.</p>
 
@@ -2578,11 +2316,8 @@
 
 <details>
 <summary><h3>D. Peta model nilai rata-rata</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pohon keputusan dalam memilih panjang pembagi pada berbagai penerapan nilai rata-rata.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih model nilai rata-rata, lalu memastikan pembaginya sesuai besaran yang diminta.</p>
 <h4>Poin bahasan</h4>
@@ -2596,11 +2331,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Peta pembagi rata-rata: f<sub>rata</sub> = (1/(b − a)) ∫<sub>a</sub><sup>b</sup> f(u) du; peubah u menentukan arti pembagi (b − a): waktu untuk laju produksi, jumlah unit untuk biaya marginal, jarak untuk kepadatan koridor. Prosedur: cocokkan satuan pembagi dengan satuan peubah integrasi du.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: rata-rata laju produksi P(t) pada [0, 4] jam dibagi 4 jam, sedangkan rata-rata biaya marginal C′(x) pada [0, 10] unit dibagi 10 unit. Latihan: tentukan pembagi untuk rata-rata kepadatan penduduk sepanjang jalan raya dari km 2 ke km 7. Kunci singkat: dibagi panjang koridor 7 − 2 = 5 km.</p>
+<p>Contoh: rata-rata laju produksi P(t) = 50 + 6t unit/jam pada [0, 4] jam adalah P<sub>rata</sub> = (1/4) ∫<sub>0</sub><sup>4</sup> (50 + 6t) dt = 248/4 = 62 unit/jam, sedangkan rata-rata biaya marginal C′(x) = 12 + 2x pada [0, 5] unit adalah (1/5)(60 + 25) = 17 per unit. Latihan: hitung rata-rata kepadatan penduduk ρ(x) = 100 + 20x jiwa/km pada koridor [2, 7] km. Kunci singkat: pembagi 7 − 2 = 5 km; ρ<sub>rata</sub> = (1/5)[100x + 10x²]<sub>2</sub><sup>7</sup> = 950/5 = 190 jiwa/km.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 8 sampai Bab 10. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A dan Bab 8 sampai Bab 10. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (peta model nilai rata-rata). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (peta model nilai rata-rata).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai panjang waktu sebagai pembagi rata-rata biaya per satuan, sehingga hasilnya tidak sesuai besaran.</p>
 
@@ -2608,11 +2343,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: soal yang meminta dua besaran sekaligus</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penguraian soal gabungan yang menanyakan dua besaran berbeda (misalnya volume dan kerja, atau massa dan pusat massa) secara berurutan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memecah soal yang meminta dua besaran, lalu menyusun dua model yang berbeda dari satu penyajian.</p>
 <h4>Poin bahasan</h4>
@@ -2626,11 +2358,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dekomposisi bertahap: pecah soal majemuk menjadi sub-masalah berurutan sesuai ketergantungan (volume/massa lebih dahulu, baru kerja/pusat massa). Prosedur: tandai besaran geometri murni ke Buku 13 jika diperlukan, dan besaran fisis ke Buku 14.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: soal tangki yang meminta isi air (volume) dan kerja pompa memakai rumus volume Buku 13 V = ∫ A(y) dy lalu kerja pompa Buku 14 W = ∫ ρg A(y) D(y) dy. Latihan: pecah soal yang meminta massa dan pusat massa pelat menjadi langkah berurutan. Kunci singkat: (1) hitung massa M = ∫ σ[f − g] dx, (2) hitung momen M<sub>y</sub> dan M<sub>x</sub>, (3) bagi momen dengan M untuk (x̄, ȳ).</p>
+<p>Contoh: tangki balok 2 × 3 × 4 m penuh air memiliki volume V = ∫<sub>0</sub><sup>4</sup> 6 dy = 24 m³ (Buku 13) dan kerja pompa W = 9.800(6) ∫<sub>0</sub><sup>4</sup> (4 − y) dy = 470.400 J (Buku 14). Latihan: hitung massa M dan pusat massa (x̄, ȳ) pelat segitiga di antara y = 2x dan y = 0 pada [0, 3] m dengan σ = 1 kg/m². Kunci singkat: M = ∫<sub>0</sub><sup>3</sup> 2x dx = 9 kg; M<sub>y</sub> = ∫<sub>0</sub><sup>3</sup> 2x² dx = 18 → x̄ = 2 m; M<sub>x</sub> = ½ ∫<sub>0</sub><sup>3</sup> 4x² dx = 18 → ȳ = 2 m.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyajian gabungan dalam satu laporan; bentuk itu dibahas pada Bab 18.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Bab 17. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Bab 17. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus batas: soal yang meminta dua). Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.5–§2.6 (kasus batas: soal yang meminta dua).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu model untuk dua besaran, sehingga salah satu hasilnya tidak sesuai besaran yang diminta.</p>
 
@@ -2640,16 +2372,12 @@
 
 <details>
 <summary><h2>Bab 17: Verifikasi Hasil melalui Uji Skala dan Pendekatan Kasar</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini memeriksa hasil besaran fisis tanpa menghitung ulang integralnya. Uji skala memeriksa perilaku hasil ketika ukuran diubah, dan pendekatan kasar memberi batas yang mudah dihitung.</p>
 
 <details>
 <summary><h3>A. Uji skala pada besaran fisis</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa verifikasi hasil integral melalui uji penskalaan dimensi ketika ukuran panjang sistem diperbesar dengan faktor skala k.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan uji skala pada besaran fisis, lalu menyebutkan pangkat perubahan setiap besaran.</p>
 <h4>Poin bahasan</h4>
@@ -2667,7 +2395,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perbesaran sebagian arah; bentuk itu mengubah pangkat perubahannya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 13 Subbab D dan menjadi alat pertama bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6.</p>
+<p>Subbab ini memakai Bab 13 Subbab D dan menjadi alat pertama bab ini. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (uji skala pada besaran fisis). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (uji skala pada besaran fisis).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengharapkan semua besaran berubah dengan pangkat yang sama, sehingga pemeriksaannya menjadi tidak peka.</p>
 
@@ -2675,11 +2403,8 @@
 
 <details>
 <summary><h3>B. Pendekatan kasar melalui besaran tetap</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penaksiran kasar hasil integral menggunakan nilai konstan rata-rata atau titik pusat massa sebelum dan sesudah integrasi.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun pendekatan kasar dengan menganggap besaran tetap, lalu membandingkannya dengan hasil integral.</p>
 <h4>Poin bahasan</h4>
@@ -2697,7 +2422,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas besar selisih yang dianggap wajar; penilaiannya bergantung pada bentuk fungsinya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan kasar. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pemeriksaan kasar. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (pendekatan kasar melalui besaran tetap). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (pendekatan kasar melalui besaran tetap).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima selisih yang sangat besar tanpa memeriksa ulang modelnya.</p>
 
@@ -2705,11 +2430,8 @@
 
 <details>
 <summary><h3>C. Pemeriksaan tanda dan arah</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa validasi tanda (+ atau −) pada hasil kerja, momen, dan nilai rata-rata berdasarkan arah gaya atau posisi kurva.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa tanda dan arah hasil besaran, lalu menjelaskan makna tanda negatif.</p>
 <h4>Poin bahasan</h4>
@@ -2727,7 +2449,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kerja oleh gaya yang arahnya berubah terus; bentuk itu dipecah pada titik balik.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan tanda. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6.</p>
+<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan tanda. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (pemeriksaan tanda dan arah). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (pemeriksaan tanda dan arah).</p>
 <h4>Kesalahan umum</h4>
 <p>Membuang tanda negatif, sehingga arah gayanya tidak lagi terbaca dari hasil.</p>
 
@@ -2735,11 +2457,8 @@
 
 <details>
 <summary><h3>D. Pemeriksaan melalui besaran pembanding</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa ketepatan hasil integral menggunakan batas bawah dan batas atas dari besaran pembanding yang lebih sederhana.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa hasil melalui besaran pembanding yang sudah diketahui, lalu menafsirkan selisihnya.</p>
 <h4>Poin bahasan</h4>
@@ -2753,11 +2472,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prinsip pengapitan: untuk fungsi positif dengan m ≤ f(x) ≤ M pada [a, b], wajib berlaku m(b − a) ≤ ∫<sub>a</sub><sup>b</sup> f(x) dx ≤ M(b − a); untuk kerja pompa tangki setinggi H penuh fluida bermassa M, berlaku 0 &lt; W<sub>pompa</sub> = Mg(H − ȳ) &lt; MgH. Prosedur: hitung batas bawah/atas sederhana lalu pastikan hasil integral berada di dalamnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tangki silinder penuh r = 1 m, tinggi 4 m memiliki berat air Mg = 39.200π N; batas atas mengangkat seluruh air sejauh 4 m adalah 39.200π × 4 = 156.800π J, dan kerja pompa sebenarnya 78.400π J = Mg(4 − 2) memang berada di bawah batas atas tersebut. Latihan: tentukan batas atas dan batas bawah massa pelat 2 m × 5 m dengan kepadatan σ(x) ∈ [3, 7] kg/m². Kunci singkat: 30 kg ≤ M ≤ 70 kg (luas 10 m²).</p>
+<p>Contoh: silinder penuh r = 2 m, tinggi 6 m memiliki berat air Mg = 235.200π N; batas atas mengangkat seluruh air sejauh 6 m adalah MgH = 1.411.200π J, dan kerja pompa sebenarnya 705.600π J = Mg(6 − 3) memang berada di bawah batas atas tersebut. Latihan: tentukan batas atas dan batas bawah massa pelat 2 m × 5 m dengan kepadatan σ(x) ∈ [3, 7] kg/m². Kunci singkat: 30 kg ≤ M ≤ 70 kg (luas 10 m²).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas batas yang lebih tajam; batas kasar sudah cukup untuk menangkap kekeliruan besar.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan batas. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6.</p>
+<p>Subbab ini memakai Subbab B dan menjadi pemeriksaan batas. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (pemeriksaan melalui besaran pembanding). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (pemeriksaan melalui besaran pembanding).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima hasil di luar batas pembandingnya tanpa memeriksa modelnya kembali.</p>
 
@@ -2765,11 +2484,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: uji skala yang tidak berlaku</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa batas keberlakuan uji penskalaan sederhana ketika hanya satu dimensi diperbesar atau kepadatan bergantung pada bahan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali keadaan ketika uji skala tidak berlaku, lalu memilih pemeriksaan lain.</p>
 <h4>Poin bahasan</h4>
@@ -2787,7 +2503,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perbesaran sebagian arah secara rinci; bentuk itu menjadi kasus tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 17 dan menjadi jembatan ke Bab 18. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em>, OpenStax (2016), §2.5–§2.6.</p>
+<p>Subbab ini menutup Bab 17 dan menjadi jembatan ke Bab 18. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kasus batas: uji skala yang tidak berlaku). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kasus batas: uji skala yang tidak berlaku).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai uji skala pada benda yang tidak sebangun, sehingga kesimpulannya tidak sah.</p>
 
@@ -2797,16 +2513,12 @@
 
 <details>
 <summary><h2>Bab 18: Aplikasi Terpadu Kerja, Massa, dan Rata-Rata dalam Satu Sistem</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menyatukan tiga besaran pada satu sistem. Satu benda sering menuntut lebih dari satu besaran, dan setiap besaran dihitung dengan modelnya sendiri dari penyajian yang sama.</p>
 
 <details>
 <summary><h3>A. Membaca satu sistem menjadi tiga besaran</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pembacaan satu sistem fisis tunggal ke dalam tiga pertanyaan besaran kumulatif: kerja, massa, dan nilai rata-rata.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu membaca satu sistem menjadi tiga besaran, lalu menetapkan model untuk masing-masing.</p>
 <h4>Poin bahasan</h4>
@@ -2824,7 +2536,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kopel antar besaran; bentuk itu menjadi bahan buku lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 16 Subbab E dan menjadi langkah pertama. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4–§6.5, §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 16 Subbab E dan menjadi langkah pertama. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (membaca satu sistem menjadi tiga besaran). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (membaca satu sistem menjadi tiga besaran).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung satu besaran lalu memakainya untuk besaran lain yang sebenarnya menuntut model berbeda.</p>
 
@@ -2832,11 +2544,8 @@
 
 <details>
 <summary><h3>B. Kerja dan massa pada sistem yang sama</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa perhitungan gabungan massa dan kerja pada sistem tangki yang sama secara konsisten.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja dan massa pada sistem yang sama, lalu memeriksa keduanya dengan besaran pembanding.</p>
 <h4>Poin bahasan</h4>
@@ -2850,11 +2559,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kaitan massa–kerja tangki: M = ρ ∫<sub>a</sub><sup>b</sup> A(y) dy dan W = ρg ∫<sub>a</sub><sup>b</sup> A(y) D(y) dy. Prosedur: gunakan fungsi luas penampang A(y) dan massa jenis ρ yang sama persis untuk menghitung M lebih dahulu, lalu susun W dengan menyertakan g dan jarak angkat D(y).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: silinder r = 1 m, tinggi 4 m penuh air memiliki M = 1.000π(1)²(4) = 4.000π ≈ 12.566 kg dan W = 9.800π ∫<sub>0</sub><sup>4</sup> (4 − y) dy = 78.400π ≈ 246.301 J. Latihan: hitung massa dan kerja pompa untuk silinder r = 2 m dan tinggi 3 m penuh air. Kunci singkat: M = 1.000(4π)(3) = 12.000π ≈ 37.699 kg; W = 9.800(4π)(4,5) = 176.400π ≈ 554.177 J.</p>
+<p>Contoh: silinder r = 1,5 m dan tinggi 4 m berisi minyak (ρ = 800 kg/m³) memiliki M = 800π(2,25)(4) = 7.200π ≈ 22.619 kg dan W = 800(9,8)π(2,25) ∫<sub>0</sub><sup>4</sup> (4 − y) dy = 141.120π ≈ 443.342 J. Latihan: hitung massa dan kerja pompa untuk silinder r = 2 m dan tinggi 5 m penuh air (ρ = 1.000 kg/m³). Kunci singkat: M = 20.000π ≈ 62.832 kg; W = 9.800(4π)(12,5) = 490.000π ≈ 1.539.380 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas kerja oleh pompa berdaya tetap; bentuk itu menjadi bahan pelajaran fisika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4–§6.5, §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kerja dan massa pada sistem yang sama). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kerja dan massa pada sistem yang sama).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung kerja tanpa massa, sehingga berat lapisan fluida tidak pernah ditentukan.</p>
 
@@ -2862,11 +2571,8 @@
 
 <details>
 <summary><h3>C. Kerja dan nilai rata-rata pada sistem yang sama</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pemisahan batas integrasi ketika satu sistem memakai peubah ruang untuk kerja dan peubah waktu untuk laju rata-rata.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja dan nilai rata-rata pada sistem yang sama, lalu menjelaskan perbedaan batasnya.</p>
 <h4>Poin bahasan</h4>
@@ -2884,7 +2590,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sistem yang batasnya saling bergantung; bentuk itu dipecah lebih dahulu.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 8 Subbab D. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4–§6.5, §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A dan Bab 8 Subbab D. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kerja dan nilai rata-rata pada sistem). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kerja dan nilai rata-rata pada sistem).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai batas kerja untuk nilai rata-rata, sehingga rata-ratanya tidak sesuai fungsi yang dirata-ratakan.</p>
 
@@ -2892,11 +2598,8 @@
 
 <details>
 <summary><h3>D. Menyusun laporan tiga besaran</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyusunan laporan ringkas tiga besaran beserta satuan, asumsi acuan, dan hasil pemeriksaannya.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun laporan tiga besaran, lalu menyatakan asumsi dan satuan setiap hasil.</p>
 <h4>Poin bahasan</h4>
@@ -2914,7 +2617,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas format laporan teknik; yang dilatih adalah kelengkapan isinya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi langkah penutup. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4–§6.5, §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi langkah penutup. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (menyusun laporan tiga besaran). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (menyusun laporan tiga besaran).</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan angka tanpa satuan dan asumsi, sehingga hasilnya tidak dapat diperiksa.</p>
 
@@ -2922,11 +2625,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: besaran yang saling bergantung</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa urutan penyelesaian besaran yang saling bergantung ketika hasil besaran pertama menjadi masukan besaran kedua.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali besaran yang saling bergantung pada satu sistem, lalu menyusun urutan pengerjaan yang benar.</p>
 <h4>Poin bahasan</h4>
@@ -2944,7 +2644,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas sistem dengan ketergantungan melingkar; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §6.4–§6.5, §8.3. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kasus batas: besaran yang saling). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kasus batas: besaran yang saling).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung besaran turunan lebih dahulu, sehingga masukan yang benar belum tersedia.</p>
 
@@ -2954,16 +2654,12 @@
 
 <details>
 <summary><h2>Bab 19: Tinjauan Terpadu Besaran Kumulatif</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menyatukan seluruh alat buku menjadi satu pandangan. Yang dilatih adalah membaca besaran, memilih model, dan memeriksa hasil dalam satu alur yang utuh.</p>
 
 <details>
 <summary><h3>A. Pola umum besaran kumulatif</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyatuan seluruh aplikasi buku ini ke dalam satu pola induk: penjumlahan potongan besaran intensif kali elemen ukuran.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan pola umum besaran kumulatif, lalu menerapkannya pada tiga besaran berbeda.</p>
 <h4>Poin bahasan</h4>
@@ -2977,11 +2673,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pola induk besaran kumulatif: Total = ∫<sub>a</sub><sup>b</sup> [Intensitas(u)] × [Elemen ukuran(u) du], dan Nilai rata-rata = Total / (b − a). Prosedur: petakan setiap aplikasi baru ke pasangan (intensitas, elemen ukuran) untuk langsung menulis integralnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kerja memakai intensitas gaya F(x) kali dx; massa memakai intensitas kepadatan ρ(x) kali dx; gaya hidrostatis memakai tekanan ρgy kali luas pita w(y) dy. Latihan: tuliskan pasangan (intensitas, elemen ukuran, pembagi) untuk nilai rata-rata fungsi f(x) pada [a, b]. Kunci singkat: intensitas f(x), elemen ukuran dx, lalu hasilnya dibagi panjang selang (b − a).</p>
+<p>Contoh: pada selang [0, 2], intensitas f(x) = 6x menghasilkan kerja ∫<sub>0</sub><sup>2</sup> 6x dx = 12 J (gaya), massa ∫<sub>0</sub><sup>2</sup> 6x dx = 12 kg (kepadatan), dan rata-rata 12/2 = 6. Latihan: hitung akumulasi total dan nilai rata-rata untuk intensitas f(x) = 2x pada [1, 4]. Kunci singkat: total = ∫<sub>1</sub><sup>4</sup> 2x dx = 16 − 1 = 15; nilai rata-rata = 15/(4 − 1) = 5.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas besaran yang tidak berbentuk kumulatif; bentuk itu di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini merangkum Bab 1 sampai Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4, §6.4–§6.5, §8.3. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini merangkum Bab 1 sampai Bab 14. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (pola umum besaran kumulatif). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (pola umum besaran kumulatif).</p>
 <h4>Kesalahan umum</h4>
 <p>Memandang setiap besaran sebagai rumus terpisah, sehingga polanya tidak terlihat dan mudah tertukar.</p>
 
@@ -2989,11 +2685,8 @@
 
 <details>
 <summary><h3>B. Pemeriksaan tiga tingkat</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa protokol audit tiga tingkat (satuan, tanda/batas, dan taksiran kasar) sebelum mengesahkan jawaban integral.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa hasil besaran pada tiga tingkat, lalu menyusun urutan pemeriksaannya.</p>
 <h4>Poin bahasan</h4>
@@ -3011,7 +2704,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 17 Subbab A sampai C dan menjadi patokan pemeriksaan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4, §6.4–§6.5, §8.3. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 17 Subbab A sampai C dan menjadi patokan pemeriksaan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (pemeriksaan tiga tingkat). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (pemeriksaan tiga tingkat).</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa kewajaran angka lebih dahulu, sehingga kekeliruan satuan yang mudah terlewat.</p>
 
@@ -3019,11 +2712,8 @@
 
 <details>
 <summary><h3>C. Kesalahan yang paling mahal dan penangkalnya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pemetaan kesalahan yang paling sering berakibat fatal beserta mekanisme pencegahannya sejak tahap pemodelan.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali kekeliruan yang paling mahal, lalu menyebutkan penangkal masing-masing.</p>
 <h4>Poin bahasan</h4>
@@ -3041,7 +2731,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas daftar lengkap kekeliruan; daftar itu sudah ada pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 15 Subbab A sampai G dan menjadi ringkasan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4, §6.4–§6.5, §8.3. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Bab 15 Subbab A sampai G dan menjadi ringkasan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kesalahan yang paling mahal dan). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kesalahan yang paling mahal dan).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengulang perhitungan tanpa memperbaiki sumber kekeliruannya, sehingga hasilnya tetap salah.</p>
 
@@ -3049,11 +2739,8 @@
 
 <details>
 <summary><h3>D. Meninjau kembali soal yang tampak sederhana</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa pembacaan ulang soal pendek yang tampak sederhana tetapi menyembunyikan asumsi acuan yang harus dinyatakan eksplisit.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu meninjau kembali soal sederhana, lalu menemukan hal yang terlewat pada pandangan pertama.</p>
 <h4>Poin bahasan</h4>
@@ -3071,7 +2758,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas soal yang datanya memang tidak lengkap; bentuk itu memerlukan asumsi tertulis.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi latihan peninjauan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4, §6.4–§6.5, §8.3. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi latihan peninjauan. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (meninjau kembali soal yang tampak). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (meninjau kembali soal yang tampak).</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima jawaban pandangan pertama tanpa meninjau asumsi yang tidak disebut pada soal.</p>
 
@@ -3079,11 +2766,8 @@
 
 <details>
 <summary><h3>E. Kasus batas: besaran yang hasilnya nol</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas ketika hasil integral besaran kumulatif bernilai tepat nol dan cara membedakan nol yang sah dari kesalahan batas.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan bagaimana besaran dapat bernilai nol, lalu membedakan nol yang sah dari nol yang keliru.</p>
 <h4>Poin bahasan</h4>
@@ -3101,7 +2785,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas besaran yang memang dapat nol pada seluruh sistem; bentuk itu jarang dan harus diperiksa tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §5.4, §6.4–§6.5, §8.3. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §8.4–§8.5.</p>
+<p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Stewart dkk., <em>Calculus</em> 9e (2021), §6.4–§6.5, §8.3 (kasus batas: besaran yang hasilnya nol). Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–§8.5 (kasus batas: besaran yang hasilnya nol).</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan hasil nol sebagai jawaban sah tanpa memeriksa batas dan modelnya.</p>
 
@@ -3111,16 +2795,12 @@
 
 <details>
 <summary><h2>Bab 20: Studi Kasus: Menghitung Kerja, Massa, dan Rata-Rata dari Pengukuran</h2></summary>
-
 <p><strong>Catatan:</strong> Bab ini menutup buku dengan kasus yang dimulai dari data pengukuran, bukan dari rumus. Setiap kasus menuntut pemilihan model, penaksiran numerik, dan pernyataan ketelitian.</p>
 
 <details>
 <summary><h3>A. Kasus 1: kerja dari tabel gaya</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa studi kasus penaksiran kerja mekanis dari tabel data gaya hasil pengukuran diskret menggunakan aturan trapesium.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menaksir kerja dari tabel gaya, lalu menyatakan ketelitian taksirannya.</p>
 <h4>Poin bahasan</h4>
@@ -3134,11 +2814,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan trapesium jarak seragam: W ≈ (Δx/2)[F<sub>0</sub> + 2F<sub>1</sub> + ... + 2F<sub>n−1</sub> + F<sub>n</sub>]. Prosedur: verifikasi jarak antar-titik Δx seragam, kalikan titik tengah dengan 2, jumlahkan dengan ujung, lalu kalikan Δx/2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: data gaya F = [0, 5, 10, 15, 20] N pada x = [0, 1, 2, 3, 4] m (Δx = 1 m) memberi W ≈ (1/2)[0 + 2(5) + 2(10) + 2(15) + 20] = (1/2)(80) = 40 J. Latihan: taksir kerja untuk F = [0, 4, 8, 12] N pada x = [0, 2, 4, 6] m (Δx = 2 m). Kunci singkat: W ≈ (2/2)[0 + 2(4) + 2(8) + 12] = 36 J.</p>
+<p>Contoh: untuk gaya non-linear F(x) = 2x² N pada [0, 4] m (nilai eksak ∫<sub>0</sub><sup>4</sup> 2x² dx = 128/3 ≈ 42,67 J), trapesium 3 titik (Δx = 2 m: F = [0, 8, 32]) memberi 48 J, sedangkan 5 titik (Δx = 1 m: F = [0, 2, 8, 18, 32]) memperhalus taksiran menjadi 44 J. Latihan: taksir kerja untuk F = [0, 4, 8, 12] N pada x = [0, 2, 4, 6] m. Kunci singkat: W ≈ (2/2)[0 + 2(4) + 2(8) + 12] = 36 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pencocokan kurva melalui regresi; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 2 Subbab F dan Bab 17 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 2 Subbab F dan Bab 17 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (kasus 1: kerja dari tabel gaya). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus 1: kerja dari tabel gaya).</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap gaya tetap di antara dua titik, sehingga taksirannya menyimpang pada data yang melengkung.</p>
 
@@ -3146,11 +2826,8 @@
 
 <details>
 <summary><h3>B. Kasus 2: massa kawat dari pengukuran kepadatan</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa studi kasus penaksiran massa kawat dari data pengukuran kepadatan linear pada beberapa titik sampel.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menaksir massa kawat dari pengukuran kepadatan, lalu memeriksa hasilnya dengan massa jenis bahan.</p>
 <h4>Poin bahasan</h4>
@@ -3168,7 +2845,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas ketidakpastian pengukuran secara formal; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 Subbab B dan Bab 17 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 5 Subbab B dan Bab 17 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (kasus 2: massa kawat dari pengukuran). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus 2: massa kawat dari pengukuran).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu pengukuran kepadatan untuk seluruh kawat, sehingga massanya menyimpang jauh.</p>
 
@@ -3176,11 +2853,8 @@
 
 <details>
 <summary><h3>C. Kasus 3: kerja memompa dengan tangki yang diukur</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa studi kasus kerja memompa air dari tangki kerucut terpancung yang jari-jarinya diperoleh dari pengukuran dasar dan puncak.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerja memompa dari ukuran tangki yang diukur, lalu memeriksa hasilnya melalui energi potensial.</p>
 <h4>Poin bahasan</h4>
@@ -3194,11 +2868,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Model jari-jari linear: r(y) = r<sub>0</sub> + ((r<sub>H</sub> − r<sub>0</sub>)/H) y, lalu W = 9.800π ∫<sub>0</sub><sup>H</sup> [r(y)]² (H − y) dy. Prosedur: susun persamaan garis r(y) dari dua titik ukur (0, r<sub>0</sub>) dan (H, r<sub>H</sub>), lalu integralkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tangki dengan r(0) = 1 m dan r(3) = 1,5 m (H = 3 m) memiliki r(y) = 1 + y/6, sehingga W = 9.800π ∫<sub>0</sub><sup>3</sup> (1 + y/6)² (3 − y) dy = 9.800π(6,625) = 64.925π ≈ 203.968 J. Latihan: susun r(y) dan hitung W untuk tangki penuh air dengan r(0) = 1 m dan r(4) = 2 m (H = 4 m). Kunci singkat: r(y) = 1 + y/4; W = 9.800π ∫<sub>0</sub><sup>4</sup> (1 + y/4)² (4 − y) dy = 9.800π(44/3) ≈ 451.552 J.</p>
+<p>Contoh: tangki dengan r(0) = 1 m dan r(3) = 1,5 m (H = 3 m) memiliki r(y) = 1 + y/6, sehingga W = 9.800π ∫<sub>0</sub><sup>3</sup> (1 + y/6)² (3 − y) dy = 9.800π[3y − y³/12 − y⁴/144]<sub>0</sub><sup>3</sup> = 9.800π(6,1875) = 60.637,5π ≈ 190.498 J. Latihan: susun r(y) dan hitung W untuk tangki penuh air dengan r(0) = 1 m dan r(4) = 2 m (H = 4 m). Kunci singkat: r(y) = 1 + y/4; W = 9.800π ∫<sub>0</sub><sup>4</sup> (1 + y/4)² (4 − y) dy = 9.800π(44/3) ≈ 451.552 J.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas ketebalan dinding tangki; bentuk itu diabaikan pada model sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 13 Subbab C dan Bab 17 Subbab D. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 13 Subbab C dan Bab 17 Subbab D. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (kasus 3: kerja memompa dengan tangki yang). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus 3: kerja memompa dengan tangki yang).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai jari-jari dasar untuk seluruh tangki, sehingga kerjanya terlalu kecil.</p>
 
@@ -3206,11 +2880,8 @@
 
 <details>
 <summary><h3>D. Kasus 4: nilai rata-rata dari data laju</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa studi kasus penaksiran nilai rata-rata laju aliran dari tabel pengukuran waktu diskret.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung nilai rata-rata dari data laju yang terukur, lalu menafsirkannya sebagai laju tetap setara.</p>
 <h4>Poin bahasan</h4>
@@ -3228,7 +2899,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas ketidakpastian data; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab D dan Bab 10 Subbab A. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 8 Subbab D dan Bab 10 Subbab A. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (kasus 4: nilai rata-rata dari data laju). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus 4: nilai rata-rata dari data laju).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil laju terbesar sebagai rata-ratanya, sehingga totalnya terlalu besar.</p>
 
@@ -3236,11 +2907,8 @@
 
 <details>
 <summary><h3>E. Menyusun laporan dari pengukuran</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa penyusunan laporan pengukuran lengkap yang memuat tabel data, metode hampiran, angka penting, dan batas galat.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun laporan dari data pengukuran, lalu menyatakan model, satuan, dan ketelitiannya.</p>
 <h4>Poin bahasan</h4>
@@ -3258,7 +2926,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas format laporan laboratorium; yang dilatih adalah kelengkapan isinya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 17 Subbab A sampai D dan Bab 18 Subbab D. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini memakai Bab 17 Subbab A sampai D dan Bab 18 Subbab D. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (menyusun laporan dari pengukuran). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (menyusun laporan dari pengukuran).</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan hasil taksiran dengan banyak angka, sehingga ketelitian yang sebenarnya tidak terbaca.</p>
 
@@ -3266,11 +2934,8 @@
 
 <details>
 <summary><h3>F. Kasus batas: data yang tidak mendukung model</h3></summary>
-
 <p><strong>Catatan:</strong> Memeriksa kasus batas ketika pola data pengukuran menyimpang dari asumsi model (misalnya data berosilasi atau jarak antar-titik tidak seragam).</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
 <p>Pembaca mampu menutup kasus ketika data tidak mendukung model, lalu menyatakan batas hasilnya.</p>
 <h4>Poin bahasan</h4>
@@ -3288,7 +2953,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pemilihan model melalui uji statistik; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 20 dan seluruh Buku 14, lalu mengarahkan pembaca ke geometri ruang pada Buku 15 dan deret pada Buku 30. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e (2017), §5.3, §8.4–§8.5. Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4.</p>
+<p>Subbab ini menutup Bab 20 dan seluruh Buku 14, lalu mengarahkan pembaca ke geometri ruang pada Buku 15 dan deret pada Buku 30. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §5.3, §8.4–§8.5 (kasus batas: data yang tidak mendukung). Pembanding: Boelkins dkk., <em>Active Calculus</em> 2e (2018), §6.3–§6.4 (kasus batas: data yang tidak mendukung).</p>
 <h4>Kesalahan umum</h4>
 <p>Memaksakan model pada data yang tidak mendukungnya, sehingga laporannya menyesatkan.</p>
 
