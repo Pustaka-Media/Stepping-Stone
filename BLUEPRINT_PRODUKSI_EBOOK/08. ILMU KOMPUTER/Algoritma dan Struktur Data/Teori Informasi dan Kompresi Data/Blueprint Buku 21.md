@@ -562,7 +562,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek keanggotaan (Xⁿ(m), Yⁿ) ∈ A_ε^(n) untuk m = 1, ..., M. 2) Jika tepat satu m lolos, keluarkan m. 3) Jika 0 atau ≥ 2 indeks lolos, nyatakan peristiwa galat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BEC(0,2) dengan X ~ Bernoulli(0,5) dan n = 500, deret Yⁿ rata-rata memiliki 100 tanda hapus 'e' dan 400 bit identik dengan Xⁿ(1). Kata kode benar Xⁿ(1) cocok di seluruh 400 posisi tak terhapus sehingga masuk ke A_ε^(500), sedangkan kata kode salah Xⁿ(m') rata-rata hanya cocok di 200 posisi dan ditolak dari A_ε^(500). Latihan: Mengapa dekoder yang mendeklarasikan galat saat ada ≥ 2 kandidat (tanpa menebak acak) hanya menghasilkan batas atas yang aman bagi dekoder ML?</p>
+<p>Pada BEC(0,2) dengan X ~ Bernoulli(0,5) dan n = 500, deret Yⁿ rata-rata memiliki 100 tanda hapus '?' dan 400 bit identik dengan Xⁿ(1). Kata kode benar Xⁿ(1) cocok di seluruh 400 posisi tak terhapus sehingga masuk ke A_ε^(500), sedangkan kata kode salah Xⁿ(m') rata-rata hanya cocok di 200 posisi dan ditolak dari A_ε^(500). Latihan: Mengapa dekoder yang mendeklarasikan galat saat ada ≥ 2 kandidat (tanpa menebak acak) hanya menghasilkan batas atas yang aman bagi dekoder ML?</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas sebagai alat bukti analitis; dekoder praktis memakai log-likelihood (ML/MAP) atau iterasi graf.</p>
 <h4>Keterkaitan</h4>
@@ -654,15 +654,15 @@
 <ul>
 <li>Interpretasi geometris BSC: setiap kata kode xⁿ memancarkan bola Hamming berjari-jari np dengan sekitar 2^(n·H₂(p)) titik tipikal.</li>
 <li>Pengepakan bola yang tak tumpang tindih di ruang {0, 1}ⁿ berukuran 2ⁿ memberi M ≤ 2ⁿ / 2^(n·H₂(p)) = 2^(n(1 − H₂(p))).</li>
-<li>Analogi di ruang Euclidean Rⁿ untuk kanal AWGN: bola energi sinyal √(n(P + N)) memuat M bola derau berjari-jari √(nN).</li>
-<li>Rujukan: Shannon (1949, Communication in the Presence of Noise, Proc. IRE 37(1):10–21); Cover &amp; Thomas (2006, Ed. 2) Bab 7 §7.7 &amp; Bab 9 §9.1.</li>
+<li>Pemisahan ruang lingkup: analisis analogi bola energi di ruang Euclidean Rⁿ untuk kanal AWGN dibahas lengkap di Bab 10.D.</li>
+<li>Rujukan: Shannon (1948, Bell Syst. Tech. J. 27:379–423); Cover &amp; Thomas (2006, Ed. 2) Bab 7 §7.7 &amp; Bab 9 §9.1.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Dalam ruang berdimensi tinggi n → ∞, seluruh probabilitas derau BSC terkonsentrasi di kulit tipis bola Hamming berjari-jari np yang memuat ~ 2^(n·H₂(p)) deret. Agar M kata kode dapat dibedakan nyaris tanpa galat, M bola derau tersebut harus dapat dikemas ke dalam ruang total 2ⁿ tanpa saling bertumpang tindih.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung ukuran ruang keluaran tipikal ~ 2^(n·H(Y)). 2) Hitung ukuran bola derau per kata kode ~ 2^(n·H(Y|X)). 3) Bagi ukuran total dengan ukuran satu bola derau: M_maks ≈ 2^(n(H(Y) − H(Y|X))) = 2^(n·I(X;Y)).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk n = 1000 pada BSC(0,11), ruang keluaran memiliki 2¹⁰⁰⁰ titik dan setiap bola derau berjari-jari 110 memiliki ~ 2^(1000·H₂(0,11)) ≈ 2^(499,92) titik. Maksimum bola derau yang muat adalah 2¹⁰⁰⁰ / 2^(499,92) = 2^(500,08), persis memberikan C ≈ 0,50008 bit/penggunaan! Latihan: Lakukan analogi rasio volume bola n-dimensi R_s^n / R_n^n untuk menurunkan (1/2)·log₂(1 + P/N) pada kanal AWGN.</p>
+<p>Untuk n = 1000 pada BSC(0,11), ruang keluaran memiliki 2¹⁰⁰⁰ titik dan setiap bola derau berjari-jari 110 memiliki ~ 2^(1000·H₂(0,11)) ≈ 2^(499,92) titik. Maksimum bola derau yang muat adalah 2¹⁰⁰⁰ / 2^(499,92) = 2^(500,08), persis memberikan C ≈ 0,50008 bit/penggunaan! Latihan: Hitung rasio ukuran ruang total 2ⁿ terhadap ukuran bola Hamming pada BSC(0,25) untuk n = 1000 dan verifikasi kapasitasnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis geometris asimtotik mengabaikan faktor tepi polinomial pada dimensi n berhingga; batas pengepakan bola eksak untuk n berhingga dibahas pada Bab 7 dan Bab 18.</p>
 <h4>Keterkaitan</h4>
@@ -716,7 +716,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung fungsi E₀(ρ, p) untuk ρ ∈ (−1, 0). 2) Gunakan batas Arimoto P_c^(n) ≤ exp(−n·sup_{−1&lt;ρ&lt;0} [−ρR + min_p E₀(ρ, p)]). 3) Tunjukkan bahwa untuk R &gt; C, turunan di ρ = 0 menjamin eksponen positif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BSC(0,11) (C ≈ 0,50008), jika R = 0,80 bit, bukan hanya galat tidak bisa nol, tetapi probabilitas sukses blok meluruh eksponensial menuju 0 seiring bertambahnya n (pada n cukup besar, hampir 100% blok pasti salah). Latihan: Bandingkan bentuk grafik asimtotik P_e^(∞)(R) menurut Weak Converse versus Strong Converse untuk 0 ≤ R ≤ 1.</p>
+<p>Pada BSC(0,11) (C ≈ 0,50008), jika R = 0,80 bit &gt; C, batas Arimoto pada ρ = −0,5 memberi E₀(−0,5) = −0,5 − 0,5·log₂(0,11² + 0,89²) ≈ −0,3428, sehingga eksponen Strong Converse E_sc(0,80) ≥ E₀(−0,5) − (−0,5)(0,80) = 0,0572 bit: pada n = 100, P_c ≤ 2^(−5,72) ≈ 0,0190 dan pada n = 500, P_c ≤ 2^(−28,6) ≈ 2,47 × 10⁻⁹ (meluruh eksponensial menuju nol!). Latihan: Bandingkan bentuk grafik asimtotik P_e^(∞)(R) menurut Weak Converse versus Strong Converse untuk 0 ≤ R ≤ 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Strong Converse berlaku untuk DMC standar; tidak berlaku untuk kanal dengan memori non-ergodik (seperti kanal fading lambat/quasi-static pada Bab 16 yang tidak punya kapasitas Shannon tunggal positif).</p>
 <h4>Keterkaitan</h4>
@@ -741,7 +741,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan aturan rantai: I(W; Yⁿ) = Σ_i [H(Y_i | Y^{i−1}) − H(Y_i | W, Y^{i−1})]. 2) Substitusi X_i yang deterministik dari (W, Y^{i−1}) ke suku kedua. 3) Gunakan sifat DMC H(Y_i | W, Y^{i−1}, X_i) = H(Y_i | X_i). 4) Terapkan H(Y_i | Y^{i−1}) ≤ H(Y_i) untuk memperoleh ≤ nC.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BEC(e) dengan umpan balik sempurna, protokol ARQ (Automatic Repeat reQuest) cukup mengirim ulang bit yang terhapus 'e' sampai diterima. Rata-rata penggunaan kanal per bit adalah 1/(1 − e), sehingga laju ARQ persis 1 − e = C_BEC! Umpan balik memang membuat pengkodean sangat sederhana (tanpa kode blok rumit), tetapi lajunya tetap tidak melampaui C = 1 − e. Latihan: Buktikan bahwa langkah H(Y_i | W, Y^{i−1}, X_i) = H(Y_i | X_i) masih sah meskipun X_i fungsi acak dari (W, Y^{i−1}).</p>
+<p>Pada BEC(e) dengan umpan balik sempurna, protokol ARQ (Automatic Repeat reQuest) cukup mengirim ulang bit yang terhapus '?' sampai diterima. Pada BEC(e = 0,25), rata-rata transmisi ARQ per bit adalah 1/(1 − 0,25) = 4/3 ≈ 1,333 penggunaan kanal/bit, sehingga laju bersihnya 1 − 0,25 = 0,75 bit/penggunaan = C_BEC(0,25)! Umpan balik memang membuat pengkodean sangat sederhana (tanpa kode blok rumit), tetapi lajunya tetap tidak melampaui C = 1 − e. Latihan: Buktikan bahwa langkah H(Y_i | W, Y^{i−1}, X_i) = H(Y_i | X_i) masih sah meskipun X_i fungsi acak dari (W, Y^{i−1}).</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan C_FB = C hanya berlaku untuk kanal tanpa memori titik-ke-titik; pada kanal dengan memori (inter-symbol interference) atau kanal multi-pengguna (MAC/Broadcast di Bab 17), umpan balik dapat menaikkan kapasitas.</p>
 <h4>Keterkaitan</h4>
@@ -999,7 +999,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Evaluasi SNR_desain dari R(D) = C(SNR_desain). 2) Amati perilaku D(SNR) saat SNR aktual &lt; SNR_desain (digital runtuh vs analog melandai mulus σ²/(1+SNR)). 3) Evaluasi skema penskalaan linier X = αV bila κ = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pemancar radio FM/TV analog, ketika penerima menjauh sehingga SNR turun 3 dB, kualitas gambar/suara berangsur berbintik namun masih dapat dipahami. Pada siaran digital murni DVB-T tanpa kode berlapis, penurunan SNR 1 dB di bawah ambang QAM+LDPC membuat layar membeku atau hitam total (cliff effect). Latihan: Mengapa transmisi uncoded linear X = αV tidak lagi optimal pada κ = 2 (dua sampel sumber per satu penggunaan kanal AWGN)?</p>
+<p>Pada pemancar radio FM/TV analog, ketika penerima menjauh sehingga SNR turun 3 dB, kualitas gambar/suara berangsur berbintik namun masih dapat dipahami. Pada siaran digital murni DVB-T tanpa kode berlapis, penurunan SNR 1 dB di bawah ambang QAM+LDPC membuat layar membeku atau hitam total (cliff effect). Secara kuantitatif, untuk sumber Gaussian σ² = 1 (κ = 1) yang dirancang pada SNR_desain = 15 (D_min = 1/16 = 0,0625): bila SNR aktual turun 3 dB ke 7,5, transmisi analog melandai ke D = 1/(1 + 7,5) ≈ 0,1176, sedangkan sistem digital unlayered gagal dekoding sehingga distorsi melonjak ke D = σ² = 1,0000. Latihan: Mengapa transmisi uncoded linear X = αV tidak lagi optimal pada κ = 2 (dua sampel sumber per satu penggunaan kanal AWGN)?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada analisis teoretis cliff effect dan perbandingan konseptual; perancangan kode berlapis HDA dibahas ringkas di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1049,7 +1049,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Klasifikasikan bit aliran sumber berdasarkan dampak distorsi ΔD_j jika bit j terbalik. 2) Alokasikan laju kode kanal R_j lebih rendah pada kelas bit paling kritis sambil menjaga R_rata-rata &lt; C. 3) Tambahkan CRC di lapisan tautan untuk mendeteksi kegagalan blok.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada siaran suara seluler AMR (Adaptive Multi-Rate), bit aliran suara dibagi menjadi Kelas A (paling sensitif, kegagalan merusak seluruh frame—dilindungi kode konvolusional laju 1/3 + CRC), Kelas B (sedang, laju 1/2), dan Kelas C (toleran galat, tanpa CRC atau laju tinggi). Latihan: Jika paket 1000 bit terdiri dari 100 bit Kelas A (R_A = 1/3) dan 900 bit Kelas B (R_B = 3/4), hitung jumlah simbol kanal total dan laju rata-rata efektifnya.</p>
+<p>Pada siaran suara seluler AMR (Adaptive Multi-Rate), bit aliran suara dibagi menjadi Kelas A (paling sensitif, kegagalan merusak seluruh frame—dilindungi kode konvolusional laju 1/3 + CRC), Kelas B (sedang, laju 1/2), dan Kelas C (toleran galat, tanpa kode). Pada frame AMR 244 bit: 81 bit Kelas A (laju 1/3 + 12 bit CRC = 279 bit kanal), 103 bit Kelas B (laju 1/2 = 206 bit kanal), dan 60 bit Kelas C (tanpa kode = 60 bit kanal) menghasilkan total 545 bit kanal dengan laju efektif 244/545 ≈ 0,4477. Latihan: Jika paket 1000 bit terdiri dari 100 bit Kelas A (R_A = 1/3) dan 900 bit Kelas B (R_B = 3/4), hitung jumlah simbol kanal total (kunci: 300 + 1200 = 1500) dan laju efektifnya (2/3).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas prinsip arsitektur lapisan fisik-ke-tautan; detail standar protokol lapisan atas berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -1490,7 +1490,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung probabilitas kesalahan bit mentah p = Q(√(2·E_s/N₀)) untuk BPSK atau QPSK. 2) Hitung C_hard = 1 − H₂(p). 3) Bandingkan dengan C_BI-AWGN pada E_s/N₀ yang sama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BPSK dengan E_s/N₀ = 0 dB (SNR riil = 2·E_s/N₀ = 2; atau untuk kanal riil dengan SNR = 1, p = Q(1) ≈ 0,15866), jika E_s/N₀ = 0 dB pada BPSK (p = Q(√2) ≈ 0,07865), kapasitas keputusan kerasnya C_BSC(0,07865) = 1 − H₂(0,07865) ≈ 0,60260 bit/simbol, sedangkan kapasitas lunak BI-AWGN pada E_s/N₀ = 0 dB adalah ≈ 0,721 bit/simbol! Dengan LLR lunak (4–6 bit ADC), hampir seluruh 1,96 dB dapat diselamatkan. Latihan: Buktikan penurunan rasio 2/π saat SNR → 0 menggunakan ekspansi Q(√SNR) ≈ 1/2 − √(SNR/(2π)).</p>
+<p>Pada BPSK dengan E_s/N₀ = 0 dB (yakni E_s/N₀ = 1, sehingga p = Q(√(2·E_s/N₀)) = Q(√2) ≈ 0,07865), kapasitas keputusan kerasnya C_BSC(0,07865) = 1 − H₂(0,07865) ≈ 0,60260 bit/simbol, sedangkan kapasitas lunak BI-AWGN pada E_s/N₀ = 0 dB adalah ≈ 0,721 bit/simbol! Dengan LLR lunak (4–6 bit ADC), hampir seluruh 1,96 dB dapat diselamatkan. Latihan: Buktikan penurunan rasio 2/π saat SNR → 0 menggunakan ekspansi Q(√SNR) ≈ 1/2 − √(SNR/(2π)).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas kuantisasi biner 1-bit vs presisi tak terbatas; kuantisasi 3-bit atau 4-bit LLR praktis berada di antara keduanya (biasanya rugi &lt; 0,2 dB).</p>
 <h4>Keterkaitan</h4>
@@ -1953,7 +1953,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Posisikan tiap keluarga kode pada bidang (panjang blok n, gap to capacity dB, throughput dekoder). 2) Pilih keluarga kode sesuai skenario: LDPC untuk throughput tinggi/blok besar (5G Data), Polar untuk blok pendek/keandalan kontrol (5G Control), Reed-Solomon/BCH sebagai outer code penekan error floor.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada standar 5G NR (3GPP Release 15), arsitektur kode terpecah sesuai rezim fisiknya: kanal data eMBB (panjang ribuan bit, target Gbps) memakai Quasi-Cyclic LDPC karena paralelisme tinggi dan tanpa error floor berarti; sedangkan kanal kontrol PDCCH/PUCCH (panjang puluhan hingga ratusan bit) memakai Polar + CRC karena SCL tidak memiliki error floor dan unggul di blok pendek! Latihan: Mengapa kode Turbo pada LTE mulai digantikan LDPC di 5G NR untuk kecepatan multi-Gbps?</p>
+<p>Pada standar 5G NR (3GPP Release 15), arsitektur kode terpecah sesuai rezim fisiknya: kanal data eMBB (panjang ribuan bit, target Gbps) memakai Quasi-Cyclic LDPC karena paralelisme tinggi dan tanpa error floor berarti; sedangkan kanal kontrol PDCCH/PUCCH (panjang puluhan hingga ratusan bit) memakai Polar + CRC karena SCL tidak memiliki error floor dan unggul di blok pendek! Secara konkret pada blok pendek N = 1024, k = 512, dekoder Polar SCL (L = 8) hanya memerlukan ~ L·N·log₂ N = 8 × 1024 × 10 = 81.920 operasi dasar, sedangkan untuk blok data eMBB besar (k = 8448) LDPC QC memproses puluhan ribu bit secara paralel per iterasi tanpa error floor berarti. Latihan: Mengapa kode Turbo pada LTE mulai digantikan LDPC di 5G NR untuk kecepatan multi-Gbps?</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada peta besar dan perbandingan arsitektural tingkat sistem; algoritma rinci Belief Propagation LDPC dan BCJR Turbo dibahas di buku pengkodean aljabar/iteratif khusus.</p>
 <h4>Keterkaitan</h4>
@@ -2153,7 +2153,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Bandingkan gain tautan Sumber-Relai dan Relai-Tujuan. 2) Gunakan DF jika Sumber-Relai kuat. 3) Gunakan CF/AF jika Relai dekat Tujuan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada kaskade dua BSC(0,1) tanpa jalur langsung: AF/pass-through memberi p_eff = 0,18 (C = 0,3199 bit), sedangkan DF mengembalikan kapasitas penuh 1 − H₂(0,1) = 0,5310 bit. Latihan: Mengapa CF tidak dibatasi kapasitas tautan Sumber→Relai?</p>
+<p>Pada kanal relai Gaussian (P₁ = P₂ = 10, N₁ = N = 1, SNR_SD = 10 → C_langsung = 0,5·log₂(11) ≈ 1,730 bit/penggunaan, dan SNR_RD = 40): jika tautan SR kuat (SNR_SR = 160), DF non-koheren mencapai min(0,5·log₂(161), 0,5·log₂(51)) ≈ 2,836 bit/penggunaan, mengalahkan AF (0,5·log₂(1 + 10 + 160×40/201) ≈ 2,711) dan transmisi langsung; sebaliknya jika SR lemah (SNR_SR = 5), DF tercekik di 0,5·log₂(6) ≈ 1,292 (lebih buruk dari langsung!), sedangkan AF/CF menghindari dekoding penuh di relai dan mencapai 0,5·log₂(1 + 10 + 5×40/46) ≈ 1,970 bit/penggunaan (bandingkan kasus kaskade BSC pada Bab 3.D). Latihan: Mengapa CF tidak dibatasi kapasitas tautan Sumber→Relai?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada relai full-duplex dasar dan prinsip AF/DF/CF.</p>
 <h4>Keterkaitan</h4>
@@ -2301,7 +2301,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tentukan η target. 2) Identifikasi hambatan (daya vs shaping 1,53 dB vs non-linearitas). 3) Pilih modulasi dan kode.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada optik 800G (~100 Gbaud, 2 polarisasi), mengaktifkan PCS Maxwell-Boltzmann pada 64-QAM menutup celah ~1 dB dan memperpanjang jarak kabel bawah laut ~25–30%; sebaliknya di wahana antariksa (SNR &lt; 0 dB), PCS tak berguna karena BPSK hanya punya satu tingkat amplitudo. Latihan: Mengapa DVB-S2X memilih APSK melingkar ketimbang QAM persegi?</p>
+<p>Pada sistem optik 800G (100 Gbaud × 2 polarisasi × target 4 bit bersih/simbol = 800 Gbps), mengaktifkan PCS Maxwell-Boltzmann pada 64-QAM menutup celah shaping ~1 dB (dari total batas asimtotik 1,53 dB) dan memperpanjang jarak kabel bawah laut ~25–30%; sebaliknya di wahana antariksa (SNR &lt; 0 dB), PCS tak berguna karena BPSK hanya punya satu tingkat amplitudo. Latihan: Mengapa DVB-S2X memilih APSK melingkar ketimbang QAM persegi?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perbandingan arsitektur sistem di bidang efisiensi spektral.</p>
 <h4>Keterkaitan</h4>
@@ -2318,14 +2318,14 @@
 <ul>
 <li>Sintesis Buku 18–21: Entropi H(S) membatasi kompresi (Buku 18–19), kode koreksi galat nyata dibangun di Buku 20, sedangkan Kapasitas C membatasi transmisi andal (Buku 21) dengan H(S) &lt; C menyatukan keduanya.</li>
 <li>Jembatan ke Teori Komputasi: dekoding kode linier umum adalah NP-complete (Berlekamp-McEliece-van Tilborg 1978), sehingga kode modern (Polar O(N log N), LDPC BP) hadir untuk menaklukkan kompleksitas waktu polinomial.</li>
-<li>Rujukan: Cover &amp; Thomas (2006) Bab 14; Sipser (2012, Introduction to the Theory of Computation, Ed. 3, ISBN 978-1133187790) Bab 1 &amp; Bab 7.</li>
+<li>Rujukan: Cover &amp; Thomas (2006, Ed. 2) Bab 14 (Kolmogorov Complexity); Sipser (2012, Introduction to the Theory of Computation, Ed. 3, ISBN 978-1133187790) Bab 1 &amp; Bab 7.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Seluruh perjalanan dari entropi hingga kapasitas AWGN, Water-Filling, Polar, MIMO, Jaringan, dan Blok Berhingga kini tuntas. Tantangan berikutnya—bagaimana menjalankan komputasi dekoding dalam waktu polinomial—membuka gerbang menuju Rumpun Teori Komputasi dan Kompleksitas (Buku 12).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tinjau 4 pilar teori informasi: H(X), I(X;Y), C, dan R(D). 2) Hubungkan kompleksitas dekoding ML eksponensial dengan batas NP-completeness menuju studi automata dan mesin Turing.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Masalah Bounded Distance Decoding pada kode linier acak terbukti NP-complete (Berlekamp et al., 1978), menjelaskan mengapa riset pengkodean selama 60 tahun berfokus menurunkan kompleksitas dari O(2^(nR)) menjadi O(n log n) pada kode Polar. Latihan: Susun peta hubungan antara entropi Shannon, jarak minimum, dan kompleksitas waktu polinomial.</p>
+<p>Masalah Bounded Distance Decoding pada kode linier acak terbukti NP-complete (Berlekamp et al., 1978), menjelaskan mengapa riset pengkodean selama 60 tahun berfokus menurunkan kompleksitas dari O(2^(nR))—misalnya pada n = 100, R = 0,5, dekoding brute-force ML membutuhkan 2⁵⁰ ≈ 1,13 × 10¹⁵ perbandingan kata kode—menjadi O(n log n) pada kode Polar (pada N = 128 hanya 128 × 7 = 896 langkah operasi!). Latihan: Susun peta hubungan antara entropi Shannon, jarak minimum, dan kompleksitas waktu polinomial.</p>
 <h4>Batas Cakupan</h4>
 <p>Berperan sebagai penutup Buku 21 dan jembatan resmi ke Buku 12 (Teori Komputasi dan Kompleksitas).</p>
 <h4>Keterkaitan</h4>
