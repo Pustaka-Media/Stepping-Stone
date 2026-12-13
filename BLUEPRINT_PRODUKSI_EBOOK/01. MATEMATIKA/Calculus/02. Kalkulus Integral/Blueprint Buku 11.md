@@ -14,6 +14,8 @@
   <details>
   <summary><h3>A. Mengapa substitusi membalik aturan rantai</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi bekerja karena aturan rantai meninggalkan faktor turunan fungsi dalam pada hasil turunan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -33,7 +35,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor peubah; bentuk itu dibahas pada Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 aturan substitusi.</p>
+  <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 aturan substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih peubah bantu yang bukan fungsi dalam, sehingga faktor turunannya tidak muncul dan integran tidak tersederhanakan.</p>
 
@@ -42,6 +44,8 @@
   <details>
   <summary><h3>B. Langkah baku substitusi dan pengembalian peubah</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi dijalankan dengan urutan tetap agar tidak ada bagian integran yang terlewat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -61,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi ganda; bentuk itu dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pola kerja bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 langkah substitusi.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pola kerja bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 langkah substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti integran tanpa mengganti diferensialnya, sehingga dx tertinggal dan hasilnya salah.</p>
 
@@ -70,6 +74,8 @@
   <details>
   <summary><h3>C. Menyesuaikan faktor konstanta pada substitusi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Faktor konstanta yang kurang dapat dilengkapi karena konstanta tidak bergantung pada peubah integrasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -89,7 +95,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyesuaian yang menuntut penyelesaian x dalam u; bentuk itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi keterampilan kunci. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 penyesuaian konstanta.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan kunci. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 penyesuaian konstanta. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan faktor peubah dari integral seolah konstanta, sehingga hasilnya tidak sah.</p>
 
@@ -98,6 +104,8 @@
   <details>
   <summary><h3>D. Ketika peubah masih tersisa: menyelesaikan x dalam u</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bila setelah substitusi masih ada peubah asal, peubah itu harus dinyatakan melalui u.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -117,7 +125,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian yang memerlukan akar bertanda ganda; bentuk itu memerlukan pemecahan selang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi perluasan langkah baku. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 substitusi dengan penyelesaian x.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi perluasan langkah baku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 substitusi dengan penyelesaian x. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan sisa peubah di dalam integral, sehingga integralnya tidak dapat diselesaikan.</p>
 
@@ -126,6 +134,8 @@
   <details>
   <summary><h3>E. Kasus batas: substitusi yang tidak memperbaiki bentuk</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi tidak selalu berhasil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -145,7 +155,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi teknik lain pada subbab ini; teknik parsial dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menandai batas substitusi. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.3 batas substitusi.</p>
+  <p>Subbab ini menutup Bab 1 dan menandai batas substitusi. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melanjutkan substitusi yang gagal karena sudah terlanjur menulis u, sehingga pekerjaan tidak pernah selesai.</p>
 
@@ -161,6 +171,8 @@
   <details>
   <summary><h3>A. Substitusi untuk menghapus akar linear</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Mengganti bentuk akar dengan peubah bantu menghapus akar dari integran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -180,7 +192,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar yang membungkus bentuk kuadrat; bentuk itu memerlukan substitusi trigonometri pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab D dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 substitusi bentuk berakar.</p>
+  <p>Subbab ini memakai Bab 1 Subbab D dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 substitusi bentuk berakar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan u sama dengan isi akar, sehingga akarnya tetap tertinggal dan bentuknya tidak menjadi sederhana.</p>
 
@@ -189,6 +201,8 @@
   <details>
   <summary><h3>B. Bentuk akar berpangkat dan pangkat pecahan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bentuk yang memuat beberapa pangkat pecahan sering disederhanakan dengan substitusi yang menyatukan pangkatnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -204,11 +218,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan kelipatan pangkat bersama, lalu tetapkan substitusinya, kemudian integrasikan sebagai polinomial, misalnya u = x^{1/6}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: substitusi u = x^{1/6} mengubah x^{1/2} dan x^{1/3} menjadi pangkat bulat dalam u. Latihan: tentukan substitusi untuk x^{1/2} dan x^{1/4}.</p>
+  <p>Contoh: substitusi u = x^{1/6} mengubah x^{1/2} dan x^{1/3} menjadi pangkat bulat dalam u. Latihan: selesaikan ∫dx/(x^{1/2} + x^{1/3}) dengan substitusi u = x^{1/6}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat irasional; bentuk itu di luar jangkauan teknik substitusi sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab C dan Buku 09 Bab 4 Subbab D. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 pangkat pecahan.</p>
+  <p>Subbab ini memakai Bab 1 Subbab C dan Buku 09 Bab 4 Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pangkat pecahan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai substitusi yang menyatukan sebagian pangkat saja, sehingga sebagian akar masih tertinggal.</p>
 
@@ -217,6 +231,8 @@
   <details>
   <summary><h3>C. Akar di penyebut dan bentuk rasionalisasi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Akar di penyebut dapat dihilangkan dengan mengalikan pembilang dan penyebut dengan bentuk sekawannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -236,7 +252,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekawan yang memuat akar pangkat tiga; bentuk itu dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi teknik pendahuluan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 bentuk sekawan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi teknik pendahuluan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 bentuk sekawan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan dengan sekawan pembilang, sehingga bentuknya tidak berubah menjadi lebih sederhana.</p>
 
@@ -245,6 +261,8 @@
   <details>
   <summary><h3>D. Substitusi dengan bentuk akar yang memuat kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Akar yang memuat bentuk kuadrat tidak dapat dihapus dengan substitusi linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -264,7 +282,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengerjakan substitusi trigonometri di sini; tekniknya dibahas pada Bab 11 dan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi peta menuju Bab 11. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 pengantar substitusi trigonometri.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi peta menuju Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pengantar substitusi trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai substitusi linear pada akar kuadrat, sehingga akarnya tidak pernah hilang.</p>
 
@@ -273,6 +291,8 @@
   <details>
   <summary><h3>E. Kasus batas: substitusi yang menambah syarat domain</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi yang memuat akar menuntut isi akar tak negatif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -292,7 +312,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perluasan hasil ke x negatif; perluasan itu menuntut pemeriksaan terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 19. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 syarat domain substitusi akar.</p>
+  <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 syarat domain substitusi akar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan syarat akar, sehingga hasilnya dipakai di luar domain yang sah.</p>
 
@@ -308,6 +328,8 @@
   <details>
   <summary><h3>A. Rumus integrasi parsial dari aturan hasil kali</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Integrasi parsial berasal dari aturan hasil kali yang diintegrasikan pada kedua ruas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -327,7 +349,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan rumus secara formal; penurunannya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai aturan hasil kali Buku 04 Bab 3 dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 rumus integrasi parsial.</p>
+  <p>Subbab ini memakai aturan hasil kali Buku 04 Bab 3 dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 rumus integrasi parsial. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar peran u dan dv, sehingga integral baru menjadi lebih rumit daripada aslinya.</p>
 
@@ -336,6 +358,8 @@
   <details>
   <summary><h3>B. Memilih u dengan patokan LIATE</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Patokan LIATE memilih u dari jenis fungsi yang turunannya paling menyederhana.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -355,7 +379,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk yang tidak mengikuti LIATE; pada bentuk itu pemilihan dilakukan dengan mencoba.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi patokan kerja. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pemilihan u.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi patokan kerja. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2 pemilihan u. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih u dari jenis eksponensial, sehingga turunannya tidak menyederhanakan bentuk integral baru.</p>
 
@@ -364,6 +388,8 @@
   <details>
   <summary><h3>C. Bentuk yang memerlukan parsial sekali dan berhenti</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian bentuk selesai setelah satu kali integrasi parsial karena integral baru yang muncul sudah termasuk bentuk dasar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -383,7 +409,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk yang memerlukan parsial berulang; bentuk itu dibahas pada Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi penerapan pertama. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.4 parsial sekali.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi penerapan pertama. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4 parsial sekali. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang parsial pada integral yang sudah termasuk bentuk dasar, sehingga pekerjaan berputar tanpa hasil.</p>
 
@@ -392,6 +418,8 @@
   <details>
   <summary><h3>D. Parsial pada integral dengan batas</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada integral tentu, suku uv ikut dinilai di batas, sedangkan integral sisanya masih memuat batas yang sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -411,7 +439,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan mana yang lebih murah antara parsial dan substitusi pada integral tentu; perbandingan itu dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial pada integral tentu.</p>
+  <p>Subbab ini memakai Subbab D dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 parsial pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai batas hanya pada suku uv tanpa menilai integral sisanya, sehingga hasilnya tidak lengkap.</p>
 
@@ -420,6 +448,8 @@
   <details>
   <summary><h3>E. Kasus batas: pemilihan yang membuat integral berputar</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian pemilihan menghasilkan integral baru yang menyerupai aslinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -439,7 +469,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menyelesaikan bentuk siklik di sini; penyelesaiannya ada pada Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menjadi jembatan ke Bab 4. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesalahan pemilihan u.</p>
+  <p>Subbab ini menutup Bab 3 dan menjadi jembatan ke Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 kesalahan pemilihan u. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mempertahankan pilihan yang membuat bentuk berputar, sehingga integralnya tidak pernah selesai.</p>
 
@@ -455,6 +485,8 @@
   <details>
   <summary><h3>A. Parsial berulang pada pangkat polinomial</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Polinomial berpangkat n memerlukan n kali parsial agar pangkatnya habis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -474,7 +506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rumus tabel parsial berulang; pola langkah sudah cukup untuk kasus buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab B dan menjadi penerapan berulang. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 parsial berulang.</p>
+  <p>Subbab ini memakai Bab 3 Subbab B dan menjadi penerapan berulang. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 parsial berulang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti setelah satu kali parsial pada polinomial berpangkat dua, sehingga integral sisanya masih memuat x.</p>
 
@@ -483,6 +515,8 @@
   <details>
   <summary><h3>B. Bentuk siklik dan penyelesaian sebagai persamaan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada bentuk siklik, integrasi parsial mengembalikan integral awal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -502,7 +536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk siklik yang memerlukan tiga kali parsial; bentuk itu diselesaikan dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab E dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 bentuk siklik.</p>
+  <p>Subbab ini memakai Bab 3 Subbab E dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 bentuk siklik. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang integral awal dari persamaan karena dianggap sudah selesai, sehingga hasilnya kehilangan separuh nilainya.</p>
 
@@ -511,6 +545,8 @@
   <details>
   <summary><h3>C. Bentuk siklik dengan koefisien dan pemeriksaan hasil</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Koefisien pada bentuk siklik muncul dari turunan argumen dan harus dipindahkan dengan benar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -530,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk siklik dengan argumen berbeda pada kedua fungsi; bentuk itu jarang dan diselesaikan dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi latihan ketelitian. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.4 bentuk siklik berkoefisien.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan ketelitian. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 bentuk siklik berkoefisien. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dengan koefisien hasil, sehingga turunannya menjadi kelipatan dari integran.</p>
 
@@ -539,6 +575,8 @@
   <details>
   <summary><h3>D. Parsial pada bentuk logaritma dan invers trigonometri</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Integran yang hanya memuat satu fungsi masih dapat diparsialkan dengan mengambil dv = dx.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -558,7 +596,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk yang memerlukan substitusi lebih dahulu; bentuk itu dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi perluasan pemakaian parsial. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial dengan dv = dx.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi perluasan pemakaian parsial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 parsial dengan dv = dx. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integran satu fungsi tidak dapat diparsialkan, sehingga bentuk itu ditinggalkan tanpa alasan.</p>
 
@@ -567,6 +605,8 @@
   <details>
   <summary><h3>E. Kasus batas: parsial berulang yang tidak pernah berhenti</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian bentuk tidak berhenti setelah beberapa kali parsial karena jenis fungsinya tidak berubah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -586,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian melalui deret; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 batas parsial berulang.</p>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 batas parsial berulang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang parsial tanpa batas pada bentuk yang tidak tertutup, sehingga pekerjaan tidak pernah selesai.</p>
 
@@ -602,6 +642,8 @@
   <details>
   <summary><h3>A. Pangkat ganjil: memisahkan satu faktor</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada pangkat ganjil, satu faktor dapat dipisahkan untuk menjadi diferensial substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -621,7 +663,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat ganjil yang sangat besar; polanya sama dan diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan Buku 09 Bab 7. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pangkat ganjil.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Buku 09 Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 pangkat ganjil. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah pangkat ganjil dengan identitas tanpa memisahkan faktor, sehingga tidak ada diferensial untuk substitusi.</p>
 
@@ -630,6 +672,8 @@
   <details>
   <summary><h3>B. Pangkat genap: memakai identitas sudut ganda</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pangkat genap tidak menyisakan faktor untuk substitusi, sehingga identitas sudut ganda dipakai untuk menurunkan pangkatnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -645,11 +689,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah pangkat dengan identitas, lalu integrasikan, kemudian periksa hasilnya, misalnya sin⁴x menjadi bentuk linear dengan sudut 4x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫cos⁴x dx memuat suku 3x/8 dan suku bersudut 2x serta 4x. Latihan: kerjakan ∫sin²x cos²x dx.</p>
+  <p>Contoh: ∫cos⁴x dx memuat suku 3x/8 dan suku bersudut 2x serta 4x. Latihan: kerjakan ∫sin⁴x dx dengan identitas sudut ganda.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat genap yang sangat besar; rumus reduksi untuk bentuk itu menjadi bahan Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pola pangkat genap. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 pangkat genap.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pola pangkat genap. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 pangkat genap. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas Pythagoras pada pangkat genap, sehingga pangkatnya tidak turun dan integran tidak berubah.</p>
 
@@ -658,6 +702,8 @@
   <details>
   <summary><h3>C. Hasil kali dengan kedua pangkat ganjil</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bila kedua pangkat ganjil, salah satu faktornya dipisahkan dan sisanya diubah dengan identitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -677,7 +723,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali dengan argumen berbeda; bentuk itu dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi latihan pemilihan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 hasil kali pangkat ganjil.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan pemilihan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 hasil kali pangkat ganjil. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memisahkan faktor dari fungsi yang salah, sehingga sisa faktornya tidak dapat diubah dengan identitas.</p>
 
@@ -686,6 +732,8 @@
   <details>
   <summary><h3>D. Hasil kali dengan kedua pangkat genap</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada hasil kali dua pangkat genap, tidak ada faktor yang dapat dipisahkan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -705,7 +753,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat campuran yang sangat besar; bentuk itu memerlukan rumus reduksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi latihan aljabar. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 kedua pangkat genap.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi latihan aljabar. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 kedua pangkat genap. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan suku silang setelah perkalian, sehingga hasilnya kehilangan sebagian suku.</p>
 
@@ -714,6 +762,8 @@
   <details>
   <summary><h3>E. Pangkat ganjil dengan argumen berskala</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Argumen berskala menambahkan faktor pada diferensial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -733,7 +783,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas argumen yang memuat geseran; geseran tidak mengubah faktor skalanya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan aturan rantai Buku 04 Bab 8. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 argumen berskala.</p>
+  <p>Subbab ini memakai Subbab A dan aturan rantai Buku 04 Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 argumen berskala. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor skala argumen, sehingga hasilnya berbeda sebesar konstanta tetap.</p>
 
@@ -742,6 +792,8 @@
   <details>
   <summary><h3>F. Kasus batas: pangkat yang memuat argumen berbeda</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bila argumen kedua fungsi berbeda, pemisahan faktor tidak menghasilkan substitusi yang berlaku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -761,7 +813,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menandai jalan keluarnya; rincian rumus dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 argumen berbeda.</p>
+  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 argumen berbeda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan pemisahan faktor pada argumen berbeda, sehingga substitusinya tidak berlaku.</p>
 
@@ -777,6 +829,8 @@
   <details>
   <summary><h3>A. Tiga rumus hasil kali ke jumlah</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Ketiga rumus hasil kali ke jumlah mengubah hasil kali dua fungsi trigonometri menjadi jumlah atau selisih dua fungsi berargumen tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -796,7 +850,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penurunan rumus; penurunannya memakai rumus jumlah sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 Subbab F dan menjadi alat utama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 hasil kali ke jumlah.</p>
+  <p>Subbab ini memakai Bab 5 Subbab F dan menjadi alat utama bab ini. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 hasil kali ke jumlah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar tanda pada selisih argumen, sehingga suku hasilnya menjadi keliru.</p>
 
@@ -805,6 +859,8 @@
   <details>
   <summary><h3>B. Mengintegrasikan hasil pengubahan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setelah diubah menjadi jumlah, setiap suku dapat diintegrasikan dengan aturan argumen linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -824,7 +880,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali tiga fungsi; bentuk semacam itu diubah bertahap dengan rumus yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan aturan argumen linear Buku 09 Bab 6. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 integrasi hasil pengubahan.</p>
+  <p>Subbab ini memakai Subbab A dan aturan argumen linear Buku 09 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 integrasi hasil pengubahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan hasil kali tanpa mengubahnya lebih dahulu, sehingga tidak ada bentuk dasar yang berlaku.</p>
 
@@ -833,6 +889,8 @@
   <details>
   <summary><h3>C. Hasil kali yang memuat pangkat pada faktor</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hasil kali yang memuat pangkat dapat diselesaikan dalam dua urutan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -852,7 +910,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali tiga faktor berpangkat; bentuk itu diurai bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 urutan pengubahan.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 urutan pengubahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah hasil kali lebih dahulu tanpa menurunkan pangkatnya, sehingga jumlah suku menjadi berlipat.</p>
 
@@ -861,6 +919,8 @@
   <details>
   <summary><h3>D. Identitas sudut ganda dan sudut rangkap</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Identitas sudut ganda menurunkan pangkat, sedangkan rumus hasil kali ke jumlah memisahkan argumen berbeda.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -880,7 +940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas identitas jumlah ke hasil kali; arah itu jarang dipakai pada integrasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai Subbab C dan Bab 5 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan identitas.</p>
+  <p>Subbab ini memakai Subbab A sampai Subbab C dan Bab 5 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 pemilihan identitas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas yang salah jenis, sehingga bentuk integran tidak berubah ke arah yang diinginkan.</p>
 
@@ -889,6 +949,8 @@
   <details>
   <summary><h3>E. Pemeriksaan hasil melalui penurunan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hasil integrasi trigonometri yang diubah dapat diperiksa dengan menurunkannya kembali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -908,7 +970,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui nilai numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pemeriksaan hasil trigonometri.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 pemeriksaan hasil trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil tanpa mengubah kembali ke bentuk hasil kali, sehingga kesesuaiannya tidak terlihat.</p>
 
@@ -917,6 +979,8 @@
   <details>
   <summary><h3>F. Kasus batas: bentuk yang tidak tertutup walau sudah diubah</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Rumus hasil kali ke jumlah hanya menolong bila argumennya linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -936,7 +1000,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 batas pengubahan identitas.</p>
+  <p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 batas pengubahan identitas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah bentuk tanpa memeriksa apakah hasilnya tertutup, sehingga pekerjaan berlangsung tanpa akhir.</p>
 
@@ -952,6 +1016,8 @@
   <details>
   <summary><h3>A. Gagasan substitusi tangen separuh</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi tangen separuh menyatakan sinus, kosinus, dan diferensial melalui satu peubah rasional.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -971,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus penggantian; penurunannya memakai identitas sudut ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 8 sebagai tujuan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 substitusi tangen separuh.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 8 sebagai tujuan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 substitusi tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti hanya sinus tanpa mengganti diferensialnya, sehingga bentuknya bercampur dua peubah.</p>
 
@@ -980,6 +1046,8 @@
   <details>
   <summary><h3>B. Menerapkan substitusi pada integran rasional trigonometri</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penerapan substitusi ini menuntut penggantian ketiga bagian integran sekaligus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -999,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran rasional yang menuntut pecahan parsial rumit; pola penyelesaiannya ada pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 tangen separuh.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengembalikan hasil ke x, sehingga jawaban tidak dalam peubah yang diminta.</p>
 
@@ -1008,6 +1076,8 @@
   <details>
   <summary><h3>C. Kapan substitusi ini tidak perlu dipakai</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi tangen separuh selalu berhasil pada integran rasional trigonometri, tetapi pekerjaannya panjang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1027,7 +1097,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak melarang pemakaian substitusi ini; yang dianjurkan adalah memilih cara paling murah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi patokan pemilihan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan cara trigonometri.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi patokan pemilihan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemilihan cara trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai tangen separuh pada bentuk sederhana, sehingga pekerjaan menjadi jauh lebih panjang tanpa manfaat.</p>
 
@@ -1036,6 +1106,8 @@
   <details>
   <summary><h3>D. Bentuk yang memuat selisih kosinus di penyebut</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Selisih kosinus di penyebut menuntut pemeriksaan titik nol sebelum substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1055,7 +1127,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk berpenyebut jumlah dan selisih sekaligus; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B serta titik nol penyebut dari Buku 10 Bab 2. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 selisih kosinus.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab B serta titik nol penyebut dari Buku 10 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 selisih kosinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan tanpa memeriksa titik nol penyebut, sehingga hasilnya melampaui titik tak terdefinisi.</p>
 
@@ -1064,6 +1136,8 @@
   <details>
   <summary><h3>E. Penyederhanaan integran rasional hasil substitusi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hasil substitusi sering berupa integran rasional dengan derajat pembilang dan penyebut sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1083,7 +1157,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pecahan parsial secara rinci; rinciannya ada pada Bab 8 sampai Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke Bab 8. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 penyederhanaan hasil tangen separuh.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 penyederhanaan hasil tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan bentuk rasional tanpa menyederhanakan, sehingga bentuknya tidak termasuk bentuk dasar.</p>
 
@@ -1092,6 +1166,8 @@
   <details>
   <summary><h3>F. Kasus batas: titik tempat tangen separuh tidak terdefinisi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Tangen separuh tidak terdefinisi di x = π dan kelipatannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1111,7 +1187,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan melalui limit; bentuk itu menjadi bahan Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 titik pengecualian tangen separuh.</p>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 titik pengecualian tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan titik pengecualian, sehingga hasilnya dilaporkan berlaku pada selang yang memuat titik itu.</p>
 
@@ -1127,6 +1203,8 @@
   <details>
   <summary><h3>A. Syarat derajat dan pemeriksaan awal</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penguraian pecahan parsial hanya berlaku bila derajat pembilang lebih kecil daripada derajat penyebut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1146,7 +1224,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembagian panjang secara rinci; langkahnya sama dengan pembagian polinomial biasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi pemeriksaan wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 syarat pecahan parsial.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi pemeriksaan wajib. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 syarat pecahan parsial. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguraikan tanpa memeriksa derajat, sehingga bentuk penguraiannya tidak berlaku dan hasilnya salah.</p>
 
@@ -1155,6 +1233,8 @@
   <details>
   <summary><h3>B. Bentuk penguraian untuk faktor linear berbeda</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setiap faktor linear berbeda menyumbang satu suku dengan satu konstanta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1174,7 +1254,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor linear yang jumlahnya banyak; polanya sama dengan satu konstanta per faktor.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 faktor linear berbeda.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 faktor linear berbeda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan konstanta yang sama untuk dua faktor berbeda, sehingga sistemnya tidak dapat diselesaikan.</p>
 
@@ -1183,6 +1263,8 @@
   <details>
   <summary><h3>C. Mengintegrasikan hasil penguraian</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setiap suku berbentuk A/(x − a) menghasilkan A ln|x − a|.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1202,7 +1284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggabungan logaritma menjadi satu suku; bentuk terpisah biasanya lebih terbaca.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 integrasi pecahan parsial.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 integrasi pecahan parsial. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan nilai mutlak pada argumen logaritma, sehingga hasilnya tidak sah untuk argumen negatif.</p>
 
@@ -1211,6 +1293,8 @@
   <details>
   <summary><h3>D. Pemeriksaan hasil penguraian melalui nilai titik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penguraian dapat diperiksa dengan menyubstitusi nilai x pada kedua ruas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1230,7 +1314,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui turunan; cara itu tidak menolong karena yang diperiksa bentuk aljabarnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan murah. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 pemeriksaan penguraian.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan murah. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemeriksaan penguraian. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih nilai uji yang membuat penyebut nol, sehingga pemeriksaan tidak dapat dijalankan.</p>
 
@@ -1239,6 +1323,8 @@
   <details>
   <summary><h3>E. Kasus batas: penyebut dengan faktor linear yang tidak tampak</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian penyebut kuadrat masih dapat difaktorkan atas bilangan real.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1258,7 +1344,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut dengan faktor tak rasional; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menjadi jembatan ke Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pemfaktoran penyebut.</p>
+  <p>Subbab ini menutup Bab 8 dan menjadi jembatan ke Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemfaktoran penyebut. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap penyebut kuadrat selalu tak terfaktorkan, sehingga bentuk penguraiannya salah dari awal.</p>
 
@@ -1274,6 +1360,8 @@
   <details>
   <summary><h3>A. Faktor linear berulang dan bentuk bertingkat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Faktor linear berulang menyumbang satu suku untuk setiap pangkatnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1293,7 +1381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor berulang berpangkat lebih dari tiga; polanya sama dan diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi perluasan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 faktor linear berulang.</p>
+  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi perluasan. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 faktor linear berulang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hanya satu suku untuk faktor berulang, sehingga sistemnya tidak memiliki cukup konstanta.</p>
 
@@ -1302,6 +1390,8 @@
   <details>
   <summary><h3>B. Kuadrat tak tereduksi dan pembilang linear</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Faktor kuadrat yang tidak dapat difaktorkan menyumbang satu suku dengan pembilang linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1321,7 +1411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan suku bertingkat seperti Subbab A.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 kuadrat tak tereduksi.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi inti bab ini. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 kuadrat tak tereduksi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pembilang konstanta pada faktor kuadrat, sehingga penguraiannya tidak dapat memenuhi pembilang asli.</p>
 
@@ -1330,6 +1420,8 @@
   <details>
   <summary><h3>C. Mengintegrasikan suku kuadrat melalui kuadrat sempurna</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Suku kuadrat menghasilkan dua bagian: logaritma dari turunan penyebut dan arctangen dari sisa konstanta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1349,7 +1441,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan pengulangan cara yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 integrasi suku kuadrat.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9 Subbab E. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 integrasi suku kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan suku kuadrat sebagai logaritma seluruhnya, sehingga bagian arctangennya hilang.</p>
 
@@ -1358,6 +1450,8 @@
   <details>
   <summary><h3>D. Penguraian dengan campuran faktor linear dan kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penyebut campuran menuntut bentuk penguraian yang memuat semua jenis faktornya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1377,7 +1471,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian sistem dengan matriks; cara substitusi sudah cukup untuk ukuran buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan terpadu. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 penyebut campuran.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan terpadu. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 penyebut campuran. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan satu jenis faktor pada bentuk penguraian, sehingga jumlah konstanta tidak mencukupi.</p>
 
@@ -1386,6 +1480,8 @@
   <details>
   <summary><h3>E. Kasus batas: faktor kuadrat yang ternyata dapat difaktorkan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Faktor kuadrat yang diskriminannya tidak negatif sebenarnya terdiri atas dua faktor linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1405,7 +1501,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut berderajat lebih dari tiga; bentuk itu diurai bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pemeriksaan diskriminan.</p>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 pemeriksaan diskriminan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bentuk kuadrat pada penyebut yang dapat difaktorkan, sehingga pekerjaan menjadi jauh lebih panjang.</p>
 
@@ -1421,6 +1517,8 @@
   <details>
   <summary><h3>A. Pembagian panjang polinomial sebagai langkah pertama</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pembagian polinomial memisahkan bagian yang dapat diintegrasikan langsung dari bagian yang memerlukan penguraian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1440,7 +1538,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembagian sintetik; cara itu hanya berlaku untuk pembagi linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi langkah wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pembagian panjang.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi langkah wajib. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pembagian panjang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguraikan tanpa membagi lebih dahulu, sehingga derajat pembilang masih terlalu besar dan sistemnya tidak konsisten.</p>
 
@@ -1449,6 +1547,8 @@
   <details>
   <summary><h3>B. Mengintegrasikan bagian polinomial dan sisa</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bagian polinomial hasil pembagian diintegrasikan langsung, sedangkan bagian sisa memerlukan penguraian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1468,7 +1568,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas istilah yang muncul dari sisa berderajat nol; bentuk itu sudah termasuk bentuk dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 integrasi hasil pembagian.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 integrasi hasil pembagian. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan bagian polinomial setelah menguraikan sisanya, sehingga hasilnya kehilangan sebagian suku.</p>
 
@@ -1477,6 +1577,8 @@
   <details>
   <summary><h3>C. Pemeriksaan derajat pada setiap tahap</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pemeriksaan derajat menangkap banyak kekeliruan pada pecahan parsial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1496,7 +1598,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui nilai uji; cara itu sudah dipakai pada Bab 8 Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 pemeriksaan derajat.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemeriksaan derajat. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan satu konstanta sehingga sistemnya memiliki lebih sedikit persamaan daripada peubah.</p>
 
@@ -1505,6 +1607,8 @@
   <details>
   <summary><h3>D. Bentuk yang memerlukan dua kali pembagian</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penyebut berderajat jauh lebih rendah menuntut pembagian berulang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1524,7 +1628,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut berderajat satu dengan pembilang berderajat sangat tinggi; polanya sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi perluasan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pembagian berulang.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi perluasan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pembagian berulang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti setelah satu kali pembagian, padahal derajat sisanya masih terlalu besar.</p>
 
@@ -1533,6 +1637,8 @@
   <details>
   <summary><h3>E. Kasus batas: penyebut yang tidak dapat difaktorkan atas bilangan real</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian penyebut tidak dapat difaktorkan atas bilangan real sama sekali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1552,7 +1658,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemfaktoran atas bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menjadi batas jujur keluarga pecahan parsial. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 penyebut tak terfaktorkan.</p>
+  <p>Subbab ini menutup Bab 10 dan menjadi batas jujur keluarga pecahan parsial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 penyebut tak terfaktorkan. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan penguraian pada penyebut yang tidak dapat difaktorkan, sehingga hasilnya tidak sah.</p>
 
@@ -1568,6 +1674,8 @@
   <details>
   <summary><h3>A. Gagasan substitusi sinus dan penghapusan akar</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi sinus mengubah a² − x² menjadi a² cos²θ sehingga akarnya hilang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1587,7 +1695,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas θ secara formal; batas itu dipilih agar substitusinya dapat dibalik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan Buku 09 Bab 7 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 substitusi sinus.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan Buku 09 Bab 7 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 substitusi sinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas dengan tanda yang salah, sehingga akarnya tidak hilang atau berubah tanda.</p>
 
@@ -1596,6 +1704,8 @@
   <details>
   <summary><h3>B. Mengintegrasikan hasil substitusi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setelah akar hilang, integran menjadi bentuk trigonometri yang diselesaikan dengan cara Bab 5.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1615,7 +1725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk pangkat ganjil hasil substitusi; polanya sama dengan Bab 5 Subbab A.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 integrasi hasil substitusi sinus.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4 integrasi hasil substitusi sinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan dalam θ tetapi mencampur peubah x di tengah jalan, sehingga hasilnya tidak konsisten.</p>
 
@@ -1624,6 +1734,8 @@
   <details>
   <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Segitiga bantu menampilkan hubungan antara θ dan x sehingga setiap fungsi trigonometri dapat ditulis ulang dalam x.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1643,7 +1755,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengembalian tanpa segitiga melalui identitas; kedua cara sah dan hasilnya sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi langkah penutup. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 segitiga bantu.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi langkah penutup. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 segitiga bantu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengembalikan θ sebagai x tanpa fungsi invers, sehingga hasilnya tidak berdimensi sama.</p>
 
@@ -1652,6 +1764,8 @@
   <details>
   <summary><h3>D. Bentuk dengan batas pada integral tentu</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada integral tentu, batas dapat diganti ke θ sehingga penilaian dilakukan tanpa pengembalian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1671,7 +1785,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penafsiran geometri hasilnya; penafsiran itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Bab 10 Bab 10. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 batas pada substitusi trigonometri.</p>
+  <p>Subbab ini memakai Subbab C dan Bab 10 Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 batas pada substitusi trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar batas θ tanpa menghitungnya dari batas x, sehingga hasilnya tidak sesuai selang asli.</p>
 
@@ -1680,6 +1794,8 @@
   <details>
   <summary><h3>E. Kasus batas: batas θ yang membuat substitusi tidak dapat dibalik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi sinus hanya dapat dibalik pada selang tempat sinus monoton.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1699,7 +1815,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembalikan melalui fungsi invers pada selang lain; bentuk itu memerlukan pemecahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 batas sah substitusi sinus.</p>
+  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 batas sah substitusi sinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan batas θ, sehingga tanda akar menjadi salah pada sebagian hasil.</p>
 
@@ -1715,6 +1831,8 @@
   <details>
   <summary><h3>A. Bentuk x² + a² dan substitusi tangen</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi tangen mengubah x² + a² menjadi a² sec²θ sehingga akarnya hilang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1734,7 +1852,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk pangkat sekan yang lebih tinggi; bentuk itu memerlukan Bab 8 sebagai pendahuluan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab A dan Bab 8 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 substitusi tangen.</p>
+  <p>Subbab ini memakai Bab 11 Subbab A dan Bab 8 Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 substitusi tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai substitusi sinus pada bentuk bertanda tambah, sehingga akarnya tidak terhapus.</p>
 
@@ -1743,6 +1861,8 @@
   <details>
   <summary><h3>B. Bentuk x² − a² dan substitusi sekan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi sekan mengubah x² − a² menjadi a² tan²θ.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1762,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas daerah x negatif; pada daerah itu batas θ berubah dan tandanya menyesuaikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 11 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 substitusi sekan.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 11 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 substitusi sekan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai substitusi tangen pada bentuk selisih kuadrat, sehingga akarnya tidak terhapus.</p>
 
@@ -1771,6 +1891,8 @@
   <details>
   <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Segitiga bantu menampilkan hubungan antara θ dan x untuk kedua substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1790,7 +1912,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengembalian melalui identitas tanpa gambar; kedua cara sah dan setara.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi langkah penutup. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 segitiga bantu bentuk tambah kurang.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi langkah penutup. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 segitiga bantu bentuk tambah kurang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar sisi segitiga bantu, sehingga nilai fungsi trigonometrinya menjadi kebalikan dari yang benar.</p>
 
@@ -1799,6 +1921,8 @@
   <details>
   <summary><h3>D. Perbandingan tiga substitusi trigonometri</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Ketiga substitusi trigonometri dipilih berdasarkan tanda dan susunan suku di dalam akar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1818,7 +1942,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk akar dengan koefisien pada x²; bentuk itu disesuaikan lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Bab 11 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 pemilihan substitusi.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Bab 11 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 pemilihan substitusi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih substitusi hanya dari kemiripan bentuk akar tanpa memeriksa tandanya.</p>
 
@@ -1827,6 +1951,8 @@
   <details>
   <summary><h3>E. Kasus batas: koefisien pada suku kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Koefisien pada suku kuadrat mengubah panjang sisi dalam substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1846,7 +1972,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koefisien yang tidak berbentuk kuadrat sempurna; bentuk itu ditulis ulang lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 koefisien suku kuadrat.</p>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 koefisien suku kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan koefisien pada suku kuadrat, sehingga substitusi yang dipakai tidak menghapus akar.</p>
 
@@ -1862,6 +1988,8 @@
   <details>
   <summary><h3>A. Rasionalisasi bentuk sekawan sederhana</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Rasionalisasi menghilangkan akar dari pembilang atau penyebut dengan memakai bentuk sekawannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1881,7 +2009,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekawan yang melibatkan akar pangkat tiga; bentuk itu dibahas pada Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi alat pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 rasionalisasi.</p>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi alat pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 rasionalisasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan hanya pembilang dengan sekawan, sehingga nilai integran berubah.</p>
 
@@ -1890,6 +2018,8 @@
   <details>
   <summary><h3>B. Substitusi untuk akar pangkat tiga sederhana</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Akar pangkat tiga dihapus dengan menetapkan peubah bantu sama dengan akar itu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1909,7 +2039,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar berpangkat lebih tinggi dari tiga; polanya sama dengan substitusi pangkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi perluasan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 akar pangkat tiga.</p>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi perluasan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 akar pangkat tiga. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti akar tanpa menyelesaikan x dalam u, sehingga sisa peubah tidak dapat dihilangkan.</p>
 
@@ -1918,6 +2048,8 @@
   <details>
   <summary><h3>C. Bentuk yang memuat dua akar berbeda</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Dua akar dengan pangkat berbeda disatukan melalui peubah bantu berpangkat kelipatan bersama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1937,7 +2069,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lebih dari dua akar berbeda; kelipatan bersama tetap dapat dipakai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 2 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 dua akar berbeda.</p>
+  <p>Subbab ini memakai Subbab B dan Bab 2 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 dua akar berbeda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai kelipatan pangkat yang tidak mencakup kedua akar, sehingga salah satu akar masih tertinggal.</p>
 
@@ -1946,6 +2078,8 @@
   <details>
   <summary><h3>D. Pemeriksaan hasil melalui penurunan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hasil integrasi bentuk berakar dapat diperiksa dengan menurunkannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1965,7 +2099,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 pemeriksaan hasil bentuk berakar.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemeriksaan hasil bentuk berakar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil tanpa aturan rantai, sehingga faktor turunan akar tidak ikut diperiksa.</p>
 
@@ -1974,6 +2108,8 @@
   <details>
   <summary><h3>E. Kasus batas: bentuk berakar yang tidak tertutup</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Rasionalisasi dan substitusi pangkat hanya menolong pada akar yang berbentuk pangkat atau linear.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1993,7 +2129,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral eliptik; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas rasionalisasi.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 batas rasionalisasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan rasionalisasi pada akar tak linear, sehingga pekerjaan berlangsung tanpa hasil.</p>
 
@@ -2009,6 +2145,8 @@
   <details>
   <summary><h3>A. Hierarki: sederhanakan, substitusi, parsial, baru khusus</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hierarki pemilihan menyusun teknik dari yang paling murah ke yang paling mahal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2028,7 +2166,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan melalui perangkat lunak; hierarki ini dipakai untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 1 sampai Bab 13. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 hierarki pemilihan.</p>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 13. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 hierarki pemilihan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat ke teknik khusus, sehingga pekerjaan menjadi panjang padahal substitusi biasa sudah cukup.</p>
 
@@ -2037,6 +2175,8 @@
   <details>
   <summary><h3>B. Mengenali bentuk dasar yang sudah selesai</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran sudah termasuk bentuk dasar dan tidak memerlukan teknik khusus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2056,7 +2196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran yang tampak rumit tetapi sebenarnya bentuk dasar setelah disederhanakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan pertama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 pemeriksaan bentuk dasar.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan pertama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 pemeriksaan bentuk dasar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai parsial pada bentuk dasar, sehingga hasilnya benar tetapi jalannya tidak efisien.</p>
 
@@ -2065,6 +2205,8 @@
   <details>
   <summary><h3>C. Membedakan integran yang menuntut beberapa teknik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran menuntut dua teknik berurutan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2084,7 +2226,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas urutan yang lebih dari tiga teknik; prinsipnya sama, yaitu periksa di setiap langkah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 beberapa teknik berurutan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 beberapa teknik berurutan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda pemeriksaan hasil antara, sehingga kesalahan pada langkah pertama terbawa ke hasil akhir.</p>
 
@@ -2093,6 +2235,8 @@
   <details>
   <summary><h3>D. Tabel keputusan berdasarkan bentuk integran</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Tabel keputusan memetakan bentuk integran ke teknik yang paling mungkin berhasil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2112,7 +2256,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat tabel sebagai hafalan; tabel dipakai sebagai alat bantu berpikir.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi ringkasan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 tabel keputusan.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi ringkasan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 tabel keputusan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai tabel tanpa memeriksa bentuk integrannya, sehingga pilihan tekniknya tidak sesuai.</p>
 
@@ -2121,6 +2265,8 @@
   <details>
   <summary><h3>E. Kasus batas: integran yang tidak tertutup sama sekali</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran tidak memiliki antiturunan dalam fungsi dasar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2140,7 +2286,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 integran tak tertutup.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 integran tak tertutup. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integran yang tidak tertutup sebagai salah hitung, sehingga pekerjaan diulang tanpa hasil.</p>
 
@@ -2156,6 +2302,8 @@
   <details>
   <summary><h3>A. Membaca tabel integral dengan benar</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setiap entri tabel integral berlaku dengan syarat tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2175,7 +2323,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat tabel lengkap; tabel dipakai sebagai rujukan di luar buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 tabel integral.</p>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6 tabel integral. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai entri tanpa memeriksa syaratnya, sehingga hasilnya tidak berlaku pada nilai parameter tertentu.</p>
 
@@ -2184,6 +2332,8 @@
   <details>
   <summary><h3>B. Penyesuaian peubah sebelum mencocokkan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian besar integran tidak langsung cocok dengan tabel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2203,7 +2353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan bantuan perangkat lunak; pencocokan tangan menjadi tujuan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi keterampilan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.6 penyesuaian peubah.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi keterampilan utama. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3 penyesuaian peubah. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencocokkan tanpa penyesuaian peubah, sehingga faktor skala pada hasilnya hilang.</p>
 
@@ -2212,6 +2362,8 @@
   <details>
   <summary><h3>C. Menggabungkan tabel dengan substitusi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran mencapai bentuk baku hanya setelah substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2231,7 +2383,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi ganda; bentuk itu diselesaikan bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 1 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 tabel dengan substitusi.</p>
+  <p>Subbab ini memakai Subbab B dan Bab 1 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6 tabel dengan substitusi. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencocokkan bentuk asli dengan tabel, padahal bentuk bakunya baru muncul setelah substitusi.</p>
 
@@ -2240,6 +2392,8 @@
   <details>
   <summary><h3>D. Memeriksa hasil pencocokan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Hasil pencocokan tabel mudah kehilangan faktor skala.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2259,7 +2413,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui nilai numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemeriksaan hasil tabel.</p>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 pemeriksaan hasil tabel. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil tanpa memperhatikan faktor skala, sehingga hasil yang keliru tetap lolos.</p>
 
@@ -2268,6 +2422,8 @@
   <details>
   <summary><h3>E. Kasus batas: entri tabel yang tidak berlaku pada selang tertentu</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian entri tabel hanya berlaku pada selang tertentu, misalnya bentuk berakar dengan argumen positif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2287,7 +2443,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyesuaian melalui bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 selang berlaku entri.</p>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6 selang berlaku entri. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai entri di luar selang berlakunya, sehingga hasilnya tidak sah untuk sebagian nilai x.</p>
 
@@ -2303,6 +2459,8 @@
   <details>
   <summary><h3>A. Melengkapi kuadrat pada penyebut kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Melengkapi kuadrat mengubah penyebut umum menjadi bentuk (x + p)² + q².</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2322,7 +2480,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pelengkapan kuadrat pada pangkat lebih tinggi; bentuk itu di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi keterampilan utama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 melengkapi kuadrat.</p>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi keterampilan utama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 melengkapi kuadrat. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan bilangan tanpa menguranginya, sehingga nilai penyebutnya berubah.</p>
 
@@ -2331,6 +2489,8 @@
   <details>
   <summary><h3>B. Integrasi setelah pelengkapan kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setelah kuadrat lengkap, substitusi geser mengubah penyebut menjadi bentuk baku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2350,7 +2510,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembilang linear; bentuk itu diselesaikan dengan memisahkan bagian logaritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 15 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.5 integrasi setelah pelengkapan.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 15 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 integrasi setelah pelengkapan. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan tanpa substitusi geser, sehingga bentuk bakunya tidak terlihat.</p>
 
@@ -2359,6 +2519,8 @@
   <details>
   <summary><h3>C. Pembilang linear setelah pelengkapan kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pembilang linear dipecah menjadi kelipatan turunan penyebut ditambah konstanta sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2378,7 +2540,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembilang berderajat lebih tinggi; bentuk itu dibagi lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 8 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pembilang linear.</p>
+  <p>Subbab ini memakai Subbab B dan Bab 8 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pembilang linear. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan seluruh pembilang ke bagian logaritma, sehingga bagian arctangennya hilang.</p>
 
@@ -2387,6 +2549,8 @@
   <details>
   <summary><h3>D. Bentuk berakar setelah pelengkapan kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bentuk berakar yang memuat suku linear dapat disusun menjadi bentuk baku √(u² ± a²) atau √(a² − u²).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2406,7 +2570,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk berakar berderajat empat; bentuk itu di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 bentuk berakar setelah pelengkapan.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 bentuk berakar setelah pelengkapan. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih substitusi sebelum bentuk bakunya terlihat, sehingga substitusinya tidak menghapus akar.</p>
 
@@ -2415,6 +2579,8 @@
   <details>
   <summary><h3>E. Pelengkapan kuadrat pada integral tentu</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pada integral tentu, batas ikut bergeser bersama substitusi geser.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2434,7 +2600,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian melalui antiturunan dalam x; kedua cara sah dan hasilnya sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas setelah pelengkapan.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 batas setelah pelengkapan. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggeser batas tanpa menggeser peubahnya, sehingga hasilnya tidak sesuai selang asli.</p>
 
@@ -2443,6 +2609,8 @@
   <details>
   <summary><h3>F. Kasus batas: pelengkapan yang menghasilkan bentuk tak terdefinisi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian pelengkapan kuadrat menghasilkan bentuk (x + p)² tanpa sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2462,7 +2630,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan tak wajar; bentuk itu menjadi bahan Buku 12 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Buku 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.5 pelengkapan tanpa sisa.</p>
+  <p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Buku 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 pelengkapan tanpa sisa. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan melewati titik nol penyebut, sehingga hasilnya tidak sah pada selang yang memuat titik itu.</p>
 
@@ -2478,6 +2646,8 @@
   <details>
   <summary><h3>A. Gagasan rumus reduksi</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Rumus reduksi menyatakan integral berpangkat n melalui integral berpangkat lebih kecil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2497,7 +2667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus secara rinci; penurunannya memakai integrasi parsial Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 rumus reduksi.</p>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi dasar bab ini. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 rumus reduksi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus reduksi dengan arah yang salah, sehingga pangkatnya bertambah dan tidak pernah selesai.</p>
 
@@ -2506,6 +2676,8 @@
   <details>
   <summary><h3>B. Menerapkan rumus reduksi sampai selesai</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penerapan rumus reduksi menuntut pencatatan konstanta pada setiap tahap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2525,7 +2697,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat yang sangat tinggi; pengulangannya sama dan hasilnya menjadi panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 penerapan rumus reduksi.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 penerapan rumus reduksi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan hasil tahap tanpa mengalikan dengan faktor dari tahap sebelumnya.</p>
 
@@ -2534,6 +2706,8 @@
   <details>
   <summary><h3>C. Rumus reduksi untuk bentuk rasional</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bentuk rasional berpangkat juga memiliki rumus reduksi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2553,7 +2727,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penurunan rumusnya; penurunan itu memakai integrasi parsial dan identitas aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 rumus reduksi rasional.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6 rumus reduksi rasional. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan pangkat tanpa menyesuaikan koefisien rumusnya, sehingga hasilnya tidak sesuai.</p>
 
@@ -2562,6 +2736,8 @@
   <details>
   <summary><h3>D. Pengulangan tanpa rumus: integrasi parsial bertingkat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Rumus reduksi bukan satu-satunya jalan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2581,7 +2757,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemendekan melalui tabel parsial; cara itu hanya alat bantu menghitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial berulang.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 parsial berulang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih bagian yang diintegrasikan sebagai bagian yang diturunkan, sehingga pangkatnya tidak pernah habis.</p>
 
@@ -2590,6 +2766,8 @@
   <details>
   <summary><h3>E. Kasus batas: pengulangan yang tidak berhenti</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Tidak semua pengulangan berakhir dengan habisnya sebuah bagian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2609,7 +2787,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret tak berhingga; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 bentuk siklik.</p>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 bentuk siklik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang parsial tanpa batas pada bentuk siklik, sehingga pekerjaan tidak pernah mencapai hasil.</p>
 
@@ -2625,6 +2803,8 @@
   <details>
   <summary><h3>A. Ukuran efisiensi: panjang langkah dan risiko keliru</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Efisiensi teknik ditentukan oleh panjang langkah dan besar risiko keliru pada setiap langkah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2644,7 +2824,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengukur efisiensi melalui waktu komputasi; ukuran yang dipakai adalah langkah dan risiko.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 14 Subbab A dan menjadi kerangka bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 perbandingan teknik.</p>
+  <p>Subbab ini memakai Bab 14 Subbab A dan menjadi kerangka bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 perbandingan teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih cara dengan langkah paling banyak hanya karena lebih dikenal, sehingga pekerjaan menjadi panjang.</p>
 
@@ -2653,6 +2833,8 @@
   <details>
   <summary><h3>B. Satu integran, dua teknik yang sama-sama sah</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran dapat diselesaikan dengan substitusi maupun parsial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2672,7 +2854,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membandingkan bentuk hasil yang tampak berbeda; kesamaannya dapat diperiksa melalui penurunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 1 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 dua teknik setara.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 1 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 dua teknik setara. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan salah satu cara salah karena bentuk hasilnya berbeda, padahal keduanya setara.</p>
 
@@ -2681,6 +2863,8 @@
   <details>
   <summary><h3>C. Teknik yang tampak berlaku tetapi berbelit</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian teknik berlaku secara teori tetapi menuntut pekerjaan jauh lebih panjang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2700,7 +2884,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak melarang teknik yang berbelit; yang dianjurkan adalah memilih dengan sadar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 7 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 teknik yang berbelit.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 7 Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 teknik yang berbelit. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memulai dengan teknik yang paling umum dikenal tanpa memperkirakan panjangnya.</p>
 
@@ -2709,6 +2893,8 @@
   <details>
   <summary><h3>D. Kesalahan hitung yang khas pada setiap teknik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Setiap teknik memiliki kekeliruan khasnya sendiri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2728,7 +2914,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat daftar lengkap kekeliruan; daftar itu menjadi bahan Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi jembatan ke Bab 19. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 kekeliruan khas per teknik.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi jembatan ke Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 kekeliruan khas per teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa ulang seluruh pekerjaan tanpa arah, sehingga waktu habis pada bagian yang sudah benar.</p>
 
@@ -2737,6 +2923,8 @@
   <details>
   <summary><h3>E. Perbandingan melalui penurunan hasil</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penurunan hasil memberi pembanding netral antara dua bentuk antiturunan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2756,7 +2944,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesetaraan bentuk melalui identitas aljabar secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 15 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 pembanding penurunan.</p>
+  <p>Subbab ini memakai Subbab B dan Bab 15 Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 pembanding penurunan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan bentuk hasil secara kasatmata, sehingga bentuk yang setara dianggap berbeda.</p>
 
@@ -2765,6 +2953,8 @@
   <details>
   <summary><h3>F. Kasus batas: integran yang hanya dapat diselesaikan satu cara</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian integran hanya dapat diselesaikan dengan satu teknik dasar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2784,7 +2974,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian melalui deret; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 18 dan menjadi pengakuan batas. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 integran satu jalan.</p>
+  <p>Subbab ini menutup Bab 18 dan menjadi pengakuan batas. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 integran satu jalan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari teknik alternatif pada integran yang hanya punya satu jalan, sehingga pekerjaan berputar tanpa hasil.</p>
 
@@ -2800,6 +2990,8 @@
   <details>
   <summary><h3>A. Batas substitusi yang tidak diubah</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Batas substitusi harus diubah bersama peubahnya atau dikembalikan lebih dahulu ke peubah asal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2819,7 +3011,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui nilai numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan Buku 10 Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 batas substitusi.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan Buku 10 Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas lama pada peubah baru, sehingga hasilnya jauh menyimpang dari nilai sebenarnya.</p>
 
@@ -2828,6 +3020,8 @@
   <details>
   <summary><h3>B. Tanda yang tertukar pada integrasi parsial</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Integrasi parsial memuat tanda kurang pada suku kedua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2847,7 +3041,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan u dan dv; pemilihan itu sudah dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi pemeriksaan tanda. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 tanda pada parsial.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi pemeriksaan tanda. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 tanda pada parsial. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan kedua suku, sehingga hasilnya tidak kembali menjadi integran semula saat diturunkan.</p>
 
@@ -2856,6 +3050,8 @@
   <details>
   <summary><h3>C. Faktor yang hilang pada substitusi terbalik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Substitusi menuntut diferensial ikut diganti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2875,7 +3071,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memerlukan penyelesaian x dalam u; bentuk itu sudah dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab C dan menjadi pemeriksaan faktor. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 faktor pada substitusi.</p>
+  <p>Subbab ini memakai Bab 1 Subbab C dan menjadi pemeriksaan faktor. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 faktor pada substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor ½ dari du, sehingga hasilnya dua kali lipat dari yang seharusnya.</p>
 
@@ -2884,6 +3080,8 @@
   <details>
   <summary><h3>D. Derajat pembilang yang diabaikan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penguraian pecahan parsial menuntut derajat pembilang lebih kecil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2903,7 +3101,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penguraian dengan peubah bantu; cara itu tidak menolong pada derajat yang tidak sesuai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan Bab 10 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 derajat pembilang.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan Bab 10 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 derajat pembilang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan penguraian langsung pada pembilang berderajat sama atau lebih tinggi.</p>
 
@@ -2912,6 +3110,8 @@
   <details>
   <summary><h3>E. Akar yang dibuka tanpa memperhatikan tanda</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Akar yang dibuka dari bentuk kuadrat bergantung pada tanda fungsinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2931,7 +3131,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembukaan akar melalui nilai mutlak secara formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab E dan Bab 12 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 tanda akar.</p>
+  <p>Subbab ini memakai Bab 11 Subbab E dan Bab 12 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 tanda akar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka akar sebagai fungsi positif tanpa memeriksa batasnya, sehingga tanda hasilnya salah di sebagian selang.</p>
 
@@ -2940,6 +3140,8 @@
   <details>
   <summary><h3>F. Pencampuran peubah pada satu baris pekerjaan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Pencampuran peubah membuat hasil tidak dapat dinilai dan sering menutupi kekeliruan sebelumnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2959,7 +3161,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencampuran peubah melalui notasi turunan; prinsipnya sama, yaitu satu peubah per tahap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab B dan Bab 11 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 pencampuran peubah.</p>
+  <p>Subbab ini memakai Bab 7 Subbab B dan Bab 11 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pencampuran peubah. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil antara dalam dua peubah, sehingga hasil akhirnya tidak dapat ditafsirkan.</p>
 
@@ -2968,6 +3170,8 @@
   <details>
   <summary><h3>G. Kasus batas: kekeliruan yang tidak tertangkap penurunan</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Sebagian kekeliruan tidak terlihat pada penurunan antiturunan, misalnya kekeliruan batas atau daerah asal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2987,7 +3191,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui grafik; cara itu menjadi bahan Buku 13 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 batas pemeriksaan.</p>
+  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 batas pemeriksaan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan penurunan sebagai satu-satunya pemeriksaan, sehingga kekeliruan batas dan domain lolos.</p>
 
@@ -3003,6 +3207,8 @@
   <details>
   <summary><h3>A. Kasus 1: hasil kali polinomial dan logaritma</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Integran hasil kali polinomial dan logaritma dibaca sebagai tanda parsial, karena logaritma tidak memiliki bentuk dasar yang langsung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3022,7 +3228,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan u yang lain; pilihan itu memperpanjang pekerjaan tanpa mengubah hasil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan Bab 14 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 studi kasus logaritma.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan Bab 14 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus logaritma. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih polinomial sebagai u, sehingga logaritma harus diintegrasikan dan tidak memiliki bentuk dasar.</p>
 
@@ -3031,6 +3237,8 @@
   <details>
   <summary><h3>B. Kasus 2: hasil bagi dengan penyebut berfaktor campuran</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Penyebut campuran menuntut penguraian dengan dua jenis suku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3050,7 +3258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian sistem melalui matriks; substitusi titik nol sudah cukup.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab D dan Bab 14 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 studi kasus penyebut campuran.</p>
+  <p>Subbab ini memakai Bab 9 Subbab D dan Bab 14 Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus penyebut campuran. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan suku kuadrat pada penguraian, sehingga sistemnya tidak memiliki cukup konstanta.</p>
 
@@ -3059,6 +3267,8 @@
   <details>
   <summary><h3>C. Kasus 3: bentuk berakar dengan pelengkapan kuadrat</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Bentuk berakar dengan suku linear disusun menjadi bentuk baku lebih dahulu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3078,7 +3288,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil akhir secara rinci; bentuk itu panjang dan pola langkahnya sudah lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 Subbab A dan Bab 12 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 studi kasus bentuk berakar.</p>
+  <p>Subbab ini memakai Bab 16 Subbab A dan Bab 12 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus bentuk berakar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih substitusi sebelum pelengkapan kuadrat, sehingga akarnya tidak terhapus.</p>
 
@@ -3087,6 +3297,8 @@
   <details>
   <summary><h3>D. Kasus 4: integral tentu dengan dua teknik</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Integral tentu dengan dua teknik menuntut pencatatan batas pada setiap substitusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3106,7 +3318,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian melalui antiturunan dalam x; kedua cara sah dan hasilnya sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab A dan Bab 16 Subbab E. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 studi kasus integral tentu dua teknik.</p>
+  <p>Subbab ini memakai Bab 4 Subbab A dan Bab 16 Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus integral tentu dua teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai hasil pada batas lama setelah peubahnya berganti, sehingga nilainya tidak sesuai selang asli.</p>
 
@@ -3115,6 +3327,8 @@
   <details>
   <summary><h3>E. Pola pemeriksaan pada setiap kasus</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Keempat kasus diperiksa dengan pola yang sama: turunkan hasilnya, periksa nilai pada satu titik, lalu periksa domainnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3134,7 +3348,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 19 Subbab A sampai G dan menjadi penutup. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 pola pemeriksaan.</p>
+  <p>Subbab ini memakai Bab 19 Subbab A sampai G dan menjadi penutup. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 pola pemeriksaan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pemeriksaan domain, sehingga hasil yang tidak berlaku pada sebagian selang tetap dilaporkan.</p>
 
@@ -3143,6 +3357,8 @@
   <details>
   <summary><h3>F. Kasus batas: kasus yang berakhir tanpa antiturunan dasar</h3></summary>
 
+
+  <p><strong>Catatan:</strong> Tidak setiap integran mencapai antiturunan dalam fungsi dasar, walaupun seluruh teknik sudah dicoba.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3162,7 +3378,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi khusus secara rinci; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 20 dan seluruh Buku 11 serta mengarahkan ke Buku 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 penutup batas teknik.</p>
+  <p>Subbab ini menutup Bab 20 dan seluruh Buku 11 serta mengarahkan ke Buku 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 penutup batas teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan antiturunan yang tidak ada, sehingga hasilnya tidak dapat diperiksa dengan penurunan.</p>
 
