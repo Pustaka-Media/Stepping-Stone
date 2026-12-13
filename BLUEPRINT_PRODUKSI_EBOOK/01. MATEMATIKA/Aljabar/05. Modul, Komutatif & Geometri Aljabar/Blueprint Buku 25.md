@@ -12,7 +12,7 @@
 
   <p><strong>konvensi:</strong> R komutatif dengan unsur satu; modul unital. Gelanggang nol diizinkan, tetapi ideal prima dan maksimal bersifat sejati, sedangkan ranah integral dan medan tidak nol. Jika R=0, semua modul unital bernilai nol; konstruksi bebas dan homologi mereduksi ke objek nol. Medan k dan karakteristik disebutkan pada unit terkait.</p>
 
-  <p><strong>jalur_inti:</strong> Urutan bab; setiap uraian singkat memiliki tujuh label. Alat merupakan bekal yang tersedia, sedangkan orientasi memuat rujukan maju dan bacaan lanjutan; keduanya bukan prasyarat tersirat.</p>
+  <p><strong>jalur_inti:</strong> Urutan bab; setiap Brief memiliki tujuh label wajib (dan satu label opsional Kesalahan umum). Alat adalah bekal tersedia, Orientasi memuat rujukan maju/pembacaan lanjutan; bukan prasyarat diam-diam.</p>
 
   <p><strong>pengayaan:</strong> Contoh penyangkal, pemetaan saksi, dan tugas verifikasi; tidak membahas skema atau berkas, kategori terturun, barisan spektral, maupun kriptografi kurva.</p>
 
@@ -210,9 +210,9 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji kesamaan a/s = b/t, hitung selisih silang at − bs, lalu periksa apakah ada u ∈ S yang menganihilkannya. Jangan menghilangkan faktor u jika gelanggang memiliki pembagi nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam ℤ₆ dengan S = {1, 2, 4}, berlaku 3/1 = 0/1 karena selisih silang 3 dikalikan saksi 2 menghasilkan 6 = 0 di ℤ₆. Latihan: Di ℤ₆ dengan S = {1, 2, 4}, tunjukkan bahwa 2/1 = 0/1 menggunakan saksi dari S. (Kunci: Saksi u = 4, sebab 4(2 · 1 − 0 · 1) = 8 = 2 bukan nol; jadi pernyataan itu salah.)</p>
+<p>Dalam ℤ₆ dengan S = {1, 2, 4}, berlaku 3/1 = 0/1 karena selisih silang 3 dikalikan saksi 2 menghasilkan 6 = 0 di ℤ₆. Latihan: Di ℤ₆ dengan S = {1, 2, 4}, apakah 2/1 = 0/1? (Kunci: Tidak, sebab selisih silangnya 2, sedangkan 1·2 = 2 ≠ 0, 2·2 = 4 ≠ 0, dan 4·2 = 8 ≡ 2 ≠ 0 di ℤ₆; tidak ada saksi u ∈ S yang melenyapkan 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pernyataan ini mendefinisikan relasi kesetaraan pada pasangan, bukan berarti operasi pecahan secara otomatis berlangsung dalam lapangan.</p>
+<p>Pernyataan ini mendefinisikan relasi kesetaraan pada pasangan, bukan berarti operasi pecahan secara otomatis berlangsung dalam medan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-01A; Pemakai: B25-02B, B25-02C, B25-02D, B25-02E, B25-03A, B25-04B, B25-06D; Orientasi: tidak dinyatakan; Catatan: B25-01A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.5.</p>
 <h4>Kesalahan umum</h4>
@@ -696,7 +696,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Di ℤ₆[{1, 2, 4}⁻¹], pecahan 5/2 dipetakan ke 2·2⁻¹ = 2·2 = 1 di ℤ₃. Latihan: Tentukan citra 4/1 di ℤ₃. (Kunci: 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hasil ini tidak menyatakan bahwa lokalisasi tersebut merupakan lapangan pecahan gelanggang asal; ℤ₆ bukan daerah integral.</p>
+<p>Hasil ini tidak menyatakan bahwa lokalisasi tersebut merupakan medan pecahan gelanggang asal; ℤ₆ bukan daerah integral.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-04B, B25-04D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-04B, B25-04D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.5.</p>
 <h4>Kesalahan umum</h4>
@@ -744,7 +744,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengidentifikasi ℤ[1/2] sebagai subgelanggang dari ℚ.</p>
 <h4>Poin bahasan</h4>
-<p>Penyisipan daerah integral ke lapangan pecahannya.; Bentuk unsur a/2ⁿ.; Operasi penjumlahan dan perkalian.</p>
+<p>Penyisipan daerah integral ke medan pecahannya.; Bentuk unsur a/2ⁿ.; Operasi penjumlahan dan perkalian.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>ℤ[1/2] = {a/2ⁿ : a ∈ ℤ, n ≥ 0}, dipandang sebagai subgelanggang ℚ.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -774,13 +774,13 @@
 <h4>Poin bahasan</h4>
 <p>Polinomial Laurent dengan banyak suku berhingga.; Pangkat negatif x.; Kesamaan unsur dalam lokalisasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk lapangan k, k[x]ₓ ≅ k[x, x⁻¹], yakni gelanggang polinomial Laurent yang unsur-unsurnya berupa jumlah berhingga Σaᵢxⁱ dengan aᵢ ∈ k dan i ∈ ℤ.</p>
+<p>Untuk medan k, k[x]ₓ ≅ k[x, x⁻¹], yakni gelanggang polinomial Laurent yang unsur-unsurnya berupa jumlah berhingga Σaᵢxⁱ dengan aᵢ ∈ k dan i ∈ ℤ.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemetaan k[x]ₓ → k[x, x⁻¹] mengirim f/xⁿ ke fx⁻ⁿ. Pemetaan ini surjektif karena setiap polinomial Laurent dapat dikalikan dengan pangkat x yang cukup besar agar menjadi polinomial biasa. Injektivitas mengikuti ketiadaan pembagi nol pada k[x] dan kesamaan koefisien monomial.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Polinomial Laurent x⁻¹ + x dapat ditulis sebagai (x² + 1)/x. Latihan: Tulis x⁻² + 2x sebagai satu pecahan dengan penyebut x². (Kunci: (1 + 2x³)/x².)</p>
 <h4>Batas Cakupan</h4>
-<p>Diasumsikan k adalah lapangan. Gelanggang ini hanya memuat jumlah Laurent berhingga, bukan deret formal tak berhingga.</p>
+<p>Diasumsikan k adalah medan. Gelanggang ini hanya memuat jumlah Laurent berhingga, bukan deret formal tak berhingga.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-01B, B25-02D; Pemakai: B27-05B, B27-15E, B27-19A; Orientasi: tidak dinyatakan; Catatan: B25-01B, B25-02D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.5.</p>
 <h4>Kesalahan umum</h4>
@@ -798,17 +798,17 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan S⁻¹R sebagai subgelanggang lapangan pecahan Frac R dari seluruh Frac R.</p>
+<p>Pembaca mampu membedakan S⁻¹R sebagai subgelanggang medan pecahan Frac R dari seluruh Frac R.</p>
 <h4>Poin bahasan</h4>
-<p>Penyisipan lokalisasi ke lapangan pecahan.; Pecahan tak nol dan inversnya.; Kondisi khusus agar lokalisasi sama dengan lapangan pecahan.</p>
+<p>Penyisipan lokalisasi ke medan pecahan.; Pecahan tak nol dan inversnya.; Kondisi khusus agar lokalisasi sama dengan medan pecahan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk daerah integral R, Frac R = (R ∖ {0})⁻¹R. Jika S adalah himpunan bagian multiplikatif R dan 0 ∉ S, maka S⁻¹R ⊆ Frac R melalui pemetaan a/s ↦ a/s.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Dalam Frac R, pecahan a/s tak nol tepat ketika a ≠ 0; inversnya adalah s/a. Karena itu, Frac R merupakan lapangan. Pemetaan S⁻¹R → Frac R injektif berdasarkan kriteria kesamaan pecahan, dan surjektif tepat ketika setiap pecahan dalam Frac R dapat direpresentasikan dengan penyebut dari S.</p>
+<p>Dalam Frac R, pecahan a/s tak nol tepat ketika a ≠ 0; inversnya adalah s/a. Karena itu, Frac R merupakan medan. Pemetaan S⁻¹R → Frac R injektif berdasarkan kriteria kesamaan pecahan, dan surjektif tepat ketika setiap pecahan dalam Frac R dapat direpresentasikan dengan penyebut dari S.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>ℤ[1/2] merupakan subgelanggang sejati ℚ karena 1/3 ∈ ℚ tetapi 1/3 ∉ ℤ[1/2]: kesamaan 1/3 = a/2ⁿ akan mengharuskan 2ⁿ = 3a, yang mustahil. Latihan: Apakah 5/8 termasuk ℤ[1/2]? (Kunci: Ya, karena 5/8 = 5/2³.)</p>
 <h4>Batas Cakupan</h4>
-<p>Karakterisasi lapangan pecahan diturunkan dari lokalisasi yang telah dibangun. Teori lebih luas tentang lapangan pecahan tetap menjadi bahasan Buku 19 dan tidak diasumsikan telah tersedia.</p>
+<p>Karakterisasi medan pecahan diturunkan dari lokalisasi yang telah dibangun. Teori lebih luas tentang medan pecahan tetap menjadi bahasan Buku 19 dan tidak diasumsikan telah tersedia.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-05C, B25-02D; Pemakai: B25-07D, B25-08E, B25-09B, B27-18A; Orientasi: tidak dinyatakan; Catatan: B25-05C, B25-02D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.5.</p>
 <h4>Kesalahan umum</h4>
@@ -819,7 +819,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 6: Ideal yang Diperluas dan Dikonstraksi</h2></summary>
+<summary><h2>Bab 6: Ideal yang Diperluas dan Dikontraksi</h2></summary>
 <p><strong>Catatan:</strong> Setiap ideal pada gelanggang sasaran berasal dari kontraksi, tetapi ideal asal dapat membesar setelah diperluas kembali.</p>
 
 <p><strong>Fokus Bab:</strong> Ideal yang diperluas dan dikontraksi</p>
@@ -1104,13 +1104,13 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu memberikan contoh bahwa kontraksi ideal maksimal tidak selalu merupakan ideal maksimal.</p>
 <h4>Poin bahasan</h4>
-<p>Kuosien yang merupakan lapangan; Daerah integral terlokalisasi; Ideal prima minimal</p>
+<p>Kuosien yang merupakan medan; Daerah integral terlokalisasi; Ideal prima minimal</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika Z dilokalisasi terhadap semua bilangan bulat tak nol, hasilnya adalah Q, lapangan bilangan rasional. Ideal (0) maksimal di Q, tetapi kontraksinya ke Z adalah (0), yang bukan ideal maksimal di Z.</p>
+<p>Jika Z dilokalisasi terhadap semua bilangan bulat tak nol, hasilnya adalah Q, medan bilangan rasional. Ideal (0) maksimal di Q, tetapi kontraksinya ke Z adalah (0), yang bukan ideal maksimal di Z.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Karena Q adalah lapangan, ideal (0) merupakan ideal maksimalnya. Di sisi lain, Z/(0) ≅ Z bukan lapangan, sehingga (0) bukan ideal maksimal di Z.</p>
+<p>Karena Q adalah medan, ideal (0) merupakan ideal maksimalnya. Di sisi lain, Z/(0) ≅ Z bukan medan, sehingga (0) bukan ideal maksimal di Z.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pemetaan Z → Q, ideal maksimal (0) di Q berkontraksi menjadi ideal bukan maksimal (0) di Z. Latihan: Tunjukkan bahwa (0) bukan ideal maksimal di Z dengan memakai kelas residu 2. (Kunci: Z/(0) ≅ Z dan kelas 2 bukan unsur unit, sehingga kuosien itu bukan lapangan.)</p>
+<p>Pada pemetaan Z → Q, ideal maksimal (0) di Q berkontraksi menjadi ideal bukan maksimal (0) di Z. Latihan: Tunjukkan bahwa (0) bukan ideal maksimal di Z dengan memakai kelas residu 2. (Kunci: Z/(0) ≅ Z dan kelas 2 bukan unsur unit, sehingga kuosien itu bukan medan.)</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh ini tidak menyatakan bahwa kontraksi ideal maksimal selalu bukan ideal maksimal.</p>
 <h4>Keterkaitan</h4>
@@ -1156,7 +1156,7 @@
 
 <p><strong>Fokus Bab:</strong> Gelanggang lokal dari satu ideal prima</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu menyatakan bahwa terdapat satu ideal maksimal serta membedakan gelanggang lokal dari lapangan. Pembaca mampu membuktikan bahwa pRₚ sejati dengan menggunakan penyebut di luar p. Pembaca mampu membuktikan bahwa a/s merupakan satuan jika a ∉ p, dengan invers s/a. Pembaca mampu membuktikan bahwa pRₚ maksimal dan setiap ideal sejati termuat di dalamnya. Pembaca mampu mengidentifikasi lokalisasi daerah integral pada ideal nol dengan Frac R. Pembaca mampu mengklasifikasikan ideal-ideal prima Rₚ sebagai ideal-ideal q ⊆ p pada R.</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu menyatakan bahwa terdapat satu ideal maksimal serta membedakan gelanggang lokal dari medan. Pembaca mampu membuktikan bahwa pRₚ sejati dengan menggunakan penyebut di luar p. Pembaca mampu membuktikan bahwa a/s merupakan satuan jika a ∉ p, dengan invers s/a. Pembaca mampu membuktikan bahwa pRₚ maksimal dan setiap ideal sejati termuat di dalamnya. Pembaca mampu mengidentifikasi lokalisasi daerah integral pada ideal nol dengan Frac R. Pembaca mampu mengklasifikasikan ideal-ideal prima Rₚ sebagai ideal-ideal q ⊆ p pada R.</p>
 
 <p><strong>Batas Bab:</strong> R adalah gelanggang komutatif dengan unsur satuan, dan p adalah ideal prima sejati yang diberikan.</p>
 
@@ -1170,21 +1170,21 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyatakan bahwa gelanggang lokal memiliki tepat satu ideal maksimal serta membedakan gelanggang lokal dari lapangan.</p>
+<p>Pembaca mampu menyatakan bahwa gelanggang lokal memiliki tepat satu ideal maksimal serta membedakan gelanggang lokal dari medan.</p>
 <h4>Poin bahasan</h4>
 <p>Keunikan ideal maksimal; Gelanggang tak nol; Ideal sejati</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Gelanggang lokal adalah gelanggang tak nol yang memiliki tepat satu ideal maksimal. Ideal sejati adalah ideal yang tidak sama dengan seluruh gelanggang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa apakah suatu gelanggang tak nol bersifat lokal, tentukan semua ideal maksimalnya dan pastikan jumlahnya tepat satu. Setiap lapangan merupakan gelanggang lokal dengan ideal maksimal {0}; dalam hal ini, ideal maksimalnya adalah ideal nol.</p>
+<p>Untuk memeriksa apakah suatu gelanggang tak nol bersifat lokal, tentukan semua ideal maksimalnya dan pastikan jumlahnya tepat satu. Setiap medan merupakan gelanggang lokal dengan ideal maksimal {0}; dalam hal ini, ideal maksimalnya adalah ideal nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada gelanggang bilangan bulat terlokalisasi Z_(5), ideal maksimalnya adalah 5Z_(5); jadi Z_(5) adalah gelanggang lokal, tetapi bukan lapangan. Latihan: Sebutkan ideal maksimal pada lapangan Q. (Kunci: {0}.)</p>
+<p>Contoh: Pada gelanggang bilangan bulat terlokalisasi Z_(5), ideal maksimalnya adalah 5Z_(5); jadi Z_(5) adalah gelanggang lokal, tetapi bukan medan. Latihan: Sebutkan ideal maksimal pada medan Q. (Kunci: {0}.)</p>
 <h4>Batas Cakupan</h4>
 <p>Eksistensi ideal maksimal pada contoh akan dibuktikan, bukan diasumsikan untuk semua gelanggang.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-01C, B25-07C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-01C, B25-07C. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Gelanggang lokal tidak harus merupakan lapangan: gelanggang lokal dapat memiliki unsur tak nol yang bukan unit. Sebaliknya, setiap lapangan tak nol memang merupakan gelanggang lokal dengan ideal maksimal nol.</p>
+<p>Gelanggang lokal tidak harus merupakan medan: gelanggang lokal dapat memiliki unsur tak nol yang bukan unit. Sebaliknya, setiap medan tak nol memang merupakan gelanggang lokal dengan ideal maksimal nol.</p>
 
 </details>
 
@@ -1256,13 +1256,13 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan bahwa pR_p maksimal dan bahwa setiap ideal sejati di R_p termuat di dalamnya.</p>
 <h4>Poin bahasan</h4>
-<p>Pengecualian unit dari ideal sejati; Ideal sejati; Lapangan hasil bagi</p>
+<p>Pengecualian unit dari ideal sejati; Ideal sejati; Medan hasil bagi</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Ideal sejati tidak memuat unit. Berdasarkan karakterisasi unsur di luar pR_p, setiap unsur R_p yang tidak berada di pR_p merupakan unit.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Karena pR_p sejati dan semua unsur di luar pR_p adalah unit, setiap ideal sejati I di R_p harus termuat dalam pR_p. Memang, jika I memuat unsur di luar pR_p, unsur itu unit dan I = R_p. Karena itu, pR_p adalah satu-satunya ideal maksimal R_p.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam Z_(5), unsur 5/1 tak nol tetapi bukan unit, sebab 5 ∈ 5Z; oleh karena itu, Z_(5) bukan lapangan. Latihan: Sebutkan ideal maksimal Z_(5). (Kunci: 5Z_(5).)</p>
+<p>Contoh: Dalam Z_(5), unsur 5/1 tak nol tetapi bukan unit, sebab 5 ∈ 5Z; oleh karena itu, Z_(5) bukan medan. Latihan: Sebutkan ideal maksimal Z_(5). (Kunci: 5Z_(5).)</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk menyatakan bahwa 5/1 tak nol di Z_(5), digunakan bahwa Z adalah daerah integral dan pemetaan Z → Z_(5) injektif.</p>
 <h4>Keterkaitan</h4>
@@ -1282,21 +1282,21 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi lokalisasi daerah integral pada ideal nol dengan lapangan pecahannya.</p>
+<p>Pembaca mampu mengidentifikasi lokalisasi daerah integral pada ideal nol dengan medan pecahannya.</p>
 <h4>Poin bahasan</h4>
-<p>Komplemen ideal nol; Semua penyebut tak nol; Struktur lapangan</p>
+<p>Komplemen ideal nol; Semua penyebut tak nol; Struktur medan</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika R adalah daerah integral dan p = (0), maka S = R ∖ {0} dan R_p = S⁻¹R ≅ Frac R, dengan Frac R menyatakan lapangan pecahan R.</p>
+<p>Jika R adalah daerah integral dan p = (0), maka S = R ∖ {0} dan R_p = S⁻¹R ≅ Frac R, dengan Frac R menyatakan medan pecahan R.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Identifikasi unsur R_p sebagai pecahan a/s dengan s ≠ 0. Pemetaan a/s ↦ a/s ke Frac R terdefinisi dengan baik, merupakan isomorfisme, dan mempertahankan operasi gelanggang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Z_(0) = Z ∖ {0}⁻¹Z ≅ Q, dan ideal maksimalnya adalah ideal nol. Latihan: Apa lapangan pecahan Z? (Kunci: Q.)</p>
+<p>Contoh: Z_(0) = Z ∖ {0}⁻¹Z ≅ Q, dan ideal maksimalnya adalah ideal nol. Latihan: Apa medan pecahan Z? (Kunci: Q.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan ini berlaku untuk daerah integral dengan p = (0); tidak berlaku untuk semua R_p. Jika p tak nol, lokalisasi pada p tidak dengan sendirinya merupakan lapangan.</p>
+<p>Kesimpulan ini berlaku untuk daerah integral dengan p = (0); tidak berlaku untuk semua R_p. Jika p tak nol, lokalisasi pada p tidak dengan sendirinya merupakan medan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-05E, B25-08D; Pemakai: B25-09D, B25-16E; Orientasi: tidak dinyatakan; Catatan: B25-05E, B25-08D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Pernyataan R_(0) ≅ Frac R memerlukan R sebagai daerah integral, sehingga unsur tak nol dapat digunakan sebagai penyebut tanpa menghasilkan pembagi nol. Tidak benar bahwa lokalisasi R_p selalu merupakan lapangan untuk setiap ideal prima p.</p>
+<p>Pernyataan R_(0) ≅ Frac R memerlukan R sebagai daerah integral, sehingga unsur tak nol dapat digunakan sebagai penyebut tanpa menghasilkan pembagi nol. Tidak benar bahwa lokalisasi R_p selalu merupakan medan untuk setiap ideal prima p.</p>
 
 </details>
 
@@ -1334,9 +1334,9 @@
 <summary><h2>Bab 9: Medan Residu Bukan Gelanggang Lokal</h2></summary>
 <p><strong>Catatan:</strong> Ada dua operasi yang berbeda: membalik penyebut, lalu mengambil gelanggang hasil bagi.</p>
 
-<p><strong>Fokus Bab:</strong> Lapangan residu bukan gelanggang lokal</p>
+<p><strong>Fokus Bab:</strong> Medan residu bukan gelanggang lokal</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan bahwa κ(p) adalah lapangan berdasarkan ideal maksimal yang telah dikonstruksi. Pembaca mampu mengidentifikasi κ(p) dengan Frac(R/p). Pembaca mampu membuktikan rumus a/b ↦ a · b⁻¹ modulo 5 di Z₍₅₎. Pembaca mampu membandingkan κ(0) dan κ(p) pada Spec Z. Pembaca mampu menghitung bahwa k[x]₍ₓ₎/(x)k[x]₍ₓ₎ ≅ k.</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan bahwa κ(p) adalah medan berdasarkan ideal maksimal yang telah dikonstruksi. Pembaca mampu mengidentifikasi κ(p) dengan Frac(R/p). Pembaca mampu membuktikan rumus a/b ↦ a · b⁻¹ modulo 5 di Z₍₅₎. Pembaca mampu membandingkan κ(0) dan κ(p) pada Spec Z. Pembaca mampu menghitung bahwa k[x]₍ₓ₎/(x)k[x]₍ₓ₎ ≅ k.</p>
 
 <p><strong>Batas Bab:</strong> p adalah ideal prima sejati yang diberikan; κ(p) = Rₚ/pRₚ.</p>
 
@@ -1350,21 +1350,21 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa κ(p) merupakan lapangan dengan menggunakan ideal maksimal yang telah dikonstruksi.</p>
+<p>Pembaca mampu membuktikan bahwa κ(p) merupakan medan dengan menggunakan ideal maksimal yang telah dikonstruksi.</p>
 <h4>Poin bahasan</h4>
-<p>Konstruksi gelanggang hasil bagi; ideal maksimal; struktur lapangan.</p>
+<p>Konstruksi gelanggang hasil bagi; ideal maksimal; struktur medan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk ideal prima p pada gelanggang komutatif R, lapangan residu di p didefinisikan sebagai κ(p) = Rₚ/pRₚ.</p>
+<p>Untuk ideal prima p pada gelanggang komutatif R, medan residu di p didefinisikan sebagai κ(p) = Rₚ/pRₚ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan kriteria bahwa gelanggang hasil bagi suatu gelanggang komutatif oleh idealnya merupakan lapangan jika dan hanya jika ideal tersebut maksimal (Buku 18, subbab B18-18B). Karena pRₚ maksimal di Rₚ, diperoleh bahwa κ(p) adalah lapangan. Argumen ini menggunakan ideal maksimal yang telah dikonstruksi, bukan teorema eksistensi ideal maksimal.</p>
+<p>Gunakan kriteria bahwa gelanggang hasil bagi suatu gelanggang komutatif oleh idealnya merupakan medan jika dan hanya jika ideal tersebut maksimal (Buku 18, subbab B18-18B). Karena pRₚ maksimal di Rₚ, diperoleh bahwa κ(p) adalah medan. Argumen ini menggunakan ideal maksimal yang telah dikonstruksi, bukan teorema eksistensi ideal maksimal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk R = ℤ dan p = 5ℤ, diperoleh Rₚ = ℤ₍₅₎ dan κ(p) = ℤ₍₅₎/5ℤ₍₅₎ ≅ 𝔽₅. Latihan: Tentukan banyak unsur κ(5ℤ) untuk R = ℤ. (Kunci: 5.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ideal yang digunakan sebagai modulus adalah pRₚ, bukan p pada R. Tidak setiap gelanggang hasil bagi R/p merupakan lapangan.</p>
+<p>Ideal yang digunakan sebagai modulus adalah pRₚ, bukan p pada R. Tidak setiap gelanggang hasil bagi R/p merupakan medan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-08D; Pemakai: B25-09B, B25-09C, B25-09E, B25-18B, B27-17B; Orientasi: tidak dinyatakan; Catatan: B25-08D; B18-18B. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi adalah menyimpulkan bahwa R/p selalu lapangan hanya karena p prima. Kesimpulan yang benar di sini berlaku untuk Rₚ/pRₚ, dengan pRₚ maksimal di Rₚ.</p>
+<p>Kekeliruan yang sering terjadi adalah menyimpulkan bahwa R/p selalu medan hanya karena p prima. Kesimpulan yang benar di sini berlaku untuk Rₚ/pRₚ, dengan pRₚ maksimal di Rₚ.</p>
 
 </details>
 
@@ -1378,7 +1378,7 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi κ(p) dengan lapangan pecahan Frac(R/p).</p>
+<p>Pembaca mampu mengidentifikasi κ(p) dengan medan pecahan Frac(R/p).</p>
 <h4>Poin bahasan</h4>
 <p>Daerah integral hasil bagi; residu tak nol; pemetaan invers.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1408,7 +1408,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan bahwa pemetaan residu pada ℤ₍₅₎ mengirim a/b ke a · b⁻¹ modulo 5.</p>
 <h4>Poin bahasan</h4>
-<p>Penyebut bukan kelipatan 5; invers dalam lapangan; kernel pemetaan.</p>
+<p>Penyebut bukan kelipatan 5; invers dalam medan; kernel pemetaan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pemetaan residu ℤ₍₅₎ → 𝔽₅ mengirim a/b ke (a mod 5)(b mod 5)⁻¹. Kernel pemetaan tersebut adalah 5ℤ₍₅₎.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1436,19 +1436,19 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan κ((0)) dan κ(pℤ) pada Spec ℤ.</p>
 <h4>Poin bahasan</h4>
-<p>Ideal prima nol; bilangan prima; lapangan yang berbeda.</p>
+<p>Ideal prima nol; bilangan prima; medan yang berbeda.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada Spec ℤ, κ((0)) = ℚ. Untuk setiap bilangan prima p, κ(pℤ) = 𝔽ₚ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk p = (0), pelokalan ℤ pada ℤ ∖ {0} menghasilkan ℚ dan ideal modulusnya nol. Untuk p = pℤ, penyebut yang diizinkan bukan kelipatan p dan ideal modulusnya pℤ₍ₚ₎; hasil bagi tersebut adalah 𝔽ₚ. Bandingkan karakteristik kedua lapangan untuk membedakan kasusnya.</p>
+<p>Untuk p = (0), pelokalan ℤ pada ℤ ∖ {0} menghasilkan ℚ dan ideal modulusnya nol. Untuk p = pℤ, penyebut yang diizinkan bukan kelipatan p dan ideal modulusnya pℤ₍ₚ₎; hasil bagi tersebut adalah 𝔽ₚ. Bandingkan karakteristik kedua medan untuk membedakan kasusnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada titik 5ℤ, gelanggang lokal ℤ₍₅₎ memiliki karakteristik 0, sedangkan lapangan residunya 𝔽₅ memiliki karakteristik 5. Latihan: Tentukan karakteristik ℤ₍₇₎ dan κ(7ℤ). (Kunci: Karakteristik ℤ₍₇₎ adalah 0 dan karakteristik κ(7ℤ) adalah 7.)</p>
+<p>Pada titik 5ℤ, gelanggang lokal ℤ₍₅₎ memiliki karakteristik 0, sedangkan medan residunya 𝔽₅ memiliki karakteristik 5. Latihan: Tentukan karakteristik ℤ₍₇₎ dan κ(7ℤ). (Kunci: Karakteristik ℤ₍₇₎ adalah 0 dan karakteristik κ(7ℤ) adalah 7.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menggunakan titik-titik pada Spec ℤ, yaitu ideal-ideal prima ℤ, bukan hanya titik klasik berupa bilangan bulat.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-08E, B25-09C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-08E, B25-09C. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi adalah menyamakan karakteristik gelanggang lokal ℤ₍ₚ₎ dengan karakteristik lapangan residunya. Untuk p prima, kedua karakteristik itu berturut-turut adalah 0 dan p.</p>
+<p>Kesalahan yang sering terjadi adalah menyamakan karakteristik gelanggang lokal ℤ₍ₚ₎ dengan karakteristik medan residunya. Untuk p prima, kedua karakteristik itu berturut-turut adalah 0 dan p.</p>
 
 </details>
 
@@ -1896,7 +1896,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika himpunan multiplikatif S memuat 0, setiap pecahan dalam S⁻¹R bernilai sama dengan 0. Karena itu S⁻¹R adalah gelanggang nol, yang Noetherian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Ambil R = k[x₁, x₂, …], gelanggang polinomial dalam tak berhingga banyak peubah di atas lapangan k. Gelanggang ini tidak Noetherian. Pilih S = {1, 0}; maka S⁻¹R adalah gelanggang nol dan Noetherian, sedangkan R tetap tidak Noetherian.</p>
+<p>Ambil R = k[x₁, x₂, …], gelanggang polinomial dalam tak berhingga banyak peubah di atas medan k. Gelanggang ini tidak Noetherian. Pilih S = {1, 0}; maka S⁻¹R adalah gelanggang nol dan Noetherian, sedangkan R tetap tidak Noetherian.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk R = k[x₁, x₂, …] dan S = {1, 0}, lokalisasi S⁻¹R adalah gelanggang nol, walaupun R tidak Noetherian. Latihan: Apakah contoh ini membuktikan bahwa pemetaan R → S⁻¹R injektif? (Kunci: Tidak; semua unsur R dipetakan ke 0.)</p>
 <h4>Batas Cakupan</h4>
@@ -2148,7 +2148,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Di Spec ℤ, V((6)) = {(2), (3)}. Latihan: Tentukan V((10)) di Spec ℤ. (Kunci: V((10)) = {(2), (5)}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada ideal-ideal prima, bukan pada himpunan solusi persamaan di suatu lapangan tertentu.</p>
+<p>Pembahasan dibatasi pada ideal-ideal prima, bukan pada himpunan solusi persamaan di suatu medan tertentu.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-14A; Pemakai: B25-14C, B25-14D, B25-16B, B25-16F; Orientasi: tidak dinyatakan; Catatan: B25-14A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 1; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2356,7 +2356,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam Spec ℤ, D(2) ∪ D(3) = Spec ℤ karena −2 + 3 = 1. Latihan: Buktikan bahwa D(4) ∪ D(9) = Spec ℤ dengan kombinasi linear yang menghasilkan 1. (Kunci: −2 · 4 + 1 · 9 = 1, sehingga D(4) ∪ D(9) = Spec ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen ini berlaku untuk gelanggang Noetherian sebagaimana dinyatakan dalam subbab. Pembuktian umum bahwa Spec R kuasi-kompak untuk setiap gelanggang komutatif dengan unsur satuan tidak diklaim di sini.</p>
+<p>Dalam buku ini, penerapan B25-13E pada langkah kedua memakai asumsi R Noetherian. Untuk gelanggang komutatif sebarang, argumen yang sama tetap sah apabila eksistensi ideal maksimal (melalui Lema Zorn) diasumsikan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-13E, B25-15C; Pemakai: B25-15E; Orientasi: tidak dinyatakan; Catatan: B25-13E, B25-15C. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 1; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2558,7 +2558,7 @@
 <h4>Poin bahasan</h4>
 <p>Himpunan tertutup yang memuat suatu titik; Inklusi ideal prima; Titik generik</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk p, q ∈ Spec R, berlaku q ∈ ketertutupan {p} jika dan hanya jika p ⊆ q. Dengan demikian, ketertutupan {p} = V(p).</p>
+<p>Untuk p, q ∈ Spec R, berlaku q ∈ ketertutupan {p} jika dan hanya jika p ⊆ q. Dengan demikian, q merupakan spesialisasi dari p (dan p merupakan generalisasi dari q), serta ketertutupan {p} = V(p).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Himpunan V(p) tertutup dan memuat p. Jika himpunan tertutup V(I) memuat p, maka I ⊆ p; setiap q yang memuat p juga memuat I, sehingga q ∈ V(I). Jadi V(p) adalah himpunan tertutup terkecil yang memuat p.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2674,13 +2674,13 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Kernel dan konukuran mengukur dua kegagalan yang berbeda.</p>
+  <p><strong>Catatan:</strong> Kernel dan kokernel mengukur dua kegagalan yang berbeda.</p>
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan bahwa pemetaan f merupakan isomorfisme jika dan hanya jika setiap lokalisasi f_p merupakan isomorfisme untuk semua ideal maksimal p.</p>
 <h4>Poin bahasan</h4>
-<p>• Kernel pemetaan; • Kokerna pemetaan; • Kriteria lenyap modul; • Teorema isomorfisme pertama.</p>
+<p>• Kernel pemetaan; • Kokernel pemetaan; • Kriteria lenyap modul; • Teorema isomorfisme pertama.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk pemetaan modul f : M → N, berlaku ker f_p = (ker f)_p dan coker f_p = (coker f)_p, dengan coker f = N/im f.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2692,7 +2692,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B25-11B, B25-11D, B25-17B, B23-06C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-11B, B25-11D, B25-17B; B23-06C. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 2 §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan bahwa f merupakan isomorfisme hanya dari sifat isomorfisme satu f_p mengabaikan kemungkinan kernel atau kokerna yang lenyap pada lokalisasi tersebut. Untuk memperoleh kesimpulan global, kernel dan kokerna harus lenyap setelah lokalisasi pada semua ideal maksimal.</p>
+<p>Menyimpulkan bahwa f merupakan isomorfisme hanya dari sifat isomorfisme satu f_p mengabaikan kemungkinan kernel atau kokernel yang lenyap pada lokalisasi tersebut. Untuk memperoleh kesimpulan global, kernel dan kokernel harus lenyap setelah lokalisasi pada semua ideal maksimal.</p>
 
 </details>
 
@@ -2784,11 +2784,11 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Di ℤ₍₅₎, berlaku V((0)) = {(0), 5ℤ₍₅₎} dan V(5ℤ₍₅₎) = {5ℤ₍₅₎}. Latihan: Berapa banyak titik pada Spec ℤ₍₅₎? (Kunci: Dua titik, yaitu (0) dan 5ℤ₍₅₎.)</p>
 <h4>Batas Cakupan</h4>
-<p>Jangan menyamakan Spec suatu gelanggang lokal dengan Spec lapangan residunya. Gelanggang lokal dapat memiliki ideal prima selain ideal maksimalnya.</p>
+<p>Jangan menyamakan Spec suatu gelanggang lokal dengan Spec medan residunya. Gelanggang lokal dapat memiliki ideal prima selain ideal maksimalnya.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-08F, B25-09A, B25-16F; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-08F, B25-09A, B25-16F. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 3; Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 2 §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menyimpulkan bahwa gelanggang lokal hanya mempunyai satu ideal prima karena hanya mempunyai satu ideal maksimal. Lapangan residu ℤ/5ℤ memang memiliki satu titik pada spektrumnya, tetapi hal itu tidak mengurangi dua titik pada Spec ℤ₍₅₎.</p>
+<p>Kesalahan yang sering terjadi ialah menyimpulkan bahwa gelanggang lokal hanya mempunyai satu ideal prima karena hanya mempunyai satu ideal maksimal. Medan residu ℤ/5ℤ memang memiliki satu titik pada spektrumnya, tetapi hal itu tidak mengurangi dua titik pada Spec ℤ₍₅₎.</p>
 
 </details>
 
