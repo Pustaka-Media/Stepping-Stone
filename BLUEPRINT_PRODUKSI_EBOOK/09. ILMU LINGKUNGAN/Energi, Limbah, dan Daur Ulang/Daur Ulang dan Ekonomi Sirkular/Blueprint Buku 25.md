@@ -1,18 +1,18 @@
 <h1>Limbah Elektronik: Pengolahan E-Waste</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas pengolahan teknis limbah elektronik (e-waste/WEEE) mulai dari lanskap timbulan, pembongkaran aman, depolusi komponen B3, pengurangan ukuran, pemisahan mekanis-fisik, pirometalurgi, hidrometalurgi, biometalurgi, pengolahan baterai, pemulihan REE, fraksi non-logam, pengendalian emisi/TCLP/K3, neraca massa dan kelayakan tekno-ekonomi, hingga peta jalan ekosistem di Indonesia. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas pengolahan teknis limbah elektronik (e-waste/WEEE) meliputi lanskap timbulan, regulasi nasional dan Konvensi Basel, pengumpulan serta uji guna ulang, pembongkaran dan depolusi B3, pengolahan layar CRT/LCD/lampu, liberasi mekanis, pemisahan fisik, pengolahan awal PCB, pirometalurgi, hidrometalurgi logam dasar dan mulia, biometalurgi, pengolahan baterai, pemulihan logam tanah jarang (REE), fraksi non-logam, pengendalian emisi/TCLP/K3, neraca massa dan tekno-ekonomi (TEA/LCA), hingga peta jalan ekosistem di Indonesia. Cakupan buku mengecualikan limbah B3 umum non-elektronik (Buku 29), kebijakan EPR makro (Buku 21, 23), daur ulang plastik umum (Buku 24), tekstil (Buku 26), limbah konstruksi C&amp;D (Buku 27), serta ecodesign produk (Buku 28).</p>
 
 <h2>Daftar Bab Buku 25</h2>
 <ol>
 <li>Bab 1: Lanskap Global dan Nasional, Klasifikasi WEEE, serta Nilai Sumber Daya E-Waste</li>
-<li>Bab 2: Karakterisasi Material, Komposisi Logam Berharga, dan Toksikologi E-Waste</li>
-<li>Bab 3: Pengumpulan, Logistik Terbalik, Penyortiran Awal, dan Pengujian Kelayakan Pakai</li>
-<li>Bab 4: Pembongkaran Manual dan Semi-Otomatis serta Depolusi Komponen Berbahaya</li>
-<li>Bab 5: Pengolahan Perangkat Layar (CRT, LCD, LED) dan Lampu Merkuri (CCFL)</li>
-<li>Bab 6: Pengolahan Peralatan Pendingin (CFC/HCFC/HFC) dan Peralatan Besar</li>
-<li>Bab 7: Pengurangan Ukuran (Pencacahan, Penggerusan) dan Liberasi Mekanis</li>
-<li>Bab 8: Pemisahan Fisik: Magnetik, Eddy Current, Elektrostatik Korona, dan Densitas</li>
-<li>Bab 9: Pra-Pengolahan Papan Sirkuit Cetak (PCB) dan Jalur Pirometalurgi</li>
+<li>Bab 2: Regulasi E-Waste di Indonesia, Standar EN 50625, dan Konvensi Basel</li>
+<li>Bab 3: Pengumpulan, Logistik Balik, Uji Fungsi, dan Persiapan Guna Ulang</li>
+<li>Bab 4: Pembongkaran (Dismantling) dan Depolusi Komponen Berbahaya</li>
+<li>Bab 5: Pengolahan Layar CRT, LCD/LED, dan Lampu Bermerkuri</li>
+<li>Bab 6: Liberasi Mekanis dan Reduksi Ukuran Komponen Elektronik</li>
+<li>Bab 7: Pemisahan Fisik: Magnetik, Eddy Current, Elektrostatik, dan Gravitasi</li>
+<li>Bab 8: Karakterisasi dan Pengolahan Awal Papan Sirkuit Cetak (PCB)</li>
+<li>Bab 9: Pirometalurgi E-Waste dan Peleburan di Smelter Tembaga Terintegrasi</li>
 <li>Bab 10: Hidrometalurgi Pelindian Asam dan Pemulihan Logam Dasar dari PCB</li>
 <li>Bab 11: Hidrometalurgi Logam Mulia (Au, Ag, Pd) Ramah Lingkungan</li>
 <li>Bab 12: Biometalurgi (Bioleaching dan Biosorpsi) sebagai Alternatif Hijau</li>
@@ -42,13 +42,13 @@
 <li>Implikasi hilangnya logam kritis serta kebocoran polutan dari aliran tak terdokumentasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_celah = massa e-waste yang belum terdokumentasi formal (juta ton), M_timbul = total timbulan (juta ton), dan r_formal adalah tingkat pengumpulan-daur ulang formal (%).</p>
+<p>M<sub>celah</sub> = massa e-waste yang belum terdokumentasi formal (juta ton), M<sub>timbul</sub> = total timbulan (juta ton), dan r<sub>formal</sub> adalah tingkat pengumpulan-daur ulang formal (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_celah = M_timbul × (1 - r_formal ÷ 100). Pisahkan aliran yang tercatat di fasilitas formal berizin dari total timbulan berbasis peredaran produk elektronik.</p>
+<p>M<sub>celah</sub> = M<sub>timbul</sub> × (1 - r<sub>formal</sub> ÷ 100). Pisahkan aliran yang tercatat di fasilitas formal berizin dari total timbulan berbasis peredaran produk elektronik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan M_timbul = 62 juta ton dan r_formal = 22,3%, maka M_celah = 48,174 juta ton. Verifikasi: 62 × (1 - 0,223) = 62 × 0,777 = 48,174. Latihan: Jika proyeksi 2030 adalah M_timbul = 82 juta ton dengan r_formal = 25%, hitung M_celah (Jwb: 61,5 juta ton).</p>
+<p>Dengan M<sub>timbul</sub> = 62 juta ton dan r<sub>formal</sub> = 22,3%, maka M<sub>celah</sub> = 48,174 juta ton. Verifikasi: 62 × (1 - 0,223) = 62 × 0,777 = 48,174. Latihan: Jika proyeksi 2030 adalah M<sub>timbul</sub> = 82 juta ton dengan r<sub>formal</sub> = 25%, hitung M<sub>celah</sub> (Jwb: 61,5 juta ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.A membatasi pada gambaran makro timbulan global sebagai latar; pemetaan kondisi kapasitas pengolah berizin di Indonesia dibahas di Bab 18.A. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.A membatasi pada gambaran makro timbulan global sebagai latar; pemetaan kondisi kapasitas pengolah berizin di Indonesia dibahas di Bab 18.A.</p>
 <h4>Keterkaitan</h4>
 <p>Angka kesenjangan pengumpulan formal ini menjadi alasan kuat pengembangan rantai pengumpulan di Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -69,13 +69,13 @@
 <li>Pemetaan komponen dominan pada perangkat TI kecil (ponsel, laptop) vs peralatan besar</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>P_khusus adalah persentase fraksi memerlukan jalur depolusi khusus (%), M_suhu, M_layar, dan M_lampu masing-masing massa kategori tersebut (ton), dan M_tot = total massa e-waste masuk (ton).</p>
+<p>P<sub>khusus</sub> adalah persentase fraksi memerlukan jalur depolusi khusus (%), M<sub>suhu</sub>, M<sub>layar</sub>, dan M<sub>lampu</sub> masing-masing massa kategori tersebut (ton), dan M<sub>tot</sub> = total massa e-waste masuk (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>P_khusus = ((M_suhu + M_layar + M_lampu) ÷ M_tot) × 100%. Kelompokkan perangkat di gerbang penerimaan sebelum diarahkan ke lini pembongkaran yang sesuai.</p>
+<p>P<sub>khusus</sub> = ((M<sub>suhu</sub> + M<sub>layar</sub> + M<sub>lampu</sub>) ÷ M<sub>tot</sub>) × 100%. Kelompokkan perangkat di gerbang penerimaan sebelum diarahkan ke lini pembongkaran yang sesuai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika M_tot = 200 ton terdiri atas M_suhu = 40 ton, M_layar = 32 ton, M_lampu = 4 ton, dan sisanya peralatan besar/kecil, maka P_khusus = 38%. Verifikasi: ((40 + 32 + 4) ÷ 200) × 100% = 38%. Latihan: M_tot = 250 ton dengan M_suhu = 50 ton, M_layar = 35 ton, M_lampu = 5 ton; hitung P_khusus (Jwb: 36%).</p>
+<p>Jika M<sub>tot</sub> = 200 ton terdiri atas M<sub>suhu</sub> = 40 ton, M<sub>layar</sub> = 32 ton, M<sub>lampu</sub> = 4 ton, dan sisanya peralatan besar/kecil, maka P<sub>khusus</sub> = 38%. Verifikasi: ((40 + 32 + 4) ÷ 200) × 100% = 38%. Latihan: M<sub>tot</sub> = 250 ton dengan M<sub>suhu</sub> = 50 ton, M<sub>layar</sub> = 35 ton, M<sub>lampu</sub> = 5 ton; hitung P<sub>khusus</sub> (Jwb: 36%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.B membatasi pada pengelompokan kategori perangkat untuk perutean proses; prosedur pengurasan refrigeran dan pengolahan layar dibahas di Bab 4.C dan Bab 5. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.B membatasi pada pengelompokan kategori perangkat untuk perutean proses; prosedur pengurasan refrigeran dan pengolahan layar dibahas di Bab 4.C dan Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Klasifikasi kategori langsung menentukan desain alur pembongkaran pada Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -96,13 +96,13 @@
 <li>Perbedaan rasio material pada TV CRT lama vs TV layar datar LCD/LED</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_fraksi = massa komponen tertentu (kg), M_perangkat = total massa lot perangkat sejenis (kg), dan f_komp adalah persentase bobot komponen (%).</p>
+<p>M<sub>fraksi</sub> = massa komponen tertentu (kg), M<sub>perangkat</sub> = total massa lot perangkat sejenis (kg), dan f<sub>komp</sub> adalah persentase bobot komponen (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_fraksi = M_perangkat × (f_komp ÷ 100). Gunakan profil komposisi standar untuk memperkirakan kapasitas keluaran tiap jalur pemisahan.</p>
+<p>M<sub>fraksi</sub> = M<sub>perangkat</sub> × (f<sub>komp</sub> ÷ 100). Gunakan profil komposisi standar untuk memperkirakan kapasitas keluaran tiap jalur pemisahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_perangkat = 5.000 kg komputer bekas dengan kandungan papan sirkuit cetak (PCB) f_komp = 12%, diperoleh M_fraksi = 600 kg PCB. Verifikasi: 5.000 × 0,12 = 600. Latihan: M_perangkat = 4.000 kg dengan kandungan plastik f_komp = 23%; hitung M_fraksi (Jwb: 920 kg).</p>
+<p>Dari M<sub>perangkat</sub> = 5.000 kg komputer bekas dengan kandungan papan sirkuit cetak (PCB) f<sub>komp</sub> = 12%, diperoleh M<sub>fraksi</sub> = 600 kg PCB. Verifikasi: 5.000 × 0,12 = 600. Latihan: M<sub>perangkat</sub> = 4.000 kg dengan kandungan plastik f<sub>komp</sub> = 23%; hitung M<sub>fraksi</sub> (Jwb: 920 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.C membatasi pada profil komposisi perangkat utuh; karakterisasi rinci unsur kimia di dalam PCB dibahas pada Bab 8.A. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.C membatasi pada profil komposisi perangkat utuh; karakterisasi rinci unsur kimia di dalam PCB dibahas pada Bab 8.A.</p>
 <h4>Keterkaitan</h4>
 <p>Estimasi komposisi material awal menjadi input penyusunan neraca massa pabrik di Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -123,13 +123,13 @@
 <li>Konsep tambang perkotaan (urban mining) dalam pasokan mineral kritis</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>F_kaya = faktor pengayaan (kali), C_PCB = kadar logam dalam PCB (ppm atau g/ton), dan C_bijih = kadar logam dalam bijih tambang primer (ppm atau g/ton).</p>
+<p>F<sub>kaya</sub> = faktor pengayaan (kali), C<sub>PCB</sub> = kadar logam dalam PCB (ppm atau g/ton), dan C<sub>bijih</sub> = kadar logam dalam bijih tambang primer (ppm atau g/ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>F_kaya = C_PCB ÷ C_bijih. Bandingkan keduanya dalam satuan sama (1 ppm = 1 g/ton) untuk menunjukkan keunggulan konsentrasi bahan baku sekunder.</p>
+<p>F<sub>kaya</sub> = C<sub>PCB</sub> ÷ C<sub>bijih</sub>. Bandingkan keduanya dalam satuan sama (1 ppm = 1 g/ton) untuk menunjukkan keunggulan konsentrasi bahan baku sekunder.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika PCB ponsel memiliki C_PCB = 300 g/ton emas sedangkan bijih tambang primer memiliki C_bijih = 3 g/ton, maka F_kaya = 100 kali. Verifikasi: 300 ÷ 3 = 100. Latihan: C_PCB = 240 g/ton dan C_bijih = 2 g/ton; hitung F_kaya (Jwb: 120 kali).</p>
+<p>Jika PCB ponsel memiliki C<sub>PCB</sub> = 300 g/ton emas sedangkan bijih tambang primer memiliki C<sub>bijih</sub> = 3 g/ton, maka F<sub>kaya</sub> = 100 kali. Verifikasi: 300 ÷ 3 = 100. Latihan: C<sub>PCB</sub> = 240 g/ton dan C<sub>bijih</sub> = 2 g/ton; hitung F<sub>kaya</sub> (Jwb: 120 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.D memfokuskan perbandingan konsentrasi logam secara konseptual; valuasi ekonomi keranjang logamnya dihitung pada Bab 17.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.D memfokuskan perbandingan konsentrasi logam secara konseptual; valuasi ekonomi keranjang logamnya dihitung pada Bab 17.B.</p>
 <h4>Keterkaitan</h4>
 <p>Tingginya kadar logam berharga memotivasi penerapan proses pirometalurgi dan hidrometalurgi pada Bab 9-11.</p>
 <h4>Kesalahan umum</h4>
@@ -150,13 +150,13 @@
 <li>Kewajiban depolusi sebelum pemrosesan mekanis atau termal</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_Pb = massa timbal terkandung (kg), N_CRT adalah jumlah unit monitor CRT (unit), m_kaca = massa kaca corong bertimbal per unit (kg/unit), dan f_PbO adalah fraksi kandungan PbO dalam kaca corong (%).</p>
+<p>M<sub>Pb</sub> = massa timbal terkandung (kg), N<sub>CRT</sub> adalah jumlah unit monitor CRT (unit), m<sub>kaca</sub> = massa kaca corong bertimbal per unit (kg/unit), dan f<sub>PbO</sub> adalah fraksi kandungan PbO dalam kaca corong (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_Pb = N_CRT × m_kaca × (f_PbO ÷ 100) × 0,928 (faktor konversi massa Pb dalam PbO = 207,2 ÷ 223,2). Pisahkan kaca corong dari kaca panel depan yang bebas timbal.</p>
+<p>M<sub>Pb</sub> = N<sub>CRT</sub> × m<sub>kaca</sub> × (f<sub>PbO</sub> ÷ 100) × 0,928 (faktor konversi massa Pb dalam PbO = 207,2 ÷ 223,2). Pisahkan kaca corong dari kaca panel depan yang bebas timbal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk N_CRT = 100 unit dengan m_kaca = 5 kg/unit dan kadar PbO f_PbO = 20%, maka M_Pb = 92,8 kg timbal. Verifikasi: 100 × 5 × 0,20 × 0,928 = 92,8 kg. Latihan: N_CRT = 50 unit, m_kaca = 6 kg/unit, f_PbO = 20%; hitung M_Pb (Jwb: 55,68 kg).</p>
+<p>Untuk N<sub>CRT</sub> = 100 unit dengan m<sub>kaca</sub> = 5 kg/unit dan kadar PbO f<sub>PbO</sub> = 20%, maka M<sub>Pb</sub> = 92,8 kg timbal. Verifikasi: 100 × 5 × 0,20 × 0,928 = 92,8 kg. Latihan: N<sub>CRT</sub> = 50 unit, m<sub>kaca</sub> = 6 kg/unit, f<sub>PbO</sub> = 20%; hitung M<sub>Pb</sub> (Jwb: 55,68 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.E membatasi pada identifikasi bahaya kimia komponen utama; teknik pemisahan kaca CRT dibahas di Bab 5.A dan pengendalian emisi di Bab 16. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.E membatasi pada identifikasi bahaya kimia komponen utama; teknik pemisahan kaca CRT dibahas di Bab 5.A dan pengendalian emisi di Bab 16.</p>
 <h4>Keterkaitan</h4>
 <p>Pemahaman lokasi komponen beracun mengarahkan langkah depolusi wajib pada Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -177,13 +177,13 @@
 <li>Kriteria pemisahan fraksi residu berbahaya ke fasilitas limbah B3 berizin</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>F_pulih adalah proporsi massa yang diarahkan ke pemulihan material (%), M_mat = massa fraksi logam/plastik/kaca terpulihkan (ton), dan M_ewaste = total massa e-waste masuk (ton).</p>
+<p>F<sub>pulih</sub> adalah proporsi massa yang diarahkan ke pemulihan material (%), M<sub>mat</sub> = massa fraksi logam/plastik/kaca terpulihkan (ton), dan M<sub>ewaste</sub> = total massa e-waste masuk (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>F_pulih = (M_mat ÷ M_ewaste) × 100%. Sisihkan fraksi depolusi berbahaya (kapasitor PCB, merkuri, debu beracun) untuk ditangani sesuai prosedur Limbah B3.</p>
+<p>F<sub>pulih</sub> = (M<sub>mat</sub> ÷ M<sub>ewaste</sub>) × 100%. Sisihkan fraksi depolusi berbahaya (kapasitor PCB, merkuri, debu beracun) untuk ditangani sesuai prosedur Limbah B3.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_ewaste = 50 ton yang masuk fasilitas, sebanyak M_mat = 44 ton berupa besi, tembaga, aluminium, plastik bersih, dan PCB dipulihkan; maka F_pulih = 88%. Verifikasi: (44 ÷ 50) × 100% = 88%. Latihan: M_ewaste = 80 ton dan M_mat = 68 ton; hitung F_pulih (Jwb: 85%).</p>
+<p>Dari M<sub>ewaste</sub> = 50 ton yang masuk fasilitas, sebanyak M<sub>mat</sub> = 44 ton berupa besi, tembaga, aluminium, plastik bersih, dan PCB dipulihkan; maka F<sub>pulih</sub> = 88%. Verifikasi: (44 ÷ 50) × 100% = 88%. Latihan: M<sub>ewaste</sub> = 80 ton dan M<sub>mat</sub> = 68 ton; hitung F<sub>pulih</sub> (Jwb: 85%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 1.F mengunci cakupan seluruh buku pada pengolahan e-waste; limbah B3 industri non-elektronik dibahas di Buku 29 dan kebijakan EPR di Buku 21 & 23. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 1.F mengunci cakupan seluruh buku pada pengolahan e-waste; limbah B3 industri non-elektronik dibahas di Buku 29 dan kebijakan EPR di Buku 21 & 23.</p>
 <h4>Keterkaitan</h4>
 <p>Batas cakupan ini menjaga alur pembahasan tetap fokus pada teknologi pemrosesan dari Bab 2 hingga Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -211,13 +211,13 @@
 <li>Klasifikasi kode limbah B3 elektronik (seperti B107d) dalam PP No. 22 Tahun 2021</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_kom adalah persentase penerimaan e-waste dari sumber komersial/industri wajib manifes B3 (%), M_B3_kom = massa e-waste sumber industri/perkantoran (ton), dan M_tot = total penerimaan fasilitas (ton).</p>
+<p>R<sub>kom</sub> adalah persentase penerimaan e-waste dari sumber komersial/industri wajib manifes B3 (%), M<sub>B3_kom</sub> = massa e-waste sumber industri/perkantoran (ton), dan M<sub>tot</sub> = total penerimaan fasilitas (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_kom = (M_B3_kom ÷ M_tot) × 100%. Terapkan pencatatan terpisah untuk aliran limbah B3 dari penghasil usaha dan aliran sampah spesifik dari drop-box rumah tangga.</p>
+<p>R<sub>kom</sub> = (M<sub>B3_kom</sub> ÷ M<sub>tot</sub>) × 100%. Terapkan pencatatan terpisah untuk aliran limbah B3 dari penghasil usaha dan aliran sampah spesifik dari drop-box rumah tangga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika fasilitas menerima M_tot = 120 ton/bulan dengan M_B3_kom = 78 ton berasal dari korporasi/pabrik, maka R_kom = 65%. Verifikasi: (78 ÷ 120) × 100% = 65%. Latihan: M_tot = 150 ton dan M_B3_kom = 90 ton; hitung R_kom (Jwb: 60%).</p>
+<p>Jika fasilitas menerima M<sub>tot</sub> = 120 ton/bulan dengan M<sub>B3_kom</sub> = 78 ton berasal dari korporasi/pabrik, maka R<sub>kom</sub> = 65%. Verifikasi: (78 ÷ 120) × 100% = 65%. Latihan: M<sub>tot</sub> = 150 ton dan M<sub>B3_kom</sub> = 90 ton; hitung R<sub>kom</sub> (Jwb: 60%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.A membatasi pada pemetaan regulasi sumber e-waste; tata cara manifes dan penyimpanan diatur pada Bab 2.B dan Bab 2.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 2.A membatasi pada pemetaan regulasi sumber e-waste; tata cara manifes dan penyimpanan diatur pada Bab 2.B dan Bab 2.E.</p>
 <h4>Keterkaitan</h4>
 <p>Klasifikasi hukum menentukan izin lingkungan dan dokumen transportasi pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -238,13 +238,13 @@
 <li>Penanganan selisih timbangan (discrepancy) pada berita acara penerimaan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Delta_W adalah persentase selisih timbangan pengiriman dan penerimaan (%), W_kirim = massa tercatat di Festronik penghasil (kg), dan W_terima = massa aktual di jembatan timbang pengolah (kg).</p>
+<p>Delta<sub>W</sub> adalah persentase selisih timbangan pengiriman dan penerimaan (%), W<sub>kirim</sub> = massa tercatat di Festronik penghasil (kg), dan W<sub>terima</sub> = massa aktual di jembatan timbang pengolah (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Delta_W = (|W_kirim - W_terima| ÷ W_kirim) × 100%. Lakukan verifikasi silang jika selisih melampaui batas toleransi kalibrasi timbangan (misalnya 1%).</p>
+<p>Delta<sub>W</sub> = (|W<sub>kirim</sub> - W<sub>terima</sub>| ÷ W<sub>kirim</sub>) × 100%. Lakukan verifikasi silang jika selisih melampaui batas toleransi kalibrasi timbangan (misalnya 1%).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pengiriman tercatat W_kirim = 10.000 kg dan diterima W_terima = 9.950 kg; maka Delta_W = 0,5%. Verifikasi: (|10.000 - 9.950| ÷ 10.000) × 100% = 0,5%. Latihan: W_kirim = 8.000 kg dan W_terima = 7.920 kg; hitung Delta_W (Jwb: 1,0%).</p>
+<p>Pengiriman tercatat W<sub>kirim</sub> = 10.000 kg dan diterima W<sub>terima</sub> = 9.950 kg; maka Delta<sub>W</sub> = 0,5%. Verifikasi: (|10.000 - 9.950| ÷ 10.000) × 100% = 0,5%. Latihan: W<sub>kirim</sub> = 8.000 kg dan W<sub>terima</sub> = 7.920 kg; hitung Delta<sub>W</sub> (Jwb: 1,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.B membatasi pada kepatuhan transportasi dan pelacakan elektronik; prosedur inspeksi fisik mutu lot dibahas di Bab 3.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 2.B membatasi pada kepatuhan transportasi dan pelacakan elektronik; prosedur inspeksi fisik mutu lot dibahas di Bab 3.B.</p>
 <h4>Keterkaitan</h4>
 <p>Jejak digital Festronik menjadi bukti kepatuhan hukum yang mendukung audit hilir di Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -265,13 +265,13 @@
 <li>Pembedaan antara tingkat daur ulang material dan pemulihan total (termasuk energi)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_rec adalah tingkat daur ulang (%), M_rec_out = massa fraksi keluaran yang didaur ulang atau disiapkan guna ulang (ton), dan M_in_batch = massa total umpan uji batch (ton).</p>
+<p>R<sub>rec</sub> adalah tingkat daur ulang (%), M<sub>rec_out</sub> = massa fraksi keluaran yang didaur ulang atau disiapkan guna ulang (ton), dan M<sub>in_batch</sub> = massa total umpan uji batch (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_rec = (M_rec_out ÷ M_in_batch) × 100%. Kecualikan fraksi yang dikirim ke insinerator pemulihan energi atau penimbunan dari perhitungan M_rec_out.</p>
+<p>R<sub>rec</sub> = (M<sub>rec_out</sub> ÷ M<sub>in_batch</sub>) × 100%. Kecualikan fraksi yang dikirim ke insinerator pemulihan energi atau penimbunan dari perhitungan M<sub>rec_out</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari uji batch M_in_batch = 50 ton peralatan TI kecil, sebanyak M_rec_out = 41 ton (logam, PCB, dan plastik bersih) masuk jalur daur ulang; maka R_rec = 82%. Verifikasi: (41 ÷ 50) × 100% = 82%. Latihan: M_in_batch = 40 ton dan M_rec_out = 34 ton; hitung R_rec (Jwb: 85%).</p>
+<p>Dari uji batch M<sub>in_batch</sub> = 50 ton peralatan TI kecil, sebanyak M<sub>rec_out</sub> = 41 ton (logam, PCB, dan plastik bersih) masuk jalur daur ulang; maka R<sub>rec</sub> = 82%. Verifikasi: (41 ÷ 50) × 100% = 82%. Latihan: M<sub>in_batch</sub> = 40 ton dan M<sub>rec_out</sub> = 34 ton; hitung R<sub>rec</sub> (Jwb: 85%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.C membatasi pada kerangka pelaporan EN 50625; pencatatan spesifik massa fraksi depolusi dibahas di Bab 4.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 2.C membatasi pada kerangka pelaporan EN 50625; pencatatan spesifik massa fraksi depolusi dibahas di Bab 4.E.</p>
 <h4>Keterkaitan</h4>
 <p>Standar EN 50625 menjadi acuan teknis praktik terbaik dalam desain lini pembongkaran di Bab 4 dan Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -292,13 +292,13 @@
 <li>Larangan ekspor sampah elektronik berkedok donasi atau barang bekas rusak</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>L_fungsi adalah persentase unit berfungsi penuh dalam inspeksi lot (%), N_lulus adalah jumlah unit yang lolos uji nyala dan fungsi dasar (unit), dan N_uji = total unit sampel yang diinspeksi (unit).</p>
+<p>L<sub>fungsi</sub> adalah persentase unit berfungsi penuh dalam inspeksi lot (%), N<sub>lulus</sub> adalah jumlah unit yang lolos uji nyala dan fungsi dasar (unit), dan N<sub>uji</sub> = total unit sampel yang diinspeksi (unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>L_fungsi = (N_lulus ÷ N_uji) × 100%. Hanya unit yang lolos uji fungsi lengkap dan dikemas protektif yang dapat diekspor sebagai perangkat bekas bukan limbah.</p>
+<p>L<sub>fungsi</sub> = (N<sub>lulus</sub> ÷ N<sub>uji</sub>) × 100%. Hanya unit yang lolos uji fungsi lengkap dan dikemas protektif yang dapat diekspor sebagai perangkat bekas bukan limbah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari inspeksi N_uji = 200 unit laptop bekas, sebanyak N_lulus = 192 unit berfungsi normal dengan sertifikat uji; maka L_fungsi = 96%. Verifikasi: (192 ÷ 200) × 100% = 96%. Latihan: N_uji = 150 unit dan N_lulus = 135 unit; hitung L_fungsi (Jwb: 90%).</p>
+<p>Dari inspeksi N<sub>uji</sub> = 200 unit laptop bekas, sebanyak N<sub>lulus</sub> = 192 unit berfungsi normal dengan sertifikat uji; maka L<sub>fungsi</sub> = 96%. Verifikasi: (192 ÷ 200) × 100% = 96%. Latihan: N<sub>uji</sub> = 150 unit dan N<sub>lulus</sub> = 135 unit; hitung L<sub>fungsi</sub> (Jwb: 90%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.D membatasi pada kepatuhan lintas batas; protokol teknis uji fungsi dan penghapusan data di fasilitas dibahas di Bab 3.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 2.D membatasi pada kepatuhan lintas batas; protokol teknis uji fungsi dan penghapusan data di fasilitas dibahas di Bab 3.C.</p>
 <h4>Keterkaitan</h4>
 <p>Kepatuhan Konvensi Basel juga berdampak pada ekspor konsentrat PCB ke smelter luar negeri pada Bab 9 dan Bab 18.D.</p>
 <h4>Kesalahan umum</h4>
@@ -319,13 +319,13 @@
 <li>Batas waktu simpan maksimal 90 hari (Kategori 1) dan 365 hari (Kategori 2)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>K_sisa adalah sisa kapasitas tampung TPS (ton), K_izin adalah kapasitas maksimum izin TPS (ton), dan M_simpan = total massa limbah yang sedang tersimpan di TPS (ton).</p>
+<p>K<sub>sisa</sub> adalah sisa kapasitas tampung TPS (ton), K<sub>izin</sub> adalah kapasitas maksimum izin TPS (ton), dan M<sub>simpan</sub> = total massa limbah yang sedang tersimpan di TPS (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>K_sisa = K_izin - M_simpan. Pantau tanggal masuk setiap palet melalui sistem FIFO (First-In, First-Out) agar tidak ada lot melewati batas 90/365 hari.</p>
+<p>K<sub>sisa</sub> = K<sub>izin</sub> - M<sub>simpan</sub>. Pantau tanggal masuk setiap palet melalui sistem FIFO (First-In, First-Out) agar tidak ada lot melewati batas 90/365 hari.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika izin TPS berkapasitas K_izin = 80 ton dan saat ini menyimpan M_simpan = 54 ton, maka K_sisa = 26 ton. Verifikasi: 80 - 54 = 26. Latihan: K_izin = 100 ton dan M_simpan = 68 ton; hitung K_sisa (Jwb: 32 ton).</p>
+<p>Jika izin TPS berkapasitas K<sub>izin</sub> = 80 ton dan saat ini menyimpan M<sub>simpan</sub> = 54 ton, maka K<sub>sisa</sub> = 26 ton. Verifikasi: 80 - 54 = 26. Latihan: K<sub>izin</sub> = 100 ton dan M<sub>simpan</sub> = 68 ton; hitung K<sub>sisa</sub> (Jwb: 32 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.E membatasi pada standar bangunan dan waktu simpan TPS; penataan logistik penerimaan sebelum pembongkaran dibahas di Bab 3.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 2.E membatasi pada standar bangunan dan waktu simpan TPS; penataan logistik penerimaan sebelum pembongkaran dibahas di Bab 3.B.</p>
 <h4>Keterkaitan</h4>
 <p>Kapasitas TPS yang terjaga mencegah penumpukan berisiko kebakaran seperti yang dianalisis pada pengendalian risiko Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -353,13 +353,13 @@
 <li>Kontrak logistik balik aset TI korporasi (IT Asset Disposition / ITAD)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>C_kap adalah laju pengumpulan per kapita (kg/kapita/tahun), M_kumpul_kg = total massa e-waste terkumpul setahun (kg/tahun), dan P_penduduk adalah jumlah penduduk wilayah layanan (jiwa).</p>
+<p>C<sub>kap</sub> adalah laju pengumpulan per kapita (kg/kapita/tahun), M<sub>kumpul_kg</sub> = total massa e-waste terkumpul setahun (kg/tahun), dan P<sub>penduduk</sub> adalah jumlah penduduk wilayah layanan (jiwa).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>C_kap = M_kumpul_kg ÷ P_penduduk. Bandingkan C_kap terhadap angka timbulan per kapita nasional untuk mengukur tingkat tangkapan sistem pengumpulan.</p>
+<p>C<sub>kap</sub> = M<sub>kumpul_kg</sub> ÷ P<sub>penduduk</sub>. Bandingkan C<sub>kap</sub> terhadap angka timbulan per kapita nasional untuk mengukur tingkat tangkapan sistem pengumpulan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kota berpenduduk P_penduduk = 2.000.000 jiwa mengumpulkan M_kumpul_kg = 1.600.000 kg e-waste dalam setahun; maka C_kap = 0,80 kg/kapita/tahun. Verifikasi: 1.600.000 ÷ 2.000.000 = 0,80. Latihan: P_penduduk = 1.500.000 jiwa dan M_kumpul_kg = 1.800.000 kg; hitung C_kap (Jwb: 1,20 kg/kapita/tahun).</p>
+<p>Kota berpenduduk P<sub>penduduk</sub> = 2.000.000 jiwa mengumpulkan M<sub>kumpul_kg</sub> = 1.600.000 kg e-waste dalam setahun; maka C<sub>kap</sub> = 0,80 kg/kapita/tahun. Verifikasi: 1.600.000 ÷ 2.000.000 = 0,80. Latihan: P<sub>penduduk</sub> = 1.500.000 jiwa dan M<sub>kumpul_kg</sub> = 1.800.000 kg; hitung C<sub>kap</sub> (Jwb: 1,20 kg/kapita/tahun).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 3.A membatasi pada mekanisme pengumpulan fisik dan metrik tangkapan; studi kasus implementasi drop-box kota di Indonesia dibahas di Bab 18.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 3.A membatasi pada mekanisme pengumpulan fisik dan metrik tangkapan; studi kasus implementasi drop-box kota di Indonesia dibahas di Bab 18.C.</p>
 <h4>Keterkaitan</h4>
 <p>Volume pasokan hasil pengumpulan menjadi penentu skala kapasitas lini pembongkaran Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -380,13 +380,13 @@
 <li>Pemisahan segera perangkat yang pecah ke zona karantina berventilasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_rusak adalah persentase unit mengalami kerusakan pecah saat logistik (%), N_pecah adalah jumlah unit layar/lampu pecah saat tiba (unit), dan N_terima = total unit berisiko yang diterima (unit).</p>
+<p>R<sub>rusak</sub> adalah persentase unit mengalami kerusakan pecah saat logistik (%), N<sub>pecah</sub> adalah jumlah unit layar/lampu pecah saat tiba (unit), dan N<sub>terima</sub> = total unit berisiko yang diterima (unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_rusak = (N_pecah ÷ N_terima) × 100%. Evaluasi titik penyebab benturan (muat, jalan, atau bongkar) apabila R_rusak melebihi ambang 2%.</p>
+<p>R<sub>rusak</sub> = (N<sub>pecah</sub> ÷ N<sub>terima</sub>) × 100%. Evaluasi titik penyebab benturan (muat, jalan, atau bongkar) apabila R<sub>rusak</sub> melebihi ambang 2%.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari N_terima = 500 unit monitor dan lampu yang diangkut, terdapat N_pecah = 5 unit pecah saat tiba; maka R_rusak = 1,0%. Verifikasi: (5 ÷ 500) × 100% = 1,0%. Latihan: N_terima = 400 unit dan N_pecah = 10 unit; hitung R_rusak (Jwb: 2,5%).</p>
+<p>Dari N<sub>terima</sub> = 500 unit monitor dan lampu yang diangkut, terdapat N<sub>pecah</sub> = 5 unit pecah saat tiba; maka R<sub>rusak</sub> = 1,0%. Verifikasi: (5 ÷ 500) × 100% = 1,0%. Latihan: N<sub>terima</sub> = 400 unit dan N<sub>pecah</sub> = 10 unit; hitung R<sub>rusak</sub> (Jwb: 2,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 3.B membatasi pada pengendalian integritas fisik selama bongkar-muat; spesifikasi penyimpanan TPS dibahas di Bab 2.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 3.B membatasi pada pengendalian integritas fisik selama bongkar-muat; spesifikasi penyimpanan TPS dibahas di Bab 2.E.</p>
 <h4>Keterkaitan</h4>
 <p>Keutuhan fisik perangkat sangat menentukan keberhasilan depolusi aman pada Bab 4 dan Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -407,13 +407,13 @@
 <li>Penerbitan sertifikat penghapusan data per nomor seri (serial number)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>t_unit adalah waktu siklus rata-rata per unit (menit/unit), T_total_menit = total waktu operasi stasiun uji (menit), dan N_proses adalah jumlah perangkat yang tuntas diuji dan disanitasi (unit).</p>
+<p>t<sub>unit</sub> adalah waktu siklus rata-rata per unit (menit/unit), T<sub>total_menit</sub> = total waktu operasi stasiun uji (menit), dan N<sub>proses</sub> adalah jumlah perangkat yang tuntas diuji dan disanitasi (unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>t_unit = T_total_menit ÷ N_proses. Gunakan perangkat lunak penghapusan paralel (multi-bay docking) untuk menurunkan waktu tunggu per unit.</p>
+<p>t<sub>unit</sub> = T<sub>total_menit</sub> ÷ N<sub>proses</sub>. Gunakan perangkat lunak penghapusan paralel (multi-bay docking) untuk menurunkan waktu tunggu per unit.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam satu shift T_total_menit = 480 menit, teknisi menuntaskan N_proses = 60 unit laptop; maka t_unit = 8 menit/unit. Verifikasi: 480 ÷ 60 = 8. Latihan: T_total_menit = 450 menit dan N_proses = 75 unit; hitung t_unit (Jwb: 6 menit/unit).</p>
+<p>Dalam satu shift T<sub>total_menit</sub> = 480 menit, teknisi menuntaskan N<sub>proses</sub> = 60 unit laptop; maka t<sub>unit</sub> = 8 menit/unit. Verifikasi: 480 ÷ 60 = 8. Latihan: T<sub>total_menit</sub> = 450 menit dan N<sub>proses</sub> = 75 unit; hitung t<sub>unit</sub> (Jwb: 6 menit/unit).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 3.C membatasi pada protokol teknis sanitasi dan uji fungsi di bengkel fasilitas; syarat ekspor barang bekasnya dibahas di Bab 2.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 3.C membatasi pada protokol teknis sanitasi dan uji fungsi di bengkel fasilitas; syarat ekspor barang bekasnya dibahas di Bab 2.D.</p>
 <h4>Keterkaitan</h4>
 <p>Perangkat yang gagal uji fungsi langsung diteruskan ke lini pembongkaran pada Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -434,13 +434,13 @@
 <li>Pemisahan komponen layak pakai (spare parts harvesting) dari unit rusak berat</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_reuse adalah persentase unit layak guna ulang (%), N_siap_guna adalah jumlah unit lulus refurbishing (unit), dan N_triage = total unit yang masuk stasiun triage (unit).</p>
+<p>R<sub>reuse</sub> adalah persentase unit layak guna ulang (%), N<sub>siap_guna</sub> adalah jumlah unit lulus refurbishing (unit), dan N<sub>triage</sub> = total unit yang masuk stasiun triage (unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_reuse = (N_siap_guna ÷ N_triage) × 100%. Bandingkan biaya perbaikan dan nilai jual kembali terhadap nilai material daur ulangnya.</p>
+<p>R<sub>reuse</sub> = (N<sub>siap_guna</sub> ÷ N<sub>triage</sub>) × 100%. Bandingkan biaya perbaikan dan nilai jual kembali terhadap nilai material daur ulangnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari N_triage = 400 unit komputer dan ponsel yang masuk stasiun triage, sebanyak N_siap_guna = 112 unit layak diperbaiki untuk dijual kembali; maka R_reuse = 28%. Verifikasi: (112 ÷ 400) × 100% = 28%. Latihan: N_triage = 500 unit dan N_siap_guna = 135 unit; hitung R_reuse (Jwb: 27%).</p>
+<p>Dari N<sub>triage</sub> = 400 unit komputer dan ponsel yang masuk stasiun triage, sebanyak N<sub>siap_guna</sub> = 112 unit layak diperbaiki untuk dijual kembali; maka R<sub>reuse</sub> = 28%. Verifikasi: (112 ÷ 400) × 100% = 28%. Latihan: N<sub>triage</sub> = 500 unit dan N<sub>siap_guna</sub> = 135 unit; hitung R<sub>reuse</sub> (Jwb: 27%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 3.D membatasi pada keputusan ekonomi-teknis perbaikan unit di fasilitas daur ulang; perubahan desain agar mudah diperbaiki dibahas di Buku 28. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 3.D membatasi pada keputusan ekonomi-teknis perbaikan unit di fasilitas daur ulang; perubahan desain agar mudah diperbaiki dibahas di Buku 28.</p>
 <h4>Keterkaitan</h4>
 <p>Unit yang tidak layak diperbaiki menjadi umpan utama proses pembongkaran Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -461,13 +461,13 @@
 <li>Pelatihan K3 dasar pembongkaran mekanis aman bagi mitra pengumpul</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Delta_P adalah selisih pendapatan bersih pengumpul per lot (Rp), V_formal adalah nilai jual perangkat/PCB utuh ke fasilitas formal setelah biaya angkut (Rp), dan V_bakar adalah nilai jual abu/logam hasil pembakaran ilegal (Rp).</p>
+<p>Delta<sub>P</sub> adalah selisih pendapatan bersih pengumpul per lot (Rp), V<sub>formal</sub> adalah nilai jual perangkat/PCB utuh ke fasilitas formal setelah biaya angkut (Rp), dan V<sub>bakar</sub> adalah nilai jual abu/logam hasil pembakaran ilegal (Rp).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Delta_P = V_formal - V_bakar. Terapkan pembayaran transparan berdasarkan uji kadar logam agar pengumpul tidak merusak komponen berharga dengan cara dibakar.</p>
+<p>Delta<sub>P</sub> = V<sub>formal</sub> - V<sub>bakar</sub>. Terapkan pembayaran transparan berdasarkan uji kadar logam agar pengumpul tidak merusak komponen berharga dengan cara dibakar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Penjualan lot PCB dan kabel utuh ke fasilitas berizin memberi V_formal = Rp1.850.000, sedangkan hasil pembakaran kasar hanya memberi V_bakar = Rp1.200.000; maka selisih keuntungan Delta_P = Rp650.000. Verifikasi: 1.850.000 - 1.200.000 = 650.000. Latihan: V_formal = Rp2.400.000 dan V_bakar = Rp1.750.000; hitung Delta_P (Jwb: Rp650.000).</p>
+<p>Penjualan lot PCB dan kabel utuh ke fasilitas berizin memberi V<sub>formal</sub> = Rp1.850.000, sedangkan hasil pembakaran kasar hanya memberi V<sub>bakar</sub> = Rp1.200.000; maka selisih keuntungan Delta<sub>P</sub> = Rp650.000. Verifikasi: 1.850.000 - 1.200.000 = 650.000. Latihan: V<sub>formal</sub> = Rp2.400.000 dan V<sub>bakar</sub> = Rp1.750.000; hitung Delta<sub>P</sub> (Jwb: Rp650.000).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 3.E membatasi pada mekanisme kemitraan pengumpulan teknis di hulu; model bisnis ekosistem nasionalnya diperdalam pada Bab 18.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 3.E membatasi pada mekanisme kemitraan pengumpulan teknis di hulu; model bisnis ekosistem nasionalnya diperdalam pada Bab 18.B.</p>
 <h4>Keterkaitan</h4>
 <p>Kemitraan pengumpulan ini menjaga aliran pasokan perangkat utuh menuju tahap depolusi di Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -495,13 +495,13 @@
 <li>Perbandingan efisiensi pembongkaran manual vs sistem robotik untuk perangkat homogen</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>P_bongkar adalah produktivitas pembongkaran (kg/jam-orang), M_olah = total massa perangkat yang dibongkar dalam satu shift (kg), N_pekerja adalah jumlah teknisi (orang), dan t_shift adalah jam kerja efektif (jam).</p>
+<p>P<sub>bongkar</sub> adalah produktivitas pembongkaran (kg/jam-orang), M<sub>olah</sub> = total massa perangkat yang dibongkar dalam satu shift (kg), N<sub>pekerja</sub> adalah jumlah teknisi (orang), dan t<sub>shift</sub> adalah jam kerja efektif (jam).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>P_bongkar = M_olah ÷ (N_pekerja × t_shift). Ukur produktivitas per kategori perangkat karena TV dan kulkas memiliki waktu bongkar berbeda dari laptop.</p>
+<p>P<sub>bongkar</sub> = M<sub>olah</sub> ÷ (N<sub>pekerja</sub> × t<sub>shift</sub>). Ukur produktivitas per kategori perangkat karena TV dan kulkas memiliki waktu bongkar berbeda dari laptop.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebanyak N_pekerja = 5 teknisi membongkar M_olah = 2.800 kg komputer desktop selama t_shift = 8 jam; maka P_bongkar = 70 kg/jam-orang. Verifikasi: 2.800 ÷ (5 × 8) = 2.800 ÷ 40 = 70. Latihan: M_olah = 3.600 kg oleh 6 teknisi selama 8 jam; hitung P_bongkar (Jwb: 75 kg/jam-orang).</p>
+<p>Sebanyak N<sub>pekerja</sub> = 5 teknisi membongkar M<sub>olah</sub> = 2.800 kg komputer desktop selama t<sub>shift</sub> = 8 jam; maka P<sub>bongkar</sub> = 70 kg/jam-orang. Verifikasi: 2.800 ÷ (5 × 8) = 2.800 ÷ 40 = 70. Latihan: M<sub>olah</sub> = 3.600 kg oleh 6 teknisi selama 8 jam; hitung P<sub>bongkar</sub> (Jwb: 75 kg/jam-orang).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 4.A membatasi pada produktivitas pembongkaran umum; prosedur khusus pembongkaran layar CRT dan LCD dibahas di Bab 5. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 4.A membatasi pada produktivitas pembongkaran umum; prosedur khusus pembongkaran layar CRT dan LCD dibahas di Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Pembongkaran awal memisahkan fraksi PCB utuh untuk diolah pada Bab 8-11.</p>
 <h4>Kesalahan umum</h4>
@@ -522,13 +522,13 @@
 <li>Pencegahan thermal runaway akibat tusukan mekanis selama pembongkaran</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_bat = efisiensi pembuangan baterai (%), M_bat_keluar = massa baterai yang berhasil dilepas manual (kg), dan M_bat_estimasi = total massa baterai teoretis dalam lot perangkat (kg).</p>
+<p>E<sub>bat</sub> = efisiensi pembuangan baterai (%), M<sub>bat_keluar</sub> = massa baterai yang berhasil dilepas manual (kg), dan M<sub>bat_estimasi</sub> = total massa baterai teoretis dalam lot perangkat (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_bat = (M_bat_keluar ÷ M_bat_estimasi) × 100%. Targetkan E_bat mendekati 100% dan lengkapi konveyor umpan shredder dengan pemindai sinar-X atau detektor logam berat.</p>
+<p>E<sub>bat</sub> = (M<sub>bat_keluar</sub> ÷ M<sub>bat_estimasi</sub>) × 100%. Targetkan E<sub>bat</sub> mendekati 100% dan lengkapi konveyor umpan shredder dengan pemindai sinar-X atau detektor logam berat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari lot laptop dengan estimasi baterai M_bat_estimasi = 120 kg, teknisi melepas M_bat_keluar = 117 kg sebelum pencacahan; maka E_bat = 97,5%. Verifikasi: (117 ÷ 120) × 100% = 97,5%. Latihan: M_bat_estimasi = 80 kg dan M_bat_keluar = 78 kg; hitung E_bat (Jwb: 97,5%).</p>
+<p>Dari lot laptop dengan estimasi baterai M<sub>bat_estimasi</sub> = 120 kg, teknisi melepas M<sub>bat_keluar</sub> = 117 kg sebelum pencacahan; maka E<sub>bat</sub> = 97,5%. Verifikasi: (117 ÷ 120) × 100% = 97,5%. Latihan: M<sub>bat_estimasi</sub> = 80 kg dan M<sub>bat_keluar</sub> = 78 kg; hitung E<sub>bat</sub> (Jwb: 97,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 4.B membatasi pada pelepasan baterai utuh dari perangkat; proses daur ulang metalurgi baterai (black mass) dibahas di Bab 13. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 4.B membatasi pada pelepasan baterai utuh dari perangkat; proses daur ulang metalurgi baterai (black mass) dibahas di Bab 13.</p>
 <h4>Keterkaitan</h4>
 <p>Keselamatan depolusi baterai mencegah insiden kebakaran pada unit pencacahan di Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -549,13 +549,13 @@
 <li>Pemisahan campuran refrigeran-minyak melalui pemanasan dan kondensasi kriogenik</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_ref = efisiensi pemulihan refrigeran (%), m_ref_pulih = massa total refrigeran tertangkap dari batch (kg), N_unit adalah jumlah unit kulkas diproses (unit), dan m_ref_desain adalah muatan refrigeran rata-rata per unit (kg/unit).</p>
+<p>R<sub>ref</sub> = efisiensi pemulihan refrigeran (%), m<sub>ref_pulih</sub> = massa total refrigeran tertangkap dari batch (kg), N<sub>unit</sub> adalah jumlah unit kulkas diproses (unit), dan m<sub>ref_desain</sub> adalah muatan refrigeran rata-rata per unit (kg/unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_ref = (m_ref_pulih ÷ (N_unit × m_ref_desain)) × 100%. Bandingkan hasil dengan syarat minimum standar EN 50625-2-3 (> 90%).</p>
+<p>R<sub>ref</sub> = (m<sub>ref_pulih</sub> ÷ (N<sub>unit</sub> × m<sub>ref_desain</sub>)) × 100%. Bandingkan hasil dengan syarat minimum standar EN 50625-2-3 (> 90%).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari N_unit = 100 kulkas dengan muatan rata-rata m_ref_desain = 0,15 kg/unit (total 15 kg), tertangkap m_ref_pulih = 14,1 kg; maka R_ref = 94%. Verifikasi: (14,1 ÷ 15) × 100% = 94%. Latihan: N_unit = 200 unit, m_ref_desain = 0,12 kg/unit, m_ref_pulih = 22,08 kg; hitung R_ref (Jwb: 92%).</p>
+<p>Dari N<sub>unit</sub> = 100 kulkas dengan muatan rata-rata m<sub>ref_desain</sub> = 0,15 kg/unit (total 15 kg), tertangkap m<sub>ref_pulih</sub> = 14,1 kg; maka R<sub>ref</sub> = 94%. Verifikasi: (14,1 ÷ 15) × 100% = 94%. Latihan: N<sub>unit</sub> = 200 unit, m<sub>ref_desain</sub> = 0,12 kg/unit, m<sub>ref_pulih</sub> = 22,08 kg; hitung R<sub>ref</sub> (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 4.C membatasi pada teknik pengurasan dan penangkapan refrigeran kulkas/AC; kategori e-waste lain dibahas di subbab dan bab berikutnya. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 4.C membatasi pada teknik pengurasan dan penangkapan refrigeran kulkas/AC; kategori e-waste lain dibahas di subbab dan bab berikutnya.</p>
 <h4>Keterkaitan</h4>
 <p>Refrigeran tertangkap diserahkan ke fasilitas pemusnah B3 berizin sesuai aturan Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -576,13 +576,13 @@
 <li>Penyimpanan dalam wadah tertutup berlabel B3 tahan pelarut</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>f_B3_kap = rasio massa kapasitor dan komponen merkuri terisolasi (kg/ton), M_B3_iso = massa kapasitor/merkuri terlepas (kg), dan M_peralatan = total massa peralatan tua diproses (ton).</p>
+<p>f<sub>B3_kap</sub> = rasio massa kapasitor dan komponen merkuri terisolasi (kg/ton), M<sub>B3_iso</sub> = massa kapasitor/merkuri terlepas (kg), dan M<sub>peralatan</sub> = total massa peralatan tua diproses (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>f_B3_kap = M_B3_iso ÷ M_peralatan. Pastikan tidak ada kapasitor elektrolit atau PCB yang hancur dan mengotori lantai kerja selama pelepasan.</p>
+<p>f<sub>B3_kap</sub> = M<sub>B3_iso</sub> ÷ M<sub>peralatan</sub>. Pastikan tidak ada kapasitor elektrolit atau PCB yang hancur dan mengotori lantai kerja selama pelepasan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_peralatan = 25 ton peralatan rumah tangga lawas, dilepaskan M_B3_iso = 37,5 kg kapasitor dan sakelar merkuri; maka f_B3_kap = 1,5 kg/ton. Verifikasi: 37,5 ÷ 25 = 1,5. Latihan: M_peralatan = 40 ton dan M_B3_iso = 52 kg; hitung f_B3_kap (Jwb: 1,3 kg/ton).</p>
+<p>Dari M<sub>peralatan</sub> = 25 ton peralatan rumah tangga lawas, dilepaskan M<sub>B3_iso</sub> = 37,5 kg kapasitor dan sakelar merkuri; maka f<sub>B3_kap</sub> = 1,5 kg/ton. Verifikasi: 37,5 ÷ 25 = 1,5. Latihan: M<sub>peralatan</sub> = 40 ton dan M<sub>B3_iso</sub> = 52 kg; hitung f<sub>B3_kap</sub> (Jwb: 1,3 kg/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 4.D membatasi pada pelepasan kapasitor dan sakelar merkuri; pengolahan khusus lampu bermerkuri dibahas di Bab 5.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 4.D membatasi pada pelepasan kapasitor dan sakelar merkuri; pengolahan khusus lampu bermerkuri dibahas di Bab 5.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pelepasan komponen B3 ini mencegah kontaminasi dioksin/PCB pada aliran logam daur ulang di Bab 7 dan Bab 9.</p>
 <h4>Kesalahan umum</h4>
@@ -603,13 +603,13 @@
 <li>Integrasi catatan depolusi ke dalam neraca limbah B3 pemerintah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_depol = rasio fraksi depolusi terhadap total umpan (% massa), M_polutan = total massa seluruh komponen B3 yang dipisahkan (kg), dan M_umpan = total massa e-waste masuk (kg).</p>
+<p>R<sub>depol</sub> = rasio fraksi depolusi terhadap total umpan (% massa), M<sub>polutan</sub> = total massa seluruh komponen B3 yang dipisahkan (kg), dan M<sub>umpan</sub> = total massa e-waste masuk (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_depol = (M_polutan ÷ M_umpan) × 100%. Selidiki segera apabila nilai R_depol turun jauh di bawah rentang historis karena berpotensi ada polutan yang lolos ke shredder.</p>
+<p>R<sub>depol</sub> = (M<sub>polutan</sub> ÷ M<sub>umpan</sub>) × 100%. Selidiki segera apabila nilai R<sub>depol</sub> turun jauh di bawah rentang historis karena berpotensi ada polutan yang lolos ke shredder.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_umpan = 20.000 kg e-waste campuran, dipisahkan M_polutan = 1.100 kg fraksi B3 (baterai, kapasitor, kartrid, dan komponen merkuri); maka R_depol = 5,5%. Verifikasi: (1.100 ÷ 20.000) × 100% = 5,5%. Latihan: M_umpan = 25.000 kg dan M_polutan = 1.500 kg; hitung R_depol (Jwb: 6,0%).</p>
+<p>Dari M<sub>umpan</sub> = 20.000 kg e-waste campuran, dipisahkan M<sub>polutan</sub> = 1.100 kg fraksi B3 (baterai, kapasitor, kartrid, dan komponen merkuri); maka R<sub>depol</sub> = 5,5%. Verifikasi: (1.100 ÷ 20.000) × 100% = 5,5%. Latihan: M<sub>umpan</sub> = 25.000 kg dan M<sub>polutan</sub> = 1.500 kg; hitung R<sub>depol</sub> (Jwb: 6,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 4.E membatasi pada pencatatan neraca depolusi tahap pembongkaran; penyusunan neraca massa pabrik menyeluruh dibahas di Bab 17.A. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 4.E membatasi pada pencatatan neraca depolusi tahap pembongkaran; penyusunan neraca massa pabrik menyeluruh dibahas di Bab 17.A.</p>
 <h4>Keterkaitan</h4>
 <p>Data depolusi menjadi bagian audit kepatuhan regulasi yang dibahas di Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -637,13 +637,13 @@
 <li>Pemisahan kaca panel (barium/stronsium) dari kaca corong (timbal) dan leher</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Y_panel adalah rendemen kaca panel bersih (% massa), M_panel = massa kaca panel depan yang terpisah utuh (kg), dan M_CRT_tot = total massa tabung kaca CRT utuh (kg).</p>
+<p>Y<sub>panel</sub> adalah rendemen kaca panel bersih (% massa), M<sub>panel</sub> = massa kaca panel depan yang terpisah utuh (kg), dan M<sub>CRT_tot</sub> = total massa tabung kaca CRT utuh (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Y_panel = (M_panel ÷ M_CRT_tot) × 100%. Bersihkan sisa perekat timbal (frit) di tepi garis potong agar kaca panel memenuhi syarat bahan baku kaca daur ulang.</p>
+<p>Y<sub>panel</sub> = (M<sub>panel</sub> ÷ M<sub>CRT_tot</sub>) × 100%. Bersihkan sisa perekat timbal (frit) di tepi garis potong agar kaca panel memenuhi syarat bahan baku kaca daur ulang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari satu batch tabung kaca CRT berbobot M_CRT_tot = 1.000 kg, dipisahkan M_panel = 620 kg kaca panel bersih; maka Y_panel = 62%. Verifikasi: (620 ÷ 1.000) × 100% = 62%. Latihan: M_CRT_tot = 800 kg dan M_panel = 480 kg; hitung Y_panel (Jwb: 60%).</p>
+<p>Dari satu batch tabung kaca CRT berbobot M<sub>CRT_tot</sub> = 1.000 kg, dipisahkan M<sub>panel</sub> = 620 kg kaca panel bersih; maka Y<sub>panel</sub> = 62%. Verifikasi: (620 ÷ 1.000) × 100% = 62%. Latihan: M<sub>CRT_tot</sub> = 800 kg dan M<sub>panel</sub> = 480 kg; hitung Y<sub>panel</sub> (Jwb: 60%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 5.A membatasi pada pemotongan dan pemisahan dua jenis kaca CRT; penyedotan lapisan fosfornya dibahas di Bab 5.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 5.A membatasi pada pemotongan dan pemisahan dua jenis kaca CRT; penyedotan lapisan fosfornya dibahas di Bab 5.B.</p>
 <h4>Keterkaitan</h4>
 <p>Kaca corong bertimbal diarahkan ke peleburan timbal sekunder atau pembuangan B3 sesuai standar Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -664,13 +664,13 @@
 <li>Inspeksi visual kebersihan kaca panel dengan lampu UV</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>m_fosfor_unit = massa debu fosfor rata-rata yang disedot per unit CRT (gram/unit), M_fosfor_tot = total massa debu tertangkap di penampung filter (gram), dan N_CRT adalah jumlah unit CRT yang dibersihkan (unit).</p>
+<p>m<sub>fosfor_unit</sub> = massa debu fosfor rata-rata yang disedot per unit CRT (gram/unit), M<sub>fosfor_tot</sub> = total massa debu tertangkap di penampung filter (gram), dan N<sub>CRT</sub> adalah jumlah unit CRT yang dibersihkan (unit).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>m_fosfor_unit = M_fosfor_tot ÷ N_CRT. Periksa efisiensi kolektor debu dan pastikan operator mengenakan respirator P100.</p>
+<p>m<sub>fosfor_unit</sub> = M<sub>fosfor_tot</sub> ÷ N<sub>CRT</sub>. Periksa efisiensi kolektor debu dan pastikan operator mengenakan respirator P100.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika pembersihan N_CRT = 500 unit panel CRT menghasilkan M_fosfor_tot = 3.500 gram debu fosfor di penampung HEPA, maka m_fosfor_unit = 7 gram/unit. Verifikasi: 3.500 ÷ 500 = 7. Latihan: N_CRT = 400 unit dan M_fosfor_tot = 2.600 gram; hitung m_fosfor_unit (Jwb: 6,5 gram/unit).</p>
+<p>Jika pembersihan N<sub>CRT</sub> = 500 unit panel CRT menghasilkan M<sub>fosfor_tot</sub> = 3.500 gram debu fosfor di penampung HEPA, maka m<sub>fosfor_unit</sub> = 7 gram/unit. Verifikasi: 3.500 ÷ 500 = 7. Latihan: N<sub>CRT</sub> = 400 unit dan M<sub>fosfor_tot</sub> = 2.600 gram; hitung m<sub>fosfor_unit</sub> (Jwb: 6,5 gram/unit).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 5.B membatasi pada penyedotan mekanis debu fosfor dari panel CRT; pemulihan unsur tanah jarang secara kimia dibahas di Bab 14. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 5.B membatasi pada penyedotan mekanis debu fosfor dari panel CRT; pemulihan unsur tanah jarang secara kimia dibahas di Bab 14.</p>
 <h4>Keterkaitan</h4>
 <p>Penangkapan debu fosfor melindungi mutu udara kerja sesuai protokol K3 di Bab 16.D.</p>
 <h4>Kesalahan umum</h4>
@@ -691,13 +691,13 @@
 <li>Pemisahan film optik polarisasi, diffuser PMMA, dan pelat pemandu cahaya</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_Hg_CCFL = massa merkuri teramankan (mg), N_tabung adalah jumlah tabung CCFL yang dilepas utuh (tabung), dan m_Hg adalah rata-rata kandungan merkuri per tabung CCFL (mg/tabung).</p>
+<p>M<sub>Hg_CCFL</sub> = massa merkuri teramankan (mg), N<sub>tabung</sub> adalah jumlah tabung CCFL yang dilepas utuh (tabung), dan m<sub>Hg</sub> adalah rata-rata kandungan merkuri per tabung CCFL (mg/tabung).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_Hg_CCFL = N_tabung × m_Hg. Simpan tabung CCFL dalam wadah silinder kedap udara berlapis busa agar tidak pecah menuju unit destilasi.</p>
+<p>M<sub>Hg_CCFL</sub> = N<sub>tabung</sub> × m<sub>Hg</sub>. Simpan tabung CCFL dalam wadah silinder kedap udara berlapis busa agar tidak pecah menuju unit destilasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari pembongkaran layar LCD lama terkumpul N_tabung = 1.200 tabung CCFL utuh dengan rata-rata m_Hg = 3,5 mg/tabung; maka M_Hg_CCFL = 4.200 mg (4,2 gram). Verifikasi: 1.200 × 3,5 = 4.200. Latihan: N_tabung = 800 tabung dan m_Hg = 4,0 mg/tabung; hitung M_Hg_CCFL (Jwb: 3.200 mg).</p>
+<p>Dari pembongkaran layar LCD lama terkumpul N<sub>tabung</sub> = 1.200 tabung CCFL utuh dengan rata-rata m<sub>Hg</sub> = 3,5 mg/tabung; maka M<sub>Hg_CCFL</sub> = 4.200 mg (4,2 gram). Verifikasi: 1.200 × 3,5 = 4.200. Latihan: N<sub>tabung</sub> = 800 tabung dan m<sub>Hg</sub> = 4,0 mg/tabung; hitung M<sub>Hg_CCFL</sub> (Jwb: 3.200 mg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 5.C membatasi pada pembongkaran dan isolasi tabung CCFL; pemulihan indium dari kaca panel LCD dibahas di Bab 5.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 5.C membatasi pada pembongkaran dan isolasi tabung CCFL; pemulihan indium dari kaca panel LCD dibahas di Bab 5.D.</p>
 <h4>Keterkaitan</h4>
 <p>Tabung CCFL yang telah dilepas digabung bersama limbah lampu untuk proses destilasi vakum pada subbab E.</p>
 <h4>Kesalahan umum</h4>
@@ -714,17 +714,17 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Karakteristik lapisan tipis ITO (90% In2O3, 10% SnO2) pada kaca LCD</li>
-<li>Pencacahan halus kaca LCD dan pelindian asam (H2SO4 / HCl) pada suhu 60-80 °C</li>
+<li>Pencacahan halus kaca LCD dan pelindian asam (H<sub>2</sub>SO<sub>4</sub> / HCl) pada suhu 60-80 °C</li>
 <li>Pemisahan indium dari timah dan kalsium dengan ekstraksi pelarut atau sementasi seng</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_In = massa indium terpulihkan (gram), M_kaca_LCD = massa kaca LCD yang dilindi (kg), C_In = kadar indium dalam kaca LCD (mg/kg atau ppm), dan E_In = efisiensi ekstraksi-pemulihan (%).</p>
+<p>M<sub>In</sub> = massa indium terpulihkan (gram), M<sub>kaca_LCD</sub> = massa kaca LCD yang dilindi (kg), C<sub>In</sub> = kadar indium dalam kaca LCD (mg/kg atau ppm), dan E<sub>In</sub> = efisiensi ekstraksi-pemulihan (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_In = (M_kaca_LCD × C_In × (E_In ÷ 100)) ÷ 1.000. Pastikan cairan kristal (liquid crystal) telah dicuci atau dipisahkan dulu sebelum pelindian asam.</p>
+<p>M<sub>In</sub> = (M<sub>kaca_LCD</sub> × C<sub>In</sub> × (E<sub>In</sub> ÷ 100)) ÷ 1.000. Pastikan cairan kristal (liquid crystal) telah dicuci atau dipisahkan dulu sebelum pelindian asam.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pelindian M_kaca_LCD = 2.000 kg kaca LCD berkadar C_In = 200 mg/kg dengan efisiensi pemulihan E_In = 85% menghasilkan M_In = 340 gram indium. Verifikasi: (2.000 × 200 × 0,85) ÷ 1.000 = 340. Latihan: M_kaca_LCD = 1.500 kg, C_In = 180 mg/kg, E_In = 80%; hitung M_In (Jwb: 216 gram).</p>
+<p>Pelindian M<sub>kaca_LCD</sub> = 2.000 kg kaca LCD berkadar C<sub>In</sub> = 200 mg/kg dengan efisiensi pemulihan E<sub>In</sub> = 85% menghasilkan M<sub>In</sub> = 340 gram indium. Verifikasi: (2.000 × 200 × 0,85) ÷ 1.000 = 340. Latihan: M<sub>kaca_LCD</sub> = 1.500 kg, C<sub>In</sub> = 180 mg/kg, E<sub>In</sub> = 80%; hitung M<sub>In</sub> (Jwb: 216 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 5.D membatasi pada pelindian indium spesifik dari kaca panel LCD; prinsip umum hidrometalurgi logam lainnya dibahas di Bab 10. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 5.D membatasi pada pelindian indium spesifik dari kaca panel LCD; prinsip umum hidrometalurgi logam lainnya dibahas di Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Pemulihan indium melengkapi pemanfaatan kembali komponen optik layar datar.</p>
 <h4>Kesalahan umum</h4>
@@ -745,13 +745,13 @@
 <li>Stabilisasi merkuri cair menjadi merkuri sulfida (HgS) tak larut sebelum penyimpanan akhir</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_Hg = efisiensi penangkapan merkuri destilasi (%), C_Hg_awal = kadar merkuri serbuk fosfor sebelum retort (ppm), dan C_Hg_akhir = kadar merkuri residu setelah retort (ppm).</p>
+<p>E<sub>Hg</sub> = efisiensi penangkapan merkuri destilasi (%), C<sub>Hg_awal</sub> = kadar merkuri serbuk fosfor sebelum retort (ppm), dan C<sub>Hg_akhir</sub> = kadar merkuri residu setelah retort (ppm).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_Hg = ((C_Hg_awal - C_Hg_akhir) ÷ C_Hg_awal) × 100%. Uji residu padat dengan TCLP untuk memverifikasi pelindian merkuri di bawah ambang batas.</p>
+<p>E<sub>Hg</sub> = ((C<sub>Hg_awal</sub> - C<sub>Hg_akhir</sub>) ÷ C<sub>Hg_awal</sub>) × 100%. Uji residu padat dengan TCLP untuk memverifikasi pelindian merkuri di bawah ambang batas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika kadar merkuri serbuk fosfor turun dari C_Hg_awal = 2.500 ppm menjadi C_Hg_akhir = 10 ppm setelah destilasi vakum, maka E_Hg = 99,6%. Verifikasi: ((2.500 - 10) ÷ 2.500) × 100% = 99,6%. Latihan: C_Hg_awal = 2.000 ppm dan C_Hg_akhir = 12 ppm; hitung E_Hg (Jwb: 99,4%).</p>
+<p>Jika kadar merkuri serbuk fosfor turun dari C<sub>Hg_awal</sub> = 2.500 ppm menjadi C<sub>Hg_akhir</sub> = 10 ppm setelah destilasi vakum, maka E<sub>Hg</sub> = 99,6%. Verifikasi: ((2.500 - 10) ÷ 2.500) × 100% = 99,6%. Latihan: C<sub>Hg_awal</sub> = 2.000 ppm dan C<sub>Hg_akhir</sub> = 12 ppm; hitung E<sub>Hg</sub> (Jwb: 99,4%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 5.E membatasi pada proses destilasi dan stabilisasi merkuri dari lampu/CCFL; prosedur baku uji TCLP dijelaskan pada Bab 16.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 5.E membatasi pada proses destilasi dan stabilisasi merkuri dari lampu/CCFL; prosedur baku uji TCLP dijelaskan pada Bab 16.C.</p>
 <h4>Keterkaitan</h4>
 <p>Destilasi merkuri menuntaskan rangkaian depolusi perangkat tampilan dan penerangan sebelum pengolahan mekanik umum pada Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -779,13 +779,13 @@
 <li>Penambahan saringan bertingkat untuk mengendalikan ukuran keluaran (1-5 mm)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Q_bersih adalah laju keluaran bersih jalur reduksi ukuran (kg/jam), Q_in adalah laju umpan masuk shredder (kg/jam), dan f_debu adalah persentase kehilangan massa menjadi debu siklon (%).</p>
+<p>Q<sub>bersih</sub> adalah laju keluaran bersih jalur reduksi ukuran (kg/jam), Q<sub>in</sub> adalah laju umpan masuk shredder (kg/jam), dan f<sub>debu</sub> adalah persentase kehilangan massa menjadi debu siklon (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Q_bersih = Q_in × (1 - f_debu ÷ 100). Rancang sistem penyedotan debu tertutup dengan baghouse agar debu polimer-logam tertangkap aman.</p>
+<p>Q<sub>bersih</sub> = Q<sub>in</sub> × (1 - f<sub>debu</sub> ÷ 100). Rancang sistem penyedotan debu tertutup dengan baghouse agar debu polimer-logam tertangkap aman.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jalur umpan Q_in = 1.500 kg/jam dengan kehilangan fraksi debu halus f_debu = 4% menghasilkan keluaran partikel terliberasi Q_bersih = 1.440 kg/jam. Verifikasi: 1.500 × (1 - 0,04) = 1.440. Latihan: Q_in = 2.000 kg/jam dan f_debu = 5%; hitung Q_bersih (Jwb: 1.900 kg/jam).</p>
+<p>Jalur umpan Q<sub>in</sub> = 1.500 kg/jam dengan kehilangan fraksi debu halus f<sub>debu</sub> = 4% menghasilkan keluaran partikel terliberasi Q<sub>bersih</sub> = 1.440 kg/jam. Verifikasi: 1.500 × (1 - 0,04) = 1.440. Latihan: Q<sub>in</sub> = 2.000 kg/jam dan f<sub>debu</sub> = 5%; hitung Q<sub>bersih</sub> (Jwb: 1.900 kg/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.A membatasi pada konfigurasi alat pencacah primer-sekunder e-waste; pencacahan plastik murni dibahas di Buku 24. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 6.A membatasi pada konfigurasi alat pencacah primer-sekunder e-waste; pencacahan plastik murni dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4>
 <p>Partikel hasil hammer mill siap dialirkan menuju rangkaian pemisah fisik pada Bab 7.</p>
 <h4>Kesalahan umum</h4>
@@ -806,13 +806,13 @@
 <li>Trade-off antara liberasi tinggi dengan risiko terbentuknya serbuk terlalu halus (overgrinding)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>D_lib adalah derajat liberasi tembaga (%), N_bebas adalah jumlah butir tembaga bebas teramati (butir), dan N_tot_Cu = total butir mengandung tembaga (bebas + terkunci resin) dalam sampel (butir).</p>
+<p>D<sub>lib</sub> adalah derajat liberasi tembaga (%), N<sub>bebas</sub> adalah jumlah butir tembaga bebas teramati (butir), dan N<sub>tot_Cu</sub> = total butir mengandung tembaga (bebas + terkunci resin) dalam sampel (butir).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>D_lib = (N_bebas ÷ N_tot_Cu) × 100%. Tentukan ukuran saringan optimum di mana D_lib melampaui 90% tanpa menghasilkan terlalu banyak debu.</p>
+<p>D<sub>lib</sub> = (N<sub>bebas</sub> ÷ N<sub>tot_Cu</sub>) × 100%. Tentukan ukuran saringan optimum di mana D<sub>lib</sub> melampaui 90% tanpa menghasilkan terlalu banyak debu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pengamatan mikroskopis pada fraksi 0,5-1,0 mm menemukan N_bebas = 276 butir tembaga bebas dari total N_tot_Cu = 300 butir; maka D_lib = 92%. Verifikasi: (276 ÷ 300) × 100% = 92%. Latihan: N_bebas = 225 butir dan N_tot_Cu = 250 butir; hitung D_lib (Jwb: 90%).</p>
+<p>Pengamatan mikroskopis pada fraksi 0,5-1,0 mm menemukan N<sub>bebas</sub> = 276 butir tembaga bebas dari total N<sub>tot_Cu</sub> = 300 butir; maka D<sub>lib</sub> = 92%. Verifikasi: (276 ÷ 300) × 100% = 92%. Latihan: N<sub>bebas</sub> = 225 butir dan N<sub>tot_Cu</sub> = 250 butir; hitung D<sub>lib</sub> (Jwb: 90%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.B membatasi pada evaluasi liberasi ukuran partikel mekanis; alternatif liberasi termal PCB dibahas di Bab 8.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 6.B membatasi pada evaluasi liberasi ukuran partikel mekanis; alternatif liberasi termal PCB dibahas di Bab 8.D.</p>
 <h4>Keterkaitan</h4>
 <p>Derajat liberasi tinggi menjadi syarat mutlak efektivitas pemisah elektrostatik dan gravitasi pada Bab 7.</p>
 <h4>Kesalahan umum</h4>
@@ -833,13 +833,13 @@
 <li>Pengumpulan debu baghouse untuk tetap diproses di jalur metalurgi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>L_Au_debu adalah persentase kehilangan emas ke fraksi debu (%), M_Au_debu = massa emas dalam debu baghouse (gram), dan M_Au_umpan = total massa emas dalam umpan PCB (gram).</p>
+<p>L<sub>Au_debu</sub> adalah persentase kehilangan emas ke fraksi debu (%), M<sub>Au_debu</sub> = massa emas dalam debu baghouse (gram), dan M<sub>Au_umpan</sub> = total massa emas dalam umpan PCB (gram).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>L_Au_debu = (M_Au_debu ÷ M_Au_umpan) × 100%. Jaga L_Au_debu serendah mungkin melalui penggilingan sirkuit tertutup dan jangan pernah membuang debu baghouse PCB tanpa uji kadar.</p>
+<p>L<sub>Au_debu</sub> = (M<sub>Au_debu</sub> ÷ M<sub>Au_umpan</sub>) × 100%. Jaga L<sub>Au_debu</sub> serendah mungkin melalui penggilingan sirkuit tertutup dan jangan pernah membuang debu baghouse PCB tanpa uji kadar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari umpan PCB mengandung M_Au_umpan = 200 gram emas, terukur M_Au_debu = 14 gram berada di dalam debu siklon; maka L_Au_debu = 7%. Verifikasi: (14 ÷ 200) × 100% = 7%. Latihan: M_Au_umpan = 250 gram dan M_Au_debu = 15 gram; hitung L_Au_debu (Jwb: 6%).</p>
+<p>Dari umpan PCB mengandung M<sub>Au_umpan</sub> = 200 gram emas, terukur M<sub>Au_debu</sub> = 14 gram berada di dalam debu siklon; maka L<sub>Au_debu</sub> = 7%. Verifikasi: (14 ÷ 200) × 100% = 7%. Latihan: M<sub>Au_umpan</sub> = 250 gram dan M<sub>Au_debu</sub> = 15 gram; hitung L<sub>Au_debu</sub> (Jwb: 6%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.C membatasi pada distribusi partikel dan kehilangan debu mekanis; metode uji kadar logam PCB dibahas di Bab 8.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 6.C membatasi pada distribusi partikel dan kehilangan debu mekanis; metode uji kadar logam PCB dibahas di Bab 8.C.</p>
 <h4>Keterkaitan</h4>
 <p>Menjaga emas tetap berada di fraksi konsentrat sedang memaksimalkan perolehan pada pemisahan Bab 7 dan Bab 9-11.</p>
 <h4>Kesalahan umum</h4>
@@ -860,13 +860,13 @@
 <li>Pendinginan kriogenik atau aliran udara teratur untuk menjaga kegetasan polimer</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Delta_T adalah kenaikan suhu aliran udara giling (°C), Q_panas adalah laju pelepasan panas gesekan (kJ/detik), m_udara adalah laju massa aliran udara pendingin (kg/detik), dan c_p adalah kalor jenis udara (~1,005 kJ/(kg·°C)).</p>
+<p>Delta<sub>T</sub> adalah kenaikan suhu aliran udara giling (°C), Q<sub>panas</sub> adalah laju pelepasan panas gesekan (kJ/detik), m<sub>udara</sub> adalah laju massa aliran udara pendingin (kg/detik), dan c<sub>p</sub> adalah kalor jenis udara (~1,005 kJ/(kg·°C)).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Delta_T = Q_panas ÷ (m_udara × c_p). Tingkatkan laju aliran udara hisap apabila suhu keluaran giling mendekati 65-70 °C.</p>
+<p>Delta<sub>T</sub> = Q<sub>panas</sub> ÷ (m<sub>udara</sub> × c<sub>p</sub>). Tingkatkan laju aliran udara hisap apabila suhu keluaran giling mendekati 65-70 °C.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika gesekan giling melepas panas Q_panas = 40,2 kJ/detik dengan aliran udara pendingin m_udara = 2,0 kg/detik (c_p = 1,005 kJ/(kg·°C)), maka Delta_T = 20 °C. Verifikasi: 40,2 ÷ (2,0 × 1,005) = 40,2 ÷ 2,01 = 20. Latihan: Q_panas = 30,15 kJ/detik dan m_udara = 1,5 kg/detik; hitung Delta_T (Jwb: 20 °C).</p>
+<p>Jika gesekan giling melepas panas Q<sub>panas</sub> = 40,2 kJ/detik dengan aliran udara pendingin m<sub>udara</sub> = 2,0 kg/detik (c<sub>p</sub> = 1,005 kJ/(kg·°C)), maka Delta<sub>T</sub> = 20 °C. Verifikasi: 40,2 ÷ (2,0 × 1,005) = 40,2 ÷ 2,01 = 20. Latihan: Q<sub>panas</sub> = 30,15 kJ/detik dan m<sub>udara</sub> = 1,5 kg/detik; hitung Delta<sub>T</sub> (Jwb: 20 °C).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.D membatasi pada pengendalian termal dan bahaya ledakan di mesin giling; pengendalian debu emisi seluruh pabrik dibahas di Bab 16.A. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 6.D membatasi pada pengendalian termal dan bahaya ledakan di mesin giling; pengendalian debu emisi seluruh pabrik dibahas di Bab 16.A.</p>
 <h4>Keterkaitan</h4>
 <p>Pencegahan percikan api juga bergantung pada pembuangan baterai tuntas di Bab 4.B.</p>
 <h4>Kesalahan umum</h4>
@@ -887,13 +887,13 @@
 <li>Penggunaan palu baja paduan tahan aus (tungsten carbide / manganese steel)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>SEC_giling adalah konsumsi energi spesifik penggilingan (kWh/ton), P_motor adalah daya aktif motor terukur (kW), dan L_giling adalah kapasitas olahan aktual (ton/jam).</p>
+<p>SEC<sub>giling</sub> adalah konsumsi energi spesifik penggilingan (kWh/ton), P<sub>motor</sub> adalah daya aktif motor terukur (kW), dan L<sub>giling</sub> adalah kapasitas olahan aktual (ton/jam).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>SEC_giling = P_motor ÷ L_giling. Catat nilai SEC_giling sebagai indikator jadwal penggantian palu dan saringan.</p>
+<p>SEC<sub>giling</sub> = P<sub>motor</sub> ÷ L<sub>giling</sub>. Catat nilai SEC<sub>giling</sub> sebagai indikator jadwal penggantian palu dan saringan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Hammer mill menyerap daya P_motor = 60 kW saat mengolah PCB dengan laju L_giling = 0,75 ton/jam; maka SEC_giling = 80 kWh/ton. Verifikasi: 60 ÷ 0,75 = 80. Latihan: P_motor = 72 kW dan L_giling = 0,80 ton/jam; hitung SEC_giling (Jwb: 90 kWh/ton).</p>
+<p>Hammer mill menyerap daya P<sub>motor</sub> = 60 kW saat mengolah PCB dengan laju L<sub>giling</sub> = 0,75 ton/jam; maka SEC<sub>giling</sub> = 80 kWh/ton. Verifikasi: 60 ÷ 0,75 = 80. Latihan: P<sub>motor</sub> = 72 kW dan L<sub>giling</sub> = 0,80 ton/jam; hitung SEC<sub>giling</sub> (Jwb: 90 kWh/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.E membatasi pada efisiensi energi spesifik mesin giling e-waste; analisis OPEX keseluruhan pabrik dibahas di Bab 17.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 6.E membatasi pada efisiensi energi spesifik mesin giling e-waste; analisis OPEX keseluruhan pabrik dibahas di Bab 17.C.</p>
 <h4>Keterkaitan</h4>
 <p>Efisiensi energi reduksi ukuran menjadi bagian evaluasi biaya operasional dan LCA pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -921,13 +921,13 @@
 <li>Pengaturan ketebalan lapisan material di konveyor agar besi tidak tertindih plastik</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_mag = efisiensi pemulihan logam ferro (%), M_Fe_tarik = massa besi/baja yang tertarik ke aliran magnetik (kg), dan M_Fe_umpan = total massa besi/baja dalam umpan masuk (kg).</p>
+<p>E<sub>mag</sub> = efisiensi pemulihan logam ferro (%), M<sub>Fe_tarik</sub> = massa besi/baja yang tertarik ke aliran magnetik (kg), dan M<sub>Fe_umpan</sub> = total massa besi/baja dalam umpan masuk (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_mag = (M_Fe_tarik ÷ M_Fe_umpan) × 100%. Atur jarak celah magnet dan kecepatan sabuk agar plastik tidak ikut terjebak di antara besi.</p>
+<p>E<sub>mag</sub> = (M<sub>Fe_tarik</sub> ÷ M<sub>Fe_umpan</sub>) × 100%. Atur jarak celah magnet dan kecepatan sabuk agar plastik tidak ikut terjebak di antara besi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_Fe_umpan = 800 kg besi dalam umpan cacahan e-waste, separator magnetik memulihkan M_Fe_tarik = 768 kg; maka E_mag = 96%. Verifikasi: (768 ÷ 800) × 100% = 96%. Latihan: M_Fe_umpan = 600 kg dan M_Fe_tarik = 570 kg; hitung E_mag (Jwb: 95%).</p>
+<p>Dari M<sub>Fe_umpan</sub> = 800 kg besi dalam umpan cacahan e-waste, separator magnetik memulihkan M<sub>Fe_tarik</sub> = 768 kg; maka E<sub>mag</sub> = 96%. Verifikasi: (768 ÷ 800) × 100% = 96%. Latihan: M<sub>Fe_umpan</sub> = 600 kg dan M<sub>Fe_tarik</sub> = 570 kg; hitung E<sub>mag</sub> (Jwb: 95%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.A membatasi pada pemisahan logam feromagnetik; pemisahan logam non-ferro dan magnet permanen REE dibahas di Bab 7.B dan Bab 14. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 7.A membatasi pada pemisahan logam feromagnetik; pemisahan logam non-ferro dan magnet permanen REE dibahas di Bab 7.B dan Bab 14.</p>
 <h4>Keterkaitan</h4>
 <p>Pengeluaran besi di awal mencegah kerusakan dan meningkatkan kemurnian konsentrat pada pemisah arus pusar subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -948,13 +948,13 @@
 <li>Pengaruh ukuran partikel (> 5 mm efektif) dan kecepatan putar rotor magnetik</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>P_NF adalah kemurnian konsentrat non-ferro (%), M_NF_murni = massa aluminium/tembaga aktual di aliran lempar (kg), dan M_lempar_tot = total massa material yang melewati bilah pemisah (kg).</p>
+<p>P<sub>NF</sub> adalah kemurnian konsentrat non-ferro (%), M<sub>NF_murni</sub> = massa aluminium/tembaga aktual di aliran lempar (kg), dan M<sub>lempar_tot</sub> = total massa material yang melewati bilah pemisah (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>P_NF = (M_NF_murni ÷ M_lempar_tot) × 100%. Sesuaikan posisi sudut bilah pemisah dan frekuensi putar rotor untuk meminimalkan plastik terbawa.</p>
+<p>P<sub>NF</sub> = (M<sub>NF_murni</sub> ÷ M<sub>lempar_tot</sub>) × 100%. Sesuaikan posisi sudut bilah pemisah dan frekuensi putar rotor untuk meminimalkan plastik terbawa.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika aliran lempar ECS berbobot M_lempar_tot = 250 kg mengandung M_NF_murni = 235 kg aluminium dan tembaga, maka P_NF = 94%. Verifikasi: (235 ÷ 250) × 100% = 94%. Latihan: M_lempar_tot = 300 kg dan M_NF_murni = 279 kg; hitung P_NF (Jwb: 93%).</p>
+<p>Jika aliran lempar ECS berbobot M<sub>lempar_tot</sub> = 250 kg mengandung M<sub>NF_murni</sub> = 235 kg aluminium dan tembaga, maka P<sub>NF</sub> = 94%. Verifikasi: (235 ÷ 250) × 100% = 94%. Latihan: M<sub>lempar_tot</sub> = 300 kg dan M<sub>NF_murni</sub> = 279 kg; hitung P<sub>NF</sub> (Jwb: 93%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.B membatasi pada pemisahan non-ferro berukuran kasar-sedang (> 5 mm); pemisahan partikel logam halus (< 2 mm) dibahas di Bab 7.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 7.B membatasi pada pemisahan non-ferro berukuran kasar-sedang (> 5 mm); pemisahan partikel logam halus (< 2 mm) dibahas di Bab 7.C.</p>
 <h4>Keterkaitan</h4>
 <p>Hasil konsentrat tembaga-aluminium memiliki nilai jual tinggi atau siap masuk pemurnian metalurgi.</p>
 <h4>Kesalahan umum</h4>
@@ -975,13 +975,13 @@
 <li>Penanganan fraksi tengah (middlings) untuk diumpan ulang ke drum separator</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_kon adalah pemulihan fraksi konduktor (%), M_kon_out = massa logam pada bak konduktor (kg), dan M_kon_in = total massa logam dalam umpan serbuk PCB (kg).</p>
+<p>R<sub>kon</sub> adalah pemulihan fraksi konduktor (%), M<sub>kon_out</sub> = massa logam pada bak konduktor (kg), dan M<sub>kon_in</sub> = total massa logam dalam umpan serbuk PCB (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_kon = (M_kon_out ÷ M_kon_in) × 100%. Jaga kelembapan ruang di bawah 50% RH dan keringkan serbuk umpan agar partikel non-konduktor tidak bersifat konduktif semu.</p>
+<p>R<sub>kon</sub> = (M<sub>kon_out</sub> ÷ M<sub>kon_in</sub>) × 100%. Jaga kelembapan ruang di bawah 50% RH dan keringkan serbuk umpan agar partikel non-konduktor tidak bersifat konduktif semu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari umpan serbuk PCB dengan kandungan logam M_kon_in = 300 kg, separator elektrostatik memulihkan M_kon_out = 273 kg di bak konduktor; maka R_kon = 91%. Verifikasi: (273 ÷ 300) × 100% = 91%. Latihan: M_kon_in = 400 kg dan M_kon_out = 368 kg; hitung R_kon (Jwb: 92%).</p>
+<p>Dari umpan serbuk PCB dengan kandungan logam M<sub>kon_in</sub> = 300 kg, separator elektrostatik memulihkan M<sub>kon_out</sub> = 273 kg di bak konduktor; maka R<sub>kon</sub> = 91%. Verifikasi: (273 ÷ 300) × 100% = 91%. Latihan: M<sub>kon_in</sub> = 400 kg dan M<sub>kon_out</sub> = 368 kg; hitung R<sub>kon</sub> (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.C membatasi pada pemisahan kering berbasis konduktivitas listrik; pemisahan berbasis densitas partikel halus dibahas di Bab 7.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 7.C membatasi pada pemisahan kering berbasis konduktivitas listrik; pemisahan berbasis densitas partikel halus dibahas di Bab 7.D.</p>
 <h4>Keterkaitan</h4>
 <p>Konsentrat logam hasil pemisah elektrostatik menjadi umpan kaya logam untuk pirometalurgi (Bab 9) dan hidrometalurgi (Bab 10-11).</p>
 <h4>Kesalahan umum</h4>
@@ -1002,13 +1002,13 @@
 <li>Pengaturan kemiringan dek dan laju aliran udara ke atas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_meja = faktor pengayaan kadar logam (kali), C_kons adalah persentase kadar logam dalam konsentrat keluaran (%), dan C_umpan adalah persentase kadar logam dalam serbuk umpan masuk (%).</p>
+<p>E<sub>meja</sub> = faktor pengayaan kadar logam (kali), C<sub>kons</sub> adalah persentase kadar logam dalam konsentrat keluaran (%), dan C<sub>umpan</sub> adalah persentase kadar logam dalam serbuk umpan masuk (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_meja = C_kons ÷ C_umpan. Atur laju pengumpanan seragam dan kemiringan dek agar partikel ringan mengambang mengalir ke sisi buangan.</p>
+<p>E<sub>meja</sub> = C<sub>kons</sub> ÷ C<sub>umpan</sub>. Atur laju pengumpanan seragam dan kemiringan dek agar partikel ringan mengambang mengalir ke sisi buangan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika serbuk PCB umpan berkadar logam C_umpan = 28% ditingkatkan oleh air table menjadi konsentrat berkadar C_kons = 84%, maka E_meja = 3,0 kali. Verifikasi: 84 ÷ 28 = 3,0. Latihan: C_umpan = 25% dan C_kons = 80%; hitung E_meja (Jwb: 3,2 kali).</p>
+<p>Jika serbuk PCB umpan berkadar logam C<sub>umpan</sub> = 28% ditingkatkan oleh air table menjadi konsentrat berkadar C<sub>kons</sub> = 84%, maka E<sub>meja</sub> = 3,0 kali. Verifikasi: 84 ÷ 28 = 3,0. Latihan: C<sub>umpan</sub> = 25% dan C<sub>kons</sub> = 80%; hitung E<sub>meja</sub> (Jwb: 3,2 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.D membatasi pada pemisahan gravitasi partikel PCB halus; pemisahan densitas plastik selongsong e-waste dibahas di Bab 15.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 7.D membatasi pada pemisahan gravitasi partikel PCB halus; pemisahan densitas plastik selongsong e-waste dibahas di Bab 15.B.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan gravitasi dapat bekerja berurutan bersama pemisah elektrostatik untuk memaksimalkan kemurnian konsentrat.</p>
 <h4>Kesalahan umum</h4>
@@ -1029,13 +1029,13 @@
 <li>Evaluasi titik ekonomi di mana pemurnian fisik dihentikan dan diserahkan ke smelter/pelindian</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_seri adalah pemulihan kumulatif dua tahap seri (%), R_A = efisiensi pemulihan tahap pertama (%), dan R_B = efisiensi pemulihan tahap kedua (%).</p>
+<p>R<sub>seri</sub> adalah pemulihan kumulatif dua tahap seri (%), R<sub>A</sub> = efisiensi pemulihan tahap pertama (%), dan R<sub>B</sub> = efisiensi pemulihan tahap kedua (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_seri = (R_A × R_B) ÷ 100. Kembalikan fraksi antara (middlings) ke umpan tahap kedua untuk menaikkan R_B efektif.</p>
+<p>R<sub>seri</sub> = (R<sub>A</sub> × R<sub>B</sub>) ÷ 100. Kembalikan fraksi antara (middlings) ke umpan tahap kedua untuk menaikkan R<sub>B</sub> efektif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika tahap elektrostatik memulihkan R_A = 92% dan tahap pemurnian air table memulihkan R_B = 95% dari aliran yang masuk, maka R_seri = 87,4%. Verifikasi: (92 × 95) ÷ 100 = 87,4%. Latihan: R_A = 90% dan R_B = 95%; hitung R_seri (Jwb: 85,5%).</p>
+<p>Jika tahap elektrostatik memulihkan R<sub>A</sub> = 92% dan tahap pemurnian air table memulihkan R<sub>B</sub> = 95% dari aliran yang masuk, maka R<sub>seri</sub> = 87,4%. Verifikasi: (92 × 95) ÷ 100 = 87,4%. Latihan: R<sub>A</sub> = 90% dan R<sub>B</sub> = 95%; hitung R<sub>seri</sub> (Jwb: 85,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.E membatasi pada neraca pemisahan fisik mekanis; pemisahan kimia/metalurgi lanjutan dibahas mulai Bab 8 hingga Bab 12. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 7.E membatasi pada neraca pemisahan fisik mekanis; pemisahan kimia/metalurgi lanjutan dibahas mulai Bab 8 hingga Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Konsentrat logam akhir yang dihasilkan menjadi umpan utama proses metalurgi pada Bab 9, 10, dan 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1063,13 +1063,13 @@
 <li>Keberadaan solder Sn-Pb pada papan lawas vs solder bebas timbal Sn-Ag-Cu (SAC)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_Au_lot = massa emas dalam satu lot PCB (gram), M_PCB = massa lot PCB (ton), dan g_Au = kadar emas terukur dalam jenis PCB tersebut (gram/ton).</p>
+<p>M<sub>Au_lot</sub> = massa emas dalam satu lot PCB (gram), M<sub>PCB</sub> = massa lot PCB (ton), dan g<sub>Au</sub> = kadar emas terukur dalam jenis PCB tersebut (gram/ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_Au_lot = M_PCB × g_Au. Klasifikasikan PCB ke dalam grade tinggi (ponsel, server), sedang (PC/laptop), dan rendah (TV/catu daya) sebelum dijual atau diproses.</p>
+<p>M<sub>Au_lot</sub> = M<sub>PCB</sub> × g<sub>Au</sub>. Klasifikasikan PCB ke dalam grade tinggi (ponsel, server), sedang (PC/laptop), dan rendah (TV/catu daya) sebelum dijual atau diproses.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Lot M_PCB = 4 ton papan induk komputer berkadar emas g_Au = 210 gram/ton mengandung M_Au_lot = 840 gram emas. Verifikasi: 4 × 210 = 840. Latihan: M_PCB = 3 ton dengan g_Au = 320 gram/ton; hitung M_Au_lot (Jwb: 960 gram).</p>
+<p>Lot M<sub>PCB</sub> = 4 ton papan induk komputer berkadar emas g<sub>Au</sub> = 210 gram/ton mengandung M<sub>Au_lot</sub> = 840 gram emas. Verifikasi: 4 × 210 = 840. Latihan: M<sub>PCB</sub> = 3 ton dengan g<sub>Au</sub> = 320 gram/ton; hitung M<sub>Au_lot</sub> (Jwb: 960 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 8.A membatasi pada pemetaan komposisi fisik PCB; metode pengambilan sampel untuk menguji kadar akuratnya dibahas di Bab 8.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 8.A membatasi pada pemetaan komposisi fisik PCB; metode pengambilan sampel untuk menguji kadar akuratnya dibahas di Bab 8.C.</p>
 <h4>Keterkaitan</h4>
 <p>Klasifikasi grade PCB menentukan rute pengolahan paling ekonomis di Bab 9 hingga Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1090,13 +1090,13 @@
 <li>Penyedotan uap fluks dan timah selama proses pemanasan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>P_lepas adalah persentase massa komponen yang terlepas (%), M_komp = massa komponen permukaan yang berhasil dilepas (kg), dan M_PCB_awal = massa PCB utuh sebelum desoldering (kg).</p>
+<p>P<sub>lepas</sub> adalah persentase massa komponen yang terlepas (%), M<sub>komp</sub> = massa komponen permukaan yang berhasil dilepas (kg), dan M<sub>PCB_awal</sub> = massa PCB utuh sebelum desoldering (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>P_lepas = (M_komp ÷ M_PCB_awal) × 100%. Kumpulkan IC dan chip kaya emas ke aliran konsentrat logam mulia bergrade sangat tinggi.</p>
+<p>P<sub>lepas</sub> = (M<sub>komp</sub> ÷ M<sub>PCB_awal</sub>) × 100%. Kumpulkan IC dan chip kaya emas ke aliran konsentrat logam mulia bergrade sangat tinggi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_PCB_awal = 500 kg papan induk, pelepasan komponen menghasilkan M_komp = 115 kg chip IC, konektor, dan kapasitor; maka P_lepas = 23%. Verifikasi: (115 ÷ 500) × 100% = 23%. Latihan: M_PCB_awal = 400 kg dan M_komp = 88 kg; hitung P_lepas (Jwb: 22%).</p>
+<p>Dari M<sub>PCB_awal</sub> = 500 kg papan induk, pelepasan komponen menghasilkan M<sub>komp</sub> = 115 kg chip IC, konektor, dan kapasitor; maka P<sub>lepas</sub> = 23%. Verifikasi: (115 ÷ 500) × 100% = 23%. Latihan: M<sub>PCB_awal</sub> = 400 kg dan M<sub>komp</sub> = 88 kg; hitung P<sub>lepas</sub> (Jwb: 22%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 8.B membatasi pada pelepasan mekanis-termal komponen permukaan; pelindian solder timah secara kimia dibahas di Bab 8.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 8.B membatasi pada pelepasan mekanis-termal komponen permukaan; pelindian solder timah secara kimia dibahas di Bab 8.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan chip IC memperkaya kadar umpan untuk jalur hidrometalurgi Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1117,13 +1117,13 @@
 <li>Pengukuran presisi menggunakan ICP-OES / AAS dan pelaporan ketidakpastian</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>C_tot = kadar emas rata-rata tertimbang (ppm), w_k dan w_h adalah fraksi massa serbuk kasar dan halus (w_k + w_h = 1), serta C_k dan C_h = kadar emas masing-masing fraksi (ppm).</p>
+<p>C<sub>tot</sub> = kadar emas rata-rata tertimbang (ppm), w<sub>k</sub> dan w<sub>h</sub> adalah fraksi massa serbuk kasar dan halus (w<sub>k</sub> + w<sub>h</sub> = 1), serta C<sub>k</sub> dan C<sub>h</sub> = kadar emas masing-masing fraksi (ppm).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>C_tot = (w_k × C_k) + (w_h × C_h). Uji minimal 3 ulangan per lot agar simpangan relatif (RSD) memenuhi syarat kontrak jual-beli.</p>
+<p>C<sub>tot</sub> = (w<sub>k</sub> × C<sub>k</sub>) + (w<sub>h</sub> × C<sub>h</sub>). Uji minimal 3 ulangan per lot agar simpangan relatif (RSD) memenuhi syarat kontrak jual-beli.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sampel PCB terdiri atas w_k = 0,70 fraksi kasar (C_k = 180 ppm) dan w_h = 0,30 fraksi halus (C_h = 320 ppm); maka C_tot = 222 ppm. Verifikasi: (0,70 × 180) + (0,30 × 320) = 126 + 96 = 222 ppm. Latihan: w_k = 0,60 (C_k = 150 ppm) dan w_h = 0,40 (C_h = 300 ppm); hitung C_tot (Jwb: 210 ppm).</p>
+<p>Sampel PCB terdiri atas w<sub>k</sub> = 0,70 fraksi kasar (C<sub>k</sub> = 180 ppm) dan w<sub>h</sub> = 0,30 fraksi halus (C<sub>h</sub> = 320 ppm); maka C<sub>tot</sub> = 222 ppm. Verifikasi: (0,70 × 180) + (0,30 × 320) = 126 + 96 = 222 ppm. Latihan: w<sub>k</sub> = 0,60 (C<sub>k</sub> = 150 ppm) dan w<sub>h</sub> = 0,40 (C<sub>h</sub> = 300 ppm); hitung C<sub>tot</sub> (Jwb: 210 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 8.C membatasi pada protokol sampling dan assaying kadar PCB; pengujian emisi dan TCLP limbah sisa dibahas di Bab 16.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 8.C membatasi pada protokol sampling dan assaying kadar PCB; pengujian emisi dan TCLP limbah sisa dibahas di Bab 16.C.</p>
 <h4>Keterkaitan</h4>
 <p>Data assaying yang akurat menjadi dasar penentuan harga jual lot dan neraca pemulihan pada Bab 9-11 serta Bab 17.B.</p>
 <h4>Kesalahan umum</h4>
@@ -1139,18 +1139,18 @@
 <p>Menghitung persentase kehilangan massa bahan organik (volatil resin) selama pra-perlakuan pirolisis PCB.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Degradasi matriks resin termoset pada atmosfer bebas oksigen (N2 / vakum)</li>
+<li>Degradasi matriks resin termoset pada atmosfer bebas oksigen (N<sub>2</sub> / vakum)</li>
 <li>Pengendalian fraksi bromin dalam gas buang menggunakan penangkap alkali (CaO/NaOH)</li>
 <li>Peningkatan kemudahan pemisahan foil tembaga utuh dari serat kaca pasca-pirolisis</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>L_org adalah persentase penguraian fraksi organik (%), M_awal = massa PCB kering masuk reaktor (kg), dan M_res_padat = massa padatan tersisa (logam + kaca + arang) setelah pirolisis (kg).</p>
+<p>L<sub>org</sub> adalah persentase penguraian fraksi organik (%), M<sub>awal</sub> = massa PCB kering masuk reaktor (kg), dan M<sub>res_padat</sub> = massa padatan tersisa (logam + kaca + arang) setelah pirolisis (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>L_org = ((M_awal - M_res_padat) ÷ M_awal) × 100%. Tangkap uap bromin dengan scrubber basa agar tidak membentuk senyawa terhalogenasi berbahaya.</p>
+<p>L<sub>org</sub> = ((M<sub>awal</sub> - M<sub>res_padat</sub>) ÷ M<sub>awal</sub>) × 100%. Tangkap uap bromin dengan scrubber basa agar tidak membentuk senyawa terhalogenasi berbahaya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika M_awal = 400 kg PCB dipirolisis menghasilkan M_res_padat = 304 kg padatan kaya logam dan serat kaca, maka L_org = 24%. Verifikasi: ((400 - 304) ÷ 400) × 100% = 24%. Latihan: M_awal = 500 kg dan M_res_padat = 375 kg; hitung L_org (Jwb: 25%).</p>
+<p>Jika M<sub>awal</sub> = 400 kg PCB dipirolisis menghasilkan M<sub>res_padat</sub> = 304 kg padatan kaya logam dan serat kaca, maka L<sub>org</sub> = 24%. Verifikasi: ((400 - 304) ÷ 400) × 100% = 24%. Latihan: M<sub>awal</sub> = 500 kg dan M<sub>res_padat</sub> = 375 kg; hitung L<sub>org</sub> (Jwb: 25%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 8.D membatasi pada pirolisis suhu rendah untuk delaminasi PCB; peleburan logam suhu tinggi (> 1.200 °C) dibahas di Bab 9. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 8.D membatasi pada pirolisis suhu rendah untuk delaminasi PCB; peleburan logam suhu tinggi (> 1.200 °C) dibahas di Bab 9.</p>
 <h4>Keterkaitan</h4>
 <p>Delaminasi termal membuka akses langsung bagi pelindian kimia pada Bab 10 dan Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1171,13 +1171,13 @@
 <li>Peningkatan akses langsung reagen ke permukaan lapisan emas dan tembaga di bawah solder</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_Sn = efisiensi pelarutan solder (%), M_Sn_larut = massa Sn-Pb yang terlarut dalam filtrat (kg), dan M_Sn_awal = total massa solder pada umpan PCB (kg).</p>
+<p>E<sub>Sn</sub> = efisiensi pelarutan solder (%), M<sub>Sn_larut</sub> = massa Sn-Pb yang terlarut dalam filtrat (kg), dan M<sub>Sn_awal</sub> = total massa solder pada umpan PCB (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_Sn = (M_Sn_larut ÷ M_Sn_awal) × 100%. Pantau konsentrasi tembaga terlarut agar tetap di bawah 1% selama tahap pra-pelindian solder.</p>
+<p>E<sub>Sn</sub> = (M<sub>Sn_larut</sub> ÷ M<sub>Sn_awal</sub>) × 100%. Pantau konsentrasi tembaga terlarut agar tetap di bawah 1% selama tahap pra-pelindian solder.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari umpan PCB dengan kandungan solder M_Sn_awal = 25 kg, tahap pra-pelindian melarutkan M_Sn_larut = 23,5 kg; maka E_Sn = 94%. Verifikasi: (23,5 ÷ 25) × 100% = 94%. Latihan: M_Sn_awal = 30 kg dan M_Sn_larut = 27,6 kg; hitung E_Sn (Jwb: 92%).</p>
+<p>Dari umpan PCB dengan kandungan solder M<sub>Sn_awal</sub> = 25 kg, tahap pra-pelindian melarutkan M<sub>Sn_larut</sub> = 23,5 kg; maka E<sub>Sn</sub> = 94%. Verifikasi: (23,5 ÷ 25) × 100% = 94%. Latihan: M<sub>Sn_awal</sub> = 30 kg dan M<sub>Sn_larut</sub> = 27,6 kg; hitung E<sub>Sn</sub> (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 8.E membatasi pada penghilangan solder secara kimia sebelum pelindian inti; proses pelindian tembaga dan emas dibahas di Bab 10 dan Bab 11. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 8.E membatasi pada penghilangan solder secara kimia sebelum pelindian inti; proses pelindian tembaga dan emas dibahas di Bab 10 dan Bab 11.</p>
 <h4>Keterkaitan</h4>
 <p>Pembersihan solder awal menjaga kemurnian larutan pelindian tembaga pada Bab 10.</p>
 <h4>Kesalahan umum</h4>
@@ -1205,13 +1205,13 @@
 <li>Keunggulan skala ekonomi smelter besar dalam mengolah konsentrat heterogen</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>f_ew_smelt adalah persentase muatan konsentrat e-waste (%), M_PCB_smelt = massa konsentrat PCB terumpan (ton), dan M_tot_tanur = total muatan konsentrat bijih dan sekunder masuk tanur (ton).</p>
+<p>f<sub>ew_smelt</sub> adalah persentase muatan konsentrat e-waste (%), M<sub>PCB_smelt</sub> = massa konsentrat PCB terumpan (ton), dan M<sub>tot_tanur</sub> = total muatan konsentrat bijih dan sekunder masuk tanur (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>f_ew_smelt = (M_PCB_smelt ÷ M_tot_tanur) × 100%. Kendalikan rasio ini agar kadar halogen dan pengotor tidak melampaui kapasitas unit pembersihan gas smelter.</p>
+<p>f<sub>ew_smelt</sub> = (M<sub>PCB_smelt</sub> ÷ M<sub>tot_tanur</sub>) × 100%. Kendalikan rasio ini agar kadar halogen dan pengotor tidak melampaui kapasitas unit pembersihan gas smelter.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika smelter memuat M_tot_tanur = 500 ton umpan campuran dengan M_PCB_smelt = 75 ton konsentrat PCB, maka f_ew_smelt = 15%. Verifikasi: (75 ÷ 500) × 100% = 15%. Latihan: M_tot_tanur = 400 ton dan M_PCB_smelt = 52 ton; hitung f_ew_smelt (Jwb: 13%).</p>
+<p>Jika smelter memuat M<sub>tot_tanur</sub> = 500 ton umpan campuran dengan M<sub>PCB_smelt</sub> = 75 ton konsentrat PCB, maka f<sub>ew_smelt</sub> = 15%. Verifikasi: (75 ÷ 500) × 100% = 15%. Latihan: M<sub>tot_tanur</sub> = 400 ton dan M<sub>PCB_smelt</sub> = 52 ton; hitung f<sub>ew_smelt</sub> (Jwb: 13%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.A membatasi pada pengumpanan konsentrat PCB di smelter terintegrasi; pra-perlakuan pemisahan fisiknya dibahas di Bab 7 dan Bab 8. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 9.A membatasi pada pengumpanan konsentrat PCB di smelter terintegrasi; pra-perlakuan pemisahan fisiknya dibahas di Bab 7 dan Bab 8.</p>
 <h4>Keterkaitan</h4>
 <p>Umpan PCB yang melebur akan terpisah menjadi fase logam kolektor (subbab B) dan fase terak (subbab C).</p>
 <h4>Kesalahan umum</h4>
@@ -1232,13 +1232,13 @@
 <li>Pencetakan tembaga blister menjadi pelat anoda untuk pemurnian lanjutan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>R_kol = efisiensi penangkapan emas ke fase tembaga cair (%), M_Au_anoda = massa emas terukur dalam pelat anoda tembaga (gram), dan M_Au_tanur = total massa emas dalam umpan masuk tanur (gram).</p>
+<p>R<sub>kol</sub> = efisiensi penangkapan emas ke fase tembaga cair (%), M<sub>Au_anoda</sub> = massa emas terukur dalam pelat anoda tembaga (gram), dan M<sub>Au_tanur</sub> = total massa emas dalam umpan masuk tanur (gram).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R_kol = (M_Au_anoda ÷ M_Au_tanur) × 100%. Jaga kondisi reduksi-oksidasi tanur agar logam mulia tidak terperangkap sebagai tetesan logam di dalam terak kental.</p>
+<p>R<sub>kol</sub> = (M<sub>Au_anoda</sub> ÷ M<sub>Au_tanur</sub>) × 100%. Jaga kondisi reduksi-oksidasi tanur agar logam mulia tidak terperangkap sebagai tetesan logam di dalam terak kental.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari umpan tanur mengandung M_Au_tanur = 2.000 gram emas, sebanyak M_Au_anoda = 1.940 gram tertangkap dalam anoda tembaga; maka R_kol = 97%. Verifikasi: (1.940 ÷ 2.000) × 100% = 97%. Latihan: M_Au_tanur = 1.500 gram dan M_Au_anoda = 1.440 gram; hitung R_kol (Jwb: 96%).</p>
+<p>Dari umpan tanur mengandung M<sub>Au_tanur</sub> = 2.000 gram emas, sebanyak M<sub>Au_anoda</sub> = 1.940 gram tertangkap dalam anoda tembaga; maka R<sub>kol</sub> = 97%. Verifikasi: (1.940 ÷ 2.000) × 100% = 97%. Latihan: M<sub>Au_tanur</sub> = 1.500 gram dan M<sub>Au_anoda</sub> = 1.440 gram; hitung R<sub>kol</sub> (Jwb: 96%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.B membatasi pada distribusi logam mulia ke fase logam cair di tanur; pemisahan logam mulia dari anoda tembaga dibahas di Bab 9.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 9.B membatasi pada distribusi logam mulia ke fase logam cair di tanur; pemisahan logam mulia dari anoda tembaga dibahas di Bab 9.D.</p>
 <h4>Keterkaitan</h4>
 <p>Anoda tembaga kaya logam mulia menjadi umpan sel elektrorefining pada subbab D.</p>
 <h4>Kesalahan umum</h4>
@@ -1248,24 +1248,24 @@
 
 <details>
 <summary><h3>C. Pembentukan Terak (Slag) Silikat untuk Mengikat Oksida Al, Fe, Si, dan Keramik</h3></summary>
-<p><strong>Catatan:</strong> Oksida logam kurang mulia (Al2O3, FeO, SiO2 dari serat kaca, dan CaO) bergabung dengan fluks silika/kapur membentuk lapisan terak cair ringan yang mengapung di atas tembaga.</p>
+<p><strong>Catatan:</strong> Oksida logam kurang mulia (Al2O3, FeO, SiO<sub>2</sub> dari serat kaca, dan CaO) bergabung dengan fluks silika/kapur membentuk lapisan terak cair ringan yang mengapung di atas tembaga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung rasio kebutuhan fluks silika-kapur untuk menjaga kebasaan dan fluiditas terak pada peleburan PCB.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Fungsi penambahan fluks SiO2 dan CaO dalam menurunkan titik leleh terak</li>
+<li>Fungsi penambahan fluks SiO<sub>2</sub> dan CaO dalam menurunkan titik leleh terak</li>
 <li>Kehilangan oksida aluminium dan besi ke dalam terak (keterbatasan pirometalurgi)</li>
 <li>Pemanfaatan terak beku inert sebagai agregat konstruksi setelah lulus uji TCLP</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_fluks = massa fluks ditambahkan (ton), M_umpan_slag = massa komponen pembentuk oksida/serat kaca masuk (ton), dan R_fluks = rasio fluks terhadap pembentuk terak yang ditetapkan.</p>
+<p>M<sub>fluks</sub> = massa fluks ditambahkan (ton), M<sub>umpan_slag</sub> = massa komponen pembentuk oksida/serat kaca masuk (ton), dan R<sub>fluks</sub> = rasio fluks terhadap pembentuk terak yang ditetapkan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_fluks = M_umpan_slag × R_fluks. Pantau rasio Fe/SiO2 terak agar terak tetap encer dan mudah disadap (tapping) keluar dari tanur.</p>
+<p>M<sub>fluks</sub> = M<sub>umpan_slag</sub> × R<sub>fluks</sub>. Pantau rasio Fe/SiO<sub>2</sub> terak agar terak tetap encer dan mudah disadap (tapping) keluar dari tanur.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika muatan komponen serat kaca dan oksida M_umpan_slag = 40 ton membutuhkan rasio fluks R_fluks = 0,25, maka M_fluks = 10 ton. Verifikasi: 40 × 0,25 = 10. Latihan: M_umpan_slag = 60 ton dan R_fluks = 0,20; hitung M_fluks (Jwb: 12 ton).</p>
+<p>Jika muatan komponen serat kaca dan oksida M<sub>umpan_slag</sub> = 40 ton membutuhkan rasio fluks R<sub>fluks</sub> = 0,25, maka M<sub>fluks</sub> = 10 ton. Verifikasi: 40 × 0,25 = 10. Latihan: M<sub>umpan_slag</sub> = 60 ton dan R<sub>fluks</sub> = 0,20; hitung M<sub>fluks</sub> (Jwb: 12 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.C membatasi pada kimia terak di dalam tanur peleburan; uji pelindian TCLP terak sebelum pemanfaatan dibahas di Bab 16.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 9.C membatasi pada kimia terak di dalam tanur peleburan; uji pelindian TCLP terak sebelum pemanfaatan dibahas di Bab 16.C.</p>
 <h4>Keterkaitan</h4>
 <p>Pengendalian terak menentukan kelancaran operasi tanur dan meminimalkan terbawanya tembaga.</p>
 <h4>Kesalahan umum</h4>
@@ -1275,24 +1275,24 @@
 
 <details>
 <summary><h3>D. Pemurnian Elektrokimia Anoda Tembaga (Electrorefining) dan Lumpur Anoda</h3></summary>
-<p><strong>Catatan:</strong> Pelat anoda tembaga dilarutkan secara elektrokimia dalam larutan CuSO4-H2SO4 untuk mengendapkan katoda tembaga 99,99%, sementara Au, Ag, dan Pd mengendap tak larut sebagai lumpur anoda (anode slime).</p>
+<p><strong>Catatan:</strong> Pelat anoda tembaga dilarutkan secara elektrokimia dalam larutan CuSO4-H<sub>2</sub>SO<sub>4</sub> untuk mengendapkan katoda tembaga 99,99%, sementara Au, Ag, dan Pd mengendap tak larut sebagai lumpur anoda (anode slime).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung massa tembaga murni yang terendapkan pada katoda menggunakan hukum Faraday elektrolisis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Reaksi anodik pelarutan Cu menjadi Cu2+ dan pengendapan selektif di katoda</li>
+<li>Reaksi anodik pelarutan Cu menjadi Cu<sup>2+</sup> dan pengendapan selektif di katoda</li>
 <li>Akumulasi logam mulia (Au, Ag, Pt, Pd) dan Se/Te di dasar tangki sebagai lumpur anoda</li>
 <li>Pemurnian lanjutan lumpur anoda dengan jalur hidrometalurgi presisi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_Cu_kat = massa tembaga terendapkan (gram), I_arus adalah arus listrik (Ampere), t_detik adalah waktu operasi (detik), M_atom = massa atom Cu (63,55 g/mol), z = 2 (valensi Cu2+), F = 96.485 C/mol, dan eta = efisiensi arus (%).</p>
+<p>M<sub>Cu_kat</sub> = massa tembaga terendapkan (gram), I<sub>arus</sub> adalah arus listrik (Ampere), t<sub>detik</sub> adalah waktu operasi (detik), M<sub>atom</sub> = massa atom Cu (63,55 g/mol), z = 2 (valensi Cu<sup>2+</sup>), F = 96.485 C/mol, dan eta = efisiensi arus (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_Cu_kat = ((I_arus × t_detik × M_atom) ÷ (z × F)) × (eta ÷ 100). Kumpulkan lumpur anoda secara berkala untuk pemisahan Au, Ag, dan Pd.</p>
+<p>M<sub>Cu_kat</sub> = ((I<sub>arus</sub> × t<sub>detik</sub> × M<sub>atom</sub>) ÷ (z × F)) × (eta ÷ 100). Kumpulkan lumpur anoda secara berkala untuk pemisahan Au, Ag, dan Pd.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sel elektrorefining beroperasi pada I_arus = 1.000 A selama t_detik = 3.600 detik (1 jam) dengan efisiensi eta = 95%; maka M_Cu_kat ≈ 1.126,3 gram (1,126 kg). Verifikasi: ((1.000 × 3.600 × 63,55) ÷ (2 × 96.485)) × 0,95 = 1.185,57 × 0,95 ≈ 1.126,3 gram. Latihan: I_arus = 2.000 A, t_detik = 3.600 detik, eta = 96%; hitung M_Cu_kat (Jwb: 2.276,3 gram).</p>
+<p>Sel elektrorefining beroperasi pada I<sub>arus</sub> = 1.000 A selama t<sub>detik</sub> = 3.600 detik (1 jam) dengan efisiensi eta = 95%; maka M<sub>Cu_kat</sub> ≈ 1.126,3 gram (1,126 kg). Verifikasi: ((1.000 × 3.600 × 63,55) ÷ (2 × 96.485)) × 0,95 = 1.185,57 × 0,95 ≈ 1.126,3 gram. Latihan: I<sub>arus</sub> = 2.000 A, t<sub>detik</sub> = 3.600 detik, eta = 96%; hitung M<sub>Cu_kat</sub> (Jwb: 2.276,3 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.D membatasi pada pemurnian anoda hasil pirometalurgi; proses electrowinning dari larutan lindi kimia dibahas di Bab 10.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 9.D membatasi pada pemurnian anoda hasil pirometalurgi; proses electrowinning dari larutan lindi kimia dibahas di Bab 10.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan lumpur anoda menghubungkan jalur pirometalurgi dengan pemurnian hidrometalurgi logam mulia di Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1313,13 +1313,13 @@
 <li>Injeksi karbon aktif untuk menyerap dioksin dan scrubber basah untuk HBr/HCl</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>E_HBr = efisiensi penangkapan gas asam bromida (%), C_HBr_in = kadar HBr sebelum scrubber (mg/Nm³), dan C_HBr_out = kadar HBr di cerobong setelah scrubber (mg/Nm³).</p>
+<p>E<sub>HBr</sub> = efisiensi penangkapan gas asam bromida (%), C<sub>HBr_in</sub> = kadar HBr sebelum scrubber (mg/Nm³), dan C<sub>HBr_out</sub> = kadar HBr di cerobong setelah scrubber (mg/Nm³).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>E_HBr = ((C_HBr_in - C_HBr_out) ÷ C_HBr_in) × 100%. Pantau emisi cerobong secara kontinyu (CEMS) agar tetap jauh di bawah baku mutu lingkungan.</p>
+<p>E<sub>HBr</sub> = ((C<sub>HBr_in</sub> - C<sub>HBr_out</sub>) ÷ C<sub>HBr_in</sub>) × 100%. Pantau emisi cerobong secara kontinyu (CEMS) agar tetap jauh di bawah baku mutu lingkungan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika kadar gas asam HBr turun dari C_HBr_in = 800 mg/Nm³ menjadi C_HBr_out = 4 mg/Nm³ setelah scrubber alkali, maka E_HBr = 99,5%. Verifikasi: ((800 - 4) ÷ 800) × 100% = 99,5%. Latihan: C_HBr_in = 600 mg/Nm³ dan C_HBr_out = 6 mg/Nm³; hitung E_HBr (Jwb: 99,0%).</p>
+<p>Jika kadar gas asam HBr turun dari C<sub>HBr_in</sub> = 800 mg/Nm³ menjadi C<sub>HBr_out</sub> = 4 mg/Nm³ setelah scrubber alkali, maka E<sub>HBr</sub> = 99,5%. Verifikasi: ((800 - 4) ÷ 800) × 100% = 99,5%. Latihan: C<sub>HBr_in</sub> = 600 mg/Nm³ dan C<sub>HBr_out</sub> = 6 mg/Nm³; hitung E<sub>HBr</sub> (Jwb: 99,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.E membatasi pada pengendalian emisi gas panas tanur smelter; pengendalian debu dingin pembongkaran dibahas di Bab 16.A. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 9.E membatasi pada pengendalian emisi gas panas tanur smelter; pengendalian debu dingin pembongkaran dibahas di Bab 16.A.</p>
 <h4>Keterkaitan</h4>
 <p>Sistem pengendalian gas buang menjadi syarat mutlak izin operasi pirometalurgi modern.</p>
 <h4>Kesalahan umum</h4>
@@ -1351,9 +1351,9 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>η<sub>leach_Cu</sub> = ((C<sub>Cu_lar</sub> × V<sub>lar</sub>) ÷ M<sub>Cu_awal</sub>) × 100%. Prosedur: ukur kadar Cu umpan, larutkan dalam H<sub>2</sub>SO<sub>4</sub> 2 M dengan penambahan H<sub>2</sub>O<sub>2</sub> bertahap, saring filtrat, ukur C<sub>Cu_lar</sub> via AAS/ICP, lalu hitung persentase terlarut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misal M<sub>Cu_awal</sub> = 250 g dalam 1 L umpan, diperoleh C<sub>Cu_lar</sub> = 47,5 g/L dalam V<sub>lar</sub> = 5 L, maka η<sub>leach_Cu</sub> = 95,0%. Verifikasi: ((47,5 × 5) ÷ 250) × 100% = 95,0%. Latihan: M<sub>Cu_awal</sub> = 400 g, C<sub>Cu_lar</sub> = 46 g/L, V<sub>lar</sub> = 8 L; hitung η<sub>leach_Cu</sub> (Jwb: 92,0%).</p>
+<p>Misal massa tembaga dalam sampel konsentrat PCB umpan M<sub>Cu_awal</sub> = 250 g dilindi dengan asam sulfat-peroksida hingga menghasilkan total volume filtrat (termasuk air bilas) V<sub>lar</sub> = 5 L dengan konsentrasi C<sub>Cu_lar</sub> = 47,5 g/L, maka η<sub>leach_Cu</sub> = 95,0%. Verifikasi: ((47,5 × 5) ÷ 250) × 100% = 95,0%. Latihan: M<sub>Cu_awal</sub> = 400 g, C<sub>Cu_lar</sub> = 46 g/L, V<sub>lar</sub> = 8 L; hitung η<sub>leach_Cu</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 10.A membatasi pada pelindian tembaga menggunakan asam sulfat-peroksida; pelindian amoniakal dibahas di Subbab 10.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 10.A membatasi pada pelindian tembaga menggunakan asam sulfat-peroksida; pelindian amoniakal dibahas di Subbab 10.B.</p>
 <h4>Keterkaitan</h4>
 <p>Residu padat bebas tembaga dari tahap ini langsung menjadi umpan kaya untuk pelindian emas pada Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1380,7 +1380,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal R<sub>Cu_leach</sub> = 94,0% dan R<sub>Fe_leach</sub> = 0,8%, maka S<sub>Cu_Fe</sub> = 117,5. Verifikasi: 94,0 ÷ 0,8 = 117,5. Latihan: R<sub>Cu_leach</sub> = 91,0% dan R<sub>Fe_leach</sub> = 1,4%; hitung S<sub>Cu_Fe</sub> (Jwb: 65,0).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 10.B fokus pada selektivitas pelindian basa amoniakal; pemisahan pelarut organik dibahas di Subbab 10.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 10.B fokus pada selektivitas pelindian basa amoniakal; pemisahan pelarut organik dibahas di Subbab 10.C.</p>
 <h4>Keterkaitan</h4>
 <p>Larutan kaya kompleks Cu-amina memudahkan pemurnian lanjut karena minim pengotor besi.</p>
 <h4>Kesalahan umum</h4>
@@ -1407,7 +1407,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>org</sub> = 28,5 g/L dan C<sub>aq</sub> = 1,5 g/L, maka D<sub>SX</sub> = 19,0. Verifikasi: 28,5 ÷ 1,5 = 19,0. Latihan: C<sub>org</sub> = 32,0 g/L dan C<sub>aq</sub> = 2,0 g/L; hitung D<sub>SX</sub> (Jwb: 16,0).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 10.C hanya mengkaji kesetimbangan ekstraksi cair-cair; pengendapan katoda listrik dibahas di Subbab 10.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 10.C hanya mengkaji kesetimbangan ekstraksi cair-cair; pengendapan katoda listrik dibahas di Subbab 10.D.</p>
 <h4>Keterkaitan</h4>
 <p>Tahap stripping menghasilkan elektrolit pekat murni (40-50 g/L Cu) yang siap untuk electrowinning.</p>
 <h4>Kesalahan umum</h4>
@@ -1434,7 +1434,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal I = 500 A selama t = 8 jam menghasilkan m<sub>Cu_aktual</sub> = 4.460 g, maka massa teoretis = 4.744 g dan η<sub>arus</sub> ≈ 94,0%. Verifikasi: (4.460 ÷ (500 × 8 × 1,186)) × 100% = 94,01%. Latihan: I = 400 A, t = 10 jam, m<sub>Cu_aktual</sub> = 4.364,5 g; hitung η<sub>arus</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 10.D membatasi pada elektrodeposisi tembaga dari larutan hasil stripping; pemurnian timah dan timbal dibahas di Subbab 10.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 10.D membatasi pada elektrodeposisi tembaga dari larutan hasil stripping; pemurnian timah dan timbal dibahas di Subbab 10.E.</p>
 <h4>Keterkaitan</h4>
 <p>Katoda tembaga hasil electrowinning dapat langsung dijual ke peleburan atau industri kabel.</p>
 <h4>Kesalahan umum</h4>
@@ -1461,7 +1461,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>Ni_awal</sub> = 1.200 mg/L turun menjadi C<sub>Ni_akhir</sub> = 24 mg/L, maka η<sub>pres_Ni</sub> = 98,0%. Verifikasi: ((1.200 − 24) ÷ 1.200) × 100% = 98,0%. Latihan: C<sub>Ni_awal</sub> = 800 mg/L dan C<sub>Ni_akhir</sub> = 20 mg/L; hitung η<sub>pres_Ni</sub> (Jwb: 97,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 10.E fokus pada pemisahan logam dasar pendamping (Sn, Pb, Ni); pengolahan logam mulia dibahas di Bab 11. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 10.E fokus pada pemisahan logam dasar pendamping (Sn, Pb, Ni); pengolahan logam mulia dibahas di Bab 11.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan logam dasar menjaga baku mutu air limbah sekaligus menambah pendapatan dari produk samping nikel dan timah.</p>
 <h4>Kesalahan umum</h4>
@@ -1495,7 +1495,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>Au_PCB</sub> = 450 mg menghasilkan M<sub>Au_lar</sub> = 414 mg, maka R<sub>Au_tio</sub> = 92,0%. Verifikasi: (414 ÷ 450) × 100% = 92,0%. Latihan: M<sub>Au_PCB</sub> = 600 mg dan M<sub>Au_lar</sub> = 534 mg; hitung R<sub>Au_tio</sub> (Jwb: 89,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.A membatasi pada pelindian emas dengan tiosulfat; sistem tiourea dan halida dibahas di Subbab 11.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 11.A membatasi pada pelindian emas dengan tiosulfat; sistem tiourea dan halida dibahas di Subbab 11.B.</p>
 <h4>Keterkaitan</h4>
 <p>Keberhasilan pelindian tiosulfat bergantung pada pemisahan tembaga dan solder di Bab 10.</p>
 <h4>Kesalahan umum</h4>
@@ -1522,7 +1522,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>TU_pakai</sub> = 120 g menghasilkan M<sub>Au_dapat</sub> = 4,0 g, maka K<sub>sp_TU</sub> = 30,0 g/g. Verifikasi: 120 ÷ 4,0 = 30,0. Latihan: M<sub>TU_pakai</sub> = 150 g dan M<sub>Au_dapat</sub> = 6,0 g; hitung K<sub>sp_TU</sub> (Jwb: 25,0 g/g).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.B fokus pada efisiensi konsumsi reagen tiourea dan halida; pemungutan logam dari larutan dibahas di Subbab 11.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 11.B fokus pada efisiensi konsumsi reagen tiourea dan halida; pemungutan logam dari larutan dibahas di Subbab 11.C.</p>
 <h4>Keterkaitan</h4>
 <p>Konsumsi reagen yang rendah menentukan daya saing hidrometalurgi terhadap peleburan pirometalurgi.</p>
 <h4>Kesalahan umum</h4>
@@ -1549,7 +1549,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>0</sub> = 85 mg/L turun menjadi C<sub>e</sub> = 5 mg/L dalam V = 2 L dengan m<sub>ads</sub> = 10 g, maka q<sub>e</sub> = 16,0 mg/g. Verifikasi: ((85 − 5) × 2) ÷ 10 = 16,0. Latihan: C<sub>0</sub> = 110 mg/L, C<sub>e</sub> = 10 mg/L, V = 3 L, m<sub>ads</sub> = 15 g; hitung q<sub>e</sub> (Jwb: 20,0 mg/g).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.C membatasi pada pemekatan Au dari fase cair ke padat; pemisahan selektif perak dan paladium dibahas di Subbab 11.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 11.C membatasi pada pemekatan Au dari fase cair ke padat; pemisahan selektif perak dan paladium dibahas di Subbab 11.D.</p>
 <h4>Keterkaitan</h4>
 <p>Resin bermuatan emas selanjutnya melalui tahap elusi atau pembakaran terkendali menuju pemurnian akhir.</p>
 <h4>Kesalahan umum</h4>
@@ -1576,7 +1576,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>endapan</sub> = 50,0 g mengandung M<sub>Ag_murni</sub> = 49,25 g, maka P<sub>Ag</sub> = 98,5%. Verifikasi: (49,25 ÷ 50,0) × 100% = 98,5%. Latihan: M<sub>endapan</sub> = 80,0 g dan M<sub>Ag_murni</sub> = 78,4 g; hitung P<sub>Ag</sub> (Jwb: 98,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.D fokus pada pemisahan Ag dan Pd; pemurnian akhir dore bullion dibahas di Subbab 11.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 11.D fokus pada pemisahan Ag dan Pd; pemurnian akhir dore bullion dibahas di Subbab 11.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pemulihan Pd dan Ag bernilai ekonomi tinggi karena kandungan paladium di MLCC dan konektor terus bernilai strategis.</p>
 <h4>Kesalahan umum</h4>
@@ -1603,7 +1603,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>dore</sub> = 200 g dengan f<sub>Au_dore</sub> = 0,65 menghasilkan M<sub>Au_batang</sub> = 128,7 g, maka η<sub>refining</sub> = 99,0%. Verifikasi: (128,7 ÷ (200 × 0,65)) × 100% = 99,0%. Latihan: M<sub>dore</sub> = 250 g, f<sub>Au_dore</sub> = 0,60, M<sub>Au_batang</sub> = 147,0 g; hitung η<sub>refining</sub> (Jwb: 98,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.E menutup bahasan hidrometalurgi kimia logam mulia; jalur biologis dibahas di Bab 12. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 11.E menutup bahasan hidrometalurgi kimia logam mulia; jalur biologis dibahas di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Efisiensi pemurnian akhir memastikan tidak ada emas yang hilang ke dalam terak peleburan atau larutan bilas.</p>
 <h4>Kesalahan umum</h4>
@@ -1637,7 +1637,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>Cu_lar_t</sub> = 18.000 mg terlarut dalam V<sub>reaktor</sub> = 2 L selama t<sub>hari</sub> = 6 hari, maka r<sub>bio_Cu</sub> = 1.500 mg/(L·hari). Verifikasi: 18.000 ÷ (2 × 6) = 1.500. Latihan: M<sub>Cu_lar_t</sub> = 24.000 mg, V<sub>reaktor</sub> = 3 L, t<sub>hari</sub> = 5 hari; hitung r<sub>bio_Cu</sub> (Jwb: 1.600 mg/(L·hari)).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.A membatasi pada bioleaching logam dasar dengan bakteri asidofilik; pelindian emas biologis dibahas di Subbab 12.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 12.A membatasi pada bioleaching logam dasar dengan bakteri asidofilik; pelindian emas biologis dibahas di Subbab 12.B.</p>
 <h4>Keterkaitan</h4>
 <p>Bioleaching bertahap memisahkan tembaga lebih dulu sehingga mencegah konsumsi sianida biologis oleh tembaga di tahap berikutnya.</p>
 <h4>Kesalahan umum</h4>
@@ -1664,7 +1664,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal m<sub>Au_residu</sub> = 120 mg menghasilkan m<sub>Au_bio</sub> = 90 mg, maka η<sub>bio_Au</sub> = 75,0%. Verifikasi: (90 ÷ 120) × 100% = 75,0%. Latihan: m<sub>Au_residu</sub> = 160 mg dan m<sub>Au_bio</sub> = 128 mg; hitung η<sub>bio_Au</sub> (Jwb: 80,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.B fokus pada pelarutan emas secara biologis; pengendalian parameter bioreaktor dibahas di Subbab 12.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 12.B fokus pada pelarutan emas secara biologis; pengendalian parameter bioreaktor dibahas di Subbab 12.C.</p>
 <h4>Keterkaitan</h4>
 <p>Biosianidasi menghindari penyimpanan dan transportasi garam sianida padat berisiko tinggi di fasilitas daur ulang.</p>
 <h4>Kesalahan umum</h4>
@@ -1691,7 +1691,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal m<sub>PCB</sub> = 50 kg dengan K<sub>alk</sub> = 0,14 kg/kg, maka M<sub>asam_kor</sub> = 7,0 kg. Verifikasi: 50 × 0,14 = 7,0. Latihan: m<sub>PCB</sub> = 80 kg dan K<sub>alk</sub> = 0,12 kg/kg; hitung M<sub>asam_kor</sub> (Jwb: 9,6 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.C membatasi pada pengendalian kondisi operasi bioreaktor; pemisahan logam dari lindi biologis dibahas di Subbab 12.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 12.C membatasi pada pengendalian kondisi operasi bioreaktor; pemisahan logam dari lindi biologis dibahas di Subbab 12.D.</p>
 <h4>Keterkaitan</h4>
 <p>Kontrol alkalinitas mencegah presipitasi jarosit berlebih yang dapat melapisi permukaan logam PCB dan menghambat pelindian.</p>
 <h4>Kesalahan umum</h4>
@@ -1718,7 +1718,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>in</sub> = 40 mg/L turun menjadi C<sub>out</sub> = 1,2 mg/L, maka η<sub>biosorp</sub> = 97,0%. Verifikasi: ((40 − 1,2) ÷ 40) × 100% = 97,0%. Latihan: C<sub>in</sub> = 50 mg/L dan C<sub>out</sub> = 2,5 mg/L; hitung η<sub>biosorp</sub> (Jwb: 95,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.D fokus pada pemolesan efluen dan pemungutan logam encer via biomassa; komparasi kelayakan industri dibahas di Subbab 12.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 12.D fokus pada pemolesan efluen dan pemungutan logam encer via biomassa; komparasi kelayakan industri dibahas di Subbab 12.E.</p>
 <h4>Keterkaitan</h4>
 <p>Biosorpsi melengkapi tahap pemurnian akhir agar air buangan memenuhi baku mutu lingkungan di Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1745,7 +1745,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal Q<sub>umpan</sub> = 12 m<sup>3</sup>/hari dan τ<sub>HRT</sub> = 7 hari, maka V<sub>bio_tot</sub> = 84 m<sup>3</sup>. Verifikasi: 12 × 7 = 84. Latihan: Q<sub>umpan</sub> = 15 m<sup>3</sup>/hari dan τ<sub>HRT</sub> = 6 hari; hitung V<sub>bio_tot</sub> (Jwb: 90 m<sup>3</sup>).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.E menutup bahasan biometalurgi PCB; pengolahan baterai e-waste dibahas di Bab 13. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 12.E menutup bahasan biometalurgi PCB; pengolahan baterai e-waste dibahas di Bab 13.</p>
 <h4>Keterkaitan</h4>
 <p>Perhitungan volume bioreaktor menjadi input langsung dalam evaluasi CAPEX dan jejak lahan pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -1779,7 +1779,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal V<sub>awal</sub> = 3,65 V diturunkan menjadi V<sub>akhir</sub> = 0,35 V, maka ΔV<sub>drop</sub> = 3,30 V. Verifikasi: 3,65 − 0,35 = 3,30. Latihan: V<sub>awal</sub> = 3,80 V dan V<sub>akhir</sub> = 0,40 V; hitung ΔV<sub>drop</sub> (Jwb: 3,40 V).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.A membatasi pada pengamanan elektrik dan termal baterai Li-ion; perolehan black mass dibahas di Subbab 13.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 13.A membatasi pada pengamanan elektrik dan termal baterai Li-ion; perolehan black mass dibahas di Subbab 13.B.</p>
 <h4>Keterkaitan</h4>
 <p>Pengosongan muatan menjadi prasyarat keselamatan kerja sebelum baterai memasuki mesin pencacah mekanis.</p>
 <h4>Kesalahan umum</h4>
@@ -1806,12 +1806,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>sel</sub> = 500 kg menghasilkan M<sub>BM</sub> = 225 kg, maka Y<sub>BM</sub> = 45,0%. Verifikasi: (225 ÷ 500) × 100% = 45,0%. Latihan: M<sub>sel</sub> = 800 kg dan M<sub>BM</sub> = 344 kg; hitung Y<sub>BM</sub> (Jwb: 43,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.B hanya membahas pemisahan mekanis black mass; ekstraksi kimia logam baterai dibahas di Subbab 13.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 13.B hanya membahas pemisahan mekanis black mass; ekstraksi kimia logam baterai dibahas di Subbab 13.C.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan bersih foil Cu dan Al meningkatkan kemurnian black mass sekaligus mengurangi konsumsi asam di tahap pelindian.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencacah baterai tanpa sistem tangkap uap elektrolit sehingga pelarut organik (DMC/EC) menguap dan mencemari udara ruang kerja.</p>
-<p><strong>Sumber:</strong> CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
+<p><strong>Sumber:</strong> CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>; Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>.</p>
 </details>
 
 <details>
@@ -1833,12 +1833,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>Co_BM</sub> = 40,0 kg menghasilkan M<sub>Co_lar</sub> = 38,4 kg, maka η<sub>Co_BM</sub> = 96,0%. Verifikasi: (38,4 ÷ 40,0) × 100% = 96,0%. Latihan: M<sub>Co_BM</sub> = 50,0 kg dan M<sub>Co_lar</sub> = 47,5 kg; hitung η<sub>Co_BM</sub> (Jwb: 95,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.C membatasi pada pelindian black mass baterai Li-ion; pengolahan baterai NiMH dibahas di Subbab 13.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 13.C membatasi pada pelindian black mass baterai Li-ion; pengolahan baterai NiMH dibahas di Subbab 13.D.</p>
 <h4>Keterkaitan</h4>
 <p>Larutan kaya Co, Ni, Mn, dan Li selanjutnya dimurnikan menjadi prekursor katoda NCM atau garam Li<sub>2</sub>CO<sub>3</sub>.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan asam sulfat tanpa zat reduktor sehingga oksida Co<sup>3+</sup> tetap sukar larut dan tertinggal bersama residu grafit.</p>
-<p><strong>Sumber:</strong> Cui &amp; Zhang (2008), <em>Metallurgical recovery of metals from e-waste (J. Hazard. Mater., 158)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
+<p><strong>Sumber:</strong> Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>; Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>.</p>
 </details>
 
 <details>
@@ -1860,12 +1860,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>REE_umpan</sub> = 12,0 kg menghasilkan M<sub>REE_endap</sub> = 11,4 kg, maka R<sub>REE_NiMH</sub> = 95,0%. Verifikasi: (11,4 ÷ 12,0) × 100% = 95,0%. Latihan: M<sub>REE_umpan</sub> = 15,0 kg dan M<sub>REE_endap</sub> = 13,8 kg; hitung R<sub>REE_NiMH</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.D fokus pada baterai NiMH; pengolahan baterai UPS timbal-asam dibahas di Subbab 13.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 13.D fokus pada baterai NiMH; pengolahan baterai UPS timbal-asam dibahas di Subbab 13.E.</p>
 <h4>Keterkaitan</h4>
 <p>Teknologi pemisahan REE dari NiMH melengkapi pemulihan magnet permanen yang dibahas pada Bab 14.</p>
 <h4>Kesalahan umum</h4>
 <p>Menaikkan pH terlalu tinggi saat pengendapan REE sehingga nikel dan kobalt ikut terkopresipitasi dan mencemari produk tanah jarang.</p>
-<p><strong>Sumber:</strong> Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>; Cui &amp; Zhang (2008), <em>Metallurgical recovery of metals from e-waste (J. Hazard. Mater., 158)</em>.</p>
+<p><strong>Sumber:</strong> Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>; Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>.</p>
 </details>
 
 <details>
@@ -1887,7 +1887,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>PbSO4</sub> = 1.000 kg, maka M<sub>Na2CO3</sub> teoretis = 350 kg. Verifikasi: 1.000 × 0,350 = 350. Latihan: M<sub>PbSO4</sub> = 600 kg; hitung M<sub>Na2CO3</sub> teoretis (Jwb: 210 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.E menutup bahasan baterai e-waste; pemulihan magnet permanen tanah jarang dibahas di Bab 14. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 13.E menutup bahasan baterai e-waste; pemulihan magnet permanen tanah jarang dibahas di Bab 14.</p>
 <h4>Keterkaitan</h4>
 <p>Desulfurisasi menekan emisi SO<sub>2</sub> secara signifikan agar memenuhi standar pengendalian emisi pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1921,12 +1921,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal N<sub>HDD</sub> = 200 unit dengan m<sub>mag_unit</sub> = 15 g menghasilkan M<sub>mag_dapat</sub> = 2.850 g, maka η<sub>panen_mag</sub> = 95,0%. Verifikasi: (2.850 ÷ (200 × 15)) × 100% = 95,0%. Latihan: N<sub>HDD</sub> = 300 unit, m<sub>mag_unit</sub> = 12 g, M<sub>mag_dapat</sub> = 3.312 g; hitung η<sub>panen_mag</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 14.A membatasi pada pemanenan dan demagnetisasi magnet NdFeB; jalur daur ulang langsung dengan hidrogen dibahas di Subbab 14.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 14.A membatasi pada pemanenan dan demagnetisasi magnet NdFeB; jalur daur ulang langsung dengan hidrogen dibahas di Subbab 14.B.</p>
 <h4>Keterkaitan</h4>
 <p>Magnet bersih yang dikumpulkan dapat diarahkan ke daur ulang fisik langsung (Subbab 14.B) atau pelindian kimia (Subbab 14.C).</p>
 <h4>Kesalahan umum</h4>
 <p>Mencacah HDD utuh secara langsung tanpa memisahkan magnet lebih dulu sehingga serbuk magnet menempel pada komponen baja mesin pencacah.</p>
-<p><strong>Sumber:</strong> Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
 </details>
 
 <details>
@@ -1948,12 +1948,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>umpan_mag</sub> = 20,0 kg menghasilkan M<sub>serbuk_HD</sub> = 18,8 kg, maka Y<sub>HD</sub> = 94,0%. Verifikasi: (18,8 ÷ 20,0) × 100% = 94,0%. Latihan: M<sub>umpan_mag</sub> = 25,0 kg dan M<sub>serbuk_HD</sub> = 23,0 kg; hitung Y<sub>HD</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 14.B fokus pada daur ulang magnet langsung tanpa pelarutan asam; pelindian kimia REE dibahas di Subbab 14.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 14.B fokus pada daur ulang magnet langsung tanpa pelarutan asam; pelindian kimia REE dibahas di Subbab 14.C.</p>
 <h4>Keterkaitan</h4>
 <p>Jalur Hydrogen Decrepitation menghemat energi dan bahan kimia secara drastis dibandingkan pelindian hidrometalurgi penuh.</p>
 <h4>Kesalahan umum</h4>
 <p>Membiarkan magnet berkarat parah masuk ke reaktor HD tanpa pembersihan karena oksida besi menghambat difusi hidrogen dan merusak koersivitas magnet baru.</p>
-<p><strong>Sumber:</strong> Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>; Cui &amp; Zhang (2008), <em>Metallurgical recovery of metals from e-waste (J. Hazard. Mater., 158)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
 </details>
 
 <details>
@@ -1975,12 +1975,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>REE_awal</sub> = 600 g menghasilkan M<sub>REE_oks</sub> = 564 g dalam REO, maka η<sub>REE_ox</sub> = 94,0%. Verifikasi: (564 ÷ 600) × 100% = 94,0%. Latihan: M<sub>REE_awal</sub> = 800 g dan M<sub>REE_oks</sub> = 736 g; hitung η<sub>REE_ox</sub> (Jwb: 92,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 14.C membatasi pada pelindian dan presipitasi oksalat REE; pemisahan fraksional Nd dan Dy dibahas di Subbab 14.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 14.C membatasi pada pelindian dan presipitasi oksalat REE; pemisahan fraksional Nd dan Dy dibahas di Subbab 14.D.</p>
 <h4>Keterkaitan</h4>
 <p>Produk REO murni dapat direduksi kembali menjadi logam paduan untuk pembuatan magnet generasi baru.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan pelindian pada serbuk magnet mentah dengan asam pekat tanpa pemanggangan sehingga 65% massa besi ikut larut dan memboroskan reagen.</p>
-<p><strong>Sumber:</strong> Cui &amp; Zhang (2008), <em>Metallurgical recovery of metals from e-waste (J. Hazard. Mater., 158)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
 </details>
 
 <details>
@@ -2002,12 +2002,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal D<sub>Dy</sub> = 24,0 dan D<sub>Nd</sub> = 0,80, maka β<sub>Dy_Nd</sub> = 30,0. Verifikasi: 24,0 ÷ 0,80 = 30,0. Latihan: D<sub>Dy</sub> = 21,0 dan D<sub>Nd</sub> = 0,70; hitung β<sub>Dy_Nd</sub> (Jwb: 30,0).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 14.D hanya membahas pemisahan Dy dan Nd pada skala ekstraksi cair-cair; evaluasi pasokan dan kelayakan REE dibahas di Subbab 14.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 14.D hanya membahas pemisahan Dy dan Nd pada skala ekstraksi cair-cair; evaluasi pasokan dan kelayakan REE dibahas di Subbab 14.E.</p>
 <h4>Keterkaitan</h4>
 <p>Faktor pemisahan menentukan jumlah tahap mixer-settler yang diperlukan untuk mencapai kemurnian REO 99%.</p>
 <h4>Kesalahan umum</h4>
 <p>Tidak mengendalikan keasaman fase berair saat ekstraksi sehingga ion H<sup>+</sup> yang dilepas menekan rasio distribusi secara tiba-tiba.</p>
-<p><strong>Sumber:</strong> Cui &amp; Zhang (2008), <em>Metallurgical recovery of metals from e-waste (J. Hazard. Mater., 158)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
 </details>
 
 <details>
@@ -2029,12 +2029,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal m<sub>Nd</sub> = 280 kg pada H<sub>Nd</sub> = 60 USD/kg dan m<sub>Dy</sub> = 20 kg pada H<sub>Dy</sub> = 260 USD/kg, maka V<sub>REE</sub> = 22.000 USD/ton. Verifikasi: (280 × 60) + (20 × 260) = 16.800 + 5.200 = 22.000. Latihan: m<sub>Nd</sub> = 250 kg, H<sub>Nd</sub> = 55 USD/kg, m<sub>Dy</sub> = 25 kg, H<sub>Dy</sub> = 240 USD/kg; hitung V<sub>REE</sub> (Jwb: 19.750 USD/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 14.E menutup bahasan logam tanah jarang; pengolahan fraksi non-logam (plastik dan resin PCB) dibahas di Bab 15. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 14.E menutup bahasan logam tanah jarang; pengolahan fraksi non-logam (plastik dan resin PCB) dibahas di Bab 15.</p>
 <h4>Keterkaitan</h4>
 <p>Valuasi nilai REE ini melengkapi model kelayakan tekno-ekonomi fasilitas terpadu di Bab 17.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengasumsikan seluruh komponen motor listrik mengandung Dy berkadar tinggi tanpa uji XRF/ICP awal karena beberapa tipe magnet standar bebas disprosium.</p>
-<p><strong>Sumber:</strong> Balde dkk. (2024), <em>Global E-waste Monitor 2024 (UNITAR/ITU)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
+<p><strong>Sumber:</strong> Balde dkk. (2024), <em>Global E-waste Monitor 2024 (UNITAR/ITU)</em>; Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>.</p>
 </details>
 
 </details>
@@ -2063,7 +2063,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>in_pl</sub> = 400 kg menghasilkan M<sub>float</sub> = 280 kg, maka Y<sub>sinkfloat</sub> = 70,0%. Verifikasi: (280 ÷ 400) × 100% = 70,0%. Latihan: M<sub>in_pl</sub> = 500 kg dan M<sub>float</sub> = 340 kg; hitung Y<sub>sinkfloat</sub> (Jwb: 68,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.A membatasi pada pemisahan densitas polimer e-waste; pemilahan BFR dibahas di Subbab 15.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 15.A membatasi pada pemisahan densitas polimer e-waste (mengecualikan daur ulang plastik kemasan/umum di Buku 24); pemilahan BFR dibahas di Subbab 15.B.</p>
 <h4>Keterkaitan</h4>
 <p>Pemilahan polimer bersih mencegah degradasi mekanis pelet plastik daur ulang.</p>
 <h4>Kesalahan umum</h4>
@@ -2090,7 +2090,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>BFR_awal</sub> = 120 kg dan M<sub>BFR_sisa</sub> = 2,4 kg, maka E<sub>sort_Br</sub> = 98,0%. Verifikasi: ((120 − 2,4) ÷ 120) × 100% = 98,0%. Latihan: M<sub>BFR_awal</sub> = 150 kg dan M<sub>BFR_sisa</sub> = 4,5 kg; hitung E<sub>sort_Br</sub> (Jwb: 97,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.B fokus pada pemilahan sensorik BFR; proses debrominasi kimia dibahas di Subbab 15.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 15.B fokus pada pemilahan sensorik BFR; proses debrominasi kimia dibahas di Subbab 15.C.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan BFR merupakan syarat wajib kepatuhan ekspor dan mutu pelet plastik elektronik.</p>
 <h4>Kesalahan umum</h4>
@@ -2117,7 +2117,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>Br_awal</sub> = 40.000 ppm turun menjadi C<sub>Br_akhir</sub> = 800 ppm, maka η<sub>debrom</sub> = 98,0%. Verifikasi: ((40.000 − 800) ÷ 40.000) × 100% = 98,0%. Latihan: C<sub>Br_awal</sub> = 50.000 ppm dan C<sub>Br_akhir</sub> = 1.500 ppm; hitung η<sub>debrom</sub> (Jwb: 97,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.C membatasi pada debrominasi plastik BFR; pemanfaatan serbuk non-logam PCB dibahas di Subbab 15.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 15.C membatasi pada debrominasi plastik BFR; pemanfaatan serbuk non-logam PCB dibahas di Subbab 15.D.</p>
 <h4>Keterkaitan</h4>
 <p>Debrominasi mencegah terbentuknya gas korosif HBr dan dioksin terbrominasi saat pemanfaatan energi.</p>
 <h4>Kesalahan umum</h4>
@@ -2144,7 +2144,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>NMF</sub> = 25 kg dicampur dengan M<sub>matriks</sub> = 75 kg, maka f<sub>filler</sub> = 25,0%. Verifikasi: (25 ÷ (25 + 75)) × 100% = 25,0%. Latihan: M<sub>NMF</sub> = 30 kg dan M<sub>matriks</sub> = 120 kg; hitung f<sub>filler</sub> (Jwb: 20,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.D fokus pada pemanfaatan NMF PCB; pembuangan residu B3 tak terolah dibahas di Subbab 15.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 15.D fokus pada pemanfaatan NMF PCB; pembuangan residu B3 tak terolah dibahas di Subbab 15.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pemanfaatan NMF mengurangi biaya penimbunan residu padat MRF hingga lebih dari 50%.</p>
 <h4>Kesalahan umum</h4>
@@ -2171,7 +2171,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>in_total</sub> = 100 ton menghasilkan M<sub>res_B3</sub> = 6,5 ton, maka R<sub>res_B3</sub> = 6,5%. Verifikasi: (6,5 ÷ 100) × 100% = 6,5%. Latihan: M<sub>in_total</sub> = 200 ton dan M<sub>res_B3</sub> = 11,0 ton; hitung R<sub>res_B3</sub> (Jwb: 5,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.E menutup bahasan fraksi non-logam dan residu; pengendalian emisi, efluen, dan TCLP dibahas di Bab 16. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 15.E menutup bahasan fraksi non-logam dan residu e-waste (mengecualikan limbah B3 industri umum di Buku 29); pengendalian emisi, efluen, dan TCLP dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
 <p>Rasio residu B3 yang rendah menunjukkan tingginya efisiensi pemulihan material fasilitas daur ulang.</p>
 <h4>Kesalahan umum</h4>
@@ -2205,7 +2205,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>debu_in</sub> = 1.500 mg/Nm<sup>3</sup> turun menjadi C<sub>debu_out</sub> = 7,5 mg/Nm<sup>3</sup>, maka η<sub>bag</sub> = 99,5%. Verifikasi: ((1.500 − 7,5) ÷ 1.500) × 100% = 99,5%. Latihan: C<sub>debu_in</sub> = 2.000 mg/Nm<sup>3</sup> dan C<sub>debu_out</sub> = 16 mg/Nm<sup>3</sup>; hitung η<sub>bag</sub> (Jwb: 99,2%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.A membatasi pada pengendalian debu mekanis; pengolahan limbah cair dibahas di Subbab 16.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 16.A membatasi pada pengendalian debu mekanis; pengolahan limbah cair dibahas di Subbab 16.B.</p>
 <h4>Keterkaitan</h4>
 <p>Debu kaya logam yang tertangkap di baghouse dapat diolah kembali di smelter atau distabilisasi sebagai limbah B3.</p>
 <h4>Kesalahan umum</h4>
@@ -2232,7 +2232,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>Cu_in</sub> = 250 mg/L turun menjadi C<sub>Cu_out</sub> = 1,0 mg/L, maka η<sub>IPAL</sub> = 99,6%. Verifikasi: ((250 − 1,0) ÷ 250) × 100% = 99,6%. Latihan: C<sub>Cu_in</sub> = 180 mg/L dan C<sub>Cu_out</sub> = 0,9 mg/L; hitung η<sub>IPAL</sub> (Jwb: 99,5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.B fokus pada pengolahan air limbah kimia; uji stabilitas padatan TCLP dibahas di Subbab 16.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 16.B fokus pada pengolahan air limbah kimia; uji stabilitas padatan TCLP dibahas di Subbab 16.C.</p>
 <h4>Keterkaitan</h4>
 <p>Resirkulasi air olahan IPAL menekan kebutuhan air bersih pabrik hidrometalurgi hingga 70%.</p>
 <h4>Kesalahan umum</h4>
@@ -2241,7 +2241,7 @@
 </details>
 
 <details>
-<summary><h3>C. Uji Pelindian TCLP (PermenLHK 6/2021) untuk Terak dan Residu Padat</h3></summary>
+<summary><h3>C. Uji Pelindian TCLP (PP No. 22/2021 &amp; PermenLHK 6/2021) untuk Terak dan Residu Padat</h3></summary>
 <p><strong>Catatan:</strong> Toxicity Characteristic Leaching Procedure (TCLP) menentukan apakah residu padat dan lumpur IPAL masuk kategori limbah B3 atau dapat dimanfaatkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -2249,7 +2249,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Persiapan sampel lolos ayakan 9,5 mm dan ekstraksi 18 jam dengan cairan asam asetat</li>
-<li>Perbandingan nilai TCLP Pb, Cd, Cr, Hg terhadap baku mutu Lampiran PermenLHK 6/2021</li>
+<li>Perbandingan nilai TCLP Pb, Cd, Cr, Hg terhadap baku mutu TCLP-A dan TCLP-B pada Lampiran PP No. 22/2021 serta tata cara pengelolaannya di PermenLHK No. 6/2021</li>
 <li>Solidifikasi-stabilisasi semen bagi residu yang melewati ambang batas</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -2259,7 +2259,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>sampel</sub> = 0,10 kg dalam V<sub>ekstrak</sub> = 2,0 L menghasilkan C<sub>ekstrak</sub> = 1,2 mg/L, maka L<sub>sp_Pb</sub> = 24,0 mg/kg. Verifikasi: (1,2 × 2,0) ÷ 0,10 = 24,0. Latihan: M<sub>sampel</sub> = 0,10 kg, V<sub>ekstrak</sub> = 2,0 L, C<sub>ekstrak</sub> = 0,8 mg/L; hitung L<sub>sp_Pb</sub> (Jwb: 16,0 mg/kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.C membatasi pada protokol uji pelindian TCLP; aspek kesehatan dan keselamatan pekerja dibahas di Subbab 16.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 16.C membatasi pada protokol uji pelindian TCLP; aspek kesehatan dan keselamatan pekerja dibahas di Subbab 16.D.</p>
 <h4>Keterkaitan</h4>
 <p>Kelulusan uji TCLP menentukan kelayakan pemanfaatan terak smelter atau residu NMF sebagai bahan konstruksi.</p>
 <h4>Kesalahan umum</h4>
@@ -2286,7 +2286,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal C<sub>udara_Pb</sub> = 0,025 mg/m<sup>3</sup>, maka I<sub>paparan</sub> = 0,50 (memenuhi batas aman ≤ 1,0). Verifikasi: 0,025 ÷ 0,05 = 0,50. Latihan: C<sub>udara_Pb</sub> = 0,040 mg/m<sup>3</sup>; hitung I<sub>paparan</sub> (Jwb: 0,80).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.D fokus pada K3 fasilitas formal; dampak pembakaran terbuka informal dibahas di Subbab 16.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 16.D fokus pada K3 fasilitas formal; dampak pembakaran terbuka informal dibahas di Subbab 16.E.</p>
 <h4>Keterkaitan</h4>
 <p>Program K3 yang ketat melindungi tenaga kerja sekaligus memenuhi syarat sertifikasi fasilitas EN 50625.</p>
 <h4>Kesalahan umum</h4>
@@ -2313,7 +2313,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>ew_bakar</sub> = 10 ton dengan EF<sub>open</sub> = 0,50 mg TEQ/ton dan EF<sub>formal</sub> = 0,002 mg TEQ/ton, maka ΔE<sub>TEQ</sub> = 4,98 mg TEQ. Verifikasi: 10 × (0,50 − 0,002) = 4,98. Latihan: M<sub>ew_bakar</sub> = 20 ton, EF<sub>open</sub> = 0,40 mg TEQ/ton, EF<sub>formal</sub> = 0,002 mg TEQ/ton; hitung ΔE<sub>TEQ</sub> (Jwb: 7,96 mg TEQ).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.E menutup bahasan dampak lingkungan; neraca massa dan kelayakan ekonomi pabrik dibahas di Bab 17. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 16.E menutup bahasan dampak lingkungan; neraca massa dan kelayakan ekonomi pabrik dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
 <p>Kuantifikasi pengurangan racun persisten memperkuat justifikasi dukungan insentif pemerintah pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2347,7 +2347,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>masuk</sub> = 50,0 ton menghasilkan M<sub>keluar_tot</sub> = 49,2 ton, maka R<sub>closure</sub> = 98,4%. Verifikasi: (49,2 ÷ 50,0) × 100% = 98,4%. Latihan: M<sub>masuk</sub> = 80,0 ton dan M<sub>keluar_tot</sub> = 78,4 ton; hitung R<sub>closure</sub> (Jwb: 98,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 17.A membatasi pada kesetimbangan massa pabrik; valuasi nilai intrinsik logam dibahas di Subbab 17.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 17.A membatasi pada kesetimbangan massa pabrik; valuasi nilai intrinsik logam dibahas di Subbab 17.B.</p>
 <h4>Keterkaitan</h4>
 <p>Neraca massa yang akurat menjadi fondasi perhitungan pendapatan dan biaya operasional.</p>
 <h4>Kesalahan umum</h4>
@@ -2374,7 +2374,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal per ton PCB menghasilkan 180 kg Cu (9 USD/kg) dan 0,20 kg Au (70.000 USD/kg), maka V<sub>PCB</sub> = 15.620 USD/ton. Verifikasi: (180 × 9) + (0,20 × 70.000) = 1.620 + 14.000 = 15.620. Latihan: 150 kg Cu (9 USD/kg) dan 0,15 kg Au (70.000 USD/kg); hitung V<sub>PCB</sub> (Jwb: 11.850 USD/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 17.B fokus pada valuasi pendapatan logam PCB; pemodelan biaya CAPEX dan OPEX dibahas di Subbab 17.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 17.B fokus pada valuasi pendapatan logam PCB; pemodelan biaya CAPEX dan OPEX dibahas di Subbab 17.C.</p>
 <h4>Keterkaitan</h4>
 <p>Klasifikasi kelas PCB menentukan harga beli bahan baku yang aman bagi margin pabrik.</p>
 <h4>Kesalahan umum</h4>
@@ -2401,7 +2401,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal OPEX<sub>thn</sub> = 900.000 USD, Dep<sub>thn</sub> = 150.000 USD, dan Q<sub>thn</sub> = 3.000 ton/tahun, maka C<sub>unit</sub> = 350 USD/ton. Verifikasi: (900.000 + 150.000) ÷ 3.000 = 350. Latihan: OPEX<sub>thn</sub> = 1.000.000 USD, Dep<sub>thn</sub> = 200.000 USD, Q<sub>thn</sub> = 4.000 ton/tahun; hitung C<sub>unit</sub> (Jwb: 300 USD/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 17.C membatasi pada analisis biaya internal; manfaat pengurangan emisi karbon LCA dibahas di Subbab 17.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 17.C membatasi pada analisis biaya internal; manfaat pengurangan emisi karbon LCA dibahas di Subbab 17.D.</p>
 <h4>Keterkaitan</h4>
 <p>Nilai unit cost ini menjadi pembanding langsung dengan pendapatan kotor per ton untuk menentukan profitabilitas.</p>
 <h4>Kesalahan umum</h4>
@@ -2428,7 +2428,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal M<sub>logam</sub> = 1.000 kg Cu dengan EF<sub>primer</sub> = 4,0 kg CO<sub>2</sub>e/kg dan EF<sub>sekunder</sub> = 0,8 kg CO<sub>2</sub>e/kg, maka ΔGHG = 3.200 kg CO<sub>2</sub>e. Verifikasi: 1.000 × (4,0 − 0,8) = 3.200. Latihan: M<sub>logam</sub> = 1.500 kg Cu, EF<sub>primer</sub> = 4,0 kg CO<sub>2</sub>e/kg, EF<sub>sekunder</sub> = 1,0 kg CO<sub>2</sub>e/kg; hitung ΔGHG (Jwb: 4.500 kg CO<sub>2</sub>e).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 17.D fokus pada jejak karbon LCA; analisis titik impas kapasitas pabrik dibahas di Subbab 17.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 17.D fokus pada jejak karbon LCA; analisis titik impas kapasitas pabrik dibahas di Subbab 17.E.</p>
 <h4>Keterkaitan</h4>
 <p>Hasil LCA membuktikan nilai tambah lingkungan daur ulang formal untuk mendukung kemitraan korporasi dan pembiayaan hijau.</p>
 <h4>Kesalahan umum</h4>
@@ -2455,7 +2455,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal FC = 600.000 USD/tahun, P<sub>ton</sub> = 1.100 USD/ton, dan VC<sub>ton</sub> = 700 USD/ton, maka Q<sub>BEP</sub> = 1.500 ton/tahun. Verifikasi: 600.000 ÷ (1.100 − 700) = 1.500. Latihan: FC = 800.000 USD/tahun, P<sub>ton</sub> = 1.250 USD/ton, VC<sub>ton</sub> = 750 USD/ton; hitung Q<sub>BEP</sub> (Jwb: 1.600 ton/tahun).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 17.E menutup bahasan tekno-ekonomi pabrik; ekosistem dan peta jalan implementasi di Indonesia dibahas di Bab 18. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 17.E menutup bahasan tekno-ekonomi pabrik; ekosistem dan peta jalan implementasi di Indonesia dibahas di Bab 18.</p>
 <h4>Keterkaitan</h4>
 <p>Angka BEP menentukan ukuran pasar minimum kota atau kawasan industri sebelum membangun fasilitas baru.</p>
 <h4>Kesalahan umum</h4>
@@ -2489,7 +2489,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal T<sub>ew_reg</sub> = 200.000 ton/tahun dan K<sub>izin</sub> = 30.000 ton/tahun, maka R<sub>cakup</sub> = 15,0%. Verifikasi: (30.000 ÷ 200.000) × 100% = 15,0%. Latihan: T<sub>ew_reg</sub> = 250.000 ton/tahun dan K<sub>izin</sub> = 45.000 ton/tahun; hitung R<sub>cakup</sub> (Jwb: 18,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 18.A membatasi pada pemetaan kapasitas berizin nasional; integrasi sektor informal dibahas di Subbab 18.B. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 18.A membatasi pada pemetaan kapasitas berizin nasional; integrasi sektor informal dibahas di Subbab 18.B.</p>
 <h4>Keterkaitan</h4>
 <p>Pemetaan celah kapasitas mengarahkan lokasi prioritas pembangunan fasilitas MRF dan drop-box daerah.</p>
 <h4>Kesalahan umum</h4>
@@ -2498,30 +2498,30 @@
 </details>
 
 <details>
-<summary><h3>B. Model Kemitraan Inklusif Lapak Informal dengan Pengolah Limbah B3 Berizin</h3></summary>
-<p><strong>Catatan:</strong> Sektor informal menguasai jaringan pengumpulan pintu ke pintu sehingga kemitraan formal-informal lebih efektif daripada pelarangan sepihak.</p>
+<summary><h3>B. Kebijakan Inklusif Skala Kota, Pembiayaan Koperasi Lapak, dan Target Pengalihan Nasional</h3></summary>
+<p><strong>Catatan:</strong> Kebijakan inklusif skala kota dan nasional memformalkan peran lapak melalui skema koperasi serta pembiayaan mikro guna mencapai target pengalihan timbulan e-waste nasional.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung tambahan volume pasokan PCB atau e-waste formal yang berhasil dialihkan dari praktik informal berisiko.</p>
+<p>Menghitung proyeksi kontribusi pengalihan timbulan e-waste nasional melalui skema koperasi lapak terakreditasi di tingkat kabupaten/kota.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembagian peran: lapak melakukan pengumpulan/sortir aman tanpa membakar, pabrik mengolah fraksi B3</li>
-<li>Mekanisme harga beli transparan berbasis kadar dan insentif bebas bakar</li>
-<li>Pelatihan K3 dasar dan penyediaan alat pembongkaran mekanis sederhana bagi mitra</li>
+<li>Desain kebijakan kemitraan pemerintah daerah-koperasi lapak untuk menggantikan praktik sektor abu-abu</li>
+<li>Skema pembiayaan mikro/bergulir untuk pembelian peralatan uji fungsi dan transportasi aman</li>
+<li>Integrasi pelaporan volume agregat koperasi ke dalam neraca pengurangan sampah spesifik nasional</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>N<sub>mitra</sub> adalah jumlah lapak mitra yang terintegrasi (lapak); q<sub>lapak</sub> adalah rata-rata pasokan e-waste per lapak per bulan (ton/bulan); dan Q<sub>mitra_thn</sub> = total pasokan tahunan teralihkan ke jalur formal (ton/tahun).</p>
+<p>N<sub>kop</sub> = jumlah koperasi lapak binaan nasional (unit); Q<sub>kop_thn</sub> = kapasitas pengalihan rata-rata per koperasi (ton/tahun); T<sub>nas</sub> = target pengalihan e-waste formal nasional (ton/tahun); dan S<sub>inklusif</sub> = pangsa kontribusi sektor inklusif (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Q<sub>mitra_thn</sub> = N<sub>mitra</sub> × q<sub>lapak</sub> × 12. Prosedur: data volume pasokan bulanan dari jaringan lapak mitra terdaftar, kalikan 12 bulan untuk memproyeksikan kontribusi pasokan aman bagi pabrik.</p>
+<p>S<sub>inklusif</sub> = ((N<sub>kop</sub> × Q<sub>kop_thn</sub>) ÷ T<sub>nas</sub>) × 100%. Prosedur: petakan jumlah koperasi lapak terakreditasi dan kapasitas angkut tahunannya, kalikan untuk memperoleh total alihan formal, lalu bagi dengan target pengalihan nasional.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misal N<sub>mitra</sub> = 40 lapak dengan rata-rata q<sub>lapak</sub> = 2,5 ton/bulan, maka Q<sub>mitra_thn</sub> = 1.200 ton/tahun. Verifikasi: 40 × 2,5 × 12 = 1.200. Latihan: N<sub>mitra</sub> = 50 lapak dan q<sub>lapak</sub> = 3,0 ton/bulan; hitung Q<sub>mitra_thn</sub> (Jwb: 1.800 ton/tahun).</p>
+<p>Misal N<sub>kop</sub> = 120 koperasi dengan Q<sub>kop_thn</sub> = 150 ton/tahun terhadap T<sub>nas</sub> = 90.000 ton/tahun, maka S<sub>inklusif</sub> = 20,0%. Verifikasi: ((120 × 150) ÷ 90.000) × 100% = 20,0%. Latihan: N<sub>kop</sub> = 150 koperasi, Q<sub>kop_thn</sub> = 180 ton/tahun, T<sub>nas</sub> = 90.000 ton/tahun; hitung S<sub>inklusif</sub> (Jwb: 30,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 18.B fokus pada kemitraan pengumpulan sektor informal; sistem pengumpulan sampah spesifik kota dibahas di Subbab 18.C. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 18.B fokus pada kebijakan inklusif, pembiayaan koperasi, dan target pengalihan skala kota/nasional; mekanisme insentif harga per lot di gerbang pabrik dibahas di Bab 3.E.</p>
 <h4>Keterkaitan</h4>
-<p>Kemitraan inklusif menjamin stabilitas pasokan bahan baku agar pabrik beroperasi di atas titik impas Bab 17.</p>
+<p>Koperasi lapak yang terorganisir memasok volume stabil bagi sistem drop-box kota (Subbab 18.C) serta fasilitas MRF nasional.</p>
 <h4>Kesalahan umum</h4>
-<p>Menawarkan harga beli jauh di bawah harga pengepul liar atau pembayaran tertunda lama sehingga lapak kembali menjual ke jalur pembakaran terbuka.</p>
-<p><strong>Sumber:</strong> Balde dkk. (2024), <em>Global E-waste Monitor 2024 (UNITAR/ITU)</em>; Basel Convention (2023), <em>Technical Guidelines on E-Waste</em>.</p>
+<p>Menyusun kebijakan pelarangan lapak informal tanpa menyediakan skema pembiayaan koperasi dan akses pasar formal yang memadai.</p>
+<p><strong>Sumber:</strong> Balde dkk. (2024), <em>Global E-waste Monitor 2024 (UNITAR/ITU)</em>; Pemerintah RI (2020), <em>PP No. 27/2020 (Sampah Spesifik)</em>.</p>
 </details>
 
 <details>
@@ -2543,7 +2543,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal T<sub>kota_thn</sub> = 72.000 kg/tahun dengan C<sub>box</sub> = 150 kg dan f<sub>jemput</sub> = 12 kali/tahun, maka N<sub>box</sub> = 40 unit. Verifikasi: 72.000 ÷ (150 × 12) = 40. Latihan: T<sub>kota_thn</sub> = 90.000 kg/tahun, C<sub>box</sub> = 150 kg, f<sub>jemput</sub> = 12 kali/tahun; hitung N<sub>box</sub> (Jwb: 50 unit).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 18.C membatasi pada infrastruktur pengumpulan tingkat kota; strategi hilirisasi industri dibahas di Subbab 18.D. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 18.C membatasi pada infrastruktur pengumpulan tingkat kota; strategi hilirisasi industri dibahas di Subbab 18.D.</p>
 <h4>Keterkaitan</h4>
 <p>Sistem drop-box kota mencegah e-waste rumah tangga bercampur dengan sampah organik di TPA.</p>
 <h4>Kesalahan umum</h4>
@@ -2570,7 +2570,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Misal V<sub>produk_murni</sub> = 11.500 USD/ton dan V<sub>ekspor_mentah</sub> = 8.200 USD/ton, maka ΔV<sub>hilir</sub> = 3.300 USD/ton. Verifikasi: 11.500 − 8.200 = 3.300. Latihan: V<sub>produk_murni</sub> = 12.800 USD/ton dan V<sub>ekspor_mentah</sub> = 9.100 USD/ton; hitung ΔV<sub>hilir</sub> (Jwb: 3.700 USD/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 18.D fokus pada peta jalan hilirisasi industri; standar teknis sertifikasi fasilitas dibahas di Subbab 18.E. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 18.D fokus pada peta jalan hilirisasi industri; standar teknis sertifikasi fasilitas dibahas di Subbab 18.E.</p>
 <h4>Keterkaitan</h4>
 <p>Hilirisasi domestik menjaga nilai logam kritis tetap berputar di dalam ekosistem manufaktur nasional.</p>
 <h4>Kesalahan umum</h4>
@@ -2579,29 +2579,29 @@
 </details>
 
 <details>
-<summary><h3>E. Rancangan Fasilitas Pengolahan E-Waste Berstandar EN 50625 dan Siap Audit</h3></summary>
-<p><strong>Catatan:</strong> Penerapan standar EN 50625 memastikan fasilitas pengolahan e-waste memiliki sistem depolusi terukur, target pemulihan tercapai, dan pelaporan neraca massa siap diaudit.</p>
+<summary><h3>E. Ketertelusuran Fraksi Hilir (Downstream Tracking) dan Kesiapan Audit EN 50625</h3></summary>
+<p><strong>Catatan:</strong> Kesiapan audit EN 50625 mewajibkan ketertelusuran penuh seluruh fraksi keluaran hingga penerima akhir (downstream vendor) beserta kepatuhan daftar periksa depolusi dan perizinan B3.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung skor pemenuhan target pemulihan (recovery rate) fasilitas terhadap ambang standar WEEE.</p>
+<p>Menghitung tingkat ketertelusuran fraksi hilir (downstream fraction tracking rate) fasilitas pengolahan e-waste sebagai syarat lulus audit EN 50625.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Persyaratan wajib depolusi komponen berbahaya sebelum pencacahan</li>
-<li>Dokumentasi batch-test tahunan untuk memverifikasi fraksi daur ulang aktual</li>
-<li>Integrasi standar EN 50625 dengan izin Pengelolaan Limbah B3 nasional</li>
+<li>Verifikasi dokumen kontrak dan izin lingkungan seluruh penerima akhir fraksi logam, plastik, dan residu B3</li>
+<li>Integrasi daftar periksa kepatuhan depolusi EN 50625-1 dan seri EN 50625-2-x dengan izin LB3 nasional</li>
+<li>Rekonsiliasi manifes Festronik dan sertifikat pemusnahan/daur ulang hilir</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M<sub>pulih_tot</sub> = total massa material yang didaur ulang dan dipulihkan energinya dari batch uji (ton); M<sub>batch</sub> = massa total WEEE batch uji (ton); dan R<sub>rec_EN</sub> adalah tingkat pemulihan aktual (%).</p>
+<p>M<sub>terlacak</sub> = total massa fraksi keluaran yang memiliki bukti penerimaan dan pengolahan akhir terverifikasi (ton); M<sub>keluar_fas</sub> = total massa seluruh fraksi keluaran fasilitas pada periode audit (ton); dan R<sub>track</sub> = rasio ketertelusuran fraksi hilir (%).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R<sub>rec_EN</sub> = (M<sub>pulih_tot</sub> ÷ M<sub>batch</sub>) × 100%. Prosedur: jalankan uji batch representatif per kategori perangkat (misal min. 5-20 ton), lacak seluruh fraksi hingga penerima akhir (downstream vendor), lalu bandingkan R<sub>rec_EN</sub> dengan target kategori (misal 80-85%).</p>
+<p>R<sub>track</sub> = (M<sub>terlacak</sub> ÷ M<sub>keluar_fas</sub>) × 100%. Prosedur: kumpulkan seluruh manifes pengiriman, berita acara timbang, dan sertifikat pengolahan dari setiap vendor hilir, jumlahkan massa yang terverifikasi lengkap hingga tingkat akhir, lalu bagi dengan total massa keluaran fasilitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misal M<sub>batch</sub> = 20,0 ton menghasilkan M<sub>pulih_tot</sub> = 17,4 ton, maka R<sub>rec_EN</sub> = 87,0%. Verifikasi: (17,4 ÷ 20,0) × 100% = 87,0%. Latihan: M<sub>batch</sub> = 25,0 ton dan M<sub>pulih_tot</sub> = 21,5 ton; hitung R<sub>rec_EN</sub> (Jwb: 86,0%).</p>
+<p>Misal M<sub>keluar_fas</sub> = 400,0 ton dalam satu triwulan dan M<sub>terlacak</sub> = 396,0 ton memiliki dokumen hilir terverifikasi, maka R<sub>track</sub> = 99,0%. Verifikasi: (396,0 ÷ 400,0) × 100% = 99,0%. Latihan: M<sub>keluar_fas</sub> = 500,0 ton dan M<sub>terlacak</sub> = 490,0 ton; hitung R<sub>track</sub> (Jwb: 98,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 18.E menutup seluruh rangkaian Blueprint Buku 25 mengenai perancangan dan audit fasilitas e-waste. Mengecualikan B3 umum (Buku 29), EPR (Buku 21, 23), plastik (Buku 24), tekstil (Buku 26), C&amp;D (Buku 27), ecodesign (Buku 28).</p>
+<p>Subbab 18.E fokus pada ketertelusuran fraksi hilir dan kesiapan audit fasilitas; perhitungan persentase uji batch recovery EN 50625 dibahas di Bab 2.C.</p>
 <h4>Keterkaitan</h4>
-<p>Kepatuhan penuh terhadap standar EN 50625 dan regulasi nasional menjadi kunci keberlanjutan operasi pabrik pengolahan e-waste modern.</p>
+<p>Ketertelusuran hilir menutup siklus pengelolaan dari hulu hingga akhir guna menjamin akuntabilitas sistem pengolahan e-waste Indonesia.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengklaim material yang dikirim ke penimbunan B3 sebagai fraksi terpulihkan dalam pelaporan audit.</p>
+<p>Hanya melacak pengiriman ke pedagang perantara (tier-1 broker) tanpa memverifikasi izin dan proses akhir fasilitas penerima sesungguhnya.</p>
 <p><strong>Sumber:</strong> CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>; KLHK RI (2021), <em>PermenLHK No. 6/2021 (Limbah B3)</em>.</p>
 </details>
 
