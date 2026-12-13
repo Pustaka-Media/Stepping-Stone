@@ -5,5452 +5,978 @@
 <p><strong>Batas Cakupan:</strong> Kompresi (lossless: ZIP, RAR, FLAC; lossy: JPEG, MP3); aplikasi (web, streaming, storage); aplikasi industri (Netflix, YouTube). TIDAK membahas teori informasi (dibahas di Buku 17) maupun video coding H.264/HEVC (dibahas di Buku 25, rumpun Pengolahan Citra dan Video (Video Coding: H.264, HEVC, dan AV1))</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Spektrum Kompresi Nirlaba vs. Berugi dan Arsitektur Format File</h2></summary><p><strong>Catatan:</strong> Bab ini membangun kerangka kerja konseptual mengenai perbedaan kompresi nirlaba dan berugi, asal redundansi, anatomi kontainer biner, integritas, serta kompromi rasio-kecepatan sebagai fondasi seluruh buku.</p>
+  <details>
+<summary><h3>A. Taksonomi Kompresi Nirlaba (Lossless) dan Berugi (Lossy)</h3></summary><p><strong>Catatan:</strong> Bedakan rekonstruksi identik dan aproksimatif serta kriteria pemilihan domain.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih skema dan menghitung rasio, penghematan ruang, serta laju bit.</p><h4>Poin bahasan</h4><ul>    <li>Nirlaba merekonstruksi data bit-identik, penting bagi teks dan arsip.</li>
+    <li>Berugi mengaproksimasi data dengan memanfaatkan batas persepsi manusia.</li>
+    <li>Metrik utama: CR, SS, bpp/bps; batas entropi dibahas di Buku 17.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan ukuran asli S₀, terkompresi S_c, dan N elemen: CR = S₀ ÷ S_c; SS = (1 − S_c ÷ S₀) × 100%; R = S_c ÷ N bit per elemen.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tentukan integritas: data yang tak boleh berubah wajib dikompresi nirlaba.</li>
+    <li>Hitung S₀ = N × b₀, lalu CR = S₀ ÷ S_c dan SS = (1 − S_c ÷ S₀) × 100%.</li>
+    <li>Hitung R = S_c ÷ N, lalu bandingkan dengan sasaran penyimpanan atau kanal.</li></ul><h4>Contoh &amp; latihan</h4><p>Citra RGBA 1.920 × 1.080 (32 bit/piksel) menjadi 3.110.400 bita nirlaba atau 259.200 bita berugi:</p><ul>    <li>Piksel N = 1.920 × 1.080 = 2.073.600.</li>
+    <li>Ukuran mentah S₀ = 2.073.600 × 4 = 8.294.400 bita (66.355.200 bit).</li>
+    <li>Nirlaba: CR = 2,67:1; SS = 62,5%; R = 12,00 bit/piksel. Berugi: CR = 32,00:1; SS = 96,875%; R = 1,00 bit/piksel.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>PCM stereo 44.100 Hz, 16 bit, 180 detik menjadi FLAC 19.051.200 bita dan MP3 4.320.000 bita. Hitung S₀, CR, SS, dan laju bit.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya metrik dan taksonomi; entropi dibahas di Buku 17, sedangkan kode prefix di Buku 18.</p><h4>Keterkaitan</h4><p>Mengawali Buku 19 dan berlanjut ke Subbab 1.B. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.1–§1.2 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.1.</p><h4>Kesalahan umum</h4><p>Jangan membalik rasio menjadi S_c ÷ S₀ atau mengabaikan header kontainer saat membandingkan ukuran.</p></details>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shannon 1948 meletakkan teori informasi matematis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>B. Tiga Sumber Redundansi: Pengkodean, Antar-Piksel/Temporal, dan Psiko-Perseptual</h3></summary><p><strong>Catatan:</strong> Kenali redundansi yang dimanfaatkan kompresor nirlaba dan berugi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan tiga redundansi dan memilih teknik pemodelan yang sesuai.</p><h4>Poin bahasan</h4><ul>    <li>Redundansi pengkodean muncul saat panjang kode tak sesuai probabilitas simbol.</li>
+    <li>Korelasi spasial/temporal menghubungkan sampel bertetangga.</li>
+    <li>Kuantisasi berugi membuang informasi yang kurang penting bagi persepsi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ukuran b₀ memuat informasi esensial dan redundansi: R_c diatasi pengkode entropi, R_s oleh prediksi/transformasi, dan R_p oleh kuantisasi berugi.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Distribusi simbol tak seragam menandakan R_c; gunakan Huffman atau ANS (Buku 18).</li>
+    <li>Bandingkan varians d_n = x_n − x_{n−1} dengan x_n untuk menilai R_s.</li>
+    <li>Nilai sensitivitas persepsi, lalu dekorrelasikan sebelum kuantisasi dan pengkodean.</li></ul><h4>Contoh &amp; latihan</h4><p>Delapan sampel 8-bit [120, 122, 121, 123, 124, 122, 125, 124] memakai DPCM orde-1, x̂_n = x_{n−1}:</p><ul>    <li>Simpan x₀ = 120; selisihnya d = [+2, −1, +2, +1, −2, +3, −1].</li>
+    <li>Data mentah memerlukan 8 × 8 = 64 bit.</li>
+    <li>Selisih [−2, +3] memakai 3 bit: total 8 + (7 × 3) = 29 bit; CR = 2,21:1, tanpa kehilangan.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk [200, 201, 203, 202, 204, 206, 205, 207], hitung selisih orde-1 dan bit minimum tiap selisih bertanda.</li></ul><h4>Batas Cakupan</h4><p>Fokus pada tiga redundansi dan dekorrelasi; DCT dibahas di Bab 10, model psikoakustik di Bab 13.</p><h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.A dan menyiapkan 1.C. Rujukan: Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.1 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.2.</p><h4>Kesalahan umum</h4><p>Huffman tak menghilangkan korelasi antar-sampel; pengkode entropi saja hanya memanfaatkan distribusi simbol.</p></details>
 
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>C. Arsitektur Format File: Header, Magic Bytes, Chunk/Box, dan Framing Bitstream</h3></summary><p><strong>Catatan:</strong> Uraikan struktur biner agar berkas terkompresi dikenali, diparsing, dan dipulihkan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membaca kontainer, menghitung overhead, serta membedakan kontainer dan codec.</p><h4>Poin bahasan</h4><ul>    <li>Kontainer ZIP, MP4, dan RIFF/WAV berbeda dari aliran codec.</li>
+    <li>Magic bytes mengenali format tanpa mengandalkan ekstensi.</li>
+    <li>Chunk/box TLV, endianness, metadata, indeks, dan payload menyusun berkas.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk blok TLV, S_total = S_header + ∑(S_meta,i + S_payload,i) + S_trailer; OH = (S_total − ∑S_payload,i) ÷ S_total × 100%.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Periksa 4–12 bita awal, misalnya ZIP 50 4B 03 04 atau FLAC 66 4C 61 43.</li>
+    <li>Tentukan endianness sebelum membaca bilangan; telusuri chunk/box memakai Length.</li>
+    <li>Verifikasi pointer akhir atau direktori, seperti Central Directory ZIP, untuk mendeteksi pemotongan.</li></ul><h4>Contoh &amp; latihan</h4><p>Arsip ZIP berisi 50 berkas, masing-masing payload 200 bita, Local Header 30 + nama 12 bita, Directory Header 46 + nama 12 bita, dan EOCD 22 bita:</p><ul>    <li>Overhead Local Header per berkas = 30 + 12 = 42 bita.</li>
+    <li>Overhead Directory per berkas = 46 + 12 = 58 bita.</li>
+    <li>Payload = 10.000 bita; overhead = 50 × (42 + 58) + 22 = 5.022 bita; total 15.022 bita, OH = 33,43%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung OH untuk 1.000 payload 64 bita, header TLV 8 bita per blok, dan trailer global 16 bita.</li></ul><h4>Batas Cakupan</h4><p>Prinsip framing dibahas di sini; field ZIP di Bab 3, FLAC di Bab 7, dan DASH/HLS di Bab 17.</p><h4>Keterkaitan</h4><p>Menghubungkan Subbab 1.B dengan integritas di 1.D. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.2 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §1.2–§1.3.</p><h4>Kesalahan umum</h4><p>Ekstensi tak menjamin format internal; endianness keliru dapat menghasilkan loncatan ukuran yang salah.</p></details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>D. Integritas Data, Checksum (CRC-32), dan Ketahanan Terhadap Bit Flip</h3></summary><p><strong>Catatan:</strong> Jelaskan kerentanan bitstream terkompresi dan cara mendeteksi serta membatasi kerusakan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca memahami propagasi galat, CRC-32, dan penanda sinkronisasi ulang.</p><h4>Poin bahasan</h4><ul>    <li>Kode panjang-variabel dan kamus adaptif dapat menyebarkan galat.</li>
+    <li>CRC-32 dan hash memverifikasi integritas data.</li>
+    <li>Penanda sinkronisasi membatasi kerusakan; deteksi berbeda dari koreksi.</li></ul><h4>Definisi &amp; notasi</h4><p>CRC-32 memakai polinomial derajat 32, misalnya IEEE 802.3 0x04C11DB7; jarak N_sync antarpenanda membatasi data yang hilang akibat bit flip.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tentukan apakah decoder stateless per blok atau stateful menyeluruh.</li>
+    <li>Hitung M = N_total ÷ N_sync dan P_loss = (1 ÷ M) × 100%.</li>
+    <li>Periksa CRC/hash per blok dan record pemulihan, misalnya RAR.</li></ul><h4>Contoh &amp; latihan</h4><p>JPEG 64 × 64 MCU (4.096 MCU) rusak pada MCU ke-500; bandingkan tanpa dan dengan DRI = 128:</p><ul>    <li>Tanpa marker, 4.096 − 500 = 3.596 MCU rusak, atau 87,8% gambar.</li>
+    <li>Dengan DRI = 128, ada 4.096 ÷ 128 = 32 interval; MCU ke-500 berada pada indeks 384..511.</li>
+    <li>Sinkronisasi pulih pada indeks 512; kerusakan 512 − 500 = 12 MCU, atau 0,29% gambar.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>FLAC memiliki 1.200 frame independen; bit rusak di frame ke-305, masing-masing 4.096 sampel pada 44,1 kHz. Hitung detik terdampak dan persentase utuh.</li></ul><h4>Batas Cakupan</h4><p>Fokus pada CRC dan sinkronisasi; kode koreksi LDPC, Turbo, dan Polar di luar cakupan.</p><h4>Keterkaitan</h4><p>Melengkapi 1.C dan mengantar ke 1.E. Rujukan: P. Deutsch (1996), RFC 1952: GZIP File Format Specification v4.3 §2.3 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.23.</p><h4>Kesalahan umum</h4><p>CRC-32 bukan hash keamanan; CRC mendeteksi galat tak sengaja, bukan manipulasi berbahaya.</p></details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kapasitas kanal membatasi laju bebas galat diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: kompresi Data: Lossless, Lossy, dan Format File untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini". Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Trade-Off Kompresi: Rasio, Kecepatan Encode/Decode, dan Memori</h3></summary><p><strong>Catatan:</strong> Rumuskan kompromi rasio, kecepatan, dan memori dalam pemilihan algoritma serta preset.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih kompresi sesuai kendala CPU, RAM, latensi, dan biaya penyimpanan.</p><h4>Poin bahasan</h4><ul>    <li>Kecepatan encode dan decode dapat berbeda.</li>
+    <li>Jendela dan pencarian memengaruhi kebutuhan RAM.</li>
+    <li>Bandingkan rasio, kecepatan, dan waktu transfer end-to-end.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk ukuran S₀ dan kanal B, T_total = (S₀ ÷ v_enc) + (S₀ ÷ (CR × B)) + (S₀ ÷ v_dec).</p><h4>Rumus &amp; prosedur</h4><p>Pilih preset melalui tiga langkah:</p><ul>    <li>Tentukan kebutuhan: baca berulang atau streaming berlatensi rendah.</li>
+    <li>Ukur v_enc, v_dec, dan CR pada data yang mewakili penggunaan.</li>
+    <li>Bandingkan T_total dan biaya; pastikan RAM memenuhi batas.</li></ul><h4>Contoh &amp; latihan</h4><p>Log 1.000 MB dikirim melalui jaringan 10 MB/s. Bandingkan tanpa kompresi, Cepat (CR 3,0; encode 400; decode 1.000 MB/s), Maksimum (CR 4,0; encode 10; decode 800 MB/s):</p><ul>    <li>Tanpa kompresi: T_total = 1.000 ÷ 10 = 100,00 detik.</li>
+    <li>Cepat: S_c = 333,33 MB; T_total = 2,50 + 33,33 + 1,00 = 36,83 detik.</li>
+    <li>Maksimum: S_c = 250,00 MB; T_total = 100,00 + 25,00 + 1,25 = 126,25 detik.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Berkas 500 MB melewati tautan 25 MB/s. Hitung T_total untuk A (CR 2,5; encode 500; decode 1.200 MB/s) dan B (CR 3,2; encode 25; decode 1.000 MB/s); kapan B unggul?</li></ul><h4>Batas Cakupan</h4><p>Model waktu dan memori dibahas umum; preset ZIP, RAR/7z, Brotli/Zstd ada di Bab 3–5.</p><h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar evaluasi kualitas berugi di Bab 2. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.1–§1.3 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.1–§1.4.</p><h4>Kesalahan umum</h4><p>Preset tertinggi dapat menjadi bottleneck CPU pada streaming waktu nyata.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (web, streaming, storage); Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage); Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage); Pertanyaan terbuka terkait aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 2: Metrik Fidelitas, Distorsi, dan Teori Laju-Distorsi Terapan</h2></summary><p><strong>Catatan:</strong> Bab ini menyediakan instrumen kuantitatif untuk mengukur kehilangan mutu (MSE, SNR, PSNR, SSIM) serta menentukan titik operasi optimal antara ukuran berkas dan fidelitas melalui R(D) dan RDO.</p>
+  <details>
+<summary><h3>A. Metrik Objektif Berbasis Galat Piksel/Sampel: MSE, RMSE, MAE, dan SNR</h3></summary><p><strong>Catatan:</strong> Metrik dasar ini mengukur selisih sinyal asli dan hasil kompresi secara kuantitatif.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung MSE, RMSE, MAE, dan SNR dalam dB untuk membandingkan rekonstruksi.</p><h4>Poin bahasan</h4><ul>    <li>Galat e_i = x_i − x̂_i dan alasan menguadratkan galat</li>
+    <li>Rumus MSE, RMSE, dan MAE untuk mengukur distorsi</li>
+    <li>SNR dalam skala daya linear dan desibel (dB)</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk N sampel: MSE = (1 ÷ N)∑(x_i − x̂_i)², RMSE = √MSE, MAE = (1 ÷ N)∑|x_i − x̂_i|, SNR_dB = 10 log₁₀(∑x_i² ÷ ∑e_i²).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung galat e_i = x_i − x̂_i untuk setiap indeks i = 1..N.</li>
+    <li>Jumlahkan e_i² menjadi SSE, lalu bagi N untuk memperoleh MSE.</li>
+    <li>Ambil √MSE untuk RMSE; hitung E_x = ∑x_i² untuk SNR.</li>
+    <li>Gunakan SNR_dB = 10 log₁₀(E_x ÷ SSE) untuk hasil dalam dB.</li></ul><h4>Contoh &amp; latihan</h4><p>Empat sampel x = [100, 104, 108, 102] direkonstruksi menjadi x̂ = [101, 102, 108, 100]:</p><ul>    <li>Galat e = [100−101, 104−102, 108−108, 102−100] = [−1, +2, 0, +2].</li>
+    <li>SSE = 1 + 4 + 0 + 4 = 9; MSE = 9 ÷ 4 = 2,25; RMSE = √2,25 = 1,50.</li>
+    <li>MAE = (1 + 2 + 0 + 2) ÷ 4 = 1,25.</li>
+    <li>E_x = 10.000 + 10.816 + 11.664 + 10.404 = 42.884; SNR_dB = 10 log₁₀(42.884 ÷ 9) = 36,78 dB.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung MSE, RMSE, MAE, dan SNR_dB untuk x = [50, 60, 70, 80] dan x̂ = [52, 58, 71, 77].</li></ul><h4>Batas Cakupan</h4><p>Metrik selisih sampel dibahas di sini; PSNR dan SSIM dibahas di Subbab 2.B–2.C.</p><h4>Keterkaitan</h4><p>Menjadi dasar evaluasi kompresi berugi dan PSNR pada Subbab 2.B. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §8.3 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.1.3.</p><h4>Kesalahan umum</h4><p>Jangan merata-ratakan MSE blok berukuran berbeda dengan bobot sama atau memakai 20 log₁₀ untuk rasio energi.</p></details>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem teori laju-distorsi menata kompromi bit dan fidelitas diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Shannon 1948 meletakkan teori informasi matematis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (web, streaming, storage) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kapasitas kanal membatasi laju bebas galat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>B. PSNR (Peak Signal-to-Noise Ratio) dan Kelemahannya pada Citra</h3></summary><p><strong>Catatan:</strong> PSNR lazim digunakan, tetapi nilainya dapat bertentangan dengan persepsi visual manusia.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung PSNR berbagai kedalaman bit dan menjelaskan perbedaan visual pada PSNR sama.</p><h4>Poin bahasan</h4><ul>    <li>PSNR memakai nilai maksimum L_max = 2^b − 1</li>
+    <li>Rentang PSNR JPEG yang lazim untuk mutu baik: 30–40 dB</li>
+    <li>Kegagalan PSNR pada pergeseran piksel dan distorsi terstruktur</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk b bit, L_max = 2^b − 1 dan PSNR = 10 log₁₀(L_max² ÷ MSE) = 20 log₁₀(L_max) − 10 log₁₀(MSE) dB.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pastikan citra memiliki dimensi dan ruang warna yang sama.</li>
+    <li>Tentukan L_max sesuai kedalaman bit: 255 untuk 8-bit, 1.023 untuk 10-bit.</li>
+    <li>Hitung MSE seluruh piksel; untuk RGB, rata-ratakan MSE ketiga kanal.</li>
+    <li>Hitung PSNR dan periksa apakah distorsi terkonsentrasi di tepi atau merata.</li></ul><h4>Contoh &amp; latihan</h4><p>Dua citra grayscale 8-bit (L_max = 255) memiliki MSE = 16,00 dan MSE = 64,00:</p><ul>    <li>MSE = 16,00: PSNR₁ = 10 log₁₀(65.025 ÷ 16) = 36,09 dB.</li>
+    <li>MSE = 64,00: PSNR₂ = 10 log₁₀(65.025 ÷ 64) = 30,07 dB.</li>
+    <li>MSE naik 4× (RMSE 2×), sehingga PSNR turun 10 log₁₀(4) ≈ 6,02 dB.</li>
+    <li>Pergeseran kecerahan +8 memberi MSE = 64 dan PSNR 30,07 dB, meski gambar tetap tajam.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Citra 10-bit (L_max = 1.023) memiliki RMSE = 5,0. Hitung PSNR dalam dB.</li></ul><h4>Batas Cakupan</h4><p>PSNR dan keterbatasan metrik titik dibahas di sini; SSIM dan metrik audio dibahas di Subbab 2.C.</p><h4>Keterkaitan</h4><p>Melanjutkan MSE/SNR di Subbab 2.A dan mengantar SSIM di Subbab 2.C. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §8.3 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §8.2.</p><h4>Kesalahan umum</h4><p>Jangan bandingkan PSNR beda kedalaman bit tanpa menyamakan L_max atau beda kanal tanpa menyamakan ruang warna.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (web pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>C. Metrik Perseptual: SSIM, MS-SSIM, VMAF, dan Uji Subjektif MOS/ABX</h3></summary><p><strong>Catatan:</strong> Subbab ini menghubungkan metrik matematis dengan penilaian kualitas visual dan audio oleh manusia.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung komponen SSIM serta merancang uji subjektif MOS dan ABX yang valid.</p><h4>Poin bahasan</h4><ul>    <li>Komponen SSIM: luminansi l(x,y), kontras c(x,y), dan struktur s(x,y)</li>
+    <li>MS-SSIM dan metrik berbasis pembelajaran mesin seperti VMAF</li>
+    <li>MOS skala 1–5 serta batas signifikansi statistik</li></ul><h4>Definisi &amp; notasi</h4><p>SSIM(x,y) = [(2μ_xμ_y + C₁)(2σ_xy + C₂)] ÷ [(μ_x² + μ_y² + C₁)(σ_x² + σ_y² + C₂)], dengan C₁ = (k₁L)², C₂ = (k₂L)², k₁ = 0,01 dan k₂ = 0,03.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung μ_x, μ_y, σ_x², σ_y², dan σ_xy pada jendela citra representatif.</li>
+    <li>Untuk 8-bit, gunakan C₁ = 6,5025 dan C₂ = 58,5225.</li>
+    <li>Hitung SSIM pada rentang [−1, 1]; nilai dekat 1 berarti struktur mirip.</li>
+    <li>Untuk ABX, lakukan 15–20 percobaan buta ganda per pendengar.</li></ul><h4>Contoh &amp; latihan</h4><p>Pada jendela 8-bit, μ_x = 100, μ_y = 105, σ_x² = 400, σ_y² = 441, σ_xy = 410:</p><ul>    <li>Pembilang luminansi = 2(100)(105) + 6,5025 = 21.006,5025.</li>
+    <li>Penyebut luminansi = 10.000 + 11.025 + 6,5025 = 21.031,5025; l = 0,9988.</li>
+    <li>Pembilang kontras-struktur = 2(410) + 58,5225 = 878,5225.</li>
+    <li>Penyebut kontras-struktur = 400 + 441 + 58,5225 = 899,5225; cs = 0,9767.</li>
+    <li>SSIM = 0,9988 × 0,9767 = 0,9755, mendekati 1.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung SSIM untuk μ_x = μ_y = 80, σ_x² = σ_y² = 100, σ_xy = 20, C₁ = 6,5025, C₂ = 58,5225.</li></ul><h4>Batas Cakupan</h4><p>SSIM dan uji subjektif dibahas di sini; VMAF lintas resolusi di Bab 18 dan codec video di Buku 25.</p><h4>Keterkaitan</h4><p>Melengkapi PSNR di Subbab 2.B dan mendukung kurva laju-distorsi di Subbab 2.D. Rujukan: Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.1.3 serta Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §10.1–§10.3.</p><h4>Kesalahan umum</h4><p>Samakan loudness berkas asli dan terkompresi saat ABX agar volume tidak membiaskan penilaian.</p></details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem entropi adalah kandungan informasi rata-rata dalam bit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>D. Fungsi Laju-Distorsi R(D) Terapan dan Kurva Operasional Codec</h3></summary><p><strong>Catatan:</strong> Subbab ini menerapkan batas laju-distorsi untuk membaca kurva codec dan membandingkan BD-Rate.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menafsirkan R(D), membandingkan efisiensi codec, dan menghitung penghematan laju.</p><h4>Poin bahasan</h4><ul>    <li>R(D) adalah laju bit minimum untuk distorsi rata-rata maksimum D</li>
+    <li>Rumus R(D) untuk sumber Gaussian dengan distorsi kuadrat</li>
+    <li>Kurva R(D) konveks dan menurun; titik batas D = 0 dan D ≥ σ²</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk X ~ N(0, σ²), R(D) = 0,5 log₂(σ² ÷ D) bit/sampel jika 0 < D ≤ σ², dan 0 jika D > σ²; D(R) = σ² · 2^(−2R).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur varians σ² dan tentukan target distorsi D atau SNR.</li>
+    <li>Hitung batas teoretis R(D) = 0,5 log₂(σ² ÷ D).</li>
+    <li>Ukur pasangan (R_k, D_k) pada beberapa setelan kualitas codec.</li>
+    <li>Bandingkan laju dua codec pada kualitas PSNR atau SSIM yang sama.</li></ul><h4>Contoh &amp; latihan</h4><p>Sumber Gaussian memiliki varians σ² = 64. Tentukan R(D) untuk D = 4 dan D = 1:</p><ul>    <li>D = 4: R(4) = 0,5 × log₂(64 ÷ 4) = 0,5 × 4 = 2,00 bit/sampel.</li>
+    <li>D = 1: R(1) = 0,5 × log₂(64 ÷ 1) = 0,5 × 6 = 3,00 bit/sampel.</li>
+    <li>Distorsi turun 4×, setara kenaikan SNR 6,02 dB, dengan tambahan 1,00 bit/sampel.</li>
+    <li>A 1,80 bpp dan B 1,35 bpp pada PSNR 36 dB: penghematan B = (1,35 − 1,80) ÷ 1,80 × 100% = −25,0%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Sumber Gaussian bersimpangan baku σ = 12. Hitung R(D) untuk D = 9 dan D = 2,25.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menerapkan R(D); pembuktian teorema pengkodean saluran dan mutual information dibahas di Buku 17.</p><h4>Keterkaitan</h4><p>Menghubungkan metrik Subbab 2.A–2.C dengan optimasi di Subbab 2.E dan kuantisasi di Bab 8. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §8.5 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §8.1.</p><h4>Kesalahan umum</h4><p>Batas R(D) teoretis memerlukan pengkodean blok berdimensi besar, bukan kuantisasi skalar tiap sampel.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (web dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini dengan pakem teori laju-distorsi menata kompromi bit dan fidelitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (web dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi (web, streaming, storage) dengan bahasan lain di buku ini dengan pakem teori laju-distorsi menata kompromi bit dan fidelitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Optimasi Laju-Distorsi (RDO) dengan Pengali Lagrange</h3></summary><p><strong>Catatan:</strong> Subbab ini menjelaskan pemilihan otomatis mode dan tingkat kuantisasi terbaik oleh encoder.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu merumuskan J = D + λR dan memilih mode kompresi terbaik untuk nilai λ tertentu.</p><h4>Poin bahasan</h4><ul>    <li>Optimasi terkendala menjadi biaya J = D + λR</li>
+    <li>λ sebagai kemiringan garis singgung kurva R(D)</li>
+    <li>Hubungan λ dengan parameter kuantisasi QP/QF</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk kendala R ≤ R_target, encoder meminimalkan J(m) = D(m) + λ · R(m) bagi kandidat m ∈ M, dengan λ > 0.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tetapkan λ: kecil memprioritaskan kualitas, besar menghemat bit.</li>
+    <li>Uji setiap mode m dan catat laju R(m) serta distorsi D(m).</li>
+    <li>Hitung J(m) = D(m) + λ · R(m) untuk semua kandidat.</li>
+    <li>Pilih mode m* dengan nilai J(m) terkecil.</li></ul><h4>Contoh &amp; latihan</h4><p>Tiga mode blok memiliki (R₁, D₁) = (120, 450), (R₂, D₂) = (180, 210), (R₃, D₃) = (260, 130). Bandingkan λ = 2 dan λ = 5:</p><ul>    <li>λ = 2: J₁ = 690; J₂ = 570; J₃ = 650, sehingga Mode 2 terpilih.</li>
+    <li>λ = 5: J₁ = 1.050; J₂ = 1.110; J₃ = 1.430, sehingga Mode 1 terpilih.</li>
+    <li>Mode 3 memakai 80 bit ekstra untuk menurunkan D sebesar 80; layak bila λ < 1,0.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Audio A = (96, 300), B = (128, 180), C = (192, 100). Pilih mode untuk λ = 2,5 dan 1,0.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas RDO dasar; penerapan pada prediksi gerak H.264/HEVC/AV1 dibahas di Buku 25.</p><h4>Keterkaitan</h4><p>Menutup Bab 2 sebelum format arsip nirlaba di Bab 3. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.7 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §8.3.</p><h4>Kesalahan umum</h4><p>Samakan satuan D dan R melalui λ; jangan mengubah λ acak tanpa menyesuaikan kuantisasi.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube); Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube); Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 3: Format Arsip Nirlaba: Kontainer ZIP, DEFLATE Terapan, dan ZIP64</h2></summary><p><strong>Catatan:</strong> Bab ini mengupas tuntas format arsip paling universal, ZIP, mulai dari struktur biner Central Directory, perilaku DEFLATE di dalamnya, strategi pengemasan, ekstensi ZIP64, hingga keamanan enkripsi dan zip bomb.</p>
+  <details>
+<summary><h3>A. Anatomi Kontainer ZIP: Local File Header, Central Directory, dan EOCD</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas struktur biner ZIP dan alasan Central Directory ditempatkan di akhir arsip.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membaca struktur ZIP dan menghitung offset tiap komponennya.</p><h4>Poin bahasan</h4><ul>    <li>Tiga struktur ZIP: Local Header (0x04034B50), Central Directory (0x02014B50), EOCD (0x06054B50)</li>
+    <li>Central Directory di akhir memudahkan penambahan berkas (append).</li>
+    <li>Ketidakcocokan Local Header dan Central Directory berisiko menipu parser.</li>
+    <li>Semua bilangan bulat ZIP disimpan dalam urutan little-endian.</li></ul><h4>Definisi &amp; notasi</h4><p>Local Header berukuran 30 bita, ditambah n_fn dan n_ex, lalu data S_c; Central Directory berukuran 46 bita per entri, disusul EOCD minimal 22 bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Cari tanda EOCD 50 4B 05 06 dari akhir berkas ke belakang.</li>
+    <li>Baca jumlah entri, ukuran Central Directory, dan offsetnya dari EOCD.</li>
+    <li>Baca tiap Header Central Directory (50 4B 01 02) untuk memperoleh metadata entri.</li>
+    <li>Periksa Local Header (50 4B 03 04) terhadap metadata, lalu baca tepat S_c bita.</li></ul><h4>Contoh &amp; latihan</h4><p>ZIP berisi 'a.txt' (nama 5 bita, payload 100 bita) dan 'b.bin' (nama 5 bita, payload 250 bita), tanpa extra field:</p><ul>    <li>Entri 1: offset 0; header 30 + 5 = 35 bita; payload 100; berakhir di 135.</li>
+    <li>Entri 2: offset 135; header 35 bita; payload 250; Central Directory mulai di 420.</li>
+    <li>Dua record Central Directory: (46 + 5) × 2 = 102 bita; berakhir di 522.</li>
+    <li>EOCD 22 bita menempati offset 522..543; ukuran arsip 544 bita.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Tiga berkas bernama 8, 10, dan 12 bita memiliki payload 400, 600, dan 800 bita. Hitung offset Central Directory dan ukuran arsip.</li></ul><h4>Batas Cakupan</h4><p>Struktur standar ZIP dibahas di sini; ZIP64 ada di Subbab 3.D dan GZIP di Bab 5.</p><h4>Keterkaitan</h4><p>Menerapkan arsitektur kontainer Subbab 1.C dan mengantar DEFLATE di Subbab 3.B. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.22–§3.23 serta PKWARE APPNOTE.TXT §4.3.</p><h4>Kesalahan umum</h4><p>Membaca Local Header saja dapat menyesatkan saat ada Data Descriptor (bit flag 3) atau entri palsu.</p></details>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (Netflix dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi adalah kandungan informasi rata-rata dalam bit diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (Netflix, YouTube) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huffman dan aritmetik mendekati batas entropi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>B. DEFLATE dalam Kontainer ZIP: Jendela 32 KiB, Stored/Fixed/Dynamic Blocks</h3></summary><p><strong>Catatan:</strong> Subbab ini membahas blok DEFLATE dalam ZIP dan batas jendela 32 KiB.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan BTYPE 00, 01, 10 serta menjelaskan batas jendela dan efisiensi.</p><h4>Poin bahasan</h4><ul>    <li>Tipe blok: Stored (BTYPE=00), Fixed Huffman (01), dan Dynamic Huffman (10).</li>
+    <li>Jendela LZ77 maksimum 32.768 bita; kecocokan sepanjang 3..258 bita.</li>
+    <li>Data berentropi tinggi dapat memakai Stored block untuk menghindari ekspansi.</li>
+    <li>Jendela 32 KiB membatasi pencocokan jarak jauh.</li></ul><h4>Definisi &amp; notasi</h4><p>Blok DEFLATE memiliki BFINAL 1 bit dan BTYPE 2 bit. Stored menyalin hingga 65.535 bita dengan overhead 5 bita; jarak LZ77 maksimum D_max = 32.768 bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Bagi masukan menjadi blok 16–64 KiB dan hitung frekuensi token literal, panjang, serta jarak.</li>
+    <li>Estimasi ukuran tiap blok dengan Dynamic (10), Fixed (01), dan Stored (00).</li>
+    <li>Pilih ukuran terkecil; blok kecil sering cocok Fixed, sedangkan data acak cocok Stored.</li>
+    <li>Catat metode ZIP 8 untuk DEFLATE atau 0 untuk Stored.</li></ul><h4>Contoh &amp; latihan</h4><p>JPEG berentropi tinggi berukuran 130.000 bita dikemas dengan Stored per blok maksimum 65.535 bita:</p><ul>    <li>Data terbagi menjadi blok 65.535 dan 64.465 bita.</li>
+    <li>Overhead tiap blok 1 bita header + 4 bita LEN/NLEN = 5 bita; total 10 bita.</li>
+    <li>Aliran DEFLATE berukuran 130.000 + 10 = 130.010 bita (ekspansi 0,0077%).</li>
+    <li>Dynamic Huffman untuk data acak dapat menambah puluhan hingga ratusan bita.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ukuran aliran Stored untuk data acak 200.000 bita dengan maksimum 65.535 bita per blok.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas DEFLATE dalam ZIP; dasar LZ77 dan Huffman kanonik telah dibahas di Buku 18.</p><h4>Keterkaitan</h4><p>Menyambung ZIP di Subbab 3.A dan menyiapkan optimasi di Subbab 3.C. Rujukan: P. Deutsch (1996), RFC 1951: DEFLATE Compressed Data Format Specification v1.3 §3.2 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.22.</p><h4>Kesalahan umum</h4><p>Memaksa level -9 pada JPEG, PNG, atau MP4 memboroskan CPU tanpa mengecilkan berkas.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri (Netflix pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>C. Strategi Pengemasan ZIP: Per-File Compression vs. Solid Archive dan Zopfli</h3></summary><p><strong>Catatan:</strong> Subbab ini membandingkan akses acak ZIP dengan efisiensi kompresi lintas berkas.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan kompresi per berkas dan optimasi DEFLATE oleh Zopfli.</p><h4>Poin bahasan</h4><ul>    <li>Kompresi per berkas memungkinkan ekstraksi acak dengan O(1) seek.</li>
+    <li>Banyak berkas kecil serupa kehilangan redundansi lintas berkas.</li>
+    <li>Zopfli mengoptimalkan DEFLATE dan tetap kompatibel dengan decoder standar.</li>
+    <li>Urutan berkas, bundling, atau tar+gzip dapat mengubah efisiensi.</li></ul><h4>Definisi &amp; notasi</h4><p>ZIP mengompresi N berkas terpisah: S_ZIP = ∑S_c(f_i) + Overhead. Pola bersama tak dimanfaatkan lintas berkas; Zopfli mengurangi S_c sekitar 3–8% dengan encode 50–100× lebih lama.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur jumlah berkas N dan ukuran rata-rata μ_size.</li>
+    <li>Untuk akses acak (.docx, .xlsx, .apk, .epub), gunakan kompresi per berkas; Zopfli cocok untuk aset statis.</li>
+    <li>Untuk ribuan berkas homogen tanpa akses acak, pertimbangkan arsip solid (Bab 4) atau tar+zstd.</li>
+    <li>Untuk berkas &lt; 64 bita, bandingkan Stored (0) dengan DEFLATE (8).</li></ul><h4>Contoh &amp; latihan</h4><p>Paket berisi 1.000 XML identik, masing-masing 1.024 bita. Asumsikan ZIP per berkas menghasilkan 350 bita plus overhead 100 bita:</p><ul>    <li>Per berkas: muatan 1.000 × 350 = 350.000; overhead 1.000 × 100 + 22 = 100.022; total 450.022 bita (CR 2,28:1).</li>
+    <li>Gabungan: berkas pertama ~350 bita; 999 sisanya merujuk pola berjarak 1.024 bita (&lt; 32 KiB), sekitar 15 bita per berkas.</li>
+    <li>Total gabungan ≈ 350 + (999 × 15) + 100 = 15.435 bita (CR ≈ 66,34:1), 29× lebih kecil.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>EPUB berisi 200 bab HTML, masing-masing 4.000 bita dengan header/footer sama 500 bita. Hitung redundansi lintas berkas yang hilang.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas ZIP non-solid; arsip solid RAR dan 7z dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>Melanjutkan DEFLATE di Subbab 3.B dan mengantar arsip solid di Bab 4. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.22–§3.23 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §5.6.</p><h4>Kesalahan umum</h4><p>Zopfli menghasilkan bitstream DEFLATE standar, bukan format yang memerlukan decoder khusus.</p></details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri (Netflix dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) dengan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Batas 32-Bit Klasik dan Spesifikasi ZIP64</h3></summary><p><strong>Catatan:</strong> Subbab ini menjelaskan batas ZIP klasik dan ekstensi ZIP64.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mengenali batas ZIP klasik serta sentinel ZIP64 pada record terkait.</p><h4>Poin bahasan</h4><ul>    <li>ZIP klasik membatasi ukuran berkas dan arsip pada 4 GiB − 1 serta entri pada 65.535.</li>
+    <li>Sentinel ukuran/offset 0xFFFFFFFF dan jumlah 0xFFFF menandai ZIP64.</li>
+    <li>Extra Field ZIP64 memakai Header ID 0x0001.</li>
+    <li>ZIP64 menambahkan EOCD Record 0x06064B50 dan Locator 0x07064B50.</li></ul><h4>Definisi &amp; notasi</h4><p>Field ZIP klasik membatasi ukuran dan offset pada 2³² − 1 = 4.294.967.295 bita; jumlah entri dibatasi 2¹⁶ − 1 = 65.535. ZIP64 menyimpan nilai 64-bit hingga 2⁶⁴ − 1 ≈ 16 EiB.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Periksa ukuran berkas atau offset ≥ 4 GiB − 1, atau jumlah berkas ≥ 65.535.</li>
+    <li>Isi field standar yang terlampaui dengan sentinel 0xFFFFFFFF atau 0xFFFF.</li>
+    <li>Tambahkan Extra Field 0x0001 dengan nilai 64-bit: ukuran asli, ukuran kompresi, dan offset.</li>
+    <li>Sertakan ZIP64 EOCD Record dan Locator sebelum EOCD klasik.</li></ul><h4>Contoh &amp; latihan</h4><p>Arsip berisi 80.000 foto, masing-masing 20 KiB; total sekitar 1,6 GiB:</p><ul>    <li>Ukuran arsip 80.000 × 20 KiB ≈ 1,6 GiB, masih di bawah batas offset 4 GiB.</li>
+    <li>Jumlah 80.000 melebihi 65.535; Total Entries klasik wajib bernilai 0xFFFF.</li>
+    <li>Locator ZIP64 EOCD 20 bita menunjuk Record 56 bita yang mencatat 80.000 entri.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Citra VM 5.000.000.000 bita dikompresi menjadi 2.100.000.000 bita. Field Local Header dan EOCD mana memakai 0xFFFFFFFF?</li></ul><h4>Batas Cakupan</h4><p>ZIP64 memperluas kapasitas arsip; kompresi tetap memakai DEFLATE atau metode terdaftar lain.</p><h4>Keterkaitan</h4><p>Menuntaskan ZIP dan mengantar keamanan di Subbab 3.E. Rujukan: PKWARE APPNOTE.TXT §4.3.9–§4.5 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.23.</p><h4>Kesalahan umum</h4><p>ZIP64 juga diperlukan untuk 70.000 berkas kecil meski total arsip hanya 500 MB.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri (Netflix dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>E. Enkripsi ZIP (ZipCrypto vs. AES-256) dan Ancaman Zip Bomb</h3></summary><p><strong>Catatan:</strong> Subbab ini membahas enkripsi ZIP, kelemahan ZipCrypto, AES, dan pertahanan terhadap zip bomb.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan ZipCrypto dari AES-256-CTR + HMAC-SHA1 dan membatasi risiko zip bomb.</p><h4>Poin bahasan</h4><ul>    <li>ZipCrypto rentan serangan known-plaintext Biham-Kocher dengan ~12 bita diketahui.</li>
+    <li>WinZip AES-256 memakai PBKDF2-HMAC-SHA1, AES-CTR, dan HMAC-SHA1.</li>
+    <li>Zip bomb dapat bersarang (42.zip) atau memakai payload tumpang-tindih.</li>
+    <li>Batasi rasio ekspansi, ukuran total, dan tumpang-tindih offset.</li></ul><h4>Definisi &amp; notasi</h4><p>Zip bomb non-rekursif dapat menunjuk beberapa entri ke payload DEFLATE yang sama, sehingga ekspansi melonjak tanpa dekompresi bertingkat. Amplifikasi A = ∑S_uncompressed ÷ S_archive.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Gunakan WinZip AES-256 (metode 99) dan tolak ZipCrypto.</li>
+    <li>Periksa Central Directory dan batasi total ukuran tak-terkompresi.</li>
+    <li>Deteksi rentang offset payload yang tumpang-tindih antarentri.</li>
+    <li>Hentikan dekompresi segera saat keluaran melampaui kuota streaming.</li></ul><h4>Contoh &amp; latihan</h4><p>Berkas 42.zip berukuran 42.374 bita memiliki 5 lapisan, masing-masing memuat 16 arsip; tiap terdalam mengembang ~4,3 GB:</p><ul>    <li>Jumlah arsip terdalam: 16⁵ = 1.048.576 berkas.</li>
+    <li>Ekspansi: 1.048.576 × 4.294.967.295 bita ≈ 4,5036 × 10¹⁵ bita (≈ 4,5 PB).</li>
+    <li>Amplifikasi A = 4,5036 × 10¹⁵ ÷ 42.374 ≈ 1,06 × 10¹¹ kali.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Batas rasio layanan 100:1; hitung batas aman untuk unggahan 500 KB dengan kuota 100 MB.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas enkripsi dan zip bomb; BREACH/CRIME pada HTTP dibahas di Bab 5.</p><h4>Keterkaitan</h4><p>Menutup Bab 3 dan mengantar arsip solid Bab 4. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.23 serta PKWARE APPNOTE.TXT §7 (WinZip AE-1/AE-2).</p><h4>Kesalahan umum</h4><p>Batas unggahan ZIP mentah saja tidak mencegah kehabisan memori atau disk saat dekompresi.</p></details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (Netflix dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (Netflix, YouTube) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huffman dan aritmetik mendekati batas entropi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri (Netflix dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) untuk dipakai pada bab berikutnya, "Aplikasi (web, streaming, storage)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi industri (Netflix, YouTube) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>F. Pemulihan Arsip ZIP Rusak, Konsistensi CRC-32, dan Forensik EOCD</h3></summary><p><strong>Catatan:</strong> Pemulihan arsip ZIP memanfaatkan redundansi struktur Local File Header saat Central Directory rusak.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memindai signature Local File Header (0x04034b50) dan memverifikasi integritas CRC-32 pasca-ekstraksi.</p><h4>Poin bahasan</h4><ul>    <li>Pencarian signature Local File Header (PK) untuk menyelamatkan entri saat EOCD terpotong</li>
+    <li>Rekonstruksi ukuran terkompresi via Data Descriptor (0x08074b50) pada mode streaming</li>
+    <li>Verifikasi akhir CRC-32 pada hasil dekompresi DEFLATE</li></ul><h4>Definisi &amp; notasi</h4><p>Jika End of Central Directory (EOCD, 0x06054b50) hilang, posisi entri i ditentukan dari offset signature PK dan panjang payload hingga descriptor berikutnya.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pindai aliran bita secara sekuensial mencari magic bytes 50 4B 03 04.</li>
+    <li>Baca ukuran nama berkas n dan extra field m untuk melompat ke awal bitstream DEFLATE.</li>
+    <li>Dekode blok DEFLATE hingga penanda BFINAL=1, lalu cocokkan CRC-32 hasil dekode dengan header.</li></ul><h4>Contoh &amp; latihan</h4><p>Sebuah arsip ZIP 10.240 bita terpotong di 500 bita terakhir sehingga EOCD hilang, namun Local File Header di offset 0 masih utuh dengan n=9, m=0, dan CRC-32 = 0xCBF43926:</p><ul>    <li>Posisi awal payload DEFLATE berada pada offset 30 + 9 + 0 = 39.</li>
+    <li>Dekompresi bitstream DEFLATE berhenti tepat pada blok BFINAL=1 di offset 9.520.</li>
+    <li>CRC-32 dari 18.400 bita hasil dekompresi bernilai 0xCBF43926 sehingga entri pertama pulih 100%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Sebuah entri ZIP memakai bit-3 flag (Data Descriptor) dengan ukuran payload 4.096 bita, n=12, m=4. Tentukan offset Data Descriptor.</li>
+    <li>Mengapa CRC-32 tidak cukup untuk menjamin keamanan dari manipulasi sengaja pada arsip ZIP?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas pemulihan struktural kontainer ZIP. Enkripsi ZIPCrypto maupun AES-256 tidak dibahas di sini.</p><h4>Keterkaitan</h4><p>Menutup Bab 3 setelah ZIP64 dan menjadi jembatan menuju arsip solid pada Bab 4. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.20 serta P. Deutsch (1996), RFC 1951: DEFLATE Compressed Data Format Specification v1.3 §3.2.</p><h4>Kesalahan umum</h4><p>Menganggap arsip ZIP tidak dapat dibuka sama sekali hanya karena EOCD di akhir berkas rusak.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage); Penerapan aplikasi (web, streaming, storage) pada kasus nyata; Pertanyaan terbuka terkait aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 4: Arsip Rasio Tinggi: RAR, 7z/LZMA, dan Solid Archiving</h2></summary><p><strong>Catatan:</strong> Bab ini membahas arsip berasio tinggi: solid archiving, LZMA/LZMA2, RAR5, tar+kompresor, dan filter domain.</p>
+  <details>
+<summary><h3>A. Arsitektur Solid Archiving: Keunggulan Rasio vs. Biaya Akses Acak</h3></summary><p><strong>Catatan:</strong> Solid archive menggabungkan berkas dalam aliran kontinu, menukar rasio kompresi dengan latensi ekstraksi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung penghematan ruang, biaya ekstraksi parsial, dan ukuran blok solid yang sesuai.</p><h4>Poin bahasan</h4><ul>    <li>Solid stream menggabungkan berkas sebelum dikompresi.</li>
+    <li>Urutkan berkas serupa agar kamus kompresi efektif.</li>
+    <li>Akses berkas ke-k dapat mendekompresi berkas sebelumnya.</li>
+    <li>Blok kecil memperkecil dampak kerusakan dan biaya akses.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk N berkas dalam B blok berukuran M_solid, E[bytes] ≈ M_solid ÷ 2; non-solid membaca satu berkas.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Kelompokkan berkas berdasarkan ekstensi dan kemiripan konten.</li>
+    <li>Keluarkan berkas terkompresi (.jpg, .mp4) atau gunakan mode Store.</li>
+    <li>Pilih 16–64 MB untuk akses parsial; 1–4 GB untuk arsip dingin.</li>
+    <li>Uji rasio serta waktu ekstraksi berkas terakhir dalam satu blok.</li></ul><h4>Contoh &amp; latihan</h4><p>Arsip 7z memuat 2.000 MB dari 2.000 berkas @ 1 MB: satu blok CR = 4,0 menghasilkan 500 MB; 20 blok 100 MB, CR = 3,6 menghasilkan 555,6 MB. Ekstrak berkas terakhir:</p><ul>    <li>Mode (1) mendekompresi 1.999 MB; pada 100 MB/s, perlu 20,00 detik.</li>
+    <li>Mode (2) melompat ke blok ke-20 dan mendekompresi 99 MB dalam 1,00 detik.</li>
+    <li>Tambahan 55,6 MB (11,1%) menurunkan latensi ekstraksi terburuk 20×.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Arsip solid berisi 500 berkas C++ @ 40 KB (20 MB mentah, 2,5 MB terkompresi). Hitung data mentah rata-rata untuk satu ekstraksi acak.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip solid archiving; LZMA/LZMA2 ada di Subbab 4.B dan RAR di Subbab 4.C.</p><h4>Keterkaitan</h4><p>Mengatasi batas ZIP per berkas di Subbab 3.C dan mengantar ke LZMA di Subbab 4.B. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.24–§3.25 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §5.6.</p><h4>Kesalahan umum</h4><p>Solid archiving pada berkas heterogen yang telah terkompresi dapat memperlambat ekstraksi tanpa banyak memperbaiki rasio.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (web dalam aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (web, streaming, storage). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan aplikasi (web, streaming, storage) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>B. Algoritma LZMA dan LZMA2: Range Coding, State Machine, dan Filter BCJ</h3></summary><p><strong>Catatan:</strong> LZMA menggabungkan pencocokan kamus besar, range coder adaptif, dan filter BCJ untuk kompresi data terstruktur.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan interaksi LZ77, range coder berkonteks, dan filter BCJ pada kode mesin.</p><h4>Poin bahasan</h4><ul>    <li>Kamus LZMA mencapai 1 GiB+, melampaui batas DEFLATE 32 KiB.</li>
+    <li>Range coder berbasis bita menggantikan Huffman untuk efisiensi.</li>
+    <li>State machine memodelkan literal, match, dan jarak ulang rep0–rep3.</li>
+    <li>BCJ menormalkan offset kode mesin agar pola bita berulang.</li></ul><h4>Definisi &amp; notasi</h4><p>CALL x86 memakai offset Δ = T − A − 5; BCJ mengubahnya menjadi T = A + 5 + Δ agar pemanggilan ke target sama berpola serupa.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Deteksi .exe, .dll, atau .so; terapkan BCJ/BCJ2 sebelum LZMA.</li>
+    <li>Cari kecocokan kamus hingga ratusan megabita dengan hash-chain atau bt4.</li>
+    <li>Pilih literal, match, atau rep0–rep3 melalui model konteks bit.</li>
+    <li>LZMA2 membagi aliran menjadi chunk untuk pemrosesan multi-core.</li></ul><h4>Contoh &amp; latihan</h4><p>Berkas x86 memanggil fungsi 0x00405000 dari instruksi 5-bita di 0x00401000 dan 0x00402200:</p><ul>    <li>Di 0x00401000: offset = 0x00405000 − 0x00401005 = 0x00003FFB (FB 3F 00 00).</li>
+    <li>Di 0x00402200: offset = 0x00405000 − 0x00402205 = 0x00002DFB (FB 2D 00 00).</li>
+    <li>BCJ menormalkan keduanya ke 0x00405000 (00 50 40 00), sehingga pola CALL cocok.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung offset relatif CALL 5-bita di 0x00100400 menuju 0x00108000, lalu tunjukkan nilai keluaran BCJ.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas LZMA/LZMA2 dan BCJ; dasar range coding telah dibahas di Buku 18.</p><h4>Keterkaitan</h4><p>Melanjutkan solid archive di Subbab 4.A dan membandingkan LZMA dengan RAR di Subbab 4.C. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.25 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §5.4–§5.6.</p><h4>Kesalahan umum</h4><p>Kamus LZMA 1 GiB pada RAM 4 GB dengan 8 utas dapat memicu OOM; memori encoder sekitar 11,5× ukuran kamus.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam aplikasi (web, streaming, storage)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (web pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem kapasitas kanal membatasi laju bebas galat pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi (web, streaming, storage) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (web, streaming, storage) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>C. Format RAR (RAR4/RAR5): Arsitektur, PPMd Opsional, dan Recovery Record</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas format RAR proprietary, desain RAR5, dan Recovery Record untuk pemulihan data.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membandingkan RAR4/RAR5, menghitung kapasitas pemulihan, dan menilai kegunaan RAR.</p><h4>Poin bahasan</h4><ul>    <li>RAR4 memakai kamus 4 MB dan LZ/PPMd; RAR5 hingga 1 GB.</li>
+    <li>Magic bytes: RAR4 52 61 72 21 1A 07 00; RAR5 berakhiran 01 00.</li>
+    <li>Recovery Record memakai Reed-Solomon untuk memperbaiki kerusakan.</li>
+    <li>UnRAR bebas sumber; kompresor RAR berlisensi proprietary.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan p% paritas untuk N_s sektor, R = ⌈(p ÷ 100) × N_s⌉ sektor rusak terdeteksi dapat dipulihkan; kerusakan tak diketahui sekitar R ÷ 2.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung sektor data: N_s = ⌈S_archive ÷ S_sector⌉.</li>
+    <li>Pilih p, misalnya 3% atau 5%, sesuai risiko media simpan.</li>
+    <li>Hitung paritas R dan tambahan ukuran ΔS = R × S_sector.</li>
+    <li>Bandingkan tambahan ukuran dengan duplikasi berkas atau backup.</li></ul><h4>Contoh &amp; latihan</h4><p>Arsip RAR5 100 MiB (104.857.600 bita) memakai sektor 512 bita dan Recovery Record 5%:</p><ul>    <li>N_s = 104.857.600 ÷ 512 = 204.800 sektor data.</li>
+    <li>R = 5% × 204.800 = 10.240 sektor; tambahan 5.242.880 bita atau 5 MiB.</li>
+    <li>Kerusakan 4.000 sektor (2 MiB) dapat dipulihkan karena 4.000 ≤ R dan CRC mendeteksinya.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Arsip RAR5 500 MiB memakai Recovery Record 3% dan sektor 4 KiB. Hitung tambahan MiB serta kerusakan berurutan maksimum yang pulih.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas format RAR4/RAR5 dan Recovery Record; teori medan hingga Reed-Solomon tidak diulas mendalam.</p><h4>Keterkaitan</h4><p>Melengkapi ZIP (Bab 3) dan 7z/LZMA (Subbab 4.B), sebelum benchmark di Subbab 4.D. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.24 serta dokumentasi format RAR5 (RARLAB).</p><h4>Kesalahan umum</h4><p>Kata sandi RAR5 tidak otomatis menyembunyikan nama berkas; gunakan opsi enkripsi header (-hp).</p></details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi (web, streaming, storage) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (web dalam aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Huffman dan aritmetik mendekati batas entropi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan aplikasi (web, streaming, storage) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (web, streaming, storage), kekeliruan khas pembaca adalah tertukar antara aplikasi (web dan streaming, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Kontainer 7z, Tar+Kompresor, dan Pemetaan Benchmark Arsip (ZIP vs. RAR vs. 7z)</h3></summary><p><strong>Catatan:</strong> Subbab ini membandingkan tar dan kompresor Unix dengan kontainer ZIP, RAR, serta 7z berdasarkan kebutuhan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih format untuk arsip perangkat lunak, backup sistem, dan distribusi lintas platform.</p><h4>Poin bahasan</h4><ul>    <li>tar memisahkan penggabungan berkas dari kompresi dan menyimpan metadata POSIX.</li>
+    <li>Bandingkan metadata POSIX tar dengan atribut Windows/NTFS.</li>
+    <li>Ukur rasio, waktu kompresi/dekompresi, dan konsumsi RAM.</li>
+    <li>Gunakan volume .001 atau .part1.rar untuk media terbatas.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada tar, S_total = S_c(N · S_tar_header + ∑S_file,i); tiap berkas menambah header 512 bita dan data berkelipatan 512 bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih .tar.zst atau .tar.xz jika izin, symlink, dan UID/GID Linux harus terjaga.</li>
+    <li>Pilih ZIP jika klien Windows/macOS perlu membuka arsip tanpa instalasi.</li>
+    <li>Pilih 7z (LZMA2) atau .tar.xz untuk arsip statis berukuran minimal.</li>
+    <li>Pilih .tar.zst jika perlu dekompresi cepat dan rasio baik.</li></ul><h4>Contoh &amp; latihan</h4><p>Direktori berisi 10.000 berkas teks @ 300 bita (total 3.000.000 bita) dikemas dengan tar:</p><ul>    <li>Setiap berkas memakai header 512 bita dan data 512 bita setelah pembulatan.</li>
+    <li>Ukuran .tar = 10.000 × 1.024 + 1.024 = 10.241.024 bita, ekspansi 3,41×.</li>
+    <li>Zstd/LZMA2 dapat memampatkan padding dan header berulang hingga ~120.000 bita.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ukuran mentah .tar untuk 500 berkas @ 1.200 bita, dengan blok 512 bita dan penutup 1.024 bita.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas kontainer arsip dan distribusi; kompresi aliran HTTP dibahas di Bab 5.</p><h4>Keterkaitan</h4><p>Menyimpulkan Bab 4 dan menjembatani kompresi web serta deduplikasi di Bab 5–6. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.24–§3.25 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §5.6.</p><h4>Kesalahan umum</h4><p>ZIP untuk backup Linux dapat menghilangkan symlink dan izin eksekusi (chmod +x) saat dipulihkan.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (web dalam aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Penerapan aplikasi (web, streaming, storage) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (web, streaming, storage) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (web dalam aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem entropi adalah kandungan informasi rata-rata dalam bit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi (web, streaming, storage)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan aplikasi (web, streaming, storage) dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Prapemrosesan Spesifik Domain pada Arsip: Delta Filter, Executable, dan Teks</h3></summary><p><strong>Catatan:</strong> Filter prapemrosesan reversibel menata data agar kompresor arsip bekerja lebih efektif tanpa mengubah algoritmanya.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menerapkan Delta, BWT+MTF, dan pemisahan kanal sebelum LZMA/DEFLATE.</p><h4>Poin bahasan</h4><ul>    <li>Delta byte-wise cocok untuk sensor, PCM, dan BMP mentah.</li>
+    <li>Byte-plane shuffling membantu data float dan piksel 16/32-bit.</li>
+    <li>Transformasi teks dapat mendahului BWT atau LZ.</li>
+    <li>7z Delta dan PNG Sub/Paeth menerapkan filter sesuai domain.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk Delta berjarak k bita, d_i = (x_i − x_{i−k}) mod 256; stride sesuai frame memusatkan selisih dekat nol.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tentukan lebar kata atau stride: k = 1 untuk 8-bit, 3 untuk RGB, 4 untuk float32/RGBA.</li>
+    <li>Untuk float32 atau int32, kelompokkan bita sejenis melalui byte-shuffling.</li>
+    <li>Terapkan filter reversibel dan simpan parameter k pada header arsip.</li>
+    <li>Kompres keluaran berentropi rendah dengan DEFLATE atau LZMA.</li></ul><h4>Contoh &amp; latihan</h4><p>Tiga sampel sensor 16-bit little-endian ialah [1000, 1002, 1005], dengan bita [E8 03, EA 03, ED 03]:</p><ul>    <li>Delta k = 1 menghasilkan [E8, 1B, E7, 19, EA, 16], dengan variasi bita besar.</li>
+    <li>Delta k = 2 menghasilkan [E8, 03, 02, 00, 03, 00]; selisih LSB kecil.</li>
+    <li>Shuffling memberi [E8, EA, ED] dan [03, 03, 03], lalu Delta membentuk run nol.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Terapkan Delta k = 2 (mod 256) pada [10, 200, 12, 200, 15, 201, 15, 201] dan nilai perubahan variasi.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas filter arsip reversibel; prediksi PNG dibahas di Buku 18 dan prediksi audio FLAC di Bab 7.</p><h4>Keterkaitan</h4><p>Menutup Bab 4 dan mengantar ke optimasi web (Bab 5) serta penyimpanan (Bab 6). Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.4 &amp; §3.25 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §6.4.</p><h4>Kesalahan umum</h4><p>Memilih k = 1 untuk data 16/32-bit mencampur bita signifikan dan dapat meningkatkan entropi.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Model teoretis untuk aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui mekanisme aplikasi (web, streaming, storage) langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage); Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage); Pertanyaan terbuka terkait aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 5: Kompresi Web Modern: Gzip, Brotli, Zstandard, dan Negosiasi Konten HTTP</h2></summary><p><strong>Catatan:</strong> Bab ini membahas ekosistem kompresi jaringan web dari Gzip klasik hingga Brotli dan Zstandard, lengkap dengan negosiasi konten HTTP, caching CDN, serta mitigasi serangan saluran samping BREACH.</p>
+  <details>
+<summary><h3>A. Gzip (RFC 1952): Pembungkus DEFLATE untuk Streaming dan HTTP</h3></summary><p><strong>Catatan:</strong> Gzip membungkus aliran DEFLATE dalam format streaming dengan header ringkas dan trailer CRC-32.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca dapat membaca header Gzip, membedakannya dari zlib dan ZIP, serta memahami ISIZE.</p><h4>Poin bahasan</h4><ul>    <li>Header minimum 10 bita: ID1, ID2, CM, FLG, MTIME, XFL, dan OS.</li>
+    <li>ZIP menampung banyak berkas; Gzip dan zlib membungkus satu aliran.</li>
+    <li>Trailer 8 bita berisi CRC-32 dan ISIZE, yaitu ukuran asli mod 2³².</li></ul><h4>Definisi &amp; notasi</h4><p>Gzip ber-overhead minimum 18 bita: header 10 dan trailer 8, di luar DEFLATE. ISIZE mencatat ukuran asli mod 2³², sehingga berkas di atas 4 GiB tetap dapat dialirkan.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pastikan tiga bita awal ialah 1F 8B 08: magic Gzip dan metode DEFLATE.</li>
+    <li>Baca FLG; lewati field opsional sebelum memproses bitstream DEFLATE.</li>
+    <li>Cocokkan CRC-32 dan panjang keluaran mod 2³² dengan trailer.</li></ul><h4>Contoh &amp; latihan</h4><p>Respons JSON 4.096 bita menghasilkan DEFLATE 712 bita. Bandingkan ukuran zlib dan Gzip tanpa field opsional:</p><ul>    <li>zlib: 2 bita header + 712 bita DEFLATE + 4 bita Adler-32 = 718 bita.</li>
+    <li>Gzip: 10 bita header + 712 bita DEFLATE + 8 bita trailer = 730 bita.</li>
+    <li>Gzip 12 bita lebih besar, tetapi langsung didukung peramban dan utilitas Unix.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Berkas 5.000.000.000 bita dikompresi dengan Gzip. Berapa nilai desimal ISIZE 32-bit?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini mengulas Gzip (RFC 1952) dan pembungkus zlib/ZIP; isi DEFLATE merujuk Bab 3 dan Buku 18.</p><h4>Keterkaitan</h4><p>Menghubungkan DEFLATE Bab 3 dengan HTTP dan menjadi tolok ukur Brotli pada Subbab 5.B. Rujukan: P. Deutsch (1996), RFC 1952: GZIP File Format Specification v4.3 §2.2–§2.3 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.22.</p><h4>Kesalahan umum</h4><p>Menggunakan ISIZE sebagai ukuran pasti berkas di atas 4 GiB dapat membuat alokasi buffer terlalu kecil.</p></details>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi (web, streaming, storage) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian model teoretis untuk aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (web dalam model teoretis untuk aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem Shannon 1948 meletakkan teori informasi matematis pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (web, streaming, storage). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem teori laju-distorsi menata kompromi bit dan fidelitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (web, streaming, storage) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi (web, streaming, storage). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kapasitas kanal membatasi laju bebas galat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>B. Brotli (RFC 7932): Kamus Statis 120 KiB, Pemodelan Konteks, dan Aset Web</h3></summary><p><strong>Catatan:</strong> Kamus statis dan pemodelan konteks membantu Brotli mengungguli Gzip pada teks web seperti HTML, CSS, dan JS.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca dapat menjelaskan kamus, jendela, dan konteks Brotli serta memilih preset untuk aset statis atau dinamis.</p><h4>Poin bahasan</h4><ul>    <li>Kamus 122.784 bita memuat sekitar 13.504 kata web dan 121 transformasi.</li>
+    <li>Jendela LZ77 mencapai 16 MiB, jauh melampaui batas Gzip sebesar 32 KiB.</li>
+    <li>q=11 sesuai untuk aset statis; q=4–5 lebih ringan untuk respons dinamis.</li></ul><h4>Definisi &amp; notasi</h4><p>Brotli memakai pohon Huffman terpisah untuk literal, panjang insert-and-copy, dan distance, disertai pemodelan konteks. Pada berkas di bawah 2 KiB, kamus statis dapat merujuk kata web umum tanpa pelatihan khusus.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pisahkan aset statis seperti JS, CSS, SVG, dan WOFF2 dari respons API dinamis.</li>
+    <li>Prakompre­si aset saat CI/CD dengan q=11, lalu simpan berkas .br di origin atau CDN.</li>
+    <li>Gunakan q=4 atau q=5 untuk respons dinamis agar waktu kompresi tetap rendah.</li></ul><h4>Contoh &amp; latihan</h4><p>Berkas JavaScript 400 KB diminta 100 req/s. Bandingkan Brotli q=11, prakompresi, dan Gzip q=6:</p><ul>    <li>Brotli q=11 on-the-fly: 0,4 MB ÷ 0,5 MB/s = 0,80 detik CPU per permintaan.</li>
+    <li>Gzip q=6: 0,4 MB ÷ 30 MB/s = 13,3 ms; perlu ~1,3 inti dan mengirim 129,0 KB.</li>
+    <li>Brotli q=11 prakompresi: CPU penyajian ≈ 0 ms; kirim 100,0 KB, hemat 29 KB per permintaan.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>CSS 150 KB menjadi 36 KB dengan Gzip -6 dan 28 KB dengan Brotli q=11. Hitung hemat biaya bulanan untuk 500.000 akses/hari dan $0,08/GB selama 30 hari.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Brotli untuk aset web; Zstandard dan penggunaannya dibahas pada Subbab 5.C.</p><h4>Keterkaitan</h4><p>Melanjutkan Gzip pada Subbab 5.A dan membandingkan Brotli dengan Zstandard pada Subbab 5.C. Rujukan: J. Alakuijala &amp; Z. Szabadka (2016), <em>RFC 7932: Brotli Compressed Data Format</em> §1–§8 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.22 (konteks DEFLATE yang digantikan).</p><h4>Kesalahan umum</h4><p>Mengaktifkan q=11 on-the-fly untuk halaman dinamis dapat menaikkan TTFB dan memenuhi kapasitas CPU.</p></details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian model teoretis untuk aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi (web, streaming, storage)</li>
-    <li>Pokok kegagalan model aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem entropi adalah kandungan informasi rata-rata dalam bit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Mekanisme aplikasi (web, streaming, storage) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (web, streaming, storage) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (web, streaming, storage) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>C. Zstandard (RFC 8878): Kecepatan Tinggi, tANS, dan Kamus Terlatih untuk API</h3></summary><p><strong>Catatan:</strong> Zstandard memadukan kompresi cepat, dekompresi efisien, dan kamus terlatih untuk beban kerja modern.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca dapat menerapkan Zstd pada layanan dinamis dan memakai kamus terlatih untuk pesan JSON atau Protobuf kecil.</p><h4>Poin bahasan</h4><ul>    <li>Zstd memadukan LZ77, tANS (Buku 18), dan Huffman untuk literal.</li>
+    <li>Level kompresi 1–22; level cepat tersedia pada rentang −1 hingga −5.</li>
+    <li>Kamus terlatih cocok untuk banyak dokumen kecil, seperti JSON dan log.</li></ul><h4>Definisi &amp; notasi</h4><p>Zstd memakai tANS dan dapat mendekompresi sekitar 1.000–1.500 MB/s per inti. Untuk payload di bawah 4 KiB, kamus bersama berisi pola berulang dapat membuat hasil 2–5× lebih kecil daripada Zstd tanpa kamus.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Kumpulkan 1.000–10.000 sampel representatif, total sekitar 100× ukuran kamus sasaran.</li>
+    <li>Latih kamus dengan zstd --train dan distribusikan kamus serta ID 32-bit ke kedua pihak.</li>
+    <li>Kompres pesan pada level 3–6; pantau rasio dan ganti kamus saat skema berubah.</li></ul><h4>Contoh &amp; latihan</h4><p>Telemetri mengirim 1.000.000 pesan JSON berukuran 400 bita, total mentah 400 MB, dengan nama field berulang:</p><ul>    <li>Tanpa kamus, CR ≈ 1,35: sekitar 296 bita per pesan atau 296 MB total.</li>
+    <li>Kamus 64 KB berisi pola umum menaikkan CR menjadi ≈ 4,0, sekitar 100 bita per pesan.</li>
+    <li>Trafik menjadi 100 MB: hemat 196 MB atau 66,2% dibanding kompresi tanpa kamus.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Kafka memproses 50.000 event/detik, masing-masing 600 bita. Hitung hemat bandwidth Zstd berkamus CR = 3,8 dibanding tanpa kamus CR = 1,5, dalam Mbps.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Zstd pada aplikasi dan HTTP; tANS dibahas di Buku 18 dan Zstd untuk sistem berkas di Bab 6.</p><h4>Keterkaitan</h4><p>Melengkapi Gzip (5.A) dan Brotli (5.B) sebelum negosiasi HTTP pada Subbab 5.D. Rujukan: Y. Collet &amp; M. Kucherawy (2021), <em>RFC 8878: Zstandard Compression and the 'application/zstd' Media Type</em> §3–§5 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §5.6.</p><h4>Kesalahan umum</h4><p>Kamus yang tidak mewakili produksi menurunkan kinerja; kamus bersama juga dapat membocorkan data rahasia.</p></details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian model teoretis untuk aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (web dalam model teoretis untuk aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Huffman dan aritmetik mendekati batas entropi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (web, streaming, storage) dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (web, streaming, storage), kekeliruan khas pembaca adalah tertukar antara aplikasi (web dan streaming, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Negosiasi Konten HTTP (Accept-Encoding, Vary, ETag) dan Caching CDN</h3></summary><p><strong>Catatan:</strong> HTTP mengatur pemilihan varian kompresi agar peladen dan CDN menyajikan respons yang sesuai tanpa merusak cache.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca dapat mengatur Accept-Encoding, Content-Encoding, Vary, dan ETag agar cache proxy serta peramban tetap benar.</p><h4>Poin bahasan</h4><ul>    <li>Accept-Encoding menyatakan dukungan; Content-Encoding menandai kompresi respons.</li>
+    <li>Vary: Accept-Encoding memisahkan varian cache menurut kemampuan klien.</li>
+    <li>Gunakan ETag berbeda per encoding atau weak ETag untuk varian terkompresi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada HTTP/1.1–HTTP/3, S_wire = S_http_headers + S_encoded_body. Tanpa Vary: Accept-Encoding, klien gzip dapat menerima Brotli atau Zstd yang tidak dapat didekode.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih encoding yang didukung klien, misalnya zstd, br, gzip, lalu identity.</li>
+    <li>Kompres teks dan data terstruktur; hindari berkas biner yang sudah terkompresi.</li>
+    <li>Tambahkan Vary: Accept-Encoding pada respons yang memiliki beberapa varian.</li></ul><h4>Contoh &amp; latihan</h4><p>CDN menyajikan HTML 120 KB kepada 1.000 klien: 600 mendukung zstd, br, gzip; 300 mendukung br, gzip; 100 hanya gzip:</p><ul>    <li>Ukuran total: 600 × 24 KB + 300 × 26 KB + 100 × 34 KB = 25.600 KB.</li>
+    <li>Gzip saja: 1.000 × 34 KB = 34.000 KB; negosiasi hemat 8.400 KB atau 24,7%.</li>
+    <li>Tanpa Vary, cache dapat memberi klien varian yang tak didukung atau menghilangkan penghematan.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa Gzip pada image/webp atau video/mp4 merugikan kinerja peladen dan klien?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas negosiasi HTTP dan cache CDN; keamanan kompresi di atas TLS dibahas pada Subbab 5.E.</p><h4>Keterkaitan</h4><p>Menghubungkan kompresor Subbab 5.A–5.C dengan operasi web dan keamanan HTTP pada Subbab 5.E. Rujukan: R. Fielding dkk. (2022), <em>RFC 9110: HTTP Semantics</em> §8.4 &amp; §12.5.3 serta P. Deutsch (1996), RFC 1952: GZIP File Format Specification v4.3 §1.</p><h4>Kesalahan umum</h4><p>Tanpa Vary, cache dapat mencampur varian; ETag kuat yang sama untuk gzip dan br juga menyamakan representasi berbeda.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian model teoretis untuk aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (web dalam model teoretis untuk aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (web, streaming, storage) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian model teoretis untuk aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (web dalam model teoretis untuk aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi adalah kandungan informasi rata-rata dalam bit diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi (web, streaming, storage)". Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (web, streaming, storage) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huffman dan aritmetik mendekati batas entropi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h3>E. Keamanan Kompresi Web: Serangan CRIME/BREACH dan Mitigasinya</h3></summary><p><strong>Catatan:</strong> Kompresi dapat membocorkan rahasia saat data rahasia dan masukan penyerang digabung dalam respons TLS.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca dapat menjelaskan kebocoran panjang ciphertext pada CRIME/BREACH dan memilih mitigasi arsitektural.</p><h4>Poin bahasan</h4><ul>    <li>Enkripsi tidak menyembunyikan panjang payload terkompresi.</li>
+    <li>CRIME menyerang kompresi header; BREACH memanfaatkan badan respons HTTP.</li>
+    <li>Tebakan cocok memicu kecocokan LZ77 dan memperpendek ciphertext.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika respons memuat rahasia T dan masukan penyerang Q, maka |C(Q_benar, T)| &lt; |C(Q_salah, T)|. Oracle panjang dapat mengungkap token dalam O(k · |Σ|) permintaan.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Cari respons terkompresi yang menggabungkan token rahasia dan masukan pengguna yang dipantulkan.</li>
+    <li>Masking token CSRF secara acak per permintaan agar bentuk token berubah.</li>
+    <li>Pisahkan rahasia dari respons atau matikan kompresi pada endpoint sensitif.</li></ul><h4>Contoh &amp; latihan</h4><p>Halaman DEFLATE memantulkan ?q=... dan memuat token csrf=A9F2...; penyerang menguji tebakan karakter:</p><ul>    <li>Untuk q=csrf=B, kecocokan terpanjang ialah csrf= (5 bita); B menjadi literal.</li>
+    <li>Untuk q=csrf=A, kecocokan menjadi csrf=A (6 bita), menghemat sekitar 1 bita.</li>
+    <li>Ulangi tiap tebakan 100 kali; token 32 karakter heksadesimal memerlukan ~32 × 16 = 512 tebakan.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa HTTPS (TLS 1.3) tidak mencegah BREACH ketika Gzip atau Brotli aktif pada lapisan aplikasi?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas keamanan kompresi HTTP/TLS; enkripsi ZIP dan zip bomb dibahas di Bab 3.</p><h4>Keterkaitan</h4><p>Menutup Bab 5 dan mengantar ke kompresi penyimpanan pada Bab 6. Rujukan: Y. Sheffer dkk. (2015), <em>RFC 7457: Summarizing Known Attacks on Transport Layer Security (TLS)</em> §2.6 (CRIME/BREACH) serta P. Deutsch (1996), RFC 1951: DEFLATE Compressed Data Format Specification v1.3 §3.</p><h4>Kesalahan umum</h4><p>Mematikan kompresi TLS saja tidak mencegah BREACH jika halaman dinamis tetap memantulkan masukan bersama token CSRF.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage); Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage); Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 6: Kompresi Penyimpanan & Sistem Berkas: ZFS, Btrfs, Deduplikasi, dan Backup</h2></summary><p><strong>Catatan:</strong> Bab ini membahas penerapan kompresi nirlaba pada infrastruktur penyimpanan: sistem berkas transparan, deduplikasi CDC, zram/zswap, basis data kolumnar, serta perencanaan backup.</p>
+  <details>
+<summary><h3>A. Kompresi Transparan pada Sistem Berkas: ZFS (LZ4/Zstd) dan Btrfs</h3></summary><p><strong>Catatan:</strong> Sistem berkas modern mengompresi blok di tingkat kernel secara transparan sebelum menulisnya ke disk.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung penghematan I/O dan membandingkan kompresi record ZFS dengan extent Btrfs.</p><h4>Poin bahasan</h4><ul>    <li>Aplikasi membaca dan menulis data tanpa mengetahui kompresi di lapisan VFS/block.</li>
+    <li>ZFS memakai record variabel; Btrfs memakai extent, umumnya berukuran 128 KiB.</li>
+    <li>Early abort melewati kompresi blok yang sulit menyusut agar CPU tidak terbuang.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk kecepatan disk v_disk, rasio CR, dan CPU v_cpu, v_eff ≈ min(CR · v_disk, v_cpu).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur kecepatan disk mentah v_disk dan kapasitas CPU yang tersedia.</li>
+    <li>Pilih LZ4 untuk kecepatan atau Zstd-3–6 untuk rasio lebih tinggi.</li>
+    <li>Sesuaikan ukuran blok dengan beban; pantau compressratio dan biaya CPU.</li></ul><h4>Contoh &amp; latihan</h4><p>HDD menulis 200 MB/s; peladen menulis 1.000 MB log, CR LZ4 = 2,5 dan CPU = 2.000 MB/s:</p><ul>    <li>Tanpa kompresi, waktu tulis = 1.000 ÷ 200 = 5,00 detik.</li>
+    <li>LZ4 menghasilkan 400 MB; CPU perlu 0,50 detik dan disk 2,00 detik.</li>
+    <li>Throughput efektif 500 MB/s, 2,5× lebih cepat, menghemat 600 MB.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>NVMe berkecepatan 3.500 MB/s memakai 4 inti Zstd-9, masing-masing 120 MB/s, CR = 3,0. Apakah kompresi mempercepat tulis?</li></ul><h4>Batas Cakupan</h4><p>Cakupan subbab ialah kompresi sistem berkas lokal; deduplikasi dibahas di Subbab 6.B dan kompresi RAM di 6.C.</p><h4>Keterkaitan</h4><p>Menghubungkan kompresor Bab 5 ke sistem berkas dan deduplikasi 6.B. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.4 &amp; §3.22 serta dokumentasi OpenZFS (<em>ZFS Administration: Compression</em>).</p><h4>Kesalahan umum</h4><p>Memakai Zstd tingkat tinggi dan blok 1 MiB untuk citra VM atau OLTP ber-IOPS tinggi dapat memaksa tulis ulang blok besar saat perubahan hanya 4 KiB.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (web dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. Deduplikasi Data (Fixed vs. Content-Defined Chunking / Rabin Fingerprinting)</h3></summary><p><strong>Catatan:</strong> Sistem backup menghapus duplikasi blok lintas berkas dan waktu agar penyimpanan lebih hemat.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan fixed-size chunking dan CDC serta menghitung penghematan deduplikasi.</p><h4>Poin bahasan</h4><ul>    <li>Fixed-size chunking rentan boundary shift ketika satu bita disisipkan.</li>
+    <li>CDC memakai rolling hash Rabin/Gear untuk menentukan batas berdasarkan isi data.</li>
+    <li>Hash SHA-256/BLAKE3 mengenali chunk unik sebelum kompresi dan penyimpanan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada CDC, M = 2^k − 1; batas saat (H_rolling &amp; M) == 0 memberi E[S_chunk] = 2^k bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih ukuran chunk rata-rata, misalnya 8 KiB–64 KiB, serta batasnya.</li>
+    <li>Hitung rolling hash Gear/Rabin untuk menentukan batas chunk isi data.</li>
+    <li>Hash tiap chunk; gunakan pointer untuk duplikat, lalu kompresi chunk baru.</li></ul><h4>Contoh &amp; latihan</h4><p>Citra VM 1.000 MB dicadangkan dua hari; hari kedua menyisipkan konfigurasi 512 bita di awal. Bandingkan chunk 4 KiB dan CDC 8 KiB (maks. 32 KiB):</p><ul>    <li>Fixed 4 KiB menggeser batas; hampir 256.000 chunk berubah dan perlu disimpan lagi.</li>
+    <li>CDC rata-rata 8 KiB mengubah sekitar 1–2 chunk awal, sekitar 16 KiB.</li>
+    <li>Data baru sekitar 16 KiB ditambah indeks; penghematan dedup &gt; 99,99%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Gear memakai (hash &amp; 0x3FFF) == 0. Berapa ukuran chunk rata-rata dalam KiB?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas deduplikasi chunk untuk backup; kompresi tiap chunk tetap memakai algoritma Bab 4–5.</p><h4>Keterkaitan</h4><p>Melengkapi kompresi blok 6.A dan mendukung backup 6.E. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.26 serta Muthitacharoen dkk. (2001), <em>A Low-Bandwidth Network File System</em>.</p><h4>Kesalahan umum</h4><p>Menggunakan CRC-32 tanpa verifikasi isi dapat membuat tabrakan hash dianggap sama dan berisiko menghilangkan data.</p></details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok hubungan dasar aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem Shannon 1948 meletakkan teori informasi matematis pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (web, streaming, storage) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kapasitas kanal membatasi laju bebas galat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>C. Kompresi Memori (zram/zswap) dan Penghematan Ruang Kolam Swap</h3></summary><p><strong>Catatan:</strong> Kompresi RAM memperbesar kapasitas memori efektif dengan biaya latensi rendah.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung kapasitas zram/zswap dan memilih algoritma sesuai latensi page fault.</p><h4>Poin bahasan</h4><ul>    <li>zram menyimpan halaman 4 KiB pada perangkat blok terkompresi; zswap menjadi cache write-back.</li>
+    <li>Dekompressi RAM perlu ~1–3 mikrodetik, dibanding SSD ~100 mikrodetik atau HDD ~10 milidetik.</li>
+    <li>Halaman yang tak menyusut, sekitar &gt; 3,5 KiB, dapat disimpan mentah atau dilewatkan.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan RAM M_phys, fraksi kolam f_z, dan CR_ram, M_eff ≈ M_phys · (1 − f_z) + M_phys · f_z · CR_ram.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur isi halaman: teks sering CR 2,5–4,0; media atau data terenkripsi mendekati 1,0.</li>
+    <li>Pilih LZO-RLE/LZ4 untuk latensi rendah atau Zstd untuk kepadatan tinggi.</li>
+    <li>Batasi kolam sekitar 25%–50% RAM; pantau rasio dan page fault.</li></ul><h4>Contoh &amp; latihan</h4><p>Perangkat memiliki 8.192 MiB RAM; 4.096 MiB halaman dingin masuk zram dengan CR_ram = 3,2:</p><ul>    <li>Kolam zram memakai 4.096 ÷ 3,2 = 1.280 MiB RAM fisik.</li>
+    <li>RAM tersisa untuk halaman aktif tak terkompresi = 8.192 − 1.280 = 6.912 MiB.</li>
+    <li>Kapasitas kerja = 6.912 + 4.096 = 11.008 MiB; naik 2.816 MiB atau 34,4%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Peladen RAM 32 GiB memindahkan 16 GiB ke zram, CR = 3,5. Hitung RAM kolam dan kapasitas efektif.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas kompresi halaman 4 KiB dalam RAM; basis data kolumnar dibahas di 6.D.</p><h4>Keterkaitan</h4><p>Memperluas kompresi dari disk (6.A–6.B) ke RAM dan mengantar 6.D. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.4 serta dokumentasi kernel Linux (<em>zram &amp; zswap</em>).</p><h4>Kesalahan umum</h4><p>Kolam zram terlalu besar, misalnya 200% RAM, dapat menghabiskan memori untuk data tak terkompresi dan memicu thrashing CPU.</p></details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (web pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem teori laju-distorsi menata kompromi bit dan fidelitas diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Shannon 1948 meletakkan teori informasi matematis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>D. Kompresi Kolumnar pada Basis Data Analitik: Parquet, ORC, RLE, dan Dictionary</h3></summary><p><strong>Catatan:</strong> Penyimpanan kolumnar Parquet/ORC dapat mencapai rasio 5–20× karena mengelompokkan nilai bertipe serupa.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menggabungkan Dictionary, RLE, Bit-Packing, dan Zstd serta menghitung penghematan.</p><h4>Poin bahasan</h4><ul>    <li>Nilai satu kolom homogen, berbeda dari baris CSV/JSON yang heterogen.</li>
+    <li>Encoding khusus meliputi Dictionary, RLE, Bit-Packing, dan Delta-Binary-Packing.</li>
+    <li>Predicate pushdown membaca kolom terpilih tanpa mendekompresi seluruh baris.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk N nilai dan K unik, b = ⌈log₂ K⌉; ukuran kamus ≈ K · L_avg + ⌈(N · b) ÷ 8⌉ bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Kelompokkan data ke Row Group, misalnya 128 MB, lalu pisahkan kolom.</li>
+    <li>Pilih Dictionary/RLE untuk K kecil atau Delta untuk nilai terurut.</li>
+    <li>Kompresi halaman dengan Zstd, LZ4, atau Snappy; simpan statistik min/max.</li></ul><h4>Contoh &amp; latihan</h4><p>Kolom status_pesanan berisi 1.000.000 baris, 4 nilai unik, dan string mentah 8 bita per nilai:</p><ul>    <li>Ukuran mentah = 1.000.000 × 8 = 8.000.000 bita (8 MB).</li>
+    <li>Kamus 4 nilai sekitar 32 bita; tiap baris cukup memakai log₂(4) = 2 bit.</li>
+    <li>Indeks = (1.000.000 × 2) ÷ 8 = 250.000 bita (250 KB), menyusut 32×.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Kolom kode_provinsi memiliki 2.000.000 baris dan 38 nilai unik, tiap string 12 bita. Hitung ukuran kamus dan indeks bit-packed.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas data kolumnar analitik; kompresi log dan backup inkremental dibahas di 6.E.</p><h4>Keterkaitan</h4><p>Menghubungkan prapemrosesan 4.E ke penyimpanan modern sebelum 6.E. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.3 &amp; §3.1 serta spesifikasi Apache Parquet Format (<em>Encodings</em>).</p><h4>Kesalahan umum</h4><p>Mengurutkan berdasarkan UUID acak, bukan kolom berulang berkardinalitas rendah, mengurangi manfaat RLE dan Zstd.</p></details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (web dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Shannon 1948 meletakkan teori informasi matematis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (web, streaming, storage) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori laju-distorsi menata kompromi bit dan fidelitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (web dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi (web, streaming, storage) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Strategi Backup Inkremental, Snapshot, dan Rotasi Arsip Jangka Panjang</h3></summary><p><strong>Catatan:</strong> Backup andal menggabungkan kompresi, deduplikasi, snapshot, dan skema retensi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung kebutuhan ruang untuk backup penuh, inkremental, dan snapshot terdeduplikasi.</p><h4>Poin bahasan</h4><ul>    <li>Backup penuh, diferensial, dan inkremental memiliki kebutuhan ruang serta pemulihan berbeda.</li>
+    <li>Snapshot CDC tampak penuh, tetapi menyimpan hanya delta unik yang masih dirujuk.</li>
+    <li>Retensi GFS perlu disertai scrubbing untuk mendeteksi bit rot pada arsip.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk data S₀, perubahan harian Δ_day, D hari, dan CR: full = D · (S₀ ÷ CR); inkremental = (S₀ + (D − 1) · Δ_day) ÷ CR.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur data S₀, rasio kompresi CR, dan perubahan harian Δ_day.</li>
+    <li>Pilih full berkala untuk rantai inkremental atau repositori CDC seperti Restic/Borg.</li>
+    <li>Hitung retensi, lalu jadwalkan scrub hash serta uji pemulihan berkala.</li></ul><h4>Contoh &amp; latihan</h4><p>Basis data 400 GB berubah 10 GB/hari; CR Zstd = 2,5. Hitung kebutuhan 30 hari untuk full harian dan satu full plus inkremental:</p><ul>    <li>Full harian: 30 × (400 ÷ 2,5) = 30 × 160 GB = 4.800 GB.</li>
+    <li>Inkremental: 160 + 29 × (10 ÷ 2,5) = 160 + 116 = 276 GB.</li>
+    <li>Penghematan = 4.800 − 276 = 4.524 GB atau 94,25%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>File server 1.200 GB memiliki CR 2,0 dan perubahan 30 GB/minggu. Hitung satu full dan 11 inkremental.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup kompresi arsip dan penyimpanan; Bab 7 beralih ke FLAC dan kompresi berugi.</p><h4>Keterkaitan</h4><p>Merangkum kompresi nirlaba Bab 3–6 sebelum audio nirlaba Bab 7. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §3.26 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.1.</p><h4>Kesalahan umum</h4><p>Tanpa uji pemulihan, kata sandi keliru atau rantai rusak baru diketahui saat bencana dan backup diperlukan.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (web, streaming, storage); Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage); Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage); Pertanyaan terbuka terkait aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 7: Kompresi Audio Nirlaba: PCM ke FLAC (Prediksi Linear &amp; Pengkodean Rice)</h2></summary><p><strong>Catatan:</strong> Bab ini membahas FLAC: dekorrelasi stereo, prediktor FIXED/LPC, Rice, metadata, serta perbandingannya dengan ALAC, WavPack, dan APE.</p>
+  <details>
+<summary><h3>A. Sinyal Audio PCM, Dekorrelasi Stereo (Mid-Side / Left-Side), dan Framing</h3></summary><p><strong>Catatan:</strong> ZIP kurang efektif pada PCM; FLAC memakai framing dan dekorrelasi stereo untuk kompresi nirlaba.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung transformasi stereo FLAC yang reversibel sempurna pada sampel PCM.</p><h4>Poin bahasan</h4><ul>    <li>ZIP/LZ77 kurang cocok untuk derau PCM 16/24-bit dan pola byte.</li>
+    <li>Stream FLAC memuat marker, STREAMINFO, frame, dan CRC.</li>
+    <li>Mode stereo: Independent, Left-Side, Right-Side, dan Mid-Side.</li></ul><h4>Definisi &amp; notasi</h4><p>Mid-Side memakai S = L − R dan M = ⌊(L + R) ÷ 2⌋; decoder memulihkan L = M + ⌈S ÷ 2⌉ dan R = L − S.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ambil blok sampel, misalnya 4.096 sampel per kanal.</li>
+    <li>Hitung empat mode stereo dan perkiraan ukuran residunya.</li>
+    <li>Pilih ukuran terkecil lalu tulis ID kanal pada header.</li></ul><h4>Contoh &amp; latihan</h4><p>Sampel PCM bernilai L = 1.005 dan R = 1.000 dikodekan dengan Mid-Side:</p><ul>    <li>Hitung S = 1.005 − 1.000 = 5; S ganjil.</li>
+    <li>Hitung M = ⌊2.005 ÷ 2⌋ = 1.002.</li>
+    <li>Pulihkan L = 1.002 + 3 = 1.005 dan R = 1.005 − 5 = 1.000.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk L = −214 dan R = −219, hitung S dan M lalu pulihkan kedua sampel.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas framing dan dekorrelasi; prediksi serta pengkodean Rice ada di Subbab 7.B–7.C.</p><h4>Keterkaitan</h4><p>Bab 6 tentang arsip mendahului FLAC; Subbab 7.B melanjutkan prediksi. Rujukan: M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §4 &amp; §9.1 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §7.1–§7.2.</p><h4>Kesalahan umum</h4><p>Pembulatan biasa pada Mid tanpa menjaga paritas S dapat menimbulkan galat satu bit dan merusak sifat lossless.</p></details>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok hubungan dasar aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (web, streaming, storage), kekeliruan khas pembaca adalah tertukar antara aplikasi (web dan streaming, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>B. Prediktor Polinomial Tetap (Fixed) vs. Linear Predictive Coding (LPC) pada FLAC</h3></summary><p><strong>Catatan:</strong> Prediktor FLAC memperkirakan sampel berikutnya agar residu e(n) kecil dan mudah dikodekan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung residu FIXED orde 0–4 dan menjelaskan prediktor LPC orde-p.</p><h4>Poin bahasan</h4><ul>    <li>Subframe FLAC: CONSTANT, VERBATIM, FIXED orde 0–4, dan LPC orde 1–32.</li>
+    <li>FIXED memakai kombinasi sampel sebelumnya untuk memprediksi sampel.</li>
+    <li>LPC memakai koefisien terkuantisasi; FIXED lebih cepat, LPC dapat lebih padat.</li></ul><h4>Definisi &amp; notasi</h4><p>FIXED memakai x̂[n] = 0 (orde 0), x[n−1] (orde 1), atau 2x[n−1] − x[n−2] (orde 2); e[n] = x[n] − x̂[n].</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Simpan p sampel awal sebagai sampel pemanasan mentah.</li>
+    <li>Untuk LPC, tentukan koefisien q_k dan faktor geser s.</li>
+    <li>Hitung x̂[n] = (∑ q_k · x[n−k]) &gt;&gt; s, lalu e[n] = x[n] − x̂[n].</li></ul><h4>Contoh &amp; latihan</h4><p>Untuk x = [100, 105, 111, 118, 126], bandingkan FIXED orde 1 dan 2 mulai n = 2:</p><ul>    <li>Orde 1: e[2] = 111 − 105 = 6; e[3] = 118 − 111 = 7.</li>
+    <li>Orde 1: e[4] = 126 − 118 = 8; residu menjadi [6, 7, 8].</li>
+    <li>Orde 2: e[2] = 1, e[3] = 1, dan e[4] = 1.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk [50, 54, 60, 68, 78], hitung e[3] dan e[4] dengan FIXED orde 2 dan 3.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas prediksi integer; pengkodean entropi residu dibahas di Subbab 7.C.</p><h4>Keterkaitan</h4><p>Melanjutkan dekorrelasi stereo Subbab 7.A dan menyiapkan residu untuk Subbab 7.C. Rujukan: M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §9.2.3–§9.2.4 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §11.7 &amp; §17.4.</p><h4>Kesalahan umum</h4><p>Floating-point saat dekode dapat membulatkan berbeda antar-CPU dan mengubah prediksi satu bit.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (web pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Huffman dan aritmetik mendekati batas entropi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>C. Pengkodean Residu Golomb-Rice Bertingkat dan Pemetaan ZigZag</h3></summary><p><strong>Catatan:</strong> FLAC mengodekan residu bertanda secara efisien dengan pemetaan ZigZag dan kode Rice berpartisi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memetakan residu ke bilangan tak bertanda dan mengodekannya dengan parameter Rice k.</p><h4>Poin bahasan</h4><ul>    <li>Residu prediksi audio sering terkumpul dekat nol.</li>
+    <li>ZigZag memetakan 0, −1, +1, −2, +2 menjadi 0, 1, 2, 3, 4.</li>
+    <li>Partisi Rice menyesuaikan parameter k terhadap dinamika residu.</li></ul><h4>Definisi &amp; notasi</h4><p>ZigZag memberi u = 2e untuk e ≥ 0, selain itu u = −2e − 1; panjang Rice L(u,k) = ⌊u ÷ 2^k⌋ + 1 + k bit.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ubah setiap residu e_i menjadi u_i dengan ZigZag.</li>
+    <li>Pilih k berdasarkan rata-rata u atau uji beberapa nilai k.</li>
+    <li>Tulis q bit nol, bit '1', k bit sisa, serta parameter k.</li></ul><h4>Contoh &amp; latihan</h4><p>Kodekan e = [0, −1, +2, −3] dengan Rice k = 2:</p><ul>    <li>ZigZag menghasilkan u = [0, 1, 4, 5].</li>
+    <li>u=0 menjadi '100' dan u=1 menjadi '101', masing-masing 3 bit.</li>
+    <li>u=4 menjadi '0100' dan u=5 menjadi '0101'; total 14 bit.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Kodekan e = [+1, −2, +3, −1] dengan ZigZag dan Rice k = 1; tulis bitstream.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Rice untuk residu FLAC; Golomb-Rice dan Huffman umum dibahas di Buku 18.</p><h4>Keterkaitan</h4><p>Menyelesaikan pipeline FLAC Subbab 7.A–7.B sebelum evaluasi di Subbab 7.D. Rujukan: M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §9.2.5 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §3.5–§3.6.</p><h4>Kesalahan umum</h4><p>Nilai k terlalu kecil pada transien menghasilkan kode unary panjang dan dapat memperbesar berkas.</p></details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (web dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) dengan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (web, streaming, storage), kekeliruan khas pembaca adalah tertukar antara aplikasi (web dan streaming, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Preset Level FLAC (-0 s.d. -8), Seeking Table, dan Verifikasi MD5</h3></summary><p><strong>Catatan:</strong> Preset FLAC memengaruhi ukuran dan waktu encode; SEEKTABLE dan MD5 mendukung akses serta pemeriksaan integritas.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih preset, menghitung SEEKTABLE, dan menjelaskan verifikasi MD5.</p><h4>Poin bahasan</h4><ul>    <li>Preset -0 hingga -8 mengatur blok, LPC, partisi Rice, dan Mid-Side.</li>
+    <li>Kecepatan decode antar-preset umumnya hampir sama.</li>
+    <li>SEEKTABLE memudahkan seek; MD5 memeriksa PCM mentah.</li></ul><h4>Definisi &amp; notasi</h4><p>Musik FLAC umumnya menyusut 35–55%; -8 dapat menghemat 0,5–1,5% dibanding -5, tetapi encode 3–5× lebih lama.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih -5 atau -6 untuk penggunaan umum; -8 untuk arsip master.</li>
+    <li>Tambahkan SEEKTABLE, misalnya satu titik setiap 10 detik.</li>
+    <li>Simpan MD5 PCM dan verifikasi berkas dengan flac -t.</li></ul><h4>Contoh &amp; latihan</h4><p>Album berdurasi 2.400 detik dikompresi pada CR -5 = 2,00 dan CR -8 = 2,03:</p><ul>    <li>PCM: 2.400 × 44.100 × 2 × 2 = 423.360.000 bita.</li>
+    <li>-5: 211.680.000 bita; encode 2.400 ÷ 120 = 20 detik.</li>
+    <li>-8: 208.551.724 bita; encode 80 detik, hemat 2,99 MiB.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Konser 7.200 detik memakai seek tiap 5 detik, 18 bita per titik; hitung ukuran tabel.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas preset dan metadata; perbandingan format dibahas di Subbab 7.E.</p><h4>Keterkaitan</h4><p>Melengkapi FLAC pada Subbab 7.A–7.C sebelum perbandingan di Subbab 7.E. Rujukan: M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §8.2 &amp; §8.7 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §7.2.</p><h4>Kesalahan umum</h4><p>Preset -8 tidak menurunkan kualitas dan umumnya tidak membuat dekode perangkat seluler jauh lebih berat.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (web dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem teori laju-distorsi menata kompromi bit dan fidelitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (web dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Model teoretis untuk lossy: JPEG, MP3)". Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Perbandingan Audio Nirlaba: FLAC vs. ALAC, WavPack, Monkey's Audio (APE)</h3></summary><p><strong>Catatan:</strong> Subbab ini membandingkan rasio, dukungan, lisensi, dan mode hibrida format audio nirlaba.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih FLAC, ALAC, WavPack, atau APE sesuai perangkat dan kebutuhan.</p><h4>Poin bahasan</h4><ul>    <li>FLAC terbuka; ALAC cocok dengan Apple; APE menekankan rasio.</li>
+    <li>WavPack mendukung float 32-bit serta mode hibrida koreksi.</li>
+    <li>FLAC dapat berada di Ogg/Matroska; ALAC umum di MP4/M4A.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk PCM integer, ukuran format berdekatan; APE dapat lebih padat, tetapi dekodenya lebih berat daripada FLAC.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Untuk master integer 16/24-bit lintas platform, pilih FLAC.</li>
+    <li>Untuk audio DAW 32-bit float, gunakan WavPack.</li>
+    <li>Pilih ALAC untuk ekosistem Apple; hindari APE pada perangkat lemah.</li></ul><h4>Contoh &amp; latihan</h4><p>Arsip 1.000 GB dibandingkan pada FLAC -5 (CR 1,90; 500 MB/s) dan APE (CR 1,96; 40 MB/s):</p><ul>    <li>FLAC: 1.000 ÷ 1,90 = 526,3 GB; dekode 1.000.000 ÷ 500 = 2.000 detik.</li>
+    <li>APE: 1.000 ÷ 1,96 = 510,2 GB; hemat 16,1 GB, dekode 25.000 detik.</li>
+    <li>APE memakai ruang 3,06% lebih sedikit, tetapi dekodenya 12,5× lebih lambat.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa konversi float 32-bit ke FLAC 24-bit bukan lossless terhadap sumber?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup audio nirlaba; Bab 8 memulai kompresi berugi dengan kuantisasi skalar.</p><h4>Keterkaitan</h4><p>Menutup Bab 7 dan mengantar kompresi nirlaba Bab 3–7 ke kompresi berugi Bab 8–16. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §7.1–§7.3 serta M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §1.</p><h4>Kesalahan umum</h4><p>Jangan menyamakan kompatibilitas dan kecepatan semua format; APE dapat membebani perangkat seluler.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Model teoretis untuk lossy: JPEG, MP3)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui besaran penentu dan hubungan dasar lossy: JPEG, MP3); Mekanisme lossy: JPEG, MP3) langkah demi langkah; Bukti, data, dan contoh pendukung lossy: JPEG, MP3); Penerapan lossy: JPEG, MP3) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk lossy: JPEG, MP3) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: Kuantisasi Skalar: Seragam, Tak-Seragam (Lloyd-Max), dan Kompandasi</h2></summary><p><strong>Catatan:</strong> Bab ini membahas teori dan praktik kuantisasi skalar sebagai gerbang utama kompresi berugi: derau kuantisasi, arsitektur midrise/midtread/dead-zone, optimasi Lloyd-Max, companding μ-law/A-law, dan ECSQ.</p>
+  <details>
+<summary><h3>A. Masalah Kuantisasi Skalar: Titik Keputusan, Level Rekonstruksi, dan Galat Kuantisasi</h3></summary><p><strong>Catatan:</strong> Kuantisasi memetakan nilai kontinu ke level diskrit dan menjadi sumber utama kompresi berugi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung galat kuantisasi dan membuktikan daya derau seragam Δ² ÷ 12.</p><h4>Poin bahasan</h4><ul>    <li>Pemetaan banyak-ke-satu Q(x) ke L level rekonstruksi {y₁, ..., y_L}</li>
+    <li>Batas keputusan b₀ &lt; b₁ &lt; ... &lt; b_L dan kondisi titik tengah</li>
+    <li>Kuantisasi menghilangkan informasi yang tak dapat dipulihkan pengkode entropi</li>
+    <li>Derau seragam berlebar langkah Δ memiliki varians σ_q² = Δ² ÷ 12</li></ul><h4>Definisi &amp; notasi</h4><p>Kuantizer memetakan x ∈ [b_{i−1}, b_i) ke y_i; untuk langkah Δ, q ∈ [−Δ/2, Δ/2] dan σ_q² = ∫q² ÷ Δ dq = Δ² ÷ 12.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tetapkan rentang [x_min, x_max] dan bit R; jumlah levelnya L = 2^R.</li>
+    <li>Hitung lebar langkah Δ = (x_max − x_min) ÷ L.</li>
+    <li>Tetapkan b_i = x_min + i·Δ dan y_i = x_min + (i + 0,5)·Δ.</li>
+    <li>Hitung σ_q² = Δ² ÷ 12 dan SQNR = 10 log₁₀(σ_x² ÷ σ_q²).</li></ul><h4>Contoh &amp; latihan</h4><p>Sinyal seragam pada [−8, +8], dengan σ_x² = 21,333, memakai R = 3 bit dan L = 8:</p><ul>    <li>Δ = (8 − (−8)) ÷ 8 = 2,0.</li>
+    <li>Batas: [−8, −6, −4, −2, 0, 2, 4, 6, 8]; level: [−7, −5, −3, −1, +1, +3, +5, +7].</li>
+    <li>x = 3,4 berada di [2, 4), sehingga y = +3,0 dan q = +0,4.</li>
+    <li>σ_q² = 2² ÷ 12 = 0,3333; SQNR = 10 log₁₀(64) = 18,06 dB.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk sinyal seragam [0, 10] dengan R = 4 bit, hitung Δ, rekonstruksi x = 6,42, dan σ_q².</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas kuantisasi dasar; midrise, midtread, dan zona mati dijelaskan di Subbab 8.B.</p><h4>Keterkaitan</h4><p>Mengawali kompresi berugi (Bab 8–16) dengan dasar kuantisasi dan metrik MSE/SNR Bab 2. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.1–§9.4 serta Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §2.1–§2.3.</p><h4>Kesalahan umum</h4><p>Kuantisasi ulang atau pengodean lossless tidak dapat memulihkan detail asli yang telah hilang.</p></details>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian model teoretis untuk lossy: JPEG, MP3). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lossy: JPEG — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk lossy: JPEG, MP3)</li>
-    <li>Pokok hubungan dasar lossy: JPEG pada subbab ini</li>
-    <li>Pokok MP3) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: Huffman dan aritmetik mendekati batas entropi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk lossy: JPEG, MP3). Ruang subbab berikutnya ("Mekanisme lossy: JPEG, MP3) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lossy: JPEG, MP3) meletakkan bekal bagi seluruh rangkaian model teoretis untuk lossy: JPEG, MP3). Ke depan, hasilnya diteruskan ke "Mekanisme lossy: JPEG, MP3) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk lossy: JPEG, MP3) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lossy: JPEG, MP3), kekeliruan khas pembaca adalah tertukar antara lossy: JPEG dan MP3), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>B. Kuantisasi Seragam: Midrise, Midtread, dan Dead-Zone pada Koefisien Transformasi</h3></summary><p><strong>Catatan:</strong> Midrise, midtread, dan zona mati menentukan perilaku kuantizer serta efisiensi pengodean entropi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih kuantizer dan menghitung banyak koefisien nol hasil kuantisasi.</p><h4>Poin bahasan</h4><ul>    <li>Midrise tak memiliki level nol; midtread menyediakan level nol untuk menekan derau idle</li>
+    <li>Dead-zone memperlebar daerah sekitar nol, misalnya [−T, +T] dengan T &gt; Δ/2</li>
+    <li>Zona mati membantu menghasilkan nol pada koefisien DCT JPEG dan wavelet JPEG 2000</li>
+    <li>Overload terjadi sebagai clipping saat |x| melampaui rentang kuantizer</li></ul><h4>Definisi &amp; notasi</h4><p>Pada midtread, zona [−θΔ, +θΔ] dipetakan ke nol; indeks dapat dihitung sebagai k = sign(x)·max(0, ⌊(|x| − θΔ) ÷ Δ + 1⌋).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih midtread untuk sinyal dengan banyak nilai kecil di sekitar nol.</li>
+    <li>Tetapkan Δ dan rasio zona mati, umumnya selebar 1,5Δ hingga 2Δ.</li>
+    <li>Hitung indeks integer k untuk setiap sampel masukan x.</li>
+    <li>Dekode sebagai x̂ = k·Δ atau titik tengah sel aktif untuk mengurangi bias.</li></ul><h4>Contoh &amp; latihan</h4><p>Enam koefisien DCT [42,0; 7,5; −6,2; 3,8; −1,9; 0,7] memakai Δ = 5,0:</p><ul>    <li>Midtread standar, round(x / 5): [8, 2, −1, 1, 0, 0]; dua koefisien nol.</li>
+    <li>Dead-zone 2Δ, trunc(x / 5): [8, 1, −1, 0, 0, 0]; tiga koefisien nol, termasuk 3,8.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dengan Δ = 4, hitung persentase nol dari [18,5; −9,2; 3,9; −3,1; 1,4; −0,5] memakai k = sign(x)·⌊|x| ÷ Δ⌋.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas kuantizer seragam dan zona mati; kuantisasi tak-seragam dibahas di Subbab 8.C.</p><h4>Keterkaitan</h4><p>Melanjutkan Subbab 8.A dan menyiapkan dead-zone untuk JPEG/JPEG 2000 (Bab 11–12). Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.4 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.9.</p><h4>Kesalahan umum</h4><p>Zona mati terlalu lebar tanpa penyesuaian rekonstruksi menyusutkan kontras dan membiaskan nilai ke nol.</p></details>
 
   <details>
-  <summary><h3>B. Mekanisme lossy: JPEG, MP3) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian model teoretis untuk lossy: JPEG, MP3). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lossy: JPEG dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme lossy: JPEG dalam model teoretis untuk lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lossy: JPEG, MP3) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lossy: JPEG, MP3) diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lossy: JPEG, MP3) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lossy: JPEG dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada lossy: JPEG, MP3), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lossy: JPEG yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lossy: JPEG, MP3) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk lossy: JPEG, MP3) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar lossy: JPEG, MP3)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar lossy: JPEG, MP3)" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lossy: JPEG, MP3)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lossy: JPEG, MP3) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lossy: JPEG, MP3) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk lossy: JPEG, MP3). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi adalah kandungan informasi rata-rata dalam bit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>C. Kuantisasi Tak-Seragam Optimal: Kondisi Nearest-Neighbor, Centroid, dan Algoritma Lloyd-Max</h3></summary><p><strong>Catatan:</strong> Lloyd-Max merancang kuantizer skalar optimal secara iteratif untuk distribusi peluang tak-seragam.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menerapkan syarat Nearest-Neighbor dan Centroid serta menjalankan satu iterasi Lloyd-Max.</p><h4>Poin bahasan</h4><ul>    <li>Kuantizer seragam kurang efisien untuk sumber Gaussian atau Laplacian</li>
+    <li>Nearest-Neighbor menetapkan b_i = (y_i + y_{i+1}) ÷ 2</li>
+    <li>Centroid menetapkan y_i = E[X | b_{i−1} ≤ X &lt; b_i]</li>
+    <li>Lloyd-Max mengiterasi batas dan level untuk meminimalkan MSE pada L tetap</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk D = ∑∫(x − y_i)²f_X(x)dx, syarat optimalnya b_i = (y_i + y_{i+1}) ÷ 2 dan y_i = ∫xf_X(x)dx ÷ ∫f_X(x)dx pada setiap sel.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Inisialisasi L level rekonstruksi y₁, ..., y_L secara seragam atau acak.</li>
+    <li>Tetapkan b_i = (y_i + y_{i+1}) ÷ 2 dan kelompokkan sampel ke sel terdekat.</li>
+    <li>Perbarui setiap y_i menjadi rata-rata sampel pada sel ke-i.</li>
+    <li>Ulangi partisi dan pembaruan hingga perubahan MSE kurang dari ε.</li></ul><h4>Contoh &amp; latihan</h4><p>Dataset [−7, −5, −2, −1, 1, 2, 6, 8] memakai L = 2 dan inisialisasi y₁ = −4, y₂ = +4:</p><ul>    <li>Iterasi pertama: b₁ = (−4 + 4) ÷ 2 = 0.</li>
+    <li>Kelompok x &lt; 0: [−7, −5, −2, −1]; rata-rata baru y₁' = −15 ÷ 4 = −3,75.</li>
+    <li>Kelompok x ≥ 0: [1, 2, 6, 8]; rata-rata baru y₂' = 17 ÷ 4 = +4,25.</li>
+    <li>MSE turun dari 56 ÷ 8 = 7,00 menjadi 6,9375; b₁' = 0,25 tak memindahkan sampel.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jalankan dua iterasi untuk [1, 2, 3, 10, 12, 15], L = 2, y₁ = 2, y₂ = 14; hitung MSE sebelum dan sesudah konvergensi.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Lloyd-Max satu dimensi; LBG dibahas di Bab 9 dan companding di Subbab 8.D.</p><h4>Keterkaitan</h4><p>Mengembangkan kuantisasi seragam Subbab 8.A dan menyiapkan companding Subbab 8.D. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.6 serta Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §2.4.</p><h4>Kesalahan umum</h4><p>Centroid adalah rata-rata berbobot peluang dalam sel, bukan titik tengah geometris batasnya.</p></details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian model teoretis untuk lossy: JPEG, MP3). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lossy: JPEG tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk lossy: JPEG, MP3)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lossy: JPEG pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: Huffman dan aritmetik mendekati batas entropi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk lossy: JPEG, MP3). Ruang subbab sebelumnya ("Mekanisme lossy: JPEG, MP3) langkah demi langkah") dan subbab berikutnya ("Penerapan lossy: JPEG, MP3) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme lossy: JPEG, MP3) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lossy: JPEG, MP3) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk lossy: JPEG, MP3) dengan pakem teori laju-distorsi menata kompromi bit dan fidelitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>D. Kompandasi (Companding): Hukum μ-Law dan A-Law pada Telefoni Digital</h3></summary><p><strong>Catatan:</strong> Companding memakai kompresi logaritmik sebelum kuantisasi seragam untuk meniru kuantisasi tak-seragam.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung pemetaan μ-law dan menjelaskan manfaat SNR relatif pada rentang dinamis lebar.</p><h4>Poin bahasan</h4><ul>    <li>Companding: compressor c(x), kuantizer seragam, lalu expander c⁻¹(y)</li>
+    <li>μ-law dipakai di Amerika Utara dan Jepang; A-law di Eropa dan internasional</li>
+    <li>Ucapan didominasi amplitudo kecil dan pendengaran merespons secara logaritmik</li>
+    <li>G.711 mengubah PCM linear 13–14 bit menjadi 8 bit/sampel atau 64 kbps</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk x ∈ [−1, 1], μ-law ialah c(x) = sign(x)·ln(1 + μ|x|) ÷ ln(1 + μ), dengan invers c⁻¹(y) = sign(y)·((1 + μ)^{|y|} − 1) ÷ μ; G.711 memakai μ = 255.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Normalisasikan sampel masukan sehingga x berada pada [−1, 1].</li>
+    <li>Hitung c(x) dengan μ = 255 dan ln(256) ≈ 5,545177.</li>
+    <li>Kuantisasi c(x) secara seragam menjadi 8 bit atau 256 level.</li>
+    <li>Di penerima, terapkan c⁻¹(y) untuk memulihkan skala amplitudo linear.</li></ul><h4>Contoh &amp; latihan</h4><p>Sampel wicara pelan x = 0,05 dikompresi dengan μ-law memakai μ = 255:</p><ul>    <li>Hitung μ|x| = 255 × 0,05 = 12,75.</li>
+    <li>c(0,05) = ln(13,75) ÷ ln(256) = 2,62104 ÷ 5,54518 = 0,47267.</li>
+    <li>Sampel 5% skala penuh memakai 47,27% rentang kuantizer, sekitar 9,5 kali lebih rapat.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung c(x) untuk μ = 255 pada x₁ = 0,01 dan x₂ = 0,50; bandingkan rasio selisih sebelum dan sesudah companding.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas μ-law dan A-law; kuantisasi entropi-terkendala dibahas di Subbab 8.E.</p><h4>Keterkaitan</h4><p>Memberikan solusi praktis bagi kuantizer Subbab 8.C sebelum kuantisasi tergabung entropi Subbab 8.E. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.6.2 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §13.1.</p><h4>Kesalahan umum</h4><p>Normalisasi yang keliru atau pencampuran A-law dan μ-law menimbulkan distorsi amplitudo, terutama pada sinyal pelan.</p></details>
 
   <details>
-  <summary><h3>D. Penerapan lossy: JPEG, MP3) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian model teoretis untuk lossy: JPEG, MP3). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lossy: JPEG — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lossy: JPEG dalam model teoretis untuk lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Unsur istilah yang menyusunnya (lossy: JPEG; MP3)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk lossy: JPEG, MP3) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk lossy: JPEG, MP3) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lossy: JPEG, MP3)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lossy: JPEG, MP3)" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam lossy: JPEG, MP3)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk lossy: JPEG, MP3) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lossy: JPEG, MP3), kekeliruan khas pembaca adalah tertukar antara lossy: JPEG dan MP3), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian model teoretis untuk lossy: JPEG, MP3). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lossy: JPEG tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam lossy: JPEG dalam model teoretis untuk lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lossy: JPEG, MP3) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — lossy: JPEG; MP3) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk lossy: JPEG, MP3). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lossy: JPEG, MP3) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lossy: JPEG, MP3) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lossy: JPEG dari awal sampai akhir: rumusan soal, penerapan pakem Shannon 1948 meletakkan teori informasi matematis pada lossy: JPEG, MP3), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lossy: JPEG yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lossy: JPEG, MP3) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk lossy: JPEG, MP3). Ruang subbab sebelumnya ("Penerapan lossy: JPEG, MP3) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lossy: JPEG, MP3) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk lossy: JPEG, MP3) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lossy: JPEG, MP3) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Entropy-Constrained Scalar Quantization (ECSQ) dan Optimalitas Kuantizer Seragam pada Laju Tinggi</h3></summary><p><strong>Catatan:</strong> Hasil Gish-Pierce menjelaskan mengapa kuantizer seragam mendekati optimal jika diikuti pengkode entropi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan Lloyd-Max berbatas level dan ECSQ berbatas entropi serta memilih strateginya.</p><h4>Poin bahasan</h4><ul>    <li>Lloyd-Max meminimalkan MSE pada L tetap; ECSQ pada entropi keluaran H tetap</li>
+    <li>Gish-Pierce: kuantizer seragam berjarak sekitar 0,255 bit/sampel dari batas R(D)</li>
+    <li>Codec modern memakai kuantizer seragam bersama pengkode Huffman atau ANS</li>
+    <li>Di bawah 1 bit/sampel, dead-zone lebar dapat menjadi penting</li></ul><h4>Definisi &amp; notasi</h4><p>Pada laju tinggi, H(Q) ≈ h(X) − log₂(Δ) dan D ≈ Δ² ÷ 12; untuk Gaussian, jarak ke R(D) ialah ½log₂(πe ÷ 6) ≈ 0,255 bit/sampel.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tanpa pengkode entropi, seperti G.711 fixed-rate, pilih Lloyd-Max atau companding.</li>
+    <li>Dengan Huffman/ANS, pilih kuantizer seragam dan tambahkan dead-zone bila perlu.</li>
+    <li>Atur laju bit melalui parameter skala Δ atau Quality Factor.</li>
+    <li>Gunakan pengodean vektor/blok untuk mengurangi celah pemaketan ruang 1,53 dB.</li></ul><h4>Contoh &amp; latihan</h4><p>Sumber Gaussian σ² = 100, h(X) ≈ 5,367 bit, memakai Δ = 2,0 dan pengkode entropi ideal:</p><ul>    <li>Distorsi seragam: D ≈ 2² ÷ 12 = 0,3333.</li>
+    <li>Laju ECSQ: H(Q) ≈ 5,367 − log₂(2,0) = 4,367 bit/sampel.</li>
+    <li>Batas R(D) = 0,5 log₂(100 ÷ 0,3333) ≈ 4,114 bit/sampel.</li>
+    <li>Selisih 4,367 − 4,114 = 0,253 bit/sampel, dekat dengan 0,255 bit.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk σ² = 64 dan Δ = 1,0, hitung D, H(Q), dan R(D); verifikasi selisih sekitar 0,255 bit.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup kuantisasi skalar; Bab 9 membahas kuantisasi vektor dan pengodean diferensial.</p><h4>Keterkaitan</h4><p>Menghubungkan Subbab 8.C–8.D dengan desain codec dan kuantisasi vektor Bab 9. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §9.7 serta H. Gish &amp; J. Pierce (1968), <em>Asymptotically Efficient Quantizing</em> (IEEE Trans. Info. Theory).</p><h4>Kesalahan umum</h4><p>Lloyd-Max bersama Huffman tidak memberi keuntungan ganda karena pengode entropi telah memanfaatkan frekuensi keluaran.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini; Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah; Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 9: Kuantisasi Vektor (LBG) dan Pengkodean Diferensial (DPCM / ADPCM)</h2></summary><p><strong>Catatan:</strong> Bab ini membahas kompresi berugi berbasis blok vektor dan prediksi waktu: teori Kuantisasi Vektor, algoritma LBG, TSVQ/RVQ, DPCM loop tertutup, serta ADPCM dan Modulasi Delta.</p>
+  <details>
+<summary><h3>A. Keunggulan Kuantisasi Vektor (VQ): Pengisian Ruang dan Korelasi Antar-Dimensi</h3></summary><p><strong>Catatan:</strong> VQ menguantisasi beberapa sampel sekaligus sebagai satu vektor.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung laju bit VQ serta menjelaskan manfaat korelasi dan bentuk sel Voronoi.</p><h4>Poin bahasan</h4><ul>    <li>Vektor x ∈ R^k dipetakan ke codebook berisi N = 2^{kR} codeword.</li>
+    <li>VQ memanfaatkan korelasi dan bentuk sel, serta mendukung laju pecahan &lt; 1 bit/sampel.</li>
+    <li>Pencarian berbiaya O(N · k); ukuran codebook tumbuh eksponensial terhadap k · R.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k dimensi dan laju R, N = 2^{kR}; pada k = 4 dan R = 0,5, N = 4 codeword.</p><h4>Rumus &amp; prosedur</h4><p>Periksa kelayakan VQ dengan langkah berikut:</p><ul>    <li>Tentukan dimensi blok k, misalnya 2×2 piksel berarti k = 4.</li>
+    <li>Tetapkan R bit/sampel, lalu hitung ukuran codebook N = 2^{kR}.</li>
+    <li>Uji kapasitas memori dan waktu pencarian jarak Euclidean d²(x, y_j).</li></ul><h4>Contoh &amp; latihan</h4><p>Citra grayscale memakai blok 2 × 2 (k = 4) dengan target R = 1,5 bit/piksel:</p><ul>    <li>Bit per blok = k × R = 4 × 1,5 = 6 bit.</li>
+    <li>N = 2⁶ = 64 codeword; memori 64 × 4 = 256 bita.</li>
+    <li>Encoder membandingkan blok dengan 64 vektor dan mengirim indeks 6-bit.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung N dan memori codebook dalam bita untuk blok 4 × 4 (k = 16), R = 0,5.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini mengenalkan prinsip dan biaya VQ; pelatihan LBG dibahas di Subbab 9.B.</p><h4>Keterkaitan</h4><p>Mengembangkan kuantisasi skalar Bab 8 menuju VQ dan LBG di Subbab 9.B. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §10.1–§10.3 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §4.15.</p><h4>Kesalahan umum</h4><p>Mengabaikan N = 2^{kR}: pada k = 16 dan R = 2, N = 2³² = 4 miliar codeword.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Ruang subbab berikutnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (Netflix, YouTube) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. Algoritma Linde-Buzo-Gray (LBG / K-Means) dan Splitting Codebook</h3></summary><p><strong>Catatan:</strong> LBG memperluas Lloyd-Max ke banyak dimensi dan memakai splitting untuk mengurangi sel kosong.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjalankan LBG pada vektor 2D/3D dan membangun codebook dari N = 1.</p><h4>Poin bahasan</h4><ul>    <li>Optimalitas: partisi Voronoi berdasarkan jarak minimum dan centroid vektor.</li>
+    <li>Splitting mengatasi inisialisasi: y → y(1 + ε), y(1 − ε).</li>
+    <li>Hentikan iterasi saat (D_{t−1} − D_t) ÷ D_t &lt; δ; ukur distorsi per vektor atau sampel.</li></ul><h4>Definisi &amp; notasi</h4><p>LBG menetapkan j* = argmin_j ||x_m − y_j||², lalu memperbarui y_j menjadi centroid V_j.</p><h4>Rumus &amp; prosedur</h4><p>Bangun codebook LBG dengan langkah berikut:</p><ul>    <li>Mulai dari N = 1, dengan codeword berupa centroid semua vektor latihan.</li>
+    <li>Split tiap y_j menjadi y_j(1 + ε) dan y_j(1 − ε), misalnya ε = 0,01.</li>
+    <li>Ulangi partisi Voronoi dan pembaruan centroid hingga distorsi stabil; gandakan N.</li></ul><h4>Contoh &amp; latihan</h4><p>Vektor latihan 2D: (1,1), (2,1), (8,7), (9,9). Lakukan splitting ke N = 2:</p><ul>    <li>Centroid awal N = 1: y₀ = (5,0; 4,5).</li>
+    <li>Setelah splitting: y₁ = (4,9; 4,4), y₂ = (5,1; 4,6).</li>
+    <li>Partisi memberi dua kelompok; centroid baru y₁' = (1,5; 1,0), y₂' = (8,5; 8,0).</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk (0,2), (2,4), (10,2), (12,4), mulai y₁ = (1,1), y₂ = (11,5); hitung satu iterasi dan MSE.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas LBG dan splitting; VQ terstruktur dibahas di Subbab 9.C.</p><h4>Keterkaitan</h4><p>Menerapkan VQ Subbab 9.A melalui pelatihan, lalu menuju varian cepat di Subbab 9.C. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §10.4 serta Y. Linde, A. Buzo, &amp; R. M. Gray (1980), <em>An Algorithm for Vector Quantizer Design</em>.</p><h4>Kesalahan umum</h4><p>Codebook dari data latihan kecil atau tak mewakili data uji menghasilkan kinerja buruk.</p></details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>C. VQ Terstruktur: Tree-Structured VQ (TSVQ), Multi-Stage VQ, dan Lattice VQ</h3></summary><p><strong>Catatan:</strong> Struktur pohon, bertahap, dan kisi mengurangi biaya pencarian VQ penuh O(N).</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membandingkan biaya TSVQ dan Multi-Stage VQ serta menjelaskan Lattice VQ.</p><h4>Poin bahasan</h4><ul>    <li>TSVQ biner mengurangi pencarian dari O(N) menjadi O(log₂ N).</li>
+    <li>Residual VQ menguantisasi sisa bertahap dengan codebook kecil.</li>
+    <li>Gain-Shape memisahkan norma dan arah; Lattice VQ memakai kisi tanpa tabel codebook.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk N = 2^B, pencarian penuh butuh 2^B jarak; TSVQ butuh 2B, sedangkan M tahap berukuran 2^{B/M} butuh M · 2^{B/M}.</p><h4>Rumus &amp; prosedur</h4><p>Pilih struktur VQ cepat sesuai kebutuhan:</p><ul>    <li>Hitung bit per vektor: B = k · R.</li>
+    <li>Pilih TSVQ untuk pencarian cepat: 2B jarak, dengan kemungkinan distorsi lebih tinggi.</li>
+    <li>Pilih RVQ untuk hemat memori atau Lattice VQ bagi sinyal sesuai kisi.</li></ul><h4>Contoh &amp; latihan</h4><p>VQ memakai B = 12 bit per vektor (N = 4.096); bandingkan tiga pencarian:</p><ul>    <li>Full-Search: 4.096 perhitungan jarak per vektor.</li>
+    <li>TSVQ biner: 2 × 12 = 24 perhitungan jarak.</li>
+    <li>RVQ 3 tahap, masing-masing 4 bit: 3 × 16 = 48 perhitungan jarak.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk B = 16, hitung evaluasi jarak dan jumlah vektor tersimpan pada Full-Search dan RVQ 4 tahap × 4 bit.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas percepatan VQ; DPCM dan ADPCM dibahas di Subbab 9.D–9.E.</p><h4>Keterkaitan</h4><p>Menutup VQ pada Subbab 9.A–9.C sebelum prediksi berugi di Subbab 9.D. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §10.5–§10.7 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §4.15.</p><h4>Kesalahan umum</h4><p>TSVQ dan RVQ tidak selalu menyamai Full-Search karena pencarian bertahap bersifat sub-optimal.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Pengkodean Diferensial Berugi (DPCM): Loop Umpan Balik Tertutup dan Pencegahan Akumulasi Galat</h3></summary><p><strong>Catatan:</strong> DPCM berugi memakai rekonstruksi lokal pada prediktor agar galat tidak terakumulasi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu melacak loop tertutup DPCM dan menjelaskan kesamaan galat rekonstruksi dengan galat kuantisasi.</p><h4>Poin bahasan</h4><ul>    <li>Loop terbuka menguantisasi x_n − x_{n−1} dan dapat menimbulkan akumulasi galat.</li>
+    <li>Loop tertutup memakai salinan decoder lokal: x̂_n = p_n + q_n.</li>
+    <li>Galat akhir x_n − x̂_n sama dengan galat kuantisasi d_n − q_n.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan p_n = a · x̂_{n−1}, d_n = x_n − p_n, q_n = Q(d_n), maka x_n − x̂_n = d_n − q_n.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Samakan nilai awal memori prediktor x̂₀ pada encoder dan decoder.</li>
+    <li>Hitung p_n dari x̂_{n−1}, lalu d_n = x_n − p_n dan q_n = Q(d_n).</li>
+    <li>Perbarui rekonstruksi lokal: x̂_n = p_n + q_n.</li></ul><h4>Contoh &amp; latihan</h4><p>Sampel x = [10, 13, 15, 14], x̂₀ = 10, p_n = x̂_{n−1}, Δ = 2:</p><ul>    <li>n=1: p₁=10, d₁=3, q₁=+2; x̂₁=12, galat +1.</li>
+    <li>n=2: p₂=12, d₂=3, q₂=+2; x̂₂=14, galat +1.</li>
+    <li>n=3: p₃=14, d₃=0, q₃=0; x̂₃=14, galat 0.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Lacak x = [20,21,22,23,24], x̂₀ = 20, level {−2,0,+2}; aturan |d| &lt; 1 → 0, d ≥ 1 → +2, d ≤ −1 → −2. Bandingkan loop terbuka.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas DPCM tertutup; ADPCM dan modulasi delta dibahas di Subbab 9.E.</p><h4>Keterkaitan</h4><p>Menghubungkan kuantisasi Bab 8 dengan prediksi, lalu berlanjut ke ADPCM di Subbab 9.E. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §11.1–§11.4 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §13.3.</p><h4>Kesalahan umum</h4><p>Memakai x_{n−1}, bukan x̂_{n−1}, membuat encoder dan decoder mengalami drift.</p></details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok kegagalan model aplikasi industri (Netflix pada subbab ini</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem kapasitas kanal membatasi laju bebas galat pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem entropi adalah kandungan informasi rata-rata dalam bit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Huffman dan aritmetik mendekati batas entropi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kode LDPC, turbo, polar mendekati kapasitas Shannon); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (Netflix dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi industri (Netflix, YouTube) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. ADPCM (Adaptive DPCM) dan Modulasi Delta (DM / CVSD)</h3></summary><p><strong>Catatan:</strong> ADPCM dan Modulasi Delta menyesuaikan langkah Δ untuk mengurangi slope overload dan granular noise.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung adaptasi Δ pada ADPCM serta membedakan dua jenis distorsi Modulasi Delta.</p><h4>Poin bahasan</h4><ul>    <li>Langkah tetap Δ menimbulkan granular noise pada bagian datar dan slope overload saat lonjakan.</li>
+    <li>ADPCM mundur memperbarui Δ dari indeks sebelumnya tanpa side-information.</li>
+    <li>G.726 beroperasi 32 kbps; IMA-ADPCM memakai 4 bit/sampel; DM mengirim ±Δ.</li></ul><h4>Definisi &amp; notasi</h4><p>ADPCM: Δ_{n+1} = clip(Δ_n · M(|I_n|), Δ_min, Δ_max); DM bebas overload jika f_s · Δ ≥ max|dx/dt|.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Samakan rekonstruksi awal x̂₀ dan langkah Δ₀ pada kedua sisi.</li>
+    <li>Kuantisasi d_n = x_n − x̂_{n−1} memakai Δ_n untuk memperoleh I_n dan q_n.</li>
+    <li>Perbarui x̂_n = x̂_{n−1} + q_n dan Δ_{n+1} memakai M(|I_n|).</li></ul><h4>Contoh &amp; latihan</h4><p>ADPCM memakai M(0)=0,8, M(1)=1,6, Δ₁=10, Δ_min=2, Δ_max=100; magnitudo indeks [1,1,0]:</p><ul>    <li>Langkah 1: Δ₂ = 10 × 1,6 = 16,0.</li>
+    <li>Langkah 2: Δ₃ = 16,0 × 1,6 = 25,6.</li>
+    <li>Langkah 3: Δ₄ = 25,6 × 0,8 = 20,48.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>DM mencuplik A sin(2π f t), A = 2 V, f = 1.000 Hz, f_s = 32.000 Hz. Hitung 2π f A dan Δ minimum.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup pengkodean waktu; Bab 10 membahas transformasi KLT dan DCT untuk citra.</p><h4>Keterkaitan</h4><p>Menutup Bab 9 dan menjembatani prediksi waktu ke transformasi blok Bab 10. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §11.5–§11.6 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §13.3–§13.4.</p><h4>Kesalahan umum</h4><p>Mengadaptasi Δ_n dari x_n tanpa informasi decoder membuat langkah encoder dan decoder berbeda.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah; Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC; Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata; Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 10: Pengkodean Transformasi: KLT, DCT 2D, dan Pemadatan Energi</h2></summary><p><strong>Catatan:</strong> Bab ini membahas landasan matematis pengkodean transformasi: prinsip pemadatan energi, optimalitas KLT, DCT-II 1D dan 2D terpisah, serta alokasi bit dan artefak pemblokiran/ringing.</p>
+  <details>
+<summary><h3>A. Prinsip Pengkodean Transformasi dan Pemadatan Energi (Energy Compaction)</h3></summary><p><strong>Catatan:</strong> Transformasi ke domain frekuensi memusatkan energi sehingga bit dapat dihemat sebelum kuantisasi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memeriksa energi dengan Parseval dan menghitung penguatan pengkodean transformasi.</p><h4>Poin bahasan</h4><ul>    <li>Transformasi ortonormal memusatkan varians pada sedikit koefisien berenergi tinggi.</li>
+    <li>Parseval: ∑x_n² = ∑X_k² untuk transformasi ortonormal.</li>
+    <li>G_TC membandingkan MSE kuantisasi langsung dan domain transformasi.</li>
+    <li>Transformasi ortonormal reversibel; kehilangan mutu berasal dari kuantisasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk varians masukan σ_x² yang sama, G_TC = ((1 ÷ N)∑σ_k²) ÷ (∏σ_k²)^{1/N}, rasio rerata aritmetika dan geometrika varians koefisien.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung energi masukan E_in = ∑x_n².</li>
+    <li>Hitung koefisien ortonormal θ = T · x.</li>
+    <li>Pastikan E_out = ∑θ_k² = E_in sesuai Parseval.</li>
+    <li>Hitung energi pada m koefisien terbesar sebagai persentase total.</li></ul><h4>Contoh &amp; latihan</h4><p>Terapkan Haar ortonormal T = (1/√2) [[1, 1], [1, −1]] pada x = [100, 98]^T:</p><ul>    <li>Energi masukan: E_in = 100² + 98² = 10.000 + 9.604 = 19.604.</li>
+    <li>θ₀ = 198 ÷ √2 = 140,007 (energi 19.602); θ₁ = 2 ÷ √2 = 1,4142 (energi 2).</li>
+    <li>Energi keluaran: 19.602 + 2 = 19.604 = E_in, sesuai Parseval.</li>
+    <li>θ₀ menampung 19.602 ÷ 19.604 = 99,99% energi; θ₁ dapat dikuantisasi kasar.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Terapkan Haar pada x = [60, 52]^T; buktikan kekekalan energi dan hitung persentase energi θ₀.</li></ul><h4>Batas Cakupan</h4><p>Prinsip ortonormal dibahas di sini; KLT dan aproksimasi DCT dibahas pada Subbab 10.B–10.C.</p><h4>Keterkaitan</h4><p>Menghubungkan domain spasial/waktu (Bab 9) dengan KLT (10.B). Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.1–§13.3 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.8.</p><h4>Kesalahan umum</h4><p>Transformasi Haar/DCT tidak memburamkan gambar; kehilangan mutu terjadi saat koefisien dikuantisasi.</p></details>
 
   <details>
-  <summary><h3>A. Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kompresi (lossless: ZIP dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompresi (lossless: ZIP, RAR, FLAC dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompresi (lossless: ZIP, RAR, FLAC bertumpu pada pakem kelompok ini: Huffman dan aritmetik mendekati batas entropi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompresi (lossless: ZIP, RAR, FLAC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC diambil kasus yang memuat kompresi (lossless: ZIP, lalu kompresi (lossless: ZIP, RAR, FLAC dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompresi (lossless: ZIP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompresi (lossless: ZIP, RAR, FLAC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompresi (lossless: ZIP, RAR, FLAC meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kompresi (lossless: ZIP, RAR, FLAC, kekeliruan khas pembaca adalah tertukar antara kompresi (lossless: ZIP dan FLAC, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>B. Karhunen-Loève Transform (KLT): Transformasi Optimal Berbasis Kovarians</h3></summary><p><strong>Catatan:</strong> KLT menjadi patokan pemadatan energi, tetapi ketergantungannya pada data membatasi pemakaian praktis.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menurunkan basis KLT dari kovarians 2 × 2 dan menjelaskan kendala praktisnya.</p><h4>Poin bahasan</h4><ul>    <li>Kovarians blok berkorelasi: R_x = E[(x − μ)(x − μ)^T].</li>
+    <li>Basis KLT adalah vektor eigen ortonormal: R_x · Φ = Φ · Λ.</li>
+    <li>KLT mendekorelasi koefisien dan memaksimalkan pemadatan energi.</li>
+    <li>KLT bergantung pada data dan tidak memiliki algoritma cepat O(N log N).</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk R_x simetris, T_KLT = Φ^T menghasilkan R_y = Λ = diag(λ₁, ..., λ_N), sehingga E[y_i y_j] = 0 untuk i ≠ j.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tentukan matriks kovarians R_x berukuran 2 × 2.</li>
+    <li>Cari λ₁ ≥ λ₂ dari persamaan det(R_x − λI) = 0.</li>
+    <li>Cari vektor eigen satuan ortogonal v₁ dan v₂.</li>
+    <li>Susun T_KLT = [v₁^T; v₂^T], lalu hitung y = T_KLT · x.</li></ul><h4>Contoh &amp; latihan</h4><p>Dua piksel berpusat nol memiliki R_x = [[100, 90], [90, 100]] dan korelasi ρ = 0,90:</p><ul>    <li>Persamaan karakteristik (100 − λ)² − 90² = 0 memberi λ₁ = 190 dan λ₂ = 10.</li>
+    <li>Vektor eigen: v₁ = (1/√2)[1, 1]^T dan v₂ = (1/√2)[1, −1]^T.</li>
+    <li>Untuk proses stasioner dua titik, basis KLT sama dengan DCT/Haar dua titik.</li>
+    <li>G_TC = 100 ÷ √1.900 = 100 ÷ 43,589 = 2,294 atau +3,61 dB terhadap PCM.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk R_x = [[50, 40], [40, 50]], hitung λ₁, λ₂ dan G_TC.</li></ul><h4>Batas Cakupan</h4><p>KLT menjadi patokan optimalitas; DCT independen-data dibahas pada Subbab 10.C–10.D.</p><h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.A dan mengantar DCT pada Subbab 10.C. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.4.1 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.8.</p><h4>Kesalahan umum</h4><p>Kovarians berubah menurut tekstur gambar, sehingga tidak ada satu matriks KLT universal.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kompresi (lossless: ZIP pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem Huffman dan aritmetik mendekati batas entropi pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah") dan subbab berikutnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem entropi adalah kandungan informasi rata-rata dalam bit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>C. Discrete Cosine Transform (DCT-II) 1D: Basis Kosinus, Sifat Genap, dan Keunggulan atas DFT</h3></summary><p><strong>Catatan:</strong> DCT-II memadatkan energi blok; pencerminan genap mengurangi masalah batas yang muncul pada DFT.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung DCT-II 1D dan menjelaskan manfaat pencerminan simetris pada batas blok.</p><h4>Poin bahasan</h4><ul>    <li>DCT-II ortonormal memakai α(u) = √(1/N) saat u=0 dan √(2/N) saat u&gt;0.</li>
+    <li>DFT mengasumsikan periodisitas; DCT memakai pencerminan simetris genap.</li>
+    <li>DCT mendekati KLT untuk proses AR(1) berkorelasi tinggi, seperti ρ ≈ 0,95.</li>
+    <li>Faktorisasi Chen/Loeffler memberi komputasi cepat O(N log N).</li></ul><h4>Definisi &amp; notasi</h4><p>DCT-II: C[u] = α(u)∑_{n=0}^{N−1}x[n]cos((π(2n+1)u) ÷ (2N)); α(0)=√(1/N), α(u&gt;0)=√(2/N). C[0] adalah DC; sisanya AC.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung DC: C[0] = (1/√N)∑x[n].</li>
+    <li>Untuk u = 1..N−1, hitung basis cos((π(2n+1)u) ÷ (2N)).</li>
+    <li>Kalikan basis dengan sampel, jumlahkan, lalu kalikan √(2/N).</li>
+    <li>Rekonstruksi dengan IDCT: x[n] = ∑α(u)C[u]cos((π(2n+1)u) ÷ (2N)).</li></ul><h4>Contoh &amp; latihan</h4><p>Hitung DCT-II untuk x = [10, 10, 10, 10] dan [10, 20, 30, 40], N = 4:</p><ul>    <li>Untuk [10, 10, 10, 10], C[0] = 0,5 × 40 = 20,0; C[1] = C[2] = C[3] = 0.</li>
+    <li>Untuk [10, 20, 30, 40], C[0] = 0,5 × 100 = 50,0.</li>
+    <li>C[1] = 0,7071 × [9,239 + 7,654 − 11,481 − 36,955] = −22,304.</li>
+    <li>C[2] = 0,7071 × [7,071 − 14,142 − 21,213 + 28,284] = 0,0.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung empat koefisien DCT-II untuk [40, 40, 20, 20], lalu verifikasi ∑x[n]² = ∑C[u]².</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas DCT-II 1D; DCT 2D terpisah untuk blok 8 × 8 dibahas di Subbab 10.D.</p><h4>Keterkaitan</h4><p>Menghubungkan KLT (10.B) dengan DCT 1D dan perluasannya (10.D). Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.4.2 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §8.5.</p><h4>Kesalahan umum</h4><p>Gunakan sudut (2n + 1)u, bukan n·u, dan jangan hilangkan normalisasi α(0) = √(1/N).</p></details>
 
   <details>
-  <summary><h3>C. Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kompresi (lossless: ZIP dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem entropi adalah kandungan informasi rata-rata dalam bit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori laju-distorsi menata kompromi bit dan fidelitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>D. DCT 2D Terpisah (Separable) pada Blok 8 × 8 dan Basis Frekuensi Spasial</h3></summary><p><strong>Catatan:</strong> DCT 2D blok gambar dihitung efisien dengan menerapkan DCT 1D pada baris, lalu kolom.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membandingkan biaya DCT langsung dan terpisah serta menafsirkan basis 8 × 8.</p><h4>Poin bahasan</h4><ul>    <li>Separability: DCT-2D(X) = T · X · T^T, melalui transformasi baris lalu kolom.</li>
+    <li>Biaya turun dari O(N⁴) menjadi O(2 N³), atau lebih rendah dengan algoritma cepat.</li>
+    <li>(0,0) adalah DC; sumbu mendatar dan tegak menunjukkan frekuensi spasial.</li>
+    <li>Blok 8 × 8 JPEG menyeimbangkan stasioneritas lokal dan biaya komputasi.</li></ul><h4>Definisi &amp; notasi</h4><p>DCT 2D: F(u,v) = (1/4)α(u)α(v)∑_{x=0}^7∑_{y=0}^7 f(x,y)cos((2x+1)uπ ÷ 16)cos((2y+1)vπ ÷ 16) = C · f · C^T.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Kurangi 128 dari piksel 8-bit [0..255] agar nilainya bertanda [−128..+127].</li>
+    <li>Terapkan DCT 1D pada delapan baris untuk membentuk G = f · C^T.</li>
+    <li>Terapkan DCT 1D pada delapan kolom G untuk memperoleh F = C · G.</li>
+    <li>F(0,0) = 8 × rerata piksel tergeser; F(7,7) mewakili frekuensi tertinggi.</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan operasi DCT 2D langsung, separable, dan Loeffler untuk blok 8 × 8:</p><ul>    <li>Langsung: 64 koefisien × 64 suku × 2 = 8.192 perkalian, atau 4.096 jika digabung.</li>
+    <li>Matriks separable: 8 baris × 64 + 8 kolom × 64 = 1.024 perkalian.</li>
+    <li>Loeffler: 8 baris × 11 + 8 kolom × 11 = 176 perkalian, 23 kali lebih sedikit.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk blok konstan 200, setelah level-shifting dan DCT ortonormal, hitung F(0,0) dan 63 koefisien AC.</li></ul><h4>Batas Cakupan</h4><p>DCT 2D 8 × 8 dibahas di sini; alokasi bit dan artefak ada di 10.E, penerapan JPEG di Bab 11.</p><h4>Keterkaitan</h4><p>Memperluas DCT 1D (10.C) ke 2D dan mengantar alokasi bit (10.E). Rujukan: Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.8 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.4.2 &amp; §13.6.</p><h4>Kesalahan umum</h4><p>Tanpa level-shifting −128, DC citra 8-bit terlalu besar untuk rentang tabel Huffman JPEG standar.</p></details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kompresi (lossless: ZIP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kompresi (lossless: ZIP dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kapasitas kanal membatasi laju bebas galat pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem entropi adalah kandungan informasi rata-rata dalam bit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huffman dan aritmetik mendekati batas entropi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kompresi (lossless: ZIP dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kompresi (lossless: ZIP dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan kompresi (lossless: ZIP, RAR, FLAC untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi industri (Netflix, YouTube)". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Alokasi Bit Transformasi (Zonal vs. Threshold) dan Artefak Pemblokiran / Ringing</h3></summary><p><strong>Catatan:</strong> Zonal dan threshold memangkas koefisien dengan cara berbeda, sementara kuantisasi dapat menimbulkan blocking dan ringing.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan zonal dan threshold serta mengenali penyebab blocking dan ringing.</p><h4>Poin bahasan</h4><ul>    <li>Zonal mempertahankan lokasi tetap yang umumnya berenergi tinggi.</li>
+    <li>Threshold mempertahankan magnitudo di atas ambang dan dapat memakai Run-Length.</li>
+    <li>Blocking muncul dari kuantisasi independen koefisien antarbatas blok 8 × 8.</li>
+    <li>Ringing di sekitar tepi tajam muncul saat frekuensi tinggi dipangkas.</li></ul><h4>Definisi &amp; notasi</h4><p>Zonal memakai masker tetap M(u,v) ∈ {0,1}; threshold memilih |F(u,v)| ≥ T(u,v), sehingga lebih adaptif pada arah tepi lokal.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Garis kotak di area halus menandakan blocking akibat kuantisasi kasar atau tanpa deblocking.</li>
+    <li>Riak di tepi teks menandakan ringing akibat pemangkasan AC frekuensi tinggi.</li>
+    <li>Bandingkan zonal dan threshold pada blok bertekstur miring atau vertikal.</li>
+    <li>Gunakan matriks kuantisasi berjenjang (Subbab 11.C) untuk menyeimbangkan artefak.</li></ul><h4>Contoh &amp; latihan</h4><p>Magnitudo DCT blok 4 × 4: baris 0=[120,4,2,1], 1=[35,3,1,0], 2=[18,1,0,0], 3=[12,0,0,0]. Bandingkan zonal 2 × 2 dan T = 10:</p><ul>    <li>Zonal menyimpan 120, 4, 35, 3; energi = 120² + 4² + 35² + 3² = 15.650.</li>
+    <li>Threshold menyimpan 120, 35, 18, 12; energi = 16.093, membuang energi hanya 32.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jika energi total 16.125, hitung persentase galat energi yang dibuang oleh zonal dan threshold.</li></ul><h4>Batas Cakupan</h4><p>Bab ini menutup teori pengkodean transformasi; implementasi JPEG dibahas langkah demi langkah di Bab 11.</p><h4>Keterkaitan</h4><p>Menutup Bab 10 dan menerapkan DCT 2D serta threshold pada JPEG di Bab 11. Rujukan: Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.8 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.5.</p><h4>Kesalahan umum</h4><p>Zonal statis dapat membuang frekuensi searah tepi tajam dan menimbulkan keburaman yang tidak seimbang.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Pendalaman: aplikasi industri (Netflix, YouTube)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube); Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah; Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi industri (Netflix, YouTube) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 11: Standar JPEG: Ruang Warna YCbCr, Subsampling Kroma, Kuantisasi, dan Zigzag-VLC</h2></summary><p><strong>Catatan:</strong> Bab ini mengupas tuntas arsitektur standar JPEG (ISO/IEC 10918-1): konversi YCbCr, subsampling kroma, matriks kuantisasi QF, pengkodean DPCM/Zigzag/VLI, mode Progressive, hingga optimasi MozJPEG dan EXIF.</p>
+  <details>
+<summary><h3>A. Konversi Ruang Warna RGB ke YCbCr dan Subsampling Kroma (4:4:4, 4:2:2, 4:2:0)</h3></summary><p><strong>Catatan:</strong> Tahap prapemrosesan JPEG mengubah warna dan dapat mengurangi 50% data sebelum DCT.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung konversi BT.601 dan penghematan data pada tiga skema subsampling.</p><h4>Poin bahasan</h4><ul>    <li>Y menyimpan luminansi; Cb dan Cr menyimpan perbedaan warna.</li>
+    <li>Matriks ITU-R BT.601 full-range mengubah RGB dan dapat dibalik.</li>
+    <li>4:4:4 utuh; 4:2:2 setengah horizontal; 4:2:0 setengah arah.</li>
+    <li>Mata lebih peka pada detail luminansi daripada detail krominansi.</li></ul><h4>Definisi &amp; notasi</h4><p>BT.601 JPEG 8-bit: Y = 0,299R + 0,587G + 0,114B; Cb = −0,168736R − 0,331264G + 0,500B + 128; Cr = 0,500R − 0,418688G − 0,081312B + 128. Untuk N piksel, 4:4:4 = 3N bita, 4:2:2 = 2N (hemat 33,3%), dan 4:2:0 = 1,5N (hemat 50%).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ubah setiap piksel (R, G, B) menjadi (Y, Cb, Cr) dengan koefisien BT.601.</li>
+    <li>Pada 4:2:0, rata-ratakan empat sampel Cb dan Cr tiap blok 2 × 2; pertahankan empat sampel Y.</li>
+    <li>Bentuk MCU 16 × 16 dari empat blok Y 8×8 serta satu blok Cb dan Cr 8×8.</li>
+    <li>Pilih 4:4:4 untuk teks berwarna tajam agar tepi merah atau biru tidak kabur.</li></ul><h4>Contoh &amp; latihan</h4><p>Citra RGB 24-bit berukuran 1.600 × 1.200 (1.920.000 piksel; mentah 5.760.000 bita) diubah ke YCbCr 4:2:0:</p><ul>    <li>Y berukuran 1.600 × 1.200: 1.920.000 bita.</li>
+    <li>Cb dan Cr masing-masing 800 × 600: 480.000 bita per kanal.</li>
+    <li>Total 2.880.000 bita, tepat 50,0% data RGB (CR = 2,00:1 sebelum kompresi).</li>
+    <li>Untuk merah (255,0,0): Y ≈ 76, Cb ≈ 85, Cr = 255,5, dijepit ke 255.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung Y, Cb, Cr piksel hijau (0,255,0), dibulatkan ke integer 0..255.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas ruang warna dan subsampling; kuantisasi DCT per kanal dibahas di Subbab 11.B.</p><h4>Keterkaitan</h4><p>Menghubungkan DCT 2D Bab 10 dengan tahap awal JPEG dan kuantisasi Subbab 11.B. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.1 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.6.</p><h4>Kesalahan umum</h4><p>Memakai 4:2:0 untuk teks merah di latar gelap dapat membuat huruf tampak kabur dan bergerigi.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri (Netflix dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (Netflix, YouTube) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. Matriks Kuantisasi Luminansi &amp; Kroma serta Quality Factor (QF 1–100)</h3></summary><p><strong>Catatan:</strong> JPEG menjadi berugi saat koefisien DCT dibagi dengan matriks kuantisasi 8 × 8 berskala QF.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung koefisien terkuantisasi dengan matriks Q_50 dan skala IJG.</p><h4>Poin bahasan</h4><ul>    <li>Annex K memberi nilai kecil pada DC dan frekuensi rendah, besar pada frekuensi tinggi.</li>
+    <li>Matriks kroma lebih kasar karena mata kurang peka terhadap detail warna.</li>
+    <li>Skala IJG: S = 5000/QF jika QF &lt; 50; selain itu S = 200 − 2·QF.</li>
+    <li>Tabel kustom, seperti MozJPEG, dapat mengoptimalkan mutu perseptual.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk koefisien F(u, v) dan matriks Q(u, v), F_Q = round(F ÷ Q) dan F̂ = F_Q × Q. IJG memakai Q_scaled = clip(⌊(S · Q_base + 50) ÷ 100⌋, 1, 255); QF = 100 memberi S = 0 dan Q = 1.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung S dari QF; misalnya QF = 75 memberi S = 200 − 150 = 50.</li>
+    <li>Skalakan matriks dasar luminansi Q_Y50 dan kroma Q_C50 menjadi Q_Y dan Q_C.</li>
+    <li>Bagi tiap F(u, v) dengan Q(u, v), lalu bulatkan untuk memperoleh F_Q.</li>
+    <li>Decoder mengalikan F_Q dengan Q sebelum IDCT; galat per koefisien paling besar Q/2.</li></ul><h4>Contoh &amp; latihan</h4><p>Koefisien DCT luminansi 2 × 2 ialah F = [[320, 44], [−22, 19]], dengan Q_50 = [[16, 11], [12, 12]]. Hitung F_Q dan F̂ pada QF 50 dan 75:</p><ul>    <li>QF 50: F_Q = [[20, 4], [−2, 2]]; rekonstruksi F̂ = [[320, 44], [−24, 24]].</li>
+    <li>QF 75: S = 50 dan Q = [[8, 6], [6, 6]]; F_Q = [[40, 7], [−4, 3]], F̂ = [[320, 42], [−24, 18]].</li>
+    <li>Pada QF 75, galat maksimum mengecil; koefisien lebih besar dapat memerlukan lebih banyak bit Huffman.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jika F(0,1) = 38 dan Q_50(0,1) = 11, hitung Q, F_Q, F̂, dan galat pada QF 25 (S = 200).</li></ul><h4>Batas Cakupan</h4><p>Kuantisasi DCT JPEG dibahas di sini; DPCM DC, Zigzag, RLE, dan Huffman dibahas di Subbab 11.C.</p><h4>Keterkaitan</h4><p>Menerapkan kuantisasi seragam berjenjang (Bab 8) pada DCT 2D dan berlanjut ke entropi Subbab 11.C. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.6 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.1.</p><h4>Kesalahan umum</h4><p>QF 100 bukan lossless: pembulatan DCT dan konversi YCbCr tetap menimbulkan galat; gunakan JPEG-LS atau PNG.</p></details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (Netflix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok hubungan dasar aplikasi industri (Netflix pada subbab ini</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem teori laju-distorsi menata kompromi bit dan fidelitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (Netflix, YouTube) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi industri (Netflix, YouTube). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kapasitas kanal membatasi laju bebas galat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>C. Pengkodean Entropi JPEG: DPCM DC, Pemindaian Zigzag, RLE Nol, dan VLI/Huffman</h3></summary><p><strong>Catatan:</strong> Subbab ini mengubah blok F_Q 8 × 8 menjadi deretan bit JPEG.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memindai zigzag, membentuk token AC (RUNLENGTH, SIZE) + VLI, dan mengodekan selisih DC.</p><h4>Poin bahasan</h4><ul>    <li>DC antarblok memakai selisih DIFF = DC_i − DC_{i−1}.</li>
+    <li>Zigzag memindai 64 koefisien agar nol terkumpul di ujung blok.</li>
+    <li>AC memakai (RUN, SIZE) + VLI; ZRL = (15,0), EOB = (0,0).</li>
+    <li>Kategori SIZE 0..11 menjaga tabel Huffman tetap ringkas.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk integer tak nol v, kategori S = ⌊log₂|v|⌋ + 1. VLI positif ialah biner S-bit; VLI negatif = 2^S − 1 + v. Koefisien AC memakai Huffman(RUN,S) + S bit VLI; EOB = (0,0) menutup deret nol.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung DIFF = DC − DC_prev; kirim Huffman(S_DC) dan VLI(DIFF).</li>
+    <li>Pindai AC dalam urutan zigzag, dari (0,1), (1,0), (2,0), hingga (7,7).</li>
+    <li>Hitung RUN sebelum nilai tak nol; sisipkan ZRL (15,0) untuk tiap 16 nol.</li>
+    <li>Kirim Huffman(RUN,S) + VLI(v), lalu EOB untuk nol tersisa.</li></ul><h4>Contoh &amp; latihan</h4><p>Blok memiliki DC_prev = 15, DC_curr = 18; AC zigzag dimulai [0, −5, 0, 0, 3, 0, 0, ..., 0], dengan 58 sisanya nol:</p><ul>    <li>DC: DIFF = 3, S = 2, VLI = '11'; kirim Huffman_DC(2) + '11'.</li>
+    <li>−5 didahului 1 nol: RUN=1, S=3, VLI(−5) = '010'; kirim Huffman_AC(1,3) + '010'.</li>
+    <li>+3 didahului 2 nol: RUN=2, S=2, VLI = '11'; kirim Huffman_AC(2,2) + '11'.</li>
+    <li>Tutup 58 koefisien nol dengan EOB = (0,0); blok memakai 3 token AC.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Tentukan (RUN, SIZE) dan VLI untuk AC [4, 0, 0, −2, 0, 0, 0, 1, 0, ..., 0].</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas entropi Baseline JPEG; Progressive dan optimasi Huffman dibahas di Subbab 11.D–11.E.</p><h4>Keterkaitan</h4><p>Menyelesaikan Baseline JPEG (11.A–11.C) sebelum Progressive di Subbab 11.D. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §13.6 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.1.4–§9.1.5.</p><h4>Kesalahan umum</h4><p>DC bergantung pada blok sebelumnya; galat dapat merusak kecerahan blok berikutnya hingga Restart Marker.</p></details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (Netflix dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem teori laju-distorsi menata kompromi bit dan fidelitas diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Shannon 1948 meletakkan teori informasi matematis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>D. Mode JPEG: Baseline Sequential vs. Progressive (Spectral Selection &amp; Successive Approximation)</h3></summary><p><strong>Catatan:</strong> Subbab ini membandingkan pengiriman JPEG dan dampaknya terhadap persepsi muat halaman web.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan Baseline dan Progressive serta memilih mode yang sesuai untuk web.</p><h4>Poin bahasan</h4><ul>    <li>Baseline mengirim seluruh 64 koefisien tiap MCU dalam satu scan.</li>
+    <li>Progressive membagi bitstream menjadi beberapa scan SOS.</li>
+    <li>Spectral Selection mengirim DC dan AC rendah sebelum AC tinggi.</li>
+    <li>Successive Approximation mengirim MSB sebelum bit penghalus LSB.</li></ul><h4>Definisi &amp; notasi</h4><p>Progressive membagi berkas menjadi K scan, tetapi hasil akhir pikselnya sama. Foto &gt; 10 KB sering 2–4% lebih kecil daripada Baseline karena pengelompokan frekuensi membantu tabel Huffman.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Susun scan DC seluruh gambar agar komposisi warna segera terlihat.</li>
+    <li>Kirim AC rendah (indeks 1–5), lalu AC menengah dan tinggi (6–63).</li>
+    <li>Gunakan Successive Approximation untuk menajamkan gambar bertahap.</li>
+    <li>Bandingkan ukuran; thumbnail &lt; 10 KB dapat lebih kecil dalam Baseline.</li></ul><h4>Contoh &amp; latihan</h4><p>Foto produk 100 KB diunduh melalui jaringan 3G 25 KB/s; unduhan penuh memerlukan 4,0 detik:</p><ul>    <li>Baseline: pada t = 1,0 detik, 25 KB diterima; hanya 25% bagian atas tampak.</li>
+    <li>Progressive 10 scan: pada t = 1,0 detik, seluruh bidang tampak beresolusi rendah.</li>
+    <li>Gambar Progressive menajam bertahap hingga unduhan selesai pada t = 4,0 detik.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa decoder Progressive JPEG memerlukan RAM lebih besar saat merender scan?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas mode Sequential dan Progressive; jpegtran, MozJPEG, serta rotasi lossless dibahas di Subbab 11.E.</p><h4>Keterkaitan</h4><p>Melanjutkan entropi Baseline (11.C) ke Progressive multi-scan dan optimasi Subbab 11.E. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §4.8 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.1.6.</p><h4>Kesalahan umum</h4><p>Progressive tidak menurunkan mutu akhir: setelah semua scan, koefisien DCT terkuantisasinya sama dengan Baseline.</p></details>
 
   <details>
-  <summary><h3>D. Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri (Netflix dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Shannon 1948 meletakkan teori informasi matematis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori laju-distorsi menata kompromi bit dan fidelitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok kegagalan model aplikasi industri (Netflix pada subbab ini</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem Shannon 1948 meletakkan teori informasi matematis pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian pendalaman: aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri (Netflix dalam pendalaman: aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kapasitas kanal membatasi laju bebas galat. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi industri (Netflix, YouTube) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi industri (Netflix, YouTube) dengan pakem teori laju-distorsi menata kompromi bit dan fidelitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Optimasi JPEG Tanpa Degradasi (Lossless Transform, Trellis Quantization, MozJPEG) &amp; Metadata EXIF</h3></summary><p><strong>Catatan:</strong> Subbab ini membahas optimasi ukuran JPEG tanpa mengorbankan mutu visual dan risiko privasi EXIF.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mengoptimalkan entropi, merotasi 90° lossless pada batas MCU, dan mengelola EXIF/ICC.</p><h4>Poin bahasan</h4><ul>    <li>jpegtran -optimize mengoptimalkan Huffman tanpa mengubah koefisien DCT.</li>
+    <li>Rotasi dan crop lossless bergantung pada batas dimensi 8 atau 16 piksel.</li>
+    <li>Trellis Quantization memilih koefisien yang meminimalkan D + λR.</li>
+    <li>EXIF dapat memuat GPS dan kamera; pertahankan ICC bila diperlukan.</li></ul><h4>Definisi &amp; notasi</h4><p>Trellis Quantization MozJPEG menilai pembulatan ke integer tetangga, bukan selalu ke integer terdekat, untuk meminimalkan J = ΔD + λ · ΔR, termasuk biaya token Huffman dan deret nol RLE.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Terapkan orientasi EXIF dengan rotasi lossless sebelum menghapus tag orientasi.</li>
+    <li>Hapus APP1, GPS, kamera, dan thumbnail; pertahankan ICC bila bukan sRGB.</li>
+    <li>Optimalkan Huffman dan ubah ke Progressive untuk berkas &gt; 10 KB.</li>
+    <li>Dari sumber mentah, MozJPEG dapat menghemat 10–15% pada SSIM setara.</li></ul><h4>Contoh &amp; latihan</h4><p>Foto 1.200 × 900 berukuran 240 KB: payload Baseline 212 KB dan EXIF serta thumbnail 28 KB:</p><ul>    <li>Hapus EXIF dan thumbnail, serta rotasi bila perlu: 240 KB menjadi 212 KB.</li>
+    <li>Optimasi Huffman dan Progressive menghemat ~8% dari 212 KB, sekitar 17 KB.</li>
+    <li>Ukuran akhir 195 KB: hemat 45 KB (18,75%) dengan piksel tetap identik.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa rotasi lossless dapat gagal pada citra 4:2:0 berukuran 1.000 × 750?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup JPEG klasik; JPEG 2000, WebP, dan AVIF intra-frame dibahas di Bab 12.</p><h4>Keterkaitan</h4><p>Menyimpulkan Bab 11 dan membuka perbandingan codec citra modern di Bab 12. Rujukan: David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §4.8 serta dokumentasi Mozilla Research (<em>MozJPEG Architecture</em>).</p><h4>Kesalahan umum</h4><p>Menghapus tag orientasi EXIF tanpa memutar piksel terlebih dahulu dapat membuat foto potret miring 90°.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube); Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Evolusi Citra Modern: JPEG 2000 (Wavelet/EBCOT), WebP, dan AVIF (Intra-Frame)</h2></summary><p><strong>Catatan:</strong> Bab ini membahas standar citra setelah JPEG klasik: DWT dan EBCOT pada JPEG 2000, prediksi spasial dan alfa pada WebP, kemampuan 10-bit/partisi fleksibel AVIF intra-frame, serta matriks pemilihan format citra.</p>
+  <details>
+<summary><h3>A. Transformasi Wavelet Diskrit (DWT) 2D dan Subband (LL, LH, HL, HH) pada JPEG 2000</h3></summary><p><strong>Catatan:</strong> JPEG 2000 mengganti blok DCT 8 × 8 dengan wavelet multi-resolusi pada seluruh gambar atau tile.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menerapkan Haar dan Le Gall 5/3 bertingkat serta membaca peta subband LL, LH, HL, HH.</p><h4>Poin bahasan</h4><ul>    <li>DWT mengurangi artefak blok karena bekerja pada seluruh gambar atau tile besar.</li>
+    <li>Dekomposisi 2D menghasilkan LL aproksimasi serta LH, HL, HH untuk detail arah.</li>
+    <li>Le Gall 5/3 reversibel mendukung lossless; CDF 9/7 mendukung lossy.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada satu tingkat, citra W × H terbagi menjadi empat subband berukuran (W/2) × (H/2).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih Le Gall 5/3 untuk lossless atau CDF 9/7 untuk kualitas lossy.</li>
+    <li>Filter dan downsampling 2× pada baris menghasilkan bagian low-pass dan high-pass.</li>
+    <li>Filter kolom pada kedua bagian menghasilkan LL₁, LH₁, HL₁, dan HH₁.</li></ul><h4>Contoh &amp; latihan</h4><p>Citra 512 × 512 didekomposisi tiga tingkat, dengan setiap tingkat membagi LL sebelumnya:</p><ul>    <li>Tingkat 1 menghasilkan empat subband berukuran 256 × 256.</li>
+    <li>Tingkat 2 menghasilkan empat subband baru berukuran 128 × 128.</li>
+    <li>Tingkat 3 menghasilkan empat subband baru berukuran 64 × 64; totalnya 3(3) + 1 = 10 subband.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dengan lifting Le Gall 5/3, hitung d[0], d[1], s[0], dan s[1] untuk [10, 14, 18, 22], lalu pulihkan nilainya.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas wavelet dan subband JPEG 2000; EBCOT dibahas di Subbab 12.B.</p><h4>Keterkaitan</h4><p>Mengatasi keterbatasan blok JPEG (Bab 11) dan mengantar ke EBCOT (12.B). Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §15.4 &amp; §16.5 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §7.5 &amp; §8.2.10.</p><h4>Kesalahan umum</h4><p>Empat subband bukan berarti koefisien bertambah: totalnya tetap sama dengan jumlah piksel citra.</p></details>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (Netflix dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (Netflix, YouTube) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) dengan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>B. JPEG 2000 (EBCOT): Bit-Plane Coding, Skala Progresif, dan Akses ROI</h3></summary><p><strong>Catatan:</strong> EBCOT memungkinkan satu berkas JPEG 2000 diakses bertahap menurut resolusi maupun kualitas.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan bit-plane EBCOT, progresi LRCP dan RLCP, serta penggunaan JPEG 2000.</p><h4>Poin bahasan</h4><ul>    <li>Code-block dikodekan independen per bit-plane, dari MSB ke LSB.</li>
+    <li>MQ-Coder memakai konteks dan tiga pass untuk setiap bit-plane.</li>
+    <li>LRCP mengutamakan kualitas; RLCP mengutamakan resolusi dan mendukung akses ROI.</li></ul><h4>Definisi &amp; notasi</h4><p>Bitstream tersemat tiap code-block dapat dipotong sesuai hasil optimasi laju-distorsi PCRD-opt.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Bagi setiap subband menjadi code-block, umumnya berukuran 32 × 32 atau 64 × 64.</li>
+    <li>Kodekan tiap blok dari MSB ke LSB dengan MQ-Coder dan catat titik laju-distorsi.</li>
+    <li>Gunakan Maxshift untuk mendahulukan ROI, lalu susun paket menurut progresi LRCP atau RLCP.</li></ul><h4>Contoh &amp; latihan</h4><p>Rumah sakit menyimpan X-ray 4.096 × 4.096 piksel dengan tiga layer kualitas: 0,5, 1,5, dan 5,0 bpp.</p><ul>    <li>Layer lossless 5,0 bpp berukuran (4.096 × 4.096 × 5,0) ÷ 8 = 10,0 MiB.</li>
+    <li>Pratinjau 0,5 bpp hanya memerlukan 1,0 MiB, tanpa berkas thumbnail terpisah.</li>
+    <li>Layer bertahap menyediakan pratinjau cepat sebelum berkas lossless lengkap diunduh.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa DCP memilih JPEG 2000 intra-frame dengan batas laju 250 Mbps, bukan kompresi antar-frame?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas EBCOT; WebP dan AVIF intra-frame dibahas di Subbab 12.C–12.D.</p><h4>Keterkaitan</h4><p>Melanjutkan JPEG 2000 dari 12.A dan mengantar ke format web pada 12.C. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §16.5 serta Rafael C. Gonzalez &amp; Richard E. Woods (2018), Digital Image Processing Ed. 4 §8.2.10.</p><h4>Kesalahan umum</h4><p>Tanpa pengaturan progresi dan code-block yang tepat, penampil tetap harus mengunduh berkas penuh.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri (Netflix pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (Netflix, YouTube) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>C. Format WebP (Lossy VP8 Intra &amp; Lossless VP8L): Prediksi Spasial dan Kanal Alfa</h3></summary><p><strong>Catatan:</strong> WebP membungkus kompresi foto, lossless, transparansi, dan animasi dalam kontainer RIFF.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan VP8 lossy dan VP8L lossless serta menjelaskan prediksi intra-blok dan alfa.</p><h4>Poin bahasan</h4><ul>    <li>Kontainer RIFF WEBP memuat chunk VP8, VP8L, ALPH, dan ANIM.</li>
+    <li>VP8 memadukan prediksi blok, transformasi, dan pengkodean aritmetik boolean.</li>
+    <li>VP8L memakai prediksi, transformasi warna, palet, serta LZ77 dan Huffman.</li></ul><h4>Definisi &amp; notasi</h4><p>WebP VP8 memprediksi blok dari tepi yang telah direkonstruksi; kanal ALPH dapat menyimpan transparansi.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih VP8 lossy untuk foto; gunakan VP8L atau near-lossless untuk ikon, UI, dan teks.</li>
+    <li>Untuk foto transparan, gabungkan VP8 dengan kanal alfa ALPH daripada memakai PNG.</li>
+    <li>Sajikan format melalui elemen HTML &lt;picture&gt; atau negosiasi header Accept.</li></ul><h4>Contoh &amp; latihan</h4><p>Foto produk transparan 1.000 × 1.000 piksel berukuran mentah 4.000.000 bita; PNG teroptimasi berukuran 920 KB.</p><ul>    <li>VP8L menghasilkan sekitar 680 KB, hemat 26% dari PNG dengan data tetap bit-identik.</li>
+    <li>VP8 lossy q=82 menghasilkan RGB 65 KB dan alfa 25 KB, total sekitar 90 KB.</li>
+    <li>Hasil lossy jauh lebih kecil, tetapi tepi transparansi tetap perlu diperiksa.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa prediksi intra-blok WebP mengurangi kebutuhan pengkodean DPCM terpisah untuk koefisien DC?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas WebP; AVIF intra-frame dan perbandingan format dibahas di Subbab 12.D–12.E.</p><h4>Keterkaitan</h4><p>Beralih dari JPEG 2000 (12.A–12.B) ke format web dan menyiapkan perbandingan AVIF (12.D). Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.2–§9.4 serta spesifikasi Google WebP (<em>RIFF Container &amp; VP8L Bitstream</em>).</p><h4>Kesalahan umum</h4><p>Memakai WebP Lossy berkualitas rendah untuk teks atau ikon dapat mengaburkan tepi dan warna.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri (Netflix dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kode LDPC, turbo, polar mendekati kapasitas Shannon); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>D. Format AVIF (AV1 Still Image Intra-Frame): Partisi Rekursif, Intra Prediction, dan HDR 10/12-Bit</h3></summary><p><strong>Catatan:</strong> AVIF memakai pengkodean intra-frame AV1 untuk citra diam, tanpa prediksi gerak antar-frame.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan efisiensi AVIF serta dukungan HDR 10/12-bit dan wide color gamut.</p><h4>Poin bahasan</h4><ul>    <li>Kontainer ISOBMFF/HEIF beridentitas avif memuat citra intra-frame AV1.</li>
+    <li>AVIF citra diam tidak memakai P/B-frame atau motion vector; video dibahas di Buku 25.</li>
+    <li>Partisi fleksibel, prediksi arah, dan kedalaman 10/12-bit mendukung citra berkualitas tinggi.</li></ul><h4>Definisi &amp; notasi</h4><p>AVIF 10-bit mengurangi banding; pada mutu setara, bitrate dapat turun 40–50% dibanding JPEG.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pertimbangkan profil 10-bit untuk gradasi halus seperti langit, kabut, atau bayangan.</li>
+    <li>Pilih encoder AV1 mode still-picture dan atur target CQ/CRF sesuai kebutuhan.</li>
+    <li>Uji waktu encode dan decode pada perangkat sasaran karena AVIF lebih berat daripada JPEG.</li></ul><h4>Contoh &amp; latihan</h4><p>Dua puluh foto 1.200 × 800 memiliki mutu setara SSIM ≈ 0,965 dengan ukuran berikut:</p><ul>    <li>Total ukuran JPEG 2.800 KB, WebP 1.960 KB, dan AVIF 1.360 KB.</li>
+    <li>AVIF menghemat 1.440 KB (51,4%) dari JPEG dan 600 KB (30,6%) dari WebP.</li>
+    <li>Waktu encode 15 ms, 60 ms, dan 650 ms per foto membuat AVIF cocok untuk prakompresi.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa encoding internal 10-bit dapat mengurangi banding walau monitor pengguna hanya 8-bit?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas AVIF citra diam; video antar-frame dibahas di Buku 25.</p><h4>Keterkaitan</h4><p>Melanjutkan WebP (12.C) dan mengantar ke matriks format (12.E). Rujukan: Alliance for Open Media (2019), <em>AV1 Image File Format (AVIF) Specification</em> serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.4.</p><h4>Kesalahan umum</h4><p>Preset encode paling lambat pada unggahan langsung dapat membuat antrean pemrosesan menumpuk.</p></details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok kegagalan model aplikasi industri (Netflix pada subbab ini</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri (Netflix dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Unsur istilah yang menyusunnya (aplikasi industri (Netflix; youTube)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (Netflix dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Huffman dan aritmetik mendekati batas entropi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (Netflix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (Netflix dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (Netflix, YouTube) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi industri (Netflix, YouTube). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h3>E. Matriks Keputusan Format Citra: JPEG vs. PNG vs. WebP vs. AVIF vs. JPEG XL</h3></summary><p><strong>Catatan:</strong> Subbab ini merangkum format citra Bab 11–12 untuk memilih solusi web, arsip, dan desain responsif.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih format menurut konten, transparansi, HDR, dan biaya komputasi.</p><h4>Poin bahasan</h4><ul>    <li>Foto cocok untuk AVIF, WebP, atau JPEG; grafik tajam untuk PNG atau WebP Lossless.</li>
+    <li>JPEG XL mendukung transkode lossless dari JPEG lama dan progresivitas.</li>
+    <li>Gunakan &lt;picture&gt; bertingkat dan pertimbangkan biaya CPU serta bandwidth CDN.</li></ul><h4>Definisi &amp; notasi</h4><p>Biaya total dapat dimodelkan sebagai Cost_total = Cost_encode_CPU + (N_views × S_format × Price_egress).</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Klasifikasikan sumber: SVG untuk vektor, lossless untuk UI, dan AVIF/WebP/JPEG untuk foto.</li>
+    <li>Sajikan AVIF, WebP, lalu JPEG melalui &lt;picture&gt; atau negosiasi Accept di CDN.</li>
+    <li>Gunakan srcset 400w, 800w, dan 1.600w agar perangkat menerima ukuran yang sesuai.</li></ul><h4>Contoh &amp; latihan</h4><p>Foto berita dilihat 2.000.000 kali per bulan; JPEG berukuran 150 KB dan AVIF 75 KB.</p><ul>    <li>Trafik JPEG sekitar 286,1 GiB dengan biaya egress sekitar $14,31.</li>
+    <li>Trafik AVIF sekitar 143,05 GiB dengan biaya egress sekitar $7,15.</li>
+    <li>Penghematan bersih sekitar $7,16 setelah biaya encode satu kali $0,0002.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dengan 50 tampilan per foto, bandwidth tanpa biaya, 100.000 unggahan harian, dan CPU terbatas, pilih AVIF atau MozJPEG/WebP?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup citra diam; Bab 13 beralih ke kompresi audio berugi dan psikoakustik.</p><h4>Keterkaitan</h4><p>Menutup citra (Bab 10–12) dan menjembatani audio perseptual (Bab 13). Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9.1–§9.5 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §4.8.</p><h4>Kesalahan umum</h4><p>Mengirim citra 4K ke ponsel tanpa srcset memboroskan data lebih besar daripada selisih format.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui besaran penentu dan hubungan dasar kompresi (lossless: ZIP, RAR, FLAC; Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC; Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC; Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 13: Psikoakustik Terapan: Ambang Dengar, Masking Frekuensi, dan Masking Temporal</h2></summary><p><strong>Catatan:</strong> Bab ini membahas dasar biologis dan matematis kompresi audio berugi: kurva ATH, skala Bark, masking simultan, masking temporal/pre-echo, model psikoakustik ISO, serta M/S dan Intensity Stereo.</p>
+  <details>
+<summary><h3>A. Ambang Pendengaran Absolut (ATH) dan Pita Kritis (Skala Bark)</h3></summary><p><strong>Catatan:</strong> ATH dan Bark menjelaskan cara codec membuang komponen audio yang tidak terdengar.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mengubah Hz ke Bark dan memakai ATH untuk menilai komponen yang dapat dibuang.</p><h4>Poin bahasan</h4><ul>    <li>ATH paling rendah pada 2–5 kHz, naik pada frekuensi sangat rendah dan tinggi.</li>
+    <li>Pita kritis membagi pendengaran menjadi sekitar 24 pita Bark.</li>
+    <li>Skala Bark memetakan frekuensi Hz ke pita perseptual.</li></ul><h4>Definisi &amp; notasi</h4><p>ATH(f) adalah tekanan suara minimum (dB SPL) agar nada murni f Hz terdengar sunyi, sedangkan z(f) memetakan f ke skala Bark (0–24 Bark).</p><h4>Rumus &amp; prosedur</h4><p>ATH Terhardt dan Bark diperkirakan dengan rumus berikut.</p><ul>    <li>ATH(f) ≈ 3,64(f/1000)⁻⁰·⁸ − 6,5 exp(−0,6(f/1000 − 3,3)²) + 10⁻³(f/1000)⁴ dB SPL.</li>
+    <li>Gunakan f dalam Hz pada rumus ATH; kepekaan telinga berubah menurut frekuensi.</li>
+    <li>z(f) ≈ 13 arctan(0,00076f) + 3,5 arctan((f ÷ 7500)²) Bark.</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan ATH dan Bark untuk nada 1.000 Hz serta 16.000 Hz.</p><ul>    <li>Pada 1.000 Hz: ATH ≈ 3,37 dB SPL; z ≈ 8,51 Bark.</li>
+    <li>Pada 16.000 Hz: suku terakhir ATH = 65,54 dB; ATH ≈ 65,9 dB SPL.</li>
+    <li>Perbedaan ATH kedua nada sekitar 62,5 dB; nada tinggi perlu lebih kuat.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung pendekatan ATH Terhardt pada 3.300 Hz dan 200 Hz.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas ATH dan Bark; masking suara dibahas pada Subbab 13.B–13.C.</p><h4>Keterkaitan</h4><p>Memulai kompresi audio perseptual setelah Bab 10–12 dan berlanjut ke 13.B. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §6.1–§6.3 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.2.</p><h4>Kesalahan umum</h4><p>Menganggap kepekaan telinga rata dari 20 Hz hingga 20 kHz membuat bit terbuang untuk derau di bawah ATH.</p></details>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok hubungan dasar kompresi (lossless: ZIP pada subbab ini</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompresi (lossless: ZIP, RAR, FLAC meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi adalah kandungan informasi rata-rata dalam bit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>B. Masking Simultan (Frekuensi): Masking Nada-oleh-Derau dan Derau-oleh-Nada</h3></summary><p><strong>Catatan:</strong> Masking simultan memungkinkan codec menyembunyikan derau kuantisasi di balik bunyi yang lebih kuat.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung ambang masking global pada skala Bark dan menentukan SMR tiap pita.</p><h4>Poin bahasan</h4><ul>    <li>Masker kuat menaikkan ambang dengar pada pita kritis di sekitarnya.</li>
+    <li>Penyebaran ke frekuensi tinggi lebih landai daripada ke frekuensi rendah.</li>
+    <li>SMR membatasi derau kuantisasi yang dapat diterima pada tiap pita.</li></ul><h4>Definisi &amp; notasi</h4><p>Masking simultan terjadi saat sinyal kuat menaikkan ambang dengar sinyal tetangga; SMR = L_signal − M_global.</p><h4>Rumus &amp; prosedur</h4><p>Masker tonal pada zₘ dengan tingkat Lₘ menghasilkan ambang berikut.</p><ul>    <li>M(z) = Lₘ − Oₜₘ + SF(z − zₘ); Oₜₘ dapat berupa 14,5 + zₘ dB.</li>
+    <li>SF(Δz) ≈ −25|Δz| dB untuk Δz kurang dari nol; −10|Δz| dB untuk Δz lebih dari nol.</li>
+    <li>SMR = L_signal − M_global; fungsi sebar bergantung pada level masker.</li></ul><h4>Contoh &amp; latihan</h4><p>Nada 70 dB SPL pada zₘ = 9 menutupi sinyal 42 dB SPL pada z = 11.</p><ul>    <li>Dengan offset 20 dB, ambang pada zₘ = 9 ialah 70 − 20 = 50 dB SPL.</li>
+    <li>Untuk Δz = +2 Bark, SF = −20 dB; ambang di z = 11 menjadi 30 dB SPL.</li>
+    <li>SMR = 42 − 30 = 12 dB; kuantisasi dapat memakai sekitar 2–3 bit.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Masker 80 dB SPL pada zₘ = 10 ber-offset 22 dB; hitung ambang di z = 9 dan 13.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas masking frekuensi; masking waktu dan pre-echo dibahas pada 13.C.</p><h4>Keterkaitan</h4><p>Melanjutkan Bark dari 13.A menuju model codec dan berlanjut ke 13.C. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §6.4–§6.5 &amp; §7.2 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.1.</p><h4>Kesalahan umum</h4><p>Fungsi sebar simetris salah mengalokasikan bit karena lereng masking kiri dan kanan berbeda.</p></details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok kegagalan model kompresi (lossless: ZIP pada subbab ini</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>C. Masking Temporal (Pre-Masking &amp; Post-Masking) dan Masalah Pre-Echo</h3></summary><p><strong>Catatan:</strong> Masking temporal menjelaskan pre-echo yang dapat merusak bunyi perkusi pada MP3 dan AAC.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan pre-masking 5–20 ms dan post-masking 100–200 ms serta menjelaskan window switching.</p><h4>Poin bahasan</h4><ul>    <li>Post-masking dapat bertahan 50–200 ms setelah bunyi keras berhenti.</li>
+    <li>Pre-masking berlangsung singkat, sekitar 2–20 ms sebelum bunyi keras.</li>
+    <li>Blok pendek membatasi derau transien dan mengurangi pre-echo.</li></ul><h4>Definisi &amp; notasi</h4><p>Pre-masking menutup bunyi lemah ~2–20 ms sebelum serangan keras, sedangkan post-masking bertahan ~50–200 ms sesudahnya.</p><h4>Rumus &amp; prosedur</h4><p>Bingkai 23 ms dengan transien pada 5 ms terakhir dapat menimbulkan pre-echo.</p><ul>    <li>IMDCT menyebarkan derau kuantisasi ke seluruh bingkai 23 ms.</li>
+    <li>Pre-masking sekitar 5 ms saja; sisa 13 ms derau awal dapat terdengar.</li>
+    <li>Transien tajam seperti snare membuat artefak pre-echo lebih nyata.</li></ul><h4>Contoh &amp; latihan</h4><p>Pada 44,1 kHz, transien muncul di sampel ke-900 dari bingkai 1.024 sampel.</p><ul>    <li>Long Window menyebarkan derau 900 ÷ 44.100 = 20,41 ms sebelum transien.</li>
+    <li>Dengan pre-masking 5 ms, derau terdengar selama 20,41 − 5 = 15,41 ms.</li>
+    <li>Short Window 128 sampel berdurasi 2,90 ms; pre-echo berada di bawah 5 ms.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Pada 48.000 Hz, hitung durasi Long Window 1.024 dan Short Window 128 sampel.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas pre-echo; mekanisme matematis window switching TDAC dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Melengkapi masking frekuensi 13.B dengan domain waktu dan menyiapkan blok Bab 14–15. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §6.6 &amp; §5.5 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.2.</p><h4>Kesalahan umum</h4><p>Menonaktifkan deteksi transien dapat membuat perkusi, tepuk tangan, dan harpsichord berdesis sebelum ketukan.</p></details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kompresi (lossless: ZIP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kompresi (lossless: ZIP dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kompresi (lossless: ZIP, RAR, FLAC ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kapasitas kanal membatasi laju bebas galat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>D. Model Psikoakustik ISO 1 dan ISO 2: Perceptual Entropy (PE) &amp; SMR</h3></summary><p><strong>Catatan:</strong> Model MPEG menggabungkan ATH, Bark, masking, dan analisis temporal untuk mengatur pengodean audio.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menelusuri Model Psikoakustik 1 dan 2 serta menafsirkan PE dalam bit per sampel.</p><h4>Poin bahasan</h4><ul>    <li>Model 1 mendeteksi puncak lokal; Model 2 memperhitungkan prediktabilitas antarframe.</li>
+    <li>FFT berjendela menganalisis spektrum bersama bank filter pengodean.</li>
+    <li>SMR dan PE membantu memperkirakan kebutuhan bit tiap pita.</li></ul><h4>Definisi &amp; notasi</h4><p>Model Psikoakustik ISO menghitung SMR tiap pita kritis dan Perceptual Entropy (PE) dalam bit per sampel sebagai batas bawah transparan.</p><h4>Rumus &amp; prosedur</h4><p>PE memperkirakan bit minimum dari energi dan ambang masking tiap pita.</p><ul>    <li>PE = ∑ᵦ Nᵦ · log₂(1 + √(Eᵦ ÷ Tᵦ)); bentuk lain memakai ½ log₂(SNR_eff).</li>
+    <li>Nᵦ ialah jumlah garis spektral, Eᵦ energi sinyal, dan Tᵦ ambang masking.</li>
+    <li>Lonjakan PE antarframe dapat menandai serangan transien.</li></ul><h4>Contoh &amp; latihan</h4><p>Untuk N₅ = 8, E₅ = 10.000 dan T₅ = 100, hitung kontribusi PE pita kelima.</p><ul>    <li>Rasio energi terhadap ambang ialah E₅ ÷ T₅ = 100.</li>
+    <li>Bit per koefisien ≈ 0,5 log₂(1 + 100) ≈ 3,33 bit.</li>
+    <li>Kontribusi pita = 8 × 3,33 = 26,6 bit, bukan 128 bit PCM.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk N = 12 dan E ÷ T = 10.000, hitung kebutuhan bit memakai rumus PE.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Model ISO 1 dan 2; alokasi bit MP3/AAC dibahas di Bab 15–16.</p><h4>Keterkaitan</h4><p>Menyatukan 13.A–13.C menjadi SMR dan PE serta menyiapkan pemetaan di Bab 14. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §7.1–§7.4 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.1.</p><h4>Kesalahan umum</h4><p>MPEG menstandarkan bitstream, bukan model encoder; model dapat berkembang tanpa merusak kompatibilitas.</p></details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kompresi (lossless: ZIP dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kompresi (lossless: ZIP dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori laju-distorsi menata kompromi bit dan fidelitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompresi (lossless: ZIP, RAR, FLAC dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompresi (lossless: ZIP, RAR, FLAC bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompresi (lossless: ZIP, RAR, FLAC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC diambil kasus yang memuat kompresi (lossless: ZIP, lalu kompresi (lossless: ZIP, RAR, FLAC dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompresi (lossless: ZIP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompresi (lossless: ZIP, RAR, FLAC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kompresi (lossless: ZIP dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada kompresi (lossless: ZIP, RAR, FLAC untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang lossy: JPEG, MP3)". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Pengkodean Stereo Perseptual: Mid-Side (M/S) Berugi &amp; Intensity Stereo (IS)</h3></summary><p><strong>Catatan:</strong> M/S dan IS menghemat bit stereo pada codec berugi dengan risiko artefak spasial.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih L/R, M/S, atau IS per pita dan menjelaskan batas artefak pencitraan stereo.</p><h4>Poin bahasan</h4><ul>    <li>M/S MDCT memakai faktor 1/√2; kanal Side kecil saat L dan R serupa.</li>
+    <li>BMLD membuat perbedaan fase antarkanal lebih mudah terdengar.</li>
+    <li>IS mengirim energi dan posisi pada frekuensi tinggi, bukan dua spektrum.</li></ul><h4>Definisi &amp; notasi</h4><p>Pengkodean Mid-Side (M/S) merotasi pasangan L/R sebesar 45°, sementara Intensity Stereo (IS) mengirim selubung energi dan faktor pan.</p><h4>Rumus &amp; prosedur</h4><p>M/S terormalisasi dan rekonstruksinya memakai persamaan berikut.</p><ul>    <li>Mₖ = (Lₖ + Rₖ) ÷ √2; Sₖ = (Lₖ − Rₖ) ÷ √2.</li>
+    <li>Lₖ = (Mₖ + Sₖ) ÷ √2; Rₖ = (Mₖ − Sₖ) ÷ √2.</li>
+    <li>IS memakai Iₖ dan is_pos: Lₖ = c_L · Iₖ; Rₖ = c_R · Iₖ.</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan M/S untuk kanal identik dan untuk sinyal yang hanya terdengar di kiri.</p><ul>    <li>Jika L = R = [10, 20, −10, 5], M = [14,14; 28,28; −14,14; 7,07].</li>
+    <li>Pada kasus itu S = [0, 0, 0, 0]; kanal Side tidak memerlukan bit.</li>
+    <li>Jika L = [10,0,0,0] dan R = [0,0,0,0], M dan S sama-sama aktif.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung M dan S untuk L = [8, −4] dan R = [6, −4] memakai faktor 1/√2.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 13; Bab 14 membahas PQMF dan MDCT untuk pemetaan frekuensi.</p><h4>Keterkaitan</h4><p>Menghubungkan stereo tanpa rugi Bab 7 dengan pengodean stereo berugi dan MDCT Bab 14. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §8.6 &amp; §11.5 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.5.</p><h4>Kesalahan umum</h4><p>Memaksa M/S tanpa memeriksa korelasi dan BMLD dapat menimbulkan kebocoran derau antarkanal.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Batas keabsahan uraian tentang lossy: JPEG, MP3)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui mekanisme lossy: JPEG, MP3) langkah demi langkah; Bukti, data, dan contoh pendukung lossy: JPEG, MP3); Penerapan lossy: JPEG, MP3) pada kasus nyata; Pertanyaan terbuka terkait lossy: JPEG, MP3). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang lossy: JPEG, MP3) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 14: Bank Filter Audio: PQMF, MDCT, dan Jendela Pengali Bertumpang-Tindih (TDAC)</h2></summary><p><strong>Catatan:</strong> Bab ini membahas bank filter audio critically sampled, PQMF, TDAC pada MDCT, desain jendela, komputasi cepat, dan latensi codec.</p>
+  <details>
+<summary><h3>A. Pemetaan Waktu-Frekuensi untuk Audio: Kebutuhan Resolusi Tinggi &amp; Penghindaran Blocking</h3></summary><p><strong>Catatan:</strong> Audio peka terhadap klik batas blok, sehingga pemetaan waktu-frekuensi memerlukan tumpang-tindih.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan resolusi waktu-frekuensi audio dan citra serta menjelaskan fungsi jendela bertumpang-tindih.</p><h4>Poin bahasan</h4><ul>    <li>Kuantisasi blok tanpa overlap dapat menimbulkan klik periodik yang terdengar.</li>
+    <li>Jendela panjang menajamkan frekuensi; jendela pendek menangkap transien.</li>
+    <li>Bank critically sampled menjaga jumlah koefisien setara sampel baru.</li>
+    <li>PQMF dan MDCT merupakan dua keluarga utama bank filter audio.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada overlap 50%, STFT menghasilkan N koefisien tiap N/2 sampel baru, yakni redundansi 2×; MDCT menghasilkan N/2 koefisien dan mempertahankan laju 1:1.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Jaga laju sampel total 1:1 agar beban kompresor entropi tidak bertambah.</li>
+    <li>Uji Perfect Reconstruction (PR) saat kuantisasi dilewati.</li>
+    <li>Gunakan Δf = f_s ÷ N untuk memeriksa pemisahan pita frekuensi rendah.</li>
+    <li>Pastikan ukuran jendela dapat beralih mulus saat menangani transien.</li></ul><h4>Contoh &amp; latihan</h4><p>Pada audio 48.000 Hz, jendela N = 2.048 memakai hop N/2 = 1.024 sampel:</p><ul>    <li>Resolusi frekuensi: 48.000 ÷ 2.048 = 23,4375 Hz per koefisien.</li>
+    <li>FFT kompleks menghasilkan 2.048 bilangan real tiap 1.024 sampel baru, atau 2×.</li>
+    <li>MDCT menghasilkan 1.024 koefisien real tiap 1.024 sampel baru, atau 1,00×.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung Δf dan periode hop dalam ms untuk MDCT N = 1.152 pada 44.100 Hz.</li></ul><h4>Batas Cakupan</h4><p>Konsep pemetaan waktu-frekuensi dibahas di sini; PQMF ada di 14.B dan MDCT di 14.C–14.D.</p><h4>Keterkaitan</h4><p>Menghubungkan model psikoakustik Bab 13 dengan transformasi audio, lalu menuju PQMF. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §4.1 &amp; §5.1 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §14.1–§14.2.</p><h4>Kesalahan umum</h4><p>Overlap 50% pada MDCT tidak menggandakan data karena jumlah koefisiennya dikurangi.</p></details>
 
   <details>
-  <summary><h3>A. Mekanisme lossy: JPEG, MP3) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lossy: JPEG dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme lossy: JPEG dalam batas keabsahan uraian tentang lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lossy: JPEG, MP3) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lossy: JPEG, MP3) diringkas oleh pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lossy: JPEG, MP3) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lossy: JPEG dari awal sampai akhir: rumusan soal, penerapan pakem entropi adalah kandungan informasi rata-rata dalam bit pada lossy: JPEG, MP3), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lossy: JPEG yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lossy: JPEG, MP3) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lossy: JPEG, MP3) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lossy: JPEG, MP3)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lossy: JPEG, MP3) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lossy: JPEG, MP3) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>B. Polyphase Quadrature Mirror Filter (PQMF) 32-Subband pada MPEG-1 Audio</h3></summary><p><strong>Catatan:</strong> PQMF 32-pita menjadi dasar MPEG Audio Layer I, II, dan tahap awal MP3.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan PQMF 32-subband, pembatalan aliasing, dan keterbatasan resolusinya pada MP3.</p><h4>Poin bahasan</h4><ul>    <li>Pada 44,1 kHz, 32 pita seragam masing-masing selebar sekitar 689 Hz.</li>
+    <li>Prototipe low-pass 512-tap dimodulasi kosinus menjadi 32 pita.</li>
+    <li>Decimation 32:1 menghasilkan satu sampel tiap pita per 32 sampel masukan.</li>
+    <li>Lebar pita 689 Hz kurang tajam dibanding pita Bark rendah sekitar 100 Hz.</li></ul><h4>Definisi &amp; notasi</h4><p>PQMF M = 32 memakai prototipe 512-tap dan modulasi Mᵢ,ₖ = cos((2i + 1)(k − 16)π ÷ 64); tiap 32 sampel masukan menghasilkan 32 sampel subband dengan lebar pita (f_s ÷ 2) ÷ 32.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Masukkan 32 sampel baru ke buffer FIFO sepanjang 512 sampel.</li>
+    <li>Kalikan 512 sampel dengan koefisien prototipe C[n].</li>
+    <li>Lipat dan jumlahkan tiap 64 sampel menjadi vektor Z[0..63].</li>
+    <li>Kalikan vektor dengan matriks kosinus 32 × 64 untuk memperoleh s[0..31].</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan lebar subband PQMF dengan pita kritis Bark pada f_s = 48.000 Hz:</p><ul>    <li>Lebar spektrum Nyquist = 48.000 ÷ 2 = 24.000 Hz.</li>
+    <li>Lebar tiap pita untuk M = 32 ialah 24.000 ÷ 32 = 750 Hz.</li>
+    <li>Di bawah 500 Hz, pita Bark sekitar 100 Hz; pita PQMF pertama memuat lebih dari 6 pita Bark.</li>
+    <li>MDCT 18-titik menaikkan resolusi menjadi 750 ÷ 18 = 41,67 Hz.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Pada 44.100 Hz, hitung lebar subband PQMF dan resolusi setelah MDCT 18-titik.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas PQMF 32-subband; MDCT dan TDAC diuraikan pada 14.C–14.D.</p><h4>Keterkaitan</h4><p>Menjelaskan komponen MPEG Audio Layer I–III setelah 14.A, lalu menuju MDCT di 14.C. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §4.2–§4.5 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.2.</p><h4>Kesalahan umum</h4><p>PQMF bukan filter brick-wall; rekonstruksinya mengandalkan pembatalan aliasing antar-pita.</p></details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Pada akhir subbab, pembaca sanggup membedakan lossy: JPEG dari MP3) dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang lossy: JPEG, MP3).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang lossy: JPEG, MP3)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lossy: JPEG pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (lossy: JPEG; MP3)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang lossy: JPEG, MP3) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Ruang subbab sebelumnya ("Mekanisme lossy: JPEG, MP3) langkah demi langkah") dan subbab berikutnya ("Penerapan lossy: JPEG, MP3) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme lossy: JPEG, MP3) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lossy: JPEG, MP3) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang lossy: JPEG, MP3) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h3>C. Modified Discrete Cosine Transform (MDCT) dan Time-Domain Aliasing Cancellation (TDAC)</h3></summary><p><strong>Catatan:</strong> MDCT memakai overlap 50% agar aliasing domain waktu lenyap melalui penjumlahan blok.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung MDCT dan IMDCT 4/8-titik serta menjelaskan pembatalan aliasing melalui Overlap-Add.</p><h4>Poin bahasan</h4><ul>    <li>MDCT memetakan N sampel waktu menjadi N/2 koefisien dengan pergeseran fase N/4 + 1/2.</li>
+    <li>IMDCT satu blok menghasilkan sinyal dan aliasing domain waktu bertanda berlawanan.</li>
+    <li>Overlap-Add blok berurutan membatalkan komponen aliasing secara eksak.</li>
+    <li>Syarat Princen-Bradley: w[n] = w[N−1−n] dan w²[n] + w²[n + N/2] = 1.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk y[n] = w[n]·x[n], MDCT menghasilkan X[k] = ∑ y[n] cos((2π ÷ N)(n + 1/2 + N/4)(k + 1/2)); IMDCT berskala 4 ÷ N, lalu jendela dan overlap memenuhi syarat Princen-Bradley.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Siapkan N sampel dengan overlap 50%, lalu kalikan dengan jendela yang memenuhi Princen-Bradley.</li>
+    <li>Hitung N/2 koefisien MDCT X[k].</li>
+    <li>Terapkan IMDCT untuk memperoleh N sampel z[n], lalu kalikan kembali dengan w[n].</li>
+    <li>Jumlahkan separuh blok kini dan separuh blok sebelumnya untuk menghapus aliasing.</li></ul><h4>Contoh &amp; latihan</h4><p>Uji syarat Princen-Bradley pada jendela sinus w[n] = sin(π(n + 0,5) ÷ N), N = 4:</p><ul>    <li>Nilai w[0..3] berturut-turut 0,38268; 0,92388; 0,92388; 0,38268.</li>
+    <li>Pasangan n=0: 0,38268² + 0,92388² = 0,14645 + 0,85355 = 1,00000.</li>
+    <li>Pasangan n=1: 0,92388² + 0,38268² = 0,85355 + 0,14645 = 1,00000.</li>
+    <li>Kedua pasangan berjumlah 1,00000, sehingga syarat TDAC terpenuhi.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Buktikan jendela sinus memenuhi w²[n] + w²[n + N/2] = 1 untuk setiap N genap.</li></ul><h4>Batas Cakupan</h4><p>Teori MDCT dan TDAC dibahas di sini; jendela dan transisi Long-to-Short ada di 14.D.</p><h4>Keterkaitan</h4><p>Menguraikan inti MDCT setelah PQMF (14.B), lalu menuju jendela dan peralihan blok di 14.D. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §5.2–§5.4 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.3.</p><h4>Kesalahan umum</h4><p>Tanpa perkalian jendela sintesis, syarat Princen-Bradley gagal dan amplitudo dapat beriak.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan lossy: JPEG, MP3) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lossy: JPEG tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lossy: JPEG dalam batas keabsahan uraian tentang lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang lossy: JPEG, MP3) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lossy: JPEG, MP3)") dan subbab berikutnya ("Pertanyaan terbuka terkait lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lossy: JPEG, MP3)" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait lossy: JPEG, MP3)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang lossy: JPEG, MP3) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lossy: JPEG, MP3), kekeliruan khas pembaca adalah tertukar antara lossy: JPEG dan MP3), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Desain Jendela MDCT (Sine vs. Kaiser-Bessel Derived) dan Jembatan Transisi Blok</h3></summary><p><strong>Catatan:</strong> Jendela MDCT dan transisi blok menjaga TDAC saat ukuran blok berubah pada MP3, AAC, dan Opus.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membandingkan jendela Sine dan KBD serta memetakan empat tipe jendela transisi.</p><h4>Poin bahasan</h4><ul>    <li>Sine pada MP3 memiliki lobus utama sempit, tetapi stopband sekitar −24 dB.</li>
+    <li>KBD pada AAC/AC-3 meredam sidelobe lebih dalam, sekitar −60 dB atau lebih.</li>
+    <li>Urutan aman: ONLY_LONG → LONG_START → EIGHT_SHORT → LONG_STOP → ONLY_LONG.</li>
+    <li>LONG_START menggabungkan jendela panjang dan pendek dengan padding nol.</li></ul><h4>Definisi &amp; notasi</h4><p>Saat N_L = 2048 beralih ke N_S = 256, LONG_START sepanjang 2048 memakai separuh kiri jendela panjang; separuh kanan berisi 448 satu, 128 lereng turun, dan 448 nol.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur transien pada frame t dan lakukan lookahead ke frame t+1.</li>
+    <li>Jika kedua frame tenang, gunakan ONLY_LONG.</li>
+    <li>Jika t tenang dan t+1 transien, gunakan LONG_START pada frame t.</li>
+    <li>Gunakan EIGHT_SHORT saat transien, lalu LONG_STOP untuk kembali ke blok panjang.</li></ul><h4>Contoh &amp; latihan</h4><p>AAC memproses lima frame: tenang, tenang, simbal tajam, tenang, tenang:</p><ul>    <li>Frame 1: ONLY_LONG, 2.048 sampel menjadi 1.024 koefisien.</li>
+    <li>Frame 2: LONG_START karena lookahead mendeteksi transien di Frame 3.</li>
+    <li>Frame 3: EIGHT_SHORT, 8 × 256 sampel menghasilkan 8 × 128 = 1.024 koefisien.</li>
+    <li>Frame 4: LONG_STOP, masing-masing menghasilkan 1.024 koefisien.</li>
+    <li>Frame 5: ONLY_LONG; transisi yang hilang dapat merusak TDAC di batas blok.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jika Frame 6 dan 7 sama-sama memiliki transien, tentukan jendela untuk Frame 5–8.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas jendela dan transisi; implementasi MDCT cepat ada di 14.E.</p><h4>Keterkaitan</h4><p>Melengkapi 14.C dengan jendela MP3/AAC, lalu menuju komputasi cepat MDCT di 14.E. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §5.5–§5.6.</p><h4>Kesalahan umum</h4><p>LONG_STOP sebelum EIGHT_SHORT membalik urutan transisi dan dapat menimbulkan aliasing.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lossy: JPEG dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait lossy: JPEG dalam batas keabsahan uraian tentang lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — lossy: JPEG; MP3) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Ruang subbab sebelumnya ("Penerapan lossy: JPEG, MP3) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lossy: JPEG, MP3) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lossy: JPEG, MP3)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang lossy: JPEG, MP3) dengan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang lossy: JPEG, MP3)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lossy: JPEG, MP3) secara tepat dalam rangkaian batas keabsahan uraian tentang lossy: JPEG, MP3). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lossy: JPEG tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lossy: JPEG dalam batas keabsahan uraian tentang lossy: JPEG, MP3)</li>
-    <li>Pokok MP3) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lossy: JPEG, MP3) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — lossy: JPEG; MP3) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang lossy: JPEG, MP3), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lossy: JPEG, MP3) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lossy: JPEG, MP3) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang lossy: JPEG, MP3) diambil kasus yang memuat lossy: JPEG, lalu lossy: JPEG, MP3) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lossy: JPEG dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lossy: JPEG, MP3) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang lossy: JPEG, MP3). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait lossy: JPEG, MP3)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait lossy: JPEG, MP3)" sebagai bekal masuk; tanpa bekal itu, lossy: JPEG, MP3) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang lossy: JPEG, MP3) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang lossy: JPEG, MP3) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Implementasi Cepat MDCT Berbasis FFT dan Keterbatasan Latensi Algoritmik</h3></summary><p><strong>Catatan:</strong> Faktorisasi FFT mempercepat MDCT dan membantu menghitung latensi codec audio.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung latensi algoritmik codec MDCT seperti MP3, AAC, dan Opus.</p><h4>Poin bahasan</h4><ul>    <li>MDCT N-titik memakai pra-rotasi, FFT kompleks N/4-titik, dan pasca-rotasi.</li>
+    <li>Kompleksitas turun dari O(N²) ke O(N log N) untuk dekode efisien.</li>
+    <li>Latensi mencakup frame, overlap OLA, lookahead, dan bit reservoir.</li>
+    <li>MP3 sekitar 100+ ms; AAC 40–60 ms; AAC-ELD/Opus CELT 5–20 ms.</li></ul><h4>Definisi &amp; notasi</h4><p>Latensi minimum MDCT berdurasi N ÷ f_s, ditambah lookahead dan reservoir bila ada; FFT N/4-titik menurunkan biaya dari N²/2 menjadi sekitar (N/4) log₂(N/4) perkalian kompleks.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tentukan ukuran FFT kompleks: N_fft = N ÷ 4.</li>
+    <li>Bandingkan N² ÷ 2 operasi langsung dengan biaya FFT.</li>
+    <li>Jumlahkan T_frame = (N/2) ÷ f_s, T_ola = (N/2) ÷ f_s, dan lookahead.</li>
+    <li>Uji batas aplikasi: streaming ≤ 2 detik; panggilan interaktif < 20–50 ms.</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan latensi Opus CELT 20 ms dengan AAC-LC pada 48.000 Hz:</p><ul>    <li>Opus CELT: 20 ms + 5 ms = 25,0 ms; audio langsung dapat mencapai 5,0 ms.</li>
+    <li>AAC-LC: 2.048 ÷ 48.000 = 42,67 ms; lookahead 21,33 ms memberi total sekitar 64 ms.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk MDCT N = 2.048, tentukan ukuran FFT kompleks pada implementasi cepat.</li></ul><h4>Batas Cakupan</h4><p>Bab ini menutup bank filter audio; Bab 15 membahas implementasi penuh MP3.</p><h4>Keterkaitan</h4><p>Menutup teori transformasi 14.A–14.D sebelum arsitektur MP3 di Bab 15. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §5.3 &amp; §12 serta J.-M. Valin dkk. (2012), RFC 6716: Definition of the Opus Audio Codec §4.</p><h4>Kesalahan umum</h4><p>Latensi bukan hanya hop N/2; hitung pula overlap OLA dan lookahead deteksi transien.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini; Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah; Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata; Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 15: Standar MP3 (MPEG-1 Layer III): Alokasi Bit, Skala Faktor, dan Bit Reservoir</h2></summary><p><strong>Catatan:</strong> Bab ini membedah tuntas standar MP3: struktur frame 1.152 sampel, kuantisasi pangkat 3/4 dalam loop ganda, peminjaman bit Bit Reservoir, pengkodean Huffman tiga zona, hingga keterbatasan sfb21.</p>
+  <details>
+<summary><h3>A. Arsitektur Frame MP3 (1.152 Sampel), Header 32-Bit, dan Kalkulasi Ukuran Frame</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas struktur bingkai MP3 (ISO/IEC 11172-3) dan ukuran frame pada CBR maupun VBR.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mengurai header 32-bit MP3 dan menghitung ukuran frame untuk bitrate serta frekuensi cuplik tertentu.</p><h4>Poin bahasan</h4><ul>    <li>Setiap frame MPEG-1 Layer III mewakili 1.152 sampel per kanal: 2 granule × 576 sampel.</li>
+    <li>Header 32-bit memuat syncword, versi, Layer, CRC, indeks bitrate dan sample rate, padding, serta mode kanal.</li>
+    <li>Ukuran frame: FrameSize = ⌊144 × Bitrate ÷ SampleRate⌋ + Padding; bitrate dapat CBR, ABR, atau VBR.</li></ul><h4>Definisi &amp; notasi</h4><p>Frame MPEG-1 Layer III berisi 1.152 sampel; FrameSize = ⌊144 × Bitrate_bps ÷ SampleRate_Hz⌋ + Padding. Durasi frame = 1.152 ÷ SampleRate_Hz.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Cari syncword 11-bit '11111111111'; periksa MPEG ID dan Layer III pada header.</li>
+    <li>Baca indeks bitrate dan sample rate, lalu petakan ke nilai yang berlaku.</li>
+    <li>Periksa padding 0 atau 1, hitung FrameSize, lalu cocokkan posisi frame berikutnya.</li></ul><h4>Contoh &amp; latihan</h4><p>Hitung ukuran frame pada 128.000 bps dan 44.100 Hz dengan kedua nilai padding, serta 320.000 bps pada 48.000 Hz:</p><ul>    <li>128 kbps, 44,1 kHz, padding 0: ⌊18.432.000 ÷ 44.100⌋ = 417 bita.</li>
+    <li>128 kbps, 44,1 kHz, padding 1: 417 + 1 = 418 bita; padding menjaga rata-rata 417,959 bita.</li>
+    <li>320 kbps, 48 kHz, padding 0: ⌊144 × 320.000 ÷ 48.000⌋ = 960 bita.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ukuran frame tanpa dan dengan padding pada 192.000 bps, untuk 44.100 Hz dan 48.000 Hz.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas framing dan header; dua granule serta kuantisasi dibahas di Subbab 15.B–15.C.</p><h4>Keterkaitan</h4><p>Menerapkan bank filter Bab 14 dan mengantar ke kuantisasi 15.B. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §11.1–§11.4 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §7.5.</p><h4>Kesalahan umum</h4><p>Menghitung durasi VBR dari bitrate frame pertama saja dapat membuat durasi dan posisi seeking meleset.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kompresi (lossless: ZIP dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi adalah kandungan informasi rata-rata dalam bit diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompresi (lossless: ZIP, RAR, FLAC meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Ke depan, hasilnya diteruskan ke "Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem teori laju-distorsi menata kompromi bit dan fidelitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. Kuantisasi Non-Linear (x^{3/4}), Scale Factor Bands, dan Loop Ganda MP3</h3></summary><p><strong>Catatan:</strong> Subbab ini membahas kuantisasi x^{3/4} MP3 serta inner rate loop dan outer distortion loop.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung kuantisasi x^{3/4} dan membedakan kendali laju bit dari kendali distorsi.</p><h4>Poin bahasan</h4><ul>    <li>Kuantisasi x^{3/4} memadatkan koefisien MDCT dan memberi resolusi lebih seragam pada amplitudo kecil.</li>
+    <li>Sebanyak 576 garis MDCT dibagi menjadi 21/22 Scale Factor Bands (SFB) yang menyerupai pita kritis Bark.</li>
+    <li>Inner Loop mengatur laju bit; Outer Loop menguji derau tiap SFB terhadap ambang masking.</li></ul><h4>Definisi &amp; notasi</h4><p>MP3 mengkuantisasi ix_i = ⌊(|X_i| ÷ Q)^{3/4} + 0,4054⌋ dan mendekuantisasi |X̂_i| = ix_i^{4/3} · Q; Q bergantung pada global_gain dan faktor skala.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung 576 koefisien MDCT dan ambang masking M(b) dari model psikoakustik.</li>
+    <li>Inner Loop menaikkan global_gain hingga bit Huffman memenuhi anggaran bit granule.</li>
+    <li>Outer Loop menguji derau per SFB; bila melebihi M(b), sesuaikan scalefactor dan ulangi.</li></ul><h4>Contoh &amp; latihan</h4><p>Untuk X = 100 dan Q = 1, hitung indeks kuantisasi dengan ix = ⌊(X ÷ Q)^{3/4} + 0,4054⌋:</p><ul>    <li>Hitung (100 ÷ 1)^{3/4} = 100^{0,75} = 31,6228.</li>
+    <li>Tambahkan 0,4054: 31,6228 + 0,4054 = 32,0282, sehingga ix = 32.</li>
+    <li>Rekonstruksi X̂ = 32^{4/3} = 101,59; galatnya +1,59 atau 1,59%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ix dan X̂ untuk X = 250 serta faktor langkah efektif Q = 2.</li></ul><h4>Batas Cakupan</h4><p>Kuantisasi dan loop ganda dibahas di sini; Bit Reservoir serta Huffman dibahas di Subbab 15.C–15.D.</p><h4>Keterkaitan</h4><p>Menghubungkan ukuran frame 15.A dan ambang SMR Bab 13 ke kuantisasi MP3. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §11.4–§11.5 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.5.</p><h4>Kesalahan umum</h4><p>Menaikkan global_gain memperbesar langkah Q sehingga kuantisasi makin kasar dan bitrate turun.</p></details>
 
   <details>
-  <summary><h3>B. Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kompresi (lossless: ZIP dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; kerangka kerja terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kompresi (lossless: ZIP, RAR, FLAC ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Shannon 1948 meletakkan teori informasi matematis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>C. Bit Reservoir MP3: Peminjaman Bit Antar-Frame pada CBR</h3></summary><p><strong>Catatan:</strong> Subbab ini menjelaskan cara Bit Reservoir membantu frame CBR mengakomodasi kompleksitas audio yang berubah.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu melacak pinjaman bit melalui main_data_begin dan batas reservoir maksimum 511 bita.</p><h4>Poin bahasan</h4><ul>    <li>Frame mudah dapat menyisakan bit, sedangkan frame kompleks dapat kekurangan anggaran bit.</li>
+    <li>Bit Reservoir menyimpan ruang main_data agar frame berikutnya dapat meminjam bit.</li>
+    <li>main_data_begin 9-bit menunjuk mundur hingga 511 bita; pemotongan berkas dapat merusak data awal.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada CBR, ukuran fisik frame tetap, tetapi main_data frame dapat dimulai sebelum frame saat ini. Field main_data_begin 9-bit menunjuk mundur maksimum 511 bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Hitung S_slot = FrameSize − 4 − S_sideinfo; side info stereo MPEG-1 = 32 bita, mono = 17 bita.</li>
+    <li>Jika B_used < S_slot, simpan selisihnya sebagai cadangan, maksimum 511 bita.</li>
+    <li>Jika B_used > S_slot, gunakan main_data_begin untuk meminjam dari slot sebelumnya.</li></ul><h4>Contoh &amp; latihan</h4><p>Aliran stereo 128 kbps, 44,1 kHz memiliki FrameSize = 417 bita dan S_slot = 381 bita. Frame 1 memakai 200 bita; Frame 2 memerlukan 520 bita:</p><ul>    <li>Frame 1 menyisakan 381 − 200 = 181 bita dalam reservoir.</li>
+    <li>Frame 2 kekurangan 520 − 381 = 139 bita dari slot fisiknya.</li>
+    <li>Frame 2 memakai main_data_begin = 139; sisa reservoir menjadi 181 − 139 = 42 bita.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Pada 192 kbps, 48 kHz, S_slot = 540 bita. Frame 1, 2, dan 3 memakai 300, 350, dan 800 bita; hitung pinjaman dan sisanya.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Bit Reservoir; pengkodean Huffman dalam main_data dibahas di Subbab 15.D.</p><h4>Keterkaitan</h4><p>Melengkapi alokasi bit 15.B dengan penyangga antar-frame dan mengantar ke Huffman 15.D. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §11.4 serta David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §7.5.</p><h4>Kesalahan umum</h4><p>Bit Reservoir penting pada CBR; pada 320 kbps penggunaannya dibatasi agar slot satu frame tidak terlampaui.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kompresi (lossless: ZIP dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompresi (lossless: ZIP, RAR, FLAC dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompresi (lossless: ZIP, RAR, FLAC bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompresi (lossless: ZIP, RAR, FLAC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC diambil kasus yang memuat kompresi (lossless: ZIP, lalu kompresi (lossless: ZIP, RAR, FLAC dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompresi (lossless: ZIP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompresi (lossless: ZIP, RAR, FLAC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kompresi (lossless: ZIP, RAR, FLAC, kekeliruan khas pembaca adalah tertukar antara kompresi (lossless: ZIP dan FLAC, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Pengkodean Huffman Tiga Wilayah MP3 (Big Values, Count1, dan Zeroes)</h3></summary><p><strong>Catatan:</strong> Subbab ini menguraikan pembagian 576 garis spektral MP3 ke zona Big Values, Count1, dan rzero.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memetakan koefisien ke pasangan Big Values, kuadrupel Count1, dan nol implisit rzero.</p><h4>Poin bahasan</h4><ul>    <li>Big Values mengodekan pasangan koefisien; wilayahnya dibagi menjadi tiga subwilayah frekuensi.</li>
+    <li>Count1 mengodekan kuadrupel bernilai {−1, 0, +1} dengan salah satu dari dua tabel.</li>
+    <li>Deretan nol di frekuensi tinggi menjadi rzero dan tidak dikirim; tabel Big Values memakai linbits untuk nilai besar.</li></ul><h4>Definisi &amp; notasi</h4><p>Dari 576 koefisien, 2 × big_values dikodekan sebagai pasangan, lalu 4 × count1 sebagai kuadrupel; rzero = 576 − 2·big_values − 4·count1 bernilai nol implisit.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pindai dari indeks 575; nol beruntun di ujung frekuensi tinggi menjadi rzero.</li>
+    <li>Pindai mundur kelompok berisi {−1, 0, +1} untuk membentuk zona Count1.</li>
+    <li>Bagi sisanya ke tiga subwilayah Big Values dan pilih tabel Huffman paling hemat bit.</li></ul><h4>Contoh &amp; latihan</h4><p>Sebuah granule memiliki 340 nol di ujung frekuensi tinggi, didahului 36 koefisien {−1, 0, +1}:</p><ul>    <li>rzero = 340 koefisien, indeks 236..575; tidak ada bit yang dikirim.</li>
+    <li>Count1 = 36 ÷ 4 = 9 kuadrupel, indeks 200..235.</li>
+    <li>Big Values = 200 koefisien atau 100 pasangan, indeks 0..199.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jika big_values = 90 dan count1 = 12, hitung jumlah koefisien rzero dari total 576.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas Huffman spektral; batas desain MP3 dan AAC/Opus dibahas di Subbab 15.E dan Bab 16.</p><h4>Keterkaitan</h4><p>Menyelesaikan komponen codec MP3 15.A–15.C dan mengantar ke evaluasi 15.E. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §11.4 serta Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §17.5.</p><h4>Kesalahan umum</h4><p>Pada blok pendek, koefisien disusun ulang menurut pita frekuensi agar nol tetap berkelompok di ujung.</p></details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kompresi (lossless: ZIP dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi adalah kandungan informasi rata-rata dalam bit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kompresi (lossless: ZIP dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang kompresi (lossless: ZIP, RAR, FLAC untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Keterbatasan MP3 (16 kHz Cutoff, Pre-Echo, Dual-Transform) dan Jalan Menuju AAC</h3></summary><p><strong>Catatan:</strong> Subbab ini merangkum keterbatasan MP3 yang mendorong pengembangan AAC dan Opus.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan keterbatasan sfb21, PQMF plus MDCT, dan blok pendek MP3 sebagai motivasi AAC.</p><h4>Poin bahasan</h4><ul>    <li>Sfb21, pita tertinggi di atas 16 kHz pada 44,1 kHz, tidak memiliki scalefactor tersendiri.</li>
+    <li>Menjaga sfb21 dapat memboroskan bit untuk spektrum lain; membuangnya mengurangi kecerahan audio.</li>
+    <li>PQMF plus MDCT menambah kompleksitas; blok pendek 192 sampel kurang halus daripada blok AAC 128 sampel.</li></ul><h4>Definisi &amp; notasi</h4><p>MP3 memiliki 21 pita faktor skala sfb0..sfb20; sfb21 sekitar 16.000–22.050 Hz pada 44,1 kHz tidak memiliki scalefactor sendiri. Derau di pita ini dapat memaksa global_gain berubah untuk seluruh spektrum.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pada 192–256 kbps VBR, MP3 umumnya transparan bagi banyak pendengar, meski sfb21 kurang efisien.</li>
+    <li>Pada bitrate ≤ 128 kbps, periksa low-pass 16 kHz dan kemungkinan pre-echo pada perkusi.</li>
+    <li>Pilih AAC atau Opus untuk efisiensi; pertahankan MP3 bila kompatibilitas perangkat lama diperlukan.</li></ul><h4>Contoh &amp; latihan</h4><p>Energi simbal pada 16,5 kHz mendorong encoder menghabiskan 350 bit ekstra per granule:</p><ul>    <li>Pada 76,56 granule/s, pemborosan mencapai 350 × 76,56 ≈ 26,8 kbps.</li>
+    <li>Pemangkasan di atas 16–18,5 kHz dapat mengalihkan bit ke pita tengah 1–10 kHz.</li>
+    <li>LAME V2/128 kbps dapat memakai --nssafejoint atau sfb21 suppression untuk mengurangi pemborosan.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa AAC menyediakan scalefactor hingga pita frekuensi tertinggi tanpa celah sfb21?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 15; AAC, HE-AAC, dan Opus dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Menutup Bab 15 dan mengantar ke MPEG-2/4 AAC serta Opus di Bab 16. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §11.4–§11.6 &amp; §12.1 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.2–§14.3.</p><h4>Kesalahan umum</h4><p>Bitrate 128 kbps tidak menjamin mutu setara: AAC dan Opus umumnya lebih bersih daripada MP3 pada bitrate rendah.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube); Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata; Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 16: Standar Audio Modern: AAC (SBR/PS) dan Opus (SILK + CELT)</h2></summary><p><strong>Catatan:</strong> Bab ini membahas standar audio modern pengganti MP3: profil AAC-LC dengan TNS/PNS, ekstensi HE-AAC v1/v2 (SBR & Parametric Stereo), arsitektur hibrida Opus (SILK+CELT), ketahanan FEC/PLC, serta matriks pemilihan codec audio.</p>
+  <details>
+<summary><h3>A. MPEG-2/4 AAC-LC: MDCT Murni, Temporal Noise Shaping (TNS), dan Pengemasan ADTS/MP4</h3></summary><p><strong>Catatan:</strong> AAC-LC memakai MDCT tunggal 1024/128 sampel, jendela KBD, TNS, dan wadah ADTS atau MP4.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan pembentukan selubung derau oleh TNS dan membedakan ADTS dari MP4.</p><h4>Poin bahasan</h4><ul>    <li>MDCT murni: 1.024 garis Long atau 8 × 128 garis Short, berjendela KBD.</li>
+    <li>TNS memakai prediksi linear di domain frekuensi untuk mengendalikan derau transien.</li>
+    <li>PNS mengganti pita derau dengan seed acak dan energi, sehingga menghemat bit.</li>
+    <li>ADTS memakai header 7 bita; MP4 menyimpan raw_data_block dalam atom kontainer.</li></ul><h4>Definisi &amp; notasi</h4><p>TNS meratakan residu prediksi E[k], sehingga derau waktu mengikuti selubung transien dan pre-echo berkurang. ADTS memakai syncword 12-bit 0xFFF dan header 7 bita per frame.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih AAC-LC stereo 96–256 kbps untuk mutu musik yang transparan.</li>
+    <li>Aktifkan TNS agar wicara dan perkusi tetap tajam saat transien.</li>
+    <li>Gunakan ADTS untuk siaran; MP4 untuk M4A, DASH, atau CMAF.</li>
+    <li>Atur priming delay 1.024 atau 2.112 sampel agar pemutaran gapless.</li></ul><h4>Contoh &amp; latihan</h4><p>Aliran AAC-LC stereo 48.000 Hz, 128 kbps, memakai ADTS 7 bita per frame 1.024 sampel. Hitung overhead:</p><ul>    <li>Frame per detik = 48.000 ÷ 1.024 = 46,875 frame/detik.</li>
+    <li>Overhead = 46,875 × 7 bita × 8 = 2.625 bps = 2,625 kbps.</li>
+    <li>Persentase = (2,625 ÷ 128) × 100% = 2,05%; MP4 menghilangkan overhead ini.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung overhead ADTS pada AAC-LC 64 kbps, 44.100 Hz, dengan header 7 bita per frame.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya AAC-LC; HE-AAC v1/v2, SBR, dan Parametric Stereo dibahas di Subbab 16.B.</p><h4>Keterkaitan</h4><p>Melanjutkan MP3 (Bab 15) ke AAC-LC dan HE-AAC (16.B). Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §12.1–§12.3 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.3.</p><h4>Kesalahan umum</h4><p>Memasukkan ADTS mentah ke MP4 tanpa melepas header melalui aac_adtstoasc dapat menggagalkan dekode.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (Netflix, YouTube) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. HE-AAC v1 &amp; v2: Spectral Band Replication (SBR) dan Parametric Stereo (PS)</h3></summary><p><strong>Catatan:</strong> HE-AAC menyajikan musik stereo yang layak didengar pada bitrate rendah, sekitar 32–48 kbps.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan AAC-LC, SBR, dan PS serta memilih profil sesuai bitrate.</p><h4>Poin bahasan</h4><ul>    <li>HE-AAC v1 menggabungkan AAC-LC pita rendah dan SBR untuk pita tinggi.</li>
+    <li>SBR mereplikasi harmonik QMF 64-band dan membentuk selubung energi.</li>
+    <li>HE-AAC v2 menambah PS: mono dengan parameter IID, ICC, dan IPD.</li>
+    <li>Pada 96–128 kbps stereo, AAC-LC biasanya lebih akurat daripada SBR/PS.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada dual-rate SBR, keluaran 48 kHz memakai inti AAC-LC 24 kHz: satu frame SBR berisi 2.048 sampel keluaran dan 1.024 sampel inti. Decoder merekonstruksi pita atas dari subband rendah dan selubung gain.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pada ≥ 96 kbps stereo, pilih AAC-LC tanpa sintesis SBR/PS.</li>
+    <li>Pada 48–80 kbps stereo, pilih HE-AAC v1 dengan SBR.</li>
+    <li>Pada 24–40 kbps stereo, pilih HE-AAC v2 dengan SBR dan PS.</li>
+    <li>Pastikan pemutar mendukung SBR/PS agar inti 24 kHz tidak terdengar redup.</li></ul><h4>Contoh &amp; latihan</h4><p>Radio daring menargetkan HE-AAC v2 stereo 48 kbps pada 44,1 kHz. Perkirakan alokasi bitrate:</p><ul>    <li>PS ≈ 2,5 kbps; selubung SBR ≈ 4,5 kbps; sisanya untuk inti mono.</li>
+    <li>Bitrate inti = 48 − 2,5 − 4,5 = 41,0 kbps pada 22,05 kHz.</li>
+    <li>Inti mono 41 kbps dapat lebih bersih daripada AAC-LC stereo 24 kbps per kanal.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa HE-AAC v2 pada 32 kbps lebih jernih daripada AAC-LC pada bitrate sama?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas HE-AAC v1/v2; codec Opus dibahas di Subbab 16.C–16.D.</p><h4>Keterkaitan</h4><p>Melengkapi AAC-LC (16.A) dan menjadi pembanding Opus (16.C). Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §12.4 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.3.</p><h4>Kesalahan umum</h4><p>Memakai HE-AAC v2 pada 128 kbps stereo dapat menurunkan fidelitas spasial dan tekstur frekuensi tinggi.</p></details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok hubungan dasar aplikasi industri (Netflix pada subbab ini</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori laju-distorsi menata kompromi bit dan fidelitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri (Netflix, YouTube) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (Netflix, YouTube) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori laju-distorsi menata kompromi bit dan fidelitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>C. Opus (RFC 6716): Arsitektur Hibrida SILK (LPC Wicara) + CELT (MDCT Musik)</h3></summary><p><strong>Catatan:</strong> Opus menyatukan pengode wicara dan musik, serta banyak digunakan untuk WebRTC dan layanan daring.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan peran SILK, CELT, dan mode hibrida dalam arsitektur Opus.</p><h4>Poin bahasan</h4><ul>    <li>Mode Opus: SILK untuk wicara, Hybrid untuk pita gabungan, CELT untuk musik.</li>
+    <li>SILK memakai LPC, prediksi pitch jangka panjang, dan range coder.</li>
+    <li>CELT memakai MDCT, frame fleksibel 2,5–60 ms, dan PVQ pada pita Bark.</li>
+    <li>Opus mendukung perpindahan mode dan bitrate antar-frame tanpa klik.</li></ul><h4>Definisi &amp; notasi</h4><p>Range coder terpadu mengodekan kedua lapisan. Dalam mode Hybrid, filter 8 kHz memisahkan SILK untuk 0–8 kHz dan CELT untuk 8–20 kHz, dengan energi pita Bark dan PVQ.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Untuk VoIP, gunakan AUTO; untuk musik, pilih AUDIO dan CELT pada ≥ 64 kbps.</li>
+    <li>Pilih frame 20 ms seimbang; 5–10 ms untuk latensi rendah, 40–60 ms untuk hemat header.</li>
+    <li>Mulai dari 16–24 kbps untuk wicara dan 96–128 kbps untuk musik stereo.</li>
+    <li>Aktifkan DTX pada panggilan agar jeda suara hanya mengirim paket sesekali.</li></ul><h4>Contoh &amp; latihan</h4><p>WebRTC memakai Opus 32 kbps dan RTP/UDP/IPv4 dengan header total 40 bita. Bandingkan frame 20 dan 60 ms:</p><ul>    <li>20 ms: 50 paket/detik; payload 80 bita + header 40 = 120 bita/paket.</li>
+    <li>Total 120 × 50 = 6.000 B/s = 48,0 kbps, termasuk overhead jaringan.</li>
+    <li>60 ms: 280 × 16,67 = 4.667 B/s = 37,3 kbps; hemat 10,7 kbps, tambah tunda 40 ms.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung laju total termasuk header 40 bita untuk Opus 24 kbps dengan frame 10 ms.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya SILK dan CELT; FEC/PLC serta perbandingan codec dibahas di Subbab 16.D–16.E.</p><h4>Keterkaitan</h4><p>Membandingkan Opus dengan HE-AAC (16.B) sebelum fitur jaringan (16.D). Rujukan: J.-M. Valin dkk. (2012), RFC 6716: Definition of the Opus Audio Codec §1–§4 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.4.</p><h4>Kesalahan umum</h4><p>CBR tanpa VBR pada streaming atau arsip membuang efisiensi alokasi bit dinamis antar-frame.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (Netflix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem kapasitas kanal membatasi laju bebas galat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<summary><h3>D. Ketahanan Paket Hilang pada Opus: In-Band FEC, DTX, dan Packet Loss Concealment (PLC)</h3></summary><p><strong>Catatan:</strong> FEC dan PLC membantu Opus mempertahankan kejernihan suara saat jaringan kehilangan paket.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung peluang pemulihan FEC dan menjelaskan fungsi PLC pada paket hilang.</p><h4>Poin bahasan</h4><ul>    <li>In-Band FEC menyisipkan representasi bitrate rendah frame sebelumnya dalam frame berikut.</li>
+    <li>FEC aktif sesuai estimasi packet loss dan ketersediaan bitrate encoder.</li>
+    <li>PLC memperkirakan pitch dan selubung spektral dari frame terakhir yang diterima.</li>
+    <li>FEC dapat menambah tunda satu frame agar paket berikutnya sempat tiba.</li></ul><h4>Definisi &amp; notasi</h4><p>In-Band FEC menanamkan representasi kasar frame t−1 dalam paket t dengan sebagian bit. Jika paket t−1 hilang dan paket t tiba, decoder dapat memulihkan ucapan.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Aktifkan OPUS_SET_INBAND_FEC(1) dan beri encoder estimasi kehilangan paket.</li>
+    <li>Sediakan satu frame ekstra pada jitter buffer untuk menunggu data FEC.</li>
+    <li>Aktifkan DTX untuk menghemat bandwidth saat tidak ada aktivitas suara.</li>
+    <li>Pantau burst loss; jika sering terjadi, pertimbangkan RED pada RTP.</li></ul><h4>Contoh &amp; latihan</h4><p>Panggilan Opus 32 kbps, frame 20 ms atau 80 bita, mengalami kehilangan acak 10%. Bandingkan FEC:</p><ul>    <li>Tanpa FEC, 10% paket atau rata-rata 5 frame per detik ditangani PLC.</li>
+    <li>Dengan FEC, peluang dua paket berurutan hilang = p² = 0,10² = 0,01 (1%).</li>
+    <li>Pemulihan menekan kehilangan yang tak tertangani dari 10% menjadi sekitar 1%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dengan kehilangan independen p = 0,08, berapa peluang frame gagal dipulihkan FEC?</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas ketahanan jaringan; matriks codec akhir dibahas di Subbab 16.E.</p><h4>Keterkaitan</h4><p>Melengkapi arsitektur Opus (16.C) sebelum perbandingan codec di Subbab 16.E. Rujukan: J.-M. Valin dkk. (2012), RFC 6716: Definition of the Opus Audio Codec §2.1.7 &amp; §4.2.</p><h4>Kesalahan umum</h4><p>FEC tidak bekerja jika encoder tidak menerima nilai packet loss melalui OPUS_SET_PACKET_LOSS_PERC.</p></details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (Netflix dari youTube) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem teori laju-distorsi menata kompromi bit dan fidelitas diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri (Netflix, YouTube) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem Huffman dan aritmetik mendekati batas entropi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (Netflix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (Netflix, YouTube) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (Netflix; youTube) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (Netflix, YouTube) diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (Netflix, YouTube) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (Netflix dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada aplikasi industri (Netflix, YouTube), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (Netflix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (Netflix, YouTube) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (Netflix, YouTube) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (Netflix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (Netflix, YouTube) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kapasitas kanal membatasi laju bebas galat. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (Netflix, YouTube) bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (Netflix, YouTube) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) diambil kasus yang memuat aplikasi industri (Netflix, lalu aplikasi industri (Netflix, YouTube) dikerjakan mengikuti pakem Huffman dan aritmetik mendekati batas entropi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (Netflix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (Netflix, YouTube) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (Netflix, YouTube), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (Netflix dan youTube), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi industri (Netflix, YouTube)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (Netflix, YouTube) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (Netflix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (Netflix dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube)</li>
-    <li>Pokok youTube) pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (Netflix, YouTube), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — aplikasi industri (Netflix; youTube) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (Netflix, YouTube).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (Netflix, YouTube), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) yang memuat aplikasi industri (Netflix: diketahui dan ditanyakan ditulis lebih dulu, pakem Huffman dan aritmetik mendekati batas entropi diterapkan pada aplikasi industri (Netflix, YouTube) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (Netflix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (Netflix, YouTube), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri (Netflix, YouTube)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (Netflix, YouTube) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi industri (Netflix, YouTube) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC". Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Matriks Pemilihan Codec Audio: FLAC vs. MP3 vs. AAC vs. Opus</h3></summary><p><strong>Catatan:</strong> Bab ini merangkum pilihan codec dan bitrate untuk arsip, musik streaming, podcast, VoIP, dan gim.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih codec dan bitrate sesuai mutu, ekosistem pemutar, dan kebutuhan aplikasi.</p><h4>Poin bahasan</h4><ul>    <li>Transparansi perkiraan: Opus 96–128, AAC-LC 128–160, MP3 190–256 kbps.</li>
+    <li>Opus unggul di web dan WebRTC berkat latensi rendah serta dukungan bitrate luas.</li>
+    <li>AAC cocok untuk ekosistem Apple, HLS, siaran digital, dan perangkat lama.</li>
+    <li>FLAC sesuai untuk arsip master dan distribusi lossless.</li></ul><h4>Definisi &amp; notasi</h4><p>Mengganti MP3 192 kbps dengan Opus 128 kbps menghemat (192 − 128) ÷ 192 = 33,3% trafik. Untuk wicara, Opus 32 kbps dibanding MP3 96 kbps menghemat 66,7%.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pilih FLAC untuk master dan arsip; gunakan Opus atau AAC untuk distribusi berugi.</li>
+    <li>Pilih Opus untuk web modern; AAC untuk iOS, Safari HLS, dan perangkat lama.</li>
+    <li>Targetkan musik 96–160, podcast mono 32–48, dan VoIP 16–32 kbps Opus.</li>
+    <li>Hindari transcoding berugi berulang; encode dari master PCM atau FLAC.</li></ul><h4>Contoh &amp; latihan</h4><p>Podcast mengirim satu juta episode berdurasi 3.600 detik. Bandingkan MP3 128 kbps stereo dan Opus 32 kbps mono:</p><ul>    <li>MP3: (128.000 × 3.600) ÷ 8 = 57.600.000 bita ≈ 54,93 MiB.</li>
+    <li>Opus: (32.000 × 3.600) ÷ 8 = 14.400.000 bita ≈ 13,73 MiB.</li>
+    <li>Trafik turun dari 53,64 menjadi 13,41 TiB/bulan; hemat 40,23 TiB atau 75,0%.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ukuran 10.000 lagu, masing-masing 240 detik: FLAC CR = 2,0, AAC-LC 192 kbps, dan Opus 128 kbps.</li></ul><h4>Batas Cakupan</h4><p>Bab ini menutup kompresi audio; Bab 17–18 membahas DASH, HLS, CDN, dan studi industri sesuai batas Buku 19.</p><h4>Keterkaitan</h4><p>Merangkum Bab 7 dan Bab 13–16 sebelum distribusi streaming di Bab 17. Rujukan: J.-M. Valin dkk. (2012), RFC 6716: Definition of the Opus Audio Codec §1, Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §12, serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §14.3–§14.4.</p><h4>Kesalahan umum</h4><p>Mengodekan ulang MP3 128 kbps menjadi AAC 256 kbps tidak memulihkan mutu yang telah hilang.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini; Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah; Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata; Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 17: Arsitektur Streaming Adaptif: MPEG-DASH, HLS, Segmentasi, dan Peran CDN</h2></summary><p><strong>Catatan:</strong> Bab ini membahas arsitektur pengiriman media terkompresi skala internet: segmentasi ABR dan bitrate ladder, perbandingan MPEG-DASH vs. HLS/CMAF, logika ABR klien, caching CDN, serta LL-HLS/LL-DASH dan CENC.</p>
+  <details>
+<summary><h3>A. Prinsip Adaptive Bitrate Streaming (ABR): Segmentasi Waktu dan Bitrate Ladder</h3></summary><p><strong>Catatan:</strong> Streaming mengemas media menjadi segmen tetap dan menyediakan bitrate ladder agar pemutar menyesuaikan kualitas dengan jaringan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu merancang bitrate ladder dan menghitung ukuran segmen serta batas buffer streaming adaptif.</p><h4>Poin bahasan</h4><ul>    <li>Media dikirim sebagai segmen independen, umumnya berdurasi 2, 4, atau 6 detik.</li>
+    <li>Bitrate ladder menyediakan beberapa varian resolusi dan bitrate dari konten yang sama.</li>
+    <li>Batas segmen harus selaras pada IDR/keyframe agar perpindahan varian mulus.</li>
+    <li>Segmen pendek mempercepat adaptasi; segmen panjang mengurangi overhead dan membantu cache CDN.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk durasi T_total, segmen T_seg, dan M varian, N_seg = M · ⌈T_total ÷ T_seg⌉. Ukuran rata-rata segmen varian j ialah S_seg,j = (R_j × T_seg) ÷ 8 bita.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Tetapkan T_seg, misalnya 4 detik untuk VOD atau 2 detik untuk live berlatensi rendah.</li>
+    <li>Tentukan bitrate ladder sesuai perangkat; codec internal dibahas di Buku 25.</li>
+    <li>Selaraskan titik akses acak setiap segmen pada semua varian.</li>
+    <li>Hitung jumlah serta ukuran segmen untuk mencocokkan kapasitas cache CDN.</li></ul><h4>Contoh &amp; latihan</h4><p>Film 90 menit (5.400 detik) memakai segmen 4 detik, audio Opus 128 kbps, dan video 500, 1.000, 2.500, 5.000, 8.000 kbps:</p><ul>    <li>Jumlah segmen per trek = 5.400 ÷ 4 = 1.350.</li>
+    <li>Total objek (1 audio + 5 video) = 6 × 1.350 = 8.100 segmen.</li>
+    <li>Audio 128 kbps: (128.000 × 4) ÷ 8 = 64.000 bita (62,5 KiB).</li>
+    <li>Video 8.000 kbps: (8.000.000 × 4) ÷ 8 = 4.000.000 bita (3,81 MiB).</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Hitung ukuran segmen audio 96 kbps selama 6 detik dan jumlah segmen konser 2 jam dengan 2 trek audio.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya segmentasi ABR; manifes MPEG-DASH dan HLS dibahas di Subbab 17.B–17.C.</p><h4>Keterkaitan</h4><p>Memperluas format Bab 16 ke distribusi bersegmen, lalu ke manifes DASH/HLS di Subbab 17.B. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §16.4 &amp; §17.2 serta R. Pantos &amp; W. May (2017), RFC 8216: HTTP Live Streaming §3.</p><h4>Kesalahan umum</h4><p>Durasi segmen berbeda antarvarian, misalnya 4 dan 5 detik, menghambat perpindahan mulus dan dapat mengulang atau melompati audio.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: kapasitas kanal membatasi laju bebas galat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: kapasitas kanal membatasi laju bebas galat. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi adalah kandungan informasi rata-rata dalam bit diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab berikutnya ("Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompresi (lossless: ZIP, RAR, FLAC meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ke depan, hasilnya diteruskan ke "Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. MPEG-DASH (ISO/IEC 23009-1) vs. HTTP Live Streaming (HLS / RFC 8216)</h3></summary><p><strong>Catatan:</strong> Subbab ini membandingkan manifes MPEG-DASH berbasis XML (MPD) dan Apple HLS berbasis teks M3U8.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membaca struktur MPD dan M3U8 serta menjelaskan penggunaan segmen CMAF bersama oleh kedua protokol.</p><h4>Poin bahasan</h4><ul>    <li>DASH MPD memuat Period, AdaptationSet, Representation, dan SegmentTemplate atau SegmentBase.</li>
+    <li>HLS M3U8 memuat #EXT-X-STREAM-INF serta Media Playlist dengan daftar #EXTINF.</li>
+    <li>CMAF berbasis fMP4 (.m4s) mendukung DASH dan HLS, menggantikan TS pada banyak sistem.</li>
+    <li>Trek audio dan video terpisah mencegah duplikasi audio pada tiap resolusi.</li></ul><h4>Definisi &amp; notasi</h4><p>TS menambah header 4 bita per paket 188 bita, dengan overhead total sekitar 4–8%. CMAF/fMP4 (moof + mdat) dapat menekan overhead di bawah 0,5%; segmen .m4s yang sama dipakai MPD dan M3U8 sehingga penyimpanan origin berkurang.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Pisahkan trek audio dan video ke AdaptationSet atau #EXT-X-MEDIA.</li>
+    <li>Kemas segmen seragam dalam fragmented MP4 berbasis CMAF.</li>
+    <li>Buat stream.mpd dan master.m3u8 yang menunjuk segmen CMAF sama.</li>
+    <li>Aktifkan Gzip atau Brotli untuk manifes, terutama playlist live yang sering berubah.</li></ul><h4>Contoh &amp; latihan</h4><p>Platform menyimpan 10 TB segmen untuk tiap format terpisah: HLS .ts ber-overhead 6% dan DASH .m4s 0,4%. Bandingkan dengan CMAF tunggal:</p><ul>    <li>Sebelum migrasi: 10 TB × 1,06 + 10 TB × 1,004 = 20,64 TB.</li>
+    <li>Sesudah migrasi: 10 TB × 1,004 = 10,04 TB untuk satu set segmen.</li>
+    <li>Penghematan = 10,60 TB (51,35%); satu set juga menyatukan cache CDN.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Manifes MPD 240 KB dikompresi Gzip dengan CR = 6,0; hitung ukuran transfernya.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya manifes DASH/HLS dan CMAF; logika ABR serta CDN dibahas di Subbab 17.C–17.D.</p><h4>Keterkaitan</h4><p>Melanjutkan segmentasi ABR (17.A) ke DASH/HLS dan logika klien di Subbab 17.C. Rujukan: R. Pantos &amp; W. May (2017), RFC 8216: HTTP Live Streaming §4 &amp; §6 serta Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §16.4 &amp; §17.2.</p><h4>Kesalahan umum</h4><p>Menggandakan segmen TS dan fMP4 untuk HLS serta DASH memboroskan penyimpanan dan memecah cache CDN.</p></details>
 
   <details>
-  <summary><h3>B. Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kapasitas kanal membatasi laju bebas galat pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kompresi (lossless: ZIP, RAR, FLAC dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi adalah kandungan informasi rata-rata dalam bit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<summary><h3>C. Algoritma ABR di Klien (Throughput-Based vs. Buffer-Based / BOLA) &amp; Jaringan</h3></summary><p><strong>Catatan:</strong> Subbab ini menjelaskan keputusan pemutar untuk menaikkan atau menurunkan bitrate secara waktu nyata.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan ABR berbasis throughput EWMA, buffer BBA/BOLA, dan pendekatan hibrida.</p><h4>Poin bahasan</h4><ul>    <li>Throughput-based memakai EWMA dan memilih bitrate ≤ 0,8 × throughput terukur.</li>
+    <li>Jaringan nirkabel fluktuatif dapat membuat metode throughput lambat atau berosilasi.</li>
+    <li>BBA/BOLA memetakan isi buffer dalam detik langsung ke tingkat bitrate.</li>
+    <li>Metode hibrida seperti Pensieve/MPC menyeimbangkan kualitas dan risiko rebuffering.</li></ul><h4>Definisi &amp; notasi</h4><p>EWMA memperbarui B̂_k = α · B_sample + (1 − α) · B̂_{k−1}; bitrate aman memenuhi R_next ≤ γ · B̂_k, dengan γ ∈ [0,7; 0,85]. Metode buffer memaksa bitrate terendah saat q < 4 s dan tertinggi saat q > 20 s.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Ukur unduhan segmen k: B_sample = S_k ÷ t_dl, dengan S_k dalam bit.</li>
+    <li>Perbarui B̂_k dan ukur sisa buffer q_curr dalam detik.</li>
+    <li>Jika buffer di bawah 6 detik, turunkan varian untuk mencegah macet.</li>
+    <li>Jika buffer sehat dan anggaran aman cukup, naikkan satu tingkat.</li></ul><h4>Contoh &amp; latihan</h4><p>Pemutar memakai α = 0,4, γ = 0,8, B̂₀ = 4.000 kbps; segmen 4 detik pada 2.500 kbps (10.000 kb) terunduh dalam 5,0 detik:</p><ul>    <li>B_sample = 10.000 kb ÷ 5,0 s = 2.000 kbps.</li>
+    <li>B̂₁ = 0,4(2.000) + 0,6(4.000) = 3.200 kbps.</li>
+    <li>Anggaran aman = 0,8 × 3.200 = 2.560 kbps; 2.500 kbps masih aman.</li>
+    <li>Varian 4.000 kbps melampaui batas; jika sampel turun ke 1.000 kbps, B̂₂ = 2.320 dan batas aman = 1.856 kbps.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dengan α = 0,5, γ = 0,75, B̂₀ = 2.000 kbps, segmen 6.000 kb terunduh 1,2 detik; hitung sampel, EWMA, dan batas aman.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya ABR klien; CDN dan dampaknya pada latensi dibahas di Subbab 17.D.</p><h4>Keterkaitan</h4><p>Melengkapi manifes (17.B) dengan keputusan klien, lalu berlanjut ke CDN di Subbab 17.D. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §16.4 &amp; §17.2 serta Y. Huang dkk. (2014), <em>A Buffer-Based Approach to Rate Adaptation</em> (ACM SIGCOMM).</p><h4>Kesalahan umum</h4><p>Memilih bitrate sama dengan taksiran throughput (γ = 1,0) mengabaikan variasi jaringan dan meningkatkan risiko buffer underrun.</p></details>
 
   <details>
-  <summary><h3>C. Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompresi (lossless: ZIP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompresi (lossless: ZIP, RAR, FLAC, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Shannon 1948 meletakkan teori informasi matematis. Unsur istilah yang menyusunnya (kompresi (lossless: ZIP; FLAC) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompresi (lossless: ZIP, RAR, FLAC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC yang memuat kompresi (lossless: ZIP: diketahui dan ditanyakan ditulis lebih dulu, pakem kode LDPC, turbo, polar mendekati kapasitas Shannon diterapkan pada kompresi (lossless: ZIP, RAR, FLAC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompresi (lossless: ZIP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompresi (lossless: ZIP, RAR, FLAC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kompresi (lossless: ZIP, RAR, FLAC langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem teori laju-distorsi menata kompromi bit dan fidelitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kompresi (lossless: ZIP, RAR, FLAC ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (entropi adalah kandungan informasi rata-rata dalam bit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>D. Peran CDN (Content Delivery Network), Edge Caching, dan HTTP/2–HTTP/3 pada Segmen Kompresi</h3></summary><p><strong>Catatan:</strong> Subbab ini menjelaskan peran cache edge CDN dekat pengguna dalam mendukung streaming berskala besar.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung penghematan trafik origin dari CHR serta menjelaskan HTTP Range, HTTP/3, dan pre-fetching.</p><h4>Poin bahasan</h4><ul>    <li>Arsitektur berlapis: Origin Storage, Mid-Tier Shield Cache, lalu Edge PoP dekat ISP.</li>
+    <li>CHR mengurangi beban origin untuk konten populer, tetapi long tail lebih jarang ter-cache.</li>
+    <li>RTT memengaruhi unduhan segmen kecil; HTTP/2 multiplexing dan QUIC membantu transport.</li>
+    <li>Cache-busting dengan query acak per pengguna merusak CHR segmen media.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk CHR ∈ [0, 1], trafik ke origin ialah T_origin = (1 − CHR) · T_total. TCP IW10 sekitar 14,6 KB; edge ber-RTT 10 ms dapat melayani segmen lebih cepat daripada origin ber-RTT 180 ms.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Gunakan URL deterministik dan immutable; tempatkan versi di path, bukan token sesi.</li>
+    <li>Atur Cache-Control: public, max-age=31536000, immutable untuk VOD; playlist live memakai 1–2 s.</li>
+    <li>Batasi varian bitrate agar permintaan tidak memecah populasi cache.</li>
+    <li>Aktifkan HTTP/3 di edge untuk mengurangi dampak Head-of-Line blocking TCP.</li></ul><h4>Contoh &amp; latihan</h4><p>Tayangan perdana menarik 500.000 penonton serentak; tiap penonton menerima rata-rata 4 Mbps:</p><ul>    <li>Egress edge = 500.000 × 4 Mbps = 2.000.000 Mbps = 2,0 Tbps.</li>
+    <li>Dengan CMAF tunggal dan URL immutable, CHR edge mencapai 99,2%.</li>
+    <li>Origin melayani 0,8% × 2,0 Tbps = 16 Gbps; beban turun 125×.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>100.000 pengguna menerima 2 Mbps dan CHR edge 96%; hitung bandwidth origin dalam Gbps.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya CDN dan HTTP; siaran ultra-rendah-latensi serta DRM dibahas di Subbab 17.E.</p><h4>Keterkaitan</h4><p>Menghubungkan keputusan ABR (17.C) dengan pengiriman skala internet sebelum Subbab 17.E. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §16.2–§16.4 serta R. Pantos &amp; W. May (2017), RFC 8216: HTTP Live Streaming §6.</p><h4>Kesalahan umum</h4><p>Terlalu banyak varian bitrate berdekatan memecah penonton dan membuat segmen jarang masuk cache PoP kecil.</p></details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompresi (lossless: ZIP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — kompresi (lossless: ZIP; FLAC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kompresi (lossless: ZIP, RAR, FLAC pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem teori laju-distorsi menata kompromi bit dan fidelitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompresi (lossless: ZIP, RAR, FLAC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huffman dan aritmetik mendekati batas entropi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Pada akhir subbab, pembaca sanggup membedakan kompresi (lossless: ZIP dari FLAC dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompresi (lossless: ZIP, RAR, FLAC dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompresi (lossless: ZIP, RAR, FLAC bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompresi (lossless: ZIP, RAR, FLAC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC diambil kasus yang memuat kompresi (lossless: ZIP, lalu kompresi (lossless: ZIP, RAR, FLAC dikerjakan mengikuti pakem Huffman dan aritmetik mendekati batas entropi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompresi (lossless: ZIP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompresi (lossless: ZIP, RAR, FLAC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC dengan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP, RAR, FLAC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompresi (lossless: ZIP, RAR, FLAC secara tepat dalam rangkaian pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kompresi (lossless: ZIP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kompresi (lossless: ZIP dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC</li>
-    <li>Pokok FLAC pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompresi (lossless: ZIP, RAR, FLAC sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — kompresi (lossless: ZIP; FLAC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompresi (lossless: ZIP, RAR, FLAC diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompresi (lossless: ZIP, RAR, FLAC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompresi (lossless: ZIP dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada kompresi (lossless: ZIP, RAR, FLAC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompresi (lossless: ZIP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompresi (lossless: ZIP, RAR, FLAC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kompresi (lossless: ZIP, RAR, FLAC" sebagai bekal masuk; tanpa bekal itu, kompresi (lossless: ZIP, RAR, FLAC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar kompresi (lossless: ZIP, RAR, FLAC untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi (web, streaming, storage)". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompresi (lossless: ZIP, RAR, FLAC sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Low-Latency Streaming (LL-HLS / LL-DASH), Chunked CMAF, dan Enkripsi CENC</h3></summary><p><strong>Catatan:</strong> Subbab ini membahas pemangkasan latensi live menjadi 2–4 detik dengan chunked transfer serta enkripsi CENC.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan segmen dan chunk CMAF serta enkripsi sampel CENC yang memungkinkan cache CDN.</p><h4>Poin bahasan</h4><ul>    <li>HLS/DASH klasik dapat tertunda 20–30 detik karena pemutar menunggu tiga segmen penuh.</li>
+    <li>LL-HLS/LL-DASH membagi segmen 4 detik menjadi chunk 200–500 ms yang segera dikirim.</li>
+    <li>CENC (ISO/IEC 23001-7) memakai AES-128 CTR/CBC untuk Widevine, FairPlay, dan PlayReady.</li>
+    <li>Enkripsi dilakukan setelah kompresi pada sampel; header MP4 tetap terbuka untuk parser dan CDN.</li></ul><h4>Definisi &amp; notasi</h4><p>Latensi klasik ≈ (N_buf × T_seg) + T_encode + T_net. Dengan T_chunk = 0,25 detik dalam segmen 4 detik, decoder menerima chunk pertama sebelum segmen selesai dikemas; latensi dapat turun menjadi 2–4 detik.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Kemas CMAF dengan segmen 2–4 detik dan chunk/part 200–500 ms.</li>
+    <li>Aktifkan HTTP streaming tanpa menunggu seluruh segmen tersimpan di edge CDN.</li>
+    <li>Terapkan CENC cbcs atau cenc setelah kompresi; biarkan moof/sidx tidak terenkripsi.</li>
+    <li>Kirim kunci melalui server lisensi DRM agar CDN menyimpan segmen terenkripsi bersama.</li></ul><h4>Contoh &amp; latihan</h4><p>Bandingkan live olahraga dengan segmen 6 detik dan penyangga aman tiga segmen, atau LL-HLS dengan part 0,5 detik dan buffer empat part; tunda jaringan serta encode 1,0 detik:</p><ul>    <li>HLS klasik: T_total = (3 × 6,0) + 1,0 = 19,0 detik.</li>
+    <li>LL-HLS: T_total = (4 × 0,5) + 1,0 = 3,0 detik.</li>
+    <li>Pengurangan latensi = 16,0 detik (84,2%) tanpa mengubah GOP 6 detik.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Jelaskan mengapa CENC mengenkripsi sampel setelah kompresi, tetapi membiarkan atom MP4 moof terbuka.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini menutup arsitektur streaming adaptif; Bab 18 menyintesis buku lewat studi kasus Netflix, YouTube, Spotify, dan pemilihan format.</p><h4>Keterkaitan</h4><p>Melengkapi Bab 17 dengan streaming rendah latensi dan DRM sebelum studi kasus skala besar di Bab 18. Rujukan: R. Pantos &amp; W. May (2017), RFC 8216: HTTP Live Streaming (termasuk perluasan LL-HLS) serta spesifikasi ISO/IEC 23001-7 (CENC).</p><h4>Kesalahan umum</h4><p>Mengenkripsi header dan memakai kunci unik per pengguna memaksa CDN menyimpan banyak salinan serta merusak CHR.</p></details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Bukti dan data mengenai aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage); Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage); Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 18: Studi Kasus Industri (Netflix, YouTube, Spotify) dan Pemilihan Format End-to-End</h2></summary><p><strong>Catatan:</strong> Bab penutup ini mengulas penerapan nyata komposisi kompresi di skala industri (Netflix, YouTube, Spotify), metodologi benchmarking yang adil, serta pohon keputusan pemilihan format end-to-end.</p>
+  <details>
+<summary><h3>A. Studi Kasus Netflix: Per-Title / Per-Shot Encoding dan Optimasi Tangga Bitrate</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas penyesuaian tangga bitrate Netflix untuk tiap judul dan adegan.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung penghematan bitrate memakai kurva R(D) dan skor kualitas perseptual.</p><h4>Poin bahasan</h4><ul>    <li>Tangga tetap boros untuk animasi, tetapi kurang memadai bagi adegan kompleks.</li>
+    <li>Per-Title memetakan kurva laju-kualitas untuk setiap judul.</li>
+    <li>Per-Shot mengoptimalkan titik operasi terpisah pada tiap adegan.</li></ul><h4>Definisi &amp; notasi</h4><p>Convex hull R(D) memilih bitrate yang memberi kenaikan kualitas bermakna.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Bagi video pada batas shot agar tiap adegan dapat diuji terpisah.</li>
+    <li>Uji beberapa resolusi dan kualitas; petakan bitrate terhadap skor perseptual.</li>
+    <li>Bangun convex hull, lalu pilih 5–8 titik sebagai tangga bitrate judul.</li></ul><h4>Contoh &amp; latihan</h4><p>Animasi diuji pada 720p @ 800 kbps (VMAF 91), 1080p @ 1.600 kbps (96), dan 5.800 kbps (97).</p><ul>    <li>Tangga statis memakai 5.800 kbps, setara 2,61 GB/jam.</li>
+    <li>Batas per-title VMAF 96 memakai 1.600 kbps, setara 0,72 GB/jam.</li>
+    <li>Penghematan (5.800 − 1.600) ÷ 5.800 = 72,4%, dengan selisih 1 poin VMAF.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Dari titik (480p, 600 kbps, 78), (720p, 900 kbps, 86), (720p, 1.400 kbps, 85), dan (1080p, 1.800 kbps, 92), tentukan titik terdominasi.</li></ul><h4>Batas Cakupan</h4><p>Fokusnya optimasi tangga bitrate; detail kompresi antar-frame H.264/HEVC dibahas di Buku 25.</p><h4>Keterkaitan</h4><p>Menerapkan kurva R(D) Bab 2 dan ABR ladder Bab 17, lalu berlanjut ke 18.B. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §16–§17.</p><h4>Kesalahan umum</h4><p>Memaksakan bitrate 5–8 Mbps pada animasi datar memboroskan kuota dan biaya CDN tanpa kenaikan mutu.</p></details>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (web dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (web, streaming, storage). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h3>B. Studi Kasus YouTube: Transcoding Skala Masif, Audio Opus, WebP/AVIF Thumbnail, dan Browsing Web</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas format terpadu YouTube untuk audio, thumbnail, API, dan konten populer.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memetakan format kompresi platform UGC dan menghitung penghematan bandwidth.</p><h4>Poin bahasan</h4><ul>    <li>Konten UGC berekor panjang berbeda beban dengan video viral.</li>
+    <li>Audio distandarkan ke Opus, dengan AAC-LC sebagai cadangan.</li>
+    <li>Thumbnail, API, dan halaman web memakai format kompresi sesuai aset.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika 5% konten menyumbang 85% jam tonton, encoder berat untuk konten populer dapat menekan biaya komputasi.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Transcode cepat saat unggah agar konten segera tayang dengan tangga dasar.</li>
+    <li>Buat thumbnail dan sprite timeline WebP/AVIF, lalu kompres API dan halaman.</li>
+    <li>Jika tayangan melewati ambang, jalankan pengodean lebih padat di latar.</li></ul><h4>Contoh &amp; latihan</h4><p>Halaman memuat 30 thumbnail 320 × 180, payload teks 120 KB; bandingkan format klasik dan modern.</p><ul>    <li>Klasik: 30 × 22 KB = 660 KB gambar; teks 120 ÷ 3,0 = 40 KB.</li>
+    <li>Total klasik 700 KB; modern: 30 × 11 KB = 330 KB dan teks 120 ÷ 4,0 = 30 KB.</li>
+    <li>Total modern 360 KB; hemat 340 KB atau 48,6% per muat halaman.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Mengapa codec lambat tidak ekonomis untuk 500 jam unggahan per menit, dan bagaimana ambang popularitas membantu?</li></ul><h4>Batas Cakupan</h4><p>Fokusnya arsitektur multi-format UGC, bukan kompresi antar-frame Buku 25; Spotify dibahas di 18.C.</p><h4>Keterkaitan</h4><p>Melanjutkan Netflix (18.A) menuju audio di 18.C. Rujukan: Ze-Nian Li, Mark S. Drew, &amp; Jiangchuan Liu (2021), Fundamentals of Multimedia Ed. 3 §9, §14, &amp; §17.</p><h4>Kesalahan umum</h4><p>Mengoptimasi media utama saja, tetapi membiarkan thumbnail JPEG dan API JSON tanpa kompresi.</p></details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok hubungan dasar aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem teori laju-distorsi menata kompromi bit dan fidelitas diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kode LDPC, turbo, polar mendekati kapasitas Shannon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (web, streaming, storage) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (entropi adalah kandungan informasi rata-rata dalam bit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
+<summary><h3>C. Studi Kasus Spotify &amp; Layanan Musik: Tier Bitrate, Vorbis/Opus/AAC, FLAC Hi-Fi, dan Normalisasi</h3></summary><p><strong>Catatan:</strong> Subbab ini mengulas tier audio, pilihan codec, FLAC lossless, dan normalisasi loudness.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung trafik tiap tier dan memahami normalisasi LUFS tanpa encode ulang.</p><h4>Poin bahasan</h4><ul>    <li>Tier berkisar dari 24–64 kbps hingga 320 kbps dan FLAC.</li>
+    <li>Vorbis, Opus, dan AAC melayani ekosistem perangkat yang berbeda.</li>
+    <li>Gain metadata menormalkan loudness tanpa generation loss.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada 160 kbps, satu jam memakai 68,66 MiB; 320 kbps memakai 137,33 MiB, sedangkan FLAC 850 kbps sekitar 364,8 MiB. Gain −4,2 dB disimpan sebagai metadata.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Simpan master arsip lossless, misalnya FLAC 16/24-bit, pada origin.</li>
+    <li>Transcode ke profil Opus/Vorbis dan AAC-LC sesuai klien.</li>
+    <li>Ukur LUFS dan true-peak, simpan sebagai metadata, lalu sediakan unduhan offline.</li></ul><h4>Contoh &amp; latihan</h4><p>Pendengar memutar musik 2 jam sehari, atau 60 jam per bulan; bandingkan tiga tier.</p><ul>    <li>96 kbps: 60 × 3.600 × (96.000 ÷ 8) = 2.592.000.000 bita ≈ 2,41 GiB.</li>
+    <li>320 kbps: 60 × 3.600 × (320.000 ÷ 8) = 8.640.000.000 bita ≈ 8,05 GiB.</li>
+    <li>850 kbps: 60 × 3.600 × (850.000 ÷ 8) = 22.950.000.000 bita ≈ 21,37 GiB.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Katalog berisi 100.000.000 lagu, masing-masing 210 detik; hitung PB untuk tier 96, 160, 320 kbps dan FLAC 850 kbps.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini mengulas streaming musik; alat ukur dan benchmarking dibahas di 18.D.</p><h4>Keterkaitan</h4><p>Melengkapi Netflix (18.A) dan YouTube (18.B) sebelum 18.D. Rujukan: Marina Bosi &amp; Richard E. Goldberg (2003), Introduction to Digital Audio Coding and Standards §12 dan M. van Beurden &amp; A. Weaver (2024), RFC 9639: Free Lossless Audio Codec (FLAC) §1.</p><h4>Kesalahan umum</h4><p>Menyajikan FLAC 24-bit/192 kHz secara default di seluler menghabiskan kuota tanpa manfaat yang sepadan.</p></details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (web pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kode LDPC, turbo, polar mendekati kapasitas Shannon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi adalah kandungan informasi rata-rata dalam bit diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>D. Metodologi Benchmarking Kompresor: Pengukuran Rasio, Kecepatan, Memori, dan Kualitas</h3></summary><p><strong>Catatan:</strong> Subbab ini menyajikan prosedur ilmiah untuk membandingkan kompresor secara adil.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu merancang benchmark memakai korpus standar, warm-up, dan kurva Pareto.</p><h4>Poin bahasan</h4><ul>    <li>Gunakan korpus standar untuk teks, citra, dan audio.</li>
+    <li>Kendalikan cache, proses latar, dan jumlah utas CPU.</li>
+    <li>Pisahkan waktu encode/decode, RSS puncak, ukuran, dan kualitas.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k ulangan, laporkan median t_med dan throughput v = S₀ ÷ t_med.</p><h4>Rumus &amp; prosedur</h4><p>Benchmark yang valid mengikuti tiga langkah:</p><ul>    <li>Gunakan data representatif; muat ke RAM agar I/O disk tak mengaburkan hasil.</li>
+    <li>Samakan jumlah utas, lakukan warm-up, lalu ukur minimal 3–5 kali.</li>
+    <li>Catat median waktu, puncak RSS, ukuran, dan kurva kualitas terhadap bitrate.</li></ul><h4>Contoh &amp; latihan</h4><p>Pada S₀ = 211.938.580 bita (202,12 MiB), Zstd -3 menghasilkan 66.850.000 bita; Gzip -6 menghasilkan 68.200.000 bita.</p><ul>    <li>Zstd: CR = 3,170:1; encode 0,65 s, decode 0,18 s.</li>
+    <li>Gzip: CR = 3,108:1; encode 4,80 s, decode 0,72 s.</li>
+    <li>Zstd lebih kecil 1,98%, encode 7,38× dan decode 4,00× lebih cepat.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Untuk S₀ = 100 MiB, LZMA2 menghasilkan 28 MiB; hitung CR, SS, serta kecepatan encode 12,5 s dan decode 1,25 s.</li></ul><h4>Batas Cakupan</h4><p>Subbab ini membahas pengukuran empiris; pohon keputusan akhir dibahas di 18.E.</p><h4>Keterkaitan</h4><p>Menerapkan benchmark setelah 18.A–18.C sebelum 18.E. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.1 dan David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.1.</p><h4>Kesalahan umum</h4><p>Membandingkan encode multi-utas dengan mode satu utas atau PSNR RGB dengan Y-only.</p></details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (web tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok kegagalan model aplikasi (web pada subbab ini</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem teori laju-distorsi menata kompromi bit dan fidelitas pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (web dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (web, streaming, storage) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (web dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: teori laju-distorsi menata kompromi bit dan fidelitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (web, streaming, storage)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (web, streaming, storage) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (web dalam bukti dan data mengenai aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — kode LDPC, turbo, polar mendekati kapasitas Shannon. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)". Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (web, streaming, storage) dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini; Penerapan aplikasi (web, streaming, storage) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage); Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: kode LDPC, turbo, polar mendekati kapasitas Shannon; dimensi hitung terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — teori laju-distorsi menata kompromi bit dan fidelitas. Istilah penyusunnya — aplikasi (web; streaming; storage) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: Shannon 1948 meletakkan teori informasi matematis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Huffman dan aritmetik mendekati batas entropi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ruang subbab berikutnya ("Penerapan aplikasi (web, streaming, storage) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (web, streaming, storage) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (web, streaming, storage) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) dengan pakem entropi adalah kandungan informasi rata-rata dalam bit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi (web, streaming, storage) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; kerangka kerja terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: Huffman dan aritmetik mendekati batas entropi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (web, streaming, storage) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Shannon 1948 meletakkan teori informasi matematis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (web, streaming, storage) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huffman dan aritmetik mendekati batas entropi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (web, streaming, storage), dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (web; streaming; storage) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kapasitas kanal membatasi laju bebas galat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (web, streaming, storage).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (web, streaming, storage), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) yang memuat aplikasi (web: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada aplikasi (web, streaming, storage) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (web diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (web, streaming, storage), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Penerapan aplikasi (web, streaming, storage) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (web, streaming, storage) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem entropi adalah kandungan informasi rata-rata dalam bit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (web, streaming, storage) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kapasitas kanal membatasi laju bebas galat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (web — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (web, streaming, storage) dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — teori laju-distorsi menata kompromi bit dan fidelitas. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (web, streaming, storage) bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (web, streaming, storage) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) diambil kasus yang memuat aplikasi (web, lalu aplikasi (web, streaming, storage) dikerjakan mengikuti pakem Shannon 1948 meletakkan teori informasi matematis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (web dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (web, streaming, storage) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Pada akhir subbab, pembaca sanggup membedakan aplikasi (web dari streaming dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: Huffman dan aritmetik mendekati batas entropi; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: teori laju-distorsi menata kompromi bit dan fidelitas. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (web, streaming, storage)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem kapasitas kanal membatasi laju bebas galat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (web, streaming, storage) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shannon 1948 meletakkan teori informasi matematis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (web, streaming, storage)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (web, streaming, storage) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (web dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (web dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage)</li>
-    <li>Pokok streaming pada subbab ini</li>
-    <li>Pokok storage) pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (web, streaming, storage) sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: kode LDPC, turbo, polar mendekati kapasitas Shannon. Unsur istilah yang menyusunnya (aplikasi (web; streaming; storage)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (web, streaming, storage) diringkas oleh pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (web, streaming, storage) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (web dari awal sampai akhir: rumusan soal, penerapan pakem Huffman dan aritmetik mendekati batas entropi pada aplikasi (web, streaming, storage), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (web yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (web, streaming, storage) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (web, streaming, storage)" sebagai bekal masuk; tanpa bekal itu, aplikasi (web, streaming, storage) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi (web, streaming, storage) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File". Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem teori laju-distorsi menata kompromi bit dan fidelitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (web, streaming, storage) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kompresi Data: Lossless, Lossy, dan Format File" (Bidang Ilmu Komputer, cabang Algoritma dan Struktur Data, kelompok Teori Informasi dan Kompresi Data). Isi bab bergerak melalui bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; kerangka kerja terkait: teori laju-distorsi menata kompromi bit dan fidelitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Teori Informasi dan Kompresi Data: Huffman dan aritmetik mendekati batas entropi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi adalah kandungan informasi rata-rata dalam bit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Shannon 1948 meletakkan teori informasi matematis diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Algoritma dan Struktur Data, pokok ini bertumpu pada pakem kapasitas kanal membatasi laju bebas galat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: entropi adalah kandungan informasi rata-rata dalam bit; dimensi hitung terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Teori Informasi dan Kompresi Data: entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Shannon 1948 meletakkan teori informasi matematis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kode LDPC, turbo, polar mendekati kapasitas Shannon pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Algoritma dan Struktur Data ditopang oleh pakem Huffman dan aritmetik mendekati batas entropi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Shannon 1948 meletakkan teori informasi matematis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: teori laju-distorsi menata kompromi bit dan fidelitas; kerangka kerja terkait: kode LDPC, turbo, polar mendekati kapasitas Shannon</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — teori laju-distorsi menata kompromi bit dan fidelitas. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kode LDPC, turbo, polar mendekati kapasitas Shannon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem entropi adalah kandungan informasi rata-rata dalam bit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File dengan pakem kapasitas kanal membatasi laju bebas galat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Huffman dan aritmetik mendekati batas entropi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — teori laju-distorsi menata kompromi bit dan fidelitas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: entropi adalah kandungan informasi rata-rata dalam bit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Shannon 1948 meletakkan teori informasi matematis; dimensi hitung terkait: entropi adalah kandungan informasi rata-rata dalam bit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — entropi adalah kandungan informasi rata-rata dalam bit. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kode LDPC, turbo, polar mendekati kapasitas Shannon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File dengan pakem Shannon 1948 meletakkan teori informasi matematis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kapasitas kanal membatasi laju bebas galat; dimensi hitung terkait: Shannon 1948 meletakkan teori informasi matematis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Informasi dan Kompresi Data — Shannon 1948 meletakkan teori informasi matematis. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kapasitas kanal membatasi laju bebas galat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem teori laju-distorsi menata kompromi bit dan fidelitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Teori Informasi dan Kompresi Data. Dalam susunan cabang Algoritma dan Struktur Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kompresi Data: Lossless, Lossy, dan Format File dengan pakem Huffman dan aritmetik mendekati batas entropi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Pohon Keputusan End-to-End Pemilihan Format Kompresi untuk Sistem Nyata</h3></summary><p><strong>Catatan:</strong> Subbab ini merangkum pilihan kompresi dari jenis data hingga format siap produksi.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memilih format dan preset dengan mempertimbangkan integritas, latensi, dan kompatibilitas.</p><h4>Poin bahasan</h4><ul>    <li>Tentukan apakah data wajib lossless atau toleran terhadap kehilangan.</li>
+    <li>Kelompokkan domain: web, arsip, analitik, citra, audio, atau streaming.</li>
+    <li>Periksa batas CPU, RAM, pola akses, dan kompatibilitas klien.</li></ul><h4>Definisi &amp; notasi</h4><p>Sistem dapat memakai Brotli/Zstd untuk JSON, Parquet+Zstd untuk analitik, AVIF/WebP untuk foto, FLAC untuk master audio, serta Opus/AAC untuk distribusi.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur:</p><ul>    <li>Klasifikasikan aset sebagai bit-identik atau media perseptual.</li>
+    <li>Petakan kebutuhan akses acak, streaming, rasio arsip, dan pola baca-tulis.</li>
+    <li>Pilih algoritma dan preset, benchmark, hindari kompresi ganda, dan simpan master.</li></ul><h4>Contoh &amp; latihan</h4><p>Rancang format untuk e-learning: API JSON, HTML/JS, 500 foto, podcast, dan bundel PDF serta kode.</p><ul>    <li>API JSON → Zstd level 3–4 atau kamus; sediakan fallback gzip.</li>
+    <li>HTML/JS/CSS → Brotli q=11 saat build, fallback gzip, dan Vary: Accept-Encoding.</li>
+    <li>Foto → AVIF/WebP; podcast → master FLAC dan Opus; bundel → ZIP.</li></ul><p><strong>Latihan:</strong></p><ul>    <li>Pilih format untuk rekam medis PostgreSQL, X-ray diagnostik 12-bit, dan rekaman konsultasi suara; jelaskan alasannya.</li></ul><h4>Batas Cakupan</h4><p>Bab ini menutup Buku 19; pengkodean video H.264, HEVC, dan AV1 dilanjutkan di Buku 25.</p><h4>Keterkaitan</h4><p>Menyimpulkan Buku 19 dan menghubungkannya ke Buku 17, Buku 18, serta Buku 25. Rujukan: Khalid Sayood (2017), Introduction to Data Compression Ed. 5 §1.1 dan David Salomon &amp; Giovanni Motta (2010), Handbook of Data Compression Ed. 5 §1.1.</p><h4>Kesalahan umum</h4><p>Memaksakan satu format untuk semua data tanpa mempertimbangkan integritas, sinyal, atau pola akses.</p></details>
 </details>
