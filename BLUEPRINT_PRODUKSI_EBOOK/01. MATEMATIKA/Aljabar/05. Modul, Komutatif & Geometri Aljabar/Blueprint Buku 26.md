@@ -20,7 +20,7 @@
 
   <p><strong>cakupan:</strong> ["Urutan eksak sebagai kesamaan inti dan citra", "Keterbelahan dan perluasan tak-terbelah", "Hom dan arah keeksakan", "Hasil kali tensor dari relasi bilinear", "Keeksakan kanan hasil kali tensor dan kegagalan keeksakan kiri", "Kompleks dan pemetaan rantai", "Homologi dan kohomologi konkret", "Homotopi sebagai sertifikat pemetaan homologis", "Resolusi bebas dan prinsip pemilihan eksplisit", "Perbandingan resolusi dan ketaktergantungan", "Definisi Tor dan sifat fungtorialnya", "Tor siklik dan resolusi yang tidak pendek", "Definisi Ext dan arah panah", "Ext siklik dan hambatan perluasan", "Homomorfisme penghubung pada kompleks", "Barisan eksak panjang pada argumen kedua", "Argumen pertama dan konstruksi tapal kuda", "Modul datar dan proyektif dalam batas pengantar", "Audit perhitungan dan batas homologi modul"]</p>
 
-  <p><strong>hasil_belajar:</strong> [["Pembaca mampu menguji im f=ker g pada L→M→N.", "Pembaca mampu membuktikan bahwa 0→L→M eksak jika dan hanya jika pemetaan L→M injektif.", "Pembaca mampu membuktikan bahwa M→N→0 eksak jika dan hanya jika pemetaan M→N surjektif.", "Pembaca mampu menggabungkan injektivitas, kesamaan inti dan citra, serta surjektivitas.", "Pembaca mampu memberikan saksi bahwa inti lebih besar daripada citra."], ["Pembaca mampu mendefinisikan s:N→M dengan ps=id_N.", "Pembaca mampu membuktikan M≅L⊕N jika tersedia pemetaan s.", "Pembaca mampu membuktikan bahwa retraksi r:M→L dengan ri=id menghasilkan pemetaan s.", "Pembaca mampu menunjukkan bahwa tidak ada pemetaan s untuk Z2→Z dengan reduksi modulo 2.", "Pembaca mampu membangun pemetaan s ketika N bebas dengan mengangkat basis."], ["Pembaca mampu membangun Hom(M,f) melalui komposisi di sisi keluaran.", "Pembaca mampu membangun Hom(f,N) melalui komposisi di sisi masukan.", "Pembaca mampu membuktikan bahwa 0→Hom(M,L)→Hom(M,N)→Hom(M,P) eksak jika 0→L→N→P eksak.", "Pembaca mampu membuktikan bahwa 0→Hom(P,T)→Hom(N,T)→Hom(L,T) eksak dari barisan eksak pendek.", "Pembaca mampu menghitung kokernel pemetaan Hom(Z,Z)→Hom(Z,Z) yang diberikan oleh perkalian 2."], ["Pembaca mampu memisahkan sifat aditif pada dua slot dan relasi skalar.", "Pembaca mampu membangun M⊗_R N dari modul bebas yang dibangkitkan oleh pasangan-pasangan berlabel.", "Pembaca mampu membuktikan bahwa pemetaan bilinear seimbang b turun secara tunggal menjadi pemetaan linear M⊗N→P.", "Pembaca mampu membuktikan R⊗N≅N dan R^(S)⊗N≅N^(S).", "Pembaca mampu membuktikan bahwa f⊗g terdefinisi melalui sifat universal bilinear.", "Pembaca mampu membuktikan (R/I)⊗N≅N/IN dengan pemetaan dua arah."], ["Pembaca mampu membuktikan bahwa f surjektif mengakibatkan f⊗id surjektif.", "Pembaca mampu membuktikan coker(f⊗id)≅(coker f)⊗T.", "Pembaca mampu menurunkan keeksakan L⊗T→M⊗T→N⊗T→0 dari L→M→N→0.", "Pembaca mampu menghitung barisan tensor yang melibatkan perkalian 2 dengan Z2.", "Pembaca mampu membuktikan (M⊕N)⊗T≅(M⊗T)⊕(N⊗T)."], ["Pembaca mampu memeriksa d_(i−1)d_i=0 pada semua derajat.", "Pembaca mampu membuktikan B_i=im d_(i+1)⊆Z_i=ker d_i.", "Pembaca mampu mendefinisikan α_i:C_i→D_i dengan diagram komutatif.", "Pembaca mampu membuktikan bahwa komposisi mempertahankan syarat diagram komutatif.", "Pembaca mampu membedakan diferensial yang naik dan yang turun."], ["Pembaca mampu membentuk hasil bagi siklus modulo batas.", "Pembaca mampu membuktikan H_i=0 jika dan hanya jika kompleks eksak di C_i.", "Pembaca mampu membuktikan bahwa pemetaan rantai menghasilkan pemetaan H_i(α)[z]=[α_i z].", "Pembaca mampu menghitung homologi Z6 dengan pemetaan perkalian 2 ke Z6 pada derajat 1 dan 0.", "Pembaca mampu menghitung H0 dan H1 pada kompleks korantai N --×m→N.", "Pembaca mampu membedakan jenis hasil bagi meskipun contoh siklik berhingga serupa."], ["Pembaca mampu menentukan h_i:C_i→D_(i+1) sehingga α−β=dh+hd.", "Pembaca mampu membuktikan bahwa pemetaan-pemetaan homotopik menginduksi pemetaan homologi yang sama.", "Pembaca mampu menurunkan H_i=0 jika pemetaan identitas homotopik dengan pemetaan nol.", "Pembaca mampu membuktikan bahwa h⊗id memberikan homotopi setelah dikenai hasil kali tensor.", "Pembaca mampu membuktikan bahwa komposisi awal dengan h menghasilkan homotopi korantai."], ["Pembaca mampu mendefinisikan kompleks eksak F_•→M→0 dengan setiap F_i bebas.", "Pembaca mampu membuktikan bahwa setiap modul mempunyai resolusi bebas.", "Pembaca mampu membangun pengangkatan pemetaan dari modul bebas R^(S) melalui pemetaan surjektif.", "Pembaca mampu membuktikan bahwa M yang dibangkitkan berhingga atas gelanggang Noether mempunyai resolusi dengan setiap F_i bebas berhingga.", "Pembaca mampu membuktikan bahwa …→R --ε→R --ε→R→k→0 eksak untuk R=k[ε]/ε²."], ["Pembaca mampu mengangkat f:M→N menjadi α0:F0→G0.", "Pembaca mampu membangun α_i agar d_G α_i=α_(i−1)d_F.", "Pembaca mampu membangun h_i untuk α−β yang mengangkat pemetaan M→N yang sama.", "Pembaca mampu membuktikan adanya kesetaraan homotopi rantai F↔G.", "Pembaca mampu menurunkan isomorfisme kanonik homologi setelah dua operasi.", "Pembaca mampu membandingkan resolusi F dengan F⊕(R --id→R)."], ["Pembaca mampu mendefinisikan Tor_i(M,N)=H_i(F_•⊗N).", "Pembaca mampu membuktikan Tor0(M,N)≅M⊗N.", "Pembaca mampu membangun Tor_i(f,N) melalui pengangkatan pemetaan rantai.", "Pembaca mampu membangun Tor_i(M,g) melalui id_F⊗g.", "Pembaca mampu membuktikan Tor_i(F,N)=0 untuk i lebih dari 0 jika F bebas."], ["Pembaca mampu memeriksa bahwa 0→Z --m→Z→Z/m→0 eksak.", "Pembaca mampu menurunkan Tor1^Z(Z/m,N)≅N[m].", "Pembaca mampu membuktikan N[m]≅Z/d untuk N=Z/n dan d=fpb(m,n).", "Pembaca mampu membuktikan Tor_i^Z(Z/m,N)=0 untuk i≥2.", "Pembaca mampu menghitung Tor_i^R(k,k)≅k untuk R=k[ε]/ε².", "Pembaca mampu membedakan hasil bagi N/mN dari inti N[m] pada data yang sama."], ["Pembaca mampu membuktikan δ²=0 untuk Hom(F_•,N).", "Pembaca mampu mendefinisikan Ext_R^i(M,N)=H^i(Hom(F_•,N)).", "Pembaca mampu membuktikan Ext0(M,N)≅Hom(M,N).", "Pembaca mampu membangun Ext^i(f,N):Ext^i(M',N)→Ext^i(M,N) untuk f:M→M'.", "Pembaca mampu membangun Ext^i(M,g) melalui komposisi di sisi keluaran."], ["Pembaca mampu membuktikan Ext_Z^1(Z/m,N)≅N/mN.", "Pembaca mampu menurunkan N/mN≅Z/d saat N=Z/n.", "Pembaca mampu membuktikan Ext_Z^i(Z/m,N)=0 untuk i≥2.", "Pembaca mampu mengukur perubahan pengangkatan e atas pembangkit Z/m melalui kelas me∈N/mN.", "Pembaca mampu menghitung Ext_R^i(k,k)≅k untuk semua i≥0."], ["Pembaca mampu membangun δ:H_i(C)→H_(i−1)(A) dari pengangkatan di B.", "Pembaca mampu membuktikan bahwa mengganti b dengan b+j(x) mengubah a sebesar batas dx.", "Pembaca mampu membuktikan bahwa mengganti c dengan c+dy tidak mengubah kelas penghubung.", "Pembaca mampu membuktikan bahwa inti H(B)→H(C) sama dengan citra H(A).", "Pembaca mampu membuktikan ker δ=im H(B) dan ker H(A→B)=im δ.", "Pembaca mampu merangkai pemetaan …→H_i(B)→H_i(C)→H_(i−1)(A)→…."], ["Pembaca mampu membuktikan bahwa F⊗− mempertahankan barisan eksak pendek jika F bebas.", "Pembaca mampu membuktikan bahwa Hom(F,−) mempertahankan barisan eksak pendek jika F bebas.", "Pembaca mampu membangun …→Tor_i(M,N'')→Tor_(i−1)(M,N')→….", "Pembaca mampu membangun 0→Hom(M,N')→Hom(M,N)→Hom(M,N'')→Ext1(M,N')→….", "Pembaca mampu memverifikasi pemetaan penghubung pada contoh bilangan bulat dengan mengangkat unsur."], ["Pembaca mampu membangun F0=F0'⊕F0''→M dari penutup di kedua ujung.", "Pembaca mampu membuktikan 0→K'→K→K''→0 pada diagram penutup yang serasi.", "Pembaca mampu mengulangi penutup inti sehingga F_i=F_i'⊕F_i'' menjadi resolusi M.", "Pembaca mampu menurunkan barisan 0→Hom(M'',N)→Hom(M,N)→Hom(M',N)→Ext1(M'',N)→….", "Pembaca mampu menurunkan …→Tor1(M'',N)→M'⊗N→M⊗N→M''⊗N→0."], ["Pembaca mampu mendefinisikan P proyektif jika pemetaan P→N dapat diangkat melalui setiap pemetaan surjektif E→N.", "Pembaca mampu membuktikan bahwa modul proyektif P merupakan suku langsung modul bebas, dan sebaliknya.", "Pembaca mampu mendefinisikan T datar jika −⊗T mempertahankan pemetaan injektif.", "Pembaca mampu membuktikan Tor1(M,T)=0 untuk semua M jika dan hanya jika T datar.", "Pembaca mampu membuktikan P proyektif jika dan hanya jika Ext1(P,N)=0 untuk semua N."], ["Pembaca mampu menghasilkan Tor0, Tor1, Ext0, dan Ext1 dengan model masing-masing.", "Pembaca mampu membedakan Tor dan Ext melalui sasaran bebas torsi.", "Pembaca mampu membandingkan Tor dan Ext positif yang tidak berhenti.", "Pembaca mampu memeriksa bahwa f:M→M' dan g:N→N' menghasilkan Tor dengan arah yang sama dan Ext dengan arah pertama terbalik.", "Pembaca mampu menghubungkan B25-11E dengan barisan eksak pendek.", "Pembaca mampu membedakan bukti ketakberubahan, perhitungan resolusi, dan penafsiran perluasan."]]</p>
+  <p><strong>hasil_belajar:</strong> [["Pembaca mampu menguji im f=ker g pada L→M→N.", "Pembaca mampu membuktikan bahwa 0→L→M eksak jika dan hanya jika pemetaan L→M injektif.", "Pembaca mampu membuktikan bahwa M→N→0 eksak jika dan hanya jika pemetaan M→N surjektif.", "Pembaca mampu menggabungkan injektivitas, kesamaan inti dan citra, serta surjektivitas.", "Pembaca mampu memberikan saksi bahwa inti lebih besar daripada citra."], ["Pembaca mampu mendefinisikan s:N→M dengan ps=id_N.", "Pembaca mampu membuktikan M≅L⊕N jika tersedia pemetaan s.", "Pembaca mampu membuktikan bahwa retraksi r:M→L dengan ri=id menghasilkan pemetaan s.", "Pembaca mampu menunjukkan bahwa tidak ada pemetaan s untuk ℤ→ℤ₂ dengan reduksi modulo 2.", "Pembaca mampu membangun pemetaan s ketika N bebas dengan mengangkat basis."], ["Pembaca mampu membangun Hom(M,f) melalui komposisi di sisi keluaran.", "Pembaca mampu membangun Hom(f,N) melalui komposisi di sisi masukan.", "Pembaca mampu membuktikan bahwa 0→Hom(M,L)→Hom(M,N)→Hom(M,P) eksak jika 0→L→N→P eksak.", "Pembaca mampu membuktikan bahwa 0→Hom(P,T)→Hom(N,T)→Hom(L,T) eksak dari barisan eksak pendek.", "Pembaca mampu menghitung kokernel pemetaan Hom(Z,Z)→Hom(Z,Z) yang diberikan oleh perkalian 2."], ["Pembaca mampu memisahkan sifat aditif pada dua slot dan relasi skalar.", "Pembaca mampu membangun M⊗_R N dari modul bebas yang dibangkitkan oleh pasangan-pasangan berlabel.", "Pembaca mampu membuktikan bahwa pemetaan bilinear seimbang b turun secara tunggal menjadi pemetaan linear M⊗N→P.", "Pembaca mampu membuktikan R⊗N≅N dan R^(S)⊗N≅N^(S).", "Pembaca mampu membuktikan bahwa f⊗g terdefinisi melalui sifat universal bilinear.", "Pembaca mampu membuktikan (R/I)⊗N≅N/IN dengan pemetaan dua arah."], ["Pembaca mampu membuktikan bahwa f surjektif mengakibatkan f⊗id surjektif.", "Pembaca mampu membuktikan coker(f⊗id)≅(coker f)⊗T.", "Pembaca mampu menurunkan keeksakan L⊗T→M⊗T→N⊗T→0 dari L→M→N→0.", "Pembaca mampu menghitung barisan tensor yang melibatkan perkalian 2 dengan Z2.", "Pembaca mampu membuktikan (M⊕N)⊗T≅(M⊗T)⊕(N⊗T)."], ["Pembaca mampu memeriksa d_(i−1)d_i=0 pada semua derajat.", "Pembaca mampu membuktikan B_i=im d_(i+1)⊆Z_i=ker d_i.", "Pembaca mampu mendefinisikan α_i:C_i→D_i dengan diagram komutatif.", "Pembaca mampu membuktikan bahwa komposisi mempertahankan syarat diagram komutatif.", "Pembaca mampu membedakan diferensial yang naik dan yang turun."], ["Pembaca mampu membentuk hasil bagi siklus modulo batas.", "Pembaca mampu membuktikan H_i=0 jika dan hanya jika kompleks eksak di C_i.", "Pembaca mampu membuktikan bahwa pemetaan rantai menghasilkan pemetaan H_i(α)[z]=[α_i z].", "Pembaca mampu menghitung homologi Z6 dengan pemetaan perkalian 2 ke Z6 pada derajat 1 dan 0.", "Pembaca mampu menghitung H0 dan H1 pada kompleks korantai N --×m→N.", "Pembaca mampu membedakan jenis hasil bagi meskipun contoh siklik berhingga serupa."], ["Pembaca mampu menentukan h_i:C_i→D_(i+1) sehingga α−β=dh+hd.", "Pembaca mampu membuktikan bahwa pemetaan-pemetaan homotopik menginduksi pemetaan homologi yang sama.", "Pembaca mampu menurunkan H_i=0 jika pemetaan identitas homotopik dengan pemetaan nol.", "Pembaca mampu membuktikan bahwa h⊗id memberikan homotopi setelah dikenai hasil kali tensor.", "Pembaca mampu membuktikan bahwa komposisi awal dengan h menghasilkan homotopi korantai."], ["Pembaca mampu mendefinisikan kompleks eksak F_•→M→0 dengan setiap F_i bebas.", "Pembaca mampu membuktikan bahwa setiap modul mempunyai resolusi bebas.", "Pembaca mampu membangun pengangkatan pemetaan dari modul bebas R^(S) melalui pemetaan surjektif.", "Pembaca mampu membuktikan bahwa M yang dibangkitkan berhingga atas gelanggang Noether mempunyai resolusi dengan setiap F_i bebas berhingga.", "Pembaca mampu membuktikan bahwa …→R --ε→R --ε→R→k→0 eksak untuk R=k[ε]/ε²."], ["Pembaca mampu mengangkat f:M→N menjadi α0:F0→G0.", "Pembaca mampu membangun α_i agar d_G α_i=α_(i−1)d_F.", "Pembaca mampu membangun h_i untuk α−β yang mengangkat pemetaan M→N yang sama.", "Pembaca mampu membuktikan adanya kesetaraan homotopi rantai F↔G.", "Pembaca mampu menurunkan isomorfisme kanonik homologi setelah dua operasi.", "Pembaca mampu membandingkan resolusi F dengan F⊕(R --id→R)."], ["Pembaca mampu mendefinisikan Tor_i(M,N)=H_i(F_•⊗N).", "Pembaca mampu membuktikan Tor0(M,N)≅M⊗N.", "Pembaca mampu membangun Tor_i(f,N) melalui pengangkatan pemetaan rantai.", "Pembaca mampu membangun Tor_i(M,g) melalui id_F⊗g.", "Pembaca mampu membuktikan Tor_i(F,N)=0 untuk i lebih dari 0 jika F bebas."], ["Pembaca mampu memeriksa bahwa 0→Z --m→Z→Z/m→0 eksak.", "Pembaca mampu menurunkan Tor1^Z(Z/m,N)≅N[m].", "Pembaca mampu membuktikan N[m]≅Z/d untuk N=Z/n dan d=fpb(m,n).", "Pembaca mampu membuktikan Tor_i^Z(Z/m,N)=0 untuk i≥2.", "Pembaca mampu menghitung Tor_i^R(k,k)≅k untuk R=k[ε]/ε².", "Pembaca mampu membedakan hasil bagi N/mN dari inti N[m] pada data yang sama."], ["Pembaca mampu membuktikan δ²=0 untuk Hom(F_•,N).", "Pembaca mampu mendefinisikan Ext_R^i(M,N)=H^i(Hom(F_•,N)).", "Pembaca mampu membuktikan Ext0(M,N)≅Hom(M,N).", "Pembaca mampu membangun Ext^i(f,N):Ext^i(M',N)→Ext^i(M,N) untuk f:M→M'.", "Pembaca mampu membangun Ext^i(M,g) melalui komposisi di sisi keluaran."], ["Pembaca mampu membuktikan Ext_Z^1(Z/m,N)≅N/mN.", "Pembaca mampu menurunkan N/mN≅Z/d saat N=Z/n.", "Pembaca mampu membuktikan Ext_Z^i(Z/m,N)=0 untuk i≥2.", "Pembaca mampu mengukur perubahan pengangkatan e atas pembangkit Z/m melalui kelas me∈N/mN.", "Pembaca mampu menghitung Ext_R^i(k,k)≅k untuk semua i≥0."], ["Pembaca mampu membangun δ:H_i(C)→H_(i−1)(A) dari pengangkatan di B.", "Pembaca mampu membuktikan bahwa mengganti b dengan b+j(x) mengubah a sebesar batas dx.", "Pembaca mampu membuktikan bahwa mengganti c dengan c+dy tidak mengubah kelas penghubung.", "Pembaca mampu membuktikan bahwa inti H(B)→H(C) sama dengan citra H(A).", "Pembaca mampu membuktikan ker δ=im H(B) dan ker H(A→B)=im δ.", "Pembaca mampu merangkai pemetaan …→H_i(B)→H_i(C)→H_(i−1)(A)→…."], ["Pembaca mampu membuktikan bahwa F⊗− mempertahankan barisan eksak pendek jika F bebas.", "Pembaca mampu membuktikan bahwa Hom(F,−) mempertahankan barisan eksak pendek jika F bebas.", "Pembaca mampu membangun …→Tor_i(M,N'')→Tor_(i−1)(M,N')→….", "Pembaca mampu membangun 0→Hom(M,N')→Hom(M,N)→Hom(M,N'')→Ext1(M,N')→….", "Pembaca mampu memverifikasi pemetaan penghubung pada contoh bilangan bulat dengan mengangkat unsur."], ["Pembaca mampu membangun F0=F0'⊕F0''→M dari penutup di kedua ujung.", "Pembaca mampu membuktikan 0→K'→K→K''→0 pada diagram penutup yang serasi.", "Pembaca mampu mengulangi penutup inti sehingga F_i=F_i'⊕F_i'' menjadi resolusi M.", "Pembaca mampu menurunkan barisan 0→Hom(M'',N)→Hom(M,N)→Hom(M',N)→Ext1(M'',N)→….", "Pembaca mampu menurunkan …→Tor1(M'',N)→M'⊗N→M⊗N→M''⊗N→0."], ["Pembaca mampu mendefinisikan P proyektif jika pemetaan P→N dapat diangkat melalui setiap pemetaan surjektif E→N.", "Pembaca mampu membuktikan bahwa modul proyektif P merupakan suku langsung modul bebas, dan sebaliknya.", "Pembaca mampu mendefinisikan T datar jika −⊗T mempertahankan pemetaan injektif.", "Pembaca mampu membuktikan Tor1(M,T)=0 untuk semua M jika dan hanya jika T datar.", "Pembaca mampu membuktikan P proyektif jika dan hanya jika Ext1(P,N)=0 untuk semua N."], ["Pembaca mampu menghasilkan Tor0, Tor1, Ext0, dan Ext1 dengan model masing-masing.", "Pembaca mampu membedakan Tor dan Ext melalui sasaran bebas torsi.", "Pembaca mampu membandingkan Tor dan Ext positif yang tidak berhenti.", "Pembaca mampu memeriksa bahwa f:M→M' dan g:N→N' menghasilkan Tor dengan arah yang sama dan Ext dengan arah pertama terbalik.", "Pembaca mampu menghubungkan B25-11E dengan barisan eksak pendek.", "Pembaca mampu membedakan bukti ketakberubahan, perhitungan resolusi, dan penafsiran perluasan."]]</p>
 
   <p><strong>batas_cakupan:</strong> Batas: urutan eksak, Tor dan Ext yang bersifat fungtorial, serta homologi atas modul. Homologi ruang dan topologi aljabar menjadi bagian cabang Topologi.</p>
 
@@ -191,7 +191,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendefinisikan penampang kanan s:N→M bagi p:M→N dengan p∘s=id_N serta memeriksa linearitasnya.</p>
 <h4>Poin bahasan</h4>
-<p>penampang kanan bagi p memenuhi p∘s=id_N: setiap n∈N dikirim ke unsur M yang dipetakan kembali ke n. penampang harus R-linear; pemilihan prapeta satu per satu belum menjamin linearitas. Dalam urutan eksak pendek 0→L→ᵢM→ᵖN→0, penampang kanan menjadi kriteria pemecahan.</p>
+<p>Penampang kanan bagi p memenuhi p∘s=id_N: setiap n∈N dikirim ke unsur M yang dipetakan kembali ke n. Penampang harus R-linear; pemilihan prapeta satu per satu belum menjamin linearitas. Dalam urutan eksak pendek 0→L→ᵢM→ᵖN→0, penampang kanan menjadi kriteria pemecahan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk p:M→N R-linear, penampang kanan ialah s:N→M R-linear dengan p∘s=id_N. Komposisi p∘s bertipe N→N, sedangkan s∘p bertipe M→M dan umumnya bukan identitas.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -241,13 +241,13 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun penampang kanan dari retraksi r:M→L dengan r∘i=id_L dalam urutan eksak pendek.</p>
 <h4>Poin bahasan</h4>
-<p>Misalkan 0→L→ᵢM→ᵖN→0 eksak dan r:M→L R-linear dengan r∘i=id_L. Untuk n∈N, pilih pengangkatan m dengan p(m)=n, lalu tetapkan s(n)=m−i(r(m)). Koreksi ini menghapus komponen L. pengangkatan lain berbeda sebesar unsur im i, sehingga s bebas dari pilihan; p∘s=id_N.</p>
+<p>Misalkan 0→L→ᵢM→ᵖN→0 eksak dan r:M→L R-linear dengan r∘i=id_L. Untuk n∈N, pilih pengangkatan m dengan p(m)=n, lalu tetapkan s(n)=m−i(r(m)). Koreksi ini menghapus komponen L. Pengangkatan lain berbeda sebesar unsur im i, sehingga s bebas dari pilihan; p∘s=id_N.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>retraksi bagi i ialah r:M→L dengan r∘i=id_L. Karena ker p=im i, dua pengangkatan m dan m′ bagi n berbeda sebesar i(l), untuk l∈L. Jadi s(n)=m−i(r(m)) tidak bergantung pada pengangkatan.</p>
+<p>Retraksi bagi i ialah r:M→L dengan r∘i=id_L. Karena ker p=im i, dua pengangkatan m dan m′ bagi n berbeda sebesar i(l), untuk l∈L. Jadi s(n)=m−i(r(m)) tidak bergantung pada pengangkatan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih pengangkatan m bagi n dan definisikan s(n)=m−i(r(m)). Jika m′=m+i(l), maka m′−i(r(m′))=m+i(l)−i(r(m)+r(i(l)))=m−i(r(m)), sebab r(i(l))=l. Karena p(i(r(m)))=0, p(s(n))=n; linearitas s mengikuti linearitas pemetaan terkait dan keunikan nilainya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada ℤ⊕ℤ, ambil i(a)=(a,0), r(a,b)=a, dan p(a,b)=b. pengangkatan (0,n) memberi s(n)=(0,n). Latihan: Gunakan pengangkatan (5,3) untuk menghitung s(3). (Kunci: (5,3)−i(r(5,3))=(5,3)−(5,0)=(0,3).)</p>
+<p>Pada ℤ⊕ℤ, ambil i(a)=(a,0), r(a,b)=a, dan p(a,b)=b. Pengangkatan (0,n) memberi s(n)=(0,n). Latihan: Gunakan pengangkatan (5,3) untuk menghitung s(3). (Kunci: (5,3)−i(r(5,3))=(5,3)−(5,0)=(0,3).)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi memerlukan keeksakan di tengah agar selisih pengangkatan berada di im i. Tanpa syarat itu, formula belum tentu bebas dari pilihan pengangkatan atau mendefinisikan penampang.</p>
 <h4>Keterkaitan</h4>
@@ -269,7 +269,7 @@
 <h4>Poin bahasan</h4>
 <p>Pertimbangkan urutan 0 → ℤ →ᶠ ℤ →ᵖ ℤ/2ℤ → 0, dengan f(n) = 2n dan p reduksi modulo 2. Jika penampang ℤ-linear s ada, 2s([1])=s(2[1])=s([0])=0. Karena ℤ bebas torsi, s([1])=0, sehingga p(s([1]))=[0]. Ini bertentangan dengan p∘s=id, yang mengharuskan p(s([1]))=[1].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>[n] menyatakan kelas n dalam ℤ/2ℤ; k² mengalikan unsur ℤ dengan 2 dan p(n)=[n]. Urutan eksak karena k² injektif, citranya 2ℤ=ker p, dan p surjektif. Tidak terbelah berarti p tak memiliki penampang kanan ℤ-linear.</p>
+<p>[n] menyatakan kelas n dalam ℤ/2ℤ; f(n) = 2n mengalikan unsur ℤ dengan 2 dan p(n) = [n]. Urutan eksak karena f injektif, citranya 2ℤ = ker p, dan p surjektif. Tidak terbelah berarti p tak memiliki penampang kanan ℤ-linear.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Andaikan penampang s ada. Karena 2[1]=[0], linearitas memberi 2s([1])=s([0])=0. Satu-satunya z∈ℤ dengan 2z=0 ialah 0, sehingga s([1])=0. Maka p(s([1]))=[0], bukan [1]; urutan tidak terbelah.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -293,7 +293,7 @@
 <h4>Poin bahasan</h4>
 <p>Angkat setiap unsur basis sasaran melalui surjeksi, lalu perluas secara linear. Diperoleh p∘s=id.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul bebas memiliki basis dengan penyajian linear berhingga yang tunggal. penampang dibangun dengan mengangkat basis.</p>
+<p>Modul bebas memiliki basis dengan penyajian linear berhingga yang tunggal. Penampang dibangun dengan mengangkat basis.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih m_b dengan p(m_b)=b, lalu tetapkan s(∑r_bb)=∑r_bm_b. Maka p∘s=id.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -589,7 +589,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil R=ℤ, I=4ℤ, dan N=ℤ/6ℤ. Maka (ℤ/4ℤ)⊗ℤ(ℤ/6ℤ)≅(ℤ/6ℤ)/4(ℤ/6ℤ)≅ℤ/2ℤ. Latihan: Tentukan citra [3]⊗[5] di ℤ/2ℤ. (Kunci: [1].)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk R komutatif, ideal I, dan modul R N. Khususnya, ℤ/mℤ⊗ℤℤ/nℤ≅ℤ/gcd(m,n)ℤ, dari jumlah ideal mℤ+nℤ, bukan dugaan berdasarkan banyaknya unsur.</p>
+<p>Berlaku untuk R komutatif, ideal I, dan modul R N. Khususnya, ℤ/mℤ⊗ℤℤ/nℤ≅ℤ/FPB(m,n)ℤ, dari jumlah ideal mℤ+nℤ, bukan dugaan berdasarkan banyaknya unsur.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-04C, B23-07D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-04C; B23-07D. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -847,7 +847,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada kompleks ℤ →0 ℤ, perkalian 2 dan 3 merupakan pemetaan rantai; komposisinya perkalian 6. Latihan: Hitung perkalian 4 setelah perkalian 5 pada ℤ. (Kunci: Perkalian 20.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada identitas dan komposisi pemetaan rantai; konstruksi kategori dan kategori terbitan tidak dibahas.</p>
+<p>Pembahasan terbatas pada identitas dan komposisi pemetaan rantai; konstruksi kategori dan kategori terturun tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-06C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-06C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan Bab 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -1287,11 +1287,11 @@
   <p><strong>Catatan:</strong> Gelanggang berhingga tidak menjamin resolusi pendek.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan keeksakan resolusi periodik modul bilangan dual R = k[ε]/(ε²) menuju k.</p>
+<p>Pembaca mampu membuktikan keeksakan resolusi periodik modul k atas gelanggang bilangan dual R = k[ε]/(ε²).</p>
 <h4>Poin bahasan</h4>
 <p>Dalam R = k[ε]/(ε²), perkalian ε mengirim a + bε ke aε, sehingga kernel dan citranya sama-sama (ε). Augmentasi R → k, a + bε ↦ a, berkernel (ε). Pengulangan perkalian ε memberi resolusi bebas tak berhingga berperingkat satu.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil k lapangan dan R = k[ε]/(ε²), dengan ε kelas polinom x. Pertimbangkan ⋯ → R →ε R →ε R → k → 0; panah R → R adalah perkalian ε dan augmentasi mereduksi modulo (ε). Keeksakan mensyaratkan im(×ε) = ker(×ε) di derajat positif dan im(×ε) = ker(R → k) di derajat nol.</p>
+<p>Ambil k medan dan R = k[ε]/(ε²), dengan ε kelas polinom x. Pertimbangkan ⋯ → R →ε R →ε R → k → 0; panah R → R adalah perkalian ε dan augmentasi mereduksi modulo (ε). Keeksakan mensyaratkan im(×ε) = ker(×ε) di derajat positif dan im(×ε) = ker(R → k) di derajat nol.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk r = a + bε, εr = aε. Jadi εr = 0 tepat ketika a = 0, sehingga ker(×ε) = {bε : b ∈ k} = (ε). Citranya juga (ε), sama dengan kernel augmentasi. Kompleks eksak di semua posisi dan setiap suku R bebas berperingkat satu.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1441,7 +1441,7 @@
   <p><strong>Catatan:</strong> Resolusi tidak tunggal sebagai daftar matriks.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Buktikan F dan F⊕C setara melalui homotopi rantai bila C kontraktibel.</p>
+<p>Buktikan F dan F⊕C setara melalui homotopi rantai bila C terkontraksi.</p>
 <h4>Poin bahasan</h4>
 <p>Inklusi j dan proyeksi p memenuhi pj=id; jp homotopik dengan identitas. Homologi setelah tensor atau Hom tidak berubah.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1451,11 +1451,11 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk C₁=C₀=ℤ dengan d=id, H₀(C⊗ℤ/2ℤ)=0. Latihan: Hitung H₁(C⊗ℤ/2ℤ). (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ini menunjukkan invariansi terhadap suku langsung kontraktibel, bukan bukti umum invariansi Tor atau Ext terhadap resolusi.</p>
+<p>Ini menunjukkan invariansi terhadap suku langsung terkontraksi, bukan bukti umum invariansi Tor atau Ext terhadap resolusi.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-10E, B26-08C; Pemakai dan Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Diferensial identitas bukan diferensial nol. suku langsung kontraktibel juga tidak membuat kompleks baru identik dengan F.</p>
+<p>Diferensial identitas bukan diferensial nol. Suku langsung terkontraksi juga tidak membuat kompleks baru identik dengan F.</p>
 </details>
 
 </details>
@@ -1509,7 +1509,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Keeksakan kanan tensor pada F₁ → F₀ → M → 0 memberi barisan eksak F₁ ⊗ N → F₀ ⊗ N → M ⊗ N → 0. Maka coker(d₁ ⊗ id_N) ≅ M ⊗ N dan Tor₀(M,N) = H₀(F• ⊗ N) ≅ M ⊗ N. Ini tidak menyamakan Tor₁ dengan kokernel tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk M = ℤ/4ℤ dan N = ℤ/6ℤ, Tor₀(M,N) ≅ M ⊗ N ≅ ℤ/gcd(4,6)ℤ = ℤ/2ℤ. Latihan: Tentukan Tor₀(ℤ/5ℤ,ℤ/8ℤ). (Kunci: ℤ/5ℤ ⊗ ℤ/8ℤ ≅ ℤ/gcd(5,8)ℤ = 0.)</p>
+<p>Untuk M = ℤ/4ℤ dan N = ℤ/6ℤ, Tor₀(M,N) ≅ M ⊗ N ≅ ℤ/FPB(4,6)ℤ = ℤ/2ℤ. Latihan: Tentukan Tor₀(ℤ/5ℤ,ℤ/8ℤ). (Kunci: ℤ/5ℤ ⊗ ℤ/8ℤ ≅ ℤ/FPB(5,8)ℤ = 0.)</p>
 <h4>Batas Cakupan</h4>
 <p>Hasil ini mengidentifikasi Tor derajat nol dengan tensor biasa. Torᵢ untuk i positif memerlukan homologi derajat positif; hasil ini tidak membenarkan penggantian Tor₁ dengan kokernel augmentasi.</p>
 <h4>Keterkaitan</h4>
@@ -1667,15 +1667,15 @@
   <p><strong>Catatan:</strong> Faktor persekutuan terbesar muncul dari syarat keterbagian untuk kernel.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan (ℤ/nℤ)[m] ≅ ℤ/dℤ untuk m, n > 0 dan d = gcd(m, n).</p>
+<p>Pembaca mampu membuktikan (ℤ/nℤ)[m] ≅ ℤ/dℤ untuk m, n > 0 dan d = FPB(m, n).</p>
 <h4>Poin bahasan</h4>
-<p>Kelas a + nℤ berada di kernel ×m tepat ketika n ∣ ma. Tulis m = dm′ dan n = dn′; syaratnya setara dengan n′ ∣ m′a, lalu n′ ∣ a karena gcd(m′, n′) = 1. Kernel dibangun oleh kelas n/d dan berorde d.</p>
+<p>Kelas a + nℤ berada di kernel ×m tepat ketika n ∣ ma. Tulis m = dm′ dan n = dn′; syaratnya setara dengan n′ ∣ m′a, lalu n′ ∣ a karena FPB(m′, n′) = 1. Kernel dibangun oleh kelas n/d dan berorde d.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>N[m] = ker(×m: N → N). gcd(m, n) adalah pembagi persekutuan terbesar m dan n.</p>
+<p>N[m] = ker(×m: N → N). FPB(m, n) adalah pembagi persekutuan terbesar m dan n.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk wakil a ∈ ℤ, ma ≡ 0 (mod n) setara dengan n ∣ ma, lalu (n/d) ∣ a. Kelas solusi adalah kelipatan kelas n/d; pemetaan ℤ/dℤ → (ℤ/nℤ)[m] yang mengirim 1 ke n/d merupakan isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: m = 6 dan n = 4 memberi d = 2 serta (ℤ/4ℤ)[6] = {0, 2} ≅ ℤ/2ℤ. Latihan: tentukan (ℤ/9ℤ)[6]. (Kunci: gcd(6, 9) = 3 dan (ℤ/9ℤ)[6] = {0, 3, 6} ≅ ℤ/3ℤ.)</p>
+<p>Contoh: m = 6 dan n = 4 memberi d = 2 serta (ℤ/4ℤ)[6] = {0, 2} ≅ ℤ/2ℤ. Latihan: tentukan (ℤ/9ℤ)[6]. (Kunci: FPB(6, 9) = 3 dan (ℤ/9ℤ)[6] = {0, 3, 6} ≅ ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan menyatakan isomorfisme grup, bukan kesamaan himpunan kelas residu dengan ℤ/dℤ.</p>
 <h4>Keterkaitan</h4>
@@ -1951,13 +1951,13 @@
   <p><strong>Catatan:</strong> Hasil bagi dan kernel memiliki identifikasi yang berbeda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan N/mN ≅ ℤ/dℤ untuk N = ℤ/nℤ dan d = gcd(m, n).</p>
+<p>Pembaca mampu menurunkan N/mN ≅ ℤ/dℤ untuk N = ℤ/nℤ dan d = FPB(m, n).</p>
 <h4>Poin bahasan</h4>
 <p>Citra perkalian m pada ℤ/nℤ dibangkitkan kelas m. Hasil baginya ditentukan oleh ideal mℤ + nℤ = dℤ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk N = ℤ/nℤ, N/mN ≅ ℤ/(mℤ + nℤ). Jika d = gcd(m, n), maka mℤ + nℤ = dℤ dan hasil bagi ini isomorfik dengan ℤ/dℤ.</p>
+<p>Untuk N = ℤ/nℤ, N/mN ≅ ℤ/(mℤ + nℤ). Jika d = FPB(m, n), maka mℤ + nℤ = dℤ dan hasil bagi ini isomorfik dengan ℤ/dℤ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung d = gcd(m, n), lalu identifikasi (ℤ/nℤ)/m(ℤ/nℤ) dengan ℤ/(mℤ + nℤ) = ℤ/dℤ. Ini isomorfisme modul, bukan kesamaan himpunan.</p>
+<p>Hitung d = FPB(m, n), lalu identifikasi (ℤ/nℤ)/m(ℤ/nℤ) dengan ℤ/(mℤ + nℤ) = ℤ/dℤ. Ini isomorfisme modul, bukan kesamaan himpunan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk m = 6 dan n = 4, 6(ℤ/4ℤ) = {0, 2}; hasil baginya memiliki kelas {0, 2} dan {1, 3}, serta isomorfik dengan ℤ/2ℤ. Latihan: Tentukan (ℤ/12ℤ)/5(ℤ/12ℤ). (Kunci: ℤ/1ℤ, yaitu modul nol.)</p>
 <h4>Batas Cakupan</h4>
@@ -2003,11 +2003,11 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengukur ketergantungan kelas me ∈ N/mN pada pengangkatan e generator ℤ/mℤ dalam perluasan 0 → N → E → ℤ/mℤ → 0.</p>
 <h4>Poin bahasan</h4>
-<p>pengangkatan generator menentukan n melalui me = i(n). Pergantian pengangkatan mengubah n sebesar kelipatan m, sehingga [n] di N/mN tetap. Kelas nol setara dengan pemecahan.</p>
+<p>Pengangkatan generator menentukan n melalui me = i(n). Pergantian pengangkatan mengubah n sebesar kelipatan m, sehingga [n] di N/mN tetap. Kelas nol setara dengan pemecahan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam 0 → N → E → ℤ/mℤ → 0, ambil pengangkatan e dari kelas 1. Karena me ∈ im(i), ada n ∈ N dengan me = i(n). pengangkatan e + i(t) memberi n + mt.</p>
+<p>Dalam 0 → N → E → ℤ/mℤ → 0, ambil pengangkatan e dari kelas 1. Karena me ∈ im(i), ada n ∈ N dengan me = i(n). Pengangkatan e + i(t) memberi n + mt.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bentuk [n] ∈ N/mN dari me = i(n). Jika [n] = 0, tulis n = mt; pengangkatan e − i(t) dimatikan oleh m dan menentukan pemetaan ℤ/mℤ → E yang menjadi bagian proyeksi E → ℤ/mℤ. Sebaliknya, pemecahan memberi pengangkatan yang dimatikan oleh m, sehingga [n] = 0.</p>
+<p>Bentuk [n] ∈ N/mN dari me = i(n). Jika [n] = 0, tulis n = mt; Pengangkatan e − i(t) dimatikan oleh m dan menentukan pemetaan ℤ/mℤ → E yang menjadi bagian proyeksi E → ℤ/mℤ. Sebaliknya, pemecahan memberi pengangkatan yang dimatikan oleh m, sehingga [n] = 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, pengangkatan 1 memenuhi 2 · 1 = i(1); kelasnya 1 mod 2ℤ, tak nol. Latihan: Untuk 0 → ℤ/4ℤ → ℤ/8ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama x ↦ 2x dan kedua reduksi modulo 2, tentukan kelas pengangkatan generator. (Kunci: kelas 1 (tak nol) di (ℤ/4ℤ)/2(ℤ/4ℤ), sebab untuk pengangkatan 1 ∈ ℤ/8ℤ berlaku 2 · 1 = 2 = i(1) ≠ 0, sehingga barisan tidak terbelah.)</p>
 <h4>Batas Cakupan</h4>
@@ -2095,11 +2095,11 @@
 <h4>Poin bahasan</h4>
 <p>Ambil dua pengangkatan b,b′ ∈ Bᵢ dari siklus c ∈ Cᵢ. Karena p(b′−b)=0, eksak pada Bᵢ memberi x ∈ Aᵢ dengan b′−b=j(x). Jika j(a)=db dan j(a′)=db′, maka j(a′−a)=d(b′−b)=dj(x)=j(dx). Injektivitas j memberi a′−a=dx. Jadi [a′]=[a] di Hᵢ₋₁(A).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>pengangkatan b dari c memenuhi p(b)=c. Selisih pengangkatan ditulis b′−b=j(x), dengan x ∈ Aᵢ; batas di Aᵢ₋₁ berbentuk dx.</p>
+<p>Pengangkatan b dari c memenuhi p(b)=c. Selisih pengangkatan ditulis b′−b=j(x), dengan x ∈ Aᵢ; batas di Aᵢ₋₁ berbentuk dx.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dari b′−b=j(x), diperoleh j(a′−a)=d(b′−b)=j(dx), sehingga a′−a=dx. Maka [a′]=[a], walau a dapat berubah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A=B=ℤ, j(x)=2x, C=ℤ/2ℤ, p reduksi modulo 2, dan diferensial nol. Untuk c=0, pengangkatan b=0 dan b′=2 memenuhi b′−b=j(1), sedangkan a=a′=0. Latihan: Hitung a′−a dan d(1). (Kunci: a′−a=0 dan d(1)=0.)</p>
+<p>Ambil A₁ = A₀ = ℤ dengan d_A(x) = 2x, B₁ = B₀ = ℤ dengan d_B(y) = y, j₁(x) = 2x, j₀ = id_ℤ, C₁ = ℤ/2ℤ, dan C₀ = 0. Untuk c = [1] ∈ C₁, pengangkatan b = 1 dan b′ = 1 + j₁(1) = 3 memberi a = 1 dan a′ = 3 di A₀, sehingga a′ − a = 2 = d_A(1) ≠ 0 tetapi [a′] = [a] di H₀(A) = ℤ/2ℤ. Latihan: Hitung selisih a′ − a dan verifikasi nilainya sama dengan d_A(1). (Kunci: a′ − a = 3 − 1 = 2 = d_A(1).)</p>
 <h4>Batas Cakupan</h4>
 <p>Injektivitas j memberi keunikan a untuk pengangkatan tetap; kelas [a] bebas dari pilihan pengangkatan. Kebebasan wakil siklus dibahas terpisah.</p>
 <h4>Keterkaitan</h4>
@@ -2131,7 +2131,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-15B; Pemakai: B26-15D; Orientasi: tidak dinyatakan; Catatan: B26-15B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>pengangkatan yang tepat ialah b+dz, bukan b+z; pilihan terakhir salah derajat dan tidak memberi proyeksi yang dimaksud.</p>
+<p>Pengangkatan yang tepat ialah b+dz, bukan b+z; pilihan terakhir salah derajat dan tidak memberi proyeksi yang dimaksud.</p>
 </details>
 
 <details>
@@ -2177,7 +2177,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk ker δ, koreksi pengangkatan dengan b−j(x). Untuk kernel H(A) → H(B), gunakan p(x) sebagai siklus di C yang dipetakan δ ke [a]. Buktikan kedua arah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A=B=ℤ dengan diferensial nol, j(a)=2a, C=ℤ/2ℤ, dan p reduksi modulo 2. Homologi hanya di derajat nol dan δ=0. Latihan: Tentukan ker(H₀(A) → H₀(B)). (Kunci: {0}.)</p>
+<p>Ambil kompleks dari B26-15B: A₁ = A₀ = ℤ (d_A = ×2), B₁ = B₀ = ℤ (d_B = id), j₁ = ×2, j₀ = id, C₁ = ℤ/2ℤ, C₀ = 0. Di sini H₁(B) = H₀(B) = 0, H₁(C) = ℤ/2ℤ, dan H₀(A) = ℤ/2ℤ, sehingga δ: H₁(C) → H₀(A) mengirim [1] ke [1] ≠ 0. Latihan: Tentukan ker δ dan im δ pada contoh tersebut. (Kunci: ker δ = 0 = im(H₁(B) → H₁(C)) dan im δ = H₀(A) = ker(H₀(A) → H₀(B)).)</p>
 <h4>Batas Cakupan</h4>
 <p>Keeksakan mensyaratkan kedua inklusi pada tiap posisi; satu arah saja tidak cukup.</p>
 <h4>Keterkaitan</h4>
@@ -2225,7 +2225,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan hasil kali tensor dengan modul bebas mempertahankan keeksakan barisan eksak pendek.</p>
 <h4>Poin bahasan</h4>
-<p>Modul bebas adalah jumlah langsung salinan gelanggang, sehingga setiap unsurnya berkoordinat tak nol hanya pada himpunan berhingga. Keeksakan diperiksa per koordinat; pengangkatan hanya memerlukan koordinat tak nol.</p>
+<p>Modul bebas adalah jumlah langsung salinan gelanggang, sehingga setiap unsurnya berkoordinat tak nol hanya pada himpunan berhingga. Keeksakan diperiksa per koordinat; Pengangkatan hanya memerlukan koordinat tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk modul bebas F = R⁽ˢ⁾ dengan basis S, F ⊗ᵣ N ≅ N⁽ˢ⁾. N⁽ˢ⁾ adalah jumlah langsung salinan N, bukan hasil kali langsung.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2277,7 +2277,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun bagian barisan eksak panjang Tor dari barisan eksak pendek pada argumen kedua.</p>
 <h4>Poin bahasan</h4>
-<p>Ambil resolusi proyektif F• → M dan tensorkan di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks; kohomologinya memberikan homomorfisme penghubung dan barisan eksak panjang Tor.</p>
+<p>Ambil resolusi proyektif F• → M dan tensorkan di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks; homologinya memberikan homomorfisme penghubung dan barisan eksak panjang Tor.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk 0 → N′ → N → N″ → 0 dan resolusi proyektif F• → M, diperoleh 0 → F• ⊗ᵣ N′ → F• ⊗ᵣ N → F• ⊗ᵣ N″ → 0. Definisikan Torᵢᴿ(M, N) = Hᵢ(F• ⊗ᵣ N).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2393,7 +2393,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-17A, B26-01D; Pemakai: B26-17C; Orientasi: tidak dinyatakan; Catatan: B26-17A, B26-01D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesurjektifan K → K″ tidak hanya mengikuti kesurjektifan F₀ → F₀″; pengangkatan perlu dikoreksi memakai surjektivitas F₀′ → M′. Intinya adalah K′, bukan seluruh F₀′.</p>
+<p>Kesurjektifan K → K″ tidak hanya mengikuti kesurjektifan F₀ → F₀″; Pengangkatan perlu dikoreksi memakai surjektivitas F₀′ → M′. Intinya adalah K′, bukan seluruh F₀′.</p>
 </details>
 
 <details>
@@ -2624,7 +2624,7 @@
 
 <p><strong>Capaian Bab:</strong> Pembaca mampu menghasilkan Tor₀, Tor₁, Ext₀, dan Ext¹ dengan model masing-masing. Pembaca mampu membedakan Tor dan Ext melalui sasaran yang bebas torsi. Pembaca mampu membandingkan Tor dan Ext positif yang tidak berhenti. Pembaca mampu memeriksa bahwa f: M → M′ dan g: N → N′ menghasilkan Tor dengan arah yang sama dan Ext pada argumen pertama dengan arah terbalik. Pembaca mampu menghubungkan B25-11E dengan barisan eksak pendek. Pembaca mampu membedakan bukti ketakbergantungan, perhitungan resolusi, dan penafsiran perluasan.</p>
 
-<p><strong>Batas Bab:</strong> Tidak membahas kategori terderivasi, barisan spektral, atau homologi ruang.</p>
+<p><strong>Batas Bab:</strong> Tidak membahas kategori terturun, barisan spektral, atau homologi ruang.</p>
 
 <details>
   <summary><h3>A. Pasangan m=6, n=4</h3></summary>
