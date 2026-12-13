@@ -137,7 +137,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Barisan 0 → 2ℤ → ℤ → ℤ/2ℤ → 0, dengan pencantuman dan reduksi modulo 2, eksak: kernel reduksi 2ℤ dan reduksi surjektif. Latihan: Untuk 0 → 5ℤ → ℤ → ℤ/5ℤ → 0 dengan pencantuman dan reduksi modulo 5, tentukan kernel pemetaan terakhir. (Kunci: Kernel pemetaan terakhir ialah 5ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Keeksakan pendek tidak menjamin barisan terpecah atau adanya pemetaan bagian.</p>
+<p>Keeksakan pendek tidak menjamin barisan terbelah atau adanya pemetaan bagian.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-01B, B26-01C, B23-07E; Pemakai: B26-02A, B26-02B, B26-02C, B26-03C, B26-03D, B26-09A, B26-12A, B26-15A, B26-16A, B26-17A, B26-17B, B26-19E; Orientasi: tidak dinyatakan; Catatan: B26-01B, B26-01C; B23-07E. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -215,7 +215,7 @@
   <p><strong>Catatan:</strong> Keeksakan menyediakan sisa angkatan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan urutan eksak pendek 0→L→ᵢM→ᵖN→0 terpecah jika p memiliki penampang kanan.</p>
+<p>Pembaca mampu membuktikan urutan eksak pendek 0→L→ᵢM→ᵖN→0 terbelah jika p memiliki penampang kanan.</p>
 <h4>Poin bahasan</h4>
 <p>Misalkan s:N→M R-linear dan p∘s=id_N. Definisikan Φ:L⊕N→M dengan Φ(l,n)=i(l)+s(n). Karena ker p=im i dan i injektif, m−s(p(m)) berada di im i untuk setiap m∈M. Unsur ini berasal dari tepat satu l∈L, sehingga Φ surjektif dan inversnya dapat ditentukan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -225,7 +225,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk 0→ℤ→ᵢℤ⊕ℤ→ᵖℤ→0 dengan i(a)=(a,0), p(a,b)=b, dan s(n)=(0,n), diperoleh Φ(a,n)=(a,n). Latihan: Hitung Φ⁻¹(4,−2). (Kunci: Φ⁻¹(4,−2)=(4,−2).)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus invers memakai i⁻¹ hanya pada m−s(p(m)), yang terbukti berada di im i. Tidak setiap urutan eksak pendek terpecah; lihat subbab terkait untuk kriteria retraksi.</p>
+<p>Rumus invers memakai i⁻¹ hanya pada m−s(p(m)), yang terbukti berada di im i. Tidak setiap urutan eksak pendek terbelah; lihat subbab terkait untuk kriteria retraksi.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02A, B26-01D; Pemakai: B26-02C, B26-17A, B26-18B; Orientasi: tidak dinyatakan; Catatan: B26-02A, B26-01D. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -269,9 +269,9 @@
 <h4>Poin bahasan</h4>
 <p>Pertimbangkan urutan 0 → ℤ →ᶠ ℤ →ᵖ ℤ/2ℤ → 0, dengan f(n) = 2n dan p reduksi modulo 2. Jika penampang ℤ-linear s ada, 2s([1])=s(2[1])=s([0])=0. Karena ℤ bebas torsi, s([1])=0, sehingga p(s([1]))=[0]. Ini bertentangan dengan p∘s=id, yang mengharuskan p(s([1]))=[1].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>[n] menyatakan kelas n dalam ℤ/2ℤ; k² mengalikan unsur ℤ dengan 2 dan p(n)=[n]. Urutan eksak karena k² injektif, citranya 2ℤ=ker p, dan p surjektif. Tidak terpecah berarti p tak memiliki penampang kanan ℤ-linear.</p>
+<p>[n] menyatakan kelas n dalam ℤ/2ℤ; k² mengalikan unsur ℤ dengan 2 dan p(n)=[n]. Urutan eksak karena k² injektif, citranya 2ℤ=ker p, dan p surjektif. Tidak terbelah berarti p tak memiliki penampang kanan ℤ-linear.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan penampang s ada. Karena 2[1]=[0], linearitas memberi 2s([1])=s([0])=0. Satu-satunya z∈ℤ dengan 2z=0 ialah 0, sehingga s([1])=0. Maka p(s([1]))=[0], bukan [1]; urutan tidak terpecah.</p>
+<p>Andaikan penampang s ada. Karena 2[1]=[0], linearitas memberi 2s([1])=s([0])=0. Satu-satunya z∈ℤ dengan 2z=0 ialah 0, sehingga s([1])=0. Maka p(s([1]))=[0], bukan [1]; urutan tidak terbelah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam urutan itu, s([1]) harus memenuhi 2s([1])=0 di ℤ. Latihan: Tentukan semua z∈ℤ dengan 2z=0, lalu bandingkan p(z) dengan [1]. (Kunci: z=0 saja, dan p(0)=[0]≠[1].)</p>
 <h4>Batas Cakupan</h4>
@@ -299,7 +299,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk p(a,b)=a dari ℤ² ke ℤ, s(n)=(n,0). Latihan: Hitung s(−3). (Kunci: (−3,0).)</p>
 <h4>Batas Cakupan</h4>
-<p>Surjeksi terpecah jika sasarannya bebas. Basis tak berhingga memerlukan pilihan prapeta.</p>
+<p>Surjeksi terbelah jika sasarannya bebas. Basis tak berhingga memerlukan pilihan prapeta.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02A, B23-12D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-02A; B23-12D. Sumber: Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -533,7 +533,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca membuktikan R⊗ᵣN≅N dan R^(S)⊗ᵣN≅N^(S), serta membedakan hasil kali berdukungan berhingga dari hasil kali tanpa batasan dukungan.</p>
 <h4>Poin bahasan</h4>
-<p>Pemetaan perkalian R⊗ᵣN→N dan inversnya.; Basis bebas berlabel S.; Koordinat berdukungan berhingga.; Isomorfisme dengan hasil kali langsung berdukungan berhingga.</p>
+<p>Pemetaan perkalian R⊗ᵣN→N dan inversnya.; Basis bebas berlabel S.; Koordinat berdukungan berhingga.; Isomorfisme dengan jumlah langsung.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk R komutatif dan modul N, R⊗ᵣN→N mengirim r⊗n ke rn, dengan invers n↦1⊗n. Jika R^(S) bebas berbasis (e_s)ₛ∈S, maka R^(S)⊗ᵣN≅N^(S), keluarga unsur N dengan berhingga banyak koordinat tak nol.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -541,7 +541,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk R=ℤ, S={1,2}, dan N=ℤ/3ℤ, diperoleh ℤ²⊗ℤℤ/3ℤ≅(ℤ/3ℤ)². Latihan: Tentukan citra (2,1)⊗[2] pada (ℤ/3ℤ)². (Kunci: ([1],[2]).)</p>
 <h4>Batas Cakupan</h4>
-<p>N^(S) adalah hasil kali langsung berdukungan berhingga, bukan seluruh N^S yang dapat memuat keluarga dengan tak berhingga koordinat tak nol.</p>
+<p>N^(S) adalah jumlah langsung, bukan seluruh N^S yang dapat memuat keluarga dengan tak berhingga koordinat tak nol.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-04C, B23-12A; Pemakai: B26-04E, B26-05D, B26-12A, B26-16A; Orientasi: tidak dinyatakan; Catatan: B26-04C; B23-12A. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1035,17 +1035,17 @@
 <h4>Poin bahasan</h4>
 <p>Homologi dan kohomologi berbeda dalam indeks dan kuosien. Pada contoh dua suku, kernel perkalian m dan kuosien oleh citranya dapat berbeda, meski pada modul berhingga kadang isomorfik. Ini belum mendefinisikan Tor atau Ext.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk N=ℤ dan m=2, kernel perkalian 2 adalah 0, sedangkan cokernelnya ℤ/2ℤ. Untuk N=ℤ/4ℤ dan m=6, perkalian 6 sama dengan perkalian 2 modulo 4; kernel dan kuosien oleh citranya masing-masing isomorfik dengan ℤ/2ℤ.</p>
+<p>Untuk N=ℤ dan m=2, kernel perkalian 2 adalah 0, sedangkan kokernelnya ℤ/2ℤ. Untuk N=ℤ/4ℤ dan m=6, perkalian 6 sama dengan perkalian 2 modulo 4; kernel dan kuosien oleh citranya masing-masing isomorfik dengan ℤ/2ℤ.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Sebelum membandingkan hasil, tentukan kompleks, arah diferensial, derajat, kernel, dan citra secara terpisah. Kesamaan tipe isomorfisme pada satu contoh tak membuktikan kesamaan definisi atau perilaku.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada N=ℤ/4ℤ, perkalian 6 berkernel {[0],[2]} dan bercitra {[0],[2]}, sehingga kernel maupun N/im memiliki dua unsur. Latihan: Untuk N=ℤ dan m=3, tentukan kernel dan cokernel perkalian m. (Kunci: Kernel 0 dan cokernel ℤ/3ℤ.)</p>
+<p>Pada N=ℤ/4ℤ, perkalian 6 berkernel {[0],[2]} dan bercitra {[0],[2]}, sehingga kernel maupun N/im memiliki dua unsur. Latihan: Untuk N=ℤ dan m=3, tentukan kernel dan kokernel perkalian m. (Kunci: Kernel 0 dan kokernel ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Membandingkan kernel dan kuosien pada contoh; definisi Tor dan Ext belum diberikan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-07D, B26-07E; Pemakai: B26-12F; Orientasi: tidak dinyatakan; Catatan: B26-07D, B26-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kernel dan cokernel perkalian 2 pada ℤ berbeda: kernel nol, cokernel ℤ/2ℤ. Hasil isomorfik pada contoh ℤ/4ℤ tak membenarkan penyamaan konstruksi atau identifikasi Tor dengan Ext.</p>
+<p>Kernel dan kokernel perkalian 2 pada ℤ berbeda: kernel nol, kokernel ℤ/2ℤ. Hasil isomorfik pada contoh ℤ/4ℤ tak membenarkan penyamaan konstruksi atau identifikasi Tor dengan Ext.</p>
 </details>
 
 </details>
@@ -1196,7 +1196,7 @@
 
 <p><strong>Fokus Bab:</strong> Resolusi bebas dan prinsip pemilihan eksplisit</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan kompleks eksak F_• → M → 0 dengan setiap F_i bebas. Pembaca mampu membuktikan bahwa setiap modul mempunyai resolusi bebas. Pembaca mampu mengangkat peta dari modul bebas R^(S) melalui suatu surjeksi. Pembaca mampu membuktikan bahwa M yang dibangkitkan secara hingga atas R Noetherian mempunyai resolusi dengan setiap F_i bebas berhingga. Pembaca mampu membuktikan bahwa … → R -ε→ R -ε→ R → k → 0 eksak untuk R = k[ε]/ε².</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan kompleks eksak F_• → M → 0 dengan setiap F_i bebas. Pembaca mampu membuktikan bahwa setiap modul mempunyai resolusi bebas. Pembaca mampu mengangkat peta dari modul bebas R^(S) melalui suatu surjeksi. Pembaca mampu membuktikan bahwa M yang dibangkitkan secara hingga atas R Noether mempunyai resolusi dengan setiap F_i bebas berhingga. Pembaca mampu membuktikan bahwa … → R -ε→ R -ε→ R → k → 0 eksak untuk R = k[ε]/ε².</p>
 
 <p><strong>Batas Bab:</strong> Modul sebarang atas R; pemilihan prapeta sebarang untuk setiap unsur basis menggunakan aksioma pilihan sebagai landasan teori himpunan.</p>
 
@@ -1233,7 +1233,7 @@
 <h4>Tujuan</h4><p>Buktikan setiap modul memiliki resolusi bebas.</p>
 <h4>Poin bahasan</h4><p>Surjeksikan modul bebas ke modul, lalu ulangi pada kernel; peringkat berhingga tak diperlukan.</p>
 <h4>Definisi &amp; notasi</h4><p>R^(S) bebas berbasis S; pilih F₀→M, lalu surjeksi bebas ke tiap kernel.</p>
-<h4>Rumus &amp; prosedur</h4><p>Komposisikan surjeksi ke kernel dengan penyertaannya. Maka im dᵢ₊₁=ker dᵢ, tanpa syarat Noetherian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Komposisikan surjeksi ke kernel dengan penyertaannya. Maka im dᵢ₊₁=ker dᵢ, tanpa syarat Noether.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: ℤ→ℤ/6ℤ punya kernel 6ℤ. Latihan: Tentukan kernel augmentasi itu. (Kunci: 6ℤ.)</p>
 <h4>Batas Cakupan</h4><p>Resolusi tak harus berperingkat atau panjang berhingga; pemilihan umum memakai aksioma pilihan.</p>
 <h4>Keterkaitan</h4><p>Alat: B26-09A, B23-12E; Pemakai: B26-09D, B26-17C. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
@@ -1250,7 +1250,7 @@
 <h4>Poin bahasan</h4><p>Pilih prapeta f(eₛ) untuk tiap basis; perluas secara linear hingga p∘g=f.</p>
 <h4>Definisi &amp; notasi</h4><p>R^(S) berbasis eₛ dengan dukungan berhingga. Pengangkatan g memenuhi p∘g=f; pilihan indeks sebarang memakai aksioma pilihan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pilih p(nₛ)=f(eₛ), lalu tetapkan g(Σrₛeₛ)=Σrₛnₛ. Linearitas memberi p∘g=f.</p>
-<h4>Contoh &amp; latihan</h4><p>Reduksi p:ℤ→ℤ/5ℤ dan f(1)=2 diangkat oleh g(n)=2n. Latihan: Tentukan g(3). (Kunci: 6.)</p>
+<h4>Contoh &amp; latihan</h4><p>Reduksi p:ℤ→ℤ/5ℤ dan f(1)=[2] diangkat oleh g(n)=2n. Latihan: Tentukan g(3). (Kunci: 6.)</p>
 <h4>Batas Cakupan</h4><p>Untuk S sebarang diperlukan aksioma pilihan; domain bukan modul bebas belum tentu dapat diangkat.</p>
 <h4>Keterkaitan</h4><p>Alat: B23-12C, B23-12D; Pemakai: B26-10A, B26-10B, B26-16B, B26-17A, B26-18A; Orientasi: tidak dinyatakan; Catatan: B23-12C, B23-12D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Perluas nilai basis secara R-linear dan pastikan p(nₛ)=f(eₛ) untuk setiap s.</p>
@@ -1263,13 +1263,13 @@
   <p><strong>Catatan:</strong> Dua pengertian keberhinggaan resolusi dibedakan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Buktikan modul terbangkitkan berhingga atas gelanggang Noetherian memiliki resolusi dengan suku bebas berperingkat berhingga.</p>
+<p>Buktikan modul terbangkitkan berhingga atas gelanggang Noether memiliki resolusi dengan suku bebas berperingkat berhingga.</p>
 <h4>Poin bahasan</h4>
 <p>Mulai dengan surjeksi bebas berhingga ke M. Kernel terbangkitkan berhingga, sehingga proses dapat diulang.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Setiap Fᵢ≅Rⁿⁱ dengan nᵢ berhingga; jumlah suku bisa tak berhingga. M harus terbangkitkan berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih F₀→M; tutupi tiap kernel Kᵢ dengan Fᵢ₊₁ bebas berperingkat berhingga. Sifat Noetherian menjamin kernel terbangkitkan berhingga.</p>
+<p>Pilih F₀→M; tutupi tiap kernel Kᵢ dengan Fᵢ₊₁ bebas berperingkat berhingga. Sifat Noether menjamin kernel terbangkitkan berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>0→ℤ —×6→ ℤ→ℤ/6→0 memiliki suku bebas berperingkat satu. Latihan: Berapa peringkat suku derajat satu? (Kunci: 1.)</p>
 <h4>Batas Cakupan</h4>
@@ -1277,7 +1277,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-09B, B24-04C, B24-04D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-09B; B24-04C, B24-04D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan Bab 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan simpulkan panjang resolusi berhingga. Sifat Noetherian menjamin kernel berhingga; M harus berhingga bangkit.</p>
+<p>Jangan simpulkan panjang resolusi berhingga. Sifat Noether menjamin kernel berhingga; M harus berhingga bangkit.</p>
 </details>
 
 <details>
@@ -1287,7 +1287,7 @@
   <p><strong>Catatan:</strong> Gelanggang berhingga tidak menjamin resolusi pendek.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan keeksakan resolusi periodik modul dual numbers R = k[ε]/(ε²) menuju k.</p>
+<p>Pembaca mampu membuktikan keeksakan resolusi periodik modul bilangan dual R = k[ε]/(ε²) menuju k.</p>
 <h4>Poin bahasan</h4>
 <p>Dalam R = k[ε]/(ε²), perkalian ε mengirim a + bε ke aε, sehingga kernel dan citranya sama-sama (ε). Augmentasi R → k, a + bε ↦ a, berkernel (ε). Pengulangan perkalian ε memberi resolusi bebas tak berhingga berperingkat satu.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1385,7 +1385,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tetapkan γᵢ=αᵢ−βᵢ dan pilih h₀ dengan d_Gh₀=γ₀. Jika h₀,…,hᵢ₋₁ telah dipilih, tetapkan δᵢ=γᵢ−hᵢ₋₁d_F. Hubungan rantai untuk γ dan persamaan sebelumnya memberi d_Gδᵢ=0. Keeksakan G dan kebebasan Fᵢ menghasilkan hᵢ dengan d_Ghᵢ=δᵢ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada resolusi ℤ/5ℤ, ambil F₁=F₀=ℤ, d_F(1)=5, dan ε(1)=1 mod 5. Peta rantai α=id dan β=0; h₀(1)=1 memenuhi α₀−β₀=d_Fh₀. Latihan: Hitung (d_Fh₀)(2). (Kunci: 10.)</p>
+<p>Pada resolusi ℤ/5ℤ (F₁ = F₀ = ℤ, d_F(1) = 5, ε(1) = [1] ∈ ℤ/5ℤ), ambil dua pengangkatan bagi id: ℤ/5ℤ → ℤ/5ℤ, yakni α₀(1) = 6, α₁(1) = 6 dan β₀(1) = 1, β₁(1) = 1. Untuk h₀(1) = 1 berlaku (α₀ − β₀)(1) = 5 = (d_F h₀)(1) dan (α₁ − β₁)(1) = 5 = (h₀ d_F)(1). Latihan: Jika α₀(1) = 11 dan β₀(1) = 1 dengan d_F(1) = 5, tentukan h₀(1) agar α₀ − β₀ = d_F h₀. (Kunci: (α₀ − β₀)(1) = 10 = 5 · 2, sehingga h₀(1) = 2.)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi memerlukan setiap Fᵢ bebas dan G, termasuk augmentasinya, eksak. Homotopi rantai tidak berarti α dan β sama sebagai pemetaan.</p>
 <h4>Keterkaitan</h4>
@@ -2363,7 +2363,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk 0→2ℤ→ℤ→ℤ/2ℤ→0, gunakan F₀′=F₀″=ℤ dengan peta a↦2a dan kuosien. Latihan: Tuliskan surjeksi gabungannya. (Kunci: (a,b)↦2a+b.)</p>
 <h4>Batas Cakupan</h4>
-<p>Konstruksi ini tidak menyatakan barisan 0→M′→M→M″→0 terpecah.</p>
+<p>Konstruksi ini tidak menyatakan barisan 0→M′→M→M″→0 terbelah.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-09C, B26-02B, B26-01D; Pemakai: B26-17B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2433,7 +2433,7 @@
 <h4>Poin bahasan</h4>
 <p>Arah pembalikan akibat Hom.; Pemecahan resolusi pada tiap derajat.; Homomorfisme penghubung dalam kohomologi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Konstruksi tapal kuda memberi 0 → F′ → F → F″ → 0 yang terpecah pada tiap derajat. Karena itu, penerapan Hom(−,N) menghasilkan 0 → Hom(F″,N) → Hom(F,N) → Hom(F′,N) → 0.</p>
+<p>Konstruksi tapal kuda memberi 0 → F′ → F → F″ → 0 yang terbelah pada tiap derajat. Karena itu, penerapan Hom(−,N) menghasilkan 0 → Hom(F″,N) → Hom(F,N) → Hom(F′,N) → 0.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil kohomologi dari barisan kompleks Hom tersebut. Dengan Extⁱ(X,N) = Hⁱ(Hom(Fˣ,N)), diperoleh 0 → Hom(M″,N) → Hom(M,N) → Hom(M′,N) → Ext¹(M″,N) → Ext¹(M,N) → Ext¹(M′,N) → …. Arah berbalik karena Hom kontravarian pada argumen pertama.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2459,7 +2459,7 @@
 <h4>Poin bahasan</h4>
 <p>Pemecahan barisan resolusi pada tiap derajat.; Penerapan hasil kali tensor dan keeksakannya pada kompleks.; Homomorfisme penghubung dan suku berderajat nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Barisan resolusi 0 → F′ → F → F″ → 0 yang terpecah pada tiap derajat tetap eksak setelah ditensor dengan N. Homologi kompleks hasil tensor mendefinisikan Torᵢ(X,N).</p>
+<p>Barisan resolusi 0 → F′ → F → F″ → 0 yang terbelah pada tiap derajat tetap eksak setelah ditensor dengan N. Homologi kompleks hasil tensor mendefinisikan Torᵢ(X,N).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil homologi barisan kompleks hasil tensor. Bagian awal barisan eksak panjangnya ialah Tor₁(M″,N) → M′ ⊗ N → M ⊗ N → M″ ⊗ N → 0. Berikutnya, suku Torᵢ(M′,N), Torᵢ(M,N), dan Torᵢ(M″,N) berulang.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2603,7 +2603,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Ext¹(P, N) adalah kohomologi derajat satu setelah Hom(−, N) diterapkan pada resolusi proyektif P. P proyektif tepat ketika Ext¹(P, N) = 0 untuk semua N.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Ambil 0 → K → F → P → 0 dengan F bebas. Jika Ext¹(P, K) = 0, barisan eksak Hom dan Ext membuat Hom(F, K) → Hom(K, K) surjektif. Pengangkatan identitas K memberi retraksi F → K; barisan terpecah dan P menjadi suku langsung F.</p>
+<p>Ambil 0 → K → F → P → 0 dengan F bebas. Jika Ext¹(P, K) = 0, barisan eksak Hom dan Ext membuat Hom(F, K) → Hom(K, K) surjektif. Pengangkatan identitas K memberi retraksi F → K; barisan terbelah dan P menjadi suku langsung F.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Resolusi 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, memberi Ext¹(ℤ/2ℤ, ℤ) ≅ ℤ/2ℤ. Jadi ℤ/2ℤ tidak proyektif. Latihan: Tentukan Ext¹(ℤ/4ℤ, ℤ) dari resolusi 0 → ℤ →⁴ ℤ → ℤ/4ℤ → 0. (Kunci: ℤ/4ℤ, sehingga ℤ/4ℤ tidak proyektif.)</p>
 <h4>Batas Cakupan</h4>
@@ -2739,19 +2739,19 @@
 <h4>Tujuan</h4>
 <p>Bedakan bukti invariansi, hitungan resolusi, dan tafsir kelas ekstensi.</p>
 <h4>Poin bahasan</h4>
-<p>Sertakan gelanggang, modul, resolusi, derajat, kernel, dan citra. Untuk Ext¹, periksa apakah ekstensi terpecah.</p>
+<p>Sertakan gelanggang, modul, resolusi, derajat, kernel, dan citra. Untuk Ext¹, periksa apakah ekstensi terbelah.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Hᵢ=ker dᵢ/im dᵢ₊₁; Hⁱ=ker δⁱ/im δⁱ⁻¹. Ekstensi terpecah tepat saat kelasnya nol di Ext¹.</p>
+<p>Hᵢ=ker dᵢ/im dᵢ₊₁; Hⁱ=ker δⁱ/im δⁱ⁻¹. Ekstensi terbelah tepat saat kelasnya nol di Ext¹.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pastikan resolusi eksak dan sukunya proyektif; terapkan tensor atau Hom, lalu hitung kernel modulo citra. Buktikan invariansi dengan homotopi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>0→ℤ/2→ℤ/4→ℤ/2→0 tak terpecah: unsur yang mereduksi ke 1 berorde 4. Latihan: Apakah ekstensi terpecah? (Kunci: Tidak; tak ada bagian.)</p>
+<p>0→ℤ/2→ℤ/4→ℤ/2→0 tak terbelah: unsur yang mereduksi ke 1 berorde 4. Latihan: Apakah ekstensi terbelah? (Kunci: Tidak; tak ada penampang.)</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada homologi aljabar modul, bukan homologi ruang. Rujukan latihan: B26-19A–B26-19D.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-10E, B26-15F, B26-19D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-10E, B26-15F, B26-19D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
-<p>Verifikasi eksaknya resolusi dan sifat proyektif sukunya. Ekstensi tak terpecah bukan kelas nol di Ext¹.</p>
+<p>Verifikasi eksaknya resolusi dan sifat proyektif sukunya. Ekstensi tak terbelah bukan kelas nol di Ext¹.</p>
 </details>
 
 </details>
