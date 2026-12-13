@@ -356,7 +356,7 @@
   <h4>Poin bahasan</h4><p>• Algoritma pembagian di 𝔽_p[x]; • ketunggalan polinomial sisa r(x) berderajat ≤ n − 1; • korespondensi dengan basis pangkat {1, α, …, α^{n−1}}.</p>
   <h4>Definisi &amp; notasi</h4><p>Diberikan f(x) ∈ 𝔽_p[x] tak-tereduksi berderajat n dan α = x̄ = x + (f), setiap elemen 𝔽_p[x]/(f) ditulis tunggal sebagai ∑_{i=0}^{n−1} c_i α^i dengan c_i ∈ 𝔽_p.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Untuk sembarang g(x) ∈ 𝔽_p[x], bagi g(x) dengan f(x): g(x) = q(x)f(x) + r(x) dengan r(x) = 0 atau deg(r) ≤ n − 1. (2) Maka ḡ = r̄ = ∑_{i=0}^{n−1} c_i α^i. (3) Jika ∑ c_i α^i = 0, maka f(x) | ∑ c_i x^i; karena deg(∑ c_i x^i) kurang dari deg(f), wajiblah seluruh c_i = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₂[x]/(x³ + x + 1) (n = 3), polinomial x⁴ + x² + 1 dibagi x³ + x + 1 bersisa x² + x + (x² + 1)? Hitung: x⁴ + x² + 1 = x(x³ + x + 1) + (x + 1), sehingga kelas sisanya adalah α + 1 dengan vektor koordinat (1, 1, 0). Latihan: Tentukan vektor koordinat kelas sisa x⁵ + x² di 𝔽₂[x]/(x³ + x + 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₂[x]/(x³ + x + 1) (n = 3), polinomial x⁴ + x² + 1 dibagi x³ + x + 1 bersisa x + 1 karena x⁴ + x² + 1 = x(x³ + x + 1) + (x + 1), sehingga kelas sisanya adalah α + 1 dengan vektor koordinat (1, 1, 0). Latihan: Tentukan vektor koordinat kelas sisa x⁵ + x² di 𝔽₂[x]/(x³ + x + 1).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas basis dan representasi kanonik; operasi aritmetika dibahas di Bab 6B–6D.</p>
   <h4>Keterkaitan</h4><p>Menerapkan model kuosien dari Buku 20 Bab 5 ke lapangan hingga. Sumber: Judson, Abstract Algebra (2024), Bab 22 §22.1; Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 1 §1.3 &amp; Bab 2 §2.5.</p>
   <h4>Kesalahan umum</h4><p>Menulis polinomial berderajat ≥ n tanpa mereduksinya memakai relasi f(α) = 0.</p>
@@ -740,7 +740,7 @@
   <h4>Poin bahasan</h4><p>• Ketidaksamaan exp(G) ≤ |G| dari Teorema Lagrange; • ketidaksamaan |G| ≤ exp(G) dari batas akar X^e − 1; • penyimpulan kesiklisitasan G.</p>
   <h4>Definisi &amp; notasi</h4><p>Misalkan F sembarang lapangan dan G ≤ F^× adalah subgrup berhingga dari grup multiplikatif F^× dengan orde m = |G| dan eksponen e = exp(G).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Dari Bab 11A, karena G abelian berhingga, terdapat x ∈ G dengan ord(x) = e. (2) Orde elemen membagi orde grup sehingga e | m, yang berarti e ≤ m. (3) Sebaliknya, setiap g ∈ G memenuhi g^e = 1 sehingga seluruh m elemen G adalah akar polinomial X^e − 1 ∈ F[X]. (4) Dari Bab 11B, X^e − 1 memiliki paling banyak e akar, sehingga m ≤ e. (5) Jadi e = m dan G = ⟨x⟩ siklik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk lapangan hingga 𝔽_q, subgrup G = 𝔽_q^× berorde q − 1 pasti siklik; misalnya 𝔽₉^× siklik berorde 8, bukan C₂ × C₄ ataupun C₂³. Latihan: Buktikan bahwa setiap subgrup hingga dari ℂ* juga siklik dengan argumen yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk lapangan hingga 𝔽_q, subgrup G = 𝔽_q^× berorde q − 1 pasti siklik; misalnya 𝔽₉^× siklik berorde 8, bukan C₂ × C₄ ataupun C₂³. Latihan: Buktikan bahwa setiap subgrup hingga dari ℂ^× juga siklik dengan argumen yang sama.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk sebarang lapangan F (berhingga maupun tak-hingga) asalkan subgrup G ≤ F^× berhingga.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan hasil Bab 11A dan 11B untuk melahirkan elemen primitif multiplikatif di Bab 11D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 9 §9.5 Teorema 9; Fraleigh, First Course in Abstract Algebra Ed. 7 (2003), §33.</p>
   <h4>Kesalahan umum</h4><p>Mengira bukti kesiklisitasan grup multiplikatif membutuhkan konstruksi eksplisit pembangkitnya terlebih dahulu.</p>
@@ -1332,7 +1332,7 @@
   <p><strong>Catatan:</strong> Polinomial tak-tereduksi monik f(X) ∈ 𝔽_q[X] berderajat d membagi habis X^{q^n} − X jika dan hanya jika d membagi n.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan kriteria keterbagian polinomial tak-tereduksi f(X) terhadap X^{q^n} − X menggunakan derajat perluasan medan akarnya.</p>
-  <h4>Poin bahasan</h4><p>• Medan perpanjangan 𝔽_q(α) ≅ 𝔽_{q^d} untuk akar α dari f; • syarat α^{q^n} = α ⇔ 𝔽_{q^d} ⊆ 𝔽_{p^{rn}} = 𝔽_{q^n}; • aplikasi Bab 17A tentang d | n.</p>
+  <h4>Poin bahasan</h4><p>• Medan perpanjangan 𝔽_q(α) ≅ 𝔽_{q^d} untuk akar α dari f; • syarat α^{q^n} = α ⇔ 𝔽_{q^d} ⊆ 𝔽_{q^n}; • aplikasi Bab 17A tentang d | n.</p>
   <h4>Definisi &amp; notasi</h4><p>Misalkan f(X) ∈ 𝔽_q[X] suatu polinomial tak-tereduksi monik berderajat d ≥ 1. Maka f(X) | (X^{q^n} − X) jika dan hanya jika d | n.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Misalkan α suatu akar f(X) di medan pemecahnya; maka [𝔽_q(α) : 𝔽_q] = d sehingga 𝔽_q(α) ≅ 𝔽_{q^d}. (2) Karena f tak-tereduksi dan f = irr(α, 𝔽_q), berlaku f(X) | (X^{q^n} − X) jika dan hanya jika α adalah akar X^{q^n} − X, yakni α^{q^n} = α. (3) Ini ekuivalen dengan α ∈ 𝔽_{q^n}, yang artinya 𝔽_q(α) ⊆ 𝔽_{q^n}. (4) Dari Bab 17A (dengan dasar q), 𝔽_{q^d} ⊆ 𝔽_{q^n} jika dan hanya jika d | n.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Atas 𝔽₂, semua faktor tak-tereduksi dari X¹⁶ − X (q = 2, n = 4) harus berderajat pembagi 4, yaitu 1, 2, atau 4; polinomial berderajat 3 seperti X³ + X + 1 tidak akan pernah membagi X¹⁶ − X. Latihan: Buktikan bahwa X² + X + 1 tidak membagi X⁸ − X di 𝔽₂[X].</p>
