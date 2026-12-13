@@ -550,7 +550,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan T_res dan P_cond; variasikan T_sep tiap 10 °C; hitung x₃, η_tw, dan w_geo = x₃(h₄ − h₆); pilih nilai maksimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk reservoir T₁ = 250 °C (h₁ = 1.085,7 kJ/kg) dan kondensor T_cond = 45,8 °C (10 kPa), evaluasi tiga titik T_sep: pada T_sep = 120 °C (0,1985 MPa), x₃ = 0,264 dan Δh_t ≈ 405 kJ/kg memberi w_geo ≈ 106,9 kJ/kg; pada T_sep = 150 °C (0,476 MPa), x₃ = 0,214 dan Δh_t ≈ 473 kJ/kg memberi w_geo ≈ 101,2 kJ/kg; pada T_sep = 180 °C (1,002 MPa), x₃ = 0,161 dan Δh_t ≈ 532 kJ/kg memberi w_geo ≈ 85,6 kJ/kg. Terlihat puncak daya terjadi di sekitar T_sep ≈ 140–148 °C bergantung pada pembatasan silika dan laju alir sumur. Latihan: evaluasi titik T_sep = 135 °C untuk memastikan kurva puncak.</p>
+  <p>Dengan entalpi total sumur h₁ = 1.250 kJ/kg, tekanan kondensor 10 kPa (h_f = 191,8 kJ/kg), dan koreksi Baumann: pada T_sep = 120 °C (0,1985 MPa), x₃ = 0,264 dan Δh_t ≈ 360,2 kJ/kg memberi w_geo ≈ 95,1 kJ/kg; pada T_sep = 150 °C (0,476 MPa), x₃ = 0,214 dan Δh_t ≈ 461,3 kJ/kg memberi w_geo ≈ 98,7 kJ/kg; pada T_sep = 180 °C (1,002 MPa), x₃ = 0,160 dan Δh_t ≈ 542,2 kJ/kg memberi w_geo ≈ 86,8 kJ/kg. Kurva w_geo (95,1 menjadi 98,7 lalu 86,8 kJ/kg) menunjukkan puncak daya berada di sekitar T_sep ≈ 140–148 °C. Latihan: gunakan aturan pembagian rata-rata geometrik antara 255 °C dan 45,8 °C untuk menaksir T_sep,opt awal dan bandingkan hasilnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi laju alir sumur konstan; deliverabilitas sumur dapat menggeser optimum.</p>
   <h4>Keterkaitan</h4>
@@ -649,7 +649,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengalikan x_LP dengan laju total, bukan brine sisa, melebihkan uap LP.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6; C. R. Chamorro et al., World Geothermal Power Production Status, Energy 42 (2012).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Chamorro et al. (2012).</p>
 
   </details>
 
@@ -796,7 +796,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan faktor 1−x meremehkan konsentrasi silika brine.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6; R. O. Fournier & J. J. Rowe, The Solubility of Amorphous Silica in Water at High Temperatures and High Pressures, American Mineralogist 62 (1977).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5–6; Fournier & Rowe (1977).</p>
 
   </details>
 
@@ -816,7 +816,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari T_sep,opt (Subbab 4.C); selesaikan C_res/[1−x(T)] = S_am(T); operasi pada T ≥ T_min,SiO2 atau lakukan modifikasi pH.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada suatu lapangan bersuhu reservoir 280 °C (h₁ = 1.236,8 kJ/kg) dengan silika awal 650 ppm, optimasi termodinamika murni menyarankan T_sep,opt = 160 °C (x = 0,275; C_brine = 897 ppm). Namun pada 160 °C, S_am = 680 ppm sehingga SSI = 1,32 (berisiko kerak berat). Dengan menaikkan T_sep ke 185 °C (458,15 K; x = 0,227), C_brine turun ke 650 / 0,773 = 841 ppm dan S_am = 10^(−731/458,15 + 4,52) = 840 ppm (SSI ≈ 1,00). Suhu pemisah wajib dinaikkan 25 °C demi keandalan pipa. Latihan: estimasikan persentase penurunan uap produksi akibat kenaikan T_sep dari 160 °C ke 185 °C.</p>
+  <p>Brine dari reservoir 280 °C membawa C_res = 650 ppm SiO₂ (h₁ = 1.236,8 kJ/kg). Jika di-flash tunggal ke T_sep = 160 °C (h_f = 675,5 kJ/kg; h_fg = 2.082,6 kJ/kg; S_amorf = 680 ppm), fraksi uap x = (1.236,8 − 675,5) / 2.082,6 = 0,270, sehingga C_brine = 650 / (1 − 0,270) = 890 ppm dan SSI = 890 / 680 = 1,31 (lewat jenuh; risiko kerak tinggi). Jika T_sep dinaikkan ke 180 °C (h_f = 763,1 kJ/kg; h_fg = 2.015,0 kJ/kg; S_amorf = 800 ppm), x turun menjadi 0,235, C_brine = 650 / 0,765 = 850 ppm, dan SSI = 850 / 800 = 1,06. Latihan: tentukan batas T_sep minimum agar SSI tepat 1,00 tanpa aditif kimia.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memilih suhu operasi; modifikasi pH ada di Subbab 6.D.</p>
   <h4>Keterkaitan</h4>
@@ -824,7 +824,7 @@
   <h4>Kesalahan umum</h4>
   <p>Optimasi tanpa batas SSI berisiko menyumbat pipa injeksi.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6; S. Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000), Bab 13.</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Arnórsson (2000), Bab 13.</p>
 
   </details>
 
@@ -852,7 +852,7 @@
   <h4>Kesalahan umum</h4>
   <p>Inhibitor setelah katup throttling terlambat mencegah kristalisasi.</p>
 
-  <p><strong>Sumber:</strong> S. Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000), Bab 13; R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6.</p>
+  <p><strong>Sumber:</strong> Arnórsson (2000), Bab 13; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 10.</p>
 
   </details>
 
@@ -880,7 +880,7 @@
   <h4>Kesalahan umum</h4>
   <p>pH &lt;4,0 dapat menekan silika, tetapi mempercepat korosi baja karbon.</p>
 
-  <p><strong>Sumber:</strong> D. L. Gallup, Aluminum Silicate Scale Formation and Inhibition, Geothermics 25 (1996); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6.</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6 dan 9; Gallup (1996).</p>
 
   </details>
 
@@ -908,7 +908,7 @@
   <h4>Kesalahan umum</h4>
   <p>SS 304 pada brine kaya klorida di atas 60 °C berisiko retak korosi tegangan.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 10; D. D. Macdonald, Corrosion in Geothermal Power Systems, Corrosion (NACE) 36 (1980).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 10; Macdonald (1980).</p>
 
   </details>
 
@@ -963,7 +963,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>w_p=v₁(P_evap−P_cond)/η_p; h₂=h₁+w_p; ṁ_wf=Q̇_in/(h₃−h₂); h₄=h₃−η_t(h₃−h₄s); Ẇ_net=ṁ_wf[(h₃−h₄)−(h₂−h₁)].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Siklus ORC isopentana menerima Q̇_in = 24.024 kW dari brine. Pada kondisi kondensor 35 °C (P₁ = 128 kPa), h₁ = 265,0 kJ/kg; setelah dipompa ke tekanan evaporator P₂ = 950 kPa (T_evap ≈ 112 °C, batas Carnot = 19,99%), h₂ = 267,2 kJ/kg. Uap jenuh masuk turbin pada h₃ = 727,2 kJ/kg, lalu berekspansi ke P₁ menghasilkan h₄ = 674,2 kJ/kg. Laju massa isopentana: ṁ_wf = 24.024 / (727,2 − 267,2) = 24.024 / 460 = 52,23 kg/s. Daya turbin Ẇ_t = 52,23 × (727,2 − 674,2) = 2.768,2 kW; daya pompa Ẇ_p = 52,23 × (267,2 − 265,0) = 114,9 kW (BWR = 4,15%). Daya bersih siklus = 2.653,3 kW sebelum beban kipas pendingin. Latihan: hitung efisiensi termal siklus ORC tersebut dan bandingkan terhadap batas Carnot.</p>
+  <p>Siklus ORC menggunakan isopentana menerima Q̇_in = 24.024 kW dari brine. Pada kondisi kondensor 35 °C (P₁ = 128 kPa), h₁ = 285 kJ/kg; setelah dipompa ke tekanan evaporator P₂ = 950 kPa (T_evap ≈ 112 °C), h₂ = 287,2 kJ/kg. Uap jenuh masuk turbin pada h₃ = 487,2 kJ/kg, lalu berekspansi ke P₁ menghasilkan h₄ = 434,2 kJ/kg. Laju massa isopentana: ṁ_wf = 24.024 / (487,2 − 287,2) = 120,12 kg/s. Daya turbin Ẇ_t = 120,12 × (487,2 − 434,2) = 6.366,4 kW; daya pompa Ẇ_p = 120,12 × (287,2 − 285) = 264,3 kW (BWR = 4,15%). Daya bersih siklus = 6.102,1 kW sebelum beban kipas pendingin. Latihan: hitung efisiensi termal siklus ORC tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Abaikan rugi tekanan; turbin aksial/radial dibahas di Buku 10.</p>
   <h4>Keterkaitan</h4>
@@ -1047,7 +1047,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>h₂′=h₂+ε_rec[h₄−h(T₂,P_cond)]; h₄′=h₄−(h₂′−h₂); η_th,rec=w_net/(h₃−h₂′).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada contoh Subbab 7.B (h₂ = 267,2 kJ/kg pada 36 °C; h₃ = 727,2 kJ/kg; h₄ = 674,2 kJ/kg pada 72 °C; w_net = 50,8 kJ/kg), tanpa recuperator η_th = 50,8 / (727,2 − 267,2) = 50,8 / 460 = 11,04% (di bawah batas Carnot 19,99%). Jika dipasang recuperator yang memindahkan Δh_rec = 45 kJ/kg dari uap keluar turbin ke cairan keluar pompa, maka h_2' = 267,2 + 45 = 312,2 kJ/kg dan h_4' = 674,2 − 45 = 629,2 kJ/kg. Efisiensi termal siklus naik menjadi η_th,rec = 50,8 / (727,2 − 312,2) = 50,8 / 415 = 12,24%, sekaligus memangkas beban kondensor sebesar 45 kJ/kg. Latihan: evaluasi dampak kenaikan h_2' terhadap suhu keluar brine T_geo,out pada laju alir brine konstan.</p>
+  <p>Pada contoh Subbab 7.B (h₂ = 287,2 kJ/kg pada 36 °C; h₃ = 487,2 kJ/kg; h₄ = 434,2 kJ/kg pada 72 °C; w_net = 50,8 kJ/kg), tanpa recuperator η_th = 50,8 / (487,2 − 287,2) = 25,4% (terhadap kalor masuk siklus). Jika dipasang recuperator yang memindahkan Δh_rec = 45 kJ/kg dari uap keluar turbin ke cairan keluar pompa, maka h_2' = 287,2 + 45 = 332,2 kJ/kg dan h_4' = 434,2 − 45 = 389,2 kJ/kg. Efisiensi termal siklus melonjak menjadi η_th,rec = 50,8 / (487,2 − 332,2) = 32,8%, sekaligus memangkas beban kondensor sebesar 45 kJ/kg. Latihan: evaluasi dampak kenaikan h_2' terhadap suhu keluar brine T_geo,out pada laju alir brine konstan.</p>
   <h4>Batas Cakupan</h4>
   <p>Rugi tekanan sisi uap recuperator tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1384,7 +1384,7 @@
   <h4>Kesalahan umum</h4>
   <p>Pendinginan di bawah batas silika dapat mengerakkan tabung evaporator ORC.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 9; M. Yari, Exergetic Analysis of Various Types of Geothermal Power Plants, Renewable Energy 35 (2010).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Yari (2010).</p>
 
   </details>
 
@@ -1412,7 +1412,7 @@
   <h4>Kesalahan umum</h4>
   <p>NCG tanpa venting menurunkan perpindahan panas kondensasi.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 9; L. Y. Bronicki, Organic Rankine Cycles in Geothermal Power Plants, Proceedings World Geothermal Congress (2000).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Bronicki (2000).</p>
 
   </details>
 
@@ -1468,7 +1468,7 @@
   <h4>Kesalahan umum</h4>
   <p>Pemanasan brine sebelum separator tanpa pemeriksaan dapat memicu penguapan dini.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 9; J. D. McTigue et al., Hybridizing a Geothermal Power Plant with Concentrating Solar Power, Applied Energy 228 (2018).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; McTigue et al. (2018).</p>
 
   </details>
 
@@ -1496,7 +1496,7 @@
   <h4>Kesalahan umum</h4>
   <p>EUF saja menyamakan nilai listrik dengan panas suhu rendah tanpa mengukur eksergi.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 9; E. Barbier, Geothermal Energy Technology and Current Status, Renewable & Sustainable Energy Reviews 6 (2002).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Barbier (2002).</p>
 
   </details>
 
@@ -1581,7 +1581,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah unit double-flash crystallizer mengolah ṁ_brine = 200 kg/s yang didinginkan dari kadar silika terlarut C_in = 720 ppm menuju kelarutan jenuh S_am = 400 ppm pada suhu keluar 105 °C. Laju massa silika yang mengendap secara terkendali di dalam crystallizer adalah Δṁ_SiO2 = 200 × (720 − 400) × 10⁻⁶ = 0,064 kg/s = 230,4 kg/jam (atau ~5,5 ton padatan per hari). Tanpa crystallizer, 5,5 ton silika per hari ini akan menyumbat pipa dan sumur injeksi. Latihan: hitung tonase padatan tahunan (faktor kapasitas 90%) yang harus dikelola oleh unit filter press.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemodelan ekstraksi mineral di permukaan saja; pengelolaan limbah filter cake berada di luar cakupan buku ini (dirujuk ke Buku 11).</p>
+  <p>Pengelolaan limbah filter cake berada di luar cakupan Buku 11.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi modifikasi pH Subbab 6.D untuk brine hipersalin Subbab 11.B.</p>
   <h4>Kesalahan umum</h4>
@@ -1635,7 +1635,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>w_net = (h₃ − h₄) − (h₂ − h₁); P₁ ≥ 7,5 MPa dan P₂ = 15–25 MPa; bandingkan BWR dengan ORC pada suhu sumber sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah siklus Brayton sCO₂ beroperasi antara P₁ = 8,0 MPa (kompresor masuk pada 35 °C, h₁ = 315 kJ/kg) dan P₂ = 20,0 MPa (keluar kompresor h₂ = 345 kJ/kg, masuk turbin setelah pemanas geotermal pada 220 °C dengan h₃ = 625 kJ/kg, keluar turbin pada 135 °C dengan h₄ = 550 kJ/kg). Kerja turbin = 625 − 550 = 75 kJ/kg; kerja kompresor = 345 − 315 = 30 kJ/kg; kerja bersih = 45 kJ/kg (BWR = 40%). Jika dipasangkan dengan rekuperator yang memulihkan Δh_rec = 80 kJ/kg dari aliran keluar turbin ke aliran masuk pemanas, kalor masuk eksternal turun dari 280 kJ/kg menjadi 200 kJ/kg, sehingga efisiensi termal naik dari 16,1% (45/280) menjadi 22,5% (45/200), yang wajar di bawah batas Carnot 37,51%. Latihan: jelaskan mengapa kenaikan suhu udara ambien ke 40 °C menaikkan BWR siklus sCO₂ secara tajam.</p>
+  <p>Sebuah siklus Brayton sCO₂ beroperasi antara P₁ = 8,0 MPa (kompresor masuk pada 35 °C, h₁ = 315 kJ/kg) dan P₂ = 20,0 MPa (keluar kompresor h₂ = 345 kJ/kg, masuk turbin setelah pemanas geotermal pada 220 °C dengan h₃ = 625 kJ/kg, keluar turbin pada 135 °C dengan h₄ = 550 kJ/kg). Kerja turbin = 625 − 550 = 75 kJ/kg; kerja kompresor = 345 − 315 = 30 kJ/kg; kerja bersih = 45 kJ/kg (BWR = 40%). Jika dipasangkan dengan rekuperator yang memulihkan 150 kJ/kg dari aliran keluar turbin ke aliran masuk pemanas, kalor masuk eksternal turun dari 280 kJ/kg menjadi 130 kJ/kg, sehingga efisiensi termal naik dari 16,1% menjadi 34,6%. Latihan: jelaskan mengapa kenaikan suhu udara ambien ke 40 °C menaikkan BWR siklus sCO₂ secara tajam.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada siklus permukaan, bukan sekuestrasi karbon reservoir.</p>
   <h4>Keterkaitan</h4>
@@ -1726,7 +1726,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>ṁ_dist=Q̇_dist/(c_p·ΔT_dist); Q̇_loss=2·L·U_pipa·(T_rata−T_tanah); ΔT_pipe=Q̇_loss,pasok/(ṁ_dist·c_p).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jaringan pemanas distrik menyuplai Q̇_dist = 4.000 kW pada suhu pasok 80 °C dan balik 50 °C (ΔT_dist = 30 °C, c_p = 4,18 kJ/kg·K), sehingga laju aliran air sirkulasi adalah ṁ_dist = 4.000 / (4,18 × 30) = 31,90 kg/s. Sepanjang jalur pipa utama L = 2.500 m dengan koefisien rugi panas pipa praisolasi 25 W/m (pasok) dan 15 W/m (balik), total rugi panas jaringan adalah Q̇_loss = 2.500 × (25 + 15) = 100.000 W = 100 kW (2,5% dari beban). Penurunan suhu di pipa pasok hanya 62.500 / (31.900 × 4,18) ≈ 0,47 °C. Latihan: hitung efisiensi distribusi jaringan jika beban pelanggan turun ke 25% pada musim panas sementara rugi panas pipa tetap konstan.</p>
+  <p>Jaringan pemanas distrik menyuplai Q̇_dist = 4.000 kW pada suhu pasok 80 °C dan balik 50 °C (ΔT_dist = 30 °C, c_p = 4,18 kJ/kg·K), sehingga laju aliran air sirkulasi adalah ṁ_dist = 4.000 / (4,18 × 30) = 31,90 kg/s. Sepanjang jalur pipa utama L = 2.500 m dengan koefisien rugi panas pipa praisolasi 25 W/m (pasok) dan 15 W/m (balik), total rugi panas jaringan adalah Q̇_loss = 2.500 × (25 + 15) = 100.000 W = 100 kW (2,5% dari beban). Penurunan suhu di pipa pasok hanya 62,5 / (31,90 × 4,18) ≈ 0,47 °C. Latihan: hitung efisiensi distribusi jaringan jika beban pelanggan turun ke 25% pada musim panas sementara rugi panas pipa tetap konstan.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis kehilangan tekanan pompa pada jaringan bercabang tidak dirinci.</p>
   <h4>Keterkaitan</h4>
@@ -1972,7 +1972,7 @@
   <h4>Kesalahan umum</h4>
   <p>Memilih ACC untuk flash/dry steam tanpa menilai NCG, saluran vakum, dan korosi.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 5 & 8; J. S. Maulbetsch & M. N. DiFilippo, Cost and Value of Water Use at Combined-Cycle Power Plants, CEC-500-2006-034 (2006).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5 & 8; Maulbetsch & DiFilippo (2006).</p>
 
   </details>
 
@@ -2413,7 +2413,7 @@
   <h4>Kesalahan umum</h4>
   <p>Muara Laboh Unit 1 memakai turbin uap double-flash, bukan siklus biner.</p>
 
-  <p><strong>Sumber:</strong> Supreme Energy, Profil PLTP Muara Laboh; Ditjen EBTKE, Laporan Kinerja Panas Bumi.</p>
+  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 22; Supreme Energy, Profil PLTP Muara Laboh (2024); Ditjen EBTKE KESDM, Laporan Kinerja Panas Bumi (2024).</p>
 
   </details>
 
@@ -2463,7 +2463,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk menggerakkan satu blok biner ORC berkapasitas bersih 45 MW pada efisiensi bersih rata-rata 13,5%, laju kalor yang harus dipindahkan dari fluida panas bumi (uap + brine terpisah) ke dalam penukar kalor ORC adalah Q̇_in = 45.000 / 0,135 = 333.333 kW_th (333,3 MW_th). Jika blok tersebut terdiri atas 3 modul OEC identik @ 15 MW, penghentian 1 modul untuk inspeksi berkala hanya mengurangi kapasitas blok menjadi 30 MW (66,7% tetap online) dibandingkan turbin tunggal 45 MW yang turun menjadi 0 MW. Latihan: hitung total kalor yang dilepas ke atmosfer melalui kondensor ACC pada blok 45 MW tersebut (Q̇_rej = Q̇_in − Ẇ_net).</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis siklus dan termodinamika konversi; K3 dan ketenagakerjaan berada di luar cakupan buku ini (dirujuk ke Buku 11).</p>
+  <p>K3 dan ketenagakerjaan berada di luar cakupan Buku 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan siklus biner Bab 7–8 dan membuka bahasan bottoming pada 17.D.</p>
   <h4>Kesalahan umum</h4>
@@ -2519,13 +2519,13 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Koperasi kopi di sekitar WKP Jawa Barat atau Sumatera mengeringkan 500 ton kopi gelondong per musim (memerlukan penguapan ~220 ton air). Dengan pengering konvensional berbahan bakar gas LPG atau solar (efisiensi 55%), dibutuhkan energi masukan sekitar (220.000 × 2.400) / 0,55 = 960 GJ_th (setara ~26.700 liter solar atau ~21 ton LPG). Memanfaatkan panas sisa air hangat dari penukar kalor isolasi PHE pada suhu 75 °C (diambil dari aliran kaskade atau sumur dangkal suhu sedang) menggantikan seluruh konsumsi bahan bakar fosil tersebut dan menghilangkan risiko asap pada cita rasa biji kopi. Latihan: hitung pengurangan emisi CO₂ tahunan dari penghematan 26.700 liter solar tersebut (faktor emisi solar ≈ 2,68 kg CO₂/liter).</p>
   <h4>Batas Cakupan</h4>
-  <p>Termodinamika dan neraca energi proses agroindustri saja; perizinan berada di luar cakupan buku ini (dirujuk ke Buku 11).</p>
+  <p>Perizinan berada di luar cakupan Buku 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan Diagram Lindal Bab 12 dan mengantar sintesis Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Jangan alirkan uap mentah mengandung H₂S langsung ke pengering pangan.</p>
 
-  <p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization of Geothermal Resources, (2023), Bab 2 dan Lampiran A; Ditjen EBTKE, Pemanfaatan Langsung.</p>
+  <p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization of Geothermal Resources (2023); Ditjen EBTKE KESDM, Pemanfaatan Langsung Panas Bumi Indonesia (2024).</p>
 
   </details>
 
@@ -2560,7 +2560,7 @@
   <h4>Kesalahan umum</h4>
   <p>Jangan memilih teknologi tanpa mencocokkan kimia fluida dan suhu ambien.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 4–9; S. K. Sanyal, Cost of Geothermal Power and Factors that Affect It, Proceedings Stanford Geothermal Workshop (2004).</p>
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5–9; Sanyal (2004).</p>
 
   </details>
 
@@ -2644,7 +2644,7 @@
   <h4>Kesalahan umum</h4>
   <p>Jangan optimalkan daya tahun pertama tanpa memodelkan defisit injeksi hingga tahun ke-10–25.</p>
 
-  <p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 6 & 22; S. Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000), Bab 13.</p>
+  <p><strong>Sumber:</strong> Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 10–11; Arnórsson (2000).</p>
 
   </details>
 
