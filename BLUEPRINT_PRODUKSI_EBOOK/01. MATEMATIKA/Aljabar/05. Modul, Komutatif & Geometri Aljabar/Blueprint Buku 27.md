@@ -100,7 +100,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>k[x]/m_a≅k via evaluasi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil polinomial konstan bukan nol pada pemetaan evaluasi. Langkah 2: Nilai evaluasinya tetap bukan nol, sehingga pemetaan surjektif. Langkah 3: Terapkan kriteria B18-18B untuk memperoleh kemaksimalan.</p>
+<p>Langkah 1: Untuk sebarang skalar c ∈ k, ambil polinomial konstan c ∈ k[x₁, …, xₙ] sehingga evₐ(c) = c, yang membuktikan evₐ: k[x₁, …, xₙ] → k surjektif. Langkah 2: Terapkan hasil B27-01C bahwa ker(evₐ) = mₐ. Langkah 3: Melalui Teorema Isomorfisma Pertama diperoleh k[x₁, …, xₙ]/mₐ ≅ k (suatu medan), sehingga berdasarkan kriteria B18-18B ideal mₐ adalah ideal maksimal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Di ℂ[x, y], ideal m<sub>(2, 3)</sub> = (x − 2, y − 3) maksimal karena ℂ[x, y]/m<sub>(2, 3)</sub> ≅ ℂ. Sebaliknya, di ℝ[x], ideal (x² + 1) maksimal (karena ℝ[x]/(x² + 1) ≅ ℂ adalah medan) namun bukan ideal titik m<sub>a</sub> untuk a ∈ ℝ manapun. Latihan: Tentukan apakah ideal (x² − 4) maksimal di ℝ[x]. (Kunci: Tidak, karena x² − 4 = (x − 2)(x + 2) dan (x² − 4) ⊊ (x − 2) ⊊ ℝ[x].)</p>
 <h4>Batas Cakupan</h4>
@@ -554,7 +554,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Bangun L = A[b₁,…,bₛ] sebagai A-modul terbangun berhingga oleh hasil kali pangkat terbatas bᵢ<sup>eᵢ</sup>. Langkah 2: Untuk 0 ≠ a ∈ A, karena L medan maka a⁻¹ ∈ L, dan perkalian dengan a⁻¹ sebagai endomorfisma A-modul memberi persamaan monik atas A melalui det(a⁻¹I − C) = 0 menggunakan identitas adjugat. Langkah 3: Kalikan persamaan monik berderajat n tersebut dengan a<sup>n−1</sup> untuk menyatakan a⁻¹ sebagai kombinasi A-linear pangkat tak negatif dari a, sehingga a⁻¹ ∈ A.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika L = A[b] adalah medan dan b memenuhi b² + a₁b + a₀ = 0 dengan a₀, a₁ ∈ A, maka untuk setiap u ∈ A \ {0}, invers u⁻¹ ∈ L berbentuk c₀ + c₁b; perkalian dengan A menghasilkan submodul terbangun terbatas yang memaksa u⁻¹ ∈ A. Misalnya pada ℚ = ℤ[1/2] tidak berlaku karena 1/2 tidak integral atas ℤ. Latihan: Tunjukkan mengapa ℚ[√2] adalah medan sedangkan ℤ[√2] bukan medan meski √2 integral atas ℤ. (Kunci: Pada ℤ[√2], ℤ bukan medan; lema penurunan medan mensyaratkan L = A[b] sudah merupakan medan, barulah A menjadi medan.)</p>
+<p>Contoh: Misalkan L = A[b] adalah medan dan b memenuhi b² + a₁b + a₀ = 0 dengan a₀, a₁ ∈ A. Maka L direntang oleh {1, b} sebagai A-modul; untuk setiap u ∈ A \ {0}, aksi perkalian oleh u⁻¹ ∈ L pada L menghasilkan persamaan kuadrat monik atas A melalui det(u⁻¹I − C) = 0, yang setelah dikalikan u memberi u⁻¹ ∈ A sehingga A merupakan medan. Sebagai contoh penyangkal bila L tidak integral atas A: pada ℤ ⊂ ℚ, ℚ memang medan dan 1/2 ∈ ℚ, tetapi ℚ tidak integral atas ℤ (dan ℚ bukan ℤ-aljabar yang terbangun secara berhingga oleh unsur integral), sehingga ℤ tidak dipaksa menjadi medan. Latihan: Jika A adalah daerah integral dan L = A[b] adalah medan dengan b² − a = 0 (a ∈ A), tunjukkan bahwa setiap u ∈ A \ {0} mempunyai invers di A. (Kunci: Aksi perkalian oleh u⁻¹ pada basis A-modul {1, b} berdeterminan (u⁻¹)² − c = 0 atau memenuhi persamaan monik atas A, dan pengalian oleh u memberi u⁻¹ ∈ A.)</p>
 <h4>Batas Cakupan</h4>
 <p>Jangan menyamakan integral dan aljabar untuk gelanggang dasar sembarang; identitas determinan dibuktikan melalui adjugat Buku 08.</p>
 <h4>Keterkaitan</h4>
@@ -642,7 +642,7 @@
 <h4>Poin bahasan</h4>
 <p>• Medan kuosien; • Jenis berhingga; • Lema Zariski</p>
 <h4>Definisi &amp; notasi</h4>
-<p>L=k[x]/m medan yang terbangun secara berhingga sebagai k-aljabar k-aljabar.</p>
+<p>L=k[x]/m medan yang terbangun secara berhingga sebagai k-aljabar.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Ambil ideal maksimal yang diperoleh pada bagian sebelumnya. Langkah 2: Terapkan hasil B27-05E untuk menunjukkan medan residunya sama dengan k. Langkah 3: Pertahankan struktur aljabar atas k sepanjang penalaran.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -818,7 +818,7 @@
 <h4>Poin bahasan</h4>
 <p>• Kosong real nol; • Unit ideal lenyap; • Radikal sejati</p>
 <h4>Definisi &amp; notasi</h4>
-<p>I(V_R(J))=R[x] tetapi√J=J karena kuosien R[x]/(x²+1) medan.</p>
+<p>I(V_R(J))=R[x] tetapi √J = J karena kuosien R[x]/(x²+1) medan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Ambil ideal J = (x² + 1) di ℝ[x]. Langkah 2: Karena x² + 1 tak tereduksi atas ℝ, J merupakan ideal maksimal sehingga √J = J = (x² + 1). Langkah 3: Namun V<sub>ℝ</sub>(x² + 1) = ∅ sehingga I(V<sub>ℝ</sub>(J)) = ℝ[x] ≠ √J, membuktikan Teorema Nol klasik gagal bila medan tidak tertutup secara aljabar.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -912,7 +912,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>m_a^X={f∈k[X]:f(a)=0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk a∈X, tetapkan evaluasi kelas polinomial di a. Langkah 2: Definisi ini sah karena setiap unsur I(X) lenyap di a. Langkah 3: Gunakan kesesuaian ideal dan gelanggang kuosien.</p>
+<p>Langkah 1: Untuk titik a ∈ X, definisikan pemetaan evaluasi ev<sub>a</sub><sup>X</sup>: k[X] → k oleh ev<sub>a</sub><sup>X</sup>(f̄) = f(a), yang terdefinisi baik karena I(X) ⊆ m<sub>a</sub>. Langkah 2: Pemetaan ini surjektif (konstan c memetakan ke c) dengan kernel m<sub>a</sub><sup>X</sup> = {f̄ ∈ k[X] : f(a) = 0} = m<sub>a</sub>/I(X). Langkah 3: Karena k[X]/m<sub>a</sub><sup>X</sup> ≅ k adalah medan, ideal m<sub>a</sub><sup>X</sup> maksimal di k[X].</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk X = V(y − x²) ⊂ A<sub>ℂ</sub>² dan titik a = (2, 4) ∈ X, peta evaluasi ev<sub>a</sub>: ℂ[X] → ℂ mengirim x̄ ↦ 2 dan ȳ ↦ 4. Kernelnya adalah ideal maksimal m<sub>a</sub> = (x̄ − 2, ȳ − 4) = (x̄ − 2) karena ȳ − 4 = (x̄² − 4) = (x̄ − 2)(x̄ + 2) di ℂ[X]. Latihan: Tuliskan pembangkit ideal maksimal titik (1, 1) pada gelanggang koordinat lingkaran X = V(x² + y² − 2) ⊂ A<sub>ℂ</sub>². (Kunci: m<sub>(1, 1)</sub> = (x̄ − 1, ȳ − 1) ⊂ ℂ[x, y]/(x² + y² − 2).)</p>
 <h4>Batas Cakupan</h4>
@@ -1609,7 +1609,7 @@
 <h4>Poin bahasan</h4>
 <p>• Teorema Isomorfisma Pertama; • Domain kuosien; • Strong teorema</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kernel B memberi isomorfisma; ideal prima sehingga radikal, lalu7D memberi ideal lenyap sama.</p>
+<p>Kernel B memberi isomorfisma; ideal prima sehingga radikal, lalu B27-07D memberi ideal lenyap sama.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Bentuk pemetaan dari k[t] ke k[x,y]/(y−x²). Langkah 2: Kirim t ke kelas [x]. Langkah 3: Gunakan hubungan [y]=[x]² untuk membuktikan pemetaan ini saling membalik dengan φ.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1630,7 +1630,7 @@
 <h4>Poin bahasan</h4>
 <p>• Persamaan citra; • Peta proyeksi; • Dua komposisi</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Invers(a,b)↦a karena b=a² pada parabola.</p>
+<p>Invers (a, b) ↦ a karena b=a² pada parabola.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tulis setiap koordinat parametrasi sebagai polinomial dalam t. Langkah 2: Gunakan proyeksi yang diusulkan sebagai pemetaan balik. Langkah 3: Hitung kedua komposisi dan pastikan keduanya identitas.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1789,7 +1789,7 @@
 <p><strong>Catatan:</strong> Singgung memakai ideal lenyap, bukan gambar saja.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mendefinisikan T_aX sebagai v yang memenuhi suku linear semua f∈I(X).</p>
+<p>Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi suku linear semua f∈I(X).</p>
 <h4>Poin bahasan</h4>
 <p>• Turunan polinomial; • Semua relasi; • Ruang bagian vektor</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2042,7 +2042,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Reguler polinomial fungsi masuk medan secara injektif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Nyatakan gelanggang koordinat sebagai daerah integral. Langkah 2: Gunakan medan pecahannya sebagai medan fungsi. Langkah 3: Manfaatkan konstruksi tersebut tanpa mengulang pembuktian sifat daerah integral.</p>
+<p>Langkah 1: Pastikan k[X] adalah daerah integral (setara dengan X tak teruraikan melalui B27-09C). Langkah 2: Konstruksikan medan fungsi rasional k(X) = Frac(k[X]) = {f̄/ḡ : f̄, ḡ ∈ k[X], ḡ ≠ 0} dengan ekuivalensi f̄₁/ḡ₁ = f̄₂/ḡ₂ ⟺ f̄₁ḡ₂ = f̄₂ḡ₁. Langkah 3: Sematkan k[X] ↪ k(X) secara injektif melalui f̄ ↦ f̄/1.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Karena parabola P = V(y − x²) tak teruraikan dengan ℂ[P] ≅ ℂ[t], medan fungsinya adalah ℂ(P) = Frac(ℂ[P]) ≅ ℂ(t). Unsur seperti (x̄² + 1)/(ȳ − 1) ∈ ℂ(P) bersesuaian dengan (t² + 1)/(t² − 1) ∈ ℂ(t). Latihan: Tentukan medan fungsi ℂ(H) untuk hiperbola H = V(xy − 1) ⊂ A<sub>ℂ</sub>². (Kunci: Karena ℂ[H] ≅ ℂ[t, t⁻¹], medan hasil baginya adalah Frac(ℂ[t, t⁻¹]) = ℂ(t).)</p>
 <h4>Batas Cakupan</h4>
@@ -2329,7 +2329,7 @@
 <h4>Poin bahasan</h4>
 <p>• Teorema lemah; • Ideal kuosien; • Ideal prima generik</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ideal maksimal k[X] bersesuaian dengan a∈X dari B27-6C; Spec k[X] juga memuat ideal prima yang bukan maksimal, misalnya 0 pada contoh tak teruraikan berdimensi positif.</p>
+<p>Ideal maksimal k[X] bersesuaian dengan a∈X dari B27-06C; Spec k[X] juga memuat ideal prima yang bukan maksimal, misalnya 0 pada contoh tak teruraikan berdimensi positif.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Bedakan titik pada garis dari ideal prima dalam spektrum. Langkah 2: Amati bahwa ideal nol adalah titik generik di Spec k[x]. Langkah 3: Tegaskan bahwa ideal itu bukan titik tupel tambahan di garis afin.</p>
 <h4>Contoh &amp; latihan</h4>
