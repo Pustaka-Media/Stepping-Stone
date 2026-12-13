@@ -115,7 +115,7 @@
 <p>Peta siklus membantu menafsirkan prinsip sirkularitas ISO pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Semua jalur pada diagram dianggap setara, meskipun nilai dan mutu yang dipertahankan berbeda.</p>
-<p><strong>Sumber:</strong> <em>ISO (2024), ISO 59004:2024</em>; <em>Ellen MacArthur Foundation (2015/2019)</em>.</p>
+<p><strong>Sumber:</strong> Ellen MacArthur Foundation (2013), <em>Towards the Circular Economy Vol. 1</em>; ISO (2024), <em>ISO 59004:2024</em>.</p>
 </details>
 
 <details>
@@ -246,11 +246,11 @@
 <li>Downcycling dan upcycling berbeda pada nilai keluaran</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mᵢ adalah massa material masukan dalam kg; Mₛ adalah massa material sekunder yang memenuhi spesifikasi dalam kg; Y adalah rendemen material sekunder dalam persen.</p>
+<p>V<sub>sec</sub> adalah nilai ekonomi material sekunder (Rp/kg), V<sub>prim</sub> nilai material primer (Rp/kg), dan R<sub>val</sub> rasio retensi nilai (%); M<sub>rec</sub> dan M<sub>tot</sub> ialah massa daur ulang material dan total limbah (kg).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Y = Mₛ ÷ Mᵢ × 100%. Timbang masukan dan keluaran material sekunder yang memenuhi mutu; catat pemulihan energi secara terpisah agar tidak dihitung sebagai daur ulang material.</p>
+<p>R<sub>val</sub> = (V<sub>sec</sub> ÷ V<sub>prim</sub>) × 100%; tingkat daur ulang material murni R<sub>mat</sub> = (M<sub>rec</sub> ÷ M<sub>tot</sub>) × 100%. Bedakan downcycling (R<sub>val</sub> &lt; 100%) dari pemulihan energi R9 secara terpisah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Masukan 500 kg menghasilkan 350 kg material sekunder sesuai spesifikasi, sehingga Y = 70%. Verifikasi: 350 ÷ 500 × 100% = 70%. Latihan: 800 kg masukan menghasilkan 520 kg; tentukan Y. (Jwb: 65%).</p>
+<p>Resin primer Rp20.000/kg yang didaur ulang menjadi produk sekunder bernilai Rp12.000/kg memiliki R<sub>val</sub> = 60% (downcycling). Verifikasi: 12.000 ÷ 20.000 × 100% = 60%. Latihan: Dari 1.000 kg limbah, 420 kg didaur ulang (R8) dan 380 kg dibakar untuk energi (R9); hitung R<sub>mat</sub>. (Jwb: 42%).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konsep, tata kelola, dan peta jalan ekonomi sirkular; mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
@@ -388,11 +388,11 @@
 <li>Interpretasi serta pelaporan hasil</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mₛ adalah massa masukan material sekunder, sedangkan Mₜ adalah massa seluruh masukan material dalam batas sistem; keduanya dinyatakan dalam kilogram.</p>
+<p>I<sub>circ</sub> adalah rasio aliran masuk sirkular (%), O<sub>circ</sub> rasio aliran keluar yang dipulihkan (%), M<sub>in,sirk</sub> dan M<sub>in,tot</sub> massa masuk sirkular dan total (ton), serta M<sub>out,pulih</sub> dan M<sub>out,tot</sub> massa keluar terpulihkan dan total (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Proporsi masukan sekunder = (Mₛ ÷ Mₜ) × 100%. Tetapkan batas organisasi dan periode, telusuri data massa dengan metode yang konsisten, kemudian laporkan hasil bersama asumsi dan keterbatasannya.</p>
+<p>I<sub>circ</sub> = (M<sub>in,sirk</sub> ÷ M<sub>in,tot</sub>) × 100%; O<sub>circ</sub> = (M<sub>out,pulih</sub> ÷ M<sub>out,tot</sub>) × 100%; skor sirkularitas rerata S<sub>ISO</sub> = (I<sub>circ</sub> + O<sub>circ</sub>) ÷ 2. Tetapkan batas organisasi, telusuri aliran masuk-keluar, lalu laporkan asumsi dan keterbatasannya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Masukan sekunder 240 kg dari total masukan 800 kg menghasilkan 30%. Verifikasi: 240 kg ÷ 800 kg = 0,30. Latihan: masukan sekunder 150 kg dari total 600 kg. (Jwb: 25%).</p>
+<p>Pabrik memiliki M<sub>in,sirk</sub> = 180 t dari M<sub>in,tot</sub> = 600 t (I<sub>circ</sub> = 30%) dan M<sub>out,pulih</sub> = 360 t dari M<sub>out,tot</sub> = 500 t (O<sub>circ</sub> = 72%), sehingga S<sub>ISO</sub> = 51%. Verifikasi: (30% + 72%) ÷ 2 = 51%. Latihan: I<sub>circ</sub> = 40% dan O<sub>circ</sub> = 64%; hitung S<sub>ISO</sub>. (Jwb: 52%).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konsep, tata kelola, dan peta jalan ekonomi sirkular, dengan mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
@@ -453,7 +453,7 @@
 <p>Integrasi ini menghubungkan prinsip subbab A dengan indikator pengukuran subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Indikator sirkularitas tidak dapat menggantikan penilaian dampak lingkungan sepanjang daur hidup.</p>
-<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59004:2024</em>; ISO (2024), <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> ISO (2015), <em>ISO 14001:2015</em>; ISO (2006), <em>ISO 14040:2006</em>; ISO (2024), <em>ISO 59004:2024</em>.</p>
 </details>
 
 </details>
@@ -487,7 +487,7 @@
 <p>DMC menjadi pembanding konsumsi material pada CMUR dan dasar rekonsiliasi dalam neraca aliran material.</p>
 <h4>Kesalahan umum</h4>
 <p>DMC kerap disamakan dengan seluruh masukan material, padahal ekspor dikurangkan dari DMI.</p>
-<p><strong>Sumber:</strong> <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018); <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP, 2024).</p>
+<p><strong>Sumber:</strong> <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018); Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP, 2024).</p>
 </details>
 
 <details>
@@ -514,7 +514,7 @@
 <p>CMUR melengkapi DMC nasional, sedangkan rasio substitusi menjembatani indikator makro dan kinerja produk.</p>
 <h4>Kesalahan umum</h4>
 <p>Masukan sekunder yang diekspor atau tidak masuk kembali ke ekonomi tidak otomatis termasuk U.</p>
-<p><strong>Sumber:</strong> <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018).</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018).</p>
 </details>
 
 <details>
@@ -532,16 +532,16 @@
 <h4>Definisi &amp; notasi</h4>
 <p>LFI ialah indeks aliran linear tanpa satuan; X ialah utilitas produk relatif terhadap acuan industri tanpa satuan; F(X) ialah faktor utilitas tanpa satuan; MCI ialah indikator sirkularitas tanpa satuan dengan nilai 0–1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>MCI = 1 − LFI × F(X). Hitung LFI dari aliran material linear sesuai metodologi EMF, lalu tentukan X dari masa pakai dan intensitas penggunaan relatif terhadap produk acuan; dokumentasikan asumsi serta batas sistem.</p>
+<p>MCI = 1 − LFI × F(X), dengan faktor utilitas F(X) = 0,9 ÷ X (X &gt; 0). Hitung LFI dari aliran linear sesuai metodologi EMF dan X dari masa pakai relatif terhadap acuan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk ilustrasi penerapan, misalkan LFI = 0,20 dan faktor utilitas hasil penilaian = 0,50; MCI = 0,90. Verifikasi: 1 − (0,20 × 0,50) = 0,90. Latihan: LFI 0,30 dan faktor utilitas 0,40; hitung MCI. (Jwb: 0,88).</p>
+<p>Misalkan LFI = 0,20 dan utilitas relatif X = 1,8 sehingga F(X) = 0,9 ÷ 1,8 = 0,50; MCI = 0,90. Verifikasi: 1 − (0,20 × 0,50) = 0,90. Latihan: LFI 0,30 dan X = 2,25; hitung F(X) dan MCI. (Jwb: F(X) = 0,40; MCI = 0,88).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya konsep, tata kelola, dan peta jalan ekonomi sirkular; pembahasan mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>MCI menerjemahkan prinsip aliran sirkular pada tingkat produk, yang kemudian dapat diagregasikan dengan kehati-hatian.</p>
 <h4>Kesalahan umum</h4>
 <p>Skor MCI tinggi tidak dengan sendirinya membuktikan dampak lingkungan total yang lebih rendah.</p>
-<p><strong>Sumber:</strong> <em>Circularity Indicators: An Approach to Measuring Circularity</em> (Ellen MacArthur Foundation, 2015/2019); <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
+<p><strong>Sumber:</strong> <em>Circularity Indicators: An Approach to Measuring Circularity</em> (Ellen MacArthur Foundation, 2015/2019); ISO (2024), <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
 </details>
 
 <details>
@@ -568,7 +568,7 @@
 <p>Kerangka ini menyatukan metrik nasional A–B, metrik produk C, dan neraca material E.</p>
 <h4>Kesalahan umum</h4>
 <p>Indikator berlainan batas sistem tidak layak diagregasikan tanpa normalisasi dan penjelasan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>.</p>
+<p><strong>Sumber:</strong> <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; ISO (2024), <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>.</p>
 </details>
 
 <details>
@@ -595,7 +595,7 @@
 <p>Neraca ini menyediakan konteks sistem bagi DMC, CMUR, dan indikator bertingkat pada subbab sebelumnya.</p>
 <h4>Kesalahan umum</h4>
 <p>Selisih neraca bukan otomatis kebocoran fisik karena dapat mencerminkan ketidakpastian dan perbedaan statistik.</p>
-<p><strong>Sumber:</strong> <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018); <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
+<p><strong>Sumber:</strong> <em>Economy-Wide Material Flow Accounts (EW-MFA) Handbook</em> (Eurostat, 2018); ISO (2024), <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
 </details>
 
 </details>
@@ -629,7 +629,7 @@
 <p>Pangsa pasokan sirkular menyediakan masukan bagi pemulihan bahan sekunder pada Subbab B dan analisis biaya pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan bahan terbarukan dengan bahan sirkular tanpa memeriksa asal, dampak, dan fungsi penggantinya.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024). Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024). Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -656,7 +656,7 @@
 <p>Hasil pemulihan mendukung pasokan sekunder Subbab A dan menjadi masukan biaya serta pendapatan dalam Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap seluruh bahan terkumpul sebagai keluaran bernilai, padahal sebagian dapat menjadi residu atau tidak memenuhi spesifikasi.</p>
-<p><strong>Sumber:</strong> <em>ISO 59014:2024</em> dan <em>ISO 59040:2024</em>; <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
+<p><strong>Sumber:</strong> <em>ISO 59014:2024</em> dan <em>ISO 59040:2024</em>; ISO (2024), <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
 </details>
 
 <details>
@@ -683,7 +683,7 @@
 <p>Perpanjangan umur mengurangi kebutuhan pasokan baru pada Subbab A dan menentukan pola pendapatan layanan pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung unit yang diterima sebagai unit berhasil tanpa menguji fungsi dan mencatat kegagalan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Potting, J., Hekkert, M., Worrell, E., &amp; Hanemaaijer, A. (2017). Circular Economy: Measuring Innovation in the Product Chain</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Potting, J., Hekkert, M., Worrell, E., &amp; Hanemaaijer, A. (2017). Circular Economy: Measuring Innovation in the Product Chain</em>.</p>
 </details>
 
 <details>
@@ -710,7 +710,7 @@
 <p>Utilisasi memengaruhi pendapatan berulang, kebutuhan perawatan, dan risiko modal yang dibahas pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap utilisasi tinggi selalu menguntungkan tanpa memperhitungkan biaya layanan, waktu henti, dan dampak penggunaan tambahan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Zink, T., &amp; Geyer, R. (2017). Circular economy rebound. Journal of Industrial Ecology, 21(3), 593-602</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Zink, T., &amp; Geyer, R. (2017). Circular economy rebound. Journal of Industrial Ecology, 21(3), 593-602</em>.</p>
 </details>
 
 <details>
@@ -730,14 +730,14 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>NPV = −C₀ + Σₜ₌₁ⁿ[Fₜ ÷ (1 + r)ᵗ] + Vₙ ÷ (1 + r)ⁿ. Tetapkan periode dan asumsi utilisasi, diskontokan seluruh arus kas, lalu uji sensitivitas terhadap biaya modal, nilai sisa, dan tingkat pengembalian.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan C₀ Rp100 juta, F₁ Rp60 juta, F₂ Rp50 juta, V₂ Rp10 juta, dan r 10%, NPV ≈ Rp−0,83 juta. Verifikasi: −100 + 60/1,1 + 60/1,21 ≈ −0,83 juta. Latihan: C₀ Rp80 juta, F₁ Rp50 juta, F₂ Rp50 juta, V₂ Rp0, r 10%; NPV? (Jwb: Rp7,36 juta).</p>
+<p>Dengan C₀ Rp100 juta, F₁ Rp60 juta, F₂ Rp50 juta, V₂ Rp10 juta, dan r 10%, NPV ≈ Rp4,13 juta. Verifikasi: −100 + 60/1,1 + 60/1,21 = −100 + 54,55 + 49,59 = Rp4,13 juta. Latihan: C₀ Rp80 juta, F₁ Rp50 juta, F₂ Rp50 juta, V₂ Rp0, r 10%; NPV? (Jwb: Rp6,78 juta).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konsep, tata kelola, dan peta jalan ekonomi sirkular, mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Asumsi biaya dan pendapatan berasal dari pasokan Subbab A, pemulihan Subbab B, perpanjangan umur Subbab C, dan utilisasi Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan nilai waktu uang atau mengakui nilai sisa tanpa bukti pasar dan biaya pengembalian aset.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Otoritas Jasa Keuangan (2024). Taksonomi untuk Keuangan Berkelanjutan Indonesia (TKBI)</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Otoritas Jasa Keuangan (2024). Taksonomi untuk Keuangan Berkelanjutan Indonesia (TKBI)</em>.</p>
 </details>
 
 </details>
@@ -985,9 +985,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Y adalah PDB riil dalam triliun rupiah; M adalah konsumsi material domestik dalam juta ton; dan I adalah intensitas material dalam ton per juta rupiah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>I = M × 1.000 ÷ Y; indikator dihitung dengan tahun harga dan batas sistem yang konsisten, kemudian dibandingkan antartahun untuk menilai perubahan intensitas material.</p>
+<p>I = M ÷ Y (karena 10<sup>6</sup> ton ÷ 10<sup>12</sup> Rp = ton per 10<sup>6</sup> Rp); indikator dihitung dengan tahun harga dan batas sistem yang konsisten antartahun.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika M = 900 juta ton dan Y = 18.000 triliun rupiah, I = 900 × 1.000 ÷ 18.000 = 50 ton per juta rupiah. Verifikasi: satuan material per nilai tambah. Latihan: M = 600 dan Y = 20.000 (Jwb: 30 ton per juta rupiah).</p>
+<p>Jika M = 900 juta ton dan Y = 18.000 triliun rupiah, I = 900 ÷ 18.000 = 0,05 ton per juta rupiah. Verifikasi: 900 × 10<sup>6</sup> ton ÷ (18.000 × 10<sup>6</sup> juta Rp) = 0,05 ton/juta Rp. Latihan: M = 600 juta ton dan Y = 20.000 triliun rupiah (Jwb: 0,03 ton per juta rupiah).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konsep, tata kelola, dan peta jalan ekonomi sirkular, dengan mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
@@ -1055,7 +1055,7 @@
 <p>Landasan ini menjadi dasar kewajiban produsen dan sasaran pengurangan yang dibahas pada subbab B dan C.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan pengurangan sampah dengan penanganan sampah setelah timbulan mengabaikan urutan prioritas pengelolaan.</p>
-<p><strong>Sumber:</strong> Pemerintah RI, <em>UU No. 18 Tahun 2008</em> dan <em>PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> Pemerintah RI, Pemerintah RI (2008), <em>UU No. 18 Tahun 2008</em> dan Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 <details>
@@ -1082,7 +1082,7 @@
 <p>Subbab ini menjelaskan instrumen tanggung jawab produsen yang diterapkan pada sektor-sektor di subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap seluruh kegiatan pengelolaan sampah otomatis memenuhi pengurangan tanpa bukti dan batas pengukuran yang konsisten.</p>
-<p><strong>Sumber:</strong> Kementerian LHK RI, <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Pemerintah RI, <em>UU No. 18 Tahun 2008</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI, Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Pemerintah RI, Pemerintah RI (2008), <em>UU No. 18 Tahun 2008</em>.</p>
 </details>
 
 <details>
@@ -1109,7 +1109,7 @@
 <p>Pengukuran capaian sektor menjadi masukan bagi insentif dan pemantauan kebijakan lintas kementerian pada subbab D dan E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggabungkan data beberapa sektor tanpa menyamakan definisi tindakan, periode, dan unit pengukuran.</p>
-<p><strong>Sumber:</strong> Kementerian LHK RI, <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia, <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI, Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia, Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1136,7 +1136,7 @@
 <p>Pengadaan hijau menciptakan permintaan pasar yang mendukung sasaran produsen dan koordinasi kebijakan pada subbab C dan E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung pengadaan hijau hanya dari label produk tanpa memeriksa kriteria, dokumen, dan nilai kontrak.</p>
-<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia, <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI, <em>UU No. 18 Tahun 2008</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia, Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI, Pemerintah RI (2008), <em>UU No. 18 Tahun 2008</em>.</p>
 </details>
 
 <details>
@@ -1163,7 +1163,7 @@
 <p>Harmonisasi menyatukan pelaksanaan landasan hukum, EPR, kewajiban sektoral, dan instrumen ekonomi dalam kerangka kebijakan nasional.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan koordinasi administratif dengan keselarasan substantif atas indikator, data, dan hasil kebijakan.</p>
-<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia, <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Bappenas, KLHK, &amp; Kemenperin RI, <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia, Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Bappenas, KLHK, &amp; Kemenperin RI, Bappenas, KLHK, &amp; Kemenperin RI (2021), <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
 </details>
 
 </details>
@@ -1330,7 +1330,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>T adalah timbulan kemasan dalam ton per tahun; Nᵢ adalah jumlah unit material i per tahun; mᵢ adalah massa rata-rata kemasan i dalam gram per unit.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>T = Σᵢ(Nᵢ × mᵢ) ÷ 1.000. Prosedur: kelompokkan data plastik, aluminium, kaca, dan kertas menurut wilayah serta kanal ritel, lalu konversi gram menjadi ton.</p>
+<p>T = Σᵢ(Nᵢ × mᵢ) ÷ 1.000.000. Prosedur: kelompokkan data plastik, aluminium, kaca, dan kertas menurut wilayah serta kanal ritel, lalu konversi gram menjadi ton.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: 2 juta unit plastik bermassa 20 gram menghasilkan T = 40 ton per tahun. Verifikasi: 2.000.000 × 20 ÷ 1.000.000 = 40 ton. Latihan: 500.000 kaleng bermassa 15 gram menghasilkan berapa ton? (Jwb: 7,5 ton).</p>
 <h4>Batas Cakupan</h4>
@@ -1339,7 +1339,7 @@
 <p>Peta timbulan menjadi dasar pemilihan intervensi guna ulang pada subbab B dan penetapan target EPR pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap jumlah unit sebagai massa, atau mencampur data penjualan dengan data kemasan yang benar-benar beredar.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59020:2024</em>.</p>
 </details>
 
 <details>
@@ -1366,7 +1366,7 @@
 <p>Strategi ini bergantung pada pengumpulan terpilah subbab C serta indikator kinerja dan kewajiban produsen pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung wadah sebagai guna ulang tanpa memperhitungkan pemakaian aktual, kehilangan, pencucian, dan pengembalian.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1393,7 +1393,7 @@
 <p>Data pengumpulan mendukung peta timbulan subbab A dan pembuktian kinerja EPR pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan massa yang diserahkan dengan massa yang diterima setelah kontaminan dan penolakan dipisahkan.</p>
-<p><strong>Sumber:</strong> <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>; <em>PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>; Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 <details>
@@ -1420,7 +1420,7 @@
 <p>Kinerja EPR memerlukan data material subbab A dan bukti pengumpulan serta serah terima subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengklaim konten daur ulang tanpa bukti ketertelusuran atau mencampur target pengurangan dengan target pemulihan.</p>
-<p><strong>Sumber:</strong> <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
 </details>
 
 <details>
@@ -1447,7 +1447,7 @@
 <p>Batas sistem ini melengkapi pengukuran timbulan subbab A serta pelaporan kinerja produsen subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap seluruh material masuk menjadi keluaran bernilai, atau menyamakan rendemen fasilitas dengan tingkat sirkularitas ritel.</p>
-<p><strong>Sumber:</strong> <em>ISO 59020:2024</em>; <em>ISO 59014:2024</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59020:2024</em>; <em>ISO 59014:2024</em>.</p>
 </details>
 
 </details>
@@ -1481,7 +1481,7 @@
 <p>Pemetaan ini menjadi dasar penentuan intervensi hulu pada Subbab B dan sistem pengumpulan pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Kehilangan proses tidak selalu berarti limbah akhir karena sebagian material dapat kembali menjadi masukan.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Bappenas, KLHK, &amp; Kemenperin RI (2021), <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
 </details>
 
 <details>
@@ -1508,7 +1508,7 @@
 <p>Pengurangan sisa potong berhubungan dengan neraca material Subbab A dan kebutuhan pemilahan pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Pengurangan sisa tidak dapat dibandingkan adil jika volume produksi atau karakteristik kain berbeda.</p>
-<p><strong>Sumber:</strong> <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1535,7 +1535,7 @@
 <p>Model bisnis ini memperpanjang penggunaan sebelum kebutuhan pengumpulan dan pemulihan material pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Jumlah transaksi pasar sekunder tidak otomatis menunjukkan tambahan umur pakai atau pengurangan produksi baru.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>.</p>
 </details>
 
 <details>
@@ -1562,7 +1562,7 @@
 <p>Pengumpulan melengkapi model penggunaan ulang Subbab C dan menyalurkan fraksi yang sesuai untuk pemulihan material.</p>
 <h4>Kesalahan umum</h4>
 <p>Massa terkumpul tidak sama dengan massa yang dapat dipulihkan karena kontaminasi dan campuran serat.</p>
-<p><strong>Sumber:</strong> <em>ISO 59014:2024</em> dan <em>ISO 59040:2024</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59014:2024</em> dan <em>ISO 59040:2024</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
 </details>
 
 <details>
@@ -1589,7 +1589,7 @@
 <p>Kesiapan usaha menentukan skala penerapan intervensi hulu Subbab B dan jaringan pengumpulan Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Nilai investasi tanpa biaya operasi, kemampuan tenaga kerja, dan kepastian pasar dapat melebihkan kesiapan adopsi.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>.</p>
 </details>
 
 </details>
@@ -1623,7 +1623,7 @@
 <p>Hasil inventaris material menjadi dasar pemilihan strategi desain pada subbab B dan kriteria pengadaan pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencampur faktor emisi dengan batas sistem berbeda menghasilkan perbandingan yang tidak setara.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Bappenas, KLHK, &amp; Kemenperin RI (2021), <em>The Economic, Social, and Environmental Benefits of a Circular Economy in Indonesia</em>.</p>
 </details>
 
 <details>
@@ -1650,7 +1650,7 @@
 <p>Perpanjangan umur mengurangi kebutuhan material baru yang diukur pada subbab A dan tercatat dalam paspor material subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Umur teknis komponen tidak otomatis sama dengan umur layanan bangunan secara keseluruhan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1677,7 +1677,7 @@
 <p>Data paspor mendukung pengadaan material sekunder pada subbab D dan penerapan prinsip bangunan gedung hijau pada subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Dokumen tanpa kuantitas, lokasi, atau kondisi tidak cukup untuk menilai potensi pemanfaatan material.</p>
-<p><strong>Sumber:</strong> <em>ISO 59040:2024</em>; <em>ISO 59014:2024</em>.</p>
+<p><strong>Sumber:</strong> <em>ISO 59040:2024</em>; ISO (2024), <em>ISO 59014:2024</em>.</p>
 </details>
 
 <details>
@@ -1704,7 +1704,7 @@
 <p>Pengadaan menerapkan data jejak karbon subbab A serta informasi material pada paspor bangunan subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan pemasok tanpa menyamakan batas perhitungan atau memeriksa mutu bukti dapat menyesatkan evaluasi.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>.</p>
 </details>
 
 <details>
@@ -1731,7 +1731,7 @@
 <p>Kerangka kebijakan menggabungkan strategi desain subbab B, paspor material subbab C, dan pengadaan hijau subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Kepatuhan pada satu kriteria tidak setara dengan pemenuhan seluruh indikator sirkular yang ditetapkan.</p>
-<p><strong>Sumber:</strong> <em>Permen PUPR No. 21 Tahun 2021 tentang Penilaian Kinerja Bangunan Gedung Hijau</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PUPR RI (2021), <em>Permen PUPR No. 21 Tahun 2021 tentang Penilaian Kinerja Bangunan Gedung Hijau</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 </details>
@@ -1765,7 +1765,7 @@
 <p>Kebutuhan bahan kritis berkaitan dengan strategi perbaikan pada subbab B dan pengembalian produk pada subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Kandungan bahan kritis perangkat tidak boleh disamakan dengan berat total perangkat.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59004:2024: Circular economy — Vocabulary, principles and guidance for implementation</em>.</p>
 </details>
 
 <details>
@@ -1792,7 +1792,7 @@
 <p>Perbaikan menekan arus limbah yang dibahas pada subbab C dan mendukung pengurangan sampah produsen pada subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Perangkat yang diperiksa atau dibersihkan belum tentu memenuhi kriteria berhasil diperbaiki.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy — Guidance on the transition of business models and value networks</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1819,7 +1819,7 @@
 <p>Data take-back mendukung pengaturan pengumpulan pada subbab D dan pemantauan kewajiban produsen pada subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Penyebut yang tidak konsisten, seperti penjualan tahunan dibandingkan stok kumulatif, menghasilkan tingkat take-back menyesatkan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; <em>ISO 59040:2024</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59020:2024: Circular economy — Measuring and assessing circularity performance</em>; <em>ISO 59040:2024</em>.</p>
 </details>
 
 <details>
@@ -1846,7 +1846,7 @@
 <p>Pengumpulan terverifikasi memperkuat data take-back subbab C dan pelaksanaan kebijakan nasional subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Pengumpulan informal yang belum tercatat tidak berarti tidak terjadi, sehingga angka resmi dapat meremehkan arus aktual.</p>
-<p><strong>Sumber:</strong> <em>Green Jobs and Circular Economy Transition in Indonesia</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
+<p><strong>Sumber:</strong> ILO &amp; Kementerian PPN/Bappenas (2022), <em>Green Jobs and Circular Economy Transition in Indonesia</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>.</p>
 </details>
 
 <details>
@@ -1873,13 +1873,13 @@
 <p>Target kebijakan bergantung pada data take-back subbab C dan bukti pengumpulan terverifikasi subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Capaian di atas 100% tidak otomatis membuktikan mutu data atau kepatuhan terhadap seluruh kewajiban.</p>
-<p><strong>Sumber:</strong> <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019 tentang Peta Jalan Pengurangan Sampah oleh Produsen</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah dan PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019 tentang Peta Jalan Pengurangan Sampah oleh Produsen</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah dan PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Logistik Balik (Reverse Logistics), Infrastuktur Pemilahan, dan Peran Sektor Informal</h2></summary>
+<summary><h2>Bab 14: Logistik Balik (Reverse Logistics), Infrastruktur Pemilahan, dan Peran Sektor Informal</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini membahas prasyarat operasional agar material pascakonsumsi dapat kembali ke rantai nilai melalui jaringan pengumpulan, konsolidasi, dan pemulihan yang terkoordinasi. Uraiannya menghubungkan pilihan infrastruktur dan biaya angkut dengan kapasitas daerah, peran pekerja informal, perlindungan kerja, serta tanggung jawab produsen dalam transisi ekonomi sirkular Indonesia.</p>
 
@@ -1907,7 +1907,7 @@
 <p>Arsitektur jaringan menentukan kebutuhan transportasi pada subbab B dan kebutuhan infrastruktur daerah pada subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Pasokan nominal dianggap seluruhnya dapat dipulihkan tanpa menguji mutu, kontinuitas, dan kapasitas fasilitas.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan <em>PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 <details>
@@ -1934,7 +1934,7 @@
 <p>Biaya angkut memengaruhi kelayakan titik kumpul pada subbab A serta cakupan layanan pada subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Biaya per ton dihitung dari kapasitas kendaraan, bukan massa yang benar-benar terkumpul.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>The Circular Economy in Cities and Regions</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; OECD (2020), <em>The Circular Economy in Cities and Regions</em>.</p>
 </details>
 
 <details>
@@ -1961,7 +1961,7 @@
 <p>Aliran yang dicatat menjadi dasar konsolidasi pada subbab A dan pengaturan kemitraan pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Tonase jual-beli di setiap perantara dijumlahkan, sehingga material yang sama tercatat berulang.</p>
-<p><strong>Sumber:</strong> <em>Green Jobs and Circular Economy Transition in Indonesia</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan <em>PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> ILO &amp; Kementerian PPN/Bappenas (2022), <em>Green Jobs and Circular Economy Transition in Indonesia</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 <details>
@@ -1988,34 +1988,34 @@
 <p>Kemitraan inklusif memperkuat pencatatan pemulihan material pada subbab C dan tata kelola jaringan pada subbab A.</p>
 <h4>Kesalahan umum</h4>
 <p>Formalisasi administratif dianggap cukup meskipun perlindungan K3, imbal jasa, dan mekanisme keluhan belum tersedia.</p>
-<p><strong>Sumber:</strong> <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019 tentang Peta Jalan Pengurangan Sampah oleh Produsen</em>; <em>Green Jobs and Circular Economy Transition in Indonesia</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019 tentang Peta Jalan Pengurangan Sampah oleh Produsen</em>; ILO &amp; Kementerian PPN/Bappenas (2022), <em>Green Jobs and Circular Economy Transition in Indonesia</em>.</p>
 </details>
 
 <details>
 <summary><h3>E. Optimalisasi Kapasitas TPS 3R, TPST, dan Infrastruktur Pengumpulan Perkotaan-Perdesaan</h3></summary>
-<p><strong>Catatan:</strong> Kinerja fasilitas ditentukan oleh kesesuaian kapasitas, kontinuitas pasokan, mutu pemilahan, dan akses angkutan pada wilayah layanan.</p>
+<p><strong>Catatan:</strong> Efektivitas fasilitas dipengaruhi oleh kecocokan kapasitas dengan volume sampah, kelancaran pasokan, kualitas pemilahan, serta kemudahan akses pengangkutan di area layanan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengukur pemanfaatan kapasitas fasilitas dan mengidentifikasi dasar perencanaan layanan perkotaan-perdesaan.</p>
+<p>Menilai tingkat penggunaan fasilitas dan mengenali faktor penting dalam merancang layanan untuk kawasan perkotaan maupun perdesaan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kapasitas terpasang dan operasi aktual</li>
-<li>Kontinuitas pasokan dan jangkauan layanan</li>
-<li>Penyesuaian sistem dengan kepadatan wilayah</li>
+<li>Perbandingan kapasitas tersedia dengan volume yang benar-benar ditangani</li>
+<li>Keandalan aliran sampah masuk dan cakupan pelayanan</li>
+<li>Penyelarasan pola pengelolaan dengan kondisi dan kepadatan wilayah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>q adalah massa yang diproses fasilitas (ton/hari), sedangkan k adalah kapasitas operasi efektif fasilitas (ton/hari).</p>
+<p>q menyatakan jumlah sampah yang diolah dalam satu hari (ton/hari), sedangkan k menunjukkan kapasitas efektif fasilitas per hari (ton/hari).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>u = q ÷ k × 100% (persen). Gunakan data operasi aktual dan kapasitas efektif pada periode yang sama, lalu tinjau hambatan pasokan, tenaga, dan angkutan.</p>
+<p>Tingkat pemanfaatan kapasitas dihitung dengan u = 100 × (q/k)%. Samakan periode pengukuran q dan k, kemudian periksa apakah pasokan, ketersediaan pekerja, atau sarana angkut membatasi operasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>q = 18 ton/hari dan k = 24 ton/hari menghasilkan u = 75%. Verifikasi: 18 ÷ 24 × 100% = 75%. Latihan: q = 21 ton/hari, k = 28 ton/hari; u? (Jwb: 75%).</p>
+<p>Jika q = 17,5 ton/hari dan k = 25 ton/hari, maka u = 70%. Verifikasi: (17,5 ÷ 25) × 100% = 70%. Latihan: q = 16 ton/hari dan k = 25 ton/hari; berapa nilai u? (Jwb: 64%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya konsep, tata kelola, dan peta jalan ekonomi sirkular, bukan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk rinci (Buku 28).</p>
+<p>Pembahasan ini menitikberatkan konsep, tata kelola, dan arah pengembangan ekonomi sirkular; bukan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk secara terperinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
-<p>Pemanfaatan kapasitas bergantung pada desain jaringan subbab A, biaya subbab B, dan kemitraan subbab D.</p>
+<p>Penggunaan kapasitas fasilitas berkaitan dengan rancangan jaringan pada subbab A, perhitungan biaya pada subbab B, serta pola kemitraan pada subbab D.</p>
 <h4>Kesalahan umum</h4>
-<p>Kapasitas nominal dipakai sebagai kapasitas efektif tanpa memperhitungkan hari operasi dan gangguan pasokan.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan <em>PP No. 81 Tahun 2012</em>.</p>
+<p>Menyamakan kapasitas nominal dengan kapasitas yang dapat digunakan tanpa menyesuaikan jumlah hari operasi dan kemungkinan terputusnya pasokan.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em> dan Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 </details>
@@ -2049,7 +2049,7 @@
 <p>Elemen DPP menjadi sumber data bagi pelacakan material pada subbab B dan analitik pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Kelengkapan kolom sering dianggap sebagai bukti kebenaran, padahal validitas memerlukan verifikasi asal dan metode pengukuran.</p>
-<p><strong>Sumber:</strong> <em>ISO 59040:2024</em>; <em>ISO 59010:2024</em>.</p>
+<p><strong>Sumber:</strong> <em>ISO 59040:2024</em>; ISO (2024), <em>ISO 59010:2024</em>.</p>
 </details>
 
 <details>
@@ -2076,7 +2076,7 @@
 <p>Identitas dan peristiwa material melengkapi data DPP pada subbab A serta mendukung pelaporan pada subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Pencatatan permanen tidak menjamin informasi benar apabila data awal tidak divalidasi.</p>
-<p><strong>Sumber:</strong> <em>ISO 59004:2024</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59004:2024</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>.</p>
 </details>
 
 <details>
@@ -2103,7 +2103,7 @@
 <p>Data terlacak pada subbab B mendukung rekonsiliasi EPR, sementara hasil pelaporan menjadi masukan analitik pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Angka agregat antardaerah tidak langsung dapat dibandingkan tanpa keseragaman periode, batas, kategori, dan satuan.</p>
-<p><strong>Sumber:</strong> <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; <em>UU No. 18 Tahun 2008</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK RI (2019), <em>PermenLHK No. P.75/MENLHK/SETJEN/KUM.1/10/2019</em>; Pemerintah RI (2008), <em>UU No. 18 Tahun 2008</em>.</p>
 </details>
 
 <details>
@@ -2130,7 +2130,7 @@
 <p>Prediksi memakai data pelaporan subbab C dan membantu memperkirakan kebutuhan informasi DPP pada subbab A.</p>
 <h4>Kesalahan umum</h4>
 <p>Galat kecil pada agregat dapat menyembunyikan ketidakcocokan mutu, lokasi, dan waktu pasokan material sekunder.</p>
-<p><strong>Sumber:</strong> <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>; <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>; ISO (2024), <em>ISO 59020:2024</em>.</p>
 </details>
 
 <details>
@@ -2146,18 +2146,18 @@
 <li>Biaya perangkat, layanan, dan pelatihan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Biaya digitalisasi per unit, C, ialah biaya implementasi dibagi jumlah unit yang dicakup, dalam rupiah per unit; B ialah biaya rupiah dan Q ialah jumlah unit.</p>
+<p>C adalah biaya digitalisasi per unit (Rp/unit), B<sub>tetap</sub> biaya perangkat dan integrasi awal (Rp), B<sub>latih</sub> biaya pelatihan serta langganan tahunan (Rp), dan Q jumlah unit produk per tahun.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>C = B ÷ Q. Masukkan biaya perangkat, integrasi, layanan, pemeliharaan, dan pelatihan dalam periode yang sama, lalu hitung biaya per unit yang tercakup.</p>
+<p>C = (B<sub>tetap</sub> + B<sub>latih</sub>) ÷ Q. Hitung seluruh komponen biaya implementasi, integrasi, pemeliharaan, serta pelatihan UMKM dalam satu periode untuk memastikan kelayakan adopsi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Biaya sistem Rp12.000.000 untuk 6.000 unit: C = Rp12.000.000 ÷ 6.000 = Rp2.000 per unit. Verifikasi: 6.000 × Rp2.000 = Rp12.000.000. Latihan: Rp9.000.000 untuk 3.000 unit; hitung C (Jwb: Rp3.000 per unit).</p>
+<p>UMKM menanggung B<sub>tetap</sub> = Rp10.500.000 dan B<sub>latih</sub> = Rp4.500.000 untuk Q = 10.000 unit, menghasilkan C = Rp1.500 per unit. Verifikasi: 15.000.000 ÷ 10.000 = Rp1.500. Latihan: B<sub>tetap</sub> Rp14.000.000 dan B<sub>latih</sub> Rp4.000.000 untuk 8.000 unit; hitung C. (Jwb: Rp2.250 per unit).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya konsep, tata kelola, dan peta jalan ekonomi sirkular; cakupan mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), serta ecodesign produk rinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Keamanan dan format data menentukan keandalan pertukaran informasi DPP, pelacakan material, pelaporan, dan analitik.</p>
 <h4>Kesalahan umum</h4>
 <p>Biaya langganan sering dihitung, tetapi integrasi, dukungan, pemeliharaan, dan kesiapan keterampilan diabaikan.</p>
-<p><strong>Sumber:</strong> <em>ISO 59040:2024</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59040:2024</em>; <em>Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024)</em>.</p>
 </details>
 
 </details>
@@ -2272,7 +2272,7 @@
 <p>Pendanaan KPBU dapat memanfaatkan instrumen subbab C, sedangkan risiko pembayarannya dinilai melalui kerangka subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kontribusi pemerintah menjamin kelayakan proyek mengabaikan mutu layanan, pendapatan, dan alokasi risiko.</p>
-<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan Ekonomi Sirkular</em>; Pemerintah RI (2008/2012), <em>UU No. 18 Tahun 2008</em> dan <em>PP No. 81 Tahun 2012</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan Ekonomi Sirkular</em>; Pemerintah RI (2008/2012), Pemerintah RI (2008), <em>UU No. 18 Tahun 2008</em> dan Pemerintah RI (2012), <em>PP No. 81 Tahun 2012</em>.</p>
 </details>
 
 <details>
@@ -2333,34 +2333,34 @@
 <p>Reskilling yang inklusif berkaitan dengan perlindungan pekerja pada Subbab B dan kebutuhan kompetensi ekosistem lokal pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Proyeksi pekerjaan hijau tidak otomatis menunjukkan pekerjaan layak atau kecocokan keterampilan tenaga kerja.</p>
-<p><strong>Sumber:</strong> <em>Green Jobs and Circular Economy Transition in Indonesia</em> (ILO &amp; Kementerian PPN/Bappenas, 2022); <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
+<p><strong>Sumber:</strong> ILO &amp; Kementerian PPN/Bappenas (2022), <em>Green Jobs and Circular Economy Transition in Indonesia</em> (ILO &amp; Kementerian PPN/Bappenas, 2022); Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
 </details>
 
 <details>
 <summary><h3>B. Transisi Berkeadilan (Just Transition) bagi Pekerja Sektor Linear dan Informal</h3></summary>
-<p><strong>Catatan:</strong> Transisi berkeadilan menjaga perlindungan sosial dan peluang ekonomi bagi pekerja yang terdampak perubahan sistem produksi.</p>
+<p><strong>Catatan:</strong> Transisi berkeadilan memastikan pekerja yang terdampak perubahan pola produksi tetap memperoleh perlindungan sosial dan kesempatan untuk mengakses sumber penghidupan baru.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengukur kecukupan dukungan pendapatan bagi pekerja terdampak selama masa transisi sektor.</p>
+<p>Menilai seberapa besar dukungan pendapatan yang tersedia bagi pekerja selama peralihan sektor berlangsung.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemetaan dampak pada pekerja linear</li>
-<li>Perlindungan pekerja informal dan rentan</li>
-<li>Dialog sosial dan akses pekerjaan baru</li>
+<li>Identifikasi pekerja yang terdampak dalam sektor linear</li>
+<li>Perhatian pada pekerja informal dan kelompok rentan</li>
+<li>Perundingan sosial serta jalur menuju pekerjaan baru</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>D adalah pendapatan bulanan sebelum transisi, dalam rupiah; S adalah dukungan bulanan, dalam rupiah; R adalah rasio penggantian pendapatan, dalam persen.</p>
+<p>D menyatakan pendapatan bulanan sebelum transisi, dalam rupiah; S menyatakan bantuan atau dukungan bulanan, dalam rupiah; R menunjukkan tingkat penggantian pendapatan, dalam persen.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>R = (S ÷ D) × 100%. Tetapkan pendapatan acuan pekerja terdampak, lalu bandingkan dukungan yang diterima selama transisi untuk melihat tingkat perlindungan.</p>
+<p>R = 100 × (S ÷ D)%. Tentukan terlebih dahulu pendapatan bulanan sebelum transisi, kemudian bandingkan dengan dukungan yang diterima untuk memperoleh persentase penggantian pendapatan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika D = Rp4.000.000 dan S = Rp2.800.000 per bulan, R = 70%. Verifikasi: Rp2.800.000 ÷ Rp4.000.000 × 100% = 70%. Latihan: D = Rp5.000.000 dan S = Rp3.500.000; berapa R? (Jwb: 70%).</p>
+<p>Jika D = Rp6.000.000 dan S = Rp4.200.000 per bulan, maka R = 70%. Verifikasi: 100 × (Rp4.200.000 ÷ Rp6.000.000)% = 70%. Latihan: D = Rp4.800.000 dan S = Rp3.120.000; berapa R? (Jwb: 65%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada konsep, tata kelola, dan peta jalan ekonomi sirkular, dengan mengecualikan teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), dan ecodesign produk rinci (Buku 28).</p>
+<p>Pembahasan mencakup konsep, tata kelola, dan peta jalan ekonomi sirkular, tetapi tidak membahas teknik daur ulang plastik mekanik-kimia (Buku 24), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk secara terperinci (Buku 28).</p>
 <h4>Keterkaitan</h4>
-<p>Perlindungan pekerja melengkapi agenda reskilling pada Subbab A dan pengembangan kelembagaan lokal pada Subbab E.</p>
+<p>Langkah perlindungan pekerja ini mendukung agenda reskilling di Subbab A serta penguatan kelembagaan lokal di Subbab E.</p>
 <h4>Kesalahan umum</h4>
-<p>Rasio pendapatan saja tidak mengukur keamanan kerja, akses jaminan sosial, maupun distribusi dampak antarkelompok.</p>
-<p><strong>Sumber:</strong> <em>Green Jobs and Circular Economy Transition in Indonesia</em> (ILO &amp; Kementerian PPN/Bappenas, 2022); <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
+<p>Persentase penggantian pendapatan tidak dengan sendirinya menunjukkan tingkat keamanan kerja, kepesertaan jaminan sosial, ataupun pemerataan dampak di antara kelompok pekerja.</p>
+<p><strong>Sumber:</strong> ILO &amp; Kementerian PPN/Bappenas (2022), <em>Green Jobs and Circular Economy Transition in Indonesia</em> (ILO &amp; Kementerian PPN/Bappenas, 2022); Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
 </details>
 
 <details>
@@ -2387,7 +2387,7 @@
 <p>Hambatan konsumen memberi arah bagi instrumen perubahan perilaku pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Minat yang dinyatakan dalam survei tidak selalu menjadi pembelian atau penggunaan berulang.</p>
-<p><strong>Sumber:</strong> <em>ISO 59010:2024: Circular economy, Guidance on the transition of business models and value networks</em>; <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59010:2024: Circular economy, Guidance on the transition of business models and value networks</em>; Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
 </details>
 
 <details>
@@ -2414,7 +2414,7 @@
 <p>Instrumen ritel merespons hambatan penerimaan konsumen pada Subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Kenaikan transaksi setelah kampanye tidak membuktikan sebab-akibat tanpa pembanding yang memadai.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024); <em>ISO 59004:2024: Circular economy, Vocabulary, principles and guidance for implementation</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024); ISO (2024), <em>ISO 59004:2024: Circular economy, Vocabulary, principles and guidance for implementation</em>.</p>
 </details>
 
 <details>
@@ -2441,7 +2441,7 @@
 <p>Ekosistem lokal membutuhkan keterampilan pada Subbab A dan kemitraan yang melindungi pekerja sebagaimana dibahas pada Subbab B.</p>
 <h4>Kesalahan umum</h4>
 <p>Jumlah lembaga terdaftar bukan ukuran partisipasi aktif atau mutu kolaborasi.</p>
-<p><strong>Sumber:</strong> <em>The Circular Economy in Cities and Regions</em> (OECD, 2020); <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
+<p><strong>Sumber:</strong> OECD (2020), <em>The Circular Economy in Cities and Regions</em> (OECD, 2020); Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em> (Bappenas &amp; UNDP Indonesia, 2024).</p>
 </details>
 
 </details>
@@ -2475,7 +2475,7 @@
 <p>Indikator MRV menjadi dasar penilaian risiko rebound pada subbab B dan skenario sampah pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan realisasi dengan target tanpa menyamakan periode, satuan, dan batas pengukuran.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59020:2024</em>.</p>
 </details>
 
 <details>
@@ -2502,7 +2502,7 @@
 <p>Temuan rebound memperbaiki interpretasi indikator MRV pada subbab A dan asumsi skenario pada subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap seluruh efisiensi teknis sebagai penghematan bersih tanpa menghitung perubahan permintaan.</p>
-<p><strong>Sumber:</strong> Zink dan Geyer, “Circular economy rebound” (2017); <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> Zink dan Geyer, “Circular economy rebound” (2017); ISO (2024), <em>ISO 59020:2024</em>.</p>
 </details>
 
 <details>
@@ -2529,7 +2529,7 @@
 <p>Estimasi emisi melengkapi indikator MRV subbab A dan menjadi kriteria manfaat dalam skenario subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengklaim seluruh penurunan emisi sektoral sebagai dampak ekonomi sirkular tanpa atribusi yang jelas.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; <em>ISO 59020:2024</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; ISO (2024), <em>ISO 59020:2024</em>.</p>
 </details>
 
 <details>
@@ -2556,7 +2556,7 @@
 <p>Asumsi proyeksi memakai data MRV subbab A dan perlu memasukkan potensi rebound dari subbab B.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut selisih skenario sebagai hasil teramati, padahal angka tersebut merupakan proyeksi bersyarat.</p>
-<p><strong>Sumber:</strong> <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI, <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
+<p><strong>Sumber:</strong> Kementerian PPN/Bappenas &amp; UNDP Indonesia (2024), <em>Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular Indonesia 2025-2045</em>; Pemerintah RI, Pemerintah RI (2008), <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>.</p>
 </details>
 
 <details>
@@ -2583,7 +2583,7 @@
 <p>Sintesis daerah menghubungkan kerangka MRV subbab A dengan pilihan skenario dan sasaran iklim pada subbab C dan D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerapkan indikator global tanpa penyesuaian konteks, kapasitas data, dan pembagian kewenangan daerah.</p>
-<p><strong>Sumber:</strong> <em>ISO 59004:2024: Circular economy - Vocabulary, principles and guidance for implementation</em>; <em>ISO 59020:2024: Circular economy - Measuring and assessing circularity performance</em>.</p>
+<p><strong>Sumber:</strong> ISO (2024), <em>ISO 59004:2024: Circular economy - Vocabulary, principles and guidance for implementation</em>; <em>ISO 59020:2024: Circular economy - Measuring and assessing circularity performance</em>.</p>
 </details>
 
 </details>
