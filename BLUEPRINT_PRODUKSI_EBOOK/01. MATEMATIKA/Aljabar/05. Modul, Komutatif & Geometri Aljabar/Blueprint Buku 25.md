@@ -12,7 +12,7 @@
 
   <p><strong>konvensi:</strong> R komutatif dengan unsur satu; modul unital. Gelanggang nol diizinkan, tetapi ideal prima dan maksimal bersifat sejati, sedangkan ranah integral dan medan tidak nol. Jika R=0, semua modul unital bernilai nol; konstruksi bebas dan homologi mereduksi ke objek nol. Medan k dan karakteristik disebutkan pada unit terkait.</p>
 
-  <p><strong>jalur_inti:</strong> Urutan bab; setiap Brief memiliki tujuh label wajib (dan satu label opsional Kesalahan umum). Alat adalah bekal tersedia, Orientasi memuat rujukan maju/pembacaan lanjutan; bukan prasyarat diam-diam.</p>
+  <p><strong>jalur_inti:</strong> Urutan bab; setiap Brief memiliki delapan label (tujuh label wajib serta satu label kedelapan Kesalahan umum). Alat adalah bekal tersedia, Orientasi memuat rujukan maju/pembacaan lanjutan; bukan prasyarat diam-diam.</p>
 
   <p><strong>pengayaan:</strong> Contoh penyangkal, pemetaan saksi, dan tugas verifikasi; tidak membahas skema atau berkas, kategori terturun, barisan spektral, maupun kriptografi kurva.</p>
 
@@ -26,7 +26,7 @@
 
   <p><strong>pola_evaluasi:</strong> Sebutkan gelanggang atau medan, ranah asal dan sasaran, saksi, kernel, citra, serta hipotesis; teorema umum tidak dibuktikan hanya dengan contoh berhingga.</p>
 
-  <p><strong>rujukan:</strong> Michael F. Atiyah dan Ian G. Macdonald, <em>Introduction to Commutative Algebra</em> (1969), Bab 1, Bab 3, Bab 4, dan Bab 7. David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), Bab 15 (§15.1, §15.2, §15.4). David Eisenbud, <em>Commutative Algebra with a View Toward Algebraic Geometry</em> (1995), Bab 2 dan Bab 3. Hideyuki Matsumura, <em>Commutative Ring Theory</em>, edisi ke-2 (1989), Bab 2 (§4).</p>
+  <p><strong>rujukan:</strong> Michael F. Atiyah dan Ian G. Macdonald, <em>Introduction to Commutative Algebra</em> (1969), Bab 1, Bab 3, Bab 4, dan Bab 7. David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), Bab 7 (§7.5) dan Bab 15 (§15.1, §15.2, §15.4). David Eisenbud, <em>Commutative Algebra with a View Toward Algebraic Geometry</em> (1995), Bab 2 dan Bab 3. Hideyuki Matsumura, <em>Commutative Ring Theory</em>, edisi ke-2 (1989), Bab 2 (§4).</p>
 
 <h2>Daftar Bab Buku 25</h2>
 
@@ -170,7 +170,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Sebelum menghitung lokalisasi, tuliskan secara eksplisit himpunan multiplikatif yang digunakan sebagai penyebut. Untuk Rₚ, gunakan R ∖ p; untuk R_f, gunakan S_f.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam notasi ini, ℤ₍₅₎ menggunakan penyebut yang bukan kelipatan 5, sehingga 2 dapat menjadi penyebut; ℤ₅ menggunakan pangkat-pangkat 5 sebagai penyebut. Latihan: Dalam ℤ₍₅₎, nyatakan invers dari 2/1. (Kunci: Inversnya adalah 1/2.)</p>
+<p>Contoh: Dalam notasi ini, ℤ₍₅₎ menggunakan penyebut yang bukan kelipatan 5, sehingga 2 dapat menjadi penyebut; ℤ[1/5] menggunakan pangkat-pangkat 5 sebagai penyebut. Latihan: Dalam ℤ₍₅₎, nyatakan invers dari 2/1. (Kunci: Inversnya adalah 1/2.)</p>
 <h4>Batas Cakupan</h4>
 <p>Perbedaan notasi saja belum membuktikan bahwa dua gelanggang lokalisasi berbeda; perbandingan harus menggunakan satuan setelah konstruksi dilakukan.</p>
 <h4>Keterkaitan</h4>
@@ -210,7 +210,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji kesamaan a/s = b/t, hitung selisih silang at − bs, lalu periksa apakah ada u ∈ S yang menganihilkannya. Jangan menghilangkan faktor u jika gelanggang memiliki pembagi nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam ℤ₆ dengan S = {1, 2, 4}, berlaku 3/1 = 0/1 karena selisih silang 3 dikalikan saksi 2 menghasilkan 6 = 0 di ℤ₆. Latihan: Di ℤ₆ dengan S = {1, 2, 4}, apakah 2/1 = 0/1? (Kunci: Tidak, sebab selisih silangnya 2, sedangkan 1·2 = 2 ≠ 0, 2·2 = 4 ≠ 0, dan 4·2 = 8 ≡ 2 ≠ 0 di ℤ₆; tidak ada saksi u ∈ S yang melenyapkan 2.)</p>
+<p>Dalam ℤ₆ dengan S = {1, 2, 4}, berlaku 3/1 = 0/1 karena selisih silang 3 dikalikan saksi 2 menghasilkan 6 = 0 di ℤ₆. Latihan: Di ℤ₆ dengan S = {1, 2, 4}, apakah 2/1 = 0/1? (Kunci: Tidak, sebab selisih silang 2 − 0 = 2, sedangkan 1·2 = 2 ≠ 0, 2·2 = 4 ≠ 0, dan 4·2 = 8 ≡ 2 ≠ 0 di ℤ₆, sehingga tidak ada saksi u ∈ S yang melenyapkan 2.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pernyataan ini mendefinisikan relasi kesetaraan pada pasangan, bukan berarti operasi pecahan secara otomatis berlangsung dalam medan.</p>
 <h4>Keterkaitan</h4>
@@ -472,9 +472,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pemetaan kanonis ι: R → S⁻¹R ditetapkan dengan ι(a) = a/1. Untuk setiap s ∈ S, hasil kali (s/1)(1/s) sama dengan 1/1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Dengan rumus perkalian, (s/1)(1/s) = s/s. Kesetaraan s/s = 1/1 dibuktikan menggunakan saksi 1 ∈ S, sebab 1(s · s − 1 · s) = 0. Pemetaan ι mempertahankan penjumlahan, perkalian, nol, dan satu melalui definisi operasi pada pecahan.</p>
+<p>Dengan rumus perkalian, (s/1)(1/s) = s/s. Kesetaraan s/s = 1/1 dibuktikan menggunakan saksi 1 ∈ S, sebab 1(s · 1 − 1 · s) = 0. Pemetaan ι mempertahankan penjumlahan, perkalian, nol, dan satu melalui definisi operasi pada pecahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam ℤ[1/2], 2/1 memiliki invers 1/2 karena (2/1)(1/2) = 2/2 = 1/1. Latihan: Tentukan invers 3/1 dalam ℤ[1/6]. (Kunci: 1/3.)</p>
+<p>Contoh: Dalam ℤ[1/2], 2/1 memiliki invers 1/2 karena (2/1)(1/2) = 2/2 = 1/1. Latihan: Tentukan invers 6/1 dalam ℤ[1/6]. (Kunci: 1/6, sebab (6/1)(1/6) = 6/6 = 1/1; selain itu, 3/1 juga berinvers 1/3 = 2/6 di ℤ[1/6].)</p>
 <h4>Batas Cakupan</h4>
 <p>Pernyataan ini tidak menyatakan bahwa ι injektif; pemetaan kanonis dapat memiliki unsur tak nol pada R yang dipetakan ke nol.</p>
 <h4>Keterkaitan</h4>
@@ -986,7 +986,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk jumlah, gunakan bahwa setiap unsur I + K berbentuk i + k dengan i ∈ I dan k ∈ K, lalu satukan penyebut pecahan. Untuk hasil kali, perluasan IK memuat hasil kali pecahan dari Iᵉ dan Kᵉ; sebaliknya, uraikan unsur IK sebagai jumlah berhingga hasil kali unsur I dan K, kemudian tulis pecahan yang bersangkutan sebagai jumlah hasil kali pecahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di Z[1/2], berlaku (6 · 10)ᵉ = 60Z[1/2] = 15Z[1/2] = (6)ᵉ(10)ᵉ, karena (6)ᵉ = 3Z[1/2] dan (10)ᵉ = 5Z[1/2]. Latihan: Tentukan (4 · 15)ᵉ di Z[1/2] menggunakan sifat hasil kali perluasan. (Kunci: (4 · 15)ᵉ = 30Z[1/2].)</p>
+<p>Di Z[1/2], berlaku (6 · 10)ᵉ = 60Z[1/2] = 15Z[1/2] = (6)ᵉ(10)ᵉ, karena (6)ᵉ = 3Z[1/2] dan (10)ᵉ = 5Z[1/2]. Latihan: Tentukan (4 · 15)ᵉ di ℤ[1/2] menggunakan sifat hasil kali perluasan. (Kunci: (4 · 15)ᵉ = 15ℤ[1/2], karena 4 · 15 = 60 = 2² · 15 dan 2² adalah unit di ℤ[1/2].)</p>
 <h4>Batas Cakupan</h4>
 <p>Pernyataan ini tidak menyatakan bahwa perluasan mempertahankan irisan tak berhingga.</p>
 <h4>Keterkaitan</h4>
@@ -1462,15 +1462,15 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung k[x]₍₍ₓ₎/(x)k[x]₍₍ₓ₎ dan membuktikan bahwa hasilnya isomorfik dengan k.</p>
+<p>Pembaca mampu menghitung k[x]₍ₓ₎/(x)k[x]₍ₓ₎ dan membuktikan bahwa hasilnya isomorfik dengan k.</p>
 <h4>Poin bahasan</h4>
 <p>Evaluasi di nol; penyebut dengan suku konstanta tak nol; kernel pemetaan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk g ∉ (x), suku konstanta g(0) tak nol. Pemetaan evaluasi k[x]₍₍ₓ₎ → k diberikan oleh f/g ↦ f(0)/g(0).</p>
+<p>Untuk g ∉ (x), suku konstanta g(0) tak nol. Pemetaan evaluasi k[x]₍ₓ₎ → k diberikan oleh f/g ↦ f(0)/g(0).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menunjukkan pemetaan terdefinisi dengan baik, gunakan kesamaan silang: jika f/g = h/j, maka fj = hg, sehingga f(0)j(0) = h(0)g(0). Karena g(0) dan j(0) tak nol, pecahan hasil evaluasi sama. Pemetaan ini surjektif karena setiap unsur k merupakan citra unsur konstan. Kernelnya adalah (x)k[x]₍₍ₓ₎, sehingga teorema isomorfisme memberikan k[x]₍₍ₓ₎/(x)k[x]₍₍ₓ₎ ≅ k.</p>
+<p>Untuk menunjukkan pemetaan terdefinisi dengan baik, gunakan kesamaan silang: jika f/g = h/j, maka fj = hg, sehingga f(0)j(0) = h(0)g(0). Karena g(0) dan j(0) tak nol, pecahan hasil evaluasi sama. Pemetaan ini surjektif karena setiap unsur k merupakan citra unsur konstan. Kernelnya adalah (x)k[x]₍ₓ₎, sehingga teorema isomorfisme memberikan k[x]₍ₓ₎/(x)k[x]₍ₓ₎ ≅ k.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika karakteristik k bukan 2, maka (x + 1)/(x + 2) dipetakan ke 1/2 dalam k. Latihan: Di k[x]₍₍ₓ₎, tentukan citra (3x + 4)/(2x + 1) melalui evaluasi di nol. (Kunci: 4/1 = 4.)</p>
+<p>Jika karakteristik k bukan 2, maka (x + 1)/(x + 2) dipetakan ke 1/2 dalam k. Latihan: Di k[x]₍ₓ₎, tentukan citra (3x + 4)/(2x + 1) melalui evaluasi di nol. (Kunci: 4/1 = 4.)</p>
 <h4>Batas Cakupan</h4>
 <p>Penyebut yang diizinkan harus berada di k[x] ∖ (x), atau, secara ekuivalen, memiliki suku konstanta tak nol. Misalnya, x + 2 bukan penyebut yang diizinkan jika karakteristik k adalah 2.</p>
 <h4>Keterkaitan</h4>
@@ -1506,9 +1506,9 @@
 <h4>Poin bahasan</h4>
 <p>Jenis skalar dan modul; Selisih tm − sn dalam modul; Saksi yang berasal dari S</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan R gelanggang komutatif, M suatu R-modul, dan S ⊆ R himpunan perkalian yang memuat 1 serta tidak memuat 0. Relasi pada M × S didefinisikan dengan (m,s) ∼ (n,t) jika dan hanya jika terdapat u ∈ S sehingga u(tm − sn) = 0. Modul terlokalisasi dinotasikan S⁻¹M = (M × S)/∼, dengan kelas (m,s) ditulis m/s.</p>
+<p>Misalkan R gelanggang komutatif, M suatu R-modul, dan S ⊆ R himpunan perkalian yang memuat 1. Relasi pada M × S didefinisikan dengan (m,s) ∼ (n,t) jika dan hanya jika terdapat u ∈ S sehingga u(tm − sn) = 0. Modul terlokalisasi dinotasikan S⁻¹M = (M × S)/∼, dengan kelas (m,s) ditulis m/s.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk membuktikan bahwa ∼ transitif, andaikan u(tm − sn) = 0 dan v(rn − qt) = 0, dengan u,v ∈ S. Kalikan persamaan pertama dengan qv dan persamaan kedua dengan su, lalu gunakan penjumlahan modul untuk memperoleh uv s(tr − qs) = 0. Karena uvs ∈ S, diperoleh (m,s) ∼ (r,q). Sifat refleksif dan simetris mengikuti langsung dari definisi.</p>
+<p>Untuk membuktikan bahwa ∼ transitif, andaikan u(tm − sn) = 0 dan v(qn − tr) = 0, dengan u, v ∈ S. Kalikan persamaan pertama dengan qv dan persamaan kedua dengan su, lalu jumlahkan untuk memperoleh uvt(qm − sr) = 0. Karena uvt ∈ S, diperoleh (m, s) ∼ (r, q). Sifat refleksif dan simetris mengikuti langsung dari definisi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam modul ℤ/6ℤ yang dilokalisasi terhadap S = {1, 2, 4, 8, …}, berlaku [3]/1 = 0 karena 2 ∈ S dan 2[3] = [0]. Latihan: Tentukan nilai [3]/1 dalam lokalisasi tersebut. (Kunci: [3]/1 = 0.)</p>
 <h4>Batas Cakupan</h4>
@@ -1538,7 +1538,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji ketergantungan pada wakil, gunakan saksi dalam S bagi setiap kesamaan wakil pada S⁻¹R dan S⁻¹M. Kalikan saksi-saksi tersebut, lalu terapkan aksi skalar R pada M untuk menunjukkan bahwa hasil rumus tidak berubah. Aksioma modul diwariskan dari M dengan menyamakan penyebut dan menggunakan aksioma gelanggang serta modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada lokalisasi modul ℤ/6ℤ terhadap pangkat-pangkat 2, (1/2)([1]/1) = [1]/2 = [2]/1, sebab 2[2] = [4] = [1] dalam ℤ/6ℤ setelah memperhitungkan kesamaan pecahan terlokalisasi: [1]/2 = [4]/2 = [2]/1. Latihan: Nyatakan ([1]/2) dalam bentuk [k]/1 pada lokalisasi tersebut. (Kunci: [1]/2 = [4]/2 = [2]/1.)</p>
+<p>Pada lokalisasi modul ℤ/6ℤ terhadap pangkat-pangkat 2, (1/2)([1]/1) = [1]/2 = [2]/1, sebab 2([4] − [1]) = 2[3] = [0] di ℤ/6ℤ sehingga [1]/2 = [4]/2 = [2]/1 di modul terlokalisasi. Latihan: Nyatakan ([1]/2) dalam bentuk [k]/1 pada lokalisasi tersebut. (Kunci: [1]/2 = [4]/2 = [2]/1.)</p>
 <h4>Batas Cakupan</h4>
 <p>Diasumsikan R gelanggang komutatif. Pembilang skalar berasal dari R, sedangkan pembilang modul berasal dari M; kedua jenis unsur tersebut tidak boleh tertukar.</p>
 <h4>Keterkaitan</h4>
@@ -1966,7 +1966,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika R memenuhi kondisi rantai naik untuk ideal-idealnya, setiap rantai dalam F memiliki batas atas di F, yaitu gabungannya. Prinsip maksimal pada Buku 24, subbab 02D, kemudian memberikan anggota F yang maksimal relatif terhadap inklusi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di R = ℤ, ambil S = {1, 2, 4, 8, …}, yaitu himpunan pangkat tak negatif dari 2. Ideal 3ℤ termasuk F karena tidak ada pangkat 2 yang merupakan kelipatan 3. Latihan: Tentukan apakah 6ℤ termasuk F. (Kunci: Tidak, sebab 6 ∈ 6ℤ ∩ S.)</p>
+<p>Di R = ℤ, ambil S = {1, 2, 4, 8, …}, yaitu himpunan pangkat tak negatif dari 2. Ideal 3ℤ termasuk F karena tidak ada pangkat 2 yang merupakan kelipatan 3. Latihan: Tentukan apakah 4ℤ termasuk F. (Kunci: Tidak, sebab 4 ∈ 4ℤ ∩ S dengan S = {1, 2, 4, 8, …}.)</p>
 <h4>Batas Cakupan</h4>
 <p>Maksimal relatif di dalam F tidak dengan sendirinya berarti maksimal sebagai ideal R.</p>
 <h4>Keterkaitan</h4>
@@ -1994,7 +1994,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Karena P + (a) dan P + (b) membesar secara sejati dari P, masing-masing berpotongan dengan S. Pilih s = p + ra ∈ S dan t = q + vb ∈ S, dengan p, q ∈ P dan r, v ∈ R. Maka st = pq + pvb + raq + rvab ∈ P, sebab setiap suku di ruas kanan berada di P. Namun st ∈ S karena S tertutup terhadap hasil kali, bertentangan dengan P ∩ S = ∅. Jadi P prima.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di ℤ, ambil S = {1, 2, 4, 8, …} dan P = (3). Ideal P maksimal di antara ideal-ideal yang saling lepas dari S: setiap pembesaran sejati P memuat suatu bilangan yang bukan kelipatan 3 dan, setelah dikalikan dengan suatu pangkat 2, menghasilkan anggota S; selain itu, P sendiri saling lepas dari S. Latihan: Dengan s = 3 + 2·1 dan t = 3 + 2·1, tuliskan hasil kali st sebagai jumlah empat suku sesuai rumus. (Kunci: st = 3·3 + 3·2·1 + 2·1·3 + 2·1·2·1 = 25.)</p>
+<p>Di ℤ, ambil S = {1, 2, 4, 8, …} dan P = (3). Ideal P maksimal di antara ideal-ideal yang saling lepas dari S: setiap pembesaran sejati P memuat suatu bilangan yang bukan kelipatan 3 dan, setelah dikalikan dengan suatu pangkat 2, menghasilkan anggota S; selain itu, P sendiri saling lepas dari S. Latihan: Dengan s = 3 + 1·1 = 4 ∈ S dan t = 3 + 5·1 = 8 ∈ S (mengambil p = q = 3, r = 1, v = 5, a = b = 1), tuliskan hasil kali st sebagai jumlah empat suku sesuai rumus. (Kunci: st = 3·3 + 3·5·1 + 1·1·3 + 1·5·1·1 = 32 ∈ S.)</p>
 <h4>Batas Cakupan</h4>
 <p>Sifat Noetherian digunakan untuk membuktikan eksistensi ideal maksimal relatif pada subbab B25-13A; perhitungan hasil kali di sini tidak memerlukan sifat Noetherian.</p>
 <h4>Keterkaitan</h4>
@@ -2222,7 +2222,7 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan kriteria V(I) ⊆ V(J) jika dan hanya jika √J ⊆ √I. Kriteria ini berlaku untuk setiap gelanggang komutatif dengan unsur satu, jadi tidak memerlukan asumsi Noetherian.</p>
+<p>Pembaca mampu menurunkan kriteria V(I) ⊆ V(J) jika dan hanya jika √J ⊆ √I pada gelanggang Noetherian R, dengan memanfaatkan karakterisasi radikal dari B25-13D.</p>
 <h4>Poin bahasan</h4>
 <p>Pembalikan arah inklusi; Irisan ideal prima; Kesamaan radikal ideal</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2232,7 +2232,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Di Spec ℤ, V((4)) = V((2)) = {(2)}, meskipun (4) ≠ (2); radikal kedua ideal tersebut sama dengan (2). Latihan: Di Spec ℤ, tentukan apakah V((12)) ⊆ V((6)). (Kunci: Ya; V((12)) = {(2), (3)} = V((6)), sebab √((12)) = √((6)) = (6).)</p>
 <h4>Batas Cakupan</h4>
-<p>Kriteria inklusi dan kesamaan ini berlaku tanpa asumsi Noetherian; tidak diperlukan pembatasan ke gelanggang Noetherian.</p>
+<p>Pembuktian di sini menggunakan asumsi R Noetherian sesuai B25-13D dan Batas Bab 14; perluasan ke gelanggang sembarang memerlukan Lema Zorn di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B25-13D, B25-14D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B25-13D, B25-14D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 1; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2450,7 +2450,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk q ∈ Spec A, berlaku φ*(q) ∈ V_R(I) jika dan hanya jika I ⊆ φ⁻¹(q). Hal ini ekuivalen dengan φ(i) ∈ q untuk setiap i ∈ I, atau φ(I)A ⊆ q. Karena itu, (φ*)⁻¹(V_R(I)) = V_A(φ(I)A), yang tertutup.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk medan k dan a ∈ k, pemetaan evaluasi φ: k[x] → k, dengan φ(f) = f(a), mengirim satu-satunya titik Spec k ke titik (x − a) di Spec k[x]. Latihan: Tentukan prabayang V((x²)) di Spec k[x] untuk pemetaan evaluasi k[x] → k pada 0. (Kunci: V((x)) di Spec k[x].)</p>
+<p>Contoh: Untuk medan k dan a ∈ k, pemetaan evaluasi φ: k[x] → k, dengan φ(f) = f(a), mengirim satu-satunya titik Spec k ke titik (x − a) di Spec k[x]. Latihan: Tentukan prabayang (φ*)⁻¹(V((x²))) untuk V((x²)) ⊆ Spec k[x] di bawah pemetaan evaluasi φ: k[x] → k pada 0. (Kunci: Spec k = {(0)} = V_k((0)) di Spec k, sebab φ*(0) = (x) ∈ V((x²)) dan φ((x²))k = (0).)</p>
 <h4>Batas Cakupan</h4>
 <p>Jangan membalik arah prabayang topologis: yang dihitung adalah prabayang himpunan tertutup di Spec R melalui φ*: Spec A → Spec R.</p>
 <h4>Keterkaitan</h4>
