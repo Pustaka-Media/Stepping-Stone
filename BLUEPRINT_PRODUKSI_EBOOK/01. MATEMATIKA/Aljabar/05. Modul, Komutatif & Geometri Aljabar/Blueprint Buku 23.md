@@ -1,2157 +1,2327 @@
 <h1>Modul atas Gelanggang: Generator, Relasi, dan Modul Bebas</h1>
+<p><strong>Catatan:</strong> Batas cakupan buku ini adalah modul atas gelanggang komutatif beridentitas — meliputi aksi skalar, submodul, pemetaan linear, modul hasil bagi, generator, relasi, dan modul bebas. Teori ruang vektor atas medan dibahas pada Buku 09, sedangkan barisan eksak, produk tensor, dan turunan funktorial dibahas pada Buku 26.</p>
+
+<h2>Metadata Buku</h2>
+<p><strong>level:</strong> S1 GLOBAL</p>
+<p><strong>posisi:</strong> Aljabar — Rumpun 05, Buku 23</p>
+<p><strong>fokus:</strong> Modul atas Gelanggang: Generator, Relasi, dan Modul Bebas</p>
+<p><strong>prasyarat:</strong> Grup abelian (Buku 12), gelanggang, ideal, dan gelanggang hasil bagi (Buku 17–18), serta ruang vektor (Buku 09) sebagai pembanding.</p>
+<p><strong>konvensi:</strong> Gelanggang R diasumsikan komutatif dan memiliki unsur satuan 1; semua modul bersifat unital (1·m = m); gelanggang nol dan modul nol diizinkan. Domain integral dan medan diasumsikan tak-nol (1 ≠ 0); ideal prima dan primer diasumsikan sejati.</p>
+<p><strong>jalur_inti:</strong> Disusun berurutan dari aksioma dasar menuju konstruksi modul bebas dan presentasi berhingga; fondasi menyediakan definisi baku, inti memuat penurunan teorema, dan uji memeriksa saksi atau batas teorema. Rujukan ke buku lanjutan hanya berfungsi sebagai penanda batas cakupan.</p>
+<p><strong>pengayaan:</strong> Perbandingan perilaku skalar gelanggang umum terhadap medan beserta contoh penyangkal; tidak membahas lokalisasi (Buku 25), gelanggang Noetherian (Buku 24), maupun Tor/Ext (Buku 26).</p>
+<p><strong>tujuan:</strong> ["Membedakan aksi skalar modul atas gelanggang dari perkalian vektor maupun ruang vektor atas medan.", "Menilai modul selalu bersama gelanggang skalar dan hukum aksinya.", "Menguji submodul melalui penutupan grup tambah dan kestabilan terhadap semua skalar.", "Menurunkan operasi irisan, jumlah, dan syarat ketunggalan jumlah langsung.", "Memeriksa pemetaan linear atas gelanggang dan menerapkan teorema isomorfisme.", "Membangun modul hasil bagi secara terdefinisi baik melalui submodul.", "Menggunakan himpunan pembangun berhingga, modul siklik, anihilator, dan submodul torsi.", "Membangun modul bebas beserta sifat universalnya dan matriks atas gelanggang.", "Membuktikan ketakubahan peringkat modul bebas berhingga melalui ideal maksimal yang tersedia.", "Menyatakan relasi sebagai kernel pemetaan dari modul bebas, menyusun presentasi berhingga, dan menafsirkan operator linear sebagai modul k[x]."]</p>
+<p><strong>cakupan:</strong> ["Aksi skalar dan aksioma modul", "Contoh modul dengan gelanggang skalar tetap", "Submodul dan uji penutupan", "Irisan, jumlah, dan jumlah langsung", "Pemetaan linear atas gelanggang", "Kernel, citra, dan teorema isomorfisme", "Modul hasil bagi dan aksi bebas wakil", "Generator dan kombinasi linear berhingga", "Modul siklik sebagai hasil bagi gelanggang skalar", "Anihilator, torsi, dan gelanggang skalar efektif", "Basis dan definisi modul bebas", "Konstruksi modul bebas dan sifat universal", "Pemetaan modul bebas dan matriks atas gelanggang", "Independensi linear dan kegagalan intuisi medan", "Peringkat modul bebas berhingga melalui ideal maksimal yang tersedia", "Relasi sebagai kernel pembangun", "Presentasi berhingga dan matriks relasi", "Aksi polinomial k[x] dan perbandingan skalar"]</p>
+
 <h2>Daftar Bab Buku 23</h2>
+<ol>
+<li>Bab 1: Aksi skalar dan aksioma modul</li>
+<li>Bab 2: Contoh modul dengan gelanggang skalar tetap</li>
+<li>Bab 3: Submodul dan uji penutupan</li>
+<li>Bab 4: Irisan, jumlah, dan jumlah langsung</li>
+<li>Bab 5: Pemetaan linear atas gelanggang</li>
+<li>Bab 6: Kernel, citra, dan teorema isomorfisme</li>
+<li>Bab 7: Modul hasil bagi dan aksi bebas wakil</li>
+<li>Bab 8: Generator dan kombinasi linear berhingga</li>
+<li>Bab 9: Modul siklik sebagai hasil bagi gelanggang skalar</li>
+<li>Bab 10: Anihilator, torsi, dan gelanggang skalar efektif</li>
+<li>Bab 11: Basis dan definisi modul bebas</li>
+<li>Bab 12: Konstruksi modul bebas dan sifat universal</li>
+<li>Bab 13: Pemetaan modul bebas dan matriks atas gelanggang</li>
+<li>Bab 14: Independensi linear dan kegagalan intuisi medan</li>
+<li>Bab 15: Peringkat modul bebas berhingga melalui ideal maksimal yang tersedia</li>
+<li>Bab 16: Relasi sebagai kernel pembangun</li>
+<li>Bab 17: Presentasi berhingga dan matriks relasi</li>
+<li>Bab 18: Aksi polinomial dan perbandingan skalar</li>
+</ol>
+
 <details>
 <summary><h2>Bab 1: Aksi skalar dan aksioma modul</h2></summary>
-<p><strong>Catatan:</strong> Batas: penetapan struktur R-modul kiri unital atas gelanggang komutatif bersatuan 1, pemisahan tipe skalar dan unsur modul, serta penurunan sifat dasar dari aksioma. Contoh baku atas gelanggang tetap dibahas di Bab 2.</p>
+<p><strong>Catatan:</strong> Modul menggabungkan struktur grup abelian terhadap penjumlahan dengan aksi perkalian skalar dari suatu gelanggang komutatif beridentitas; perkalian antarvektor tidak diwajibkan.</p>
+<p><strong>Batas Bab:</strong> Gelanggang skalar R komutatif beridentitas 1; semua modul bersifat unital (1·m = m), termasuk modul nol {0}. Bimodul atas dua gelanggang tak-komutatif tidak dibahas.</p>
+
 <details>
 <summary><h3>A. Tipe skalar dan unsur modul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: aksi skalar menggabungkan dua himpunan berbeda, yakni gelanggang skalar R dan grup abelian M, tanpa mewajibkan perkalian antarunsur M.</p>
+<p><strong>ID:</strong> B23-01A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Aksi skalar menerima dua masukan dari himpunan yang berbeda tipe, yaitu skalar dari R dan unsur dari M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan tipe skalar r ∈ R dari unsur modul m ∈ M sebelum menghitung hasil kali skalar rm ∈ M.</p>
+<p>Pembaca dapat membedakan tipe skalar r ∈ R dan unsur modul m ∈ M sebelum mengevaluasi hasil kali skalar r·m ∈ M.</p>
 <h4>Poin bahasan</h4>
-<p>• Pasangan himpunan (R, M) sebagai input aksi skalar; • Domain fungsi aksi R × M → M; • Ketiadaan operasi perkalian internal M × M → M pada modul umum</p>
+<p>• Pemisahan himpunan skalar R dan grup abelian M; • Domain dan kodomain pemetaan aksi R × M → M; • Ketiadaan syarat perkalian internal M × M → M.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan gelanggang komutatif bersatuan R dan grup abelian aditif (M, +). Aksi skalar adalah pemetaan μ : R × M → M yang menuliskan μ(r, m) = rm (atau r · m).</p>
+<p>Aksi skalar kiri atas grup abelian (M, +) oleh gelanggang R adalah fungsi μ: R × M → M yang menuliskan μ(r, m) sebagai rm ∈ M. Unsur r disebut skalar, sedangkan m disebut unsur modul (atau vektor modul secara umum).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Identifikasi gelanggang skalar R beserta operasi (+, ·) dan elemen satuannya 1_R. 2) Identifikasi grup abelian (M, +) beserta elemen nolnya 0_M. 3) Untuk pasangan (r, m), pastikan r ∈ R di kiri dan m ∈ M di kanan; tolak ekspresi m₁ · m₂ kecuali M memiliki struktur aljabar tambahan.</p>
+<p>1. Identifikasi himpunan R beserta operasinya (+, ·) dan grup abelian (M, +). 2. Periksa bahwa r berasal dari R dan m berasal dari M. 3. Evaluasi rm sebagai unsur baru di M tanpa mengasumsikan adanya hasil kali m₁m₂ di M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ dan M = ℤ², ambil r = 3 ∈ ℤ dan m = (2, -5) ∈ ℤ². Hasil aksinya adalah 3 · (2, -5) = (6, -15) ∈ ℤ², sedangkan perkalian (2, -5) · (1, 4) tidak didefinisikan oleh aksi modul. Latihan: Tentukan apakah ekspresi (2 + 3i) · (1, -2) sah pada ℝ-modul ℝ² dan beri alasannya (tidak sah karena 2 + 3i ∉ ℝ).</p>
+<p>Contoh: Untuk R = ℤ dan M = ℤ², skalar r = 3 ∈ ℤ dan unsur m = (2, −1) ∈ ℤ² menghasilkan 3·(2, −1) = (6, −3) ∈ ℤ²; perkalian antarvektor seperti (2, −1)·(1, 4) tidak diperlukan oleh definisi modul. Latihan: Pada R = ℤ[x] dan M = ℤ[x]², hitung (x + 1)·(2, x) dan tentukan himpunan asal masing-masing masukan. (Kunci: x + 1 ∈ ℤ[x], (2, x) ∈ ℤ[x]², hasil = (2x + 2, x² + x) ∈ ℤ[x]².)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk gelanggang komutatif bersatuan R; bimodul dan gelanggang tak-komutatif berada di luar cakupan buku ini.</p>
+<p>Subbab ini hanya menetapkan tanda tangan tipe fungsi R × M → M; empat aksioma kesesuaian aksi modul dibahas pada B23-01B hingga B23-01E.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyarat: grup abelian (Buku 12) dan gelanggang (Buku 17). Menyiapkan Bab 1B–1E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: grup abelian (Buku 12) dan fungsi (Buku 01); Pemakai: B23-01B, B23-01D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap modul harus memiliki perkalian antarvektor m₁m₂ sebagaimana gelanggang; padahal M hanya dituntut menjadi grup abelian aditif.</p>
+<p>Mengira modul harus memiliki perkalian antarunsur M × M → M seperti halnya gelanggang atau aljabar atas medan.</p>
 </details>
+
 <details>
-<summary><h3>B. Distribusi skalar atas penjumlahan unsur</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: satu skalar tetap r ∈ R mendistribusikan diri ke dua unsur modul m, n ∈ M melalui penjumlahan pada M.</p>
+<summary><h3>B. Hukum distributif skalar terhadap penjumlahan modul</h3></summary>
+<p><strong>ID:</strong> B23-01B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Satu skalar r dipertahankan tetap sementara dua unsur modul dijumlahkan di dalam M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa hukum distribusi kiri r(m + n) = rm + rn untuk sebarang r ∈ R dan m, n ∈ M.</p>
+<p>Pembaca dapat menguji dan membuktikan identitas r(m + n) = rm + rn untuk sebarang r ∈ R dan m, n ∈ M.</p>
 <h4>Poin bahasan</h4>
-<p>• Penjumlahan m + n dilakukan di grup M sebelum atau sesudah dikali skalar r; • Pemeriksaan kesamaan dua ruas pada koordinat atau kelas kongruensi; • Contoh kegagalan distribusi pada aksi tak-linear</p>
+<p>• Penjumlahan internal di M; • Evaluasi ruas kiri r(m + n) dan ruas kanan rm + rn; • Penurunan kesamaan per koordinat.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aksioma distribusi pertama mensyaratkan ∀r ∈ R, ∀m, n ∈ M berlaku r(m + n) = rm + rn, di mana + pada kedua ruas adalah operasi penjumlahan di M.</p>
+<p>Hukum distributif pertama modul mensyaratkan r(m + n) = rm + rn untuk semua r ∈ R dan semua m, n ∈ M, dengan tanda + di dalam m + n maupun rm + rn adalah operasi penjumlahan di grup abelian M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung jumlah m + n di M lalu terapkan aksi skalar r(m + n). 2) Hitung rm dan rn secara terpisah lalu jumlahkan di M. 3) Bandingkan kedua hasil untuk sebarang pasangan (m, n) ∈ M × M, bukan hanya contoh numerik tunggal.</p>
+<p>1. Hitung jumlah u = m + n di dalam M, lalu terapkan skalar r untuk memperoleh ru. 2. Hitung rm dan rn secara terpisah di M, lalu jumlahkan rm + rn. 3. Bandingkan kedua hasil untuk semua unsur umum (bukan hanya satu angka khusus).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ/6ℤ sebagai ℤ-modul, ambil r = 4, m = [2], n = [5]. Ruas kiri: 4([2] + [5]) = 4[1] = [4]. Ruas kanan: 4[2] + 4[5] = [8] + [20] = [2] + [2] = [4] (cocok). Sebaliknya, aksi r ⋆ (x, y) = (rx, y + r) pada ℝ² gagal karena 2 ⋆ ((1, 0) + (0, 1)) = (2, 3) ≠ (2, 2) + (0, 3) = (2, 5). Latihan: Uji distribusi kiri untuk aksi r ⋆ m = r²m pada ℤ-modul ℤ (distribusi kiri ini tetap lolos karena r²(m + n) = r²m + r²n, misalnya untuk r = 2, m = 1, n = 2 diperoleh 2²(1 + 2) = 12 = 4(1) + 4(2); tetapi aksi ini gagal pada distribusi penjumlahan skalar di Bab 1C).</p>
+<p>Contoh: Di M = ℤ² atas R = ℤ, untuk r = 2, m = (1, 3), n = (−1, 4): ruas kiri 2((1, 3) + (−1, 4)) = 2(0, 7) = (0, 14); ruas kanan 2(1, 3) + 2(−1, 4) = (2, 6) + (−2, 8) = (0, 14). Latihan: Verifikasi kedua ruas pada ℤ³ atas ℤ untuk r = 3, m = (2, −1, 0), dan n = (1, 4, −2). (Kunci: kedua ruas menghasilkan (9, 9, −6).)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk aksioma pertama R-modul; tiga aksioma lainnya diperiksa terpisah di Bab 1C–1E.</p>
+<p>Pengujian pada contoh numerik hanya memeriksa satu kasus; bukti umum harus berlaku untuk sebarang r ∈ R dan m, n ∈ M.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 1A; digunakan bersama Bab 1C pada definisi peta linear (Bab 5A). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-01A dan distributivitas gelanggang (Buku 17); Pemakai: B23-03A, B23-05A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menguji hukum distribusi hanya pada pasangan nol atau skalar r = 1 sehingga cacat aksi tak-linear tersembunyi.</p>
+<p>Menyimpulkan aksioma modul berlaku secara umum hanya karena cocok pada satu pasangan vektor numerik.</p>
 </details>
+
 <details>
-<summary><h3>C. Distribusi penjumlahan skalar</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: penjumlahan dua skalar r + s terjadi di dalam gelanggang R, sedangkan penjumlahan rm + sm terjadi di dalam modul M.</p>
+<summary><h3>C. Hukum distributif penjumlahan skalar</h3></summary>
+<p><strong>ID:</strong> B23-01C</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Penjumlahan r + s terjadi di dalam gelanggang R, sedangkan rm + sm terjadi di dalam modul M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan (r + s)m = rm + sm dari r(m + n) = rm + rn melalui jenis operasi penjumlahan di tiap ruas.</p>
+<p>Pembaca dapat membedakan (r + s)m = rm + sm dari hukum r(m + n) = rm + rn berdasarkan lokasi operasi penjumlahannya.</p>
 <h4>Poin bahasan</h4>
-<p>• Penjumlahan r + s pada gelanggang R; • Penjumlahan rm + sm pada grup abelian M; • Contoh aksi yang lolos distribusi Bab 1B tetapi gagal pada Bab 1C</p>
+<p>• Penjumlahan skalar r + s di gelanggang R; • Penjumlahan hasil aksi rm + sm di modul M; • Ketidakidentikan kedua hukum distributif.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aksioma distribusi kedua mensyaratkan ∀r, s ∈ R, ∀m ∈ M berlaku (r +_R s) · m = r · m +_M s · m.</p>
+<p>Hukum distributif kedua modul mensyaratkan (r + s)m = rm + sm untuk semua r, s ∈ R dan semua m ∈ M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Jumlahkan r + s dalam R, lalu kalikan hasilnya pada m ∈ M. 2) Hitung rm dan sm dalam M lalu jumlahkan keduanya dalam M. 3) Verifikasi kesamaan secara simbolik untuk r, s, m sembarang.</p>
+<p>1. Hitung r + s di dalam gelanggang R terlebih dahulu (misalnya modulo n bila R = ℤ/nℤ), lalu kalikan ke m. 2. Hitung rm dan sm di M, lalu jumlahkan di M. 3. Pastikan kedua hasil sama di M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau R = ℤ dan M = ℝ dengan aksi r ⋆ m = r²m. Untuk r = 1, s = 1, m = 3: ruas kiri (1 + 1)² · 3 = 12, sedangkan ruas kanan 1² · 3 + 1² · 3 = 6 ≠ 12, sehingga gagal menjadi modul. Untuk aksi baku rm pada ℤ × ℤ/5ℤ → ℤ/5ℤ dengan r = 2, s = 4, m = [3]: (2 + 4)[3] = 6[3] = [3] dan 2[3] + 4[3] = [1] + [2] = [3]. Latihan: Uji apakah r ⋆ (x, y) = (rx, 0) pada ℝ² atas ℝ memenuhi (r + s) ⋆ (x, y) = r ⋆ (x, y) + s ⋆ (x, y) (ya, memenuhi distribusi ini, tetapi gagal di aksi satuan Bab 1E).</p>
+<p>Contoh: Untuk M = ℤ₆ atas R = ℤ, ambil r = 2, s = 3, dan m = [4] ∈ ℤ₆. Ruas kiri: (2 + 3)[4] = 5[4] = [20] = [2]. Ruas kanan: 2[4] + 3[4] = [8] + [12] = [2] + [0] = [2]. Latihan: Pada M = ℤ₆ atas ℤ, bandingkan (1 + 4)[3] dan 1[3] + 4[3]. (Kunci: ruas kiri 5[3] = [15] = [3]; ruas kanan [3] + [12] = [3] + [0] = [3].)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya memeriksa kompatibilitas penjumlahan skalar terhadap satu unsur modul tetap.</p>
+<p>Penjumlahan r + s wajib berada di R yang sama; skalar dari gelanggang berbeda tidak dapat dijumlahkan langsung.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 1B; bersama Bab 1D–1E membentuk daftar lengkap aksioma modul. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Artin, Algebra Ed. 2 (2011), Bab 14 §14.1.</p>
+<p>Alat: B23-01A dan aksioma penjumlahan gelanggang (Buku 17); Pemakai: B23-01E, B23-05A. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mencampuradukkan penjumlahan +_R di gelanggang dengan +_M di modul ketika elemen R dan M kebetulan berasal dari himpunan yang sama tetapi dengan modulus berbeda.</p>
+<p>Mengacaukan operasi tambah di R dengan operasi tambah di M ketika M dan R kebetulan memiliki himpunan dasar berbeda, seperti M = ℤ₆ atas R = ℤ.</p>
 </details>
+
 <details>
-<summary><h3>D. Asosiatif campuran perkalian skalar</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: hukum (rs)m = r(sm) menyambungkan perkalian di R dengan komposisi aksi skalar pada M tanpa memerlukan perkalian antarvektor.</p>
+<summary><h3>D. Kesesuaian perkalian skalar (asosiativitas aksi)</h3></summary>
+<p><strong>ID:</strong> B23-01D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Komposisi dua aksi skalar berturut-turut harus selaras dengan perkalian di dalam gelanggang R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan hukum asosiatif campuran (rs)m = r(sm) pada aksi modul dan menafsirkan setiap r ∈ R sebagai endomorfisme aditif pada M.</p>
+<p>Pembaca dapat membuktikan (rs)m = r(sm) pada aksi koordinat maupun aksi modulo tanpa mendefinisikan perkalian antarvektor.</p>
 <h4>Poin bahasan</h4>
-<p>• Perkalian rs di dalam R versus komposisi aksi r(sm) di M; • Interpretasi aksi skalar sebagai homomorfisme gelanggang R → End_ℤ(M); • Contoh kegagalan aksi konjugasi atau pembagian</p>
+<p>• Perkalian skalar rs di gelanggang R; • Penerapan aksi bertahap r(sm); • Contoh aksi yang gagal memenuhi asosiativitas.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aksioma asosiatif campuran mensyaratkan ∀r, s ∈ R, ∀m ∈ M berlaku (rs) · m = r · (s · m), di mana rs adalah hasil kali di R.</p>
+<p>Aksioma asosiativitas campuran mensyaratkan (rs)m = r(sm) untuk semua r, s ∈ R dan m ∈ M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung hasil kali skalar t = rs di dalam R, lalu terapkan tm. 2) Terapkan s pada m guna mendapat n = sm ∈ M, lalu terapkan r pada n. 3) Buktikan kedua ekspresi identik untuk sebarang r, s ∈ R dan m ∈ M.</p>
+<p>1. Hitung t = rs di gelanggang R, lalu evaluasi tm. 2. Evaluasi u = sm di M, lalu terapkan r untuk memperoleh ru. 3. Uji kesamaan tm = ru secara aljabar untuk sebarang r, s, m.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℂ dan M = ℂ dengan aksi r ⋆ m = r̄ · m (konjugat skalar dikali m), aksi ini selalu memenuhi asosiatif campuran karena (rs)̄ = r̄s̄, misalnya untuk r = i, s = 1 + i, m = 1 diperoleh (i(1 + i)) ⋆ 1 = (-1 + i)̄ · 1 = -1 - i = ī · ((1 + i)̄ · 1) = (-i)(1 - i). Sebaliknya, jika aksi didefinisikan r ⋆ m = r · m̄ (konjugat pada m), maka (i · i) ⋆ 1 = (-1) · 1 = -1, sedangkan i ⋆ (i ⋆ 1) = i ⋆ i = i · (-i) = +1 ≠ -1 (gagal). Latihan: Buktikan bahwa pada R = M₂(ℝ) (jika diperluas ke tak-komutatif) atau R = ℝ[x] dengan f(x) ⋆ v = f(T)(v), asosiatif campuran berlaku karena (fg)(T) = f(T) ∘ g(T).</p>
+<p>Contoh: Untuk R = ℤ, M = ℤ², r = −2, s = 3, dan m = (1, −1): ruas kiri (−2·3)(1, −1) = −6(1, −1) = (−6, 6); ruas kanan −2(3(1, −1)) = −2(3, −3) = (−6, 6). Sebaliknya, jika didefinisikan aksi palsu r ⋆ m = r²m pada ℤ², maka (2·3) ⋆ (1, 0) = 36(1, 0), sedangkan 2 ⋆ (3 ⋆ (1, 0)) = 4·9(1, 0) = 36(1, 0), tetapi gagal distributif skalar: (1 + 1) ⋆ (1, 0) = (4, 0) ≠ (2, 0). Latihan: Uji apakah r ⋆ (x, y) = (rx, y) pada ℝ² atas ℝ memenuhi (rs) ⋆ (x, y) = r ⋆ (s ⋆ (x, y)), dan apakah ia memenuhi aksioma distributif skalar. (Kunci: asosiativitas terpenuhi karena (rsx, y) = (r(sx), y), tetapi distributif skalar gagal karena (1 + 1) ⋆ (0, 1) = (0, 1) ≠ (0, 2) = 1 ⋆ (0, 1) + 1 ⋆ (0, 1).)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada kompatibilitas multiplikatif; komposisi operator polinomial dibahas lengkap di Bab 18A.</p>
+<p>Asosiativitas campuran tidak menyiratkan R komutatif maupun aksinya unital; kondisi unital diperiksa tersendiri pada B23-01E.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 1C; interpretasi R → End_ℤ(M) menopang Bab 5E dan Bab 18A. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-01A dan asosiativitas perkalian gelanggang (Buku 17); Pemakai: B23-02D, B23-18A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap (rs)m otomatis benar tanpa mengecek arah urutan operasi atau efek transformasi non-homomorfik pada m.</p>
+<p>Menganggap aksioma (rs)m = r(sm) sebagai asosiativitas perkalian di M, padahal r dan s keduanya berasal dari R.</p>
 </details>
+
 <details>
-<summary><h3>E. Aksi satuan unital dan sifat turunan</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: aksioma 1_R · m = m menyingkirkan aksi degeneratif nol pada modul tak-nol dan menurunkan sifat 0_R · m = 0_M serta (-1_R) · m = -m.</p>
+<summary><h3>E. Syarat unital dan identitas aksi nol</h3></summary>
+<p><strong>ID:</strong> B23-01E</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Unsur satuan 1 ∈ R bertindak sebagai identitas, sedangkan akibat aksioma memaksa 0_R·m = 0_M dan r·0_M = 0_M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa syarat unital 1_R · m = m dan menurunkan tiga identitas dasar modul dari keempat aksioma.</p>
+<p>Pembaca dapat membuktikan 0_R·m = 0_M, r·0_M = 0_M, dan (−1)·m = −m dari aksioma modul unital serta mengenali aksi non-unital.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat modul unital 1_R · m = m; • Penolakan aksi nol r ⋆ m = 0_M pada M ≠ {0}; • Penurunan 0_R · m = 0_M, r · 0_M = 0_M, dan (-r) · m = -(rm) = r · (-m)</p>
+<p>• Aksioma unital 1·m = m; • Penurunan 0_R·m = 0_M dan r·0_M = 0_M; • Penurunan (−r)·m = −(rm); • Contoh penyangkal aksi nol (0-aksi).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Suatu R-modul unital memenuhi 1_R · m = m untuk setiap m ∈ M. Identitas turunan meliputi: 0_R · m = 0_M, r · 0_M = 0_M, dan (-r)m = -(rm) = r(-m).</p>
+<p>Modul M atas gelanggang beridentitas R disebut unital bila 1_R·m = m untuk semua m ∈ M. Konvensi buku ini mewajibkan semua modul bersifat unital.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk membuktikan 0_R · m = 0_M: tulis 0_R · m = (0_R + 0_R)m = 0_R · m + 0_R · m lalu batalkan di grup (M, +). 2) Untuk (-1_R)m = -m: hitung m + (-1_R)m = (1_R - 1_R)m = 0_R · m = 0_M. 3) Untuk menguji aksi nol pada M ≠ {0}: pilih m ≠ 0_M dan periksa 1_R · m = 0_M ≠ m.</p>
+<p>1. Dari 0_R·m = (0_R + 0_R)m = 0_R·m + 0_R·m, kurangkan 0_R·m di grup abelian M untuk memperoleh 0_R·m = 0_M. 2. Dari r·0_M = r(0_M + 0_M) = r·0_M + r·0_M, peroleh r·0_M = 0_M. 3. Dari 0_M = 0_R·m = (1 + (−1))m = m + (−1)m, simpulkan (−1)m = −m.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ/3ℤ dan R = ℤ, definisikan aksi r ⋆ m = [0] untuk semua r, m. Keempat aksioma distribusi dan asosiatif terpenuhi (0 = 0 + 0), tetapi 1 ⋆ [1] = [0] ≠ [1], sehingga gagal menjadi ℤ-modul unital. Sebaliknya, pada modul nol M = {0}, aksi 1_R · 0 = 0 terpenuhi sehingga {0} adalah R-modul sah. Latihan: Buktikan bahwa jika rm = 0_M dan r ∈ R^× (unit), maka m = 0_M (petunjuk: kalikan dari kiri dengan r⁻¹).</p>
+<p>Contoh: Definisikan aksi r ⋆ m = 0 untuk semua r ∈ ℤ dan m ∈ ℤ. Aksi ini memenuhi kedua hukum distributif dan asosiativitas campuran, tetapi gagal menjadi modul unital karena 1 ⋆ 5 = 0 ≠ 5. Latihan: Buktikan bahwa pada sebarang modul unital M atas R, jika (−r)m + rm = 0_M, maka (−r)m = −(rm) dan r(−m) = −(rm). (Kunci: (r + (−r))m = 0_R·m = 0_M sehingga rm + (−r)m = 0_M, dan r(m + (−m)) = r·0_M = 0_M sehingga rm + r(−m) = 0_M.)</p>
 <h4>Batas Cakupan</h4>
-<p>Seluruh modul di buku ini wajib unital; modul tak-unital tidak dibahas.</p>
+<p>Sifat (−1)m = −m bergantung pada syarat unital; dalam konvensi buku ini modul non-unital tidak dipakai.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 1; seluruh identitas turunan dipakai langsung pada contoh Bab 2 dan submodul Bab 3. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Artin, Algebra Ed. 2 (2011), Bab 14 §14.1.</p>
+<p>Alat: B23-01B, B23-01C, sifat grup abelian (Buku 12); Pemakai: B23-02A, B23-03A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Melupakan pemeriksaan 1_R · m = m saat memverifikasi struktur modul, atau mengira rm = 0 selalu memaksa r = 0 atau m = 0 bila R bukan medan.</p>
+<p>Mengira 0_R·m = 0_M harus dimasukkan sebagai aksioma terpisah atau menyamakan 0_R dengan 0_M.</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 2: Contoh baku modul atas gelanggang tetap</h2></summary>
-<p><strong>Catatan:</strong> Batas: membangun intuisi melalui lima keluarga contoh standar dengan gelanggang skalar tetap. Uji penutupan submodul dibahas di Bab 3.</p>
-<details>
-<summary><h3>A. Grup abelian sebagai ℤ-modul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap grup abelian (A, +) memiliki tepat satu struktur ℤ-modul unital yang diturunkan dari penjumlahan berulang.</p>
+<summary><h3>F. Rangkuman perbandingan aksi modul vs ruang vektor</h3></summary>
+<p><strong>ID:</strong> B23-01F</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Secara formal aksioma modul identik dengan aksioma ruang vektor, tetapi mengganti medan skalar menjadi gelanggang komutatif mengubah hampir seluruh sifat pembagian dan basis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membangun aksi skalar bilangan bulat n · a pada sebarang grup abelian (A, +) dan membuktikan ketunggalannya.</p>
+<p>Pembaca dapat memetakan aksioma mana yang tetap berlaku pada modul dan sifat ruang vektor mana yang hilang saat 1/r tidak selalu ada di R.</p>
 <h4>Poin bahasan</h4>
-<p>• Aksi n · a untuk n &gt; 0, n = 0, dan n &lt; 0; • Verifikasi keempat aksioma ℤ-modul; • Ketunggalan struktur ℤ-modul pada grup abelian A</p>
+<p>• Kesamaan 4 aksioma dasar; • Hilangnya invers skalar r⁻¹ untuk r tak-unit; • Munculnya torsi dan kegagalan perluasan basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk grup abelian (A, +), aksi ℤ × A → A didefinisikan oleh: 0 · a = 0_A, n · a = a + … + a (n suku) untuk n &gt; 0, dan (-n) · a = -(n · a) untuk n &gt; 0.</p>
+<p>Setiap ruang vektor atas medan F adalah F-modul; kebalikannya gagal ketika R memiliki unsur tak-nol bukan unit (R \ R× ≠ {0}).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Definisikan n · a secara rekursif per kasus tanda n. 2) Buktikan (m + n)a = ma + na dengan induksi dan pembagian kasus tanda. 3) Untuk ketunggalan, tunjukkan setiap struktur ℤ-modul wajib memenuhi 1 · a = a dan n · a = (1 + … + 1)a = a + … + a.</p>
+<p>1. Saat melihat langkah pembuktian aljabar linear, tandai setiap langkah yang membagi oleh skalar tak-nol. 2. Ganti pembagian dengan syarat r ∈ R× atau hilangkan pembagian tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada A = ℤ/10ℤ, hitung (-3) · [4] = -(3 · [4]) = -[12] = -[2] = [8]. Pada grup abelian non-siklik A = ℤ/2ℤ × ℤ/4ℤ, hitung 3 · ([1], [3]) = ([3 mod 2], [9 mod 4]) = ([1], [1]). Latihan: Hitung (-5) · [7] pada ℤ/12ℤ dan buktikan bahwa 6 · x = 0 untuk setiap x ∈ ℤ/2ℤ × ℤ/3ℤ (jawaban: [1]; 6·(a,b) = (0,0)).</p>
+<p>Contoh: Di ℚ², 2x = (4, 6) memaksa x = (2, 3), sedangkan di (ℤ/4ℤ)², [2]x = ([2], [0]) memiliki 4 solusi: ([1], [0]), ([3], [0]), ([1], [2]), ([3], [2]). Latihan: Tentukan semua solusi [2]x = [0] di ℤ/6ℤ atas ℤ/6ℤ. (Kunci: x ∈ {[0], [3]}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Khusus untuk gelanggang skalar R = ℤ; tidak mencakup aksi gelanggang polinomial.</p>
+<p>Perbandingan ini menjadi benang merah hingga Bab 14 dan Bab 18.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 1E; menjadi sumber contoh utama untuk modul siklik (Bab 9) dan torsi (Bab 10). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-01A–E, ruang vektor (Buku 09); Pemakai: B23-11D, B23-14C. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira A harus berupa grup siklik atau berhingga agar bisa dipandang sebagai ℤ-modul, atau lupa menangani kasus n &lt; 0.</p>
+<p>Menggunakan pembagian skalar tak-nol r⁻¹ secara refleks ketika R = ℤ atau ℤ/nℤ.</p>
 </details>
+</details>
+
 <details>
-<summary><h3>B. Gelanggang dan ideal sebagai modul atas dirinya sendiri</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap gelanggang R adalah R-modul atas dirinya sendiri melalui perkalian gelanggang, dan setiap ideal I ⊆ R otomatis menjadi R-modul.</p>
+<summary><h2>Bab 2: Contoh modul dengan gelanggang skalar tetap</h2></summary>
+<p><strong>Catatan:</strong> Grup abelian yang sama dapat membentuk modul yang berbeda bila gelanggang skalar atau rumus aksinya diubah; objek modul selalu adalah pasangan (R, M, aksi).</p>
+<p><strong>Batas Bab:</strong> Menelaah contoh dasar modul atas ℤ, R, R/I, Rⁿ, dan modul nol tanpa membangun teori submodul atau modul bebas umum.</p>
+
+<details>
+<summary><h3>A. Grup abelian sebagai modul atas ℤ</h3></summary>
+<p><strong>ID:</strong> B23-02A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Setiap grup abelian memiliki tepat satu struktur modul unital atas gelanggang bilangan bulat ℤ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa bahwa R dan idealnya I ⊆ R membentuk R-modul, serta mengidentifikasi submodul dari R tepat sama dengan ideal dari R.</p>
+<p>Pembaca dapat menuliskan aksi kanonik ℤ pada sebarang grup abelian (A, +) dan membuktikan ketunggalan aksi unitalnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Aksi skalar sebagai perkalian gelanggang R × R → R; • Ketertutupan ideal I terhadap perkalian sebarang r ∈ R; • Gelanggang perluasan S ⊇ R sebagai R-modul melalui restriksi perkalian</p>
+<p>• Definisi n·a melalui penjumlahan berulang; • Kasus n &gt; 0, n = 0, dan n &lt; 0; • Ketunggalan struktur ℤ-modul pada grup abelian.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk gelanggang komutatif R, pemetaan (r, x) ↦ rx menjadikan R sebagai R-modul. Jika I ⊆ R ideal, pembatasan (r, x) ↦ rx pada R × I → I menjadikan I sebuah R-modul.</p>
+<p>Untuk grup abelian (A, +) dan n ∈ ℤ, aksi kanonik didefinisikan oleh 0·a = 0_A, n·a = a + a + … + a (sebanyak n suku) untuk n &gt; 0, dan (−n)·a = −(n·a) untuk n &gt; 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan distributivitas dan asosiatif perkalian gelanggang R untuk memverifikasi aksioma R-modul. 2) Untuk ideal I, cek x + y ∈ I dan rx ∈ I bagi semua r ∈ R, x, y ∈ I. 3) Jika φ : R → S homomorfisme gelanggang bersatuan, definisikan r · s = φ(r)s untuk menjadikan S sebagai R-modul.</p>
+<p>1. Verifikasi 1·a = a. 2. Karena sebarang aksi unital harus memenuhi (n + 1)a = na + a, induksi pada n &gt; 0 dan n &lt; 0 memaksa nilai na sama dengan kelipatan aditif di grup A. 3. Simpulkan hanya ada satu struktur ℤ-modul pada A.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ideal I = (x, y) ⊆ ℚ[x, y] adalah ℚ[x, y]-modul; ambil r = x + 1 dan m = 2x - y, maka r · m = 2x² + 2x - xy - y ∈ I. Melalui inklusi ℤ ↪ ℚ, ℚ menjadi ℤ-modul. Melalui proyeksi π : ℤ → ℤ/5ℤ, ℤ/5ℤ menjadi ℤ-modul dengan 7 · [2] = [14] = [4]. Latihan: Buktikan bahwa himpunan bagian dari R yang menjadi R-submodul dari R tepat merupakan ideal-ideal dari R.</p>
+<p>Contoh: Pada A = ℤ/12ℤ, hitung (−5)·[7] = −(5·[7]) = −[35] = −[11] = [1]. Latihan: Pada A = ℤ/8ℤ × ℤ/3ℤ, hitung (−4)·([5], [2]) sebagai ℤ-modul. (Kunci: ([−20], [−8]) = ([4], [1]).)</p>
 <h4>Batas Cakupan</h4>
-<p>Karena R komutatif, ideal kiri, kanan, dan dua sisi berimpit.</p>
+<p>Ketunggalan struktur ℤ-modul tidak berlaku untuk gelanggang skalar umum seperti ℚ atau k[x]; pembuktian struktur modul atas PID dibahas pada buku lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan teori ideal (Buku 17–18) dengan modul; dipakai pada Bab 9C (R/Ann(m)) dan Bab 14C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-01E dan grup abelian (Buku 12); Pemakai: B23-05E, B23-10C. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Contoh 2); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap ideal sejati I ⊊ R tidak bisa menjadi R-modul karena 1_R ∉ I; padahal 1_R bertindak sebagai skalar pada elemen I (1_R · x = x ∈ I), bukan sebagai anggota I.</p>
+<p>Mengira n·a berarti perkalian di dalam A; misalnya pada grup multiplikatif (ℝ₊, ·), aksi ℤ-nya adalah n·a = aⁿ, bukan n × a.</p>
 </details>
+
 <details>
-<summary><h3>C. Ruang vektor sebagai modul atas medan</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: ruang vektor atas medan F adalah kasus khusus R-modul ketika setiap skalar tak-nol memiliki invers perkalian.</p>
+<summary><h3>B. Gelanggang dan idealnya sebagai modul atas dirinya sendiri</h3></summary>
+<p><strong>ID:</strong> B23-02B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap gelanggang R dapat dipandang sebagai R-modul atas dirinya sendiri melalui perkalian internal R, dan submodulnya tepat berupa ideal R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bahwa aksioma ruang vektor identik dengan aksioma F-modul ketika R = F adalah medan.</p>
+<p>Pembaca dapat memandang gelanggang R dan sebarang ideal I ⊆ R sebagai R-modul dengan operasi perkalian gelanggang.</p>
 <h4>Poin bahasan</h4>
-<p>• Kesamaan delapan/empat aksioma ruang vektor dengan aksioma F-modul; • Peran invers skalar r⁻¹ ∈ F dalam menghilangkan pembagi nol dan torsi; • Perbandingan ruang vektor ℝⁿ dengan ℤⁿ</p>
+<p>• Struktur R-modul pada R; • Ideal I sebagai R-modul; • Penurunan sifat modul langsung dari aksioma gelanggang.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika F adalah medan, maka setiap F-modul V disebut ruang vektor atas F. Sebaliknya, setiap ruang vektor atas F adalah F-modul.</p>
+<p>Gelanggang komutatif beridentitas R menjadi R-modul dengan himpunan vektor M = R dan aksi skalar (r, x) ↦ rx (perkalian di R). Jika I ⊆ R ideal, pembatasan (r, x) ↦ rx pada R × I → I menjadikan I suatu R-modul.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cocokkan daftar aksioma grup abelian (V, +) dan empat hukum skalar F × V → V. 2) Bandingkan konsekuensi keberadaan r⁻¹: jika rv = 0 dengan r ≠ 0, kalikan r⁻¹ guna mendapat v = 0 (sifat ini gagal pada ℤ-modul umum).</p>
+<p>1. Periksa (R, +) grup abelian. 2. Gunakan sifat distributif dan asosiatif perkalian R untuk memverifikasi keempat aksioma modul. 3. Untuk ideal I, gunakan syarat serapan rI ⊆ I untuk menjamin aksi tertutup di I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada F = ℚ dan V = ℚ², persamaan 3(x, y) = (6, -9) memiliki solusi tunggal (x, y) = 3⁻¹(6, -9) = (2, -3). Sebaliknya, pada ℤ-modul M = ℤ/6ℤ, persamaan 3 · m = [0] memiliki tiga solusi ([0], [2], [4]) karena 3 tidak memiliki invers di ℤ. Latihan: Berikan contoh persamaan rv = w di ℤ/8ℤ yang memiliki lebih dari satu solusi v ∈ ℤ/8ℤ dan bandingkan dengan 𝔽₂-modul 𝔽₂³ (misal 2v = [4] di ℤ/8ℤ punya solusi [2] dan [6]).</p>
+<p>Contoh: Pada R = ℤ, ideal I = 6ℤ adalah ℤ-modul tak-nol dengan aksi k·(6m) = 6(km) ∈ 6ℤ; sebagai ℤ-modul, 6ℤ isomorfik dengan ℤ melalui 6m ↦ m, meskipun sebagai gelanggang tanpa identitas 6ℤ tidak isomorfik dengan ℤ. Latihan: Tunjukkan bahwa pada R = k[x], ideal I = (x² + 1) adalah k[x]-modul dan hitung (x − 1)·(x² + 1) di dalamnya. (Kunci: tertutup karena (x − 1)(x² + 1) = x³ − x² + x − 1 ∈ (x² + 1).)</p>
 <h4>Batas Cakupan</h4>
-<p>Teori dimensi dan eliminasi Gauss ruang vektor mengacu ke Buku 09; di sini hanya sebagai pembanding skalar.</p>
+<p>Penyetaraan formal antara submodul dari R dan ideal R dilakukan pada B23-03D setelah definisi submodul ditetapkan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan Buku 09 (Ruang Vektor) ke Bab 2B; menjadi landasan kontras pada Bab 14 dan Bab 15A. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §5; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-01B–E dan ideal gelanggang (Buku 17); Pemakai: B23-03D, B23-09A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Contoh 1); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menerapkan pembagian skalar (1/r) secara otomatis pada modul atas gelanggang bukan medan.</p>
+<p>Menyamakan struktur R-modul dari ideal I dengan struktur gelanggangnya; dua ideal bisa isomorfik sebagai R-modul tanpa isomorfik sebagai gelanggang.</p>
 </details>
+
 <details>
-<summary><h3>D. Hasil kali langsung berhingga dan modul fungsi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: hasil kali Kartesius M₁ × … × M_k dan himpunan fungsi Fun(X, M) mewarisi struktur R-modul melalui operasi komponen demi komponen.</p>
+<summary><h3>C. Modul koordinat Rⁿ</h3></summary>
+<p><strong>ID:</strong> B23-02C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Tupel-n atas gelanggang R mewarisi penjumlahan dan perkalian skalar per komponen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa M × N dan Fun(X, M) adalah R-modul atas gelanggang skalar R yang sama melalui operasi titik demi titik.</p>
+<p>Pembaca dapat mendefinisikan dan menghitung operasi pada modul koordinat Rⁿ untuk sebarang bilangan bulat n ≥ 1 dan membedakannya dari medan skalar.</p>
 <h4>Poin bahasan</h4>
-<p>• Operasi penjumlahan dan skalar komponen demi komponen pada M × N; • Syarat gelanggang skalar R harus sama pada semua faktor; • Modul fungsi Fun(X, M) dengan operasi titik demi titik</p>
+<p>• Himpunan tupel Rⁿ; • Penjumlahan dan aksi skalar per komponen; • Kasus n = 0 sebagai modul nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan dua R-modul M dan N, pada M × N didefinisikan (m₁, n₁) + (m₂, n₂) = (m₁ + m₂, n₁ + n₂) dan r(m, n) = (rm, rn). Untuk sebarang himpunan X, Fun(X, M) bermuatan (f + g)(x) = f(x) + g(x) dan (rf)(x) = r · f(x).</p>
+<p>Untuk n ≥ 1, Rⁿ = {(a₁, …, aₙ) | aᵢ ∈ R} dilengkapi penjumlahan (a₁, …, aₙ) + (b₁, …, bₙ) = (a₁ + b₁, …, aₙ + bₙ) dan aksi skalar r(a₁, …, aₙ) = (ra₁, …, raₙ). Untuk n = 0, R⁰ = {0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa bahwa (M × N, +) adalah grup abelian dengan nol (0_M, 0_N). 2) Verifikasi keempat aksioma skalar pada tiap koordinat secara terpisah. 3) Untuk Fun(X, M), evaluasi kedua ruas aksioma pada titik sembarang x ∈ X.</p>
+<p>1. Lakukan penjumlahan dan perkalian skalar pada tiap koordinat ke-i secara independen di dalam R. 2. Verifikasi aksioma modul per koordinat menggunakan aksioma B23-02B.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ, tinjau M = ℤ/4ℤ × ℤ/6ℤ. Hitung 3 · ([2], [5]) + ([1], [4]) = ([6], [15]) + ([1], [4]) = ([7], [19]) = ([3], [1]). Untuk Fun({a, b}, ℤ/3ℤ), jika f(a)=[1], f(b)=[2], maka (2f)(a)=[2], (2f)(b)=[1]. Latihan: Buktikan bahwa Rⁿ = R × … × R (n faktor) adalah R-modul untuk sebarang n ≥ 1.</p>
+<p>Contoh: Di (ℤ/6ℤ)² atas ℤ/6ℤ, untuk r = [4], u = ([2], [5]), v = ([3], [1]), hitung [4](u + v) = [4]([5], [0]) = ([2], [0]). Perhatikan bahwa [3]·([2], [0]) = ([0], [0]) walaupun [3] ≠ [0] dan ([2], [0]) ≠ ([0], [0]). Latihan: Di (ℤ/5ℤ)³, hitung [2]([4], [1], [3]) + [3]([1], [2], [4]). (Kunci: ([8+3], [2+6], [6+12]) = ([1], [3], [3]).)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya membahas hasil kali berhingga dan ruang fungsi penuh; jumlah langsung berindeks tak-berhingga dibahas di Bab 12A dan Bab 19.</p>
+<p>Pada Rⁿ atas gelanggang umum, keberadaan pembagi nol di R menyebabkan sifat seperti pembatalan skalar gagal; hal ini diperdalam pada Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 2A–2C; dipakai pada jumlah langsung eksternal Bab 4D dan modul bebas Rⁿ di Bab 11B. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §3; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-02B; Pemakai: B23-11A, B23-12A, B23-13A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Contoh 1); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mencoba membentuk hasil kali M × N sebagai modul tunggal ketika M adalah ℝ-modul dan N adalah ℤ-modul tanpa menyamakan gelanggang skalarnya terlebih dahulu.</p>
+<p>Mengira setiap unsur tak-nol di Rⁿ dapat diskalakan menjadi (1, 0, …, 0) atau bebas dari pembagi nol seperti pada ruang vektor Fⁿ.</p>
 </details>
+
 <details>
-<summary><h3>E. Modul dibangun berhingga versus kardinalitas berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: istilah 'dibangun berhingga' membatasi banyaknya generator, bukan banyaknya elemen dalam modul.</p>
+<summary><h3>D. Pembatasan skalar melalui homomorfisme gelanggang</h3></summary>
+<p><strong>ID:</strong> B23-02D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Homomorfisme gelanggang beridentitas φ: R → S mengubah setiap S-modul menjadi R-modul dengan rumus r·m = φ(r)m.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan modul berhingga (kardinalitas |M| &lt; ∞) dari modul dibangun berhingga menggunakan ℤ dan ℤ[x].</p>
+<p>Pembaca dapat mengonstruksi R-modul dari S-modul menggunakan homomorfisme gelanggang φ: R → S dan membuktikan aksioma modulnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Kardinalitas |M| versus banyaknya elemen pembangkit; • Contoh |M| = ∞ tetapi dibangun berhingga: ℤ atas ℤ; • Contoh |M| = ∞ dan tidak dibangun berhingga: ℤ[x] atas ℤ</p>
+<p>• Penarikan mundur (pembatasan) skalar r·m := φ(r)m; • Bukti keempat aksioma dari φ(1_R) = 1_S; • Contoh gelanggang hasil bagi R → R/I.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul M disebut berhingga (kardinalitas) jika |M| &lt; ∞, sedangkan M disebut dibangun berhingga atas R jika terdapat himpunan berhingga {m₁, …, m_n} ⊆ M sehingga setiap m ∈ M berbentuk ∑ r_i m_i.</p>
+<p>Diberikan homomorfisme gelanggang φ: R → S (dengan φ(1_R) = 1_S) dan S-modul M, struktur R-modul pada M oleh pembatasan skalar didefinisikan oleh r ·_φ m = φ(r)m untuk semua r ∈ R, m ∈ M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji apakah 1 elemen sudah membangkitkan seluruh M atas R (misal ℤ = ℤ · 1). 2) Bandingkan dengan kardinalitas |M|. 3) Untuk menyangkal keterbangkitan berhingga, gunakan argumen batas derajat atau penyebut.</p>
+<p>1. Gunakan φ(r₁ + r₂) = φ(r₁) + φ(r₂) untuk membuktikan distributif skalar. 2. Gunakan φ(r₁r₂) = φ(r₁)φ(r₂) untuk asosiativitas aksi. 3. Gunakan φ(1_R) = 1_S untuk syarat unital.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul M = ℤ atas R = ℤ memiliki kardinalitas tak-berhingga (|ℤ| = ℵ₀), namun dibangun oleh satu unsur {1} karena setiap n ∈ ℤ berbentuk n · 1. Sebaliknya, M = ℤ/2ℤ × ℤ/3ℤ berhingga (|M| = 6) dan dibangun oleh ([1], [1]). Sementara itu, ℤ[x] sebagai ℤ-modul tidak dibangun berhingga karena kombinasi ℤ-linear dari berhingga banyak polinomial berderajat ≤ D tidak pernah mencapai x^(D+1). Latihan: Berikan contoh ℚ-modul yang berdimensi 1 (dibangun berhingga) namun berkardinalitas tak-berhingga (jawaban: ℚ itu sendiri).</p>
+<p>Contoh: Melalui inklusi φ: ℝ ↪ ℂ, ruang vektor kompleks ℂ² menjadi ℝ-modul berdimensi 4. Melalui proyeksi kanonik π: ℤ → ℤ/6ℤ, modul ℤ/6ℤ atas dirinya sendiri menjadi ℤ-modul dengan aksi n·[a] = [na]. Latihan: Melalui φ: ℚ ↪ ℝ, nyatakan apakah ℝ sebagai ℚ-modul identik dengan ℝ sebagai ℝ-modul. (Kunci: Tidak; sebagai ℝ-modul ia berdimensi 1, sedangkan sebagai ℚ-modul himpunan pembangunnya tak-berhingga.)</p>
 <h4>Batas Cakupan</h4>
-<p>Konsep lengkap rentang dan himpunan pembangkit dibahas sistematis di Bab 8.</p>
+<p>Pembatasan skalar mempertahankan himpunan M dan hanya mengganti gelanggang skalarnya; perluasan skalar S ⊗_R M dibahas pada Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 2 dengan mematahkan kerancuan istilah; menyiapkan Bab 8A–8F. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-01D–E dan homomorfisme gelanggang (Buku 17); Pemakai: B23-10D, B23-18A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Restriction and extension of scalars); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan 'modul berhingga' (finite module dalam arti finitely generated) dengan 'himpunan berhingga' (|M| &lt; ∞).</p>
+<p>Mengabaikan syarat φ(1_R) = 1_S sehingga aksi yang dihasilkan tidak lagi unital.</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 3: Submodul dan uji ketertutupan</h2></summary>
-<p><strong>Catatan:</strong> Batas: syarat perlu dan cukup agar subhimpunan N ⊆ M menjadi R-submodul, teknik penolakan, serta himpunan solusi homogen versus afin. Operasi antar-submodul dibahas di Bab 4.</p>
-<details>
-<summary><h3>A. Kriteria submodul dua langkah dan satu langkah</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: N ⊆ M adalah R-submodul jika dan hanya jika N tak-kosong, tertutup terhadap selisih (atau penjumlahan), dan tertutup terhadap perkalian semua skalar r ∈ R.</p>
+<summary><h3>E. Modul nol dan modul atas gelanggang nol</h3></summary>
+<p><strong>ID:</strong> B23-02E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Modul nol {0} adalah R-modul atas sebarang gelanggang R, sedangkan atas gelanggang nol R = {0} hanya modul nol yang dapat menjadi modul unital.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan dan menerapkan kriteria submodul pada sebarang subhimpunan N ⊆ M.</p>
+<p>Pembaca dapat memverifikasi mengapa {0} selalu menjadi R-modul dan membuktikan bahwa R = {0} memaksa setiap R-modul unital bernilai nol.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat tak-kosong (umumnya 0_M ∈ N); • Kriteria dua langkah: m + n ∈ N dan rm ∈ N; • Kriteria satu langkah: rm + n ∈ N untuk semua r ∈ R dan m, n ∈ N (atau m + rn ∈ N)</p>
+<p>• Keberadaan modul nol {0} atas sebarang R; • Bukti 1 = 0 memaksa m = 0; • Pemisahan kasus tepi gelanggang nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subhimpunan N ⊆ M disebut R-submodul dari M (ditulis N ≤ M) jika N adalah subgrup dari (M, +) dan tertutup terhadap aksi skalar R, yaitu r · n ∈ N untuk semua r ∈ R, n ∈ N.</p>
+<p>Modul nol M = {0} memiliki operasi 0 + 0 = 0 dan r·0 = 0 untuk semua r ∈ R. Gelanggang nol R = {0} memenuhi 1_R = 0_R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cek 0_M ∈ N (menjamin N ≠ ∅). 2) Ambil m, n ∈ N sembarang lalu buktikan m - n ∈ N (atau buktikan m + n ∈ N dan r · m ∈ N karena (-1)m = -m). 3) Atau gunakan uji satu langkah: buktikan r · m + n ∈ N untuk semua r ∈ R, m, n ∈ N (dengan r = -1 memberi m - n, dan n = 0 memberi rm).</p>
+<p>1. Untuk sebarang R, periksa keempat aksioma pada {0} (semua ruas bernilai 0). 2. Jika 1_R = 0_R dan M modul unital, maka untuk tiap m ∈ M berlaku m = 1_R·m = 0_R·m = 0_M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ³, misalkan N = {(x, y, z) ∈ ℤ³ : x - 2y + 3z = 0}. Cek 0: (0,0,0) memenuhi 0 = 0. Ambil u = (x₁,y₁,z₁) dan v = (x₂,y₂,z₂) di N serta r ∈ ℤ. Maka untuk ru + v = (rx₁+x₂, ry₁+y₂, rz₁+z₂), didapat (rx₁+x₂) - 2(ry₁+y₂) + 3(rz₁+z₂) = r(x₁-2y₁+3z₁) + (x₂-2y₂+3z₂) = r(0) + 0 = 0, jadi N ≤ ℤ³. Latihan: Uji apakah N = {(x, y) ∈ ℤ² : x ≡ y (mod 4)} merupakan ℤ-submodul dari ℤ² (ya, karena r(x₁-y₁) + (x₂-y₂) tetap habis dibagi 4).</p>
+<p>Contoh: Atas R = ℤ/1ℤ = {[0]}, grup abelian ℤ/2ℤ tidak dapat dijadikan R-modul unital karena [1] = [0] memaksa x = [1]x = [0]x = 0 untuk semua x ∈ ℤ/2ℤ. Latihan: Tentukan semua R-modul unital atas R = ℤ/1ℤ hingga isomorfisme. (Kunci: Hanya satu, yaitu modul nol {0}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya menguji subhimpunan dari modul M yang sudah diketahui sah.</p>
+<p>Kasus tepi R = {0} dikecualikan saat membahas domain integral, medan, dan invariansi peringkat pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai identitas (-1)m = -m dari Bab 1E; menjadi alat utama pada Bab 4 dan Bab 6A–6B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-01E; Pemakai: B23-14A, B23-15A. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Hanya memeriksa ketertutupan terhadap penjumlahan m + n dan melupakan ketertutupan aksi skalar rm, atau hanya menguji skalar r = 1.</p>
+<p>Lupa memeriksa apakah 1 ≠ 0 diperlukan dalam suatu teorema modul (misalnya pada invariansi peringkat modul bebas).</p>
 </details>
+</details>
+
 <details>
-<summary><h3>B. Subgrup aditif yang gagal menjadi submodul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: ketertutupan aditif saja tidak menjamin ketertutupan skalar; subgrup aditif dapat gagal menjadi submodul jika gelanggang skalarnya terlalu besar.</p>
+<summary><h2>Bab 3: Submodul dan uji penutupan</h2></summary>
+<p><strong>Catatan:</strong> Submodul adalah himpunan bagian tak-kosong dari modul M yang menjadi modul terhadap operasi dan aksi skalar yang sama dari seluruh gelanggang R.</p>
+<p><strong>Batas Bab:</strong> Pengujian himpunan bagian dari M atas gelanggang R yang tetap; tidak membangun submodul hasil bagi sebelum Bab 7.</p>
+
+<details>
+<summary><h3>A. Uji submodul tiga syarat dan uji satu langkah</h3></summary>
+<p><strong>ID:</strong> B23-03A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Submodul tidak cukup hanya tertutup terhadap penjumlahan dan satu skalar tertentu; ia harus stabil terhadap semua skalar di R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menolak suatu subgrup aditif H ⊆ M sebagai R-submodul dengan menunjukkan saksi skalar r ∈ R dan h ∈ H sehingga rh ∉ H.</p>
+<p>Pembaca dapat membuktikan dan menerapkan kriteria tiga syarat serta kriteria satu langkah untuk menguji apakah N ⊆ M adalah R-submodul.</p>
 <h4>Poin bahasan</h4>
-<p>• Pemisahan struktur subgrup (ℤ-submodul) dari R-submodul; • Contoh klasik ℤ ⊊ ℚ sebagai ℚ-submodul yang gagal; • Saksi eksplisit kegagalan ketertutupan skalar</p>
+<p>• Kriteria tiga syarat (tak-kosong, tertutup penjumlahan, tertutup perkalian skalar); • Kriteria satu langkah x + ry ∈ N; • Bukti kesetaraan kedua kriteria.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan H ⊆ M adalah subgrup aditif (yakni ℤ-submodul) yang bukan R-submodul jika H tertutup terhadap selisih tetapi ∃r ∈ R, ∃h ∈ H sehingga rh ∉ H.</p>
+<p>Himpunan bagian N ⊆ M adalah R-submodul (ditulis N ≤ M) jika N adalah subgrup dari (M, +) dan r·n ∈ N untuk tiap r ∈ R dan n ∈ N.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pastikan H memenuhi syarat subgrup aditif (0 ∈ H dan h₁ - h₂ ∈ H). 2) Cari elemen r ∈ R dan h ∈ H sedemikian rupa sehingga hasil kali rh keluar dari H. 3) Verifikasi secara aritmetika bahwa rh ∉ H.</p>
+<p>Uji satu langkah: N ≤ M jika dan hanya jika (1) N ≠ ∅ (cukup cek 0 ∈ N), dan (2) untuk semua x, y ∈ N dan semua r ∈ R berlaku x + ry ∈ N. Bukti: ambil r = −1 untuk memperoleh x − y ∈ N (uji subgrup) dan ambil x = 0 untuk memperoleh ry ∈ N.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau M = ℚ sebagai ℚ-modul dan H = ℤ ⊆ ℚ. H adalah subgrup aditif karena 0 ∈ ℤ dan a - b ∈ ℤ untuk semua a, b ∈ ℤ. Namun untuk r = 1/2 ∈ ℚ dan h = 1 ∈ ℤ, diperoleh r · h = 1/2 ∉ ℤ, sehingga ℤ bukan ℚ-submodul dari ℚ. Contoh lain: pada ℝ² sebagai ℂ-modul (dengan i(x, y) = (-y, x)), garis nyata H = ℝ × {0} adalah ℝ-submodul namun bukan ℂ-submodul karena i · (1, 0) = (0, 1) ∉ H. Latihan: Tunjukkan bahwa ℝ[x²] adalah ℝ-submodul dari ℝ[x], tetapi bukan ℝ[x]-submodul (saksi: x · 1 = x ∉ ℝ[x²]).</p>
+<p>Contoh: Himpunan N = {(a, 2a) | a ∈ ℤ} ⊆ ℤ² adalah ℤ-submodul karena (0, 0) ∈ N dan (a, 2a) + r(b, 2b) = (a + rb, 2(a + rb)) ∈ N. Sebaliknya, N' = {(a, a²) | a ∈ ℤ} bukan submodul karena (1, 1) + (1, 1) = (2, 2) ∉ N'. Latihan: Uji apakah H = {(a, b) ∈ ℤ² | a + 2b ≡ 0 (mod 3)} adalah ℤ-submodul dari ℤ². (Kunci: Ya; (0,0) ∈ H, dan jika a₁+2b₁ ≡ 0 serta a₂+2b₂ ≡ 0 (mod 3), maka (a₁+ra₂)+2(b₁+rb₂) = (a₁+2b₁)+r(a₂+2b₂) ≡ 0 (mod 3).)</p>
 <h4>Batas Cakupan</h4>
-<p>Menunjukkan ketergantungan konsep submodul pada pilihan gelanggang skalar R.</p>
+<p>Syarat x + ry ∈ N mensyaratkan 1 ∈ R agar −1 ∈ R tersedia untuk menjamin keberadaan invers aditif.</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 2A (ℤ-modul) dan Bab 2C (medan) dengan Bab 3A; relevan untuk Bab 14E dan Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Artin, Algebra Ed. 2 (2011), Bab 14 §14.1.</p>
+<p>Alat: B23-01B–E dan uji subgrup (Buku 12); Pemakai: B23-03B–E, B23-04A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Proposisi 1); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap setiap subgrup aditif dari ruang vektor atau modul otomatis menjadi submodul hanya karena ia tertutup terhadap penjumlahan.</p>
+<p>Menguji penutupan skalar hanya untuk satu atau dua skalar (misalnya r = 2), padahal kondisi harus berlaku untuk semua r ∈ R.</p>
 </details>
+
 <details>
-<summary><h3>C. Submodul nol dan seluruh modul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap modul M memiliki submodul trivial {0_M} dan dirinya sendiri M, yang saling berimpit tepat ketika M adalah modul nol.</p>
+<summary><h3>B. Submodul trivial dan submodul sejati</h3></summary>
+<p><strong>ID:</strong> B23-03B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Setiap modul M selalu memuat {0} dan M sebagai submodul; keduanya disebut submodul trivial atau tak-sejati bila N = M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa kedua submodul ekstrem {0_M} dan M serta membedakan kasus M = {0_M} dari M ≠ {0_M}.</p>
+<p>Pembaca dapat membedakan submodul nol, submodul tak-nol, dan submodul sejati, serta mengenali modul sederhana yang hanya memiliki dua submodul.</p>
 <h4>Poin bahasan</h4>
-<p>• Verifikasi {0_M} ≤ M menggunakan 0 + 0 = 0 dan r · 0 = 0; • Verifikasi M ≤ M secara langsung; • Modul sederhana (tanpa submodul sejati tak-nol) seperti ℤ/pℤ</p>
+<p>• Submodul {0} dan M; • Definisi submodul sejati N ⊊ M; • Modul tanpa submodul sejati tak-nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Submodul nol adalah {0_M} ⊆ M, dan submodul penuh adalah M ⊆ M. Submodul N disebut submodul sejati jika N ⊊ M.</p>
+<p>Submodul {0} disebut submodul nol. Submodul N ≤ M disebut submodul sejati (proper submodule) bila N ≠ M, ditulis N ⊊ M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk {0_M}: cek tak-kosong (memuat 0_M), 0_M - 0_M = 0_M, dan r · 0_M = 0_M (Bab 1E). 2) Untuk M: ketertutupan langsung dari definisi operasi R-modul. 3) Cek apakah {0_M} = M dengan menguji apakah M memiliki elemen tak-nol.</p>
+<p>1. Periksa {0} ≤ M menggunakan 0 + r·0 = 0. 2. Periksa M ≤ M langsung dari penutupan operasi M. 3. Untuk menentukan apakah modul tak-nol M memiliki submodul sejati tak-nol, uji submodul siklik Rm untuk m ≠ 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ/5ℤ sebagai ℤ-modul, karena 5 prima dan setiap elemen tak-nol membangkitkan ℤ/5ℤ, satu-satunya ℤ-submodul dari ℤ/5ℤ adalah {[0]} dan ℤ/5ℤ sendiri. Pada modul nol M = {0}, hanya ada satu submodul, yaitu {0}. Latihan: Daftar semua ℤ-submodul dari ℤ/6ℤ dan tentukan mana yang merupakan submodul sejati tak-nol (jawaban: {[0], [3]} berorde 2 dan {[0], [2], [4]} berorde 3).</p>
+<p>Contoh: Di M = ℤ/5ℤ atas ℤ, submodulnya hanya {[0]} dan ℤ/5ℤ karena 5 prima; tidak ada submodul sejati tak-nol. Sebaliknya, di M = ℤ/6ℤ atas ℤ, submodul sejati tak-nolnya adalah {[0], [3]} dan {[0], [2], [4]}. Latihan: Tentukan semua submodul sejati tak-nol dari ℤ/12ℤ sebagai ℤ-modul. (Kunci: 2ℤ/12ℤ berorde 6, 3ℤ/12ℤ berorde 4, 4ℤ/12ℤ berorde 3, dan 6ℤ/12ℤ berorde 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Klasifikasi lengkap modul sederhana tidak dibahas di sini; hanya identifikasi submodul ekstrem.</p>
+<p>Klasifikasi menyeluruh modul sederhana (simple modules) dan teorema Jordan–Hölder tidak dibahas di buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai hasil r · 0_M = 0_M dari Bab 1E; menjadi kasus batas pada Bab 7E (hasil bagi ekstrem) dan Bab 11E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-03A; Pemakai: B23-09B, B23-10B. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis 'modul selalu punya tepat dua submodul trivial' tanpa mengecualikan kasus M = {0_M} di mana kedua submodul itu sama.</p>
+<p>Mengira modul tak-nol tanpa submodul sejati tak-nol hanya terjadi jika M isomorfik dengan medan, padahal ℤ/pℤ atas ℤ juga demikian.</p>
 </details>
+
 <details>
-<summary><h3>D. Himpunan solusi sistem persamaan linear homogen</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan solusi persamaan linear homogen ax + by = 0 atas gelanggang R selalu membentuk R-submodul dari R², berbeda dengan sistem nonhomogen.</p>
+<summary><h3>C. Pengaruh gelanggang skalar terhadap himpunan submodul</h3></summary>
+<p><strong>ID:</strong> B23-03C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Memperbesar gelanggang skalar dapat mempersempit daftar submodul karena syarat penutupan berlaku terhadap lebih banyak skalar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa himpunan solusi sistem persamaan linear homogen membentuk submodul dari Rⁿ dan menghitung pembangkitnya pada kasus sederhana.</p>
+<p>Pembaca dapat membandingkan koleksi submodul dari grup abelian M yang sama ketika dipandang atas dua gelanggang skalar berbeda.</p>
 <h4>Poin bahasan</h4>
-<p>• Homogenitas ruas kanan = 0 menjamin keanggotaan vektor nol; • Kelinearan kombinasi ru + v pada persamaan homogen; • Menghitung solusi pada ℤ² untuk persamaan Diophantine linear homogen</p>
+<p>• Hubungan inklusi submodul saat skalar dibatasi φ: R → S; • Contoh grup aditif ℂ sebagai ℝ-modul vs ℂ-modul; • Contoh k[x]-modul vs k-modul.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan matriks A ∈ M_{k×n}(R), himpunan solusi homogen Sol_0(A) = {v ∈ Rⁿ : Av = 0} adalah subhimpunan dari Rⁿ.</p>
+<p>Jika R ⊆ S adalah subgelanggang beridentitas yang sama, maka setiap S-submodul N ≤_S M otomatis adalah R-submodul N ≤_R M, tetapi kebalikannya belum tentu berlaku.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cek A(0) = 0 sehingga 0 ∈ Sol_0(A). 2) Ambil u, v ∈ Sol_0(A) dan r ∈ R; hitung A(ru + v) = r(Au) + Av = r(0) + 0 = 0. 3) Untuk mencari bentuk eksplisit atas ℤ, selesaikan dengan FPB (gcd).</p>
+<p>1. Jika S membatasi ke R, penutupan terhadap S menjamin penutupan terhadap R. 2. Untuk membantah kebalikan, cari R-submodul N dan skalar s ∈ S \ R dengan s·n ∉ N.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ, tinjau N = {(x, y) ∈ ℤ² : 4x + 6y = 0}. Pertama, (0, 0) ∈ N. Kedua, jika 4x₁ + 6y₁ = 0 dan 4x₂ + 6y₂ = 0, maka 4(rx₁+x₂) + 6(ry₁+y₂) = r(0) + 0 = 0. Menyelesaikan 2x + 3y = 0 di ℤ memberi x = 3k, y = -2k untuk k ∈ ℤ, sehingga N = ℤ · (3, -2) ≤ ℤ². Latihan: Buktikan bahwa N = {(x, y, z) ∈ (ℤ/6ℤ)³ : 2x + 3y + z = [0]} adalah ℤ/6ℤ-submodul dari (ℤ/6ℤ)³ dan cari tiga elemen tak-nolnya (contoh tiga elemen tak-nol: ([1], [0], [4]), ([0], [2], [0]), ([3], [0], [0])).</p>
+<p>Contoh: Pada M = ℂ, subhimpunan ℝ ⊂ ℂ tertutup terhadap penjumlahan dan perkalian skalar real, sehingga ℝ adalah ℝ-submodul dari ℂ. Namun i·1 = i ∉ ℝ, sehingga ℝ bukan ℂ-submodul dari ℂ. Latihan: Pandang M = ℝ² sebagai ℚ-modul dan sebagai ℝ-modul; berikan contoh ℚ-submodul sejati tak-nol yang bukan ℝ-submodul. (Kunci: ℚ × {0}; ia ℚ-submodul, tetapi (√2)·(1, 0) = (√2, 0) ∉ ℚ × {0}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Teori umum matriks dan kernel atas gelanggang dibahas mendalam di Bab 13C.</p>
+<p>Perubahan koleksi submodul akibat aksi polinomial k[x] dibahas secara khusus pada Bab 18 (submodul invarian operator).</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 3A; menjadi contoh konkret pertama untuk kernel peta linear (Bab 6A) dan relasi (Bab 16A). Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.1; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1.</p>
+<p>Alat: B23-02D, B23-03A; Pemakai: B23-18B, B23-18C. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mencoba membagi koefisien persamaan homogen dengan bilangan bulat yang bukan unit di R (misal membagi 2x + 4y = 0 di ℤ/8ℤ dengan 2 tanpa memperhitungkan pembagi nol).</p>
+<p>Menguji submodul menggunakan gelanggang R tanpa memeriksa apakah skalar yang digunakan benar-benar berasal dari R atau dari perluasan S.</p>
 </details>
+
 <details>
-<summary><h3>E. Koset afin dan kegagalan ketertutupan terhadap nol</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan solusi persamaan nonhomogen ax + by = c (dengan c ≠ 0) adalah koset afin v₀ + Sol_0 yang gagal menjadi submodul karena tidak memuat nol.</p>
+<summary><h3>D. Submodul dari R adalah ideal</h3></summary>
+<p><strong>ID:</strong> B23-03D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Ketika R dipandang sebagai R-modul atas dirinya sendiri, konsep submodul dan konsep ideal berimpit secara eksak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan koset afin dari submodul melalui uji keanggotaan nol dan ketertutupan penjumlahan.</p>
+<p>Pembaca dapat membuktikan N ⊆ R adalah R-submodul dari R jika dan hanya jika N adalah ideal dari R.</p>
 <h4>Poin bahasan</h4>
-<p>• Kegagalan keanggotaan 0_M saat c ≠ 0; • Kegagalan penjumlahan (u + v memberi ruas kanan 2c); • Struktur m₀ + N sebagai koset dalam modul hasil bagi</p>
+<p>• Kesetaraan definisi ideal dan R-submodul dari R; • Contoh khusus pada R = ℤ dan R = k[x]; • Perbedaan submodul dari Rⁿ dengan ideal.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Koset afin dari submodul N ≤ M adalah himpunan berbentuk m₀ + N = {m₀ + n : n ∈ N}. Himpunan solusi sistem Ax = b dengan b ≠ 0 berbentuk v₀ + Sol_0(A).</p>
+<p>Dalam R-modul R, syarat subgrup (N, +) ditambah syarat serapan rn ∈ N untuk semua r ∈ R dan n ∈ N tepat adalah definisi ideal I ⊆ R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji apakah 0_M memenuhi syarat keanggotaan himpunan (jika tidak, langsung tolak sebagai submodul). 2) Atau uji ketertutupan terhadap selisih: jika u, v ∈ m₀ + N, maka u - v ∈ N, bukan m₀ + N (ketika m₀ ∉ N). 3) Jika 2c ≠ c di R, u + v memberi ruas kanan 2c ≠ c.</p>
+<p>1. Tulis ulang aksioma submodul pada M = R. 2. Cocokkan langsung dengan dua syarat ideal (subgrup aditif dan tertutup perkalian oleh unsur sebarang R).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau H = {(x, y) ∈ ℤ² : 4x + 6y = 2}. Karena 4(0) + 6(0) = 0 ≠ 2, maka (0, 0) ∉ H sehingga H bukan ℤ-submodul. Juga untuk (-1, 1) ∈ H dan (2, -1) ∈ H, jumlahnya (1, 0) memberi 4(1) + 6(0) = 4 ≠ 2. Secara tepat, H = (-1, 1) + ℤ · (3, -2). Latihan: Untuk H = {f ∈ ℝ[x] : f(1) = 3}, buktikan H bukan ℝ[x]-submodul maupun ℝ-submodul, lalu nyatakan H sebagai koset dari suatu submodul (jawaban: 3 + (x - 1)ℝ[x]).</p>
+<p>Contoh: Semua ℤ-submodul dari ℤ berbentuk nℤ (n ≥ 0); semua k[x]-submodul dari k[x] berbentuk (f(x)) karena k[x] adalah PID. Sebaliknya, pada R = ℤ[x], submodul (2, x) bukan submodul utama. Latihan: Tentukan apakah I = {(f, g) ∈ k[x]² | f(0) = g(0)} adalah k[x]-submodul dari k[x]², dan apakah ia adalah ideal dari k[x] sebagai gelanggang. (Kunci: Ya, ia k[x]-submodul dari k[x]², bukan ideal karena berada di k[x]², bukan himpunan bagian k[x].)</p>
 <h4>Batas Cakupan</h4>
-<p>Koset sebagai elemen modul hasil bagi dibahas formal di Bab 7A.</p>
+<p>Submodul dari Rⁿ untuk n ≥ 2 bukan ideal dari R (kecuali jika Rⁿ diberi struktur gelanggang produk, namun submodul Rⁿ tidak harus berupa ideal gelanggang produk).</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 3D; mempersiapkan konsep serat peta linear (Bab 6D) dan kelas ekuivalensi hasil bagi (Bab 7A). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-02B, B23-03A dan ideal (Buku 17); Pemakai: B23-09A, B23-10A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira himpunan solusi persamaan linear nonhomogen membentuk submodul karena grafiknya berupa garis atau bidang datar.</p>
+<p>Mengira setiap submodul dari R² atas R berbentuk I₁ × I₂; misalnya diagonal {(r, r) | r ∈ R} adalah submodul dari R² tetapi tidak berbentuk I₁ × I₂.</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 4: Irisan, jumlah, dan jumlah langsung modul</h2></summary>
-<p><strong>Catatan:</strong> Batas: konstruksi submodul baru dari submodul lama melalui irisan, jumlah, dan jumlah langsung berhingga (internal dan eksternal). Jumlah langsung tak-berhingga dibahas di Bab 12A dan Bab 19.</p>
-<details>
-<summary><h3>A. Irisan keluarga submodul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: irisan sebarang keluarga tak-kosong submodul N_i ≤ M selalu menghasilkan R-submodul dari M.</p>
+<summary><h3>E. Produk ideal-modul IM</h3></summary>
+<p><strong>ID:</strong> B23-03E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Untuk ideal I ⊆ R dan R-modul M, himpunan IM dibangun sebagai himpunan semua jumlah berhingga unsur berbentuk aᵢmᵢ, bukan sekadar {am}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa ⋂_{i ∈ I} N_i adalah R-submodul terbesar yang termuat dalam setiap N_i untuk sebarang himpunan indeks tak-kosong I.</p>
+<p>Pembaca dapat mendefinisikan IM dengan benar menggunakan jumlah berhingga, membuktikannya sebagai submodul M, dan menghitungnya pada kasus nyata.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat I ≠ ∅ agar irisan berada di dalam M; • Keanggotaan 0_M di setiap N_i menjamin irisan tak-kosong; • Ketertutupan selisih dan aksi skalar per indeks i ∈ I</p>
+<p>• Definisi IM = {∑ᵢ₌₁ᵏ aᵢmᵢ | aᵢ ∈ I, mᵢ ∈ M, k ≥ 0}; • Mengapa himpunan hasil kali tunggal {am} bisa gagal tertutup terhadap penjumlahan; • Contoh pada M = Rⁿ dan modul hasil bagi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika {N_i}_{i ∈ I} adalah keluarga tak-kosong R-submodul dari M, maka irisannya adalah ⋂_{i ∈ I} N_i = {m ∈ M : ∀i ∈ I, m ∈ N_i}.</p>
+<p>Jika I ⊆ R ideal dan M adalah R-modul, maka IM := {∑ᵢ₌₁ᵏ aᵢmᵢ | k ≥ 0, aᵢ ∈ I, mᵢ ∈ M} (dengan jumlah kosong sama dengan 0_M).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena setiap N_i ≤ M, maka 0_M ∈ N_i untuk semua i ∈ I, sehingga 0_M ∈ ⋂ N_i. 2) Ambil m, n ∈ ⋂ N_i dan r ∈ R; untuk setiap i ∈ I, m, n ∈ N_i berakibat rm + n ∈ N_i. 3) Simpulkan rm + n ∈ ⋂ N_i.</p>
+<p>1. Verifikasi 0_M = 0_R·0_M ∈ IM. 2. Jumlah dua jumlah berhingga tetap adalah jumlah berhingga. 3. Untuk r ∈ R dan ∑ aᵢmᵢ ∈ IM, berlaku r(∑ aᵢmᵢ) = ∑ (raᵢ)mᵢ ∈ IM karena raᵢ ∈ I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ, ambil N₁ = 4ℤ dan N₂ = 6ℤ. Irisannya adalah 4ℤ ∩ 6ℤ = kpk(4, 6)ℤ = 12ℤ, yang kembali merupakan ℤ-submodul. Untuk keluarga tak-berhingga di M = ℝ[x], ambil N_k = x^k ℝ[x] untuk k ≥ 1; irisannya ⋂_{k ≥ 1} x^k ℝ[x] = {0} karena setiap polinomial tak-nol berderajat berhingga. Latihan: Tentukan irisan N₁ = {(x, y) ∈ ℤ² : 2 | x} dan N₂ = {(x, y) ∈ ℤ² : x ≡ y (mod 3)} serta verifikasi hasilnya submodul (jawaban: {(x, y) ∈ ℤ² : x genap dan x ≡ y (mod 3)}, dibangkitkan oleh (2, 2) dan (0, 3), sebab setiap anggota berbentuk (2a, 2a + 3b) = a(2, 2) + b(0, 3)).</p>
+<p>Contoh: Untuk R = ℤ[x], I = (2, x), dan M = ℤ[x], unsur 2·1 + x·x = 2 + x² ∈ IM, padahal 2 + x² tetap adalah satu unsur di I·1; namun jika M = ℤ[x]² dengan I = (2, x), maka 2(1, 0) + x(0, 1) = (2, x) tidak dapat ditulis sebagai satu perkalian tunggal a·m dengan a ∈ I dan m ∈ ℤ[x]² (sebab komponennya 2 dan x koprima). Latihan: Hitung IM untuk R = ℤ, I = 6ℤ, dan M = ℤ/15ℤ. (Kunci: 6(ℤ/15ℤ) = 3(ℤ/15ℤ) = {[0], [3], [6], [9], [12]} karena gcd(6, 15) = 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk keluarga indeks berhingga maupun tak-berhingga selama I ≠ ∅.</p>
+<p>Lema Nakayama yang menggunakan I·M = M untuk gelanggang lokal dibahas pada buku lokalisasi/Noetherian lanjutan (Buku 25).</p>
 <h4>Keterkaitan</h4>
-<p>Memakai kriteria Bab 3A; menjadi dasar definisi rentang sebagai irisan submodul pada Bab 8A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-03A, B23-03D; Pemakai: B23-15A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Latihan 5); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Operations on submodules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap irisan tak-berhingga dari submodul tak-nol pasti tetap tak-nol (terbantahkan oleh ⋂ 2^k ℤ = {0}).</p>
+<p>Mendefinisikan IM sebagai {am | a ∈ I, m ∈ M} tanpa penjumlahan berhingga, yang umumnya tidak tertutup terhadap penjumlahan modul.</p>
 </details>
+</details>
+
 <details>
-<summary><h3>B. Jumlah dua submodul sebagai submodul terkecil</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: jumlah N + P = {n + p : n ∈ N, p ∈ P} adalah R-submodul terkecil dari M yang memuat baik N maupun P.</p>
+<summary><h2>Bab 4: Irisan, jumlah, dan jumlah langsung</h2></summary>
+<p><strong>Catatan:</strong> Operasi pada koleksi submodul diturunkan dari sifat penutupan; gabungan himpunan umumnya gagal menjadi submodul, sedangkan jumlah langsung internal dan eksternal menuntut syarat ketunggalan penguraian.</p>
+<p><strong>Batas Bab:</strong> Membahas irisan sebarang, jumlah berhingga maupun sebarang, jumlah langsung internal dua atau lebih submodul, dan produk vs jumlah langsung untuk indeks berhingga serta tak-berhingga.</p>
+
+<details>
+<summary><h3>A. Irisan sebarang koleksi submodul</h3></summary>
+<p><strong>ID:</strong> B23-04A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Irisan dari koleksi tak-kosong submodul mana pun selalu menghasilkan submodul terbesar yang termuat dalam semua anggota koleksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan N + P adalah submodul dari M dan memenuhi sifat universal sebagai batas atas terkecil dalam kisi submodul.</p>
+<p>Pembaca dapat membuktikan ⋂_{α ∈ A} N_α adalah R-submodul untuk sebarang indeks A ≠ ∅ dan menghitung irisan eksplisit.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi jumlah dua submodul N + P; • Pembuktian ketertutupan N + P terhadap selisih dan skalar; • Sifat minimal: jika N ⊆ Q dan P ⊆ Q dengan Q ≤ M, maka N + P ⊆ Q</p>
+<p>• Bukti penutupan pada ⋂ N_α; • Ketidaktergantungan pada kehinggaan indeks A; • Sifat ekstremum sebagai submodul terbesar bersama.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk N, P ≤ M, jumlahnya didefinisikan oleh N + P = {n + p : n ∈ N, p ∈ P}. Untuk keluarga berhingga atau tak-berhingga, ∑_{i ∈ I} N_i berisi semua jumlah berhingga unsur dari N_i.</p>
+<p>Untuk koleksi submodul {N_α ≤ M | α ∈ A} dengan A ≠ ∅, irisannya adalah ⋂_{α ∈ A} N_α = {m ∈ M | m ∈ N_α untuk tiap α ∈ A}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tulis 0_M = 0_M + 0_M ∈ N + P. 2) Untuk (n₁ + p₁), (n₂ + p₂) ∈ N + P dan r ∈ R, susun ulang r(n₁ + p₁) + (n₂ + p₂) = (rn₁ + n₂) + (rp₁ + p₂) ∈ N + P karena komutativitas +. 3) Jika N, P ⊆ Q ≤ M, maka tiap n + p ∈ Q.</p>
+<p>1. Karena 0 ∈ N_α untuk semua α, maka 0 ∈ ⋂ N_α. 2. Jika x, y ∈ ⋂ N_α dan r ∈ R, maka untuk tiap α berlaku x, y ∈ N_α sehingga x + ry ∈ N_α; jadi x + ry ∈ ⋂ N_α.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ, ambil N = 6ℤ dan P = 10ℤ. Jumlahnya adalah 6ℤ + 10ℤ = {6a + 10b : a, b ∈ ℤ} = fpb(6, 10)ℤ = 2ℤ, sebab 6(2) + 10(-1) = 2. Di M = ℤ², jika N = ℤ(1, 0) dan P = ℤ(1, 2), maka N + P = {(a + b, 2b) : a, b ∈ ℤ} = {(x, y) ∈ ℤ² : y genap}. Latihan: Hitung N + P di ℝ³ untuk N = ℝ(1, 1, 0) dan P = ℝ(0, 1, 1), lalu cek apakah (2, 5, 3) ∈ N + P (ya: 2(1, 1, 0) + 3(0, 1, 1) = (2, 5, 3)).</p>
+<p>Contoh: Di ℤ atas ℤ, irisan 6ℤ ∩ 10ℤ = kpk(6, 10)ℤ = 30ℤ. Di ℝ² atas ℝ, irisan garis y = 2x dan y = −x adalah {(0, 0)}. Latihan: Tentukan irisan submodul N₁ = {(a, b, c) ∈ ℤ³ | a + b = 0} dan N₂ = {(a, b, c) ∈ ℤ³ | b − c = 0}. (Kunci: {(t, −t, −t) | t ∈ ℤ}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengasumsikan representasi n + p bersifat tunggal; ketunggalan dibahas di Bab 4E.</p>
+<p>Jika koleksi A = ∅, irisan di dalam semesta M adalah seluruh M berdasarkan konvensi logika, namun definisi standar mensyaratkan A ≠ ∅.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 3A; mengantar langsung ke Bab 4C dan Bab 4E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-03A; Pemakai: B23-04C, B23-08A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira N + P hanyalah gabungan N ∪ P atau hanya berisi elemen yang dapat ditulis dengan koefisien tunggal tanpa penjumlahan.</p>
+<p>Mengira irisan submodul tak-berhingga bisa kosong atau tidak lagi tertutup terhadap skalar.</p>
 </details>
+
 <details>
-<summary><h3>C. Gabungan dua submodul dan syarat keterbandingan rantai</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: gabungan N ∪ P dari dua submodul umumnya bukan submodul, kecuali salah satu termuat di dalam yang lain (N ⊆ P atau P ⊆ N).</p>
+<summary><h3>B. Kegagalan gabungan himpunan dan definisi jumlah submodul</h3></summary>
+<p><strong>ID:</strong> B23-04B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Gabungan dua submodul jarang menjadi submodul; jumlah submodul N₁ + N₂ adalah submodul terkecil yang memuat N₁ ∪ N₂.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan teorema karakterisasi gabungan dua submodul dan memberikan saksi kegagalan ketika N dan P tidak saling memuat.</p>
+<p>Pembaca dapat membuktikan N₁ ∪ N₂ submodul jika dan hanya jika N₁ ⊆ N₂ atau N₂ ⊆ N₁, serta membangun jumlah N₁ + N₂.</p>
 <h4>Poin bahasan</h4>
-<p>• Saksi kegagalan gabungan N ∪ P saat N ⊈ P dan P ⊈ N; • Bukti kontraposisi: jika N ∪ P ≤ M, maka N ⊆ P atau P ⊆ N; • Pengecualian rantai bersarang N₁ ⊆ N₂ ⊆ … (gabungan berarah tetap submodul)</p>
+<p>• Kriteria gabungan dua submodul; • Definisi jumlah dua dan berhingga banyak submodul; • Definisi jumlah tak-berhingga ∑ N_α dengan suku tak-nol berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gabungan himpunan N ∪ P = {m ∈ M : m ∈ N atau m ∈ P} bukan merupakan operasi submodul secara umum.</p>
+<p>Untuk N₁, N₂ ≤ M, jumlahnya adalah N₁ + N₂ := {n₁ + n₂ | n₁ ∈ N₁, n₂ ∈ N₂}. Untuk keluarga sebarang {N_α}_{α ∈ A}, ∑_{α ∈ A} N_α adalah himpunan semua jumlah berhingga ∑_{i=1}^k n_{αᵢ} dengan n_{αᵢ} ∈ N_{αᵢ}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Jika N ⊈ P dan P ⊈ N, pilih n ∈ N \ P dan p ∈ P \ N. 2) Misalkan n + p ∈ N ∪ P; jika n + p ∈ N, maka p = (n + p) - n ∈ N (kontradiksi); jika n + p ∈ P, maka n = (n + p) - p ∈ P (kontradiksi). 3) Jadi N ∪ P gagal tertutup terhadap penjumlahan.</p>
+<p>1. Jika N₁ ⊈ N₂ dan N₂ ⊈ N₁, pilih x ∈ N₁ \ N₂ dan y ∈ N₂ \ N₁; tunjukkan x + y ∉ N₁ ∪ N₂. 2. Untuk N₁ + N₂, verifikasi (n₁ + n₂) + r(n₁' + n₂') = (n₁ + rn₁') + (n₂ + rn₂') ∈ N₁ + N₂.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ, ambil N = 2ℤ dan P = 3ℤ. Perhatikan 2 ∈ N ∪ P dan 3 ∈ N ∪ P, namun 2 + 3 = 5 ∉ 2ℤ ∪ 3ℤ karena 5 tidak habis dibagi 2 maupun 3. Sebaliknya, pada rantai submodul 2ℤ ⊇ 4ℤ ⊇ 8ℤ ⊇ …, gabungannya adalah 2ℤ yang tetap submodul. Latihan: Buktikan bahwa gabungan tiga submodul berbeda dari ℝ² tidak mungkin sama dengan ℝ², tetapi pada 𝔽₂² gabungan tiga submodul sejati tak-nol tepat sama dengan 𝔽₂² (tunjukkan ketiganya: {(0,0),(1,0)}, {(0,0),(0,1)}, {(0,0),(1,1)}).</p>
+<p>Contoh: Di ℤ, 2ℤ ∪ 3ℤ bukan submodul karena 2 + 3 = 5 ∉ 2ℤ ∪ 3ℤ, sedangkan jumlahnya 2ℤ + 3ℤ = gcd(2, 3)ℤ = ℤ. Latihan: Di ℤ², diberikan N₁ = ℤ(2, 0) dan N₂ = ℤ(0, 3). Tentukan apakah (4, 6) ∈ N₁ ∪ N₂ dan apakah (4, 6) ∈ N₁ + N₂. (Kunci: (4, 6) ∉ N₁ ∪ N₂, tetapi (4, 6) = 2(2, 0) + 2(0, 3) ∈ N₁ + N₂.)</p>
 <h4>Batas Cakupan</h4>
-<p>Gabungan rantai tak-berhingga dibahas lebih lanjut pada konteks kondisi rantai Noetherian di Buku 24.</p>
+<p>Untuk tiga submodul atau lebih, gabungan N₁ ∪ N₂ ∪ N₃ dapat berupa submodul jika hanya perlu tertutup atas medan tertentu? Tidak, atas gelanggang atau medan tak-berhingga, atau bahkan tiga garis di 𝔽₂² (gabungan 3 garis non-nol adalah seluruh 𝔽₂² yang adalah submodul!). Jadi kriteria 'salah satu termuat dalam yang lain' khusus untuk 2 submodul.</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 4A dan Bab 4B; mencegah kesalahan mengganti + dengan ∪. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-04A; Pemakai: B23-04C, B23-04D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Proposisi 4); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Operations on submodules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap gabungan dua submodul selalu membentuk submodul sebagaimana irisan.</p>
+<p>Menggeneralisasi kriteria gabungan dua submodul secara salah ke tiga submodul (contoh penyangkal: 𝔽₂² adalah gabungan tiga subruang berdimensi 1).</p>
 </details>
+
 <details>
-<summary><h3>D. Jumlah langsung eksternal berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: jumlah langsung eksternal M₁ ⊕ … ⊕ M_k identik sebagai himpunan dengan hasil kali langsung berhingga, dilengkapi inklusi kanonik ι_j dan proyeksi kanonik π_j.</p>
+<summary><h3>C. Jumlah submodul sebagai submodul terkecil yang memuat gabungan</h3></summary>
+<p><strong>ID:</strong> B23-04C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> N₁ + N₂ berimpit dengan irisan semua submodul M yang memuat N₁ dan N₂ secara bersamaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengonstruksi jumlah langsung eksternal M ⊕ N beserta pemetaan inklusi dan proyeksi kanoniknya tanpa memakai bahasa urutan eksak.</p>
+<p>Pembaca dapat membuktikan N₁ + N₂ = ⋂ {K ≤ M | N₁ ⊆ K dan N₂ ⊆ K} serta menerapkannya untuk dua atau lebih submodul.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi M ⊕ N = {(m, n) : m ∈ M, n ∈ N}; • Inklusi ι₁(m) = (m, 0), ι₂(n) = (0, n) dan proyeksi π₁(m, n) = m, π₂(m, n) = n; • Identitas proyeksi-inklusi: π_i ∘ ι_i = id dan ι₁ ∘ π₁ + ι₂ ∘ π₂ = id_{M ⊕ N}</p>
+<p>• Bukti inklusi dua arah antara jumlah dan irisan penutup; • Sifat asosiatif (N₁ + N₂) + N₃ = N₁ + (N₂ + N₃); • Hukum modular Dedekind pada submodul.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jumlah langsung eksternal dari R-modul M₁, …, M_k adalah himpunan M₁ × … × M_k dengan operasi komponen demi komponen, ditulis M₁ ⊕ … ⊕ M_k. Inklusi ke-j adalah ι_j(m_j) = (0, …, m_j, …, 0) dan proyeksi ke-j adalah π_j(m₁, …, m_k) = m_j.</p>
+<p>Submodul yang dibangkitkan oleh N₁ ∪ N₂ ditulis ⟨N₁ ∪ N₂⟩ := ⋂ {K ≤ M | N₁ ∪ N₂ ⊆ K}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Verifikasi ι_j dan π_j masing-masing melestarikan penjumlahan dan aksi skalar R. 2) Buktikan π_j ∘ ι_j = id_{M_j} dan π_i ∘ ι_j = 0 untuk i ≠ j. 3) Buktikan setiap (m₁, …, m_k) = ∑_{j=1}^k ι_j(π_j(m₁, …, m_k)).</p>
+<p>1. Karena N₁, N₂ ⊆ N₁ + N₂ dan N₁ + N₂ submodul, maka ⟨N₁ ∪ N₂⟩ ⊆ N₁ + N₂. 2. Sebaliknya, setiap K yang memuat N₁ dan N₂ wajib memuat semua jumlah n₁ + n₂ sehingga N₁ + N₂ ⊆ ⟨N₁ ∪ N₂⟩.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ/2ℤ ⊕ ℤ/3ℤ sebagai ℤ-modul, elemen x = ([1], [2]) terurai sebagai ι₁([1]) + ι₂([2]) = ([1], [0]) + ([0], [2]). Hitung 5 · x = 5 · ([1], [2]) = ([1], [1]). Perhatikan bahwa ι₁([1]) berorde 2 dan ι₂([2]) berorde 3, sedangkan ([1], [2]) berorde 6. Latihan: Tunjukkan bahwa citra ι₁ adalah submodul dari M ⊕ N yang isomorfik dengan M dan memenuhi im(ι₁) ∩ im(ι₂) = {(0, 0)}.</p>
+<p>Contoh: Di M = ℤ[x], untuk I₁ = (2) dan I₂ = (x), jumlah I₁ + I₂ = {2f + xg | f, g ∈ ℤ[x]} tepat adalah ideal (2, x), yakni submodul terkecil yang memuat 2 dan x. Latihan: Buktikan hukum modular Dedekind: jika A, B, C ≤ M dengan A ⊆ C, maka A + (B ∩ C) = (A + B) ∩ C. (Kunci: Jelas A + (B ∩ C) ⊆ (A + B) ∩ C; sebaliknya jika x = a + b ∈ C dengan a ∈ A ⊆ C dan b ∈ B, maka b = x − a ∈ C sehingga b ∈ B ∩ C dan x ∈ A + (B ∩ C).)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan khusus jumlah langsung berhingga; bahasa urutan eksak terbelah diserahkan ke Buku 26.</p>
+<p>Struktur kisi (lattice) submodul secara umum tidak dianalisis lebih jauh di luar hukum modular.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan hasil kali koordinat Bab 2D; menjadi dasar jumlah langsung internal (Bab 4E) dan modul bebas R^n (Bab 11B). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §3.</p>
+<p>Alat: B23-04A, B23-04B; Pemakai: B23-06D, B23-08A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Operations on submodules); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira jumlah langsung eksternal dan hasil kali langsung berbeda untuk jumlah suku yang berhingga.</p>
+<p>Mengira hukum distributif (A + B) ∩ C = (A ∩ C) + (B ∩ C) selalu berlaku pada submodul tanpa syarat A ⊆ C atau B ⊆ C (gagal pada tiga garis berbeda melalui titik asal di ℝ²).</p>
 </details>
+
 <details>
-<summary><h3>E. Jumlah langsung internal dan ketunggalan dekomposisi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: M adalah jumlah langsung internal N ⊕ P jika dan hanya jika N + P = M dan N ∩ P = {0_M}, yang menjamin setiap m ∈ M terurai secara tunggal sebagai n + p.</p>
+<summary><h3>D. Jumlah langsung internal dan syarat ketunggalan</h3></summary>
+<p><strong>ID:</strong> B23-04D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Jumlah M = N₁ + N₂ baru menjadi jumlah langsung internal M = N₁ ⊕ N₂ jika setiap unsur terurai secara tunggal, setara dengan N₁ ∩ N₂ = {0}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ekuivalensi antara syarat N + P = M, N ∩ P = {0_M} dengan ketunggalan dekomposisi m = n + p serta isomorfismenya terhadap jumlah langsung eksternal.</p>
+<p>Pembaca dapat memverifikasi syarat jumlah langsung internal untuk 2 submodul maupun k submodul dan membuktikan ketunggalan dekomposisinya.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat rentang N + P = M dan syarat pemisahan N ∩ P = {0_M}; • Bukti ketunggalan m = n + p dari N ∩ P = {0_M}; • Isomorfisme φ : N ⊕ P → M melalui (n, p) ↦ n + p</p>
+<p>• Ketunggalan penulisan m = n₁ + n₂; • Kesetaraan dengan N₁ ∩ N₂ = {0}; • Perluasan ke k submodul: Nᵢ ∩ ∑_{j≠i} Nⱼ = {0} (bukan sekadar irisan berpasangan!).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Submodul N, P ≤ M membentuk jumlah langsung internal M = N ⊕ P jika setiap m ∈ M dapat ditulis secara tunggal sebagai m = n + p dengan n ∈ N dan p ∈ P.</p>
+<p>Modul M adalah jumlah langsung internal dari N₁, …, Nₖ (ditulis M = N₁ ⊕ … ⊕ Nₖ) bila M = N₁ + … + Nₖ dan untuk tiap i = 1, …, k berlaku Nᵢ ∩ ∑_{j≠i} Nⱼ = {0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) (⇒) Jika tunggal, ambil m = n₁ + p₁ = n₂ + p₂; untuk z ∈ N ∩ P, tulis z = z + 0 = 0 + z, memaksa z = 0. 2) (⇐) Jika N + P = M dan N ∩ P = {0}, dari n₁ + p₁ = n₂ + p₂ didapat n₁ - n₂ = p₂ - p₁ ∈ N ∩ P = {0}, sehingga n₁ = n₂ dan p₁ = p₂. 3) Peta (n, p) ↦ n + p bijektif dan R-linear.</p>
+<p>1. Untuk k = 2, cukup uji N₁ + N₂ = M dan N₁ ∩ N₂ = {0}. 2. Untuk k ≥ 3, wajib uji bahwa n₁ + … + nₖ = 0 memaksa n₁ = … = nₖ = 0, yang setara dengan Nᵢ ∩ ∑_{j≠i} Nⱼ = {0} untuk tiap i.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ/6ℤ sebagai ℤ-modul, ambil N = {[0], [3]} ≅ ℤ/2ℤ dan P = {[0], [2], [4]} ≅ ℤ/3ℤ. Cek N ∩ P = {[0]} dan N + P = ℤ/6ℤ (karena [1] = [3] + [4]). Setiap kelas terurai tunggal, misalnya [5] = [3] + [2]. Di ℝ², ambil N = ℝ(1, 1) dan P = ℝ(1, -1); setiap (x, y) terurai tunggal menjadi ((x+y)/2)(1, 1) + ((x-y)/2)(1, -1). Latihan: Untuk k &gt; 2 submodul N₁, …, N_k ≤ M, mengapa syarat N_i ∩ N_j = {0} (i ≠ j) belum cukup tanpa N_i ∩ (∑_{j ≠ i} N_j) = {0}? Beri contoh dengan tiga garis melalui titik asal di ℝ²!</p>
+<p>Contoh: Di ℝ², ambil N₁ = ℝ(1, 0), N₂ = ℝ(0, 1), N₃ = ℝ(1, 1). Irisan berpasangan ketiganya masing-masing adalah {(0, 0)}, tetapi jumlahnya bukan jumlah langsung karena (1, 0) + (0, 1) − (1, 1) = (0, 0) dengan suku tak-nol. Contoh berhasil: ℤ/6ℤ = {[0], [3]} ⊕ {[0], [2], [4]} karena {[0], [3]} ∩ {[0], [2], [4]} = {[0]} dan [1] = [3] + [4]. Latihan: Uji apakah ℤ = 2ℤ + 3ℤ adalah jumlah langsung internal. (Kunci: Bukan, karena 2ℤ ∩ 3ℤ = 6ℤ ≠ {0}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada dua atau berhingga banyak submodul; kasus indeks tak-berhingga ada di Bab 12A.</p>
+<p>Submodul N₁ ≤ M belum tentu memiliki komplemen langsung N₂ dengan M = N₁ ⊕ N₂ (misalnya 2ℤ ⊆ ℤ tidak memiliki komplemen di ℤ).</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 4A, 4B, dan 4D; menjadi alat pembuktian isomorfisme pada Bab 9E dan Bab 15C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-04B; Pemakai: B23-04E, B23-11C. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Proposisi 5); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Untuk tiga submodul atau lebih, hanya memeriksa irisan berpasangan N_i ∩ N_j = {0} padahal diperlukan N_i ∩ ∑_{j≠i} N_j = {0}.</p>
+<p>Hanya memeriksa Nᵢ ∩ Nⱼ = {0} berpasangan untuk k ≥ 3 submodul, padahal itu tidak cukup menjamin ketunggalan dekomposisi.</p>
 </details>
+
 <details>
-<summary><h3>F. Penjumlahan nonlangsung pada bilangan bulat</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: kondisi N + P = M belum menjamin M = N ⊕ P apabila irisan N ∩ P masih memuat unsur tak-nol.</p>
+<summary><h3>E. Produk langsung dan jumlah langsung eksternal</h3></summary>
+<p><strong>ID:</strong> B23-04E</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Untuk indeks berhingga, produk langsung dan jumlah langsung eksternal berimpit; untuk indeks tak-berhingga, jumlah langsung membatasi tupel pada penopang berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menolak dekomposisi jumlah langsung M = N ⊕ P pada kasus N + P = M menggunakan saksi tak-nol di N ∩ P.</p>
+<p>Pembaca dapat membedakan produk langsung ∏_{α ∈ A} M_α dari jumlah langsung eksternal ⨁_{α ∈ A} M_α serta menghubungkan versi eksternal dengan versi internal.</p>
 <h4>Poin bahasan</h4>
-<p>• Contoh 2ℤ + 3ℤ = ℤ dengan 2ℤ ∩ 3ℤ = 6ℤ ≠ {0}; • Ketaktunggalan dekomposisi 1 = 3 + (-2) = 9 + (-8); • Kondisi agar jumlah langsung internal terjadi pada submodul dari ℤ</p>
+<p>• Definisi ∏ M_α dan ⨁ M_α; • Syarat penopang berhingga (hanya berhingga banyak koordinat tak-nol); • Isomorfisme jumlah langsung eksternal dan internal untuk indeks berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Penjumlahan N + P disebut nonlangsung apabila N ∩ P ≠ {0_M}, sehingga peta penjumlahan N ⊕ P → N + P memiliki kernel tak-trivial.</p>
+<p>Produk langsung ∏_{α ∈ A} M_α berisi semua fungsi f: A → ⋃ M_α dengan f(α) ∈ M_α. Jumlah langsung eksternal ⨁_{α ∈ A} M_α adalah submodul dari ∏_{α ∈ A} M_α yang terdiri dari f dengan {α ∈ A | f(α) ≠ 0} berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Verifikasi N + P = M. 2) Cari elemen tak-nol z ∈ N ∩ P. 3) Gunakan z untuk menghasilkan dua dekomposisi berbeda bagi satu unsur m ∈ M: m = n + p = (n + z) + (p - z).</p>
+<p>1. Jika A berhingga, setiap f memiliki penopang berhingga sehingga ⨁_{α ∈ A} M_α = ∏_{α ∈ A} M_α. 2. Melalui penyisipan ι_β: M_β → ⨁ M_α (mengisi 0 pada indeks selain β), submodul citra ι_β(M_β) membentuk dekomposisi jumlah langsung internal dari ⨁ M_α.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ, ambil N = 2ℤ dan P = 3ℤ. Karena fpb(2, 3) = 1, diperoleh 2ℤ + 3ℤ = ℤ. Namun 2ℤ ∩ 3ℤ = 6ℤ ≠ {0}. Akibatnya 1 = (-2) + 3 = 4 + (-3) memiliki tak-hingga banyaknya dekomposisi sebagai unsur N + P, sehingga ℤ ≠ 2ℤ ⊕ 3ℤ (bahkan 2ℤ ⊕ 3ℤ ≅ ℤ² bukan ℤ!). Latihan: Pada M = ℤ/12ℤ, uji apakah N = 2ℤ/12ℤ dan P = 3ℤ/12ℤ membentuk jumlah langsung internal (tidak, karena 6 ∈ N ∩ P; sedangkan N = 4ℤ/12ℤ dan P = 3ℤ/12ℤ ya membentuk jumlah langsung).</p>
+<p>Contoh: Untuk A = ℕ dan Mₙ = ℤ, barisan (1, 1, 1, …) termasuk dalam ∏_{n ∈ ℕ} ℤ tetapi tidak termasuk dalam ⨁_{n ∈ ℕ} ℤ; sebaliknya (3, 0, −2, 0, 0, …) termasuk dalam keduanya. Latihan: Tentukan apakah barisan (aₙ) dengan aₙ = 1 jika n prima dan 0 jika bukan berada di ⨁_{n ∈ ℕ} ℤ. (Kunci: Tidak, karena himpunan bilangan prima tak-berhingga sehingga penopangnya tidak berhingga.)</p>
 <h4>Batas Cakupan</h4>
-<p>Memisahkan arti penjumlahan himpunan dari jumlah langsung.</p>
+<p>Sifat universal produk (proyeksi) dan koproduk (injeksi) dirangkai penuh untuk modul bebas pada Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan langsung Bab 4E dengan Bab 4B; memperkuat pemahaman kernel peta penjumlahan pada Bab 6A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.1.</p>
+<p>Alat: B23-04D; Pemakai: B23-12A, B23-12B. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §3.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira N + P = M saja sudah cukup untuk menyimpulkan M ≅ N ⊕ P tanpa mengecek irisan N ∩ P = {0}.</p>
+<p>Menyamakan ⨁_{n=1}^∞ R dengan ∏_{n=1}^∞ R untuk indeks tak-berhingga, misalnya mengira polinomial berderajat tak-terbatas sama dengan deret pangkat formal.</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 5: Homomorfisme modul dan ruang Hom_R(M, N)</h2></summary>
-<p><strong>Catatan:</strong> Batas: peta yang melestarikan penjumlahan dan aksi skalar R yang sama, komposisi, isomorfisme, serta struktur R-modul pada Hom_R(M, N). Kernel dan citra dibahas di Bab 6.</p>
+<summary><h2>Bab 5: Pemetaan linear atas gelanggang</h2></summary>
+<p><strong>Catatan:</strong> Homomorfisme R-modul (pemetaan R-linear) adalah fungsi yang menjaga sekaligus penjumlahan modul dan aksi skalar dari gelanggang R yang sama.</p>
+<p><strong>Batas Bab:</strong> Menelaah R-linearitas untuk modul atas gelanggang R yang sama, komposisi, invers, serta struktur modul dari Hom_R(M, N).</p>
+
 <details>
-<summary><h3>A. Pelestarian penjumlahan dan aksi skalar</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: homomorfisme R-modul menuntut dua aksioma terpisah: aditivitas f(m + n) = f(m) + f(n) dan homogenitas skalar f(rm) = rf(m).</p>
+<summary><h3>A. Definisi homomorfisme R-modul</h3></summary>
+<p><strong>ID:</strong> B23-05A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Pemetaan R-linear wajib menjaga penjumlahan dan seluruh skalar di R; penjagaan grup aditif saja belum cukup jika R ≠ ℤ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa apakah suatu fungsi f : M → N antara dua R-modul homomorfisme R-modul (peta R-linear).</p>
+<p>Pembaca dapat menguji apakah suatu fungsi f: M → N adalah homomorfisme R-modul dengan kriteria dua syarat maupun satu langkah.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat aditif f(m + n) = f(m) + f(n); • Syarat homogen skalar f(rm) = rf(m); • Uji satu langkah f(rm + n) = rf(m) + f(n)</p>
+<p>• Aditivitas f(x + y) = f(x) + f(y); • Homogenitas R-skalar f(rx) = rf(x); • Uji satu langkah f(x + ry) = f(x) + rf(y).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan dua R-modul M dan N atas gelanggang R yang sama. Fungsi f : M → N disebut homomorfisme R-modul (atau peta R-linear) jika f(m + n) = f(m) + f(n) dan f(rm) = rf(m) untuk semua m, n ∈ M dan r ∈ R.</p>
+<p>Fungsi f: M → N antara dua R-modul disebut homomorfisme R-modul (atau pemetaan R-linear) jika f(x + ry) = f(x) + rf(y) untuk semua x, y ∈ M dan semua r ∈ R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pastikan M dan N memiliki gelanggang skalar R yang sama. 2) Ambil m, n ∈ M dan r ∈ R sembarang. 3) Hitung f(rm + n) dan buktikan sama dengan rf(m) + f(n) (atau uji aditivitas dan homogenitas secara terpisah).</p>
+<p>1. Pastikan domain M dan kodomain N menggunakan gelanggang skalar R yang sama. 2. Uji f(x + ry) = f(x) + rf(y) untuk unsur dan skalar sebarang. 3. Perhatikan konsekuensi otomatis f(0_M) = 0_N dan f(−x) = −f(x).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau f : ℤ² → ℤ/6ℤ dengan f(x, y) = [2x + 3y]. Untuk (x₁, y₁), (x₂, y₂) ∈ ℤ² dan r ∈ ℤ: f(r(x₁, y₁) + (x₂, y₂)) = [2(rx₁ + x₂) + 3(ry₁ + y₂)] = r[2x₁ + 3y₁] + [2x₂ + 3y₂] = rf(x₁, y₁) + f(x₂, y₂), sehingga f adalah peta ℤ-linear. Sebaliknya, g : ℤ → ℤ dengan g(x) = x + 1 gagal karena g(1 + 1) = 3 ≠ g(1) + g(1) = 4. Latihan: Uji apakah f : ℝ[x] → ℝ[x] dengan f(p) = x · p'(x) adalah peta ℝ-linear dan apakah ia peta ℝ[x]-linear (jawaban: ya ℝ-linear, tidak ℝ[x]-linear karena f(x · 1) = x ≠ x · f(1) = 0).</p>
+<p>Contoh: Pemetaan f: ℤ² → ℤ/6ℤ dengan f(a, b) = [2a + 3b] adalah ℤ-linear karena f((a₁, b₁) + r(a₂, b₂)) = [2a₁ + 3b₁] + r[2a₂ + 3b₂]. Sebaliknya, konjugasi z ↦ z̄ pada ℂ adalah ℝ-linear karena c·z̄ = (c·z)̄ untuk c ∈ ℝ, tetapi bukan ℂ-linear karena i·1̄ = i ≠ −i = (i·1)̄. Latihan: Uji apakah f: ℤ/4ℤ → ℤ/6ℤ yang didefinisikan f([x]₄) = [3x]₆ terdefinisi baik dan adalah ℤ-homomorfisme. (Kunci: Terdefinisi baik karena x ≡ y (mod 4) ⇒ 3x − 3y = 3·4k = 12k ≡ 0 (mod 6), dan f([x]₄ + r[y]₄) = [3x + 3ry]₆ = f([x]₄) + rf([y]₄).)</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas peta semilinear (ketika gelanggang skalar berubah melalui automorfisme).</p>
+<p>Pemetaan semilinear (yang memelintir skalar melalui automorfisme gelanggang) berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan aksioma Bab 1; menjadi syarat dasar Bab 6 dan Bab 13A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §2.</p>
+<p>Alat: B23-01B, B23-01C; Pemakai: B23-05B–E, B23-06A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Modules and module homomorphisms).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap fungsi linear atas ℝ cukup diperiksa aditivitasnya saja (atau hanya f(x) = mx tanpa menguji aksi semua skalar di R).</p>
+<p>Mendefinisikan pemetaan dari modul hasil bagi atau modul siklik tanpa memeriksa apakah rumus pemetaan terdefinisi baik (independen terhadap pilihan wakil).</p>
 </details>
+
 <details>
-<summary><h3>B. Pelestarian nol, lawan aditif, dan kombinasi linear</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: dari aditivitas saja sudah turun f(0_M) = 0_N dan f(-m) = -f(m), sedangkan kombinasi linear berhingga menuntut kedua aksioma.</p>
+<summary><h3>B. Pengujian terpisah atas gelanggang R vs subgelanggang</h3></summary>
+<p><strong>ID:</strong> B23-05B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Pemetaan yang aditif selalu ℤ-linear, tetapi belum tentu R-linear bila skalarnya diperbesar dari ℤ ke R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menurunkan f(0_M) = 0_N, f(m - n) = f(m) - f(n), dan f(∑ r_i m_i) = ∑ r_i f(m_i) bagi setiap peta R-linear.</p>
+<p>Pembaca dapat membedakan pemetaan ℤ-linear, ℝ-linear, dan ℂ-linear (atau k[x]-linear) pada himpunan yang sama.</p>
 <h4>Poin bahasan</h4>
-<p>• Penurunan f(0_M) = 0_N dari f(0 + 0) = f(0) + f(0); • Pelestarian selisih f(m - n) = f(m) - f(n); • Induksi untuk kombinasi linear berhingga f(∑ r_i m_i) = ∑ r_i f(m_i)</p>
+<p>• Aditivitas setara ℤ-linearitas; • Kegagalan R-linearitas pada skalar tak-bulat atau non-konstan; • Contoh konjugasi dan derivasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika f : M → N adalah homomorfisme R-modul, maka f(0_M) = 0_N, f(-m) = -f(m), dan untuk setiap n ≥ 1, r_i ∈ R, m_i ∈ M berlaku f(∑_{i=1}^n r_i m_i) = ∑_{i=1}^n r_i f(m_i).</p>
+<p>Jika R ⊆ S subgelanggang, maka setiap homomorfisme S-modul otomatis adalah homomorfisme R-modul, tetapi tidak sebaliknya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tulis f(0_M) = f(0_M + 0_M) = f(0_M) + f(0_M), lalu kurangi f(0_M) di kedua ruas guna mendapat f(0_M) = 0_N. 2) Dari 0_N = f(m + (-m)) = f(m) + f(-m), simpulkan f(-m) = -f(m). 3) Gunakan induksi atas k pada jumlah k suku bersama f(rm) = rf(m).</p>
+<p>1. Buktikan f aditif untuk memastikan ℤ-linearitas (melalui induksi n ≥ 0 dan f(−x) = −f(x)). 2. Untuk menguji S-linearitas, cek f(s·m) = s·f(m) untuk pembangun skalar s ∈ S \ R.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika f : ℤ³ → ℤ² adalah peta ℤ-linear dengan f(1,0,0) = (2,1), f(0,1,0) = (-1,3), f(0,0,1) = (0,4), maka tanpa mengetahui rumus lain kita langsung dapat menghitung f(3, -2, 5) = 3f(1,0,0) - 2f(0,1,0) + 5f(0,0,1) = (6,3) + (2,-6) + (0,20) = (8,17). Latihan: Buktikan bahwa jika f(0_M) ≠ 0_N, maka f tidak mungkin homomorfisme grup aditif maupun homomorfisme modul.</p>
+<p>Contoh: Operator turunan D: ℝ[x] → ℝ[x], D(p) = p', bersifat ℝ-linear karena (ap + bq)' = ap' + bq' untuk a, b ∈ ℝ, tetapi tidak ℝ[x]-linear karena D(x·1) = 1 ≠ x·D(1) = 0. Latihan: Pada M = ℚ[√2], pemetaan σ(a + b√2) = a − b√2 adalah ℚ-linear; apakah ia ℚ[√2]-linear? (Kunci: Bukan, karena σ(√2·1) = −√2 ≠ √2·σ(1) = √2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya berlaku untuk penjumlahan berhingga; penjumlahan tak-berhingga tidak terdefinisi secara aljabar murni.</p>
+<p>Analisis aksi k[x] yang membuat suatu operator T menjadi k[x]-linear pada Bab 18 menggantikan aksi biasa dengan aksi T.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas Bab 5A; menjadi mekanisme utama penentuan peta dari generator pada Bab 12C dan Bab 16D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-02D, B23-05A; Pemakai: B23-18A. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menuliskan f(∑ r_i m_i) = ∑ r_i f(m_i) tanpa memeriksa bahwa himpunan indeks penjumlahan berhingga.</p>
+<p>Mengira setiap homomorfisme grup aditif pada R-modul otomatis menghormati perkalian skalar oleh seluruh R.</p>
 </details>
+
 <details>
-<summary><h3>C. Komposisi dua homomorfisme R-linear</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: komposisi g ∘ f dari dua homomorfisme R-modul tetap homomorfisme R-modul yang memenuhi sifat asosiatif.</p>
+<summary><h3>C. Komposisi dan isomorfisme R-modul</h3></summary>
+<p><strong>ID:</strong> B23-05C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Komposisi dua pemetaan R-linear tetap R-linear, dan invers himpunan dari suatu bijeksi R-linear otomatis R-linear.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa komposisi g ∘ f : M → P dari dua peta R-linear f : M → N dan g : N → P juga R-linear.</p>
+<p>Pembaca dapat membuktikan komposisi dan invers dari bijeksi R-linear tetap mempertahankan struktur R-modul, serta mengidentifikasi isomorfisme M ≅ N.</p>
 <h4>Poin bahasan</h4>
-<p>• Kecocokan kodomain f dengan domain g serta kesamaan gelanggang R; • Verifikasi (g ∘ f)(rm + n) = r(g ∘ f)(m) + (g ∘ f)(n); • Kaidah asosiatif h ∘ (g ∘ f) = (h ∘ g) ∘ f dan peta identitas id_M</p>
+<p>• Bukti (g ∘ f)(x + ry) = (g ∘ f)(x) + r(g ∘ f)(y); • Bukti f⁻¹ bersifat R-linear bila f bijektif dan R-linear; • Simetri dan transitivitas relasi isomorfisme M ≅ N.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika f : M → N dan g : N → P adalah peta R-linear, komposisinya (g ∘ f) : M → P didefinisikan oleh (g ∘ f)(m) = g(f(m)).</p>
+<p>Homomorfisme R-modul f: M → N disebut isomorfisme R-modul jika terdapat g: N → M (homomorfisme R-modul) dengan g ∘ f = id_M dan f ∘ g = id_N; ditulis M ≅_R N (atau M ≅ N).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pastikan f(M) ⊆ N dan ketiganya adalah R-modul atas R yang sama. 2) Ambil m₁, m₂ ∈ M dan r ∈ R; hitung g(f(rm₁ + m₂)) = g(rf(m₁) + f(m₂)) = rg(f(m₁)) + g(f(m₂)). 3) Verifikasi distributivitas komposisi terhadap penjumlahan peta.</p>
+<p>1. Untuk invers bijeksi f: M → N, tulis x = f(u) dan y = f(v) sehingga u = f⁻¹(x), v = f⁻¹(y). 2. Hitung f(u + rv) = f(u) + rf(v) = x + ry. 3. Terapkan f⁻¹ ke kedua ruas untuk memperoleh f⁻¹(x + ry) = f⁻¹(x) + rf⁻¹(y).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil f : ℤ² → ℤ³ dengan f(x, y) = (x + y, 2x, -y) dan g : ℤ³ → ℤ/5ℤ dengan g(a, b, c) = [a + 2b + 3c]. Komposisinya (g ∘ f)(x, y) = [(x + y) + 2(2x) + 3(-y)] = [5x - 2y] = [3y] (mod 5). Uji di (1, 2): f(1, 2) = (3, 2, -2), g(3, 2, -2) = [3 + 4 - 6] = [1], dan [3(2)] = [6] = [1]. Latihan: Jika f : M → N dan g : N → P keduanya R-linear serta g ∘ f = id_M, buktikan bahwa f injektif dan g surjektif.</p>
+<p>Contoh: Pemetaan f: ℤ → 3ℤ, f(k) = 3k, adalah isomorfisme ℤ-modul dengan invers g(3k) = k (meskipun tidak isomorfik sebagai gelanggang). Latihan: Tunjukkan bahwa f: ℤ/6ℤ → ℤ/2ℤ × ℤ/3ℤ oleh f([a]₆) = ([a]₂, [a]₃) adalah isomorfisme ℤ-modul dan tentukan f⁻¹([1]₂, [2]₃). (Kunci: f bijektif dan ℤ-linear oleh Teorema Sisa Tiongkok; f⁻¹([1]₂, [2]₃) = [5]₆.)</p>
 <h4>Batas Cakupan</h4>
-<p>Komposisi dianalisis sebagai operasi aljabar peta; representasi matriksnya ada di Bab 13B.</p>
+<p>Menyatakan M ≅ N selalu terikat pada gelanggang skalar R yang sama; dua modul bisa isomorfik atas ℤ tetapi tidak atas ℤ[x].</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 5A; menopang Bab 5D, Bab 5E (End_R(M)), dan Bab 13B. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-05A; Pemakai: B23-06B, B23-13D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengomposisikan g ∘ f dalam urutan terbalik f ∘ g atau mencampur peta yang berbeda gelanggang skalarnya.</p>
+<p>Memeriksa hanya bijektivitas himpunan atau hanya homomorfisme grup aditif tanpa memverifikasi kesesuaian aksi skalar untuk isomorfisme modul.</p>
 </details>
+
 <details>
-<summary><h3>D. Isomorfisme modul dan kelinearan peta invers</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: isomorfisme R-modul adalah homomorfisme R-modul yang bijektif; peta inversnya otomatis R-linear tanpa perlu aksioma tambahan.</p>
+<summary><h3>D. Modul Hom_R(M, N) dan peran kekomutatifan R</h3></summary>
+<p><strong>ID:</strong> B23-05D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Himpunan semua pemetaan R-linear dari M ke N membentuk R-modul secara titik demi titik karena gelanggang R komutatif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa jika f : M → N homomorfisme R-modul bijektif, maka f⁻¹ : N → M juga homomorfisme R-modul.</p>
+<p>Pembaca dapat mendefinisikan penjumlahan dan perkalian skalar pada Hom_R(M, N), menunjukkan di mana kekomutatifan R digunakan, serta menghitung Hom_R(R, M).</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi isomorfisme M ≅ N sebagai bijeksi R-linear; • Bukti f⁻¹(rn₁ + n₂) = rf⁻¹(n₁) + f⁻¹(n₂); • Sifat ekuivalensi relasi isomorfisme (refleksif, simetris, transitif)</p>
+<p>• Operasi (f + g)(m) = f(m) + g(m) dan (rf)(m) = r·f(m); • Bukti rf ∈ Hom_R(M, N) memakai sr = rs; • Isomorfisme Hom_R(R, M) ≅ M.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Homomorfisme R-modul f : M → N disebut isomorfisme jika terdapat homomorfisme R-modul g : N → M sehingga g ∘ f = id_M dan f ∘ g = id_N (ekuivalen dengan f bijektif). Ditulis M ≅ N.</p>
+<p>Hom_R(M, N) := {f: M → N | f homomorfisme R-modul}. Untuk R komutatif, Hom_R(M, N) adalah R-modul dengan (rf)(m) := rf(m).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena f bijektif, setiap n₁, n₂ ∈ N punya prapeta tunggal m₁ = f⁻¹(n₁), m₂ = f⁻¹(n₂). 2) Hitung f(rm₁ + m₂) = rf(m₁) + f(m₂) = rn₁ + n₂. 3) Terapkan f⁻¹ ke kedua ruas guna mendapat rm₁ + m₂ = f⁻¹(rn₁ + n₂), yakni rf⁻¹(n₁) + f⁻¹(n₂) = f⁻¹(rn₁ + n₂).</p>
+<p>1. Untuk membuktikan rf R-linear, hitung (rf)(sm) = r(f(sm)) = r(sf(m)) = (rs)f(m) = (sr)f(m) = s((rf)(m)). 2. Pemetaan Φ: Hom_R(R, M) → M, Φ(f) = f(1), mempunyai invers m ↦ (r ↦ rm), sehingga Hom_R(R, M) ≅ M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Peta f : ℤ → 3ℤ dengan f(k) = 3k adalah ℤ-linear, surjektif, dan berkernel {0} (injektif). Inversnya f⁻¹(3k) = k juga ℤ-linear karena f⁻¹(r(3k₁) + 3k₂) = f⁻¹(3(rk₁ + k₂)) = rk₁ + k₂ = rf⁻¹(3k₁) + f⁻¹(3k₂), sehingga ℤ ≅ 3ℤ sebagai ℤ-modul (dan umumnya untuk sebarang ideal utama Ra atas daerah integral, Bab 11D). Latihan: Buktikan bahwa f : ℤ/6ℤ → ℤ/2ℤ ⊕ ℤ/3ℤ, [x]_6 ↦ ([x]_2, [x]_3) adalah isomorfisme ℤ-modul dengan menuliskan rumus eksplisit f⁻¹([a]_2, [b]_3) (petunjuk: [3a + 4b]_6).</p>
+<p>Contoh: Untuk M = ℤ/4ℤ dan N = ℤ/6ℤ atas R = ℤ, setiap f ∈ Hom_ℤ(ℤ/4ℤ, ℤ/6ℤ) ditentukan oleh f([1]₄) = [c]₆ dengan 4[c]₆ = [0]₆, sehingga c ∈ {0, 3}; jadi Hom_ℤ(ℤ/4ℤ, ℤ/6ℤ) ≅ ℤ/2ℤ. Latihan: Tentukan Hom_ℤ(ℤ/5ℤ, ℤ/7ℤ) dan Hom_ℤ(ℤ, ℤ/6ℤ). (Kunci: Hom_ℤ(ℤ/5ℤ, ℤ/7ℤ) = {0} karena f([1]₅) harus berorde pembagi 5 dan 7; Hom_ℤ(ℤ, ℤ/6ℤ) ≅ ℤ/6ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menangani isomorfisme umum; kriteria isomorfisme melalui faktor hasil bagi ada di Bab 7E.</p>
+<p>Jika R tak-komutatif, (rf)(m) = rf(m) umumnya gagal menjadi R-homomorfisme sehingga Hom_R(M, N) hanya berupa grup abelian; di buku ini R komutatif sehingga selalu R-modul.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 5C; menjadi fondasi pemindahan basis pada Bab 11C dan Bab 15A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §2.</p>
+<p>Alat: B23-05A, B23-05C; Pemakai: B23-13A, B23-16A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Proposisi 2 &amp; Latihan 9); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Modules and module homomorphisms).</p>
 <h4>Kesalahan umum</h4>
-<p>Hanya membuktikan bahwa f adalah peta R-linear dan bijeksi himpunan tetapi ragu apakah f⁻¹ masih menghormati aksi skalar R, atau sebaliknya mengira bijeksi himpunan |M| = |N| sudah menjamin M ≅ N.</p>
+<p>Mengira setiap nilai target m ∈ N dapat dipilih untuk f(1) dalam Hom_ℤ(ℤ/nℤ, N), padahal wajib memenuhi n·m = 0_N.</p>
 </details>
+
 <details>
-<summary><h3>E. Struktur modul pada himpunan Hom_R(M, N)</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: karena R komutatif, himpunan semua peta R-linear Hom_R(M, N) membentuk R-modul di bawah operasi titik demi titik, sedangkan End_R(M) membentuk R-aljabar.</p>
+<summary><h3>E. Endomorfisme dan struktur ℤ-modul Hom_ℤ</h3></summary>
+<p><strong>ID:</strong> B23-05E</p>
+<p><strong>Peran:</strong> pengayaan</p>
+<p><strong>Catatan:</strong> Himpunan endomorfisme End_R(M) = Hom_R(M, M) membentuk gelanggang (umumnya tak-komutatif) terhadap penjumlahan dan komposisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa Hom_R(M, N) adalah R-modul untuk gelanggang komutatif R dan menentukan kapan rf tetap R-linear.</p>
+<p>Pembaca dapat mengenali struktur gelanggang End_R(M) beserta pemetaan skalar R → End_R(M) yang menafsirkan aksi modul sebagai representasi gelanggang.</p>
 <h4>Poin bahasan</h4>
-<p>• Operasi (f + g)(m) = f(m) + g(m) dan (rf)(m) = r · f(m); • Peran krusial komutativitas R dalam membuktikan (rf)(sm) = s((rf)(m)); • Struktur gelanggang dan R-modul pada End_R(M) = Hom_R(M, M)</p>
+<p>• Penjumlahan dan komposisi di End_R(M); • Homomorfisme gelanggang λ: R → End_ℤ(M) melalui λ(r)(m) = rm; • Contoh End_ℤ(ℤ²) ≅ M₂(ℤ).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan dua R-modul M, N atas gelanggang komutatif R, himpunan semua homomorfisme R-modul ditulis Hom_R(M, N). Operasi titik demi titik didefinisikan oleh (f + g)(m) = f(m) + g(m) dan (rf)(m) = r · f(m).</p>
+<p>End_R(M) := Hom_R(M, M) adalah gelanggang beridentitas id_M terhadap penjumlahan titik demi titik dan perkalian berupa komposisi fungsi (g ∘ f).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Buktikan f + g memenuhi pelestarian tambah dan skalar. 2) Untuk rf, cek (rf)(sm) = r(f(sm)) = r(sf(m)) = (rs)f(m) = (sr)f(m) = s(rf(m)); langkah rs = sr memakai komutativitas R! 3) Verifikasi keempat aksioma modul pada Hom_R(M, N).</p>
+<p>1. Periksa sifat distributif f ∘ (g + h) = f ∘ g + f ∘ h dan (g + h) ∘ f = g ∘ f + h ∘ f pada End_R(M). 2. Untuk M grup abelian, aksi r·m mendefinisikan homomorfisme gelanggang λ: R → End_ℤ(M) dengan citra masuk ke pusat jika R komutatif dan M = Rⁿ tidak mengharuskan End_R(M) komutatif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Hitung Hom_ℤ(ℤ/4ℤ, ℤ/6ℤ). Setiap f ditentukan oleh f([1]_4) = [k]_6 yang wajib memenuhi 4[k]_6 = [0]_6, sehingga k ∈ {0, 3}. Jadi Hom_ℤ(ℤ/4ℤ, ℤ/6ℤ) = {0, φ} ≅ ℤ/2ℤ dengan φ([x]_4) = [3x]_6. Perhatikan (2φ)([1]_4) = 2[3]_6 = [0]_6, yakni 2φ = 0. Latihan: Tentukan struktur ℤ-modul Hom_ℤ(ℤ/6ℤ, ℤ/10ℤ) beserta contoh peta tak-nolnya (jawaban: ≅ ℤ/2ℤ, dibangkitkan oleh [x]_6 ↦ [5x]_10).</p>
+<p>Contoh: End_ℤ(ℤ/nℤ) ≅ ℤ/nℤ bersifat komutatif karena setiap endomorfisme ditentukan oleh f([1]) = [k]. Sebaliknya, End_ℤ(ℤ²) ≅ M₂(ℤ) bersifat tak-komutatif. Latihan: Tunjukkan bahwa untuk M = ℤ/2ℤ × ℤ/2ℤ atas ℤ, End_ℤ(M) isomorfik dengan M₂(𝔽₂) yang memiliki 16 unsur dan tak-komutatif. (Kunci: M adalah ruang vektor 𝔽₂ berdimensi 2 dan setiap ℤ-linear otomatis 𝔽₂-linear karena 1·m = m dan 0·m = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Komutativitas R esensial agar rf ∈ Hom_R(M, N); untuk gelanggang tak-komutatif Hom_R(M, N) umumnya hanya grup abelian.</p>
+<p>Teori representasi aljabar atau gelanggang endomorfisme umum berada di luar cakupan; di sini hanya menghubungkan definisi modul dengan End_ℤ(M).</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Fun(X, N) dari Bab 2D dan komposisi Bab 5C; mengantar ke Hom_R(R^n, M) ≅ M^n pada Bab 12C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §2.</p>
+<p>Alat: B23-02A, B23-05D; Pemakai: B23-18A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Lupa memakai komutativitas R saat membuktikan (rf)(sm) = s(rf(m)), atau mengira setiap fungsi aditif di Hom_ℤ(M, N) otomatis berada di Hom_R(M, N).</p>
+<p>Mengira bahwa karena R komutatif, maka End_R(M) pasti komutatif (salah untuk M = Rⁿ dengan n ≥ 2).</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 6: Kernel, citra, dan serat peta linear</h2></summary>
-<p><strong>Catatan:</strong> Batas: submodul kanonik yang diasosiasikan dengan homomorfisme R-modul f : M → N, uji keinjektifan, dan deskripsi serat solusi. Konstruksi modul hasil bagi M/N dibahas terpisah di Bab 7.</p>
+<summary><h2>Bab 6: Kernel, citra, dan teorema isomorfisme</h2></summary>
+<p><strong>Catatan:</strong> Teorema homomorfisme grup aditif diperkuat dengan pemeriksaan aksi skalar sehingga kernel dan citra mewarisi struktur R-submodul secara utuh.</p>
+<p><strong>Batas Bab:</strong> Membahas kernel, citra, uji injektivitas/surjektivitas, dan Teorema Isomorfisme Pertama, Kedua, Ketiga, serta Keempat (Korespondensi); barisan eksak panjang dan lemalema homologis dibahas pada Buku 26.</p>
+
 <details>
-<summary><h3>A. Kernel sebagai submodul domain</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: kernel ker(f) = {m ∈ M : f(m) = 0_N} adalah R-submodul dari domain M yang mengukur kegagalan keinjektifan.</p>
+<summary><h3>A. Kernel dan citra sebagai submodul</h3></summary>
+<p><strong>ID:</strong> B23-06A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Untuk setiap pemetaan R-linear f: M → N, ker(f) adalah submodul M dan im(f) adalah submodul N.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ker(f) ≤ M untuk setiap homomorfisme R-modul f : M → N dan menghitungnya pada contoh konkret.</p>
+<p>Pembaca dapat membuktikan ker(f) ≤ M dan im(f) ≤ N serta menghitung keduanya pada modul koordinat maupun modul hasil bagi.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi ker(f) = f⁻¹({0_N}); • Uji kriteria submodul memakai f(0_M) = 0_N dan f(rm + n) = rf(m) + f(n); • Interpretasi ker(f) sebagai ruang solusi homogen</p>
+<p>• Definisi ker(f) dan im(f); • Bukti penutupan skalar pada ker(f) dan im(f); • Uji injektivitas melalui ker(f) = {0}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk peta R-linear f : M → N, kernelnya adalah ker(f) = {m ∈ M : f(m) = 0_N} ⊆ M.</p>
+<p>Untuk homomorfisme R-modul f: M → N, kernel didefinisikan oleh ker(f) := {m ∈ M | f(m) = 0_N} dan citra (image) didefinisikan oleh im(f) := {f(m) | m ∈ M}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena f(0_M) = 0_N, maka 0_M ∈ ker(f). 2) Ambil m₁, m₂ ∈ ker(f) dan r ∈ R. 3) Hitung f(rm₁ + m₂) = rf(m₁) + f(m₂) = r · 0_N + 0_N = 0_N, sehingga rm₁ + m₂ ∈ ker(f).</p>
+<p>1. Untuk ker(f): 0_M ∈ ker(f); jika x, y ∈ ker(f) dan r ∈ R, maka f(x + ry) = f(x) + rf(y) = 0 + r·0 = 0. 2. Untuk im(f): f(0_M) = 0_N ∈ im(f); f(x) + rf(y) = f(x + ry) ∈ im(f). 3. Uji injektif: f injektif ⇔ ker(f) = {0_M}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau f : ℤ³ → ℤ/4ℤ dengan f(x, y, z) = [2x + y + 3z]_4. Maka ker(f) = {(x, y, z) ∈ ℤ³ : 2x + y + 3z ≡ 0 (mod 4)}. Substitusi y ≡ -2x - 3z ≡ 2x + z (mod 4), yakni y = 2x + z + 4k, memberi ker(f) = ℤ(1, 2, 0) + ℤ(0, 1, 1) + ℤ(0, 4, 0). Latihan: Hitung kernel dari peta ℤ-linear f : ℤ/12ℤ → ℤ/8ℤ, [x]_12 ↦ [2x]_8 (jawaban: {[0], [4], [8]} ≅ ℤ/3ℤ).</p>
+<p>Contoh: Untuk f: ℤ² → ℤ dengan f(a, b) = 4a − 6b, maka ker(f) = {(3k, 2k) | k ∈ ℤ} = ℤ(3, 2) dan im(f) = gcd(4, 6)ℤ = 2ℤ. Latihan: Tentukan ker(f) dan im(f) untuk pemetaan ℤ-linear f: ℤ² → ℤ/6ℤ, f(a, b) = [2a + 3b]₆. (Kunci: im(f) = ℤ/6ℤ karena f(−1, 1) = [1]₆; ker(f) = {(a, b) ∈ ℤ² | 2a + 3b ≡ 0 (mod 6)} = {(3u, 2v) | u, v ∈ ℤ}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kernel hanya bergantung pada f; tidak membahas kokernel hingga Bab 17A.</p>
+<p>Berbeda dengan ruang vektor atas medan, im(f) ≅ M/ker(f) tidak menjamin adanya submodul komplemen K dengan M ≅ ker(f) ⊕ K.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 3A dan Bab 5A–5B; dipakai di Bab 6C–6D, Bab 7E, dan Bab 16A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-03A, B23-05A; Pemakai: B23-06B, B23-16A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap kernel adalah submodul kodomain N alih-alih domain M.</p>
+<p>Mengira ker(f) = {0} memaksa f memiliki invers kiri R-linear seperti pada ruang vektor; misalnya inklusi 2ℤ ↪ ℤ berkernel {0} tetapi tidak memiliki retraksi ℤ → 2ℤ.</p>
 </details>
+
 <details>
-<summary><h3>B. Citra sebagai submodul kodomain</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: citra im(f) = {f(m) : m ∈ M} adalah R-submodul dari kodomain N yang dibangkitkan oleh citra himpunan pembangkit M.</p>
+<summary><h3>B. Teorema Isomorfisme Pertama untuk modul</h3></summary>
+<p><strong>ID:</strong> B23-06B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap homomorfisme R-modul f: M → N terfaktor secara tunggal melalui M/ker(f) ≅ im(f).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan im(f) ≤ N dengan memilih prapeta anggota citra dan menentukan sifat surjektivitas dari im(f) = N.</p>
+<p>Pembaca dapat membuktikan dan menerapkan M/ker(f) ≅ im(f) untuk mengidentifikasi modul hasil bagi maupun modul siklik.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi im(f) = f(M) ⊆ N; • Pembuktian im(f) ≤ N menggunakan prapeta y₁ = f(m₁), y₂ = f(m₂); • Karakterisasi f surjektif ⇔ im(f) = N</p>
+<p>• Pemetaan terinduksi f̄(m + ker(f)) = f(m); • Bukti terdefinisi baik, R-linear, injektif, dan surjektif ke im(f); • Penerapan pada R/I dan modul koordinat.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk peta R-linear f : M → N, citranya adalah im(f) = {n ∈ N : ∃m ∈ M, f(m) = n} ⊆ N.</p>
+<p>Jika f: M → N homomorfisme R-modul dengan K = ker(f), maka pemetaan f̄: M/K → im(f) oleh f̄(m + K) = f(m) adalah isomorfisme R-modul: M/ker(f) ≅ im(f).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena f(0_M) = 0_N, maka 0_N ∈ im(f). 2) Ambil n₁, n₂ ∈ im(f) dan r ∈ R; pilih m₁, m₂ ∈ M dengan f(m₁) = n₁ dan f(m₂) = n₂. 3) Hitung rn₁ + n₂ = rf(m₁) + f(m₂) = f(rm₁ + m₂) ∈ im(f).</p>
+<p>1. Konstruksi f: M → N yang surjektif ke N (atau ke target im(f)). 2. Hitung ker(f). 3. Terapkan M/ker(f) ≅ im(f) tanpa perlu membangun invers secara manual.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk f : ℤ/12ℤ → ℤ/8ℤ, [x]_12 ↦ [2x]_8 (cek kelayakan: jika x ≡ x' mod 12, maka 2x - 2x' = 24k ≡ 0 mod 8, sah!), citranya adalah {[0], [2], [4], [6]} = 2ℤ/8ℤ ≅ ℤ/4ℤ, sedangkan f tidak surjektif karena [1]_8 ∉ im(f). Latihan: Tentukan citra peta ℝ[x]-linear f : ℝ[x]² → ℝ[x] dengan f(p, q) = (x² - 1)p + (x - 1)q (jawaban: ideal (x - 1)ℝ[x]).</p>
+<p>Contoh: Pemetaan ev₀: k[x] → k dengan ev₀(p(x)) = p(0) adalah surjektif k[x]-linear (jika k dipandang sebagai k[x]-modul lewat x·c = 0) dengan ker(ev₀) = (x), sehingga k[x]/(x) ≅ k. Demikian pula f: ℤ² → ℤ/4ℤ, f(a, b) = [a + 2b]₄ surjektif dengan ker(f) = {(a, b) | a + 2b ≡ 0 (mod 4)} = ℤ(4, 0) + ℤ(2, 1), sehingga ℤ² / ⟨(4, 0), (2, 1)⟩ ≅ ℤ/4ℤ. Latihan: Gunakan Teorema Isomorfisme Pertama untuk menyederhanakan ℤ³ / ⟨(1, 0, 2), (0, 1, −3)⟩. (Kunci: Ambil f(a, b, c) = c − 2a + 3b ∈ ℤ; f surjektif dan ker(f) = ⟨(1, 0, 2), (0, 1, −3)⟩, sehingga hasil baginya ≅ ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Citra selalu submodul di N, sedangkan prapeta sebarang submodul Q ≤ N juga submodul di M.</p>
+<p>Definisi formal aksi R pada M/K dirinci pada Bab 7; teorema di sini merujuk pada konstruksi koset yang dibenarkan di Bab 7.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 6A; bersama Bab 6A mendefinisikan objek dalam Teorema Isomorfisme Pertama (Bab 7E). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §2.</p>
+<p>Alat: B23-05C, B23-06A, B23-07A; Pemakai: B23-09A, B23-16B. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Teorema 4); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan himpunan im(f) yang kecil ukurannya dengan kodomain N tanpa memeriksa unsur di luar citra.</p>
+<p>Lupa memeriksa surjektivitas sebelum menyimpulkan M/ker(f) ≅ N (jika tidak surjektif, hasilnya hanya isomorfik dengan im(f), bukan seluruh N).</p>
 </details>
+
 <details>
-<summary><h3>C. Uji keinjektifan melalui kernel trivial</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: peta R-linear f : M → N bersifat injektif jika dan hanya jika ker(f) = {0_M}.</p>
+<summary><h3>C. Teorema Isomorfisme Kedua (berlian)</h3></summary>
+<p><strong>ID:</strong> B23-06C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Untuk dua submodul A, B ≤ M, berlaku (A + B)/B ≅ A/(A ∩ B).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ekuivalensi f injektif ⇔ ker(f) = {0_M} dan memanfaatkannya untuk menolak atau memverifikasi keinjektifan.</p>
+<p>Pembaca dapat membuktikan dan menghitung isomorfisme (A + B)/B ≅ A/(A ∩ B) melalui pembatasan proyeksi kanonik.</p>
 <h4>Poin bahasan</h4>
-<p>• Arah (⇒): f(m) = 0_N = f(0_M) memaksa m = 0_M; • Arah (⇐): f(m₁) = f(m₂) ⇒ f(m₁ - m₂) = 0_N ⇒ m₁ - m₂ ∈ ker(f); • Menguji keinjektifan dengan satu elemen tak-nol di ker(f)</p>
+<p>• Pemetaan φ: A → (A + B)/B dengan φ(a) = a + B; • Bukti surjektivitas dan ker(φ) = A ∩ B; • Penerapan pada ideal dan modul koordinat.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Homomorfisme R-modul f : M → N disebut monomorfisme (injektif) jika f(m₁) = f(m₂) ⇒ m₁ = m₂.</p>
+<p>Jika A, B ≤ M, maka A + B dan A ∩ B adalah submodul M, serta (A + B)/B ≅ A/(A ∩ B) sebagai R-modul.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk membuktikan f injektif, hitung ker(f) dan buktikan bahwa f(m) = 0_N memaksa m = 0_M. 2) Untuk menyangkal keinjektifan, cukup tampilkan satu elemen m ≠ 0_M yang memenuhi f(m) = 0_N.</p>
+<p>1. Definisikan φ: A → (A + B)/B oleh φ(a) = a + B (komposisi inklusi A ↪ A + B dan proyeksi A + B ↠ (A + B)/B). 2. Setiap unsur (a + b) + B = a + B = φ(a) sehingga φ surjektif. 3. a ∈ ker(φ) ⇔ a ∈ B ⇔ a ∈ A ∩ B. 4. Terapkan Teorema Isomorfisme Pertama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau f : ℤ² → ℤ², f(x, y) = (2x + y, x - y). Misalkan f(x, y) = (0, 0): maka y = x dan 2x + x = 3x = 0, memaksa x = 0 dan y = 0. Jadi ker(f) = {(0, 0)} dan f injektif (meski tidak surjektif karena (1, 0) ∉ im(f), sebab x - y = 0 ⇒ 2x + y = 3x ≠ 1!). Sebaliknya, g : ℤ/6ℤ → ℤ/6ℤ, g([x]) = [2x] tidak injektif karena [3] ≠ [0] tetapi g([3]) = [6] = [0]. Latihan: Uji keinjektifan peta R-linear f : R → R, r ↦ ar untuk unsur tetap a ∈ R (injektif jika dan hanya jika a bukan pembagi nol di R).</p>
+<p>Contoh: Di M = ℤ, ambil A = 4ℤ dan B = 6ℤ. Maka A + B = 2ℤ dan A ∩ B = 12ℤ, sehingga 2ℤ/6ℤ ≅ 4ℤ/12ℤ (keduanya berorde 3). Latihan: Di M = ℝ[x], ambil A = (x²) dan B = (x − 1). Hitung (A + B)/B dan A/(A ∩ B). (Kunci: Karena gcd(x², x − 1) = 1, A + B = ℝ[x] dan A ∩ B = (x²(x − 1)); keduanya berdimensi 1 atas ℝ sehingga ℝ[x]/(x − 1) ≅ (x²)/(x²(x − 1)) ≅ ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Sangat kontras dengan fungsi tak-linear (di mana f(x)=0 hanya di 0 tidak menjamin injektif).</p>
+<p>Berlaku untuk semua modul atas gelanggang komutatif tanpa syarat Noetherian maupun batas berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 6A; menjadi jembatan ke pembuktian kebebasan linear pada Bab 11A dan Bab 13C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-04A, B23-04B, B23-06B; Pemakai: B23-06D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Teorema 4); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap peta ℤ-linear yang injektif pada modul bebas berperingkat sama ℤ² → ℤ² otomatis surjektif seperti pada ruang vektor berdimensi berhingga.</p>
+<p>Menuliskan A/(A + B) alih-alih (A + B)/B pada ruas kiri atau A ∩ B di pembilang ruas kanan.</p>
 </details>
+
 <details>
-<summary><h3>D. Serat peta linear sebagai koset solusi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk setiap n ∈ im(f), himpunan semua solusi persamaan f(m) = n berbentuk tepat satu koset m₀ + ker(f).</p>
+<summary><h3>D. Teorema Isomorfisme Ketiga (pembatalan hasil bagi bertingkat)</h3></summary>
+<p><strong>ID:</strong> B23-06D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Jika K ≤ N ≤ M, maka N/K ≤ M/K dan (M/K)/(N/K) ≅ M/N.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan himpunan solusi lengkap f(m) = n melalui satu solusi partikular m₀ dan kernel ker(f).</p>
+<p>Pembaca dapat membuktikan dan menyederhanakan hasil bagi bertingkat (M/K)/(N/K) ≅ M/N saat K ≤ N ≤ M.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi serat f⁻¹({n}) = {m ∈ M : f(m) = n}; • Pembuktian f⁻¹({n}) = m₀ + ker(f) bila f(m₀) = n; • Kasus serat kosong saat n ∉ im(f)</p>
+<p>• Pemetaan proyeksi bertingkat ψ: M/K → M/N, ψ(m + K) = m + N; • Pemeriksaan terdefinisi baik menggunakan K ⊆ N; • Identifikasi ker(ψ) = N/K.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk n ∈ N, serat (prapeta titik) f di n adalah f⁻¹({n}) = {m ∈ M : f(m) = n}.</p>
+<p>Untuk rantai submodul K ≤ N ≤ M, terdapat isomorfisme R-modul kanonik (M/K)/(N/K) ≅ M/N.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa apakah n ∈ im(f); jika tidak, f⁻¹({n}) = ∅. 2) Jika ada solusi partikular m₀ dengan f(m₀) = n, ambil sebarang solusi m lain: f(m - m₀) = f(m) - f(m₀) = n - n = 0_N, jadi m - m₀ ∈ ker(f), yakni m ∈ m₀ + ker(f). 3) Sebaliknya, untuk setiap k ∈ ker(f), f(m₀ + k) = n + 0 = n.</p>
+<p>1. Pastikan K ⊆ N agar m₁ − m₂ ∈ K ⇒ m₁ − m₂ ∈ N sehingga ψ(m + K) = m + N terdefinisi baik. 2. ψ jelas surjektif R-linear. 3. m + K ∈ ker(ψ) ⇔ m ∈ N ⇔ m + K ∈ N/K.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada f : ℤ² → ℤ, f(x, y) = 4x + 6y, kita cari f⁻¹({2}). Solusi partikular: m₀ = (-1, 1) karena 4(-1) + 6(1) = 2. Kernelnya ker(f) = {(x, y) : 4x + 6y = 0} = ℤ · (3, -2). Jadi seluruh solusi 4x + 6y = 2 adalah (-1, 1) + ℤ · (3, -2) = {(-1 + 3t, 1 - 2t) : t ∈ ℤ}. Sementara itu f⁻¹({3}) = ∅ karena 4x + 6y selalu genap. Latihan: Tentukan semua solusi di ℤ/12ℤ bagi peta f([x]_12) = [3x]_12 untuk target [6]_12 (jawaban: [2] + {[0], [4], [8]} = {[2], [6], [10]}).</p>
+<p>Contoh: Untuk M = ℤ, N = 4ℤ, K = 12ℤ (jelas 12ℤ ⊆ 4ℤ ⊆ ℤ), maka (ℤ/12ℤ)/(4ℤ/12ℤ) ≅ ℤ/4ℤ. Latihan: Sederhanakan (k[x]/(x³)) / ((x²)/(x³)) sebagai k[x]-modul. (Kunci: Karena (x³) ⊆ (x²) ⊆ k[x], hasil bagi bertingkat tersebut isomorfik dengan k[x]/(x²).)</p>
 <h4>Batas Cakupan</h4>
-<p>Menjelaskan struktur aljabar dari koset solusi yang diperkenalkan secara geometris di Bab 3E.</p>
+<p>Syarat K ⊆ N mutlak diperlukan; jika K ⊈ N, N/K bukan submodul dari M/K.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 3E dan Bab 6A–6C; mengantar langsung ke konsep modul hasil bagi di Bab 7A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Artin, Algebra Ed. 2 (2011), Bab 14 §14.1.</p>
+<p>Alat: B23-06B, B23-07A; Pemakai: B23-06E. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Teorema 4); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menuliskan himpunan solusi f(m) = n hanya sebagai satu elemen m₀ tanpa menambahkan ker(f), atau lupa mengecek apakah n benar-benar berada di im(f).</p>
+<p>Mengabaikan syarat inklusi K ⊆ N sebelum membentuk (M/K)/(N/K).</p>
 </details>
+
 <details>
-<summary><h3>E. Peta yang aditif tetapi gagal menghormati skalar</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: keberadaan peta aditif f(m + n) = f(m) + f(n) belum menjamin f(rm) = rf(m) apabila gelanggang R lebih besar dari ℤ.</p>
+<summary><h3>E. Teorema Korespondensi (Isomorfisme Keempat)</h3></summary>
+<p><strong>ID:</strong> B23-06E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Submodul dari M/K berkorespondensi satu-satu dengan submodul dari M yang memuat K, dengan menjaga inklusi, irisan, jumlah, dan hasil bagi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan homomorfisme grup abelian (ℤ-linear) dari homomorfisme R-modul melalui contoh eksplisit peta aditif yang bukan R-linear.</p>
+<p>Pembaca dapat menggunakan Teorema Korespondensi untuk mendaftarkan seluruh submodul dari M/K melalui submodul M di atas K.</p>
 <h4>Poin bahasan</h4>
-<p>• Identifikasi bahwa setiap peta aditif otomatis ℤ-linear; • Kegagalan homogenitas skalar atas ℚ[x], ℝ, atau ℂ; • Contoh konjugasi kompleks f(z) = z̄ yang ℝ-linear tetapi bukan ℂ-linear</p>
+<p>• Bijeksi N ↦ N/K antara {N ≤ M | K ≤ N} dan {submodul dari M/K}; • Prapeta π⁻¹(L) untuk L ≤ M/K; • Pengawetan inklusi, irisan, dan jumlah.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan Hom_R(M, N) selalu merupakan subhimpunan dari Hom_ℤ(M, N), namun inklusi ini bisa sejati (Hom_R(M, N) ⊊ Hom_ℤ(M, N)) bila R ≠ ℤ.</p>
+<p>Dengan proyeksi kanonik π: M → M/K, pemetaan N ↦ π(N) = N/K dan L ↦ π⁻¹(L) saling invers antara himpunan submodul M yang memuat K dan himpunan semua submodul M/K.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji apakah f memenuhi f(m + n) = f(m) + f(n). 2) Pilih skalar r ∈ R \ ℤ dan unsur m ∈ M yang memperlihatkan f(rm) ≠ rf(m). 3) Simpulkan f ∈ Hom_ℤ(M, N) tetapi f ∉ Hom_R(M, N).</p>
+<p>1. Cari semua submodul N ≤ M yang memenuhi K ⊆ N ≤ M. 2. Petakan setiap N ke N/K untuk memperoleh daftar lengkap submodul M/K tanpa ada yang terlewat atau ganda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau M = N = ℂ dan f(z) = z̄ (konjugat kompleks). Jelas f(z₁ + z₂) = z̄₁ + z̄₂ dan untuk c ∈ ℝ, f(cz) = cz̄ = cf(z), sehingga f ∈ Hom_ℝ(ℂ, ℂ) (dan f ∈ Hom_ℤ(ℂ, ℂ)). Namun untuk r = i ∈ ℂ dan z = 1, f(i · 1) = -i ≠ i · f(1) = i, sehingga f ∉ Hom_ℂ(ℂ, ℂ). Contoh lain: diferensiasi D : ℝ[x] → ℝ[x], D(p) = p' adalah ℝ-linear, tetapi bukan ℝ[x]-linear karena D(x · 1) = 1 ≠ x · D(1) = 0. Latihan: Tunjukkan bahwa f : ℤ[√2] → ℤ[√2] dengan f(a + b√2) = a - b√2 adalah ℤ-linear tetapi bukan ℤ[√2]-linear (uji dengan r = √2, m = 1).</p>
+<p>Contoh: Untuk M = ℤ dan K = 12ℤ, submodul ℤ yang memuat 12ℤ adalah dℤ dengan d | 12 (yaitu d ∈ {1, 2, 3, 4, 6, 12}). Jadi ℤ/12ℤ memiliki tepat 6 submodul: ℤ/12ℤ, 2ℤ/12ℤ, 3ℤ/12ℤ, 4ℤ/12ℤ, 6ℤ/12ℤ, dan {0}. Latihan: Daftarkan seluruh submodul dari k[x]/((x − 1)(x − 2)) sebagai k[x]-modul. (Kunci: Pembagi monik dari (x − 1)(x − 2) adalah 1, (x − 1), (x − 2), dan (x − 1)(x − 2); jadi ada 4 submodul.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menegaskan perlunya selalu menyebut gelanggang skalar R ketika berbicara tentang kelinearan.</p>
+<p>Korespondensi hanya menangkap submodul M yang memuat K; submodul M yang tidak memuat K dipetakan ke (N + K)/K di M/K (banyak submodul berbeda bisa runtuh ke citra yang sama).</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan Bab 2A, Bab 5A, dan Bab 5E; penting untuk Bab 18 (peta k-linear vs k[x]-linear). Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §1; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2.</p>
+<p>Alat: B23-06B, B23-06D; Pemakai: B23-09B, B23-15A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Teorema 4); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap peta yang melestarikan penjumlahan dan skalar rasional/nyata otomatis linear atas gelanggang perluasan seperti ℂ atau k[x].</p>
+<p>Mengira pemetaan N ↦ π(N) injektif pada semua submodul M, bukan hanya pada submodul yang memuat K.</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 7: Modul hasil bagi dan teorema isomorfisme</h2></summary>
-<p><strong>Catatan:</strong> Batas: konstruksi terdefinisi baik (well-definedness) dari M/N, aksi skalar bebas wakil, proyeksi kanonik, sifat universal, dan ketiga teorema isomorfisme modul.</p>
+<summary><h2>Bab 7: Modul hasil bagi dan aksi bebas wakil</h2></summary>
+<p><strong>Catatan:</strong> Koset aditif M/K baru memperoleh aksi skalar R yang terdefinisi baik (independen terhadap wakil koset) bila K adalah R-submodul, bukan sekadar subgrup aditif.</p>
+<p><strong>Batas Bab:</strong> Menelaah keterdefinisian baik aksi R pada M/K, proyeksi kanonik, sifat universal hasil bagi, serta contoh subgrup aditif yang gagal menjadi R-submodul.</p>
+
 <details>
-<summary><h3>A. Relasi kekongruenan dan kelas ekivalensi M/N</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk submodul N ≤ M, relasi m ≡ m' (mod N) ⇔ m - m' ∈ N mempartisi M ke dalam koset-koset m + N.</p>
+<summary><h3>A. Aksi skalar pada koset M/K dan bukti bebas wakil</h3></summary>
+<p><strong>ID:</strong> B23-07A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Rumus r(m + K) := rm + K sah secara matematis tepat ketika rK ⊆ K untuk seluruh r ∈ R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa kekongruenan modulo submodul N ≤ M adalah relasi ekivalensi dan menentukan kapan [m] = [n] di M/N.</p>
+<p>Pembaca dapat membuktikan r(m + K) = rm + K terdefinisi baik jika dan hanya jika K stabil terhadap seluruh aksi skalar R.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi m ~ n ⇔ m - n ∈ N; • Verifikasi sifat refleksif, simetris, dan transitif; • Kriteria kesamaan kelas: m + N = n + N ⇔ m - n ∈ N</p>
+<p>• Grup hasil bagi aditif M/K; • Uji kebebasan wakil: m₁ + K = m₂ + K ⇒ rm₁ + K = rm₂ + K; • Verifikasi aksioma modul pada M/K.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan submodul N ≤ M, himpunan hasil bagi M/N adalah himpunan semua koset {m + N : m ∈ M}, di mana m + N = [m] = {m + x : x ∈ N}.</p>
+<p>Untuk K ≤ M, himpunan koset M/K = {m + K | m ∈ M} dilengkapi (m₁ + K) + (m₂ + K) = (m₁ + m₂) + K dan r(m + K) = rm + K.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Refleksif: m - m = 0_M ∈ N. 2) Simetris: m - n ∈ N ⇒ n - m = -(m - n) ∈ N. 3) Transitif: m - n ∈ N dan n - p ∈ N ⇒ m - p = (m - n) + (n - p) ∈ N. 4) Kesamaan koset: [m] = [n] ⇔ m - n ∈ N.</p>
+<p>1. Misalkan m₁ + K = m₂ + K, artinya m₁ − m₂ = k ∈ K. 2. Hitung rm₁ − rm₂ = r(m₁ − m₂) = rk. 3. Karena K submodul, rk ∈ K, sehingga rm₁ + K = rm₂ + K. 4. Keempat aksioma modul pada M/K diwariskan langsung dari M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ² dan N = ℤ(2, 0) + ℤ(0, 3), dua vektor (5, 4) dan (1, -2) berada di kelas yang sama dalam M/N karena (5, 4) - (1, -2) = (4, 6) = 2(2, 0) + 2(0, 3) ∈ N. Sebaliknya, (5, 4) dan (2, 4) berbeda kelas karena (3, 0) ∉ N. Setiap koset memiliki wakil tunggal di {0, 1} × {0, 1, 2}, sehingga |ℤ²/N| = 6. Latihan: Pada M = ℝ[x] dan N = (x² + 1)ℝ[x], tentukan apakah [x³ + 2x] = [x] di M/N (ya, karena x³ + x = x(x² + 1) ∈ N).</p>
+<p>Contoh: Di M = ℝ² atas ℝ, untuk K = ℝ(1, 2), ambil dua wakil koset yang sama: (3, 1) + K = (4, 3) + K (selisihnya (1, 2) ∈ K). Kalikan dengan r = 5: 5(3, 1) = (15, 5) dan 5(4, 3) = (20, 15); selisihnya (5, 10) = 5(1, 2) ∈ K sehingga kosetnya tetap sama. Latihan: Di ℤ² atas ℤ, dengan K = ℤ(2, 4), periksa apakah (1, 1) + K = (5, 9) + K dan bandingkan hasil kalinya dengan skalar r = −3. (Kunci: (5, 9) − (1, 1) = (4, 8) = 2(2, 4) ∈ K; −3(1, 1) = (−3, −3) dan −3(5, 9) = (−15, −27), selisihnya (−12, −24) = −6(2, 4) ∈ K.)</p>
 <h4>Batas Cakupan</h4>
-<p>Baru membangun himpunan koset; operasi aljabar pada M/N dibuktikan sah di Bab 7B–7C.</p>
+<p>Jika K hanya subgrup aditif tetapi bukan R-submodul, grup hasil bagi M/K tetap ada sebagai grup abelian (ℤ-modul), tetapi gagal menjadi R-modul dengan rumus r(m + K) = rm + K.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas konsep koset dari Bab 3E dan Bab 6D; menjadi pondasi Bab 7B–7E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-03A dan grup hasil bagi (Buku 12); Pemakai: B23-06B, B23-07B, B23-07C. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 (Proposisi 3); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menguji kesamaan dua kelas [m] = [n] dengan membandingkan m = n secara langsung, bukan mengecek m - n ∈ N.</p>
+<p>Menggunakan rumus r(m + K) = rm + K sebelum memeriksa bahwa K tertutup terhadap perkalian oleh semua skalar di R.</p>
 </details>
+
 <details>
-<summary><h3>B. Aksi skalar bebas wakil pada M/N</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: penjumlahan [m] + [n] = [m + n] dan aksi skalar r[m] = [rm] terdefinisi baik tepat karena N tertutup terhadap penjumlahan dan perkalian semua skalar r ∈ R.</p>
+<summary><h3>B. Kegagalan hasil bagi jika K hanya subgrup aditif</h3></summary>
+<p><strong>ID:</strong> B23-07B</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Subgrup aditif K ⊂ M yang tidak stabil terhadap R menghasilkan ketergantungan pada pilihan wakil koset.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ketakbergantungan wakil pada operasi penjumlahan dan aksi skalar modul hasil bagi M/N.</p>
+<p>Pembaca dapat mengonstruksi saksi kegagalan bebas wakil ketika K adalah subgrup aditif tetapi bukan R-submodul.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi (m + N) + (n + N) = (m + n) + N; • Definisi r(m + N) = rm + N; • Peran ketertutupan skalar N (rN ⊆ N) untuk menjamin rm - rm' ∈ N</p>
+<p>• Hubungan m + K = 0 + K untuk m ∈ K; • Keharusan rm ∈ K agar r(m + K) = r(0 + K) = 0 + K; • Contoh penyangkal pada ℝ sebagai ℝ-modul vs ℤ-subgrup.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Operasi pada M/N didefinisikan melalui wakil: [m₁] + [m₂] = [m₁ + m₂] dan r · [m] = [rm] untuk r ∈ R dan m, m₁, m₂ ∈ M.</p>
+<p>Sebuah subgrup aditif K ≤_ℤ M gagal mendefinisikan aksi R pada M/K jika terdapat r ∈ R dan k ∈ K dengan rk ∉ K.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Misalkan [m₁] = [m₁'] dan [m₂] = [m₂'], sehingga m₁ - m₁' ∈ N dan m₂ - m₂' ∈ N. 2) Untuk penjumlahan: (m₁ + m₂) - (m₁' + m₂') = (m₁ - m₁') + (m₂ - m₂') ∈ N karena N subgrup aditif. 3) Untuk aksi skalar: rm - rm' = r(m - m') ∈ N karena N tertutup terhadap perkalian r ∈ R.</p>
+<p>1. Pilih k ∈ K \ {0} dan r ∈ R sehingga rk ∉ K. 2. Bandingkan wakil 0 dan k dari koset nol 0 + K = k + K. 3. Tunjukkan r·0 + K = K sedangkan r·k + K ≠ K.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℚ sebagai ℤ-modul dan N = ℤ ≤ ℚ, ambil wakil [1/3] dan [7/3] (karena 7/3 - 1/3 = 2 ∈ ℤ). Untuk skalar r = 4 ∈ ℤ, 4 · (1/3) = 4/3 dan 4 · (7/3) = 28/3, selisihnya 24/3 = 8 ∈ ℤ, sehingga [4/3] = [28/3] di ℚ/ℤ. Sebaliknya, bila N hanya subgrup ℤ di dalam ℚ-modul ℚ, aksi skalar r = 1/2 gagal bebas wakil: ambil dua wakil [1] dan [2] dalam ℚ/ℤ (karena 2 - 1 = 1 ∈ ℤ), lalu terapkan r = 1/2 sehingga 1/2 · 1 = 1/2 dan 1/2 · 2 = 1 yang berselisih 1/2 ∉ ℤ. Latihan: Buktikan mengapa N = ℤ × {0} pada ℝ² membuat aksi skalar ℝ pada koset gagal terdefinisi baik (ambil wakil (0,0) dan (1,0) serta r = 1/2).</p>
+<p>Contoh: Pandang M = ℝ sebagai ℝ-modul dan K = ℤ ⊂ ℝ sebagai subgrup aditif. Wakil 0 dan 1 berada dalam koset yang sama (0 + ℤ = 1 + ℤ). Jika diambil skalar r = 1/2 ∈ ℝ, maka (1/2)·0 + ℤ = ℤ, sedangkan (1/2)·1 + ℤ = 1/2 + ℤ ≠ ℤ. Jadi ℝ/ℤ tidak memiliki struktur ℝ-modul terinduksi! Latihan: Pada M = ℝ[x] atas ℝ[x], ambil K = ℝ (polinomial konstan). Tunjukkan saksi kegagalan aksi ℝ[x] pada ℝ[x]/ℝ. (Kunci: 0 + ℝ = 1 + ℝ, tetapi x·0 + ℝ = ℝ sedangkan x·1 + ℝ = x + ℝ ≠ ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menjelaskan secara tepat mengapa pembagi harus submodul, bukan sekadar subgrup aditif.</p>
+<p>Bukti ini menguji kegagalan aksi kanonik r(m + K) = rm + K; tentu saja M/K masih tetap memiliki struktur ℤ-modul jika dipandang atas ℤ.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 3A–3B dan Bab 7A; menjadi syarat sahnya struktur modul di Bab 7C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-07A, B23-03C; Pemakai: B23-09A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Melupakan pembuktian well-definedness (ketakbergantungan wakil) saat mendefinisikan operasi atau pemetaan pada hasil bagi M/N.</p>
+<p>Mengira setiap grup hasil bagi M/K dari suatu R-modul M otomatis mewarisi aksi R tanpa syarat K submodul.</p>
 </details>
+
 <details>
-<summary><h3>C. Hukum modul hasil bagi dan proyeksi kanonik</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setelah operasi bebas wakil terbukti, keempat aksioma modul di M/N turun langsung dari M, dan peta proyeksi π : M → M/N adalah epimorfisme berkernel N.</p>
+<summary><h3>C. Proyeksi kanonik dan sifat universal modul hasil bagi</h3></summary>
+<p><strong>ID:</strong> B23-07C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap homomorfisme R-modul f: M → N yang memusnahkan K (yakni K ⊆ ker(f)) terfaktor secara tunggal melalui proyeksi kanonik π: M → M/K.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan M/N adalah R-modul dan proyeksi kanonik π(m) = [m] adalah homomorfisme R-modul surjektif dengan ker(π) = N.</p>
+<p>Pembaca dapat membuktikan dan menggunakan sifat universal hasil bagi untuk membangun pemetaan keluar dari M/K tanpa memeriksa ulang aksioma linearitas secara terpisah.</p>
 <h4>Poin bahasan</h4>
-<p>• Penurunan identitas nol [0_M] dan lawan [-m] serta empat aksioma modul; • Definisi proyeksi kanonik π : M → M/N, m ↦ m + N; • Verifikasi π R-linear, surjektif, dan ker(π) = N</p>
+<p>• Proyeksi kanonik π(m) = m + K; • Sifat universal: f: M → N dengan K ⊆ ker(f) menghasilkan f̄: M/K → N tunggal dengan f̄ ∘ π = f; • Aplikasi pada M/IM.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Proyeksi kanonik π : M → M/N didefinisikan oleh π(m) = [m] = m + N. Peta ini memenuhi ker(π) = N dan im(π) = M/N.</p>
+<p>Pemetaan π: M → M/K dengan π(m) = m + K disebut proyeksi kanonik; ia surjektif, R-linear, dan memiliki ker(π) = K.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan kebebasan wakil (Bab 7B) untuk menurunkan aksioma modul: misalnya r([m] + [n]) = r[m + n] = [r(m + n)] = [rm + rn] = r[m] + r[n]. 2) Cek π(rm + n) = [rm + n] = r[m] + [n] = rπ(m) + π(n). 3) Tunjukkan m ∈ ker(π) ⇔ [m] = [0] ⇔ m ∈ N.</p>
+<p>1. Untuk mendefinisikan g: M/K → N, cukup bangun f: M → N yang R-linear terlebih dahulu. 2. Periksa f(k) = 0_N untuk tiap k ∈ K (atau cukup untuk para pembangun K). 3. Simpulkan f̄(m + K) := f(m) terdefinisi baik, R-linear, dan tunggal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau proyeksi π : ℤ² → ℤ²/N dengan N = ℤ(2, 0) + ℤ(0, 3). Di sini π(3, 5) = [(3, 5)] = [(1, 2)] karena (3, 5) - (1, 2) = (2, 3) ∈ N. Cek aksioma: 2 · [(1, 2)] = [(2, 4)] = [(0, 1)] dan [(1, 2)] + [(1, 2)] = [(2, 4)] = [(0, 1)]. Kernel π tepat N. Latihan: Tunjukkan bahwa untuk M/N, berlaku 0_R · [m] = [0_M] dan jika N = M maka M/M ≅ {0}.</p>
+<p>Contoh: Untuk mendefinisikan g: ℝ[x]/(x² + 1) → ℂ, definisikan f: ℝ[x] → ℂ oleh f(p(x)) = p(i). Karena f adalah ℝ[x]-linear (ketika ℂ dipandang sebagai ℝ[x]-modul dengan x·z = iz) dan f(x² + 1) = i² + 1 = 0, sifat universal menjamin g(p(x) + (x² + 1)) = p(i) terdefinisi baik dan tunggal. Latihan: Gunakan sifat universal hasil bagi untuk menunjukkan adanya pemetaan ℤ-linear tunggal g: ℤ²/⟨(2, 4)⟩ → ℤ/4ℤ yang memenuhi g((1, 0) + K) = [2]₄ dan g((0, 1) + K) = [1]₄. (Kunci: Definisikan f(a, b) = [2a + b]₄; cek f(2, 4) = [4 + 4]₄ = [0]₄, sehingga K ⊆ ker(f) dan g terinduksi tunggal.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembuktian aksioma di sini tidak mengulang bukti grup aditif melainkan mengangkatnya dengan aksi skalar R.</p>
+<p>Sifat universal ini berlaku untuk semua submodul K ≤ M; tidak mengandaikan M bebas atau K berhingga pembangun.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 7B; menjadi komponen utama sifat universal di Bab 7D dan Bab 9C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-07A, B23-06B; Pemakai: B23-15A, B23-16C. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1 (Teorema 1.7); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap [m] sebagai elemen M atau mengira proyeksi π dapat memiliki kernel lebih besar dari N.</p>
+<p>Mengecek nilai f(k) = 0 hanya pada satu unsur pembangun K lalu lupa memeriksa pembangun lainnya saat K dibangkitkan oleh lebih dari satu unsur.</p>
 </details>
+
 <details>
-<summary><h3>D. Sifat universal modul hasil bagi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: homomorfisme R-modul g : M → P memfaktorkan diri secara tunggal melalui M/N (yaitu g = ḡ ∘ π) jika dan hanya jika N ⊆ ker(g).</p>
+<summary><h3>D. Hasil bagi modul koordinat oleh submodul ideal I·Rⁿ</h3></summary>
+<p><strong>ID:</strong> B23-07D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Modul hasil bagi Rⁿ / IRⁿ isomorfik dengan (R/I)ⁿ sebagai R-modul maupun (R/I)-modul, yang menjadi jembatan ke ruang vektor saat I maksimal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan sifat universal modul hasil bagi dan menggunakannya untuk menguji kelayakan pemetaan yang didefinisikan pada koset.</p>
+<p>Pembaca dapat membuktikan isomorfisme Rⁿ / IRⁿ ≅ (R/I)ⁿ dan menghitung citra koordinat modulo ideal I.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat perlu dan cukup N ⊆ ker(g) untuk faktorisasi ḡ([m]) = g(m); • Ketakbergantungan wakil pada ḡ dan ketunggalan ḡ; • Penolakan pemetaan dari hasil bagi ketika N ⊈ ker(g)</p>
+<p>• Pemetaan proyeksi per komponen π_I: Rⁿ → (R/I)ⁿ; • Penentuan ker(π_I) = IRⁿ; • Struktur (R/I)-modul pada M/IM.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan submodul N ≤ M dan peta R-linear g : M → P, terdapat peta R-linear tunggal ḡ : M/N → P dengan ḡ ∘ π = g jika dan hanya jika N ⊆ ker(g).</p>
+<p>Untuk ideal I ⊆ R dan R-modul M, M/IM adalah (R/I)-modul dengan aksi (r + I)(m + IM) := rm + IM. Khususnya Rⁿ / IRⁿ ≅ (R/I)ⁿ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) (⇒) Jika ḡ ada, untuk setiap n ∈ N berlaku g(n) = ḡ(π(n)) = ḡ([0]) = 0_P, jadi N ⊆ ker(g). 2) (⇐) Jika N ⊆ ker(g), definisikan ḡ([m]) = g(m). Jika [m] = [m'], maka m - m' ∈ N ⊆ ker(g), sehingga g(m) - g(m') = g(m - m') = 0, jadi ḡ terdefinisi baik. 3) Cek ḡ R-linear dan tunggal karena π surjektif.</p>
+<p>1. Definisikan Φ: Rⁿ → (R/I)ⁿ oleh Φ(a₁, …, aₙ) = (a₁ + I, …, aₙ + I). 2. Φ jelas R-linear dan surjektif. 3. (a₁, …, aₙ) ∈ ker(Φ) ⇔ aᵢ ∈ I untuk tiap i ⇔ (a₁, …, aₙ) = ∑ aᵢeᵢ ∈ IRⁿ. 4. Terapkan Teorema Isomorfisme Pertama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Uji apakah ḡ : ℤ/12ℤ → ℤ/8ℤ dengan ḡ([x]_12) = [3x]_8 terdefinisi baik. Di sini M = ℤ, N = 12ℤ, dan g(x) = [3x]_8. Syarat N ⊆ ker(g) menuntut g(12) = [36]_8 = [4]_8 = [0]_8, yang SALAH! Saksi: [0]_12 = [12]_12 tetapi g(0) = [0]_8 ≠ g(12) = [4]_8. Sebaliknya, h̄([x]_12) = [2x]_8 sah karena h(12) = [24]_8 = [0]_8. Latihan: Tentukan semua c ∈ {0, …, 9} agar pemetaan ℤ/15ℤ → ℤ/10ℤ, [x]_15 ↦ [cx]_10 terdefinisi baik (jawaban: c harus kelipatan 2, karena 15c ≡ 0 mod 10 ⇔ 2 | c).</p>
+<p>Contoh: Untuk R = ℤ, I = 3ℤ, n = 2: ℤ² / 3ℤ² ≅ (ℤ/3ℤ)² = 𝔽₃², yang memiliki 9 unsur dan adalah ruang vektor berdimensi 2 atas 𝔽₃. Latihan: Untuk R = ℤ[x], I = (2, x), dan n = 3, tentukan isomorfisme dari ℤ[x]³ / I·ℤ[x]³ dan hitung banyaknya unsurnya. (Kunci: ℤ[x]/(2, x) ≅ 𝔽₂, sehingga ℤ[x]³ / I·ℤ[x]³ ≅ 𝔽₂³, memiliki 2³ = 8 unsur.)</p>
 <h4>Batas Cakupan</h4>
-<p>Sifat universal ini adalah bentuk abstrak dari pengecekan relasi pada Bab 16D.</p>
+<p>Subbab ini membangun perkakas Rⁿ/IRⁿ ≅ (R/I)ⁿ sebagai langkah langsung menuju pembuktian invariansi peringkat pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 7C; langsung membuktikan Teorema Isomorfisme Pertama (Bab 7E) dan melandasi Bab 9C serta Bab 16D. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §1; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2.</p>
+<p>Alat: B23-03E, B23-06B, B23-07C; Pemakai: B23-15A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Submodules and quotient modules); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mendefinisikan peta f̄([m]) = … pada hasil bagi M/N tanpa mengecek apakah semua anggota N dipetakan ke 0.</p>
+<p>Mengira IM·Rⁿ = I·Rⁿ hanya berlaku jika I utama; kenyataannya berlaku untuk sebarang ideal I karena I·Rⁿ = I×I×…×I.</p>
 </details>
+
 <details>
-<summary><h3>E. Teorema isomorfisme pertama, kedua, ketiga, dan korespondensi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap homomorfisme f : M → N menginduksi M/ker(f) ≅ im(f), bersama teorema berlian, hasil bagi bertingkat, dan bijeksi submodul korespondensi.</p>
+<summary><h3>E. Hasil bagi oleh submodul tunggal dan pemisahan komponen</h3></summary>
+<p><strong>ID:</strong> B23-07E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Hasil bagi jumlah langsung (A ⊕ B)/(A' ⊕ B') selalu terurai menjadi (A/A') ⊕ (B/B') bila submodul yang dibagi terpisah sejajar komponennya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan keempat teorema isomorfisme untuk R-modul serta menguji dua kasus hasil bagi ekstrem M/{0} ≅ M dan M/M ≅ {0}.</p>
+<p>Pembaca dapat membuktikan (A ⊕ B)/(A' ⊕ B') ≅ (A/A') ⊕ (B/B') untuk A' ≤ A dan B' ≤ B, serta mengenali kapan hasil bagi tidak terpisah per komponen.</p>
 <h4>Poin bahasan</h4>
-<p>• Teorema I: M/ker(f) ≅ im(f) melalui sifat universal; • Teorema II (Berlian): (A + B)/B ≅ A/(A ∩ B); • Teorema III &amp; IV (Korespondensi): (M/N)/(K/N) ≅ M/K dan bijeksi submodul pemuat N</p>
+<p>• Pemetaan (a, b) ↦ (a + A', b + B'); • Penentuan kernel = A' ⊕ B'; • Contoh submodul diagonal yang tidak terpisah per komponen.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Isomorfisme I: f̄ : M/ker(f) → im(f), [m] ↦ f(m) adalah isomorfisme R-modul. Teorema II: untuk A, B ≤ M, (A + B)/B ≅ A/(A ∩ B). Teorema III: untuk N ≤ K ≤ M, (M/N)/(K/N) ≅ M/K. Teorema IV: Q ↦ Q/N adalah bijeksi terurut antara submodul M yang memuat N dan semua submodul M/N.</p>
+<p>Jika A' ≤ A dan B' ≤ B, maka (A ⊕ B)/(A' ⊕ B') ≅ (A/A') ⊕ (B/B').</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk Teorema I: terapkan Bab 7D dengan N = ker(f) dan P = im(f); f̄ otomatis surjektif dan f̄([m]) = 0 ⇒ f(m) = 0 ⇒ m ∈ ker(f) ⇒ [m] = [0], jadi injektif. 2) Untuk Teorema II: terapkan Teorema I pada A ↪ A + B ↠ (A + B)/B. 3) Untuk Teorema III: terapkan Teorema I pada π_K : M/N → M/K, m + N ↦ m + K.</p>
+<p>1. Definisikan f: A ⊕ B → (A/A') ⊕ (B/B') oleh f(a, b) = (a + A', b + B'). 2. Cek f surjektif dan R-linear. 3. Hitung ker(f) = {(a, b) | a ∈ A', b ∈ B'} = A' ⊕ B'.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gunakan Teorema I pada f : ℝ[x] → ℂ dengan f(p(x)) = p(i). Citra f adalah ℂ (surjektif) dan ker(f) = (x² + 1)ℝ[x]. Maka ℝ[x]/(x² + 1)ℝ[x] ≅ ℂ sebagai ℝ[x]-modul (dan ℝ-modul). Uji ekstrem: untuk f = id_M, ker(id_M) = {0} memberi M/{0} ≅ M; untuk peta nol z : M → {0}, ker(z) = M memberi M/M ≅ {0}. Latihan: Gunakan Teorema II pada A = 4ℤ dan B = 6ℤ di dalam M = ℤ untuk memverifikasi (4ℤ + 6ℤ)/6ℤ ≅ 4ℤ/(4ℤ ∩ 6ℤ) (kedua ruas ≅ ℤ/3ℤ).</p>
+<p>Contoh: (ℤ ⊕ ℤ)/(2ℤ ⊕ 3ℤ) ≅ (ℤ/2ℤ) ⊕ (ℤ/3ℤ) ≅ ℤ/6ℤ. Namun jika pembaginya adalah submodul diagonal K = ℤ(1, 1) ⊂ ℤ², K tidak berbentuk A' ⊕ B', dan ℤ²/K ≅ ℤ (melalui (a, b) ↦ a − b). Latihan: Sederhanakan (ℤ ⊕ ℤ/4ℤ) / (3ℤ ⊕ 2ℤ/4ℤ). (Kunci: ≅ (ℤ/3ℤ) ⊕ (ℤ/2ℤ) ≅ ℤ/6ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Keempat teorema di atas berlaku untuk sebarang R-modul tanpa asumsi keterbangkitan berhingga.</p>
+<p>Pemisahan komponen ini hanya berlaku bila submodul pembagi berbentuk A' ⊕ B'; untuk submodul miring (seperti relasi kolom matriks), diperlukan reduksi atau Teorema Isomorfisme Pertama (Bab 17).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 7; Teorema I menjadi mesin utama Bab 9C (klasifikasi modul siklik) dan Bab 16B (presentasi generator-relasi). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-04E, B23-06B; Pemakai: B23-17B. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira M/N ≅ P hanya karena |M/N| = |P|, atau lupa memverifikasi bahwa submodul K pada (M/N)/(K/N) wajib memuat N.</p>
+<p>Memotong submodul miring K ⊆ A ⊕ B menjadi (K ∩ A) ⊕ (K ∩ B), padahal K ∩ A dan K ∩ B bisa nol sementara K ≠ {0}.</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 8: Generator, rentang, dan keterbangkitan berhingga</h2></summary>
-<p><strong>Catatan:</strong> Batas: pembentukan submodul dari himpunan pembangkit S ⊆ M, karakterisasi keterbangkitan berhingga sebagai epimorfisme dari R^n, dan perilaku generator terhadap submodul serta hasil bagi.</p>
+<summary><h2>Bab 8: Generator dan kombinasi linear berhingga</h2></summary>
+<p><strong>Catatan:</strong> Submodul yang dibangkitkan oleh suatu himpunan S berisi semua kombinasi linear berhingga atas R; banyaknya pembangun tidak otomatis menentukan peringkat bebas.</p>
+<p><strong>Batas Bab:</strong> Membahas rentang (span) dari himpunan berhingga maupun tak-berhingga, modul terbangkit secara berhingga (finitely generated), serta perbedaan jumlah pembangun dengan dimensi.</p>
+
 <details>
-<summary><h3>A. Rentang subhimpunan sebagai submodul terkecil</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: submodul yang dibangkitkan oleh S ⊆ M sama dengan irisan semua submodul pemuat S sekaligus himpunan semua kombinasi R-linear berhingga dari S.</p>
+<summary><h3>A. Rentang dan kombinasi linear berhingga</h3></summary>
+<p><strong>ID:</strong> B23-08A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Sekalipun himpunan pembangun S tak-berhingga, setiap unsur dalam ⟨S⟩ tetap berupa penjumlahan dengan suku tak-nol yang berhingga banyaknya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan kesamaan antara pendekatan atas-bawah (irisan submodul) dan pendekatan bawah-atas (kombinasi linear berhingga) untuk rentang ⟨S⟩.</p>
+<p>Pembaca dapat mendefinisikan ⟨S⟩ sebagai himpunan semua R-kombinasi linear berhingga dan membuktikan kesetaraannya dengan irisan semua submodul yang memuat S.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi RS = ∑_{s ∈ S} Rs sebagai kombinasi R-linear berhingga; • Kesamaan RS = ⋂ {N ≤ M : S ⊆ N}; • Kasus khusus himpunan kosong: rentang(∅) = {0_M}</p>
+<p>• Kombinasi linear berhingga ∑_{i=1}^k rᵢsᵢ; • Bukti kesetaraan konstruktif vs irisan; • Kasus S = ∅ menghasilkan {0}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Rentang (span) dari subhimpunan S ⊆ M atas R, ditulis RS atau ⟨S⟩_R, adalah himpunan {∑_{i=1}^k r_i s_i : k ≥ 0, r_i ∈ R, s_i ∈ S} (dengan jumlah kosong = 0_M).</p>
+<p>Untuk S ⊆ M, submodul yang dibangkitkan oleh S adalah R·S = ⟨S⟩ := {∑_{i=1}^k rᵢsᵢ | k ≥ 0, rᵢ ∈ R, sᵢ ∈ S} (dengan k = 0 bernilai 0_M).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tunjukkan himpunan kombinasi berhingga K = {∑ r_i s_i} adalah submodul (tertutup selisih dan skalar) dan memuat S (via 1_R · s). 2) Jadi ⋂_{S ⊆ N} N ⊆ K. 3) Sebaliknya, setiap submodul N yang memuat S wajib memuat semua kombinasi berhingga ∑ r_i s_i, jadi K ⊆ ⋂ N.</p>
+<p>1. Tunjukkan himpunan kombinasi berhingga tertutup terhadap penjumlahan dan skalar R, serta memuat S. 2. Tunjukkan setiap submodul K yang memuat S wajib memuat seluruh kombinasi linear berhingga unsur S.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ², ambil S = {(2, 1), (4, 3)}. Rentangnya ℤS = {a(2, 1) + b(4, 3) : a, b ∈ ℤ} = {(2a + 4b, a + 3b)}. Apakah (0, 2) ∈ ℤS? Selesaikan 2a + 4b = 0 ⇒ a = -2b, substitusi ke -2b + 3b = b = 2 ⇒ a = -4, b = 2. Verifikasi: -4(2, 1) + 2(4, 3) = (0, 2), ya! Apakah (1, 0) ∈ ℤS? Tidak, karena koordinat pertama 2a + 4b selalu genap. Latihan: Tentukan apakah x² + 1 berada dalam rentang S = {x² + x, x - 1} atas ℝ di dalam ℝ[x] (ya: 1(x² + x) + (-1)(x - 1) = x² + 1).</p>
+<p>Contoh: Di M = ℝ[x] atas ℝ, himpunan S = {1, x, x², …} membangkitkan seluruh ℝ[x] karena tiap polinomial berderajat berhingga adalah kombinasi linear berhingga dari suku-suku S (sedangkan deret pangkat ∑_{n=0}^∞ xⁿ tidak berada di ⟨S⟩). Latihan: Di ℤ², tentukan apakah (5, 7) berada dalam rentang S = {(1, 2), (2, 1)} atas ℤ. (Kunci: Pecahkan a(1, 2) + b(2, 1) = (5, 7) ⇒ a + 2b = 5 dan 2a + b = 7 ⇒ a = 3, b = 1 ∈ ℤ, jadi (5, 7) ∈ ⟨S⟩.)</p>
 <h4>Batas Cakupan</h4>
-<p>Semua kombinasi linear wajib berhingga meskipun S himpunan tak-berhingga.</p>
+<p>Kombinasi linear tak-berhingga memerlukan topologi/kelengkapan dan tidak didefinisikan dalam teori modul aljabar murni.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 4A dan Bab 4B; menjadi definisi operasional untuk Bab 8B–8F dan Bab 11A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-04A, B23-04C; Pemakai: B23-08B–E, B23-11A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Finitely generated modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis jumlah tak-berhingga ∑_{i=1}^∞ r_i s_i dalam rentang aljabar, atau lupa bahwa rentang(∅) = {0_M} bukan ∅.</p>
+<p>Mengizinkan penjumlahan tak-berhingga ketika menulis unsur dari ⟨S⟩ untuk S tak-berhingga.</p>
 </details>
+
 <details>
-<summary><h3>B. Himpunan pembangkit berhingga sebagai peta surjektif dari R^n</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: unsur m₁, …, m_n membangkitkan M atas R jika dan hanya jika peta evaluasi φ : R^n → M, (r₁, …, r_n) ↦ ∑ r_i m_i bersifat surjektif.</p>
+<summary><h3>B. Modul terbangkit berhingga (finitely generated)</h3></summary>
+<p><strong>ID:</strong> B23-08B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Modul M disebut terbangkit berhingga jika M = ⟨s₁, …, sₙ⟩ untuk sejumlah berhingga unsur, yang setara dengan adanya epimorfisme Rⁿ ↠ M.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menerjemahkan sifat keterbangkitan berhingga menjadi keberadaan epimorfisme R-modul R^n → M.</p>
+<p>Pembaca dapat mengenali modul terbangkit berhingga dan membuktikan kesetaraannya dengan eksistensi pemetaan R-linear surjektif dari Rⁿ ke M.</p>
 <h4>Poin bahasan</h4>
-<p>• Konstruksi peta evaluasi φ : R^n → M pada vektor satuan standar; • Ekuivalensi M = Rm₁ + … + Rm_n ⇔ im(φ) = M; • Definisi modul dibangun berhingga (finitely generated)</p>
+<p>• Definisi himpunan pembangun berhingga; • Karakterisasi melalui surjeksi Rⁿ ↠ M; • Contoh modul yang tidak terbangkit berhingga (seperti ℚ atas ℤ).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul M disebut dibangun berhingga (finitely generated) atas R jika terdapat m₁, …, m_n ∈ M sehingga M = Rm₁ + … + Rm_n, atau setara dengan adanya peta R-linear surjektif φ : R^n → M.</p>
+<p>R-modul M disebut terbangkit berhingga bila terdapat n ≥ 0 dan s₁, …, sₙ ∈ M sehingga M = Rs₁ + … + Rsₙ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Diberikan m₁, …, m_n ∈ M, definisikan φ(r₁, …, r_n) = ∑_{i=1}^n r_i m_i. 2) Cek φ R-linear (Bab 5A). 3) Buktikan im(φ) = Rm₁ + … + Rm_n, sehingga φ surjektif ⇔ m₁, …, m_n membangkitkan M.</p>
+<p>1. Jika M = ⟨s₁, …, sₙ⟩, definisikan φ: Rⁿ → M dengan φ(r₁, …, rₙ) = ∑ rᵢsᵢ; φ jelas R-linear dan surjektif. 2. Sebaliknya, jika φ: Rⁿ ↠ M surjektif, ambil sᵢ = φ(eᵢ) sebagai pembangun M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul M = ℤ/4ℤ ⊕ ℤ/6ℤ dibangun oleh m₁ = ([1], [0]) dan m₂ = ([0], [1]) karena φ : ℤ² → M, (a, b) ↦ ([a]_4, [b]_6) adalah epimorfisme ℤ-linear (sebab setiap ([u], [v]) = φ(u, v)). Perhatikan bahwa n = 2 cukup, dan bahkan apakah 1 generator cukup? Tidak, karena M tidak siklik (fpb(4, 6) = 2 &gt; 1). Latihan: Tuliskan peta surjektif eksplisit φ : ℝ[x]² → I untuk ideal I = (x, 2) ⊆ ℝ[x] (catatan: di ℝ[x], (x, 2) = ℝ[x] karena 1 = (1/2)·2, jadi n = 1 saja cukup; bandingkan dengan ideal (x, y) di ℝ[x, y] yang butuh n = 2).</p>
+<p>Contoh: Modul ℚ atas ℤ tidak terbangkit berhingga: andaikan ℚ = ⟨a₁/b₁, …, aₙ/bₙ⟩ dengan B = b₁b₂…bₙ ≠ 0, maka setiap kombinasi linear bulat memiliki penyebut pembagi B, sehingga 1/(2B) tidak mungkin tercapai. Latihan: Buktikan bahwa ideal (2, x) ⊂ ℤ[x] adalah ℤ[x]-modul terbangkit berhingga oleh 2 unsur, tetapi tidak dapat dibangkitkan oleh 1 unsur. (Kunci: Dibangkitkan oleh {2, x}; andaikan (2, x) = (d), maka d | 2 dan d | x di ℤ[x] memaksa d = ±1, padahal 1 ∉ (2, x).)</p>
 <h4>Batas Cakupan</h4>
-<p>Peta φ : R^n → M belum tentu injektif; kernelnya adalah modul relasi yang dibahas di Bab 16.</p>
+<p>Submodul dari modul terbangkit berhingga tidak selalu terbangkit berhingga bila R bukan gelanggang Noetherian; sifat keturunan ini dibahas pada Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 8A dan Bab 4D; menjadi pintu masuk Bab 12E dan Bab 16A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-08A, B23-06B; Pemakai: B23-08C, B23-16A, B23-17A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Finitely generated modules, Proposisi 2.3); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira peta φ : R^n → M dari generator harus bijektif; padahal kebanyakan modul memiliki relasi tak-trivial sehingga ker(φ) ≠ {0}.</p>
+<p>Mengira setiap modul terbangkit berhingga bersifat bebas atau bahwa semua submodulnya juga pasti terbangkit berhingga atas sebarang gelanggang.</p>
 </details>
+
 <details>
-<summary><h3>C. Menambah atau menghapus generator yang bergantung</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: menambah unsur baru yang sudah berada di dalam rentang S tidak mengubah ⟨S⟩, dan menghapus unsur yang merupakan kombinasi linear unsur lain mempertahankan ⟨S⟩.</p>
+<summary><h3>C. Pewarisan sifat terbangkit berhingga ke hasil bagi dan perluasan</h3></summary>
+<p><strong>ID:</strong> B23-08C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Citra homomorfik dan hasil bagi dari modul terbangkit berhingga selalu terbangkit berhingga, demikian pula modul M jika N dan M/N keduanya terbangkit berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyederhanakan himpunan pembangkit dengan membuang generator yang bergantung secara linear atas R.</p>
+<p>Pembaca dapat membuktikan pelestarian sifat terbangkit berhingga di bawah pemetaan surjektif dan perluasan modul.</p>
 <h4>Poin bahasan</h4>
-<p>• Invariansi rentang ⟨S ∪ {w}⟩ = ⟨S⟩ bila w ∈ ⟨S⟩; • Penghapusan s_k bila s_k ∈ ⟨S \ {s_k}⟩; • Perbedaan penting dengan basis: ketergantungan tidak berarti setiap unsur bisa dibuang</p>
+<p>• Pelestarian pembangun oleh f: M ↠ N; • Pengangkatan pembangun M/N ke M bersama pembangun N; • Ketidakwarisan otomatis ke submodul N ≤ M.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Unsur w ∈ M disebut bergantung (redundant) terhadap himpunan S jika w ∈ ⟨S⟩_R.</p>
+<p>Jika N ≤ M dan baik N maupun M/N terbangkit berhingga, maka M terbangkit berhingga dengan banyak pembangun paling banyak |S_N| + |S_{M/N}|.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Jika w = ∑ c_i s_i dengan s_i ∈ S, setiap kombinasi r_0 w + ∑ r_i s_i dapat ditulis ulang sebagai ∑ (r_0 c_i + r_i) s_i ∈ ⟨S⟩. 2) Oleh karena itu ⟨S ∪ {w}⟩ = ⟨S⟩. 3) Ulangi penghapusan satu per satu hingga tidak ada lagi unsur yang berada dalam rentang sisanya.</p>
+<p>1. Misalkan N = ⟨u₁, …, uₖ⟩ dan M/N = ⟨v̄₁, …, v̄ₘ⟩ dengan wakil vⱼ ∈ M. 2. Untuk sebarang m ∈ M, tulis m + N = ∑ rⱼ(vⱼ + N) ⇒ m − ∑ rⱼvⱼ ∈ N ⇒ m − ∑ rⱼvⱼ = ∑ sᵢuᵢ. 3. Jadi {u₁, …, uₖ, v₁, …, vₘ} membangkitkan M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ², ambil S = {(1, 1), (2, 3), (5, 7)}. Perhatikan bahwa (5, 7) = 1·(1, 1) + 2·(2, 3), sehingga (5, 7) berada dalam rentang {(1, 1), (2, 3)} dan dapat dihapus tanpa mengubah rentang. Selanjutnya, karena det([1, 2; 1, 3]) = 1, setiap (x, y) ∈ ℤ² = (3x - 2y)(1, 1) + (-x + y)(2, 3), sehingga {(1, 1), (2, 3)} membangkitkan seluruh ℤ². Latihan: Sederhanakan himpunan pembangkit {(2, 0), (0, 3), (4, 6)} pada ℤ² dan periksa apakah rentangnya sama dengan ℤ² (tidak, rentangnya 2ℤ ⊕ 3ℤ).</p>
+<p>Contoh: Untuk M = ℝ[x₁, x₂, …], gelanggang polinomial tak-berhingga variabel atas ℝ, ideal I = (x₁, x₂, …) tidak terbangkit berhingga meskipun M = R·1 terbangkit oleh 1 unsur! Ini contoh nyata M terbangkit berhingga dengan submodul I tidak terbangkit berhingga. Latihan: Misalkan N = 2ℤ ⊆ ℤ dan ℤ/2ℤ dibangkitkan oleh [1]₂. Tuliskan himpunan pembangun ℤ yang diperoleh dari prosedur pengangkatan di atas dan sederhanakan bila bisa. (Kunci: Prosedur memberi {2, 1}, yang langsung menyederhana ke {1}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Proses pemangkasan ini menghasilkan himpunan pembangkit minimal terhadap inklusi, bukan selalu himpunan pembangkit berkapasitas minimum.</p>
+<p>Kriteria kapan semua submodul dari modul terbangkit berhingga juga terbangkit berhingga adalah syarat Noetherian pada Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 8A; menjadi penghubung langsung ke fenomena Bab 8D. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-08B, B23-07A; Pemakai: B23-17A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Finitely generated modules); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira di atas gelanggang R, jika a₁ s₁ + … + a_k s_k = 0 dengan a₁ ≠ 0, maka s₁ selalu bisa dihapus dari himpunan pembangkit (salah jika a₁ bukan unit di R!).</p>
+<p>Mengira jika M terbangkit berhingga dan N ≤ M, maka N pasti terbangkit berhingga (salah atas gelanggang non-Noetherian).</p>
 </details>
+
 <details>
-<summary><h3>D. Himpunan pembangkit minimal bukan berarti berorde terkecil</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: berbeda dari ruang vektor, himpunan pembangkit minimal terhadap inklusi dapat memiliki jumlah anggota lebih banyak daripada jumlah generator minimum modul.</p>
+<summary><h3>D. Jumlah pembangun minimal bukan peringkat bebas</h3></summary>
+<p><strong>ID:</strong> B23-08D</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Jumlah minimum pembangun μ(M) suatu modul tidak sama dengan konsep dimensi ruang vektor dan dapat berperilaku tidak aditif pada jumlah langsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa himpunan {2, 3} adalah himpunan pembangkit minimal terhadap inklusi bagi ℤ-modul ℤ meskipun ℤ dapat dibangkitkan oleh satu unsur {1}.</p>
+<p>Pembaca dapat membedakan jumlah pembangun minimal μ(M) dari peringkat modul bebas dan menghitung kasus di mana μ(M₁ ⊕ M₂) &lt; μ(M₁) + μ(M₂).</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi himpunan pembangkit minimal (tak ada subhimpunan sejati yang membangkitkan); • Verifikasi ℤ = ⟨2, 3⟩_ℤ dan 2ℤ ≠ ℤ, 3ℤ ≠ ℤ; • Perbandingan dengan Teorema Pertukaran Steinitz yang hanya berlaku atas medan</p>
+<p>• Ketidaksamaan μ(M₁ ⊕ M₂) ≤ μ(M₁) + μ(M₂); • Kasus ketat μ(ℤ/2ℤ ⊕ ℤ/3ℤ) = 1 &lt; 1 + 1; • Himpunan pembangun minimal yang memiliki panjang berbeda pada modul yang sama.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan pembangkit S dari M disebut minimal (terhadap inklusi) jika untuk setiap s ∈ S, ⟨S \ {s}⟩ ≠ M.</p>
+<p>Bilangan μ(M) adalah kardinalitas terkecil dari himpunan pembangun M. Sebuah himpunan pembangun S disebut minimal (tak-terkurangi) bila tidak ada S' ⊊ S yang membangkitkan M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Buktikan ⟨S⟩ = M dengan menyatakan setiap generator baku sebagai kombinasi S (misal 1 = (-1)·2 + 1·3). 2) Untuk setiap s ∈ S, buktikan ⟨S \ {s}⟩ ⊊ M dengan menunjukkan ada unsur M yang hilang. 3) Bandingkan |S| dengan ukuran himpunan pembangkit lain.</p>
+<p>1. Uji apakah satu pembangun cukup untuk ℤ/mℤ ⊕ ℤ/nℤ: cukup bila gcd(m, n) = 1. 2. Bandingkan himpunan pembangun minimal berlainan ukuran pada ℤ: {1} berukuran 1, sedangkan {2, 3} berukuran 2 dan tak-terkurangi (karena ⟨2⟩ ≠ ℤ dan ⟨3⟩ ≠ ℤ)!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk M = ℤ sebagai ℤ-modul, S₁ = {1} membangkitkan ℤ dengan |S₁| = 1. Sekarang tinjau S₂ = {2, 3}. Karena (-1)·2 + 1·3 = 1, maka setiap n ∈ ℤ = (-n)·2 + n·3 ∈ ⟨2, 3⟩. Namun jika 3 dihapus, ⟨2⟩ = 2ℤ ≠ ℤ (1 ∉ 2ℤ); jika 2 dihapus, ⟨3⟩ = 3ℤ ≠ ℤ (1 ∉ 3ℤ). Jadi {2, 3} minimal terhadap inklusi namun berukuran 2! Bahkan himpunan {6, 10, 15} juga himpunan pembangkit minimal berukuran 3 karena fpb(6,10,15)=1 sedangkan fpb tiap pasangan &gt; 1! Latihan: Buktikan bahwa {6, 10, 15} adalah himpunan pembangkit minimal bagi ℤ berukuran 3 (cek fpb(6,10)=2, fpb(6,15)=3, fpb(10,15)=5, dan 6(-1)+10(-1)+15(1)=-1).</p>
+<p>Contoh: Di ℤ, himpunan {2, 3} membangkitkan ℤ (sebab −1·2 + 1·3 = 1) dan tak-satu pun anggotanya bisa dibuang, padahal {1} membangkitkan ℤ dengan 1 unsur! Selain itu, μ(ℤ/2ℤ ⊕ ℤ/3ℤ) = μ(ℤ/6ℤ) = 1 karena dibangkitkan oleh ([1]₂, [1]₃). Latihan: Tunjukkan bahwa {6, 10, 15} adalah himpunan pembangun minimal dari ℤ yang berukuran 3. (Kunci: −1·6 − 1·10 + 1·15 = −1 ⇒ ⟨6, 10, 15⟩ = ℤ; namun ⟨6, 10⟩ = 2ℤ ≠ ℤ, ⟨6, 15⟩ = 3ℤ ≠ ℤ, ⟨10, 15⟩ = 5ℤ ≠ ℤ, sehingga tak ada unsur yang dapat dibuang.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menunjukkan mengapa tidak ada teorema kardinalitas basis seperti pada ruang vektor untuk himpunan pembangkit sembarang.</p>
+<p>Invariansi ukuran basis pada modul bebas memerlukan kebebasan linear, bukan sekadar minimalitas himpunan pembangun (Bab 11 dan 15).</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 8C dengan ruang vektor (Bab 2C); menyiapkan Bab 11A dan Bab 15D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.2.</p>
+<p>Alat: B23-08A, B23-04E; Pemakai: B23-11B, B23-14B. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menerapkan anggapan ruang vektor bahwa setiap himpunan pembangkit minimal selalu mempunyai jumlah unsur yang sama dengan dimensi/peringkat.</p>
+<p>Mengira himpunan pembangun yang tidak dapat diperkecil lagi (minimal/irredundant) otomatis menjadi basis atau selalu memiliki ukuran sama.</p>
 </details>
+
 <details>
-<summary><h3>E. Keterbangkitan berhingga pada hasil bagi versus submodul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: citra homomorfik (dan hasil bagi) dari modul dibangun berhingga selalu dibangun berhingga, sedangkan submodulnya belum tentu demikian bila R bukan Noetherian.</p>
+<summary><h3>E. Ketergantungan keterbangkitan berhingga pada pilihan gelanggang skalar</h3></summary>
+<p><strong>ID:</strong> B23-08E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Modul yang sama bisa tidak terbangkit berhingga atas subgelanggang R, namun menjadi terbangkit berhingga (bahkan siklik) atas gelanggang yang lebih besar S.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan pewarisan keterbangkitan berhingga ke M/N serta menyajikan contoh submodul tak-dibangun-berhingga di dalam modul dibangun berhingga.</p>
+<p>Pembaca dapat membandingkan keterbangkitan berhingga suatu modul saat gelanggang skalarnya diubah.</p>
 <h4>Poin bahasan</h4>
-<p>• Bukti bahwa jika m₁, …, m_n membangkitkan M, maka [m₁], …, [m_n] membangkitkan M/N; • Pewarisan oleh citra peta surjektif f : M ↠ P; • Contoh penyangkalan submodul: ideal (x₁, x₂, x₃, …) di dalam gelanggang polinomial k[x₁, x₂, …]</p>
+<p>• M tidak terbangkit berhingga atas R vs terbangkit berhingga atas S ⊇ R; • Kasus ℚ atas ℤ vs ℚ atas ℚ; • Kasus k[x] atas k vs k[x] atas k[x].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Sifat dibangun berhingga tertutup terhadap hasil bagi dan citra homomorfik, tetapi tidak selalu tertutup terhadap pengambilan submodul atas gelanggang umum.</p>
+<p>Jika R ⊆ S dan M adalah S-modul, keterbangkitan berhingga atas R selalu menyiratkan keterbangkitan berhingga atas S, tetapi tidak sebaliknya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk hasil bagi M/N: jika M = ∑_{i=1}^n R m_i, ambil sebarang [m] ∈ M/N; tulis m = ∑ r_i m_i, maka [m] = π(m) = ∑ r_i [m_i]. 2) Untuk submodul tak-dibangun-berhingga: ambil R = k[x₁, x₂, …] sebagai R-modul atas dirinya sendiri (dibangun oleh {1}), lalu ambil submodul I = (x₁, x₂, …) yang tak dapat dibangkitkan oleh berhingga banyak polinomial.</p>
+<p>1. Jika M = ∑_{i=1}^n Rsᵢ, maka M = ∑_{i=1}^n Ssᵢ karena R ⊆ S. 2. Sebaliknya, jika S sendiri tidak terbangkit berhingga sebagai R-modul, maka S sebagai S-modul (dibangkitkan oleh 1) tidak terbangkit berhingga sebagai R-modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gelanggang R = ℚ[x₁, x₂, x₃, …] adalah R-modul dibangun berhingga (cukup 1 generator, yaitu 1_R). Namun submodul (ideal) I = (x₁, x₂, x₃, …) ⊆ R tidak dibangun berhingga karena sebarang n elemen f₁, …, f_n ∈ I hanya memuat berhingga banyak variabel x₁, …, x_N, sehingga x_{N+1} ∉ (f₁, …, f_n). Sementara itu, untuk M = ℤ² dan sebarang submodul N ≤ ℤ², hasil baginya ℤ²/N pasti dibangun oleh maksimal 2 kelas [(1,0)], [(0,1)]. Latihan: Jika φ : M → P peta R-linear surjektif dan M dibangun oleh 3 unsur, berapa batas atas jumlah generator yang dibutuhkan P? (maksimal 3 unsur).</p>
+<p>Contoh: k[x] sebagai k[x]-modul dibangkitkan oleh 1 unsur ({1}), tetapi sebagai k-modul (ruang vektor) ia berdimensi tak-berhingga dengan basis {1, x, x², …}. Demikian pula ℤ[1/2] atas ℤ[1/2] dibangkitkan oleh 1 unsur, tetapi atas ℤ ia tidak terbangkit berhingga. Latihan: Tentukan apakah ℝ[x] terbangkit berhingga atas ℂ? Tidak terdefinisi langsung tanpa aksi; bagaimana dengan ℂ[x] atas ℝ[x]? (Kunci: ℂ[x] dibangkitkan oleh 2 unsur {1, i} atas ℝ[x], jadi terbangkit berhingga atas ℝ[x], tetapi tidak atas ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Syarat cukup agar semua submodul mewarisi sifat dibangun berhingga (kondisi Noetherian) dibahas tuntas di Buku 24.</p>
+<p>Transisi sistematis antara modul atas k dan atas k[x] melalui operator linear menjadi topik utama Bab 18.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 7C dan Bab 8B; memberi batas tegas menuju Buku 24 (Gelanggang Noetherian). Rujukan: Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-02D, B23-08B; Pemakai: B23-18B. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Finitely generated modules).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira setiap submodul dari modul dibangun berhingga pasti dibangun berhingga pula seperti halnya subruang pada ruang vektor berdimensi berhingga.</p>
+<p>Menyebut suatu himpunan "terbangkit berhingga" tanpa menyebutkan gelanggang skalarnya.</p>
 </details>
+</details>
+
 <details>
-<summary><h3>F. Gelanggang polinomial k[x] tidak dibangun berhingga sebagai k-modul</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: k[x] dibangun oleh satu unsur {1} sebagai k[x]-modul, namun tidak dibangun berhingga sebagai k-modul karena derajat polinomial tidak terbatas.</p>
+<summary><h2>Bab 9: Modul siklik sebagai hasil bagi gelanggang skalar</h2></summary>
+<p><strong>Catatan:</strong> Setiap modul siklik Rm adalah citra homomorfik dari gelanggang skalar R melalui pemetaan evaluasi r ↦ rm, sehingga isomorfik dengan R/Ann_R(m).</p>
+<p><strong>Batas Bab:</strong> Membahas modul siklik R-modul, karakterisasi hasil bagi R/I, serta modul sederhana sebagai R/m untuk ideal maksimal; belum menyusun teori umum anihilator modul tak-siklik (Bab 10).</p>
+
+<details>
+<summary><h3>A. Pemetaan dari R ke Rm dan isomorfisme R/Ann(m)</h3></summary>
+<p><strong>ID:</strong> B23-09A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Modul siklik yang dibangkitkan oleh satu unsur m selalu isomorfik dengan R/I untuk tepat satu ideal I = Ann_R(m).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan k[x] tidak dibangun berhingga atas medan k memakai argumen derajat maksimum himpunan berhingga.</p>
+<p>Pembaca dapat membuktikan setiap R-modul siklik M = Rm isomorfik dengan R/Ann_R(m) dan menentukan ideal I secara eksplisit.</p>
 <h4>Poin bahasan</h4>
-<p>• Perbedaan k[x] sebagai k[x]-modul (siklik) versus k-modul; • Argumen batas derajat D = max deg(p_i) untuk sembarang himpunan berhingga {p₁, …, p_n}; • Konstruksi saksi x^(D+1) di luar rentang k</p>
+<p>• Definisi modul siklik M = Rm; • Pemetaan ev_m: R → M dengan ev_m(r) = rm; • Bukti ker(ev_m) = Ann_R(m) ideal dari R dan M ≅ R/Ann_R(m).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gelanggang polinomial k[x] atas medan k memiliki derajat deg(∑ c_j x^j) ≤ max{j : c_j ≠ 0}.</p>
+<p>Modul M disebut siklik bila terdapat m ∈ M dengan M = Rm = {rm | r ∈ R}. Anihilator unsur m adalah Ann_R(m) := {r ∈ R | rm = 0_M}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Andaikan k[x] dibangun oleh berhingga banyak polinomial p₁, …, p_n atas k. 2) Tetapkan D = max(0, deg(p₁), …, deg(p_n)). 3) Setiap kombinasi k-linear ∑ c_i p_i berderajat paling tinggi D, sehingga x^(D+1) ∈ k[x] tidak pernah tercapai (kontradiksi).</p>
+<p>1. Definisikan φ: R → M dengan φ(r) = rm. 2. φ adalah homomorfisme R-modul karena (r₁ + sr₂)m = r₁m + s(r₂m). 3. Karena M = Rm, φ surjektif. 4. ker(φ) = {r ∈ R | rm = 0} = Ann_R(m). 5. Oleh Teorema Isomorfisme Pertama, R/Ann_R(m) ≅ Rm.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil himpunan berhingga S = {1 + x, 2 - x², x³} di ℝ[x]. Derajat maksimumnya D = 3. Setiap kombinasi ℝ-linear c₁(1 + x) + c₂(2 - x²) + c₃x³ berderajat ≤ 3, sehingga x⁴ tidak berada dalam rentang ℝ dari S. Namun sebagai ℝ[x]-modul, ℝ[x] dibangkitkan oleh {1} karena x⁴ = x⁴ · 1. Latihan: Gunakan argumen serupa untuk membuktikan bahwa ℤ[1/2] = {a/2^k : a ∈ ℤ, k ≥ 0} tidak dibangun berhingga sebagai ℤ-modul (petunjuk: lihat penyebut pangkat 2 maksimum dari berhingga banyak generator).</p>
+<p>Contoh: Pandang M = ℤ/12ℤ atas R = ℤ dan m = [4]₁₂. Submodul siklik ℤ·[4]₁₂ = {[0], [4], [8]}. Pemetaan φ(r) = r[4]₁₂ memiliki ker(φ) = {r ∈ ℤ | 12 | 4r} = 3ℤ, sehingga ℤ·[4]₁₂ ≅ ℤ/3ℤ. Latihan: Untuk R = ℝ[x] dan M = ℝ[x]/(x² − 1), tentukan submodul siklik yang dibangkitkan oleh m = (x − 1) + (x² − 1) beserta ideal anihilatornya. (Kunci: Ann_{ℝ[x]}(m) = (x + 1), sehingga Rm ≅ ℝ[x]/(x + 1) ≅ ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Khusus membedakan keterbangkitan berhingga ketika gelanggang skalar diperkecil (dari k[x] ke k).</p>
+<p>Ketunggalan ideal I (bahwa R/I ≅ R/J sebagai R-modul memaksa I = J) dibahas pada B23-09C; tidak berlaku bila R/I dan R/J hanya dibandingkan sebagai gelanggang? Sebaliknya, sebagai R-modul I = Ann_R(R/I) memang tunggal!</p>
 <h4>Keterkaitan</h4>
-<p>Memperdalam Bab 2E dan Bab 8B; menjadi pendahuluan bagi Bab 10D (ℚ atas ℤ) dan Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-03D, B23-06B; Pemakai: B23-09B–E, B23-10A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 &amp; §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menjawab 'k[x] dibangun oleh {1}' tanpa menyebutkan apakah sebagai k[x]-modul atau sebagai k-modul.</p>
+<p>Mengira modul siklik harus memiliki anihilator nol (yaitu isomorfik dengan R); padahal R/I selalu siklik yang dibangkitkan oleh 1 + I.</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 9: Modul siklik dan klasifikasi melalui ideal</h2></summary>
-<p><strong>Catatan:</strong> Batas: modul yang dibangkitkan oleh satu unsur m, ideal pemusnah (annihilator) Ann_R(m), teorema klasifikasi Rm ≅ R/Ann_R(m), dan pembedaan modul berorde sama.</p>
-<details>
-<summary><h3>A. Definisi modul siklik dan peta dari R</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: modul M bersifat siklik jika M = Rm untuk suatu m ∈ M, yang ekuivalen dengan adanya epimorfisme R-modul φ_m : R → M melalui r ↦ rm.</p>
+<summary><h3>B. Modul sederhana dan ideal maksimal</h3></summary>
+<p><strong>ID:</strong> B23-09B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> R-modul tak-nol M sederhana (tidak punya submodul sejati tak-nol) jika dan hanya jika M ≅ R/𝔪 untuk suatu ideal maksimal 𝔪 ⊊ R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membangun peta surjektif R → Rm untuk modul siklik M dan menguji sifat siklik suatu modul.</p>
+<p>Pembaca dapat membuktikan karakterisasi modul sederhana atas gelanggang komutatif melalui ideal maksimal R.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi M = Rm = {rm : r ∈ R}; • Konstruksi peta evaluasi φ_m : R → M, r ↦ rm; • Verifikasi φ_m R-linear dan surjektif saat M = Rm</p>
+<p>• Mengapa modul sederhana pasti siklik; • Hubungan submodul R/I dengan ideal yang memuat I; • Penyetaraan kesederhanaan dengan kemaksimalan I.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>R-modul M disebut siklik jika terdapat unsur pembangkit tunggal m ∈ M sehingga M = Rm = {rm : r ∈ R}.</p>
+<p>R-modul M disebut sederhana (sederhana/tak-tereduksi) jika M ≠ {0} dan satu-satunya submodul dari M adalah {0} dan M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pilih kandidat generator m ∈ M. 2) Definisikan φ_m : R → M dengan φ_m(r) = rm. 3) Cek φ_m(ar + b) = (ar + b)m = a(rm) + bm = aφ_m(r) + φ_m(b). 4) Tunjukkan setiap x ∈ M dapat ditulis x = rm untuk suatu r ∈ R.</p>
+<p>1. Jika M sederhana, pilih m ∈ M \ {0}. Karena {0} ≠ Rm ≤ M, kesederhanaan memaksa M = Rm, jadi M siklik ≅ R/I dengan I = Ann_R(m) ≠ R. 2. Menurut Teorema Korespondensi, R/I tidak punya submodul sejati tak-nol ⇔ tidak ada ideal J dengan I ⊊ J ⊊ R ⇔ I ideal maksimal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul ℤ/6ℤ adalah ℤ-modul siklik dengan generator [1] (atau [5]) karena φ_[5] : ℤ → ℤ/6ℤ, k ↦ [5k] adalah epimorfisme (misal φ_[5](5) = [25] = [1]). Demikian pula ℤ/2ℤ ⊕ ℤ/3ℤ adalah ℤ-modul siklik dengan generator m = ([1], [1]) karena 5m = ([1], [2]), 2m = ([0], [2]), dst. menghasilkan semua 6 pasangan. Sebaliknya, ℤ/2ℤ ⊕ ℤ/2ℤ tidak siklik karena 2 · x = (0, 0) untuk setiap x sehingga satu generator maksimal menghasilkan 2 unsur. Latihan: Tentukan apakah ℝ² sebagai ℝ[x]-modul (dengan x(a, b) = (0, a)) bersifat siklik (ya, dibangkitkan oleh (1, 0) karena (a, b) = (a + bx) · (1, 0)).</p>
+<p>Contoh: Modul ℤ/pℤ atas ℤ sederhana tepat bila p prima (karena pℤ maksimal di ℤ); sedangkan ℤ/6ℤ tidak sederhana karena memuat 2ℤ/6ℤ. Atas ℝ[x], ℝ[x]/(x² + 1) sederhana karena x² + 1 tak-tereduksi di ℝ[x] sehingga (x² + 1) maksimal. Latihan: Tentukan apakah ℝ[x]/(x² − 1) adalah ℝ[x]-modul sederhana. (Kunci: Bukan, karena (x² − 1) ⊊ (x − 1) ⊊ ℝ[x] sehingga (x − 1)/(x² − 1) submodul sejati tak-nol.)</p>
 <h4>Batas Cakupan</h4>
-<p>Satu modul siklik dapat memiliki banyak generator berbeda (misal [1] dan [5] di ℤ/6ℤ).</p>
+<p>Tidak membuktikan keberadaan ideal maksimal untuk sebarang gelanggang tak-nol (yang bergantung pada Lema Zorn).</p>
 <h4>Keterkaitan</h4>
-<p>Mengkhususkan n = 1 pada Bab 8B; menjadi bahan langsung bagi Bab 9B–9C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-03B, B23-06E, B23-09A; Pemakai: B23-15A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira modul siklik hanya berupa grup siklik berhingga, padahal R sendiri (misal ℤ atau k[x]) selalu merupakan R-modul siklik.</p>
+<p>Mengira ideal prima 𝔭 sudah cukup membuat R/𝔭 menjadi modul sederhana (contoh penyangkal: ℤ/(0) = ℤ memiliki submodul sejati 2ℤ).</p>
 </details>
+
 <details>
-<summary><h3>B. Pemusnah satu unsur sebagai ideal gelanggang</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan skalar yang membunuh m ∈ M, yakni Ann_R(m) = {r ∈ R : rm = 0_M}, selalu membentuk ideal dari gelanggang R dan berimpit dengan ker(φ_m).</p>
+<summary><h3>C. Ketunggalan ideal pembagi pada isomorfisme R/I ≅ R/J</h3></summary>
+<p><strong>ID:</strong> B23-09C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Dua modul siklik R/I dan R/J isomorfik sebagai R-modul jika dan hanya jika I = J.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan Ann_R(m) adalah ideal dari R dan menghitungnya untuk unsur pada modul hasil bagi serta modul torsi.</p>
+<p>Pembaca dapat membuktikan R/I ≅_R R/J memaksa I = J melalui invarian anihilator modul, serta membandingkannya dengan kasus bukan-R-modul.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi Ann_R(m) = {r ∈ R : rm = 0_M}; • Identifikasi Ann_R(m) = ker(φ_m : R → Rm); • Verifikasi Ann_R(m) tertutup penjumlahan dan serapan perkalian sr ∈ Ann_R(m)</p>
+<p>• Bukti Ann_R(R/I) = I; • Pengawetan anihilator oleh isomorfisme R-modul; • Contoh penting: ketunggalan I hanya berlaku sebagai R-modul!</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemusnah (annihilator) dari unsur m ∈ M di dalam R adalah Ann_R(m) = {r ∈ R : rm = 0_M} ⊆ R.</p>
+<p>Anihilator modul M didefinisikan oleh Ann_R(M) := {r ∈ R | rm = 0 untuk semua m ∈ M}. Untuk M = R/I, Ann_R(R/I) = I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cek 0_R · m = 0_M ⇒ 0_R ∈ Ann_R(m). 2) Jika r, s ∈ Ann_R(m), maka (r - s)m = rm - sm = 0_M - 0_M = 0_M, jadi r - s ∈ Ann_R(m). 3) Jika a ∈ R dan r ∈ Ann_R(m), maka (ar)m = a(rm) = a · 0_M = 0_M, jadi ar ∈ Ann_R(m). 4) Karena R komutatif, Ann_R(m) adalah ideal dua sisi.</p>
+<p>1. Jika r ∈ I, maka r(a + I) = ra + I = 0 + I untuk semua a ∈ R, sehingga I ⊆ Ann_R(R/I). 2. Jika r ∈ Ann_R(R/I), evaluasi pada 1 + I memberi r + I = 0 + I ⇒ r ∈ I. 3. Jika φ: R/I → R/J isomorfisme R-modul, maka r(x) = 0 ⇔ r(φ(x)) = 0, sehingga I = Ann_R(R/I) = Ann_R(R/J) = J.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ-modul M = ℤ/12ℤ, hitung Ann_ℤ([4]). Kita cari k ∈ ℤ dengan k[4]_12 = [0]_12, yaitu 12 | 4k ⇔ 3 | k, sehingga Ann_ℤ([4]) = 3ℤ. Pada R = ℝ[x] dan M = ℝ² dengan aksi x(a, b) = (0, a), untuk m = (1, 0): c₀(1, 0) + c₁x(1, 0) + c₂x²(1, 0) + … = (c₀, c₁) = (0, 0) ⇔ c₀ = c₁ = 0, jadi Ann_{ℝ[x]}((1, 0)) = (x²). Latihan: Hitung Ann_ℤ(([2]_6, [3]_9)) pada ℤ/6ℤ ⊕ ℤ/9ℤ (jawaban: k[2]_6 = [0] ⇔ 3 | k dan k[3]_9 = [0] ⇔ 3 | k, jadi 3ℤ).</p>
+<p>Contoh: Di R = ℝ[x], modul siklik ℝ[x]/(x − 1) dan ℝ[x]/(x − 2) keduanya isomorfik dengan ℝ sebagai ruang vektor atas ℝ, tetapi TIDAK isomorfik sebagai ℝ[x]-modul karena anihilatornya berbeda: (x − 1) ≠ (x − 2). Latihan: Buktikan bahwa jika φ: ℤ/mℤ → ℤ/nℤ isomorfisme ℤ-modul (dengan m, n ≥ 1), maka m = n. (Kunci: Ann_ℤ(ℤ/mℤ) = mℤ dan Ann_ℤ(ℤ/nℤ) = nℤ; isomorfisme menyamakan mℤ = nℤ ⇒ m = n.)</p>
 <h4>Batas Cakupan</h4>
-<p>Khusus pemusnah satu unsur; pemusnah seluruh modul Ann_R(M) dibahas di Bab 10A.</p>
+<p>Ketunggalan I = J khusus untuk isomorfisme R-modul atas gelanggang R komutatif yang sama; sebagai grup aditif atau ruang vektor atas submedan, R/I dan R/J bisa isomorfik meski I ≠ J.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 6A dan Bab 9A; langsung menjadi penyebut pada klasifikasi Bab 9C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-05C, B23-09A; Pemakai: B23-10A, B23-10D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis Ann_R(m) sebagai submodul dari M alih-alih ideal dari R, atau lupa memeriksa serapan skalar (ar)m = a(rm) = 0.</p>
+<p>Mengira ℝ[x]/(x − 1) ≅ ℝ[x]/(x − 2) sebagai ℝ[x]-modul hanya karena keduanya berdimensi 1 atas ℝ.</p>
 </details>
+
 <details>
-<summary><h3>C. Teorema klasifikasi modul siklik</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap R-modul siklik M = Rm isomorfik sebagai R-modul dengan gelanggang hasil bagi R/Ann_R(m).</p>
+<summary><h3>D. Submodul dari modul siklik dan masalah non-siklik</h3></summary>
+<p><strong>ID:</strong> B23-09D</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Submodul dari modul siklik tidak selalu siklik bila gelanggang R bukan PID; hanya atas PID setiap submodul dari modul siklik dijamin siklik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan Rm ≅ R/Ann_R(m) menggunakan Teorema Isomorfisme Pertama dan menentukan korespondensi antara modul siklik dan ideal dari R.</p>
+<p>Pembaca dapat menunjukkan contoh submodul tak-siklik dari modul siklik atas gelanggang polinomial dua peubah atau ℤ[x].</p>
 <h4>Poin bahasan</h4>
-<p>• Penerapan Teorema Isomorfisme I pada φ_m : R → Rm; • Klasifikasi penuh: M siklik ⇔ M ≅ R/I untuk suatu ideal tunggal I = Ann_R(M); • Ketunggalan ideal I (R/I ≅ R/J sebagai R-modul ⇔ I = J)</p>
+<p>• Hubungan submodul R/I dengan ideal di atas I; • Contoh penyangkal: R = ℤ[x] dan N = (2, x) ⊂ R; • Mengapa tidak ada paradoks dengan kasus R = ℤ atau k[x].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap R-modul siklik M = Rm, pemetaan R/Ann_R(m) → Rm yang mengirim [r] ↦ rm adalah isomorfisme R-modul. Lebih jauh, R/I ≅ R/J sebagai R-modul jika dan hanya jika I = J.</p>
+<p>Setiap submodul dari R-modul siklik R/I berbentuk J/I untuk suatu ideal J dengan I ⊆ J ⊆ R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Definisikan φ_m : R → Rm dengan φ_m(r) = rm. 2) Cek φ_m R-linear dan surjektif (Bab 9A), dengan ker(φ_m) = Ann_R(m) (Bab 9B). 3) Terapkan Teorema Isomorfisme I (Bab 7E) guna mendapat R/Ann_R(m) ≅ Rm. 4) Untuk ketunggalan ideal, perhatikan Ann_R(R/I) = I.</p>
+<p>1. Pilih gelanggang R yang memuat ideal bukan-utama J (misalnya ℤ[x] atau k[x, y]). 2. Pandang R sebagai R-modul siklik (dibangkitkan oleh 1). 3. Submodul J ⊂ R tidak dapat dibangkitkan oleh 1 unsur.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ[x], ideal tak-utama M = (2, x) tidak siklik, sedangkan M = ℤ[x]/(x² + 1, 5) siklik sebagai ℤ[x]-modul dengan I = (x² + 1, 5). Pada M = ℤ · m dengan m = ([1]_2, [1]_3) ∈ ℤ/2ℤ ⊕ ℤ/3ℤ, kita peroleh Ann_ℤ(m) = 2ℤ ∩ 3ℤ = 6ℤ, sehingga M ≅ ℤ/6ℤ. Latihan: Tunjukkan bahwa R/I ≅ R/J sebagai R-modul memaksa I = J (petunjuk: ambil pemusnah dari seluruh modul R/I yaitu I dan R/J yaitu J, yang harus sama di bawah isomorfisme).</p>
+<p>Contoh: Modul M = k[x, y] adalah k[x, y]-modul siklik (M = k[x, y]·1). Namun submodul N = (x, y) ⊂ M tidak siklik: andaikan (x, y) = k[x, y]·g, maka g membagi x dan y, memaksa g ∈ k×, padahal 1 ∉ (x, y). Latihan: Berikan contoh submodul sejati tak-siklik dari k[x, y]/(x²). (Kunci: Ambil N = (x, y)/(x²); pembangun x̄ dan ȳ tidak bisa direduksi menjadi 1 pembangun karena bila (x, y) = (g, x²) maka g membagi y modulo x², memaksa konstanta tak-nol.)</p>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk gelanggang komutatif R; untuk gelanggang tak-komutatif hanya memberi R/Ann_kiri(m) dengan ideal kiri.</p>
+<p>Pembuktian bahwa atas PID setiap submodul dari modul bebas/siklik berperingkat hingga selalu bebas/siklik dibahas pada teori PID (Buku 26 atau lanjutan).</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 7E dan Bab 9A–9B; kontras tajam dengan Bab 9E dan mengantar ke Bab 10A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
+<p>Alat: B23-06E, B23-09A; Pemakai: B23-11E. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira R/I ≅ R/J sebagai gelanggang sama dengan R/I ≅ R/J sebagai R-modul (sebagai R-modul, pemusnahnya harus identik sehingga I = J secara mutlak).</p>
+<p>Menggeneralisasi sifat grup siklik ("setiap subgrup dari grup siklik adalah siklik") ke modul siklik atas sembarang gelanggang R.</p>
 </details>
+
 <details>
-<summary><h3>D. Modul siklik dengan pemusnah tak-nol</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: keberadaan unsur tak-nol di Ann_R(m) membedakan modul siklik bertorsi (seperti ℤ/6ℤ) dari modul bebas berperingkat satu (seperti ℤ).</p>
+<summary><h3>E. Penguraian modul siklik oleh ideal koprima</h3></summary>
+<p><strong>ID:</strong> B23-09E</p>
+<p><strong>Peran:</strong> pengayaan</p>
+<p><strong>Catatan:</strong> Jika I + J = R (koprima), Teorema Sisa Tiongkok menghasilkan isomorfisme R-modul R/(I ∩ J) ≅ R/I ⊕ R/J.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membandingkan peta surjektif ℤ → ℤ/6ℤ berkernel 6ℤ dengan isomorfisme ℤ → ℤ berkernel {0} untuk menunjukkan peran Ann_R(m).</p>
+<p>Pembaca dapat menerapkan Teorema Sisa Tiongkok untuk menguraikan modul siklik R/(I ∩ J) menjadi jumlah langsung dan sebaliknya.</p>
 <h4>Poin bahasan</h4>
-<p>• Kondisi Ann_R(m) = {0} menjadikan Rm ≅ R (bebas berperingkat 1); • Kondisi Ann_R(m) ≠ {0} membuat unsur m bertorsi; • Peta proyeksi kanonik vs monomorfisme pada modul siklik</p>
+<p>• Syarat koprima I + J = R; • Pemetaan r + (I ∩ J) ↦ (r + I, r + J); • Syarat koprima untuk menyatukan R/I ⊕ R/J menjadi siklik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul siklik Rm disebut bebas (berperingkat 1) jika Ann_R(m) = {0}, dan disebut bertorsi jika Ann_R(m) mengandung unsur bukan pembagi nol (atau ≠ {0} atas daerah integral).</p>
+<p>Dua ideal I, J ⊆ R disebut koprima (comaximal) bila I + J = R, yaitu terdapat a ∈ I dan b ∈ J dengan a + b = 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung ker(φ_m) = Ann_R(m). 2) Jika Ann_R(m) = {0}, φ_m adalah isomorfisme R ≅ Rm. 3) Jika terdapat a ≠ 0 dalam Ann_R(m), maka φ_m tidak injektif karena a ↦ 0_M dan Rm ≅ R/Ann_R(m) tidak bebas atas daerah integral.</p>
+<p>1. Definisikan φ: R → R/I ⊕ R/J dengan φ(r) = (r + I, r + J). 2. ker(φ) = I ∩ J. 3. Jika a ∈ I, b ∈ J dengan a + b = 1, maka φ(bx + ay) = (x + I, y + J) sehingga φ surjektif. 4. Jadi R/(I ∩ J) ≅ R/I ⊕ R/J.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bandingkan dua ℤ-modul siklik: M₁ = ℤ dengan m₁ = 1 dan M₂ = ℤ/6ℤ dengan m₂ = [1]_6. Untuk M₁, φ₁ : ℤ → ℤ (k ↦ k) berkernel {0} = Ann_ℤ(1), jadi ℤ ≅ ℤ/0ℤ bebas. Untuk M₂, φ₂ : ℤ → ℤ/6ℤ (k ↦ [k]_6) surjektif dengan kernel Ann_ℤ([1]_6) = 6ℤ ≠ {0}; karena 6 · [1]_6 = [0]_6, M₂ tidak mungkin isomorfik ke ℤ maupun modul bebas tak-nol mana pun. Latihan: Untuk p prima, buktikan bahwa ℤ/pℤ tidak memiliki submodul sejati tak-nol karena tidak ada ideal di antara pℤ dan ℤ.</p>
+<p>Contoh: Di R = ℝ[x], untuk I = (x − 1) dan J = (x − 2), berlaku (x − 1) − (x − 2) = 1 sehingga I + J = ℝ[x]. Maka ℝ[x]/((x − 1)(x − 2)) ≅ ℝ[x]/(x − 1) ⊕ ℝ[x]/(x − 2). Latihan: Uraikan ℝ[x]/(x³ − x) menjadi jumlah langsung tiga modul siklik dan temukan 1 pembangun sikliknya. (Kunci: x³ − x = x(x − 1)(x + 1) berfaktor koprima berpasangan, sehingga ≅ ℝ[x]/(x) ⊕ ℝ[x]/(x − 1) ⊕ ℝ[x]/(x + 1); pembangunnya adalah 1 + (x³ − x).)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan umum torsi untuk modul tak-siklik dilakukan di Bab 10C.</p>
+<p>Jika I + J ≠ R (misalnya ℤ/2ℤ ⊕ ℤ/2ℤ), modul jumlah langsung tidak lagi siklik.</p>
 <h4>Keterkaitan</h4>
-<p>Mengkhususkan Bab 9C; menyiapkan konsep pembagi nol/torsi pada Bab 10C dan Bab 11D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.5.</p>
+<p>Alat: B23-06B, B23-09A, Teorema Sisa Tiongkok (Buku 17); Pemakai: B23-18D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.6 &amp; Bab 10 §10.3; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 1 (Operations on ideals, Proposisi 1.10).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap modul siklik Rm pasti isomorfik dengan R tanpa mengecek apakah Ann_R(m) = {0}.</p>
+<p>Mengira jumlah langsung dua modul siklik selalu siklik tanpa memeriksa syarat koprima pada anihilatornya.</p>
 </details>
+</details>
+
 <details>
-<summary><h3>E. Membedakan modul berorde sama yang tak-isomorfik</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: kardinalitas sama |M| = |N| tidak menjamin isomorfisme M ≅ N; struktur aksi skalar seperti 2 · M memisahkan ℤ/4ℤ dari ℤ/2ℤ ⊕ ℤ/2ℤ.</p>
+<summary><h2>Bab 10: Anihilator, torsi, dan gelanggang skalar efektif</h2></summary>
+<p><strong>Catatan:</strong> Anihilator satu unsur berbeda dari anihilator seluruh modul; himpunan unsur torsi hanya dijamin membentuk submodul bila gelanggang skalar R adalah domain integral.</p>
+<p><strong>Batas Bab:</strong> Membahas Ann_R(m), Ann_R(M), submodul torsi Tor_R(M) dengan hipotesis domain integral, modul setia (faithful), serta contoh kegagalan penutupan torsi saat R memiliki pembagi nol.</p>
+
+<details>
+<summary><h3>A. Anihilator unsur vs anihilator modul</h3></summary>
+<p><strong>ID:</strong> B23-10A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Ann_R(M) = ⋂_{m ∈ M} Ann_R(m), dan untuk modul yang dibangkitkan oleh {m₁, …, mₙ}, berlaku Ann_R(M) = ⋂_{i=1}^n Ann_R(mᵢ).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ketidakisomorfikan modul berorde sama melalui perhitungan pemusnah atau sifat siklik (seperti aksi 2·x).</p>
+<p>Pembaca dapat membedakan Ann_R(m) dari Ann_R(M) dan menghitung Ann_R(M) melalui irisan anihilator para pembangun M.</p>
 <h4>Poin bahasan</h4>
-<p>• Perhitungan |ℤ/4ℤ| = |ℤ/2ℤ ⊕ ℤ/2ℤ| = 4; • Invariansi siklik dan pemusnah Ann_R(M) di bawah isomorfisme; • Saksi pembeda: 2 · (ℤ/2ℤ ⊕ ℤ/2ℤ) = {0} sedangkan 2 · [1]_4 = [2]_4 ≠ [0]_4</p>
+<p>• Definisi Ann_R(m) dan Ann_R(M); • Bukti keduanya adalah ideal R; • Rumus irisan pada himpunan pembangun {m₁, …, mₙ}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua R-modul M dan N yang isomorfik wajib memiliki pemusnah yang sama (Ann_R(M) = Ann_R(N)) serta citra submodul rM ≅ rN yang sama untuk setiap r ∈ R.</p>
+<p>Anihilator unsur m ∈ M adalah Ann_R(m) = {r ∈ R | rm = 0}. Anihilator modul M adalah Ann_R(M) = {r ∈ R | rm = 0 untuk semua m ∈ M} = ⋂_{m ∈ M} Ann_R(m).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rM = {rm : m ∈ M} dan rN = {rn : n ∈ N} untuk suatu skalar pembeda r ∈ R (atau hitung Ann_R(M) vs Ann_R(N)). 2) Buktikan bahwa setiap isomorfisme f : M → N membatasi diri menjadi bijeksi rM → rN. 3) Karena |rM| ≠ |rN| (atau satu nol dan satu tidak), simpulkan M ≇ N.</p>
+<p>1. Jika M = ⟨m₁, …, mₙ⟩, maka r ∈ Ann_R(M) ⇒ rmᵢ = 0 untuk tiap i. 2. Sebaliknya, jika rmᵢ = 0 untuk tiap i = 1, …, n, maka r(∑ sᵢmᵢ) = ∑ sᵢ(rmᵢ) = 0 (karena R komutatif), sehingga r ∈ Ann_R(M). 3. Jadi Ann_R(M) = ⋂_{i=1}^n Ann_R(mᵢ).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau M = ℤ/4ℤ dan N = ℤ/2ℤ ⊕ ℤ/2ℤ sebagai ℤ-modul. Keduanya berorde 4. Namun Ann_ℤ(M) = 4ℤ (karena 2 · [1]_4 = [2]_4 ≠ [0]_4), sedangkan untuk setiap (a, b) ∈ N berlaku 2 · (a, b) = (2a, 2b) = ([0], [0]), sehingga Ann_ℤ(N) = 2ℤ. Karena 4ℤ ≠ 2ℤ, maka ℤ/4ℤ ≇ ℤ/2ℤ ⊕ ℤ/2ℤ. Alternatifnya, M punya unsur berorde 4 sedangkan setiap unsur N berorde ≤ 2. Latihan: Bedakan tiga ℤ-modul berorde 8, yakni ℤ/8ℤ, ℤ/4ℤ ⊕ ℤ/2ℤ, dan (ℤ/2ℤ)³ dengan menghitung Ann_ℤ dan banyaknya elemen berorde 2 masing-masing (jawaban: Ann_ℤ berturut-turut 8ℤ, 4ℤ, 2ℤ).</p>
+<p>Contoh: Untuk M = ℤ/4ℤ ⊕ ℤ/6ℤ atas R = ℤ, unsur m₁ = ([1]₄, [0]) memiliki Ann_ℤ(m₁) = 4ℤ dan m₂ = ([0], [1]₆) memiliki Ann_ℤ(m₂) = 6ℤ. Jadi Ann_ℤ(M) = 4ℤ ∩ 6ℤ = kpk(4, 6)ℤ = 12ℤ, meskipun tidak ada unsur berorde 12 jika diganti ℤ/4ℤ ⊕ ℤ/2ℤ (yang anihilatornya 4ℤ). Latihan: Hitung Ann_{ℝ[x]}(M) untuk M = ℝ[x]/(x² − 1) ⊕ ℝ[x]/(x − 1)². (Kunci: Ann = (x² − 1) ∩ ((x − 1)²) = ((x − 1)²(x + 1)).)</p>
 <h4>Batas Cakupan</h4>
-<p>Sifat invariansi Ann_R(M) berlaku bagi sebarang R-modul, tidak terbatas pada ℤ-modul.</p>
+<p>Untuk modul yang tidak terbangkit berhingga, Ann_R(M) tetap adalah ideal R, namun mungkin bernilai {0} meskipun tiap unsur memiliki anihilator tak-nol (misalnya ⨁_{n=1}^∞ ℤ/pⁿℤ atas ℤ).</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 5D dan Bab 9C; mengantar langsung ke konsep pemusnah modul penuh di Bab 10A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.5.</p>
+<p>Alat: B23-03D, B23-09A, B23-09C; Pemakai: B23-10D, B23-18D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Latihan 7) &amp; §10.2; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan M ≅ N hanya karena keduanya memiliki kardinalitas himpunan yang sama atau dibangkitkan oleh skalar berkarakteristik sama.</p>
+<p>Mengira jika setiap m ∈ M memenuhi Ann_R(m) ≠ {0}, maka Ann_R(M) pasti tak-nol (gagal pada ⨁_{k=1}^∞ ℤ/2^kℤ atas ℤ).</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 10: Pemusnah modul, torsi, dan modul setia</h2></summary>
-<p><strong>Catatan:</strong> Batas: pemusnah global Ann_R(M), reduksi skalar ke R/I, submodul torsi atas daerah integral, contoh ℚ atas ℤ, dan modul setia. Tidak membahas lokalisasi pemusnah (Buku 25) atau prima terkait (Buku 24).</p>
-<details>
-<summary><h3>A. Pemusnah seluruh modul sebagai irisan pemusnah generator</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: pemusnah seluruh modul Ann_R(M) = ⋂_{m ∈ M} Ann_R(m) cukup dihitung sebagai irisan pemusnah himpunan pembangkitnya.</p>
+<summary><h3>B. Unsur torsi dan submodul torsi atas domain integral</h3></summary>
+<p><strong>ID:</strong> B23-10B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Atas domain integral R, himpunan semua unsur torsi Tor_R(M) membentuk R-submodul dari M karena perkalian dua skalar tak-nol tetap tak-nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan Ann_R(M) adalah ideal di R dan mereduksi perhitungannya menjadi ⋂_{i=1}^n Ann_R(m_i) saat M = ∑ R m_i.</p>
+<p>Pembaca dapat membuktikan Tor_R(M) ≤ M bila R domain integral, serta membuktikan bahwa M/Tor_R(M) bersifat bebas torsi.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi Ann_R(M) = {r ∈ R : ∀m ∈ M, rm = 0_M}; • Bukti Ann_R(M) = ⋂_{m ∈ M} Ann_R(m) ideal di R; • Reduksi pada generator: jika M = ⟨S⟩_R, maka Ann_R(M) = ⋂_{s ∈ S} Ann_R(s)</p>
+<p>• Definisi unsur torsi: Ann_R(m) ≠ {0}; • Bukti penutupan Tor_R(M) menggunakan ketiadaan pembagi nol di R; • Pembuktian Tor_R(M/Tor_R(M)) = {0}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemusnah modul M atas R adalah ideal Ann_R(M) = {r ∈ R : rM = {0_M}} = ⋂_{m ∈ M} Ann_R(m).</p>
+<p>Unsur m ∈ M disebut unsur torsi jika terdapat r ∈ R \ {0} dengan rm = 0. Himpunan semua unsur torsi ditulis Tor_R(M) (atau T(M)). Modul M disebut bebas torsi jika Tor_R(M) = {0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan Bab 4A versi ideal (irisan ideal adalah ideal) untuk menyimpulkan Ann_R(M) ideal di R. 2) Jika M = ∑_{s ∈ S} Rs, jelas Ann_R(M) ⊆ ⋂_{s ∈ S} Ann_R(s). 3) Sebaliknya, jika r ∈ ⋂_{s ∈ S} Ann_R(s), untuk sebarang m = ∑ c_i s_i ∈ M didapat rm = ∑ c_i (r s_i) = 0_M, sehingga r ∈ Ann_R(M).</p>
+<p>1. 0_M ∈ Tor_R(M) karena 1·0_M = 0_M (1 ≠ 0 pada domain). 2. Jika rm = 0 dan sn = 0 (r, s ≠ 0), maka (rs)(m + n) = s(rm) + r(sn) = 0, dan rs ≠ 0 karena R domain integral. 3. Jika t ∈ R \ {0} dan am = 0 (a ≠ 0), maka a(tm) = t(am) = 0, sehingga tm ∈ Tor_R(M).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk M = ℤ/4ℤ ⊕ ℤ/6ℤ ⊕ ℤ/10ℤ atas ℤ dengan generator e₁, e₂, e₃, kita hitung Ann_ℤ(e₁) = 4ℤ, Ann_ℤ(e₂) = 6ℤ, Ann_ℤ(e₃) = 10ℤ. Maka Ann_ℤ(M) = 4ℤ ∩ 6ℤ ∩ 10ℤ = kpk(4, 6, 10)ℤ = 60ℤ. Cek: 60([1], [1], [1]) = ([0], [0], [0]), dan tak ada bilangan bulat positif &lt; 60 yang membunuh ketiganya sekaligus. Latihan: Hitung Ann_{ℝ[x]}(ℝ[x]/(x-1) ⊕ ℝ[x]/(x²-1)) (jawaban: kpk((x-1), (x²-1)) = (x²-1)ℝ[x]).</p>
+<p>Contoh: Untuk M = ℤ ⊕ ℤ/6ℤ atas domain R = ℤ, Tor_ℤ(M) = {0} ⊕ ℤ/6ℤ, dan hasil baginya M/Tor_ℤ(M) ≅ ℤ bersifat bebas torsi. Latihan: Buktikan bahwa M/Tor_R(M) selalu bebas torsi bila R domain integral. (Kunci: Jika r(m + Tor_R(M)) = 0 + Tor_R(M) untuk r ≠ 0, maka rm ∈ Tor_R(M), sehingga ada s ≠ 0 dengan s(rm) = (sr)m = 0; karena R domain, sr ≠ 0 ⇒ m ∈ Tor_R(M).)</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengaitkan Ann_R(M) dengan prima minimal/terkait (yang menjadi pokok bahasan Buku 24).</p>
+<p>Teorema penguraian M ≅ M_bebas ⊕ Tor_R(M) hanya dijamin untuk modul terbangkit berhingga atas PID (dibahas di buku lanjutan), bukan atas sembarang domain integral.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas Bab 9B dari satu unsur ke seluruh modul; menjadi dasar penurunan skalar pada Bab 10B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-03A, B23-10A, domain integral (Buku 17); Pemakai: B23-10C, B23-14A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Latihan 8) &amp; Bab 12 §12.1; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.6.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan Ann_R(M) dengan ⋃_{m ∈ M} Ann_R(m) (padahal irisan, bukan gabungan!) atau mengira cukup mengecek satu unsur tak-nol saja.</p>
+<p>Mengira modul bebas torsi atas domain integral pasti bebas (contoh penyangkal: ℚ atas ℤ bersifat bebas torsi tetapi tidak bebas; dan ideal (2, x) atas ℤ[x] bebas torsi tetapi tidak bebas).</p>
 </details>
+
 <details>
-<summary><h3>B. Penurunan aksi ke gelanggang hasil bagi R/I</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: aksi R pada M turun secara terdefinisi baik menjadi aksi R/I pada M jika dan hanya jika I ⊆ Ann_R(M).</p>
+<summary><h3>C. Kegagalan submodul torsi saat R memiliki pembagi nol</h3></summary>
+<p><strong>ID:</strong> B23-10C</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Bila R bukan domain integral, jumlah dua unsur torsi dapat menghasilkan unsur yang bukan unsur torsi, bahkan di dalam modul R itu sendiri.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan ekuivalensi antara kondisi I ⊆ Ann_R(M) dan keabsahan struktur (R/I)-modul pada M melalui [r] · m = rm.</p>
+<p>Pembaca dapat mengonstruksi contoh penyangkal di mana himpunan unsur yang dimusnahkan skalar tak-nol gagal tertutup terhadap penjumlahan ketika R memiliki pembagi nol.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi aksi [r]_I · m = rm; • Uji kebebasan wakil: [r] = [r'] ⇒ r - r' ∈ I ⊆ Ann_R(M) ⇒ rm = r'm; • Kesamaan submodul dan peta linear atas R dengan atas R/I</p>
+<p>• Hubungan pembagi nol di R dengan unsur torsi pada M = R; • Saksi kegagalan penutupan pada R = ℤ/6ℤ dan M = ℤ/6ℤ; • Definisi alternatif unsur torsi atas gelanggang umum (menggunakan unsur reguler).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika I ⊆ Ann_R(M) adalah ideal di R, maka M menjadi (R/I)-modul dengan operasi (r + I) · m = rm.</p>
+<p>Unsur r ∈ R disebut pembagi nol jika r ≠ 0 dan terdapat s ≠ 0 dengan rs = 0. Unsur s ∈ R disebut unsur reguler (bukan pembagi nol) jika sx = 0 memaksa x = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) (⇒) Jika M menjadi (R/I)-modul via (r + I)m = rm, maka untuk setiap a ∈ I, [a]_I = [0]_I memberi am = 0_M untuk semua m ∈ M, jadi I ⊆ Ann_R(M). 2) (⇐) Jika I ⊆ Ann_R(M) dan r - r' ∈ I, maka (r - r')m = 0_M ⇒ rm = r'm, sehingga operasi bebas wakil dan mewarisi keempat aksioma dari R.</p>
+<p>1. Ambil R = ℤ/6ℤ dan M = ℤ/6ℤ atas R. 2. [2] dan [3] masing-masing dimusnahkan oleh skalar tak-nol ([3]·[2] = [0] dan [2]·[3] = [0]). 3. Namun jumlahnya [2] + [3] = [5] adalah unit di ℤ/6ℤ, sehingga untuk tiap r ∈ ℤ/6ℤ, r·[5] = [0] memaksa r = [0]! Jadi [5] bukan unsur torsi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ-modul M = ℤ/6ℤ ⊕ ℤ/12ℤ, kita tahu Ann_ℤ(M) = 12ℤ. Karena I = 12ℤ ⊆ Ann_ℤ(M), maka M adalah (ℤ/12ℤ)-modul yang sah dengan [r]_12 · ([a]_6, [b]_12) = ([ra]_6, [rb]_12). Sebaliknya, jika kita coba menurunkan M ke (ℤ/6ℤ)-modul (I = 6ℤ), gagal karena 6 ∈ 6ℤ tetapi 6 · ([0]_6, [1]_12) = ([0]_6, [6]_12) ≠ ([0]_6, [0]_12). Khususnya, setiap R-modul dengan Ann_R(M) = 𝔪 (ideal maksimal) otomatis merupakan ruang vektor atas medan R/𝔪! Latihan: Tentukan semua bilangan bulat n ≥ 1 sehingga M = ℤ/4ℤ ⊕ ℤ/10ℤ menjadi (ℤ/nℤ)-modul melalui reduksi kanonik (jawaban: semua kelipatan positif dari 20).</p>
+<p>Contoh: Di M = R = ℤ/6ℤ atas ℤ/6ℤ, himpunan {m ∈ M | ∃ r ≠ 0, rm = 0} = {[0], [2], [3], [4]} bukan submodul karena [3] + [4] = [1] tidak termasuk di dalamnya. Latihan: Ulangi konstruksi saksi kegagalan serupa pada M = R = ℤ/10ℤ atas ℤ/10ℤ. (Kunci: [2] dimusnahkan oleh [5], [5] dimusnahkan oleh [2], tetapi [2] + [5] = [7] adalah unit di ℤ/10ℤ sehingga Ann([7]) = {[0]}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Khusus membahas perubahan skalar ke hasil bagi R/I; perbandingan gelanggang umum dibahas di Bab 18E.</p>
+<p>Jika definisi torsi dibatasi hanya memakai pengali unsur reguler (bukan pembagi nol), himpunannya kembali tertutup, namun dalam konvensi buku ini torsi didefinisikan terutama atas domain integral.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 10A dan ide kebebasan wakil (Bab 7B); kunci pembuktian invariansi peringkat pada Bab 15A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-10B; Pemakai: B23-14C. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Latihan 8); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Memperlakukan M sebagai (R/I)-modul tanpa memverifikasi bahwa setiap elemen I membunuh seluruh M.</p>
+<p>Menuliskan Tor_R(M) sebagai submodul untuk gelanggang komutatif sebarang tanpa mengasumsikan R adalah domain integral.</p>
 </details>
+
 <details>
-<summary><h3>C. Submodul torsi atas daerah integral</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: atas daerah integral R, himpunan semua unsur bertorsi Tor(M) = {m ∈ M : ∃r ∈ R \ {0}, rm = 0_M} selalu membentuk submodul, tetapi dapat gagal bila R memiliki pembagi nol.</p>
+<summary><h3>D. Modul setia dan penurunan ke gelanggang skalar efektif R/Ann(M)</h3></summary>
+<p><strong>ID:</strong> B23-10D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap R-modul M secara alami menjadi (R/I)-modul untuk sebarang ideal I ⊆ Ann_R(M), dan menjadi modul setia atas R/Ann_R(M).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan Tor(M) ≤ M ketika R adalah daerah integral dan memberi contoh penyangkalan ketika R bukan daerah integral.</p>
+<p>Pembaca dapat membuktikan struktur (R/Ann_R(M))-modul pada M dan membuktikan bahwa modul tersebut setia (anihilatornya nol).</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi unsur torsi dan submodul torsi Tor(M); • Peran sifat tanpa pembagi nol (r ≠ 0, s ≠ 0 ⇒ rs ≠ 0) untuk penjumlahan rm₁ + sm₂; • Contoh penyangkalan atas gelanggang dengan pembagi nol (seperti M = R = ℤ/6ℤ)</p>
+<p>• Definisi modul setia (faithful module): Ann_R(M) = {0}; • Aksi terinduksi (r + I)·m := rm untuk I ⊆ Ann_R(M); • Pembuktian Ann_{R/Ann_R(M)}(M) = {0}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Atas gelanggang R, unsur m ∈ M disebut unsur torsi jika terdapat r ≠ 0 di R (atau lebih umum r bukan pembagi nol di R) sehingga rm = 0_M. Himpunannya ditulis Tor(M).</p>
+<p>R-modul M disebut setia bila Ann_R(M) = {0}, yakni r·m = 0 untuk semua m ∈ M memaksa r = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Misalkan R daerah integral. Jelas 0_M ∈ Tor(M) (pilih r = 1_R ≠ 0). 2) Jika m₁, m₂ ∈ Tor(M) dengan r₁ m₁ = 0 dan r₂ m₂ = 0 (r₁, r₂ ≠ 0), ambil r = r₁ r₂ ≠ 0 (karena R daerah integral!). 3) Hitung (r₁ r₂)(a m₁ + m₂) = a r₂ (r₁ m₁) + r₁ (r₂ m₂) = 0_M, jadi Tor(M) ≤ M.</p>
+<p>1. Jika r₁ − r₂ ∈ I ⊆ Ann_R(M), maka (r₁ − r₂)m = 0 ⇒ r₁m = r₂m untuk semua m ∈ M, sehingga aksi (r + I)·m := rm terdefinisi baik. 2. Untuk I = Ann_R(M), jika (r + I)·m = 0 untuk semua m ∈ M, maka rm = 0 untuk semua m ∈ M ⇒ r ∈ Ann_R(M) = I ⇒ r + I = 0 + I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ-modul M = ℤ ⊕ ℤ/4ℤ, unsur (0, [1]) bertorsi (4 · (0, [1]) = (0, [0])), sedangkan (1, [1]) tidak bertorsi karena k(1, [1]) = (k, [k]) ≠ (0, [0]) untuk semua k ≠ 0. Jadi Tor(M) = {0} × ℤ/4ℤ. Sebaliknya, atas gelanggang R = ℤ/6ℤ (bukan daerah integral) dengan M = ℤ/6ℤ, perhatikan 2 · [3] = [0] dan 3 · [2] = [0] sehingga [3] dan [2] dibunuh oleh skalar tak-nol; namun jumlahnya [3] + [2] = [5] adalah unit sehingga r[5] = [0] ⇒ r = [0]! Jadi himpunan unsur yang dibunuh skalar tak-nol gagal tertutup terhadap penjumlahan bila pembagi nol ikut diizinkan. Latihan: Hitung Tor(ℚ/ℤ) sebagai ℤ-modul (jawaban: seluruh ℚ/ℤ karena (q)(p/q + ℤ) = p + ℤ = 0 + ℤ).</p>
+<p>Contoh: Grup abelian ℤ/4ℤ ⊕ ℤ/6ℤ sebagai ℤ-modul memiliki anihilator 12ℤ, sehingga ia tidak setia atas ℤ, namun menjadi modul setia atas ℤ/12ℤ. Latihan: Tentukan apakah M = ℚ/ℤ sebagai ℤ-modul bersifat setia, meskipun setiap unsurnya adalah unsur torsi. (Kunci: Ya, setia! Untuk sebarang n ∈ ℤ \ {0}, elemen m = 1/(2|n|) + ℤ memenuhi n·m = ±1/2 + ℤ ≠ 0, sehingga Ann_ℤ(ℚ/ℤ) = {0}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Atas daerah integral, M/Tor(M) selalu bebas torsi (torsion-free); kasus modul bertorsi atau bebas torsi dibahas lebih jauh di Bab 14B–14D.</p>
+<p>Penurunan ke R/Ann_R(M) sangat penting saat membuktikan ketakubahan peringkat melalui ideal maksimal maupun saat memandang ruang vektor atas R/𝔪.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 9D; mencegah penerapan teorema torsi pada gelanggang berpembagi nol, dan menyiapkan Bab 10D serta Bab 14B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Hungerford, Algebra (1974), Bab IV §1.</p>
+<p>Alat: B23-02D, B23-09C, B23-10A; Pemakai: B23-18D. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mendefinisikan Tor(M) memakai '∃r ≠ 0' tanpa syarat daerah integral (atau tanpa membatasi r ke elemen regular bukan pembagi nol) lalu menganggapnya tetap submodul.</p>
+<p>Mengira modul torsi (yang setiap unsurnya beranihilator tak-nol) pasti tidak setia; ℚ/ℤ atas ℤ adalah contoh modul torsi penuh yang tetap setia.</p>
 </details>
+
 <details>
-<summary><h3>D. Modul bebas torsi yang tidak dibangun berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: ℚ sebagai ℤ-modul adalah bebas torsi (Tor(ℚ) = {0}) dan memiliki Ann_ℤ(ℚ) = {0}, tetapi bukan dibangun berhingga dan bukan modul bebas.</p>
+<summary><h3>E. Pembatasan vs pengubahan gelanggang skalar efektif pada modul nol dan torsi</h3></summary>
+<p><strong>ID:</strong> B23-10E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Modul tak-nol bisa bebas torsi atas gelanggang besar atau atas R/Ann(M), tetapi sepenuhnya torsi atas R jika Ann_R(M) ≠ {0}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa ℚ sebagai ℤ-modul bersifat bebas torsi namun tidak dapat dibangkitkan oleh berhingga banyak unsur.</p>
+<p>Pembaca dapat menilai ulang sifat torsi dan kesetiaan ketika gelanggang skalar diganti dari R ke R/Ann_R(M).</p>
 <h4>Poin bahasan</h4>
-<p>• Verifikasi Tor(ℚ) = {0} atas ℤ; • Bukti kontradiksi tak-dibangun-berhingga dengan penyebut persekutuan D; • Pemisahan tiga konsep: bebas torsi, dibangun berhingga, dan bebas</p>
+<p>• Perubahan dari R-modul torsi menjadi R/Ann_R(M)-modul setia; • Contoh F₂² sebagai ℤ-modul (torsi, tidak setia) vs sebagai 𝔽₂-modul (bebas, setia); • Kapan R/Ann_R(M) menjadi medan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul M atas daerah integral R disebut bebas torsi (torsion-free) jika Tor(M) = {0_M}, yaitu rm = 0_M ⇒ r = 0 atau m = 0_M.</p>
+<p>Untuk M ≠ {0}, Ann_R(M) adalah ideal sejati (karena 1 ∉ Ann_R(M)), sehingga R/Ann_R(M) adalah gelanggang tak-nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk q ∈ ℚ dan k ∈ ℤ: kq = 0 ⇒ k = 0 atau q = 0 (karena ℤ ⊂ ℚ medan), jadi Tor(ℚ) = {0}. 2) Andaikan ℚ = ℤ(a₁/b₁) + … + ℤ(a_n/b_n) dengan b_i &gt; 0. 3) Tetapkan B = b₁ b₂ … b_n; setiap kombinasi ℤ-linear berbentuk N/B dengan penyebut membagi B, sehingga 1/(2B) (atau 1/p untuk prima p ∤ B) tidak terjangkau!</p>
+<p>1. Hitung I = Ann_R(M). 2. Periksa struktur gelanggang R/I (apakah medan, domain, atau punya pembagi nol). 3. Evaluasi ulang sifat M sebagai (R/I)-modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Misalkan seseorang menduga S = {1/2, 1/3, 1/5} membangkitkan ℚ atas ℤ. Setiap kombinasi c₁(1/2) + c₂(1/3) + c₃(1/5) = (15c₁ + 10c₂ + 6c₃)/30 memiliki penyebut membagi 30. Karena 1/7 memiliki penyebut prima 7 yang tidak membagi 30 (sebab 7N = 30k tidak mungkin untuk N/30 = 1/7), maka 1/7 ∉ ⟨S⟩_ℤ. Latihan: Buktikan bahwa submodul ℤ[1/6] = {a / (2^i 3^j) : a ∈ ℤ, i, j ≥ 0} di dalam ℚ juga bebas torsi namun tidak dibangun berhingga sebagai ℤ-modul (saksi: 1/2^(M+1) untuk M pangkat maksimum 2 di generator).</p>
+<p>Contoh: Modul M = ℤ/5ℤ × ℤ/5ℤ atas ℤ sepenuhnya torsi (5m = 0 untuk semua m) dan tidak bebas atas ℤ; namun Ann_ℤ(M) = 5ℤ, sehingga atas ℤ/5ℤ = 𝔽₅ ia menjadi ruang vektor bebas berdimensi 2 dan setia! Latihan: Jika M adalah ℝ[x]-modul dengan aksi x·m = 3m untuk semua m ∈ M ≠ {0}, tentukan gelanggang skalar efektifnya R/Ann_{ℝ[x]}(M) dan sifat M di atasnya. (Kunci: Ann_{ℝ[x]}(M) = (x − 3), sehingga gelanggang efektifnya ℝ[x]/(x − 3) ≅ ℝ dan M menjadi ruang vektor bebas atas ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ketidakbebasan ℚ atas ℤ diperiksa lebih rinci dari sudut pandang basis pada Bab 14D.</p>
+<p>Ide ini menghubungkan langsung bab anihilator dengan Bab 18 mengenai modul operator linear atas k[x].</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 8F dan Bab 10C; contoh penyangkalan utama untuk Bab 14D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-10D, B23-09B; Pemakai: B23-18C, B23-18D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.2 &amp; Bab 12 §12.1; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap modul bebas torsi atas daerah integral pasti dibangun berhingga atau bebas (sifat bebas torsi ⇒ bebas hanya dijamin bila modul dibangun berhingga atas PID!).</p>
+<p>Menyatakan suatu modul "bebas" atau "torsi" secara mutlak tanpa menyebut gelanggang skalar yang sedang digunakan.</p>
 </details>
+</details>
+
 <details>
-<summary><h3>E. Modul setia dan perbedaan dengan syarat bebas torsi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: modul M disebut setia (faithful) jika Ann_R(M) = {0_R}, syarat yang jauh lebih lemah daripada setiap unsur tak-nol berpemusnah nol.</p>
+<summary><h2>Bab 11: Basis dan definisi modul bebas</h2></summary>
+<p><strong>Catatan:</strong> Modul bebas adalah modul yang memiliki basis — yaitu himpunan bagian yang sekaligus membangkitkan modul dan bebas linear atas R, sehingga setiap unsur memiliki representasi koordinat berhingga yang tunggal.</p>
+<p><strong>Batas Bab:</strong> Membahas definisi bebas linear, karakterisasi basis melalui ketunggalan koordinat dan jumlah langsung salinan R, serta contoh modul yang tidak bebas (baik bertorsi maupun bebas torsi).</p>
+
+<details>
+<summary><h3>A. Kebebasan linear atas gelanggang komutatif</h3></summary>
+<p><strong>ID:</strong> B23-11A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Himpunan bagian B ⊆ M bebas linear atas R bila satu-satunya relasi kombinasi linear berhingga ∑_{i=1}^k rᵢbᵢ = 0 (dengan bᵢ berbeda) adalah r₁ = … = rₖ = 0.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan Ann_R(M) = {0_R} (modul setia) dari kondisi ∀m ≠ 0_M, Ann_R(m) = {0_R} melalui contoh modul bertorsi yang tetap setia.</p>
+<p>Pembaca dapat mendefinisikan kebebasan linear untuk himpunan berhingga maupun tak-berhingga di dalam R-modul dan menguji kebebasan linear pada contoh nyata.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi modul setia: Ann_R(M) = {0_R} (peta R → End_ℤ(M) injektif); • Contoh modul setia namun seluruh unsurnya bertorsi: ℚ/ℤ atau ⊕_{p prima} ℤ/pℤ atas ℤ; • Perbandingan dengan modul tak-setia (misal ℤ/6ℤ atas ℤ)</p>
+<p>• Definisi kebebasan linear himpunan berhingga dan tak-berhingga; • Perbedaan kondisi b₁, …, bₖ berbeda satu sama lain; • Himpunan {m} bebas linear ⇔ Ann_R(m) = {0}.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>R-modul M disebut modul setia (faithful) jika Ann_R(M) = {0_R}, artinya jika r ∈ R memenuhi rm = 0_M untuk semua m ∈ M, maka r = 0_R.</p>
+<p>Himpunan B ⊆ M disebut bebas linear atas R bila untuk tiap pilihan berhingga unsur berbeda b₁, …, bₖ ∈ B dan skalar r₁, …, rₖ ∈ R, persamaan r₁b₁ + … + rₖbₖ = 0_M memaksa r₁ = … = rₖ = 0_R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji apakah ada skalar r ≠ 0 yang membunuh seluruh M secara serentak. 2) Untuk membuktikan M setia meski penuh torsi, tunjukkan untuk setiap r ≠ 0 selalu ada satu elemen m_r ∈ M dengan r · m_r ≠ 0_M.</p>
+<p>1. Susun persamaan ∑_{i=1}^k rᵢbᵢ = 0. 2. Selesaikan sistem persamaan di atas gelanggang R (hati-hati: jangan membagi oleh skalar yang bukan unit di R!). 3. Jika ada solusi (r₁, …, rₖ) ≠ (0, …, 0), maka B bergantung linear.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau ℤ-modul M = ℚ/ℤ. Setiap unsur [p/q] ∈ ℚ/ℤ bertorsi karena q · [p/q] = [p] = [0]. Namun M adalah ℤ-modul SETIA! Sebab untuk sebarang bilangan bulat r ≠ 0, pilih m_r = [1/(2|r|)] ∈ ℚ/ℤ; maka r · m_r = [±1/2] ≠ [0], sehingga r ∉ Ann_ℤ(ℚ/ℤ). Akibatnya Ann_ℤ(ℚ/ℤ) = {0}, walau Tor(ℚ/ℤ) = ℚ/ℤ! Demikian pula M = ℤ ⊕ ℤ/2ℤ setia karena Ann_ℤ(M) = {0} ∩ 2ℤ = {0}, meski (0, [1]) bertorsi. Latihan: Buktikan bahwa M = ⨁_{n=1}^∞ ℤ/nℤ adalah ℤ-modul setia yang seluruh unsurnya bertorsi (petunjuk: untuk r ≠ 0, pilih n = |r| + 1, maka r · [1]_n ≠ [0]_n).</p>
+<p>Contoh: Di M = ℤ² atas ℤ, himpunan B = {(2, 0), (0, 3)} bebas linear karena a(2, 0) + b(0, 3) = (0, 0) ⇒ 2a = 0 dan 3b = 0 ⇒ a = b = 0 di ℤ (walaupun B tidak membangkitkan ℤ²!). Sebaliknya, di M = ℤ/6ℤ atas ℤ/6ℤ, himpunan {[2]} bergantung linear karena [3]·[2] = [0] dengan [3] ≠ [0]. Latihan: Uji apakah B = {(1, 2), (2, 1)} bebas linear di (ℤ/6ℤ)² atas ℤ/6ℤ. (Kunci: Bergantung linear! Persamaan a(1,2)+b(2,1) = (0,0) ⇒ a+2b ≡ 0 dan 2a+b ≡ 0 (mod 6); pilih a = [2], b = [2], maka [2](1,2) + [2](2,1) = ([6], [6]) = ([0], [0]).)</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas konstruksi spektrum atau dukungan (support) modul atas lokalisasi (Buku 25).</p>
+<p>Kebebasan linear himpunan kosong ∅ dipenuhi secara hampa (vacuously true), sehingga ∅ adalah basis dari modul nol {0}.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 10; memisahkan Ann_R(M) = 0 dari Tor(M) = 0, yang memperjelas syarat basis di Bab 11A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-08A, B23-10A; Pemakai: B23-11B–E, B23-14A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira modul setia harus bebas torsi, atau mengira modul yang setiap unsurnya bertorsi pasti memiliki pemusnah global tak-nol.</p>
+<p>Menyimpulkan {v₁, v₂} di R² bebas linear hanya karena kedua vektor tidak saling berkelipatan (gagal jika salah satu koordinat pembagi nol atau pada B = {(2, 0), (3, 0)} di ℤ²: 3(2, 0) − 2(3, 0) = (0, 0)!).</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 11: Kebebasan linear dan definisi basis modul</h2></summary>
-<p><strong>Catatan:</strong> Batas: kebebasan linear atas gelanggang R, definisi basis berhingga melalui ekspansi tunggal, perubahan basis oleh matriks unimodular, ideal utama bebas, dan kasus degeneratif modul nol.</p>
-<details>
-<summary><h3>A. Basis melalui ekspansi linear berhingga yang tunggal</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan B ⊆ M adalah basis dari M atas R jika dan hanya jika setiap unsur m ∈ M dapat ditulis secara tunggal sebagai kombinasi R-linear berhingga dari unsur-unsur B.</p>
+<summary><h3>B. Basis sebagai himpunan pembangun yang bebas linear</h3></summary>
+<p><strong>ID:</strong> B23-11B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Himpunan B ⊆ M adalah basis R-modul M jika dan hanya jika setiap unsur m ∈ M dapat dinyatakan secara tunggal sebagai kombinasi linear berhingga unsur B.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memisahkan syarat rentang (eksistensi ekspansi) dan syarat kebebasan linear (ketunggalan koefisien) dalam definisi basis modul bebas.</p>
+<p>Pembaca dapat membuktikan kesetaraan antara definisi basis (pembangun + bebas linear) dan ketunggalan representasi koordinat berhingga.</p>
 <h4>Poin bahasan</h4>
-<p>• Dua syarat basis: membangkitkan M dan bebas linear atas R; • Ekuivalensi dengan ketunggalan ekspansi m = ∑ r_i b_i (dukungan berhingga); • Definisi modul bebas (free module)</p>
+<p>• Definisi basis dan modul bebas; • Bukti ketunggalan representasi ∑ r_b b; • Contoh basis standar Rⁿ dan basis non-standar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subhimpunan B ⊆ M adalah R-basis dari M jika: (1) B membangkitkan M, dan (2) B bebas linear atas R (yakni ∑_{i=1}^k r_i b_i = 0_M dengan b_i berbeda ⇒ r_1 = … = r_k = 0_R). Modul yang memiliki basis disebut modul bebas.</p>
+<p>Himpunan B ⊆ M adalah basis dari R-modul M jika B membangkitkan M dan B bebas linear atas R. Modul M disebut modul bebas atas R jika M memiliki suatu basis B.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji syarat membangkitkan: nyatakan unsur sembarang m ∈ M sebagai kombinasi R-linear berhingga dari B. 2) Uji kebebasan linear: asumsikan ∑ r_i b_i = 0_M lalu buktikan semua koefisien r_i = 0_R (tanpa membagi dengan koefisien non-unit!). 3) Tunjukkan ketunggalan koefisien ekuivalen dengan bebas linear melalui pengurangan dua ekspansi.</p>
+<p>1. Eksistensi representasi m = ∑ r_b b berasal dari sifat pembangun M = ⟨B⟩. 2. Ketunggalan: jika ∑ r_b b = ∑ s_b b (dengan penopang berhingga gabungan), maka ∑ (r_b − s_b)b = 0; kebebasan linear memaksa r_b = s_b untuk tiap b ∈ B.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ², tinjau B = {(1, 0), (1, 2)}. Uji bebas linear: a(1, 0) + b(1, 2) = (0, 0) ⇒ 2b = 0 ⇒ b = 0 (karena ℤ tanpa pembagi nol), lalu a = 0. Namun uji membangkitkan: kombinasi a(1, 0) + b(1, 2) = (a + b, 2b) selalu berkoordinat kedua genap, sehingga (0, 1) ∉ ⟨B⟩_ℤ! Jadi B bebas linear atas ℤ tetapi BUKAN basis ℤ² (meski B adalah basis ℚ² atas ℚ!). Latihan: Buktikan bahwa {(2, 3), (1, 1)} adalah ℤ-basis dari ℤ² dengan menyatakan (x, y) ∈ ℤ² secara tunggal dalam basis tersebut (jawaban: (x, y) = (-x + y)(2, 3) + (3x - 2y)(1, 1)).</p>
+<p>Contoh: Di ℤ², himpunan {(1, 1), (1, 2)} adalah basis ℤ-modul karena det([[1, 1], [1, 2]]) = 1 adalah unit di ℤ: untuk tiap (x, y) ∈ ℤ², (x, y) = (2x − y)(1, 1) + (y − x)(1, 2) secara tunggal. Sebaliknya, {(2, 0), (0, 3)} bebas linear tetapi bukan basis ℤ² karena (1, 0) tidak berada dalam rentangnya. Latihan: Buktikan bahwa {1, x − 1, (x − 1)²} adalah basis dari submodul polinomial berderajat ≤ 2 di ℤ[x] atas ℤ. (Kunci: Setiap ax² + bx + c = a(x − 1)² + (2a + b)(x − 1) + (a + b + c)·1 secara tunggal.)</p>
 <h4>Batas Cakupan</h4>
-<p>Berfokus pada definisi basis dan kasus berhingga; konstruksi basis tak-berhingga dibahas di Bab 12A–12B.</p>
+<p>Berbeda dengan ruang vektor atas medan, himpunan bebas linear berhingga di Rⁿ berukuran n belum tentu adalah basis dari Rⁿ!</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 8A dengan syarat bebas linear; kontras langsung dengan Bab 8D dan Bab 14A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-08A, B23-11A; Pemakai: B23-11C, B23-12A, B23-13B. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Teorema 6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap himpunan bebas linear berjumlah n di R^n otomatis menjadi basis R^n (hanya benar atas medan, gagal atas ℤ seperti {(1,0), (1,2)}!).</p>
+<p>Mengira n vektor bebas linear di Rⁿ otomatis membangkitkan Rⁿ seperti halnya di ruang vektor Fⁿ.</p>
 </details>
+
 <details>
-<summary><h3>B. Basis standar berhingga pada modul R^n</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan vektor satuan standar e₁, …, e_n membentuk basis dari R^n atas R (untuk R ≠ {0}) dengan membaca langsung koordinat.</p>
+<summary><h3>C. Karakterisasi modul bebas sebagai jumlah langsung salinan R</h3></summary>
+<p><strong>ID:</strong> B23-11C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Modul M bebas dengan basis B jika dan hanya jika M = ⨁_{b ∈ B} Rb dengan setiap Rb ≅ R (sehingga M ≅ ⨁_{b ∈ B} R).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan e₁, …, e_n adalah R-basis dari R^n dan membedakan panjang vektor dari keberadaan basis pada modul hasil bagi.</p>
+<p>Pembaca dapat membuktikan kesetaraan antara keberadaan basis B dan dekomposisi M ≅ ⨁_{b ∈ B} R.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi e_i = (0, …, 1_R, …, 0); • Ekspansi tunggal (r₁, …, r_n) = ∑ r_i e_i; • Kasus degeneratif jika R = {0} (gelanggang nol)</p>
+<p>• Bukti Rb ≅ R untuk b ∈ B; • Pembuktian jumlah langsung internal M = ⨁_{b ∈ B} Rb; • Kasus khusus basis berhingga: M ≅ Rⁿ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada modul koordinat R^n (n ≥ 1), vektor basis standar ke-i adalah e_i dengan entri ke-i bernilai 1_R dan entri lainnya 0_R.</p>
+<p>Jika B = {b₁, …, bₙ} adalah basis berhingga dari M, maka M = Rb₁ ⊕ … ⊕ Rbₙ ≅ Rⁿ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk sebarang v = (r₁, …, r_n) ∈ R^n, verifikasi v = ∑_{i=1}^n r_i e_i (syarat membangkitkan). 2) Jika ∑_{i=1}^n r_i e_i = (0_R, …, 0_R), pembacaan langsung tiap koordinat ke-i memberi r_i = 0_R (syarat bebas linear). 3) Catat bahwa jika R = {0}, maka R^n = {0} dan e_i = 0.</p>
+<p>1. Jika B basis, definisikan Φ: ⨁_{b ∈ B} R → M oleh Φ((r_b)_{b ∈ B}) = ∑_{b ∈ B} r_b b. 2. Karena M = ⟨B⟩, Φ surjektif. 3. Karena B bebas linear, ker(Φ) = {0}, sehingga Φ isomorfisme R-modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ/6ℤ dan M = (ℤ/6ℤ)³, basis standarnya adalah e₁ = ([1], [0], [0]), e₂ = ([0], [1], [0]), e₃ = ([0], [0], [1]). Vektor ([2], [5], [4]) diekspansi secara tunggal sebagai [2]e₁ + [5]e₂ + [4]e₃. Perhatikan bahwa meskipun R = ℤ/6ℤ memiliki pembagi nol (2 · 3 = 0), R³ tetap modul bebas atas R = ℤ/6ℤ! Namun R³ bukan modul bebas atas ℤ karena 6 · v = 0. Latihan: Nyatakan polinomial 3x³ - 2x + 5 sebagai kombinasi ℤ-linear basis standar {1, x, x², x³} dari modul bebas polinomial berderajat ≤ 3 atas ℤ (jawaban: 5 · 1 + (-2) · x + 0 · x² + 3 · x³, dengan tupel koordinat (5, -2, 0, 3)).</p>
+<p>Contoh: Gelanggang polinomial R[x] adalah R-modul bebas dengan basis tak-berhingga {1, x, x², …}, sehingga R[x] ≅ ⨁_{n=0}^∞ R. Latihan: Tunjukkan bahwa ideal I = 5ℤ ⊂ ℤ adalah ℤ-modul bebas berperingkat 1 dengan menuliskan basis dan isomorfismenya ke ℤ. (Kunci: Basis {5}; Φ: ℤ → 5ℤ oleh Φ(k) = 5k adalah isomorfisme ℤ-modul.)</p>
 <h4>Batas Cakupan</h4>
-<p>Memeriksa kasus basis standar berhingga; ruang berindeks tak-berhingga dibahas di Bab 12B.</p>
+<p>Karakterisasi ini memberi cara mendefinisikan modul bebas lewat jumlah langsung eksternal ⨁_{b ∈ B} R sebelum membuktikan invariansi kardinalitas B.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 2D dan Bab 11A; menjadi domain baku pada Bab 8B dan Bab 13A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.2.</p>
+<p>Alat: B23-04D, B23-04E, B23-11B; Pemakai: B23-12A, B23-15B. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.1); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira modul atas gelanggang yang memiliki pembagi nol (seperti ℤ/6ℤ) tidak bisa menjadi modul bebas atas gelanggang itu sendiri.</p>
+<p>Mengira modul bebas berperingkat tak-berhingga sama dengan ∏_{n=1}^∞ R (padahal ∏_{n=1}^∞ ℤ bukan ℤ-modul bebas — fakta terkenal Baer–Specker).</p>
 </details>
+
 <details>
-<summary><h3>C. Perubahan basis oleh matriks dapat dibalik</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: dua himpunan berhingga {e₁, e₂} dan {b₁, b₂} di R² sama-sama menjadi basis jika dan hanya jika matriks transisinya dapat dibalik atas R (determinan berupa unit di R).</p>
+<summary><h3>D. Contoh modul tak-bebas: torsi dan penghalang pembagi</h3></summary>
+<p><strong>ID:</strong> B23-11D</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Setiap modul bebas atas domain integral wajib bebas torsi; namun atas gelanggang tak-domain (seperti ℤ/6ℤ), modul bebas justru memiliki unsur yang dimusnahkan skalar tak-nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan b₁ = e₁, b₂ = e₁ + e₂ adalah basis ℤ² melalui rumus koordinat invers, dan menghubungkannya dengan matriks unimodular.</p>
+<p>Pembaca dapat membuktikan modul tak-nol yang memiliki unsur torsi tidak bebas atas domain integral, sekaligus memberi contoh modul tak-bebas yang bebas torsi.</p>
 <h4>Poin bahasan</h4>
-<p>• Matriks perubahan basis P atas gelanggang R; • Syarat perlu dan cukup P ∈ GL_n(R): det(P) ∈ R^× (unit di R); • Rumus koordinat invers melalui P⁻¹</p>
+<p>• Bukti R domain dan Tor_R(M) ≠ {0} ⇒ M tidak bebas; • Contoh ℤ/nℤ (n ≥ 2) tidak bebas atas ℤ; • Contoh ℚ tidak bebas atas ℤ (bebas torsi tetapi setiap 2 unsur bergantung linear dan tak siklik).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan kolom b₁, …, b_n ∈ R^n membentuk basis R^n jika dan hanya jika matriks P = [b₁ | … | b_n] ∈ M_n(R) dapat dibalik atas R, yakni det(P) ∈ R^×.</p>
+<p>Jika R domain integral dan M bebas dengan basis B, maka r(∑ r_b b) = 0 (r ≠ 0) memaksa rr_b = 0 untuk tiap b ⇒ r_b = 0 ⇒ ∑ r_b b = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tulis vektor kandidat b_j sebagai kombinasi basis standar e_i, membentuk matriks P. 2) Jika P⁻¹ ∈ M_n(R) ada (yakni det(P) unit di R via adjoin, Bab 13D), maka e_i = ∑ (P⁻¹)_{ji} b_j sehingga {b_j} membangkitkan R^n, dan P v = 0 ⇒ v = P⁻¹(0) = 0 sehingga {b_j} bebas linear. 3) Sebaliknya, jika {b_j} basis, ekspansi e_i dalam {b_j} memberi matriks invers Q dengan PQ = I.</p>
+<p>1. Untuk membuktikan ℚ tidak bebas atas ℤ: tunjukkan setiap dua bilangan rasional a/b dan c/d memenuhi (bc)(a/b) − (ad)(c/d) = 0 sehingga bergantung linear, jadi basis paling banyak berukuran 1. 2. Namun ℚ tidak siklik atas ℤ, sehingga ukuran basis ≠ 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Uji b₁ = (1, 0) dan b₂ = (1, 1) pada ℤ². Matriks P = [[1, 1], [0, 1]] memiliki det(P) = 1 ∈ ℤ^×, sehingga P⁻¹ = [[1, -1], [0, 1]] ∈ M₂(ℤ). Untuk sebarang (x, y) ∈ ℤ², koordinat dalam {b₁, b₂} diberikan oleh P⁻¹(x, y)^T = (x - y, y), yakni (x, y) = (x - y)b₁ + yb₂ (tunggal!). Sebaliknya, {(2, 1), (1, 1)} memiliki det([[2,1],[1,1]]) = 1 juga basis, sedangkan {(2, 0), (0, 1)} memiliki det = 2 ∉ ℤ^× = {±1}, gagal membangkitkan (1, 0). Latihan: Tentukan semua k ∈ ℤ agar {(1, 2), (k, 5)} menjadi basis ℤ² (jawaban: det = 5 - 2k = ±1 ⇒ k = 2 atau k = 3).</p>
+<p>Contoh: Modul ℤ/6ℤ tidak bebas atas ℤ (karena [2] ≠ [0] namun 3·[2] = [0]), tetapi ℤ/6ℤ BEBAS berperingkat 1 atas dirinya sendiri ℤ/6ℤ dengan basis {[1]}! Latihan: Buktikan bahwa ideal I = (2, x) ⊂ ℤ[x] bersifat bebas torsi sebagai ℤ[x]-modul, tetapi bukan ℤ[x]-modul bebas. (Kunci: Bebas torsi karena ℤ[x] domain integral; namun dua unsur sebarang f, g ∈ I memenuhi g·f − f·g = 0 sehingga tidak ada basis berukuran ≥ 2, sementara (2, x) bukan ideal utama sehingga ukuran basis ≠ 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Teori umum matriks adjoin dan kriteria determinan dijelaskan tuntas pada Bab 13D.</p>
+<p>Klasifikasi modul bebas torsi namun tak-bebas menjadi modul projektif (seperti pada gelanggang Dedekind) dibahas pada Buku 26/lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 11A–11B; diterapkan langsung pada transformasi basis Bab 13D dan operasi unimodular Bab 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-10B, B23-11A, B23-09D; Pemakai: B23-14D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap det(P) ≠ 0 sudah cukup untuk menjamin kolom-kolom P menjadi basis atas ℤ (syaratnya det(P) harus ±1, yaitu unit di ℤ!).</p>
+<p>Mengira modul bebas torsi atas domain integral pasti adalah modul bebas (salah untuk ℚ atas ℤ dan ideal (2, x) atas ℤ[x]).</p>
 </details>
+
 <details>
-<summary><h3>D. Ideal utama sebagai modul bebas berperingkat satu</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: ideal utama Ra ≤ R adalah R-modul bebas dengan basis {a} jika dan hanya jika a bukan pembagi nol di R.</p>
+<summary><h3>E. Submodul dari modul bebas tidak selalu bebas</h3></summary>
+<p><strong>ID:</strong> B23-11E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Sifat "setiap submodul dari modul bebas adalah bebas" hanya dijamin atas PID; atas gelanggang umum seperti k[x, y] atau ℤ/4ℤ, submodul dari modul bebas bisa gagal menjadi bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan Ra ≅ R jika a elemen regular (bukan pembagi nol) dan menunjukkan kegagalan kebebasan jika a adalah pembagi nol.</p>
+<p>Pembaca dapat menyajikan dua jenis contoh penyangkal: submodul tak-bebas dari R¹ atas gelanggang non-PID dan atas gelanggang berpembagi nol.</p>
 <h4>Poin bahasan</h4>
-<p>• Peta R-linear f : R → Ra, r ↦ ra; • Pembuktian f injektif ⇔ Ann_R(a) = {0} ⇔ a bukan pembagi nol; • Contoh kegagalan pada Ra di ℤ/6ℤ dengan a = [2]</p>
+<p>• Penyangkal 1 (bukan PID): ideal (x, y) ⊂ k[x, y]; • Penyangkal 2 (punya pembagi nol): submodul 2ℤ/4ℤ ⊂ ℤ/4ℤ atas ℤ/4ℤ; • Mengapa kedua submodul ini tidak bebas.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Elemen a ∈ R disebut elemen regular (bukan pembagi nol) jika ar = 0_R ⇒ r = 0_R. Ideal utama yang dibangkitkan oleh a adalah Ra = {ra : r ∈ R}.</p>
+<p>Submodul N ≤ F dari modul bebas F atas R gagal bebas bila N tidak memiliki basis atas R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tinjau peta R-linear surjektif φ_a : R → Ra, r ↦ ra. 2) Kernelnya adalah ker(φ_a) = {r ∈ R : ra = 0} = Ann_R(a). 3) Jika a bukan pembagi nol, ker(φ_a) = {0}, sehingga φ_a isomorfisme dan {a} adalah basis dari Ra. 4) Jika a pembagi nol tak-nol (ab = 0 dengan b ≠ 0), maka b · a = 0 menunjukkan {a} bergantung linear, dan |Ra| &lt; |R| bila R berhingga.</p>
+<p>1. Pada R = ℤ/4ℤ, M = ℤ/4ℤ bebas (basis {[1]}), tetapi N = {[0], [2]} hanya memiliki 2 unsur sehingga kardinalitasnya bukan kelipatan |R| = 4 (modul bebas berperingkat ≥ 1 atas ℤ/4ℤ harus punya kelipatan 4 unsur!). 2. Pada R = k[x, y], N = (x, y) tidak dapat memiliki basis berukuran 1 (bukan ideal utama) maupun ≥ 2 (sebarang f, g ∈ N memenuhi (−g)f + f·g = 0).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ, ideal 5ℤ memiliki pembangkit a = 5 bukan pembagi nol. Maka φ : ℤ → 5ℤ, k ↦ 5k adalah isomorfisme ℤ-modul dan {5} adalah basis 5ℤ. Sebaliknya, pada R = ℤ/6ℤ, ideal I = 2R = {[0], [2], [4]} dibangkitkan oleh a = [2]. Karena [3] · [2] = [0] dengan [3] ≠ [0], {a} tidak bebas linear atas ℤ/6ℤ! Bahkan I berorde 3, sedangkan setiap modul bebas (ℤ/6ℤ)^n berorde 6^n (1, 6, 36, …), sehingga I tidak mungkin bebas atas ℤ/6ℤ untuk basis apa pun. Latihan: Pada gelanggang ℤ/12ℤ, tentukan semua a ∈ ℤ/12ℤ sehingga ideal Ra menjadi (ℤ/12ℤ)-modul bebas (jawaban: untuk peringkat 1 dengan basis {a}, hanya unit a ∈ {1, 5, 7, 11} yang bukan pembagi nol dan menghasilkan Ra = R; sedangkan untuk a = 0, ideal Ra = {0} tetap modul bebas berperingkat 0 dengan basis ∅, bukan basis {0}, sementara pembagi nol tak-nol lainnya menghasilkan ideal tak-bebas).</p>
+<p>Contoh: Modul R = ℤ/6ℤ bebas atas ℤ/6ℤ, tetapi submodulnya N = {[0], [2], [4]} berorde 3 tidak bebas atas ℤ/6ℤ karena setiap elemennya dimusnahkan oleh [3] ≠ [0] dan |N| = 3 &lt; 6. Latihan: Tunjukkan bahwa submodul K = {(a, b) ∈ (ℤ/4ℤ)² | [2]a = [2]b = [0]} bukan (ℤ/4ℤ)-modul bebas. (Kunci: Setiap unsur K dimusnahkan oleh [2] ≠ [0] di ℤ/4ℤ, sehingga tidak ada himpunan bebas linear tak-kosong di K, padahal K ≠ {0}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ideal tak-utama pada daerah integral (seperti (2, 1 + √-5) di ℤ[√-5]) dapat bersifat bebas torsi namun tidak bebas (dibahas di Bab 14C).</p>
+<p>Pembuktian bahwa atas PID (seperti ℤ atau k[x]) setiap submodul dari modul bebas berperingkat hingga adalah bebas berperingkat ≤ n dirujuk ke buku lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 2B, Bab 9D, dan Bab 11A; menjadi kontras utama pada Bab 14C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
+<p>Alat: B23-09D, B23-11D; Pemakai: B23-16A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira setiap ideal utama tak-nol Ra otomatis bebas berperingkat 1 tanpa memeriksa apakah a adalah pembagi nol.</p>
-</details>
-<details>
-<summary><h3>E. Modul nol dan basis kosong atas gelanggang nol versus nonnol</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: modul nol {0} selalu bebas dengan basis himpunan kosong ∅, sedangkan pada gelanggang nol R = {0} setiap modul hanyalah {0} dan dapat 'dibangkitkan' oleh {0} yang bebas secara vakum.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Membuktikan ∅ adalah basis modul nol {0} dan membedakan perlakuan gelanggang nol R = {0} dari gelanggang tak-nol R ≠ {0}.</p>
-<h4>Poin bahasan</h4>
-<p>• Konvensi jumlah kosong ∑_{b ∈ ∅} r_b b = 0_M; • Ketunggalan koefisien pada ∅ secara vakum (tak ada b ∈ ∅); • Anomali gelanggang nol R = {0} di mana 1_R = 0_R</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Basis kosong B = ∅ memiliki rentang ⟨∅⟩ = {0_M}. Modul nol M = {0} adalah modul bebas dengan peringkat 0 (ketika R ≠ {0}).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Berdasarkan konvensi jumlah kosong, ⟨∅⟩ = {0_M}, sehingga ∅ membangkitkan M = {0}. 2) Syarat kebebasan linear (∀k ≥ 1 elemen berbeda b₁, …, b_k ∈ ∅, …) terpenuhi secara vakum karena tidak ada himpunan bagian berhingga tak-kosong di ∅. 3) Sebaliknya, pada R ≠ {0}, {0_M} tidak bebas linear karena 1_R · 0_M = 0_M dengan 1_R ≠ 0_R.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ (1 ≠ 0), modul nol M = {0} memiliki satu-satunya basis B = ∅, sebab jika kita masukkan 0 ∈ M ke dalam basis, relasi 1 · 0 = 0 dengan koefisien 1 ≠ 0 langsung melanggar kebebasan linear. Sebaliknya, jika R = {0} adalah gelanggang nol (1_R = 0_R), maka R¹ = {0} = R⁰, sehingga m = 0 dan m = 1 memberi modul isomorfik; inilah alasan gelanggang nol dikecualikan dari teorema invariansi peringkat (Bab 15A)! Latihan: Buktikan bahwa untuk R ≠ {0}, himpunan B yang memuat 0_M tidak pernah bisa menjadi himpunan bebas linear.</p>
-<h4>Batas Cakupan</h4>
-<p>Gelanggang nol R = {0} dikecualikan di Bab 15 demi ketunggalan peringkat.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup Bab 11; memberi syarat batas penting bagi Teorema Invariansi Peringkat di Bab 15A. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §4; Hungerford, Algebra (1974), Bab IV §2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap {0_M} adalah basis dari modul nol {0} (padahal basisnya adalah ∅, kecuali pada gelanggang degeneratif R = {0}).</p>
+<p>Mengira setiap submodul dari Rⁿ pasti bebas seperti subruang dari Fⁿ.</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 12: Konstruksi modul bebas dan sifat universal</h2></summary>
-<p><strong>Catatan:</strong> Batas: konstruksi umum modul bebas R^(S) pada sebarang himpunan indeks S, basis delta, sifat universal perluasan fungsi, dan pengangkatan melalui epimorfisme.</p>
+<p><strong>Catatan:</strong> Untuk sebarang himpunan indeks A (berhingga maupun tak-berhingga) dan gelanggang R, selalu dapat dibangun modul bebas F(A) dengan basis berkorespondensi satu-satu dengan A serta memenuhi sifat universal.</p>
+<p><strong>Batas Bab:</strong> Membahas konstruksi F(A) = ⨁_{a ∈ A} R, penyisipan kanonik ι: A → F(A), sifat universal perluasan fungsi himpunan menjadi pemetaan R-linear tunggal, dan proyeksi koordinat.</p>
+
 <details>
-<summary><h3>A. Jumlah langsung berindeks tak-berhingga R^(S)</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk sebarang himpunan indeks S, modul bebas R^(S) dibangun sebagai himpunan fungsi f : S → R yang bernilai tak-nol hanya pada berhingga banyak anggota S.</p>
+<summary><h3>A. Konstruksi F(A) melalui fungsi berpenopang berhingga</h3></summary>
+<p><strong>ID:</strong> B23-12A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Modul bebas atas himpunan A dibangun sebagai himpunan fungsi f: A → R yang bernilai nol kecuali di berhingga banyak titik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengonstruksi R^(S) sebagai submodul dari ruang fungsi R^S yang berpenopang berhingga (finite support).</p>
+<p>Pembaca dapat mengonstruksi modul bebas F(A) atas sebarang himpunan A dan membuktikan bahwa citra indikator δ_a membentuk basis F(A).</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi penopang supp(f) = {s ∈ S : f(s) ≠ 0_R}; • Syarat |supp(f)| &lt; ∞ dan ketertutupan di bawah f + g serta rf; • Identifikasi ⨁_{s ∈ S} R dengan R^(S)</p>
+<p>• Himpunan fungsi penopang berhingga R^(A); • Operasi penjumlahan dan skalar titik demi titik; • Fungsi karakteristik e_a = δ_a dan bukti ia basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan himpunan S, modul bebas atas S adalah R^(S) = {f : S → R : supp(f) berhingga}, di mana supp(f) = {s ∈ S : f(s) ≠ 0_R}, dengan operasi penjumlahan dan skalar titik demi titik.</p>
+<p>Untuk himpunan A, F(A) = R^(A) := {f: A → R | {a ∈ A | f(a) ≠ 0} berhingga}. Untuk tiap a ∈ A, e_a: A → R didefinisikan oleh e_a(a) = 1 dan e_a(b) = 0 untuk b ≠ a.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Fungsi nol 0_S memiliki supp(0_S) = ∅ (berhingga), jadi 0_S ∈ R^(S). 2) Gunakan inklusi supp(f + g) ⊆ supp(f) ∪ supp(g) dan supp(rf) ⊆ supp(f). 3) Karena gabungan berhingga dua himpunan berhingga tetap berhingga, R^(S) adalah R-submodul dari Fun(S, R).</p>
+<p>1. Setiap f ∈ F(A) memiliki penopang S = {a ∈ A | f(a) ≠ 0} berhingga, sehingga f = ∑_{a ∈ S} f(a)e_a (membuktikan ⟨{e_a}⟩ = F(A)). 2. Jika ∑_{i=1}^k rᵢe_{aᵢ} = 0 (fungsi nol), evaluasi pada aⱼ memberi rⱼ = 0 (membuktikan kebebasan linear).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil S = ℕ dan R = ℤ. Fungsi f(n) = n untuk n ≤ 3 dan f(n) = 0 untuk n &gt; 3 memiliki supp(f) = {1, 2, 3} (berhingga), jadi f ∈ ℤ^(ℕ) (dapat ditulis (0, 1, 2, 3, 0, 0, …)). Sebaliknya, barisan konstan g(n) = 1 memiliki supp(g) = ℕ (tak-berhingga), sehingga g ∉ ℤ^(ℕ). Latihan: Untuk S = {1, 2, …, n}, tunjukkan bahwa syarat penopang berhingga otomatis terpenuhi sehingga R^({1,…,n}) = R^n.</p>
+<p>Contoh: Jika A = {x, y, z} dan R = ℤ, fungsi f dengan f(x) = 3, f(y) = −2, f(z) = 0 direpresentasikan oleh 3e_x − 2e_y ∈ F(A) ≅ ℤ³. Jika A = {0, 1, 2, …} = ℕ₀, F(ℕ₀) isomorfik dengan gelanggang polinomial R[t] melalui e_n ↦ tⁿ. Latihan: Untuk A = {p, q} dan R = ℤ/5ℤ, tuliskan unsur f ∈ F(A) dengan f(p) = [4], f(q) = [2] sebagai kombinasi linear basis dan hitung [3]f + [2]e_q. (Kunci: f = [4]e_p + [2]e_q; [3]f + [2]e_q = [2]e_p + [3]e_q.)</p>
 <h4>Batas Cakupan</h4>
-<p>Mengonstruksi R^(S) tanpa mengasumsikan S berhingga.</p>
+<p>Konstruksi tidak bergantung pada apakah A berhingga atau tak-berhingga, maupun apakah R = {0} (jika R = {0}, e_a = 0 dan F(A) = {0}).</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas Bab 2D dan Bab 4D ke himpunan indeks sembarang S; langsung dipakai di Bab 12B–12E dan Bab 19A–19B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-04E, B23-11B, B23-11C; Pemakai: B23-12B, B23-16A. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.1); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira R^(S) mengizinkan vektor dengan tak-hingga banyaknya entri tak-nol ketika S tak-berhingga.</p>
+<p>Menuliskan ∑_{a ∈ A} r_a e_a tanpa syarat hanya berhingga banyak r_a yang tak-nol ketika A tak-berhingga.</p>
 </details>
+
 <details>
-<summary><h3>B. Keluarga fungsi delta sebagai basis R^(S)</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan fungsi delta {e_s}_{s ∈ S}, dengan e_s(t) = 1_R jika t = s dan 0_R jika t ≠ s, membentuk R-basis sejati bagi R^(S).</p>
+<summary><h3>B. Sifat universal modul bebas</h3></summary>
+<p><strong>ID:</strong> B23-12B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap fungsi himpunan g: A → M ke sebarang R-modul M meluas secara tunggal menjadi homomorfisme R-modul G: F(A) → M dengan G(e_a) = g(a).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan keluarga delta {e_s : s ∈ S} membangkitkan R^(S) dan bebas linear melalui evaluasi titik demi titik fungsi.</p>
+<p>Pembaca dapat membuktikan sifat universal modul bebas dan menggunakannya untuk membangun pemetaan R-linear dari F(A) ke sebarang modul M tanpa uji linearitas ulang.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi fungsi indikator/delta Kronecker e_s : S → R; • Ekspansi tunggal f = ∑_{s ∈ supp(f)} f(s) e_s; • Uji bebas linear dengan mengevaluasi pada t = s_j</p>
+<p>• Inklusi himpunan ι: A → F(A), ι(a) = e_a; • Definisi G(∑ r_a e_a) := ∑ r_a g(a); • Bukti keterdefinisian baik, R-linearitas, dan ketunggalan G.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap s ∈ S, fungsi delta e_s ∈ R^(S) didefinisikan oleh e_s(s) = 1_R dan e_s(t) = 0_R untuk t ≠ s.</p>
+<p>Pasangan (F(A), ι) memenuhi sifat universal: untuk tiap R-modul M dan setiap fungsi himpunan g: A → M, terdapat tepat satu homomorfisme R-modul G: F(A) → M sehingga G ∘ ι = g.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena setiap f ∈ R^(S) berpenopang berhingga F = supp(f), jumlah berhingga g = ∑_{s ∈ F} f(s) e_s terdefinisi baik; evaluasi di sembarang t ∈ S memberi g(t) = f(t), jadi {e_s} membangkitkan R^(S). 2) Jika ∑_{j=1}^k r_j e_{s_j} = 0 untuk s_j berbeda, evaluasi di t = s_i memberi r_i · 1_R = 0_R, yakni r_i = 0_R.</p>
+<p>1. Karena {e_a} basis F(A), setiap f ∈ F(A) ditulis tunggal sebagai ∑ r_a e_a, sehingga rumus G(f) = ∑ r_a g(a) terdefinisi baik. 2. G(f₁ + sf₂) = ∑ (r₁,a + sr₂,a)g(a) = G(f₁) + sG(f₂). 3. Sebarang G' yang memenuhi G'(e_a) = g(a) wajib memenuhi G'(∑ r_a e_a) = ∑ r_a g(a) = G(f).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ^(ℕ), polinomial dalam ℤ[x] dapat dipandang lewat identifikasi x^n ↔ e_n. Maka 5 - 3x² + 7x⁴ berkorespondensi dengan 5e₀ - 3e₂ + 7e₄ ∈ ℤ^(ℕ), yang hanya memiliki 3 koordinat tak-nol. Cek nilai pada n = 2: (5e₀ - 3e₂ + 7e₄)(2) = -3. Latihan: Buktikan bahwa himpunan {1, x, x², …} adalah R-basis dari gelanggang polinomial R[x] untuk sebarang gelanggang R ≠ {0}, sehingga R[x] ≅ R^(ℕ) sebagai R-modul.</p>
+<p>Contoh: Untuk A = {u, v}, R = ℤ, dan M = ℤ/6ℤ, fungsi g(u) = [2]₆ dan g(v) = [5]₆ langsung menginduksi homomorfisme ℤ-modul tunggal G: ℤ² → ℤ/6ℤ oleh G(a, b) = [2a + 5b]₆ tanpa syarat kecocokan apa pun pada g(u), g(v)! Latihan: Gunakan sifat universal untuk mendefinisikan G: ℝ[x] → ℝ dengan G(xⁿ) = 2ⁿ untuk semua n ≥ 0, dan hitung G(x² − 3x + 1). (Kunci: G(p) = p(2) terinduksi tunggal oleh basis {1, x, x², …}; G(x² − 3x + 1) = 4 − 6 + 1 = −1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pada gelanggang nol R = {0}, e_s = 0 sehingga kesetiaan basis tetap mengikuti konvensi R ≠ {0}.</p>
+<p>Berbeda dengan pemetaan keluar dari hasil bagi M/K (yang menuntut K ⊆ ker(f)), pemetaan keluar dari modul bebas F(A) dapat memilih nilai g(a) ∈ M secara sepenuhnya bebas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 12A; menjadi tumpuan utama pembuktian sifat universal pada Bab 12C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-12A, B23-05A; Pemakai: B23-12C, B23-13A, B23-16A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Teorema 6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Menuliskan jumlah ∑_{s ∈ S} f(s) e_s tanpa membatasi indeks penjumlahan ke himpunan berhingga supp(f).</p>
+<p>Mencoba menerapkan sifat universal bebas pada himpunan pembangun S yang TIDAK bebas linear (di mana pemilihan g(s) secara sembarang menghasilkan kontradiksi).</p>
 </details>
+
 <details>
-<summary><h3>C. Sifat universal modul bebas: perluasan fungsi dari basis</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap fungsi himpunan φ : S → M ke dalam sebarang R-modul M meluas secara tunggal menjadi homomorfisme R-modul φ̃ : R^(S) → M.</p>
+<summary><h3>C. Ketunggalan modul bebas hingga isomorfisme dan penyajian modul sebagai hasil bagi bebas</h3></summary>
+<p><strong>ID:</strong> B23-12C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap R-modul M adalah citra homomorfik dari suatu modul bebas F(A) sehingga isomorfik dengan F(A)/K.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan sifat universal modul bebas F = R^(S) dan memanfaatkannya untuk membangun peta R-linear hanya dari citra basisnya.</p>
+<p>Pembaca dapat membuktikan setiap R-modul isomorfik dengan hasil bagi modul bebas F(A)/ker(π) dengan memilih A sebagai himpunan pembangun M.</p>
 <h4>Poin bahasan</h4>
-<p>• Pemetaan inklusi ι : S → R^(S), s ↦ e_s; • Rumus perluasan tunggal φ̃(∑ r_s e_s) = ∑ r_s φ(s); • Bijeksi kanonik Hom_R(R^(S), M) ≅ Fun(S, M) (khususnya Hom_R(R^n, M) ≅ M^n)</p>
+<p>• Pemilihan himpunan pembangun A ⊆ M (misalnya A = M); • Pemetaan surjektif F(A) ↠ M dari sifat universal; • Jembatan menuju teori generator dan relasi (Bab 16).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan himpunan S dan sebarang R-modul M, untuk setiap fungsi himpunan φ : S → M terdapat tepat satu homomorfisme R-modul φ̃ : R^(S) → M sehingga φ̃(e_s) = φ(s) untuk semua s ∈ S.</p>
+<p>Untuk himpunan pembangun S dari M, pemetaan kanonik π: F(S) → M yang ditentukan oleh π(e_s) = s adalah epimorfisme R-modul, sehingga M ≅ F(S)/ker(π).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Eksistensi: definisikan φ̃(f) = ∑_{s ∈ supp(f)} f(s) φ(s) (jumlah berhingga!). 2) Verifikasi φ̃ R-linear menggunakan penjumlahan koordinat dan asosiatif penjumlahan berhingga di M. 3) Ketunggalan: jika ψ : R^(S) → M juga memenuhi ψ(e_s) = φ(s), maka kelinearan memaksa ψ(∑ f(s)e_s) = ∑ f(s)ψ(e_s) = φ̃(f).</p>
+<p>1. Ambil inklusi himpunan g: S ↪ M. 2. Terapkan sifat universal B23-12B untuk memperoleh π: F(S) → M. 3. Karena S membangkitkan M, setiap m ∈ M berbentuk ∑ rᵢsᵢ = π(∑ rᵢe_{sᵢ}), sehingga π surjektif. 4. Terapkan Teorema Isomorfisme Pertama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk membangun peta ℤ-linear φ̃ : ℤ³ → ℤ/5ℤ yang mengirim e₁ ↦ [2], e₂ ↦ [4], e₃ ↦ [1], kita tidak perlu mengecek relasi apa pun karena {e₁, e₂, e₃} basis ℤ³! Sifat universal langsung menjamin φ̃(x, y, z) = [2x + 4y + z]_5 adalah homomorfisme ℤ-modul yang sah dan tunggal. Bandingkan dengan modul tak-bebas ℤ/6ℤ di mana memilih [1] ↦ [2] di ℤ/5ℤ gagal! Latihan: Buktikan isomorfisme ℤ-modul Hom_ℤ(ℤ^n, M) ≅ M^n melalui evaluasi f ↦ (f(e₁), …, f(e_n)).</p>
+<p>Contoh: Untuk M = ℤ/4ℤ ⊕ ℤ/6ℤ dengan pembangun S = {u = ([1], [0]), v = ([0], [1])}, pemetaan π: ℤ² → M dengan π(e_u) = u, π(e_v) = v surjektif dengan ker(π) = 4ℤ ⊕ 6ℤ, sehingga M ≅ ℤ²/(4ℤ ⊕ 6ℤ). Latihan: Tuliskan R = k[x]-modul M = k[x]/(x² + 1) ⊕ k sebagai hasil bagi dari k[x]² dengan menentukan π dan ker(π) (di mana k dipandang sebagai k[x]-modul lewat x·c = 0). (Kunci: π(f, g) = (f + (x² + 1), g(0)), ker(π) = (x² + 1) ⊕ (x).)</p>
 <h4>Batas Cakupan</h4>
-<p>Menegaskan bahwa syarat bebas berarti tidak ada relasi yang mengikat citra basis; kontras dengan modul berelasi di Bab 16D.</p>
+<p>Analisis mendalam tentang struktur ker(π) sebagai modul relasi dibahas secara penuh pada Bab 16 dan 17.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 12B; menjadi alat pembuktian Bab 12D, Bab 12E, Bab 13A, dan Bab 16A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-12B, B23-06B; Pemakai: B23-16A, B23-17A. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Akibat 2.2); Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mencoba memakai sifat universal perluasan bebas pada himpunan pembangkit yang belum tentu bebas linear (misalnya {2, 3} pada ℤ).</p>
+<p>Mengira karena M ≅ F(S)/K, maka M sendiri adalah modul bebas.</p>
 </details>
+
 <details>
-<summary><h3>D. Mengangkat peta linear melalui epimorfisme dari modul bebas</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap peta R-linear f : F → M dari modul bebas F dapat diangkat melewati sebarang epimorfisme p : N ↠ M menjadi f̃ : F → N dengan p ∘ f̃ = f.</p>
+<summary><h3>D. Sifat pemisahan (splitting) pemetaan surjektif ke modul bebas</h3></summary>
+<p><strong>ID:</strong> B23-12D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap epimorfisme R-modul p: M ↠ F ke modul bebas F selalu terbelah (splits): terdapat s: F → M dengan p ∘ s = id_F sehingga M ≅ ker(p) ⊕ F.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan sifat pengangkatan (sifat projektif) bagi setiap modul bebas F = R^(S) dengan memilih prapeta unsur basis.</p>
+<p>Pembaca dapat membuktikan sifat proyeksi bebas (lifting) bahwa surjeksi ke modul bebas memiliki invers kanan R-linear dan menghasilkan jumlah langsung M ≅ ker(p) ⊕ F.</p>
 <h4>Poin bahasan</h4>
-<p>• Diagram pengangkatan f : F → M dan p : N ↠ M; • Pemilihan prapeta n_s ∈ p⁻¹({f(e_s)}) untuk setiap s ∈ S; • Verifikasi komposisi p ∘ f̃ = f melalui ketunggalan sifat universal</p>
+<p>• Pemilihan prapeta untuk tiap unsur basis B dari F; • Pembangunan s: F → M melalui sifat universal; • Bukti M = ker(p) ⊕ im(s) ≅ ker(p) ⊕ F.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika F modul bebas dengan basis {e_s}_{s ∈ S} dan p : N → M adalah homomorfisme R-modul surjektif, maka untuk setiap peta R-linear f : F → M terdapat peta R-linear f̃ : F → N sehingga p ∘ f̃ = f.</p>
+<p>Epimorfisme p: M ↠ F disebut terbelah (split) jika terdapat homomorfisme R-modul s: F → M (disebut penampang/section) dengan p ∘ s = id_F.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena p surjektif, untuk setiap s ∈ S himpunan p⁻¹({f(e_s)}) tak-kosong; pilih satu wakil n_s ∈ N sehingga p(n_s) = f(e_s). 2) Gunakan sifat universal (Bab 12C) untuk memperluas s ↦ n_s menjadi peta R-linear tunggal f̃ : F → N. 3) Pada setiap unsur basis, (p ∘ f̃)(e_s) = p(n_s) = f(e_s); karena kedua peta R-linear berimpit pada basis, p ∘ f̃ = f.</p>
+<p>1. Misalkan B basis F. Untuk tiap b ∈ B, karena p surjektif, pilih m_b ∈ M dengan p(m_b) = b. 2. Sifat universal memberi s: F → M dengan s(b) = m_b. 3. p(s(b)) = p(m_b) = b untuk semua b ∈ B ⇒ p ∘ s = id_F. 4. Untuk tiap m ∈ M, tulis m = (m − s(p(m))) + s(p(m)) ∈ ker(p) + im(s) dan cek ker(p) ∩ im(s) = {0}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil F = ℤ², M = ℤ/6ℤ, N = ℤ/12ℤ dengan proyeksi kanonik p([x]_12) = [x]_6 (surjektif), dan f : ℤ² → ℤ/6ℤ dengan f(a, b) = [2a + 5b]_6. Pilih prapeta bagi f(e₁) = [2]_6, misal n₁ = [2]_12 (atau [8]_12), dan bagi f(e₂) = [5]_6, misal n₂ = [5]_12. Maka f̃(a, b) = [2a + 5b]_12 memenuhi p(f̃(a, b)) = [2a + 5b]_6 = f(a, b). Latihan: Tunjukkan bahwa pengangkatan f̃ umumnya TIDAK tunggal (tunjukkan pengangkatan lain dari contoh di atas memakai n₁ = [8]_12), dan berikan contoh kegagalan pengangkatan bila F diganti dengan ℤ/2ℤ (tidak bebas) dan p : ℤ/4ℤ ↠ ℤ/2ℤ dengan f = id_{ℤ/2ℤ}.</p>
+<p>Contoh: Untuk p: ℤ² → ℤ dengan p(a, b) = 2a + 3b (surjektif karena p(−1, 1) = 1), pilih s(1) = (−1, 1) sehingga s(k) = (−k, k). Maka p(s(k)) = −2k + 3k = k, dan ker(p) = ℤ(3, −2), sehingga ℤ² = ℤ(3, −2) ⊕ ℤ(−1, 1). Sebaliknya, surjeksi ℤ ↠ ℤ/2ℤ TIDAK terbelah karena target ℤ/2ℤ bukan modul bebas! Latihan: Cari penampang s: ℤ → ℤ² untuk p(a, b) = 3a − 5b dan nyatakan (4, 1) sebagai jumlah unsur di ker(p) dan im(s). (Kunci: p(2, 1) = 1 ⇒ s(k) = (2k, k); p(4, 1) = 7 ⇒ s(7) = (14, 7), sehingga (4, 1) = (−10, −6) + (14, 7) dengan (−10, −6) = −2(5, 3) ∈ ker(p).)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya membuktikan sifat pengangkatan untuk modul bebas; definisi umum modul projektif sebagai suku langsung modul bebas diserahkan ke Buku 26.</p>
+<p>Perhatikan bahwa pemetaan terbelah ke modul bebas memaksa kodomain bebas (bukan domain); barisan eksak dan modul projektif umum dibahas pada Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>Penerapan langsung Bab 12C; memberikan pratinjau tanpa istilah kategori ke Buku 26. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §4; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-12B, B23-04D; Pemakai: B23-15A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.5 (sebagai sifat dasar bebas tanpa teori umum barisan eksak); Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira pengangkatan f̃ : F → N bersifat tunggal, atau mengira setiap modul M memiliki sifat pengangkatan seperti modul bebas.</p>
+<p>Mengira pemetaan surjektif F ↠ N dari modul bebas F ke modul sebarang N juga pasti terbelah (salah: ℤ ↠ ℤ/2ℤ tidak terbelah).</p>
 </details>
+
 <details>
-<summary><h3>E. Setiap modul adalah citra homomorfik modul bebas</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk sebarang R-modul M, memilih himpunan pembangkit S (paling tidak S = M) menghasilkan epimorfisme kanonik R^(S) ↠ M, sehingga M ≅ R^(S)/ker.</p>
+<summary><h3>E. Proyeksi koordinat dan fungsi linear pada modul bebas</h3></summary>
+<p><strong>ID:</strong> B23-12E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Setiap unsur basis b ∈ B pada F(B) memunculkan fungsional koordinat b*: F(B) → R yang R-linear dan memenuhi b*(b') = δ_{b, b'}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan teorema representasi universal bahwa setiap R-modul adalah hasil bagi dari suatu modul bebas.</p>
+<p>Pembaca dapat mendefinisikan fungsional koordinat b* dan menggunakannya untuk mengekstrak koefisien tunggal dari kombinasi linear di modul bebas.</p>
 <h4>Poin bahasan</h4>
-<p>• Pemilihan himpunan pembangkit S ⊆ M (termasuk pilihan kanonik S = M); • Konstruksi epimorfisme kanonik π : R^(S) ↠ M melalui sifat universal; • Aplikasi Teorema Isomorfisme I: M ≅ R^(S)/ker(π)</p>
+<p>• Fungsional koordinat b*: F(B) → R; • Rumus rekonstruksi f = ∑_{b ∈ B} b*(f)·b; • Contoh pada Rⁿ dan R[x].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap R-modul M dengan himpunan pembangkit S ⊆ M, perluasan R-linear dari peta inklusi S ↪ M menghasilkan epimorfisme π : R^(S) → M.</p>
+<p>Untuk basis B dari F, fungsional koordinat ke-b adalah homomorfisme R-modul π_b: F → R yang ditentukan oleh π_b(b) = 1 dan π_b(b') = 0 untuk b' ≠ b.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Ambil inklusi ι : S → M, s ↦ s. 2) Oleh Bab 12C, terdapat peta R-linear tunggal π : R^(S) → M dengan π(e_s) = s. 3) Karena S membangkitkan M, setiap m ∈ M berbentuk ∑ r_i s_i = π(∑ r_i e_{s_i}), jadi π surjektif. 4) Teorema Isomorfisme I (Bab 7E) memberi M ≅ R^(S)/ker(π).</p>
+<p>1. Gunakan sifat universal B23-12B untuk memetakan b ↦ 1 dan b' ↦ 0 ke modul R. 2. Untuk f = ∑ r_c c ∈ F, hitung π_b(f) = ∑ r_c π_b(c) = r_b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk M = ℤ/2ℤ ⊕ ℤ/3ℤ, pilih himpunan pembangkit S = {e₁, e₂} dengan e₁ = ([1], [0]) dan e₂ = ([0], [1]). Diperoleh epimorfisme π : ℤ² → M, (a, b) ↦ ([a]_2, [b]_3) dengan kernel 2ℤ ⊕ 3ℤ, sehingga M ≅ ℤ²/(2ℤ ⊕ 3ℤ). Bila dipilih pembangkit lebih hemat S' = {([1], [1])}, diperoleh π' : ℤ¹ → M dengan kernel 6ℤ, sehingga M ≅ ℤ/6ℤ. Latihan: Tuliskan epimorfisme kanonik dari modul bebas berperingkat 2 menuju ideal I = (x, y) ⊆ ℚ[x, y] dan identifikasi satu elemen tak-nol di kernelnya (jawaban: (-y, x) ∈ ker(π)).</p>
+<p>Contoh: Di ℤ² dengan basis non-standar B = {u = (1, 1), v = (1, 2)}, fungsional koordinat π_u(x, y) = 2x − y dan π_v(x, y) = y − x memenuhi π_u(u) = 1, π_u(v) = 0, π_v(u) = 0, π_v(v) = 1. Latihan: Tentukan fungsional koordinat π_u dan π_v untuk basis B = {u = (2, 1), v = (1, 1)} di ℤ². (Kunci: det = 1; π_u(x, y) = x − y dan π_v(x, y) = −x + 2y.)</p>
 <h4>Batas Cakupan</h4>
-<p>Mempersiapkan kerangka generator-dan-relasi di Bab 16–17 tanpa memerlukan himpunan pembangkit minimal.</p>
+<p>Modul dual F* = Hom_R(F, R) untuk basis tak-berhingga tidak isomorfik dengan F (sebab F* ≅ ∏ R sedangkan F ≅ ⨁ R); teori dualitas lengkap berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 8B, Bab 7E, dan Bab 12C; langsung menjadi titik tolak Bab 16A–16B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-12B, B23-05D; Pemakai: B23-13B, B23-15A. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap S harus berupa himpunan pembangkit berhingga (padahal untuk modul tak-dibangun-berhingga seperti ℚ atas ℤ, cukup ambil S tak-berhingga, misalnya S = ℚ).</p>
+<p>Mengira modul bebas berbasis tak-berhingga B isomorfik dengan dualnya Hom_R(F(B), R) (gagal karena ⨁_{n ∈ ℕ} R ≠ ∏_{n ∈ ℕ} R).</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 13: Matriks atas gelanggang dan peta antar modul bebas</h2></summary>
-<p><strong>Catatan:</strong> Batas: representasi matriks f : R^n → R^m atas gelanggang komutatif R dengan konvensi vektor kolom, komposisi, kernel/citra tanpa pembagian medan, serta kriteria invers melalui determinan dan adjoin.</p>
+<summary><h2>Bab 13: Pemetaan modul bebas dan matriks atas gelanggang</h2></summary>
+<p><strong>Catatan:</strong> Setiap homomorfisme R-modul antara modul bebas berperingkat hingga Rⁿ → Rᵐ direpresentasikan secara tunggal oleh matriks m × n atas R, tetapi keterbalikan matriks ditentukan oleh apakah determinannya unit di R, bukan sekadar tak-nol.</p>
+<p><strong>Batas Bab:</strong> Membahas representasi matriks dari Hom_R(Rⁿ, Rᵐ), komposisi sebagai perkalian matriks, matriks adjugat/kofaktor, serta kriteria GL_n(R) melalui det(A) ∈ R×.</p>
+
 <details>
-<summary><h3>A. Kolom matriks sebagai citra vektor basis standar</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap homomorfisme f : R^n → R^m berkorespodensi satu-satu dengan matriks A ∈ M_{m×n}(R) yang kolom ke-j-nya adalah vektor f(e_j).</p>
+<summary><h3>A. Korespondensi Hom_R(Rⁿ, Rᵐ) dan matriks M_{m×n}(R)</h3></summary>
+<p><strong>ID:</strong> B23-13A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Kolom ke-j dari matriks representasi A untuk f: Rⁿ → Rᵐ adalah koordinat citra f(eⱼ) dalam basis standar Rᵐ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengonversi peta R-linear f : R^n → R^m menjadi matriks m × n atas R dan merekonstruksi rumus f(x) = Ax.</p>
+<p>Pembaca dapat membangun bijeksi R-linear antara Hom_R(Rⁿ, Rᵐ) dan ruang matriks M_{m×n}(R) serta menghitung citra vektor oleh matriks.</p>
 <h4>Poin bahasan</h4>
-<p>• Konvensi vektor kolom di R^n dan R^m; • Kolom ke-j matriks A sebagai f(e_j) = ∑_{i=1}^m a_{ij} e'_i; • Isomorfisme R-modul Hom_R(R^n, R^m) ≅ M_{m×n}(R)</p>
+<p>• Kolom matriks A = [f(e₁) | … | f(eₙ)]; • Evaluasi f(x) = Ax pada vektor kolom x ∈ Rⁿ; • Isomorfisme Hom_R(Rⁿ, Rᵐ) ≅ M_{m×n}(R).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Matriks representasi dari f : R^n → R^m terhadap basis standar adalah A = (a_{ij}) ∈ M_{m×n}(R) yang kolom ke-j-nya memenuhi f(e_j) = (a_{1j}, …, a_{mj})^T.</p>
+<p>Untuk f ∈ Hom_R(Rⁿ, Rᵐ), matriks standar [f] = (a_{ij}) ∈ M_{m×n}(R) didefinisikan oleh f(eⱼ) = ∑_{i=1}^m a_{ij} e'_i untuk tiap j = 1, …, n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung f(e₁), …, f(e_n) ∈ R^m. 2) Susun hasil tersebut secara vertikal sebagai kolom ke-1 hingga kolom ke-n matriks A berukuran m × n. 3) Untuk x = ∑ x_j e_j, gunakan kelinearan: f(x) = ∑ x_j f(e_j) = Ax.</p>
+<p>1. Hitung f(e₁), …, f(eₙ) di Rᵐ. 2. Susun vektor-vektor kolom tersebut berurutan menjadi matriks m × n. 3. Sebaliknya, setiap matriks A ∈ M_{m×n}(R) mendefinisikan f_A(x) = Ax yang R-linear karena R komutatif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau f : ℤ³ → ℤ² dengan f(x, y, z) = (2x - y + 4z, 3x + 5z). Hitung citra basis: f(1,0,0) = (2, 3)^T, f(0,1,0) = (-1, 0)^T, f(0,0,1) = (4, 5)^T. Matriksnya A = [[2, -1, 4], [3, 0, 5]] ∈ M_{2×3}(ℤ). Uji pada v = (1, 2, -1)^T: Av = [[2, -1, 4], [3, 0, 5]](1, 2, -1)^T = (2 - 2 - 4, 3 + 0 - 5)^T = (-4, -2)^T, sama dengan rumus langsung f(1, 2, -1). Latihan: Tuliskan matriks A ∈ M_{3×2}(ℤ/6ℤ) bagi peta f(x, y) = ([2x + y], [3x], [x - y]) dan hitung f([4], [5]) (kolom: ([2],[3],[1])^T dan ([1],[0],[5])^T; hasil: ([1],[0],[5])).</p>
+<p>Contoh: Pemetaan ℤ-linear f: ℤ² → ℤ³ oleh f(x, y) = (2x − y, 3y, x + 4y) memiliki f(1, 0) = (2, 0, 1) dan f(0, 1) = (−1, 3, 4), sehingga matriksnya berukuran 3 × 2: [[2, −1], [0, 3], [1, 4]]. Latihan: Tentukan matriks dari f: (ℤ/5ℤ)³ → (ℤ/5ℤ)² oleh f(x, y, z) = ([2x + 4y + z], [3x + 2z]) dan hitung f([1], [2], [3]). (Kunci: Matriks = [[2, 4, 1], [3, 0, 2]]; f([1], [2], [3]) = ([2+8+3], [3+0+6]) = ([3], [4]).)</p>
 <h4>Batas Cakupan</h4>
-<p>Menggunakan basis standar; perubahan basis umum mengikuti aturan matriks unimodular (Bab 11C &amp; 17E).</p>
+<p>Representasi matriks memerlukan basis tertentu pada domain dan kodomain; untuk modul yang bukan bebas, tidak ada matriks tunggal atas R.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 11B dan Bab 12C; mendasari Bab 13B–13E dan Bab 17A. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-05D, B23-12B, B23-12E; Pemakai: B23-13B–E, B23-17A. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1–§14.2; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4 &amp; Bab XIII.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis citra basis f(e_j) sebagai baris matriks alih-alih kolom (transpos yang keliru), sehingga perkalian Ax salah dimensi atau salah hasil.</p>
+<p>Menuliskan citra f(eⱼ) sebagai baris ke-j alih-alih kolom ke-j pada konvensi vektor kolom Ax.</p>
 </details>
+
 <details>
-<summary><h3>B. Komposisi peta linear sebagai perkalian matriks atas R</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: jika f : R^n → R^m diwakili matriks A dan g : R^m → R^p diwakili matriks B, maka komposisi g ∘ f : R^n → R^p diwakili hasil kali matriks BA.</p>
+<summary><h3>B. Komposisi pemetaan dan perubahan basis matriks</h3></summary>
+<p><strong>ID:</strong> B23-13B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Komposisi pemetaan R-linear g ∘ f berkorespondensi eksak dengan hasil kali matriks [g][f] atas gelanggang R.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan kesesuaian matriks komposisi g ∘ f dengan perkalian matriks BA melalui evaluasi pada setiap vektor basis e_j.</p>
+<p>Pembaca dapat membuktikan [g ∘ f] = [g][f] atas gelanggang komutatif R serta menuliskan matriks terhadap basis bebas non-standar.</p>
 <h4>Poin bahasan</h4>
-<p>• Evaluasi (g ∘ f)(e_j) = g(f(e_j)) = g(∑_i a_{ij} e'_i); • Ekspansi linear ke rumus (BA)_{kj} = ∑_i b_{ki} a_{ij}; • Urutan faktor BA saat f diterapkan lebih dahulu dari g</p>
+<p>• Bukti kesesuaian komposisi dengan perkalian matriks; • Matriks perubahan basis P atas R; • Pengaruh perubahan basis pada matriks pemetaan: B = Q⁻¹AP.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk f : R^n → R^m (matriks A ∈ M_{m×n}(R)) dan g : R^m → R^p (matriks B ∈ M_{p×m}(R)), matriks dari komposisi g ∘ f adalah BA ∈ M_{p×n}(R).</p>
+<p>Jika f: Rⁿ → Rᵐ dan g: Rᵐ → Rᵖ R-linear, maka [g ∘ f] = [g][f] ∈ M_{p×n}(R). Untuk endomorfisme Rⁿ → Rⁿ dengan perubahan basis P ∈ GL_n(R), matriks barunya adalah P⁻¹AP.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung f(e_j) = ∑_{i=1}^m a_{ij} e'_i. 2) Terapkan kelinearan g: (g ∘ f)(e_j) = ∑_{i=1}^m a_{ij} g(e'_i) = ∑_{i=1}^m a_{ij} (∑_{k=1}^p b_{ki} e''_k). 3) Tukar urutan penjumlahan berhingga menjadi ∑_{k=1}^p (∑_{i=1}^m b_{ki} a_{ij}) e''_k, sehingga entri (k, j) tepat (BA)_{kj}.</p>
+<p>1. Hitung (g ∘ f)(eⱼ) = g(∑_k a_{kj} e'_k) = ∑_k a_{kj} (∑_i b_{ik} e''_i) = ∑_i (∑_k b_{ik} a_{kj}) e''_i. 2. Identifikasi entri (i, j) dari [g ∘ f] tepat sebagai entri (i, j) dari [g][f].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil f : ℤ² → ℤ³ dengan A = [[1, 2], [0, -1], [3, 1]] dan g : ℤ³ → ℤ² dengan B = [[2, 1, 0], [-1, 4, 1]]. Perkalian BA = [[2(1)+1(0)+0(3), 2(2)+1(-1)+0(1)], [-1(1)+4(0)+1(3), -1(2)+4(-1)+1(1)]] = [[2, 3], [2, -5]]. Uji pada v = (1, 1)^T: f(v) = (3, -1, 4)^T, g(3, -1, 4) = (6 - 1, -3 - 4 + 4)^T = (5, -3)^T, dan (BA)v = (2 + 3, 2 - 5)^T = (5, -3)^T. Latihan: Tentukan matriks g ∘ f jika f(x) = (2x, 3x) dan g(u, v) = u + 4v atas ℤ/7ℤ (jawaban: [14]_7 = [0]_7, matriks [0] berukuran 1 × 1!).</p>
+<p>Contoh: Di ℤ², jika f(x, y) = (x + 2y, 3x + y) dengan matriks A = [[1, 2], [3, 1]] dan basis baru B = {u = (1, 1), v = (1, 2)} (matriks transisi P = [[1, 1], [1, 2]], P⁻¹ = [[2, −1], [−1, 1]]), maka f(u) = (3, 4) = 2u + v dan f(v) = (5, 5) = 5u + 0v, sehingga matriksnya relatif terhadap B adalah P⁻¹AP = [[2, 5], [1, 0]]. Latihan: Hitung [g ∘ f] untuk f(x, y) = (2x + y, x − y) dan g(u, v) = (u + 3v, 2u) atas ℤ/5ℤ. (Kunci: [g][f] = [[1, 3], [2, 0]][[2, 1], [1, 4]] = [[0, 3], [4, 2]] mod 5.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya berlaku bila basis kodomain f sama dengan basis domain g.</p>
+<p>Matriks perubahan basis P harus dapat dibalik atas R (bukan hanya atas medan pecahan R), yang dibahas pada B23-13C.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 5C dan Bab 13A; dipakai pada kriteria invers Bab 13D dan ekuivalensi presentasi Bab 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Lang, Algebra Ed. 3 (2002), Bab III §2.</p>
+<p>Alat: B23-13A, B23-11B; Pemakai: B23-13C, B23-17C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.2; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengalikan matriks dalam urutan AB alih-alih BA untuk komposisi g ∘ f.</p>
+<p>Menggunakan matriks perubahan basis P yang hanya dapat dibalik atas ℚ saat bekerja atas gelanggang ℤ (misalnya det(P) = 2 bukan unit di ℤ).</p>
 </details>
+
 <details>
-<summary><h3>C. Kernel dan citra matriks atas gelanggang tanpa pembagian</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: atas gelanggang umum R, menyelesaikan Av = 0 dan mendeskripsikan im(A) hanya boleh memakai operasi penjumlahan, pengurangan, serta perkalian ring (tanpa membagi dengan entri non-unit).</p>
+<summary><h3>C. Determinan unit sebagai syarat perlu dan cukup matriks dapat dibalik</h3></summary>
+<p><strong>ID:</strong> B23-13C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Matriks persegi A ∈ Mₙ(R) dapat dibalik di Mₙ(R) (mendefinisikan isomorfisme Rⁿ → Rⁿ) jika dan hanya jika det(A) ∈ R× (unit di R).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan ker(A) dan im(A) untuk matriks A ∈ M_{m×n}(R) dengan menghindari eliminasi pembagian medan yang tidak sah.</p>
+<p>Pembaca dapat membuktikan kriteria A ∈ GLₙ(R) ⇔ det(A) ∈ R× menggunakan identitas adjugat klasik A·adj(A) = det(A)·Iₙ.</p>
 <h4>Poin bahasan</h4>
-<p>• Identifikasi im(A) sebagai rentang kolom-kolom matriks A; • Penyelesaian Av = 0 di atas R (memperhatikan pembagi nol dan faktor persekutuan); • Kegagalan reduksi eselon baris baku bila pivot bukan unit di R</p>
+<p>• Sifat multiplikatif det(AB) = det(A)det(B) atas gelanggang komutatif; • Identitas adjugat A·adj(A) = det(A)·Iₙ; • Pembentukan invers eksplisit A⁻¹ = det(A)⁻¹ adj(A).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk A ∈ M_{m×n}(R) dipandang sebagai peta R^n → R^m, im(A) adalah submodul R^m yang dibangkitkan oleh n kolom A, sedangkan ker(A) = {v ∈ R^n : Av = 0}.</p>
+<p>Grup linear umum atas R adalah GLₙ(R) := {A ∈ Mₙ(R) | ∃ B ∈ Mₙ(R), AB = BA = Iₙ}. Himpunan unit R ditulis R×.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Baca im(A) langsung sebagai ⟨kolom₁(A), …, kolom_n(A)⟩_R. 2) Untuk mencari ker(A), tuliskan sistem persamaan linear atas R. 3) Gunakan hanya operasi baris/kolom unimodular (pertukaran, pengalian dengan unit u ∈ R^×, dan penambahan kelipatan r · baris_i ke baris_j); jangan membagi persamaan dengan r ∉ R^×.</p>
+<p>1. (⇒) Jika AB = Iₙ, maka det(A)det(B) = det(Iₙ) = 1, sehingga det(A) ∈ R×. 2. (⇐) Jika d = det(A) ∈ R×, maka matriks B = d⁻¹ adj(A) mempunyai entri di R dan memenuhi AB = BA = d⁻¹(d Iₙ) = Iₙ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Atas R = ℤ, tinjau A = [[2, 4], [3, 6]]. Citra im(A) = ℤ(2, 3)^T + ℤ(4, 6)^T = ℤ(2, 3)^T. Untuk ker(A): 2x + 4y = 0 dan 3x + 6y = 0. Dari 2(x + 2y) = 0 di daerah integral ℤ, kita boleh mencoret faktor 2 karena ℤ tanpa pembagi nol, memberi x = -2y, jadi ker(A) = ℤ(-2, 1)^T. Bandingkan dengan R = ℤ/6ℤ untuk matriks yang sama: 2x + 4y ≡ 0 (mod 6) dan 3x + 6y ≡ 3x ≡ 0 (mod 6) memberi x ∈ {0, 2, 4} sedangkan y bisa [0] atau [3] (misal (0, 3) ∈ ker(A) walaupun 2(0)+4(3)=12≡0 dan 3(0)+6(3)=18≡0!), jauh lebih besar dari kelipatan (-2, 1)! Latihan: Hitung ker(A) atas ℤ untuk A = [[4, 6]] (jawaban: ℤ(3, -2)^T).</p>
+<p>Contoh: Matriks A = [[2, 1], [1, 1]] ∈ M₂(ℤ) memiliki det(A) = 2 − 1 = 1 ∈ ℤ× = {±1}, sehingga A ∈ GL₂(ℤ) dengan A⁻¹ = [[1, −1], [−1, 2]]. Sebaliknya, B = [[2, 0], [0, 1]] ∈ M₂(ℤ) memiliki det(B) = 2 ≠ ±1 sehingga B ∉ GL₂(ℤ) (padahal B ∈ GL₂(ℚ)!). Atas ℤ/6ℤ, matriks C = [[2, 1], [1, 2]] memiliki det(C) = [3] ∉ (ℤ/6ℤ)× = {[1], [5]}, sehingga C tidak dapat dibalik. Latihan: Tentukan apakah M = [[3, 2], [1, 3]] dapat dibalik di M₂(ℤ/7ℤ) dan hitung inversnya bila ada. (Kunci: det(M) = 9 − 2 = [7] = [0] ∈ ℤ/7ℤ, sehingga tidak dapat dibalik. Bagaimana dengan M' = [[3, 2], [1, 4]]? det(M') = 12 − 2 = 10 ≡ [3] ∈ (ℤ/7ℤ)× dengan [3]⁻¹ = [5], sehingga M'⁻¹ = 5[[4, −2], [−1, 3]] = [[6, 4], [2, 1]] mod 7.)</p>
 <h4>Batas Cakupan</h4>
-<p>Reduksi diagonal penuh (bentuk normal Smith) hanya dijamin atas PID, bukan gelanggang komutatif umum.</p>
+<p>Identitas kofaktor/adjugat berlaku untuk sebarang gelanggang komutatif beridentitas R tanpa syarat domain integral maupun medan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 3D, Bab 6A–6B, dan Bab 13A; menjadi dasar Bab 17A–17B. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.4.</p>
+<p>Alat: B23-13B dan determinan (Buku 09/17); Pemakai: B23-13D, B23-14C, B23-17C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.2 (Proposisi 14.2.1); Serge Lang, Algebra, Ed. ke-3 (2002), Bab XIII §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Membagi baris matriks atas ℤ dengan 2 atau atas ℤ/6ℤ dengan 2 saat mencari solusi Av = 0, yang menghilangkan atau mengubah solusi secara ilegal.</p>
+<p>Menguji keterbalikan matriks atas ℤ atau ℤ/nℤ dengan syarat det(A) ≠ 0 alih-alih syarat det(A) ∈ R×.</p>
 </details>
+
 <details>
-<summary><h3>D. Kriteria keinvertibelan matriks melalui determinan dan adjoin</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: matriks bujur sangkar A ∈ M_n(R) dapat dibalik atas R jika dan hanya jika det(A) adalah unit di R (det(A) ∈ R^×), dengan rumus invers A⁻¹ = (det A)⁻¹ adj(A).</p>
+<summary><h3>D. Operasi baris dan kolom elementer atas gelanggang</h3></summary>
+<p><strong>ID:</strong> B23-13D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Operasi elementer yang menjaga isomorfisme atas R hanya boleh menukar baris/kolom, menambah kelipatan R suatu baris/kolom ke baris/kolom lain, atau mengalikan dengan UNIT R×.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan A ∈ GL_n(R) ⇔ det(A) ∈ R^× menggunakan identitas matriks adjoin klasik A · adj(A) = (det A) I_n.</p>
+<p>Pembaca dapat membedakan operasi matriks elementer yang sah atas gelanggang R dari pembagian skalar tak-unit yang merusak struktur modul.</p>
 <h4>Poin bahasan</h4>
-<p>• Identitas universal A · adj(A) = adj(A) · A = (det A) I_n atas sebarang gelanggang komutatif R; • Multiplikativitas determinan det(AB) = det(A) det(B); • Konstruksi eksplisit A⁻¹ saat det(A) ∈ R^×</p>
+<p>• Tiga jenis matriks elementer di GLₙ(R); • Larangan membagi baris oleh unsur tak-unit; • Penerapan pada ekuivalensi matriks PAQ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Matriks A ∈ M_n(R) disebut dapat dibalik atas R (unimodular) jika terdapat B ∈ M_n(R) sehingga AB = BA = I_n. Himpunan semua matriks tersebut ditulis GL_n(R).</p>
+<p>Dua matriks A, B ∈ M_{m×n}(R) disebut ekuivalen atas R jika terdapat P ∈ GL_m(R) dan Q ∈ GL_n(R) dengan B = PAQ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) (⇒) Jika AB = I_n, ambil determinan: det(A) det(B) = det(I_n) = 1_R, sehingga det(A) ∈ R^×. 2) (⇐) Jika u = det(A) ∈ R^×, kalikan identitas A · adj(A) = u I_n dengan u⁻¹ ∈ R guna mendapat B = u⁻¹ adj(A) ∈ M_n(R) yang memenuhi AB = BA = I_n.</p>
+<p>1. Matriks E_{ij}(r) (menambah r kali baris j ke baris i, i ≠ j) memiliki invers E_{ij}(−r) ∈ GL_m(R). 2. Matriks tukar T_{ij} berdeterminan −1 ∈ R×. 3. Matriks penskalaan D_i(u) hanya berada di GL_m(R) bila u ∈ R×.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Atas R = ℤ, matriks A = [[3, 5], [1, 2]] memiliki det(A) = 3(2) - 5(1) = 1 ∈ ℤ^× = {±1}. Adjoinnya adj(A) = [[2, -5], [-1, 3]], sehingga A⁻¹ = [[2, -5], [-1, 3]] ∈ M₂(ℤ). Sebaliknya, C = [[2, 1], [0, 3]] memiliki det(C) = 6 ∉ ℤ^×, sehingga C tidak dapat dibalik atas ℤ (inversnya di M₂(ℚ) memuat pecahan 1/2, 1/3, 1/6). Namun atas R = ℤ/5ℤ, det(C) = [6]_5 = [1]_5 ∈ (ℤ/5ℤ)^×, sehingga C dapat dibalik atas ℤ/5ℤ dengan C⁻¹ = [[3, 4], [0, 2]]! Latihan: Tentukan syarat agar [[a, b], [c, d]] ∈ GL₂(ℤ[x]) (jawaban: di ℤ[x] unitnya hanya ±1, jadi ad - bc = ±1).</p>
+<p>Contoh: Untuk mereduksi [[2, 4], [0, 3]] atas ℤ: kita boleh mengganti kolom 2 dengan C₂ − 2C₁ menjadi [[2, 0], [0, 3]], lalu tidak boleh membagi baris 1 oleh 2 karena 2 ∉ ℤ×; bentuk diagonalnya tetap diag(2, 3) (bukan I₂!). Latihan: Reduksi matriks A = [[4, 6], [2, 4]] atas ℤ menggunakan operasi baris/kolom elementer yang sah menjadi matriks diagonal. (Kunci: Tukar R₁ ↔ R₂ ⇒ [[2, 4], [4, 6]]; R₂ ← R₂ − 2R₁ ⇒ [[2, 4], [0, −2]]; C₂ ← C₂ − 2C₁ ⇒ [[2, 0], [0, −2]]; kali R₂ dengan −1 ∈ ℤ× ⇒ diag(2, 2).)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya berlaku untuk matriks bujur sangkar atas gelanggang komutatif bersatuan R.</p>
+<p>Bentuk Normal Smith (Smith Normal Form) yang selalu mendiagonalkan setiap matriks atas PID dibahas penuh di teori PID; di sini ditekankan aturan keabsahan operasi elementer atas gelanggang umum.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 11C dan Bab 13B; dipakai untuk operasi baris-kolom pada Bab 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-13C; Pemakai: B23-17C, B23-17D. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.4; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis 'matriks A dapat dibalik jika det(A) ≠ 0' tanpa memperhatikan bahwa syaratnya adalah det(A) ∈ R^× (unit), bukan sekadar tak-nol.</p>
+<p>Melakukan eliminasi Gauss-Jordan standar dengan membagi baris oleh entri pivot tak-unit (misalnya membagi dengan 2 di atas ℤ).</p>
 </details>
+
 <details>
-<summary><h3>E. Matriks injektif berkolom bebas linear yang gagal surjektif</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: berbeda dari peta linear antar ruang vektor berdimensi sama, peta f : R^n → R^n dapat bersifat injektif (kolom bebas linear) namun gagal surjektif jika det(A) bukan unit.</p>
+<summary><h3>E. Ketidaksamaan antara injektivitas, surjektivitas, dan bijektivitas pada endomorfisme Rⁿ</h3></summary>
+<p><strong>ID:</strong> B23-13E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Pada ruang vektor Fⁿ, f: Fⁿ → Fⁿ injektif ⇔ surjektif ⇔ bijektif; namun pada Rⁿ, f dapat bersifat injektif tanpa surjektif!</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan pada diag(2, 1) : ℤ² → ℤ² bahwa kolom-kolom bebas linear dan pemetaan injektif, tetapi citranya adalah submodul sejati dari ℤ².</p>
+<p>Pembaca dapat membuktikan pemetaan R-linear f: Rⁿ → Rⁿ bisa injektif tetapi tidak surjektif, namun surjektivitas Rⁿ ↠ Rⁿ selalu memaksa bijektivitas (sifat Hopfian/Vasconcelos).</p>
 <h4>Poin bahasan</h4>
-<p>• Analisis matriks A = diag(2, 1) atas ℤ; • Pembuktian ker(A) = {(0, 0)} (injektif); • Pembuktian im(A) = 2ℤ ⊕ ℤ ⊊ ℤ² sehingga gagal surjektif dan gagal membentuk basis</p>
+<p>• Penyangkal injektif ≠ surjektif: f(x) = 2x pada ℤ → ℤ; • Penjelasan mengapa f: Rⁿ ↠ Rⁿ surjektif selalu bijektif (menggunakan Cayley–Hamilton / determinan atau pembagian kasus n = 1); • Hubungan dengan det(A).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Matriks A ∈ M_n(R) mendefinisikan peta injektif R^n → R^n jika dan hanya jika ker(A) = {0}, tetapi menjadi isomorfisme (surjektif dan injektif) hanya bila det(A) ∈ R^×.</p>
+<p>Untuk endomorfisme f: Rⁿ → Rⁿ dengan matriks A: f injektif ⇔ tidak ada x ≠ 0 dengan Ax = 0; f surjektif ⇔ A memiliki invers kanan ⇒ det(A) ∈ R× ⇒ f bijektif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji ker(A): untuk diag(2, 1)(x, y)^T = (2x, y)^T = (0, 0)^T, atas daerah integral ℤ didapat x = 0, y = 0, jadi f injektif. 2) Cek citra: im(f) = {(2x, y) : x, y ∈ ℤ} = 2ℤ ⊕ ℤ. 3) Tunjukkan (1, 0) ∉ im(f), sehingga f tidak surjektif dan {(2, 0), (0, 1)} bukan basis ℤ².</p>
+<p>1. Jika f: Rⁿ → Rⁿ surjektif, pilih kolom-kolom B sehingga f(B_j) = eⱼ; maka AB = Iₙ ⇒ det(A)det(B) = 1 ⇒ det(A) ∈ R× ⇒ A dapat dibalik ⇒ f injektif dan bijektif! 2. Sebaliknya, jika det(A) bukan pembagi nol di R tetapi juga bukan unit, maka Ax = 0 ⇒ det(A)x = adj(A)Ax = 0 ⇒ x = 0 (f injektif), namun im(f) ≠ Rⁿ (tidak surjektif).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Peta f : ℤ² → ℤ² dengan matriks A = [[2, 0], [0, 1]] memenuhi det(A) = 2 ≠ 0, sehingga ker(f) = {0} (injektif) dan kolom-kolom (2, 0)^T, (0, 1)^T bebas linear atas ℤ. Namun f tidak surjektif karena (1, 0)^T tidak memiliki prapeta bulat (2x = 1 tak punya solusi di ℤ). Akibatnya ℤ²/im(f) ≅ ℤ/2ℤ ≠ {0}. Latihan: Berikan contoh matriks 2 × 2 atas ℝ[x] yang injektif sebagai peta ℝ[x]² → ℝ[x]² namun bukan isomorfisme, lalu hitung hasil bagi ℝ[x]²/im(A) (misal diag(x, 1), hasil bagi ≅ ℝ[x]/(x) ≅ ℝ).</p>
+<p>Contoh: Pemetaan f: ℤ² → ℤ² dengan matriks A = [[2, 0], [0, 3]] memiliki det(A) = 6 ≠ 0 (bukan pembagi nol di ℤ), sehingga ker(f) = {(0, 0)} dan f injektif; namun (1, 0) ∉ im(f) sehingga f tidak surjektif. Latihan: Buktikan langsung untuk n = 1 bahwa setiap homomorfisme R-modul surjektif f: R → R pasti injektif (dan isomorfisme). (Kunci: Karena f surjektif, ada u ∈ R dengan f(u) = 1; maka untuk tiap x ∈ ker(f), 0 = f(x) = x·f(1), dan dari 1 = f(u) = u·f(1) diperoleh f(1) ∈ R× sehingga x = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menegaskan kegagalan prinsip 'injektif pada dimensi sama ⇒ bijektif' untuk gelanggang non-medan (meski peta surjektif R^n ↠ R^n atas gelanggang komutatif tetap otomatis injektif menurut Teorema Vasconcelos).</p>
+<p>Hasil bahwa setiap endomorfisme surjektif dari modul terbangkit berhingga M ↠ M atas gelanggang komutatif adalah isomorfisme (Teorema Vasconcelos) dibahas pada buku Aljabar Komutatif lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 13; mengontraskan Bab 6C dan Bab 13D serta menyiapkan Bab 14A. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-13C; Pemakai: B23-14C, B23-15A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Proposisi 2.4 / Cayley–Hamilton); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Menerapkan teorema kesetaraan injektif, surjektif, dan bijektif untuk peta linear R^n → R^n ketika R bukan medan.</p>
+<p>Mengira pemetaan linear injektif dari Rⁿ ke Rⁿ otomatis isomorfisme seperti di aljabar linear atas medan.</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 14: Kegagalan intuisi ruang vektor atas gelanggang umum</h2></summary>
-<p><strong>Catatan:</strong> Batas: lima jebakan utama saat memindahkan intuisi aljabar linear ruang vektor ke modul atas gelanggang: pembatalan koefisien non-unit, torsi vs basis, submodul dari modul bebas, bebas torsi vs bebas, dan pergantian skalar.</p>
+<summary><h2>Bab 14: Independensi linear dan kegagalan intuisi medan</h2></summary>
+<p><strong>Catatan:</strong> Intuisi ruang vektor atas medan (seperti memperluas himpunan bebas linear menjadi basis, memangkas himpunan pembangun menjadi basis, atau ketunggalan koordinat lewat pembatalan skalar) sering gagal pada modul atas gelanggang umum.</p>
+<p><strong>Batas Bab:</strong> Menguji secara sistematis lima kegagalan intuisi medan pada modul atas ℤ, ℤ/nℤ, dan R[x], serta menandai hipotesis apa yang sebenarnya diperlukan.</p>
+
 <details>
-<summary><h3>A. Relasi nontrivial dan larangan pembatalan koefisien</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: kebebasan linear menuntut tidak adanya relasi berhingga tak-trivial ∑ r_i m_i = 0_M, dan ketika r_k ≠ 0 bukan unit, kita tidak bisa menyatakan m_k sebagai kombinasi elemen lainnya.</p>
+<summary><h3>A. Himpunan bebas linear maksimal yang bukan basis</h3></summary>
+<p><strong>ID:</strong> B23-14A</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Di Rⁿ atas gelanggang R bukan medan, himpunan bebas linear bisa maksimal (tak dapat ditambah satu vektor lagi tanpa menjadi bergantung linear) namun gagal membangkitkan Rⁿ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menguji kebebasan linear atas R tanpa membagi koefisien non-unit dan menunjukkan mengapa himpunan bergantung linear belum tentu memiliki satu elemen yang berada dalam rentang sisanya.</p>
+<p>Pembaca dapat membuktikan himpunan bebas linear maksimal di modul bebas tidak selalu menjadi basis dan memberikan saksi konkret di ℤ dan ℤ².</p>
 <h4>Poin bahasan</h4>
-<p>• Uji kebebasan linear ∑ r_i m_i = 0 ⇒ ∀i, r_i = 0; • Contoh {2, 3} di ℤ: relasi 3(2) + (-2)(3) = 0 tetapi 2 ∉ 3ℤ dan 3 ∉ 2ℤ; • Kegagalan hukum pembatalan bila skalar pembagi nol atau bukan unit</p>
+<p>• Contoh {2} ⊂ ℤ; • Contoh {(2, 0), (0, 3)} ⊂ ℤ²; • Mengapa tidak ada vektor tambahan yang dapat menjaga kebebasan linear.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Keluarga unsur {m_i}_{i ∈ I} di dalam M disebut bergantung linear atas R jika terdapat himpunan bagian berhingga {m_1, …, m_k} dan skalar r_1, …, r_k ∈ R yang tidak semuanya nol sehingga ∑_{j=1}^k r_j m_j = 0_M.</p>
+<p>Himpunan bebas linear B ⊆ M disebut maksimal bebas linear jika untuk tiap v ∈ M \ B, himpunan B ∪ {v} bergantung linear atas R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cari koefisien r_j ∈ R tak-semuanya-nol sehingga ∑ r_j m_j = 0_M. 2) Jangan menyimpulkan 'oleh karena itu m_1 ∈ ⟨m_2, …, m_k⟩' kecuali r_1 ∈ R^× (unit di R). 3) Sebaliknya, pada modul bertorsi bahkan himpunan satu unsur {m} bisa bergantung linear jika Ann_R(m) ≠ {0}.</p>
+<p>1. Ambil B = {2} ⊂ ℤ. Untuk sebarang v ∈ ℤ, persamaan v·2 − 2·v = 0 memberi kombinasi tak-trivial (kecuali v = 0, yang juga bergantung linear). 2. Jadi {2} maksimal bebas linear di ℤ, namun ⟨2⟩ = 2ℤ ≠ ℤ sehingga bukan basis ℤ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di ℤ-modul ℤ, himpunan {2, 3} bergantung linear karena 3 · 2 + (-2) · 3 = 0 dengan (3, -2) ≠ (0, 0). Namun 2 tidak dapat ditulis sebagai k · 3 untuk k ∈ ℤ, dan 3 tidak dapat ditulis sebagai k · 2 untuk k ∈ ℤ! Mengapa? Karena koefisien 3 dan -2 bukan unit di ℤ (±1), sehingga kita tidak boleh membagi persamaan 3 · 2 - 2 · 3 = 0 oleh 3 maupun 2. Latihan: Buktikan bahwa pada ℤ/6ℤ sebagai ℤ/6ℤ-modul, himpunan {[2]} bergantung linear meskipun hanya terdiri atas satu unsur tak-nol (saksi: [3] · [2] = [0] dengan [3] ≠ [0]).</p>
+<p>Contoh: Di ℤ², himpunan B = {(2, 0), (0, 3)} bebas linear. Untuk sebarang (a, b) ∈ ℤ², berlaku 3a(2, 0) + 2b(0, 3) − 6(a, b) = (0, 0) dengan koefisien −6 ≠ 0; jadi B tidak dapat diperluas menjadi basis ℤ², padahal ⟨B⟩ = 2ℤ × 3ℤ ≠ ℤ²! Latihan: Tunjukkan bahwa {x} ⊂ ℝ[x] (sebagai ℝ[x]-modul) adalah himpunan bebas linear maksimal yang bukan basis ℝ[x]. (Kunci: Untuk sebarang p(x) ∈ ℝ[x], p(x)·x − x·p(x) = 0 dengan koefisien tak-nol; namun 1 ∉ (x).)</p>
 <h4>Batas Cakupan</h4>
-<p>Membatasi kesetaraan bergantung linear dengan 'ada anggota yang menjadi kombinasi yang lain' hanya untuk medan.</p>
+<p>Kegagalan perluasan himpunan bebas linear ini juga berakibat himpunan bebas linear tidak selalu dapat dilengkapi menjadi basis.</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 8D dan Bab 11A dengan ruang vektor (Bab 2C). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-11A, B23-11B; Pemakai: B23-14B, B23-15B. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis 'm₁, m₂ bergantung linear jika dan hanya jika salah satunya kelipatan skalar yang lain' di atas gelanggang R bukan medan.</p>
+<p>Mengira proses memperluas himpunan bebas linear hingga maksimal selalu menghasilkan basis seperti pada ruang vektor.</p>
 </details>
+
 <details>
-<summary><h3>B. Torsi menghalangi kebebasan modul atas daerah integral</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap modul bebas atas daerah integral R harus bebas torsi; akibatnya modul bertorsi tak-nol mana pun (seperti ℤ/nℤ atau ℚ/ℤ) mustahil menjadi modul bebas.</p>
+<summary><h3>B. Himpunan pembangun minimal yang bukan basis</h3></summary>
+<p><strong>ID:</strong> B23-14B</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Sebaliknya dari ruang vektor, himpunan pembangun yang sudah minimal (tak ada unsur yang dapat dibuang) tetap dapat bergantung linear.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan setiap modul bebas atas daerah integral bersifat bebas torsi dengan membandingkan koordinat basis.</p>
+<p>Pembaca dapat membuktikan pemangkasan himpunan pembangun pada modul tidak selalu menghasilkan basis, bahkan ketika modulnya bebas.</p>
 <h4>Poin bahasan</h4>
-<p>• Ekspansi m = ∑ c_i b_i dalam basis B; • Bukti rm = 0 ⇒ ∑ (r c_i) b_i = 0 ⇒ ∀i, r c_i = 0; • Penolakan kebebasan modul yang mengandung unsur torsi tak-nol</p>
+<p>• Hubungan dengan B23-08D; • Saksi {2, 3} ⊂ ℤ; • Mengapa relasi 3·2 − 2·3 = 0 tidak memungkinkan pembuangan salah satu unsur.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika R adalah daerah integral dan F adalah R-modul bebas dengan basis B, maka Tor(F) = {0_F}.</p>
+<p>Himpunan pembangun S dari M gagal dipangkas menjadi basis bila tidak terdapat subhimpunan B ⊆ S yang adalah basis dari M.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Ambil m ∈ F \ {0_F} dan r ∈ R \ {0_R}. 2) Tulis m = ∑_{i=1}^k c_i b_i dengan b_i ∈ B berbeda dan sekurangnya satu c_j ≠ 0_R. 3) Maka rm = ∑_{i=1}^k (r c_i) b_i; karena B bebas linear dan r c_j ≠ 0_R (R daerah integral!), didapat rm ≠ 0_F.</p>
+<p>1. Verifikasi ⟨2, 3⟩ = ℤ melalui 1 = (−1)·2 + 1·3. 2. Verifikasi relasi tak-trivial 3·(2) + (−2)·(3) = 0, sehingga {2, 3} bergantung linear. 3. Cek semua subhimpunan sejati: ⟨2⟩ = 2ℤ ≠ ℤ dan ⟨3⟩ = 3ℤ ≠ ℤ, sehingga tidak ada subhimpunan S yang menjadi basis ℤ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul M = ℤ ⊕ ℤ/5ℤ atas ℤ bukan modul bebas karena mengandung unsur tak-nol m = (0, [1]_5) yang memenuhi 5 · m = (0, [0]_5) = 0_M dengan 5 ≠ 0. Andaikan M bebas atas ℤ, menurut teorema di atas seharusnya Tor(M) = {0}. Contoh lain: R/I untuk ideal tak-nol sejati 0 ≠ I ⊊ R atas daerah integral R tidak pernah menjadi R-modul bebas karena setiap a ∈ I \ {0} membunuh seluruh R/I. Latihan: Buktikan bahwa jika R = ℤ/6ℤ (bukan daerah integral), modul bebas F = (ℤ/6ℤ)¹ tetap memiliki unsur m = [2] yang memenuhi [3]m = [0] (mengapa tidak melanggar teorema? Karena R bukan daerah integral).</p>
+<p>Contoh: Di k[x] atas k[x], himpunan S = {x, x + 1} membangkitkan k[x] karena (x + 1) − x = 1, tidak satu pun anggotanya bisa dibuang (⟨x⟩ ≠ k[x] dan ⟨x + 1⟩ ≠ k[x]), tetapi bergantung linear karena (x + 1)·x − x·(x + 1) = 0! Latihan: Tunjukkan bahwa S = {(2, 0), (3, 0), (0, 1)} membangkitkan ℤ², bukan basis, dan tidak memuat subhimpunan mana pun yang adalah basis ℤ². (Kunci: ⟨S⟩ = ℤ², namun membuang (2, 0) menyisakan ⟨(3, 0), (0, 1)⟩ = 3ℤ × ℤ ≠ ℤ²; membuang (3, 0) menyisakan 2ℤ × ℤ ≠ ℤ²; membuang (0, 1) menyisakan ℤ × {0} ≠ ℤ².)</p>
 <h4>Batas Cakupan</h4>
-<p>Syarat R daerah integral wajib ada; atas gelanggang berpembagi nol, modul bebas sendiri memiliki unsur yang dibunuh pembagi nol.</p>
+<p>Ini melengkapi kegagalan dua arah dari teorema dasar ruang vektor: bebas maksimal belum tentu pembangun, dan pembangun minimal belum tentu bebas.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 10C dan Bab 11A; mempersempit kelas kandidat modul bebas pada Bab 14C–14D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-08D, B23-11A; Pemakai: B23-16A. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap modul seperti ℤ ⊕ ℤ/2ℤ memiliki basis karena memiliki bagian bebas ℤ.</p>
+<p>Mengira dari setiap himpunan pembangun berhingga suatu modul bebas pasti dapat dipilih suatu basis.</p>
 </details>
+
 <details>
-<summary><h3>C. Submodul dari modul bebas belum tentu bebas</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: meskipun submodul dari modul bebas atas daerah integral selalu bebas torsi, submodul tersebut tidak selalu bebas apabila gelanggangnya bukan PID.</p>
+<summary><h3>C. Kegagalan pembatalan skalar tak-unit dalam relasi linear</h3></summary>
+<p><strong>ID:</strong> B23-14C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Dari persamaan r·m = r·n dengan r ≠ 0, kita TIDAK boleh mencoret r untuk menyimpulkan m = n kecuali jika r bukan pembagi nol terhadap modul (atau unit di R).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan setiap submodul dari modul bebas atas daerah integral tetap bebas torsi, serta memberi contoh ideal tak-utama di ℝ[x, y] yang merupakan submodul tak-bebas dari modul bebas berperingkat 1.</p>
+<p>Pembaca dapat membedakan kapan pembatalan skalar sah dan kapan ia menghasilkan kesimpulan keliru akibat pembagi nol atau torsi.</p>
 <h4>Poin bahasan</h4>
-<p>• Pewarisan sifat bebas torsi ke semua submodul N ≤ M; • Ideal I = (x, y) ≤ ℝ[x, y] sebagai submodul dari modul bebas ℝ[x, y]; • Bukti I tidak bebas atas ℝ[x, y] menggunakan relasi x · y - y · x = 0</p>
+<p>• Persamaan r(m − n) = 0 tidak memaksa m = n; • Dua sumber kegagalan: r pembagi nol di R, atau m − n unsur torsi di M; • Kapan pembatalan sah (R domain dan M bebas torsi).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Atas daerah integral R, jika M bebas torsi dan N ≤ M, maka N bebas torsi. Namun N belum tentu modul bebas bila R bukan PID.</p>
+<p>Skalar r ∈ R disebut dapat dibatalkan pada M jika rm = rn memaksa m = n untuk semua m, n ∈ M, yang setara dengan ker(μ_r: M → M) = {0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk bebas torsi: jika n ∈ N dan r ∈ R memenuhi rn = 0_N = 0_M, maka sebagai anggota M berlaku r = 0 atau n = 0. 2) Untuk menolak kebebasan I = (x, y) di ℝ[x, y]: andai I bebas; setiap dua unsur a, b ∈ I memenuhi relasi nontrivial b·a + (-a)·b = 0 sehingga peringkat I paling banyak 1. 3) Bila I bebas berperingkat 1 dengan basis {g}, maka I = (g), tetapi fpb(x, y) = 1 memaksa g ∈ ℝ^× dan 1 ∈ (x, y), kontradiksi!</p>
+<p>1. Ubah rm = rn menjadi r(m − n) = 0. 2. Jika M bebas torsi atas domain integral R dan r ≠ 0, maka m − n = 0 ⇒ m = n. 3. Jika R memiliki pembagi nol atau M memiliki unsur torsi, cari r ≠ 0 dan x ≠ 0 dengan rx = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℝ[x, y], R sendiri adalah R-modul bebas berperingkat 1 (basis {1}). Ideal I = (x, y) = {xp + yq : p, q ∈ ℝ[x, y]} adalah R-submodul dari R. Jelas I bebas torsi (karena R daerah integral). Namun I tidak bebas: jika berperingkat ≥ 2, dua elemen basis f, g ∈ I melanggar kebebasan karena g · f + (-f) · g = 0 dengan g, -f ≠ 0; jika berperingkat 1, I = (d) memaksa d | x dan d | y ⇒ d konstan tak-nol ⇒ 1 ∈ I, padahal semua polinomial di (x, y) berkonstanta 0. Latihan: Lakukan argumen yang persis sama untuk menunjukkan ideal I = (2, x) ⊆ ℤ[x] bukan ℤ[x]-modul bebas (petunjuk: 2 dan x tidak memiliki pembagi persekutuan tak-unit di ℤ[x]).</p>
+<p>Contoh: Di M = ℤ/6ℤ atas ℤ/6ℤ, [2]·[1] = [2]·[4] = [2], tetapi [1] ≠ [4] karena [2]·([4] − [1]) = [2]·[3] = [0]. Demikian pula di M = ℤ/4ℤ atas ℤ, 2·[1] = 2·[3] = [2], tetapi [1] ≠ [3]. Latihan: Pada R = ℤ[x]/(x² − x) dan M = R, berikan contoh r ≠ 0 dan m ≠ n sehingga rm = rn. (Kunci: Ambil r = x̄, m = x̄, n = 1̄; maka x̄·x̄ = x̄² = x̄ = x̄·1̄, padahal x̄ ≠ 1̄.)</p>
 <h4>Batas Cakupan</h4>
-<p>Sifat bahwa setiap submodul dari modul bebas atas PID adalah bebas (Teorema Struktur PID) berada di luar cakupan modul atas gelanggang komutatif umum.</p>
+<p>Aturan pembatalan ini penting saat memecahkan sistem persamaan linear atas gelanggang (misalnya saat mencari relasi di Bab 16–17).</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 14B dan Bab 11D; kontras tajam dengan ruang vektor (di mana setiap subruang punya basis). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 12 §12.1.</p>
+<p>Alat: B23-10C, B23-13C; Pemakai: B23-16B, B23-17C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap submodul dari modul bebas selalu bebas seperti halnya subgrup dari grup abelian bebas (yang berlaku khusus karena ℤ adalah PID).</p>
+<p>Mencoret koefisien skalar r ≠ 0 di kedua ruas persamaan modul tanpa memverifikasi apakah r unit atau apakah modul bebas torsi atas domain integral.</p>
 </details>
+
 <details>
-<summary><h3>D. Bebas torsi tidak berarti modul bebas</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: sifat bebas torsi (Tor(M) = {0}) adalah syarat perlu untuk kebebasan atas daerah integral, namun bukan syarat cukup—seperti ditunjukkan oleh ℚ sebagai ℤ-modul.</p>
+<summary><h3>D. Submodul berperingkat penuh tetapi bukan keseluruhan modul bebas</h3></summary>
+<p><strong>ID:</strong> B23-14D</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Di Rⁿ, sebuah submodul bebas N ≤ Rⁿ dapat memiliki peringkat n yang sama dengan Rⁿ namun tetap adalah submodul sejati N ⊊ Rⁿ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa ℚ bukan ℤ-modul bebas meskipun Tor(ℚ) = {0}, dengan menunjukkan setiap dua unsur rasional tak-nol bergantung linear atas ℤ.</p>
+<p>Pembaca dapat menunjukkan bahwa inklusi Rⁿ ↪ Rⁿ berperingkat sama tidak memaksa kesamaan himpunan maupun isomorfisme hasil bagi nol.</p>
 <h4>Poin bahasan</h4>
-<p>• Kegagalan kebebasan linear bagi sembarang dua rasional a/b dan c/d; • Kegagalan satu unsur membangkitkan ℚ (Bab 10D); • Kesimpulan: ℚ tidak memiliki ℤ-basis sama sekali</p>
+<p>• Contoh 2ℤ ⊊ ℤ (keduanya berperingkat 1); • Contoh N = ℤ(2, 0) ⊕ ℤ(0, 3) ⊊ ℤ² dengan hasil bagi ℤ/2ℤ ⊕ ℤ/3ℤ; • Kontras dengan dim(W) = dim(V) ⇒ W = V di ruang vektor.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Atas daerah integral R, implikasi 'M bebas ⇒ M bebas torsi' berlaku mutlak, tetapi kebalikannya 'M bebas torsi ⇒ M bebas' gagal secara umum.</p>
+<p>Submodul N ≤ Rⁿ berperingkat penuh bila N bebas dengan peringkat n (N ≅ Rⁿ), namun indeks/hasil baginya Rⁿ/N tidak harus nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Andaikan ℚ memiliki ℤ-basis B. 2) Untuk sembarang dua elemen tak-nol p₁/q₁, p₂/q₂ ∈ ℚ, perhatikan (q₁ p₂)(p₁/q₁) + (-p₁ q₂)(p₂/q₂) = 0 dengan koefisien bulat tak-nol, sehingga |B| ≤ 1. 3) Karena ℚ ≠ {0}, maka |B| = 1, yakni ℚ = ℤ · (a/b) siklik; ini mustahil karena (a/b)/2 ∉ ℤ · (a/b) (atau memakai Bab 10D).</p>
+<p>1. Ambil matriks persegi A ∈ Mₙ(R) dengan det(A) bukan pembagi nol namun bukan unit (misalnya det(A) = 6 di ℤ). 2. Kolom-kolom A membangun submodul bebas N = im(A) ≅ Rⁿ, dengan Rⁿ/N ≠ {0}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil dua elemen rasional 2/3 dan 5/7 di ℚ. Atas ℤ, keduanya bergantung linear karena 15(2/3) - 14(5/7) = 10 - 10 = 0 dengan (15, -14) ≠ (0, 0). Jadi himpunan bebas linear di ℚ atas ℤ paling banyak memuat 1 elemen. Namun satu elemen m = a/b hanya membangkitkan {ka/b : k ∈ ℤ}, yang melewatkan a/(2b) ∈ ℚ! Jadi ℚ tidak memiliki ℤ-basis mana pun walau Tor(ℚ) = {0}. Latihan: Buktikan bahwa R-modul ℚ[x] atau submodul ℤ[1/p] ⊆ ℚ (untuk p prima) juga bebas torsi tetapi tidak bebas atas ℤ.</p>
+<p>Contoh: Di ℤ², submodul N = ⟨(2, 1), (1, 3)⟩ bebas berperingkat 2 (karena det = 5 ≠ 0), tetapi N ⊊ ℤ² dan |ℤ²/N| = |det| = 5 (yakni ℤ²/N ≅ ℤ/5ℤ). Latihan: Untuk N = ⟨(3, 0), (1, 2)⟩ ⊆ ℤ², buktikan N bebas berperingkat 2 dan tentukan |ℤ²/N|. (Kunci: det([[3, 1], [0, 2]]) = 6 ≠ 0 ⇒ bebas berperingkat 2; tidak ada (1, 0) ∈ N karena 3a + b = 1, 2b = 0 tak punya solusi bulat, dan |ℤ²/N| = 6.)</p>
 <h4>Batas Cakupan</h4>
-<p>Membatasi syarat cukup kebebasan tanpa memakai struktur PID penuh.</p>
+<p>Rumus |ℤⁿ/im(A)| = |det(A)| untuk matriks bilangan bulat berdeterminan tak-nol dapat diuji di sini melalui Teorema Nilai Mutlak Determinan / Bentuk Normal Smith.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 10D dan Bab 14B; dibandingkan langsung dengan rank_ℚ(ℚ) = 1 pada Bab 15E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-13E, B23-14A; Pemakai: B23-15C, B23-17D. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.2 &amp; §14.4; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan modul bebas torsi pasti bebas tanpa memeriksa apakah modul itu dibangun berhingga dan apakah R adalah PID.</p>
+<p>Menyimpulkan N = Rⁿ hanya karena N adalah R-modul bebas berperingkat n di dalam Rⁿ.</p>
 </details>
+
 <details>
-<summary><h3>E. Perubahan kebebasan linear saat gelanggang skalar diganti</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: kebebasan linear dan keberadaan basis bergantung mutlak pada gelanggang skalar R; himpunan {1, i} adalah basis ℂ atas ℝ tetapi bergantung linear atas ℂ.</p>
+<summary><h3>E. Ketidakberlakuan rumus dimensi subruang dan hasil bagi</h3></summary>
+<p><strong>ID:</strong> B23-14E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Peringkat modul tidak selalu terdefinisi untuk modul sebarang, dan bahkan bila F bebas serta K ≤ F bebas, peringkat(F) − peringkat(K) tidak mengukur "peringkat" F/K karena F/K bisa berupa modul torsi!</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bagaimana memperbesar gelanggang skalar dapat menghancurkan kebebasan linear sedangkan memperkecil gelanggang dapat menghancurkan sifat membangkitkan.</p>
+<p>Pembaca dapat membandingkan perilaku peringkat pada urutan K ≤ F → F/K dengan rumus dimensi ruang vektor dim(V) = dim(K) + dim(V/K).</p>
 <h4>Poin bahasan</h4>
-<p>• {1, i} bebas linear dan basis ℂ atas ℝ; • Relasi i · 1 + (-1) · i = 0 menunjukkan {1, i} bergantung linear atas ℂ; • Efek perubahan skalar pada dimensi/peringkat</p>
+<p>• F/K tidak bebas meski K dan F bebas (contoh ℤ/2ℤ); • Kasus di mana K bahkan tidak bebas (contoh (x, y) ⊂ k[x, y]); • Perbandingan dengan rumus dimensi saat semua suku diproyeksikan modulo ideal maksimal.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kebebasan linear himpunan S ⊆ M selalu relatif terhadap gelanggang skalar R (disebut R-bebas linear).</p>
+<p>Untuk modul bebas F = Rⁿ dan submodul K ≤ F, hasil bagi F/K hanya terjamin memiliki peringkat bebas bila K adalah penjumlahan langsung (direct summand) atau kasus khusus tertentu; secara umum F/K memiliki torsi atau relasi tak-nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji kombinasi ∑ c_k s_k = 0 dengan koefisien dibatasi c_k ∈ R₁ (misal ℝ). 2) Ulangi uji dengan koefisien diperluas ke R₂ ⊇ R₁ (misal ℂ). 3) Tunjukkan bahwa jika S R₂-bebas linear maka ia otomatis R₁-bebas linear, namun kebalikannya gagal.</p>
+<p>1. Uji apakah F/K bebas torsi; jika tidak (misalnya ℤ/2ℤ = ℤ/2ℤ), maka F/K tidak memiliki peringkat bebas atas domain integral R. 2. Catat bahwa atas R = k[x, y], K = (x, y) bahkan tidak memiliki basis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau M = ℂ dan S = {1, i}. Sebagai ℝ-modul: jika a·1 + b·i = 0 dengan a, b ∈ ℝ, maka bagian nyata dan imajiner memaksa a = 0 dan b = 0; ditambah setiap x + iy ∈ ℂ jelas kombinasi ℝ-linear dari {1, i}, maka {1, i} adalah ℝ-basis bagi ℂ. Namun sebagai ℂ-modul, S = {1, i} BUKAN basis karena i·(1) + (-1)·(i) = 0 dengan koefisien (i, -1) ≠ (0, 0) di ℂ²! Atas ℂ, basisnya cukup {1}. Latihan: Untuk himpunan {1, √2} ⊆ ℝ, tentukan apakah ia bebas linear atas ℚ, dan apakah ia bebas linear atas ℝ (jawaban: ya atas ℚ karena √2 irasional; tidak atas ℝ karena √2 · 1 - 1 · √2 = 0).</p>
+<p>Contoh: Untuk F = ℤ² dan K = ℤ(2, 0) ⊕ ℤ(0, 3), baik F maupun K bebas berperingkat 2, tetapi F/K ≅ ℤ/2ℤ ⊕ ℤ/3ℤ berorde 6 (bukan modul nol dan bukan modul bebas berperingkat 0 dalam arti ruang vektor). Latihan: Berikan contoh submodul K ≤ ℤ² berperingkat 1 sehingga ℤ²/K masih memiliki unsur torsi maupun bagian bebas berperingkat 1. (Kunci: K = ℤ(2, 0); ℤ²/K ≅ ℤ/2ℤ ⊕ ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perbandingan umum dua gelanggang skalar (khususnya k dan k[x]) diperdalam pada Bab 15E dan Bab 18E.</p>
+<p>Teorema rank-nullity untuk modul bebas hanya pulih setelah direduksi modulo ideal maksimal 𝔪 (Bab 15) atau diukur sebagai peringkat torsi-bebas atas domain integral (melalui medan pecahan, Buku 25).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 14; melengkapi Bab 3B dan Bab 6E tentang sensitivitas terhadap R, serta menyiapkan Bab 15E. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-11E, B23-14D; Pemakai: B23-15A, B23-16A. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyebut himpunan 'bebas linear' atau 'basis' tanpa menyebutkan gelanggang skalarnya.</p>
+<p>Menggunakan rumus dim(F/K) = rank(F) − rank(K) untuk menyimpulkan F/K = {0} ketika rank(K) = rank(F).</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 15: Invariansi basis dan peringkat modul bebas berhingga</h2></summary>
-<p><strong>Catatan:</strong> Batas: pembuktian sifat Invariant Basis Number (IBN) untuk gelanggang komutatif R ≠ {0} yang memiliki ideal maksimal 𝔪, definisi peringkat (rank_R), aditivitas, dan sensitivitas skalar. Eksistensi ideal maksimal untuk sebarang gelanggang nonnol (Lema Zorn) diacu dari Buku 18 sebagai hipotesis yang tersedia.</p>
+<summary><h2>Bab 15: Peringkat modul bebas berhingga melalui ideal maksimal yang tersedia</h2></summary>
+<p><strong>Catatan:</strong> Rute pembuktian membandingkan dua basis berhingga melalui satu ideal maksimal 𝔪 ⊊ R yang diasumsikan tersedia secara eksplisit, tanpa mengimpor Lema Zorn untuk keberadaan ideal maksimal pada sebarang gelanggang tak-nol.</p>
+<p><strong>Batas Bab:</strong> R komutatif beridentitas tak-nol (1 ≠ 0) dengan ideal maksimal 𝔪 ⊊ R yang diberikan (misalnya 2ℤ ⊂ ℤ atau (x, y) ⊂ k[x, y]). Pembuktian keberadaan ideal maksimal untuk gelanggang tak-nol sebarang memerlukan Lema Zorn di luar cakupan buku ini.</p>
+
 <details>
-<summary><h3>A. Membandingkan dua basis berhingga melalui ideal maksimal</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: jika R ≠ {0} memiliki ideal maksimal 𝔪, maka R^m ≅ R^n memaksa m = n dengan mereduksi hasil bagi modulo 𝔪R^m menjadi ruang vektor atas medan R/𝔪.</p>
+<summary><h3>A. Membandingkan dua basis berhingga lewat reduksi modulo 𝔪</h3></summary>
+<p><strong>ID:</strong> B23-15A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Gelanggang nol dikecualikan karena {0}ᵐ ≅ {0}ⁿ untuk semua m, n; untuk R ≠ {0} dengan ideal maksimal 𝔪, isomorfisme Rᵐ ≅ Rⁿ menurunkan isomorfisme ruang vektor (R/𝔪)ᵐ ≅ (R/𝔪)ⁿ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan R^m ≅ R^n ⇒ m = n dengan menginduksi isomorfisme ruang vektor (R/𝔪)^m ≅ (R/𝔪)^n melalui ideal maksimal 𝔪 yang tersedia.</p>
+<p>Pembaca dapat membuktikan secara lengkap bahwa Rᵐ ≅_R Rⁿ memaksa m = n ketika R dilengkapi sebuah ideal maksimal 𝔪 ⊊ R.</p>
 <h4>Poin bahasan</h4>
-<p>• Pemetaan ideal maksimal 𝔪 ⊊ R ke submodul 𝔪R^m ≤ R^m; • Identifikasi R^m / 𝔪R^m ≅ (R/𝔪)^m sebagai ruang vektor atas medan k = R/𝔪; • Transportasi 𝔪R^m tepat ke 𝔪R^n oleh sebarang isomorfisme φ : R^m → R^n</p>
+<p>• Pengawetan submodul 𝔪·F oleh isomorfisme R-modul φ: Rᵐ → Rⁿ; • Reduksi hasil bagi Rᵐ/𝔪Rᵐ ≅ (R/𝔪)ᵐ; • Invariansi dimensi ruang vektor atas medan k = R/𝔪.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gelanggang R memenuhi Sifat Basis Invarian (IBN) jika untuk semua m, n ≥ 0, R^m ≅ R^n sebagai R-modul memaksa m = n.</p>
+<p>Diberikan ideal maksimal 𝔪 ⊊ R, k := R/𝔪 adalah medan (Buku 18, B18-18B). Untuk R-modul F, modul hasil bagi F/𝔪F menjadi ruang vektor atas medan k.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Diberikan ideal maksimal 𝔪 ⊊ R (tersedia oleh hipotesis; k = R/𝔪 adalah medan menurut Buku 18). 2) Jika φ : R^m → R^n isomorfisme R-modul, maka φ(𝔪R^m) = 𝔪φ(R^m) = 𝔪R^n dan φ⁻¹(𝔪R^n) = 𝔪R^m. 3) Oleh karena itu φ menginduksi isomorfisme (R/𝔪)-ruang vektor R^m/𝔪R^m ≅ R^n/𝔪R^n. 4) Karena R^m/𝔪R^m ≅ k^m berdimensi m dan R^n/𝔪R^n ≅ k^n berdimensi n atas medan k, invariansi dimensi ruang vektor (Buku 09) memaksa m = n.</p>
+<p>1. Misalkan φ: Rᵐ → Rⁿ isomorfisme R-modul. Karena φ R-linear, φ(𝔪·Rᵐ) = 𝔪·φ(Rᵐ) = 𝔪·Rⁿ. 2. Oleh karena itu φ menginduksi isomorfisme R-modul (dan sekaligus k-ruang vektor) φ̄: Rᵐ/𝔪Rᵐ → Rⁿ/𝔪Rⁿ. 3. Melalui B23-07D, diperoleh isomorfisme k-ruang vektor kᵐ ≅ kⁿ. 4. Berdasarkan invariansi dimensi ruang vektor (Buku 09), simpulkan m = n.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di R = ℤ, pilih ideal maksimal 𝔪 = 2ℤ sehingga k = ℤ/2ℤ = 𝔽₂. Andaikan ℤ² ≅ ℤ³; maka ℤ²/2ℤ² ≅ ℤ³/2ℤ³, yaitu 𝔽₂² ≅ 𝔽₂³. Menghitung kardinalitas memberi 2² = 4 ≠ 2³ = 8 (kontradiksi!). Untuk R = ℤ[x], pilih ideal maksimal 𝔪 = (2, x) sehingga R/𝔪 ≅ 𝔽₂, memberi (ℤ[x])^m ≅ (ℤ[x])^n ⇒ 𝔽₂^m ≅ 𝔽₂^n ⇒ m = n. Latihan: Gunakan ideal maksimal 𝔪 = (x - 1) ⊆ ℝ[x] untuk menunjukkan ℝ[x]⁴ ≇ ℝ[x]⁵ (hasil bagi berdimensi 4 dan 5 atas ℝ).</p>
+<p>Contoh: Untuk membuktikan ℤ² ≇ ℤ³ sebagai ℤ-modul, pilih ideal maksimal eksplisit 𝔪 = 2ℤ ⊂ ℤ (sehingga ℤ/2ℤ = 𝔽₂). Andaikan ℤ² ≅ ℤ³, maka ℤ²/2ℤ² ≅ ℤ³/2ℤ³, yaitu 𝔽₂² ≅ 𝔽₂³ — mustahil karena |𝔽₂²| = 4 ≠ 8 = |𝔽₂³|. Latihan: Buktikan bahwa ℝ[x, y]² ≇ ℝ[x, y]³ sebagai ℝ[x, y]-modul dengan memilih ideal maksimal eksplisit 𝔪 = (x, y). (Kunci: ℝ[x, y]/𝔪 ≅ ℝ; reduksi modulo 𝔪 memberi ℝ² ≅ ℝ³, kontradiksi karena dimensi ruang vektor atas ℝ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Memakai satu ideal maksimal 𝔪 yang tersedia sebagai data hipotesis (tidak membuktikan Lema Zorn); tidak berlaku bagi gelanggang nol R = {0} maupun gelanggang tak-komutatif tertentu.</p>
+<p>Bukti ini mengasumsikan tersedianya satu ideal maksimal 𝔪 ⊊ R; untuk gelanggang yang memiliki ideal maksimal eksplisit (seperti ℤ, k[x], k[x₁,…,xₙ], ℤ/nℤ dengan n ≥ 2), bukti bersifat konstruktif tanpa Lema Zorn.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 5D, Bab 7E, Bab 10B, dan Bab 11E; menjadi fondasi definisi peringkat pada Bab 15B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Lang, Algebra Ed. 3 (2002), Bab III §4.</p>
+<p>Alat: B23-03E, B23-07D, B23-12D, kriteria medan R/𝔪 (Buku 18); Pemakai: B23-15B–E. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 (Proposisi terkait invariansi basis).</p>
 <h4>Kesalahan umum</h4>
-<p>Mencoba membuktikan R^m ≅ R^n ⇒ m = n dengan membandingkan determinan matriks padahal determinan hanya terdefinisi untuk matriks bujur sangkar, atau lupa mengecualikan R = {0}.</p>
+<p>Menerapkan metode ini ke gelanggang nol R = {0} (yang tidak memiliki ideal maksimal sejati dan memenuhi R² = R³ = {0}), atau lupa menjelaskan mengapa φ memetakan 𝔪Rᵐ tepat ke 𝔪Rⁿ.</p>
 </details>
+
 <details>
-<summary><h3>B. Definisi peringkat modul bebas berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setelah invariansi jumlah unsur basis terbukti pada Bab 15A, bilangan m pada F ≅ R^m menjadi invarian yang terdefinisi baik dan disebut peringkat (rank_R(F)).</p>
+<summary><h3>B. Definisi peringkat modul bebas berhingga (Invariant Basis Number)</h3></summary>
+<p><strong>ID:</strong> B23-15B</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Setelah ketunggalan m = n terbukti, peringkat (rank) modul bebas F ≅ Rⁿ terdefinisi baik dan hanya bernilai 0 bagi modul nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mendefinisikan peringkat modul bebas berhingga atas R ≠ {0} dan membuktikan kesamaan peringkat untuk setiap pasangan basis berhingga dari F.</p>
+<p>Pembaca dapat menetapkan peringkat (rank_R F) setelah invariansi basis dibuktikan, dan membuktikan bahwa dua basis dari F berhingga pasti sama panjang.</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat ketakbergantungan pilihan basis dari Bab 15A; • Definisi rank_R(F) = |B| untuk sebarang R-basis B dari F; • Invariansi peringkat di bawah isomorfisme modul bebas</p>
+<p>• Definisi rank_R(F) = n bila F ≅ Rⁿ; • Kesetaraan ukuran semua basis berhingga dari F; • Kasus rank_R({0}) = 0.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk modul bebas dibangun berhingga F ≠ {0} atas gelanggang komutatif R ≠ {0} (dengan ideal maksimal tersedia), peringkat F atas R, ditulis rank_R(F), adalah banyaknya unsur pada sebarang R-basis dari F (dan rank_R({0}) = 0).</p>
+<p>Untuk R tak-nol (dengan 𝔪 tersedia) dan modul bebas F ≅ Rⁿ (n ≥ 0), bilangan bulat n disebut peringkat (rank) dari F atas R, ditulis rank_R(F) = n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tunjukkan F memiliki basis berhingga B₁ dengan |B₁| = m, sehingga F ≅ R^m. 2) Jika B₂ basis lain berhingga dengan |B₂| = n, maka R^m ≅ F ≅ R^n memaksa m = n (Bab 15A). 3) Jika B₂ tak-berhingga, ia tidak mungkin ada karena m unsur B₁ hanya menyentuh berhingga banyak koordinat dalam B₂.</p>
+<p>1. Misalkan B₁ dan B₂ dua basis berhingga dari F dengan |B₁| = m dan |B₂| = n. 2. Melalui B23-11C, Rᵐ ≅ F ≅ Rⁿ. 3. Melalui B23-15A, m = n, sehingga rank_R(F) bebas dari pilihan basis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Modul M = ℤ/2ℤ × ℤ/3ℤ adalah modul siklik ≅ ℤ/6ℤ atas ℤ, namun tidak memiliki peringkat bebas karena bukan modul bebas atas ℤ. Sebaliknya, modul F = {(x, y, z) ∈ ℤ³ : x + y + z = 0} adalah ℤ-modul bebas karena memiliki basis {(1, -1, 0), (0, 1, -1)}: cek (x, y, -x-y) = x(1, -1, 0) + (x + y)(0, 1, -1) secara tunggal! Jadi rank_ℤ(F) = 2. Latihan: Tentukan rank_ℝ(ℝ[x]/(x³ - 1)) (jawaban: 3, karena {1, [x], [x²]} adalah ℝ-basis).</p>
+<p>Contoh: Atas R = ℤ, ideal I = 5ℤ bebas dengan basis {5} sehingga rank_ℤ(5ℤ) = 1; modul ℤ³ memiliki rank_ℤ(ℤ³) = 3; modul nol {0} memiliki basis ∅ sehingga rank_ℤ({0}) = 0. Latihan: Tentukan rank_R(F) untuk F = (ℤ/6ℤ)² atas R = ℤ/6ℤ dan buktikan bahwa F tidak mungkin memiliki basis berukuran 3. (Kunci: rank_{ℤ/6ℤ}(F) = 2; pilih ideal maksimal 𝔪 = 2ℤ/6ℤ sehingga (ℤ/6ℤ)/𝔪 ≅ 𝔽₂, jika ada basis berukuran 3 maka 𝔽₂² ≅ 𝔽₂³ — mustahil.)</p>
 <h4>Batas Cakupan</h4>
-<p>Peringkat di sini khusus untuk modul bebas; definisi peringkat atas daerah integral via lokalisasi ke medan pecahan (dim_K(K ⊗_R M)) dibahas di Buku 25–26.</p>
+<p>Definisi rank ini berlaku khusus untuk modul bebas berperingkat berhingga; untuk gelanggang tak-komutatif tertentu (seperti gelanggang endomorfisme ruang vektor berdimensi tak-berhingga), sifat Invariant Basis Number bisa gagal (di luar cakupan buku ini).</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 15A dan Bab 11C; diterapkan pada aditivitas jumlah langsung di Bab 15C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-11C, B23-15A; Pemakai: B23-15C, B23-15D. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis 'rank(M)' untuk modul tak-bebas seperti ℤ/6ℤ atas ℤ tanpa mendefinisikan arti peringkat non-bebas.</p>
+<p>Menyebut "rank" untuk modul yang tidak bebas (misalnya ℤ/6ℤ atas ℤ) tanpa menyatakan bahwa itu bukan peringkat modul bebas.</p>
 </details>
+
 <details>
-<summary><h3>C. Aditivitas peringkat pada jumlah langsung modul bebas</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: jika F bebas dengan basis B₁ berukuran m dan G bebas dengan basis B₂ berukuran n, maka F ⊕ G bebas dengan peringkat m + n.</p>
+<summary><h3>C. Penjumlahan peringkat pada jumlah langsung modul bebas</h3></summary>
+<p><strong>ID:</strong> B23-15C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Untuk dua modul bebas berperingkat berhingga F₁ dan F₂ atas R, jumlah langsung F₁ ⊕ F₂ adalah modul bebas dengan rank_R(F₁ ⊕ F₂) = rank_R(F₁) + rank_R(F₂).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan rank_R(F ⊕ G) = rank_R(F) + rank_R(G) dengan menggabungkan basis terbenam dari F dan G.</p>
+<p>Pembaca dapat membuktikan aditivitas peringkat pada jumlah langsung modul bebas dan menggunakannya untuk menguji ketidakisomorfikan.</p>
 <h4>Poin bahasan</h4>
-<p>• Konstruksi basis gabungan B = ι₁(B₁) ∪ ι₂(B₂) di F ⊕ G; • Verifikasi |B| = m + n dan ekspansi tunggal (f, g) = ∑ a_i (b_i, 0) + ∑ c_j (0, d_j); • Perluasan induktif ke jumlah langsung k modul bebas</p>
+<p>• Penggabungan terpisah dua basis (ι₁(B₁) ∪ ι₂(B₂)); • Bukti Rᵐ ⊕ Rⁿ ≅ R^{m+n}; • Pembuktian kelengkapan sifat aditif menggunakan B23-15A.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk dua modul bebas berperingkat berhingga F, G atas R ≠ {0}, jumlah langsungnya F ⊕ G adalah modul bebas dengan rank_R(F ⊕ G) = rank_R(F) + rank_R(G).</p>
+<p>Jika F₁ ≅ Rᵐ dan F₂ ≅ Rⁿ, maka F₁ ⊕ F₂ ≅ R^{m+n}, sehingga rank_R(F₁ ⊕ F₂) = rank_R(F₁) + rank_R(F₂).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Misalkan B₁ = {u₁, …, u_m} basis F dan B₂ = {v₁, …, v_n} basis G. 2) Definisikan B = {(u₁, 0), …, (u_m, 0), (0, v₁), …, (0, v_n)} ⊆ F ⊕ G. 3) Untuk sebarang (f, g) ∈ F ⊕ G, ekspansi tunggal f dalam B₁ dan g dalam B₂ memberi ekspansi tunggal (f, g) dalam B. 4) Jadi B basis berukuran m + n.</p>
+<p>1. Misalkan B₁ = {u₁, …, uₘ} basis F₁ dan B₂ = {v₁, …, vₙ} basis F₂. 2. Definisikan basis gabungan {(u₁, 0), …, (uₘ, 0), (0, v₁), …, (0, vₙ)} di F₁ ⊕ F₂. 3. Verifikasi sifat pembangun dan kebebasan linear komponen demi komponen.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil F = ℤ² dengan basis {(1, 0), (0, 1)} (rank 2) dan G = 3ℤ dengan basis {3} (rank 1). Maka F ⊕ G memiliki ℤ-basis {((1, 0), 0), ((0, 1), 0), ((0, 0), 3)} yang terdiri atas 3 unsur, sehingga rank_ℤ(ℤ² ⊕ 3ℤ) = 2 + 1 = 3. Sebaliknya, pada ℤ ⊕ ℤ/2ℤ, meskipun rank_ℤ(ℤ) = 1, jumlah langsungnya tidak bebas sehingga tidak berlaku rumus rank bebas. Latihan: Jika F ⊕ G ≅ R⁵ dan F ≅ R², berapa rank_R(G) jika diketahui G bebas? (jawaban: 5 - 2 = 3).</p>
+<p>Contoh: Jika F₁ = 3ℤ ≅ ℤ (basis {3}) dan F₂ = ℤ² (basis {(1,0), (0,1)}), maka F₁ ⊕ F₂ bebas dengan basis {(3, (0,0)), (0, (1,0)), (0, (0,1))} dan rank_ℤ(F₁ ⊕ F₂) = 1 + 2 = 3. Latihan: Tentukan basis dan peringkat dari k[x]² ⊕ (x³) sebagai k[x]-modul bebas. (Kunci: k[x]² berperingkat 2 dan (x³) ≅ k[x] berperingkat 1 dengan basis {x³}, sehingga jumlah langsungnya bebas berperingkat 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Membutuhkan kedua suku F dan G berupa modul bebas; jika salah satu bertorsi, jumlah langsungnya bukan modul bebas.</p>
+<p>Aditivitas ini berlaku untuk modul bebas berperingkat berhingga; tidak berlaku untuk jumlah pembangun minimal μ(M) pada modul torsi (B23-08D).</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 4D dan Bab 15B; digunakan pada pembatalan peringkat modul bebas berhingga. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §4; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-04E, B23-15B; Pemakai: B23-15E. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan rank(F + G) dengan rank(F) + rank(G) saat F dan G adalah submodul dengan irisan F ∩ G ≠ {0} (tanpa mengurangkan rank(F ∩ G) atau mengecek kebebasan).</p>
+<p>Menerapkan rumus aditif peringkat ke modul yang bukan jumlah langsung (misalnya hanya F₁ + F₂ dengan irisan F₁ ∩ F₂ ≠ {0}).</p>
 </details>
+
 <details>
-<summary><h3>D. Peringkat bukan sekadar jumlah sebarang himpunan pembangkit</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: suatu modul bebas berperingkat n dapat memiliki himpunan pembangkit minimal berukuran lebih besar dari n, sehingga jumlah generator saja tidak menentukan peringkat.</p>
+<summary><h3>D. Uji ketiadaan basis berukuran lebih besar atau lebih kecil</h3></summary>
+<p><strong>ID:</strong> B23-15D</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Dari B23-15A, himpunan pembangun Rⁿ berukuran m wajib memenuhi m ≥ n, dan setiap epimorfisme Rᵐ ↠ Rⁿ memaksa m ≥ n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan jumlah generator minimal terhadap inklusi dari peringkat modul bebas dan menunjukkan bahwa himpunan pembangkit berukuran k &gt; rank_R(F) selalu bergantung linear.</p>
+<p>Pembaca dapat membuktikan Rⁿ tidak dapat dibangkitkan oleh kurang dari n unsur (jika 𝔪 tersedia) maupun memuat pemetaan surjektif dari Rᵐ untuk m &lt; n.</p>
 <h4>Poin bahasan</h4>
-<p>• Contoh {2, 3} membangkitkan ℤ (minimal berukuran 2) padahal rank_ℤ(ℤ) = 1; • Contoh {e₁, e₂, e₁ + e₂} membangkitkan ℤ² (ukuran 3 &gt; rank 2); • Batas atas dari sifat surjektif: R^k ↠ R^n memaksa k ≥ n</p>
+<p>• Akibat surjeksi Rᵐ ↠ Rⁿ ⇒ m ≥ n lewat reduksi modulo 𝔪; • Ketidakmungkinan membangkitkan Rⁿ dengan &lt; n unsur; • Mengapa himpunan bebas linear di Rⁿ belum tentu berukuran ≤ n tanpa reduksi 𝔪 (perbandingan langsung lewat Rᵐ ↪ Rⁿ).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika F = R^n (R ≠ {0} dengan ideal maksimal 𝔪 tersedia) dan S adalah himpunan pembangkit F, maka |S| ≥ n = rank_R(F), tetapi |S| bisa jauh lebih besar daripada n sekalipun S minimal terhadap inklusi.</p>
+<p>Untuk R tak-nol dengan ideal maksimal 𝔪, jika terdapat epimorfisme Rᵐ ↠ Rⁿ, maka m ≥ n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Jika S membangkitkan R^n, reduksi modulo 𝔪 memberi himpunan pembangkit S̄ bagi (R/𝔪)^n atas medan R/𝔪, sehingga |S| ≥ |S̄| ≥ n. 2) Untuk menunjukkan |S| dapat &gt; n meski minimal, tampilkan S = {2, 3} pada ℤ (rank 1, |S| = 2) atau {e₁, e₂, e₁ + e₂} pada ℤ² (tidak minimal, tapi bergantung: e₁ + e₂ - (e₁ + e₂) = 0).</p>
+<p>1. Andaikan φ: Rᵐ ↠ Rⁿ surjektif. 2. Karena φ(𝔪Rᵐ) ⊆ 𝔪Rⁿ, φ menginduksi pemetaan k-linear surjektif φ̄: (R/𝔪)ᵐ ↠ (R/𝔪)ⁿ antara ruang vektor atas medan k = R/𝔪. 3. Oleh teorema dimensi ruang vektor, surjeksi kᵐ ↠ kⁿ memaksa m ≥ n.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Himpunan S = {(1, 0), (0, 1), (1, 1)} membangkitkan ℤ² yang berperingkat rank_ℤ(ℤ²) = 2. Penambahan (1, 1) membuat jumlah generator 3, tetapi relasi 1·(1,0) + 1·(0,1) - 1·(1,1) = (0,0) membuktikan S bukan basis, dan peringkat tetap 2. Bahkan S' = {(2, 0), (3, 0), (0, 2), (0, 3)} adalah himpunan pembangkit minimal terhadap inklusi bagi ℤ² yang berukuran 4, tetap berperingkat 2! Latihan: Buktikan bahwa tiga vektor mana pun di ℤ² pasti bergantung linear atas ℤ (petunjuk: tiga vektor di ℚ² bergantung linear atas ℚ, lalu bersihkan penyebut ke koefisien bulat).</p>
+<p>Contoh: ℤ³ tidak dapat dibangkitkan oleh 2 unsur atas ℤ karena bila bisa, akan ada surjeksi ℤ² ↠ ℤ³, yang setelah direduksi modulo 2ℤ memberi surjeksi 𝔽₂² ↠ 𝔽₂³ (4 unsur tidak mungkin memetakan secara surjektif ke 8 unsur!). Latihan: Gunakan metode reduksi modulo ideal maksimal untuk membuktikan tidak ada epimorfisme ℤ[x]² ↠ ℤ[x]³. (Kunci: Ambil 𝔪 = (2, x); reduksi memberi surjeksi 𝔽₂² ↠ 𝔽₂³, mustahil karena 4 &lt; 8.)</p>
 <h4>Batas Cakupan</h4>
-<p>Memisahkan ukuran himpunan pembangkit (minimal vs minimum) dari peringkat bebas.</p>
+<p>Perhatikan ketimpangan dual: secara menakjubkan, untuk R komutatif, injeksi Rᵐ ↪ Rⁿ juga memaksa m ≤ n (dapat dibuktikan via medan pecahan bila R domain, atau via argumen determinan McCoy); di sini difokuskan pada rute surjeksi modulo 𝔪.</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan Bab 8D dengan Bab 15B; menyiapkan cara membaca relasi dari generator berlebih pada Bab 16C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.2.</p>
+<p>Alat: B23-08B, B23-15A; Pemakai: B23-16A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 (Finitely generated modules); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan rank_ℤ(ℤ²) = 3 karena melihat presentasi ℤ² dengan 3 generator, atau mengira himpunan pembangkit minimal bagi modul bebas pasti merupakan basis.</p>
+<p>Mengira argumen kardinalitas himpunan Rᵐ dan Rⁿ saja cukup untuk membuktikan m ≥ n (gagal jika R tak-berhingga seperti ℤ, karena |ℤ²| = |ℤ³| = ℵ₀).</p>
 </details>
+
 <details>
-<summary><h3>E. Gelanggang skalar wajib eksplisit pada notasi peringkat</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: satu himpunan yang sama memiliki peringkat berbeda (bahkan bisa bebas atas satu gelanggang dan tidak bebas atas gelanggang lain) bergantung pada gelanggang skalarnya.</p>
+<summary><h3>E. Ketakubahan peringkat untuk modul bebas berbasis tak-berhingga (sketsa batas)</h3></summary>
+<p><strong>ID:</strong> B23-15E</p>
+<p><strong>Peran:</strong> pengayaan</p>
+<p><strong>Catatan:</strong> Bila basis B₁ tak-berhingga, setiap unsur basis B₂ hanya menggunakan berhingga banyak unsur B₁ dalam ekspansinya, sehingga kardinalitas |B₁| = |B₂| juga invarian tanpa perlu ideal maksimal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membandingkan rank_ℂ(ℂ) = 1, rank_ℝ(ℂ) = 2, dan ketiadaan peringkat bebas berhingga bagi ℚ atas ℤ.</p>
+<p>Pembaca dapat memahami argumen penopang berhingga untuk ketakubahan kardinalitas basis tak-berhingga dan membedakannya dari kasus berhingga.</p>
 <h4>Poin bahasan</h4>
-<p>• Pentingnya subskrip R pada rank_R(M); • Perhitungan rank_ℂ(ℂ) = 1 versus rank_ℝ(ℂ) = 2; • Perbandingan rank_ℚ(ℚ) = 1 versus ℚ tidak bebas atas ℤ</p>
+<p>• Ekspansi tiap b₂ ∈ B₂ dalam penopang berhingga S(b₂) ⊆ B₁; • Hubungan B₁ = ⋃_{b₂ ∈ B₂} S(b₂) bila B₂ membangkitkan F; • Perbandingan kardinalitas himpunan tak-berhingga: |B₁| ≤ ℵ₀·|B₂| = |B₂|.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Notasi peringkat modul bebas harus selalu mencantumkan gelanggang skalarnya, yakni rank_R(M), bukan sekadar rank(M).</p>
+<p>Jika F bebas atas R ≠ {0} dengan basis B₁ dan B₂ yang keduanya tak-berhingga, maka |B₁| = |B₂| (dengan asumsi Aksioma Pemilihan untuk aritmetika kardinal).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Identifikasi gelanggang skalar R yang bekerja pada M. 2) Cari R-basis dari M (atau buktikan M tidak memiliki R-basis). 3) Hitung kardinalitas R-basis tersebut guna mendapat rank_R(M).</p>
+<p>1. Setiap b₂ ∈ B₂ ditulis tunggal sebagai kombinasi linear berhingga unsur-unsur B₁ pada himpunan berhingga S(b₂) ⊆ B₁. 2. Karena B₂ membangkitkan semua b₁ ∈ B₁, setiap b₁ harus muncul pada minimal satu S(b₂), jadi B₁ = ⋃_{b₂ ∈ B₂} S(b₂). 3. Karena tiap S(b₂) berhingga dan B₂ tak-berhingga, |B₁| ≤ ℵ₀·|B₂| = |B₂|; dengan simetri diperoleh |B₁| = |B₂|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau himpunan ℂ. Atas R = ℂ, basisnya adalah {1}, jadi rank_ℂ(ℂ) = 1. Atas R = ℝ, basisnya adalah {1, i}, jadi rank_ℝ(ℂ) = 2. Atas R = ℚ, ℂ memiliki basis tak-terhitung (dimensi kontinum), sehingga tidak berperingkat berhingga. Demikian pula untuk himpunan ℚ: rank_ℚ(ℚ) = 1 (basis {1}), tetapi sebagai ℤ-modul, ℚ tidak memiliki ℤ-basis sama sekali (Bab 14D). Latihan: Hitung rank_ℚ(ℚ(√2)) dan rank_{ℚ(√2)}(ℚ(√2)), serta rank_{ℝ}(ℝ[x]/(x² + 1)) (jawaban berturut-turut: 2, 1, dan 2).</p>
+<p>Contoh: Gelanggang polinomial ℝ[x] dengan basis {1, x, x², …} berperingkat ℵ₀ tidak mungkin isomorfik dengan ℝ^(ℝ) (modul bebas berbasis tak-terhitung) karena |ℕ₀| = ℵ₀ &lt; |ℝ|. Latihan: Tentukan mengapa argumen |B₁| ≤ ℵ₀·|B₂| = |B₂| TIDAK bisa dipakai jika B₂ berhingga untuk membuktikan B₁ berhingga? Sebaliknya, jika B₂ berhingga (katakan berukuran n), maka gabungan berhingga dari himpunan berhingga S(b₂) tetap berhingga! Jadi jika F punya basis berhingga, setiap basis lain juga berhingga — namun argumen ini saja tidak membuktikan |B₁| = |B₂| saat keduanya berhingga (itulah mengapa Bab 15A diperlukan!). (Kunci: Untuk basis berhingga, |⋃_{b₂ ∈ B₂} S(b₂)| hanya memberi batas atas berhingga, bukan kesamaan m = n.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menegaskan aturan penulisan notasi sebelum memasuki modul dengan relasi.</p>
+<p>Argumen kardinalitas ini mengasumsikan Aksioma Pemilihan; detail teori himpunan kardinal berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 15; memperluas Bab 14E ke bahasa peringkat, dan dipakai saat membandingkan k dan k[x] di Bab 18D. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-12A, B23-15A; Pemakai: —. Sumber: Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2 (Teorema 2.6); Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Menulis 'rank(ℂ) = 2' atau 'rank(ℚ) = 1' tanpa menyebutkan gelanggang skalar R pada subskrip.</p>
+<p>Mengira argumen penopang berhingga sudah cukup untuk membuktikan m = n ketika kedua basis berhingga (padahal hanya membuktikan bahwa basis tak-berhingga dan berhingga tidak dapat hidup bersama di modul yang sama).</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 16: Relasi sebagai kernel peta generator</h2></summary>
-<p><strong>Catatan:</strong> Batas: pemaknaan relasi antar-generator sebagai unsur modul bebas R^n pada label generator, pemetaan M ≅ R^n/Rel, serta syarat perlu dan cukup agar pilihan citra generator menginduksi homomorfisme M → N.</p>
+<summary><h2>Bab 16: Relasi sebagai kernel pembangun</h2></summary>
+<p><strong>Catatan:</strong> Relasi antara himpunan pembangun S dari suatu modul M bukanlah himpunan bagian dari M, melainkan unsur di dalam modul bebas F(S) yang dipetakan ke nol oleh epimorfisme kanonik π: F(S) ↠ M.</p>
+<p><strong>Batas Bab:</strong> Membahas modul relasi K = ker(π) ⊆ F(S), pengubahan himpunan pembangun (transformasi Tietze untuk modul), serta modul berelasi berhingga (finitely related) vs tidak berelasi berhingga.</p>
+
 <details>
-<summary><h3>A. Relasi sebagai kernel peta generator R^n → M</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk himpunan generator berhingga m₁, …, m_n dari M, modul relasi Rel(m₁, …, m_n) tepat adalah kernel dari epimorfisme evaluasi π : R^n → M.</p>
+<summary><h3>A. Definisi relasi sebagai unsur kernel π: F(S) ↠ M</h3></summary>
+<p><strong>ID:</strong> B23-16A</p>
+<p><strong>Peran:</strong> fondasi</p>
+<p><strong>Catatan:</strong> Setiap kesamaan r₁s₁ + … + rₙsₙ = 0 di M berkorespondensi dengan unsur r₁e₁ + … + rₙeₙ ∈ ker(π) ⊆ F(S).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengidentifikasi relasi di antara generator m₁, …, m_n ∈ M dengan elemen-elemen ker(π : R^n → M).</p>
+<p>Pembaca dapat membedakan relasi di F(S) dari unsur di M dan menentukan submodul relasi ker(π) untuk suatu daftar pembangun.</p>
 <h4>Poin bahasan</h4>
-<p>• Epimorfisme evaluasi π(r₁, …, r_n) = ∑ r_i m_i; • Interpretasi vektor (r₁, …, r_n) ∈ ker(π) sebagai relasi ∑ r_i m_i = 0_M; • Pemisahan ruang relasi Rel ≤ R^n dari modul tujuan M</p>
+<p>• Pemetaan pembangun π: Rⁿ ↠ M (untuk S = {m₁, …, mₙ}); • Definisi modul relasi Rel(S) := ker(π) ⊆ Rⁿ; • Penulisan R-kombinasi linear yang menghasilkan nol di M.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan daftar generator terurut (m₁, …, m_n) dari R-modul M, modul relasinya adalah Rel(m₁, …, m_n) = ker(π) = {(r₁, …, r_n) ∈ R^n : ∑_{i=1}^n r_i m_i = 0_M} ≤ R^n.</p>
+<p>Diberikan pembangun m₁, …, mₙ dari R-modul M, epimorfisme kanonik π: Rⁿ → M diberikan oleh π(r₁, …, rₙ) = ∑_{i=1}^n rᵢmᵢ. Submodul ker(π) ≤ Rⁿ disebut submodul relasi (atau modul sizigi pertama) dari pembangun {m₁, …, mₙ}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Definisikan π : R^n → M melalui π(e_i) = m_i. 2) Cari semua tupel (r₁, …, r_n) ∈ R^n yang memenuhi ∑ r_i m_i = 0_M. 3) Karena ker(π) submodul (Bab 6A), himpunan semua relasi ini membentuk R-submodul dari R^n (bukan dari M!).</p>
+<p>1. Tetapkan daftar terurut pembangun (m₁, …, mₙ) untuk M. 2. Susun persamaan ∑_{i=1}^n rᵢmᵢ = 0_M. 3. Himpunan semua tupel solusi (r₁, …, rₙ) ∈ Rⁿ tepat adalah ker(π), sehingga M ≅ Rⁿ/ker(π).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil dua generator m₁ = [2]_6 dan m₂ = [3]_6 dari M = ℤ/6ℤ (karena [3] - [2] = [1]). Peta π : ℤ² → ℤ/6ℤ mengirim (a, b) ↦ [2a + 3b]_6. Relasinya adalah pasangan (a, b) ∈ ℤ² dengan 2a + 3b ≡ 0 (mod 6). Karena 2a genap dan 3b kelipatan 3, wajib 3 | a (misal a = 3u) dan 2 | b (misal b = 2v), lalu 6u + 6v ≡ 0 (mod 6) selalu terpenuhi! Jadi Rel([2], [3]) = ℤ(3, 0) + ℤ(0, 2) ≤ ℤ². Latihan: Hitung modul relasi Rel(2, x) pada ℤ[x] atas ℤ[x] untuk ideal I = (x, 2) ≤ ℤ[x] dengan generator m₁ = 2, m₂ = x (jawaban: {(p, q) ∈ ℤ[x]² : 2p + xq = 0} = ℤ[x](-x, 2)).</p>
+<p>Contoh: Untuk M = ℤ/6ℤ atas ℤ dengan pembangun ganda S = (m₁ = [2]₆, m₂ = [3]₆), pemetaan π: ℤ² → ℤ/6ℤ adalah π(a, b) = [2a + 3b]₆. Relasinya adalah 2a + 3b ≡ 0 (mod 6), yang dipenuhi oleh (3, 0), (0, 2), serta kombinasinya; jadi ker(π) = ℤ(3, 0) + ℤ(0, 2) dan ℤ²/⟨(3,0), (0,2)⟩ ≅ ℤ/6ℤ. Latihan: Untuk M = ℤ/4ℤ atas ℤ dengan pembangun (m₁ = [1]₄, m₂ = [2]₄), tentukan pembangun untuk submodul relasi ker(π) ⊆ ℤ². (Kunci: a + 2b ≡ 0 (mod 4) ⇒ a = 4k − 2b = −2b + 4k, jadi (a, b) = b(−2, 1) + k(4, 0); ker(π) = ⟨(−2, 1), (4, 0)⟩ = ⟨(2, 1), (4, 0)⟩.)</p>
 <h4>Batas Cakupan</h4>
-<p>Relasi bergantung pada urutan dan pilihan daftar generator (m₁, …, m_n), bukan invarian M semata.</p>
+<p>Modul relasi bergantung pada pilihan daftar pembangun S; dua daftar pembangun yang berbeda untuk M yang sama menghasilkan modul relasi di Rⁿ dan Rᵐ yang berbeda, namun hasil baginya tetap isomorfik dengan M.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 6A, Bab 8B, dan Bab 12E; langsung menjadi penyebut pada Bab 16B. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-06A, B23-12C; Pemakai: B23-16B–E, B23-17A. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1 &amp; §14.3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap elemen relasi berada di dalam modul M alih-alih di dalam modul bebas R^n berlabel generator.</p>
+<p>Menuliskan relasi sebagai unsur dari M alih-alih sebagai tupel koefisien di Rⁿ = F(S).</p>
 </details>
+
 <details>
-<summary><h3>B. Dari modul relasi ke hasil bagi M ≅ R^n/Rel</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap modul dibangun berhingga M dengan daftar generator (m₁, …, m_n) isomorfik dengan R^n / Rel(m₁, …, m_n).</p>
+<summary><h3>B. Menguji apakah dua relasi menghasilkan modul isomorfik</h3></summary>
+<p><strong>ID:</strong> B23-16B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Penambahan pembangun baru yang sudah berada di dalam rentang pembangun lama (m_{n+1} = ∑ cᵢmᵢ) menambah 1 variabel bebas dan 1 relasi e_{n+1} − ∑ cᵢeᵢ secara berpasangan tanpa mengubah modul hasil bagi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan M ≅ R^n/Rel dan memakainya untuk merekonstruksi struktur modul hanya dari generator dan relasinya.</p>
+<p>Pembaca dapat membuktikan invariansi modul hasil bagi terhadap penambahan pembangun redundan beserta relasi definisinya (transformasi Tietze).</p>
 <h4>Poin bahasan</h4>
-<p>• Penerapan Teorema Isomorfisme I pada π : R^n ↠ M; • Korespodensi kelas [(r₁, …, r_n)] di R^n/Rel dengan ∑ r_i m_i di M; • Kasus khusus Rel = {0} berarti {m₁, …, m_n} adalah basis</p>
+<p>• Menambah pembangun baru w = ∑ cᵢmᵢ beserta relasi baru (c₁, …, cₙ, −1); • Menghilangkan variabel redundan lewat substitusi; • Kesetaraan isomorfisme hasil bagi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap epimorfisme π : R^n → M dengan kernel Rel = ker(π), peta terinduksi π̄ : R^n/Rel → M, [(r₁, …, r_n)] ↦ ∑_{i=1}^n r_i m_i adalah isomorfisme R-modul.</p>
+<p>Jika K ≤ Rⁿ dan c₁, …, cₙ ∈ R, penambahan generator baru e_{n+1} disertai relasi (−c₁, …, −cₙ, 1) mengubah Rⁿ/K menjadi R^{n+1}/(K' + R(−c₁, …, −cₙ, 1)) ≅ Rⁿ/K.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pastikan m₁, …, m_n membangkitkan M (π surjektif). 2) Tentukan submodul relasi Rel = ker(π) ≤ R^n. 3) Terapkan Teorema Isomorfisme I (Bab 7E) guna mendapat R^n/Rel ≅ M. 4) Amati bahwa Rel = {0} ⇔ π injektif ⇔ {m₁, …, m_n} basis M.</p>
+<p>1. Definisikan ψ: R^{n+1} → Rⁿ/K dengan ψ(r₁, …, rₙ, r_{n+1}) = (r₁ + c₁r_{n+1}, …, rₙ + cₙr_{n+1}) + K. 2. ψ surjektif (ambil r_{n+1} = 0). 3. ker(ψ) tepat sama dengan K × {0} + R(−c₁, …, −cₙ, 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Melanjutkan Bab 16A untuk M = ℤ/6ℤ dengan generator ([2]_6, [3]_6), kita peroleh Rel = ℤ(3, 0) ⊕ ℤ(0, 2) ≤ ℤ². Menurut teorema ini, ℤ² / (3ℤ ⊕ 2ℤ) ≅ ℤ/6ℤ melalui [(a, b)] ↦ [2a + 3b]_6. Verifikasi: [(1, 1)] ↦ [5]_6, dan [(0, 1)] - [(1, 0)] = [(-1, 1)] ↦ [1]_6 (pembangkit ℤ/6ℤ!). Latihan: Gunakan modul relasi dari latihan Bab 16A untuk menyatakan ideal I = (2, x) ⊆ ℤ[x] sebagai hasil bagi ℤ[x]² / ℤ[x](-x, 2).</p>
+<p>Contoh: Modul M = ℤ/5ℤ mempunyai presentasi 1 pembangun ℤ/5ℤ (relasi 5e₁ = 0). Jika kita tambah pembangun baru e₂ yang mewakili 2e₁, kita peroleh pembangun (e₁, e₂) dengan relasi 5e₁ = 0 dan e₂ − 2e₁ = 0; hasil baginya ℤ²/⟨(5, 0), (−2, 1)⟩ tetap ≅ ℤ/5ℤ (melalui (a, b) ↦ [a + 2b]₅). Latihan: Sederhanakan modul ℤ²/⟨(1, −3), (2, 4)⟩ menjadi modul atas 1 pembangun dengan mengeliminasi pembangun pertama menggunakan relasi (1, −3). (Kunci: Dari e₁ = 3e₂, relasi kedua 2e₁ + 4e₂ = 0 menjadi 6e₂ + 4e₂ = 10e₂ = 0, sehingga hasilnya ≅ ℤ/10ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada interpretasi struktural M ≅ R^n/Rel; penyajian matriks dari Rel dibahas di Bab 17A.</p>
+<p>Substitusi balik ini berlaku tepat bila koefisien pembangun baru di dalam relasi adalah unit (±1 di ℤ atau unit di R); jika bukan unit, pembangun tidak dapat dieliminasi begitu saja.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 7E dan Bab 16A; menjadi teorema dasar presentasi pada Bab 17. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Hungerford, Algebra (1974), Bab IV §2.</p>
+<p>Alat: B23-06B, B23-16A; Pemakai: B23-17C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3–§14.4; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Lupa membuktikan bahwa m₁, …, m_n benar-benar membangkitkan seluruh M (surjektivitas π) sebelum menyimpulkan M ≅ R^n/Rel.</p>
+<p>Mengeliminasi pembangun e₁ dari relasi 2e₁ − 3e₂ = 0 dengan menuliskan e₁ = (3/2)e₂ padahal 2 tidak dapat dibalik di R = ℤ.</p>
 </details>
+
 <details>
-<summary><h3>C. Menghitung semua relasi pada pembangkit nonminimal</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: himpunan pembangkit nonminimal {2, 3} pada ℤ memunculkan relasi tak-nol tunggal (3, -2) yang membangkitkan seluruh modul relasi Rel(2, 3) ≅ ℤ.</p>
+<summary><h3>C. Modul terbangkit berhingga yang tidak berelasi berhingga (non-Noetherian)</h3></summary>
+<p><strong>ID:</strong> B23-16C</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Modul M yang terbangkit berhingga (bahkan siklik!) atas gelanggang non-Noetherian dapat memiliki modul relasi ker(π) yang tidak terbangkit berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung semua relasi pada daftar generator {2, 3} dari ℤ-modul ℤ dan membuktikan seluruh relasi dibangkitkan oleh (3, -2).</p>
+<p>Pembaca dapat membedakan "terbangkit berhingga" dari "berpresentasi berhingga" melalui contoh modul siklik R/I dengan I tidak terbangkit berhingga.</p>
 <h4>Poin bahasan</h4>
-<p>• Persamaan relasi 2a + 3b = 0 di ℤ; • Pembuktian Rel(2, 3) = ℤ(3, -2) dengan FPB(2, 3) = 1; • Verifikasi isomorfisme ℤ²/ℤ(3, -2) ≅ ℤ</p>
+<p>• Hubungan M = R/I ⇒ ker(π: R ↠ M) = I; • Contoh R = k[x₁, x₂, …] dan M = R/(x₁, x₂, …) ≅ k; • Mengapa M siklik (1 pembangun) tetapi relasinya tak-berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk generator (m₁, m₂) = (2, 3) dari ℤ-modul ℤ, Rel(2, 3) = {(a, b) ∈ ℤ² : 2a + 3b = 0}.</p>
+<p>R-modul M disebut berpresentasi berhingga (finitely presented) jika terdapat epimorfisme π: Rⁿ ↠ M sehingga ker(π) juga terbangkit berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tulis 2a = -3b. 2) Karena fpb(2, 3) = 1, Lemma Euclid memaksa 3 | a (tulis a = 3k) dan substitusi memberi 6k = -3b ⇒ b = -2k. 3) Cek balik: 2(3k) + 3(-2k) = 0 untuk semua k ∈ ℤ, jadi Rel(2, 3) = ℤ(3, -2). 4) Peta (a, b) ↦ 2a + 3b menginduksi ℤ²/ℤ(3, -2) ≅ ℤ.</p>
+<p>1. Ambil R yang memiliki ideal I tidak terbangkit berhingga (misalnya R = k[x₁, x₂, …] dengan I = (x₁, x₂, …)). 2. Definisikan M = R/I. 3. M terbangkit oleh 1 unsur (1 + I), tetapi ker(R ↠ M) = I tidak terbangkit berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ dengan generator (2, 3), apakah (-9, 6) merupakan relasi yang sah? Ya, karena (-9, 6) = -3 · (3, -2) ∈ ℤ(3, -2), dan 2(-9) + 3(6) = -18 + 18 = 0. Sebaliknya, pada generator tiga unsur (6, 10, 15) dari ℤ (Bab 8D), relasinya 6a + 10b + 15c = 0 memiliki dua relasi pembangkit bebas: misalnya (5, -3, 0) dan (0, 3, -2) (cek: setiap 6a + 10b + 15c = 0 ⇒ 2 | 15c ⇒ c = 2k, dst., memberi Rel = ℤ(5, -3, 0) ⊕ ℤ(0, 3, -2)!). Latihan: Hitung pembangkit modul relasi Rel(4, 6) pada submodul 2ℤ ≤ ℤ dan nyatakan 2ℤ sebagai hasil bagi ℤ² (jawaban: Rel(4, 6) = ℤ(3, -2), sehingga ℤ²/ℤ(3, -2) ≅ 2ℤ ≅ ℤ).</p>
+<p>Contoh: Atas R = k[x₁, x₂, …], modul M = k (dengan semua xᵢ beraksi sebagai nol) adalah R-modul siklik (1 pembangun), namun submodul relasinya ker(R ↠ k) = (x₁, x₂, …) membutuhkan tak-berhingga banyak pembangun x₁, x₂, …! Latihan: Tunjukkan bahwa atas gelanggang R = ℤ[x₁, x₂, …], modul ℤ = R/(x₁, x₂, …) juga terbangkit berhingga tetapi tidak berelasi berhingga. (Kunci: Andaikan I = (f₁, …, f_m) terbangkit berhingga; maka hanya berhingga banyak variabel muncul di f₁, …, f_m, katakan x₁, …, x_N, sehingga x_{N+1} ∉ (f₁, …, f_m) — kontradiksi.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini memperlihatkan bagaimana modul bebas ℤ sekalipun punya presentasi dengan generator &gt; 1 dan relasi tak-nol.</p>
+<p>Atas gelanggang Noetherian (dibahas penuh pada Buku 24), setiap modul terbangkit berhingga otomatis berpresentasi berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Bab 16A–16B ke contoh Bab 8D dan Bab 15D; menjadi dasar ekuivalensi presentasi di Bab 17D. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-08C, B23-16A; Pemakai: B23-17A. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2 &amp; Bab 6; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira karena M = ℤ adalah modul bebas, setiap daftar generator dari ℤ pasti bebas relasi.</p>
+<p>Menyamakan istilah "terbangkit berhingga" (finitely generated) dengan "berpresentasi berhingga" (finitely presented) atas gelanggang umum.</p>
 </details>
+
 <details>
-<summary><h3>D. Membangun homomorfisme dari modul melalui pelestarian relasi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: pilihan citra n₁, …, n_n ∈ N bagi generator m₁, …, m_n dari M mendefinisikan homomorfisme R-modul M → N yang sah jika dan hanya jika setiap relasi pada (m_i) juga dipenuhi oleh (n_i).</p>
+<summary><h3>D. Kebebasan himpunan pembangun melalui hilangnya modul relasi</h3></summary>
+<p><strong>ID:</strong> B23-16D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Daftar pembangun S adalah basis M jika dan hanya jika submodul relasinya ker(π: F(S) ↠ M) bernilai {0}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan prinsip pemetaan modul terpresentasi: f(∑ r_i m_i) = ∑ r_i n_i terdefinisi baik jika dan hanya jika Rel(m₁, …, m_n) ⊆ Rel(n₁, …, n_n).</p>
+<p>Pembaca dapat menafsirkan basis sebagai himpunan pembangun tanpa relasi tak-trivial (ker(π) = {0}) dan menguji kebergantungan linear melalui pencarian unsur ker(π).</p>
 <h4>Poin bahasan</h4>
-<p>• Konstruksi peta bantu g : R^n → N melalui g(e_i) = n_i; • Syarat turun ke hasil bagi: ker(π) = Rel(m) ⊆ ker(g); • Cukup memeriksa pelestarian himpunan pembangkit relasi saja</p>
+<p>• Kesetaraan B basis M ⇔ π: F(B) → M isomorfisme ⇔ ker(π) = {0}; • Penemuan relasi sebagai uji kebergantungan linear; • Perbedaan R-modul bebas dan modul berelasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan M dibangkitkan oleh m₁, …, m_n dengan Rel = Rel(m₁, …, m_n). Pilihan unsur n₁, …, n_n ∈ N menginduksi peta R-linear f : M → N dengan f(m_i) = n_i jika dan hanya jika ∑ r_i n_i = 0_N untuk setiap (r₁, …, r_n) ∈ Rel (atau cukup untuk setiap pembangkit Rel).</p>
+<p>Untuk epimorfisme pembangun π: F(S) ↠ M, S bebas linear ⇔ ker(π) = {0} ⇔ π isomorfisme.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan sifat universal modul bebas (Bab 12C) untuk membuat g : R^n → N dengan g(e_i) = n_i. 2) Menurut sifat universal hasil bagi (Bab 7D), g turun menjadi f̄ : R^n/Rel → N (dan lewat Bab 16B memberi f : M → N) ⇔ Rel ⊆ ker(g). 3) Syarat Rel ⊆ ker(g) tepat berarti untuk setiap (r₁, …, r_n) ∈ Rel berlaku ∑ r_i n_i = 0_N; jika Rel dibangkitkan oleh {v₁, …, v_k}, cukup cek g(v_j) = 0_N bagi j = 1, …, k.</p>
+<p>1. Tulis π(∑ r_s e_s) = ∑ r_s s. 2. Persamaan ketiadaan relasi ∑ r_s s = 0 ⇒ semua r_s = 0 tepat berarti ker(π) = {0}. 3. Jika ker(π) ≠ {0}, setiap unsur tak-nol di ker(π) adalah saksi ketakbebasan S.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bangun peta ℤ-linear f : ℤ → ℤ/5ℤ melalui presentasi ℤ = ⟨2, 3⟩ dengan relasi tunggal 3(2) - 2(3) = 0 (Bab 16C). Jika kita pilih f(2) = [4]_5 dan f(3) = [1]_5, uji relasi: 3f(2) - 2f(3) = 3[4] - 2[1] = [12 - 2] = [10] = [0]_5! Karena relasi pembangkit terlestarikan, peta f sah (dan faktanya f(1) = f(3 - 2) = [1 - 4] = [2]_5, jadi f(k) = [2k]_5). Latihan: Untuk M = ℤ²/ℤ(2, 4) dengan generator ē₁, ē₂, tentukan syarat pada n₁, n₂ ∈ ℤ/6ℤ agar f(ē₁) = n₁, f(ē₂) = n₂ mendefinisikan peta ℤ-linear yang sah (jawaban: 2n₁ + 4n₂ = [0]_6).</p>
+<p>Contoh: Pada M = ℤ² dengan S = {(1, 1), (2, 2), (0, 1)}, pemetaan π(a, b, c) = a(1, 1) + b(2, 2) + c(0, 1) = (a + 2b, a + 2b + c) memiliki ker(π) = ℤ(2, −1, 0) ≠ {0}, yang langsung menyatakan relasi 2(1, 1) − 1(2, 2) + 0(0, 1) = (0, 0). Latihan: Tentukan ker(π) untuk S = {(1, 2), (2, 1), (3, 3)} sebagai pembangun ℤ² atas ℤ. (Kunci: (1, 2) + (2, 1) − (3, 3) = (0, 0) dan {(1, 2), (2, 1)} bebas linear di ℤ², sehingga ker(π) = ℤ(1, 1, −1).)</p>
 <h4>Batas Cakupan</h4>
-<p>Prinsip ini adalah padanan modul bagi metode mendefinisikan homomorfisme grup dari presentasi generator-relasi.</p>
+<p>Jika ker(π) = {0} untuk satu himpunan pembangun S, tidak berarti ker(π') = {0} untuk himpunan pembangun S' lain pada modul yang sama (misalnya {2, 3} membangkitkan ℤ dengan relasi 3·2 − 2·3 = 0).</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 7D, Bab 12C, dan Bab 16B; menjadi fondasi Bab 16E dan Bab 17F. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-11B, B23-16A; Pemakai: B23-17A. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menentukan citra generator f(m_i) = n_i secara bebas seperti pada modul bebas tanpa mengecek apakah pembangkit relasi ikut menjadi 0.</p>
+<p>Mengira jika suatu modul M bebas, maka setiap himpunan pembangun M tidak memiliki relasi.</p>
 </details>
+
 <details>
-<summary><h3>E. Kegagalan pilihan citra generator akibat rusaknya relasi</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: satu relasi yang tidak dipenuhi oleh citra (n₁, …, n_n) langsung menggugurkan keberadaan peta M → N karena elemen yang sama di M mendapat dua citra berbeda di N.</p>
+<summary><h3>E. Ketakbergantungan sifat berpresentasi berhingga terhadap pilihan pembangun</h3></summary>
+<p><strong>ID:</strong> B23-16E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Jika modul M berpresentasi berhingga terhadap satu himpunan pembangun berhingga (ker(π₁) terbangkit berhingga), maka untuk SETIAP epimorfisme Rᵐ ↠ M lain, kernel ker(π₂) juga terbangkit berhingga (Lema Schanuel).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menolak usulan peta f(m_i) = n_i melalui satu relasi saksi ∑ r_i m_i = 0_M yang menghasilkan ∑ r_i n_i ≠ 0_N.</p>
+<p>Pembaca dapat menggunakan Lema Schanuel (versi modul bebas) untuk membuktikan bahwa sifat berelasi berhingga tidak bergantung pada pilihan pembangun berhingga.</p>
 <h4>Poin bahasan</h4>
-<p>• Saksi penolakan peta dari satu relasi rusak; • Contoh klasik ℤ/6ℤ → ℤ/8ℤ, [1] ↦ [1]; • Menghitung semua pilihan citra yang benar-benar sah</p>
+<p>• Pernyataan Lema Schanuel: K₁ ⊕ Rᵐ ≅ K₂ ⊕ Rⁿ untuk dua surjeksi Rⁿ ↠ M dan Rᵐ ↠ M; • Pengangkatan pemetaan antar-bebas; • Akibat: K₁ terbangkit berhingga ⇔ K₂ terbangkit berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika terdapat (r₁, …, r_n) ∈ Rel(m₁, …, m_n) dengan ∑_{i=1}^n r_i n_i ≠ 0_N, maka tidak ada homomorfisme R-modul f : M → N yang memenuhi f(m_i) = n_i.</p>
+<p>Untuk dua epimorfisme π₁: F₁ ↠ M dan π₂: F₂ ↠ M dengan F₁, F₂ modul bebas dan K₁ = ker(π₁), K₂ = ker(π₂), Lema Schanuel menyatakan K₁ ⊕ F₂ ≅ K₂ ⊕ F₁.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cari minimal satu relasi ∑ r_i m_i = 0_M di domain M. 2) Substitusi m_i oleh kandidat citra n_i di kodomain N. 3) Hitung ∑ r_i n_i; bila ≠ 0_N, simpulkan 0_M = f(∑ r_i m_i) = ∑ r_i n_i ≠ 0_N, kontradiksi!</p>
+<p>1. Karena F₁ bebas dan π₂ surjektif, angkat π₁ ke f: F₁ → F₂ dengan π₂ ∘ f = π₁ (B23-12B). 2. Bentuk pemetaan Φ: F₁ ⊕ F₂ → F₂? Lebih sederhana: bentuk K_pullback = {(x, y) ∈ F₁ ⊕ F₂ | π₁(x) = π₂(y)}; proyeksi ke F₁ surjektif dengan kernel {0} × K₂ ≅ K₂ dan terbelah (B23-12D) ⇒ K_pullback ≅ F₁ ⊕ K₂; proyeksi ke F₂ memberi K_pullback ≅ F₂ ⊕ K₁. 3. Jadi F₁ ⊕ K₂ ≅ F₂ ⊕ K₁! Jika K₁, F₁, F₂ terbangkit berhingga, maka F₁ ⊕ K₂ terbangkit berhingga, sehingga hasil bagi/komponennya K₂ juga terbangkit berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Seseorang mengusulkan peta ℤ-linear f : ℤ/6ℤ → ℤ/8ℤ dengan mengirim generator m₁ = [1]_6 ke n₁ = [1]_8. Pada domain, terdapat relasi 6 · [1]_6 = [0]_6 (yakni 6 ∈ Rel([1]_6)). Namun di kodomain, 6 · n₁ = 6 · [1]_8 = [6]_8 ≠ [0]_8! Secara konkret, [1]_6 = [7]_6 di domain, tetapi rumus f([x]_6) = [x]_8 memberi f([1]_6) = [1]_8 ≠ [7]_8 = f([7]_6). Peta yang sah dari ℤ/6ℤ ke ℤ/8ℤ menuntut 6 · n₁ = [0]_8 ⇔ 4 | n₁, yakni n₁ ∈ {[0]_8, [4]_8}. Latihan: Tolak usulan peta ℝ[x]-linear f : ℝ[x]/(x² - 1) → ℝ[x]/(x² + 1) dengan f([1]) = [1] menggunakan relasi (x² - 1)·[1] = [0] (jawaban: (x² - 1)[1] = [-2] ≠ [0] mod (x² + 1)).</p>
+<p>Contoh: Untuk M = ℤ/6ℤ, presentasi 1 pembangun (ℤ ↠ ℤ/6ℤ) memberi K₁ = 6ℤ (terbangkit oleh 1 unsur), sedangkan presentasi 2 pembangun (ℤ² ↠ ℤ/6ℤ via (a,b) ↦ [2a+3b]₆) memberi K₂ = ℤ(3,0) ⊕ ℤ(0,2) (terbangkit oleh 2 unsur); Lema Schanuel mengonfirmasi 6ℤ ⊕ ℤ² ≅ K₂ ⊕ ℤ (keduanya ≅ ℤ³!). Latihan: Gunakan Lema Schanuel pada π₁: ℤ ↠ ℤ/4ℤ (K₁ = 4ℤ) dan π₂: ℤ² ↠ ℤ/4ℤ, π₂(a, b) = [a + 2b]₄ (K₂ = ⟨(2, 1), (4, 0)⟩). Periksa peringkat bebas dari K₁ ⊕ ℤ² dan K₂ ⊕ ℤ. (Kunci: K₁ ≅ ℤ sehingga K₁ ⊕ ℤ² ≅ ℤ³; K₂ bebas berperingkat 2 (det = −4 ≠ 0) sehingga K₂ ⊕ ℤ ≅ ℤ³.)</p>
 <h4>Batas Cakupan</h4>
-<p>Menutup rangkaian generator-dan-relasi dasar sebelum matriks presentasi di Bab 17.</p>
+<p>Bukti Lema Schanuel di atas hanya memakai sifat pemisahan ke modul bebas (B23-12D), tanpa memerlukan teori modul projektif atau barisan eksak panjang (Buku 26).</p>
 <h4>Keterkaitan</h4>
-<p>Mengontraskan langsung Bab 16D dengan Bab 7D; memperkuat kepekaan terhadap well-definedness. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2.</p>
+<p>Alat: B23-12D, B23-16A; Pemakai: B23-17A. Sumber: Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §4 / Latihan &amp; Bab IV; Thomas W. Hungerford, Algebra (1974), Bab IV §IV.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mencoba mendefinisikan peta antar-modul hasil bagi hanya dengan menulis rumus wakilnya tanpa menguji apakah pembagi domain membunuh citra wakil tersebut.</p>
+<p>Mengira jika ker(π₁) terbangkit berhingga pada satu pilihan pembangun, kita harus mencari ulang dari nol apakah pilihan pembangun lain juga punya relasi berhingga.</p>
 </details>
 </details>
+
 <details>
-<summary><h2>Bab 17: Presentasi berhingga, matriks relasi, dan ekuivalensi</h2></summary>
-<p><strong>Catatan:</strong> Batas: penyajian relasi oleh matriks A ∈ M_{n×k}(R) sebagai kokernel R^n/im(A), pembedaan keterbangkitan berhingga dari keterpresentasian berhingga, transformasi Tietze, operasi unimodular, dan peta antar modul terpresentasi.</p>
+<summary><h2>Bab 17: Presentasi berhingga dan matriks relasi</h2></summary>
+<p><strong>Catatan:</strong> Jika Rⁿ ↠ M memiliki submodul relasi yang dibangkitkan oleh m unsur, relasi-relasi tersebut tersusun sebagai m kolom dari matriks presentasi A ∈ M_{n×m}(R), sehingga M ≅ Rⁿ / im(A) = coker(A), BUKAN ker(A)!</p>
+<p><strong>Batas Bab:</strong> Membahas pembacaan matriks presentasi A (kolom = relasi, hasil bagi = coker(A)), penulisan sistem relasi ke matriks, serta penyederhanaan lewat operasi baris/kolom elementer atas R (B23-13D).</p>
+
 <details>
-<summary><h3>A. Matriks presentasi dan kokernel coker(A) = R^n / im(A)</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: bila modul relasi Rel ≤ R^n dibangkitkan oleh k vektor kolom v₁, …, v_k, maka M isomorfik dengan kokernel matriks presentasi A = [v₁ | … | v_k] ∈ M_{n×k}(R).</p>
+<summary><h3>A. Matriks presentasi A: kolom sebagai relasi dan M ≅ Rⁿ/im(A)</h3></summary>
+<p><strong>ID:</strong> B23-17A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Setiap presentasi berhingga Rᵐ →^A Rⁿ ↠ M menyandikan m relasi pada n pembangun dalam bentuk m kolom matriks A ∈ M_{n×m}(R).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyatakan R-modul terpresentasi berhingga M dalam bentuk kokernel R^n / im(A) dengan kolom-kolom A sebagai pembangkit relasi.</p>
+<p>Pembaca dapat menyusun matriks presentasi A dari daftar generator dan relasi, serta membedakan coker(A) = Rⁿ/im(A) dari ker(A).</p>
 <h4>Poin bahasan</h4>
-<p>• Kolom matriks A ∈ M_{n×k}(R) sebagai k relasi pembangkit di R^n; • Definisi kokernel coker(A) = R^n / im(A); • Peringatan: M bukan ker(A), melainkan hasil bagi R^n oleh rentang kolom A</p>
+<p>• Konvensi kolom: kolom ke-j dari A adalah relasi ke-j ∑_{i=1}^n a_{ij} gᵢ = 0; • Modul hasil bagi coker(A) = Rⁿ / im(A); • Mengapa ker(A) ⊆ Rᵐ bukan modul M yang disajikan!</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan matriks presentasi A ∈ M_{n×k}(R) yang memetakan R^k → R^n, kokernel A adalah coker(A) = R^n / im(A). Presentasi berhingga dari M berarti M ≅ coker(A) untuk suatu n, k ≥ 0.</p>
+<p>Matriks A ∈ M_{n×m}(R) menyajikan modul M bila M ≅ coker(A) := Rⁿ / im(A), di mana im(A) ≤ Rⁿ adalah submodul yang dibangkitkan oleh m kolom matriks A.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan n generator m₁, …, m_n dari M. 2) Cari k vektor relasi v₁, …, v_k ∈ R^n yang membangkitkan seluruh Rel(m₁, …, m_n). 3) Susun v_j secara vertikal menjadi kolom ke-j matriks A berukuran n × k, lalu tuliskan M ≅ R^n / im(A).</p>
+<p>1. Beri label n pembangun: g₁, …, gₙ. 2. Tulis tiap dari m relasi dalam bentuk ∑_{i=1}^n a_{ij} gᵢ = 0. 3. Letakkan koefisien (a_{1j}, …, a_{nj})^T sebagai kolom ke-j dari A ∈ M_{n×m}(R). 4. Hasilnya M ≅ Rⁿ/im(A).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tinjau M = ℤ/4ℤ ⊕ ℤ/6ℤ dengan generator e₁ = ([1]_4, [0]_6) dan e₂ = ([0]_4, [1]_6). Relasi pembangkitnya adalah 4e₁ = 0 dan 6e₂ = 0, yaitu kolom (4, 0)^T dan (0, 6)^T di ℤ². Matriks presentasinya A = [[4, 0], [0, 6]] ∈ M_{2×2}(ℤ), sehingga M ≅ ℤ² / im(A). Sebaliknya ker(A) = {(0, 0)}. Latihan: Susun matriks presentasi A ∈ M_{2×1}(ℤ) untuk ℤ dengan generator (2, 3) (jawaban: A = [[3], [-2]]).</p>
+<p>Contoh: Modul M atas ℤ dengan 2 pembangun g₁, g₂ dan 2 relasi 2g₁ + 4g₂ = 0 serta 6g₁ = 0 memiliki matriks presentasi A = [[2, 6], [4, 0]] ∈ M_{2×2}(ℤ). Di sini M ≅ ℤ² / ⟨(2, 4), (6, 0)⟩; sedangkan ker(A) = {(0, 0)} karena det(A) = −24 ≠ 0! Jelas M ≠ ker(A). Latihan: Susun matriks presentasi A untuk ℤ-modul M dengan 3 pembangun g₁, g₂, g₃ dan relasi g₁ − 2g₂ + g₃ = 0 serta 3g₂ − 6g₃ = 0. (Kunci: Matriks berukuran 3 × 2: A = [[1, 0], [−2, 3], [1, −6]], dan M ≅ ℤ³/im(A).)</p>
 <h4>Batas Cakupan</h4>
-<p>Khusus untuk modul dengan jumlah generator dan jumlah relasi pembangkit sama-sama berhingga.</p>
+<p>Konvensi kolom dapat ditukar menjadi konvensi baris jika menggunakan vektor baris di sebelah kiri matriks (x^T A), namun buku ini konsisten memakai vektor kolom sehingga kolom A adalah relasi dan M = Rⁿ/im(A).</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 13A dan Bab 16B; menjadi kerangka kerja bagi Bab 17B–17F. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-13A, B23-16A; Pemakai: B23-17B–E. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.1 &amp; §14.3; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan M = coker(A) dengan ker(A) atau membaca baris matriks A sebagai relasi alih-alih kolomnya.</p>
+<p>Menuliskan koefisien relasi sebagai baris matriks padahal menggunakan Rⁿ/im(A), atau mengira modul yang disajikan adalah ker(A) alih-alih Rⁿ/im(A).</p>
 </details>
+
 <details>
-<summary><h3>B. Menghitung kelas hasil bagi dari matriks diagonal</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk matriks presentasi diagonal A = diag(d₁, …, d_n), hasil bagi R^n / im(A) terurai langsung menjadi ⊕_{i=1}^n R/(d_i).</p>
+<summary><h3>B. Efek operasi kolom elementer terhadap matriks presentasi</h3></summary>
+<p><strong>ID:</strong> B23-17B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Operasi kolom elementer atas R pada matriks presentasi A mengganti himpunan pembangun submodul relasi im(A) tanpa mengubah submodul im(A) itu sendiri maupun modul pembangun Rⁿ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung struktur dan kardinalitas hasil bagi ℤ² / im(diag(2, 3)) serta generalisasinya ke matriks diagonal R^n / im(diag(d₁, …, d_n)).</p>
+<p>Pembaca dapat membuktikan im(AQ) = im(A) untuk tiap Q ∈ GL_m(R) sehingga operasi kolom elementer tidak mengubah modul M = Rⁿ/im(A).</p>
 <h4>Poin bahasan</h4>
-<p>• Pemisahan im(diag(d₁, …, d_n)) = d₁R ⊕ … ⊕ d_n R; • Isomorfisme (R^n)/(d₁R ⊕ … ⊕ d_n R) ≅ R/(d₁) ⊕ … ⊕ R/(d_n); • Penghitungan sistem wakil tunggal di ℤ² / im(diag(2, 3))</p>
+<p>• Arti aljabar AQ: mengganti daftar relasi melalui komposisi Rᵐ →^Q Rᵐ →^A Rⁿ; • Bukti im(AQ) = im(A) saat Q ∈ GL_m(R); • Contoh penyederhanaan relasi tanpa mengubah pembangun.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika A = diag(d₁, …, d_n) ∈ M_n(R), maka im(A) = d₁R ⊕ … ⊕ d_n R ≤ R^n dan coker(A) ≅ R/d₁R ⊕ … ⊕ R/d_n R.</p>
+<p>Jika Q ∈ GL_m(R), maka Rⁿ/im(AQ) = Rⁿ/im(A) sebagai kesamaan himpunan (bukan sekadar isomorfisme).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Verifikasi im(A) = {(d₁x₁, …, d_n x_n) : x_i ∈ R}. 2) Definisikan φ : R^n → ⊕ R/(d_i) dengan (r₁, …, r_n) ↦ ([r₁], …, [r_n]). 3) Cek φ surjektif dan ker(φ) = im(A), lalu terapkan Teorema Isomorfisme I.</p>
+<p>1. Karena Q surjektif (bahkan bijektif) dari Rᵐ ke Rᵐ, maka (A ∘ Q)(Rᵐ) = A(Q(Rᵐ)) = A(Rᵐ), yaitu im(AQ) = im(A). 2. Lakukan penukaran kolom, perkalian kolom dengan unit u ∈ R×, atau penambahan kelipatan R suatu kolom ke kolom lain.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℤ² / im(diag(2, 3)), im(diag(2, 3)) = 2ℤ ⊕ 3ℤ, sehingga koordinat pertama direduksi mod 2 dan kedua mod 3. Diperoleh 2 × 3 = 6 kelas dengan wakil {(0,0), (0,1), (0,2), (1,0), (1,1), (1,2)}, dan ℤ²/(2ℤ ⊕ 3ℤ) ≅ ℤ/2ℤ ⊕ ℤ/3ℤ ≅ ℤ/6ℤ. Latihan: Tentukan struktur ℤ³ / im(diag(2, 0, 5)) (jawaban: ℤ/2ℤ ⊕ ℤ ⊕ ℤ/5ℤ, tak-berhingga).</p>
+<p>Contoh: Untuk A = [[2, 6], [4, 0]] ∈ M_{2×2}(ℤ), kurangi kolom 2 dengan 3 kali kolom 1 (C₂ ← C₂ − 3C₁) menjadi A' = [[2, 0], [4, −12]]. Submodul yang dibangkitkan kedua kolom tepat sama: ⟨(2, 4), (6, 0)⟩ = ⟨(2, 4), (0, −12)⟩. Latihan: Sederhanakan matriks presentasi A = [[3, 6], [2, 5]] atas ℤ hanya dengan operasi kolom elementer agar kolom pertama sekecil mungkin. (Kunci: C₂ ← C₂ − 2C₁ ⇒ [[3, 0], [2, 1]]; tukar dan hilangkan bila ingin: C₁ ← C₁ − 2C₂ ⇒ [[3, 0], [0, 1]].)</p>
 <h4>Batas Cakupan</h4>
-<p>Reduksi matriks umum menjadi bentuk diagonal (Smith Normal Form) hanya berlaku atas PID.</p>
+<p>Operasi kolom tidak mengubah daftar pembangun {g₁, …, gₙ}, hanya mengubah daftar persamaan relasi di antara mereka.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Bab 7E dan Bab 17A; menjadi target penyederhanaan pada Bab 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.4; Artin, Algebra Ed. 2 (2011), Bab 14 §14.5.</p>
+<p>Alat: B23-13D, B23-17A; Pemakai: B23-17C, B23-17D. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.4; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira entri diagonal 0 memberi komponen {0} pada hasil bagi (padahal d_i = 0 berarti tanpa relasi sehingga menyumbang faktor bebas R).</p>
+<p>Melakukan operasi kolom dengan mengalikannya oleh skalar tak-unit (misalnya membagi kolom oleh 2 di ℤ), yang memperbesar im(A) dan merusak modul hasil bagi.</p>
 </details>
+
 <details>
-<summary><h3>C. Modul dibangun berhingga versus terpresentasi berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap modul terpresentasi berhingga pasti dibangun berhingga, tetapi atas gelanggang non-Noetherian terdapat modul dibangun berhingga yang modul relasinya tidak dibangun berhingga.</p>
+<summary><h3>C. Efek operasi baris elementer terhadap matriks presentasi</h3></summary>
+<p><strong>ID:</strong> B23-17C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Operasi baris elementer atas R (P ∈ GL_n(R)) mengubah matriks A menjadi PA, yang berkorespondensi dengan perubahan basis pada modul pembangun Rⁿ dan menghasilkan Rⁿ/im(PA) ≅ Rⁿ/im(A).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan keterbangkitan berhingga (n generator) dari keterpresentasian berhingga (n generator dan k relasi) melalui R/I pada k[x₁, x₂, …].</p>
+<p>Pembaca dapat membuktikan isomorfisme P: Rⁿ → Rⁿ menginduksi Rⁿ/im(A) ≅ Rⁿ/im(PA) serta menafsirkan operasi baris sebagai penggantian pembangun modul M.</p>
 <h4>Poin bahasan</h4>
-<p>• Definisi dibangun berhingga vs terpresentasi berhingga; • Kesetaraan kedua sifat bila R Noetherian; • Contoh pemisah: R/I pada R = k[x₁, x₂, …] dengan I = (x₁, x₂, …)</p>
+<p>• Arti aljabar PA: perubahan basis pada Rⁿ; • Bukti P(im(A)) = im(PA) sehingga Rⁿ/im(A) ≅ Rⁿ/im(PA); • Pembacaan pembangun baru setelah operasi baris.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul M disebut terpresentasi berhingga atas R jika M ≅ R^n / Rel dengan n berhingga dan Rel ≤ R^n juga dibangun berhingga.</p>
+<p>Untuk P ∈ GL_n(R), pemetaan P: Rⁿ → Rⁿ adalah isomorfisme R-modul yang memetakan im(A) tepat ke P(im(A)) = im(PA), sehingga menginduksi isomorfisme Rⁿ/im(A) ≅ Rⁿ/im(PA).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Uji apakah M dibangun oleh n unsur berhingga. 2) Periksa apakah kernel Rel dari R^n ↠ M dapat dibangkitkan oleh k relasi berhingga. 3) Untuk saksi negatif, ambil M = R/I dengan I ideal yang tidak dibangun berhingga.</p>
+<p>1. Jika baris i ditambah r kali baris j (Rᵢ ← Rᵢ + rRⱼ), pada himpunan pembangun {g₁, …, gₙ} hal ini setara mengganti gⱼ dengan gⱼ − r gᵢ (karena r gᵢ + gⱼ tetap muncul di kombinasi). 2. Hasil baginya tetap isomorfik melalui pemetaan x + im(A) ↦ Px + im(PA).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil R = ℝ[x₁, x₂, …] dan I = (x₁, x₂, …). Modul M = R/I dibangun berhingga oleh SATU unsur [1] (siklik). Namun pada epimorfisme R¹ ↠ M, kernelnya Rel = I tidak dapat dibangkitkan oleh berhingga banyak polinomial (Bab 8E). Jadi M dibangun berhingga tetapi tidak terpresentasi berhingga. Latihan: Mengapa contoh ini tidak terjadi pada R = ℤ atau ℝ[x, y]? (karena keduanya Noetherian, Buku 24).</p>
+<p>Contoh: Untuk A = [[2, 0], [4, −12]] atas ℤ, lakukan R₂ ← R₂ − 2R₁ sehingga menjadi A'' = [[2, 0], [0, −12]]. Maka ℤ²/im(A) ≅ ℤ²/im(A'') ≅ ℤ/2ℤ ⊕ ℤ/12ℤ! (Catatan: pada contoh latihan B23-17B dengan A = [[3, 6], [2, 5]], hasil operasi kolom sudah menjadi [[3, 0], [0, 1]], sehingga ℤ²/im(A) ≅ ℤ/3ℤ ⊕ ℤ/1ℤ ≅ ℤ/3ℤ.) Latihan: Reduksi matriks presentasi A = [[2, 2], [2, 6]] atas ℤ menggunakan kombinasi operasi baris dan kolom elementer yang sah hingga berbentuk diagonal, lalu tentukan struktur M = ℤ²/im(A). (Kunci: C₂ ← C₂ − C₁ ⇒ [[2, 0], [2, 4]]; R₂ ← R₂ − R₁ ⇒ [[2, 0], [0, 4]], sehingga M ≅ ℤ/2ℤ ⊕ ℤ/4ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Teorema lengkap tentang gelanggang Noetherian dibahas di Buku 24.</p>
+<p>Setiap operasi baris harus berupa elemen GL_n(R) (berdeterminan unit di R); pembatalan faktor tak-unit dilarang.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 8E dan Bab 17A dengan batas Buku 24. Rujukan: Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-13B, B23-13D, B23-17B; Pemakai: B23-17D, B23-17E. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.4; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan 'dibangun berhingga' dengan 'terpresentasi berhingga' di atas gelanggang non-Noetherian.</p>
+<p>Mengira im(PA) sama dengan im(A) secara himpunan; keduanya umumnya berbeda sebagai himpunan bagian Rⁿ, namun hasil bagi Rⁿ/im(PA) tetap isomorfik dengan Rⁿ/im(A).</p>
 </details>
+
 <details>
-<summary><h3>D. Transformasi Tietze: menambah generator dan relasi setara</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: menambah generator baru beserta relasi yang menyatakannya sebagai kombinasi generator lama mempertahankan kelas isomorfisme modul.</p>
+<summary><h3>D. Eliminasi pembangun redundan saat entri pivot adalah unit</h3></summary>
+<p><strong>ID:</strong> B23-17D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Bila matriks presentasi memuat entri bernilai unit u ∈ R×, operasi baris dan kolom dapat memisahkan blok diagonal [1] sehingga 1 pembangun dan 1 relasi tereliminasi bersih.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan kesetaraan presentasi ℤ dengan dua generator {2, 3} berelasi (3, -2) dan presentasi ℤ dengan satu generator {1} tanpa relasi.</p>
+<p>Pembaca dapat mereduksi matriks presentasi berukuran n × m menjadi (n − 1) × (m − 1) setiap kali terdapat entri unit di dalam matriks.</p>
 <h4>Poin bahasan</h4>
-<p>• Operasi Tietze I: menambah/menghapus relasi redundan; • Operasi Tietze II: menambah/menghapus generator kombinasi linear; • Bukti eksplisit ℤ²/ℤ(3, -2) ≅ ℤ</p>
+<p>• Pemindahan entri unit ke posisi (1, 1) lewat tukar baris/kolom dan penskalaan u⁻¹; • Pembersihan baris 1 dan kolom 1 menjadi [[1, 0], [0, B]]; • Isomorfisme Rⁿ/im([[1, 0], [0, B]]) ≅ R^{n−1}/im(B).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Transformasi Tietze adalah operasi perubahan generator dan relasi yang mempertahankan kelas isomorfisme modul.</p>
+<p>Jika A ekuivalen atas R dengan matriks blok [[1, 0], [0, B]] dengan B ∈ M_{(n−1)×(m−1)}(R), maka coker(A) ≅ coker(B).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tambahkan generator g baru dengan relasi g - ∑ c_i m_i = 0. 2) Substitusikan g ke relasi lain untuk mengeliminasi generator lama yang sekarang menjadi kombinasi linear. 3) Verifikasi isomorfisme melalui peta eksplisit.</p>
+<p>1. Cari entri unit u ∈ R× di A; pindahkan ke posisi (1, 1) dengan tukar baris dan kolom. 2. Kalikan baris 1 dengan u⁻¹ ∈ R× sehingga posisi (1, 1) menjadi 1. 3. Nolkan sisa baris 1 dengan operasi kolom dan sisa kolom 1 dengan operasi baris. 4. Hapus baris 1 dan kolom 1 (yang mewakili ℤ/1ℤ = {0}) untuk menyisakan blok B.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari ⟨g₁, g₂ | 3g₁ - 2g₂ = 0⟩, tambah h = g₂ - g₁ (jadi g₂ = g₁ + h). Substitusi memberi 3g₁ - 2(g₁ + h) = 0 ⇒ g₁ = 2h, lalu g₂ = 3h. Keduanya terwakili oleh h tanpa relasi tersisa, sehingga modulnya ≅ ℤ (via [(a, b)] ↦ 2a + 3b). Latihan: Sederhanakan ⟨x, y | x - 2y = 0, 3x - 5y = 0⟩ atas ℤ (jawaban: 3(2y) - 5y = y = 0 ⇒ {0}).</p>
+<p>Contoh: Atas R = ℤ, matriks A = [[4, 6], [2, 5]] memiliki banyak cara reduksi: kurangi C₂ ← C₂ − C₁ ⇒ [[4, 2], [2, 3]], lalu R₂ ← R₂ − R₁ ⇒ [[4, 2], [−2, 1]]. Sekarang posisi (2, 2) adalah unit 1! Nolkan baris 2 dan kolom 2: R₁ ← R₁ − 2R₂ ⇒ [[8, 0], [−2, 1]], lalu C₁ ← C₁ + 2C₂ ⇒ [[8, 0], [0, 1]]. Eliminasi baris 2 &amp; kolom 2 menyisakan B = [8], sehingga M ≅ ℤ/8ℤ! (Cek: det(A) = 20 − 12 = 8.) Latihan: Reduksi matriks presentasi atas ℤ berikut menjadi 1 × 1: A = [[3, 1, 0], [2, 2, 1], [1, 0, 2]]. (Kunci: Tukar R₁ ↔ R₃ ⇒ [[1, 0, 2], [2, 2, 1], [3, 1, 0]]; nolkan kolom 1 dan baris 1 ⇒ blok 2 × 2 adalah B = [[2, −3], [1, −6]]; di B posisi (2, 1) = 1, nolkan ⇒ [9], jadi M ≅ ℤ/9ℤ. Cek det(A) = 3(4−0) − 1(4−1) = 12 − 3 = 9!)</p>
 <h4>Batas Cakupan</h4>
-<p>Menyajikan padanan modul bagi transformasi Tietze tanpa algoritma basis Gröbner.</p>
+<p>Prosedur pembersihan ini berhasil untuk tiap matriks yang memiliki minimal satu entri unit di R×; jika seluruh entri berada di dalam suatu ideal sejati (seperti semua entri genap di ℤ), tidak ada pembangun yang dapat dieliminasi.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 16C dan Bab 17A; melandasi Bab 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-07E, B23-16B, B23-17C; Pemakai: B23-18C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.4; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menghapus generator m_k begitu saja tanpa mensubstitusikan ekspresinya ke seluruh relasi lain.</p>
+<p>Lupa bahwa nilai absolut determinan matriks persegi A atas ℤ hanya memberi orde |M| = |det(A)| jika det(A) ≠ 0, bukan struktur dekomposisinya (misalnya [[2, 0], [0, 2]] berdeterminan 4 memberi ℤ/2ℤ ⊕ ℤ/2ℤ, bukan ℤ/4ℤ).</p>
 </details>
+
 <details>
-<summary><h3>E. Operasi baris dan kolom yang dapat dibalik pada coker(A)</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: mengalikan matriks presentasi A dengan P ∈ GL_n(R) di kiri dan Q ∈ GL_k(R) di kanan mempertahankan kelas isomorfisme: coker(PAQ) ≅ coker(A).</p>
+<summary><h3>E. Kegagalan eliminasi saat seluruh entri berada di ideal sejati (contoh non-PID)</h3></summary>
+<p><strong>ID:</strong> B23-17E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Atas gelanggang umum seperti k[x, y], matriks presentasi bisa gagal didiagonalkan karena tidak ada algoritma Euclidean atau entri tidak membentuk ideal utama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan coker(PAQ) ≅ coker(A) untuk P ∈ GL_n(R), Q ∈ GL_k(R) serta mereduksi matriks presentasi atas ℤ.</p>
+<p>Pembaca dapat mengenali batas reduksi matriks presentasi atas gelanggang non-PID dan memverifikasi kapan suatu modul tidak dapat disederhanakan menjadi jumlah langsung modul siklik.</p>
 <h4>Poin bahasan</h4>
-<p>• Q ∈ GL_k(R) mempertahankan im(AQ) = im(A); • P ∈ GL_n(R) menginduksi isomorfisme R^n/im(A) ≅ R^n/im(PA); • Tiga operasi elementer unimodular atas R</p>
+<p>• Presentasi ideal I = (x, y) ⊂ k[x, y] atas k[x, y]: relasi y·e₁ − x·e₂ = 0; • Mengapa matriks [[y], [−x]] tidak dapat direduksi menjadi diagonal dengan unit; • Perbandingan dengan k[x] atau ℤ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua matriks A, A' ∈ M_{n×k}(R) disebut ekuivalen jika A' = PAQ untuk suatu P ∈ GL_n(R) dan Q ∈ GL_k(R).</p>
+<p>Matriks A ∈ M_{n×m}(R) disebut tidak tereduksi lebih lanjut jika seluruh entri PAQ untuk sebarang P ∈ GL_n(R), Q ∈ GL_m(R) tetap berada dalam suatu ideal sejati I ⊊ R (misalnya ideal maksimal (x, y) pada k[x, y]).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena Q bijektif, im(AQ) = im(A) sehingga coker(AQ) = coker(A). 2) P isomorfisme yang memetakan im(A) tepat ke im(PA), sehingga R^n/im(A) ≅ R^n/im(PAQ). 3) Pakai operasi elementer: tukar baris/kolom, kali unit u ∈ R^×, tambah r kali baris/kolom lain.</p>
+<p>1. Tulis presentasi untuk N = (x, y) ⊂ k[x, y]: epimorfisme π: k[x, y]² ↠ (x, y) oleh π(f, g) = fx + gy memiliki ker(π) = k[x, y](y, −x)^T. 2. Matriks presentasi berukuran 2 × 1 adalah A = [[y], [−x]]. 3. Karena kedua entrinya di dalam 𝔪 = (x, y), untuk sebarang P ∈ GL₂(k[x, y]) dan Q ∈ GL₁(k[x, y]), semua entri PAQ tetap berada di 𝔪, sehingga tidak ada unit yang dapat muncul!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Reduksi M = ℤ²/im([[2, 4], [2, 6]]): kolom₂ -= kolom₁ memberi [[2, 2], [2, 4]]; baris₂ -= baris₁ memberi [[2, 2], [0, 2]]; kolom₂ -= kolom₁ memberi diag(2, 2). Jadi coker(A) ≅ ℤ/2ℤ ⊕ ℤ/2ℤ (det = 4). Latihan: Reduksi A = [[3, 1], [1, 2]] atas ℤ dan tentukan coker(A) (jawaban: diag(1, 5) ⇒ ℤ/5ℤ).</p>
+<p>Contoh: Modul (x, y) atas k[x, y] disajikan oleh 2 pembangun dan 1 relasi dengan matriks A = [[y], [−x]] ∈ M_{2×1}(k[x, y]), sehingga (x, y) ≅ k[x, y]² / k[x, y](y, −x). Modul ini TIDAK bebas (punya relasi) sekaligus TIDAK siklik (tidak ada pembangun yang dapat dieliminasi). Latihan: Verifikasi bahwa untuk A = [[y], [−x]] ∈ M_{2×1}(k[x, y]), nilai π(y, −x) = 0 dan jelaskan mengapa tidak ada pasangan (a, b) ∈ k[x, y]² dengan ax + by = 1. (Kunci: π(y, −x) = yx − xy = 0; jika ax + by = 1, evaluasi di (x, y) = (0, 0) memberi 0 = 1 — kontradiksi.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hanya menggunakan operasi elementer unimodular atas R; dilarang membagi oleh non-unit.</p>
+<p>Klasifikasi presentasi modul atas PID secara lengkap (Bentuk Normal Smith dan teorema struktur) serta resolusi bebas atas gelanggang polinomial banyak peubah berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 13D dan Bab 17A–17B; dipakai di Bab 17F. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.4; Artin, Algebra Ed. 2 (2011), Bab 14 §14.5.</p>
+<p>Alat: B23-11E, B23-17D; Pemakai: —. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.3 &amp; Bab 12 §12.1; Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Membagi baris atau kolom dengan bilangan bukan unit (misal membagi dengan 2 atas ℤ), yang merusak kokernelnya.</p>
+<p>Mengira setiap matriks atas gelanggang komutatif sebarang dapat didiagonalkan dengan Bentuk Normal Smith seperti atas ℤ atau k[x].</p>
 </details>
+</details>
+
 <details>
-<summary><h3>F. Homomorfisme antar modul terpresentasi melalui B(im A) ⊆ im C</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: matriks B : R^n → R^m mendefinisikan peta R-linear B̄ : R^n/im(A) → R^m/im(C) jika dan hanya jika B(im A) ⊆ im(C), yakni ∃X sehingga BA = CX.</p>
+<summary><h2>Bab 18: Aksi polinomial dan perbandingan skalar</h2></summary>
+<p><strong>Catatan:</strong> Satu ruang vektor V atas medan k bersama satu operator k-linear T: V → V membentuk struktur k[x]-modul dengan mendefinisikan x·v := T(v); contoh ini menyatukan konsep pembangun, submodul invarian, relasi, dan pilihan gelanggang skalar.</p>
+<p><strong>Batas Bab:</strong> Membahas konstruksi V_T sebagai k[x]-modul, submodul yang tepat berupa subruang T-invarian, anihilator sebagai ideal polinomial minimal, serta contoh matriks 2 × 2 dan 3 × 3; tidak membangun bentuk kanonik rasional maupun Jordan penuh (dibahas pada teori lanjutan PID / aljabar linear lanjutan).</p>
+
+<details>
+<summary><h3>A. Ruang vektor bersama operator T sebagai k[x]-modul V_T</h3></summary>
+<p><strong>ID:</strong> B23-18A</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Pemetaan evaluasi k[x] → End_k(V) yang mengirim x ↦ T mengubah pasangan (V, T) secara ekuivalen menjadi k[x]-modul V_T.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memverifikasi syarat B(im A) ⊆ im(C) untuk membangun atau menolak homomorfisme antar dua modul terpresentasi coker(A) → coker(C).</p>
+<p>Pembaca dapat mendefinisikan aksi p(x)·v := p(T)(v) pada ruang vektor V atas medan k dan membuktikan seluruh aksioma k[x]-modul.</p>
 <h4>Poin bahasan</h4>
-<p>• Komposisi g = π_C ∘ B : R^n → R^m/im(C); • Ekuivalensi B(im A) ⊆ im(C) ⇔ ∃X ∈ M_{l×k}(R), BA = CX; • Uji penolakan dan verifikasi eksplisit</p>
+<p>• Definisi p(T) = ∑ aᵢ Tⁱ untuk p(x) = ∑ aᵢ xⁱ ∈ k[x]; • Bukti keempat aksioma k[x]-modul pada V_T; • Kesetaraan antara pemetaan k[x]-linear V_T → W_S dan pemetaan k-linear φ: V → W yang memenuhi φ ∘ T = S ∘ φ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan M = R^n/im(A) dan N = R^m/im(C), matriks B ∈ M_{m×n}(R) menginduksi peta R-linear B̄ : M → N melalui [v] ↦ [Bv] jika dan hanya jika ∃X sehingga BA = CX.</p>
+<p>Diberikan k-ruang vektor V dan operator k-linear T ∈ End_k(V), k[x]-modul V_T adalah himpunan V dengan penjumlahan vektor biasa dan aksi skalar p(x)·v := (a₀I + a₁T + … + a_d T^d)(v) untuk p(x) = a₀ + a₁x + … + a_d x^d ∈ k[x].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tinjau g = π_C ∘ B. 2) Menurut Bab 7D, g turun melalui M = R^n/im(A) ⇔ im(A) ⊆ ker(g) = B⁻¹(im C). 3) Cek apakah setiap kolom BA merupakan kombinasi R-linear kolom-kolom C.</p>
+<p>1. Periksa p(T) adalah operator k-linear sehingga p(x)(u + v) = p(x)u + p(x)v. 2. Gunakan sifat gelanggang polinomial: (p + q)(T) = p(T) + q(T) dan (pq)(T) = p(T) ∘ q(T), sehingga (pq)·v = p·(q·v). 3. 1·v = I(v) = v.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk M = ℤ²/im(diag(2, 6)) dan N = ℤ²/im(diag(4, 3)), uji B = [[2, 1], [0, 1]]. Hitung BA = [[4, 6], [0, 6]]. Kolom kedua (6, 6)^T bukan kombinasi kolom C = diag(4, 3) karena 4 ∤ 6, jadi B gagal! Sebaliknya B' = [[2, 2], [0, 1]] memberi B'A = [[4, 12], [0, 6]] = C [[1, 3], [0, 2]], sah! Latihan: Syarat pada p, q, r, s agar B = [[p, q], [r, s]] menginduksi peta ℤ²/im diag(2, 3) → ℤ²/im diag(4, 6) (jawaban: 2|p, 4|q, 3|r, 2|s).</p>
+<p>Contoh: Pada V = ℝ² dengan T(a, b) = (b, −a) (rotasi 90°), aksi polinomial p(x) = x² + 2x + 3 pada v = (1, 0) adalah (T² + 2T + 3I)(1, 0) = (−1, 0) + 2(0, −1) + 3(1, 0) = (2, −2). Karena T² = −I, diperoleh (x² + 1)·v = 0 untuk semua v ∈ ℝ². Latihan: Untuk V = ℝ² dan T(a, b) = (2a + b, 2b), hitung (x² − 4x + 4)·(1, 1) di V_T. (Kunci: T(1, 1) = (3, 2), T²(1, 1) = (8, 4), sehingga (T² − 4T + 4I)(1, 1) = (8, 4) − (12, 8) + (4, 4) = (0, 0).)</p>
 <h4>Batas Cakupan</h4>
-<p>Menutup teori presentasi berhingga sebelum aplikasi ke aksi operator polinomial.</p>
+<p>Konstruksi ini bergantung pada kekomutatifan satu variabel x; dua operator T₁, T₂ yang tidak saling komut tidak langsung membentuk k[x, y]-modul (hanya bila T₁ ∘ T₂ = T₂ ∘ T₁).</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 7D, Bab 13B, dan Bab 16D; dirujuk kembali di Bab 19C. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.5; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
+<p>Alat: B23-01D, B23-05E; Pemakai: B23-18B–E. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 (Contoh 3) &amp; Bab 12 §12.2; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Lupa mengecek BA = CX saat mendefinisikan peta antar dua kokernel.</p>
+<p>Mencoba membentuk k[x, y]-modul dari dua operator T₁, T₂ yang tidak komut (T₁T₂ ≠ T₂T₁), sehingga aksioma (xy)·v = (yx)·v gagal.</p>
 </details>
-</details>
+
 <details>
-<summary><h2>Bab 18: Modul atas k[x] dari operator linear</h2></summary>
-<p><strong>Catatan:</strong> Batas: bagaimana operator k-linear T : V → V menjadikan ruang vektor V sebuah k[x]-modul V_T, menyatukan generator, relasi, pemusnah, dan perbandingan skalar.</p>
-<details>
-<summary><h3>A. Operator linear T menentukan aksi polinomial k[x]</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: untuk k-ruang vektor V dan operator k-linear T : V → V, rumus p(x) · v = p(T)(v) mendefinisikan struktur k[x]-modul yang memperluas aksi k.</p>
+<summary><h3>B. Submodul dari V_T adalah subruang T-invarian</h3></summary>
+<p><strong>ID:</strong> B23-18B</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Himpunan bagian W ⊆ V adalah k[x]-submodul dari V_T jika dan hanya jika W adalah k-subruang vektor yang memenuhi T(W) ⊆ W.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan p(x) · v = p(T)(v) memenuhi aksioma k[x]-modul dan menyamakan k[x]-submodul dengan subruang T-invarian.</p>
+<p>Pembaca dapat membuktikan kesetaraan antara k[x]-submodul dari V_T dan subruang T-invarian dari V, serta membandingkannya dengan k-subruang biasa.</p>
 <h4>Poin bahasan</h4>
-<p>• Evaluasi (∑ c_i x^i) · v = ∑ c_i T^i(v); • Verifikasi hukum modul via (p + q)(T) dan (pq)(T); • k[x]-submodul W ≤ V_T ⇔ T(W) ⊆ W</p>
+<p>• Bukti W k[x]-submodul ⇒ W k-subruang dan T(W) ⊆ W; • Bukti balik lewat induksi pada pangkat T^k(W) ⊆ W; • Hubungan dengan vektor eigen (submodul berdimensi 1 atas k).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk k-ruang vektor V dan operator k-linear T : V → V, struktur k[x]-modul V_T didefinisikan oleh (∑_{i=0}^d c_i x^i) · v = ∑_{i=0}^d c_i T^i(v) dengan T⁰ = id_V.</p>
+<p>Subruang vektor W ≤_k V disebut T-invarian bila T(w) ∈ W untuk semua w ∈ W.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cek T⁰ = id_V menjamin 1·v = v. 2) Gunakan kelinearan T untuk distribusi terhadap v₁ + v₂. 3) Gunakan sifat substitusi polinomial untuk (p + q)(T) dan (pq)(T) = p(T) ∘ q(T). 4) Verifikasi W submodul ⇔ W subruang dengan T(W) ⊆ W.</p>
+<p>1. (⇒) Karena k ⊆ k[x], setiap k[x]-submodul W adalah k-subruang; ambil skalar x ∈ k[x] untuk memperoleh x·w = T(w) ∈ W. 2. (⇐) Jika T(W) ⊆ W, induksi memberi T^k(W) ⊆ W untuk semua k ≥ 0, sehingga kombinasi k-linear ∑ aᵢ Tⁱ(w) ∈ W.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada V = ℝ² dengan T(a, b) = (b, -a) (T² = -id), hitung (x² + 2x + 3) · (1, 0) = (-1, 0) + 2(0, -1) + 3(1, 0) = (2, -2). Latihan: Untuk T(a, b) = (a, 0) di ℝ², apakah W = ℝ(1, 1) merupakan ℝ[x]-submodul? (tidak, karena T(1, 1) = (1, 0) ∉ W).</p>
+<p>Contoh: Untuk rotasi T(a, b) = (−b, a) pada ℝ², garis W = ℝ(1, 0) adalah ℝ-subruang berdimensi 1, tetapi BUKAN ℝ[x]-submodul karena T(1, 0) = (0, 1) ∉ W; bahkan T tidak memiliki subruang 1-dimensi T-invarian sama sekali sehingga V_T adalah ℝ[x]-modul sederhana! Latihan: Tentukan semua k[x]-submodul sejati tak-nol dari ℝ² untuk T(a, b) = (3a, 2b). (Kunci: Karena nilai eigen 3 ≠ 2 berbeda, subruang T-invarian sejati tak-nolnya tepat hanya dua sumbu koordinat: ℝ(1, 0) dan ℝ(0, 1).)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada konstruksi dasar V_T; tidak menurunkan dekomposisi primer/Jordan penuh.</p>
+<p>Teorema dekomposisi primer / Jordan untuk menguraikan V_T atas medan tertutup aljabar tidak dibahas penuh di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Bab 1D, Bab 2C, dan Bab 5E; dipakai di Bab 18B–18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Artin, Algebra Ed. 2 (2011), Bab 14 §14.8.</p>
+<p>Alat: B23-03C, B23-18A; Pemakai: B23-18C, B23-18D. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 10 §10.1 &amp; Bab 12 §12.2; Thomas W. Hungerford, Algebra (1974), Bab VII §VII.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira dua operator T₁, T₂ pada V selalu memberi k[x]-modul isomorfik (V_{T₁} ≅ V_{T₂} ⇔ T₁ dan T₂ serupa).</p>
+<p>Menguji hanya apakah W subruang vektor atas k tanpa memeriksa T(W) ⊆ W saat mencari k[x]-submodul dari V_T.</p>
 </details>
+
 <details>
-<summary><h3>B. Generator siklik dari operator nilpoten sederhana</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: operator nilpoten T(a, b) = (0, a) pada k² menjadikan k² sebuah k[x]-modul siklik berpemusnah (x²) dengan generator e₁ = (1, 0).</p>
+<summary><h3>C. Generator siklik V_T dan presentasi melalui matriks xI − A</h3></summary>
+<p><strong>ID:</strong> B23-18C</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Jika T direpresentasikan oleh matriks A ∈ Mₙ(k) pada basis {v₁, …, vₙ} dari V, maka k[x]ⁿ ↠ V_T memiliki matriks presentasi xIₙ − A!</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan e₁ = (1, 0) membangkitkan k² sebagai k[x]-modul untuk T(a, b) = (0, a) dan menentukan presentasinya.</p>
+<p>Pembaca dapat menafsirkan relasi x·vⱼ = ∑ a_{ij} vᵢ sebagai kolom matriks presentasi xI − A dan menyederhanakannya untuk menentukan struktur V_T.</p>
 <h4>Poin bahasan</h4>
-<p>• Perhitungan T(e₁) = e₂ dan T²(e₁) = 0; • Ekspansi (a, b) = (a + bx) · (1, 0); • Presentasi k²_T ≅ k[x]/(x²)</p>
+<p>• Pemetaan k[x]ⁿ ↠ V_T oleh eⱼ ↦ vⱼ; • Pembuktian kolom-kolom xI − A berada di kernel dan membangkitkan seluruh ker(π); • Contoh reduksi 2 × 2 atas k[x].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk V = k² dan T(a, b) = (0, a), V_T memiliki generator siklik e₁ = (1, 0) dengan x · e₁ = e₂ dan x² · e₁ = 0.</p>
+<p>Untuk basis {v₁, …, vₙ} dari V dengan T(vⱼ) = ∑_{i=1}^n a_{ij} vᵢ, pemetaan k[x]-linear π: k[x]ⁿ → V_T yang mengirim eⱼ ↦ vⱼ memenuhi im(xIₙ − A) = ker(π), sehingga V_T ≅ k[x]ⁿ / im(xIₙ − A).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung x · (1, 0) = (0, 1). 2) Tulis (a, b) = (a + bx) · (1, 0), jadi e₁ membangkitkan k². 3) Hitung Ann_{k[x]}(e₁): p(x) · (1, 0) = (c₀, c₁) = (0, 0) ⇔ c₀ = c₁ = 0 ⇔ x² | p(x).</p>
+<p>1. Susun matriks A = [T] ∈ Mₙ(k). 2. Bentuk matriks xIₙ − A ∈ Mₙ(k[x]). 3. Gunakan operasi baris dan kolom elementer yang sah atas gelanggang polinomial k[x] (B23-17D) untuk mengeliminasi pembangun dan melihat struktur sikliknya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℚ²_T dengan T(a, b) = (0, a), vektor (3, -5) = (3 - 5x) · (1, 0). Sebaliknya, e₂ = (0, 1) tidak membangkitkan ℚ²_T karena x · e₂ = (0, 0). Jadi ℚ²_T ≅ ℚ[x]/(x²). Latihan: Untuk T(a, b, c) = (0, a, b) di ℝ³, buktikan ℝ³_T ≅ ℝ[x]/(x³).</p>
+<p>Contoh: Untuk T dengan matriks A = [[0, −1], [1, 0]] atas ℝ, matriks presentasinya adalah M(x) = [[x, 1], [−1, x]] ∈ M₂(ℝ[x]). Karena posisi (1, 2) adalah unit 1 ∈ ℝ[x]×: lakukan R₂ ← R₂ − xR₁ ⇒ [[x, 1], [−1 − x², 0]], lalu C₁ ← C₁ − xC₂ ⇒ [[0, 1], [−(x² + 1), 0]]. Hapus baris 1 dan kolom 2 (blok unit 1) menyisakan [x² + 1], sehingga V_T ≅ ℝ[x]/(x² + 1) (modul siklik yang dibangkitkan oleh v₁ = (1, 0))! Latihan: Gunakan matriks xI − A untuk menentukan struktur ℝ[x]-modul dari V = ℝ² dengan A = [[2, 1], [0, 2]]. (Kunci: M(x) = [[x − 2, −1], [0, x − 2]]; posisi (1, 2) = −1 unit ⇒ reduksi memberi [(x − 2)²], sehingga V_T ≅ ℝ[x]/((x − 2)²), siklik!)</p>
 <h4>Batas Cakupan</h4>
-<p>Menyajikan satu blok Jordan nilpoten sebagai contoh konkret modul siklik atas k[x].</p>
+<p>Bukti umum bahwa im(xIₙ − A) tepat sama dengan seluruh ker(π) (menggunakan algoritma pembagian di k[x]ⁿ) dapat dilihat pada kasus n = 2 dan 3 di sini serta teorema struktur penuh atas PID.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 9C, Bab 17A, dan Bab 18A; menjadi bahan uji Bab 18C–18D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.1; Artin, Algebra Ed. 2 (2011), Bab 14 §14.8.</p>
+<p>Alat: B23-17A, B23-17D, B23-18A; Pemakai: B23-18D, B23-18E. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.7; David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira setiap vektor tak-nol dalam modul siklik V_T dapat menjadi generator siklik.</p>
+<p>Mengira dimensi ruang vektor V = 2 berarti modul V_T atas k[x] berperingkat 2 (padahal V_T selalu modul torsi atas k[x] bila dim_k(V) &lt; ∞!).</p>
 </details>
+
 <details>
-<summary><h3>C. Pemusnah V_T dan matriks relasi skalar xI - T</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: Ann_{k[x]}(V_T) tepat adalah ideal yang dibangkitkan oleh polinomial minimal T, dan relasi pada basis ruang vektor membentuk matriks xI - T.</p>
+<summary><h3>D. Anihilator V_T dan polinomial minimal vs polinomial karakteristik</h3></summary>
+<p><strong>ID:</strong> B23-18D</p>
+<p><strong>Peran:</strong> inti</p>
+<p><strong>Catatan:</strong> Ketika V berdimensi berhingga atas k, V_T adalah modul torsi atas k[x] dengan anihilator Ann_{k[x]}(V_T) = (m_T(x)), di mana m_T(x) adalah polinomial minimal dari T.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung Ann_{k[x]}(V_T) serta mereduksi matriks xI - T atas k[x].</p>
+<p>Pembaca dapat menghubungkan anihilator modul V_T dengan polinomial minimal m_T(x) dan membedakannya dari polinomial karakteristik c_T(x).</p>
 <h4>Poin bahasan</h4>
-<p>• Identitas Ann_{k[x]}(V_T) = (m_T(x)); • Relasi x · v_j - ∑ T_{ij} v_i = 0 sebagai kolom matriks xI - T; • Reduksi unimodular xI - T atas k[x]</p>
+<p>• Mengapa Ann_{k[x]}(V_T) ≠ {0} saat dim_k(V) = n &lt; ∞; • Pembangun monik tunggal m_T(x) karena k[x] adalah PID; • Contoh di mana V_T siklik (m_T = c_T) vs tidak siklik (m_T ≠ c_T).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemusnah V_T atas k[x] adalah Ann_{k[x]}(V_T) = (m_T(x)), di mana m_T(x) polinomial minimal T (untuk dim_k V &lt; ∞).</p>
+<p>Polinomial minimal m_T(x) adalah pembangun monik tunggal dari ideal anihilator Ann_{k[x]}(V_T) = {p(x) ∈ k[x] | p(T) = 0}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Karena k[x] PID, Ann_{k[x]}(V_T) dibangkitkan oleh polinomial monik berderajat minimal m_T(x) dengan m_T(T) = 0. 2) Susun relasi x e_j = T(e_j) menjadi matriks xI - T ∈ M_n(k[x]).</p>
+<p>1. Karena End_k(V) berdimensi n², himpunan {I, T, …, T^{n²}} bergantung linear atas k, sehingga Ann_{k[x]}(V_T) ≠ {0}. 2. Pilih polinomial monik berderajat terkecil di Ann_{k[x]}(V_T); itulah m_T(x). 3. V_T siklik sebagai k[x]-modul jika dan hanya jika deg(m_T) = dim_k(V).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk T = [[0, 0], [1, 0]] di k², C = xI - T = [[x, 0], [-1, x]]. Tukar baris lalu eliminasi memberi diag(1, x²), sehingga coker(xI - T) ≅ k[x]/(x²) dan Ann = (x²). Latihan: Untuk T = diag(2, 2) di ℝ², tentukan Ann_{ℝ[x]}(V_T) dan struktur ℝ²_T (jawaban: Ann = (x - 2); ℝ[x]/(x - 2) ⊕ ℝ[x]/(x - 2)).</p>
+<p>Contoh: Untuk T = 2I₂ pada ℝ² (matriks [[2, 0], [0, 2]]), matriks xI − A = [[x − 2, 0], [0, x − 2]] sudah diagonal tanpa unit, sehingga V_T ≅ ℝ[x]/(x − 2) ⊕ ℝ[x]/(x − 2). Modul ini TIDAK siklik (butuh 2 pembangun), polinomial minimalnya m_T(x) = x − 2 (berderajat 1), sedangkan polinomial karakteristiknya c_T(x) = (x − 2)² (berderajat 2). Latihan: Bandingkan V_T untuk A₁ = [[3, 0], [0, 3]] dan A₂ = [[3, 1], [0, 3]] atas ℝ sebagai ℝ[x]-modul. (Kunci: Untuk A₁, V_T ≅ ℝ[x]/(x−3) ⊕ ℝ[x]/(x−3) tidak siklik dengan m = x − 3; untuk A₂, V_T ≅ ℝ[x]/((x−3)²) siklik dengan m = (x − 3)². Keduanya tidak isomorfik sebagai ℝ[x]-modul meski berdimensi 2 atas ℝ!)</p>
 <h4>Batas Cakupan</h4>
-<p>Reduksi bentuk normal rasional penuh dibahas pada cabang modul atas PID.</p>
+<p>Teorema Cayley–Hamilton (bahwa m_T(x) | c_T(x)) muncul langsung dari determinan matriks xI − A atas k[x], namun teori faktor invarian penuh diselesaikan pada buku Aljabar Linear Lanjutan / PID.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 10A, Bab 17E, dan Bab 18B. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.8; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 12 §12.1.</p>
+<p>Alat: B23-09E, B23-10A, B23-18C; Pemakai: B23-18E. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.2; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 14 §14.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira Ann_{k[x]}(V_T) selalu dibangkitkan oleh polinomial karakteristik det(xI - T) alih-alih polinomial minimal m_T(x).</p>
+<p>Mengira dua operator dengan polinomial karakteristik sama (seperti [[3, 0], [0, 3]] dan [[3, 1], [0, 3]]) menghasilkan k[x]-modul yang isomorfik.</p>
 </details>
+
 <details>
-<summary><h3>D. Ruang vektor bebas atas k tetapi bertorsi atas k[x]</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap V berdimensi 0 &lt; n &lt; ∞ bebas atas k (peringkat n), namun sebagai k[x]-modul V_T selalu bertorsi penuh sehingga mustahil bebas atas k[x].</p>
+<summary><h3>E. Perbandingan sifat V atas k vs V_T atas k[x] (sintesis seluruh buku)</h3></summary>
+<p><strong>ID:</strong> B23-18E</p>
+<p><strong>Peran:</strong> uji</p>
+<p><strong>Catatan:</strong> Contoh (V, T) merangkum pelajaran terpenting teori modul: ruang vektor atas medan k selalu bebas dan tak-bertorsi, tetapi setelah diberi aksi k[x] ia menjadi modul torsi tak-bebas yang strukturnya dikendalikan oleh relasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan V_T (0 &lt; dim_k V &lt; ∞) bebas atas k tetapi bertorsi penuh dan tidak bebas atas k[x].</p>
+<p>Pembaca dapat membandingkan lima sifat utama (kebebasan, torsi, submodul, pembangun minimal, isomorfisme) dari objek himpunan yang sama V ketika dipandang sebagai k-modul vs k[x]-modul V_T.</p>
 <h4>Poin bahasan</h4>
-<p>• Kebebasan V atas medan k dengan rank_k(V) = n; • Eksistensi polinomial pembunuh tak-nol untuk setiap v ∈ V; • Penolakan kebebasan V_T atas k[x] melalui Bab 14B</p>
+<p>• V atas k: bebas berperingkat n = dim(V), bebas torsi, setiap subruang punya komplemen; • V_T atas k[x] (dim_k V &lt; ∞): tidak bebas, seluruhnya torsi, submodul = subruang T-invarian (belum tentu punya komplemen T-invarian!); • Penerapan contoh penyangkal terhadap komplemen.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika 0 &lt; dim_k(V) = n &lt; ∞, maka rank_k(V) = n, sedangkan Tor_{k[x]}(V_T) = V_T sehingga V_T bukan k[x]-modul bebas.</p>
+<p>Perbandingan pasangan (V, k) dan (V_T, k[x]) mengilustrasikan prinsip dasar B23-01A dan B23-02D: struktur aljabar suatu modul ditentukan bersama oleh gelanggang skalar dan aksinya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) V punya k-basis berjumlah n (Buku 09). 2) Barisan v, T(v), …, T^n(v) bergantung linear atas k, memberi p(x) ≠ 0 dengan p(T)(v) = 0. 3) Karena k[x] daerah integral, Bab 14B memaksa V_T tidak bebas.</p>
+<p>1. Uji sifat bebas/torsi atas k (selalu bebas) vs atas k[x] (torsi bila dim_k V &lt; ∞). 2. Uji komplemen submodul: untuk A₂ = [[3, 1], [0, 3]], subruang W = ℝ(1, 0) adalah satu-satunya k[x]-submodul sejati tak-nol, sehingga W tidak memiliki komplemen T-invarian di ℝ² (tidak ada K ≤_{k[x]} V_T dengan V_T = W ⊕ K), padahal sebagai ℝ-ruang vektor W memiliki banyak komplemen!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada V = ℝ² dengan T(a, b) = (b, -a), rank_ℝ(V) = 2. Namun atas ℝ[x], (x² + 1) · v = 0 untuk semua v ∈ V, sehingga setiap v bertorsi dan V_T tidak bebas atas ℝ[x]. Latihan: Beri contoh ruang vektor berdimensi tak-berhingga yang bebas atas k[x] (jawaban: k[x] dengan T(p) = xp).</p>
+<p>Contoh: Ambil V = ℝ² dengan T(a, b) = (3a + b, 3b). Submodul W = ℝ(1, 0) adalah satu-satunya submodul 1-dimensi T-invarian karena satu-satunya ruang eigen adalah span{(1, 0)}. Jadi sebagai ℝ[x]-modul, V_T ≅ ℝ[x]/((x − 3)²) tidak dapat dipecah menjadi jumlah langsung dua submodul sejati tak-nol, walaupun sebagai ℝ-modul ℝ² = ℝ(1, 0) ⊕ ℝ(0, 1). Latihan: Untuk V = ℝ³ dengan T(a, b, c) = (b, c, 0) (operator geser nilpoten), buktikan bahwa ker(T) = ℝ(1, 0, 0) adalah submodul T-invarian yang tidak memiliki komplemen T-invarian di V_T, dan tentukan struktur k[x]-modul dari V_T. (Kunci: T³ = 0 dan T²(0, 0, 1) = (1, 0, 0) ≠ 0, sehingga V_T siklik dibangkitkan oleh (0, 0, 1) dengan anihilator (x³), yakni V_T ≅ ℝ[x]/(x³); satu-satunya submodul sejati tak-nolnya berantai ker(T) ⊂ ker(T²) ⊂ V, sehingga ker(T) tak punya komplemen T-invarian.)</p>
 <h4>Batas Cakupan</h4>
-<p>Memisahkan status kebebasan berdasarkan gelanggang skalar yang aktif.</p>
+<p>Langkah berikutnya setelah buku ini adalah mempelajari gelanggang Noetherian dan dekomposisi primer (Buku 24), lokalisasi dan spektrum prima (Buku 25), serta barisan eksak dan produk tensor (Buku 26).</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 14B, Bab 15E, dan Bab 18C; mengantar ke Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.8.</p>
+<p>Alat: B23-03C, B23-04D, B23-18B, B23-18D; Pemakai: Buku 24, Buku 25, Buku 26. Sumber: David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 12 §12.2–§12.3; Serge Lang, Algebra, Ed. ke-3 (2002), Bab III §7.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan V bebas atas k[x] hanya karena V memiliki basis sebagai ruang vektor atas k.</p>
-</details>
-<details>
-<summary><h3>E. Pembatasan skalar dan perilaku keterbangkitan berhingga</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: melalui homomorfisme gelanggang φ : R → S, himpunan pembangkit atas R tetap membangkitkan atas S, tetapi keterbangkitan berhingga atas S belum tentu turun ke R.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menganalisis pembatasan skalar melalui k ↪ k[x] dan menjelaskan syarat agar keterbangkitan berhingga terwariskan ke bawah.</p>
-<h4>Poin bahasan</h4>
-<p>• Konstruksi pembatasan skalar r · m = φ(r)m; • Pewarisan generator dari R ke S; • Kegagalan arah balik pada M = k[x] (dibangun oleh 1 unsur atas k[x], tak-dibangun-berhingga atas k)</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Diberikan φ : R → S unital, pembatasan skalar menjadikan setiap S-modul M sebagai R-modul. S-modul dibangun berhingga tetap R-dibangun berhingga jika S sendiri R-dibangun berhingga.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Jika M = ∑ R m_i dan φ(1_R) = 1_S, maka M = ∑ S m_i. 2) Jika S tidak dibangun berhingga atas R (seperti k[x] atas k), modul bebas S¹ juga tidak dibangun berhingga atas R. 3) Jika S = ∑_{j=1}^d R s_j (seperti ℂ atas ℝ), gabungan {s_j m_i} membangkitkan M atas R.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk ℝ ↪ ℝ[x], M = ℝ[x] dibangun oleh {1} atas ℝ[x] namun tak-dibangun-berhingga atas ℝ (Bab 8F). Sebaliknya untuk ℝ ↪ ℂ, jika M = ℂ v₁ + ℂ v₂, maka M = ℝ v₁ + ℝ(iv₁) + ℝ v₂ + ℝ(iv₂) tetap dibangun berhingga atas ℝ. Latihan: Apakah ℚ (dibangun oleh {1} atas ℚ) dibangun berhingga atas ℤ? (tidak, Bab 10D).</p>
-<h4>Batas Cakupan</h4>
-<p>Perluasan skalar S ⊗_R M dibahas di Buku 26.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup Bab 18; merangkum Bab 8F, 14E, 15E, dan 18D. Rujukan: Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2; Lang, Algebra Ed. 3 (2002), Bab III §1.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sifat dibangun berhingga atas S selalu turun ke subgelanggang R ⊆ S.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 19: Hasil kali tak-berhingga, sintesis modul, dan jembatan Rumpun 05</h2></summary>
-<p><strong>Catatan:</strong> Batas: perbandingan sifat universal ∏ M_i vs ⊕ M_i, submodul bersarang ⊕ ℤ/pⁿℤ vs ∏ ℤ/pⁿℤ, peta keputusan klasifikasi modul, daftar periksa verifikasi, dossier kasus uji atas ℤ dan polinomial, serta jembatan menuju Buku 24–26.</p>
-<details>
-<summary><h3>A. Sifat universal hasil kali langsung versus jumlah langsung</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: hasil kali langsung ∏ M_i dicirikan oleh peta masuk via proyeksi π_i, sedangkan jumlah langsung ⊕ M_i dicirikan oleh peta keluar via inklusi ι_i, dan keduanya berimpit saat indeks berhingga.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Membuktikan sifat universal ∏_{i ∈ I} M_i dan ⊕_{i ∈ I} M_i serta kesamaannya untuk himpunan indeks berhingga.</p>
-<h4>Poin bahasan</h4>
-<p>• Sifat universal produk: Hom_R(N, ∏ M_i) ≅ ∏ Hom_R(N, M_i); • Sifat universal jumlah langsung: Hom_R(⊕ M_i, N) ≅ ∏ Hom_R(M_i, N); • Kesamaan ⊕_{i=1}^k M_i = ∏_{i=1}^k M_i bila k berhingga</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk keluarga {M_i}_{i ∈ I}: ∏ M_i memiliki proyeksi π_i (peta masuk tunggal dari f_i : N → M_i), sedangkan ⊕ M_i memiliki inklusi ι_i (peta keluar tunggal dari g_i : M_i → N). Bila |I| &lt; ∞, keduanya identik.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk produk: f(n) = (f_i(n)) tunggal karena π_j ∘ f = f_j. 2) Untuk jumlah langsung: g((m_i)) = ∑_{i ∈ supp(m)} g_i(m_i) (jumlah berhingga!) tunggal karena g ∘ ι_j = g_j. 3) Saat I berhingga, supp(m) otomatis berhingga.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Keluarga f_n : ℤ → ℤ/nℤ (n ≥ 2) dengan f_n(1) = [1]_n menginduksi f : ℤ → ∏_{n ≥ 2} ℤ/nℤ, k ↦ ([k]_2, [k]_3, …) yang tidak mendarat di ⊕_{n ≥ 2} ℤ/nℤ. Sebaliknya g_n([1]_n) = [1/n] ∈ ℚ/ℤ meluas ke ⊕_{n ≥ 2} ℤ/nℤ → ℚ/ℤ. Latihan: Hitung |Hom_ℤ(ℤ/6ℤ ⊕ ℤ/9ℤ, ℤ/12ℤ)| (jawaban: fpb(6,12) × fpb(9,12) = 6 × 3 = 18).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak memakai bahasa kategori umum (limit/kolimit).</p>
-<h4>Keterkaitan</h4>
-<p>Memperluas Bab 4D dan Bab 12A; menopang Bab 19B. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §3; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
-<h4>Kesalahan umum</h4>
-<p>Menulis ∑_{i ∈ I} g_i(m_i) pada ∏_{i ∈ I} M_i saat I tak-berhingga tanpa syarat penopang berhingga.</p>
-</details>
-<details>
-<summary><h3>B. Submodul bersarang pada ⊕ ℤ/pⁿℤ versus ∏ ℤ/pⁿℤ</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: hasil bagi P/S dengan P = ∏_{n ≥ 1} ℤ/pⁿℤ dan S = ⊕_{n ≥ 1} ℤ/pⁿℤ memuat baik unsur tak-bertorsi maupun unsur bertorsi tak-nol.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menganalisis perbedaan torsi antara S = ⊕_{n ≥ 1} ℤ/pⁿℤ, P = ∏_{n ≥ 1} ℤ/pⁿℤ, dan hasil baginya P/S.</p>
-<h4>Poin bahasan</h4>
-<p>• Saksi S bertorsi penuh (p^N x = 0); • Saksi unsur tak-bertorsi u = ([1]_p, [1]_{p²}, …) di P dan [u] di P/S; • Saksi unsur bertorsi tak-nol v = ([0], [p]_{p²}, [p²]_{p³}, …) di P \ S</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Tetapkan S = ⨁_{n ≥ 1} ℤ/pⁿℤ ≤ P = ∏_{n ≥ 1} ℤ/pⁿℤ. Setiap anggota S bertorsi, tetapi P maupun P/S bukan modul bertorsi dan juga bukan bebas torsi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk x ∈ S, pilih N lebih besar dari indeks koordinat tak-nol terbesar; maka p^N x = 0. 2) Untuk u = ([1]_{p^n})_{n ≥ 1} dan k ≠ 0, pilih p^N &gt; |k| sehingga k · u_n ≠ 0 untuk semua n ≥ N, jadi k · u ∉ S dan [u] tak-bertorsi di P/S. 3) Untuk v = ([p^{n-1}]_{p^n})_{n ≥ 1} (dengan v₁ = 0), p · v = 0 namun supp(v) tak-berhingga sehingga v ∉ S dan [v] ≠ [0] bertorsi orde p di P/S.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil p = 2, u = ([1]_2, [1]_4, [1]_8, …), dan v = ([0]_2, [2]_4, [4]_8, [8]_{16}, …) di P. Maka 6 · u = ([0]_2, [2]_4, [6]_8, [6]_{16}, …) ∉ S (tak-bertorsi di P/S), sedangkan 2 · v = ([0]_2, [4]_4, [8]_8, [16]_{16}, …) = 0 ∈ S dengan v ∉ S (sehingga [v] berorde 2 di P/S!). Latihan: Buktikan bahwa u = ([1]_p)_p ∈ ∏_{p prima} ℤ/pℤ juga tidak bertorsi atas ℤ.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas topologi p-adik atau kelengkapan adic.</p>
-<h4>Keterkaitan</h4>
-<p>Memperluas Bab 12A dan Bab 19A dengan analisis torsi Bab 10C. Rujukan: Lang, Algebra Ed. 3 (2002), Bab III §3; Hungerford, Algebra (1974), Bab IV §1.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira hasil bagi P/S dari komponen bertorsi ℤ/pⁿℤ pasti seluruhnya bertorsi atau seluruhnya bebas torsi.</p>
-</details>
-<details>
-<summary><h3>C. Peta keputusan klasifikasi dan daftar periksa tiga gerbang</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: setiap R-modul diuji melalui hierarki struktural dan tiga gerbang verifikasi (submodul, peta linear/pelestarian relasi, kelayakan hasil bagi).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menggabungkan alur keputusan klasifikasi modul dan daftar periksa verifikasi G1–G3 untuk audit mandiri soal modul.</p>
-<h4>Poin bahasan</h4>
-<p>• Hierarki: Bebas Berhingga ⊂ Terpresentasi Berhingga ⊂ Dibangun Berhingga; • Hierarki atas daerah integral: Bebas ⊂ Bebas Torsi; • Tiga gerbang G1 (Submodul), G2 (Peta &amp; Relasi), G3 (Hasil Bagi)</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Daftar periksa G1–G3: (G1) 0 ∈ N dan rm + n ∈ N; (G2) f(rm + n) = rf(m) + f(n) serta Rel(m) ⊆ Rel(n); (G3) pembagi adalah submodul dan N ⊆ ker(g).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Uji siklik M = Rm (Bab 9C). 2) Jika tidak, susun presentasi coker(A) (Bab 17A) dan hitung Ann_R(M) serta Tor(M) (Bab 10A, 10C). 3) Terapkan G1–G3 sebelum menyimpulkan keabsahan submodul, homomorfisme, atau hasil bagi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Uji usulan f : ℤ/10ℤ → ℤ/15ℤ, [x]_10 ↦ [3x]_15. Relasi domain 10[1]_10 = 0 dipetakan ke 10[3]_15 = [30]_15 = [0]_15 (G2 lolos!). Ubah target ke ℤ/12ℤ: 10[3]_12 = [6]_12 ≠ [0]_12 (G2 gagal!). Latihan: Uji φ : ℝ[x]/(x² - 1) → ℝ², [p(x)] ↦ (p(1), p(-1)) memakai G2–G3 (sah dan isomorfisme).</p>
-<h4>Batas Cakupan</h4>
-<p>Berfungsi sebagai rujukan ringkas terpadu tanpa mengulang bukti lengkap Bab 3–17.</p>
-<h4>Keterkaitan</h4>
-<p>Merangkum Bab 3A, 5A, 7B–7D, 10, 14, dan 16D–17F. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.2; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap sifat setia atau bebas torsi otomatis menjamin modul bersifat bebas.</p>
-</details>
-<details>
-<summary><h3>D. Dossier kasus uji atas gelanggang bilangan bulat ℤ</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: lima keluarga uji atas ℤ—yakni ℤ^n, ℤ/nℤ, ℚ, ℚ/ℤ, dan ℤ²/im(A)—mencakup hampir seluruh fenomena dan contoh penyangkalan dasar teori modul.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mengonsolidasikan invarian (generator, relasi, pemusnah, torsi, peringkat) pada kasus uji baku atas ℤ.</p>
-<h4>Poin bahasan</h4>
-<p>• Pembandingan ℤ/4ℤ vs ℤ/2ℤ ⊕ ℤ/2ℤ via Ann_ℤ; • Kontras ℚ (bebas torsi tak-bebas) vs ℚ/ℤ (bertorsi setia); • Reduksi unimodular ℤ²/im(A)</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Dossier ℤ memuat tolok ukur: ℤ^n (bebas), ℤ/nℤ (siklik bertorsi), ℚ (Tor = 0, tidak dibangun berhingga), ℚ/ℤ (Tor = penuh, Ann = 0), dan coker(A) untuk A ∈ M_{n×k}(ℤ).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan Ann_ℤ(M) untuk memisahkan modul berorde sama (Bab 9E). 2) Gunakan reduksi unimodular atas ℤ (Bab 17E) untuk mendiagonalkan matriks relasi A. 3) Gunakan batas penyebut untuk membuktikan ℚ tak-dibangun-berhingga (Bab 10D).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk A = [[6, 2], [0, 4]] atas ℤ (det = 24): tukar kolom → [[2, 6], [4, 0]]; kolom₂ -= 3·kolom₁ → [[2, 0], [4, -12]]; baris₂ -= 2·baris₁ dan kali -1 → diag(2, 12). Jadi ℤ²/im(A) ≅ ℤ/2ℤ ⊕ ℤ/12ℤ dengan Ann_ℤ = 12ℤ. Latihan: Tentukan struktur ℤ²/im([[4, 2], [2, 4]]) (jawaban: ℤ/2ℤ ⊕ ℤ/6ℤ).</p>
-<h4>Batas Cakupan</h4>
-<p>Sifat submodul bebas dari modul bebas hanya dijamin di sini karena ℤ adalah PID.</p>
-<h4>Keterkaitan</h4>
-<p>Merujuk balik ke Bab 9E, 10D–10E, 16C, dan 17E. Rujukan: Artin, Algebra Ed. 2 (2011), Bab 14 §14.4; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggeneralisasi sifat PID dari ℤ ke gelanggang polinomial banyak peubah seperti ℝ[x, y].</p>
-</details>
-<details>
-<summary><h3>E. Dossier kasus uji atas k[x] dan gelanggang polinomial banyak peubah</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: modul operator V_T atas k[x], ideal tak-utama (x, y) atas k[x, y], dan (x₁, x₂, …) atas k[x₁, x₂, …] memperlihatkan batas antara siklik, terpresentasi berhingga tak-bebas, dan tak-terpresentasi berhingga.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mengkonsolidasikan tiga tolok ukur polinomial: V_T ≅ k[x]/(m(x)), I = (x, y) ⊆ k[x, y], dan (x₁, x₂, …) ⊆ k[x₁, x₂, …].</p>
-<h4>Poin bahasan</h4>
-<p>• Operator nilpoten k²_T ≅ k[x]/(x²) melalui xI - T; • Presentasi I = (x, y) ≅ k[x, y]² / k[x, y](-y, x) yang tak-bebas; • R/I pada variabel tak-berhingga sebagai saksi non-terpresentasi berhingga</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Dossier polinomial mencakup: (P1) V_T atas k[x], (P2) I = (x, y) ⊆ k[x, y] (2 generator, 1 relasi (-y, x)), dan (P3) (x₁, x₂, …) ⊆ k[x₁, x₂, …].</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk P1, reduksi xI - T atas k[x] (Bab 18C). 2) Untuk P2, dari xp + yq = 0 di UFD k[x, y], simpulkan (p, q) = h(-y, x), sehingga Rel(x, y) bebas berperingkat 1 meski I tidak bebas (Bab 14C). 3) Untuk P3, gunakan batas jumlah variabel (Bab 17C).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℝ[x, y], I = (x, y) memiliki presentasi eksak 0 → ℝ[x, y] →^{(-y, x)^T} ℝ[x, y]² →^{(x, y)} I → 0. Walau I bebas torsi dan Rel(x, y) ≅ ℝ[x, y] bebas, I sendiri tidak bebas karena fpb(x, y) = 1 dan 1 ∉ (x, y). Latihan: Reduksi xI - T untuk T = [[1, 1], [0, 1]] atas ℝ[x] (jawaban: diag(1, (x - 1)²), memberi ℝ[x]/((x - 1)²)).</p>
-<h4>Batas Cakupan</h4>
-<p>Algoritma basis Gröbner untuk modul banyak peubah tidak dibahas.</p>
-<h4>Keterkaitan</h4>
-<p>Merujuk balik ke Bab 8E, 14C, 17C, dan 18B–18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.3; Artin, Algebra Ed. 2 (2011), Bab 14 §14.8.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira bahwa karena Rel(x, y) ≅ k[x, y] bebas, maka hasil baginya I = k[x, y]²/Rel pasti juga bebas.</p>
-</details>
-<details>
-<summary><h3>F. Jembatan terstruktur menuju Buku 24, Buku 25, dan Buku 26</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: penguasaan generator, relasi, matriks presentasi, dan modul bebas di Buku 23 membuka pintu langsung ke teori Noetherian (Buku 24), lokalisasi (Buku 25), serta urutan eksak dan produk tensor (Buku 26).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Memetakan bagaimana konsep kunci Buku 23 berlanjut ke Buku 24, Buku 25, dan Buku 26 tanpa tumpang tindih.</p>
-<h4>Poin bahasan</h4>
-<p>• Ke Buku 24: ACC dan Teorema Basis Hilbert menjamin submodul tetap dibangun berhingga; • Ke Buku 25: lokalisasi S⁻¹M dan reduksi lokal di ideal maksimal 𝔪; • Ke Buku 26: urutan eksak, modul projektif (dari sifat pengangkatan Bab 12D), dan M ⊗_R N</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Peta estafet Rumpun 05: Buku 23 (Generator, Relasi, Modul Bebas) → Buku 24 (Noetherian &amp; Dekomposisi Primer) → Buku 25 (Lokalisasi) → Buku 26 (Urutan Eksak, Tensor, Projektif/Injektif).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Soal ACC/submodul dari modul dibangun berhingga diarahkan ke Buku 24. 2) Soal pembalikan penyebut S⁻¹M dan sifat lokal diarahkan ke Buku 25. 3) Soal keeksakan, lemma ular, produk tensor, dan modul projektif/injektif/datar diarahkan ke Buku 26.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Presentasi R^k →^A R^n →^π M → 0 dari Bab 17A menjadi baris pembuka urutan eksak kanan di Buku 26; sifat pengangkatan F → N melewati N ↠ M dari Bab 12D menjadi definisi modul projektif di Buku 26; dan ideal maksimal 𝔪 pada bukti IBN Bab 15A menjadi titik lokalisasi R_𝔪 di Buku 25. Latihan: Kelompokkan topik berikut ke Buku 24, 25, atau 26: (a) ℝ[x, y] Noetherian (Buku 24); (b) ℤ_((p)) ⊗_ℤ ℚ (Buku 25 &amp; 26); (c) Lemma Lima (Buku 26).</p>
-<h4>Batas Cakupan</h4>
-<p>Menutup Buku 23 secara utuh dan memastikan batas Rumpun 05 terjaga bersih.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup Buku 23 dan menyambungkan ke awal Buku 24 (Gelanggang Noetherian). Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.4; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 10 §10.5; Atiyah &amp; Macdonald, Introduction to Commutative Algebra (1969), Bab 2.</p>
-<h4>Kesalahan umum</h4>
-<p>Memasukkan materi Tor/Ext, dekomposisi primer, atau lokalisasi ke dalam pembahasan dasar Buku 23.</p>
+<p>Menganggap setiap submodul dari modul terbangkit berhingga pasti memiliki komplemen langsung seperti halnya subruang pada ruang vektor.</p>
 </details>
 </details>
