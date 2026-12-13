@@ -31,11 +31,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jaraknya dari titik asal, lalu tentukan sudutnya, kemudian tuliskan pasangannya, misalnya titik (1, 1) menjadi (√2, π/4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (1, 1) memiliki r = √2 dan θ = π/4 sehingga pasangan kutubnya (√2, π/4). Latihan: ubah titik (0, 2) ke koordinat kutub.</p>
+  <p>Contoh: titik (1, 1) memiliki r = √2 dan θ = π/4 sehingga pasangan kutubnya (√2, π/4). Latihan: ubah titik (0, 2) ke koordinat kutub. Kunci: r = √(0² + 2²) = 2 dan θ = π/2, sehingga pasangan kutubnya (2, π/2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan wakil sudut yang tak berhingga banyaknya; satu wakil utama dipakai pada setiap contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai trigonometri Buku 02 Bab 6 dan jarak titik Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 koordinat kutub.</p>
+  <p>Subbab ini memakai trigonometri Buku 02 Bab 6 dan jarak titik Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar sinus dan kosinus pada kedua rumus, sehingga sudutnya bercermin terhadap garis y = x.</p>
 
@@ -59,11 +59,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda jari-jarinya, lalu tambahkan atau kurangkan π pada sudutnya, kemudian tuliskan pasangan setaranya, misalnya (2, π/3) dan (−2, 4π/3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pasangan (2, π/3) dan (−2, 4π/3) menunjuk titik yang sama, yaitu (1, √3). Latihan: tuliskan pasangan setara untuk (−3, π/6).</p>
+  <p>Contoh: pasangan (2, π/3) dan (−2, 4π/3) menunjuk titik yang sama, yaitu (1, √3). Latihan: tuliskan pasangan setara untuk (−3, π/6). Kunci: tambah π untuk membalik tanda r memberi (3, 7π/6), atau kurangi 2π untuk sudut negatif memberi (−3, −11π/6).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembatasan daerah asal r; jari-jari negatif tetap diizinkan pada bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai sudut setara Buku 02 Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 koordinat kutub.</p>
+  <p>Subbab ini memakai sudut setara Buku 02 Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang tanda negatif pada jari-jari tanpa menggeser sudutnya, sehingga titiknya berpindah.</p>
 
@@ -87,11 +87,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti x dan y dengan bentuk kutubnya, lalu sederhanakan memakai r² = x² + y², kemudian kenali bentuknya, misalnya x² + y² = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x² + y² = 4 menjadi r = 2, sedangkan y = x menjadi θ = π/4. Latihan: ubah x² + y² = 9 dan y = −x ke bentuk kutub.</p>
+  <p>Contoh: x² + y² = 4 menjadi r = 2, sedangkan y = x menjadi θ = π/4 (atau θ = 5π/4 dengan r ≥ 0). Latihan: ubah x² + y² = 9 dan y = −x ke bentuk kutub. Kunci: x² + y² = 9 menjadi r = 3, sedangkan y = −x menjadi θ = 3π/4 (atau θ = −π/4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lingkaran yang pusatnya bukan di kutub; bentuk itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai persamaan lingkaran Buku 01 Bab 10 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Polar Coordinates*, bagian konversi dasar.</p>
+  <p>Subbab ini memakai persamaan lingkaran Buku 01 Bab 10 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti r² dengan 4 lalu menulis r = 4, padahal akarnya 2.</p>
 
@@ -115,11 +115,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jabarkan persamaan lingkarannya, lalu ganti dengan bentuk kutub, kemudian sederhanakan menjadi bentuk r = 2a cos θ, misalnya (x − 1)² + y² = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (x − 1)² + y² = 1 menjadi r = 2 cos θ dan bernilai 2 di θ = 0 serta 0 di θ = π/2. Latihan: ubah x² + (y − 2)² = 4 ke bentuk kutub.</p>
+  <p>Contoh: (x − 1)² + y² = 1 menjadi r = 2 cos θ dan bernilai 2 di θ = 0 serta 0 di θ = π/2. Latihan: ubah x² + (y − 2)² = 4 ke bentuk kutub. Kunci: r² − 4r sin θ = 0 memberi r = 4 sin θ (dengan θ ∈ [0, π]).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lingkaran yang pusatnya tidak berada pada sumbu koordinat; bentuknya memuat suku sinus dan kosinus sekaligus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan bentuk kuadrat lengkap Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab C dan bentuk kuadrat lengkap Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan r = a cos θ tanpa faktor 2, sehingga lingkarannya mengecil separuh.</p>
 
@@ -143,11 +143,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah ke sistem lain, lalu ubah kembali, kemudian bandingkan hasilnya, misalnya (3, π/2) menjadi (0, 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pasangan (3, π/2) berubah menjadi (0, 3) dan kembali menjadi (3, π/2) setelah dikonversi ulang. Latihan: periksa bolak-balik titik (2√3, 2).</p>
+  <p>Contoh: pasangan (3, π/2) berubah menjadi (0, 3) dan kembali menjadi (3, π/2) setelah dikonversi ulang. Latihan: periksa bolak-balik titik (2√3, 2). Kunci: r = √(12 + 4) = 4, tan θ = 2/(2√3) = 1/√3 di kuadran I memberi θ = π/6; balik: x = 4 cos(π/6) = 2√3, y = 4 sin(π/6) = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketelitian pembulatan sudut; pemeriksaan memakai sudut istimewa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan sudut istimewa Buku 02 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan sudut istimewa Buku 02 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa konversi hanya satu arah, sehingga rumus balik yang salah tidak terdeteksi.</p>
 
@@ -171,11 +171,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa jari-jarinya, lalu simpulkan sudutnya bebas, kemudian tuliskan wakil yang dipakai, misalnya (0, 0) dengan sudut π/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pasangan (0, 0) dan (0, π/3) menunjuk titik yang sama karena jari-jarinya nol. Latihan: periksa apakah r = 2 cos θ melewati kutub.</p>
+  <p>Contoh: pasangan (0, 0) dan (0, π/3) menunjuk titik yang sama karena jari-jarinya nol. Latihan: periksa apakah r = 2 cos θ melewati kutub. Kunci: ya, saat θ = π/2 diperoleh r = 2 cos(π/2) = 0, sehingga kurva melewati titik asal (0, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik yang berimpit dengan kutub setelah pergeseran; bentuk itu jarang muncul pada kurva kutub.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta menutup rangkaian konversi dasar. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Polar Coordinates*, bagian konversi dasar.</p>
+  <p>Subbab ini memakai Subbab A dan B serta menutup rangkaian konversi dasar. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan titiknya berbeda karena sudutnya berbeda, padahal jari-jarinya nol.</p>
 
@@ -208,11 +208,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun tabel sudut dan jari-jarinya, lalu tempatkan titiknya, kemudian hubungkan dengan halus, misalnya r = 1 + cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva r = 1 + cos θ bernilai 2 di θ = 0, 1 di θ = π/2, dan 0 di θ = π sehingga membentuk kardioid. Latihan: lukis r = 2 + 2 cos θ dengan tabel yang sama.</p>
+  <p>Contoh: kurva r = 1 + cos θ bernilai 2 di θ = 0, 1 di θ = π/2, dan 0 di θ = π sehingga membentuk kardioid. Latihan: tentukan nilai r pada θ = 0, π/2, π, dan 3π/2 untuk r = 2 + 2 cos θ. Kunci: berturut-turut bernilai 4, 2, 0, dan 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggambaran dengan perangkat lunak; lukisan dibuat dari tabel sudut istimewa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan grafik trigonometri Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4 luas koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab A Bab 1 dan grafik trigonometri Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang titik berjari-jari negatif, sehingga sebagian lengkungnya hilang.</p>
 
@@ -236,11 +236,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama potong daerahnya menjadi juring kecil, lalu jumlahkan luasnya, kemudian ambil limitnya menjadi integral, misalnya r = 2 pada 0 ≤ θ ≤ π/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas sektor r = 2 pada 0 ≤ θ ≤ π/2 sama dengan ½·4·(π/2) = π, yaitu seperempat lingkaran berjari-jari 2. Latihan: hitung luas sektor r = 3 pada 0 ≤ θ ≤ π.</p>
+  <p>Contoh: luas sektor r = 2 pada 0 ≤ θ ≤ π/2 sama dengan ½·4·(π/2) = π, yaitu seperempat lingkaran berjari-jari 2. Latihan: hitung luas sektor r = 3 pada 0 ≤ θ ≤ π. Kunci: L = ½·3²·π = 9π/2 ≈ 14,137.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas daerah yang dibatasi dua kurva kutub; bentuk itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai luas juring Buku 01 Bab 10 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 grafik kurva kutub.</p>
+  <p>Subbab ini memakai luas juring Buku 01 Bab 10 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus r² Δθ tanpa faktor setengah, sehingga luasnya dua kali lipat.</p>
 
@@ -264,11 +264,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan selang sudutnya, lalu integralkan setengah r², kemudian periksa hasilnya dengan taksiran, misalnya kardioid r = 1 + cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kardioid r = 1 + cos θ memiliki luas 3π/2 ≈ 4,71 satuan luas. Latihan: hitung luas r = 1 + sin θ.</p>
+  <p>Contoh: kardioid r = 1 + cos θ memiliki luas 3π/2 ≈ 4,71 satuan luas. Latihan: hitung luas r = 1 + sin θ pada 0 ≤ θ ≤ 2π. Kunci: L = ½∫₀²π (1 + 2 sin θ + sin² θ) dθ = ½(2π + 0 + π) = 3π/2 ≈ 4,71.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang menyapu daerahnya dua kali; batas sudutnya disesuaikan lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan identitas sudut Buku 02 Bab 6. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus II*, bagian *Area with Polar Coordinates*.</p>
+  <p>Subbab ini memakai Subbab B dan identitas sudut Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan sepanjang 2π pada kurva yang sudah menutup pada π, sehingga luasnya dua kali lipat.</p>
 
@@ -292,11 +292,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik potongnya, lalu susun selisih kuadratnya, kemudian integralkan pada selang itu, misalnya r = 1 dan r = 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah di antara r = 1 dan r = 2 cos θ pada selang π/3 ≤ θ ≤ π/2 memiliki luas √3/4 − π/12 ≈ 0,17. Latihan: tentukan titik potong r = 2 dan r = 2 cos θ.</p>
+  <p>Contoh: daerah di dalam r = 2 cos θ dan di luar r = 1 pada −π/3 ≤ θ ≤ π/3 memiliki luas ∫₀^{π/3} (4 cos² θ − 1) dθ = π/3 + √3/2 ≈ 1,913. Latihan: tentukan titik potong r = 2 dan r = 4 cos θ. Kunci: 4 cos θ = 2 memberi cos θ = 1/2, sehingga θ = ±π/3 dan titik potongnya (2, π/3) serta (2, −π/3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas daerah yang batasnya berganti kurva di tengah selang; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan titik potong Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4 luas koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab C dan titik potong Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangkan jari-jarinya lebih dahulu lalu menguadratkan, sehingga luasnya terlalu kecil.</p>
 
@@ -320,11 +320,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jabarkan kuadratnya, lalu pakai identitas setengah sudut, kemudian integralkan, misalnya luas kurva r = cos 2θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva r = cos 2θ berdaun empat memiliki luas total π/2. Latihan: hitung luas satu daun kurva r = cos 2θ.</p>
+  <p>Contoh: kurva r = cos 2θ berdaun empat memiliki luas total ½∫₀²π cos²(2θ) dθ = π/2. Latihan: hitung luas satu daun kurva r = cos 2θ. Kunci: satu daun pada −π/4 ≤ θ ≤ π/4 berluas ½∫_{−π/4}^{π/4} cos²(2θ) dθ = π/8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral yang memerlukan substitusi sudut; bentuknya jarang muncul pada kurva kutub dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai identitas sudut ganda Buku 02 Bab 6 dan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 grafik kurva kutub.</p>
+  <p>Subbab ini memakai identitas sudut ganda Buku 02 Bab 6 dan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan cos² θ sebagai cos³ θ/3, sehingga hasilnya menyimpang jauh.</p>
 
@@ -348,11 +348,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kapan kurvanya menutup, lalu perkecil batas sudutnya, kemudian hitung luasnya, misalnya r = cos θ pada 0 ≤ θ ≤ π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran r = cos θ berluas π/4 dan hanya perlu diintegralkan pada 0 ≤ θ ≤ π. Latihan: tentukan batas sudut untuk kurva r = sin 2θ.</p>
+  <p>Contoh: lingkaran r = cos θ berluas π/4 dan hanya perlu diintegralkan pada 0 ≤ θ ≤ π. Latihan: tentukan selang sudut penuh tanpa pengulangan untuk kurva r = sin 2θ (berdaun empat). Kunci: selang 0 ≤ θ ≤ 2π menyapu keempat daunnya tepat sekali, sedangkan satu daun pertama disapu pada 0 ≤ θ ≤ π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang menyapu tiga kali; bentuknya tidak muncul pada contoh buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menutup rangkaian luas daerah kutub. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus II*, bagian *Area with Polar Coordinates*.</p>
+  <p>Subbab ini memakai Subbab C dan menutup rangkaian luas daerah kutub. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan sampai 2π pada lingkaran r = cos θ, sehingga luasnya menjadi dua kali lipat.</p>
 
@@ -385,11 +385,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti unsur luasnya dengan r dr dθ, lalu susun batasnya, kemudian integralkan, misalnya luas cakram berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas cakram berjari-jari 2 dihitung dengan ∫₀²π∫₀² r dr dθ = 4π. Latihan: hitung luas cakram berjari-jari 3 dengan cara yang sama.</p>
+  <p>Contoh: luas cakram berjari-jari 2 dihitung dengan ∫₀²π∫₀² r dr dθ = 4π. Latihan: hitung luas cakram berjari-jari 3 dengan cara yang sama. Kunci: ∫₀²π∫₀³ r dr dθ = 2π·(9/2) = 9π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan faktor r lewat determinan Jacobian; penurunannya ada pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 2 dan unsur luas Buku 19 Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.4 integral lipat kutub.</p>
+  <p>Subbab ini memakai Subbab B Bab 2 dan unsur luas Buku 19 Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor r, sehingga luas cakramnya terlalu kecil.</p>
 
@@ -413,11 +413,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti x dan y, lalu sederhanakan memakai x² + y² = r², kemudian kalikan dengan unsur luasnya, misalnya x² + y² pada cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran x² + y² pada cakram satuan menjadi r² dengan unsur luas r dr dθ dan bernilai π/2. Latihan: hitung integran x² + y² pada cakram berjari-jari 2.</p>
+  <p>Contoh: integran x² + y² pada cakram satuan menjadi r² dengan unsur luas r dr dθ dan bernilai ∫₀²π∫₀¹ r³ dr dθ = π/2. Latihan: hitung integran x² + y² pada cakram berjari-jari 2. Kunci: ∫₀²π∫₀² r³ dr dθ = 2π·[r⁴/4]₀² = 8π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran yang memuat suku campuran rumit; bentuknya tetap dihitung apa adanya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab A Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 integral lipat kutub.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab A Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti x² + y² dengan r, padahal nilainya r².</p>
 
@@ -441,11 +441,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar domainnya, lalu baca batas r pada satu sinar, kemudian tentukan selang sudutnya, misalnya daerah di dalam r = 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah di dalam r = 2 cos θ memakai batas r dari 0 sampai 2 cos θ dengan θ dari −π/2 sampai π/2. Latihan: tentukan batas untuk daerah di dalam r = 1 + sin θ.</p>
+  <p>Contoh: daerah di dalam r = 2 cos θ memakai batas r dari 0 sampai 2 cos θ dengan θ dari −π/2 sampai π/2. Latihan: tentukan batas untuk daerah di dalam r = 1 + sin θ. Kunci: karena 1 + sin θ ≥ 0 untuk semua θ, batasnya 0 ≤ r ≤ 1 + sin θ dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas domain yang terbelah dua sinar; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan luas daerah Bab 2. Sumber: MIT OpenCourseWare 18.02SC, *Notes I.2: Integration in polar coordinates*, bagian unsur luas.</p>
+  <p>Subbab ini memakai Subbab A dan luas daerah Bab 2. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.5; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan batas r yang memuat sudut sebagai batas luar, sehingga urutannya tertukar.</p>
 
@@ -469,11 +469,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batasnya, lalu pilih substitusi radialnya, kemudian integralkan terhadap sudutnya, misalnya e^(−r²) pada cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral e^(−r²) pada cakram satuan bernilai π(1 − e⁻¹) ≈ 1,986. Latihan: hitung integral r pada cincin 1 ≤ r ≤ 2.</p>
+  <p>Contoh: integral e^(−r²) pada cakram satuan bernilai ∫₀²π∫₀¹ e^(−r²) r dr dθ = π(1 − e⁻¹) ≈ 1,986. Latihan: hitung integral ∫∫_D r dA pada cincin 1 ≤ r ≤ 2. Kunci: ∫₀²π∫₁² r·r dr dθ = 2π·[(2³ − 1³)/3] = 14π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral radial yang tidak memiliki antiturunan dasar; kasus itu memakai hampiran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.4 integral lipat kutub.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas r yang bergantung sudut pada domain yang sebenarnya berupa cakram penuh.</p>
 
@@ -497,11 +497,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung luas domainnya, lalu tentukan nilai integran terkecil dan terbesarnya, kemudian apit hasilnya, misalnya r² pada cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil π/2 untuk r² pada cakram satuan terletak antara 0 dan π, sehingga masuk akal. Latihan: periksa hasil 12 untuk integran r² pada cakram berjari-jari 2.</p>
+  <p>Contoh: hasil π/2 untuk r² pada cakram satuan terletak antara 0 dan π, sehingga masuk akal. Latihan: periksa apakah hasil 12 masuk akal untuk integran r² pada cakram berjari-jari 2 (luas 4π). Kunci: karena 0 ≤ r² ≤ 4, nilainya harus di [0, 16π] ≈ [0, 50,27], dan nilai eksaknya 8π ≈ 25,13, sehingga 12 terlalu kecil (salah hitung).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; pemeriksaan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 integral lipat kutub.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang melebihi luas domain dikali integran terbesarnya.</p>
 
@@ -525,11 +525,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa letak kutub terhadap domain, lalu tentukan selang sudutnya, kemudian susun batasnya, misalnya setengah cakram y ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah cakram y ≥ 0 berjari-jari 1 memakai batas θ dari 0 sampai π dan r dari 0 sampai 1. Latihan: tentukan batas untuk seperempat cakram pada kuadran pertama.</p>
+  <p>Contoh: setengah cakram y ≥ 0 berjari-jari 1 memakai batas θ dari 0 sampai π dan r dari 0 sampai 1. Latihan: tentukan batas untuk seperempat cakram berjari-jari 2 pada kuadran pertama. Kunci: 0 ≤ r ≤ 2 dan 0 ≤ θ ≤ π/2 (luasnya π).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas domain yang menyentuh kutub hanya di satu titik terpencil; bentuknya ditangani sebagai selang sudut sempit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menutup rangkaian integral lipat kutub. Sumber: MIT OpenCourseWare 18.02SC, *Notes I.2: Integration in polar coordinates*, bagian unsur luas.</p>
+  <p>Subbab ini memakai Subbab C dan menutup rangkaian integral lipat kutub. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai selang sudut penuh pada setengah cakram, sehingga luasnya dua kali lipat.</p>
 
@@ -562,11 +562,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan fokus dan garis arahnya, lalu hitung perbandingan jaraknya, kemudian kenali jenis koniknya, misalnya parabola dengan e = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik dengan perbandingan jarak 1 terhadap fokus dan garis arahnya membentuk parabola. Latihan: tentukan jenis konik bila perbandingannya 0,5.</p>
+  <p>Contoh: titik dengan perbandingan jarak e = 1 terhadap fokus dan garis arahnya membentuk parabola. Latihan: tentukan jenis konik bila eksentrisitasnya e = 0,5. Kunci: karena 0 < e < 1, koniknya berupa elips.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penurunan irisan kerucut; definisi fokus-garis arah dipakai sebagai titik tolak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai jarak titik ke garis Buku 01 Bab 9 dan parabola Buku 02 Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6 konik dalam kutub.</p>
+  <p>Subbab ini memakai jarak titik ke garis Buku 01 Bab 9 dan parabola Buku 02 Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik perbandingan jarak ke garis arah dan ke fokus, sehingga jenis koniknya tertukar.</p>
 
@@ -590,11 +590,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bagi penyebutnya agar konstanta bernilai 1, lalu baca e dan ed, kemudian tentukan letak garis arahnya, misalnya r = 6/(1 + 2 cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persamaan r = 6/(1 + 2 cos θ) memiliki e = 2 sehingga berupa hiperbola dengan ed = 6 dan d = 3. Latihan: tentukan e dan d untuk r = 4/(1 − cos θ).</p>
+  <p>Contoh: persamaan r = 6/(1 + 2 cos θ) memiliki e = 2 sehingga berupa hiperbola dengan ed = 6 dan d = 3. Latihan: tentukan e dan d untuk r = 4/(1 − cos θ). Kunci: e = 1 (parabola) dan ed = 4, sehingga d = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konik yang sumbunya miring; bentuknya memuat cos(θ − θ₀).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan bentuk baku Buku 02 Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5 konik dan eksentrisitas.</p>
+  <p>Subbab ini memakai Subbab A dan bentuk baku Buku 02 Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca eksentrisitas dari koefisien cos θ sebelum penyebutnya dijadikan 1.</p>
 
@@ -618,11 +618,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jadikan penyebutnya berkonstanta 1, lalu baca eksentrisitasnya, kemudian tentukan jenisnya, misalnya r = 3/(1 + 0,5 cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 3/(1 + 0,5 cos θ) memiliki e = 0,5 sehingga berupa elips dengan ed = 3 dan d = 6. Latihan: tentukan jenis konik r = 2/(1 + 3 sin θ).</p>
+  <p>Contoh: r = 3/(1 + 0,5 cos θ) memiliki e = 0,5 sehingga berupa elips dengan ed = 3 dan d = 6. Latihan: tentukan jenis konik r = 2/(1 + 3 sin θ). Kunci: e = 3 > 1, sehingga koniknya berupa hiperbola dengan garis arah horizontal y = 2/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus e = 0 secara terpisah; bentuk itu dikenali sebagai lingkaran berpusat di kutub.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan lingkaran kutub Bab 1. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus II*, bagian *Conic Sections in Polar Coordinates*.</p>
+  <p>Subbab ini memakai Subbab B dan lingkaran kutub Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut semua persamaan berpenyebut positif sebagai elips tanpa memeriksa nilai e.</p>
 
@@ -646,11 +646,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jadikan penyebutnya berkonstanta 1, lalu hitung r pada kedua sudut utama, kemudian tentukan titik puncaknya, misalnya r = 4/(2 + cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 4/(2 + cos θ) menjadi r = 2/(1 + 0,5 cos θ) dengan titik puncak di r = 4/3 dan r = 4. Latihan: tentukan titik puncak r = 6/(3 + sin θ).</p>
+  <p>Contoh: r = 4/(2 + cos θ) menjadi r = 2/(1 + 0,5 cos θ) dengan titik puncak di r = 4/3 (θ = 0) dan r = 4 (θ = π). Latihan: tentukan titik puncak r = 6/(3 + sin θ). Kunci: r = 2/(1 + (1/3) sin θ) memiliki puncak di θ = π/2 dengan r = 3/2 dan di θ = 3π/2 dengan r = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik pusat elips secara rinci; pembahasan dibatasi pada titik puncaknya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6 konik dalam kutub.</p>
+  <p>Subbab ini memakai Subbab B dan C serta Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung titik puncak sebelum penyebutnya dijadikan berkonstanta 1, sehingga nilainya salah.</p>
 
@@ -674,11 +674,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama lengkapi kuadratnya, lalu tentukan fokus dan garis arahnya, kemudian tuliskan bentuk kutubnya, misalnya x²/9 + y²/4 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elips x²/9 + y²/4 = 1 memiliki e = √5/3 dan dapat ditulis dalam bentuk kutub dengan fokus di kutub. Latihan: tentukan eksentrisitas x²/25 + y²/16 = 1.</p>
+  <p>Contoh: elips x²/9 + y²/4 = 1 memiliki a = 3, b = 2, c = √5, dan e = √5/3 ≈ 0,745. Latihan: tentukan eksentrisitas x²/25 + y²/16 = 1. Kunci: a = 5, b = 4, c = √(25 − 16) = 3, sehingga e = c/a = 3/5 = 0,6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pergeseran fokus ke kutub secara rinci; langkahnya hanya disebutkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai elips Buku 02 Bab 5 dan Subbab B. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5 konik dan eksentrisitas.</p>
+  <p>Subbab ini memakai elips Buku 02 Bab 5 dan Subbab B. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah bentuk kuadrat tanpa melengkapi kuadrat, sehingga eksentrisitasnya salah dibaca.</p>
 
@@ -702,11 +702,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari sudut yang membuat penyebutnya nol, lalu periksa tanda jari-jarinya di sekitarnya, kemudian gambarkan cabangnya, misalnya r = 2/(1 − cos θ) pada θ = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 2/(1 − cos θ) memiliki penyebut nol di θ = 0 sehingga cabangnya menjauh tak hingga ke arah sumbu x positif. Latihan: tentukan sudut penyebut nol untuk r = 3/(1 + cos θ).</p>
+  <p>Contoh: r = 2/(1 − cos θ) memiliki penyebut nol di θ = 0 sehingga cabangnya menjauh tak hingga ke arah sumbu x positif. Latihan: tentukan sudut penyebut nol untuk r = 3/(1 + cos θ). Kunci: 1 + cos θ = 0 memberi cos θ = −1, sehingga penyebut nol terjadi di θ = π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas asimtot miring secara rinci; arah cabangnya saja yang ditunjukkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menutup rangkaian konik kutub. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus II*, bagian *Conic Sections in Polar Coordinates*.</p>
+  <p>Subbab ini memakai Subbab C dan menutup rangkaian konik kutub. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap titik dengan penyebut nol sebagai titik biasa pada kurva, padahal jari-jarinya tak hingga.</p>
 
@@ -739,11 +739,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah bagian xy-nya ke kutub, lalu biarkan z tetap, kemudian tuliskan pasangannya, misalnya (1, 1, 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (1, 1, 3) memiliki r = √2 dan θ = π/4 sehingga koordinat silindernya (√2, π/4, 3). Latihan: ubah titik (0, 2, −1) ke koordinat silinder.</p>
+  <p>Contoh: titik (1, 1, 3) memiliki r = √2 dan θ = π/4 sehingga koordinat silindernya (√2, π/4, 3). Latihan: ubah titik (0, 2, −1) ke koordinat silinder. Kunci: r = √(0² + 2²) = 2, θ = π/2, z = −1, sehingga koordinatnya (2, π/2, −1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas jari-jari negatif pada koordinat silinder; jari-jari dianggap tak negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan koordinat ruang Buku 15 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 koordinat silinder.</p>
+  <p>Subbab ini memakai Subbab A Bab 1 dan koordinat ruang Buku 15 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar kedudukan z dengan θ, sehingga titiknya berpindah ketinggian.</p>
 
@@ -767,11 +767,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah mana yang tetap, lalu tentukan bentuk permukaannya, kemudian tuliskan persamaannya, misalnya r = 2 membentuk tabung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 2 membentuk tabung berjari-jari 2, θ = π/3 membentuk setengah bidang, dan z = 1 membentuk bidang datar. Latihan: sebutkan bentuk permukaan z = 4.</p>
+  <p>Contoh: r = 2 membentuk tabung berjari-jari 2, θ = π/3 membentuk setengah bidang, dan z = 1 membentuk bidang datar. Latihan: sebutkan bentuk permukaan z = 4 dan r = 5. Kunci: z = 4 adalah bidang datar sejajar bidang xy pada ketinggian 4; r = 5 adalah tabung tegak berjari-jari 5 bersumbu z.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang memuat dua peubah sekaligus; bentuknya dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai tabung Buku 15 Bab 12 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 koordinat silinder.</p>
+  <p>Subbab ini memakai tabung Buku 15 Bab 12 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut r tetap sebagai lingkaran, padahal di ruang bentuknya tabung.</p>
 
@@ -795,11 +795,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti x² + y² dengan r², lalu sederhanakan, kemudian kenali bentuk permukaannya, misalnya x² + y² = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x² + y² = 9 menjadi r = 3, sedangkan z = x² + y² menjadi z = r². Latihan: ubah z² = x² + y² ke bentuk silinder.</p>
+  <p>Contoh: x² + y² = 9 menjadi r = 3, sedangkan z = x² + y² menjadi z = r². Latihan: ubah z² = x² + y² ke bentuk silinder. Kunci: substitusi x² + y² = r² menghasilkan z² = r², atau z = ±r (kerucut ganda).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang sumbunya tidak berimpit dengan sumbu z; bentuknya memerlukan pergeseran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab C Bab 1. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Cylindrical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Subbab C Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti x² + y² dengan r, sehingga persamaan tabungnya menjadi r = 9.</p>
 
@@ -823,11 +823,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca jari-jarinya, lalu arah sudutnya, kemudian ketinggiannya, misalnya (2, π, 1) dan (2, 0, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (2, π, 1) berada di arah sumbu x negatif, sedangkan (2, 0, 1) berada di arah sumbu x positif. Latihan: tentukan letak titik (3, π/2, 2).</p>
+  <p>Contoh: titik (2, π, 1) berada di arah sumbu x negatif (−2, 0, 1), sedangkan (2, 0, 1) di arah sumbu x positif (2, 0, 1). Latihan: tentukan letak kartesius titik silinder (3, π/2, 2). Kunci: x = 3 cos(π/2) = 0, y = 3 sin(π/2) = 3, z = 2, sehingga terletak di (0, 3, 2) pada bidang yz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut di luar selang 0 sampai 2π; sudut selalu dinyatakan dalam selang itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan sudut kutub Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 koordinat silinder.</p>
+  <p>Subbab ini memakai Subbab A dan sudut kutub Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca sudut π sebagai arah sumbu y positif, sehingga letak titiknya bergeser seperempat putaran.</p>
 
@@ -851,11 +851,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah ke kartesius, lalu ubah kembali, kemudian bandingkan hasilnya, misalnya (2, π/3, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (2, π/3, 1) berubah menjadi (1, √3, 1) dan kembali menjadi (2, π/3, 1). Latihan: periksa bolak-balik titik (3, π/4, 2).</p>
+  <p>Contoh: (2, π/3, 1) berubah menjadi (1, √3, 1) dan kembali menjadi (2, π/3, 1). Latihan: periksa bolak-balik titik silinder (3, π/4, 2). Kunci: x = 3√2/2, y = 3√2/2, z = 2; balik: r = √(9/2 + 9/2) = 3, tan θ = 1 di kuadran I memberi θ = π/4, z = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembulatan sudut; pemeriksaan memakai sudut istimewa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan Subbab E Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 koordinat silinder.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan Subbab E Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa konversi hanya satu arah, sehingga kekeliruan tanda sudut tidak terdeteksi.</p>
 
@@ -879,11 +879,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa jari-jarinya, lalu simpulkan sudutnya bebas, kemudian tuliskan wakil yang dipakai, misalnya (0; θ; 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (0, 0, 2) dan (0, π/2, 2) menunjuk titik yang sama pada sumbu z. Latihan: periksa apakah titik (1, π, 3) berada pada sumbu z.</p>
+  <p>Contoh: titik (0, 0, 2) dan (0, π/2, 2) menunjuk titik yang sama (0, 0, 2) pada sumbu z. Latihan: periksa apakah titik silinder (1, π, 3) berada pada sumbu z. Kunci: tidak, karena r = 1 ≠ 0; letak kartesiusnya (−1, 0, 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik yang mendekati sumbu z; bentuknya hanya disebut sebagai kasus limit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup pengantar silinder. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Cylindrical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup pengantar silinder. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan dua titik berbeda karena sudutnya berbeda, padahal jari-jarinya nol.</p>
 
@@ -916,11 +916,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti unsur volumenya dengan r dz dr dθ, lalu susun batasnya, kemudian integralkan, misalnya tabung berjari-jari 2 dan tinggi 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 2 dan tinggi 3 memiliki volume ∫₀²π∫₀²∫₀³ r dz dr dθ = 12π. Latihan: hitung volume tabung berjari-jari 1 dan tinggi 5.</p>
+  <p>Contoh: tabung berjari-jari 2 dan tinggi 3 memiliki volume ∫₀²π∫₀²∫₀³ r dz dr dθ = 12π. Latihan: hitung volume tabung berjari-jari 1 dan tinggi 5. Kunci: ∫₀²π∫₀¹∫₀⁵ r dz dr dθ = 2π·(1/2)·5 = 5π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan unsur volume lewat Jacobian; penurunannya ada pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 5 dan unsur luas Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 integral silinder.</p>
+  <p>Subbab ini memakai Subbab A Bab 5 dan unsur luas Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor r, sehingga volumenya terlalu kecil terhadap nilai sebenarnya.</p>
 
@@ -944,11 +944,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah integrannya, lalu ubah batas z-nya, kemudian periksa tidak ada x dan y yang tersisa, misalnya z dari 0 sampai 4 − r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda di bawah z = 4 − r² dan di atas bidang z = 0 memakai batas z dari 0 sampai 4 − r² dengan r dari 0 sampai 2. Latihan: tuliskan batas untuk z dari 0 sampai 9 − r².</p>
+  <p>Contoh: benda di bawah z = 4 − r² dan di atas bidang z = 0 memakai batas z dari 0 sampai 4 − r² dengan r dari 0 sampai 2. Latihan: tuliskan batas silinder untuk benda di atas z = 0 dan di bawah z = 9 − r². Kunci: 0 ≤ z ≤ 9 − r², 0 ≤ r ≤ 3, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas z yang bergantung sudut; bentuk itu jarang muncul dan dibahas pada latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.4 integral lipat silinder.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan peubah x pada batas z, sehingga integralnya tidak dapat dievaluasi.</p>
 
@@ -972,11 +972,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa bentuk batas z-nya, lalu pilih urutannya, kemudian susun batas kedua peubah lainnya, misalnya kerucut z = r dengan z sampai 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut z = r dengan 0 ≤ z ≤ 3 memakai batas r dari 0 sampai 3 dengan urutan dz dr dθ dan volumenya 9π. Latihan: hitung volume kerucut z = 2r dengan z sampai 4.</p>
+  <p>Contoh: kerucut terbalik di antara z = r dan z = 3 memakai batas r ≤ z ≤ 3, 0 ≤ r ≤ 3, 0 ≤ θ ≤ 2π dengan volume ∫₀²π∫₀³ r(3 − r) dr dθ = 9π. Latihan: hitung volume antara z = 2r dan z = 4. Kunci: perpotongan 2r = 4 memberi r = 2, sehingga V = ∫₀²π∫₀²∫_{2r}⁴ r dz dr dθ = 2π∫₀² (4r − 2r²) dr = 2π(8 − 16/3) = 16π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas keenam urutan secara rinci; hanya dua urutan yang dibandingkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta pertukaran urutan Buku 19 Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Triple Integrals in Cylindrical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta pertukaran urutan Buku 19 Bab 13. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai urutan dr dz dθ pada benda yang batas z-nya justru paling sederhana.</p>
 
@@ -1000,11 +1000,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan batas z-nya, lalu susun batas r dan sudutnya, kemudian periksa hasilnya dengan rumus bangun, misalnya paraboloid z = r² sampai z = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = 4 memiliki volume 8π, sama dengan hasil integral silindernya. Latihan: hitung volume benda antara z = r² dan z = 9.</p>
+  <p>Contoh: benda antara z = r² dan z = 4 memiliki volume ∫₀²π∫₀² (4 − r²) r dr dθ = 8π. Latihan: hitung volume benda antara z = r² dan z = 9. Kunci: perpotongan r² = 9 memberi r = 3, sehingga V = 2π∫₀³ (9r − r³) dr = 2π(81/2 − 81/4) = 81π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda putar yang sumbunya bukan sumbu z; bentuk itu memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan volume Buku 19 Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 integral silinder.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan volume Buku 19 Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas z dari 0 sampai 4 padahal bagian bawah bendanya dibatasi paraboloid.</p>
 
@@ -1028,11 +1028,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung luas alasnya, lalu tentukan tinggi rata-ratanya, kemudian bandingkan hasilnya, misalnya paraboloid bervolume 8π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paraboloid bervolume 8π terletak di antara tabung bervolume 16π dan kerucut bervolume 16π/3. Latihan: periksa hasil 30π untuk benda yang sama.</p>
+  <p>Contoh: paraboloid bervolume 8π terletak di antara kerucut bervolume 16π/3 dan tabung bervolume 16π. Latihan: periksa apakah hasil 30π masuk akal untuk benda antara z = r² dan z = 4. Kunci: tidak masuk akal karena melebihi batas atas volume tabung pemuatnya (16π ≈ 50,27 < 30π ≈ 94,25).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.4 integral lipat silinder.</p>
+  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan tabung yang tingginya diambil dari titik tertinggi saja.</p>
 
@@ -1056,11 +1056,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa letak sumbu z terhadap bendanya, lalu tentukan batas r, kemudian tentukan selang sudutnya, misalnya kerucut penuh dan setengah kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut penuh memakai θ dari 0 sampai 2π, sedangkan setengah kerucutnya memakai θ dari 0 sampai π. Latihan: tentukan batas untuk seperempat kerucut.</p>
+  <p>Contoh: kerucut penuh memakai θ dari 0 sampai 2π, sedangkan setengah kerucutnya memakai θ dari 0 sampai π. Latihan: tentukan batas sudut θ untuk seperempat kerucut di oktan pertama. Kunci: 0 ≤ θ ≤ π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda yang sumbu z-nya hanya menyinggung tepi; bentuknya memakai batas r yang bergantung sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral silinder. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Triple Integrals in Cylindrical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral silinder. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas sudut penuh pada setengah benda, sehingga volumenya dua kali lipat.</p>
 
@@ -1093,11 +1093,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung jaraknya dari titik asal, lalu tentukan azimutnya, kemudian tentukan kolatitudnya, misalnya titik (0, 0, 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (0, 0, 2) memiliki ρ = 2, θ = 0, dan φ = 0 karena terletak pada sumbu z positif. Latihan: tentukan koordinat bola titik (0; 0; −2).</p>
+  <p>Contoh: titik (0, 0, 2) memiliki ρ = 2, θ = 0, dan φ = 0 karena terletak pada sumbu z positif. Latihan: tentukan koordinat bola titik (0, 0, −2). Kunci: ρ = 2, φ = π (arah sumbu z negatif), dan θ = 0 (sembarang θ sah).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penamaan sudut yang berbeda pada sebagian buku; penamaan di sini memakai θ untuk azimut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai sudut ruang Buku 15 Bab 2 dan Subbab A Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 koordinat bola.</p>
+  <p>Subbab ini memakai sudut ruang Buku 15 Bab 2 dan Subbab A Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar azimut dengan kolatitud, sehingga titiknya berpindah ke kutub yang lain.</p>
 
@@ -1121,11 +1121,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung ρ sin φ, lalu kalikan dengan kosinus dan sinus azimutnya, kemudian tentukan z, misalnya titik dengan ρ = 2, θ = π/2, dan φ = π/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik dengan ρ = 2, θ = π/2, dan φ = π/2 berada di (0, 2, 0) karena ρ sin φ = 2. Latihan: ubah titik dengan ρ = 3, θ = 0, dan φ = π menjadi kartesius.</p>
+  <p>Contoh: titik dengan ρ = 2, θ = π/2, dan φ = π/2 berada di (0, 2, 0) karena ρ sin φ = 2. Latihan: ubah titik bola dengan ρ = 3, θ = 0, dan φ = π menjadi kartesius. Kunci: x = 3 sin π cos 0 = 0, y = 3 sin π sin 0 = 0, z = 3 cos π = −3, yaitu (0, 0, −3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas jari-jari negatif; ρ selalu dianggap tak negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan rumus kutub Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 koordinat bola.</p>
+  <p>Subbab ini memakai Subbab A dan rumus kutub Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor sin φ, sehingga titik di dekat kutub bergeser jauh.</p>
 
@@ -1149,11 +1149,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah yang tetap, lalu tentukan bentuk permukaannya, kemudian tuliskan persamaannya, misalnya ρ = 3 membentuk bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ρ = 3 membentuk bola berjari-jari 3 dan φ = π/4 membentuk kerucut setengah sudut π/4. Latihan: sebutkan bentuk permukaan φ = π/2.</p>
+  <p>Contoh: ρ = 3 membentuk bola berjari-jari 3 dan φ = π/4 membentuk kerucut setengah sudut π/4. Latihan: sebutkan bentuk permukaan φ = π/2. Kunci: bidang xy (z = ρ cos(π/2) = 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerucut yang puncaknya bukan di titik asal; bentuknya memerlukan pergeseran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai bola Buku 15 Bab 12 dan Subbab B. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Spherical Coordinates*.</p>
+  <p>Subbab ini memakai bola Buku 15 Bab 12 dan Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut φ tetap sebagai bidang datar, padahal bentuknya kerucut.</p>
 
@@ -1177,11 +1177,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan kolatitudnya, lalu arah azimutnya, kemudian ketinggiannya, misalnya (2, π/4, π/2) dan (2, π/4, π/4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (2, π/4, π/2) berada pada bidang xy berjarak 2 dari titik asal, sedangkan (2, π/4, π/4) berada lebih tinggi. Latihan: tentukan letak titik (3, 0, π/3).</p>
+  <p>Contoh: titik (2, π/4, π/2) berada pada bidang xy berjarak 2 dari titik asal, sedangkan (2, π/4, π/4) berada lebih tinggi. Latihan: tentukan letak kartesius titik bola (3, 0, π/3). Kunci: x = 3 sin(π/3) cos 0 = 3√3/2, y = 0, z = 3 cos(π/3) = 3/2, berada di bidang xz oktan I.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik dengan φ di luar selang 0 sampai π; kolatitud selalu dinyatakan dalam selang itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan Subbab D Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 koordinat bola.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan Subbab D Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca kolatitud sebagai sudut dari bidang xy, sehingga ketinggian titiknya terbalik.</p>
 
@@ -1205,11 +1205,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih titik pada sumbu, lalu konversi titik itu, kemudian bandingkan sudutnya dengan nilai yang seharusnya, misalnya (0, 0, 3) dan (3, 0, 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (0, 0, 3) memberi (3, 0, 0) dan titik (3, 0, 0) memberi (3, 0, π/2). Latihan: uji titik (0, −2, 0) pada konversi yang sama.</p>
+  <p>Contoh: titik (0, 0, 3) memberi (3, 0, 0) dan titik (3, 0, 0) memberi (3, 0, π/2). Latihan: uji titik (0, −2, 0) pada konversi yang sama. Kunci: ρ = 2, di bidang xy sehingga φ = π/2, dan di sumbu y negatif sehingga θ = 3π/2 (atau −π/2), menghasilkan (2, 3π/2, π/2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik dengan dua koordinat nol sekaligus di luar sumbu; kasus itu memakai batas limit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan titik sumbu pada Subbab E Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 koordinat bola.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan titik sumbu pada Subbab E Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih titik uji yang sudutnya tidak pasti, sehingga pemeriksaannya tidak menyimpulkan apa pun.</p>
 
@@ -1233,11 +1233,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kolatitudnya, lalu simpulkan azimutnya bebas, kemudian tuliskan wakil yang dipakai, misalnya (2, 0, 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (2, 0, 0) dan (2, π/2, 0) menunjuk titik yang sama, yaitu (0, 0, 2). Latihan: periksa apakah titik (2, π/3, π) berada pada sumbu z.</p>
+  <p>Contoh: titik (2, 0, 0) dan (2, π/2, 0) menunjuk titik yang sama, yaitu (0, 0, 2). Latihan: periksa apakah titik (2, π/3, π) berada pada sumbu z. Kunci: ya, karena φ = π membuat ρ sin φ = 0 sehingga x = y = 0 dan z = −2, yaitu titik (0, 0, −2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik yang mendekati kutub; bentuknya hanya disebut sebagai kasus limit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup pengantar koordinat bola. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Spherical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup pengantar koordinat bola. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan dua titik berbeda karena azimutnya berbeda, padahal keduanya berada di kutub.</p>
 
@@ -1270,11 +1270,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti unsur volumenya, lalu susun batasnya, kemudian integralkan, misalnya bola berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari 2 memiliki volume ∫₀²π∫₀^π∫₀² ρ² sin φ dρ dφ dθ = 32π/3. Latihan: hitung volume bola berjari-jari 3.</p>
+  <p>Contoh: bola berjari-jari 2 memiliki volume ∫₀²π∫₀^π∫₀² ρ² sin φ dρ dφ dθ = 32π/3. Latihan: hitung volume bola berjari-jari 3. Kunci: 2π·2·(3³/3) = 36π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan faktor sin φ; asalnya ditunjukkan lewat panjang sisi baji.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 7 dan unsur volume Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 integral bola.</p>
+  <p>Subbab ini memakai Subbab B Bab 7 dan unsur volume Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor sin φ, sehingga volume bola berjari-jari 1 menjadi 2π² yang salah.</p>
 
@@ -1298,11 +1298,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah integrannya, lalu tentukan batas φ dari kerucutnya, kemudian susun batas ρ dan θ, misalnya z² menjadi ρ² cos² φ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran z² pada bola berjari-jari 1 menjadi ρ² cos² φ dengan unsur volume ρ² sin φ. Latihan: ubah integran x² + y² menjadi bentuk bola.</p>
+  <p>Contoh: integran z² pada bola berjari-jari 1 menjadi ρ² cos² φ dengan unsur volume ρ² sin φ. Latihan: ubah integran x² + y² menjadi bentuk bola. Kunci: x² + y² = ρ² sin² φ cos² θ + ρ² sin² φ sin² θ = ρ² sin² φ.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang tidak berbentuk bola atau kerucut; bentuknya memerlukan sistem lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 7 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 integral lipat bola.</p>
+  <p>Subbab ini memakai Subbab B Bab 7 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan z pada integran, sehingga hasilnya masih memuat peubah kartesius.</p>
 
@@ -1326,11 +1326,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas ρ, lalu tentukan batas φ-nya, kemudian integralkan, misalnya setengah bola berjari-jari 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah bola z ≥ 0 berjari-jari 3 memiliki volume 18π dengan φ dari 0 sampai π/2. Latihan: hitung volume belahan bola berjari-jari 2.</p>
+  <p>Contoh: setengah bola z ≥ 0 berjari-jari 3 memiliki volume 18π dengan φ dari 0 sampai π/2. Latihan: hitung volume belahan bola berjari-jari 2. Kunci: ∫₀²π∫₀^{π/2}∫₀² ρ² sin φ dρ dφ dθ = 2π·1·(8/3) = 16π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bola yang pusatnya bukan di titik asal; bentuk itu memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta volume Buku 19 Bab 11. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Triple Integrals in Spherical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta volume Buku 19 Bab 11. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas φ penuh pada belahan bola, sehingga volumenya dua kali lipat.</p>
 
@@ -1354,11 +1354,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan φ dari kemiringan kerucutnya, lalu susun batas ρ-nya, kemudian integralkan, misalnya kerucut φ = π/4 dengan ρ sampai 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memiliki volume 2π(8/3 − 4√2/3) ≈ 4,9. Latihan: hitung volume irisan yang sama untuk kerucut φ = π/6.</p>
+  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memiliki volume 2π(8/3 − 4√2/3) ≈ 4,91. Latihan: hitung volume irisan yang sama untuk kerucut φ = π/6. Kunci: 2π·(8/3)·(1 − cos(π/6)) = (16π/3)(1 − √3/2) ≈ 2,245.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerucut yang puncaknya bukan di titik asal; bentuknya memerlukan pergeseran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 integral bola.</p>
+  <p>Subbab ini memakai Subbab C dan Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan φ = π/4 sebagai batas ρ, sehingga bentuk irisannya salah.</p>
 
@@ -1382,11 +1382,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pembandingnya, lalu hitung dengan rumusnya, kemudian bandingkan hasilnya, misalnya setengah bola berjari-jari 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume 18π untuk setengah bola berjari-jari 3 sama dengan separuh dari 36π. Latihan: periksa volume 12π untuk setengah bola berjari-jari 2.</p>
+  <p>Contoh: volume 18π untuk setengah bola berjari-jari 3 sama dengan separuh dari 36π. Latihan: periksa apakah volume 12π cocok untuk setengah bola berjari-jari 2. Kunci: tidak cocok, karena volume setengah bola berjari-jari 2 adalah (2/3)π(2³) = 16π/3 ≈ 16,76, jauh di bawah 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bangun tanpa rumus dasar; pemeriksaan memakai taksiran selang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta volume Buku 19 Bab 11. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 integral lipat bola.</p>
+  <p>Subbab ini memakai Subbab C dan D serta volume Buku 19 Bab 11. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan volume irisan dengan volume bola penuh, sehingga hasilnya tampak salah.</p>
 
@@ -1410,11 +1410,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa nilai sin φ di kutub, lalu periksa unsur volumenya, kemudian simpulkan sumbangannya, misalnya baji di sekitar φ = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baji di sekitar φ = 0 memiliki unsur volume yang menuju nol sehingga sumbangannya dapat diabaikan. Latihan: periksa unsur volume pada φ = π/2.</p>
+  <p>Contoh: baji di sekitar φ = 0 memiliki unsur volume ρ² sin φ dρ dφ dθ yang menuju nol sehingga sumbangannya dapat diabaikan. Latihan: periksa faktor sin φ pada unsur volume saat φ = π/2. Kunci: sin(π/2) = 1 (maksimum), sehingga unsur volumenya ρ² dρ dφ dθ terbesar di khatulistiwa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti kekonvergenan integral di kutub; sifatnya hanya ditunjukkan lewat unsur volume.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menutup rangkaian integral bola. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Triple Integrals in Spherical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian integral bola. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kutub menyumbang volume besar karena banyak sinar bertemu di sana.</p>
 
@@ -1447,11 +1447,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan ketiga batasnya, lalu pisahkan integralnya, kemudian kalikan hasilnya, misalnya bola berjari-jari R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari R memiliki volume (2π)(2)(R³/3) = 4πR³/3. Latihan: hitung volume bola berjari-jari 4 dengan cara pemisahan.</p>
+  <p>Contoh: bola berjari-jari R memiliki volume (2π)(2)(R³/3) = 4πR³/3. Latihan: hitung volume bola berjari-jari 4 dengan cara pemisahan. Kunci: ∫₀²π dθ · ∫₀^π sin φ dφ · ∫₀⁴ ρ² dρ = 2π · 2 · (64/3) = 256π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bola yang pusatnya bergeser; bentuknya memerlukan penggantian peubah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 8 dan pemisahan Buku 19 Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 volume bangun simetris.</p>
+  <p>Subbab ini memakai Subbab A Bab 8 dan pemisahan Buku 19 Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas φ dari 0 sampai 2π, sehingga volumenya menjadi nol.</p>
 
@@ -1475,11 +1475,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan φ dari kemiringan kerucut, lalu susun batas ρ-nya, kemudian integralkan, misalnya kerucut dengan tinggi h dan jari-jari alas R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut dengan tinggi h dan jari-jari alas R memiliki volume πR²h/3 melalui koordinat bola. Latihan: hitung volume kerucut dengan R = 2 dan h = 6.</p>
+  <p>Contoh: kerucut berjari-jari alas R dan tinggi h memiliki φ_0 = arctan(R/h) dan batas ρ = h sec φ, menghasilkan V = ∫₀²π∫₀^{φ_0}∫₀^{h sec φ} ρ² sin φ dρ dφ dθ = πR²h/3. Latihan: hitung volume kerucut dengan R = 2 dan h = 6. Kunci: V = π(2²)(6)/3 = 8π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerucut terpancung; bentuk itu dipecah atau memakai koordinat silinder.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 8 dan volume kerucut Buku 13 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 volume dengan koordinat khusus.</p>
+  <p>Subbab ini memakai Subbab D Bab 8 dan volume kerucut Buku 13 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas ρ berupa konstanta, sehingga bentuk kerucutnya berubah menjadi bola.</p>
 
@@ -1503,11 +1503,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih sistem yang sesuai, lalu susun batasnya, kemudian integralkan, misalnya tabung berjari-jari 2 dan tinggi 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 2 dan tinggi 5 memiliki volume 20π lewat koordinat silinder. Latihan: hitung volume tabung berjari-jari 1 dan tinggi 7.</p>
+  <p>Contoh: tabung berjari-jari 2 dan tinggi 5 memiliki volume ∫₀²π∫₀²∫₀⁵ r dz dr dθ = 20π lewat koordinat silinder. Latihan: hitung volume tabung berjari-jari 1 dan tinggi 7. Kunci: ∫₀²π∫₀¹∫₀⁷ r dz dr dθ = 2π·(1/2)·7 = 7π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tabung yang sumbunya bergeser; bentuknya memerlukan pergeseran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 6 dan volume tabung Buku 15 Bab 12. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Volume in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A Bab 6 dan volume tabung Buku 15 Bab 12. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai koordinat bola untuk tabung, sehingga batas ρ dan φ saling bergantung dan perhitungannya berbelit.</p>
 
@@ -1531,11 +1531,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan batas φ kerucutnya, lalu tentukan batas ρ bolanya, kemudian integralkan, misalnya irisan dengan φ = π/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 3 di dalam kerucut φ = π/3 memiliki volume 9π. Latihan: hitung irisan yang sama untuk φ = π/6.</p>
+  <p>Contoh: irisan bola berjari-jari 3 di dalam kerucut φ = π/3 memiliki volume 9π. Latihan: hitung irisan yang sama untuk φ = π/6. Kunci: 2π·(27/3)·(1 − cos(π/6)) = 18π(1 − √3/2) ≈ 7,576.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas irisan yang dibatasi bidang datar; bentuk itu memakai batas ρ yang bergantung φ.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta Subbab D Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 volume bangun simetris.</p>
+  <p>Subbab ini memakai Subbab B dan C serta Subbab D Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar batas φ dan ρ, sehingga bentuk irisannya terbalik.</p>
 
@@ -1559,11 +1559,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pembandingnya, lalu hitung keduanya, kemudian apit hasilnya, misalnya irisan setengah bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan setengah bola berjari-jari 3 bervolume 18π terletak di antara volume kerucut dan volume bola penuh. Latihan: apit volume irisan pada φ = π/3 dan ρ sampai 3.</p>
+  <p>Contoh: irisan setengah bola berjari-jari 3 bervolume 18π terletak di antara volume kerucut dalam dan volume bola penuh 36π. Latihan: apit volume irisan pada φ = π/3 dan ρ ≤ 3 antara nol dan setengah bola. Kunci: 0 < 9π < 18π (setengah bola) < 36π (bola penuh).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; pemeriksaan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 volume dengan koordinat khusus.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima volume irisan yang melebihi volume bola pemuatnya.</p>
 
@@ -1587,11 +1587,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kedua simetrinya, lalu pecah batas φ-nya, kemudian jumlahkan volumenya, misalnya tabung dengan tutup setengah bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 dengan tutup setengah bola memiliki volume π + 2π/3 = 5π/3. Latihan: hitung volume tabung berjari-jari 2 dengan tutup setengah bola.</p>
+  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 dengan tutup setengah bola memiliki volume π + 2π/3 = 5π/3. Latihan: hitung volume tabung berjari-jari 2 dan tinggi 1 dengan tutup setengah bola berjari-jari 2. Kunci: V = π(2²)(1) + (2/3)π(2³) = 4π + 16π/3 = 28π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tutup yang berupa paraboloid; bentuk itu memakai batas ρ yang bergantung φ.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian volume koordinat khusus. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Volume in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian volume koordinat khusus. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu batas permukaan untuk seluruh benda, sehingga tutupnya terlewat.</p>
 
@@ -1624,11 +1624,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar wilayahnya, lalu tarik sinar dari kutub, kemudian baca kedua ujungnya, misalnya daerah kuadran pertama di dalam r = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah kuadran pertama di dalam r = 1 memakai batas r dari 0 sampai 1 dan θ dari 0 sampai π/2. Latihan: tentukan batas daerah kuadran kedua di dalam r = 2.</p>
+  <p>Contoh: daerah kuadran pertama di dalam r = 1 memakai batas r dari 0 sampai 1 dan θ dari 0 sampai π/2. Latihan: tentukan batas daerah kuadran kedua di dalam r = 2. Kunci: 0 ≤ r ≤ 2 dan π/2 ≤ θ ≤ π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang tidak memuat kutub; bentuk itu memakai batas r bawah positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 3 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 penentuan batas.</p>
+  <p>Subbab ini memakai Subbab C Bab 3 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas r dari nol pada wilayah yang tidak menyentuh kutub, sehingga sebagian wilayah tambahan ikut terhitung.</p>
 
@@ -1652,11 +1652,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan alas bendanya, lalu baca batas z-nya, kemudian susun batas r dan θ, misalnya tabung dengan alas cakram.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 2 memakai batas z dari 0 sampai 2, r dari 0 sampai 1, dan θ penuh. Latihan: susun batas untuk benda di bawah z = 4 − r².</p>
+  <p>Contoh: tabung berjari-jari 1 dan tinggi 2 memakai batas z dari 0 sampai 2, r dari 0 sampai 1, dan θ penuh. Latihan: susun batas silinder untuk benda di atas z = 0 dan di bawah z = 4 − r². Kunci: 0 ≤ z ≤ 4 − r², 0 ≤ r ≤ 2, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alas yang tidak berbentuk cakram; bentuk itu memakai batas r yang bergantung sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 batas pada koordinat khusus.</p>
+  <p>Subbab ini memakai Subbab C Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca batas r dari gambar tampak atas tanpa memperhatikan ketinggian z.</p>
 
@@ -1680,11 +1680,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar potongan melintangnya, lalu baca batas φ, kemudian susun batas ρ dan θ, misalnya irisan bola di dalam kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memakai ρ dari 0 sampai 2 dan φ dari 0 sampai π/4. Latihan: susun batas untuk irisan bola berjari-jari 3 di dalam kerucut φ = π/6.</p>
+  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memakai ρ dari 0 sampai 2 dan φ dari 0 sampai π/4. Latihan: susun batas bola untuk irisan bola berjari-jari 3 di dalam kerucut φ = π/6. Kunci: 0 ≤ ρ ≤ 3, 0 ≤ φ ≤ π/6, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda yang tidak memuat titik asal; bentuk itu memakai batas ρ bawah positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 8 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Setting Up Limits*, bagian batas pada koordinat lengkung.</p>
+  <p>Subbab ini memakai Subbab B Bab 8 dan Subbab A. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca batas φ dari gambar tampak atas, sehingga nilainya tertukar dengan θ.</p>
 
@@ -1708,11 +1708,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan selang sudut yang membuat batasnya tak negatif, lalu susun batas r-nya, kemudian periksa pada beberapa sudut, misalnya r dari 0 sampai 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas r dari 0 sampai 2 cos θ hanya sah pada −π/2 ≤ θ ≤ π/2 karena di luar selang itu batasnya negatif. Latihan: tentukan selang sah untuk batas r = 1 + sin θ.</p>
+  <p>Contoh: batas r dari 0 sampai 2 cos θ hanya sah pada −π/2 ≤ θ ≤ π/2 karena di luar selang itu batasnya negatif. Latihan: tentukan selang sudut penuh agar r = 1 + sin θ tak negatif. Kunci: karena sin θ ≥ −1 selalu berlaku, 1 + sin θ ≥ 0 pada seluruh 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas yang berubah tanda di tengah selang; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab C Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 penentuan batas.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Subbab C Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai selang sudut penuh pada batas yang bernilai negatif di sebagian selang.</p>
 
@@ -1736,11 +1736,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas pada dua urutan, lalu hitung batas bergantungnya, kemudian pilih yang paling sedikit, misalnya benda antara z = r² dan z = r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = r memakai batas z dari r² sampai r dengan r dari 0 sampai 1. Latihan: bandingkan dengan susunan batas yang memakai r sebagai batas luar.</p>
+  <p>Contoh: benda antara z = r² dan z = r memakai batas z dari r² sampai r dengan r dari 0 sampai 1. Latihan: bandingkan jumlah suku dengan susunan batas dz dr dθ versus dr dz dθ. Kunci: urutan dz dr dθ memberi satu integral tunggal r² ≤ z ≤ r dengan 0 ≤ r ≤ 1, sedangkan dr dz dθ memberi z ≤ r ≤ √z dengan 0 ≤ z ≤ 1; keduanya sama mudah (V = 2π(1/3 − 1/4) = π/6).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan sistem koordinat; keputusan itu ada pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Buku 19 Bab 20. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 batas pada koordinat khusus.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Buku 19 Bab 20. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih susunan batas dengan batas bergantung terbanyak karena terbiasa pada urutan baku.</p>
 
@@ -1764,11 +1764,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah wilayahnya terbelah, lalu coba sistem lain, kemudian bandingkan hasilnya, misalnya daerah di luar r = 1 dan di dalam r = 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah di luar r = 1 dan di dalam r = 2 cos θ terbelah dua pada batas r tetapi tetap perlu dua bagian karena kedua kurvanya berpotongan. Latihan: tentukan titik potong r = 1 dan r = 2 cos θ.</p>
+  <p>Contoh: daerah di luar r = 1 dan di dalam r = 2 cos θ berpotongan di θ = ±π/3 sehingga dapat ditulis 1 ≤ r ≤ 2 cos θ pada −π/3 ≤ θ ≤ π/3. Latihan: tentukan titik potong r = 1 dan r = 2 cos θ. Kunci: 2 cos θ = 1 memberi cos θ = 1/2, sehingga titik potongnya (1, π/3) dan (1, −π/3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan panjang aljabar secara rinci; pilihan didasarkan pada bentuk batasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian batas integrasi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Setting Up Limits*, bagian batas pada koordinat lengkung.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian batas integrasi. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa satu integral pada wilayah yang terbelah, sehingga sebagian wilayahnya terlewat.</p>
 
@@ -1801,11 +1801,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa bentuk wilayahnya, lalu periksa integrannya, kemudian pilih kartesius bila keduanya tanpa simetri radial, misalnya balok dengan batas bidang datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok dengan batas bidang datar dan integran x y z paling ringkas dihitung dalam kartesius. Latihan: tentukan sistem untuk wilayah persegi dengan integran x² + y².</p>
+  <p>Contoh: balok [0, 1] × [0, 2] × [0, 3] dengan integran x y z paling ringkas dihitung dalam kartesius: (1/2)(2)(9/2) = 9/2. Latihan: tentukan sistem untuk wilayah persegi [0, 1]² dengan integran x² + y². Kunci: tetap kartesius karena batasnya konstan 0 ≤ x, y ≤ 1; nilainya ∫₀¹∫₀¹ (x² + y²) dx dy = 2/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah persegi yang integrannya bersimetri radial; bentuk itu justru diuntungkan oleh koordinat lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 19 Buku 19 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 pemilihan koordinat.</p>
+  <p>Subbab ini memakai Subbab A Bab 19 Buku 19 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai koordinat kutub pada wilayah persegi, sehingga batasnya menjadi rumit tanpa manfaat.</p>
 
@@ -1829,11 +1829,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa bentuk wilayahnya, lalu periksa integrannya, kemudian pilih kutub bila salah satunya bersimetri radial, misalnya cakram dengan integran e^(−x²−y²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran e^(−x²−y²) pada cakram satuan menjadi e^(−r²) dengan unsur luas r dr dθ. Latihan: pilih sistem untuk cincin 1 ≤ x² + y² ≤ 4.</p>
+  <p>Contoh: integran e^(−x²−y²) pada cakram satuan menjadi e^(−r²) dengan unsur luas r dr dθ. Latihan: pilih sistem dan tuliskan batas untuk cincin 1 ≤ x² + y² ≤ 4. Kunci: koordinat kutub dengan batas 1 ≤ r ≤ 2 dan 0 ≤ θ ≤ 2π (luasnya 3π).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang hanya sebagian bersimetri radial; bentuk itu tetap dapat memakai kutub dengan selang sudut terbatas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 3 dan Subbab B Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemilihan sistem koordinat.</p>
+  <p>Subbab ini memakai Subbab A Bab 3 dan Subbab B Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih kutub padahal wilayahnya persegi panjang, sehingga batas sudutnya menjadi fungsi yang rumit.</p>
 
@@ -1857,11 +1857,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetri putarnya, lalu periksa bentuk permukaan atasnya, kemudian pilih silinder, misalnya paraboloid z = r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paraboloid z = r² dengan sumbu z paling ringkas dihitung dalam koordinat silinder. Latihan: pilih sistem untuk kerucut z = 2r.</p>
+  <p>Contoh: paraboloid z = r² dengan sumbu z paling ringkas dihitung dalam koordinat silinder. Latihan: pilih sistem untuk kerucut z = 2r pada 0 ≤ z ≤ 4. Kunci: koordinat silinder dengan 2r ≤ z ≤ 4, 0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π (atau bola jika berpusat asal).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda yang sumbunya bukan sumbu z; bentuk itu memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 6 dan Subbab C Bab 5. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Choosing Coordinates*, bagian strategi.</p>
+  <p>Subbab ini memakai Subbab C Bab 6 dan Subbab C Bab 5. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih bola untuk tabung, sehingga batas ρ dan φ saling bergantung tanpa manfaat.</p>
 
@@ -1885,11 +1885,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa pusat simetrinya, lalu periksa integrannya, kemudian pilih bola, misalnya bola dengan integran x² + y² + z².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari 2 dengan integran x² + y² + z² menjadi ρ² dengan unsur volume ρ² sin φ. Latihan: pilih sistem untuk belahan bola dengan integran z.</p>
+  <p>Contoh: bola berjari-jari 2 dengan integran x² + y² + z² menjadi ρ² dengan unsur volume ρ² sin φ. Latihan: pilih sistem untuk belahan bola z ≥ 0 berjari-jari 1 dengan integran z. Kunci: koordinat bola karena batas ρ dan φ konstan (0 ≤ ρ ≤ 1, 0 ≤ φ ≤ π/2), dengan integran ρ cos φ memberi nilai 2π·(1/4)·(1/2) = π/4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bola yang pusatnya bergeser dari titik asal; bentuknya memerlukan pergeseran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 8 dan Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 pemilihan koordinat.</p>
+  <p>Subbab ini memakai Subbab D Bab 8 dan Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bola pada benda yang hanya bersimetri putar, sehingga muncul batas ρ yang bergantung sudut.</p>
 
@@ -1913,11 +1913,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tanyakan bentuk wilayahnya, lalu tanyakan bentuk integrannya, kemudian bacalah sistem yang sesuai pada tabel, misalnya tiga soal dengan sistem berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah persegi, cakram, dan bola berturut-turut memilih kartesius, kutub, dan bola. Latihan: letakkan kerucut pada tabel itu.</p>
+  <p>Contoh: wilayah persegi, cakram, dan bola berturut-turut memilih kartesius, kutub, dan bola. Latihan: letakkan kerucut z = r (0 ≤ z ≤ 3) pada tabel pemilihan itu. Kunci: masuk kolom koordinat silinder (batas z = r dan z = 3 mudah) atau bola (φ = π/4, ρ = 3 sec φ).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus yang sama kuat pada dua sistem; pilihan jatuh pada sistem dengan batas lebih sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Buku 19 Bab 20. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemilihan sistem koordinat.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Buku 19 Bab 20. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih sistem dari kebiasaan tanpa memeriksa bentuk wilayah dan integrannya.</p>
 
@@ -1941,11 +1941,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sedikit, misalnya tabung berjari-jari 1 dan tinggi 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 2 memakai tiga batas konstan di silinder, tetapi batas bergantung di bola. Latihan: bandingkan kedua sistem untuk kerucut z = r dengan z sampai 2.</p>
+  <p>Contoh: tabung berjari-jari 1 dan tinggi 2 memakai tiga batas konstan di silinder, tetapi batas bergantung di bola. Latihan: bandingkan kedua sistem untuk kerucut z = r dengan 0 ≤ z ≤ 2. Kunci: di silinder 0 ≤ r ≤ 2, r ≤ z ≤ 2 (lebih ringkas); di bola 0 ≤ φ ≤ π/4, 0 ≤ ρ ≤ 2 sec φ; keduanya memberi volume 8π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan waktu hitung; pilihan didasarkan pada bentuk batasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup peta pemilihan koordinat. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Choosing Coordinates*, bagian strategi.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup peta pemilihan koordinat. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih sistem yang batasnya lebih rumit hanya karena unsurnya tampak lebih sederhana.</p>
 
@@ -1978,11 +1978,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunan parsialnya, lalu hitung determinannya, kemudian ambil nilai mutlaknya, misalnya peta x = 2u dan y = 3v.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: peta x = 2u dan y = 3v memiliki Jacobian 6 sehingga luasnya membesar 6 kali. Latihan: hitung Jacobian peta x = u + v dan y = u − v.</p>
+  <p>Contoh: peta x = 2u dan y = 3v memiliki Jacobian 6 sehingga luasnya membesar 6 kali. Latihan: hitung nilai mutlak Jacobian peta x = u + v dan y = u − v. Kunci: det [[1, 1], [1, −1]] = −2, sehingga |J| = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas Jacobian yang nol di sebagian wilayah; titik seperti itu dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai determinan Buku 01 Bab 8 dan turunan parsial Buku 16 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9 Jacobian.</p>
+  <p>Subbab ini memakai determinan Buku 01 Bab 8 dan turunan parsial Buku 16 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai Jacobian bertanda lalu melaporkan luas negatif, padahal luas selalu positif.</p>
 
@@ -2006,11 +2006,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu sederhanakan memakai identitas Pythagoras, kemudian periksa dengan luas juring, misalnya cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram satuan berluas π hanya benar bila unsur luasnya r dr dθ, bukan dr dθ. Latihan: hitung ulang luas cakram berjari-jari 2 dengan faktor r.</p>
+  <p>Contoh: cakram satuan berluas π hanya benar bila unsur luasnya r dr dθ, bukan dr dθ. Latihan: hitung ulang luas cakram berjari-jari 2 dengan faktor r. Kunci: ∫₀²π∫₀² r dr dθ = 2π·[r²/2]₀² = 4π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koordinat kutub yang pusatnya bergeser; bentuknya memakai penggantian peubah umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan unsur luas Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7 Jacobian pada sistem koordinat.</p>
+  <p>Subbab ini memakai Subbab A dan unsur luas Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyederhanakan determinan menjadi r tanpa memakai identitas Pythagoras, sehingga tandanya keliru.</p>
 
@@ -2034,11 +2034,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa bahwa z tidak muncul, misalnya tabung berjari-jari 1 dan tinggi 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 bervolume π hanya benar dengan faktor r pada unsur volumenya. Latihan: hitung Jacobian peta silinder yang diperbesar dua kali pada arah r.</p>
+  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 bervolume π hanya benar dengan faktor r pada unsur volumenya. Latihan: hitung Jacobian peta silinder x = 2r cos θ, y = 2r sin θ, z = z. Kunci: determinan matriks turunannya menghasilkan |J| = 4r.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koordinat silinder yang sumbunya bergeser; bentuknya memakai penggantian peubah umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan unsur volume Bab 6. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Change of Variables*.</p>
+  <p>Subbab ini memakai Subbab B dan unsur volume Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan faktor z pada unsur volume, sehingga volumenya bergantung pada ketinggian secara kuadratik.</p>
 
@@ -2062,11 +2062,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa hasilnya dengan volume bola, misalnya bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola satuan bervolume 4π/3 hanya benar bila unsur volumenya ρ² sin φ dρ dφ dθ. Latihan: periksa volume bola berjari-jari 2 dengan faktor itu.</p>
+  <p>Contoh: bola satuan bervolume 4π/3 hanya benar bila unsur volumenya ρ² sin φ dρ dφ dθ. Latihan: periksa volume bola berjari-jari 2 dengan faktor ρ² sin φ. Kunci: ∫₀²π∫₀^π∫₀² ρ² sin φ dρ dφ dθ = 2π·2·(8/3) = 32π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan determinan baris demi baris; hasilnya diperiksa lewat volume bola.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan unsur volume Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9 Jacobian.</p>
+  <p>Subbab ini memakai Subbab A dan unsur volume Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan sin φ, sehingga volume bola menjadi 2π² yang salah.</p>
 
@@ -2090,11 +2090,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung Jacobian peta asalnya, lalu hitung peta baliknya, kemudian kalikan keduanya, misalnya koordinat kutub memberi r dan 1/r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jacobian kutub r dan Jacobian baliknya 1/r berhasil kali 1 sehingga keduanya konsisten. Latihan: periksa hasil kali Jacobian peta x = 2u dan y = 3v dengan baliknya.</p>
+  <p>Contoh: Jacobian kutub r dan Jacobian baliknya 1/r berhasil kali 1 sehingga keduanya konsisten. Latihan: periksa hasil kali Jacobian peta x = 2u, y = 3v dengan baliknya u = x/2, v = y/3. Kunci: J_maju = 6 dan J_balik = 1/6, hasil kalinya 6·(1/6) = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas peta yang Jacobiannya nol; bentuk itu tidak memiliki peta balik di titik tersebut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta balik Buku 02 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7 Jacobian pada sistem koordinat.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan peta balik Buku 02 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan Jacobian peta dengan dirinya sendiri, sehingga pemeriksaannya tidak bermakna.</p>
 
@@ -2118,11 +2118,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa ketergantungan faktornya, lalu letakkan di dalam integral, kemudian evaluasi bersamanya, misalnya cakram berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas cakram berjari-jari 2 bernilai 4π, bukan 2π, karena r harus diintegralkan bersama batasnya. Latihan: hitung luas cakram berjari-jari 3 dengan dan tanpa mengeluarkan faktor r.</p>
+  <p>Contoh: luas cakram berjari-jari 2 bernilai 4π, bukan 2π, karena r harus diintegralkan bersama batasnya. Latihan: hitung ∫₀²π∫₀³ r dr dθ dengan benar versus kekeliruan mengeluarkan r sebagai konstanta 3. Kunci: benar: 2π·(9/2) = 9π; keliru jika r dikeluarkan sebagai 3: 3·2π·3 = 18π (dua kali lipat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor yang hanya bergantung sudut; bentuknya tetap di dalam integral.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B sampai E dan menutup rangkaian faktor Jacobian. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, bagian *Change of Variables*.</p>
+  <p>Subbab ini memakai Subbab B sampai E dan menutup rangkaian faktor Jacobian. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.9; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan faktor r sebagai konstanta, sehingga luas cakramnya menjadi setengah nilai sebenarnya.</p>
 
@@ -2155,11 +2155,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan batas satu daunnya, lalu integralkan setengah r², kemudian kalikan banyaknya daun, misalnya mawar r = 3 cos 3θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mawar r = 3 cos 3θ berdaun tiga memiliki luas total 9π/2. Latihan: hitung luas satu daun mawar r = 2 sin 2θ.</p>
+  <p>Contoh: mawar r = 3 cos 3θ berdaun tiga memiliki luas total ½∫₀^π 9 cos²(3θ) dθ = 9π/4. Latihan: hitung luas satu daun mawar r = 2 sin 2θ. Kunci: satu daun pada 0 ≤ θ ≤ π/2 berluas ½∫₀^{π/2} 4 sin²(2θ) dθ = π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang daunnya saling menutup; bentuknya dihitung per daun yang terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai luas daerah Bab 2 dan identitas sudut ganda Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.4 dan §15.8 aplikasi radial.</p>
+  <p>Subbab ini memakai luas daerah Bab 2 dan identitas sudut ganda Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan sepanjang 2π untuk seluruh daun, sehingga sebagian daun terhitung dua kali.</p>
 
@@ -2183,11 +2183,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas z dan r, lalu integralkan, kemudian periksa dengan metode cakram, misalnya benda antara z = r² dan z = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = 4 bervolume 8π, sama dengan hasil metode cakram. Latihan: hitung volume benda antara z = r² dan z = 9 dengan kedua cara.</p>
+  <p>Contoh: benda antara z = r² dan z = 4 bervolume 8π, sama dengan hasil metode cakram. Latihan: hitung volume benda antara z = r² dan z = 9 dengan kedua cara. Kunci: cara silinder 2π∫₀³ r(9 − r²) dr = 81π/2; cara cakram π∫₀⁹ z dz = 81π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda putar terhadap sumbu mendatar; bentuknya memerlukan pergeseran sumbu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 6 dan volume cakram Buku 13 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 aplikasi simetri radial.</p>
+  <p>Subbab ini memakai Subbab D Bab 6 dan volume cakram Buku 13 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas z dari 0 pada benda yang bagian bawahnya dibatasi paraboloid.</p>
 
@@ -2211,11 +2211,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bentuk irisannya, lalu pilih batas yang sesuai, kemudian integralkan, misalnya tutup bola di atas z = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup bola berjari-jari 2 di atas bidang z = 1 memiliki volume 5π/3. Latihan: hitung tutup bola berjari-jari 3 di atas z = 1 yang bernilai 28π/3.</p>
+  <p>Contoh: tutup bola berjari-jari 2 di atas bidang z = 1 memiliki volume 5π/3. Latihan: hitung volume tutup bola berjari-jari 3 di atas z = 1. Kunci: V = ∫₀²π∫₀^{arccos(1/3)}∫_{sec φ}³ ρ² sin φ dρ dφ dθ = 28π/3 (sama dengan πh²(3R − h)/3 untuk h = 2, R = 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas irisan oleh bidang miring; bentuknya memerlukan penggantian peubah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 8 dan Subbab A sampai C. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Applications in Polar and Spherical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab D Bab 8 dan Subbab A sampai C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas ρ konstan pada tutup bola, sehingga irisannya dihitung sebagai belahan penuh.</p>
 
@@ -2239,11 +2239,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jari-jari lubangnya, lalu susun batas r-nya, kemudian integralkan, misalnya cincin 1 ≤ r ≤ 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin 1 ≤ r ≤ 3 dengan ketebalan 2 memiliki volume 16π. Latihan: hitung volume tabung berlubang dengan jari-jari 2 dan 4 serta tinggi 3.</p>
+  <p>Contoh: cincin 1 ≤ r ≤ 3 dengan ketebalan 2 memiliki volume 16π. Latihan: hitung volume tabung berlubang dengan jari-jari dalam 2, jari-jari luar 4, dan tinggi 3. Kunci: ∫₀²π∫₂⁴∫₀³ r dz dr dθ = 2π·[(16 − 4)/2]·3 = 36π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lubang yang tidak berpusat di sumbu z; bentuknya memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 3 dan Subbab A Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.4 dan §15.8 aplikasi radial.</p>
+  <p>Subbab ini memakai Subbab A Bab 3 dan Subbab A Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas r dari nol pada benda berlubang, sehingga lubangnya ikut terhitung.</p>
 
@@ -2267,11 +2267,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pembandingnya, lalu hitung dengan rumusnya, kemudian bandingkan hasilnya, misalnya tutup bola bervolume 5π/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup bola 5π/3 lebih kecil daripada volume setengah bola berjari-jari 2 sebesar 16π/3. Latihan: periksa volume irisan φ = π/4 pada bola berjari-jari 2.</p>
+  <p>Contoh: tutup bola 5π/3 lebih kecil daripada volume setengah bola berjari-jari 2 sebesar 16π/3. Latihan: periksa apakah volume irisan φ = π/4 pada bola berjari-jari 2 lebih kecil dari setengah bolanya. Kunci: ya, 2π(8/3 − 4√2/3) ≈ 4,91 < 16π/3 ≈ 16,76.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bangun tanpa rumus dasar; pemeriksaan memakai taksiran selang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 aplikasi simetri radial.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan irisan dengan bangun penuh, sehingga hasil yang benar tampak salah.</p>
 
@@ -2295,11 +2295,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bagian bidang yang ditempati, lalu susun selang sudutnya, kemudian integralkan, misalnya seperempat cincin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seperempat cincin 1 ≤ r ≤ 3 pada kuadran pertama memiliki volume 4π untuk ketebalan 2. Latihan: hitung luas seperempat cakram berjari-jari 2.</p>
+  <p>Contoh: seperempat cincin 1 ≤ r ≤ 3 pada kuadran pertama memiliki volume 4π untuk ketebalan 2. Latihan: hitung luas seperempat cakram berjari-jari 2. Kunci: ∫₀^{π/2}∫₀² r dr dθ = (π/2)·2 = π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang terbelah dua kuadran; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian aplikasi radial. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Applications in Polar and Spherical Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian aplikasi radial. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai selang sudut penuh pada seperempat wilayah, sehingga hasilnya empat kali lipat.</p>
 
@@ -2332,11 +2332,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa unsur luas atau volumenya, lalu bandingkan hasilnya dengan rumus bangun, kemudian tambahkan faktornya, misalnya cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram satuan memberi 1 tanpa faktor r, sedangkan nilai yang benar π. Latihan: perbaiki hasil 2 untuk bola satuan.</p>
+  <p>Contoh: cakram satuan memberi 2π tanpa faktor r (bila integral dr dθ), sedangkan nilai yang benar π. Latihan: perbaiki hasil keliru 2π² jika lupa sin φ pada integral volume bola satuan. Kunci: dengan faktor ρ² sin φ yang lengkap, ∫₀²π∫₀^π∫₀¹ ρ² sin φ dρ dφ dθ = 4π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor yang hanya berlaku pada sebagian wilayah; faktor selalu dikalikan pada seluruh integral.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 dan pemeriksaan Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 kesalahan umum.</p>
+  <p>Subbab ini memakai Bab 12 dan pemeriksaan Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan faktor Jacobian sebagai suku tambahan, bukan sebagai pengali unsur luas.</p>
 
@@ -2360,11 +2360,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kuadran wilayahnya, lalu bandingkan dengan selang yang dipakai, kemudian perbaiki, misalnya daerah kuadran kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah kuadran kedua memakai selang π/2 sampai π, bukan 0 sampai π/2. Latihan: perbaiki selang untuk daerah kuadran keempat.</p>
+  <p>Contoh: daerah kuadran kedua memakai selang π/2 ≤ θ ≤ π, bukan 0 ≤ θ ≤ π/2. Latihan: perbaiki selang θ untuk daerah kuadran keempat. Kunci: 3π/2 ≤ θ ≤ 2π (atau −π/2 ≤ θ ≤ 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut di luar selang 0 sampai 2π; sudut selalu dinyatakan dalam selang itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan Subbab A Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemeriksaan konversi.</p>
+  <p>Subbab ini memakai Subbab A Bab 1 dan Subbab A Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai selang 0 sampai 2π untuk semua wilayah, sehingga daerah di luar wilayahnya ikut terhitung.</p>
 
@@ -2388,11 +2388,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa sumbu acuan tiap sudut, lalu cocokkan dengan nilainya, kemudian perbaiki penulisannya, misalnya titik (2, 0, π/2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (2, 0, π/2) berada pada bidang xy, sedangkan (2, π/2, 0) berada pada sumbu z. Latihan: tentukan letak titik (3, π/2, π/2).</p>
+  <p>Contoh: titik bola (2, 0, π/2) berada pada bidang xy, sedangkan (2, π/2, 0) berada pada sumbu z. Latihan: tentukan letak titik bola (3, π/2, π/2). Kunci: x = 0, y = 3 sin(π/2) sin(π/2) = 3, z = 0, yaitu di (0, 3, 0) pada sumbu y positif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penamaan sudut pada buku lain; penamaan di sini tetap θ untuk azimut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 7 dan Subbab E Bab 7. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A Bab 7 dan Subbab E Bab 7. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca sudut dari bidang xy sebagai kolatitud, sehingga ketinggian titiknya terbalik.</p>
 
@@ -2416,11 +2416,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda batas r-nya, lalu cari selang yang membuatnya tak negatif, kemudian persempit selangnya, misalnya 2 cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas r = 2 cos θ hanya tak negatif pada −π/2 ≤ θ ≤ π/2 sehingga selang lain harus dibuang. Latihan: tentukan selang sah untuk r = 1 + 2 cos θ.</p>
+  <p>Contoh: batas r = 2 cos θ hanya tak negatif pada −π/2 ≤ θ ≤ π/2 sehingga selang lain harus dibuang. Latihan: tentukan selang sudut tempat r = 1 + 2 cos θ tak negatif. Kunci: cos θ ≥ −1/2 berlaku pada −2π/3 ≤ θ ≤ 2π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas yang berubah tanda tanpa mengubah bentuk kurvanya; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 10 dan Subbab B Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 kesalahan umum.</p>
+  <p>Subbab ini memakai Subbab D Bab 10 dan Subbab B Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan batas r negatif lalu melaporkan luas negatif sebagai hasil akhir.</p>
 
@@ -2444,11 +2444,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah pada integrannya, lalu periksa batasnya, kemudian lengkapi konversinya, misalnya integran x y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran x y pada koordinat kutub menjadi r² cos θ sin θ. Latihan: ubah integran x + y pada koordinat kutub.</p>
+  <p>Contoh: integran x y pada koordinat kutub menjadi r² cos θ sin θ. Latihan: ubah integran x + y pada koordinat kutub beserta unsur luasnya. Kunci: (r cos θ + r sin θ) r dr dθ = r²(cos θ + sin θ) dr dθ.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran yang sengaja ditulis campuran; bentuk seperti itu tidak dipakai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 3 dan Subbab B Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemeriksaan konversi.</p>
+  <p>Subbab ini memakai Subbab B Bab 3 dan Subbab B Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan peubah kartesius pada batas, sehingga integralnya tidak dapat dievaluasi.</p>
 
@@ -2472,11 +2472,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pembandingnya, lalu hitung taksirannya, kemudian bandingkan hasilnya, misalnya tabung bervolume 12π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume tabung 12π masuk akal karena terletak antara volume kerucut dan tabung yang memuatnya. Latihan: periksa hasil 60 untuk tabung berjari-jari 2 dan tinggi 3.</p>
+  <p>Contoh: volume tabung 12π masuk akal karena sama dengan π(2²)(3). Latihan: periksa apakah hasil 60 masuk akal untuk volume tabung berjari-jari 2 dan tinggi 3. Kunci: tidak masuk akal karena volume eksaknya 12π ≈ 37,70, sehingga 60 melampaui nilai sebenarnya lebih dari 50%.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran dipakai sebagai penyaring kekeliruan besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian kesalahan konversi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian kesalahan konversi. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima jawaban akhir tanpa pemeriksaan taksiran maupun satuan.</p>
 
@@ -2509,11 +2509,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah titiknya, lalu ubah persamaannya, kemudian periksa pada titik sumbu, misalnya titik (−1, √3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (−1, √3) memiliki r = 2 dan θ = 2π/3 sehingga pasangan kutubnya (2, 2π/3). Latihan: ubah titik (2, −2) ke koordinat kutub.</p>
+  <p>Contoh: titik (−1, √3) memiliki r = 2 dan θ = 2π/3 sehingga pasangan kutubnya (2, 2π/3). Latihan: ubah titik (2, −2) ke koordinat kutub dengan r > 0 dan 0 ≤ θ < 2π. Kunci: r = √(4 + 4) = 2√2 dan titik di kuadran IV memberi θ = 7π/4, yaitu (2√2, 7π/4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan wakil sudut di luar selang utama; satu wakil dipakai pada setiap jawaban.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai konversi Bab 1 dan sudut istimewa Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 dan §15.4 latihan kutub.</p>
+  <p>Subbab ini memakai konversi Bab 1 dan sudut istimewa Buku 02 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca kuadran dari tanda x dan y secara terbalik, sehingga sudutnya bercermin.</p>
 
@@ -2537,11 +2537,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan batas sudutnya, lalu integralkan setengah r², kemudian bandingkan dengan bangun pembanding, misalnya r = 2 sin θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah di dalam r = 2 sin θ memiliki luas π, sama dengan lingkaran berjari-jari 1. Latihan: hitung luas daerah di dalam r = 4 sin θ.</p>
+  <p>Contoh: daerah di dalam r = 2 sin θ memiliki luas π, sama dengan lingkaran berjari-jari 1. Latihan: hitung luas daerah di dalam r = 4 sin θ. Kunci: ½∫₀^π 16 sin² θ dθ = 4π (lingkaran berjari-jari 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas daerah yang batasnya berganti kurva; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai luas daerah Bab 2 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 dan §5.3 latihan kutub.</p>
+  <p>Subbab ini memakai luas daerah Bab 2 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan r² tanpa faktor setengah, sehingga luasnya dua kali lipat.</p>
 
@@ -2565,11 +2565,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah integrannya, lalu susun batasnya, kemudian evaluasi berurutan, misalnya r² cos θ pada setengah cakram.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran r² cos θ pada setengah cakram y ≥ 0 berjari-jari 1 bernilai 1/2. Latihan: hitung integran r³ pada cakram yang sama.</p>
+  <p>Contoh: integran r² sin θ pada setengah cakram y ≥ 0 berjari-jari 1 bernilai ∫₀^π∫₀¹ (r² sin θ) r dr dθ = (2)(1/4) = 1/2. Latihan: hitung integran r³ pada setengah cakram yang sama. Kunci: ∫₀^π∫₀¹ r³·r dr dθ = π·(1/5) = π/5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran yang memerlukan substitusi sudut; bentuknya jarang muncul pada latihan kutub.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral lipat kutub Bab 3 dan Subbab B. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Polar Coordinates*, latihan campuran.</p>
+  <p>Subbab ini memakai integral lipat kutub Bab 3 dan Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.3; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan batas θ lebih dahulu padahal batas r bergantung sudut, sehingga integralnya tidak dapat dievaluasi.</p>
 
@@ -2593,11 +2593,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jadikan penyebutnya berkonstanta 1, lalu baca eksentrisitasnya, kemudian tentukan jenis dan titik puncaknya, misalnya r = 8/(2 + 2 cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 8/(2 + 2 cos θ) menjadi r = 4/(1 + cos θ) yang berupa parabola dengan e = 1. Latihan: tentukan jenis konik r = 6/(3 − cos θ).</p>
+  <p>Contoh: r = 8/(2 + 2 cos θ) menjadi r = 4/(1 + cos θ) yang berupa parabola dengan e = 1. Latihan: tentukan jenis konik r = 6/(3 − cos θ). Kunci: r = 2/(1 − (1/3) cos θ) memiliki e = 1/3 < 1, sehingga berupa elips.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konik yang berpusat di luar sumbu utama; bentuknya tidak muncul pada latihan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai konik kutub Bab 4 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 dan §15.4 latihan kutub.</p>
+  <p>Subbab ini memakai konik kutub Bab 4 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.6; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca eksentrisitas langsung dari penyebut yang belum berkonstanta 1.</p>
 
@@ -2621,11 +2621,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tandanya, lalu periksa satuannya, kemudian bandingkan dengan taksiran, misalnya luas π untuk r = 2 sin θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas π masuk akal karena kurvanya berupa lingkaran berjari-jari 1. Latihan: periksa hasil 2π untuk kurva yang sama.</p>
+  <p>Contoh: luas π masuk akal untuk r = 2 sin θ karena kurvanya berupa lingkaran berjari-jari 1. Latihan: periksa apakah hasil 2π masuk akal untuk r = 2 sin θ. Kunci: tidak, karena jari-jarinya 1 sehingga luas eksak hanya π; nilai 2π terjadi jika lupa membagi dua pada rumus ½∫ r² dθ atau mengintegralkan pada 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan kutub. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 dan §5.3 latihan kutub.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan kutub. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima luas negatif sebagai hasil akhir karena langkah integralnya dianggap benar.</p>
 
@@ -2658,11 +2658,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung jari-jari atau jaraknya, lalu tentukan sudutnya, kemudian susun pasangannya, misalnya titik (1, 1, √2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (1, 1, √2) memiliki koordinat silinder (√2, π/4, √2) dan koordinat bola (2, π/4, π/4). Latihan: ubah titik (0, 2, 0) ke kedua sistem itu.</p>
+  <p>Contoh: titik (1, 1, √2) memiliki koordinat silinder (√2, π/4, √2) dan koordinat bola (2, π/4, π/4). Latihan: ubah titik (0, 2, 0) ke kedua sistem itu. Kunci: silinder (2, π/2, 0) dan bola (2, π/2, π/2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik dengan sudut bukan istimewa; latihan memakai sudut istimewa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 dan Bab 7 serta Subbab E Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 latihan.</p>
+  <p>Subbab ini memakai Bab 5 dan Bab 7 serta Subbab E Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar azimut dengan kolatitud pada koordinat bola, sehingga pasangannya salah urutan.</p>
 
@@ -2686,11 +2686,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti peubahnya, lalu sederhanakan, kemudian kenali bentuk permukaannya, misalnya z = √(x² + y²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: z = √(x² + y²) menjadi z = r pada silinder dan φ = π/4 pada bola. Latihan: ubah x² + y² + z² = 9 ke kedua sistem.</p>
+  <p>Contoh: z = √(x² + y²) menjadi z = r pada silinder dan φ = π/4 pada bola. Latihan: ubah x² + y² + z² = 9 ke kedua sistem. Kunci: silinder r² + z² = 9 dan bola ρ = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang sumbunya bergeser; bentuknya memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 5 dan Subbab C Bab 7. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.4 dan §5.5 latihan.</p>
+  <p>Subbab ini memakai Subbab C Bab 5 dan Subbab C Bab 7. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah kerucut menjadi φ tetap tanpa memeriksa kemiringannya, sehingga sudutnya salah.</p>
 
@@ -2714,11 +2714,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas z-nya, lalu susun batas r, kemudian periksa hasilnya, misalnya benda antara z = r² dan z = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = 9 memiliki volume 81π/2. Latihan: hitung volume benda antara z = r² dan z = 4.</p>
+  <p>Contoh: benda antara z = r² dan z = 9 memiliki volume 81π/2. Latihan: hitung volume benda antara z = r² dan z = 4. Kunci: ∫₀²π∫₀²∫_{r²}⁴ r dz dr dθ = 2π∫₀² (4r − r³) dr = 2π(8 − 4) = 8π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alas yang bukan cakram; bentuk itu memakai batas r yang bergantung sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral silinder Bab 6 dan volume Bab 9. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, latihan koordinat silinder dan bola.</p>
+  <p>Subbab ini memakai integral silinder Bab 6 dan volume Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas r sampai 9, padahal batas itu berasal dari z = 9 dan harus diakar.</p>
 
@@ -2742,11 +2742,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan batas φ-nya, lalu susun batas ρ, kemudian periksa hasilnya, misalnya irisan bola di dalam kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 1 di dalam kerucut φ = π/4 memiliki volume (2π/3)(1 − √2/2) ≈ 0,61. Latihan: hitung irisan yang sama untuk kerucut φ = π/3.</p>
+  <p>Contoh: irisan bola berjari-jari 1 di dalam kerucut φ = π/4 memiliki volume (2π/3)(1 − √2/2) ≈ 0,61. Latihan: hitung irisan yang sama untuk kerucut φ = π/3. Kunci: (2π/3)(1 − cos(π/3)) = (2π/3)(1/2) = π/3 ≈ 1,047.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas irisan oleh bidang datar; bentuknya memakai batas ρ yang bergantung φ.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral bola Bab 8 dan volume Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 latihan.</p>
+  <p>Subbab ini memakai integral bola Bab 8 dan volume Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas φ penuh pada kerucut, sehingga volumenya berubah menjadi belahan bola.</p>
 
@@ -2770,11 +2770,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bangun pemuatnya, lalu bandingkan hasilnya, kemudian periksa satuannya, misalnya volume 81π/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume 81π/2 terletak di antara tabung bervolume 81π dan kerucut bervolume 27π. Latihan: periksa hasil 300 untuk benda yang sama.</p>
+  <p>Contoh: volume 81π/2 ≈ 127,23 terletak di antara kerucut bervolume 27π ≈ 84,82 dan tabung bervolume 81π ≈ 254,47. Latihan: periksa apakah hasil 300 masuk akal untuk benda antara z = r² dan z = 9. Kunci: tidak masuk akal karena melampaui volume tabung pemuatnya (81π ≈ 254,47).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; pemeriksaan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.4 dan §5.5 latihan.</p>
+  <p>Subbab ini memakai Subbab C dan D serta taksiran Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima volume yang melebihi tabung pemuatnya karena langkah integralnya rapi.</p>
 
@@ -2798,11 +2798,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bentuk wilayahnya, lalu pilih sistemnya, kemudian tuliskan alasannya, misalnya tiga soal dengan sistem berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung memilih silinder, bola memilih bola, dan balok tetap kartesius. Latihan: pilih sistem untuk kerucut terpancung.</p>
+  <p>Contoh: tabung memilih silinder, bola memilih bola, dan balok tetap kartesius. Latihan: pilih sistem koordinat untuk kerucut terpancung (1 ≤ r ≤ 3, 0 ≤ z ≤ 4) dan tuliskan batasnya. Kunci: koordinat silinder dengan 0 ≤ θ ≤ 2π, 0 ≤ z ≤ 4, dan 0 ≤ r ≤ 3 − z/2 (atau batas z tergantung r).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang sama kuat pada dua sistem; pilihan jatuh pada batas yang lebih sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai peta pemilihan Bab 11 dan Subbab A sampai E. Sumber: Paul Dawkins, *Paul's Online Math Notes: Calculus III*, latihan koordinat silinder dan bola.</p>
+  <p>Subbab ini memakai peta pemilihan Bab 11 dan Subbab A sampai E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih sistem tanpa menuliskan alasannya, sehingga kekeliruan pilihan tidak terlihat.</p>
 
@@ -2835,11 +2835,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih kasus eksaknya, lalu hitung dengan rumus yang dipakai, kemudian bandingkan hasilnya, misalnya bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rumus ∫₀²π∫₀^π∫₀¹ ρ² sin φ dρ dφ dθ memberi 4π/3, sesuai volume bola satuan. Latihan: uji rumus silinder pada tabung berjari-jari 1 dan tinggi 1.</p>
+  <p>Contoh: rumus ∫₀²π∫₀^π∫₀¹ ρ² sin φ dρ dφ dθ memberi 4π/3, sesuai volume bola satuan. Latihan: uji rumus silinder pada tabung berjari-jari 1 dan tinggi 1. Kunci: ∫₀²π∫₀¹∫₀¹ r dz dr dθ = 2π·(1/2)·1 = π, cocok dengan πR²h.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus khusus dengan jari-jari pecahan; kasus uji memakai jari-jari satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 dan Bab 12 serta volume bola Buku 15 Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 verifikasi.</p>
+  <p>Subbab ini memakai Bab 9 dan Bab 12 serta volume bola Buku 15 Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji rumus pada bangun yang rumusnya juga belum diketahui, sehingga pemeriksaannya tidak bermakna.</p>
 
@@ -2863,11 +2863,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetri wilayahnya, lalu periksa kegenapan integrannya, kemudian simpulkan hasilnya, misalnya integran x pada bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran x pada bola satuan harus bernilai nol karena ganjil terhadap x. Latihan: periksa integran y z pada bola satuan.</p>
+  <p>Contoh: integran x pada bola satuan bernilai nol karena fungsi ganjil terhadap x pada domain simetris. Latihan: periksa nilai integral y z pada bola satuan. Kunci: bernilai 0 karena integran ganjil terhadap y (dan juga terhadap z) pada domain simetris.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri terhadap bidang miring; pemeriksaan memakai bidang koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai simetri Buku 19 Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemeriksaan hasil.</p>
+  <p>Subbab ini memakai simetri Buku 19 Bab 6 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil bukan nol pada integran ganjil karena langkah integralnya panjang.</p>
 
@@ -2891,11 +2891,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gandakan jari-jarinya, lalu hitung hasil barunya, kemudian bandingkan dengan hasil semula, misalnya cakram berjari-jari 2 dan 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram berjari-jari 4 memiliki luas 4 kali luas cakram berjari-jari 2, yaitu 16π. Latihan: hitung pertumbuhan volume bola bila jari-jarinya digandakan.</p>
+  <p>Contoh: cakram berjari-jari 4 memiliki luas 4 kali luas cakram berjari-jari 2, yaitu 16π. Latihan: hitung faktor pertumbuhan volume bola bila jari-jarinya digandakan. Kunci: 2³ = 8 kali lipat (karena V sebanding dengan R³).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penskalaan pada arah tunggal; penskalaan di sini seragam.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 9. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Checking Answers in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab D Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pertumbuhan linear untuk luas, sehingga skalanya tidak sesuai.</p>
 
@@ -2919,11 +2919,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan batas taksirannya, lalu bandingkan hasilnya, kemudian periksa satuannya, misalnya paraboloid bervolume 8π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume 8π untuk paraboloid terletak di antara volume kerucut dan tabung pemuatnya. Latihan: periksa volume 50 untuk paraboloid yang sama.</p>
+  <p>Contoh: volume 8π untuk paraboloid terletak di antara volume kerucut (16π/3) dan tabung pemuatnya (16π). Latihan: periksa apakah volume 50 masuk akal untuk paraboloid 0 ≤ z ≤ 4 − r². Kunci: di ambang batas atas (16π ≈ 50,27), hampir menyentuh volume tabung pemuatnya padahal paraboloid jauh lebih ramping, sehingga 50 patut dicurigai dan nilai benarnya 8π ≈ 25,13.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8 verifikasi.</p>
+  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil di luar selang taksiran karena langkah aljabarnya tampak rapi.</p>
 
@@ -2947,11 +2947,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan satuan integrannya, lalu kalikan dengan satuan unsur, kemudian cocokkan dengan besarannya, misalnya kepadatan kg/m³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kepadatan 3 kg/m³ pada volume 4 m³ memberi massa 12 kg lewat integral bola. Latihan: tentukan satuan hasil integral bersatuan J/m³ pada volume m³.</p>
+  <p>Contoh: kepadatan 3 kg/m³ pada volume 4 m³ memberi massa 12 kg lewat integral bola. Latihan: tentukan satuan hasil integral fungsi kerapatan energi bersatuan J/m³ pada volume bersatuan m³. Kunci: (J/m³)·m³ = Joule (J).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan dibiarkan dalam sistem yang dipakai soal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai satuan Buku 19 Bab 10 dan Subbab A sampai D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 pemeriksaan hasil.</p>
+  <p>Subbab ini memakai satuan Buku 19 Bab 10 dan Subbab A sampai D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satuan hasil sebagai satuan integran saja, sehingga besarannya tidak sesuai.</p>
 
@@ -2975,11 +2975,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kelebaran selangnya, lalu pilih pemeriksaan kedua, kemudian ulangi verifikasinya, misalnya selang yang sangat lebar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selang antara 0 dan 100 untuk paraboloid tidak menyaring kekeliruan, sehingga perlu kasus eksak. Latihan: tentukan pemeriksaan tambahan untuk volume kerucut.</p>
+  <p>Contoh: selang antara 0 dan 100 untuk paraboloid tidak menyaring kekeliruan, sehingga perlu kasus eksak. Latihan: tentukan pemeriksaan tambahan selain taksiran selang untuk memverifikasi volume kerucut z = r (0 ≤ z ≤ 3). Kunci: bandingkan dengan rumus dasar V = (1/3)πR²h = (1/3)π(3²)(3) = 9π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyusunan baterai pemeriksaan yang lengkap; contoh dibatasi pada dua pemeriksaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian verifikasi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Checking Answers in Curvilinear Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian verifikasi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hasilnya benar hanya karena lolos satu pemeriksaan yang longgar.</p>
 
@@ -3012,11 +3012,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan wilayahnya, lalu pilih sistemnya dengan alasan, kemudian tentukan Jacobiannya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memilih koordinat bola dengan Jacobian ρ² sin φ. Latihan: pertanggungjawabkan pilihan untuk tabung dengan tutup bola.</p>
+  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memilih koordinat bola dengan Jacobian ρ² sin φ. Latihan: pertanggungjawabkan pilihan sistem untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola (z ≥ 1). Kunci: bagi menjadi dua bagian: bagian tabung memakai silinder (r dz dr dθ) dan tutup setengah bola memakai bola (ρ² sin φ dρ dφ dθ) atau silinder.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang memerlukan dua sistem sekaligus dalam satu integral; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai peta pemilihan Bab 11 dan Jacobian Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 sampai §15.9 latihan.</p>
+  <p>Subbab ini memakai peta pemilihan Bab 11 dan Jacobian Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 dan §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan pilihan sistem tanpa alasan, sehingga kekeliruan pilihan tidak terlihat.</p>
 
@@ -3040,11 +3040,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah sisi bawah wilayahnya, lalu sisi atasnya, kemudian periksa peubah yang tersisa, misalnya batas z dari r² sampai 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah di atas z = x² + y² dan di bawah z = 4 berubah menjadi batas z dari r² sampai 4. Latihan: ubah batas wilayah di atas z = x² + y² dan di bawah z = 9.</p>
+  <p>Contoh: wilayah di atas z = x² + y² dan di bawah z = 4 berubah menjadi batas silinder r² ≤ z ≤ 4 dengan 0 ≤ r ≤ 2. Latihan: ubah batas wilayah di atas z = x² + y² dan di bawah z = 9 ke silinder. Kunci: r² ≤ z ≤ 9, 0 ≤ r ≤ 3, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas yang memerlukan penggantian peubah umum; bentuk itu ada pada Buku 19 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 6 dan Subbab C Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 sampai §5.7 latihan campuran.</p>
+  <p>Subbab ini memakai Subbab B Bab 6 dan Subbab C Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan x dan y pada batas, sehingga integralnya tidak dapat dievaluasi.</p>
 
@@ -3068,11 +3068,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun lapis terdalam, lalu lapis tengah, kemudian lapis terluar, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola dan kerucut memakai ρ dari 0 sampai 2, φ dari 0 sampai π/4, dan θ penuh. Latihan: susun batas untuk tabung dengan tutup bola.</p>
+  <p>Contoh: irisan bola dan kerucut memakai ρ dari 0 sampai 2, φ dari 0 sampai π/4, dan θ penuh. Latihan: susun batas untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola di atas z = 1 (berpusat di (0, 0, 1)). Kunci: bagian tabung 0 ≤ z ≤ 1, 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π; tutup bola 1 ≤ z ≤ 1 + √(1 − r²), 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan urutan yang tidak baku; urutan yang dipakai selalu ρ, φ, θ atau z, r, θ.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab E Bab 10. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Choosing Coordinates*, latihan wilayah rumit.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab E Bab 10. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan batas yang memuat peubah pada lapis terluar, sehingga hasilnya bukan bilangan.</p>
 
@@ -3096,11 +3096,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama evaluasi lapis terdalam, lalu lapis berikutnya, kemudian periksa hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 bervolume 2π(8/3 − 4√2/3) ≈ 4,9. Latihan: periksa hasil itu terhadap volume bola penuh 32π/3.</p>
+  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 bervolume 2π(8/3 − 4√2/3) ≈ 4,91. Latihan: periksa hasil itu terhadap volume bola penuh 32π/3 ≈ 33,51. Kunci: 4,91/33,51 ≈ 14,6% dari volume bola penuh (masuk akal karena φ ≤ π/4 mencakup sebagian kecil belahan atas).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas evaluasi dengan perangkat lunak; seluruh langkah dikerjakan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C serta penyusunan batas pada Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7 sampai §15.9 latihan.</p>
+  <p>Subbab ini memakai Subbab C serta penyusunan batas pada Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan irisan dengan bangun penuh tanpa memeriksa bagian yang terpotong.</p>
 
@@ -3124,11 +3124,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan wilayahnya, lalu alasannya, kemudian batasnya, dan terakhir hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 4, φ = π/4, batas ρ dan φ, serta hasil ≈ 4,9. Latihan: susun laporan untuk tabung dengan tutup bola.</p>
+  <p>Contoh: laporan irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 4, φ ≤ π/4, batas ρ dan φ, serta hasil ≈ 4,91. Latihan: susun ringkasan hasil volume tabung berjari-jari 1 tinggi 1 dengan tutup setengah bola berjari-jari 1. Kunci: V_total = V_tabung + V_tutup = π + 2π/3 = 5π/3 ≈ 5,236.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunan laporan dibatasi pada empat bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan lintas topik. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.3 sampai §5.7 latihan campuran.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan lintas topik. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil akhir tanpa menyertakan alasan pemilihan sistem dan batasnya.</p>
 
@@ -3161,11 +3161,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar potongan melintangnya, lalu sebutkan permukaan pembatasnya, kemudian tentukan wilayahnya, misalnya bola dengan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 berbentuk sabuk setinggi 1,5. Latihan: gambarkan potongan melintang untuk kerucut φ = π/4.</p>
+  <p>Contoh: wilayah di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 pada belahan atas z ≥ 0 berbentuk sabuk dengan ketinggian z dari 0 hingga 2 cos(π/3) = 1. Latihan: tentukan ketinggian z maksimum untuk sabuk serupa dengan kerucut φ = π/4 pada z ≥ 0. Kunci: z_maks = 2 cos(π/4) = √2 ≈ 1,414.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang tidak bersimetri putar; bentuk seperti itu di luar cakupan studi kasus ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 7 dan Subbab A Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 studi kasus.</p>
+  <p>Subbab ini memakai Subbab C Bab 7 dan Subbab A Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca kerucut sebagai bidang datar, sehingga wilayahnya dianggap tabung.</p>
 
@@ -3189,11 +3189,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sederhana, misalnya batas z dari √3 r sampai √(4 − r²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada silinder batas z berjalan dari √3 r sampai √(4 − r²), sedangkan pada bola cukup φ dari π/3 sampai π/2. Latihan: susun batas silinder untuk kerucut φ = π/4.</p>
+  <p>Contoh: pada silinder batas z berjalan dari 0 hingga min(√3 r, √(4 − r²)) dengan dua bagian r, sedangkan pada bola cukup φ dari π/3 sampai π/2 dan 0 ≤ ρ ≤ 2. Latihan: susun batas bola untuk kerucut φ = π/4 pada belahan atas z ≥ 0 di dalam bola ρ = 2. Kunci: 0 ≤ ρ ≤ 2, π/4 ≤ φ ≤ π/2, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan waktu hitung; pilihan didasarkan pada bentuk batasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab E Bab 11 dan Subbab B Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 studi kasus koordinat.</p>
+  <p>Subbab ini memakai Subbab E Bab 11 dan Subbab B Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih silinder karena terbiasa, sehingga muncul dua akar pada batas z.</p>
 
@@ -3217,11 +3217,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan ketiga batasnya, lalu kalikan dengan Jacobiannya, kemudian susun integralnya, misalnya volume sabuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume sabuk ditulis ∫₀²π∫_{π/3}^{π/2}∫₀² ρ² sin φ dρ dφ dθ. Latihan: tuliskan integral untuk kerucut φ = π/4 dengan batas yang sama.</p>
+  <p>Contoh: volume sabuk ditulis ∫₀²π∫_{π/3}^{π/2}∫₀² ρ² sin φ dρ dφ dθ. Latihan: tuliskan integral untuk sabuk kerucut φ = π/4 pada belahan atas bola berjari-jari 2. Kunci: ∫₀²π∫_{π/4}^{π/2}∫₀² ρ² sin φ dρ dφ dθ.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggantian peubah umum; kasus ini cukup dengan koordinat bola.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab D Bab 12. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Case Study in Coordinates*.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab D Bab 12. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan Jacobian karena batasnya sudah konstan, sehingga volumenya salah.</p>
 
@@ -3245,11 +3245,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama evaluasi lapis ρ, lalu lapis φ, kemudian lapis θ, misalnya sabuk pada bola berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sabuk di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 bervolume 8π/3 ≈ 8,38. Latihan: hitung volume sabuk itu bila kerucutnya φ = π/4.</p>
+  <p>Contoh: sabuk di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 pada z ≥ 0 bervolume 8π/3 ≈ 8,38. Latihan: hitung volume sabuk itu bila kerucutnya φ = π/4. Kunci: 2π·(8/3)·(cos(π/4) − cos(π/2)) = (16π/3)(√2/2) = 8√2π/3 ≈ 11,846.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil dalam bentuk desimal panjang; hasil dinyatakan dalam bentuk π.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan volume bangun Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8 studi kasus.</p>
+  <p>Subbab ini memakai Subbab C dan volume bangun Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan φ dari 0 sampai π/2, sehingga bagian dalam kerucut ikut terhitung.</p>
 
@@ -3273,11 +3273,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama sebutkan bentuk batasnya, lalu sebutkan simetrinya, kemudian simpulkan pilihannya, misalnya sabuk pada bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: koordinat bola dipilih karena batas ρ dan φ konstan serta wilayahnya bersimetri terhadap titik asal. Latihan: tuliskan pertanggungjawaban untuk kasus tabung dengan tutup bola.</p>
+  <p>Contoh: koordinat bola dipilih karena batas ρ dan φ konstan serta wilayahnya bersimetri terhadap titik asal. Latihan: tuliskan alasan pemilihan dua sistem berbeda untuk kasus tabung dengan tutup bola. Kunci: bagian bawah bersimetri sumbu z (silinder memberi batas konstan 0 ≤ z ≤ h, 0 ≤ r ≤ R), sedangkan tutup atas berpusat di bidang atas lebih ringkas jika dihitung lewat rumus/koordinat bola.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan dengan sistem di luar empat sistem baku; pilihan dibatasi pada empat sistem.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab A Bab 18. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5 studi kasus koordinat.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab A Bab 18. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5; Pembanding: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mempertanggungjawabkan pilihan dengan alasan kebiasaan, bukan dengan bentuk batas.</p>
 
@@ -3301,11 +3301,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bagian-bagiannya, lalu pilih sistem tiap bagian, kemudian jumlahkan hasilnya, misalnya tabung dengan tutup bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 dengan tutup setengah bola dihitung dalam silinder lalu bola, hasilnya 5π/3. Latihan: hitung tabung berjari-jari 2 dengan tutup setengah bola.</p>
+  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 dengan tutup setengah bola dihitung dalam silinder lalu bola, hasilnya 5π/3. Latihan: hitung volume tabung berjari-jari 2 dan tinggi 2 dengan tutup setengah bola berjari-jari 2. Kunci: V_tabung = π(2²)(2) = 8π dan V_setengah_bola = (2/3)π(2³) = 16π/3, sehingga V_total = 40π/3 ≈ 41,89.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lebih dari dua bagian; bentuk yang lebih rumit dipecah berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup studi kasus. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Case Study in Coordinates*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup studi kasus. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.8; Pembanding: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa satu sistem untuk seluruh wilayah, sehingga muncul batas yang sangat rumit.</p>
 
