@@ -6,8 +6,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-MODEL_ID = "gemini-4-hydrogen"
-API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_ID}:generateContent"
+PRIMARY_MODEL = "gemini-4-hydrogen"
+FALLBACK_MODEL = "gemini-3.8-flash"
 
 
 def run_cmd(cmd: list[str]) -> tuple[int, str]:
@@ -18,7 +18,7 @@ def run_cmd(cmd: list[str]) -> tuple[int, str]:
 
 def collect_api_keys() -> list[tuple[str, str]]:
     keys: list[tuple[str, str]] = []
-    for i in range(1, 16):
+    for i in range(1, 55):
         name = f"GEMINI_API_KEY_{i:02d}"
         val = os.environ.get(name, "").strip()
         if val:
@@ -30,6 +30,15 @@ def collect_api_keys() -> list[tuple[str, str]]:
         return []
     start = int(os.environ.get("GITHUB_RUN_NUMBER", "0") or 0) % len(keys)
     return keys[start:] + keys[:start]
+
+
+def resolve_models() -> list[str]:
+    choice = (os.environ.get("INPUT_MODEL", "") or "auto").strip().lower()
+    if choice == FALLBACK_MODEL:
+        return [FALLBACK_MODEL]
+    if choice == PRIMARY_MODEL:
+        return [PRIMARY_MODEL]
+    return [PRIMARY_MODEL, FALLBACK_MODEL]
 
 
 def get_diff_range() -> tuple[str, str]:
@@ -57,45 +66,57 @@ def find_target_files() -> list[str]:
     return []
 
 
-def call_gemini(prompt: str, keys: list[tuple[str, str]]) -> tuple[str, str]:
+def build_generation_config(model_id: str, use_thinking: bool) -> dict:
+    # Gemini 3.8 Flash tidak mendukung parameter temperature; gunakan thinkingConfig saja
+    if model_id == FALLBACK_MODEL:
+        if use_thinking:
+            return {"thinkingConfig": {"thinkingLevel": "high"}}
+        return {}
+    cfg: dict = {"temperature": 0.2}
+    if use_thinking:
+        cfg["thinkingConfig"] = {"thinkingLevel": "high"}
+    return cfg
+
+
+def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> tuple[str, str, str]:
     last_err = ""
-    for key_name, api_key in keys:
-        for use_thinking in (True, False):
-            gen_cfg: dict = {"temperature": 0.2}
-            if use_thinking:
-                gen_cfg["thinkingConfig"] = {"thinkingLevel": "high"}
-            payload = {
-                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": gen_cfg,
-            }
-            req = urllib.request.Request(
-                f"{API_URL}?key={api_key}",
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=180) as resp:
-                    body = json.loads(resp.read().decode("utf-8"))
-                candidates = body.get("candidates") or []
-                if not candidates:
-                    last_err = f"{key_name}: respons kosong ({body})"
+    for model_id in models:
+        api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+        for key_name, api_key in keys:
+            for use_thinking in (True, False):
+                gen_cfg = build_generation_config(model_id, use_thinking)
+                payload: dict = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+                if gen_cfg:
+                    payload["generationConfig"] = gen_cfg
+                req = urllib.request.Request(
+                    f"{api_url}?key={api_key}",
+                    data=json.dumps(payload).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=180) as resp:
+                        body = json.loads(resp.read().decode("utf-8"))
+                    candidates = body.get("candidates") or []
+                    if not candidates:
+                        last_err = f"{model_id}/{key_name}: respons kosong ({body})"
+                        break
+                    parts = candidates[0].get("content", {}).get("parts", [])
+                    text = "\n".join(p.get("text", "") for p in parts if p.get("text"))
+                    return text.strip(), key_name, model_id
+                except urllib.error.HTTPError as exc:
+                    err_body = exc.read().decode("utf-8", errors="replace")
+                    last_err = f"{model_id}/{key_name} HTTP {exc.code}: {err_body[:300]}"
+                    if exc.code == 400 and use_thinking and "thinking" in err_body.lower():
+                        continue
+                    if exc.code in (429, 403, 503):
+                        break
                     break
-                parts = candidates[0].get("content", {}).get("parts", [])
-                text = "\n".join(p.get("text", "") for p in parts if p.get("text"))
-                return text.strip(), key_name
-            except urllib.error.HTTPError as exc:
-                err_body = exc.read().decode("utf-8", errors="replace")
-                last_err = f"{key_name} HTTP {exc.code}: {err_body[:300]}"
-                if exc.code == 400 and use_thinking and "thinking" in err_body.lower():
-                    continue
-                if exc.code in (429, 403, 503):
+                except Exception as exc:
+                    last_err = f"{model_id}/{key_name}: {exc}"
                     break
-                break
-            except Exception as exc:
-                last_err = f"{key_name}: {exc}"
-                break
-    raise RuntimeError(f"Semua API key gagal memanggil {MODEL_ID}. Terakhir: {last_err}")
+        print(f"[PERINGATAN] Semua API key gagal untuk model {model_id}. Terakhir: {last_err}", file=sys.stderr)
+    raise RuntimeError(f"Semua model ({', '.join(models)}) dan semua API key gagal. Terakhir: {last_err}")
 
 
 def post_commit_comment(sha: str, body: str) -> None:
@@ -122,15 +143,18 @@ def post_commit_comment(sha: str, body: str) -> None:
 def main() -> int:
     keys = collect_api_keys()
     if not keys:
-        print("ERROR: Tidak ada GEMINI_API_KEY_01..15 yang terpasang di Secrets.", file=sys.stderr)
+        print("ERROR: Tidak ada GEMINI_API_KEY_01..54 yang terpasang di Secrets.", file=sys.stderr)
         return 1
+    models = resolve_models()
+    print(f"Urutan rotasi key ({len(keys)} key, mulai dari {keys[0][0]}), model: {models}")
     targets = find_target_files()
     if not targets:
         print("Tidak ada berkas BLUEPRINT_PRODUKSI_EBOOK/*.md yang berubah untuk diaudit.")
         return 0
     panduan = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md").read_text(encoding="utf-8", errors="replace")
     reports: list[str] = []
-    for target in targets[:3]:
+    for idx, target in enumerate(targets[:3]):
+        file_keys = keys[idx % len(keys):] + keys[:idx % len(keys)]
         rc_py, audit_py_out = run_cmd([
             "python3", ".github/workflows/audit_blueprint.py", target,
             "--gerbang", "--config", ".github/workflows/audit_rules.json",
@@ -139,7 +163,7 @@ def main() -> int:
         _, diff_out = run_cmd(["git", "diff", base_ref, head_ref, "--", target])
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
         trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 220.000 karakter dan terpotong.]" if len(full_text) > 220000 else ""
-        prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** (model `{MODEL_ID}`) untuk repositori `Pustaka-Media/Stepping-Stone`.
+        prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
 
 ### Berkas Target
@@ -179,9 +203,9 @@ Lalu sajikan:
 1. Ringkasan skor & status tiga lensa.
 2. Daftar temuan spesifik per subbab (jika ada, sertakan kode subbab + cacat + saran perbaikan konkret).
 3. Catatan verifikasi sumber utama."""
-        review, used_key = call_gemini(prompt, keys)
+        review, used_key, used_model = call_gemini(prompt, file_keys, models)
         section = (
-            f"## Audit AI (`{MODEL_ID}` · `{used_key}`) — `{target}`\n\n"
+            f"## Audit AI (`{used_model}` · `{used_key}`) — `{target}`\n\n"
             f"<details><summary>Hasil audit_blueprint.py (exit {rc_py})</summary>\n\n"
             f"```text\n{audit_py_out[-3500:]}\n```\n\n</details>\n\n"
             f"{review}\n"
