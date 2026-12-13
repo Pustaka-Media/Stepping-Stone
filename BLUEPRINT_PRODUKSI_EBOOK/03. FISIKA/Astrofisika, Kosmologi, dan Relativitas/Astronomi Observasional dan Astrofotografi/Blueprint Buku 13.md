@@ -1,5472 +1,1076 @@
 <h1>Spektroskopi Observasional: Membaca Atmosfir Bintang</h1>
-
 <h2>Daftar Bab Buku 13</h2>
-
-<p><strong>Batas Cakupan:</strong> Spektrograf: grating versus prism; resolusi spektral; garis emisi versus serapan; bintang G2V sebagai standar; efek Doppler dan rotasi bintang; aplikasi: klasifikasi spektral dan exoplanet transit (rujuk Buku 21 (Astrofisika, Kosmologi, dan Relativitas)); spektroskopi bintang variabel. TIDAK membahas spektroskopi laboratorium (milik cabang Fisika Atom, Molekul, dan Optik), tidak membahas teknik transit eksoplanet secara penuh (milik Buku 21 (Astrofisika, Kosmologi, dan Relativitas))</p>
-
+<p><strong>Batas Cakupan:</strong> Spektrograf: grating versus prism; resolusi spektral; garis emisi versus serapan; bintang G2V sebagai standar; efek Doppler dan rotasi bintang; aplikasi: klasifikasi spektral dan eksoplanet transit (rujuk Buku 21 (Astrofisika, Kosmologi, dan Relativitas)); spektroskopi bintang variabel. TIDAK membahas spektroskopi laboratorium (milik cabang Fisika Atom, Molekul, dan Optik), tidak membahas teknik transit eksoplanet secara penuh (milik Buku 21), tidak membahas fisika sensor kamera CCD/CMOS secara mendalam (milik Buku 11), tidak membahas desain optika teleskop dasar (milik Buku 10), dan tidak membahas pengolahan data katalog survei skala besar (milik Buku 15).</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: spektroskopi Observasional: Membaca Atmosfir Bintang untuk dipakai pada bab berikutnya, "Teknik analisis terkait spektroskopi bintang variabel". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Peta Spektroskopi Observasional dan Peran Cahaya Bintang</h2></summary>
+<p><strong>Catatan:</strong> Spektroskopi memecah cahaya bintang menurut panjang gelombang untuk membaca suhu, komposisi kimia, kecepatan, dan gravitasi atmosfer bintang dari jarak jauh.</p>
+<details>
+<summary><h3>A. Informasi Fisis dalam Spektrum Cahaya Bintang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi besaran fisis utama yang dapat diekstrak dari spektrum bintang beserta mekanisme pembawa informasinya.</p>
+<h4>Poin bahasan</h4><p>Kontinum spektrum mencerminkan suhu efektif fotosfer. Posisi dan lebar garis mengungkap komposisi kimia, kecepatan radial, rotasi, dan gravitasi permukaan.</p>
+<h4>Definisi &amp; notasi</h4><p>F<sub>λ</sub>: kerapatan fluks spektral (W·m<sup>−2</sup>·nm<sup>−1</sup>); λ: panjang gelombang (nm atau Å); T<sub>eff</sub>: suhu efektif bintang (K); v<sub>r</sub>: kecepatan radial (km/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pisahkan spektrum menjadi kurva kontinum halus dan garis diskrit. 2) Petakan suhu T<sub>eff</sub> dari puncak kontinum atau rasio garis. 3) Ukur pergeseran panjang gelombang Δλ untuk v<sub>r</sub> dan lebar garis untuk rotasi atau tekanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Vega, puncak energi kontinum berada di wilayah biru-ultraviolet (~300 nm); garis Balmer hidrogen dalam pada 486,1 nm (Hβ) dan 656,3 nm (Hα) menandakan T<sub>eff</sub> ≈ 9.600 K serta atmosfer kaya hidrogen netral yang terionisasi sebagian. Latihan meniru: Informasi fisis apa yang terutama dibaca dari (a) pergeseran posisi garis dan (b) kemiringan kurva kontinum? Latihan mengubah: Mengapa dua bintang yang tampak sama terang bisa memiliki spektrum sangat berbeda?</p>
+<h4>Batas Cakupan</h4><p>Membahas peta informasi fisis spektroskopi observasional, bukan fisika kuantum atom terisolasi (cabang Fisika Atom, Molekul, dan Optik).</p>
+<h4>Keterkaitan</h4><p>Menjadi kerangka pembuka sebelum membahas tiga hukum Kirchhoff pada Subbab B dan satuan spektral pada Subbab D. Rujukan: Jonathan Tennyson (2011), <em>Astronomical Spectroscopy</em> (ed. 2), Bab 1, §§1.1–1.2; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 1.</p>
 </details>
-
 <details>
-<summary><h2>Bab 2: Teknik analisis terkait spektroskopi bintang variabel</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian spektroskopi bintang variabel dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung spektroskopi bintang variabel; Batas keabsahan dan kegagalan model spektroskopi bintang variabel; Salah tafsir yang lazim mengenai spektroskopi bintang variabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait spektroskopi bintang variabel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian spektroskopi bintang variabel dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian spektroskopi bintang variabel dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektroskopi bintang variabel sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (spektroskopi bintang variabel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektroskopi bintang variabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektroskopi bintang variabel diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektroskopi bintang variabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektroskopi bintang variabel dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada spektroskopi bintang variabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektroskopi bintang variabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektroskopi bintang variabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektroskopi bintang variabel dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektroskopi bintang variabel meletakkan bekal bagi seluruh rangkaian teknik analisis terkait spektroskopi bintang variabel. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektroskopi bintang variabel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektroskopi bintang variabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung spektroskopi bintang variabel pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektroskopi bintang variabel, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (spektroskopi bintang variabel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektroskopi bintang variabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektroskopi bintang variabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektroskopi bintang variabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait spektroskopi bintang variabel yang memuat spektroskopi bintang variabel: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada spektroskopi bintang variabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektroskopi bintang variabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektroskopi bintang variabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait spektroskopi bintang variabel. Ruang subbab sebelumnya ("Pengertian spektroskopi bintang variabel dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian spektroskopi bintang variabel dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Pokok kegagalan model spektroskopi bintang variabel pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektroskopi bintang variabel, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — spektroskopi bintang variabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait spektroskopi bintang variabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektroskopi bintang variabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektroskopi bintang variabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait spektroskopi bintang variabel yang memuat spektroskopi bintang variabel: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada spektroskopi bintang variabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektroskopi bintang variabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektroskopi bintang variabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait spektroskopi bintang variabel. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung spektroskopi bintang variabel") dan subbab berikutnya ("Salah tafsir yang lazim mengenai spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai spektroskopi bintang variabel dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektroskopi bintang variabel dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — spektroskopi bintang variabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait spektroskopi bintang variabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektroskopi bintang variabel bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektroskopi bintang variabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait spektroskopi bintang variabel diambil kasus yang memuat spektroskopi bintang variabel, lalu spektroskopi bintang variabel dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektroskopi bintang variabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektroskopi bintang variabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektroskopi bintang variabel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model spektroskopi bintang variabel") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan teknik analisis terkait spektroskopi bintang variabel dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektroskopi bintang variabel, kekeliruan khas pembaca adalah tertukar antara spektroskopi bintang variabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektroskopi bintang variabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spektroskopi bintang variabel dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektroskopi bintang variabel sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (spektroskopi bintang variabel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektroskopi bintang variabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektroskopi bintang variabel diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektroskopi bintang variabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektroskopi bintang variabel dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada spektroskopi bintang variabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektroskopi bintang variabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektroskopi bintang variabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektroskopi bintang variabel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai spektroskopi bintang variabel") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektroskopi bintang variabel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektroskopi bintang variabel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait spektroskopi bintang variabel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektroskopi bintang variabel dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (spektroskopi bintang variabel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektroskopi bintang variabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektroskopi bintang variabel bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektroskopi bintang variabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait spektroskopi bintang variabel diambil kasus yang memuat spektroskopi bintang variabel, lalu spektroskopi bintang variabel dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektroskopi bintang variabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektroskopi bintang variabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait spektroskopi bintang variabel. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan spektroskopi bintang variabel") dan subbab berikutnya ("Sintesis sementara mengenai spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan teknik analisis terkait spektroskopi bintang variabel dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian teknik analisis terkait spektroskopi bintang variabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektroskopi bintang variabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai spektroskopi bintang variabel dalam teknik analisis terkait spektroskopi bintang variabel</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektroskopi bintang variabel, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — spektroskopi bintang variabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait spektroskopi bintang variabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektroskopi bintang variabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektroskopi bintang variabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait spektroskopi bintang variabel yang memuat spektroskopi bintang variabel: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada spektroskopi bintang variabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektroskopi bintang variabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektroskopi bintang variabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait spektroskopi bintang variabel. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait spektroskopi bintang variabel untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan efek Doppler dan rotasi bintang". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Tiga Hukum Kirchhoff dalam Konteks Atmosfer Bintang dan Nebula</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan tiga hukum Kirchhoff untuk membedakan pembentukan spektrum kontinum, emisi, dan serapan pada objek langit.</p>
+<h4>Poin bahasan</h4><p>Benda padat atau gas sangat rapat dan panas memancarkan kontinum; gas tipis panas memancarkan garis emisi diskrit. Gas tipis lebih dingin di depan sumber kontinum panas menyerap panjang gelombang tertentu dan membentuk garis serapan gelap.</p>
+<h4>Definisi &amp; notasi</h4><p>I<sub>λ</sub>: intensitas spektral; τ<sub>λ</sub>: kedalaman optik pada panjang gelombang λ; Fotosfer: lapisan rapat pembentuk kontinum; Kromosfer/Nebula: gas tipis penghasil garis.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Identifikasi sumber latar: apakah ada sumber kontinum panas di belakang (τ<sub>λ</sub> &gt;&gt; 1). 2) Gas tipis (τ<sub>λ</sub> &lt;&lt; 1) yang lebih dingin di depan sumber kontinum menghasilkan garis serapan. 3) Gas tipis panas tanpa latar kontinum terang menghasilkan garis emisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Fotosfer Matahari (~5.778 K) memancarkan kontinum; atmosfer atas yang lebih dingin (~4.500 K) menyerap foton pada λ = 589,0 nm dan 589,6 nm (natrium D), menghasilkan garis gelap Fraunhofer. Sebaliknya, Nebula Orion M42 tanpa latar bintang langsung di garis pandang memancarkan garis emisi Hα (656,3 nm) terang. Latihan meniru: Jelaskan mengapa spektrum korona Matahari saat gerhana total didominasi garis emisi, bukan serapan. Latihan mengubah: Apa yang terjadi pada garis serapan jika suhu gas di depan sumber kontinum lebih panas daripada suhu sumbernya?</p>
+<h4>Batas Cakupan</h4><p>Membahas interpretasi observasional hukum Kirchhoff, bukan penurunan persamaan transfer radiasi penuh.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan asal-usul tiga jenis spektrum pada Subbab C dan garis emisi nebula pada Bab 13. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 2; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 2.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan efek Doppler dan rotasi bintang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang; Mekanisme efek Doppler dan rotasi bintang langkah demi langkah; Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan efek Doppler dan rotasi bintang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efek Doppler dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek Doppler dan rotasi bintang meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok hubungan dasar efek Doppler pada subbab ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme efek Doppler dan rotasi bintang langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme efek Doppler dan rotasi bintang langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efek Doppler dan rotasi bintang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme efek Doppler dan rotasi bintang langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efek Doppler dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan efek Doppler dan rotasi bintang yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efek Doppler dan rotasi bintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva rotasi galaksi yang datar menuntut halo materi gelap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efek Doppler pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (efek Doppler; rotasi bintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan efek Doppler dan rotasi bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan efek Doppler dan rotasi bintang diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme efek Doppler dan rotasi bintang langkah demi langkah") dan subbab berikutnya ("Penerapan efek Doppler dan rotasi bintang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efek Doppler dan rotasi bintang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan efek Doppler dan rotasi bintang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan efek Doppler dan rotasi bintang dengan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan efek Doppler dan rotasi bintang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan efek Doppler dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan efek Doppler dan rotasi bintang diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan efek Doppler dan rotasi bintang dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek Doppler dan rotasi bintang, kekeliruan khas pembaca adalah tertukar antara efek Doppler dan rotasi bintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian contoh penerapan gagasan efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efek Doppler dalam contoh penerapan gagasan efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Unsur istilah yang menyusunnya (efek Doppler; rotasi bintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan efek Doppler dan rotasi bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan efek Doppler dan rotasi bintang yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan efek Doppler dan rotasi bintang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efek Doppler dan rotasi bintang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan efek Doppler dan rotasi bintang untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang spektrograf: grating versus prism". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>C. Spektrum Kontinum, Garis Emisi, dan Garis Serapan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca bentuk profil spektrum 1D untuk membedakan kontinum benda hitam, puncak emisi, dan lembah serapan.</p>
+<h4>Poin bahasan</h4><p>Spektrum 2D dari kamera diekstrak menjadi kurva 1D (intensitas vs panjang gelombang). Garis serapan berupa lembah di bawah kontinum lokal, sedangkan emisi berupa puncak di atasnya. Bintang Be dapat menampilkan emisi di dalam lembah serapan.</p>
+<h4>Definisi &amp; notasi</h4><p>F<sub>c</sub>(λ): tingkat fluks kontinum lokal; F<sub>λ</sub>: fluks terukur pada panjang gelombang λ; I<sub>norm</sub> = F<sub>λ</sub> / F<sub>c</sub>: intensitas ternormalisasi (syarat F<sub>c</sub> &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan kurva kontinum halus F<sub>c</sub>(λ) di sekitar fitur. 2) Hitung intensitas ternormalisasi I<sub>norm</sub> = F<sub>λ</sub> / F<sub>c</sub> (F<sub>c</sub> &gt; 0). 3) Klasifikasikan fitur: I<sub>norm</sub> &lt; 1 adalah garis serapan, sedangkan I<sub>norm</sub> &gt; 1 adalah garis emisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Hα (656,28 nm), kontinum lokal bintang kelas A F<sub>c</sub> = 2.400 ADU dan pusat garis F<sub>λ</sub> = 720 ADU, sehingga I<sub>norm</sub> = 720 / 2.400 = 0,30 (garis serapan berkedalaman 70%). Pada bintang Be γ Cas, pusat Hα mencapai 8.400 ADU sehingga I<sub>norm</sub> = 3,50 (garis emisi kuat). Latihan meniru: Hitung I<sub>norm</sub> jika F<sub>c</sub> = 1.800 ADU dan puncak garis emisi mencapai 4.500 ADU. Latihan mengubah: Mengapa garis serapan bintang tidak pernah turun hingga nol mutlak (F<sub>λ</sub> = 0)?</p>
+<h4>Batas Cakupan</h4><p>Membahas pembacaan profil spektrum 1D dasar, bukan metode fitting kontinum polinomial (Bab 6E).</p>
+<h4>Keterkaitan</h4><p>Menyiapkan dasar interpretasi grafik sebelum mendefinisikan satuan panjang gelombang pada Subbab D. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 3; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 12.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar spektrograf: grating versus prism; Bukti, data, dan contoh pendukung spektrograf: grating versus prism; Penerapan spektrograf: grating versus prism pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang spektrograf: grating versus prism sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrograf: grating versus prism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian spektrograf: grating versus prism dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrograf: grating versus prism meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrograf: grating versus prism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</li>
-    <li>Pokok hubungan dasar spektrograf: grating versus prism pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — spektrograf: grating versus prism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang spektrograf: grating versus prism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Ruang subbab sebelumnya ("Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrograf: grating versus prism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrograf: grating versus prism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung spektrograf: grating versus prism pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spektrograf: grating versus prism") dan subbab berikutnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan spektrograf: grating versus prism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan spektrograf: grating versus prism pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrograf: grating versus prism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan spektrograf: grating versus prism pada kasus nyata dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrograf: grating versus prism dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrograf: grating versus prism bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektrograf: grating versus prism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang spektrograf: grating versus prism diambil kasus yang memuat spektrograf: grating versus prism, lalu spektrograf: grating versus prism dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrograf: grating versus prism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrograf: grating versus prism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung spektrograf: grating versus prism") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang spektrograf: grating versus prism dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektrograf: grating versus prism, kekeliruan khas pembaca adalah tertukar antara spektrograf: grating versus prism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Pada akhir subbab, pembaca sanggup membedakan spektrograf: grating versus prism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spektrograf: grating versus prism dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spektrograf: grating versus prism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang spektrograf: grating versus prism untuk dipakai pada bab berikutnya, "Model teoretis untuk bintang G2V sebagai standar". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Satuan Panjang Gelombang, Frekuensi, dan Bilangan Gelombang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi satuan panjang gelombang (nm, Å, μm), frekuensi (Hz), dan bilangan gelombang (cm<sup>−1</sup>) serta membedakan λ<sub>udara</sub> dan λ<sub>vakum</sub>.</p>
+<h4>Poin bahasan</h4><p>Dalam spektroskopi optik, 1 nm = 10 Å; Hα berada pada 656,28 nm atau 6.562,8 Å di udara. Spektroskopi inframerah memakai mikrometer (μm) atau bilangan gelombang (cm<sup>−1</sup>). Panjang gelombang di udara sedikit lebih pendek daripada di vakum karena n<sub>udara</sub> ≈ 1,000277.</p>
+<h4>Definisi &amp; notasi</h4><p>λ: panjang gelombang; Å: Angstrom (10<sup>−10</sup> m); ν = c/λ: frekuensi (Hz, syarat λ &gt; 0); σ̃ = 1/λ: bilangan gelombang (cm<sup>−1</sup>); n<sub>udara</sub>: indeks bias udara (~1,000277 di optik).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Konversi dasar: λ(Å) = 10 × λ(nm). 2) Hubungan vakum-udara: λ<sub>vakum</sub> = n<sub>udara</sub> × λ<sub>udara</sub> (pergeseran ~0,18 nm di sekitar Hα). 3) Konversi ke bilangan gelombang: σ̃ (cm<sup>−1</sup>) = 10<sup>7</sup> / λ(nm) untuk λ &gt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Garis emisi [O III]: λ<sub>udara</sub> = 500,684 nm = 5.006,84 Å. Di ruang hampa, dengan n<sub>udara</sub> ≈ 1,000279, λ<sub>vakum</sub> = 500,684 × 1,000279 ≈ 500,824 nm dan σ̃ = 10<sup>7</sup> / 500,684 ≈ 19.972,7 cm<sup>−1</sup>. Latihan meniru: Konversikan garis Hβ di udara λ = 486,133 nm ke Angstrom dan bilangan gelombang (cm<sup>−1</sup>). Latihan mengubah: Mengapa mencampur panjang gelombang laboratorium vakum dan udara fatal saat mengukur kecepatan radial bintang?</p>
+<h4>Batas Cakupan</h4><p>Membahas satuan dan konversi standar optik-NIR astronomis, bukan spektroskopi radio maupun sinar-X.</p>
+<h4>Keterkaitan</h4><p>Menghindari kesalahan satuan saat melakukan kalibrasi panjang gelombang di Bab 6C dan kecepatan radial di Bab 10. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Lampiran G (Spectroscopic Measures and Units); Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Model teoretis untuk bintang G2V sebagai standar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar bintang G2V sebagai standar; Penerapan bintang G2V sebagai standar pada kasus nyata; Salah tafsir yang lazim mengenai bintang G2V sebagai standar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk bintang G2V sebagai standar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bintang G2V sebagai standar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bintang G2V sebagai standar dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bintang G2V sebagai standar, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bintang G2V sebagai standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bintang G2V sebagai standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk bintang G2V sebagai standar yang memuat bintang G2V sebagai standar: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada bintang G2V sebagai standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bintang G2V sebagai standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bintang G2V sebagai standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk bintang G2V sebagai standar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bintang G2V sebagai standar meletakkan bekal bagi seluruh rangkaian model teoretis untuk bintang G2V sebagai standar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bintang G2V sebagai standar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Pokok hubungan dasar bintang G2V sebagai standar pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bintang G2V sebagai standar, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bintang G2V sebagai standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bintang G2V sebagai standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk bintang G2V sebagai standar yang memuat bintang G2V sebagai standar: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada bintang G2V sebagai standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bintang G2V sebagai standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bintang G2V sebagai standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk bintang G2V sebagai standar. Ruang subbab sebelumnya ("Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan bintang G2V sebagai standar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bintang G2V sebagai standar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bintang G2V sebagai standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bintang G2V sebagai standar pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Pada akhir subbab, pembaca sanggup membedakan bintang G2V sebagai standar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk bintang G2V sebagai standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bintang G2V sebagai standar pada kasus nyata dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bintang G2V sebagai standar, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bintang G2V sebagai standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bintang G2V sebagai standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk bintang G2V sebagai standar yang memuat bintang G2V sebagai standar: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada bintang G2V sebagai standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bintang G2V sebagai standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bintang G2V sebagai standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk bintang G2V sebagai standar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bintang G2V sebagai standar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bintang G2V sebagai standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret utama menampung ±90% bintang; titik belok gugus menandai umur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bintang G2V sebagai standar dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — bintang G2V sebagai standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk bintang G2V sebagai standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk bintang G2V sebagai standar. Ruang subbab sebelumnya ("Penerapan bintang G2V sebagai standar pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bintang G2V sebagai standar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan model teoretis untuk bintang G2V sebagai standar dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bintang G2V sebagai standar, kekeliruan khas pembaca adalah tertukar antara bintang G2V sebagai standar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bintang G2V sebagai standar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bintang G2V sebagai standar dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — bintang G2V sebagai standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk bintang G2V sebagai standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk bintang G2V sebagai standar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian model teoretis untuk bintang G2V sebagai standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bintang G2V sebagai standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bintang G2V sebagai standar dalam model teoretis untuk bintang G2V sebagai standar</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk bintang G2V sebagai standar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk bintang G2V sebagai standar untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Posisi Spektroskopi terhadap Fotometri dan Pencitraan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan efisiensi foton dan keunggulan diagnostik spektroskopi dibanding pencitraan langsung serta fotometri filter.</p>
+<h4>Poin bahasan</h4><p>Filter fotometri (misal B, V, R) membagi spektrum menjadi pita ~100 nm (resolusi R ~ 5), sehingga cepat mengumpulkan cahaya bintang redup. Spektrograf membaginya menjadi ratusan hingga ribuan kanal (R ~ 500–50.000), sehingga perlu eksposur lebih lama atau bintang lebih terang. Keduanya saling melengkapi untuk mengamati bintang variabel dan eksoplanet.</p>
+<h4>Definisi &amp; notasi</h4><p>Δλ<sub>filter</sub>: lebar pita filter fotometri (nm); R<sub>eff</sub>: daya pisah efektif; SNR<sub>spec</sub>: rasio sinyal-terhadap-derau per kanal spektrum.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Bandingkan lebar kanal: filter V dengan Δλ = 88 nm yang dibagi spektrograf menjadi 880 piksel (0,1 nm/piksel) menurunkan fluks per piksel sekitar 880×. 2) Untuk menjaga SNR<sub>spec</sub> memadai, amati target 4–6 magnitudo lebih terang daripada batas deteksi pencitraan langsung pada teleskop yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Teleskop 20 cm dapat memotret galaksi magnitudo 15 dengan filter broadband dalam 5 menit. Dengan spektrograf R = 1.500 (dispersi 0,1 nm/piksel), target yang nyaman direkam pada SNR &gt; 30 dalam beberapa menit umumnya bermagnitudo V ≤ 9–10. Latihan meniru: Jika bintang lewat filter selebar 100 nm menghasilkan 100.000 elektron/s, berapa kira-kira laju elektron per kanal jika cahaya yang sama disebar ke 2.000 kanal spektral (asumsi efisiensi optik 50%)? Latihan mengubah: Kapan astronom memilih fotometri multi-pita daripada spektroskopi penuh untuk survei ribuan bintang?</p>
+<h4>Batas Cakupan</h4><p>Membahas kedudukan metode observasional, bukan prosedur reduksi fotometri (Buku 14) maupun pencitraan rig (Buku 12).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantarkan ke fisika pembentukan garis spektrum pada Bab 2 serta desain spektrograf pada Bab 3. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 1.</p>
 </details>
-
-<details>
-<summary><h2>Bab 6: Besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini; Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah; Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk; Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi: klasifikasi spektral dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab berikutnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: klasifikasi spektral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: klasifikasi spektral dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: klasifikasi spektral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: klasifikasi spektral dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: klasifikasi spektral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: klasifikasi spektral dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk; Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah; Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi: klasifikasi spektral dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diambil kasus yang memuat aplikasi: klasifikasi spektral, lalu aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: klasifikasi spektral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: klasifikasi spektral dan exoplanet transit (rujuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok hubungan dasar aplikasi: klasifikasi spektral pada subbab ini</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: klasifikasi spektral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: klasifikasi spektral dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: klasifikasi spektral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: klasifikasi spektral dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: klasifikasi spektral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi: klasifikasi spektral dan exoplanet transit (rujuk untuk dipakai pada bab berikutnya, "Studi kasus: garis emisi versus serapan pada sistem nyata". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Dasar Fisika Pembentukan Garis Spektrum di Atmosfer Bintang</h2></summary>
+<p><strong>Catatan:</strong> Kekuatan dan bentuk garis serapan di atmosfer bintang diatur oleh lompatan energi elektron, kesetimbangan eksitasi-ionisasi termal, serta mekanisme pelebaran garis.</p>
+<details>
+<summary><h3>A. Transisi Elektron, Tingkat Energi Hidrogen, dan Seri Balmer</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung panjang gelombang garis seri Balmer hidrogen dan menjelaskan mengapa garis Hα–Hδ mendominasi spektrum optik.</p>
+<h4>Poin bahasan</h4><p>Elektron hidrogen menyerap foton berenergi sama dengan selisih tingkat n<sub>bawah</sub> dan n<sub>atas</sub>. Transisi dari n = 2 ke n = 3, 4, 5, ... membentuk seri Balmer di wilayah optik (Hα, Hβ, Hγ, Hδ). Transisi dari n = 1 membentuk seri Lyman di ultraviolet jauh yang terhalang atmosfer Bumi.</p>
+<h4>Definisi &amp; notasi</h4><p>n<sub>1</sub>, n<sub>2</sub>: bilangan kuantum utama tingkat bawah dan atas (n<sub>2</sub> &gt; n<sub>1</sub>); R<sub>H</sub>: konstanta Rydberg hidrogen (~1,09678 × 10<sup>7</sup> m<sup>−1</sup>); Balmer jump: lonjakan kontinum di batas 364,6 nm.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung panjang gelombang vakum dengan rumus Rydberg: 1/λ = R<sub>H</sub> · (1/n<sub>1</sub><sup>2</sup> − 1/n<sub>2</sub><sup>2</sup>), dengan n<sub>2</sub> &gt; n<sub>1</sub> ≥ 1. 2) Untuk Balmer, tetapkan n<sub>1</sub> = 2 dan n<sub>2</sub> = 3 (Hα), 4 (Hβ), 5 (Hγ), 6 (Hδ). 3) Konversikan ke panjang gelombang udara untuk perbandingan dengan pengamatan teleskop (Bab 1D).</p>
+<h4>Contoh &amp; latihan</h4><p>Garis Hα (n<sub>1</sub> = 2 ke n<sub>2</sub> = 3): 1/λ = 1,09678 × 10<sup>7</sup> · (1/4 − 1/9) = 1,09678 × 10<sup>7</sup> · (5/36) ≈ 1,5233 × 10<sup>6</sup> m<sup>−1</sup>, sehingga λ<sub>vakum</sub> ≈ 656,47 nm dan λ<sub>udara</sub> ≈ 656,28 nm. Latihan meniru: Hitung λ<sub>vakum</sub> Hβ (n<sub>1</sub> = 2 ke n<sub>2</sub> = 4) dengan R<sub>H</sub> = 1,09678 × 10<sup>7</sup> m<sup>−1</sup>. Latihan mengubah: Mengapa garis Lyman-α (121,6 nm) tidak dapat diamati dengan spektrograf di permukaan Bumi?</p>
+<h4>Batas Cakupan</h4><p>Membahas transisi hidrogen untuk interpretasi spektrum bintang, bukan penyelesaian persamaan Schrödinger mekanika kuantum.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar contoh transisi bagi persamaan Boltzmann pada Subbab B dan ciri kelas bintang A pada Bab 9B. Rujukan: Jonathan Tennyson (2011), <em>Astronomical Spectroscopy</em> (ed. 2), Bab 3; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 2.</p>
 </details>
-
 <details>
-<summary><h2>Bab 8: Studi kasus: garis emisi versus serapan pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui bukti, data, dan contoh pendukung garis emisi versus serapan; Penerapan garis emisi versus serapan pada kasus nyata; Batas keabsahan dan kegagalan model garis emisi versus serapan; Salah tafsir yang lazim mengenai garis emisi versus serapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: garis emisi versus serapan pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan garis emisi versus serapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: garis emisi versus serapan pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: garis emisi versus serapan pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis emisi versus serapan sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: garis emisi versus serapan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis emisi versus serapan diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis emisi versus serapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis emisi versus serapan dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada garis emisi versus serapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis emisi versus serapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis emisi versus serapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: garis emisi versus serapan pada sistem nyata. Ruang subbab berikutnya ("Penerapan garis emisi versus serapan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis emisi versus serapan meletakkan bekal bagi seluruh rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan garis emisi versus serapan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis emisi versus serapan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan garis emisi versus serapan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan garis emisi versus serapan pada kasus nyata dalam studi kasus: garis emisi versus serapan pada sistem nyata</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: garis emisi versus serapan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: garis emisi versus serapan pada sistem nyata yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: garis emisi versus serapan pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung garis emisi versus serapan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada garis emisi versus serapan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: garis emisi versus serapan pada sistem nyata</li>
-    <li>Pokok kegagalan model garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: garis emisi versus serapan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: garis emisi versus serapan pada sistem nyata diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: garis emisi versus serapan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan garis emisi versus serapan pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan garis emisi versus serapan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan studi kasus: garis emisi versus serapan pada sistem nyata dengan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis emisi versus serapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai garis emisi versus serapan dalam studi kasus: garis emisi versus serapan pada sistem nyata</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Unsur istilah yang menyusunnya (garis emisi versus serapan) diurai lebih dulu, sebab kekeliruan pada studi kasus: garis emisi versus serapan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: garis emisi versus serapan pada sistem nyata yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: garis emisi versus serapan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model garis emisi versus serapan") dan subbab berikutnya ("Sintesis sementara mengenai garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada garis emisi versus serapan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian studi kasus: garis emisi versus serapan pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis emisi versus serapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai garis emisi versus serapan dalam studi kasus: garis emisi versus serapan pada sistem nyata</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis emisi versus serapan sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: garis emisi versus serapan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis emisi versus serapan diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis emisi versus serapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis emisi versus serapan dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada garis emisi versus serapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis emisi versus serapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis emisi versus serapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: garis emisi versus serapan pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: garis emisi versus serapan pada sistem nyata untuk dipakai pada bab berikutnya, "Teknik analisis terkait spektrograf: grating versus prism". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis emisi versus serapan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Persamaan Boltzmann untuk Populasi Eksitasi Termal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung rasio populasi tingkat energi tereksitasi terhadap tingkat dasar menggunakan persamaan Boltzmann sebagai fungsi suhu.</p>
+<h4>Poin bahasan</h4><p>Pada suhu rendah (~3.000 K), energi termal tidak cukup mengangkat elektron hidrogen dari n = 1 ke n = 2 (selisih 10,2 eV), sehingga garis Balmer hampir lenyap pada bintang M. Saat suhu naik menuju ~9.500 K, fraksi atom hidrogen di n = 2 meningkat tajam dan garis serapan Balmer menguat.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>b</sub>, N<sub>a</sub>: kerapatan jumlah atom pada tingkat atas b dan bawah a; g<sub>b</sub>, g<sub>a</sub>: bobot statistik (2n<sup>2</sup> untuk hidrogen); χ<sub>ba</sub>: selisih energi eksitasi (eV); k<sub>B</sub>: konstanta Boltzmann (8,6173 × 10<sup>−5</sup> eV/K); T: suhu (K, T &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Gunakan persamaan Boltzmann: N<sub>b</sub> / N<sub>a</sub> = (g<sub>b</sub> / g<sub>a</sub>) · exp[−χ<sub>ba</sub> / (k<sub>B</sub> · T)], dengan T &gt; 0. 2) Untuk hidrogen n = 1 ke n = 2: g<sub>1</sub> = 2, g<sub>2</sub> = 8 (rasio g<sub>2</sub>/g<sub>1</sub> = 4), dan χ<sub>21</sub> = 10,20 eV. 3) Evaluasi perubahan eksponensial saat T meningkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Matahari (T = 5.778 K), k<sub>B</sub>·T ≈ 0,498 eV, sehingga N<sub>2</sub>/N<sub>1</sub> = 4 · exp(−10,20 / 0,498) ≈ 4 · exp(−20,48) ≈ 5,1 × 10<sup>−9</sup>. Pada bintang kelas A0 (T = 9.500 K), k<sub>B</sub>·T ≈ 0,819 eV, sehingga N<sub>2</sub>/N<sub>1</sub> = 4 · exp(−10,20 / 0,819) ≈ 1,55 × 10<sup>−5</sup>, melonjak ~3.000 kali lebih banyak! Latihan meniru: Hitung rasio N<sub>2</sub>/N<sub>1</sub> hidrogen pada bintang kelas M0 dengan T = 3.800 K. Latihan mengubah: Jika populasi N<sub>2</sub>/N<sub>1</sub> terus naik pada suhu 25.000 K (bintang kelas B), mengapa garis Balmer justru melemah pada bintang sepanas itu?</p>
+<h4>Batas Cakupan</h4><p>Membahas kesetimbangan eksitasi termal lokal (LTE) di atmosfer bintang, bukan dinamika non-LTE kompleks.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan setengah bagian dari kurva kekuatan garis Balmer yang disempurnakan oleh persamaan Saha pada Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 1; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 5.</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Teknik analisis terkait spektrograf: grating versus prism</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar spektrograf: grating versus prism; Mekanisme spektrograf: grating versus prism langkah demi langkah; Bukti, data, dan contoh pendukung spektrograf: grating versus prism; Penerapan spektrograf: grating versus prism pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait spektrograf: grating versus prism sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian teknik analisis terkait spektrograf: grating versus prism. Pada akhir subbab, pembaca sanggup membedakan spektrograf: grating versus prism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait spektrograf: grating versus prism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait spektrograf: grating versus prism</li>
-    <li>Pokok hubungan dasar spektrograf: grating versus prism pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrograf: grating versus prism, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Unsur istilah yang menyusunnya (spektrograf: grating versus prism) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektrograf: grating versus prism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrograf: grating versus prism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrograf: grating versus prism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait spektrograf: grating versus prism yang memuat spektrograf: grating versus prism: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada spektrograf: grating versus prism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrograf: grating versus prism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrograf: grating versus prism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme spektrograf: grating versus prism langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrograf: grating versus prism meletakkan bekal bagi seluruh rangkaian teknik analisis terkait spektrograf: grating versus prism. Ke depan, hasilnya diteruskan ke "Mekanisme spektrograf: grating versus prism langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrograf: grating versus prism ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme spektrograf: grating versus prism langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian teknik analisis terkait spektrograf: grating versus prism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrograf: grating versus prism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme spektrograf: grating versus prism langkah demi langkah dalam teknik analisis terkait spektrograf: grating versus prism</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spektrograf: grating versus prism") dan subbab berikutnya ("Bukti, data, dan contoh pendukung spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrograf: grating versus prism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait spektrograf: grating versus prism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian teknik analisis terkait spektrograf: grating versus prism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrograf: grating versus prism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait spektrograf: grating versus prism</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung spektrograf: grating versus prism pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrograf: grating versus prism dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrograf: grating versus prism bertumpu pada pakem cabang ini: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektrograf: grating versus prism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait spektrograf: grating versus prism diambil kasus yang memuat spektrograf: grating versus prism, lalu spektrograf: grating versus prism dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrograf: grating versus prism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrograf: grating versus prism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme spektrograf: grating versus prism langkah demi langkah") dan subbab berikutnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme spektrograf: grating versus prism langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan spektrograf: grating versus prism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan teknik analisis terkait spektrograf: grating versus prism dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan spektrograf: grating versus prism pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian teknik analisis terkait spektrograf: grating versus prism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrograf: grating versus prism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan spektrograf: grating versus prism pada kasus nyata dalam teknik analisis terkait spektrograf: grating versus prism</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait spektrograf: grating versus prism. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung spektrograf: grating versus prism") dan subbab berikutnya ("Salah tafsir yang lazim mengenai spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrograf: grating versus prism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait spektrograf: grating versus prism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian teknik analisis terkait spektrograf: grating versus prism. Pada akhir subbab, pembaca sanggup membedakan spektrograf: grating versus prism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait spektrograf: grating versus prism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai spektrograf: grating versus prism dalam teknik analisis terkait spektrograf: grating versus prism</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrograf: grating versus prism, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (spektrograf: grating versus prism) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait spektrograf: grating versus prism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrograf: grating versus prism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrograf: grating versus prism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait spektrograf: grating versus prism yang memuat spektrograf: grating versus prism: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada spektrograf: grating versus prism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrograf: grating versus prism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrograf: grating versus prism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait spektrograf: grating versus prism. Ruang subbab sebelumnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spektrograf: grating versus prism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait spektrograf: grating versus prism untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang bintang G2V sebagai standar". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrograf: grating versus prism ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h3>C. Persamaan Saha untuk Kesetimbangan Ionisasi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan persaingan antara eksitasi dan ionisasi melalui persamaan Saha serta menentukan suhu puncak kekuatan suatu garis.</p>
+<h4>Poin bahasan</h4><p>Di atas 10.000 K, foton berenergi tinggi mengionisasi sebagian besar atom hidrogen (energi ionisasi 13,6 eV) menjadi proton tanpa elektron, sehingga garis Balmer melemah pada bintang O dan B. Persamaan Boltzmann dan Saha menjelaskan puncak garis Balmer pada kelas A0 (~9.500 K). Tekanan elektron P<sub>e</sub> juga memengaruhi ionisasi.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>i+1</sub>, N<sub>i</sub>: populasi ion tingkat i+1 dan i; P<sub>e</sub>: tekanan elektron (dyn/cm<sup>2</sup> atau Pa, P<sub>e</sub> &gt; 0); χ<sub>I</sub>: energi ionisasi (eV); U<sub>i</sub>(T): fungsi partisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Bentuk rasio ionisasi Saha: N<sub>i+1</sub> / N<sub>i</sub> ∝ (T<sup>5/2</sup> / P<sub>e</sub>) · [U<sub>i+1</sub> / U<sub>i</sub>] · exp[−χ<sub>I</sub> / (k<sub>B</sub>·T)], dengan P<sub>e</sub> &gt; 0 dan T &gt; 0. 2) Rasio berbanding terbalik dengan P<sub>e</sub>: pada tekanan rendah, bintang raksasa/superraksasa lebih mudah terionisasi pada suhu sama. 3) Gabungkan dengan Boltzmann untuk mencari suhu puncak suatu spesies.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada T = 6.000 K, tekanan elektron bintang raksasa 10 kali lebih rendah daripada bintang deret utama, sehingga rasio ionisasi N(Fe II)/N(Fe I) menurut Saha 10 kali lebih besar. Karena itu, garis ion seperti Fe II dan Ti II lebih kuat pada raksasa daripada katai bersuhu sama. Latihan meniru: Jika dua bintang bersuhu sama, tetapi tekanan elektron bintang A 5 kali lebih rendah daripada bintang B, bagaimana perbandingan rasio N<sub>i+1</sub>/N<sub>i</sub> keduanya? Latihan mengubah: Mengapa garis Helium netral (He I, χ<sub>I</sub> = 24,6 eV) hanya muncul pada bintang sangat panas (kelas O dan B) dan absen di Matahari?</p>
+<h4>Batas Cakupan</h4><p>Membahas konsep dan tren kesetimbangan ionisasi Saha di fotosfer, bukan penurunan fungsi partisi statistik terperinci.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar klasifikasi suhu Harvard dan kelas luminositas Yerkes pada Bab 9. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 1 &amp; Bab 13; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang bintang G2V sebagai standar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung bintang G2V sebagai standar; Salah tafsir yang lazim mengenai bintang G2V sebagai standar; Pertanyaan terbuka terkait bintang G2V sebagai standar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang bintang G2V sebagai standar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bintang G2V sebagai standar dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — bintang G2V sebagai standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang bintang G2V sebagai standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang bintang G2V sebagai standar. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bintang G2V sebagai standar meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bintang G2V sebagai standar pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang bintang G2V sebagai standar. Ruang subbab sebelumnya ("Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bintang G2V sebagai standar dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Pada akhir subbab, pembaca sanggup membedakan bintang G2V sebagai standar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bintang G2V sebagai standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bintang G2V sebagai standar dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — bintang G2V sebagai standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bintang G2V sebagai standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bintang G2V sebagai standar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bintang G2V sebagai standar") dan subbab berikutnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bintang G2V sebagai standar dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bintang G2V sebagai standar, kekeliruan khas pembaca adalah tertukar antara bintang G2V sebagai standar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Pada akhir subbab, pembaca sanggup membedakan bintang G2V sebagai standar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bintang G2V sebagai standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bintang G2V sebagai standar dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — bintang G2V sebagai standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bintang G2V sebagai standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bintang G2V sebagai standar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Pada akhir subbab, pembaca sanggup membedakan bintang G2V sebagai standar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bintang G2V sebagai standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — bintang G2V sebagai standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bintang G2V sebagai standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bintang G2V sebagai standar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") dan subbab berikutnya ("Sintesis sementara mengenai bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bintang G2V sebagai standar dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian batas keabsahan uraian tentang bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bintang G2V sebagai standar dalam batas keabsahan uraian tentang bintang G2V sebagai standar</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bintang G2V sebagai standar. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang bintang G2V sebagai standar untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Lebar Ekuivalen (Equivalent Width) dan Kurva Pertumbuhan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung lebar ekuivalen (EW) suatu garis serapan serta menafsirkan tiga rezim pada kurva pertumbuhan.</p>
+<h4>Poin bahasan</h4><p>Lebar ekuivalen (W<sub>λ</sub> atau EW) ialah lebar persegi panjang setinggi kontinum 1 yang luasnya sama dengan luas garis serapan. Nilainya tidak berubah oleh resolusi spektrograf. Kurva pertumbuhan menghubungkan EW dan jumlah atom penyerap (N), dengan bagian linear, jenuh (datar), dan redaman (akar kuadrat).</p>
+<h4>Definisi &amp; notasi</h4><p>EW (W<sub>λ</sub>): lebar ekuivalen (Å atau mÅ); F<sub>c</sub>: fluks kontinum (F<sub>c</sub> &gt; 0); F<sub>λ</sub>: fluks terukur; N: jumlah atom penyerap per cm<sup>2</sup>.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Definisi integral: EW = ∫ [1 − F<sub>λ</sub> / F<sub>c</sub>] dλ sepanjang rentang garis. 2) Pendekatan diskrit untuk piksel berjarak Δλ<sub>p</sub>: EW ≈ Σ [1 − F<sub>i</sub> / F<sub>c</sub>] · Δλ<sub>p</sub>. 3) Rezim kurva pertumbuhan: garis lemah EW ∝ N (linear); garis jenuh EW ∝ √(ln N); garis sangat kuat dengan sayap redaman EW ∝ √N.</p>
+<h4>Contoh &amp; latihan</h4><p>Garis serapan lemah diamati dengan jarak piksel Δλ<sub>p</sub> = 0,20 Å; lima nilai (1 − F<sub>i</sub>/F<sub>c</sub>) berturut-turut 0,05; 0,18; 0,32; 0,18; 0,05. Jumlahnya 0,78, sehingga EW ≈ 0,78 × 0,20 = 0,156 Å (156 mÅ). Latihan meniru: Hitung EW untuk 4 titik piksel berjarak Δλ<sub>p</sub> = 0,15 Å dengan kedalaman serapan (1 − F<sub>i</sub>/F<sub>c</sub>) sebesar 0,10; 0,30; 0,30; 0,10. Latihan mengubah: Mengapa garis pada bagian datar (jenuh) kurva pertumbuhan kurang baik untuk mengukur kelimpahan kimia [Fe/H] secara presisi?</p>
+<h4>Batas Cakupan</h4><p>Membahas pengukuran EW dan interpretasi kurva pertumbuhan dasar, bukan pemecahan transfer radiasi numerik penuh.</p>
+<h4>Keterkaitan</h4><p>Menjadi alat ukur utama pada penentuan kelimpahan kimia di Bab 12C dan kalibrasi kontinum Bab 6E. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 12 &amp; Bab 16; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 6.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk; Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah; Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: klasifikasi spektral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi: klasifikasi spektral dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: klasifikasi spektral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok hubungan dasar aplikasi: klasifikasi spektral pada subbab ini</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: klasifikasi spektral dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") dan subbab berikutnya ("Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: klasifikasi spektral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi: klasifikasi spektral dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diambil kasus yang memuat aplikasi: klasifikasi spektral, lalu aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: klasifikasi spektral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: klasifikasi spektral dan exoplanet transit (rujuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: klasifikasi spektral dan exoplanet transit (rujuk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, kekeliruan khas pembaca adalah tertukar antara aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: klasifikasi spektral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok kegagalan model aplikasi: klasifikasi spektral pada subbab ini</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (aplikasi: klasifikasi spektral; exoplanet transit (rujuk) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: klasifikasi spektral dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: klasifikasi spektral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: klasifikasi spektral dan exoplanet transit (rujuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Pada akhir subbab, pembaca sanggup membedakan aplikasi: klasifikasi spektral dari exoplanet transit (rujuk dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: klasifikasi spektral dan exoplanet transit (rujuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk yang memuat aplikasi: klasifikasi spektral: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: klasifikasi spektral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: klasifikasi spektral dan exoplanet transit (rujuk secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: klasifikasi spektral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: klasifikasi spektral dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk</li>
-    <li>Pokok exoplanet transit (rujuk pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Istilah penyusunnya — aplikasi: klasifikasi spektral; exoplanet transit (rujuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk diambil kasus yang memuat aplikasi: klasifikasi spektral, lalu aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: klasifikasi spektral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: klasifikasi spektral dan exoplanet transit (rujuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: klasifikasi spektral dan exoplanet transit (rujuk" sebagai bekal masuk; tanpa bekal itu, aplikasi: klasifikasi spektral dan exoplanet transit (rujuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada spektrograf: grating versus prism". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi: klasifikasi spektral dan exoplanet transit (rujuk dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, kekeliruan khas pembaca adalah tertukar antara aplikasi: klasifikasi spektral dan exoplanet transit (rujuk, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>E. Mekanisme Pelebaran Garis: Termal (Doppler), Tekanan (Stark/Van der Waals), dan Mikro-turbulensi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan profil Gaussian (Doppler termal dan mikro-turbulensi) dengan profil Lorentzian (pelebaran tekanan) pada garis spektrum.</p>
+<h4>Poin bahasan</h4><p>Gerak termal atom dan pusaran gas kecil (mikro-turbulensi) menggeser frekuensi secara acak, membentuk inti garis Gaussian. Tumbukan antaratom dan medan listrik ion di atmosfer rapat (pelebaran tekanan / Stark) mengganggu tingkat energi dan membentuk sayap Lorentzian. Gabungannya menghasilkan profil Voigt.</p>
+<h4>Definisi &amp; notasi</h4><p>Δλ<sub>D</sub>: lebar Doppler; v<sub>th</sub> = √(2k<sub>B</sub>T/m): kecepatan termal; ξ: kecepatan mikro-turbulensi (km/s); γ: konstanta redaman tekanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung lebar kecepatan Doppler gabungan: v<sub>tot</sub> = √(2k<sub>B</sub>T/m + ξ<sup>2</sup>) dan Δλ<sub>D</sub> = λ<sub>0</sub> · (v<sub>tot</sub> / c). 2) Amati sayap garis Balmer atau logam kuat: sayap lebar yang melandai menandakan pelebaran tekanan (log <em>g</em> tinggi pada katai). 3) Pisahkan kontribusi makroskopik (rotasi/instrumen) dari pelebaran mikroskopik.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada fotosfer T = 10.000 K dengan mikro-turbulensi ξ = 2,0 km/s, kecepatan termal hidrogen (m = 1,67 × 10<sup>−27</sup> kg) adalah v<sub>th</sub> = √(2 · 1,38×10<sup>−23</sup> · 10.000 / 1,67×10<sup>−27</sup>) ≈ 12,86 km/s. Kecepatan gabungan v<sub>tot</sub> = √(12,86<sup>2</sup> + 2,0<sup>2</sup>) ≈ 13,01 km/s, sehingga lebar Doppler Hα (656,3 nm) adalah Δλ<sub>D</sub> = 656,3 · (13,01 / 299.792) ≈ 0,0285 nm. Latihan meniru: Hitung v<sub>th</sub> dan Δλ<sub>D</sub> untuk garis besi Fe I (m ≈ 55,8 × 1,66 × 10<sup>−27</sup> kg) pada λ = 550 nm, T = 5.800 K, dan ξ = 1,2 km/s. Latihan mengubah: Mengapa bintang katai kelas A seperti Sirius memiliki sayap garis Balmer jauh lebih lebar daripada superraksasa kelas A seperti Deneb?</p>
+<h4>Batas Cakupan</h4><p>Membahas mekanisme fisis pelebaran garis untuk diagnostik atmosfer, bukan teori tumbukan kuantum tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Menjadi kunci penentuan gravitasi permukaan log <em>g</em> (Bab 12B) dan kelas luminositas Yerkes (Bab 9E). Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 11 &amp; Bab 13; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 6.</p>
 </details>
-
-<details>
-<summary><h2>Bab 12: Besaran dan hubungan kunci pada spektrograf: grating versus prism</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar spektrograf: grating versus prism; Penerapan spektrograf: grating versus prism pada kasus nyata; Sejarah singkat pemahaman tentang spektrograf: grating versus prism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada spektrograf: grating versus prism sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Pada akhir subbab, pembaca sanggup membedakan spektrograf: grating versus prism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian spektrograf: grating versus prism dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrograf: grating versus prism dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — spektrograf: grating versus prism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada spektrograf: grating versus prism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrograf: grating versus prism bertumpu pada pakem cabang ini: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektrograf: grating versus prism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada spektrograf: grating versus prism diambil kasus yang memuat spektrograf: grating versus prism, lalu spektrograf: grating versus prism dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrograf: grating versus prism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrograf: grating versus prism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrograf: grating versus prism meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada spektrograf: grating versus prism dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Pada akhir subbab, pembaca sanggup membedakan spektrograf: grating versus prism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Pokok hubungan dasar spektrograf: grating versus prism pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrograf: grating versus prism, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — spektrograf: grating versus prism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada spektrograf: grating versus prism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrograf: grating versus prism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrograf: grating versus prism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada spektrograf: grating versus prism yang memuat spektrograf: grating versus prism: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada spektrograf: grating versus prism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrograf: grating versus prism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrograf: grating versus prism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Ruang subbab sebelumnya ("Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian spektrograf: grating versus prism dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan spektrograf: grating versus prism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrograf: grating versus prism ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva rotasi galaksi yang datar menuntut halo materi gelap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan spektrograf: grating versus prism pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrograf: grating versus prism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan spektrograf: grating versus prism pada kasus nyata dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — spektrograf: grating versus prism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spektrograf: grating versus prism") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrograf: grating versus prism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrograf: grating versus prism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spektrograf: grating versus prism dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrograf: grating versus prism, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Pembaca dikenalkan pada kosakata pokoknya — spektrograf: grating versus prism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada spektrograf: grating versus prism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrograf: grating versus prism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrograf: grating versus prism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada spektrograf: grating versus prism yang memuat spektrograf: grating versus prism: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada spektrograf: grating versus prism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrograf: grating versus prism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrograf: grating versus prism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada spektrograf: grating versus prism. Ruang subbab sebelumnya ("Penerapan spektrograf: grating versus prism pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spektrograf: grating versus prism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrograf: grating versus prism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrograf: grating versus prism sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Unsur istilah yang menyusunnya (spektrograf: grating versus prism) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada spektrograf: grating versus prism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrograf: grating versus prism diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrograf: grating versus prism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrograf: grating versus prism dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada spektrograf: grating versus prism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrograf: grating versus prism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrograf: grating versus prism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spektrograf: grating versus prism") dan subbab berikutnya ("Sintesis sementara mengenai spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spektrograf: grating versus prism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrograf: grating versus prism sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai spektrograf: grating versus prism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrograf: grating versus prism secara tepat dalam rangkaian besaran dan hubungan kunci pada spektrograf: grating versus prism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrograf: grating versus prism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai spektrograf: grating versus prism dalam besaran dan hubungan kunci pada spektrograf: grating versus prism</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrograf: grating versus prism, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Unsur istilah yang menyusunnya (spektrograf: grating versus prism) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada spektrograf: grating versus prism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrograf: grating versus prism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrograf: grating versus prism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada spektrograf: grating versus prism yang memuat spektrograf: grating versus prism: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada spektrograf: grating versus prism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrograf: grating versus prism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrograf: grating versus prism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada spektrograf: grating versus prism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam spektrograf: grating versus prism" sebagai bekal masuk; tanpa bekal itu, spektrograf: grating versus prism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada spektrograf: grating versus prism untuk dipakai pada bab berikutnya, "Bukti dan data mengenai garis emisi versus serapan". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Bukti dan data mengenai garis emisi versus serapan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian garis emisi versus serapan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar garis emisi versus serapan; Mekanisme garis emisi versus serapan langkah demi langkah; Bukti, data, dan contoh pendukung garis emisi versus serapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai garis emisi versus serapan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian garis emisi versus serapan dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai garis emisi versus serapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai garis emisi versus serapan yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai garis emisi versus serapan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis emisi versus serapan meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai garis emisi versus serapan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Pokok hubungan dasar garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai garis emisi versus serapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai garis emisi versus serapan diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai garis emisi versus serapan. Ruang subbab sebelumnya ("Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme garis emisi versus serapan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme garis emisi versus serapan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai garis emisi versus serapan dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis emisi versus serapan, kekeliruan khas pembaca adalah tertukar antara garis emisi versus serapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme garis emisi versus serapan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis emisi versus serapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme garis emisi versus serapan langkah demi langkah dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (garis emisi versus serapan) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai garis emisi versus serapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai garis emisi versus serapan diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai garis emisi versus serapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar garis emisi versus serapan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai garis emisi versus serapan dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis emisi versus serapan, kekeliruan khas pembaca adalah tertukar antara garis emisi versus serapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Pada akhir subbab, pembaca sanggup membedakan garis emisi versus serapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai garis emisi versus serapan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis emisi versus serapan sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai garis emisi versus serapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis emisi versus serapan diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis emisi versus serapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis emisi versus serapan dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada garis emisi versus serapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis emisi versus serapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis emisi versus serapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai garis emisi versus serapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme garis emisi versus serapan langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme garis emisi versus serapan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis emisi versus serapan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait garis emisi versus serapan dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai garis emisi versus serapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai garis emisi versus serapan diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai garis emisi versus serapan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung garis emisi versus serapan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai garis emisi versus serapan dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian bukti dan data mengenai garis emisi versus serapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan garis emisi versus serapan dalam bukti dan data mengenai garis emisi versus serapan</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai garis emisi versus serapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai garis emisi versus serapan diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai garis emisi versus serapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai garis emisi versus serapan untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang efek Doppler dan rotasi bintang". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai garis emisi versus serapan dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis emisi versus serapan, kekeliruan khas pembaca adalah tertukar antara garis emisi versus serapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Desain Spektrograf: Prisma vs Kisi Difraksi (Grating)</h2></summary>
+<p><strong>Catatan:</strong> Pemilihan elemen pendispersi antara prisma dan kisi difraksi menentukan linearitas skala panjang gelombang, efisiensi cahaya, dan resolusi instrumen.</p>
+<details>
+<summary><h3>A. Dispersi Prisma dan Ketergantungan Panjang Gelombang Non-Linear</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan prinsip dispersi refraksi pada prisma, keunggulan ketiadaan tumpang-tindih orde, serta sifat dispersinya yang non-linear.</p>
+<h4>Poin bahasan</h4><p>Indeks bias kaca n(λ) menurun saat panjang gelombang bertambah (hubungan Cauchy). Karena itu, resolusi dan dispersi prisma tinggi di biru-ungu, tetapi menyempit di merah-inframerah. Prisma tidak memecah cahaya ke berbagai orde difraksi, sehingga throughput tinggi dan bebas kontaminasi orde kedua.</p>
+<h4>Definisi &amp; notasi</h4><p>n(λ): indeks bias material prisma; δ<sub>dev</sub>: sudut deviasi sinar oleh prisma (°); dn/dλ: laju perubahan indeks bias terhadap panjang gelombang (nm<sup>−1</sup>).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hukum Cauchy sederhana: n(λ) ≈ A + B / λ<sup>2</sup> (dengan λ &gt; 0). 2) Laju dispersi angular prisma sebanding dengan |dn/dλ| ≈ 2B / λ<sup>3</sup> (λ &gt; 0). 3) Perhatikan skala panjang gelombang: Δλ di 700 nm bisa beberapa kali lebih padat per piksel daripada di 400 nm.</p>
+<h4>Contoh &amp; latihan</h4><p>Berdasarkan ketergantungan ~1/λ<sup>3</sup>, rasio dispersi sudut prisma pada λ<sub>1</sub> = 400 nm dan λ<sub>2</sub> = 650 nm ialah (650 / 400)<sup>3</sup> = (1,625)<sup>3</sup> ≈ 4,29×. Jadi, rentang 10 nm di biru membentang lebih dari empat kali lebih lebar di detektor dibanding 10 nm di merah. Latihan meniru: Hitung perkiraan rasio dispersi prisma antara 450 nm dan 600 nm memakai hukum ~1/λ<sup>3</sup>. Latihan mengubah: Mengapa spektrograf celah obyektif (objective prism) masih disukai pada survei bintang lemah tertentu meski dispersinya non-linear?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip kerja prisma dalam spektrograf astronomi, bukan desain optik kaca apokromatik teleskop (Buku 10).</p>
+<h4>Keterkaitan</h4><p>Menjadi pembanding langsung bagi kisi difraksi (grating) pada Subbab B dan cross-disperser Echelle pada Subbab E. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui penerapan efek Doppler dan rotasi bintang pada kasus nyata; Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang; Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang; Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang efek Doppler dan rotasi bintang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan efek Doppler dan rotasi bintang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek Doppler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan efek Doppler dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang efek Doppler dan rotasi bintang diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek Doppler dan rotasi bintang meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang efek Doppler dan rotasi bintang dengan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek Doppler dan rotasi bintang, kekeliruan khas pembaca adalah tertukar antara efek Doppler dan rotasi bintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</li>
-    <li>Pokok kegagalan model efek Doppler pada subbab ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Penerapan efek Doppler dan rotasi bintang pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efek Doppler dan rotasi bintang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang efek Doppler dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang efek Doppler dan rotasi bintang yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efek Doppler dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efek Doppler dan rotasi bintang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian salah tafsir yang lazim tentang efek Doppler dan rotasi bintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efek Doppler dalam salah tafsir yang lazim tentang efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang efek Doppler dan rotasi bintang untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar spektroskopi bintang variabel". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Persamaan Kisi Difraksi (Grating) dan Orde Spektral</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan persamaan kisi difraksi untuk menghitung sudut difraksi dan mengidentifikasi batas tumpang-tindih antar-orde.</p>
+<h4>Poin bahasan</h4><p>Kisi difraksi memiliki ribuan alur sejajar per milimeter dengan jarak d. Interferensi konstruktif terjadi pada sudut tertentu menurut persamaan kisi. Orde ke-0 memantulkan cahaya putih tanpa dispersi, orde ke-1 memberi spektrum utama, sedangkan orde ke-2 memiliki dispersi dua kali lebih besar dan bertumpuk dengan panjang gelombang dua kali orde ke-1.</p>
+<h4>Definisi &amp; notasi</h4><p>d: jarak antar-alur kisi (mm atau μm, d = 1/G dengan G kerapatan garis/mm); α: sudut datang sinar terhadap normal kisi (°); β: sudut difraksi (°); m: bilangan orde spektral (0, ±1, ±2, ...).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Persamaan kisi refleksi: m · λ = d · (sin α + sin β), dengan tanda α dan β sesuai konvensi sisi normal. 2) Kondisi tumpang-tindih orde: panjang gelombang λ pada orde ke-2 jatuh di sudut persis sama dengan 2λ pada orde ke-1. 3) Gunakan filter pemblokir orde (order-sorting filter) jika rentang spektrum melebihi satu oktaf (λ<sub>maks</sub> ≥ 2·λ<sub>min</sub>).</p>
+<h4>Contoh &amp; latihan</h4><p>Kisi G = 600 garis/mm memiliki jarak alur d = 1 / 600 mm ≈ 1.666,7 nm. Untuk α = 15° (sin 15° ≈ 0,2588), garis Hα (λ = 656,3 nm) pada m = 1 menghasilkan sin β = (1 · 656,3 / 1.666,7) − 0,2588 = 0,3938 − 0,2588 = 0,1350, yaitu β ≈ 7,76°. Pada sudut β yang sama, cahaya biru orde m = 2 pada λ = 328,15 nm juga jatuh. Latihan meniru: Hitung sudut difraksi β untuk garis Hβ (486,1 nm) pada orde m = 1 dengan kisi G = 600 garis/mm dan α = 15°. Latihan mengubah: Mengapa spektrum orde ke-0 tetap berguna bagi astrofotografer yang memakai kisi slitless?</p>
+<h4>Batas Cakupan</h4><p>Membahas geometri persamaan kisi spektrograf, bukan teknik litografi pembuatan kisi.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan dasar perhitungan efisiensi blaze pada Subbab C dan dispersi sudut pada Bab 4B. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar spektroskopi bintang variabel</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui bukti, data, dan contoh pendukung spektroskopi bintang variabel; Penerapan spektroskopi bintang variabel pada kasus nyata; Batas keabsahan dan kegagalan model spektroskopi bintang variabel; Sejarah singkat pemahaman tentang spektroskopi bintang variabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar spektroskopi bintang variabel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar spektroskopi bintang variabel</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung spektroskopi bintang variabel pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektroskopi bintang variabel sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — spektroskopi bintang variabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar spektroskopi bintang variabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektroskopi bintang variabel diringkas oleh pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektroskopi bintang variabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektroskopi bintang variabel dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada spektroskopi bintang variabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektroskopi bintang variabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektroskopi bintang variabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar spektroskopi bintang variabel. Ruang subbab berikutnya ("Penerapan spektroskopi bintang variabel pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektroskopi bintang variabel meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Ke depan, hasilnya diteruskan ke "Penerapan spektroskopi bintang variabel pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektroskopi bintang variabel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan spektroskopi bintang variabel pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektroskopi bintang variabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan spektroskopi bintang variabel pada kasus nyata dalam pertanyaan terbuka seputar spektroskopi bintang variabel</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektroskopi bintang variabel dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — spektroskopi bintang variabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar spektroskopi bintang variabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektroskopi bintang variabel bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektroskopi bintang variabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spektroskopi bintang variabel diambil kasus yang memuat spektroskopi bintang variabel, lalu spektroskopi bintang variabel dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektroskopi bintang variabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektroskopi bintang variabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar spektroskopi bintang variabel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung spektroskopi bintang variabel") dan subbab berikutnya ("Batas keabsahan dan kegagalan model spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spektroskopi bintang variabel dengan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektroskopi bintang variabel, kekeliruan khas pembaca adalah tertukar antara spektroskopi bintang variabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar spektroskopi bintang variabel</li>
-    <li>Pokok kegagalan model spektroskopi bintang variabel pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektroskopi bintang variabel sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — spektroskopi bintang variabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar spektroskopi bintang variabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektroskopi bintang variabel diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektroskopi bintang variabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektroskopi bintang variabel dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada spektroskopi bintang variabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektroskopi bintang variabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektroskopi bintang variabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar spektroskopi bintang variabel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan spektroskopi bintang variabel pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spektroskopi bintang variabel pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektroskopi bintang variabel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektroskopi bintang variabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spektroskopi bintang variabel dalam pertanyaan terbuka seputar spektroskopi bintang variabel</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektroskopi bintang variabel dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — spektroskopi bintang variabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar spektroskopi bintang variabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektroskopi bintang variabel bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektroskopi bintang variabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spektroskopi bintang variabel diambil kasus yang memuat spektroskopi bintang variabel, lalu spektroskopi bintang variabel dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektroskopi bintang variabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektroskopi bintang variabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar spektroskopi bintang variabel. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model spektroskopi bintang variabel") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spektroskopi bintang variabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spektroskopi bintang variabel dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan spektroskopi bintang variabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektroskopi bintang variabel secara tepat dalam rangkaian pertanyaan terbuka seputar spektroskopi bintang variabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektroskopi bintang variabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spektroskopi bintang variabel dalam pertanyaan terbuka seputar spektroskopi bintang variabel</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektroskopi bintang variabel dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (spektroskopi bintang variabel) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar spektroskopi bintang variabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektroskopi bintang variabel bertumpu pada pakem cabang ini: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektroskopi bintang variabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spektroskopi bintang variabel diambil kasus yang memuat spektroskopi bintang variabel, lalu spektroskopi bintang variabel dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektroskopi bintang variabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektroskopi bintang variabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar spektroskopi bintang variabel. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spektroskopi bintang variabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spektroskopi bintang variabel" sebagai bekal masuk; tanpa bekal itu, spektroskopi bintang variabel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar spektroskopi bintang variabel untuk dipakai pada bab berikutnya, "Keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spektroskopi bintang variabel dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektroskopi bintang variabel, kekeliruan khas pembaca adalah tertukar antara spektroskopi bintang variabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>C. Efisiensi Blaze Angle dan Pemilihan Kerapatan Garis (lines/mm)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih kerapatan garis (lines/mm) dan panjang gelombang blaze kisi difraksi sesuai target rentang spektral.</p>
+<h4>Poin bahasan</h4><p>Sudut blaze (θ<sub>B</sub>) memiringkan permukaan pantul tiap alur agar pantulan cermin berimpit dengan difraksi orde pilihan (konfigurasi Littrow). Pada λ<sub>B</sub>, efisiensi puncak dapat mencapai 65–80% dan turun perlahan di ujung spektrum. Kisi 100–300 l/mm cocok untuk spektrum utuh beresolusi rendah, sedangkan 1.200–2.400 l/mm cocok untuk studi garis tunggal beresolusi tinggi.</p>
+<h4>Definisi &amp; notasi</h4><p>θ<sub>B</sub>: sudut kemiringan faset alur (blaze angle, °); λ<sub>B</sub>: panjang gelombang blaze (nm); G: kerapatan alur (garis/mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Dalam konfigurasi Littrow (α = β = θ<sub>B</sub>): m · λ<sub>B</sub> = 2 · d · sin θ<sub>B</sub>. 2) Rentang kerja efisien orde m = 1 kira-kira 0,67·λ<sub>B</sub> hingga 1,5·λ<sub>B</sub>. 3) Pilih G lebih tinggi untuk pita sempit (misal 640–675 nm di sekitar Hα) dan G lebih rendah untuk menangkap 400–750 nm sekaligus.</p>
+<h4>Contoh &amp; latihan</h4><p>Kisi G = 1.200 l/mm (d = 833,3 nm), dengan θ<sub>B</sub> = 17,5° (sin 17,5° ≈ 0,3007), memiliki panjang gelombang blaze orde m = 1 sebesar λ<sub>B</sub> = 2 · 833,3 · 0,3007 ≈ 501,2 nm (hijau-biru), sehingga sangat efisien dari ~350 nm hingga ~750 nm. Latihan meniru: Hitung λ<sub>B</sub> orde m = 1 untuk kisi 600 l/mm (d = 1.666,7 nm) dengan θ<sub>B</sub> = 8,6° (sin 8,6° ≈ 0,1495). Latihan mengubah: Jika kisi di-blaze di 500 nm pada orde ke-1, di panjang gelombang berapa puncak efisiensi blazenya jatuh pada orde ke-2?</p>
+<h4>Batas Cakupan</h4><p>Membahas pemilihan spesifikasi kisi refleksi dan VPH komersial, bukan fisika elektromagnetik efisiensi alur mendalam.</p>
+<h4>Keterkaitan</h4><p>Menentukan pemilihan perangkat keras sebelum membandingkan konfigurasi slit vs slitless pada Subbab D. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang; Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang; Pertanyaan terbuka terkait efek Doppler dan rotasi bintang; Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek Doppler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efek Doppler pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek Doppler dan rotasi bintang meletakkan bekal bagi seluruh rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (efek Doppler; rotasi bintang) diurai lebih dulu, sebab kekeliruan pada keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang") dan subbab berikutnya ("Pertanyaan terbuka terkait efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek Doppler dan rotasi bintang, kekeliruan khas pembaca adalah tertukar antara efek Doppler dan rotasi bintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait efek Doppler dan rotasi bintang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (efek Doppler; rotasi bintang) diurai lebih dulu, sebab kekeliruan pada keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek Doppler dan rotasi bintang, kekeliruan khas pembaca adalah tertukar antara efek Doppler dan rotasi bintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang") dan subbab berikutnya ("Sintesis sementara mengenai efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efek Doppler dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan efek Doppler dan rotasi bintang dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Spektrograf Celah (Slit) vs Tanpa Celah (Slitless / Star Analyser)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan keunggulan, keterbatasan resolusi, dan kasus penggunaan spektrograf celah (slit) terhadap kisi tanpa celah (slitless).</p>
+<h4>Poin bahasan</h4><p>Pada kisi slitless (seperti Star Analyser 100/200), piringan bintang akibat seeing menjadi celah efektif, sehingga resolusi R terbatas pada ~100–250 dan latar langit menyebar menimpa spektrum. Spektrograf bercelahan (slit) membatasi lebar berkas di bidang fokus, memblokir cahaya langit sekitar, memungkinkan lampu kalibrasi internal, dan mencapai R = 1.000–20.000+.</p>
+<h4>Definisi &amp; notasi</h4><p>Slitless: kisi transmisi di berkas konvergen tanpa celah fisik; w<sub>slit</sub>: lebar celah fisik (μm); θ<sub>seeing</sub>: diameter piringan bintang akibat atmosfer (").</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pada slitless, skala dispersi linear di sensor: Δλ/piksel = (p<sub>piksel</sub> · d) / (m · L<sub>jarak</sub>) (dengan L<sub>jarak</sub> jarak kisi ke sensor, L<sub>jarak</sub> &gt; 0). 2) Lebar garis minimum dibatasi ukuran seeing bintang (dalam piksel). 3) Pada spektrograf celah, gunakan w<sub>slit</sub> ≈ 20–35 μm agar sesuai seeing 2"–3" pada teleskop menengah.</p>
+<h4>Contoh &amp; latihan</h4><p>Kisi Star Analyser 100 (G = 100 l/mm, d = 10.000 nm) pada jarak L<sub>jarak</sub> = 50 mm dari sensor berpiksel p<sub>piksel</sub> = 4,5 μm (0,0045 mm) memiliki dispersi orde m = 1 sebesar (0,0045 · 10.000) / 50 = 0,90 nm/piksel (9 Å/piksel). Jika diameter seeing bintang 4 piksel, resolusi spektralnya sekitar 3,6 nm (R ≈ 550 / 3,6 ≈ 153). Latihan meniru: Hitung dispersi (nm/piksel) untuk kisi 200 l/mm (d = 5.000 nm) pada jarak 60 mm dengan ukuran piksel 3,76 μm. Latihan mengubah: Mengapa spektrograf slitless sangat kesulitan mengamati nebula emisi luas seperti M42 atau bintang di gugus padat?</p>
+<h4>Batas Cakupan</h4><p>Membahas perbandingan arsitektur slit vs slitless lapangan, bukan perakitan mekanis optik khusus (Bab 5 &amp; 18).</p>
+<h4>Keterkaitan</h4><p>Melengkapi spektrum resolusi rendah-sedang sebelum membahas resolusi sangat tinggi pada spektrograf Echelle (Subbab E). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Lampiran K (Instruments); Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 5.</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian garis emisi versus serapan dan kedudukannya dalam bab ini; Mekanisme garis emisi versus serapan langkah demi langkah; Bukti, data, dan contoh pendukung garis emisi versus serapan; Batas keabsahan dan kegagalan model garis emisi versus serapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis emisi versus serapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian garis emisi versus serapan dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme garis emisi versus serapan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis emisi versus serapan meletakkan bekal bagi seluruh rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme garis emisi versus serapan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme garis emisi versus serapan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme garis emisi versus serapan langkah demi langkah dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (garis emisi versus serapan) diurai lebih dulu, sebab kekeliruan pada keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian garis emisi versus serapan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis emisi versus serapan, kekeliruan khas pembaca adalah tertukar antara garis emisi versus serapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis emisi versus serapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis emisi versus serapan sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (garis emisi versus serapan) diurai lebih dulu, sebab kekeliruan pada keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis emisi versus serapan diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis emisi versus serapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis emisi versus serapan dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada garis emisi versus serapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis emisi versus serapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis emisi versus serapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme garis emisi versus serapan langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme garis emisi versus serapan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem anomali presesi perihelion Merkurius 43 detik busur per abad; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis emisi versus serapan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan garis emisi versus serapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model garis emisi versus serapan pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung garis emisi versus serapan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan garis emisi versus serapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai garis emisi versus serapan dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis emisi versus serapan sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis emisi versus serapan diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis emisi versus serapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis emisi versus serapan dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada garis emisi versus serapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis emisi versus serapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis emisi versus serapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model garis emisi versus serapan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis emisi versus serapan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada garis emisi versus serapan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis emisi versus serapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang garis emisi versus serapan dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis emisi versus serapan, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — garis emisi versus serapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis emisi versus serapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis emisi versus serapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini yang memuat garis emisi versus serapan: diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada garis emisi versus serapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis emisi versus serapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis emisi versus serapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai garis emisi versus serapan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan garis emisi versus serapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan garis emisi versus serapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis emisi versus serapan secara tepat dalam rangkaian keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan garis emisi versus serapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan garis emisi versus serapan dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis emisi versus serapan dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — garis emisi versus serapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis emisi versus serapan bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis emisi versus serapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini diambil kasus yang memuat garis emisi versus serapan, lalu garis emisi versus serapan dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis emisi versus serapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis emisi versus serapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang garis emisi versus serapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang garis emisi versus serapan" sebagai bekal masuk; tanpa bekal itu, garis emisi versus serapan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Bintang G2V sebagai standar". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan garis emisi versus serapan dengan bahasan lain di buku ini dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis emisi versus serapan, kekeliruan khas pembaca adalah tertukar antara garis emisi versus serapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>E. Spektrograf Echelle Resolusi Tinggi dan Cross-Disperser</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara kerja kisi Echelle berorde tinggi yang dipadukan dengan cross-disperser untuk merekam spektrum 2D multi-orde.</p>
+<h4>Poin bahasan</h4><p>Kisi Echelle memiliki kerapatan garis rendah (misal 31,6 atau 79 l/mm), tetapi sudut blaze curam (63°–76°), sehingga bekerja pada orde sangat tinggi (m = 30 hingga 120). Karena puluhan orde bertumpuk, prisma atau kisi kedua (cross-disperser) dipasang tegak lurus untuk memisahkannya secara vertikal pada sensor CMOS/CCD 2D.</p>
+<h4>Definisi &amp; notasi</h4><p>m: nomor orde Echelle tinggi (30–120); FSR (Free Spectral Range): rentang panjang gelombang bebas tumpang-tindih dalam satu orde; Cross-disperser: elemen pemisah orde arah tegak lurus dispersi utama.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Free Spectral Range tiap orde: FSR ≈ λ / m (syarat m ≥ 1). 2) Pada konfigurasi Littrow Echelle, sudut blaze besar menghasilkan dispersi sudut sangat tinggi: dβ/dλ = (2 · tan θ<sub>B</sub>) / λ (λ &gt; 0). 3) Pastikan jarak antar-lajur orde vertikal cukup untuk profil bintang plus pita langit untuk pengurangan latar.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kisi Echelle, panjang gelombang Hα (λ = 656,3 nm) di orde m = 34 memiliki rentang bebas spektral FSR ≈ 656,3 / 34 ≈ 19,3 nm. Cross-disperser prisma memisahkan orde m = 30 hingga m = 60, sehingga satu eksposur dapat merekam 400–750 nm secara berkesinambungan pada resolusi R ≈ 12.000–50.000. Latihan meniru: Hitung FSR untuk orde m = 50 di sekitar panjang gelombang λ = 500 nm. Latihan mengubah: Mengapa reduksi spektrum Echelle membutuhkan pelacakan (tracing) puluhan jalur melengkung, lebih rumit daripada spektrograf satu-orde?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip arsitektur Echelle observasional, bukan algoritma ekstraksi optimal orde melengkung secara rinci.</p>
+<h4>Keterkaitan</h4><p>Menutup bahasan instrumen Bab 3 dan mendasari klasifikasi resolusi tinggi pada Bab 4D serta kecepatan radial presisi Bab 10. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
 </details>
-
-<details>
-<summary><h2>Bab 18: Bintang G2V sebagai standar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung bintang G2V sebagai standar; Batas keabsahan dan kegagalan model bintang G2V sebagai standar; Salah tafsir yang lazim mengenai bintang G2V sebagai standar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bintang G2V sebagai standar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bintang G2V sebagai standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bintang G2V sebagai standar dalam bintang G2V sebagai standar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bintang G2V sebagai standar. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bintang G2V sebagai standar meletakkan bekal bagi seluruh rangkaian bintang G2V sebagai standar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bintang G2V sebagai standar dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bintang G2V sebagai standar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bintang G2V sebagai standar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bintang G2V sebagai standar pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bintang G2V sebagai standar, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — bintang G2V sebagai standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bintang G2V sebagai standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bintang G2V sebagai standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bintang G2V sebagai standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bintang G2V sebagai standar yang memuat bintang G2V sebagai standar: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada bintang G2V sebagai standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bintang G2V sebagai standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bintang G2V sebagai standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bintang G2V sebagai standar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bintang G2V sebagai standar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bintang G2V sebagai standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bintang G2V sebagai standar</li>
-    <li>Pokok kegagalan model bintang G2V sebagai standar pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bintang G2V sebagai standar, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bintang G2V sebagai standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bintang G2V sebagai standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bintang G2V sebagai standar yang memuat bintang G2V sebagai standar: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada bintang G2V sebagai standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bintang G2V sebagai standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bintang G2V sebagai standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bintang G2V sebagai standar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bintang G2V sebagai standar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bintang G2V sebagai standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bintang G2V sebagai standar dalam bintang G2V sebagai standar</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Unsur istilah yang menyusunnya (bintang G2V sebagai standar) diurai lebih dulu, sebab kekeliruan pada bintang G2V sebagai standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bintang G2V sebagai standar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bintang G2V sebagai standar") dan subbab berikutnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bintang G2V sebagai standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bintang G2V sebagai standar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bintang G2V sebagai standar dalam bintang G2V sebagai standar</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bintang G2V sebagai standar sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — bintang G2V sebagai standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bintang G2V sebagai standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bintang G2V sebagai standar diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bintang G2V sebagai standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bintang G2V sebagai standar dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada bintang G2V sebagai standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bintang G2V sebagai standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bintang G2V sebagai standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bintang G2V sebagai standar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bintang G2V sebagai standar") dan subbab berikutnya ("Sintesis sementara mengenai bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bintang G2V sebagai standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bintang G2V sebagai standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai bintang G2V sebagai standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bintang G2V sebagai standar secara tepat dalam rangkaian bintang G2V sebagai standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bintang G2V sebagai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bintang G2V sebagai standar dalam bintang G2V sebagai standar</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bintang G2V sebagai standar dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — bintang G2V sebagai standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bintang G2V sebagai standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bintang G2V sebagai standar bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bintang G2V sebagai standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bintang G2V sebagai standar diambil kasus yang memuat bintang G2V sebagai standar, lalu bintang G2V sebagai standar dikerjakan mengikuti pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bintang G2V sebagai standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bintang G2V sebagai standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bintang G2V sebagai standar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bintang G2V sebagai standar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bintang G2V sebagai standar" sebagai bekal masuk; tanpa bekal itu, bintang G2V sebagai standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bintang G2V sebagai standar untuk dipakai pada bab berikutnya, "Mekanisme di balik efek Doppler dan rotasi bintang". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bintang G2V sebagai standar dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 19: Mekanisme di balik efek Doppler dan rotasi bintang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang; Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang; Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik efek Doppler dan rotasi bintang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek Doppler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efek Doppler dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik efek Doppler dan rotasi bintang. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek Doppler dan rotasi bintang meletakkan bekal bagi seluruh rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok hubungan dasar efek Doppler pada subbab ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — efek Doppler; rotasi bintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik efek Doppler dan rotasi bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik efek Doppler dan rotasi bintang diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efek Doppler dan rotasi bintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik efek Doppler dan rotasi bintang dengan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek Doppler dan rotasi bintang, kekeliruan khas pembaca adalah tertukar antara efek Doppler dan rotasi bintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek Doppler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efek Doppler pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (efek Doppler; rotasi bintang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik efek Doppler dan rotasi bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok kegagalan model efek Doppler pada subbab ini</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek Doppler dan rotasi bintang, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek Doppler dan rotasi bintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek Doppler dan rotasi bintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik efek Doppler dan rotasi bintang yang memuat efek Doppler: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada efek Doppler dan rotasi bintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek Doppler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek Doppler dan rotasi bintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik efek Doppler dan rotasi bintang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek Doppler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efek Doppler dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek Doppler dan rotasi bintang dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek Doppler dan rotasi bintang bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek Doppler dan rotasi bintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik efek Doppler dan rotasi bintang diambil kasus yang memuat efek Doppler, lalu efek Doppler dan rotasi bintang dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek Doppler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek Doppler dan rotasi bintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang") dan subbab berikutnya ("Sintesis sementara mengenai efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efek Doppler dan rotasi bintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik efek Doppler dan rotasi bintang dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai efek Doppler dan rotasi bintang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek Doppler dan rotasi bintang secara tepat dalam rangkaian mekanisme di balik efek Doppler dan rotasi bintang. Pada akhir subbab, pembaca sanggup membedakan efek Doppler dari rotasi bintang dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik efek Doppler dan rotasi bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efek Doppler dalam mekanisme di balik efek Doppler dan rotasi bintang</li>
-    <li>Pokok rotasi bintang pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek Doppler dan rotasi bintang sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — efek Doppler; rotasi bintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik efek Doppler dan rotasi bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek Doppler dan rotasi bintang diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek Doppler dan rotasi bintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek Doppler dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada efek Doppler dan rotasi bintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek Doppler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek Doppler dan rotasi bintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik efek Doppler dan rotasi bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam efek Doppler dan rotasi bintang" sebagai bekal masuk; tanpa bekal itu, efek Doppler dan rotasi bintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik efek Doppler dan rotasi bintang untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek Doppler dan rotasi bintang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Resolusi Spektral, Dispersi, dan Pencuplikan Detektor</h2></summary>
+<p><strong>Catatan:</strong> Kemampuan memisahkan dua garis berdekatan tidak hanya bergantung pada dispersi kisi, melainkan juga lebar celah dan ukuran piksel detektor.</p>
+<details>
+<summary><h3>A. Daya Pisah Spektral (Resolving Power R = λ / Δλ)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung daya pisah spektral R = λ / Δλ dari lebar FWHM garis lampu kalibrasi serta mengonversinya ke resolusi kecepatan.</p>
+<h4>Poin bahasan</h4><p>Daya pisah R = λ / Δλ; Δλ ialah FWHM garis spektrum tak terpecahkan dari lampu kalibrasi sempit. Pada λ = 500 nm, R = 1.000 memisahkan fitur berjarak Δλ = 0,5 nm. Resolusi kecepatan berbanding terbalik dengan R: Δv = c / R.</p>
+<h4>Definisi &amp; notasi</h4><p>R: daya pisah spektral (tak bersatuan); Δλ: FWHM garis instrumen (nm atau Å, syarat Δλ &gt; 0); Δv: resolusi kecepatan instrumen (km/s); c: laju cahaya (~299.792 km/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung daya pisah dari garis lampu kalibrasi: R = λ / Δλ (syarat Δλ &gt; 0). 2) Hitung resolusi kecepatan minimum: Δv = c / R (syarat R &gt; 0). 3) Pada spektrograf kisi dengan lebar celah tetap, Δλ hampir konstan sehingga R meningkat dari biru ke merah.</p>
+<h4>Contoh &amp; latihan</h4><p>Garis emisi sempit Ne-Ar di λ = 650,65 nm memiliki FWHM Δλ = 0,42 nm. Maka R = 650,65 / 0,42 ≈ 1.549 dan Δv = 299.792 / 1.549 ≈ 193,5 km/s. Latihan meniru: Hitung R dan Δv untuk garis 585,2 nm dengan FWHM Δλ = 0,0585 nm. Latihan mengubah: Mengapa spektrograf R = 1.500 (Δv ≈ 194 km/s) tidak dapat langsung memisahkan profil rotasi bintang lambat dengan v sin i = 15 km/s?</p>
+<h4>Batas Cakupan</h4><p>Membahas definisi dan pengukuran praktis R di spektrograf, bukan batas difraksi teoretis kisi tanpa celah.</p>
+<h4>Keterkaitan</h4><p>Menjadi metrik pengukur utama yang dihubungkan dengan dispersi linear pada Subbab B dan batas Nyquist pada Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektroskopi Observasional: Membaca Atmosfir Bintang" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: spektroskopi Observasional: Membaca Atmosfir Bintang. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Astronomi Observasional dan Astrofotografi. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Dispersi Sudut vs Dispersi Linear dan Faktor Lensa Kamera</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung dispersi sudut, dispersi linear (Å/mm dan Å/piksel), serta cakupan spektral sensor dari parameter optik spektrograf.</p>
+<h4>Poin bahasan</h4><p>Dispersi sudut (dβ/dλ) bergantung pada jarak alur kisi dan sudut difraksi. Lensa kamera f<sub>cam</sub> mengubahnya menjadi dispersi linear terbalik (Å/mm) di sensor. Dispersi linear dikalikan lebar sensor menghasilkan rentang panjang gelombang tiap eksposur.</p>
+<h4>Definisi &amp; notasi</h4><p>dβ/dλ: dispersi sudut (rad/nm); f<sub>cam</sub>: panjang fokus lensa kamera spektrograf (mm, f<sub>cam</sub> &gt; 0); P: dispersi linear terbalik (Å/mm atau nm/mm); W<sub>s</sub>: lebar sensor (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Dispersi sudut kisi: dβ/dλ = m / (d · cos β) dalam rad/satuan-λ (syarat |β| &lt; 90° agar cos β ≠ 0). 2) Dispersi linear terbalik: P = dλ/dx = (d · cos β) / (m · f<sub>cam</sub>). 3) Cakupan spektral sensor: Δλ<sub>sensor</sub> = P · W<sub>s</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Kisi G = 600 l/mm (d = 1.666,7 nm = 16.667 Å), orde m = 1, cos β ≈ 0,98, dan f<sub>cam</sub> = 100 mm menghasilkan P = (16.667 · 0,98) / (1 · 100) ≈ 163,3 Å/mm (16,33 nm/mm). Untuk W<sub>s</sub> = 13,2 mm, Δλ<sub>sensor</sub> = 16,33 × 13,2 ≈ 215,6 nm, cukup untuk Hβ hingga Hα sekaligus. Latihan meniru: Hitung P (Å/mm) untuk G = 1.200 l/mm (d = 8.333 Å), m = 1, cos β = 0,95, dan f<sub>cam</sub> = 135 mm. Latihan mengubah: Apa akibat penggantian lensa kamera 100 mm dengan 200 mm pada Δλ<sub>sensor</sub>?</p>
+<h4>Batas Cakupan</h4><p>Membahas perhitungan dispersi linear paraksial spektrograf, bukan optimasi aberasi lensa kamera (Buku 10).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan ukuran sensor dan lensa kamera dengan pencuplikan piksel Nyquist pada Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>C. Kriteria Pencuplikan Nyquist pada Lebar Celah dan Piksel Detektor</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung proyeksi lebar celah di detektor dan memastikan pencuplikan memenuhi kriteria Nyquist (2–3 piksel per FWHM).</p>
+<h4>Poin bahasan</h4><p>Lensa kolimator f<sub>kol</sub> dan kamera f<sub>cam</sub> mengubah ukuran bayangan celah menurut rasio f<sub>cam</sub>/f<sub>kol</sub>. Proyeksi kurang dari 2 piksel (undersampling) menurunkan resolusi nyata dan membuat sentroid garis tidak akurat. Proyeksi lebih dari 4–5 piksel (oversampling) menambah noise pembacaan tanpa meningkatkan resolusi.</p>
+<h4>Definisi &amp; notasi</h4><p>w<sub>slit</sub>: lebar celah fisik (μm); w'<sub>slit</sub>: lebar bayangan celah di sensor (μm); p<sub>piksel</sub>: ukuran piksel (μm, p<sub>piksel</sub> &gt; 0); N<sub>samp</sub>: jumlah piksel pencuplikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung proyeksi celah di sensor: w'<sub>slit</sub> = w<sub>slit</sub> · (f<sub>cam</sub> / f<sub>kol</sub>) (syarat f<sub>kol</sub> &gt; 0). 2) Hitung jumlah piksel pencuplikan: N<sub>samp</sub> = w'<sub>slit</sub> / p<sub>piksel</sub>. 3) Targetkan N<sub>samp</sub> = 2,2 hingga 3,5 piksel untuk memenuhi kriteria Nyquist tanpa mengurangi SNR.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan w<sub>slit</sub> = 25 μm, f<sub>kol</sub> = 100 mm, dan f<sub>cam</sub> = 100 mm (rasio 1:1), w'<sub>slit</sub> = 25 μm. Untuk p<sub>piksel</sub> = 3,76 μm, N<sub>samp</sub> = 25 / 3,76 ≈ 6,65 piksel. Binning 2×2 memberi piksel efektif 7,52 μm dan N<sub>samp</sub> ≈ 3,32 piksel, ideal. Latihan meniru: Hitung N<sub>samp</sub> untuk w<sub>slit</sub> = 20 μm, f<sub>kol</sub> = 150 mm, f<sub>cam</sub> = 100 mm, dan p<sub>piksel</sub> = 4,5 μm. Latihan mengubah: Mengapa undersampling (N<sub>samp</sub> &lt; 1,5 piksel) membuat pengukuran kecepatan radial tidak stabil?</p>
+<h4>Batas Cakupan</h4><p>Membahas pencuplikan proyeksi celah di sensor spektrograf, bukan analisis Nyquist citra bintang 2D (Buku 11).</p>
+<h4>Keterkaitan</h4><p>Menjembatani dimensi fisik spektrograf Subbab B dengan pemilihan lebar celah dan binning di Subbab E. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 2 &amp; Bab 3; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>D. Klasifikasi Resolusi: Rendah (R~100–500), Sedang (R~1.000–5.000), dan Tinggi (R &gt; 10.000)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan rezim resolusi rendah, sedang, dan tinggi ke jenis riset astronomi yang tepat (klasifikasi, kecepatan radial, hingga kimia atmosfer).</p>
+<h4>Poin bahasan</h4><p>Resolusi rendah (R ~ 100–500) cocok untuk klasifikasi tipe spektral kasar (OBAFGKM), deteksi supernova, dan pita molekul lebar pada bintang redup. Resolusi sedang (R ~ 1.000–5.000) memisahkan garis emisi ganda, seperti [N II] dan Hα, mendeteksi profil P Cygni, serta mengukur kecepatan radial ~10–30 km/s. Resolusi tinggi (R &gt; 10.000) menguraikan profil rotasi *v* sin *i*, bintang ganda spektroskopi sempit, dan kelimpahan kimia detail.</p>
+<h4>Definisi &amp; notasi</h4><p>Low-Res (R ≤ 500): fitur pita lebar dan garis Balmer kasar; Med-Res (R ~ 1.000–5.000): pemisahan multiplet dan kecepatan radial puluhan km/s; High-Res (R ≥ 10.000): struktur profil garis presisi tinggi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan jarak pisah dua garis: Δλ<sub>target</sub> = |λ<sub>2</sub> − λ<sub>1</sub>|. 2) Hitung daya pisah minimum: R<sub>min</sub> = λ<sub>rata</sub> / Δλ<sub>target</sub> (syarat Δλ<sub>target</sub> &gt; 0). 3) Pilih instrumen dengan R ≥ 1,5 × R<sub>min</sub> agar kedua puncak terpisah jelas.</p>
+<h4>Contoh &amp; latihan</h4><p>Garis kembar Natrium Na I D<sub>1</sub> (589,592 nm) dan D<sub>2</sub> (588,995 nm) berjarak Δλ<sub>target</sub> = 0,597 nm pada λ<sub>rata</sub> ≈ 589,3 nm. R<sub>min</sub> = 589,3 / 0,597 ≈ 987, sehingga diperlukan spektrograf resolusi sedang R ≥ 1.500; R = 200 akan menggabungkan keduanya menjadi satu lekukan. Latihan meniru: Hitung R<sub>min</sub> untuk memisahkan Hα (656,28 nm) dari [N II] (658,34 nm) pada nebula emisi. Latihan mengubah: Mengapa astronom memakai resolusi rendah R = 300 untuk mengklasifikasi supernova redup bermagnitudo 18 meski tersedia spektrograf R = 40.000?</p>
+<h4>Batas Cakupan</h4><p>Membahas pemetaan resolusi terhadap target observasi, bukan spektroskopi resolusi ultra-tinggi berbasis interferometer Fabry-Perot.</p>
+<h4>Keterkaitan</h4><p>Menentukan pilihan proyek pengamatan pada Bab 18 dan batas kemampuan pengukuran kecepatan radial Bab 10F. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 4; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2 &amp; Bab 3.</p>
+</details>
+<details>
+<summary><h3>E. Trade-off antara Resolusi, Lebar Celah (Slit Losses), dan SNR</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyeimbangkan lebar celah terhadap diameter seeing agar tercapai kompromi optimal antara resolusi dan rasio sinyal-terhadap-derau (SNR).</p>
+<h4>Poin bahasan</h4><p>Jika bayangan bintang akibat seeing lebih lebar daripada celah w<sub>slit</sub>, sebagian cahaya terhalang bibir celah (slit loss). Celah lebih lebar meningkatkan throughput foton bintang redup, tetapi menurunkan R (R ∝ 1/w<sub>slit</sub>) dan menambah latar langit. Saat seeing buruk, celah sedikit lebih lebar dapat memberi hasil lebih bersih.</p>
+<h4>Definisi &amp; notasi</h4><p>θ<sub>slit</sub>: lebar sudut celah di langit ("); θ<sub>seeing</sub>: FWHM bintang di bidang fokus ("); η<sub>slit</sub>: fraksi cahaya bintang yang lolos masuk celah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Konversi lebar celah ke sudut langit: θ<sub>slit</sub>(") = 206,265 × (w<sub>slit</sub>(mm) / f<sub>tel</sub>(mm)). 2) Untuk throughput tinggi dan resolusi seimbang, pilih θ<sub>slit</sub> ≈ 0,8–1,2 × θ<sub>seeing</sub>. 3) Jika celah dipersempit separuh untuk menaikkan R, perkirakan waktu eksposur naik ~2–4× untuk SNR yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada teleskop f<sub>tel</sub> = 1.600 mm, celah w<sub>slit</sub> = 23 μm (0,023 mm) membentang θ<sub>slit</sub> = 206,265 × (0,023 / 1.600) ≈ 2,96". Dengan seeing θ<sub>seeing</sub> = 2,5", hampir seluruh inti bintang (~80%) masuk celah tanpa eksposur berlebihan. Latihan meniru: Hitung θ<sub>slit</sub> untuk celah 35 μm pada teleskop f<sub>tel</sub> = 2.000 mm. Latihan mengubah: Apa yang terjadi pada resolusi nyata R jika seeing sangat tenang (0,8") dan celah sangat lebar (4,0")?</p>
+<h4>Batas Cakupan</h4><p>Membahas optimasi operasional lebar celah lapangan, bukan sistem pemotong citra (image slicer) observatorium besar.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 4 dan mengantarkan langsung ke teknik slit guiding dan akuisisi lapangan pada Bab 5. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 6; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Perencanaan Pengamatan Spektroskopi dan Akuisisi Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Berbeda dengan astrofotografi bidang lebar, spektroskopi bercelahan menuntut ketepatan menempatkan bintang pada celah selebar beberapa puluh mikron serta rekaman lampu kalibrasi.</p>
+<details>
+<summary><h3>A. Pemilihan Target berdasarkan Magnitudo, Tipe Spektral, dan Ketinggian</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih daftar target bintang, nebula, atau variabel yang sesuai batas kepekaan spektrograf dan jendela waktu malam.</p>
+<h4>Poin bahasan</h4><p>Bintang deret utama terang (V = 0–7) dapat direkam dalam detik hingga menit, sedangkan nova atau kuasar redup (V = 11–14) memerlukan eksposur total berjam-jam. Altitud rendah (h &lt; 30°) memperparah ekstingsi biru dan pembiasan atmosfer. Sertakan minimal satu bintang standar dekat target.</p>
+<h4>Definisi &amp; notasi</h4><p>V: magnitudo tampak visual; SNR<sub>target</sub>: target rasio sinyal-terhadap-derau (umumnya ≥ 30–50 untuk identifikasi garis, ≥ 100 untuk EW presisi); X: airmass.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Selisih fluks untuk Δm = V<sub>2</sub> − V<sub>1</sub> adalah faktor 2,512<sup>Δm</sup>. 2) Untuk SNR sama pada bintang lebih redup Δm magnitudo dalam rezim source-noise limited, waktu eksposur bertambah sekitar 2,512<sup>Δm</sup> kali. 3) Jadwalkan target pada altitud h ≥ 35° (X ≤ 1,75).</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang V = 5,0 mencapai SNR = 80 dalam 60 detik pada R = 1.500. Bintang sejenis V = 7,5 (Δm = 2,5 mag) memiliki fluks 2,512<sup>2,5</sup> = 10 kali lebih redup dan perlu sekitar 10 × 60 = 600 detik (10 menit) untuk SNR setara, dengan asumsi read noise teratasi. Latihan meniru: Berapa perkiraan waktu eksposur untuk V = 8,0 jika V = 6,0 membutuhkan 45 detik? Latihan mengubah: Mengapa bintang emisi, seperti nebula planeter atau nova, lebih mudah direkam melampaui batas magnitudo V normal daripada bintang serapan kontinu?</p>
+<h4>Batas Cakupan</h4><p>Membahas perencanaan target spektroskopi lapangan, bukan perencanaan astrofotografi umum (Buku 1B).</p>
+<h4>Keterkaitan</h4><p>Menyiapkan daftar target dan bintang referensi sebelum melakukan slit guiding pada Subbab B. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>B. Penyelarasan dan Pemanduan Bintang pada Celah Spektrograf (Slit Guiding)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjalankan prosedur slit guiding untuk menempatkan dan menahan bintang di dalam celah selebar 20–35 μm selama eksposur.</p>
+<h4>Poin bahasan</h4><p>Bibir celah reflektif memantulkan medan bintang ke kamera pemandu (guider), sehingga celah tampak sebagai garis hitam tipis di tengah bintang. Saat target masuk celah, piringan bintang terbelah menjadi dua sayap terang di kedua sisinya. Perangkat lunak pemandu mengunci posisi pada garis celah agar cahaya tidak melenceng.</p>
+<h4>Definisi &amp; notasi</h4><p>Slit viewer: kamera pemantau bidang celah; Slit gap: garis gelap celah selebar ~2"–3" di citra guider; Drift: pergeseran posisi bintang keluar dari celah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Fokuskan kamera slit viewer hingga tepi celah tajam, lalu teleskop hingga bintang di bibir celah sekecil mungkin. 2) Geser bintang ke celah hingga kecerahan kedua sayap di tepinya simetris. 3) Kunci autoguider pada koordinat piksel celah atau bintang tetangga di medan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada celah 25 μm (2,6" di langit) dan seeing 2,8", bintang tepat di pusat celah tampak terpotong simetris oleh garis hitam pada kamera pemandu, sementara kamera sains menerima lonjakan fluks spektrum. Mount meleset 1,5" ke samping dapat menurunkan fluks spektrum lebih dari 60%. Latihan meniru: Bagaimana mengetahui bintang tepat di pusat celah pada layar slit viewer meski bagian tengahnya hilang ke dalam celah? Latihan mengubah: Kapan pemanduan dengan bintang tetangga (offset guiding) lebih aman daripada langsung pada bintang target di atas celah?</p>
+<h4>Batas Cakupan</h4><p>Membahas teknik slit guiding di spektrograf, bukan kalibrasi umum guide scope astrofotografi (Bab 6–7 Buku 12).</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan keterampilan pemanduan tepat ke kebutuhan orientasi celah pada Subbab C. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Lampiran K.</p>
+</details>
+<details>
+<summary><h3>C. Orientasi Celah terhadap Sudut Paralaktik (Atmospheric Dispersion)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan sudut orientasi celah spektrograf sejajar sudut paralaktik untuk mencegah hilangnya cahaya biru atau merah akibat refraksi atmosfer diferensial.</p>
+<h4>Poin bahasan</h4><p>Pembiasan atmosfer diferensial (DAR) menggeser bayangan biru lebih tinggi ke arah zenit daripada bayangan merah. Pada altitud rendah, celah mendatar (tegak lurus vertikal) dapat kehilangan cahaya biru di luar bibir celah jika pemandu mengunci citra merah. Celah sejajar sudut paralaktik, yaitu vertikal lokal ke arah zenit, menjaga semua warna sepanjang celah.</p>
+<h4>Definisi &amp; notasi</h4><p>DAR: Differential Atmospheric Refraction ("); Sudut paralaktik (q): sudut antara arah utara langit dan arah zenit pada posisi bintang (°); ADC: Atmospheric Dispersion Corrector.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Estimasi DAR antara λ = 400 nm dan 700 nm: ΔR<sub>atm</sub>(") ≈ 1,2 · tan(z), dengan z = 90° − h (syarat h &gt; 0° atau z &lt; 90°). 2) Putar badan spektrograf agar sumbu panjang celah sejajar sudut paralaktik q, arah menuju zenit. 3) Jika spektrograf tak dapat diputar, amati target hanya pada h ≥ 45° atau pasang ADC.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada h = 30° (z = 60°, tan 60° ≈ 1,732), pisah bayangan biru (400 nm) dan merah (700 nm) mencapai ΔR<sub>atm</sub> ≈ 1,2 × 1,732 ≈ 2,08". Pada celah 2,0" yang horizontal, jika guider mengunci cahaya merah, hampir seluruh panjang gelombang biru-ungu terpotong. Memutar celah ke sudut paralaktik q menyelamatkan spektrum biru. Latihan meniru: Hitung perkiraan ΔR<sub>atm</sub> antara 400 nm dan 700 nm pada h = 45° (z = 45°). Latihan mengubah: Mengapa kesalahan kemiringan fluks spektrum akibat celah yang tidak sejajar sudut paralaktik sangat merusak pengamatan bintang standar G2V/A0V?</p>
+<h4>Batas Cakupan</h4><p>Membahas orientasi celah terhadap refraksi atmosfer untuk spektroskopi celah, bukan optika ADC mendalam.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan penyebab artefak kalibrasi fluks yang dibahas lagi di Bab 17D. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3.</p>
+</details>
+<details>
+<summary><h3>D. Akuisisi Lampu Kalibrasi (Ne-Ar, Th-Ar, Lampu Neon) dan Flat Spektral</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengambil frame lampu kalibrasi emisi dan lampu flat kontinum di lapangan untuk mengoreksi skala panjang gelombang serta respons piksel.</p>
+<h4>Poin bahasan</h4><p>Lampu kalibrasi, seperti Neon, Neon-Argon, atau Thorium-Argon, menghasilkan garis emisi tajam dengan panjang gelombang laboratorium yang diketahui presisi. Pelenturan mekanis (flexure) dapat menggeser spektrum beberapa piksel saat teleskop berpindah arah. Karena itu, ambil lampu kalibrasi tepat sebelum atau sesudah target tanpa menggerakkan mount. Lampu halogen/tungsten menyediakan flat spektral untuk mengoreksi vignetting dan variasi kepekaan piksel.</p>
+<h4>Definisi &amp; notasi</h4><p>Lampu Ne-Ar / Th-Ar: lampu pelepasan gas bertekanan rendah penghasil garis acuan; Spektrum Flat: spektrum kontinum halus dari lampu pijar atau LED putih; Flexure: pergeseran mekanis kisi/kamera akibat gravitasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Rekam lampu kalibrasi pada posisi pointing target sebelum slew ke bintang lain. 2) Atur eksposur agar garis terang tajam tidak jenuh (puncak 30–70% penuh). 3) Ambil minimal 10–20 flat spektral lampu halogen pada kecerahan linear (~40–50% kapasitas sumur).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk kecepatan radial bintang ganda pada R = 15.000 (1 piksel ≈ 0,04 Å ≈ 2 km/s), flexure 0,5 piksel menimbulkan galat ~1 km/s. Frame Th-Ar 10 detik tepat sebelum dan sesudah seri eksposur bintang 3 × 300 detik mengunci akurasi panjang gelombang hingga &lt; 0,1 piksel. Latihan meniru: Mengapa lampu LED rumah tangga biasa kurang ideal sebagai sumber kalibrasi panjang gelombang meski tampak terang? Latihan mengubah: Apa kelemahan Neon murni di spektrum biru (380–520 nm) dibanding Ne-Ar atau Th-Ar?</p>
+<h4>Batas Cakupan</h4><p>Membahas prosedur akuisisi frame kalibrasi spektral di lapangan, bukan kurva polinomial reduksi (Bab 6C).</p>
+<h4>Keterkaitan</h4><p>Menyiapkan data lampu kalibrasi dan flat untuk tahap reduksi pada Bab 6A dan Bab 6C. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 33 (Terrestrial and Calibration Light Sources); Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>E. Pengamatan Bintang Standar dan Strategi Pengurangan Latar Langit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merencanakan pengambilan bintang standar referensi serta teknik perekaman latar langit di atas dan di bawah jejak spektrum bintang.</p>
+<h4>Poin bahasan</h4><p>Bintang standar, umumnya kelas A0V seperti Vega atau G2V, diamati pada altitud (airmass) mirip target untuk memetakan transmisi atmosfer dan efisiensi instrumen. Di celah vertikal, bintang menempati bagian tengah (~5–15 piksel), sementara bagian atas dan bawah merekam langit murni. Pengurangan garis langit penting di lokasi terpolusi cahaya untuk membuang garis merkuri/natrium lampu kota.</p>
+<h4>Definisi &amp; notasi</h4><p>Bintang standar fluks/respons: bintang berspektrum terkalibrasi baik pada airmass serupa (ΔX ≤ 0,2); Pita langit (sky strips): area kosong di atas dan bawah spektrum bintang sepanjang celah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Amati standar dengan |X<sub>target</sub> − X<sub>standar</sub>| ≤ 0,2 dan sesuaikan orientasi celah ke sudut paralaktik. 2) Saat mengatur eksposur target, biarkan tepi atas dan bawah jalur celah kosong untuk mencuplik latar langit. 3) Gunakan waktu integrasi total yang cukup tanpa menjenuhkan garis emisi kuat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum galaksi redup dari pinggiran kota, garis terang di 546,1 nm dan 577/579 nm menimpa spektrum. Karena merata dari ujung atas hingga bawah celah, bukan terkonsentrasi di jalur bintang, pengurangan pita langit membersihkannya dan menunjukkan asalnya dari lampu uap merkuri kota, bukan galaksi. Latihan meniru: Mengapa panjang celah harus jauh melebihi diameter seeing bintang? Latihan mengubah: Apa risiko memakai standar pada altitud 20° untuk mengkalibrasi target yang diamati dekat zenit (altitud 80°)?</p>
+<h4>Batas Cakupan</h4><p>Membahas akuisisi bintang standar dan pita langit di lapangan, bukan matematika ekstraksi 1D (Bab 6B).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 5 dan mengantarkan seluruh berkas mentah ke proses reduksi data pada Bab 6. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 31.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Reduksi Data Spektrum Dasar: Kalibrasi Panjang Gelombang dan Fluks</h2></summary>
+<p><strong>Catatan:</strong> Mengubah citra mentah 2D dari kamera menjadi profil spektrum 1D yang terkalibrasi panjang gelombang dan fluksnya membutuhkan urutan langkah reduksi yang baku.</p>
+<details>
+<summary><h3>A. Kalibrasi Bias/Dark/Flat dan Koreksi Kemiringan (Tilt) Spektrum 2D</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjalankan pra-pengolahan 2D (bias, dark, flat spektral) serta meluruskan kemiringan jalur spektrum (tilt) dan garis celah (slant).</p>
+<h4>Poin bahasan</h4><p>Kurangi frame sains dan kalibrasi dengan master bias dan master dark. Normalisasi master flat spektral agar debu dan kepekaan antar-piksel terkoreksi tanpa mengubah kontinum lampu halogen. Jika jalur spektrum miring, lakukan rotasi sub-piksel atau tracing lebih dulu.</p>
+<h4>Definisi &amp; notasi</h4><p>Master Flat Spektral: flat yang telah dibagi dengan kurva kontinum lampu halogennya sendiri (flat ternormalisasi); Slant: kemiringan garis kalibrasi vertikal; Tilt: kemiringan jalur spektrum horizontal.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Kalibrasi citra 2D: S<sub>kal</sub> = (S<sub>mentah</sub> − MD) / MF<sub>norm</sub> (MF<sub>norm</sub> &gt; 0). 2) Ukur Δy/Δx; jika |θ<sub>tilt</sub>| &gt; 0,1°, lakukan rotasi geometris atau tracing polinomial. 3) Luruskan slant garis lampu kalibrasi agar proyeksi vertikal akurat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada citra selebar 2.000 piksel, pusat jalur bergeser dari y = 512 (x = 0) ke y = 526 (x = 2.000). Kemiringan arctan(14 / 2.000) ≈ 0,40°; rotasi −0,40° meluruskan spektrum sebelum penjumlahan vertikal. Latihan meniru: Hitung θ<sub>tilt</sub> jika jalur bergeser dari y = 400 ke y = 418 sepanjang 1.500 piksel horizontal. Latihan mengubah: Mengapa flat halogen harus dibagi kurva halusnya sendiri (response-flattened) sebelum membagi spektrum bintang?</p>
+<h4>Batas Cakupan</h4><p>Membahas pra-pengolahan 2D spektrum dasar, bukan reduksi Echelle multi-orde kompleks.</p>
+<h4>Keterkaitan</h4><p>Menggunakan berkas kalibrasi dari Bab 5D dan menyiapkan citra 2D lurus untuk ekstraksi 1D pada Subbab B. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>B. Ekstraksi Spektrum 1D (Binning Vertikal) dan Pengurangan Latar Langit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengekstrak profil spektrum 1D menggunakan jendela penjumlahan (aperture) yang optimal sambil membuang sinyal latar langit dan kosmik.</p>
+<h4>Poin bahasan</h4><p>Jalur bintang membentang vertikal sekitar 2–3× FWHM seeing. Aperture sempit membuang cahaya sayap, sedangkan aperture lebar menambah derau pembacaan dan langit. Rata-ratakan dua pita langit di atas dan bawah aperture per kolom x, lalu kurangkan sebelum membentuk spektrum 1D.</p>
+<h4>Definisi &amp; notasi</h4><p>Aperture (jendela ekstraksi): tinggi baris piksel yang dijumlahkan (y<sub>1</sub> hingga y<sub>2</sub>); B<sub>sky</sub>(x): profil latar langit per kolom x; I<sub>1D</sub>(x): intensitas spektrum 1D mentah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih aperture sekitar 2,5–3,0 × FWHM<sub>spasial</sub>. 2) Hitung nilai tengah/rata-rata dua pita langit per kolom sebagai B<sub>sky</sub>(x). 3) Hitung I<sub>1D</sub>(x) = Σ<sub>y=y1..y2</sub> [S<sub>kal</sub>(x, y) − B<sub>sky</sub>(x)].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada satu kolom, 10 baris bintang berjumlah 45.200 ADU dan B<sub>sky</sub>(x) = 320 ADU/piksel. Langit menyumbang 10 × 320 = 3.200 ADU, sehingga I<sub>1D</sub>(x) = 45.200 − 3.200 = 42.000 ADU. Latihan meniru: Hitung I<sub>1D</sub>(x) untuk aperture 12 baris berjumlah 68.400 ADU dengan B<sub>sky</sub>(x) = 450 ADU/piksel. Latihan mengubah: Apa keunggulan Optimal Extraction, yang membobot berdasarkan profil spasial PSF bintang, dibanding penjumlahan kotak seragam pada bintang sangat redup?</p>
+<h4>Batas Cakupan</h4><p>Membahas ekstraksi aperture 1D dasar, bukan algoritma ekstraksi optimal Horne penuh secara matematis.</p>
+<h4>Keterkaitan</h4><p>Menghasilkan kurva intensitas vs piksel x yang segera dikalibrasi panjang gelombangnya pada Subbab C. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>C. Kalibrasi Panjang Gelombang Polinomial dari Garis Lampu Referensi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melakukan pencocokan garis lampu kalibrasi dan membentuk polinomial dispersi λ(x) berderajat 2–4 dengan residual RMS rendah.</p>
+<h4>Poin bahasan</h4><p>Ekstrak spektrum 1D lampu kalibrasi dari jendela yang sama dengan bintang. Cocokkan minimal 6–12 garis emisi tak bertumpuk yang tersebar di sensor. Polinomial derajat 2 atau 3 memetakan piksel x ke panjang gelombang λ dan memperhitungkan ketidaklinearan kisi serta optik kamera.</p>
+<h4>Definisi &amp; notasi</h4><p>x<sub>i</sub>: posisi sentroid piksel garis ke-i; λ<sub>i</sub>: panjang gelombang laboratorium (Å atau nm); RMS<sub>kal</sub>: galat akar rata-rata kuadrat sisa pencocokan (Å).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur sentroid sub-piksel x<sub>i</sub> puncak garis, misalnya dengan fitting Gaussian. 2) Bentuk λ(x) = a<sub>0</sub> + a<sub>1</sub>·x + a<sub>2</sub>·x<sup>2</sup> (+ a<sub>3</sub>·x<sup>3</sup>) memakai ≥ 6 garis yang tersebar merata. 3) Periksa Δλ<sub>i</sub> = λ<sub>i</sub> − λ(x<sub>i</sub>); target RMS<sub>kal</sub> &lt; 0,1 × dispersi piksel (Å/piksel).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dispersi ~0,50 Å/piksel, 10 garis Ne-Ar antara 5.852,49 Å dan 6.929,47 Å menghasilkan polinomial derajat 3 dengan a<sub>1</sub> ≈ 0,502 Å/piksel dan RMS<sub>kal</sub> = 0,035 Å (0,07 piksel). Hanya 3 garis di tengah menyebabkan ekstrapolasi tepi meleset hingga 1,5 Å. Latihan meniru: Pada dispersi 0,40 Å/piksel, berapa batas RMS<sub>kal</sub> (dalam Å) agar galat di bawah 0,1 piksel? Latihan mengubah: Mengapa polinomial derajat terlalu tinggi, misalnya derajat 7 untuk hanya 9 garis, berbahaya untuk kalibrasi panjang gelombang?</p>
+<h4>Batas Cakupan</h4><p>Membahas kalibrasi panjang gelombang spektrograf 1D standar, bukan pemodelan distorsi 2D Echelle.</p>
+<h4>Keterkaitan</h4><p>Menetapkan sumbu x dalam satuan Å/nm sebelum mengoreksi sumbu y (fluks) pada Subbab D. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 33.</p>
+</details>
+<details>
+<summary><h3>D. Koreksi Respons Instrumen (Instrument Response) dengan Bintang Standar</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan kurva respons instrumen dari bintang standar referensi (seperti kelas A0V atau G2V) dan menerapkannya pada spektrum target.</p>
+<h4>Poin bahasan</h4><p>QE detektor, efisiensi kisi blaze, transmisi lensa, dan serapan atmosfer memodulasi kontinum mentah. Bagi spektrum bintang standar dengan referensi katalog (misalnya MILES atau Pickles), lalu haluskan tanpa garis Balmer untuk memperoleh R<sub>inst</sub>(λ). Bagi spektrum target dengan kurva ini untuk memperoleh fluks relatif terkoreksi.</p>
+<h4>Definisi &amp; notasi</h4><p>F<sub>obs,std</sub>(λ): spektrum pengamatan bintang standar; F<sub>kat,std</sub>(λ): spektrum referensi katalog (F<sub>kat,std</sub> &gt; 0); R<sub>inst</sub>(λ): kurva respons gabungan instrumen-atmosfer.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung R<sub>kasar</sub>(λ) = F<sub>obs,std</sub>(λ) / F<sub>kat,std</sub>(λ) (F<sub>kat,std</sub> &gt; 0). 2) Singkirkan sementara garis serapan tajam, seperti Balmer, lalu haluskan menjadi R<sub>inst</sub>(λ). 3) Hitung F<sub>koreksi</sub>(λ) = F<sub>obs,target</sub>(λ) / R<sub>inst</sub>(λ) (R<sub>inst</sub>(λ) &gt; 0).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada λ = 410 nm, F<sub>obs,std</sub> = 1.200 ADU dan F<sub>kat,std</sub> = 4,0 (unit relatif), sehingga R<sub>inst</sub>(410) = 1.200 / 4,0 = 300. Untuk F<sub>obs,target</sub> = 900 ADU, F<sub>koreksi</sub>(410) = 900 / 300 = 3,0 (unit relatif). Latihan meniru: Pada λ = 650 nm, F<sub>obs,std</sub> = 2.500 ADU dan F<sub>kat,std</sub> = 1,25; hitung R<sub>inst</sub>(650) dan F<sub>koreksi</sub> jika F<sub>obs,target</sub> = 1.500 ADU. Latihan mengubah: Mengapa garis serapan Balmer perlu dihapus atau dijembatani saat menghaluskan R<sub>inst</sub>(λ) dari bintang A0V?</p>
+<h4>Batas Cakupan</h4><p>Membahas kalibrasi fluks relatif menggunakan kurva respons, bukan fotometri spektroskopik absolut berslit-lebar.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan bentuk kontinum spektrum dan terhubung langsung dengan standar G2V pada Bab 8C. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>E. Normalisasi Kontinum untuk Pengukuran Garis Serapan dan Lebar Ekuivalen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melakukan normalisasi kontinum (rectification) pada spektrum 1D yang telah dikalibrasi tanpa merusak sayap garis yang lebar.</p>
+<h4>Poin bahasan</h4><p>Pengukuran kedalaman garis dan lebar ekuivalen (EW) memerlukan kontinum lokal bernilai 1,0. Pilih titik jangkar manual atau interaktif pada celah bebas garis serapan dan pita molekul. Fitting spline atau polinomial berderajat rendah membentuk kontinum untuk normalisasi seluruh spektrum.</p>
+<h4>Definisi &amp; notasi</h4><p>F<sub>c</sub>(λ): fungsi kontinum hasil fitting (F<sub>c</sub> &gt; 0); I<sub>norm</sub>(λ) = F<sub>koreksi</sub>(λ) / F<sub>c</sub>(λ): spektrum ternormalisasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih titik kontinum bersih di antara garis serapan, bukan pada sayap lebar Balmer. 2) Fitting kurva halus F<sub>c</sub>(λ) berderajat rendah. 3) Normalisasi seluruh spektrum: I<sub>norm</sub>(λ) = F<sub>koreksi</sub>(λ) / F<sub>c</sub>(λ), agar tingkat dasar bernilai 1,0.</p>
+<h4>Contoh &amp; latihan</h4><p>Di sekitar Hβ (486,1 nm) pada bintang kelas A, sayapnya melebar ±5 nm. Jangkar pada 484 nm dan 488 nm menarik F<sub>c</sub>(λ) ke sayap sehingga EW sebenarnya terpotong 30%. Jangkar di luar sayap, pada 476 nm, 479 nm, 493 nm, dan 496 nm, menjaga kontinum di 1,0 dan profil Hβ tetap utuh. Latihan meniru: Jika titik kontinum bernilai 1,02 setelah normalisasi, berapa persen kesalahan tinggi kontinum dan dampaknya terhadap EW garis berkedalaman 5%? Latihan mengubah: Mengapa normalisasi kontinum bintang kelas M yang penuh pita serapan molekul TiO lebih menantang daripada bintang kelas G atau A?</p>
+<h4>Batas Cakupan</h4><p>Membahas normalisasi kontinum 1D untuk analisis garis standar, bukan pemodelan pseudo-kontinum otomatis survei masif.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 6 dan menghasilkan spektrum siap pakai bagi koreksi telurik (Bab 7), klasifikasi (Bab 9), dan pengukuran parameter (Bab 10–12). Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 12; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 7: Garis Telurik Atmosfer Bumi dan Koreksi Kecepatan Heliosentrik</h2></summary>
+<p><strong>Catatan:</strong> Sebelum menafsirkan pergeseran Doppler dan profil garis bintang, jejak serapan atmosfer Bumi serta gerak Bumi mengitari Matahari wajib dikoreksi.</p>
+<details>
+<summary><h3>A. Identifikasi Pita Serapan Telurik O₂ (A-Band, B-Band) dan H₂O</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali pita serapan telurik O₂ dan H₂O agar tidak tertukar dengan garis atmosfer bintang atau nebula.</p>
+<h4>Poin bahasan</h4><p>Pita O₂ Fraunhofer B (686,7 nm) dan A (759,4 nm) tetap, tetapi kekuatannya bergantung pada airmass X. Gugus H₂O sekitar 590, 650 nm (dekat Hα), 720, dan 820 nm dipengaruhi kelembapan lokal. Garis telurik tidak bergeser akibat kecepatan radial bintang.</p>
+<h4>Definisi &amp; notasi</h4><p>Garis telurik: garis serapan yang berasal dari atmosfer Bumi; O₂ A-band (759,4–768 nm) dan B-band (686,7–694 nm); PWV: Precipitable Water Vapor (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Periksa garis telurik pada 686,7 nm (O₂ B), 759,4 nm (O₂ A), dan 647–658 nm (H₂O sekitar Hα). 2) Amati kedalaman garis terhadap airmass X = 1 / sin(h), dengan syarat h ≥ 20° agar sin h &gt; 0. Garis yang menguat saat bintang rendah bersifat telurik. 3) Periksa apakah garis bergeser bersama garis bintang atau tetap pada panjang gelombang laboratorium.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum bintang panas kelas B yang berotasi cepat, garis Hα (656,28 nm) lebar, tetapi tampak garis serapan sempit di 654,4 nm dan 655,2 nm. Perbandingan dengan bintang standar malam itu memastikan garis tersebut berasal dari uap air H₂O telurik, bukan bintang ganda. Latihan meniru: Bagaimana cepat membedakan garis serapan sempit di 687 nm sebagai garis bintang atau pita O₂ B-band telurik? Latihan mengubah: Mengapa intensitas garis H₂O telurik di sekitar Hα dapat berbeda antara dua malam dengan altitud pengamatan X yang sama?</p>
+<h4>Batas Cakupan</h4><p>Membahas pengenalan pita telurik optik-NIR dalam spektroskopi bintang, bukan pemodelan iklim atmosfer Bumi.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pemanfaatan garis telurik sebagai acuan sekunder (Subbab B) dan pembersihannya (Subbab C). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 30 (Telluric Molecular Absorption); David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Garis Telurik sebagai Referensi Panjang Gelombang Sekunder</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memanfaatkan garis telurik tajam (seperti H₂O di sekitar Hα atau O₂ A/B-band) untuk mengecek dan menyempurnakan kalibrasi panjang gelombang.</p>
+<h4>Poin bahasan</h4><p>Pelenturan mekanis spektrograf selama eksposur panjang dapat menggeser spektrum beberapa kilometer per detik meskipun lampu Th-Ar atau Ne-Ar menjadi acuan. Garis telurik menempuh jalur optik yang sama dengan cahaya bintang. Garis H₂O 654–657 nm memberi koreksi titik nol stabil hingga &lt; 0,5 km/s.</p>
+<h4>Definisi &amp; notasi</h4><p>λ<sub>tel,obs</sub>: panjang gelombang terukur garis telurik (nm); λ<sub>tel,lab</sub>: panjang gelombang laboratorium telurik (nm); Δλ<sub>flex</sub>: pergeseran nol akibat lenturan instrumen.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur sentroid garis telurik tajam yang tidak bertumpuk, misalnya H₂O pada 654,391 nm atau 655,263 nm, dalam spektrum bintang terkalibrasi. 2) Hitung Δλ<sub>flex</sub> = λ<sub>tel,obs</sub> − λ<sub>tel,lab</sub>. 3) Sebelum menghitung kecepatan radial bintang, geser skala panjang gelombang sebesar −Δλ<sub>flex</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Setelah kalibrasi lampu Ne-Ar, garis H₂O telurik yang seharusnya di λ<sub>tel,lab</sub> = 655,263 nm terukur pada λ<sub>tel,obs</sub> = 655,285 nm akibat flexure tabung. Selisih Δλ<sub>flex</sub> = +0,022 nm (setara galat kecepatan +10,1 km/s) dikurangkan dari seluruh spektrum sebelum mengukur pergeseran Hα bintang. Latihan meniru: Hitung Δλ<sub>flex</sub> dan ekuivalen galat kecepatannya (c · Δλ/λ) jika garis telurik 654,391 nm terukur pada 654,370 nm. Latihan mengubah: Kapan garis telurik tidak dapat menjadi acuan panjang gelombang sekunder, misalnya di wilayah spektrum 400–480 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas koreksi titik nol menggunakan garis telurik, bukan menggantikan kalibrasi polinomial lampu penuh (Bab 6C).</p>
+<h4>Keterkaitan</h4><p>Meningkatkan presisi pengukuran kecepatan radial pada Bab 10. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 30; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17.</p>
+</details>
+<details>
+<summary><h3>C. Eliminasi Kontaminasi Telurik dengan Bintang Standar Cepat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghilangkan garis serapan telurik dari spektrum bintang target melalui pembagian dengan spektrum bintang standar bertipe awal (telluric standard).</p>
+<h4>Poin bahasan</h4><p>Bintang kelas B atau A0V dengan rotasi cepat (v sin i &gt; 150 km/s) hampir tidak memiliki garis serapan logam sempit. Garis telurik tampak di wilayah Hα dan NIR di atas kontinum halus. Normalisasi telurik dan pembagian spektrum target dengan templat berskala airmass menghilangkan garis; alternatifnya, gunakan model transmisi atmosfer sintetis.</p>
+<h4>Definisi &amp; notasi</h4><p>Telluric standard: bintang panas berotasi cepat di dekat target pada ΔX ≤ 0,2; T<sub>tel</sub>(λ): spektrum transmisi telurik ternormalisasi (T<sub>tel</sub> &gt; 0); α<sub>skala</sub>: faktor skala airmass.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Normalisasi spektrum standar telurik dan bersihkan garis Balmer lebar hingga tersisa fitur telurik tajam, T<sub>tel</sub>(λ). 2) Jika perlu, skala kedalaman menurut rasio airmass: T<sub>skala</sub>(λ) = [T<sub>tel</sub>(λ)]<sup>α</sup> (α ≈ X<sub>target</sub>/X<sub>std</sub>). 3) Bagi spektrum target: I<sub>bersih</sub>(λ) = I<sub>target</sub>(λ) / T<sub>skala</sub>(λ).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada λ = 655,26 nm, lembah serapan spektrum target bernilai I<sub>target</sub> = 0,85, sedangkan bintang standar A0V pada airmass sama memiliki T<sub>tel</sub> = 0,85 (murni uap air). Pembagian menghasilkan I<sub>bersih</sub> = 0,85 / 0,85 = 1,00, sehingga kontinum bintang target pulih tanpa kontaminasi atmosfer Bumi. Latihan meniru: Jika pada suatu panjang gelombang I<sub>target</sub> = 0,64 dan T<sub>tel</sub> = 0,80 (α = 1), berapakah intensitas asli bintang I<sub>bersih</sub>? Latihan mengubah: Mengapa bintang kelas M tidak cocok sebagai telluric standard star?</p>
+<h4>Batas Cakupan</h4><p>Membahas koreksi telurik empiris berbasis bintang standar, bukan pemodelan radiatif atmosfer line-by-line.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan kualitas profil spektrum sebelum analisis garis lemah (Bab 12) dan eksoplanet (Bab 15). Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 30.</p>
+</details>
+<details>
+<summary><h3>D. Pergeseran Doppler Akibat Rotasi dan Gerak Orbit Bumi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung komponen kecepatan pengamat terhadap Matahari akibat gerak orbit tahunan dan rotasi harian Bumi.</p>
+<h4>Poin bahasan</h4><p>Kecepatan radial mentah (v<sub>obs</sub>) memadukan gerak bintang dan proyeksi gerak Bumi. Orbit Bumi menyumbang hingga ±29,8 km/s, bergantung pada sudut terhadap ekliptika; rotasi harian hingga ±0,465 km/s di ekuator. Spektrum bintang yang sama pada Januari dan Juli dapat bergeser hingga ~60 km/s.</p>
+<h4>Definisi &amp; notasi</h4><p>v<sub>orb</sub>: laju orbit rata-rata Bumi (~29,78 km/s); v<sub>rot,⊕</sub>: laju rotasi ekuator Bumi (~0,465 km/s); β: lintang ekliptika target (°); λ<sub>⊙</sub> − λ<sub>*</sub>: selisih bujur ekliptika Matahari dan bintang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Proyeksi orbit Bumi ke arah bintang: v<sub>Bumi,orb</sub> ≈ v<sub>orb</sub> · cos(β) · sin(λ<sub>⊙</sub> − λ<sub>*</sub>) (amplitudo maksimum 29,78 km/s saat β = 0°). 2) Proyeksi rotasi harian pada lintang φ dan sudut jam HA: v<sub>Bumi,rot</sub> ≈ −0,465 · cos(φ) · cos(δ) · sin(HA) km/s. 3) Jumlahkan keduanya untuk memperoleh koreksi total v<sub>hel</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang tepat di bidang ekliptika (β = 0°) diamati saat kuadratur (sin(λ<sub>⊙</sub> − λ<sub>*</sub>) = +1,0). Gerak orbit Bumi mendekati bintang sebesar +29,78 km/s, sehingga garis spektrumnya bergeser biru −29,78 km/s. Pada Hα (656,28 nm), pergeseran Δλ = −656,28 × (29,78 / 299.792) ≈ −0,0652 nm. Latihan meniru: Berapa rentang maksimum pergeseran kecepatan orbit tahunan (dari puncak positif ke puncak negatif) untuk bintang di kutub ekliptika (β = 90°) dibanding bintang di bidang ekliptika (β = 0°)? Latihan mengubah: Mengapa koreksi rotasi harian Bumi (~0,46 km/s) dapat diabaikan pada spektrograf R = 1.000, tetapi wajib dihitung pada spektrograf R = 50.000?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip kinematika proyeksi gerak Bumi, bukan penurunan algoritma efemeris JPL penuh.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan besaran koreksi yang diterapkan secara baku pada Subbab E. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>E. Koreksi Kecepatan Heliosentrik dan Barysentrik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan koreksi kecepatan heliosentrik/barysentrik pada nilai kecepatan radial maupun skala panjang gelombang spektrum.</p>
+<h4>Poin bahasan</h4><p>Kecepatan heliosentrik mengacu pada pusat Matahari, sedangkan barysentrik pada pusat massa Tata Surya dan lebih teliti untuk eksoplanet; selisihnya ~12 m/s akibat tarikan Jupiter/Saturnus. Koreksi v<sub>hel,corr</sub> memakai waktu tengah eksposur (JD/HJD/BJD) dan koordinat target (RA, Dec), lalu ditambahkan ke kecepatan pengamatan.</p>
+<h4>Definisi &amp; notasi</h4><p>v<sub>obs</sub>: kecepatan radial terukur di kerangka pengamat (km/s); v<sub>corr</sub>: koreksi kecepatan heliosentrik/barysentrik (km/s); v<sub>hel</sub>: kecepatan radial relatif terhadap Matahari (km/s); BJD: Barycentric Julian Date.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Catat waktu tengah eksposur (UTC), koordinat tepat (RA, Dec), dan lokasi pengamat. 2) Hitung koreksi heliosentrik: v<sub>hel</sub> = v<sub>obs</sub> + v<sub>corr</sub>. 3) Untuk menggeser seluruh sumbu panjang gelombang ke kerangka diam bintang/Matahari: λ<sub>hel</sub> = λ<sub>obs</sub> · (1 + v<sub>corr</sub> / c).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari pergeseran garis Hα Vega pada bulan Agustus, kecepatan mentah di kerangka pengamat adalah v<sub>obs</sub> = −1,2 km/s. Efemeris tanggal dan jam tengah eksposur memberi koreksi gerak Bumi menjauhi Vega v<sub>corr</sub> = −12,7 km/s. Maka kecepatan heliosentrik Vega v<sub>hel</sub> = −1,2 + (−12,7) = −13,9 km/s. Latihan meniru: Jika bintang ganda memiliki v<sub>obs</sub> = +42,5 km/s pada malam tertentu dengan v<sub>corr</sub> = −18,3 km/s, hitung v<sub>hel</sub> bintang tersebut. Latihan mengubah: Mengapa eksposur 60 menit untuk bintang berkecepatan radial cepat memerlukan pencatatan waktu tengah (mid-exposure), bukan waktu mulai?</p>
+<h4>Batas Cakupan</h4><p>Membahas konversi ke kerangka heliosentrik dan barysentrik untuk analisis bintang, bukan koreksi relativistik pulsar.</p>
+<h4>Keterkaitan</h4><p>Menjadi langkah wajib sebelum menyusun kurva kecepatan radial lintas bulan di Bab 10. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Bintang G2V sebagai Standar Spektral dan Kalibrasi Matahari</h2></summary>
+<p><strong>Catatan:</strong> Sebagai bintang kelas G2V terdekat yang spektrumnya paling terukur, Matahari dan kembarannya di langit malam menjadi jangkar untuk kalibrasi fluks maupun studi tata surya.</p>
+<details>
+<summary><h3>A. Mengapa Matahari dan Bintang G2V Menjadi Jangkar Spektral</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan keunggulan spektral bintang tipe G2V (analog Matahari) dibanding bintang kelas A0V atau M sebagai referensi observasional.</p>
+<h4>Poin bahasan</h4><p>Kontinum G2V memuncak di wilayah tampak (~500 nm), dengan sinyal biru hingga merah. Garis hidrogennya lebih sempit dan tersebar dibanding garis Balmer A0V yang lebar dan dominan di biru-ungu. Spektrum Matahari beresolusi ultra-tinggi menjadi acuan baku yang mudah diverifikasi.</p>
+<h4>Definisi &amp; notasi</h4><p>G2V: kelas suhu G sub-kelas 2 dengan kelas luminositas V (katai deret utama); Solar analog: bintang di langit malam dengan parameter fisis hampir identik dengan Matahari.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Parameter jangkar G2V: T<sub>eff</sub> ≈ 5.778 K, log <em>g</em> ≈ 4,44, [Fe/H] ≈ 0,00. 2) Puncak emisi menurut hukum Wien: λ<sub>maks</sub> ≈ 2,898 × 10<sup>6</sup> / T<sub>eff</sub> ≈ 501,5 nm. 3) Gunakan G2V untuk kalibrasi panjang gelombang dan memisahkan spektrum Matahari dari objek pantulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada T<sub>eff</sub> = 5.778 K, puncak kurva Planck berada di 2.898.000 / 5.778 ≈ 501,6 nm. Rasio fluks biru (420 nm) terhadap merah (650 nm) seimbang pada detektor CMOS, tanpa saturasi seperti pada bintang O/B atau redup di biru seperti bintang M. Latihan meniru: Hitung puncak panjang gelombang Wien untuk bintang B2V bersuhu T<sub>eff</sub> = 22.000 K dan bandingkan kecerahan relatif birunya dengan G2V. Latihan mengubah: Mengapa bintang A0V seperti Vega kerap dipakai bersama G2V untuk kalibrasi respons instrumen di wilayah 380–450 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas peran bintang G2V sebagai standar spektroskopi observasional, bukan fisika interior maupun aktivitas magnetik Matahari.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan sifat dasar G2V dengan peta garis Fraunhofer pada Subbab B dan teknik pembagian rasio pada Subbab D. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 8 (Our Sun and its cousins: the G stars); Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 9.</p>
+</details>
+<details>
+<summary><h3>B. Peta Garis Fraunhofer Utama pada Spektrum Matahari dan G2V</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi delapan garis Fraunhofer utama pada spektrum Matahari/G2V serta spesies atom atau molekul penghasilnya.</p>
+<h4>Poin bahasan</h4><p>Garis Ca II H &amp; K di biru-ungu sangat dalam dan lebar. Wilayah hijau-biru menampilkan Hβ, triplet Mg I b (516,7–518,4 nm), dan Fe I; kuning-merah menonjolkan Na I D (589,0 &amp; 589,6 nm) serta Hα (656,28 nm). Pita O₂ A/B berasal dari atmosfer Bumi.</p>
+<h4>Definisi &amp; notasi</h4><p>Garis Fraunhofer: penamaan huruf historis garis serapan utama Matahari (A, B, C, D, E, F, G, H, K); Doublet Na I D: dua garis natrium berjarak ~0,60 nm; Triplet Mg I b: tiga garis magnesium di 516,7–518,4 nm.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Jangkar biru ke merah: K (Ca II 393,4 nm), H (Ca II 396,8 nm), G-band (CH/Fe 430,8 nm), F (Hβ 486,1 nm), b (Mg I 517,3–518,4 nm), D (Na I 589,0/589,6 nm), C (Hα 656,3 nm). 2) Gunakan jarak pisah Na I D (0,597 nm) dan triplet Mg I b untuk menguji resolusi nyata spektrograf pada siang hari dengan cahaya langit biru.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan mengarahkan spektrograf ke langit siang, pemula melihat garis C (Hα 656,28 nm) dan F (Hβ 486,13 nm) pada pantulan spektrum Matahari G2V, lalu menguji resolusi dengan memeriksa apakah doublet Na I D (588,995 nm &amp; 589,592 nm) terpisah menjadi dua lembah. Latihan meniru: Sebutkan unsur kimia dan panjang gelombang garis Fraunhofer C, D, F, dan K. Latihan mengubah: Bagaimana pengamat cepat membedakan garis B (686,7 nm) dari garis C (656,3 nm) sebagai fitur non-Matahari atau fitur fotosfer Matahari?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi garis Fraunhofer utama untuk kalibrasi dan diagnostik G2V, bukan katalog puluhan ribu garis Matahari resolusi ultra-tinggi.</p>
+<h4>Keterkaitan</h4><p>Menyediakan penanda panjang gelombang langsung bagi kalibrasi respons (Subbab C) dan klasifikasi G (Bab 9C). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 9; Jonathan Tennyson (2011), <em>Astronomical Spectroscopy</em> (ed. 2), Bab 1, §1.1.</p>
+</details>
+<details>
+<summary><h3>C. Kalibrasi Respons Instrumen dan Pemeriksaan Warna Menggunakan Bintang G2V</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan bintang referensi tipe G2V untuk menurunkan kurva respons instrumen dan memverifikasi keseimbangan fluks biru-ke-merah.</p>
+<h4>Poin bahasan</h4><p>Bintang G2V tersedia di seluruh langit dan dalam katalog MILES serta pustaka Pickles. Garis Balmernya lebih sempit daripada A0V, sehingga interpolasi di atas garis serapan untuk kurva R<sub>inst</sub>(λ) lebih mudah dan minim galat pada 400–480 nm. Pilih G2V dengan reddening rendah agar kemiringan kontinum akurat.</p>
+<h4>Definisi &amp; notasi</h4><p>E(B−V): ekses warna akibat debu antarbintang (mag); R<sub>inst</sub>(λ): kurva respons instrumen; Solar twin: bintang G2V dengan komposisi dan umur sangat dekat Matahari.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih G2V standar dengan E(B−V) ≤ 0,03 mag dan kedekatan sudut atau airmass mirip target. 2) Bagi spektrum teramati dengan referensi katalog G2V: R<sub>kasar</sub>(λ) = F<sub>obs,G2V</sub>(λ) / F<sub>kat,G2V</sub>(λ). 3) Haluskan R<sub>inst</sub>(λ), lalu bagi spektrum target dengannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat mengamati asteroid malam hari, bintang G2V HD 101364 (E(B−V) ≈ 0,01) pada airmass X = 1,15 menghasilkan rasio R<sub>kasar</sub>(λ) mulus pada 420–720 nm. Penerapan kurva respons pada bintang target di dekatnya menghasilkan indeks warna sintetis B−V yang sesuai dengan katalog fotometri hingga ±0,02 mag. Latihan meniru: Mengapa bintang G2V dengan ekses warna E(B−V) = 0,25 mag merusak kalibrasi respons instrumen jika templat Matahari tanpa reddening digunakan? Latihan mengubah: Apa keuntungan G2V dibanding A0V untuk meneliti garis Balmer Hγ hingga batas Balmer 365–440 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas penerapan G2V sebagai standar kalibrasi fluks relatif, bukan pengukuran indeks reddening debu antarbintang skala galaksi.</p>
+<h4>Keterkaitan</h4><p>Melengkapi prosedur umum Bab 6D dengan kasus spesifik bintang G2V dan mendasari rasio spektrum Tata Surya di Subbab D. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 9; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>D. Analisis Spektrum Pantulan Planet, Bulan, dan Asteroid via Rasio G2V</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengisolasi pita serapan atmosfer planet (seperti metana) dan mineralogi asteroid dengan membagi spektrum pantulan oleh standar G2V.</p>
+<h4>Poin bahasan</h4><p>Spektrum mentah Jupiter, Saturnus, atau asteroid memuat garis Fraunhofer Matahari, termasuk Hα, Mg I, Ca II, dan Na I. Pembagian dengan spektrum G2V pada airmass sama menghilangkan garis dan kontinum Matahari. Rasio tidak datar menampakkan serapan atmosfer, seperti CH₄ pada Jupiter/Uranus, atau kemiringan refleksi mineral asteroid.</p>
+<h4>Definisi &amp; notasi</h4><p>Reflektansi spektral R<sub>ref</sub>(λ) = F<sub>objek</sub>(λ) / F<sub>G2V</sub>(λ) (syarat F<sub>G2V</sub> &gt; 0); Pita metana (CH₄): pita serapan lebar di 619 nm, 727 nm, dan 889 nm pada planet raksasa.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Rekam spektrum planet/asteroid dan G2V standar dengan selisih airmass ΔX ≤ 0,15. 2) Sejajarkan skala panjang gelombang dengan tepat, dan koreksi Doppler kecil jika perlu. 3) Hitung reflektansi relatif: R<sub>ref</sub>(λ) = F<sub>planet</sub>(λ) / F<sub>G2V</sub>(λ) (F<sub>G2V</sub> &gt; 0), lalu identifikasi pita serapan sisa.</p>
+<h4>Contoh &amp; latihan</h4><p>Setelah spektrum Jupiter dibagi dengan bintang standar G2V 18 Scorpii, garis Fraunhofer Hα dan Mg I b lenyap, menyisakan garis datar; lembah serapan lebar pada 619 nm dan 727 nm muncul akibat gas metana (CH₄) di atmosfer atas Jupiter. Latihan meniru: Jika asteroid tipe-C memiliki rasio reflektansi R<sub>ref</sub>(550 nm) = 1,00 dan R<sub>ref</sub>(700 nm) = 1,02, sedangkan tipe-S memiliki R<sub>ref</sub>(700 nm) = 1,28, bagaimana perbandingan warna permukaan keduanya terhadap Matahari? Latihan mengubah: Mengapa mengamati bintang G2V pada airmass sama tidak hanya membuang garis Matahari, tetapi juga membantu membersihkan pita telurik O₂ dari spektrum planet?</p>
+<h4>Batas Cakupan</h4><p>Membahas metode pembagian rasio G2V untuk objek Tata Surya, bukan pemodelan transfer radiatif atmosfer planet.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan teknik utama untuk studi kasus asteroid dan planet pada Bab 16A dan 16E. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 29 (Reflectance Spectra of Solar System Bodies); James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 8.</p>
+</details>
+<details>
+<summary><h3>E. Pemilihan Bintang G2V Referensi di Langit Malam (Solar Analogs)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih bintang analog Matahari (G2V) yang tepat di langit malam berdasarkan magnitudo, kedekatan langit, dan bebasnya dari bintang pendamping dekat.</p>
+<h4>Poin bahasan</h4><p>Pilih standar bertipe tepat G2V, bukan G0V atau G5V, bermagnitudo V = 4–7, dan bukan bintang ganda visual rapat yang mencemari celah. Contoh: 18 Scorpii (HD 146233), 51 Pegasi, HD 101364, dan 16 Cygni A/B. Pada pengamatan malam, celah spektrograf harus menangkap satu bintang saja.</p>
+<h4>Definisi &amp; notasi</h4><p>Bintang analog G2V: bintang tipe G2V berindeks warna B−V ≈ 0,63–0,66 mag dan metalisitas [Fe/H] ≈ 0,0 ± 0,1; Bintang ganda kontaminan: pendamping dalam jarak &lt; 10".</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Cek katalog G2V terdekat secara sudut dengan target malam itu (jarak sudut &lt; 25° atau airmass serupa). 2) Verifikasi tipe spektral (G2V), B−V (~0,65), dan ketiadaan pendamping ganda visual di dalam celah. 3) Rekam G2V tepat sebelum atau sesudah target sains.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat mengamati Uranus di rasi Aries/Taurus pada November, fotografer memilih bintang G2V terang HD 25680 (39 Tau, V = 5,9, B−V = 0,62), berjarak ~12° dari Uranus. Selisih airmass ΔX &lt; 0,08 menjaga akurasi rasio reflektansi hingga wilayah biru. Latihan meniru: Kriteria apa saja (tipe spektral, magnitudo, ekses warna, dan jarak sudut) yang perlu diperiksa sebelum memilih bintang G2V referensi? Latihan mengubah: Apa akibatnya jika tanpa sadar memakai bintang ganda G2V+K5V berjarak 2" sebagai standar kalibrasi?</p>
+<h4>Batas Cakupan</h4><p>Membahas pemilihan praktis bintang G2V referensi di lapangan, bukan penemuan kembaran Matahari berumur sama secara astrofisika.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 8 tentang standar G2V dan mengantarkan ke sistem klasifikasi spektral penuh OBAFGKM pada Bab 9. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 9 &amp; Lampiran C; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 1.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Klasifikasi Spektral Bintang: Sistem Harvard (OBAFGKM) dan Yerkes (MKK)</h2></summary>
+<p><strong>Catatan:</strong> Sistem klasifikasi Morgan-Keenan (MK/Yerkes) memetakan setiap spektrum bintang ke dua sumbu: kelas suhu Harvard (OBAFGKM) dan kelas luminositas (I–V).</p>
+<details>
+<summary><h3>A. Urutan Suhu OBAFGKM dan Pergeseran Puncak Kontinum</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan kelas spektral Harvard (OBAFGKM, beserta sub-kelas 0–9) dengan rentang suhu efektif T<sub>eff</sub> dan bentuk kurva kontinum.</p>
+<h4>Poin bahasan</h4><p>Tiap huruf utama Harvard dibagi menjadi 10 subkelas desimal, dari 0 (terpanas) hingga 9 (terdingin), misalnya G0 lebih panas daripada G9. O dan B tampak biru-putih, dengan kontinum menanjak ke ultraviolet; A putih, berpuncak dekat 300–400 nm; G kuning-putih, berpuncak di hijau; K–M jingga-merah, berpuncak di merah-inframerah.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan Harvard: O, B, A, F, G, K, M (ditambah kelas katai cokelat L, T, Y); Sub-kelas 0–9: pembagian halus suhu dalam satu kelas huruf.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Estimasi suhu efektif dengan hukum Wien pada kontinum terkalibrasi fluks: T<sub>eff</sub> ≈ 2,898 × 10<sup>6</sup> / λ<sub>maks</sub>(nm) (syarat λ<sub>maks</sub> &gt; 0). 2) Acuan suhu: O (&gt;30.000 K), B (10.000–30.000 K), A (7.500–10.000 K), F (6.000–7.500 K), G (5.200–6.000 K), K (3.700–5.200 K), M (2.400–3.700 K). 3) Koreksi spektrum dengan R<sub>inst</sub>(λ) sebelum menilai kemiringan kontinum.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum bintang yang dikoreksi dari respons instrumen memiliki kontinum menanjak ke ujung biru dan puncak sekitar λ<sub>maks</sub> ≈ 360 nm. Perkiraan suhunya T<sub>eff</sub> ≈ 2.898.000 / 360 ≈ 8.050 K, sesuai kelas A akhir atau F awal (sekitar A5–F0). Latihan meniru: Urutkan bintang bertipe K2, B8, F5, G2, dan A0 dari yang bersuhu terpanas ke terdingin. Latihan mengubah: Mengapa kemiringan kontinum saja bisa menyesatkan dalam menilai suhu bintang di balik awan debu antarbintang tebal?</p>
+<h4>Batas Cakupan</h4><p>Membahas sistem klasifikasi suhu observasional Harvard, bukan evolusi jalur bintang di diagram H-R secara menyeluruh.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan persamaan Boltzmann-Saha (Bab 2) ke urutan suhu dan merinci ciri garis per kelas pada Subbab B–D. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 3; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 4 &amp; Lampiran D.</p>
+</details>
+<details>
+<summary><h3>B. Ciri Garis Diagnostik Kelas O, B, dan A (He II, He I, dan Balmer)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengklasifikasikan spektrum bintang panas (O, B, A) berdasarkan kemunculan dan rasio garis He II, He I, serta seri Balmer hidrogen.</p>
+<h4>Poin bahasan</h4><p>O (&gt;30.000 K) memiliki He II, misalnya 454,2 nm dan 468,6 nm, He I lemah, serta Balmer sangat lemah. B (10.000–30.000 K) tidak memiliki He II, tetapi garis He I jelas, seperti 402,6 nm, 447,1 nm, 587,6 nm, dan 667,8 nm. A (7.500–10.000 K) kehilangan He I dan memiliki intensitas Balmer maksimum, dari Hα hingga Hε.</p>
+<h4>Definisi &amp; notasi</h4><p>He II: helium terionisasi tunggal (penanda kelas O); He I: helium netral (penanda kelas B); Garis Balmer: Hα (656,3), Hβ (486,1), Hγ (434,0), Hδ (410,2 nm).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Jika He II (454,2 / 468,6 nm) ada, klasifikasikan sebagai O. 2) Jika He II absen, tetapi He I (447,1 / 667,8 nm) jelas dan Balmer menguat ke B9, klasifikasikan sebagai B. 3) Jika He I lenyap dan Balmer sangat dalam, dominan atas garis logam amat lemah, klasifikasikan sebagai A.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum Rigel (B8 Ia), garis Balmer tampak jelas dan lebih sempit, disertai garis He I 447,1 nm dan Mg II 448,1 nm yang hampir sama kuat (rasio He I 447,1 / Mg II 448,1 ≈ 1 menandai transisi B8). Pada Vega (A0V), garis He I 447,1 nm menghilang total, sementara garis Hβ–Hδ mencapai kedalaman maksimum. Latihan meniru: Garis diagnostik apa yang membedakan bintang kelas O7 dari kelas B2, dan kelas B2 dari kelas A0? Latihan mengubah: Mengapa garis Ca II K (393,4 nm) hampir tak terlihat pada bintang B3, tetapi mulai muncul tipis pada bintang A5?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi garis diagnostik kelas O, B, A dalam resolusi rendah-sedang, bukan bintang kimia unik (CP/Ap) secara rinci.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan pengenalan garis seri Balmer dari Bab 2A dan berlanjut ke kelas F, G, K pada Subbab C. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 10–12; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 5–7.</p>
+</details>
+<details>
+<summary><h3>C. Ciri Garis Diagnostik Kelas F, G, dan K (Ca II, Logam Terionisasi, G-Band)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan kelas spektral F, G, dan K menggunakan rasio garis Ca II H &amp; K, pita G (CH), Fe I, Na I D, serta seri Balmer.</p>
+<h4>Poin bahasan</h4><p>F (6.000–7.500 K) memiliki Balmer yang masih jelas, tetapi melemah dari A; Ca II H (396,8 nm) dan K (393,4 nm) menguat hingga menyaingi Hε, serta garis Fe I dan Fe II muncul. Pada G (5.200–6.000 K), Ca II K lebih kuat daripada Balmer, G-band CH di 430 nm tajam, dan Fe I 438,3 nm melampaui Hγ. Pada K (3.700–5.200 K), garis logam netral dan doublet Na I D (589 nm) sangat dalam, sedangkan Balmer hampir padam.</p>
+<h4>Definisi &amp; notasi</h4><p>Ca II H &amp; K: doublet kalsium terionisasi di 396,8 dan 393,4 nm; G-band: fitur serapan gabungan radikal CH dan Fe I di ~430,8 nm; Na I D: doublet natrium di 589,0 &amp; 589,6 nm.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Bandingkan Hγ (434,0 nm) dengan G-band (430,8 nm): pada F awal G-band lemah; pada G2 (Matahari), G-band sebanding atau lebih kuat daripada Hγ. 2) Bandingkan Ca II H+Hε (397 nm) dengan Ca II K (393 nm). 3) Amati peningkatan kedalaman Na I D dan Ca I 422,7 nm dari G ke K.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Procyon (F5 IV-V), garis Hγ (434,0 nm) lebih dalam daripada G-band (430,8 nm). Pada Matahari (G2V), G-band menyaingi dan melampaui Hγ, sedangkan pada Arcturus (K1,5 III), Hγ hampir hilang dan garis Na I D serta Ca I 422,7 nm mendominasi. Latihan meniru: Bagaimana perubahan relatif kekuatan garis Hγ (434 nm) vs G-band (430,8 nm) saat berpindah dari bintang F5 ke G5 lalu ke K2? Latihan mengubah: Mengapa pada resolusi rendah R = 200 garis Ca II H (396,8 nm) sering tampak menyatu dengan garis hidrogen Hε (397,0 nm)?</p>
+<h4>Batas Cakupan</h4><p>Membahas kriteria klasifikasi visual kelas F, G, K, bukan analisis kelimpahan logam detail (Bab 12C).</p>
+<h4>Keterkaitan</h4><p>Menjelaskan fitur utama G2V (Bab 8B) dalam konteks spektrum tetangga F dan K sebelum masuk ke kelas M, L, T pada Subbab D. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 7–9; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 8–10.</p>
+</details>
+<details>
+<summary><h3>D. Ciri Pita Molekul TiO dan CaH pada Kelas M, L, dan T</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali pita molekul Titanium Oksida (TiO) pada kelas M serta transisi ke hidrida logam, alkali, dan metana pada katai ultra-dingin L dan T.</p>
+<h4>Poin bahasan</h4><p>M (2.400–3.700 K) didominasi pita serapan TiO yang berujung tajam di sisi biru dan melandai ke merah, misalnya pada 495 nm, 545 nm, 616 nm, dan 705 nm, sehingga profilnya bergerigi. Pada L (1.300–2.400 K), TiO memudar dan digantikan hidrida logam FeH serta CrH dan sayap K I serta Na I yang sangat lebar di inframerah dekat. Pada T (&lt;1.300 K), CH₄ dan uap air mendominasi inframerah.</p>
+<h4>Definisi &amp; notasi</h4><p>Bandhead (kepala pita): tepi tajam pita vibrasi-rotasi molekul di spektrum; TiO: Titanium Oksida penanda bintang M; Katai cokelat L &amp; T: objek sub-bintang amat dingin.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Periksa pita TiO berujung tajam di 615–625 nm dan 705–720 nm: makin dalam dan banyak pita, makin lanjut subkelas M (M0 hingga M8). 2) Amati kemiringan fluks: bintang M memancarkan hampir seluruh energi pada &gt; 600 nm dan sangat redup di biru. 3) Untuk L dan T, amati merah jauh / NIR (700–1.600 nm).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Betelgeuse (M1–M2 Iab) atau Antares (M1,5 Iab), pita serapan TiO memotong kontinum pada 516,7 nm, 544,8 nm, 615,9 nm, dan 705,4 nm seperti gigi gergaji, bahkan pada resolusi rendah R = 150. Latihan meniru: Mengapa molekul TiO tidak pernah tampak pada bintang kelas A atau B dan mulai lenyap di kelas L? Latihan mengubah: Bintang kaya karbon (Carbon stars / C-type) menampilkan pita molekul C₂ dan CN alih-alih TiO; apa penyebab perbedaan kimia ini?</p>
+<h4>Batas Cakupan</h4><p>Membahas ciri pita molekul diagnostik kelas M, L, T untuk klasifikasi, bukan spektroskopi vibrasi-rotasi kuantum molekul.</p>
+<h4>Keterkaitan</h4><p>Menyelesaikan urutan suhu OBAFGKMLT sebelum menambahkan dimensi kedua berupa kelas luminositas pada Subbab E. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 4–6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 11 &amp; Bab 15.</p>
+</details>
+<details>
+<summary><h3>E. Kelas Luminositas Yerkes (I–V) dan Pengaruh Gravitasi Permukaan pada Lebar Garis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan kelas luminositas Yerkes (Ia, Ib, II, III, IV, V) melalui efek pelebaran tekanan dan rasio garis sensitif gravitasi.</p>
+<h4>Poin bahasan</h4><p>Sistem Yerkes memakai angka Romawi: I (superraksasa), II (raksasa terang), III (raksasa), IV (subraksasa), dan V (katai deret utama). Superraksasa berjari-jari besar dan beratmosfer renggang, dengan tekanan elektron P<sub>e</sub> serta gravitasi permukaan <em>g</em> sangat rendah. Pada A–F, katai V memiliki sayap Balmer lebar akibat pelebaran Stark, sedangkan superraksasa I memiliki garis sempit dan tajam serta rasio ion terionisasi lebih kuat menurut persamaan Saha.</p>
+<h4>Definisi &amp; notasi</h4><p>log <em>g</em>: logaritma percepatan gravitasi permukaan (cm/s<sup>2</sup>); Kelas V: katai deret utama (log <em>g</em> ≈ 4,0–4,5); Kelas III: raksasa (log <em>g</em> ≈ 2,0–3,0); Kelas I: superraksasa (log <em>g</em> ≈ 0,5–1,5).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Evaluasi gravitasi permukaan: g = G·M / R<sup>2</sup> (syarat R &gt; 0). 2) Pada bintang panas (B–F), ukur lebar sayap Balmer (Hγ/Hδ): makin sempit sayap, makin rendah log <em>g</em> dan makin tinggi kelas luminositas menuju I. 3) Pada bintang dingin (F–K), bandingkan rasio garis ion terhadap garis netral, misalnya Sr II 407,7 nm terhadap Fe I 404,6 nm.</p>
+<h4>Contoh &amp; latihan</h4><p>Vega (A0V, log <em>g</em> ≈ 4,0) dan Deneb (A2 Ia, log <em>g</em> ≈ 1,2) sama-sama bersuhu ~9.000 K. Pada resolusi sedang, garis Hβ dan Hγ Vega melebar hingga ~5 nm di sayap akibat tekanan rapat. Sebaliknya, Hβ Deneb sempit, lancip, dan tajam, disertai garis Fe II terionisasi yang lebih kuat. Latihan meniru: Jika massa bintang sama dengan Matahari tetapi radiusnya mengembang 10 kali lipat menjadi raksasa merah, berapa kali lipat penurunan gravitasi permukaan g-nya? Latihan mengubah: Mengapa rasio garis Sr II 407,7 nm terhadap Fe I 404,6 nm pada kelas G–K menguat tajam pada bintang raksasa dibanding katai bersuhu sama?</p>
+<h4>Batas Cakupan</h4><p>Membahas kriteria klasifikasi luminositas Yerkes (MKK), bukan perhitungan kuantitatif log <em>g</em> berbasis model atmosfer (Bab 12B).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 9 tentang klasifikasi dua dimensi dan mendasari Bab 12B. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 3 &amp; Bab 14; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 1 &amp; Bab 15.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Efek Doppler dan Pengukuran Kecepatan Radial Bintang</h2></summary>
+<p><strong>Catatan:</strong> Pergeseran panjang gelombang garis spektrum mengukur komponen gerak bintang mendekati atau menjauhi pengamat, membuka kunci studi bintang ganda dan orbit planet.</p>
+<details>
+<summary><h3>A. Persamaan Pergeseran Doppler Non-Relativistik dan Relativistik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan radial bintang dari pergeseran panjang gelombang garis spektrum memakai rumus non-relativistik maupun relativistik.</p>
+<h4>Poin bahasan</h4><p>Untuk hampir semua bintang Bima Sakti (|v<sub>r</sub>| &lt;&lt; c, umumnya &lt; 500 km/s), Doppler non-relativistik akurat. +v<sub>r</sub> berarti menjauh (merah, Δλ &gt; 0), sedangkan −v<sub>r</sub> berarti mendekat (biru). Untuk kuasar atau supernova berkecepatan &gt; 0,05 c, gunakan rumus relativistik.</p>
+<h4>Definisi &amp; notasi</h4><p>λ<sub>0</sub>: panjang gelombang diam laboratorium (λ<sub>0</sub> &gt; 0); λ<sub>obs</sub>: panjang gelombang teramati; Δλ = λ<sub>obs</sub> − λ<sub>0</sub>; z = Δλ / λ<sub>0</sub>: pergeseran spektral; c = 299.792,458 km/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Doppler non-relativistik (|v<sub>r</sub>| &lt;&lt; c): v<sub>r</sub> = c · (Δλ / λ<sub>0</sub>) = c · z (syarat λ<sub>0</sub> &gt; 0). 2) Doppler relativistik longitudinal (untuk z besar): 1 + z = √[(1 + β) / (1 − β)], dengan β = v<sub>r</sub> / c (|β| &lt; 1), sehingga v<sub>r</sub> = c · [(1 + z)<sup>2</sup> − 1] / [(1 + z)<sup>2</sup> + 1].</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum Sirius terkoreksi heliosentrik memberi Hα (λ<sub>0</sub> = 656,280 nm) pada λ<sub>obs</sub> = 656,268 nm, sehingga Δλ = −0,012 nm. Kecepatan radialnya v<sub>r</sub> = 299.792,5 · (−0,012 / 656,280) ≈ −5,48 km/s (mendekati Matahari). Latihan meniru: Hitung kecepatan radial Arcturus jika Hα (656,280 nm) setelah koreksi heliosentrik terukur pada 656,269 nm. Latihan mengubah: Berapa persen kesalahan pada z = 0,20 jika memakai rumus non-relativistik v = c · z, bukan rumus relativistik?</p>
+<h4>Batas Cakupan</h4><p>Membahas pergeseran Doppler longitudinal untuk spektroskopi, bukan efek Doppler kosmologis perluasan ruang-waktu mendalam.</p>
+<h4>Keterkaitan</h4><p>Menjadi persamaan dasar bagi pengukuran sentroid garis (Subbab B) serta pergeseran merah galaksi (Bab 16C). Rujukan: Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 4; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17.</p>
+</details>
+<details>
+<summary><h3>B. Pengukuran Sentroid Garis dan Perambatan Ketidakpastian Kecepatan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung posisi pusat garis (sentroid/Gaussian fit) dalam ketelitian sub-piksel serta menaksir ketidakpastian kecepatan radial.</p>
+<h4>Poin bahasan</h4><p>Fit Gaussian atau Voigt pada garis simetris menentukan sentroid hingga lebih baik dari 1 piksel, sering 1/10 hingga 1/50 piksel. Presisi meningkat dengan SNR dan garis yang lebih tajam (FWHM lebih sempit); rata-rata puluhan garis sempit mengurangi galat statistik.</p>
+<h4>Definisi &amp; notasi</h4><p>σ<sub>λ</sub>: ketidakpastian panjang gelombang sentroid (Å); σ<sub>v</sub>: ketidakpastian kecepatan radial (km/s); FWHM: lebar garis penuh setengah maksimum (Å); SNR: rasio sinyal-terhadap-derau kontinum.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Sentroid berbobot kedalaman atau Gaussian fit: λ<sub>c</sub> = Σ λ<sub>i</sub> · d<sub>i</sub> / Σ d<sub>i</sub> (dengan d<sub>i</sub> = 1 − I<sub>i</sub>/I<sub>c</sub> &gt; 0 di inti garis). 2) Ketidakpastian kecepatan satu garis: σ<sub>v</sub> ≈ (c / λ<sub>0</sub>) · (FWHM / SNR) · k<sub>samp</sub> (dengan λ<sub>0</sub> &gt; 0, SNR &gt; 0, faktor k<sub>samp</sub> ~ 0,5–0,7). 3) Rata-ratakan N<sub>garis</sub> tak bercampur untuk menekan galat sebesar 1/√N<sub>garis</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada λ<sub>0</sub> = 656,3 nm, spektrograf R = 10.000 memiliki FWHM = 0,0656 nm (≈ 30 km/s). Dengan SNR = 60 dan k<sub>samp</sub> = 0,6, ketidakpastian satu garis σ<sub>v</sub> ≈ 30 · (0,6 / 60) = 0,30 km/s. Rata-rata 16 garis logam bersih menurunkan galat menjadi ~0,30 / √16 = 0,075 km/s. Latihan meniru: Hitung σ<sub>v</sub> satu garis jika FWHM kecepatan = 100 km/s, SNR = 50, dan k<sub>samp</sub> = 0,6. Latihan mengubah: Mengapa bintang berotasi cepat, dengan garis amat lebar, memiliki ketidakpastian kecepatan radial lebih besar daripada bintang berotasi lambat pada SNR sama?</p>
+<h4>Batas Cakupan</h4><p>Membahas estimasi ketidakpastian sentroid garis tunggal/banyak, bukan metode korelasi silang penuh (Subbab C).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teknik pengukuran garis tunggal dengan metode korelasi silang multi-garis pada Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 12 &amp; Bab 17; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>C. Metode Cross-Correlation Function (CCF) untuk Kecepatan Radial Presisi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara kerja Cross-Correlation Function (CCF) terhadap spektrum templat atau topeng biner untuk mengukur kecepatan radial presisi tinggi.</p>
+<h4>Poin bahasan</h4><p>CCF menggeser spektrum bintang ternormalisasi terhadap templat sintetis atau topeng garis biner pada rentang kecepatan uji v. Korelasi seluruh garis dihitung pada tiap pergeseran; ketika v sama dengan kecepatan radial bintang, garis selaras dan menghasilkan puncak tajam.</p>
+<h4>Definisi &amp; notasi</h4><p>CCF(v): fungsi korelasi silang terhadap kecepatan uji v (km/s); Templat (mask): spektrum acuan diam pada v = 0; Puncak CCF: nilai ekstrem tempat spektrum pengamatan paling cocok dengan templat.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Buat templat biner/sintetis M(λ) sesuai tipe spektral target. 2) Hitung korelasi silang diskrit untuk setiap kecepatan uji v: CCF(v) = Σ<sub>i</sub> [1 − I<sub>obs</sub>(λ<sub>i</sub>)] · M[λ<sub>i</sub> / (1 + v/c)]. 3) Fit Gaussian pada puncak CCF(v) untuk menentukan kecepatan radial akhir dan mendeteksi komponen ganda.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum Echelle bintang kelas K memiliki SNR = 12 per piksel, sehingga garis Fe I nyaris tenggelam dalam derau. CCF dengan topeng 1.200 garis logam kelas K menggabungkan garis dan meniadakan derau acak, menaikkan SNR puncak menjadi ~12 × √1.200 ≈ 415. Galat pengukuran kecepatan radial pun &lt; 0,05 km/s! Latihan meniru: Jika satu garis ber-SNR = 15 digabungkan dengan CCF berisi 400 garis seragam, berapa perkiraan faktor peningkatan SNR puncak? Latihan mengubah: Bagaimana kurva CCF berubah jika target merupakan sistem bintang ganda spektroskopi SB2 dengan dua bintang yang kecepatannya berbeda?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip CCF spektroskopi bintang, bukan penyaringan sinyal non-Gaussian dari aktivitas bintik bintang secara rinci.</p>
+<h4>Keterkaitan</h4><p>Menjadi metode andalan untuk memisahkan bintang ganda SB2 (Subbab D) dan mendeteksi eksoplanet (Bab 15A). Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>D. Studi Kasus Bintang Ganda Spektroskopi: SB1 dan SB2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan ciri spektrum bintang ganda spektroskopi garis tunggal (SB1) dan garis ganda (SB2) serta menghitung rasio massa pada SB2.</p>
+<h4>Poin bahasan</h4><p>Pada SB1, bintang yang jauh lebih terang menampilkan satu set garis yang bergeser mengitari kecepatan sistemik γ. Pada SB2, garis kedua bintang tampak terpisah saat fase kuadratur, ketika keduanya bergerak berlawanan arah. Rasio amplitudo kecepatan memberikan rasio massa M<sub>1</sub> / M<sub>2</sub>.</p>
+<h4>Definisi &amp; notasi</h4><p>SB1: Single-lined Spectroscopic Binary; SB2: Double-lined Spectroscopic Binary; K<sub>1</sub>, K<sub>2</sub>: semi-amplitudo kecepatan radial bintang 1 dan 2 (km/s); γ: kecepatan radial pusat massa sistem (km/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pada SB2, catat pergeseran maksimum kedua komponen garis: Δv<sub>maks</sub> = |v<sub>1</sub> − v<sub>2</sub>|. 2) Karena mengorbit pusat massa bersama (M<sub>1</sub>·r<sub>1</sub> = M<sub>2</sub>·r<sub>2</sub>), berlaku M<sub>1</sub> / M<sub>2</sub> = K<sub>2</sub> / K<sub>1</sub> (syarat K<sub>1</sub> &gt; 0). 3) Tentukan kecepatan sistemik γ saat kedua komponen garis tepat menyatu pada fase konjungsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kuadratur sistem SB2 Mizar A (ζ UMa A), garis Mg II 448,1 nm terbelah: komponen A bergerak pada v<sub>1</sub> = −75 km/s dan B pada v<sub>2</sub> = +63 km/s. Saat konjungsi, keduanya menyatu di γ = −6 km/s. Semi-amplitudonya K<sub>1</sub> = 69 km/s dan K<sub>2</sub> = 69 km/s, sehingga rasio massa M<sub>1</sub> / M<sub>2</sub> = 69 / 69 = 1,00 (dua bintang kembar). Latihan meniru: Dalam sistem SB2 berorbit lingkaran dengan kecepatan sistemik γ = +10 km/s, kuadratur mencatat v<sub>1</sub> = +50 km/s dan v<sub>2</sub> = −70 km/s. Hitung K<sub>1</sub>, K<sub>2</sub>, dan rasio massa M<sub>1</sub>/M<sub>2</sub>. Latihan mengubah: Mengapa massa individu M<sub>1</sub> dan M<sub>2</sub> SB2 tidak dapat ditentukan secara absolut tanpa sudut inklinasi orbit <em>i</em>?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi dan rasio massa SB1/SB2 secara spektroskopi, bukan pemecahan lengkap 6 elemen orbit Keplerian.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan metode CCF (Subbab C) dan mendasari penyusunan kurva kecepatan radial pada Subbab E. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 23 (Spectroscopic Binaries); Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>E. Kurva Kecepatan Radial dan Fungsi Massa Orbit Bintang Ganda</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca bentuk kurva kecepatan radial terhadap fase orbit serta menghitung fungsi massa orbit untuk sistem SB1.</p>
+<h4>Poin bahasan</h4><p>Plot v<sub>r</sub> terhadap fase orbit φ ∈ [0, 1] berbentuk sinus simetris untuk orbit lingkaran (e = 0) dan asimetris seperti gigi gergaji untuk orbit lonjong (e &gt; 0). Pada SB1, periode P dan semi-amplitudo K<sub>1</sub> hanya menentukan fungsi massa f(M), yakni kombinasi massa dan inklinasi. Pada SB2 gerhana (sin i ≈ 1), kedua massa absolut dapat diukur presisi.</p>
+<h4>Definisi &amp; notasi</h4><p>P: periode orbit (hari atau detik); K<sub>1</sub>: semi-amplitudo kecepatan radial bintang primer (km/s); e: eksentrisitas orbit; f(M): fungsi massa orbit (M<sub>⊙</sub>).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Untuk orbit lingkaran, fungsi massa f(M) = (M<sub>2</sub> · sin <em>i</em>)<sup>3</sup> / (M<sub>1</sub> + M<sub>2</sub>)<sup>2</sup> = (P · K<sub>1</sub><sup>3</sup>) / (2π·G). 2) Dalam satuan praktis (P dalam hari, K<sub>1</sub> dalam km/s, hasil dalam M<sub>⊙</sub>): f(M) ≈ 1,0361 × 10<sup>−7</sup> · P(hari) · [K<sub>1</sub>(km/s)]<sup>3</sup>. 3) Untuk orbit lonjong kalikan dengan (1 − e<sup>2</sup>)<sup>3/2</sup>.</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang ganda SB1 berorbit lingkaran memiliki P = 10,0 hari dan K<sub>1</sub> = 50,0 km/s. Fungsi massanya f(M) ≈ 1,0361 × 10<sup>−7</sup> · 10,0 · (50,0)<sup>3</sup> = 1,0361 × 10<sup>−7</sup> · 1.250.000 ≈ 0,1295 M<sub>⊙</sub>. Nilai ini memberi batas bawah mutlak massa pendamping M<sub>2</sub> jika M<sub>1</sub> dan sin <em>i</em> ≤ 1 diketahui. Latihan meniru: Hitung f(M) dalam M<sub>⊙</sub> untuk SB1 berorbit lingkaran dengan P = 4,0 hari dan K<sub>1</sub> = 80,0 km/s. Latihan mengubah: Bagaimana kurva kecepatan radial berubah pada orbit sangat lonjong (e = 0,65) dibanding orbit lingkaran (e = 0)?</p>
+<h4>Batas Cakupan</h4><p>Membahas interpretasi kurva kecepatan radial dan fungsi massa dasar, bukan fitting algoritma Markov Chain orbit penuh.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan dinamika bintang ganda dengan teknik deteksi eksoplanet di Bab 15A. Rujukan: Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 4; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 23.</p>
+</details>
+<details>
+<summary><h3>F. Batas Ketelitian Spektrograf Amatir vs Profesional dalam Kecepatan Radial</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan batas presisi kecepatan radial berbagai konfigurasi spektrograf dan penyebab kesalahan sistematis utamanya.</p>
+<h4>Poin bahasan</h4><p>Spektrograf celah amatir di belakang teleskop (R ~ 1.500–15.000) rentan terhadap lenturan dan perubahan suhu, dengan presisi ~0,5–10 km/s, memadai untuk SB1/SB2 masif, nova, dan Cepheid. Alat profesional berbasis serat optik, vakum, dan stabilitas termal mK (seperti HARPS/ESPRESSO, R &gt; 100.000) memakai sel yodium atau laser frequency comb dan mencapai 0,1–1 m/s. Galat utama berasal dari pencahayaan celah, flexure, dan tekanan udara.</p>
+<h4>Definisi &amp; notasi</h4><p>Stabilitas RV: simpangan baku kecepatan radial bintang standar konstan sepanjang minggu/bulan; Sel Yodium (I₂): sel gas referensi di berkas cahaya; Laser comb: sisir frekuensi kalibrasi optik presisi ultra-tinggi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Estimasi pergeseran piksel minimum terukur: Δv<sub>min</sub> ≈ (c / R) · f<sub>sub</sub> (dengan R &gt; 0, dan fraksi sub-piksel f<sub>sub</sub> ~ 0,05–0,2 untuk alat celah standar). 2) Untuk menjaga galat suhu &lt; 1 km/s, lindungi badan spektrograf dari perubahan suhu cepat dan gunakan pemanduan posisi celah konstan.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrograf amatir LHIRES III (R = 17.000, Δv = 17,6 km/s) dengan f<sub>sub</sub> = 0,05 mencapai batas ketelitian ~0,88 km/s. Ketelitian ini cukup untuk mengukur bintang ganda Mizar A (±69 km/s) atau Cepheid (±20 km/s), tetapi 10.000 kali terlalu kasar untuk mendeteksi tarikan Bumi pada Matahari (0,00009 km/s). Latihan meniru: Hitung perkiraan Δv<sub>min</sub> untuk spektrograf R = 100.000 dengan f<sub>sub</sub> = 0,001 (dalam m/s). Latihan mengubah: Mengapa serat optik (fiber-fed) yang menyalurkan cahaya teleskop ke spektrograf di ruangan bersuhu terkontrol drastis meningkatkan stabilitas kecepatan radial?</p>
+<h4>Batas Cakupan</h4><p>Membahas perbandingan kemampuan praktis instrumen, bukan rekayasa ruang vakum kriogenik observatorium.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 10 tentang kecepatan radial dan mempersiapkan diskusi pemisahan kecepatan rotasi bintang pada Bab 11. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 5; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Rotasi Bintang dan Pelebaran Profil Garis (v sin i)</h2></summary>
+<p><strong>Catatan:</strong> Ketika sebuah bintang berotasi, satu belahan mendekati pengamat (blueshift) dan belahan lainnya menjauhi pengamat (redshift), melebarkan garis serapan menjadi profil mangkuk lebar.</p>
+<details>
+<summary><h3>A. Mekanika Pelebaran Rotasi pada Profil Garis Serapan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana pergeseran Doppler lokal di permukaan cakram bintang membentuk profil pelebaran rotasi (rotational broadening).</p>
+<h4>Poin bahasan</h4><p>Permukaan bintang tidak terurai secara spasial, sehingga spektrograf menggabungkan cahayanya. Sisi mendekat menggeser serapan ke biru, tengah tidak bergeser, dan sisi menjauh ke merah. Garis melebar simetris dan mendangkal, tetapi lebar ekuivalen (EW) tetap.</p>
+<h4>Definisi &amp; notasi</h4><p>Δλ<sub>rot</sub>: setengah lebar dasar profil rotasi (Å); v<sub>eq</sub>: kecepatan linear rotasi di ekuator bintang (km/s); Penggelapan tepi (limb darkening, ε): meredupnya kecerahan cakram menuju tepi bintang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pergeseran panjang gelombang maksimum di tepi cakram: Δλ<sub>rot</sub> = λ<sub>0</sub> · (v<sub>eq</sub> · sin <em>i</em>) / c (syarat λ<sub>0</sub> &gt; 0). 2) Garis vertikal berjarak x dari sumbu rotasi mengalami pergeseran sebanding dengan x. 3) Luas total garis (EW) kekal saat rotasi meningkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bintang dengan v<sub>eq</sub> sin <em>i</em> = 150 km/s, garis Mg II λ<sub>0</sub> = 448,1 nm memiliki setengah lebar rotasi Δλ<sub>rot</sub> = 448,1 · (150 / 299.792) ≈ 0,224 nm, atau lebar dasar total 0,448 nm (4,48 Å), jauh melebihi lebar termal (~0,01 nm). Latihan meniru: Hitung Δλ<sub>rot</sub> untuk Hα (656,28 nm) pada v sin <em>i</em> = 200 km/s. Latihan mengubah: Mengapa kedalaman garis serapan EW = 0,20 Å pada bintang diam turun drastis saat rotasi mencapai 250 km/s?</p>
+<h4>Batas Cakupan</h4><p>Membahas mekanika pembentukan profil rotasi bintang kaku sederhana, bukan efek diferensial rotasi lintang secara rinci.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pengenalan parameter proyeksi sudut inklinasi pada Subbab B. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 18; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>B. Ketergantungan Sudut Inklinasi dan Makna Besaran v sin i</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan makna geometris faktor sin <em>i</em> dan menginterpretasikan batas bawah kecepatan rotasi dari pengukuran <em>v</em> sin <em>i</em>.</p>
+<h4>Poin bahasan</h4><p>Inklinasi <em>i</em> adalah sudut antara sumbu rotasi dan garis pandang. Pada pole-on (<em>i</em> = 0°), sin <em>i</em> = 0 sehingga garis tampak sempit meski rotasi cepat. Pada edge-on (<em>i</em> = 90°), sin <em>i</em> = 1 dan kecepatan penuh terukur.</p>
+<h4>Definisi &amp; notasi</h4><p><em>i</em>: sudut inklinasi sumbu rotasi terhadap garis pandang (0° ≤ <em>i</em> ≤ 90°); <em>v</em> sin <em>i</em>: kecepatan rotasi terproyeksi (km/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Kecepatan terukur: v<sub>proj</sub> = v<sub>eq</sub> · sin <em>i</em>. 2) Batas bawah kecepatan ekuator sejati: v<sub>eq</sub> = v<sub>proj</sub> / sin <em>i</em> ≥ v<sub>proj</sub> (syarat <em>i</em> &gt; 0° agar sin <em>i</em> ≠ 0). 3) Untuk sampel bintang berorientasi acak, rata-rata statistik sin <em>i</em> sekitar π/4 ≈ 0,785.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum Vega menunjukkan <em>v</em> sin <em>i</em> ≈ 22 km/s, tetapi interferometri mengungkap bentuk pepat akibat rotasi ekuator ~236 km/s dan orientasi hampir menghadap kutub. Dari sin <em>i</em> = 22 / 236 ≈ 0,093, diperoleh <em>i</em> ≈ 5,3°. Latihan meniru: Bintang memiliki <em>v</em> sin <em>i</em> = 90 km/s dan v<sub>eq</sub> = 180 km/s dari periode bintik. Berapa <em>i</em>? Latihan mengubah: Mengapa garis amat sempit pada spektrum bintang kelas B yang cepat belum tentu menandakan rotasi lambat?</p>
+<h4>Batas Cakupan</h4><p>Membahas geometri proyeksi rotasi bintang tunggal, bukan pengukuran kemiringan spin-orbit eksoplanet (Bab 15D).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan geometri pengamatan dengan teknik pemodelan profil garis pada Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 18; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Lampiran A.</p>
+</details>
+<details>
+<summary><h3>C. Pemodelan Profil Rotasi dan Pemisahan dari Pelebaran Instrumen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung lebar total hasil konvolusi Gaussian sederhana serta memisahkan kontribusi instrumen dan rotasi untuk menaksir <em>v</em> sin <em>i</em>.</p>
+<h4>Poin bahasan</h4><p>Respons instrumen (IP) memiliki lebar Δλ<sub>inst</sub>. Profil teramati menggabungkan pelebaran termal, mikro-turbulensi, rotasi, dan instrumen. Untuk profil hampir Gaussian, kuadrat FWHM dijumlahkan. Pengukuran teliti mengkonvolusi profil rotasi G(Δλ) dengan fungsi instrumen lalu mencocokkannya ke data.</p>
+<h4>Definisi &amp; notasi</h4><p>FWHM<sub>obs</sub>: lebar penuh garis teramati (Å atau km/s); FWHM<sub>inst</sub>: lebar garis lampu kalibrasi (km/s); G(Δλ): fungsi pelebaran rotasi analitik.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Konversi lebar garis terukur dan instrumen ke kecepatan: Δv<sub>obs</sub> = c · (FWHM<sub>obs</sub> / λ<sub>0</sub>) (λ<sub>0</sub> &gt; 0). 2) Estimasi kuadratur lebar intrinsik bintang (berlaku jika Δv<sub>obs</sub> &gt; FWHM<sub>inst</sub>): Δv<sub>bintang</sub> ≈ √(Δv<sub>obs</sub><sup>2</sup> − FWHM<sub>inst</sub><sup>2</sup>). 3) Ubah Δv<sub>bintang</sub> ke <em>v</em> sin <em>i</em> dengan faktor kalibrasi (~0,6–0,7 × Δv<sub>bintang</sub> untuk FWHM rotasi murni) atau pencocokan profil G(Δλ).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrograf R = 10.000 (FWHM<sub>inst</sub> = 30 km/s), garis He I 447,1 nm bintang kelas B memiliki Δv<sub>obs</sub> = 160 km/s. Setelah pemisahan instrumen, Δv<sub>bintang</sub> = √(160<sup>2</sup> − 30<sup>2</sup>) ≈ 157,2 km/s. Faktor konversi profil ~0,68 memberi <em>v</em> sin <em>i</em> ≈ 107 km/s. Latihan meniru: Hitung Δv<sub>bintang</sub> untuk Δv<sub>obs</sub> = 50 km/s dan FWHM<sub>inst</sub> = 30 km/s. Latihan mengubah: Mengapa <em>v</em> sin <em>i</em> = 8 km/s sulit diukur akurat pada R = 3.000 (FWHM<sub>inst</sub> = 100 km/s)?</p>
+<h4>Batas Cakupan</h4><p>Membahas pemisahan pelebaran instrumen dan rotasi tingkat dasar-menengah, bukan dekonvolusi iteratif penuh.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan cara pengukuran <em>v</em> sin <em>i</em> sebelum metode domain frekuensi Fourier pada Subbab D. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 2 &amp; Bab 18; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>D. Transformasi Fourier Profil Garis untuk Mengukur v sin i</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami keunggulan metode Transformasi Fourier dalam memisahkan pelebaran rotasi dari makro-turbulensi dan instrumen.</p>
+<h4>Poin bahasan</h4><p>Dalam ruang panjang gelombang, rotasi sulit dibedakan dari makro-turbulensi. Dalam domain frekuensi σ (s/km), fungsi rotasi G(Δλ) berosilasi seperti fungsi Bessel; titik nol pertamanya, σ<sub>1</sub>, bergantung tepat pada 1 / (<em>v</em> sin <em>i</em>). Profil Gaussian instrumen dan termal tidak memiliki titik nol itu.</p>
+<h4>Definisi &amp; notasi</h4><p>σ: frekuensi Fourier dalam satuan (s/km); σ<sub>1</sub>: frekuensi nol pertama transformasi Fourier profil rotasi; q<sub>1</sub>: konstanta posisi nol pertama yang bergantung pada limb darkening (q<sub>1</sub> ≈ 0,66 untuk ε = 0,6).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung transformasi Fourier profil garis teramati dalam skala kecepatan. 2) Identifikasi frekuensi lembah/titik nol pertama σ<sub>1</sub> (syarat σ<sub>1</sub> &gt; 0). 3) Hitung kecepatan rotasi proyeksi: <em>v</em> sin <em>i</em> ≈ q<sub>1</sub> / σ<sub>1</sub> (q<sub>1</sub> ≈ 0,66 untuk koefisien limb darkening standar ε = 0,6).</p>
+<h4>Contoh &amp; latihan</h4><p>Transformasi Fourier garis Fe I ber-SNR tinggi menunjukkan titik nol pertama σ<sub>1</sub> = 0,0110 s/km. Dengan q<sub>1</sub> = 0,66, diperoleh <em>v</em> sin <em>i</em> ≈ 0,66 / 0,0110 = 60,0 km/s, tanpa gangguan pelebaran Gaussian instrumen. Latihan meniru: Hitung <em>v</em> sin <em>i</em> jika σ<sub>1</sub> = 0,0165 s/km (q<sub>1</sub> = 0,66). Latihan mengubah: Mengapa metode titik nol Fourier memerlukan SNR sangat tinggi (&gt;150–200) di sepanjang profil agar titik nol pertama tidak tertimbun lantai derau putih?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip diagnostik titik nol Fourier untuk <em>v</em> sin <em>i</em>, bukan pemrograman algoritma FFT lengkap.</p>
+<h4>Keterkaitan</h4><p>Melengkapi metode Subbab C dan diterapkan pada perbandingan bintang nyata pada Subbab E. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 2 &amp; Bab 18.</p>
+</details>
+<details>
+<summary><h3>E. Studi Kasus: Rotator Cepat (Kelas B/A seperti Altair) vs Rotator Lambat (Matahari)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan spektrum rotator cepat (Altair) dan rotator lambat (Matahari) serta dampak fisis rotasi cepat pada bentuk bintang.</p>
+<h4>Poin bahasan</h4><p>Bintang bermassa di atas ~1,5 M<sub>⊙</sub> (kelas O, B, A awal) tidak memiliki zona konveksi luar kuat untuk pengereman magnetik dan mempertahankan <em>v</em> sin <em>i</em> 100–350 km/s. Altair (A7V) berotasi ~240 km/s dalam ~9 jam, memepat di ekuator, dan mengalami gravity darkening (kutub lebih panas). Bintang dingin (F akhir, G, K, M) melambat akibat pengereman magnetik; Matahari berotasi ~2 km/s.</p>
+<h4>Definisi &amp; notasi</h4><p>Batas Kraft (~1,5 M<sub>⊙</sub>, sekitar kelas F2–F5): batas peralihan dari rotator cepat ke rotator lambat; Gravity darkening: redup dan dinginnya daerah ekuator bintang pepat akibat gaya sentrifugal.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Bandingkan periode rotasi ekuator: P<sub>rot</sub> = (2π · R) / v<sub>eq</sub> (syarat v<sub>eq</sub> &gt; 0). 2) Amati garis logam lemah (seperti Mg II 448,1 nm atau Ca I): garis Altair dangkal dan sangat lebar, sedangkan garis Matahari tajam dan dalam. 3) Hubungkan rotasi cepat dengan pembentukan cakram gas pada bintang Be (Bab 13B).</p>
+<h4>Contoh &amp; latihan</h4><p>Altair berjari-jari rata-rata ~1,8 R<sub>⊙</sub> (≈ 1,25 × 10<sup>6</sup> km) dan v<sub>eq</sub> ≈ 240 km/s, sehingga P<sub>rot</sub> ≈ (2π · 1,25 × 10<sup>6</sup>) / 240 ≈ 32.725 s ≈ 9,1 jam. Matahari (R<sub>⊙</sub> = 696.000 km, v<sub>eq</sub> ≈ 2,0 km/s) memerlukan ~25,3 hari (607 jam). Latihan meniru: Hitung perkiraan periode rotasi ekuator dalam jam untuk radius 2,5 R<sub>⊙</sub> dan v<sub>eq</sub> = 200 km/s. Latihan mengubah: Mengapa garis serapan rotator cepat dekat batas kritis sering disertai emisi ganda Hα seperti pada bintang Be?</p>
+<h4>Batas Cakupan</h4><p>Membahas perbandingan spektral rotator cepat dan lambat, bukan dinamika magnetohidrodinamika pengereman angin bintang secara rinci.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 dan terhubung langsung ke penentuan parameter fisis atmosfer (Bab 12) serta bintang Be (Bab 13B). Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 18; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 7 &amp; Lampiran A.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Penentuan Parameter Fisis Atmosfer: T_eff, log g, dan Kelimpahan Kimia</h2></summary>
+<p><strong>Catatan:</strong> Spektroskopi kuantitatif mengubah kelas huruf kualitatif (misal G2V) menjadi angka fisis presisi berupa suhu efektif, gravitasi permukaan, dan kelimpahan unsur kimia.</p>
+<details>
+<summary><h3>A. Penentuan Suhu Efektif (T_eff) dari Rasio Garis dan Sayap Balmer</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan suhu efektif T<sub>eff</sub> bintang dari rasio kedalaman garis (Line Depth Ratios) dan pencocokan sayap garis Balmer.</p>
+<h4>Poin bahasan</h4><p>LDR (Line Depth Ratio) tidak dipengaruhi debu antarbintang, berbeda dari indeks warna atau kemiringan kontinum. Pilih garis berenergi eksitasi tinggi dan rendah. Pada bintang tipe F–G, sayap garis Balmer (Hα/Hβ) peka terhadap suhu efektif dan hampir bebas dari gravitasi.</p>
+<h4>Definisi &amp; notasi</h4><p>LDR: Line Depth Ratio (d<sub>1</sub> / d<sub>2</sub>, syarat d<sub>2</sub> &gt; 0); χ<sub>eks</sub>: potensial eksitasi tingkat energi bawah (eV); T<sub>eff</sub>: suhu efektif fotosfer (K).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih dua garis logam berdekatan (selisih Δλ &lt; 2 nm) dengan selisih potensial eksitasi besar, misalnya V I χ = 0,3 eV dan Fe I/Si I χ = 4–6 eV. 2) Ukur kedalaman pusat ternormalisasi d = 1 − I<sub>pusat</sub>. 3) Gunakan kalibrasi empiris T<sub>eff</sub> terhadap log(d<sub>1</sub>/d<sub>2</sub>) untuk ketelitian hingga ±10–30 K.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bintang raksasa kelas G–K, kedalaman garis Vanadium netral V I 625,18 nm (χ = 0,29 eV) turun saat bintang menghangat, sementara garis besi Fe I 625,26 nm (χ = 2,40 eV) relatif stabil. Jika terukur d(V I) = 0,15 dan d(Fe I) = 0,45, rasio d(V I)/d(Fe I) = 0,333 langsung memetakan suhu ke T<sub>eff</sub> ≈ 4.950 K tanpa peduli seberapa tebal debu di garis pandang. Latihan meniru: Mengapa memilih pasangan garis yang berjarak hanya 0,08 nm membuat LDR kebal terhadap kesalahan kalibrasi respons instrumen maupun debu antarbintang? Latihan mengubah: Pada bintang kelas F hingga G, mengapa profil sayap Hα lebih disukai untuk mengukur T<sub>eff</sub> dibanding menghitung posisi puncak kurva Planck?</p>
+<h4>Batas Cakupan</h4><p>Membahas metode spektroskopik penentuan T<sub>eff</sub>, bukan pengukuran diameter sudut interferometrik (Bab 14 Gray).</p>
+<h4>Keterkaitan</h4><p>Menetapkan parameter T<sub>eff</sub> sebelum menentukan gravitasi permukaan pada Subbab B. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 14; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Penentuan Gravitasi Permukaan (log g) dari Pelebaran Tekanan dan Kesetimbangan Ionisasi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengukur nilai log <em>g</em> menggunakan sayap garis peka tekanan (seperti Mg I b atau Balmer) dan keseimbangan ionisasi Fe I / Fe II.</p>
+<h4>Poin bahasan</h4><p>Pada katai bertekanan tinggi (log <em>g</em> ≈ 4,5), tumbukan Van der Waals melebarkan sayap garis logam kuat, misalnya triplet Mg I b (518,3 nm) dan Ca I 616,2 nm; pada raksasa (log <em>g</em> ≈ 2,0), garisnya sempit. Kesetimbangan ionisasi Saha juga menentukan log <em>g</em> dengan menyamakan kelimpahan Fe I dan Fe II.</p>
+<h4>Definisi &amp; notasi</h4><p>log <em>g</em>: logaritma basis 10 gravitasi permukaan (dalam cm/s<sup>2</sup>); Keseimbangan ionisasi: syarat [Fe/H]<sub>Fe I</sub> = [Fe/H]<sub>Fe II</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur kelimpahan rata-rata puluhan garis Fe I dan Fe II menggunakan T<sub>eff</sub> yang telah ditentukan. 2) Jika kelimpahan Fe II melebihi Fe I pada model awal, tekanan elektron model terlalu tinggi sehingga log <em>g</em> perlu diturunkan. 3) Iterasikan log <em>g</em> hingga |A(Fe I) − A(Fe II)| &lt; 0,02 dex.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada analisis spektrum bintang kelas G pada T<sub>eff</sub> = 5.800 K, percobaan model awal dengan log <em>g</em> = 4,5 menghasilkan kelimpahan Fe I = 7,50 dex tetapi Fe II = 7,30 dex (terlalu sedikit ion di model karena P<sub>e</sub> kebesaran). Menurunkan log <em>g</em> ke 4,0 mengurangi P<sub>e</sub> sehingga populasi Fe II naik di model dan kedua nilai kelimpahan menyatu pada 7,48 dex. Latihan meniru: Berdasarkan persamaan Saha, jika pada model kelimpahan Fe II terhitung lebih kecil daripada Fe I, apakah Anda harus menaikkan atau menurunkan dugaan log <em>g</em>? Latihan mengubah: Mengapa kesalahan penentuan T<sub>eff</sub> sebesar 150 K ikut menggeser nilai log <em>g</em> hasil keseimbangan ionisasi?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip penentuan log <em>g</em> spektroskopi, bukan penurunan koeﬁsien redaman Van der Waals kuantum.</p>
+<h4>Keterkaitan</h4><p>Mengkuantifikasi kelas luminositas Yerkes (Bab 9E) dan melengkapi syarat model atmosfer untuk Subbab C. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 15; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>C. Penentuan Kelimpahan Kimia ([Fe/H]) dari Lebar Ekuivalen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung indeks metalisitas [Fe/H] dalam skala logaritmik relatif terhadap Matahari dari pengukuran lebar ekuivalen.</p>
+<h4>Poin bahasan</h4><p>Unsur lebih berat dari helium disebut logam; besi (Fe) menjadi wakil utama karena garisnya melimpah. Metalisitas [Fe/H] dinyatakan dalam dex, yakni logaritma basis 10 relatif terhadap Matahari. Garis lemah pada bagian linear kurva pertumbuhan (EW &lt; 50–80 mÅ) mengurangi sensitivitas terhadap redaman dan turbulensi.</p>
+<h4>Definisi &amp; notasi</h4><p>A(X) = log<sub>10</sub>(N<sub>X</sub> / N<sub>H</sub>) + 12: kelimpahan absolut unsur X; [Fe/H] = log<sub>10</sub>(N<sub>Fe</sub>/N<sub>H</sub>)<sub>*</sub> − log<sub>10</sub>(N<sub>Fe</sub>/N<sub>H</sub>)<sub>⊙</sub> (satuan dex); dex: eksponen desimal (faktor 10).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur EW puluhan garis Fe I lemah yang tak tercampur (blended). 2) Gunakan model atmosfer (T<sub>eff</sub>, log <em>g</em>, ξ) untuk mengonversi setiap EW menjadi kelimpahan A(Fe)<sub>*</sub>. 3) Hitung indeks relatif Matahari: [Fe/H] = A(Fe)<sub>*</sub> − A(Fe)<sub>⊙</sub>, dengan A(Fe)<sub>⊙</sub> ≈ 7,50 dex.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah bintang tua di halo Bima Sakti menghasilkan kelimpahan besi rata-rata A(Fe)<sub>*</sub> = 5,50 dex dibanding nilai Matahari A(Fe)<sub>⊙</sub> = 7,50 dex. Metalisitasnya adalah [Fe/H] = 5,50 − 7,50 = −2,00 dex, yang berarti kandungan besi bintang tersebut hanyalah 10<sup>−2,00</sup> = 1/100 (1%) dari kandungan besi Matahari! Latihan meniru: Berapa kali lipat kandungan besi relatif terhadap Matahari untuk bintang induk eksoplanet kaya logam bermetalisitas [Fe/H] = +0,30 dex? Latihan mengubah: Mengapa analisis kelimpahan unsur secara diferensial garis-demi-garis terhadap spektrum Matahari (G2V) jauh lebih akurat daripada menghitung A(Fe) secara absolut?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip pengukuran [Fe/H] dengan EW, bukan sintesis spektrum penuh multi-unsur r-process dan s-process.</p>
+<h4>Keterkaitan</h4><p>Menerapkan pengukuran EW (Bab 2D) dan parameter (Subbab A–B) sebelum memeriksa pengaruh mikro-turbulensi di Subbab D. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 16; Keith Robinson (2007), <em>Spectroscopy: The Key to the Stars</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>D. Pengaruh Mikro-turbulensi (ξ) terhadap Garis Jenuh dan Kurva Pertumbuhan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan kecepatan mikro-turbulensi ξ dengan menyamakan kelimpahan yang diturunkan dari garis lemah dan garis sedang.</p>
+<h4>Poin bahasan</h4><p>Jika sel turbulensi lebih kecil daripada ketebalan lapisan pembentuk garis, pergeseran Doppler lokal memperlebar koefisien serapan dan menambah foton terserap sebelum inti garis jenuh. Garis lemah hampir tak terpengaruh ξ, sedangkan garis sedang-kuat (EW ~ 60–150 mÅ) sangat peka. Tetapkan ξ agar tren kelimpahan A(Fe) terhadap EW tidak miring.</p>
+<h4>Definisi &amp; notasi</h4><p>ξ (v<sub>mic</sub>): kecepatan mikro-turbulensi (km/s, umumnya 0,8–2,5 km/s pada katai-raksasa); Reduced EW: log(EW / λ).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Plot kelimpahan A(Fe) tiap garis terhadap log(EW/λ) dengan tebakan awal ξ. 2) Jika garis ber-EW besar memberi A(Fe) lebih tinggi daripada garis lemah (kemiringan positif), naikkan ξ; jika kemiringan negatif, turunkan ξ. 3) Hentikan iterasi saat kemiringan tren mendekati nol.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada analisis 40 garis Fe I dengan tebakan awal ξ = 0,5 km/s, garis lemah (EW = 20 mÅ) memberi A(Fe) = 7,45 dex sedangkan garis sedang (EW = 110 mÅ) memberi 7,85 dex. Menaikkan ξ menjadi 1,35 km/s meratakan kedua kelompok garis sehingga seluruh 40 garis seragam memberi rata-rata A(Fe) = 7,48 ± 0,04 dex. Latihan meniru: Jika garis ber-EW besar menghasilkan kelimpahan lebih rendah daripada garis lemah saat memakai ξ = 2,5 km/s, ke arah mana nilai ξ harus diubah? Latihan mengubah: Mengapa spektrograf beresolusi rendah (R = 1.000) tidak mampu menentukan ξ secara andal dibanding spektrograf R = 40.000?</p>
+<h4>Batas Cakupan</h4><p>Membahas kalibrasi parameter empiris ξ dalam analisis EW, bukan simulasi konveksi hidrodinamika 3D.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan akurasi penentuan [Fe/H] pada Subbab C sebelum membahas batas model klasik pada Subbab E. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 16 &amp; Bab 17.</p>
+</details>
+<details>
+<summary><h3>E. Keterbatasan Model Atmosfer LTE 1D pada Bintang Ekstrem</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali kondisi fisis ketika pendekatan LTE 1D gagal dan memerlukan koreksi Non-LTE atau hidrodinamika 3D.</p>
+<h4>Poin bahasan</h4><p>Model atmosfer klasik mengasumsikan tumbukan cukup sering untuk mengatur eksitasi dan ionisasi pada suhu tunggal (LTE), serta memakai geometri 1D datar (plane-parallel). Pada superraksasa renggang dan bintang O/B panas yang berkepadatan rendah, radiasi mengalahkan tumbukan sehingga terjadi Non-LTE (over-ionisasi). Konveksi besar pada raksasa merah dingin bertekanan rendah merusak asumsi simetri 1D.</p>
+<h4>Definisi &amp; notasi</h4><p>LTE: Local Thermodynamic Equilibrium; Non-LTE (NLTE): populasi tingkat atom menyimpang dari hukum Boltzmann-Saha akibat medan radiasi non-lokal; Plane-parallel 1D: lapisan datar homogen.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Evaluasi rasio laju tumbukan terhadap laju radiasi. Waspadai galat LTE saat kerapatan elektron n<sub>e</sub> rendah (log <em>g</em> &lt; 2 atau [Fe/H] &lt; −2) atau medan UV kuat (T<sub>eff</sub> &gt; 15.000 K). 2) Terapkan koreksi NLTE pre-computed pada garis rentan seperti Fe I, Li I 670,8 nm, dan O I triplet 777 nm.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bintang amat miskin logam ([Fe/H] = −3,0), radiasi UV yang menembus dalam mengionisasi atom Fe I melebihi prediksi Saha (over-ionization), membuat analisis LTE murni meremehkan kelimpahan Fe I hingga 0,3 dex (faktor 2×) dan menghasilkan nilai log <em>g</em> yang keliru bila memaksakan keseimbangan dengan Fe II. Latihan meniru: Sebutkan dua jenis bintang yang paling kuat mengalami penyimpangan dari asumsi atmosfer LTE 1D datar. Latihan mengubah: Mengapa garis triplet O I di 777 nm jauh lebih rentan terhadap efek Non-LTE dibanding garis terlarang [O I] di 630,0 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas batas keberlakuan model klasik LTE 1D untuk pembacaan spektrum, bukan pemecahan persamaan transfer radiasi NLTE 3D.</p>
+<h4>Keterkaitan</h4><p>Menutup bahasan analisis fotosfer bintang normal (Bab 12) sebelum beralih ke objek beremisi pada Bab 13. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 9 &amp; Bab 16; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Spektroskopi Bintang Emisi, Bintang Be, dan Nebula Emisi</h2></summary>
+<p><strong>Catatan:</strong> Gas tipis panas di sekitar bintang maupun di ruang antarbintang memancarkan garis emisi terizin dan garis terlarang yang menjadi termometer serta barometer kerapatan plasma.</p>
+<details>
+<summary><h3>A. Mekanisme Garis Emisi Rekombinasi dan Eksitasi Tumbukan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan mekanisme pembentukan garis emisi rekombinasi hidrogen-helium dari garis eksitasi tumbukan pada gas terionisasi.</p>
+<h4>Poin bahasan</h4><p>Di daerah H II sekitar bintang panas O/B, foton UV (λ &lt; 91,2 nm) mengionisasi hidrogen. Rekombinasi proton dan elektron memancarkan deret Balmer, termasuk Hα (656,28 nm) dan Hβ (486,13 nm). Elektron bebas berenergi beberapa eV menumbuk ion logam (O<sup>++</sup>, N<sup>+</sup>, S<sup>+</sup>) yang memancarkan radiasi saat meluruh dari tingkat metastabil.</p>
+<h4>Definisi &amp; notasi</h4><p>hν: energi foton (J atau eV); χ<sub>ion</sub>: potensial ionisasi (13,6 eV untuk H I); α<sub>eff</sub>: koefisien rekombinasi efektif (cm<sup>3</sup>/s); q<sub>12</sub>: laju eksitasi tumbukan (cm<sup>3</sup>/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Periksa energi foton pengion bintang (T<sub>eff</sub> &gt; 25.000 K untuk daerah H II). 2) Hitung rasio dekrement Balmer I(Hα)/I(Hβ) pada T<sub>e</sub> ~ 10.000 K; nilai Case B teoretis ≈ 2,86. 3) Bandingkan rasio terukur dengan Case B untuk menguji ekstingsi debu.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum Nebula Orion (M42) memberi I(Hα) = 1,43 × 10<sup>−11</sup> erg·cm<sup>−2</sup>·s<sup>−1</sup> dan I(Hβ) = 4,10 × 10<sup>−12</sup> erg·cm<sup>−2</sup>·s<sup>−1</sup>. Rasio R = 1,43 × 10<sup>−11</sup> / 4,10 × 10<sup>−12</sup> = 3,49 (syarat I(Hβ) &gt; 0). Karena 3,49 &gt; 2,86 (nilai Case B), debu antarbintang lebih banyak menyerap foton biru Hβ daripada merah Hα. Latihan meniru: Hitung I(Hα)/I(Hβ) jika fluks Hα = 8,58 × 10<sup>−12</sup> dan Hβ = 3,00 × 10<sup>−12</sup> pada satuan sama. Latihan mengubah: Mengapa garis Balmer pada nebula sempit, sedangkan pada bintang Be melebar?</p>
+<h4>Batas Cakupan</h4><p>Membahas mekanisme observasional garis emisi nebula dan selubung bintang, bukan perhitungan koefisien Einstein mekanika kuantum penuh.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan hukum Kirchhoff (Bab 1B) dan menyiapkan dasar untuk garis terlarang pada Subbab D–E. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 28; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Bintang Be dan Profil Hα Emisi Ganda Cakram Sirkumstelar</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan profil puncak ganda (double-peaked) garis Hα pada bintang Be untuk memperkirakan kecepatan rotasi cakram dan sudut kemiringan.</p>
+<h4>Poin bahasan</h4><p>Bintang Be ialah bintang kelas B non-superraksasa yang pernah menampilkan garis Balmer emisi. Cakram berotasi menghasilkan puncak biru (V, violet) dari sisi mendekat dan merah (R, red) dari sisi menjauh, dipisahkan lembah serapan. Pandangan hampir pole-on menghasilkan profil berpuncak tunggal dan sempit.</p>
+<h4>Definisi &amp; notasi</h4><p>V/R: rasio intensitas puncak biru (Violet) terhadap puncak merah (Red) di atas kontinum; Δv<sub>peak</sub>: pemisahan kecepatan antara puncak V dan R (km/s); R<sub>d</sub>: jejari efektif cakram emisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur panjang gelombang puncak biru λ<sub>V</sub> dan merah λ<sub>R</sub>. 2) Hitung pemisahan kecepatan Δv<sub>peak</sub> = c · (λ<sub>R</sub> − λ<sub>V</sub>) / λ<sub>0</sub> (syarat λ<sub>0</sub> &gt; 0). 3) Taksir kecepatan proyeksi tepi luar cakram v<sub>d</sub> sin <em>i</em> ≈ Δv<sub>peak</sub> / 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum bintang Be ζ Tauri (λ<sub>0</sub> Hα = 656,28 nm), puncak V = 655,95 nm dan R = 656,61 nm. Δλ = 656,61 − 655,95 = 0,66 nm, sehingga Δv<sub>peak</sub> = 299.792 × 0,66 / 656,28 ≈ 301,5 km/s dan v<sub>d</sub> sin <em>i</em> ≈ 150,8 km/s. Latihan meniru: Hitung Δv<sub>peak</sub> jika puncak V = 656,06 nm dan R = 656,50 nm. Latihan mengubah: Apa arti fisis perubahan berkala rasio V/R dari &gt; 1 menjadi &lt; 1?</p>
+<h4>Batas Cakupan</h4><p>Membahas pembacaan profil emisi cakram Keplerian bintang Be, bukan pemodelan hidrodinamika viskositas cakram.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan pelebaran rotasi bintang (Bab 11) dengan pemantauan basis data BeSS (Bab 18C). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 19 &amp; Bab 20; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 13.</p>
+</details>
+<details>
+<summary><h3>C. Profil P Cygni sebagai Penanda Angin Bintang Kuat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali profil P Cygni pada spektrum bintang masif atau nova serta menghitung kecepatan terminal angin bintang dari tepi biru serapan.</p>
+<h4>Poin bahasan</h4><p>Dalam selubung gas yang mengalir radial ke luar, gas di depan piringan bintang bergerak menuju pengamat dan menyerap foton kontinum, membentuk lembah serapan tergeser biru. Gas di sisi dan belakang tidak menghalangi piringan, tetapi memancarkan foton emisi dekat panjang gelombang diam λ<sub>0</sub>.</p>
+<h4>Definisi &amp; notasi</h4><p>Profil P Cygni: fitur gabungan serapan tergeser biru + emisi dekat λ<sub>0</sub>; λ<sub>edge</sub>: tepi paling biru pada komponen serapan (nm); v<sub>∞</sub>: kecepatan terminal angin bintang (km/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Identifikasi pusat emisi dekat λ<sub>0</sub> dan lembah serapan pada panjang gelombang lebih pendek (λ &lt; λ<sub>0</sub>). 2) Tentukan λ<sub>edge</sub>, tempat sayap biru serapan menyentuh kontinum. 3) Hitung v<sub>∞</sub> = c · (λ<sub>0</sub> − λ<sub>edge</sub>) / λ<sub>0</sub> (syarat λ<sub>0</sub> &gt; 0).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum bintang P Cygni, garis Hα (λ<sub>0</sub> = 656,28 nm) memiliki puncak emisi dekat 656,30 nm dan tepi biru lembah serapan λ<sub>edge</sub> = 655,62 nm. Kecepatan terminal angin keluar bintang adalah v<sub>∞</sub> = 299.792 × (656,28 − 655,62) / 656,28 ≈ 301,5 km/s. Latihan meniru: Hitung v<sub>∞</sub> untuk garis He I 587,56 nm dengan tepi serapan biru 586,96 nm. Latihan mengubah: Bagaimana profil jika gas jatuh ke bintang (profil P Cygni terbalik / akresi)?</p>
+<h4>Batas Cakupan</h4><p>Membahas geometri dan kinematika profil P Cygni, bukan persamaan transfer radiasi Sobolev.</p>
+<h4>Keterkaitan</h4><p>Menjadi kunci pembacaan spektrum nova pada fase bola api dan ejekta (Bab 14D). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 19 &amp; Bab 24; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>D. Garis Terlarang [O III], [N II], dan [S II] pada Nebula Emisi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa garis terlarang dalam tanda kurung siku hanya muncul pada gas sangat renggang dan mengidentifikasi garis diagnostik utama nebula.</p>
+<h4>Poin bahasan</h4><p>Tingkat energi metastabil berumur radiatif panjang (~detik hingga jam). Di laboratorium atau fotosfer bintang yang rapat, tumbukan elektron mendahului emisi foton (de-eksitasi tumbukan). Di nebula planet dan daerah H II berkepadatan n<sub>e</sub> ~ 10<sup>2</sup>–10<sup>4</sup> cm<sup>−3</sup>, tumbukan jarang dan peluruhan radiatif menghasilkan garis terlarang [O III] 495,9 &amp; 500,7 nm, [N II] 654,8 &amp; 658,3 nm, serta [S II] 671,6 &amp; 673,1 nm.</p>
+<h4>Definisi &amp; notasi</h4><p>Notasi [X<sup>+k</sup>]: garis terlarang (forbidden line) ion X; n<sub>crit</sub>: kerapatan kritis (cm<sup>−3</sup>), di atas nilai ini de-eksitasi tumbukan mengalahkan emisi radiatif.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tandai garis terlarang: [O III] 500,7 nm (hijau-biru), [N II] 658,3 nm (mengapit Hα), [S II] 671,6 / 673,1 nm. 2) Bandingkan dengan garis terizin Hβ (486,1 nm) dan Hα (656,3 nm). 3) Gunakan rasio [O III]/Hβ untuk menilai derajat ionisasi nebula.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum Nebula Cincin (M57), [O III] 500,7 nm 8,4 kali lebih kuat daripada Hβ (486,1 nm). Rasio [O III] 500,7 nm terhadap 495,9 nm tetap ≈ 2,98, sesuai nisbah probabilitas transisi kuantum. Kuatnya [O III] menandakan bintang pusat katai putih sangat panas (T<sub>eff</sub> &gt; 100.000 K). Latihan meniru: Jika fluks [O III] 495,9 nm = 120 unit, berapa perkiraan fluks teoretis [O III] 500,7 nm? Latihan mengubah: Mengapa [O III] 500,7 nm tidak muncul pada spektrum fotosfer bintang deret utama?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi dan syarat kerapatan garis terlarang di nebula, bukan perhitungan probabilitas transisi dipol magnetik.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan input rasio garis untuk penentuan suhu dan kerapatan elektron pada Subbab E. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 28; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 13.</p>
+</details>
+<details>
+<summary><h3>E. Suhu dan Kerapatan Elektron Nebula dari Rasio Garis Terlarang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan rasio [S II] 671,6/673,1 nm untuk menaksir kerapatan elektron dan rasio [O III] (495,9+500,7)/436,3 nm untuk menaksir suhu elektron.</p>
+<h4>Poin bahasan</h4><p>Doublet [S II] 671,6 nm dan 673,1 nm kurang sensitif terhadap suhu karena tingkat energinya berdekatan, tetapi perbedaan waktu hidup membuat rasionya peka terhadap kerapatan elektron n<sub>e</sub> pada 10<sup>2</sup>–10<sup>4</sup> cm<sup>−3</sup>. Rasio garis auroral [O III] 436,3 nm terhadap garis nebular [O III] 495,9 + 500,7 nm sangat peka terhadap energi kinetik elektron penumbuk dan menunjukkan suhu elektron T<sub>e</sub>.</p>
+<h4>Definisi &amp; notasi</h4><p>R<sub>[S II]</sub> = I(671,6) / I(673,1): indikator kerapatan elektron n<sub>e</sub> (syarat I(673,1) &gt; 0); R<sub>[O III]</sub> = [I(495,9) + I(500,7)] / I(436,3): indikator suhu elektron T<sub>e</sub> (syarat I(436,3) &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur fluks terkalibrasi pasangan [S II] dan [O III] setelah koreksi ekstingsi debu. 2) Hitung R<sub>[S II]</sub>: ~1,44 menunjukkan batas kerapatan rendah (n<sub>e</sub> &lt; 100 cm<sup>−3</sup>), sedangkan ~0,44 menunjukkan batas kerapatan tinggi (n<sub>e</sub> &gt; 10<sup>4</sup> cm<sup>−3</sup>). 3) Hitung R<sub>[O III]</sub>: nilai makin kecil menunjukkan suhu nebula T<sub>e</sub> makin tinggi.</p>
+<h4>Contoh &amp; latihan</h4><p>Di inti Nebula Orion, I(671,6) = 3,15 × 10<sup>−13</sup> dan I(673,1) = 4,50 × 10<sup>−13</sup> (satuan fluks terkalibrasi), sehingga R<sub>[S II]</sub> = 3,15 / 4,50 = 0,70. Pada T<sub>e</sub> = 10.000 K, kurva diagnostik standar memberi kerapatan elektron n<sub>e</sub> ≈ 2.000 cm<sup>−3</sup>. Latihan meniru: Nebula planet memiliki I(671,6) = 1,35 × 10<sup>−13</sup> dan I(673,1) = 1,00 × 10<sup>−13</sup>; apakah n<sub>e</sub>-nya lebih tinggi atau rendah daripada inti Orion? Latihan mengubah: Mengapa rasio [O III] perlu dikoreksi terhadap ekstingsi debu sebelum digunakan menghitung T<sub>e</sub>?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip diagnostik rasio garis terlarang untuk T<sub>e</sub> dan n<sub>e</sub>, bukan pemodelan fotoionisasi 3D penuh.</p>
+<h4>Keterkaitan</h4><p>Menutup bab nebula emisi sebelum beralih ke dinamika spektrum bintang variabel pada Bab 14. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 28; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2 &amp; Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Spektroskopi Bintang Variabel Berdenyut dan Eruptif</h2></summary>
+<p><strong>Catatan:</strong> Spektrum bintang variabel berubah secara dramatis terhadap fase denyut maupun fase letusan, mengungkap gerak lapisan atmosfer dan evolusi ejekta.</p>
+<details>
+<summary><h3>A. Perubahan Tipe Spektral dan Kecepatan Radial Bintang Cepheid</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan perubahan kelas spektral dan kurva kecepatan radial bintang Cepheid terhadap fase denyut atmosfernya.</p>
+<h4>Poin bahasan</h4><p>Pada φ = 0, Cepheid paling terang, bersuhu tertinggi (F5–F8 Ib), dan mengembang ke arah pengamat (kecepatan radial paling negatif). Menjelang minimum (φ ≈ 0,7), suhu turun ke G2–K0 Ib dan atmosfer mengerut menjauhi pengamat (kecepatan radial positif).</p>
+<h4>Definisi &amp; notasi</h4><p>φ: fase denyut (0 hingga 1, dengan φ = 0 di maksimum optik); v<sub>r</sub>(φ): kecepatan radial pada fase φ (km/s); Faktor proyeksi p: faktor konversi kecepatan radial ke kecepatan denyut permukaan (v<sub>puls</sub> = −p · (v<sub>r</sub> − v<sub>γ</sub>), p ≈ 1,36).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan panjang gelombang pusat garis logam, misalnya Fe I, pada beberapa fase φ. 2) Hitung kecepatan radial v<sub>r</sub>(φ) = c · (λ − λ<sub>0</sub>) / λ<sub>0</sub> (λ<sub>0</sub> &gt; 0). 3) Integrasikan kecepatan denyut terhadap waktu untuk memperoleh perubahan jejari ΔR(φ).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada δ Cephei (periode P = 5,366 hari, v<sub>γ</sub> = −16,8 km/s), garis Fe I 532,804 nm bergeser menjadi 532,742 nm saat fase maksimum cahaya. Δλ = −0,062 nm menghasilkan v<sub>r</sub> = 299.792 × (−0,062) / 532,804 ≈ −34,9 km/s. Kecepatan relatif terhadap pusat massa bintang ialah −34,9 − (−16,8) = −18,1 km/s, mengembang ke arah pengamat. Latihan meniru: Hitung v<sub>r</sub> jika pada fase minimum garis Fe I 532,804 nm bergeser menjadi 532,806 nm. Latihan mengubah: Mengapa pergeseran tipe spektral Cepheid tertinggal tipis atau hampir sefase dengan kecerahan maksimum dibanding jejari maksimumnya?</p>
+<h4>Batas Cakupan</h4><p>Membahas pembacaan spektroskopi fase denyut Cepheid, bukan teori ketidakstabilan katup-kappa interior bintang.</p>
+<h4>Keterkaitan</h4><p>Menggunakan teknik kecepatan radial (Bab 10) untuk menjelaskan bintang berdenyut sebelum membahas bintang Mira pada Subbab B. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 23.</p>
+</details>
+<details>
+<summary><h3>B. Bintang Mira: Emisi Balmer dan Pita Molekul TiO Sepanjang Fase</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan kemunculan anomali garis emisi Balmer dan perubahan kedalaman pita TiO pada spektrum variabel periode panjang tipe Mira.</p>
+<h4>Poin bahasan</h4><p>Mira ialah raksasa merah dingin (M5e–M9e) berperiode 100–500 hari. Menjelang maksimum, gelombang kejut supersonik memanaskan gas atas dan menghasilkan emisi tajam Hδ (410,2 nm) serta Hγ (434,0 nm). Hα dan Hβ kerap lebih lemah daripada Hδ akibat serapan pita TiO tebal di atas lapisan kejut.</p>
+<h4>Definisi &amp; notasi</h4><p>Indeks TiO: rasio fluks di dalam dan di luar pita serapan TiO (misalnya 705,5 nm vs 702 nm); Notasi 'e' (misalnya M6e): menandakan adanya garis emisi Balmer pada spektrum kelas M.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Amati pita TiO pada 495–710 nm dari minimum hingga maksimum; pita melemah saat bintang memanas. 2) Periksa rasio emisi Hδ / Hβ untuk menilai serapan TiO di lapisan atas. 3) Catat tipe spektral tiap fase.</p>
+<h4>Contoh &amp; latihan</h4><p>Dekat maksimum cahaya, Mira (ο Ceti; T<sub>eff</sub> ≈ 2.900 K, kelas M5e) memiliki pita TiO 495,4 nm sedalam 45% di bawah pseudo-kontinum dan emisi Hδ (410,2 nm) lebih terang daripada Hβ (486,1 nm). Menjelang minimum, pita TiO pada T<sub>eff</sub> ≈ 2.100 K, kelas M9, makin dalam hingga 80% dan emisi Balmer menghilang. Latihan meniru: Mengapa spektrum bintang Mira menunjukkan garis Hδ lebih kuat daripada Hβ meskipun dalam kondisi nebula standar Hβ jauh lebih kuat? Latihan mengubah: Bagaimana cara membedakan bintang Mira kaya oksigen (pita TiO) dari bintang karbon berdenyut (pita C<sub>2</sub> dan CN)?</p>
+<h4>Batas Cakupan</h4><p>Membahas ciri spektroskopi atmosfer Mira, bukan pemodelan produksi debu silikat angin bintang.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan bahasan pita molekul kelas M (Bab 8D) dalam konteks variabilitas periodik. Rujukan: James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 4 &amp; Bab 13; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 14 &amp; Bab 15.</p>
+</details>
+<details>
+<summary><h3>C. Variabel Kataklismik dan Cakram Akresi Sistem Bintang Ganda Rapat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi ciri spektrum variabel kataklismik (CV) pada fase tenang versus fase ledakan (dwarf nova outburst).</p>
+<h4>Poin bahasan</h4><p>Variabel kataklismik (CV) terdiri atas katai putih yang menarik materi dari bintang pendamping berujung merah melalui cakram akresi. Saat tenang, cakram optis tipis menampilkan garis emisi lebar Hα, Hβ, dan He I, sering berpuncak ganda akibat rotasi Keplerian. Saat ledakan dwarf nova, cakram optis tebal dan panas menghasilkan kontinum biru terang serta garis serapan Balmer lebar.</p>
+<h4>Definisi &amp; notasi</h4><p>CV: Cataclysmic Variable; He II 468,6 nm: garis emisi energi tinggi penanda daerah akresi sangat panas atau magnetik (polar); Puncak ganda cakram: pemisahan puncak emisi V dan R oleh kecepatan orbit gas di cakram.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Periksa garis Balmer, berupa emisi atau serapan lebar, dan kekuatan He II 468,6 nm. 2) Ukur lebar dasar emisi FWZI (Full Width at Zero Intensity) untuk menaksir kecepatan maksimum bagian dalam cakram akresi: v<sub>max</sub> ≈ c · Δλ<sub>FWZI</sub> / (2 · λ<sub>0</sub>) (λ<sub>0</sub> &gt; 0).</p>
+<h4>Contoh &amp; latihan</h4><p>Saat tenang, dwarf nova SS Cygni memiliki garis emisi Hα (656,28 nm) dengan FWZI = 4,4 nm di atas kontinum dan garis serapan donor kelas K di sisi merah (600–650 nm). Kecepatan maksimum cakram ialah v<sub>max</sub> ≈ 299.792 × 4,4 / (2 × 656,28) ≈ 1.005 km/s. Saat ledakan, bintang berubah menjadi kontinum biru dengan serapan Hβ lebar. Latihan meniru: Hitung v<sub>max</sub> cakram jika FWZI garis Hβ (486,13 nm) tercatat 3,2 nm. Latihan mengubah: Mengapa garis serapan bintang donor kelas K/M lebih mudah dideteksi di wilayah merah-inframerah dekat saat fase tenang?</p>
+<h4>Batas Cakupan</h4><p>Membahas ciri diagnostik spektrum CV, bukan evolusi periode orbit akibat radiasi gravitasi.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan emisi cakram (Bab 13B) dengan ledakan termonuklir nova pada Subbab D. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 24; James B. Kaler (2011), <em>Stars and Their Spectra</em> (ed. 2), Bab 13.</p>
+</details>
+<details>
+<summary><h3>D. Evolusi Spektrum Nova: Fase Bola Api, P Cygni, hingga Fase Nebular</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melacak tiga tahap utama evolusi spektrum nova klasik beserta perubahan fitur garis dan kecepatan ekspansi ejekta.</p>
+<h4>Poin bahasan</h4><p>Pada hari-hari pertama, selubung nova optis tebal menyerupai fotosfer superraksasa A/F dengan serapan bergeser biru. Saat mengembang dan menipis, muncul profil P Cygni kuat pada Hα, Hβ, dan Fe II (atau He/N). Beberapa minggu hingga bulan kemudian, kerapatan turun melewati batas kritis; fase nebular menampilkan garis terlarang kuat [O III] 495,9/500,7 nm dan [N II].</p>
+<h4>Definisi &amp; notasi</h4><p>Nova Fe II vs Nova He/N: dua kelas utama nova berdasarkan garis emisi dominan pasca-maksimum; Fase nebular: tahap ketika ejekta optis tipis memancarkan garis terlarang [O III] dan [Ne III].</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan kelas awal nova dari garis terkuat: Fe II multiplet 42 di 492,4/501,8/516,9 nm atau He I/N II. 2) Ukur kecepatan ekspansi dari lembah serapan P Cygni: v<sub>exp</sub> = c · (λ<sub>0</sub> − λ<sub>abs</sub>) / λ<sub>0</sub> (λ<sub>0</sub> &gt; 0). 3) Pantau rasio [O III] 500,7 / Hβ untuk menandai fase nebular.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada hari ke-3 setelah puncak, Nova Delphini 2013 (V339 Del) menunjukkan profil P Cygni Hα (656,28 nm), dengan puncak emisi 656,3 nm dan lembah serapan biru 653,2 nm. Hasilnya v<sub>exp</sub> = 299.792 × (656,28 − 653,2) / 656,28 ≈ 1.407 km/s. Enam bulan kemudian, profil menjadi puncak ganda lebar datar [O III] 500,7 nm. Latihan meniru: Hitung v<sub>exp</sub> jika lembah serapan Hβ (486,13 nm) tercatat pada 484,50 nm. Latihan mengubah: Mengapa garis emisi fase nebular nova sering berbentuk kotak lebar atau ber-puncak majemuk dibanding garis nebula planet yang sempit?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi fase evolusi spektrum nova secara observasional, bukan model nukleosintesis reaksi CNO.</p>
+<h4>Keterkaitan</h4><p>Memanfaatkan konsep profil P Cygni (Bab 13C) dan garis terlarang (Bab 13D) untuk membedakan nova dari supernova (Subbab E). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 24; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>E. Klasifikasi Spektral Supernova Tipe Ia versus Tipe II</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan spektrum supernova Tipe Ia, Tipe Ib/Ic, dan Tipe II melalui identifikasi garis serapan/emisi tergeser kecepatan tinggi (~10.000 km/s).</p>
+<h4>Poin bahasan</h4><p>Supernova Tipe II memiliki garis hidrogen Balmer, terutama Hα berprofil P Cygni sangat lebar. Tipe I tidak memiliki hidrogen: Tipe Ia menunjukkan lembah serapan Si II pada panjang gelombang diam 635,5 nm, bergeser biru ke ~615 nm akibat ekspansi ~10.000 km/s. Tipe Ib tidak memiliki H atau Si II kuat, tetapi memiliki He I (587,6 nm); Tipe Ic tidak memiliki H, Si II, maupun He I.</p>
+<h4>Definisi &amp; notasi</h4><p>Si II λ635,5 nm: penanda diagnostik utama Supernova Tipe Ia; Kecepatan ejekta v<sub>ej</sub> ~ 8.000–15.000 km/s; Koreksi relativistik Doppler (untuk v &gt; 0,03 c): 1 + z = √[(1 + β)/(1 − β)] dengan β = v/c.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Periksa Hα sekitar 656 nm: jika ada, Tipe II; jika tidak, Tipe I. 2) Jika H tidak ada, periksa lembah serapan sekitar 615 nm; Si II 635,5 nm yang bergeser biru menandakan Tipe Ia. 3) Hitung kecepatan ejekta aproksimasi v<sub>ej</sub> = c · (λ<sub>0</sub> − λ<sub>abs</sub>) / λ<sub>0</sub> (λ<sub>0</sub> &gt; 0), atau gunakan rumus relativistik bila v/c &gt; 0,03.</p>
+<h4>Contoh &amp; latihan</h4><p>Supernova terang di galaksi terdekat (redshift galaksi induk z<sub>host</sub> = 0,002) tidak menunjukkan Hα, tetapi memiliki lembah serapan Si II (λ<sub>0</sub> = 635,5 nm) pada 613,5 nm. Setelah koreksi redshift, λ<sub>rest</sub> = 613,5 / (1 + 0,002) ≈ 612,3 nm. Kecepatan ejekta fotosfer Si II ialah v<sub>ej</sub> ≈ 299.792 × (635,5 − 612,3) / 635,5 ≈ 10.945 km/s, memastikan klasifikasi Tipe Ia. Latihan meniru: Jika lembah Si II λ635,5 nm pada supernova ber-z<sub>host</sub> ≈ 0 berada di 616,0 nm, berapakah kecepatan ejektanya? Latihan mengubah: Mengapa garis emisi atau serapan supernova melebar hingga ~20–30 nm, sepuluh kali lebih lebar daripada nova?</p>
+<h4>Batas Cakupan</h4><p>Membahas skema klasifikasi spektral optik supernova dekat puncak cahaya, bukan kosmologi jarak Tipe Ia.</p>
+<h4>Keterkaitan</h4><p>Menutup bahasan bintang variabel dan eruptif sebelum mengulas aplikasi eksoplanet pada Bab 15. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 25; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Aplikasi Spektroskopi pada Eksoplanet Transit (Rujuk Buku 21)</h2></summary>
+<p><strong>Catatan:</strong> Spektroskopi berpresisi tinggi mendeteksi tarikan gravitasi planet terhadap bintang induk, memetakan atmosfer eksoplanet saat transit, dan mengukur kemiringan orbitnya.</p>
+<details>
+<summary><h3>A. Metode Kecepatan Radial untuk Mengukur Massa Eksoplanet</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung semi-amplitudo kecepatan radial bintang K dan batas bawah massa eksoplanet M<sub>p</sub> sin <em>i</em> dari pergeseran Doppler periodik.</p>
+<h4>Poin bahasan</h4><p>Tarikan gravitasi planet dengan kecepatan radial bintang K = 10 m/s menggeser λ = 500 nm sebesar 1,67 × 10<sup>−5</sup> nm, atau seperseribu piksel. Pengukuran memakai spektrograf echelle stabil termal (R &gt; 50.000), referensi sel iodin atau sisir frekuensi laser, dan korelasi silang ribuan garis serapan.</p>
+<h4>Definisi &amp; notasi</h4><p>K: semi-amplitudo kecepatan radial bintang (m/s); M<sub>p</sub> sin <em>i</em>: massa minimum eksoplanet; P: periode orbit (hari atau detik); M<sub>*</sub>: massa bintang induk (M<sub>☉</sub>).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ekstrak deret waktu v<sub>r</sub>(t), lalu cocokkan kurva sinus atau Keplerian untuk memperoleh periode P dan amplitudo K. 2) Untuk orbit melingkar (e = 0) dan M<sub>p</sub> &lt;&lt; M<sub>*</sub>, gunakan pendekatan K ≈ 28,4 m/s · (M<sub>p</sub> sin <em>i</em> / M<sub>Jup</sub>) · (P / 1 tahun)<sup>−1/3</sup> · (M<sub>*</sub> / M<sub>☉</sub>)<sup>−2/3</sup> (syarat P &gt; 0, M<sub>*</sub> &gt; 0). 3) Jika planet juga transit (rujuk Buku 21), sin <em>i</em> ≈ 1 sehingga massa sejati M<sub>p</sub> dapat diperoleh.</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang bermassa M<sub>*</sub> = 1,0 M<sub>☉</sub> bergoyang dengan kecepatan radial sinusoidal berperiode P = 4,0 hari (0,01095 tahun) dan semi-amplitudo K = 56,8 m/s. Karena P<sup>−1/3</sup> = (0,01095)<sup>−1/3</sup> ≈ 4,50, M<sub>p</sub> sin <em>i</em> = 56,8 / (28,4 × 4,50 × 1,0) ≈ 0,444 M<sub>Jup</sub>, setara planet tipe Jupiter panas. Latihan meniru: Hitung M<sub>p</sub> sin <em>i</em> untuk planet yang mengorbit bintang 1,0 M<sub>☉</sub> dengan P = 1 tahun dan K = 14,2 m/s. Latihan mengubah: Mengapa kecepatan radial tanpa pengamatan transit (Buku 21) hanya menghasilkan batas bawah massa M<sub>p</sub> sin <em>i</em>?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip spektroskopi Doppler eksoplanet secara terfokus; fotometri transit lengkap dan kurva cahaya dibahas di Buku 21.</p>
+<h4>Keterkaitan</h4><p>Menerapkan teknik kecepatan radial presisi tinggi (Bab 10) sebagai jembatan menuju spektroskopi transmisi (Subbab B). Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17.</p>
+</details>
+<details>
+<summary><h3>B. Spektroskopi Transmisi saat Planet Melintasi Piringan Bintang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara mengekstrak spektrum transmisi atmosfer eksoplanet dengan membandingkan spektrum saat transit dan di luar transit.</p>
+<h4>Poin bahasan</h4><p>Saat transit (geometri kontak dirujuk di Buku 21), jejari efektif planet R<sub>p</sub>(λ) bertambah sebesar tinggi skala atmosfer H pada panjang gelombang yang diserap gas. Rasio spektrum transit (F<sub>in</sub>) terhadap acuan luar transit (F<sub>out</sub>) memberi kedalaman transit spektral δ(λ) = (R<sub>p</sub>(λ) / R<sub>*</sub>)<sup>2</sup>.</p>
+<h4>Definisi &amp; notasi</h4><p>F<sub>out</sub>(λ): spektrum bintang di luar transit; F<sub>in</sub>(λ): spektrum saat planet di depan bintang; Tinggi skala atmosfer H = k<sub>B</sub> T<sub>eq</sub> / (μ m<sub>H</sub> g<sub>p</sub>) (syarat μ &gt; 0, g<sub>p</sub> &gt; 0); δ(λ): kedalaman transit terhadap panjang gelombang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Koreksi pergeseran Doppler orbit planet dan garis telurik Bumi pada seluruh eksposur. 2) Gabungkan spektrum luar-transit menjadi master F<sub>out</sub>(λ). 3) Hitung rasio spektrum transmisi R(λ) = F<sub>in</sub>(λ) / F<sub>out</sub>(λ) (syarat F<sub>out</sub> &gt; 0), lalu ukur kelebihan serapan Δδ = δ(λ<sub>garis</sub>) − δ(λ<sub>kontinum</sub>).</p>
+<h4>Contoh &amp; latihan</h4><p>Jupiter panas (R<sub>p</sub> = 1,2 R<sub>Jup</sub> = 8,58 × 10<sup>4</sup> km, H = 500 km) melintasi bintang mirip Matahari (R<sub>*</sub> = 6,96 × 10<sup>5</sup> km). Kedalaman transit kontinum δ<sub>0</sub> = (8,58 × 10<sup>4</sup> / 6,96 × 10<sup>5</sup>)<sup>2</sup> ≈ 0,0152 (1,52%). Serapan natrium menambah jejari efektif 4 tinggi skala (ΔR = 2.000 km), sehingga sinyal transmisi tambahan Δδ ≈ 2 · δ<sub>0</sub> · (ΔR / R<sub>p</sub>) = 2 × 0,0152 × (2.000 / 85.800) ≈ 0,00071 (710 ppm). Latihan meniru: Hitung Δδ untuk ΔR = 1.000 km pada sistem yang sama. Latihan mengubah: Mengapa atmosfer eksoplanet kaya hidrogen (μ ≈ 2,3) lebih mudah dideteksi lewat spektroskopi transmisi daripada atmosfer kaya CO<sub>2</sub> (μ ≈ 44)?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip pembagian spektrum transmisi saat transit; pemodelan kurva cahaya fotometrik transit dibahas di Buku 21.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan metode ekstraksi sinyal untuk identifikasi spesi atom dan molekul pada Subbab C. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2; Jonathan Tennyson (2011), <em>Astronomical Spectroscopy</em> (ed. 2), Bab 1 &amp; Bab 2.</p>
+</details>
+<details>
+<summary><h3>C. Deteksi Na I D, Kalium, dan Uap Air di Atmosfer Eksoplanet</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali penanda serapan utama (Na I D, K I, H<sub>2</sub>O) dalam spektrum transmisi serta membedakan serapan atmosfer planet dari serapan telurik atau bintang.</p>
+<h4>Poin bahasan</h4><p>Doublet natrium Na I D (589,0 nm dan 589,6 nm) serta kalium K I (766,5 nm dan 769,9 nm) menambah kedalaman serapan sempit beberapa ratus ppm pada spektrum transmisi optik. Pita H<sub>2</sub>O inframerah dekat (1,1–1,4 μm) menghasilkan modulasi lebar. Kecepatan planet puluhan km/s menggeser garis selama transit, memisahkannya dari garis Na I bintang dan atmosfer Bumi yang stasioner.</p>
+<h4>Definisi &amp; notasi</h4><p>Doublet Na I D: garis D<sub>2</sub> (588,995 nm) dan D<sub>1</sub> (589,592 nm); v<sub>p</sub>(t): kecepatan radial planet saat transit (km/s); Cross-correlation function (CCF): metode pencocokan templat untuk sinyal molekul lemah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung jejak kecepatan radial planet selama transit: v<sub>p</sub>(t) = K<sub>p</sub> sin(2π φ(t)), dengan K<sub>p</sub> ~ 100–200 km/s untuk Jupiter panas. 2) Geser seluruh spektrum residu ke kerangka diam planet dengan faktor −v<sub>p</sub>(t). 3) Jumlahkan sinyal dalam kerangka diam planet untuk memaksimalkan rasio S/N.</p>
+<h4>Contoh &amp; latihan</h4><p>Selama transit, Jupiter panas berkecepatan orbit K<sub>p</sub> = 150 km/s bergerak dari fase φ = −0,02 ke +0,02. Kecepatan radialnya berubah dari −18,8 km/s ke +18,8 km/s (sapuan Δv = 37,6 km/s). Pada garis Na I D<sub>2</sub> (588,995 nm), garis planet bergeser Δλ = 588,995 × 37,6 / 299.792 ≈ 0,074 nm melintasi profil garis bintang, sehingga mudah dibedakan dari gangguan garis natrium atmosfer Bumi yang diam. Latihan meniru: Hitung sapuan Δλ pada garis K I 766,49 nm untuk rentang kecepatan −15 km/s hingga +15 km/s. Latihan mengubah: Apa dampak awan atau kabut tebal di ketinggian tinggi terhadap spektrum transmisi Na I D dan H<sub>2</sub>O?</p>
+<h4>Batas Cakupan</h4><p>Membahas deteksi spesi kimia eksoplanet secara spektroskopis; instrumen teleskop ruang angkasa dibahas di Buku 10 dan transit fotometri di Buku 21.</p>
+<h4>Keterkaitan</h4><p>Menerapkan teknik koreksi telurik (Bab 9E) dan kecepatan radial pada atmosfer planet sebelum membahas efek Rossiter-McLaughlin (Subbab D). Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2; Jonathan Tennyson (2011), <em>Astronomical Spectroscopy</em> (ed. 2), Bab 2.</p>
+</details>
+<details>
+<summary><h3>D. Efek Rossiter-McLaughlin untuk Kemiringan Spin-Orbit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan kurva anomali kecepatan radial Rossiter-McLaughlin untuk menentukan keselarasan sudut proyeksi sumbu rotasi bintang dan orbit planet (λ<sub>RM</sub>).</p>
+<h4>Poin bahasan</h4><p>Rotasi bintang membuat sisi biru mendekat dan merah menjauh. Pada orbit prograde (λ<sub>RM</sub> ≈ 0°), planet mula-mula menutupi sisi biru sehingga v<sub>r</sub> tampak positif, lalu menutupi sisi merah pada paruh kedua sehingga v<sub>r</sub> negatif. Orbit tegak lurus atau retrograde menghasilkan kurva anomali asimetris atau terbalik.</p>
+<h4>Definisi &amp; notasi</h4><p>λ<sub>RM</sub>: sudut proyeksi spin-orbit di bidang langit (°); Δv<sub>RM</sub>: amplitudo anomali kecepatan radial Rossiter-McLaughlin (m/s); v sin <em>i</em>: kecepatan rotasi proyeksi bintang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Kurangkan tren kecepatan radial orbit Keplerian dari data v<sub>r</sub>(t) selama transit. 2) Amati tanda anomali pada kedua paruh transit (positif lalu negatif = prograde; negatif lalu positif = retrograde). 3) Taksir amplitudo kasar Δv<sub>RM</sub> ≈ (R<sub>p</sub> / R<sub>*</sub>)<sup>2</sup> · v sin <em>i</em> · √(1 − b<sup>2</sup>) untuk parameter dampak b &lt; 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang berotasi v sin <em>i</em> = 8,0 km/s (8.000 m/s), sementara planet dengan rasio jejari R<sub>p</sub>/R<sub>*</sub> = 0,10 (kedalaman transit δ = 0,01) melintas di pusat (b = 0). Amplitudo anomali Rossiter-McLaughlin Δv<sub>RM</sub> ≈ 0,01 × 8.000 × 1 = 80 m/s. Data +78 m/s sebelum tengah transit dan −79 m/s sesudahnya menunjukkan orbit prograde selaras (λ<sub>RM</sub> ≈ 0°). Latihan meniru: Hitung Δv<sub>RM</sub> untuk R<sub>p</sub>/R<sub>*</sub> = 0,12, v sin <em>i</em> = 5.000 m/s, dan b = 0. Latihan mengubah: Bagaimana bentuk kurva RM jika planet melintas sejajar sumbu kutub bintang (orbit polar, λ<sub>RM</sub> = 90°)?</p>
+<h4>Batas Cakupan</h4><p>Membahas interpretasi spektroskopi efek Rossiter-McLaughlin; dinamika migrasi planet tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan efek rotasi bintang (Bab 11) dengan geometri transit (Buku 21). Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17 &amp; Bab 18; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>E. Pemisahan Sinyal Atmosfer Eksoplanet dari Aktivitas Bintang Induk</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali gangguan aktivitas magnetik bintang pada spektrum transit serta langkah pemantauan garis indikator aktivitas.</p>
+<h4>Poin bahasan</h4><p>Bintik bintang yang lebih dingin memiliki garis serapan Na I D dan pita TiO lebih kuat daripada fotosfer normal. Bintik tak dilintasi planet di belahan tampak (unocculted spots) mengubah fraksi cahaya daerah dingin selama transit dan menimbulkan sinyal palsu (transit light source effect). Pemantauan simultan Ca II H &amp; K (393,4 / 396,8 nm) dan Hα di luar transit membantu membedakan aktivitas bintang dari sinyal planet.</p>
+<h4>Definisi &amp; notasi</h4><p>Indeks S / log R'<sub>HK</sub>: ukuran emisi inti garis Ca II H &amp; K sebagai indikator aktivitas kromosfer; Efek TLSE: Transit Light Source Effect akibat ketakseragaman permukaan bintang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ukur inti emisi Ca II H &amp; K dan Hα sebelum, selama, serta sesudah transit. 2) Korelasikan variasi v<sub>r</sub> atau kedalaman garis Na I dengan indeks bisektor garis (BIS) dan FWHM garis bintang. 3) Tolak sinyal yang berkorelasi erat dengan periode rotasi bintang atau perubahan BIS.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat mengamati transit eksoplanet pada bintang katai K aktif, terukur kelebihan serapan Na I D sebesar 500 ppm. Pada malam yang sama, inti emisi Ca II K meningkat 18% dan indeks asimetri bisektor (BIS) bergeser sefase dengan rotasi bintang 12 hari, bukan kecepatan orbit planet 140 km/s. Jadi, sinyal berasal dari bintik bintang, bukan atmosfer eksoplanet. Latihan meniru: Sebutkan dua garis spektrum untuk menguji apakah variasi kecepatan radial berasal dari planet atau aktivitas bintang. Latihan mengubah: Mengapa bintang katai M aktif lebih menantang bagi spektroskopi transmisi daripada bintang G2V tenang?</p>
+<h4>Batas Cakupan</h4><p>Membahas strategi diagnostik spektroskopi untuk memitigasi aktivitas bintang pada pengamatan eksoplanet.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 15 dan merujuk kembali ke Buku 21 untuk bahasan fotometri serta arsitektur sistem eksoplanet secara utuh. Rujukan: David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 17; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Spektroskopi Objek Tata Surya dan Galaksi Aktif</h2></summary>
+<p><strong>Catatan:</strong> Teknik spektroskopi yang sama juga dapat membaca komposisi asteroid, gas koma komet, rotasi planet bercincin, hingga kecepatan resesi kuasar jauh.</p>
+<details>
+<summary><h3>A. Spektrum Pantulan Asteroid dan Taksonomi Spektral</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperoleh spektrum reflektansi asteroid dengan membagi spektrum asteroid oleh bintang analog Matahari (G2V) untuk klasifikasi tipe C, S, dan M.</p>
+<h4>Poin bahasan</h4><p>Cahaya asteroid memantulkan Matahari dan memuat garis Fraunhofer. Membagi spektrum mentahnya dengan spektrum bintang standar G2V pada massa udara sama menghilangkan fitur Matahari dan koreksi instrumen. Tipe-C (karbonat) gelap dengan reflektansi datar; tipe-S (silikat) memiliki kemiringan merah dan pita serapan piroksen-olivin lebar pada ~900–1.000 nm.</p>
+<h4>Definisi &amp; notasi</h4><p>R(λ) = F<sub>ast</sub>(λ) / F<sub>G2V</sub>(λ): kurva reflektansi relatif (syarat F<sub>G2V</sub> &gt; 0), lazim dinormalisasi ke 1,0 pada λ = 550 nm; Pita 1 μm: fitur serapan mineral silikat besi (olivin/piroksen).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Amati asteroid dan bintang analog Matahari (G2V) pada ketinggian/airmass berdekatan. 2) Bagi spektrum asteroid terkalibrasi panjang gelombang dengan spektrum G2V. 3) Normalisasikan rasio pada λ = 550 nm, lalu periksa kemiringan dan pita serapan 900–1.000 nm.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada asteroid 4 Vesta, reflektansi ternormalisasi bernilai 0,88 di 450 nm, 1,00 di 550 nm, lalu turun ke 0,68 di 930 nm. Lembah 930 nm mengonfirmasi piroksen basaltik khas asteroid terdiferensiasi (kelas V). Latihan meniru: Mengapa spektrum asteroid wajib dibagi dengan bintang G2V sebelum komposisi permukaannya dianalisis? Latihan mengubah: Apa perbedaan kurva reflektansi asteroid tipe-C dan tipe-S pada 450–950 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas spektroskopi reflektansi asteroid rentang optik-NIR dekat, bukan mineralogi laboratorium meteorit.</p>
+<h4>Keterkaitan</h4><p>Menerapkan secara langsung peran bintang standar G2V (Bab 9A) pada objek Tata Surya sebelum membahas emisi komet (Subbab B). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 29; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>B. Spektrum Emisi Koma Komet: C2, CN, dan [O I]</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi pita emisi Swan C<sub>2</sub>, CN, serta garis [O I] pada spektrum koma komet dan memisahkannya dari komponen pantulan debu.</p>
+<h4>Poin bahasan</h4><p>Saat komet mendekati Matahari, es menyublim dan membawa debu serta molekul induk, seperti HCN, C<sub>2</sub>H<sub>2</sub>, H<sub>2</sub>O. Radiasi UV memecah molekul menjadi radikal CN dan C<sub>2</sub> yang berpendar melalui fluoresensi resonansi. Spektrum memuat kontinum pantulan Matahari dari debu dan emisi tajam: CN (388,3 nm), pita Swan C<sub>2</sub> (473,7 nm, 516,5 nm, 563,5 nm), [O I] 630,0 nm dan 636,4 nm.</p>
+<h4>Definisi &amp; notasi</h4><p>Pita Swan C<sub>2</sub>: pita emisi molekul karbon diatomik bertepi tajam ke sisi merah (band head di 473,7; 516,5; 563,5 nm); Rasio debu-terhadap-gas: perbandingan kontinum pantulan terhadap intensitas emisi C<sub>2</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ekstrak spektrum koma komet dan referensi bintang G2V. 2) Skalakan spektrum G2V agar sesuai dengan kontinum serapan Fraunhofer komet, misalnya Ca II atau Na I, lalu kurangkan untuk memperoleh emisi gas murni. 3) Identifikasi pita kepala Swan C<sub>2</sub> dan CN.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada koma komet terang berjarak heliosentrik 0,9 SA, spektrum didominasi puncak asimetris di 516,5 nm (kepala pita Swan C<sub>2</sub> Δv = 0) dan 473,7 nm (Δv = +1), serta puncak CN di 388,3 nm. Pengurangan kontinum G2V terskala menghilangkan garis serapan Matahari dan menyisakan rasio fluks C<sub>2</sub>/kontinum tinggi, tanda komet kaya gas. Latihan meniru: Sebutkan tiga panjang gelombang kepala pita emisi utama pada koma komet. Latihan mengubah: Bagaimana membedakan garis emisi komet [O I] 630,0 nm dari airglow atmosfer Bumi [O I] 630,0 nm?</p>
+<h4>Batas Cakupan</h4><p>Membahas identifikasi spektrum optik koma komet dan pemisahan kontinum debu, bukan kimia ionisasi ekor plasma.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan pengurangan latar G2V dari Subbab A dan menyambung ke garis airglow atmosfer (Bab 9E). Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 29 &amp; Bab 31; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>C. Pengukuran Redshift z Galaksi dan Kuasar Terang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung redshift kosmologis z secara konsisten dari beberapa garis spektrum galaksi atau kuasar terang.</p>
+<h4>Poin bahasan</h4><p>Pergeseran Doppler bintang lokal di bawah 1 nm, sedangkan galaksi jauh dan kuasar bergeser ke merah puluhan hingga ratusan nanometer. Fitur galaksi normal meliputi patahan 400 nm (4000 Å break), Ca II H &amp; K (393,4 / 396,8 nm), [O II] 372,7 nm, dan Hα. Garis emisi lebar kuasar, seperti Mg II 279,8 nm, Hβ, dan [O III], bergeser jauh ke jendela optik merah.</p>
+<h4>Definisi &amp; notasi</h4><p>z = (λ<sub>obs</sub> − λ<sub>rest</sub>) / λ<sub>rest</sub>: redshift spektral tak berdimensi (syarat λ<sub>rest</sub> &gt; 0); Kecepatan resesi pendekatan (z &lt;&lt; 1): v ≈ c · z.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih sedikitnya dua garis emisi atau serapan kuat pada spektrum terkalibrasi. 2) Uji kecocokan rasio panjang gelombang teramati λ<sub>obs,2</sub> / λ<sub>obs,1</sub> dengan rasio panjang gelombang diam kandidat λ<sub>rest,2</sub> / λ<sub>rest,1</sub> (syarat λ<sub>obs,1</sub> &gt; 0, λ<sub>rest,1</sub> &gt; 0). 3) Hitung z = (λ<sub>obs</sub> / λ<sub>rest</sub>) − 1 untuk tiap garis, lalu ambil rata-ratanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum kuasar terang 3C 273 menampilkan garis emisi kuat di 563,2 nm dan 759,9 nm. Rasio panjang gelombang teramati 759,9 / 563,2 = 1,3493, cocok dengan rasio panjang gelombang diam Hβ (486,13 nm) dan Hα (656,28 nm), yaitu 656,28 / 486,13 = 1,3500. Redshift dari Hβ adalah z = (563,2 / 486,13) − 1 = 0,1585 dan dari Hα (759,9 / 656,28) − 1 = 0,1579, sehingga rata-rata z = 0,158. Latihan meniru: Sebuah galaksi menunjukkan garis [O III] 500,68 nm teramati pada 525,71 nm dan Hβ 486,13 nm pada 510,44 nm; hitung redshift z-nya. Latihan mengubah: Mengapa satu garis emisi tanpa pembanding berisiko menghasilkan redshift z yang salah?</p>
+<h4>Batas Cakupan</h4><p>Membahas teknik identifikasi garis dan perhitungan redshift z dari spektrum optik, bukan model kosmologi jarak luminositas.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar identifikasi garis tergeser sebelum membedakan lebar garis AGN pada Subbab D. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 26; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>D. Garis Emisi Lebar versus Sempit pada Galaksi Aktif (AGN/Seyfert)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan galaksi Seyfert Tipe 1 dan Tipe 2 dari profil lebar garis emisi terizin terhadap garis terlarang.</p>
+<h4>Poin bahasan</h4><p>Di sekitar lubang hitam supermasif AGN, Broad-Line Region (BLR) yang rapat dan cepat memancarkan garis terizin Balmer sangat lebar (FWHM ~ 2.000–10.000 km/s); garis terlarang padam akibat tumbukan. Narrow-Line Region (NLR) yang lebih renggang memancarkan garis terizin dan garis terlarang [O III] sempit (FWHM ~ 300–800 km/s). Seyfert 1 menampilkan garis lebar dan sempit; pada Seyfert 2, torus debu menghalangi BLR sehingga hanya garis sempit terlihat.</p>
+<h4>Definisi &amp; notasi</h4><p>BLR: Broad-Line Region (n<sub>e</sub> &gt; 10<sup>9</sup> cm<sup>−3</sup>, hanya garis terizin lebar); NLR: Narrow-Line Region (garis terizin + terlarang sempit); FWHM<sub>vel</sub> = c · FWHM<sub>λ</sub> / λ<sub>obs</sub> (λ<sub>obs</sub> &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Geser atau periksa profil Hβ (486,1 nm tergeser z) dan [O III] 500,7 nm yang berdekatan. 2) Ukur FWHM keduanya dalam km/s. 3) Jika Hβ memiliki sayap lebar &gt; 2.000 km/s dan [O III] tetap sempit (~500 km/s), klasifikasikan sebagai Seyfert 1; jika keduanya sempit, periksa rasio [O III]/Hβ untuk Seyfert 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada galaksi Seyfert NGC 4151 (z = 0,0033), garis terlarang [O III] 500,7 nm teramati di 502,35 nm dengan FWHM = 0,85 nm (kecepatan FWHM<sub>vel</sub> = 299.792 × 0,85 / 502,35 ≈ 507 km/s). Komponen dasar Hβ di 487,73 nm memiliki FWHM = 7,2 nm (FWHM<sub>vel</sub> ≈ 4.426 km/s), menegaskan kontribusi BLR khas Seyfert tipe 1. Latihan meniru: Hitung lebar kecepatan FWHM<sub>vel</sub> jika garis Hα pada z = 0,01 (λ<sub>obs</sub> = 662,84 nm) memiliki FWHM<sub>λ</sub> = 8,8 nm. Latihan mengubah: Mengapa garis terlarang [O III] 500,7 nm tidak memiliki komponen selebar Hβ atau Hα pada spektrum Seyfert 1?</p>
+<h4>Batas Cakupan</h4><p>Membahas klasifikasi spektroskopi Seyfert 1/2 dan pembacaan komponen BLR/NLR, bukan dinamika relativistik piringan akresi lubang hitam.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan konsep garis terlarang (Bab 13D) dan redshift (Subbab C) untuk mengklasifikasikan galaksi aktif. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 26; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>E. Pengukuran Rotasi Planet dan Cincin Saturnus via Kemiringan Garis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan rotasi ekuator planet gas raksasa dan membuktikan rotasi diferensial cincin Saturnus dari kemiringan garis pada spektrum 2D.</p>
+<h4>Poin bahasan</h4><p>Pada objek terpecahkan secara spasial (extended object), sumbu vertikal citra spektrum 2D menunjukkan posisi sepanjang celah. Sisi planet yang mendekat saat berputar bergeser biru, sisi seberangnya merah, sehingga garis serapan Fraunhofer tampak miring. Kemiringan pada planet padat/gas pejal sebanding dengan jarak dari pusat (rotasi benda tegar), sedangkan pada cincin Saturnus berkurang ke arah luar mengikuti hukum Kepler (v ∝ r<sup>−1/2</sup>).</p>
+<h4>Definisi &amp; notasi</h4><p>Δλ<sub>tilt</sub>: selisih panjang gelombang garis antara tepi timur dan tepi barat piringan planet pada spektrum 2D; Faktor 2 pantulan: cahaya Matahari yang dipantulkan objek berotasi mengalami pergeseran Doppler ganda (v<sub>rot</sub> = c · Δλ<sub>tilt</sub> / (4 · λ<sub>0</sub>) bila dilihat pada oposisi, syarat λ<sub>0</sub> &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Sejajarkan celah spektrograf dengan ekuator Jupiter atau sistem cincin Saturnus. 2) Ukur panjang gelombang garis Fraunhofer, misalnya Fe I 532,8 nm atau Hα, pada baris piksel tepi timur (λ<sub>E</sub>) dan tepi barat (λ<sub>W</sub>). 3) Pada posisi oposisi, hitung v<sub>rot</sub> = c · |λ<sub>W</sub> − λ<sub>E</sub>| / (4 · λ<sub>0</sub>).</p>
+<h4>Contoh &amp; latihan</h4><p>Saat Jupiter diamati dekat oposisi dengan celah sepanjang ekuator, garis Fraunhofer Matahari Hα (656,28 nm) menunjukkan kemiringan Δλ<sub>tilt</sub> = 0,110 nm antara tepi timur dan barat. Dengan efek pantulan ganda dan dua sisi berlawanan (faktor 4), kecepatan rotasi ekuatornya v<sub>rot</sub> = 299.792 × 0,110 / (4 × 656,28) ≈ 12,56 km/s, mendekati nilai sejati 12,57 km/s. Latihan meniru: Hitung kecepatan rotasi ekuator Saturnus jika kemiringan garis di 589,0 nm pada oposisi terukur Δλ<sub>tilt</sub> = 0,0776 nm. Latihan mengubah: Bagaimana perbedaan kemiringan garis pada spektrum 2D membuktikan cincin Saturnus tersusun atas partikel terpisah, bukan piringan padat?</p>
+<h4>Batas Cakupan</h4><p>Membahas spektroskopi celah panjang (long-slit) untuk rotasi planet dan cincin, bukan komposisi awan metana atmosfer dalam.</p>
+<h4>Keterkaitan</h4><p>Menutup bahasan objek Tata Surya dan memanfaatkan geometri citra 2D sebelum membahas kesalahan instrumen citra 2D di Bab 17. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 29; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Diagnosis Kesalahan Instrumen dan Kualitas Data Spektrum</h2></summary>
+<p><strong>Catatan:</strong> Pembacaan fisika bintang yang keliru sering kali bukan disebabkan oleh fenomena astrofisika, melainkan oleh artefak optik dan kalibrasi di dalam spektrograf.</p>
+<details>
+<summary><h3>A. Kemiringan Celah (Slit Tilt) serta Distorsi Smile dan Keystone</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendiagnosis serta mengoreksi kemiringan celah (slit tilt), lengkungan garis spektral (spectral smile), dan pembesaran melintang (keystone) sebelum ekstraksi 1D.</p>
+<h4>Poin bahasan</h4><p>Ketidakselarasan sumbu dispersi grating dan baris piksel melebarkan spektrum 1D saat baris dijumlahkan, sehingga resolusi R turun. Variasi sudut datang pada celah panjang melengkungkan garis monokromatik (efek smile). Koreksi lengkungan dengan pemetaan polinomial 2D dari lampu kalibrasi sebelum penjumlahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Slit tilt: sudut miring garis monokromatik terhadap kolom piksel sensor (°); Spectral smile: kelengkungan parabolik garis panjang gelombang di sepanjang sumbu spasial celah; Keystone: perubahan kemiringan jejak spektrum terhadap panjang gelombang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Rekam spektrum lampu kalibrasi ThAr/Ne yang menerangi seluruh tinggi celah. 2) Ukur posisi piksel tengah garis pada baris atas, tengah, dan bawah (x<sub>top</sub>, x<sub>mid</sub>, x<sub>bot</sub>). 3) Jika |x<sub>top</sub> − x<sub>bot</sub>| &gt; 0,3 piksel di zona ekstraksi bintang, terapkan transformasi pelurusan geometri 2D sebelum ekstraksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrograf celah panjang berdispersi 0,05 nm/piksel, garis neon 640,22 nm bergeser 2,4 piksel sepanjang jendela ekstraksi setinggi 20 piksel. Tanpa koreksi slit tilt, penjumlahan vertikal mengaburkan garis sebesar 2,4 × 0,05 = 0,12 nm dan menurunkan resolusi R dari 10.000 menjadi ~5.300. Pelurusan 2D mengembalikan ketajaman sesuai batas instrumen. Latihan meniru: Garis 500 nm berdispersi 0,04 nm/piksel dan miring 1,5 piksel. Berapa pelebaran buatan tanpa pelurusan? Latihan mengubah: Mengapa garis airglow pada pengurangan latar dapat meninggalkan artefak positif-negatif berbentuk S jika efek smile tak dikoreksi?</p>
+<h4>Batas Cakupan</h4><p>Membahas diagnosis dan koreksi geometri citra spektrum 2D pada reduksi data, bukan desain lensa kamera spektrograf.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan prosedur ekstraksi dan kalibrasi 1D (Bab 6C–D) sebelum membahas kontaminasi cahaya pada Subbab B. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>B. Stray Light dan Kontaminasi Orde Kedua Grating</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali dan memitigasi cahaya nyasar (stray light) serta tumpang tindih orde kedua (second-order overlap) pada spektrograf grating.</p>
+<h4>Poin bahasan</h4><p>Persamaan grating m λ = d (sin α + sin β) menunjukkan λ orde pertama (m = 1) berimpit sudut dengan λ/2 orde kedua (m = 2), misalnya UV-biru 350 nm (m = 2) dengan merah 700 nm (m = 1). Cahaya hambur menambah alas fluks seragam, mendangkalkan garis, dan mengecilkan EW.</p>
+<h4>Definisi &amp; notasi</h4><p>Orde overlap: penumpukan m<sub>1</sub> λ<sub>1</sub> = m<sub>2</sub> λ<sub>2</sub>; Order-sorting filter: filter lolos-panjang (long-pass, misalnya OG550 atau GG495) untuk memblokir λ pendek dari orde tinggi; Stray light: cahaya hambur tak terdispersi di detektor.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Batas kontaminasi orde kedua: jika batas pendek sensitivitas kamera/optik λ<sub>min</sub>, gangguan mulai pada λ ≥ 2 · λ<sub>min</sub>. 2) Pasang filter penghalang UV-biru sebelum mengamati wilayah merah λ &gt; 2 · λ<sub>min</sub>. 3) Taksir stray light dari fluks di celah antar-orde (echelle) atau inti garis jenuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrograf dengan sensor peka mulai λ<sub>min</sub> = 340 nm merekam bintang biru panas kelas B hingga λ = 720 nm tanpa filter orde. Foton 350 nm orde ke-2 jatuh pada posisi 700 nm orde ke-1, memalsukan kenaikan fluks merah dan melemahkan garis serapan O<sub>2</sub> atmosfer di 687 nm hingga 25%. Filter long-pass yang memotong di bawah 450 nm menghilangkan kontaminasi orde ke-2 hingga λ = 900 nm. Latihan meniru: Sensor peka hingga 380 nm di sisi biru. Mulai panjang gelombang berapa kontaminasi orde kedua muncul pada spektrum orde pertama? Latihan mengubah: Bagaimana cahaya nyasar sebesar 10% level kontinum memengaruhi pengukuran lebar ekuivalen (EW) garis serapan?</p>
+<h4>Batas Cakupan</h4><p>Membahas diagnosis artefak stray light dan order overlap dalam pengamatan grating, bukan pelapisan anti-refleksi optik.</p>
+<h4>Keterkaitan</h4><p>Menindaklanjuti teori orde difraksi grating (Bab 3B) ke dalam praktik pencegahan galat data. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 6; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 3.</p>
+</details>
+<details>
+<summary><h3>C. Efek Fringing Inframerah Dekat pada Sensor Tipis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali pola interferensi fringing pada panjang gelombang merah-inframerah dekat dan menerapkan koreksi flat-field yang tepat.</p>
+<h4>Poin bahasan</h4><p>Pada CCD back-illuminated yang ditipiskan, foton inframerah dekat (λ &gt; 700 nm) menembus silikon dan memantul di antara permukaan sensor. Interferensi menimbulkan fringing sinusoidal hingga ±5–20% di kontinum. Flat-field spektral pada posisi instrumen identik mengoreksi riak yang bergantung pada geometri sensor dan panjang gelombang tiap piksel.</p>
+<h4>Definisi &amp; notasi</h4><p>Fringing: modulasi intensitas periodik akibat interferensi lapisan tipis di dalam substrat silikon detektor pada λ &gt; 700 nm; Amplitudo fringe: selisih puncak-ke-lembah modulasi relatif terhadap kontinum.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Amati kontinum 720–950 nm: apakah riak periodik halus juga tampak pada spektrum bintang standar di posisi piksel identik? 2) Rekam flat-field lampu kuarsa-tungsten tanpa menggeser sudut grating atau fokus. 3) Bagi citra sains dengan master flat ternormalisasi sebelum ekstraksi; hindari pergeseran panjang gelombang saat kalibrasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada spektrum bintang raksasa merah 800–880 nm, riak periodik berjarak ~3,5 nm dengan amplitudo ±8% mengganggu triplet Ca II (849,8; 854,2; 866,2 nm). Citra flat-field mentah menunjukkan riak identik pada piksel yang sama. Pembagian dengan master flat spektral menurunkan sisa riak di bawah ±0,5% dan memulihkan profil triplet. Latihan meniru: Mengapa fringing lebih kuat pada 850 nm daripada 450 nm di CCD tipis? Latihan mengubah: Apa akibat penggunaan lampu flat-field dari malam berbeda saat sudut grating bergeser 2 piksel untuk mengoreksi fringing?</p>
+<h4>Batas Cakupan</h4><p>Membahas pengenalan dan koreksi artefak fringing dalam reduksi spektrum, bukan teknologi manufaktur semikonduktor CCD (Buku 11).</p>
+<h4>Keterkaitan</h4><p>Melengkapi prosedur flat-fielding (Bab 6B) khusus untuk wilayah panjang gelombang merah-NIR dekat. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>D. Kalibrasi Fluks Meleset akibat Differential Atmospheric Refraction</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan penyebab hilangnya fluks biru atau merah akibat refraksi atmosfer diferensial (DAR) dan cara mengatasinya dengan orientasi celah paralaktik.</p>
+<h4>Poin bahasan</h4><p>Pada jarak zenit z<sub>zen</sub> besar (airmass tinggi), atmosfer membiaskan biru lebih tinggi daripada merah. Jika celah sempit sejajar timur-barat, bukan tegak lurus horizon, bagian biru dapat keluar saat pemandu mengunci bagian kuning-merah. Akibatnya, kemiringan kontinum dan rasio garis biru-merah, seperti Hβ terhadap Hα, keliru.</p>
+<h4>Definisi &amp; notasi</h4><p>DAR: Differential Atmospheric Refraction (dispersi warna oleh atmosfer dalam detik busur); Sudut paralaktik (parallactic angle): sudut antara arah utara langit dan lingkaran vertikal menuju zenit.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung jarak zenit z<sub>zen</sub> = 90° − alt (alt dalam derajat) dan airmass X ≈ sec(z<sub>zen</sub>) (cos z<sub>zen</sub> &gt; 0). 2) Putar spektrograf agar celah sejajar sudut paralaktik (tegak lurus horizon), atau gunakan Atmospheric Dispersion Corrector (ADC). 3) Jika tidak memungkinkan, gunakan celah lebar khusus untuk kalibrasi fluks absolut.</p>
+<h4>Contoh &amp; latihan</h4><p>Bintang diamati pada alt = 25° (z<sub>zen</sub> = 65°, airmass X ≈ 2,37); refraksi diferensial 400 nm–700 nm mencapai ~2,6 detik busur. Dengan celah 1,5 detik busur tegak lurus garis horizon (sudut paralaktik), seluruh spektrum biru hingga merah masuk. Jika celah dipasang miring 90° (sejajar horizon), lebih dari 60% fluks biru 400 nm meleset, merusak kurva fluks relatif. Latihan meniru: Dalam kondisi apa orientasi celah sejajar sudut paralaktik paling krusial untuk akurasi kalibrasi fluks? Latihan mengubah: Bagaimana menguji cepat apakah kemiringan kontinum biru pada spektrum bintang standar G2V disebabkan DAR, bukan suhu bintang?</p>
+<h4>Batas Cakupan</h4><p>Membahas dampak refraksi atmosfer diferensial pada akurasi kalibrasi fluks spektrograf celah, bukan teori optik atmosfer meteorologi.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan syarat pengamatan bintang standar fluks (Bab 9C) sebelum merangkum daftar periksa kualitas pada Subbab E. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2.</p>
+</details>
+<details>
+<summary><h3>E. Daftar Periksa Kualitas Spektrum 1D Sebelum Analisis Fisis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjalankan protokol verifikasi lima langkah terhadap spektrum 1D akhir sebelum melakukan pengukuran ilmiah atau pengarsipan.</p>
+<h4>Poin bahasan</h4><p>Sebelum menyimpulkan secara fisis, verifikasi: (1) akurasi nol dan residu kalibrasi panjang gelombang (RMS &lt; 1/10 resolusi spektral) dengan garis langit atau standar kecepatan radial; (2) pengurangan latar langit dan koreksi kosmik/hot pixel; (3) S/N kontinum memenuhi ambang target; (4) tidak ada stray light, order overlap, atau fringing; (5) metadata FITS lengkap, termasuk waktu tengah eksposur HJD/BJD, airmass, dan instrumen.</p>
+<h4>Definisi &amp; notasi</h4><p>RMS kalibrasi λ: akar kuadrat rata-rata simpangan panjang gelombang residu lampu kalibrasi; S/N kontinum: rasio rata-rata fluks terhadap simpangan baku derau pada jendela bebas garis.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung S/N pada jendela kontinum bersih sepanjang 5–10 nm (S/N = μ / σ, syarat σ &gt; 0). 2) Periksa garis telurik O<sub>2</sub> B-band (686,7 nm) atau [O I] 557,73 nm untuk memverifikasi titik nol panjang gelombang (galat |Δv| &lt; 2–5 km/s pada R = 10.000). 3) Pastikan fluks nol di inti garis jenuh atau batas non-negatif kontinum.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebelum mengukur kecepatan radial bintang B dengan spektrograf R = 10.000 (elemen resolusi Δλ = 0,065 nm di Hα = 30 km/s), analis memeriksa RMS lampu kalibrasi = 0,004 nm (&lt; 0,1 × Δλ), simpangan garis langit [O I] 557,734 nm = +0,003 nm (1,6 km/s), S/N pada 650 nm = 85 (memadai untuk EW &gt; 5 mÅ), dan kontinum rata di dekat 1,00 ± 0,01. Data layak dianalisis. Latihan meniru: Pada 500 nm, jika resolusi spektrograf R = 5.000 (Δλ = 0,10 nm), berapa batas maksimum RMS kalibrasi panjang gelombang yang aman? Latihan mengubah: Mengapa S/N = 15 cukup untuk mengukur redshift kuasar terang, tetapi gagal mengukur kelimpahan kimia [Fe/H] bintang?</p>
+<h4>Batas Cakupan</h4><p>Membahas daftar periksa pengendalian mutu spektrum 1D sebelum analisis astrofisika.</p>
+<h4>Keterkaitan</h4><p>Menutup diagnosis kualitas data (Bab 17) dan menjadi gerbang menuju proyek pengamatan serta arsip FITS pada Bab 18. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 33.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Proyek Pengamatan Spektroskopi Bertahap dan Arsip Publik</h2></summary>
+<p><strong>Catatan:</strong> Perjalanan spektroskopi observasional berujung pada kemampuan merancang proyek pengamatan mandiri, berkontribusi ke basis data sains warga global, dan menghubungkannya dengan fotometri serta analisis data.</p>
+<details>
+<summary><h3>A. Proyek Pertama dengan Grating Slitless Star Analyser 100</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang, memotret, dan mereduksi proyek katalog mini deret spektral O–M memakai grating slitless transmisi beresolusi rendah (R ~ 100–200).</p>
+<h4>Poin bahasan</h4><p>Pada konfigurasi slitless, bayangan bintang orde nol menjadi acuan λ = 0 nm bagi spektrum orde pertama. Jarak grating-sensor 50–70 mm menghasilkan dispersi ~1–1,5 nm/piksel. Eksposur beberapa detik hingga menit membedakan kelas O, B, A, F, G, K, M, bintang karbon, serta garis emisi kuat nebula planet atau kuasar terang.</p>
+<h4>Definisi &amp; notasi</h4><p>SA100: grating transmisi 100 l/mm; Orde nol (zero-order): citra bintang tak terdispersi sebagai jangkar kalibrasi piksel awal; Dispersi linear D = p<sub>pix</sub> / (L · g) dalam nm/piksel (syarat jarak L &gt; 0 dan kerapatan kisi g &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung dispersi rancangan D = (ukuran piksel dalam mm × 10<sup>6</sup>) / (jarak L dalam mm × kerapatan kisi g dalam garis/mm), untuk orde m = 1. 2) Kalibrasi dua titik dengan bintang acuan kelas A0V, misalnya Vega/Sirius: orde nol (x<sub>0</sub>, 0 nm) dan pusat Hβ (x<sub>Hβ</sub>, 486,13 nm). 3) Terapkan dispersi linear yang sama pada bintang target deret O–M.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan kamera berpiksel p<sub>pix</sub> = 3,76 μm (0,00376 mm), grating g = 100 garis/mm, dan jarak L = 60 mm ke sensor, dispersi D = (0,00376 × 10<sup>6</sup>) / (60 × 100) = 0,627 nm/piksel. Garis Hα (656,3 nm) berjarak 656,3 / 0,627 ≈ 1.047 piksel dari bayangan orde nol, tepat termuat di sensor APS-C, dengan resolusi spektral efektif R ≈ 150. Latihan meniru: Hitung dispersi D (nm/piksel) untuk sensor berpiksel 4,5 μm pada jarak L = 50 mm di belakang grating 100 garis/mm. Latihan mengubah: Apa kelemahan utama spektrograf slitless SA100 untuk mengukur kecepatan radial atau mengamati galaksi melebar?</p>
+<h4>Batas Cakupan</h4><p>Membahas proyek praktis dan kalibrasi dasar spektroskopi slitless, bukan pengadaan perangkat keras kamera.</p>
+<h4>Keterkaitan</h4><p>Menyambungkan teori grating (Bab 3) dan kalibrasi orde nol dengan langkah transisi menuju spektrograf celah pada Subbab B. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Lampiran A; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4.</p>
+</details>
+<details>
+<summary><h3>B. Transisi ke Spektrograf Slit Resolusi Sedang (R ~ 1.000–2.000)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merencanakan alur kerja pengamatan dengan spektrograf bercelah (slit spectrograph) beresolusi R ~ 1.000–2.000 beserta kalibrasi lampu dan bintang standar.</p>
+<h4>Poin bahasan</h4><p>Spektrograf celah mengurangi gangguan cahaya langit latar dan ketergantungan resolusi spektral pada seeing. Tantangannya ialah menjaga bintang di tengah celah ~20–35 μm (guiding on slit) dan merekam lampu kalibrasi (Ne/Ar/ThAr) sebelum atau sesudah target, karena flexure saat teleskop bergerak dapat menggeser spektrum beberapa piksel.</p>
+<h4>Definisi &amp; notasi</h4><p>Slit-guiding: kamera pemandu sekunder yang memantau pantulan celah untuk menjaga bintang tetap di dalam celah; Flexure: pergeseran mekanik posisi spektrum akibat perubahan orientasi gravitasi tabung teleskop.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Sesuaikan lebar celah s dengan seeing piringan bintang untuk menyeimbangkan throughput cahaya dan resolusi R. 2) Rekam urutan baku: lampu kalibrasi awal -&gt; eksposur bintang target -&gt; lampu kalibrasi akhir pada posisi teleskop sama -&gt; bintang standar respon instrumen pada airmass serupa. 3) Periksa selisih posisi garis lampu awal dan akhir untuk memantau flexure.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bintang Be dengan R = 1.500 (dispersi 0,045 nm/piksel di Hα), lampu kalibrasi Neon direkam sebelum dan sesudah 3 × 300 detik eksposur. Garis Ne I 653,29 nm bergeser 0,15 piksel (0,0068 nm ≈ 3,1 km/s) selama 15 menit pelacakan. Pergeseran dikompensasi segera dengan interpolasi linear waktu antara dua bingkai kalibrasi. Latihan meniru: Jika garis lampu Ne I bergeser 0,40 piksel dengan dispersi 0,05 nm/piksel di 656 nm, berapakah galat kecepatan radial akibat flexure tanpa koreksi? Latihan mengubah: Mengapa bintang standar respon instrumen harus diamati sedekat mungkin dalam waktu dan ketinggian dengan bintang target?</p>
+<h4>Batas Cakupan</h4><p>Membahas prosedur operasional dan alur kalibrasi spektrograf celah resolusi sedang, bukan desain mekanik CNC spektrograf.</p>
+<h4>Keterkaitan</h4><p>Mengimplementasikan kalibrasi presisi (Bab 6) dan diagnosis flexure (Bab 17) menuju kontribusi sains warga pada Subbab C. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 4 &amp; Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Bab 33.</p>
+</details>
+<details>
+<summary><h3>C. Pemantauan Jangka Panjang Bintang Be dan Nova untuk Basis Data BeSS</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun jadwal pemantauan berkala dan memenuhi kriteria penerimaan spektrum untuk kontribusi ke arsip profesional (BeSS, AAVSO, ARAS).</p>
+<h4>Poin bahasan</h4><p>Waktu teleskop observatorium besar terbatas untuk memantau ratusan bintang Be atau nova tiap beberapa malam selama bertahun-tahun. Pengamat beresolusi R ~ 1.000–15.000 mengisi celah pemantauan garis Hα dan He I. Kontribusi ke BeSS (Be Star Spectra) memerlukan spektrum 1D terkalibrasi panjang gelombang, biasanya heliosentrik/barysentrik, kontinum ternormalisasi, resolusi dan S/N memadai, serta header FITS lengkap.</p>
+<h4>Definisi &amp; notasi</h4><p>BeSS: Be Star Spectra database (Observatorium Paris-Meudon); ARAS: Astronomical Ring for Access to Spectroscopy; HJD / BJD: Heliocentric / Barycentric Julian Date di tengah waktu eksposur.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih bintang Be aktif atau nova baru dengan kadensi sesuai perubahan: tiap malam untuk nova awal, tiap 1–2 minggu untuk bintang Be. 2) Pastikan cakupan rentang wajib, misalnya 645–670 nm untuk Hα, dengan kontinum ternormalisasi = 1,0 di sayap bersih. 3) Verifikasi koreksi kecepatan heliosentrik/barysentrik sebelum mengunggah.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk memantau variasi puncak V/R bintang Be δ Scorpii saat periastron, spektrum Hα beresolusi R = 10.000 direkam setiap 7 hari. Kontinum tiap spektrum dinormalisasi dengan polinomial orde-3 pada jendela 645–650 nm dan 662–668 nm, lalu dikoreksi ke kerangka heliosentrik (+18,4 km/s pada tanggal pengamatan). Spektrum dengan S/N = 110 diverifikasi sebelum diterima ke katalog BeSS. Latihan meniru: Sebutkan tiga syarat teknis utama agar spektrum Hα bintang Be diterima arsip BeSS. Latihan mengubah: Mengapa koreksi kecepatan heliosentrik/barysentrik mutlak diperlukan saat membandingkan spektrum bintang Be dari bulan Januari dan Juli?</p>
+<h4>Batas Cakupan</h4><p>Membahas standar observasi dan pemantauan jangka panjang untuk arsip sains warga spektroskopi, bukan tata kelola server basis data.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori bintang Be dan nova (Bab 13B, 14D) dengan format arsip FITS standar pada Subbab D. Rujukan: Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 19 &amp; Bab 24; Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6.</p>
+</details>
+<details>
+<summary><h3>D. Pelaporan Standar FITS dan Verifikasi Lintas Katalog</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi kata kunci header FITS spektrum 1D (CRVAL1, CDELT1, NAXIS1, DATE-OBS) serta memeriksa konsistensi panjang gelombang terhadap katalog acuan.</p>
+<h4>Poin bahasan</h4><p>Berkas spektrum 1D FITS menyimpan larik intensitas sepanjang NAXIS1 dan sumbu panjang gelombang linear. CRVAL1 adalah panjang gelombang pada piksel acuan CRPIX1 (umumnya piksel 1), sedangkan CDELT1 ialah kenaikan panjang gelombang per piksel. Pemeriksaan header mencegah salah tafsir panjang gelombang vakum atau udara, serta waktu UTC awal atau pertengahan eksposur.</p>
+<h4>Definisi &amp; notasi</h4><p>CRVAL1: nilai panjang gelombang pada piksel acuan CRPIX1 (biasanya dalam Å); CDELT1: dispersi per piksel (Å/piksel); λ(i) = CRVAL1 + (i − CRPIX1) · CDELT1 untuk indeks piksel i = 1..NAXIS1.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Baca header FITS: periksa CRPIX1, CRVAL1, CDELT1, NAXIS1, CUNIT1, BZERO/BSCALE, dan DATE-OBS. 2) Hitung rentang panjang gelombang berkas dari i = 1 hingga i = NAXIS1. 3) Validasi kalibrasi dengan mencocokkan posisi garis utama terhadap katalog panjang gelombang udara, misalnya NIST atau Atlas Walker.</p>
+<h4>Contoh &amp; latihan</h4><p>Berkas FITS spektrum 1D memiliki NAXIS1 = 2048, CRPIX1 = 1, CRVAL1 = 6300,0 Å, dan CDELT1 = 0,25 Å/piksel. Pada piksel i = 1052, λ(1052) = 6300,0 + (1052 − 1) × 0,25 = 6300,0 + 262,75 = 6562,75 Å (656,275 nm), tepat di pusat garis Hα udara (656,28 nm). Piksel akhir, i = 2048, mencapai 6300,0 + 2047 × 0,25 = 6811,75 Å. Latihan meniru: Dengan NAXIS1 = 1500, CRPIX1 = 1, CRVAL1 = 4000,0 Å, dan CDELT1 = 0,60 Å/piksel, pada piksel ke berapakah garis Hβ (4861,3 Å) berada? Latihan mengubah: Apa akibat menggabungkan dua spektrum dari situs berbeda jika satu berkas memakai panjang gelombang udara dan yang lain vakum?</p>
+<h4>Batas Cakupan</h4><p>Membahas struktur metadata FITS spektrum 1D dan verifikasi kalibrasi katalog, bukan pemrograman basis data SQL berskala survei (Buku 15).</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan kontrol mutu data (Bab 17E) dan melengkapi alur kontribusi BeSS (Subbab C) menuju sintesis lintas buku pada Subbab E. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 6; Richard Walker (2017), <em>Spectral Atlas for Amateur Astronomers</em>, Bab 2 &amp; Lampiran D.</p>
+</details>
+<details>
+<summary><h3>E. Peta Lintas Bahasan Menuju Fotometri dan Pengolahan Data Ilmiah (Buku 14 &amp; 15)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan hubungan antara besaran hasil spektroskopi observasional dengan teknik fotometri (Buku 14), pemodelan data survei (Buku 15), serta eksoplanet (Buku 21).</p>
+<h4>Poin bahasan</h4><p>Spektrum terkalibrasi fluks dapat diintegrasikan melalui kurva transmisi filter UBVRI atau Sloan untuk memperoleh magnitudo sintetis (Buku 14: Fotometri dan Kalibrasi Magnitudo). Parameter atmosfer (T<sub>eff</sub>, log <em>g</em>, [Fe/H]) dari survei SDSS, LAMOST, dan Gaia memerlukan alur pipa otomatis serta klasifikasi statistik (Buku 15: Pengolahan Data Katalog Survei). Untuk eksoplanet, spektrum kecepatan radial dan transmisi dipadukan dengan kurva cahaya transit di Buku 21.</p>
+<h4>Definisi &amp; notasi</h4><p>Fotometri sintetis: integrasi fluks spektrum F<sub>λ</sub> dengan kurva respon filter T<sub>filter</sub>(λ); Katalog survei spektroskopi: arsip seragam ratusan ribu hingga jutaan spektrum (SDSS/BOSS, LAMOST, Gaia RVS).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Identifikasi batas akhir analisis spektrum tunggal dalam buku ini (T<sub>eff</sub>, log <em>g</em>, [Fe/H], v<sub>r</sub>, v sin <em>i</em>, kelas spektral). 2) Petakan kebutuhan lanjutan: kurva cahaya presisi atau koreksi warna/ekstingsi fotometrik lanjut -&gt; Buku 14; jutaan spektrum/katalog -&gt; Buku 15; pemodelan geometri transit eksoplanet penuh -&gt; Buku 21.</p>
+<h4>Contoh &amp; latihan</h4><p>Integrasi fluks spektrum bintang kelas G2V terkalibrasi melalui pita B (390–490 nm) dan V (505–595 nm) menghasilkan indeks warna (B − V) = 0,65 mag, sesuai fotometri CCD di Buku 14. Pengukuran serempak ribuan spektrum serupa untuk memetakan gradien metalisitas galaksi dibahas melalui alur pipa reduksi dan kueri katalog di Buku 15. Latihan meniru: Sebutkan masalah observasional yang paling tepat dijawab dengan menggabungkan spektroskopi (Buku 13) dan fotometri (Buku 14). Latihan mengubah: Mengapa pemahaman spektroskopi tunggal di Buku 13 penting sebelum menjalankan alur pipa otomatis pada katalog survei jutaan spektrum di Buku 15?</p>
+<h4>Batas Cakupan</h4><p>Membahas peta keterkaitan antar-buku di rumpun Astronomi Observasional dan Astrofisika, tanpa mengambil alih materi inti Buku 14, Buku 15, maupun Buku 21.</p>
+<h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 18 bab Spektroskopi Observasional dan mengarahkan pembaca ke kelanjutan studi di Buku 14, Buku 15, dan Buku 21. Rujukan: Immo Appenzeller (2013), <em>Introduction to Astronomical Spectroscopy</em>, Bab 2 &amp; Bab 5; David F. Gray (2022), <em>The Observation and Analysis of Stellar Photospheres</em> (ed. 4), Bab 1 &amp; Bab 10.</p>
+</details>
 </details>
