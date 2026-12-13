@@ -14,6 +14,8 @@
   <details>
   <summary><h3>A. Dua jenis kejanggalan pada integral</h3></summary>
 
+  <p><strong>Catatan:</strong> Kejanggalan batas tak berhingga (jenis I) dan kejanggalan integran tak terbatas (jenis II) menuntut pemeriksaan domain sebelum antiturunan dihitung.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -33,7 +35,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral lipat tak wajar; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 10 Bab 6 dan menjadi dasar seluruh buku. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 dua jenis integral tak wajar.</p>
+  <p>Subbab ini memakai Buku 10 Bab 6 dan menjadi dasar seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 dua jenis integral tak wajar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggolongkan integral hanya dari bentuk penulisannya tanpa memeriksa perilaku integran di dalam selang.</p>
 
@@ -41,6 +43,8 @@
 
   <details>
   <summary><h3>B. Penulisan limit sebagai syarat sah</h3></summary>
+
+  <p><strong>Catatan:</strong> Penggantian batas tak wajar menjadi peubah bantu yang diikuti limit satu arah menjaga keabsahan penerapan Teorema Dasar Kalkulus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -57,11 +61,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan integralnya sebagai limit, lalu cari antiturunannya, kemudian nilai limitnya, misalnya ∫₁^∞ dx/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x² ditulis sebagai limit ∫₁^R dx/x² dengan R menuju tak hingga. Latihan: tuliskan ∫₀¹ dx/√x sebagai limit.</p>
+  <p>Contoh: ∫₁^∞ dx/x² = lim_{R→∞} ∫₁^R dx/x² = lim_{R→∞} (1 − 1/R) = 1. Latihan: tuliskan ∫₀¹ dx/√x sebagai lim_{a→0⁺} ∫ₐ¹ dx/√x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penulisan limit untuk kedua ujung sekaligus; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 3 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penulisan limit.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 3 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 penulisan limit. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai antiturunan langsung pada batas tak berhingga seolah-olah tak berhingga adalah bilangan biasa.</p>
 
@@ -69,6 +73,8 @@
 
   <details>
   <summary><h3>C. Tiga kemungkinan hasil: konvergen, divergen, dan tak tentu</h3></summary>
+
+  <p><strong>Catatan:</strong> Sebuah integral tak wajar dinyatakan konvergen hanya apabila limit integral tentunya ada sebagai bilangan real berhingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -85,11 +91,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung limitnya, lalu periksa keberhinggaannya, kemudian simpulkan statusnya, misalnya ∫₁^∞ dx/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x divergen karena limit logaritmanya menuju tak hingga, sedangkan ∫₁^∞ dx/x² konvergen ke 1. Latihan: tentukan status ∫₀^∞ sin x dx.</p>
+  <p>Contoh: ∫₁^∞ dx/x = lim_{R→∞} [ln x]₁^R = ∞ (divergen), ∫₁^∞ dx/x³ = lim_{R→∞} [−1/(2x²)]₁^R = ½ (konvergen), sedangkan ∫₀^∞ cos x dx berayun tanpa limit. Latihan: tentukan status ∫₁^∞ dx/x⁴.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral yang nilainya bergantung pada cara pengambilan limit; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 3. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 status kekonvergenan.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 status kekonvergenan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen hanya karena antiturunannya memuat tak hingga, tanpa memeriksa limitnya.</p>
 
@@ -97,6 +103,8 @@
 
   <details>
   <summary><h3>D. Mengapa antiturunan yang ada tidak menjamin konvergensi</h3></summary>
+
+  <p><strong>Catatan:</strong> Keberadaan antiturunan elementer tidak menjamin nilai berhingga karena limit antiturunan di titik kejanggalan tetap dapat menuju tak hingga atau berayun.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -113,11 +121,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari antiturunannya, lalu periksa perilakunya di ujung, kemudian simpulkan, misalnya dx/x dan dx/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x divergen walaupun antiturunannya sederhana, sedangkan ∫₁^∞ dx/x² konvergen. Latihan: bandingkan ∫₂^∞ dx/x dan ∫₂^∞ dx/x³.</p>
+  <p>Contoh: f(x) = 1/x memiliki antiturunan ln x yang sederhana, tetapi lim_{R→∞} ln R = ∞ sehingga ∫₁^∞ dx/x divergen; sebaliknya ∫₂^∞ dx/x³ = lim_{R→∞} [−1/(2x²)]₂^R = 1/8 konvergen. Latihan: bandingkan ∫₂^∞ dx/√x dan ∫₂^∞ dx/x⁴.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas klasifikasi melalui orde pertumbuhan secara formal; klasifikasi itu menjadi bahan Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi peringatan bagi seluruh buku. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 antiturunan dan kekonvergenan.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi peringatan bagi seluruh buku. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 antiturunan dan kekonvergenan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integral konvergen karena antiturunannya dapat ditulis dengan fungsi dasar.</p>
 
@@ -125,6 +133,8 @@
 
   <details>
   <summary><h3>E. Satu integral dengan dua kejanggalan sekaligus</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral yang memuat dua sumber kejanggalan wajib dipecah di titik aman dan dinyatakan konvergen hanya bila seluruh pecahannya konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -141,11 +151,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah integralnya di titik aman, lalu golongkan setiap bagian, kemudian nilai keduanya, misalnya dx/x² pada (0, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ dx/x² divergen karena bagian di dekat nol sudah divergen. Latihan: pecah ∫₀^∞ dx/x^{1,5} di titik x = 1.</p>
+  <p>Contoh: ∫₀^∞ dx/x^{1,5} = ∫₀¹ dx/x^{1,5} + ∫₁^∞ dx/x^{1,5}; bagian pertama lim_{a→0⁺} [−2/√x]ₐ¹ = ∞ sehingga seluruh integral divergen tanpa perlu menghitung bagian kedua. Latihan: pecah ∫₀^∞ e^{−x}/√x dx di x = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemecahan di lebih dari satu titik; prinsipnya sama dan diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Bab 3 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kejanggalan ganda.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Bab 3 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 kejanggalan ganda. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai integral campuran sebagai satu kesatuan, sehingga bagian yang divergen tidak terlihat.</p>
 
@@ -153,6 +163,8 @@
 
   <details>
   <summary><h3>F. Kedudukan buku ini terhadap deret dan landasan formal</h3></summary>
+
+  <p><strong>Catatan:</strong> Buku ini membatasi pembahasan pada uji kekonvergenan praktis dan aplikasinya tanpa bukti formal analisis real maupun deret penuh.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -173,7 +185,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kaitan formal antara integral tak wajar dan deret; kaitan itu menjadi bahan Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menetapkan batas cakupan buku. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 batas cakupan integral tak wajar.</p>
+  <p>Subbab ini menutup Bab 1 dan menetapkan batas cakupan buku. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 batas cakupan integral tak wajar. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari bukti formal di dalam buku ini, sehingga waktu terpakai pada bagian yang memang disediakan buku lain.</p>
 
@@ -188,6 +200,8 @@
 
   <details>
   <summary><h3>A. Batas tak hingga pada ujung atas</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral pada [a, ∞) didefinisikan sebagai lim_{R→∞} ∫ₐᴿ f(x) dx dengan R selalu menuju tak hingga positif.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -204,11 +218,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan limitnya, lalu cari antiturunannya, kemudian nilai dan simpulkan, misalnya dx/x² pada [1, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x² = 1. Latihan: hitung ∫₁^∞ dx/x³.</p>
+  <p>Contoh: ∫₁^∞ dx/x⁴ = lim_{R→∞} [−1/(3x³)]₁^R = lim_{R→∞} (1/3 − 1/(3R³)) = 1/3. Latihan: hitung ∫₂^∞ dx/x³.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral dengan batas bawah tak berhingga; bentuk itu dibahas pada Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas atas tak hingga.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 batas atas tak hingga. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil dengan mengganti batas tak berhingga langsung menjadi nol tanpa melalui limit.</p>
 
@@ -216,6 +230,8 @@
 
   <details>
   <summary><h3>B. Batas tak hingga pada ujung bawah</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral pada (−∞, b] didefinisikan sebagai lim_{L→−∞} ∫_L^b f(x) dx dengan tanda batas bawah diperiksa hati-hati saat substitusi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -232,11 +248,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan limit untuk batas bawah, lalu cari antiturunannya, kemudian nilai dengan arah yang benar, misalnya eˣ pada (−∞, 0].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫_{−∞}^0 eˣ dx = 1. Latihan: hitung ∫_{−∞}^0 e^{2x} dx.</p>
+  <p>Contoh: ∫_{−∞}^0 eˣ dx = lim_{L→−∞} [eˣ]_L^0 = lim_{L→−∞} (1 − e^L) = 1. Latihan: hitung ∫_{−∞}^0 e^{2x} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral dengan kedua batas tak berhingga; bentuk itu dibahas pada Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 4. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 batas bawah tak hingga.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 4. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 batas bawah tak hingga. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah penilaian, sehingga hasilnya menjadi negatif dari nilai yang seharusnya.</p>
 
@@ -244,6 +260,8 @@
 
   <details>
   <summary><h3>C. Kedua batas tak berhingga dan pemecahan di satu titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral pada (−∞, ∞) harus dipecah di satu titik sembarang c dan baru konvergen jika kedua integral satu arah konvergen secara terpisah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -260,11 +278,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah di titik aman, lalu nilai kedua bagian, kemudian simpulkan, misalnya dx/(1 + x²) pada seluruh garis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫_{−∞}^∞ dx/(1 + x²) = π, dengan kedua bagian bernilai π/2. Latihan: hitung ∫_{−∞}^∞ dx/(4 + x²).</p>
+  <p>Contoh: ∫_{−∞}^∞ dx/(1 + x²) = lim_{L→−∞} [arctan x]_L^0 + lim_{R→∞} [arctan x]_0^R = π/2 + π/2 = π. Latihan: hitung ∫_{−∞}^∞ dx/(4 + x²).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai utama Cauchy; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi pola dua arah. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 dua batas tak hingga.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi pola dua arah. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 dua batas tak hingga. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan dua bagian yang divergen menjadi nol, seolah-olah hasilnya konvergen karena simetrinya.</p>
 
@@ -272,6 +290,8 @@
 
   <details>
   <summary><h3>D. Menilai hasil melalui tafsiran luas</h3></summary>
+
+  <p><strong>Catatan:</strong> Luas daerah tak terbatas di bawah kurva positif dapat bernilai berhingga apabila ekor fungsi meluruh cukup cepat menuju nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -288,11 +308,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tafsirkan integrannya sebagai tinggi daerah, lalu perkirakan luasnya, kemudian bandingkan dengan hasil, misalnya 1/(1 + x²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ dx/(1 + x²) = π/2 sesuai dengan luas daerah yang mengecil cepat. Latihan: taksir luas di bawah e^{−x} pada [0, ∞).</p>
+  <p>Contoh: ∫₀^∞ dx/(1 + x²) = π/2 ≈ 1,5708 menunjukkan luas daerah tak terbatas tetap berhingga karena tingginya meluruh seorde 1/x². Latihan: hitung luas di bawah e^{−x} pada [0, ∞).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tafsiran luas secara rinci; tafsiran itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Buku 10 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 tafsiran luas.</p>
+  <p>Subbab ini memakai Subbab C dan Buku 10 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 tafsiran luas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang jauh dari perkiraan luas tanpa memeriksa kembali penilaian batasnya.</p>
 
@@ -300,6 +320,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: batas tak hingga yang menghasilkan limit berayun</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi periodik yang berayun tanpa redaman menghasilkan limit antiturunan yang tidak ada sehingga integralnya divergen oleh osilasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -316,11 +338,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari antiturunannya, lalu periksa perilaku limitnya, kemudian simpulkan statusnya, misalnya cos x pada [0, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ cos x dx divergen karena limit sin R tidak ada ketika R menuju tak hingga. Latihan: tentukan status ∫₀^∞ sin 2x dx.</p>
+  <p>Contoh: ∫₀^∞ cos x dx = lim_{R→∞} [sin x]₀^R = lim_{R→∞} sin R yang tidak ada karena terus berayun di [−1, 1], sehingga divergen. Latihan: tentukan status ∫₀^∞ sin 2x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengertian divergen melalui nilai utama; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 4. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 limit berayun.</p>
+  <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 4. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 limit berayun. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergen karena antiturunannya terbatas, padahal limitnya tidak memiliki nilai.</p>
 
@@ -335,6 +357,8 @@
 
   <details>
   <summary><h3>A. Mengenali singularitas di ujung selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Titik singularitas di ujung selang terjadi ketika integran memiliki asimtot tegak atau membesar tanpa batas di salah satu ujung [a, b].</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -355,7 +379,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas singularitas yang tidak terlihat dari penyebut; bentuk itu memerlukan pemeriksaan limit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 singularitas ujung.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 singularitas ujung. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa singularitas hanya dari bentuk tertulis tanpa menghitung letak titiknya.</p>
 
@@ -363,6 +387,8 @@
 
   <details>
   <summary><h3>B. Penulisan limit untuk ujung yang meledak</h3></summary>
+
+  <p><strong>Catatan:</strong> Penulisan limit sepihak wajib menghampiri titik kejanggalan dari arah dalam selang integrasi, yakni a⁺ untuk ujung kiri dan b⁻ untuk ujung kanan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -379,11 +405,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan limitnya, lalu cari antiturunannya, kemudian nilai dan ambil limitnya, misalnya dx/√x pada (0, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/√x = 2, walaupun integrannya tak terbatas di x = 0. Latihan: hitung ∫₀¹ dx/∛x.</p>
+  <p>Contoh: ∫₀¹ dx/∛x = lim_{a→0⁺} [(3/2)x^{2/3}]ₐ¹ = lim_{a→0⁺} (3/2 − (3/2)a^{2/3}) = 3/2. Latihan: hitung ∫₀¹ dx/x^{1/4}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penulisan limit dua arah; bentuk itu dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 1 Subbab B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penulisan limit ujung.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 1 Subbab B. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 penulisan limit ujung. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil pendekatan dari luar selang, sehingga tanda dan nilainya tidak sesuai definisi.</p>
 
@@ -391,6 +417,8 @@
 
   <details>
   <summary><h3>C. Singularitas yang tetap konvergen</h3></summary>
+
+  <p><strong>Catatan:</strong> Integran yang meledak di ujung selang tetap menghasilkan nilai berhingga bila laju ledakannya lebih lambat daripada 1/(x − a).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -407,11 +435,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa orde ledakannya, lalu bandingkan dengan batas yang dikenal, kemudian simpulkan, misalnya 1/√x dan 1/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/√x konvergen ke 2, sedangkan ∫₀¹ dx/x divergen. Latihan: tentukan status ∫₀¹ dx/x^{2/3}.</p>
+  <p>Contoh: ∫₀¹ dx/√x = lim_{a→0⁺} [2√x]ₐ¹ = 2 (konvergen), sedangkan ∫₀¹ dx/x = lim_{a→0⁺} [−ln a] = ∞ (divergen). Latihan: tentukan status ∫₀¹ dx/x^{2/3}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian syarat orde secara formal; syarat itu menjadi bahan Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pengamatan kunci. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 singularitas yang konvergen.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pengamatan kunci. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 singularitas yang konvergen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen hanya karena integran tak terbatas di satu titik.</p>
 
@@ -419,6 +447,8 @@
 
   <details>
   <summary><h3>D. Perbandingan perilaku di dekat titik kejanggalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Semakin kecil pangkat p pada 1/(x − a)^p dengan 0 &lt; p &lt; 1, semakin lambat ledakan di dekat titik a dan semakin kecil nilai integralnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -435,11 +465,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama taksir orde ledakannya, lalu hitung nilai langsung bila mungkin, kemudian bandingkan, misalnya 1/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/x^{2/3} = 3, lebih besar dari ∫₀¹ dx/√x = 2 karena ledakannya lebih lambat. Latihan: hitung ∫₀¹ dx/x^{3/4}.</p>
+  <p>Contoh: ∫₀¹ dx/x^{2/3} = lim_{a→0⁺} [3x^{1/3}]ₐ¹ = 3, lebih besar daripada ∫₀¹ dx/√x = 2 karena pangkat lebih besar (2/3 &gt; 1/2) meledak lebih cepat di dekat nol. Latihan: hitung ∫₀¹ dx/x^{3/4}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas taksiran asimtotik secara formal; taksiran itu menjadi bahan Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi latihan taksiran. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 perilaku dekat kejanggalan.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi latihan taksiran. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 perilaku dekat kejanggalan. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaksir besar nilai dari kecuraman grafik tanpa menghitung ordenya.</p>
 
@@ -447,6 +477,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: singularitas yang tersembunyi pada penulisan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi seperti ln x atau tan x mengandung singularitas tersembunyi di ujung selang meskipun tidak ditulis sebagai pecahan berpenyebut nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -463,11 +495,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa perilaku setiap fungsi di ujung, lalu tuliskan limitnya bila perlu, kemudian nilai, misalnya ln x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ ln x dx = −1 walaupun ln x menuju tak berhingga negatif di x = 0. Latihan: hitung ∫₀¹ √x ln x dx.</p>
+  <p>Contoh: ∫₀¹ ln x dx = lim_{a→0⁺} [x ln x − x]ₐ¹ = −1 − lim_{a→0⁺} (a ln a − a) = −1 (menggunakan L’Hôpital pada a ln a → 0). Latihan: hitung ∫₀¹ √x ln x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian limit logaritma secara rinci; aturan limitnya sudah dipakai pada Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 singularitas tersembunyi.</p>
+  <p>Subbab ini menutup Bab 3 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 singularitas tersembunyi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integran tanpa penyebut selalu terbatas, sehingga penulisan limitnya dilewati.</p>
 
@@ -482,6 +514,8 @@
 
   <details>
   <summary><h3>A. Uji pangkat p pada batas tak hingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral pangkat ∫₁^∞ dx/x^p konvergen jika dan hanya jika p &gt; 1, karena ekor hanya meluruh cukup cepat di atas pangkat satu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -498,11 +532,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan integran sebagai pangkat, lalu baca nilai p, kemudian simpulkan statusnya, misalnya dx/x^{1,5}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x^{1,5} = 2, sedangkan ∫₁^∞ dx/x divergen. Latihan: tentukan status ∫₁^∞ dx/x^{0,5}.</p>
+  <p>Contoh: ∫₁^∞ dx/x^{1,5} = lim_{R→∞} [−2/√x]₁^R = 2 (konvergen karena p = 1,5 &gt; 1), sedangkan ∫₁^∞ dx/x^{0,8} = lim_{R→∞} [5x^{0,2}]₁^R = ∞ (divergen karena p = 0,8 ≤ 1). Latihan: tentukan status ∫₁^∞ dx/x^{1,01}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian uji ini; pembuktiannya memakai penilaian langsung antiturunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi patokan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 uji pangkat p.</p>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi patokan pertama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 uji pangkat p. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai patokan p lebih besar dari nol, sehingga bentuk divergen dianggap konvergen.</p>
 
@@ -510,6 +544,8 @@
 
   <details>
   <summary><h3>B. Uji pangkat p pada singularitas ujung</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral pangkat ∫₀¹ dx/x^p konvergen jika dan hanya jika p &lt; 1, berkebalikan syarat dengan kasus selang tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -526,11 +562,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jenis kejanggalannya, lalu baca nilai p, kemudian simpulkan dengan arah yang benar, misalnya dx/x^{1,5} di dekat nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/x^{0,5} = 2 konvergen, sedangkan ∫₀¹ dx/x^{1,5} divergen. Latihan: tentukan status ∫₀¹ dx/x^{0,8}.</p>
+  <p>Contoh: ∫₀¹ dx/x^{0,5} = lim_{a→0⁺} [2√x]ₐ¹ = 2 (konvergen karena p = 0,5 &lt; 1), sedangkan ∫₀¹ dx/x^{1,5} = lim_{a→0⁺} [−2/√x]ₐ¹ = ∞ (divergen karena p = 1,5 ≥ 1). Latihan: tentukan status ∫₀¹ dx/x^{0,8}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas singularitas di ujung atas; bentuk itu setara dengan ujung bawah setelah pencerminan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 uji pangkat pada singularitas.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 uji pangkat pada singularitas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai arah pertidaksamaan yang sama untuk kedua jenis kejanggalan.</p>
 
@@ -538,6 +574,8 @@
 
   <details>
   <summary><h3>C. Membaca orde dari bentuk yang tidak tampak berpangkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Perilaku asimtotik fungsi aljabar di tak hingga atau di dekat titik singularitas dapat dibaca dari suku berpangkat dominannya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -554,11 +592,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tulis ulang bentuknya, lalu taksir orde di ujung, kemudian terapkan patokannya, misalnya 1/√(x³ + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/√(x³ + 1) berperilaku seperti 1 di dekat nol sehingga integralnya konvergen. Latihan: taksir orde 1/√(x + 1) di dekat nol.</p>
+  <p>Contoh: 1/√(x³ + 1) kontinu di [0, 1] (nilai batas 1 di x = 0) dan berperilaku seperti x^{−3/2} di tak hingga, sehingga ∫₀^∞ dx/√(x³ + 1) konvergen (≈ 2,8044). Latihan: taksir orde 1/√(x + 1) di dekat nol dan di tak hingga.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas taksiran melalui deret; deret menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi keterampilan taksiran. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 taksiran orde.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan taksiran. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 taksiran orde. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca pangkat tertinggi penyebut tanpa memperhatikan perilaku di titik kejanggalan.</p>
 
@@ -566,6 +604,8 @@
 
   <details>
   <summary><h3>D. Pangkat p yang bergantung pada parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Ketika pangkat bergantung pada parameter, syarat konvergensi diperoleh dengan mencocokkan pangkat efektif terhadap batas kritis p = 1.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -582,11 +622,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jenis kejanggalannya, lalu susun pertidaksamaannya, kemudian periksa kasus batasnya, misalnya x^{−p}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ x^{−p} dx konvergen bila p lebih besar dari 1, dan divergen pada p = 1. Latihan: tentukan syarat p untuk ∫₀¹ x^{−p} dx.</p>
+  <p>Contoh: ∫₁^∞ x^{−p} dx = lim_{R→∞} [x^{1−p}/(1 − p)]₁^R konvergen ke 1/(p − 1) bila p &gt; 1, dan divergen bila p ≤ 1. Latihan: tentukan syarat p untuk ∫₀¹ x^{−p} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameter yang muncul pada batas integral; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan parameter. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 parameter pada uji pangkat.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan parameter. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 parameter pada uji pangkat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan pemeriksaan kasus batas, sehingga nilai p yang membuat integral divergen ikut diterima.</p>
 
@@ -594,6 +634,8 @@
 
   <details>
   <summary><h3>E. Membandingkan dua uji pangkat pada satu soal</h3></summary>
+
+  <p><strong>Catatan:</strong> Pada selang (0, ∞), syarat konvergensi di dekat nol (p &lt; 1) dan di tak hingga (p &gt; 1) untuk 1/x^p saling bertentangan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -610,11 +652,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan syarat di nol, lalu tentukan syarat di tak hingga, kemudian iriskan keduanya, misalnya dx/x^p pada (0, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ dx/x^p konvergen hanya bila p lebih kecil dari 1 dan lebih besar dari 1 sekaligus, sehingga tidak ada nilai p yang memenuhi. Latihan: tentukan syarat untuk ∫₀^∞ x^{−p} e^{−x} dx.</p>
+  <p>Contoh: ∫₀^∞ dx/x^p mensyaratkan p &lt; 1 agar konvergen di (0, 1] sekaligus p &gt; 1 agar konvergen di [1, ∞); kedua syarat saling meniadakan sehingga tidak ada nilai p yang membuat ∫₀^∞ dx/x^p konvergen. Latihan: tentukan syarat p untuk ∫₀^∞ x^{−p} e^{−x} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi gamma; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan penggabungan syarat. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 dua ujung kejanggalan.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan penggabungan syarat. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 dua ujung kejanggalan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil salah satu syarat saja, sehingga integral yang divergen di salah satu ujung dinyatakan konvergen.</p>
 
@@ -622,6 +664,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: perilaku yang bukan pangkat murni</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor logaritma (ln x)^q di penyebut mengubah batas konvergensi tepat pada kasus kritis p = 1 sehingga uji pangkat murni tidak berlaku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -638,11 +682,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah perilakunya berbentuk pangkat murni, lalu beralih ke uji lain bila tidak, kemudian simpulkan, misalnya 1/(x ln x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₂^∞ dx/(x ln x) divergen walaupun ordenya tampak seperti pangkat satu, karena logaritma memperlambat peluruhannya. Latihan: periksa ∫₂^∞ dx/(x ln²x).</p>
+  <p>Contoh: ∫₂^∞ dx/(x √(ln x)) tampak berorde p = 1, tetapi substitusi u = ln x memberi ∫_{ln 2}^∞ du/√u = lim_{R→∞} [2√u]_{ln 2}^R = ∞ (divergen). Latihan: periksa ∫₂^∞ dx/(x (ln x)^{1,5}).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji integral untuk deret; bentuk itu menjadi bahan Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menjadi jembatan ke Bab 5. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas uji pangkat.</p>
+  <p>Subbab ini menutup Bab 4 dan menjadi jembatan ke Bab 5. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 batas uji pangkat. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai uji pangkat pada perilaku yang memuat logaritma, sehingga kesimpulannya tidak sah.</p>
 
@@ -657,6 +701,8 @@
 
   <details>
   <summary><h3>A. Syarat integran tak negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Uji perbandingan langsung hanya sah diterapkan bila kedua fungsi bernilai tak negatif pada seluruh ekor selang integrasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -677,7 +723,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengubahan tanda melalui nilai mutlak; bentuk itu menjadi bahan Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi syarat uji. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 syarat perbandingan.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi syarat uji. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 syarat perbandingan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai perbandingan pada integran bertanda berubah, sehingga kesimpulannya tidak berlaku.</p>
 
@@ -685,6 +731,8 @@
 
   <details>
   <summary><h3>B. Perbandingan dengan pembanding yang lebih besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Bila 0 ≤ f(x) ≤ g(x) dan ∫g(x) dx konvergen, maka ∫f(x) dx ikut konvergen dan nilainya tidak melampaui ∫g(x) dx.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -701,11 +749,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari batas atas yang sederhana, lalu periksa kekonvergenan pembanding, kemudian simpulkan, misalnya 1/(x³ + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x³ + 1) lebih kecil dari 1/x³ pada [1, ∞), sehingga integralnya konvergen. Latihan: uji ∫₁^∞ dx/(x⁴ + 5).</p>
+  <p>Contoh: pada [1, ∞), 0 ≤ 1/(x³ + 1) ≤ 1/x³ dan ∫₁^∞ dx/x³ = ½, sehingga ∫₁^∞ dx/(x³ + 1) konvergen dengan nilai ≤ ½. Latihan: uji ∫₁^∞ dx/(x⁴ + 5).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan pembanding yang paling tajam; pembanding sederhana sudah cukup.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 perbandingan batas atas.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 perbandingan batas atas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pembanding yang lebih kecil untuk menyimpulkan konvergensi, sehingga arah kesimpulannya salah.</p>
 
@@ -713,6 +761,8 @@
 
   <details>
   <summary><h3>C. Perbandingan dengan pembanding yang lebih kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Bila 0 ≤ g(x) ≤ f(x) dan ∫g(x) dx divergen, maka ∫f(x) dx terdorong ikut divergen menuju tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -729,11 +779,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari batas bawah yang sederhana, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/(x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x + 1) lebih besar dari 1/(2x) pada [1, ∞), sehingga integralnya divergen. Latihan: uji ∫₁^∞ dx/√(x + 3).</p>
+  <p>Contoh: pada [1, ∞), x + 1 ≤ 2x memberi 1/(x + 1) ≥ 1/(2x) ≥ 0, dan karena ∫₁^∞ dx/(2x) = ∞, maka ∫₁^∞ dx/(x + 1) ikut divergen. Latihan: uji ∫₁^∞ dx/√(x + 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembanding dengan faktor konstanta; faktor itu tidak mengubah status.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pasangan arahnya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 perbandingan batas bawah.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pasangan arahnya. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 perbandingan batas bawah. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergensi dari perbandingan ke bawah, padahal arah itu tidak memberi kesimpulan apa pun.</p>
 
@@ -741,6 +791,8 @@
 
   <details>
   <summary><h3>D. Menyusun pembanding melalui taksiran kasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembanding praktis disusun dengan membuang suku minor atau mengganti fungsi berosilasi terbatas oleh konstanta batas atas atau bawahnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -757,11 +809,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama sederhanakan penyebutnya, lalu periksa arah pertidaksamaannya, kemudian terapkan perbandingan, misalnya x² + x + 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x² + x + 1) lebih kecil dari 1/x² pada [1, ∞), sehingga integralnya konvergen. Latihan: susun pembanding untuk 1/(x² − x + 1).</p>
+  <p>Contoh: pada [1, ∞), 0 ≤ 1/(x² + x + 1) ≤ 1/x² dengan ∫₁^∞ dx/x² = 1, sehingga integralnya konvergen. Latihan: susun pembanding untuk 1/(x² − x + 1) menggunakan x² − x + 1 ≥ ½x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembanding yang memerlukan pemecahan selang; bentuk itu dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C dan menjadi keterampilan utama. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 menyusun pembanding.</p>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi keterampilan utama. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 menyusun pembanding. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang suku tanpa memeriksa arahnya, sehingga pembanding yang dipakai justru membalik kesimpulan.</p>
 
@@ -769,6 +821,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: perbandingan yang tidak memberi kesimpulan</h3></summary>
+
+  <p><strong>Catatan:</strong> Perbandingan langsung gagal memberi kesimpulan jika f(x) berada di bawah pembanding yang divergen atau di atas pembanding yang konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -785,11 +839,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah perbandingannya, lalu cari pembanding lain, kemudian beralih ke uji lain bila perlu, misalnya 1/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membandingkan 1/(x² + 1) dengan 1/x tidak memberi kesimpulan karena arahnya salah. Latihan: pilih pembanding yang tepat untuk 1/(x² + 1).</p>
+  <p>Contoh: membandingkan 1/(x² + 1) ≤ 1/x tidak memberi kesimpulan karena ∫₁^∞ dx/x divergen (batas atas divergen tidak mengunci fungsi di bawahnya); gunakan 1/(x² + 1) ≤ 1/x². Latihan: periksa mengapa 1/(x + 1) ≤ 1/x gagal menyimpulkan kedivergenan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji perbandingan limit secara rinci; rinciannya ada pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 perbandingan tanpa kesimpulan.</p>
+  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 perbandingan tanpa kesimpulan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima kesimpulan dari perbandingan yang arahnya tidak sesuai, sehingga hasilnya tidak sah.</p>
 
@@ -804,6 +858,8 @@
 
   <details>
   <summary><h3>A. Gagasan nisbah di ujung selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Uji perbandingan limit mengganti ketaksamaan titik demi titik dengan limit nisbah f(x)/g(x) saat mendekati titik kejanggalan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -820,11 +876,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan nisbahnya, lalu hitung limitnya di ujung, kemudian simpulkan, misalnya 1/(x² + 1) terhadap 1/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nisbah (1/(x² + 1))/(1/x²) menuju 1 di tak hingga, sehingga kedua integral konvergen. Latihan: hitung nisbah 1/(x³ + 2) terhadap 1/x³.</p>
+  <p>Contoh: lim_{x→∞} (1/(x² + 1))/(1/x²) = lim_{x→∞} x²/(x² + 1) = 1 (positif berhingga), sehingga kedua integral sama-sama konvergen. Latihan: hitung lim_{x→∞} (1/(x³ + 2))/(1/x³).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian uji ini; pembuktiannya memakai pertidaksamaan perbandingan langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 perbandingan limit.</p>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 perbandingan limit. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung nisbah tanpa mengambil limitnya, sehingga kesimpulan tentang perilaku di ujung tidak sah.</p>
 
@@ -832,6 +888,8 @@
 
   <details>
   <summary><h3>B. Nisbah positif berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika lim f(x)/g(x) = L dengan 0 &lt; L &lt; ∞, maka kedua integral tak wajar memiliki status kekonvergenan yang sama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -848,11 +906,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih pembanding, lalu hitung limit nisbahnya, kemudian simpulkan, misalnya 1/(x² + 3x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/(x² + 3x) konvergen karena nisbahnya terhadap 1/x² menuju 1. Latihan: uji ∫₁^∞ dx/(x² + 5x + 1).</p>
+  <p>Contoh: lim_{x→∞} (1/(x² + 3x))/(1/x²) = lim_{x→∞} x²/(x² + 3x) = 1 &gt; 0, dan karena ∫₁^∞ dx/x² konvergen, ∫₁^∞ dx/(x² + 3x) konvergen. Latihan: uji ∫₁^∞ dx/(x² + 5x + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nisbah yang menuju nol atau tak hingga; kedua kasus itu dibahas pada Subbab C dan D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi kasus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 nisbah berhingga.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi kasus utama. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 nisbah berhingga. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan status hanya dari pembanding tanpa menghitung nisbahnya, padahal ordenya belum tentu sama.</p>
 
@@ -860,6 +918,8 @@
 
   <details>
   <summary><h3>C. Nisbah menuju nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika lim f(x)/g(x) = 0 dan ∫g(x) dx konvergen, maka f(x) meluruh lebih cepat sehingga ∫f(x) dx pasti konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -876,11 +936,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung nisbahnya, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/(x³ + 1) terhadap 1/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nisbah (1/(x³ + 1))/(1/x²) menuju nol, sehingga ∫₁^∞ dx/(x³ + 1) konvergen. Latihan: uji ∫₁^∞ dx/(x⁴ + x).</p>
+  <p>Contoh: lim_{x→∞} (1/(x³ + 1))/(1/x²) = lim_{x→∞} x²/(x³ + 1) = 0; karena ∫₁^∞ dx/x² konvergen, maka ∫₁^∞ dx/(x³ + 1) ikut konvergen. Latihan: uji ∫₁^∞ dx/(x⁴ + x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesimpulan divergensi dari nisbah nol; arah itu tidak berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi kasus arah. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 nisbah menuju nol.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi kasus arah. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 nisbah menuju nol. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergensi dari nisbah nol terhadap pembanding divergen, padahal arah itu tidak sah.</p>
 
@@ -888,6 +948,8 @@
 
   <details>
   <summary><h3>D. Nisbah menuju tak hingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika lim f(x)/g(x) = ∞ dan ∫g(x) dx divergen, maka f(x) lebih besar di ekor sehingga ∫f(x) dx pasti divergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -897,18 +959,18 @@
   <ul>
     <li>Integran meluruh lebih lambat daripada pembanding</li>
     <li>Kesimpulan yang sah satu arah</li>
-    <li>Contoh 1/√(x² + 1) dan 1/x</li>
+    <li>Contoh (ln x)/x terhadap 1/x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Nisbah yang menuju tak hingga menyatakan integran meluruh lebih lambat daripada pembanding. Bila pembandingnya divergen, integral yang diuji juga divergen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung nisbahnya, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/√(x² + 1) terhadap 1/x.</p>
+  <p>Pertama hitung nisbahnya, lalu periksa status pembanding, kemudian simpulkan, misalnya (ln x)/x terhadap 1/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nisbah (1/√(x² + 1))/(1/x) menuju 1, sehingga ∫₁^∞ dx/√(x² + 1) divergen seperti ∫₁^∞ dx/x. Latihan: uji ∫₁^∞ dx/√(x³ + 1).</p>
+  <p>Contoh: membandingkan f(x) = (ln x)/x dengan g(x) = 1/x pada [2, ∞) memberi lim_{x→∞} ((ln x)/x)/(1/x) = lim_{x→∞} ln x = ∞; karena ∫₂^∞ dx/x divergen, maka ∫₂^∞ (ln x)/x dx pasti divergen. Latihan: uji ∫₂^∞ √(ln x)/x dx dengan pembanding 1/x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nisbah yang berayun; bentuk itu memerlukan nilai mutlak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi pasangan arahnya. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 nisbah menuju tak hingga.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan arahnya. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 nisbah menuju tak hingga. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergensi dari nisbah tak hingga, padahal arah itu hanya memberi kesimpulan divergensi.</p>
 
@@ -916,6 +978,8 @@
 
   <details>
   <summary><h3>E. Memilih pembanding yang paling mudah</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembanding paling ringkas dibentuk dari rasio suku berderajat tertinggi pembilang dan penyebut pada fungsi rasional atau akar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -932,11 +996,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil suku dominan, lalu susun pembandingnya, kemudian hitung nisbahnya, misalnya (2x + 1)/(x³ + x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (2x + 1)/(x³ + x) berperilaku seperti 2/x² sehingga integralnya konvergen. Latihan: uji ∫₁^∞ (3x² + 1)/(x⁴ + 2) dx.</p>
+  <p>Contoh: untuk (2x + 1)/(x³ + x), rasio suku dominan adalah 2x/x³ = 2/x²; lim_{x→∞} ((2x + 1)/(x³ + x))/(1/x²) = 2 &gt; 0, sehingga integralnya konvergen. Latihan: uji ∫₁^∞ (3x² + 1)/(x⁴ + 2) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembanding yang memerlukan pengurangan; bentuk itu dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi keterampilan pemilihan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 pembanding suku dominan.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan pemilihan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 pembanding suku dominan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil suku dominan dari penyebut saja tanpa memperhatikan pembilangnya.</p>
 
@@ -944,6 +1008,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: nisbah yang tidak memiliki limit</h3></summary>
+
+  <p><strong>Catatan:</strong> Apabila faktor seperti sin x membuat lim f(x)/g(x) tidak ada, analisis harus kembali ke uji perbandingan langsung atau uji ayunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -960,11 +1026,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa keberadaan limit nisbahnya, lalu pilih uji lain bila tidak ada, kemudian simpulkan, misalnya integran dengan faktor sinus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nisbah integran yang memuat sin x terhadap pembanding pangkat tidak memiliki limit. Latihan: tentukan uji yang sesuai untuk ∫₁^∞ (2 + sin x)/x² dx.</p>
+  <p>Contoh: pada ∫₁^∞ (2 + sin x)/x² dx, nisbah (2 + sin x)/x² terhadap 1/x² adalah 2 + sin x yang tidak memiliki limit saat x → ∞; pakai perbandingan langsung 0 ≤ (2 + sin x)/x² ≤ 3/x². Latihan: uji ∫₁^∞ (3 + cos x)/x³ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji Dirichlet; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menjadi jembatan ke Bab 13. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 nisbah tanpa limit.</p>
+  <p>Subbab ini menutup Bab 6 dan menjadi jembatan ke Bab 13. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 nisbah tanpa limit. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai limit yang tidak ada sebagai nilai nol, sehingga kesimpulannya menjadi keliru.</p>
 
@@ -979,6 +1045,8 @@
 
   <details>
   <summary><h3>A. Urutan pertumbuhan di tak hingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Di tak hingga, fungsi eksponensial e^(kx) (k &gt; 0) mengalahkan setiap pangkat x^n, dan x^n mengalahkan setiap pangkat logaritma (ln x)^m.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -995,11 +1063,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan jenis fungsinya, lalu tentukan suku yang dominan, kemudian taksir perilakunya, misalnya ln x, x, dan eˣ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x³ tumbuh lebih cepat daripada ln¹⁰x, dan eˣ tumbuh lebih cepat daripada x¹⁰⁰. Latihan: urutkan √x, (ln x)³, dan e^{0,1x}.</p>
+  <p>Contoh: lim_{x→∞} (ln¹⁰x)/x³ = 0 dan lim_{x→∞} x¹⁰⁰/eˣ = 0 (dengan aturan L’Hôpital berulang), menegaskan urutan (ln x)^a ≪ x^b ≪ e^{cx}. Latihan: urutkan √x, (ln x)³, dan e^{0,1x} saat x → ∞.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan urutan itu secara formal; pembuktiannya memakai aturan L'Hôpital berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 04 Bab 9 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 urutan pertumbuhan.</p>
+  <p>Subbab ini memakai Buku 04 Bab 9 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 urutan pertumbuhan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan berdasarkan nilai pada x kecil, padahal urutan yang dimaksud berlaku di tak berhingga.</p>
 
@@ -1007,6 +1075,8 @@
 
   <details>
   <summary><h3>B. Integran dengan eksponen yang meredam pangkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor peluruh eksponensial e^(−kx) menundukkan pertumbuhan polinomial seberapa pun besarnya sehingga integral pada [0, ∞) konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1023,11 +1093,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali faktor peredamnya, lalu pilih jalan penilaian, kemudian simpulkan, misalnya x e^{−x}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ x e^{−x} dx = 1. Latihan: hitung ∫₀^∞ x² e^{−x} dx.</p>
+  <p>Contoh: ∫₀^∞ x² e^{−x} dx = lim_{R→∞} [−(x² + 2x + 2)e^{−x}]₀^R = 2, karena e^{−x} mengalahkan x². Latihan: hitung ∫₀^∞ x e^{−2x} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi gamma secara rinci; bentuk umumnya di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab D. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 faktor peredam eksponen.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab D. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 faktor peredam eksponen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen karena pangkatnya besar, tanpa memperhitungkan faktor peredamnya.</p>
 
@@ -1035,6 +1105,8 @@
 
   <details>
   <summary><h3>C. Integran dengan logaritma yang memperlambat</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor (ln x)^q memperlambat peluruhan 1/x sehingga ∫₂^∞ dx/(x (ln x)^q) hanya konvergen bila q &gt; 1.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1051,11 +1123,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa keberadaan faktor logaritma, lalu taksir peluruhannya, kemudian simpulkan, misalnya 1/(x ln x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₂^∞ dx/(x ln x) divergen, sedangkan ∫₂^∞ dx/(x ln²x) konvergen ke 1/ln 2. Latihan: tentukan status ∫₂^∞ dx/(x ln³x).</p>
+  <p>Contoh: dengan u = ln x (du = dx/x), ∫₂^∞ dx/(x ln x) = lim_{R→∞} [ln(ln x)]₂^R = ∞ (divergen), sedangkan ∫₂^∞ dx/(x ln²x) = lim_{R→∞} [−1/ln x]₂^R = 1/ln 2 ≈ 1,4427 (konvergen). Latihan: hitung ∫₂^∞ dx/(x ln³x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji integral untuk deret; bentuk itu menjadi bahan Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 logaritma pada penyebut.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 logaritma pada penyebut. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan faktor logaritma pada penyebut, sehingga bentuk yang divergen dinyatakan konvergen.</p>
 
@@ -1063,6 +1135,8 @@
 
   <details>
   <summary><h3>D. Perbandingan dengan eksponen yang menyempit</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi seperti e^(−x²) tidak memiliki antiturunan elementer, tetapi konvergensinya langsung dibuktikan dengan membandingkannya terhadap e^(−x) pada [1, ∞).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1079,11 +1153,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bentuk eksponennya, lalu pilih jalan penilaian atau perbandingan, kemudian simpulkan, misalnya e^{−x²}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ e^{−x²} dx berhingga walaupun antiturunannya bukan fungsi dasar. Latihan: bandingkan ∫₁^∞ e^{−x²} dx dengan ∫₁^∞ e^{−x} dx.</p>
+  <p>Contoh: untuk x ≥ 1 berlaku x² ≥ x sehingga 0 ≤ e^{−x²} ≤ e^{−x}; karena ∫₁^∞ e^{−x} dx = 1/e konvergen, maka ∫₀^∞ e^{−x²} dx konvergen (nilai eksaknya ½√π ≈ 0,8862). Latihan: bandingkan ∫₁^∞ e^{−x²} dx dengan ∫₁^∞ e^{−x} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai eksak integral Gauss; nilai itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi latihan perbandingan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 eksponen berpangkat.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan perbandingan. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 eksponen berpangkat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen karena antiturunannya tidak tersedia, padahal integralnya berhingga.</p>
 
@@ -1091,6 +1165,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: gabungan yang memerlukan dua patokan</h3></summary>
+
+  <p><strong>Catatan:</strong> Pada integran campuran eksponen, pangkat, dan logaritma, faktor dengan tingkat hierarki tertinggi menentukan apakah integran cukup cepat menuju nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1107,11 +1183,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama urutkan jenis fungsinya, lalu pilih patokan dominan, kemudian susun pembandingnya, misalnya x e^{−√x}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x e^{−√x} konvergen karena faktor eksponen meredam pertumbuhan pangkat. Latihan: tentukan status ∫₁^∞ ln x/x² dx.</p>
+  <p>Contoh: pada ∫₁^∞ x e^{−√x} dx, substitusi u = √x memberi 2∫₁^∞ u³ e^{−u} du yang konvergen ke 32/e ≈ 11,7721 karena e^{−u} meredam u³. Latihan: tentukan status ∫₁^∞ (ln x)/x² dx dengan membandingkannya terhadap 1/x^{1,5}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas taksiran melalui substitusi; bentuk itu menjadi bahan Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menjadi latihan pemilihan patokan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 patokan dominan.</p>
+  <p>Subbab ini menutup Bab 7 dan menjadi latihan pemilihan patokan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 patokan dominan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih patokan dari fungsi yang paling rumit, padahal yang menentukan justru fungsi yang paling sederhana.</p>
 
@@ -1126,6 +1202,8 @@
 
   <details>
   <summary><h3>A. Menemukan letak titik kejanggalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Setiap titik di dalam selang terbuka (a, b) yang membuat penyebut nol atau integran tak terbatas wajib dideteksi sebelum menghitung antiturunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1142,11 +1220,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik nol penyebutnya, lalu periksa letaknya, kemudian tetapkan titik pemecah, misalnya 1/x pada [−1, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/x meledak di x = 0 yang berada di dalam selang [−1, 1]. Latihan: periksa titik kejanggalan 1/(x² − 4) pada [−1, 5].</p>
+  <p>Contoh: 1/x memiliki penyebut nol di x = 0 yang terletak di dalam [−1, 1], sehingga integralnya tak wajar jenis II di titik dalam. Latihan: tentukan semua titik kejanggalan 1/(x² − 4) pada [−1, 5].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik kejanggalan yang tak terhingga jumlahnya di dalam selang; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 kejanggalan di tengah.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 kejanggalan di tengah. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan titik nol penyebut di dalam selang, sehingga integralnya dinilai seolah-olah terdefinisi.</p>
 
@@ -1154,6 +1232,8 @@
 
   <details>
   <summary><h3>B. Pemecahan selang di titik kejanggalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral dengan singularitas c di dalam (a, b) wajib dipecah menjadi ∫ₐᶜ f(x) dx + ∫ᶜᵇ f(x) dx dengan dua limit sepihak terpisah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1170,11 +1250,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah di titik kejanggalan, lalu tuliskan limit setiap bagian, kemudian nilai keduanya, misalnya 1/(x − 1)² pada [0, 2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀² dx/(x − 1)² divergen karena kedua bagiannya menuju tak hingga. Latihan: pecah ∫₀² dx/∛x di titik x = 0.</p>
+  <p>Contoh: ∫₀² dx/(x − 1)² dipecah di x = 1; bagian kanan lim_{a→1⁺} [−1/(x − 1)]ₐ² = lim_{a→1⁺} (−1 + 1/(a − 1)) = ∞, sehingga seluruh integral divergen. Latihan: pecah ∫₋₁² dx/∛x di x = 0 dan hitung nilainya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemecahan di beberapa titik sekaligus; prinsipnya sama dan diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 pemecahan selang.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 pemecahan selang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satu limit untuk dua bagian, sehingga bagian yang divergen dapat saling menutupi.</p>
 
@@ -1182,6 +1262,8 @@
 
   <details>
   <summary><h3>C. Bahaya saling menutupi antara dua bagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan dua limit yang sama-sama menuju tak hingga (Nilai Utama Cauchy) tidak sah untuk menyatakan kekonvergenan integral tak wajar baku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1198,11 +1280,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama nilai setiap bagian, lalu periksa keberhinggaannya, kemudian simpulkan tanpa menjumlahkan yang divergen, misalnya 1/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫_{−1}¹ dx/x divergen walaupun luas di kedua sisi tampak saling menghapus. Latihan: tentukan status ∫_{−1}¹ dx/x³.</p>
+  <p>Contoh: ∫₋₁¹ dx/x dipecah di x = 0 menghasilkan lim_{a→0⁻} ln|a| = −∞ dan lim_{b→0⁺} (−ln b) = +∞; keduanya tidak boleh digabung menjadi 0 sehingga integralnya divergen. Latihan: tentukan status ∫₋₁¹ dx/x³.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai utama Cauchy; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi peringatan utama bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 penghapusan tidak sah.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan utama bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 penghapusan tidak sah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan dua bagian divergen menjadi nol karena simetri, sehingga integral divergen dinyatakan konvergen.</p>
 
@@ -1210,6 +1292,8 @@
 
   <details>
   <summary><h3>D. Singularitas yang tetap konvergen setelah dipecah</h3></summary>
+
+  <p><strong>Catatan:</strong> Singularitas di tengah selang tetap menghasilkan nilai berhingga bila kedua limit sepihaknya di kiri dan kanan bernilai berhingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1226,11 +1310,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah di titik kejanggalan, lalu nilai setiap bagian, kemudian jumlahkan bila keduanya berhingga, misalnya 1/∛x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫_{−1}¹ dx/∛x = 0 karena kedua bagiannya berhingga dan saling berlawanan tanda. Latihan: hitung ∫_{−1}¹ dx/∛(x²).</p>
+  <p>Contoh: ∫₋₁¹ dx/∛x = lim_{a→0⁻} [(3/2)x^{2/3}]₋₁^a + lim_{b→0⁺} [(3/2)x^{2/3}]_b^1 = −3/2 + 3/2 = 0 (konvergen karena kedua limit sepihak berhingga). Latihan: hitung ∫₋₁¹ dx/∛(x²).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kejanggalan berorde tepat satu di tengah; bentuk itu selalu divergen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi pasangan sahnya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 kejanggalan tengah yang konvergen.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan sahnya. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 kejanggalan tengah yang konvergen. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan dua bagian tanpa memeriksa keberhinggaannya lebih dahulu.</p>
 
@@ -1238,6 +1322,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: lebih dari satu titik kejanggalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika terdapat lebih dari satu singularitas di dalam selang, selang harus dipecah di semua titik tersebut dan konvergen hanya jika setiap bagian konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1254,11 +1340,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari semua titik kejanggalannya, lalu pecah di setiap titik, kemudian nilai semua bagiannya, misalnya 1/(x² − 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x² − 1) meledak di x = 1 pada selang [0, 2], sehingga integralnya divergen. Latihan: pecah ∫₀³ dx/(x² − 4).</p>
+  <p>Contoh: pada [0, 3], 1/(x² − 1) meledak di x = 1; pemecahan di x = 1 memberi bagian [1, 3] dengan lim_{a→1⁺} [½ ln|(x − 1)/(x + 1)|]ₐ³ = ∞ sehingga divergen. Latihan: identifikasi seluruh titik pecah untuk ∫₋₃³ dx/(x² − 4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik kejanggalan yang berimpit dengan batas integral; bentuk itu sudah dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 beberapa kejanggalan.</p>
+  <p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 beberapa kejanggalan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memecah hanya di satu titik padahal ada titik lain, sehingga sebagian selang dinilai tanpa limit.</p>
 
@@ -1273,6 +1359,8 @@
 
   <details>
   <summary><h3>A. Nilai mutlak sebagai perantara</h3></summary>
+
+  <p><strong>Catatan:</strong> Memasang nilai mutlak |f(x)| mengubah integran yang berganti tanda menjadi fungsi tak negatif agar uji perbandingan dapat diterapkan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1289,11 +1377,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil nilai mutlak integrannya, lalu uji kekonvergenan integral itu, kemudian simpulkan, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ |sin x/x| dx dipakai sebagai perantara untuk menilai ∫₁^∞ sin x/x dx. Latihan: tuliskan integral nilai mutlak untuk cos x/x².</p>
+  <p>Contoh: pada ∫₁^∞ sin x/x dx, kita memeriksa ∫₁^∞ |sin x/x| dx terlebih dahulu; karena |sin x/x| ≥ sin²x/x = ½(1 − cos 2x)/x, integral nilai mutlaknya divergen. Latihan: tuliskan integral nilai mutlak untuk cos(2x)/x^{1,5}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian melalui uji Dirichlet; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 nilai mutlak.</p>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 nilai mutlak. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai uji perbandingan pada integran bertanda tanpa mengambil nilai mutlaknya lebih dahulu.</p>
 
@@ -1301,6 +1389,8 @@
 
   <details>
   <summary><h3>B. Konvergensi mutlak</h3></summary>
+
+  <p><strong>Catatan:</strong> Suatu integral disebut konvergen mutlak apabila ∫|f(x)| dx konvergen, yang otomatis menjamin ∫f(x) dx ikut konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1317,11 +1407,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama uji integral nilai mutlaknya, lalu simpulkan kekonvergenan mutlak, kemudian lanjutkan ke integral asli, misalnya cos x/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ cos x/x² dx konvergen mutlak karena 1/x² pembanding yang konvergen. Latihan: uji ∫₁^∞ sin 2x/x³ dx.</p>
+  <p>Contoh: ∫₁^∞ cos(2x)/x^{1,5} dx konvergen mutlak karena 0 ≤ |cos(2x)|/x^{1,5} ≤ 1/x^{1,5} dan ∫₁^∞ dx/x^{1,5} = 2 konvergen. Latihan: uji kekonvergenan mutlak ∫₁^∞ sin(3x)/x³ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti formal implikasinya; bukti itu memakai kriteria Cauchy.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi hasil utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 konvergensi mutlak.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi hasil utama. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 konvergensi mutlak. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergensi mutlak dari konvergensi biasa, padahal arah implikasinya hanya satu.</p>
 
@@ -1329,6 +1419,8 @@
 
   <details>
   <summary><h3>C. Konvergensi bersyarat</h3></summary>
+
+  <p><strong>Catatan:</strong> Suatu integral disebut konvergen bersyarat apabila ∫f(x) dx konvergen berkat pembatalan ayunan tanda, sementara ∫|f(x)| dx divergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1345,11 +1437,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tunjukkan integral nilai mutlaknya divergen, lalu tunjukkan integral aslinya konvergen, kemudian simpulkan, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ sin x/x dx konvergen, tetapi ∫₁^∞ |sin x/x| dx divergen. Latihan: tentukan jenis konvergensi ∫₁^∞ cos x/x dx.</p>
+  <p>Contoh: dengan integrasi parsial (u = 1/x, dv = sin x dx), ∫₁^∞ sin x/x dx = cos 1 − ∫₁^∞ cos x/x² dx yang konvergen (≈ 0,6247), sedangkan ∫₁^∞ |sin x/x| dx divergen, sehingga konvergen bersyarat. Latihan: tentukan jenis konvergensi ∫₁^∞ cos x/x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti kekonvergenan bersyarat melalui uji Dirichlet; bukti itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pasangan pembedanya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 konvergensi bersyarat.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pasangan pembedanya. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 konvergensi bersyarat. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergensi integral asli dari divergensi integral nilai mutlaknya.</p>
 
@@ -1357,6 +1449,8 @@
 
   <details>
   <summary><h3>D. Kekuatan implikasi yang satu arah</h3></summary>
+
+  <p><strong>Catatan:</strong> Konvergensi mutlak menyiratkan konvergensi biasa, tetapi konvergensi biasa tidak menyiratkan konvergensi mutlak.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1373,11 +1467,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jenis yang sudah terbukti, lalu baca implikasinya, kemudian hindari arah yang tidak sah, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari ∫|f| yang konvergen dapat disimpulkan ∫f konvergen, tetapi tidak sebaliknya. Latihan: tentukan kesimpulan sah untuk ∫₁^∞ |cos x|/x² dx.</p>
+  <p>Contoh: dari konvergensi ∫₁^∞ |sin x|/x² dx ≤ ∫₁^∞ dx/x² = 1 sah disimpulkan ∫₁^∞ sin x/x² dx konvergen, tetapi tidak sebaliknya untuk ∫₁^∞ sin x/x dx. Latihan: berikan contoh integral yang konvergen tetapi nilai mutlaknya divergen.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas implikasi pada integral lipat; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C dan menjadi patokan logika. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 arah implikasi.</p>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi patokan logika. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 arah implikasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah implikasi, sehingga konvergensi biasa dipakai untuk menyimpulkan kemutlakan.</p>
 
@@ -1385,6 +1479,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: konvergensi yang bergantung pada titik pemecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Kekonvergenan atau kedivergenan suatu integral pada [a, ∞) tidak bergantung pada pemilihan titik pemecahan berhingga c &gt; a.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1401,11 +1497,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih titik pemecahan, lalu nilai kedua bagiannya, kemudian ulangi dengan titik lain dan bandingkan, misalnya integran dengan kejanggalan di dua tempat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memecah di x = 3 atau x = 5 memberi status yang sama asalkan kedua titik itu aman. Latihan: periksa ∫₁^∞ dx/x² dengan pemecahan di x = 2 dan x = 10.</p>
+  <p>Contoh: ∫₁^∞ dx/x² = ∫₁^c dx/x² + ∫_c^∞ dx/x² = (1 − 1/c) + 1/c = 1 untuk setiap c ≥ 1; titik pemecahan c tidak mengubah status maupun nilai total. Latihan: buktikan bahwa status ∫₁^∞ sin x/x dx tidak berubah bila dipecah di x = π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kebebasan pemecahan secara formal; pernyataannya diterima sebagai sifat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 titik pemecahan.</p>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 titik pemecahan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan status berbeda dari dua titik pemecahan, padahal selisihnya hanya akibat kekeliruan hitung.</p>
 
@@ -1420,6 +1516,8 @@
 
   <details>
   <summary><h3>A. Linearitas yang bertahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Kombinasi linear c₁∫f + c₂∫g bersifat linear apabila kedua integral pembentuknya sama-sama konvergen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1436,11 +1534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kekonvergenan setiap bagian, lalu terapkan linearitas, kemudian jumlahkan, misalnya 1/x² + 1/x³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ (1/x² + 1/x³) dx = 1 + 1/2 = 3/2. Latihan: hitung ∫₁^∞ (2/x² − 1/x³) dx.</p>
+  <p>Contoh: ∫₁^∞ (1/x² + 1/x³) dx = ∫₁^∞ dx/x² + ∫₁^∞ dx/x³ = 1 + ½ = 3/2 (sah karena kedua suku konvergen). Latihan: hitung ∫₁^∞ (2/x² − 1/x³) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas linearitas pada integral yang hanya konvergen bersyarat; bentuk itu memerlukan kehati-hatian tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab A dan Buku 10 Bab 4. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 linearitas.</p>
+  <p>Subbab ini memakai Bab 2 Subbab A dan Buku 10 Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan dua integral divergen seolah-olah hasilnya berhingga.</p>
 
@@ -1448,6 +1546,8 @@
 
   <details>
   <summary><h3>B. Penaksiran nilai dari pembanding</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika 0 ≤ g(x) ≤ f(x) ≤ h(x) pada selang integrasi, nilai integral f(x) terjepit di antara nilai integral g(x) dan h(x).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1464,11 +1564,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari pembanding atas dan bawah, lalu hitung keduanya, kemudian nyatakan selang taksirannya, misalnya 1/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/(x² + 1) terletak antara 1/2 dan 1. Latihan: taksir ∫₁^∞ dx/(x² + 4).</p>
+  <p>Contoh: pada [1, ∞) berlaku 1/(2x²) ≤ 1/(x² + 1) ≤ 1/x², sehingga ½ = ∫₁^∞ dx/(2x²) ≤ ∫₁^∞ dx/(x² + 1) ≤ ∫₁^∞ dx/x² = 1 (nilai eksaknya π/4 ≈ 0,7854). Latihan: taksir batas bawah dan atas ∫₁^∞ dx/(x² + 4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran melalui integrasi numerik; bentuk itu menjadi bahan Buku 10 Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 penaksiran nilai.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 penaksiran nilai. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan satu taksiran tanpa menyebut selangnya, sehingga ketelitiannya tidak diketahui.</p>
 
@@ -1476,6 +1576,8 @@
 
   <details>
   <summary><h3>C. Ekor integral dan sisa penilaian</h3></summary>
+
+  <p><strong>Catatan:</strong> Memotong integral konvergen di titik R menyisakan galat ekor ∫_R^∞ f(x) dx yang dapat dibatasi dari atas oleh ekor fungsi pembanding.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1492,11 +1594,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama potong integralnya, lalu taksir ekornya, kemudian nyatakan galatnya, misalnya dx/x² dipotong di R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ekor ∫_R^∞ dx/x² bernilai 1/R sehingga galat pemotongan mengecil sebanding 1/R. Latihan: taksir ekor ∫_R^∞ dx/x³.</p>
+  <p>Contoh: ekor ∫_R^∞ dx/x² = 1/R; agar galat pemotongan kurang dari 0,01 diperlukan R &gt; 100. Latihan: tentukan nilai R agar ekor ∫_R^∞ dx/x³ kurang dari 0,005.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas galat pembulatan; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 16. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 ekor integral.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 16. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 ekor integral. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan ekor integral, sehingga nilai yang dilaporkan terlalu kecil tanpa batas galat.</p>
 
@@ -1504,6 +1606,8 @@
 
   <details>
   <summary><h3>D. Perbandingan nilai dengan taksiran kasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Batas bawah dan batas atas dari pembanding sederhana menjadi alat verifikasi cepat terhadap kewajaran nilai numerik atau simbolik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1520,11 +1624,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil eksaknya, lalu bandingkan dengan taksiran, kemudian periksa bila selisihnya besar, misalnya 1/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil π/2 ≈ 1,5708 untuk ∫₀^∞ dx/(1 + x²) masih berada di dalam taksiran kasar 1 sampai 2. Latihan: bandingkan hasil dan taksiran untuk ∫₀^∞ dx/(4 + x²).</p>
+  <p>Contoh: taksiran kasar ∫₀^∞ dx/(1 + x²) ≤ ∫₀¹ 1 dx + ∫₁^∞ dx/x² = 1 + 1 = 2 dan ≥ ∫₀¹ ½ dx = ½ mengonfirmasi kewajaran nilai eksak π/2 ≈ 1,5708. Latihan: periksa kewajaran hasil ∫₀^∞ dx/(4 + x²) = π/4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas taksiran melalui grafik; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 pemeriksaan kewajaran.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 pemeriksaan kewajaran. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil jauh di luar taksiran kasar tanpa memeriksa kembali pekerjaannya.</p>
 
@@ -1532,6 +1636,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: penaksiran pada integran yang berubah tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Penaksiran |∫f(x) dx| ≤ ∫|f(x)| dx hanya memberi batas berhingga apabila ∫|f(x)| dx konvergen; jika divergen, diperlukan integrasi parsial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1548,11 +1654,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil nilai mutlaknya, lalu taksir integral itu, kemudian nyatakan batasnya, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai ∫₁^∞ sin x/x dx terletak di antara −∫|sin x/x| dan ∫|sin x/x|. Latihan: taksir ∫₁^∞ cos x/x² dx.</p>
+  <p>Contoh: pada ∫₁^∞ (cos 2x)/(x³ + 1) dx, karena |cos 2x|/(x³ + 1) ≤ 1/x³ dan ∫₁^∞ dx/x³ = ½ konvergen, nilainya pasti berada di [−½, ½]; sebaliknya penaksiran |∫f| ≤ ∫|f| gagal memberi batas bagi ∫₁^∞ sin x/x dx karena ∫₁^∞ |sin x/x| dx = ∞ (memerlukan parsial untuk batas ≤ cos 1 + 1 ≈ 1,5403). Latihan: tentukan batas nilai ∫₁^∞ (sin 3x)/(x² + 1) dx menggunakan integral nilai mutlaknya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas taksiran melalui deret; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 penaksiran bertanda.</p>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 penaksiran bertanda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaksir integral bertanda dengan pembanding positif, sehingga taksirannya tidak sah.</p>
 
@@ -1567,6 +1673,8 @@
 
   <details>
   <summary><h3>A. Substitusi dengan batas tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Pada substitusi u = g(x) di integral tak wajar, batas tak hingga ikut ditransformasi menjadi limit g(x) saat x → ∞.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1583,11 +1691,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan substitusinya, lalu hitung batas barunya, kemudian nilai integralnya, misalnya e^{−√x}/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan u = √x, ∫₁^∞ e^{−√x}/√x dx menjadi 2∫₁^∞ e^{−u} du = 2/e. Latihan: hitung ∫₁^∞ dx/(x√x) dengan substitusi.</p>
+  <p>Contoh: dengan u = √x (du = dx/(2√x)), batas [1, ∞) tetap [1, ∞) sehingga ∫₁^∞ e^{−√x}/√x dx = 2 lim_{R→∞} [−e^{−u}]₁^R = 2/e ≈ 0,7358. Latihan: hitung ∫₁^∞ dx/(x√x) dengan substitusi u = √x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memetakan selang tak berhingga menjadi selang berhingga; bentuk itu dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan Buku 11 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 substitusi pada integral tak wajar.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan Buku 11 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 substitusi pada integral tak wajar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar batas tanpa menghitung pemetaannya, sehingga batas barunya tidak sesuai dengan selang asli.</p>
 
@@ -1595,6 +1703,8 @@
 
   <details>
   <summary><h3>B. Parsial dengan batas tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Integrasi parsial pada integral tak wajar menuntut evaluasi limit pada suku batas [uv]ₐᴿ bersama limit integral sisanya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1611,11 +1721,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan u dan dv, lalu nilai suku uv melalui limit, kemudian selesaikan integral sisanya, misalnya ln x/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ ln x/x² dx = 1. Latihan: hitung ∫₁^∞ ln x/x³ dx.</p>
+  <p>Contoh: dengan u = ln x, dv = dx/x², ∫₁^∞ ln x/x² dx = lim_{R→∞} ([−ln x/x]₁^R + ∫₁^R dx/x²) = 0 + 1 = 1 (menggunakan L’Hôpital pada (ln R)/R → 0). Latihan: hitung ∫₁^∞ ln x/x³ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan u dan dv; pemilihan itu sudah dibahas pada Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 11 Bab 3. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 parsial pada integral tak wajar.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 11 Bab 3. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 parsial pada integral tak wajar. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai suku uv tanpa limit, seolah-olah tak berhingga dapat disubstitusikan sebagai bilangan.</p>
 
@@ -1623,6 +1733,8 @@
 
   <details>
   <summary><h3>C. Teknik yang mengubah kejanggalan menjadi keteraturan</h3></summary>
+
+  <p><strong>Catatan:</strong> Substitusi yang tepat seperti u = √(x − a) dapat menghapus penyebut nol dan mengubah integral tak wajar menjadi integral biasa.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1639,11 +1751,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih substitusi yang menghapus akar, lalu hitung batas barunya, kemudian nilai integralnya, misalnya 1/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan u = √x, ∫₀¹ dx/√x menjadi 2∫₀¹ du = 2. Latihan: hitung ∫₀¹ dx/∛x dengan substitusi.</p>
+  <p>Contoh: pada ∫₀¹ dx/√(1 − x²), substitusi x = sin θ mengubah kejanggalan di x = 1 menjadi integral biasa ∫₀^{π/2} dθ = π/2. Latihan: hitung ∫₀⁴ dx/√x dengan substitusi u = √x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memindahkan kejanggalan ke dalam selang; bentuk itu dipecah lagi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 substitusi penghapus kejanggalan.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 substitusi penghapus kejanggalan. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan bahwa titik kejanggalan masih ada setelah substitusi, sehingga limitnya tidak ditulis.</p>
 
@@ -1651,6 +1763,8 @@
 
   <details>
   <summary><h3>D. Batas cakupan: teknik yang tidak menolong</h3></summary>
+
+  <p><strong>Catatan:</strong> Bila substitusi dan parsial tetap menyisakan bentuk tak elementer, status konvergensi dijawab dengan uji banding dan nilainya dihampiri secara numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1667,11 +1781,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pastikan tidak ada antiturunan dasar, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya e^{−x²}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ e^{−x²} dx berhingga tetapi antiturunannya bukan fungsi dasar. Latihan: tentukan jalan untuk ∫₀^∞ sin(x²) dx.</p>
+  <p>Contoh: ∫₀^∞ e^{−x²} dx tidak dapat diselesaikan dengan substitusi maupun parsial dalam fungsi dasar, tetapi konvergensinya dijamin oleh 0 ≤ e^{−x²} ≤ e^{−x} pada [1, ∞) (nilai ≈ 0,8862). Latihan: tentukan status dan metode hampiran untuk ∫₀^∞ e^{−x³} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai eksak integral Gauss; nilai itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi batas jujur. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 teknik yang tidak menolong.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi batas jujur. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 teknik yang tidak menolong. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan antiturunan yang tidak ada, sehingga hasilnya tidak dapat diperiksa dengan penurunan.</p>
 
@@ -1679,6 +1793,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: substitusi yang membalik arah selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Substitusi pembalik seperti x = 1/u menukar kejanggalan batas tak hingga menjadi singularitas di u = 0 sambil membalik arah batas integrasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1695,11 +1811,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah pemetaan, lalu tukar batasnya, kemudian sesuaikan tandanya, misalnya x = 1/u.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan x = 1/u pada [1, ∞), batas berubah menjadi (0, 1] dengan arah terbalik. Latihan: kerjakan ∫₁^∞ dx/x² dengan substitusi x = 1/u.</p>
+  <p>Contoh: dengan x = 1/u (dx = −du/u²) pada ∫₁^∞ dx/(x² + 1), batas x = 1 → ∞ menjadi u = 1 → 0⁺ sehingga ∫₁^∞ dx/(x² + 1) = ∫₀¹ du/(1 + u²) = π/4. Latihan: ubah ∫₁^∞ dx/x³ menjadi integral pada (0, 1] dengan x = 1/u.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang tidak monoton pada seluruh selang; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 substitusi pembalik arah.</p>
+  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 substitusi pembalik arah. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan pembalikan arah, sehingga hasilnya menjadi negatif dari nilai yang seharusnya.</p>
 
@@ -1714,6 +1830,8 @@
 
   <details>
   <summary><h3>A. Luas berhingga di bawah kurva yang meledak</h3></summary>
+
+  <p><strong>Catatan:</strong> Kurva yang memiliki asimtot tegak tetap membatasi luas berhingga bila lebar daerah di dekat asimtot menyusut lebih cepat daripada naiknya tinggi kurva.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1730,11 +1848,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama perhatikan perilaku tinggi dan lebarnya, lalu taksir luas bagian dekat kejanggalan, kemudian bandingkan dengan hasil hitung, misalnya 1/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/√x = 2 walaupun tinggi kurvanya menuju tak berhingga di x = 0. Latihan: taksir luas di bawah 1/x^{0,9} pada (0, 1].</p>
+  <p>Contoh: ∫₀¹ dx/x^{0,75} = lim_{a→0⁺} [4x^{0,25}]ₐ¹ = 4 walaupun tinggi kurva menuju tak hingga di x = 0. Latihan: hitung luas di bawah 1/x^{0,9} pada (0, 1].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti formal pertukaran limit dan integral; bukti itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 luas berhingga.</p>
+  <p>Subbab ini memakai Bab 3 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 luas berhingga. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan luas tak berhingga hanya karena tingginya menuju tak berhingga.</p>
 
@@ -1742,6 +1860,8 @@
 
   <details>
   <summary><h3>B. Kasus batas tak berhingga yang bernilai berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Selang integrasi tak terbatas tidak otomatis menghasilkan luas tak hingga apabila fungsi peluruhnya melampaui orde 1/x.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1758,11 +1878,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa orde peluruhannya, lalu bandingkan dengan patokan, kemudian hitung nilainya, misalnya dx/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x² = 1, sedangkan ∫₁^∞ dx/x divergen. Latihan: hitung ∫₂^∞ dx/x².</p>
+  <p>Contoh: ∫₂^∞ dx/x² = lim_{R→∞} [−1/x]₂^R = ½ berhingga pada selang tak terbatas, sedangkan ∫₂^∞ dx/x = ∞ divergen. Latihan: hitung ∫₃^∞ dx/x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penerapan pada peluang; bentuk itu menjadi bahan cabang Probabilitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 selang tak berhingga berhingga.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 selang tak berhingga berhingga. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen karena selangnya tak berhingga, tanpa memeriksa peluruhan integrannya.</p>
 
@@ -1770,6 +1890,8 @@
 
   <details>
   <summary><h3>C. Bentuk yang meledak di kedua ujung</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral dengan singularitas di kedua ujung selang harus dipecah di satu titik tengah agar masing-masing ujung dievaluasi secara independen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1786,11 +1908,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah di titik tengah, lalu tuliskan limit di setiap ujung, kemudian jumlahkan hasilnya, misalnya 1/√(x(1 − x)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/√(x(1 − x)) = π, yaitu jumlah dua bagian yang masing-masing bernilai π/2. Latihan: periksa ∫₀¹ dx/√(x³(1 − x)).</p>
+  <p>Contoh: ∫₀¹ dx/√(x(1 − x)) dipecah di x = ½; dengan substitusi x = sin²θ, masing-masing bagian [0, ½] dan [½, 1] bernilai π/2 sehingga jumlahnya π. Latihan: periksa apakah ∫₀¹ dx/√(x³(1 − x)) konvergen atau divergen.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi beta; bentuk umumnya di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 kejanggalan dua ujung.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 kejanggalan dua ujung. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satu limit untuk dua ujung, sehingga salah satu ujung tidak pernah diperiksa.</p>
 
@@ -1798,6 +1920,8 @@
 
   <details>
   <summary><h3>D. Tafsiran nilai berhingga pada model</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai berhingga pada integral laju dari t = 0 hingga t → ∞ merepresentasikan jumlah kumulatif total sepanjang masa pakai model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1814,11 +1938,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tafsirkan integrannya sebagai laju, lalu hitung jumlah totalnya, kemudian periksa satuannya, misalnya laju peluruhan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 3e^{−0,5t} liter per tahun menghasilkan total 6 liter sepanjang waktu. Latihan: hitung total laju 5e^{−0,2t}.</p>
+  <p>Contoh: laju peluruhan 3e^{−0,5t} liter/tahun menghasilkan total ∫₀^∞ 3e^{−0,5t} dt = lim_{R→∞} [−6e^{−0,5t}]₀^R = 6 liter sepanjang waktu. Latihan: hitung total laju 5e^{−0,2t} liter/tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model stokastik; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 tafsiran model.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 tafsiran model. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan hasil tanpa memeriksa satuan, sehingga nilainya tidak bermakna pada model.</p>
 
@@ -1826,6 +1950,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: ledakan yang terlalu cepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Ketika pangkat singularitas di ujung selang mencapai p ≥ 1, ledakan integran terlalu cepat sehingga luas daerahnya menjadi tak berhingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1842,11 +1968,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan orde ledakannya, lalu bandingkan dengan batas, kemudian simpulkan, misalnya 1/x dan 1/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ dx/x divergen, sedangkan ∫₀¹ dx/√x konvergen. Latihan: tentukan status ∫₀¹ dx/x^{0,99}.</p>
+  <p>Contoh: pada ujung x = 0, ∫₀¹ dx/x^{1,2} = lim_{a→0⁺} [−5x^{−0,2}]ₐ¹ = ∞ (divergen karena ledakan terlalu cepat), sedangkan ∫₀¹ dx/x^{0,99} = 100 konvergen. Latihan: tentukan status ∫₀¹ dx/x^{1,01}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas orde yang berimpit dengan batas; kasus p = 1 sudah dibahas pada Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas orde ledakan.</p>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 batas orde ledakan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap ledakan menghasilkan luas tak berhingga tanpa memeriksa ordenya.</p>
 
@@ -1861,6 +1987,8 @@
 
   <details>
   <summary><h3>A. Mengapa uji lama tidak langsung berlaku</h3></summary>
+
+  <p><strong>Catatan:</strong> Uji perbandingan biasa gagal pada integran yang berubah tanda sehingga memerlukan perantara nilai mutlak atau transformasi parsial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1881,7 +2009,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji yang langsung dirancang untuk integran bertanda; uji itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 Subbab A dan Bab 9 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 integran bertanda.</p>
+  <p>Subbab ini memakai Bab 5 Subbab A dan Bab 9 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 integran bertanda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan uji perbandingan langsung pada integran bertanda, sehingga kesimpulannya tidak sah.</p>
 
@@ -1889,6 +2017,8 @@
 
   <details>
   <summary><h3>B. Jalan mutlak yang berhasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan ∫|f(x)| dx konvergen lewat uji banding adalah jalur tercepat untuk menyimpulkan kekonvergenan integran berosilasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1905,11 +2035,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil nilai mutlaknya, lalu bandingkan dengan pembanding, kemudian simpulkan kemutlakannya, misalnya sin x/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ sin x/x² dx konvergen mutlak karena dibatasi 1/x². Latihan: uji ∫₁^∞ cos 3x/x³ dx.</p>
+  <p>Contoh: ∫₁^∞ (sin x)/(x² + 1) dx konvergen mutlak karena |sin x|/(x² + 1) ≤ 1/x² dan ∫₁^∞ dx/x² = 1 konvergen. Latihan: uji kekonvergenan mutlak ∫₁^∞ (cos 3x)/x³ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus pembanding yang hanya memberi konvergensi bersyarat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 jalan mutlak.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab B. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 jalan mutlak. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergensi tanpa menyebut jenisnya, sehingga kekuatan kesimpulannya tidak jelas.</p>
 
@@ -1917,6 +2047,8 @@
 
   <details>
   <summary><h3>C. Jalan ayunan tanda ketika nilai mutlak gagal</h3></summary>
+
+  <p><strong>Catatan:</strong> Ketika ∫|f(x)| dx divergen namun amplitudo f(x) menurun monoton menuju nol, integrasi parsial dapat menyingkap konvergensi bersyarat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1933,11 +2065,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tunjukkan nilai mutlaknya divergen, lalu periksa pengecilan amplitudonya, kemudian simpulkan, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ sin x/x dx konvergen bersyarat karena amplitudonya mengecil menuju nol. Latihan: tentukan jenis konvergensi ∫₁^∞ sin x/√x dx.</p>
+  <p>Contoh: pada ∫₁^∞ sin x/x dx, parsial memberi cos 1 − ∫₁^∞ cos x/x² dx (konvergen), sedangkan ∫₁^∞ |sin x/x| dx = ∞, sehingga konvergen bersyarat. Latihan: uji jenis konvergensi ∫₁^∞ sin x/√x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti formal melalui uji Dirichlet; bukti itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 9 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 ayunan tanda.</p>
+  <p>Subbab ini memakai Subbab B dan Bab 9 Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 ayunan tanda. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen dari divergensi nilai mutlak, padahal ayunan tanda masih dapat menyelamatkannya.</p>
 
@@ -1945,6 +2077,8 @@
 
   <details>
   <summary><h3>D. Ayunan yang tidak menolong</h3></summary>
+
+  <p><strong>Catatan:</strong> Osilasi tanda tidak menghasilkan konvergensi jika amplitudo ayunannya tidak menuju nol di tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1961,11 +2095,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa amplitudonya, lalu tentukan apakah ia mengecil, kemudian simpulkan, misalnya sin x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀^∞ sin x dx divergen karena amplitudonya tetap satu. Latihan: tentukan status ∫₀^∞ sin x/√x dx.</p>
+  <p>Contoh: ∫₀^∞ sin(3x) dx = lim_{R→∞} (1 − cos(3R))/3 tidak memiliki limit karena amplitudo tetap konstan 1/3 tanpa redaman, sehingga divergen. Latihan: tentukan status ∫₀^∞ cos(x/2) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai utama; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi pasangan pembedanya. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 ayunan tanpa pengecilan.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan pembedanya. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 ayunan tanpa pengecilan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergen hanya karena tandanya berganti-ganti, tanpa memeriksa amplitudonya.</p>
 
@@ -1973,6 +2107,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: ayunan yang berimpit dengan titik kejanggalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Ayunan tak berhingga seperti sin(1/x) di dekat nol berpotensi merusak konvergensi bila amplitudo atau penyebutnya membuat integral tak stabil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1989,11 +2125,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kejanggalannya, lalu periksa ayunannya, kemudian gabungkan kesimpulannya, misalnya sin(1/x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(1/x) berayun tak terhingga di dekat nol sehingga integralnya divergen. Latihan: periksa x sin(1/x) di dekat nol.</p>
+  <p>Contoh: ∫₀¹ (1/x) sin(1/x) dx dengan u = 1/x menjadi ∫₁^∞ (sin u)/u du yang konvergen bersyarat (≈ 0,6247), sedangkan ∫₀¹ (1/x²) sin(1/x) dx menjadi ∫₁^∞ sin u du yang divergen. Latihan: periksa status ∫₀¹ sin(1/x) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi berayun tak terbatas secara formal; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 ayunan di dekat kejanggalan.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 ayunan di dekat kejanggalan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap ayunan selalu menyelamatkan integral, sehingga kejanggalan yang sebenarnya diabaikan.</p>
 
@@ -2008,6 +2144,8 @@
 
   <details>
   <summary><h3>A. Urutan pemeriksaan dari murah ke mahal</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan selalu dimulai dari mengenali jenis kejanggalan dan perilaku orde sebelum menghitung antiturunan yang mahal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2024,11 +2162,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama golongkan kejanggalannya, lalu terapkan uji pangkat, kemudian beralih ke perbandingan bila perlu, misalnya dx/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x² + 1) langsung dikenali konvergen melalui perbandingan dengan 1/x². Latihan: susun urutan untuk dx/(x ln x).</p>
+  <p>Contoh: untuk ∫₁^∞ dx/(x² + 1), langkah 1 mengenali jenis I, langkah 2 membandingkan dengan 1/x² langsung menyimpulkan konvergen tanpa perlu arctan. Latihan: susun urutan pemeriksaan untuk ∫₂^∞ dx/(x ln x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas urutan yang berlaku untuk semua bentuk; urutan ini adalah anjuran praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 3 sampai Bab 13. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 urutan pemeriksaan.</p>
+  <p>Subbab ini merangkum Bab 3 sampai Bab 13. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 urutan pemeriksaan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memulai dengan penilaian langsung, sehingga pekerjaan panjang dilakukan padahal statusnya sudah dapat dibaca.</p>
 
@@ -2036,6 +2174,8 @@
 
   <details>
   <summary><h3>B. Tabel uji dan wilayah berlakunya</h3></summary>
+
+  <p><strong>Catatan:</strong> Setiap uji kekonvergenan memiliki syarat domain, tanda integran, dan arah kesimpulan yang tidak boleh ditukar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2052,11 +2192,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa syarat uji, lalu pilih yang sesuai, kemudian terapkan, misalnya empat integran berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran bertanda memerlukan nilai mutlak sebelum perbandingan dapat dipakai. Latihan: pilih uji untuk 1/√(x³ + 1).</p>
+  <p>Contoh: pada ∫₁^∞ (cos x)/x² dx, karena integran berubah tanda, langkah wajibnya memasang nilai mutlak |cos x|/x² ≤ 1/x² sebelum memakai uji perbandingan. Latihan: pilih uji dan syaratnya untuk ∫₁^∞ dx/√(x³ + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat tabel sebagai hafalan; tabel dipakai sebagai alat bantu berpikir.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 sampai Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 tabel uji.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 sampai Bab 9. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 tabel uji. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai uji tanpa memeriksa syaratnya, sehingga kesimpulan yang diperoleh tidak sah.</p>
 
@@ -2064,6 +2204,8 @@
 
   <details>
   <summary><h3>C. Membaca hasil uji sebagai keputusan akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Keputusan akhir wajib menyatakan status konvergen atau divergen beserta nama uji, pembanding, dan syarat batas yang dipakai.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2080,11 +2222,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jalankan uji yang diperlukan, lalu susun alasannya, kemudian tuliskan kesimpulannya, misalnya dx/√(x³ + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/√(x³ + 1) konvergen karena nisbahnya terhadap 1/x^{1,5} berhingga dan positif. Latihan: tulis keputusan untuk ∫₁^∞ dx/(x + √x).</p>
+  <p>Contoh: "Karena lim_{x→∞} (1/√(x³ + 1))/(1/x^{1,5}) = 1 &gt; 0 dan ∫₁^∞ dx/x^{1,5} konvergen (p = 1,5 &gt; 1), maka ∫₁^∞ dx/√(x³ + 1) konvergen berdasarkan uji perbandingan limit." Latihan: tulis keputusan lengkap untuk ∫₁^∞ dx/(x + √x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penulisan bukti formal; yang dilatih adalah penulisan keputusan yang dapat diperiksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi latihan penulisan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 keputusan akhir.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan penulisan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 keputusan akhir. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan beberapa kesimpulan yang saling bertentangan tanpa memilih yang sah.</p>
 
@@ -2092,6 +2234,8 @@
 
   <details>
   <summary><h3>D. Kesalahan urutan yang mahal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencari antiturunan terlebih dahulu pada integral yang ternyata divergen membuang langkah aljabar yang tidak diperlukan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2108,11 +2252,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa statusnya, lalu pilih jalan penilaian, kemudian periksa hasilnya, misalnya integran rasional pada selang tak berhingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menilai ∫₁^∞ dx/(x² + 1) dengan antiturunan sebelum memeriksa statusnya adalah pekerjaan yang sebenarnya tidak perlu. Latihan: tentukan urutan untuk ∫₀¹ dx/√(1 − x²).</p>
+  <p>Contoh: menghitung antiturunan ∫₁^∞ dx/√(x² + 1) = ln(x + √(x² + 1)) membuang waktu bila uji perbandingan limit terhadap 1/x (nisbah = 1) sudah langsung menyimpulkan divergen. Latihan: tentukan urutan hemat untuk ∫₀¹ dx/√(1 − x²).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penghematan waktu secara kuantitatif; yang ditekankan adalah urutan berpikir.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi peringatan praktis. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kesalahan urutan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi peringatan praktis. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 kesalahan urutan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang uji yang sama pada bentuk yang setara, sehingga pekerjaan tidak menambah informasi apa pun.</p>
 
@@ -2120,6 +2264,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: uji yang saling bertentangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesan pertentangan antar-uji selalu berasal dari pelanggaran syarat uji atau kesalahan membaca orde efektif integran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2136,11 +2282,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa syarat setiap uji, lalu temukan yang dilanggar, kemudian ulangi dengan uji yang sah, misalnya integran dengan logaritma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji pangkat memberi konvergen pada 1/(x ln x) karena ordenya dibaca salah. Latihan: periksa syarat pada uji untuk 1/(x ln²x).</p>
+  <p>Contoh: kesalahan membaca 1/(x ln x) sebagai p = 1 memberi kesan konflik dengan uji integral u = ln x; tidak ada pertentangan karena 1/(x ln x) bukan fungsi pangkat murni. Latihan: periksa konsistensi uji pada ∫₂^∞ dx/(x ln²x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pertentangan yang berasal dari kekeliruan hitung; bentuk itu diperiksa pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 uji bertentangan.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 uji bertentangan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih kesimpulan yang paling disukai ketika dua uji bertentangan, tanpa mencari sumbernya.</p>
 
@@ -2155,6 +2301,8 @@
 
   <details>
   <summary><h3>A. Luas daerah yang memanjang tanpa batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Dalam tafsiran geometri, integral tak wajar yang konvergen berarti luas daerah tak terbatasnya memiliki ukuran luas yang berhingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2171,11 +2319,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan arah pemanjangannya, lalu taksir penyempitannya, kemudian bandingkan dengan hasil hitung, misalnya 1/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: daerah di bawah 1/x² pada [1, ∞) luasnya 1, dan daerah di bawah 1/√x pada (0, 1] luasnya 2. Latihan: taksir luas di bawah 1/x³ pada [1, ∞).</p>
+  <p>Contoh: luas di bawah y = e^{−x} pada [0, ∞) adalah lim_{R→∞} [−e^{−x}]₀^R = 1 satuan luas, dan di bawah 1/x^{2/3} pada (0, 1] adalah 3 satuan luas. Latihan: hitung luas di bawah 1/x³ pada [1, ∞).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas daerah yang tidak terdefinisi karena kurvanya berayun; bentuk itu dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 Subbab A dan B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 tafsiran luas.</p>
+  <p>Subbab ini memakai Bab 12 Subbab A dan B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 tafsiran luas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap daerah yang memanjang tanpa batas selalu memiliki luas tak berhingga.</p>
 
@@ -2183,6 +2331,8 @@
 
   <details>
   <summary><h3>B. Jumlah total sepanjang waktu tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral tak wajar dari fungsi laju positif terhadap waktu menyatakan akumulasi total kuantitas hingga batas waktu tak berhingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2199,11 +2349,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tafsirkan integrannya sebagai laju, lalu hitung integralnya, kemudian periksa satuannya, misalnya laju peluruhan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 4e^{−0,25t} satuan per jam menghasilkan total 16 satuan. Latihan: hitung total laju 6e^{−0,3t}.</p>
+  <p>Contoh: laju aliran 4e^{−0,25t} satuan/jam menghasilkan akumulasi total ∫₀^∞ 4e^{−0,25t} dt = lim_{R→∞} [−16e^{−0,25t}]₀^R = 16 satuan. Latihan: hitung total laju 6e^{−0,3t} satuan/jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model diskret; bentuk itu menjadi bahan cabang Probabilitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 tafsiran jumlah total.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 9. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 tafsiran jumlah total. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan hasil tanpa memeriksa satuannya, sehingga angkanya tidak bermakna.</p>
 
@@ -2211,6 +2361,8 @@
 
   <details>
   <summary><h3>C. Nilai rata-rata pada selang tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai rata-rata fungsi peluruh positif pada [a, R] selalu menuju nol ketika R → ∞ karena integralnya berhingga sementara lebar selangnya tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2227,11 +2379,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung integralnya, lalu bagi dengan panjang selangnya, kemudian ambil limitnya, misalnya 1/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rata-rata 1/x² pada [1, R] adalah (1 − 1/R)/(R − 1) yang menuju nol ketika R membesar. Latihan: taksir rata-rata 1/x pada [1, R].</p>
+  <p>Contoh: rata-rata 1/x² pada [1, R] adalah (1 − 1/R)/(R − 1) = 1/R yang menuju 0 saat R → ∞. Latihan: hitung limit nilai rata-rata (ln R)/(R − 1) untuk 1/x pada [1, R] saat R → ∞.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai rata-rata pada sebaran peluang; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 17. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 rata-rata selang tak hingga.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 17. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 rata-rata selang tak hingga. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi integral berhingga dengan panjang selang berhingga, sehingga rata-ratanya tidak sesuai definisi.</p>
 
@@ -2239,6 +2391,8 @@
 
   <details>
   <summary><h3>D. Penggunaan pada model yang jujur</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil integral tak wajar pada model terapan berlaku sejauh asumsi laju model tetap sah untuk jangka panjang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2255,11 +2409,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan rentang keberlakuan model, lalu hitung integralnya, kemudian nyatakan batas tafsirannya, misalnya model peluruhan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: total 16 satuan pada model peluruhan mewakili jangka panjang, bukan jaminan bahwa model tetap berlaku. Latihan: tuliskan catatan batas untuk model laju 2e^{−0,1t}.</p>
+  <p>Contoh: total 16 satuan pada model 4e^{−0,25t} hanya sah selama laju peluruhan tetap konstan k = 0,25 per jam dan sistem tidak berubah struktur. Latihan: tuliskan catatan batas keberlakuan untuk model laju 2e^{−0,1t}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas validasi model melalui data; bentuk itu menjadi bahan cabang Statistika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi peringatan tafsiran. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 batas keberlakuan model.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan tafsiran. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 batas keberlakuan model. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan ekor tak berhingga secara harfiah, seolah-olah model tetap berlaku sepanjang masa.</p>
 
@@ -2267,6 +2421,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: tafsiran yang menuntut satuan berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Satuan hasil integral tak wajar merupakan hasil kali satuan integran dan satuan peubah integrasi sehingga keduanya harus selaras.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2287,7 +2443,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan secara rinci; konversi itu menjadi bahan pelajaran fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 satuan hasil.</p>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 satuan hasil. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil tanpa memeriksa satuan, sehingga angkanya keliru sebesar faktor konversi.</p>
 
@@ -2302,6 +2458,8 @@
 
   <details>
   <summary><h3>A. Model peluruhan eksponen dan totalnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Model peluruhan eksponensial Ae^(−kt) (k &gt; 0) selalu menghasilkan akumulasi total berhingga sebesar A/k.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2318,11 +2476,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan A dan k, lalu susun integralnya, kemudian hitung totalnya, misalnya A e^{−kt}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 12e^{−0,5t} menghasilkan total 24 satuan. Latihan: hitung total laju 20e^{−0,4t}.</p>
+  <p>Contoh: laju 12e^{−0,5t} menghasilkan total ∫₀^∞ 12e^{−0,5t} dt = [−24e^{−0,5t}]₀^∞ = 24 satuan. Latihan: hitung total laju 20e^{−0,4t}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran parameter dari data; bentuk itu menjadi bahan cabang Statistika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 Subbab B dan Buku 09 Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 model peluruhan.</p>
+  <p>Subbab ini memakai Bab 12 Subbab B dan Buku 09 Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 model peluruhan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan laju pada selang berhingga lalu menyebutnya total sepanjang waktu.</p>
 
@@ -2330,6 +2488,8 @@
 
   <details>
   <summary><h3>B. Waktu paruh dan kaitan dengan parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Parameter peluruhan k diturunkan dari waktu paruh t_{1/2} melalui hubungan k = (ln 2)/t_{1/2} sebelum integral total dihitung.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2346,11 +2506,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung k dari waktu paruh, lalu susun integral totalnya, kemudian hitung nilainya, misalnya waktu paruh 4 satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: waktu paruh 4 memberi k sekitar 0,1733 sehingga total laju 12e^{−kt} sekitar 69,25 satuan. Latihan: hitung k untuk waktu paruh 10.</p>
+  <p>Contoh: waktu paruh t_{1/2} = 4 memberi k = (ln 2)/4 ≈ 0,1733, sehingga total laju ∫₀^∞ 12e^{−kt} dt = 12/k = 48/ln 2 ≈ 69,25 satuan. Latihan: hitung k dan total laju 12e^{−kt} untuk waktu paruh 10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas peluruhan berlapis; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 waktu paruh.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 9. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 waktu paruh. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar waktu paruh dengan parameter peluruhan, sehingga totalnya menjadi keliru.</p>
 
@@ -2358,6 +2518,8 @@
 
   <details>
   <summary><h3>C. Sebaran pada seluruh garis bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi kepadatan peluang pada (−∞, ∞) wajib bernilai tak negatif dan memiliki integral total tepat sama dengan 1.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2374,11 +2536,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa bentuk sebarannya, lalu pecah integralnya, kemudian nilai kedua bagiannya, misalnya sebaran dengan puncak di nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kepadatan ½e^{−|x|} memiliki luas total satu pada seluruh garis. Latihan: periksa luas total kepadatan e^{−|x|}.</p>
+  <p>Contoh: untuk f(x) = ½e^{−|x|}, pemecahan di x = 0 memberi ∫_{−∞}^0 ½e^x dx + ∫₀^∞ ½e^{−x} dx = ½ + ½ = 1 (memenuhi syarat kepadatan peluang). Latihan: periksa apakah g(x) = e^{−|x|} merupakan kepadatan peluang yang sah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sebaran yang tidak simetris; bentuk itu ditangani dengan pemecahan yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 sebaran pada seluruh garis.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 sebaran pada seluruh garis. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai integral pada seluruh garis dengan satu limit, sehingga salah satu ujungnya tidak diperiksa.</p>
 
@@ -2386,6 +2548,8 @@
 
   <details>
   <summary><h3>D. Nilai harapan sebagai integral tak wajar</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai harapan peubah acak kontinu didefinisikan oleh integral tak wajar ∫x f(x) dx yang menuntut integrasi parsial pada sebaran eksponensial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2402,11 +2566,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun integrannya, lalu selesaikan dengan parsial, kemudian tafsirkan hasilnya, misalnya sebaran eksponen dengan parameter satu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai harapan sebaran eksponen dengan parameter satu adalah 1. Latihan: hitung nilai harapan sebaran dengan parameter dua.</p>
+  <p>Contoh: untuk sebaran eksponen f(x) = e^{−x} pada [0, ∞) (λ = 1), nilai harapannya E[X] = ∫₀^∞ x e^{−x} dx = lim_{R→∞} [−(x + 1)e^{−x}]₀^R = 1. Latihan: hitung nilai harapan sebaran eksponen f(x) = 2e^{−2x} pada [0, ∞).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ragam dan momen lain; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Buku 11 Bab 3. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 nilai harapan.</p>
+  <p>Subbab ini memakai Subbab C dan Buku 11 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 nilai harapan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung nilai harapan tanpa memeriksa kekonvergenan integralnya lebih dahulu.</p>
 
@@ -2414,6 +2578,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: model yang totalnya tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Model laju yang meluruh seorde 1/t menghasilkan total tak berhingga sehingga tidak valid sebagai sebaran peluang atau total terbatas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2430,11 +2596,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peluruhan lajunya, lalu hitung totalnya, kemudian simpulkan, misalnya 1/(1 + t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 1/(1 + t) menghasilkan total tak berhingga sehingga tidak dapat dipakai sebagai jumlah total. Latihan: periksa total laju 1/(1 + t)².</p>
+  <p>Contoh: laju 1/(1 + t) menghasilkan ∫₀^∞ dt/(1 + t) = lim_{R→∞} ln(1 + R) = ∞, sehingga tidak sah dipakai sebagai kepadatan peluang maupun total terbatas. Latihan: periksa apakah laju 1/(1 + t)² menghasilkan total berhingga.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemotongan model pada waktu tertentu; bentuk itu menjadi pilihan pemodel sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 total tak berhingga.</p>
+  <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 total tak berhingga. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan total berhingga dari model yang sebenarnya menghasilkan total tak berhingga.</p>
 
@@ -2449,6 +2615,8 @@
 
   <details>
   <summary><h3>A. Uji integral sebagai jembatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika f(x) positif, kontinu, dan menurun pada [1, ∞), deret ∑f(n) dan integral ∫₁^∞ f(x) dx memiliki status kekonvergenan yang identik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2465,11 +2633,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pastikan syarat fungsinya, lalu uji integralnya, kemudian simpulkan status deretnya, misalnya deret 1/n².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deret 1/n² konvergen karena ∫₁^∞ dx/x² konvergen. Latihan: simpulkan status deret 1/n^{1,5}.</p>
+  <p>Contoh: karena f(x) = 1/x² positif, kontinu, dan menurun pada [1, ∞) serta ∫₁^∞ dx/x² = 1 konvergen, maka ∑_{n=1}^∞ 1/n² ikut konvergen (nilai eksak π²/6 ≈ 1,6449). Latihan: simpulkan status ∑_{n=1}^∞ 1/n^{1,5}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti uji integral; bukti itu menjadi bahan Buku 30 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi jembatan ke Buku 30. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 uji integral.</p>
+  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi jembatan ke Buku 30. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 uji integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan nilai jumlah deret dari nilai integral, padahal uji integral hanya memberi status.</p>
 
@@ -2477,6 +2645,8 @@
 
   <details>
   <summary><h3>B. Batas galat melalui integral</h3></summary>
+
+  <p><strong>Catatan:</strong> Untuk deret konvergen bersuku positif menurun, sisa galat R_N setelah N suku terjepit antara ∫_{N+1}^∞ f(x) dx dan ∫_N^∞ f(x) dx.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2493,11 +2663,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama potong deretnya, lalu taksir ekornya melalui integral, kemudian nyatakan batas galatnya, misalnya 1/n².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ekor deret 1/n² setelah N suku dibatasi oleh ∫_N^∞ dx/x² = 1/N. Latihan: taksir ekor deret 1/n³ setelah N suku.</p>
+  <p>Contoh: untuk ∑1/n², sisa galat R_N setelah N suku memenuhi ∫_{N+1}^∞ dx/x² ≤ R_N ≤ ∫_N^∞ dx/x², yakni 1/(N + 1) ≤ R_N ≤ 1/N. Latihan: tentukan batas galat R_N untuk deret ∑1/n³.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas percepatan konvergensi; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 10 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 batas galat deret.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 10 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 batas galat deret. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaksir galat dengan satu batas saja, sehingga arah galatnya tidak diketahui.</p>
 
@@ -2505,6 +2675,8 @@
 
   <details>
   <summary><h3>C. Integral sebagai pendekatan jumlah deret</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan jumlah parsial S_N dengan taksiran integral ekor menghasilkan batas atas dan batas bawah yang sempit bagi jumlah deret.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2521,11 +2693,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung jumlah sebagiannya, lalu tambahkan koreksi integral, kemudian nyatakan taksirannya, misalnya 1/n².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jumlah sepuluh suku pertama 1/n² sekitar 1,5498, dan jumlah deretnya sekitar 1,6449. Latihan: taksir jumlah deret 1/n² dengan lima suku.</p>
+  <p>Contoh: untuk ∑1/n², jumlah 10 suku pertama S₁₀ ≈ 1,5498 ditambah batas integral 1/11 ≤ R₁₀ ≤ 1/10 memberi taksiran 1,6407 ≤ S ≤ 1,6498 (nilai eksak π²/6 ≈ 1,6449). Latihan: taksir batas jumlah ∑1/n² memakai S₅.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rumus Euler-Maclaurin; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi penerapan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 pendekatan jumlah deret.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi penerapan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 pendekatan jumlah deret. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jumlah sebagian sebagai nilai deret tanpa menyebut galatnya.</p>
 
@@ -2533,6 +2705,8 @@
 
   <details>
   <summary><h3>D. Kesamaan bentuk antara integral dan deret</h3></summary>
+
+  <p><strong>Catatan:</strong> Patokan deret p dan deret logaritma di Buku 30 merupakan cerminan langsung dari syarat konvergensi integral pangkat di bab-bab awal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2549,11 +2723,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan patokannya, lalu periksa syarat masing-masing, kemudian simpulkan dengan hati-hati, misalnya pangkat p.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deret 1/n^p dan integral dx/x^p sama-sama konvergen untuk p lebih besar dari satu. Latihan: bandingkan syarat untuk bentuk 1/(n ln n).</p>
+  <p>Contoh: deret ∑_{n=2}^∞ 1/(n (ln n)^p) dan integral ∫₂^∞ dx/(x (ln x)^p) sama-sama konvergen jika dan hanya jika p &gt; 1. Latihan: bandingkan syarat konvergensi ∑1/n^p dan ∫₁^∞ dx/x^p.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret berganti tanda; bentuk itu menjadi bahan Buku 30 Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kesamaan bentuk deret.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 kesamaan bentuk deret. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memindahkan patokan integral ke deret tanpa memeriksa syarat monotonnya.</p>
 
@@ -2561,6 +2735,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: deret yang tidak memiliki padanan integral</h3></summary>
+
+  <p><strong>Catatan:</strong> Uji integral tidak dapat diterapkan bila fungsi padanan deret gagal memenuhi syarat positif, kontinu, atau monoton menurun.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2577,11 +2753,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa monotonisitas fungsinya, lalu cari uji lain bila syaratnya gagal, kemudian simpulkan, misalnya deret dengan pola berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deret yang sukunya naik turun tidak memiliki padanan integral yang monoton. Latihan: periksa syarat untuk deret 1/(n + (−1)ⁿ).</p>
+  <p>Contoh: deret ∑(−1)ⁿ/n atau ∑1/(n + (−1)ⁿ) gagal memenuhi syarat monoton menurun pada padanan kontinunya sehingga uji integral tidak berlaku langsung. Latihan: periksa syarat monoton untuk f(x) = (2 + sin x)/x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji lain secara rinci; uji itu menjadi bahan Buku 30 Bab 7 sampai Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menetapkan batas jembatan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas jembatan deret.</p>
+  <p>Subbab ini menutup Bab 17 dan menetapkan batas jembatan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 batas jembatan deret. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan uji integral pada deret yang fungsinya tidak monoton, sehingga kesimpulannya tidak sah.</p>
 
@@ -2596,6 +2772,8 @@
 
   <details>
   <summary><h3>A. Menilai langsung tanpa limit</h3></summary>
+
+  <p><strong>Catatan:</strong> Menulis batas ∞ langsung ke dalam hasil antiturunan tanpa notasi limit merupakan kekeliruan prosedural yang dapat menyembunyikan limit tak ada.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2612,11 +2790,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan limitnya, lalu nilai antiturunannya, kemudian hitung limitnya, misalnya dx/x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ dx/x² ditulis sebagai limit 1 − 1/R dengan R menuju tak hingga. Latihan: tuliskan penilaian ∫₂^∞ dx/x³ dengan limit.</p>
+  <p>Contoh: menulis ∫₁^∞ dx/x³ = −1/(2·∞²) − (−½) adalah tidak sah; bentuk sahnya lim_{R→∞} [−1/(2x²)]₁^R = ½. Latihan: tuliskan penilaian ∫₂^∞ dx/x⁴ secara sah dengan notasi limit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penulisan limit melalui notasi ringkas; yang ditekankan adalah kehadiran limitnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi kekeliruan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 kesalahan penulisan limit.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi kekeliruan pertama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 kesalahan penulisan limit. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan penulisan limit, sehingga hasilnya tidak dapat diperiksa keabsahannya.</p>
 
@@ -2624,6 +2802,8 @@
 
   <details>
   <summary><h3>B. Menganggap antiturunan yang terbatas berarti konvergen</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan yang terbatas seperti sin x tidak menjamin konvergensi apabila limitnya tidak ada saat peubah menuju tak hingga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2640,11 +2820,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa perilaku antiturunannya di ujung, lalu simpulkan, kemudian periksa kembali bila ragu, misalnya cos x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antiturunan cos x adalah sin x yang terbatas, tetapi limitnya di tak berhingga tidak ada sehingga integralnya divergen. Latihan: periksa antiturunan sin 2x.</p>
+  <p>Contoh: antiturunan ∫₀^∞ cos x dx adalah sin x yang terbatas di [−1, 1], tetapi lim_{R→∞} sin R tidak ada sehingga integralnya divergen. Latihan: periksa kekeliruan yang sama pada ∫₀^∞ sin 2x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai utama; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi kekeliruan kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 antiturunan terbatas.</p>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi kekeliruan kedua. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 antiturunan terbatas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergen dari keterbatasan antiturunan tanpa memeriksa limitnya.</p>
 
@@ -2652,6 +2832,8 @@
 
   <details>
   <summary><h3>C. Melewati titik kejanggalan di dalam selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan Teorema Dasar Kalkulus melintasi asimtot tegak di dalam selang sering menghasilkan angka berhingga yang keliru secara total.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2668,11 +2850,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik nol penyebutnya, lalu pecah di titik itu, kemudian nilai setiap bagiannya, misalnya 1/x² pada [−1, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₋₁¹ dx/x² divergen karena kedua bagiannya menuju tak berhingga. Latihan: periksa ∫₀² dx/(x − 2)².</p>
+  <p>Contoh: mengabaikan singularitas x = 0 pada ∫₋₁¹ dx/x² memberi hasil keliru [−1/x]₋₁¹ = −2 (negatif untuk fungsi positif!), padahal pemecahan di x = 0 menunjukkan kedua bagian = +∞ (divergen). Latihan: periksa titik kejanggalan pada ∫₀² dx/(x − 1)².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencarian titik kejanggalan melalui grafik; cara itu menjadi bahan Buku 13 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi kekeliruan ketiga. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 titik kejanggalan terlewat.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi kekeliruan ketiga. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 titik kejanggalan terlewat. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai integral melalui antiturunan tanpa memeriksa titik nol penyebut di dalam selang.</p>
 
@@ -2680,6 +2862,8 @@
 
   <details>
   <summary><h3>D. Menjumlahkan dua bagian divergen</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua bagian divergen yang masing-masing bernilai +∞ dan −∞ tidak boleh dijumlahkan menjadi nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2696,11 +2880,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama nilai setiap bagian, lalu periksa keberhinggaannya, kemudian simpulkan, misalnya 1/x pada [−1, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₋₁¹ dx/x divergen karena kedua bagiannya menuju tak hingga. Latihan: periksa ∫₋₂² dx/x³.</p>
+  <p>Contoh: pada ∫₋₂² dx/x³, memecah di x = 0 memberi lim_{a→0⁻} [−1/(2x²)]₋₂^a = −∞ dan lim_{b→0⁺} [−1/(2x²)]_b² = +∞; menjumlahkannya menjadi 0 adalah keliru. Latihan: jelaskan mengapa ∫₋₃³ dx/x juga divergen.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai utama Cauchy; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab C dan menjadi kekeliruan keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penjumlahan tidak sah.</p>
+  <p>Subbab ini memakai Bab 8 Subbab C dan menjadi kekeliruan keempat. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 penjumlahan tidak sah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan hasil kedua bagian sebelum memeriksa keberhinggaannya.</p>
 
@@ -2708,6 +2892,8 @@
 
   <details>
   <summary><h3>E. Mengabaikan syarat uji perbandingan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memakai uji perbandingan langsung pada integran yang bertanda negatif tanpa nilai mutlak melanggar syarat dasar ketaksamaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2724,11 +2910,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa syaratnya, lalu pilih uji yang sah, kemudian simpulkan, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbandingan langsung tidak dapat dipakai pada sin x/x tanpa nilai mutlak. Latihan: periksa syarat untuk cos x/x².</p>
+  <p>Contoh: membandingkan sin x/x ≤ 1/x tidak membuktikan konvergensi maupun divergensi karena sin x/x berubah tanda dan arah ketaksamaan tidak mengikat nilai negatifnya. Latihan: periksa syarat tanda pada cos x/x² sebelum memakai uji banding.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji yang dirancang khusus untuk integran bertanda; uji itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 Subbab A dan Bab 13 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 syarat uji.</p>
+  <p>Subbab ini memakai Bab 5 Subbab A dan Bab 13 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 syarat uji. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai uji tanpa memeriksa syaratnya, sehingga kesimpulannya tidak sah walaupun hasil akhirnya kebetulan benar.</p>
 
@@ -2736,6 +2922,8 @@
 
   <details>
   <summary><h3>F. Membaca orde pangkat dari bentuk yang salah</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengabaikan faktor logaritma atau akar pada penyebut sering menyebabkan kesalahan menebak orde pangkat efektif.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2752,11 +2940,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan integrannya dalam bentuk baku, lalu periksa faktor tambahannya, kemudian simpulkan, misalnya 1/(x ln x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(x ln x) berorde satu tetapi integralnya divergen karena logaritma memperlambat peluruhannya. Latihan: periksa orde 1/(x^{1,5} ln x).</p>
+  <p>Contoh: menganggap 1/(x √(ln x)) konvergen atau 1/(x ln²x) divergen karena hanya melihat pangkat x¹ mengabaikan peran faktor logaritma pada kasus batas p = 1. Latihan: tentukan status ∫₂^∞ dx/(x^{1,5} ln x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas orde efektif secara formal; pengertiannya dipakai secara praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab E dan Bab 7 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 orde pangkat.</p>
+  <p>Subbab ini memakai Bab 4 Subbab E dan Bab 7 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 orde pangkat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca orde dari pangkat tertinggi yang tertulis, sehingga bentuk dengan logaritma dinilai salah.</p>
 
@@ -2764,6 +2952,8 @@
 
   <details>
   <summary><h3>G. Kasus batas: kekeliruan yang tidak tertangkap pemeriksaan nilai</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil numerik berhingga yang tampak wajar tetap salah apabila salah satu syarat domain atau kejanggalan di dalam selang terlewat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2780,11 +2970,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa statusnya melalui uji, lalu bandingkan dengan hasil hitung, kemudian telusuri bila berbeda, misalnya hasil yang tampak wajar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil berhingga pada integral yang seharusnya divergen menandakan titik kejanggalan yang terlewat. Latihan: periksa status ∫₀¹ dx/x sebelum menilainya.</p>
+  <p>Contoh: menghitung ∫₀¹ dx/(x − ½)² langsung tanpa deteksi singularitas menghasilkan angka negatif −4, yang jelas mustahil untuk integran positif dan membuktikan ada kejanggalan terlewat. Latihan: periksa status ∫₀² dx/(x − 1) sebelum menghitung.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 pemeriksaan status.</p>
+  <p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 pemeriksaan status. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil karena nilainya tampak wajar, tanpa memeriksa status integralnya lebih dahulu.</p>
 
@@ -2799,6 +2989,8 @@
 
   <details>
   <summary><h3>A. Pembacaan bentuk sebagai langkah pertama</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembacaan bentuk cepat memisahkan kasus yang cukup dinilai statusnya dengan uji banding dari kasus yang memang meminta nilai eksak.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2819,7 +3011,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembacaan bentuk melalui grafik; cara itu menjadi bahan Buku 13 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 14 Subbab A dan menjadi langkah pembuka. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 pembacaan bentuk.</p>
+  <p>Subbab ini memakai Bab 14 Subbab A dan menjadi langkah pembuka. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 pembacaan bentuk. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pembacaan bentuk dan langsung memilih uji yang paling diingat.</p>
 
@@ -2827,6 +3019,8 @@
 
   <details>
   <summary><h3>B. Kekonvergenan sebagai sifat yang tidak bergantung pada nilai</h3></summary>
+
+  <p><strong>Catatan:</strong> Status kekonvergenan dapat dipastikan tanpa mengetahui rumus antiturunan, sedangkan nilai eksaknya menuntut perhitungan antiturunan atau hampiran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2843,11 +3037,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jawab statusnya, lalu tentukan apakah nilainya diperlukan, kemudian pilih jalannya, misalnya 1/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: status ∫₁^∞ dx/(x² + 1) dijawab perbandingan, sedangkan nilainya menuntut antiturunan arctangen. Latihan: jawab status dan nilai ∫₀^∞ e^{−2x} dx.</p>
+  <p>Contoh: uji perbandingan 0 ≤ 1/(x² + 1) ≤ 1/x² langsung menjawab status konvergen ∫₁^∞ dx/(x² + 1), sedangkan nilai eksaknya π/4 membutuhkan antiturunan arctan x. Latihan: nyatakan status dan hitung nilai ∫₀^∞ e^{−2x} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran nilai melalui integrasi numerik; bentuk itu menjadi bahan Buku 10 Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 14 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 status dan nilai.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 14 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 status dan nilai. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan nilai integral yang divergen seolah-olah pertanyaan statusnya sudah terjawab.</p>
 
@@ -2855,6 +3049,8 @@
 
   <details>
   <summary><h3>C. Pemeriksaan silang antara dua uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi satu soal dengan dua uji berbeda (misalnya perbandingan langsung dan perbandingan limit) mencegah kesalahan arah ketaksamaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2871,11 +3067,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jalankan uji pertama, lalu jalankan uji kedua, kemudian bandingkan kesimpulannya, misalnya 1/(x³ + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji pangkat dan perbandingan limit sama-sama menyimpulkan konvergen untuk 1/(x³ + 1). Latihan: periksa kesepakatan untuk dx/(x^{1,5} + 1).</p>
+  <p>Contoh: pada ∫₁^∞ dx/(x³ + 1), perbandingan langsung (≤ 1/x³) dan perbandingan limit (nisbah terhadap 1/x³ menuju 1) sama-sama menyimpulkan konvergen. Latihan: periksa kesepakatan kedua uji untuk ∫₁^∞ dx/(x^{1,5} + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan silang melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 14 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 pemeriksaan silang.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 14 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 pemeriksaan silang. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan ketidaksepakatan dua uji dan memilih kesimpulan yang lebih disukai.</p>
 
@@ -2883,6 +3079,8 @@
 
   <details>
   <summary><h3>D. Penulisan kesimpulan yang dapat diperiksa</h3></summary>
+
+  <p><strong>Catatan:</strong> Penjelasan tertulis yang baik selalu mencantumkan jenis kejanggalan, pemecahan selang bila ada, uji yang dipilih, dan kesimpulan akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2899,11 +3097,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tulis kesimpulannya, lalu sebut uji dan syaratnya, kemudian periksa kelengkapannya, misalnya 1/√(x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kesimpulan untuk ∫₁^∞ dx/√(x + 1) menyebut uji perbandingan limit dengan pembanding 1/√x. Latihan: tulis kesimpulan untuk ∫₁^∞ dx/(x² + x).</p>
+  <p>Contoh: "Integral ∫₁^∞ dx/√(x + 1) berjenis I di ∞; karena lim_{x→∞} (1/√(x + 1))/(1/√x) = 1 &gt; 0 dan ∫₁^∞ dx/√x divergen (p = ½ ≤ 1), maka integral divergen menurut uji perbandingan limit." Latihan: tulis kesimpulan lengkap untuk ∫₁^∞ dx/(x² + x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format baku penulisan bukti; yang dilatih adalah penulisan yang dapat diperiksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan penulisan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penulisan kesimpulan.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan penulisan. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 penulisan kesimpulan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan kesimpulan tanpa menyebut uji dan syaratnya, sehingga hasilnya tidak dapat diperiksa.</p>
 
@@ -2911,6 +3109,8 @@
 
   <details>
   <summary><h3>E. Meninjau kembali kasus yang tampak sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Memeriksa apakah batas integrasi benar-benar memuat titik kejanggalan mencegah pemakaian teknik tak wajar pada integral biasa.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2927,11 +3127,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tanyakan letak kejanggalannya, lalu tanyakan tandanya, kemudian tanyakan batas selangnya, misalnya 1/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/x pada [1, ∞) divergen, tetapi 1/x pada [2, 3] hanya integral biasa yang berhingga. Latihan: tinjau kembali 1/x² pada [−1, 1].</p>
+  <p>Contoh: ∫₁^∞ dx/x divergen (jenis I), tetapi ∫₂³ dx/x = ln(3/2) ≈ 0,4055 hanyalah integral biasa yang berhingga karena tidak ada singularitas maupun batas tak hingga. Latihan: tinjau kembali status ∫₁² dx/x² versus ∫₋₁¹ dx/x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui grafik; cara itu menjadi bahan Buku 13 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menjadi latihan peninjauan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 peninjauan kasus.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi latihan peninjauan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 peninjauan kasus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima kesimpulan dari pandangan pertama tanpa meninjau ulang letak kejanggalannya.</p>
 
@@ -2939,6 +3139,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: kesimpulan yang bergantung pada satu titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah nilai fungsi di satu atau sejumlah berhingga titik tidak mengubah status maupun nilai integral tak wajar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2955,11 +3157,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan kedua integran, lalu periksa nilai integralnya, kemudian periksa statusnya, misalnya integran yang berbeda di satu titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengubah nilai 1/x² di x = 2 tidak mengubah ∫₁^∞ dx/x². Latihan: bandingkan 1/x dan 1/x yang diubah di satu titik.</p>
+  <p>Contoh: mengubah nilai f(x) = 1/x² khusus di x = 2 menjadi f(2) = 100 tetap menghasilkan ∫₁^∞ f(x) dx = 1 karena satu titik tidak menyumbang luas. Latihan: periksa apakah mengubah nilai 1/x di x = 5 mengubah kedivergenan ∫₁^∞ dx/x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti formal ketidakpekaan nilai di satu titik; pernyataannya diterima sebagai sifat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 nilai di satu titik.</p>
+  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 nilai di satu titik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan status berubah karena nilai integran diubah di satu titik.</p>
 
@@ -2974,6 +3176,8 @@
 
   <details>
   <summary><h3>A. Kasus 1: pangkat negatif pada ujung berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Studi kasus singularitas ujung berhingga memadukan penulisan limit sepihak, uji pangkat p, dan evaluasi antiturunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2990,11 +3194,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali kejanggalannya, lalu uji orde pangkatnya, kemudian nilai melalui limit, misalnya x^{−1/2}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ x^{−1/2} dx = 2. Latihan: analisis ∫₀¹ x^{−2/3} dx dengan langkah yang sama.</p>
+  <p>Contoh: ∫₀¹ x^{−1/2} dx jenis II di x = 0; uji p = ½ &lt; 1 menjamin konvergen, dan lim_{a→0⁺} [2√x]ₐ¹ = 2. Latihan: analisis ∫₀¹ x^{−2/3} dx dengan lima tahap yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk yang meledak lebih cepat dari orde satu; bentuk itu divergen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab B dan Bab 3 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 studi kasus pangkat negatif.</p>
+  <p>Subbab ini memakai Bab 4 Subbab B dan Bab 3 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 studi kasus pangkat negatif. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai antiturunan langsung pada nol, sehingga muncul bentuk tak terdefinisi yang tidak ditangani.</p>
 
@@ -3002,6 +3206,8 @@
 
   <details>
   <summary><h3>B. Kasus 2: hasil bagi rasional pada selang tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Studi kasus fungsi rasional pada selang tak hingga memadukan pembacaan suku dominan, uji perbandingan limit, dan pecahan parsial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3018,11 +3224,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama taksir ordenya, lalu simpulkan statusnya, kemudian nilai melalui penguraian, misalnya (x + 1)/(x³ + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (x + 1)/(x³ + 1) berperilaku seperti 1/x² sehingga integralnya konvergen. Latihan: analisis ∫₁^∞ (2x + 1)/(x³ + x) dx.</p>
+  <p>Contoh: pada ∫₁^∞ (x + 1)/(x³ + 1) dx, suku dominan 1/x² dan nisbah limit = 1 memastikan konvergen; penyederhanaan faktor (x + 1) memberi ∫₁^∞ dx/(x² − x + 1) = 2π√3/9 ≈ 1,2092. Latihan: analisis status ∫₁^∞ (2x + 1)/(x³ + x) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai eksak yang panjang; yang ditekankan adalah urutan langkahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab E dan Buku 11 Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 studi kasus rasional.</p>
+  <p>Subbab ini memakai Bab 6 Subbab E dan Buku 11 Bab 9. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 studi kasus rasional. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai integral tanpa menyimpulkan statusnya lebih dahulu, sehingga pekerjaan panjang dilakukan tanpa arah.</p>
 
@@ -3030,6 +3236,8 @@
 
   <details>
   <summary><h3>C. Kasus 3: logaritma di dekat nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Studi kasus logaritma di dekat nol memadukan deteksi singularitas tersembunyi, integrasi parsial, dan evaluasi limit bentuk tak tentu 0·∞.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3046,11 +3254,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali singularitasnya, lalu nilai melalui parsial, kemudian periksa tandanya, misalnya ln x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ ln x dx = −1. Latihan: analisis ∫₀¹ x ln x dx dengan langkah yang sama.</p>
+  <p>Contoh: ∫₀¹ x ln x dx jenis II tersembunyi di x = 0; parsial memberi [½x² ln x − ¼x²]ₐ¹ dan L’Hôpital pada a² ln a → 0 memberi nilai −¼. Latihan: analisis ∫₀¹ x² ln x dx dengan langkah yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas limit logaritma secara rinci; aturan limitnya sudah dipakai pada Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab E dan Buku 11 Bab 3. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 studi kasus logaritma.</p>
+  <p>Subbab ini memakai Bab 3 Subbab E dan Buku 11 Bab 3. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 studi kasus logaritma. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergen karena logaritmanya menuju tak berhingga di nol.</p>
 
@@ -3058,6 +3266,8 @@
 
   <details>
   <summary><h3>D. Kasus 4: integran bertanda pada selang tak berhingga</h3></summary>
+
+  <p><strong>Catatan:</strong> Studi kasus integran bertanda pada selang tak hingga memisahkan uji konvergensi mutlak dari uji konvergensi bersyarat lewat parsial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3074,11 +3284,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil nilai mutlaknya, lalu simpulkan statusnya, kemudian nyatakan batas nilai eksaknya, misalnya sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ sin x/x dx konvergen bersyarat dan nilainya sekitar 0,6247. Latihan: analisis ∫₁^∞ cos x/x² dx.</p>
+  <p>Contoh: ∫₁^∞ sin x/x dx tidak konvergen mutlak karena ∫₁^∞ |sin x/x| dx = ∞, tetapi parsial memberi cos 1 − ∫₁^∞ cos x/x² dx yang konvergen bersyarat (≈ 0,6247). Latihan: analisis jenis konvergensi ∫₁^∞ (sin 2x)/x^{1,5} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai eksak melalui fungsi khusus; nilai itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 13 Subbab C dan Bab 18 Subbab H. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 studi kasus integran bertanda.</p>
+  <p>Subbab ini memakai Bab 13 Subbab C dan Bab 18 Subbab E. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 studi kasus integran bertanda. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan nilai eksak yang tidak dapat diperiksa, padahal statusnya sudah cukup dijawab.</p>
 
@@ -3086,6 +3296,8 @@
 
   <details>
   <summary><h3>E. Pola analisis yang dapat dipakai ulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Pola analisis lima langkah (deteksi, pecah, uji, hitung/taksir, verifikasi) dapat diterapkan ulang pada beragam bentuk integran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3102,11 +3314,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca bentuknya, lalu uji statusnya, kemudian nilai dan tafsirkan, misalnya ∫₂^∞ dx/(x ln²x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pola itu diterapkan pada dx/(x ln²x) dan memberi status konvergen serta nilai 1/ln 2. Latihan: terapkan pola pada ∫₀¹ x^{−0,9} dx.</p>
+  <p>Contoh: pola lima tahap diterapkan pada ∫₂^∞ dx/(x ln²x): jenis I, substitusi u = ln x memberi lim_{R→∞} [−1/ln x]₂^R = 1/ln 2 ≈ 1,4427 (konvergen). Latihan: terapkan pola yang sama pada ∫₀¹ x^{−0,9} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pola melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 19 Subbab A sampai F dan menjadi penutup. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 pola analisis.</p>
+  <p>Subbab ini memakai Bab 19 Subbab A sampai F dan menjadi penutup. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 pola analisis. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati tahap tafsiran, sehingga hasil yang benar tidak sampai pada makna yang dicari.</p>
 
@@ -3114,6 +3326,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: kasus yang berakhir pada pernyataan batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Penguasaan teknik integral tak wajar mencakup kejujuran menyatakan kapan nilai eksak tidak elementer dan harus dialihkan ke hampiran numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3130,11 +3344,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pastikan batasnya, lalu nyatakan alasan dan arahannya, kemudian tutup kasusnya, misalnya bentuk yang memerlukan fungsi khusus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ cos x/x² dx dapat disimpulkan konvergen, sedangkan nilai eksaknya di luar jangkauan buku ini. Latihan: tutup kasus ∫₀^∞ e^{−x²} dx.</p>
+  <p>Contoh: pada ∫₁^∞ (cos 2x)/x² dx, perbandingan mutlak |cos 2x|/x² ≤ 1/x² membuktikan konvergen mutlak dengan batas nilai di [−1, 1], sedangkan nilai eksaknya memerlukan fungsi khusus/hampiran numerik (≈ −0,3469). Latihan: tutup kasus ∫₀^∞ e^{−x²} dx dengan pernyataan status dan nilai hampirannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi khusus; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 20 dan seluruh Buku 12 serta mengarahkan ke Buku 13. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 penutup kasus.</p>
+  <p>Subbab ini menutup Bab 20 dan seluruh Buku 12 serta mengarahkan ke Buku 13. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 penutup kasus. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan nilai eksak pada kasus yang memang di luar jangkauan, sehingga hasilnya tidak dapat diperiksa.</p>
 
