@@ -20,7 +20,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Stack: push(x) menambah top; pop() melepas top. Queue: enqueue(x) menambah rear; dequeue() melepas front. Kedua ADT memiliki syarat pre-kondisi !is_empty() sebelum pop/dequeue.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika 4 paket data [P1, P2, P3, P4] tiba berurutan pada t = 1..4 ms dan langsung diambil satu per satu: Stack mengeluarkan [P4, P3, P2, P1] (P1 menunggu hingga akhir), sedangkan Queue mengeluarkan [P1, P2, P3, P4] dengan waktu tunggu proporsional urutan datang. Latihan: Dari urutan masukan [1, 2, 3, 4], tuliskan urutan keluaran jika seluruh elemen dimasukkan ke Stack terlebih dahulu baru dikeluarkan semua, dibanding ke Queue!</p>
+<p>Jika 4 paket data [P1, P2, P3, P4] tiba berurutan pada t = 1..4 ms dan ditampung seluruhnya terlebih dahulu sebelum diambil satu per satu: Stack mengeluarkan [P4, P3, P2, P1] (P1 menunggu hingga akhir), sedangkan Queue mengeluarkan [P1, P2, P3, P4] dengan waktu tunggu proporsional urutan datang. Latihan: Dari urutan masukan [1, 2, 3, 4], tuliskan urutan keluaran jika seluruh elemen dimasukkan ke Stack terlebih dahulu baru dikeluarkan semua, dibanding ke Queue!</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas kontrak logis LIFO dan FIFO; representasi memori internal Array/Linked List telah dibahas di Buku 01.</p>
 <h4>Keterkaitan</h4>
@@ -83,7 +83,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Metode Potensial: Phi(D_i) = jumlah elemen di Stack. Push: c_i = 1, delta_Phi = +1 -&gt; c_hat = 2. Multipop(k') dengan k' = min(k, s): c_i = k', delta_Phi = -k' -&gt; c_hat = k' - k' = 0. Total biaya n operasi &lt;= 2n = O(n).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Diberikan 1.000 operasi: 600 kali push, 100 kali pop biasa, dan 1 kali multipop(500). Meskipun multipop(500) memakan 500 langkah sekaligus pada satu titik, total seluruh langkah kerja = 600 + 100 + 500 = 1.200 langkah, atau rata-rata hanya 1,2 langkah per operasi. Latihan: Tunjukkan bagaimana metode potensial juga membuktikan bahwa Queue berbasis dua Stack (Bab 14.C) memiliki biaya amortisasi O(1)!</p>
+<p>Diberikan 1.000 operasi: 600 kali push, 399 kali pop biasa, dan 1 kali multipop(200). Meskipun multipop(200) memakan 200 langkah sekaligus pada satu titik, total seluruh langkah kerja = 600 + 399 + 200 = 1.199 langkah, atau rata-rata hanya ≈ 1,2 langkah per operasi. Latihan: Tunjukkan bagaimana metode potensial juga membuktikan bahwa Queue berbasis dua Stack (Bab 14.C) memiliki biaya amortisasi O(1)!</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas analisis agregat dan potensial pada Multipop dan Stack dinamis; teorema amortisasi umum dirujuk dari Cormen.</p>
 <h4>Keterkaitan</h4>
@@ -328,7 +328,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola dasar backtracking iteratif; optimasi pemangkasan simetri atau bitmasking lanjutan dibahas di buku strategi algoritma.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 3 dengan aplikasi State Stack tingkat lanjut dan berhubungan dengan DFS Iteratif Bab 10. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §7.1–§7.2; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
+<p>Menutup Bab 3 dengan aplikasi State Stack tingkat lanjut dan berhubungan dengan DFS Iteratif Bab 10. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §9.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa membersihkan efek samping (unmark array visited/kolom terpakai) ketika melakukan pop() mundur pada Stack backtracking.</p>
 </details>
@@ -1365,7 +1365,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas two-lock queue dan pengantar struktur Michael–Scott; implementasi full wait-free reclamation ditunda ke topik sistem terdistribusi/OS lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming (2012/2020), §10.3–§10.4; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §6.2.</p>
+<p>Melanjutkan arsitektur antrean Event Loop dan worker pool dari Bab 12 serta menjadi dasar untuk mekanisme penungguan efisien di Subbab 13.B. Sumber: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming (2012/2020), §10.3–§10.4; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan simpul dummy pada two-lock queue sehingga saat antrean berisi satu elemen, head dan tail mengalami race condition.</p>
 </details>
@@ -1386,7 +1386,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola monitor satu mutex dengan dua condition variable untuk bounded queue/stack.</p>
 <h4>Keterkaitan</h4>
-<p>Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §4.1; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 6.</p>
+<p>Melengkapi pemisahan kunci head dan tail pada Subbab 13.A dan menjadi pembanding terhadap pendekatan non-blocking CAS pada Subbab 13.C. Sumber: Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §4.1; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai if (count == K) di wait(not_full) sehingga thread kedua yang bangun akibat spurious wakeup langsung menimpa slot penuh.</p>
 </details>
@@ -1407,7 +1407,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Treiber Stack dan konsep tagged pointer/hazard pointer; mekanisme RCU kernel dibahas pada topik sistem operasi.</p>
 <h4>Keterkaitan</h4>
-<p>Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming (2012/2020), §10.6 &amp; §11.2; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §7.2.</p>
+<p>Menjawab keterbatasan sinkronisasi berbasis kunci di Subbab 13.B dan berlanjut ke optimasi tata letak cache memori pada Subbab 13.D. Sumber: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming (2012/2020), §10.6 &amp; §11.2; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), §7.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengimplementasikan lock-free stack di C/C++ memakai CAS pointer mentah tanpa tag versi atau hazard pointer lalu menganggapnya aman.</p>
 </details>
@@ -1428,7 +1428,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada tata letak memori cache line untuk ring buffer; NUMA-aware memory allocation berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 9 (False Sharing); Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §6.4.</p>
+<p>Memperdalam efisiensi perangkat keras ring buffer dari Bab 2 dan Subbab 13.C sebelum membahas manajemen beban lebih di Subbab 13.E. Sumber: Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 9 (False Sharing); Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §6.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun field head, tail, dan capacity berdempetan dalam satu struct karena mengira pemisahan logis variabel sudah bebas kontensi.</p>
 </details>
@@ -1449,7 +1449,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas kebijakan backpressure pada antrean memori tunggal; protokol aliran terdistribusi seperti TCP/Kafka dibahas di bab/buku jaringan.</p>
 <h4>Keterkaitan</h4>
-<p>Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2.</p>
+<p>Menutup Bab 13 dengan menjembatani kapasitas antrean terbatas Subbab 13.B ke pola antrean khusus di Bab 16 dan studi kasus Worker Pool Bab 18.C. Sumber: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan unbounded queue sebagai default layanan web karena mengira rata-rata trafik tidak akan pernah melampaui worker.</p>
 </details>
@@ -1475,7 +1475,7 @@
 <h4>Batas Cakupan</h4>
 <p>Simulasi konseptual antrean FIFO standar; optimasi ring buffer dibahas pada Bab 2.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-7); Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1–§6.2.</p>
+<p>Memanfaatkan primitif FIFO Bab 1 untuk membentuk semantik LIFO dan disederhanakan menjadi satu antrean pada Subbab 14.B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-7); Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1–§6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa menukar referensi Q1 dan Q2 setelah pemindahan elemen sehingga operasi berikutnya membaca antrean kosong.</p>
 </details>
@@ -1496,7 +1496,7 @@
 <h4>Batas Cakupan</h4>
 <p>Simulasi stack memakai satu antrean FIFO standar tanpa struktur bantu tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
+<p>Meringkas penggunaan ruang dari skema dua queue di Subbab 14.A dan berpasangan dengan konstruksi kebalikannya pada Subbab 14.C. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memutar sebanyak n = k + 1 kali sehingga elemen baru yang baru masuk ikut tergeser kembali ke ekor antrean.</p>
 </details>
@@ -1517,7 +1517,7 @@
 <h4>Batas Cakupan</h4>
 <p>Analisis teramortisasi untuk dua stack; variasi persistent functional queue ditunda ke topik struktur data fungsional.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-6) &amp; §16.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
+<p>Menerapkan analisis teramortisasi Bab 1.D untuk membalik relasi Subbab 14.B dan mengantar ke optimasi memori array pada Subbab 14.D. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-6) &amp; §16.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memindahkan isi inbox ke outbox padahal outbox belum kosong sehingga urutan FIFO langsung teracak.</p>
 </details>
@@ -1538,7 +1538,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus alokasi statis dua stack dalam satu blok array kontigu.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-2); Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1.</p>
+<p>Mengoptimalkan representasi array statis Buku 01 dan Bab 1.C, lalu digeneralisasi untuk banyak struktur di Subbab 14.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1 (Latihan 10.1-2); Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis kondisi penuh top1 == top2 sehingga satu elemen menimpa puncak stack lain sebelum overflow dicegah.</p>
 </details>
@@ -1559,7 +1559,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola free-list array tunggal untuk K-stack dan K-queue; alokator heap umum OS berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 3rd Ed. (2009), §10.3 &amp; 4th Ed. (2022), §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §3.1.3.</p>
+<p>Memperluas teknik pemadatan array Subbab 14.D untuk K buah struktur sekaligus serta mempersiapkan konsep pointer tautan menuju Buku 03. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 3rd Ed. (2009), §10.3 &amp; 4th Ed. (2022), §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa menautkan kembali indeks hasil pop ke kepala free-list (next[i] = free; free = i) sehingga slot memori bocor permanen.</p>
 </details>
@@ -1585,7 +1585,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengenalan motivasi ADT Priority Queue secara konseptual tanpa membahas implementasi struktur pohon.</p>
 <h4>Keterkaitan</h4>
-<p>Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
+<p>Menjawab keterbatasan antrean FIFO dari Bab 1 dan Bab 11 pada tugas berbobot, lalu dirumuskan kontrak formalnya di Subbab 15.B. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai antrean FIFO untuk seluruh jenis tugas latar belakang dan interaktif tanpa membedakan tingkat urgensi.</p>
 </details>
@@ -1606,7 +1606,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada spesifikasi kontrak ADT dan komparator; struktur penyimpanan internal tidak dibahas di bab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §6.5.</p>
+<p>Merumuskan antarmuka abstrak atas motivasi Subbab 15.A dan menjadi dasar analisis kompleksitas struktur linear di Subbab 15.C. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §6.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap Priority Queue otomatis stabil FIFO untuk kunci identik tanpa menambahkan nomor urut kedatangan.</p>
 </details>
@@ -1627,7 +1627,7 @@
 <h4>Batas Cakupan</h4>
 <p>Analisis batas kompleksitas implementasi berbasis list/array; implementasi heap dibahas di Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1–§9.2; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
+<p>Menguji batas kinerja implementasi linear dari kontrak Subbab 15.B dan memotivasi aplikasi konseptual di Subbab 15.D serta Heap di Buku 05. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §9.1–§9.2; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan array atau linked list terurut untuk Priority Queue berskala ribuan item aktif hingga CPU mengalami bottleneck.</p>
 </details>
@@ -1644,11 +1644,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Selama !pq.empty(): (t, ev) = pq.extract(); clock = t; proses(ev) yang dapat memanggil pq.insert(t + delta, ev_baru).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Simulator menerima Event A (t=12 ms), Event B (t=5 ms), Event C (t=9 ms). Min-PQ mengekstrak B (t=5); B memicu Event D (t=7). Ekstraksi berikutnya berurutan D (7) -&gt; C (9) -&gt; A (12) tanpa iterasi kosong per 1 ms. Latihan: Jelaskan mengapa FIFO BFS gagal menemukan rute terpendek pada peta jalan dengan bobot jarak antar-persimpangan berbeda.</p>
+<p>Simulator menerima Event A (t=12 ms), Event B (t=5 ms), Event C (t=9 ms). Min-PQ mengekstrak B (t=5); B memicu Event D (t=7). Ekstraksi berikutnya berurutan D (7) -&gt; C (9) -&gt; A (12) tanpa iterasi kosong per 1 ms. Latihan: Telusuri urutan eksekusi 4 kejadian berikut pada simulator DES berbasis Min-PQ: (t=10 ms, A), (t=3 ms, B memicu E pada t=8 ms), (t=15 ms, C), dan (t=6 ms, D).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola pemakaian konseptual ADT Priority Queue; bukti kebenaran penuh Dijkstra dibahas di buku teori graf.</p>
 <h4>Keterkaitan</h4>
-<p>Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §4.4 &amp; §6.1; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
+<p>Memetakan kontrak Subbab 15.B ke masalah dunia nyata setelah membuktikan batas linear Subbab 15.C, dan diakhiri penegasan batas cakupan di Subbab 15.E. Sumber: Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §4.4 &amp; §6.1; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan FIFO queue untuk graf berbobot dengan anggapan simpul yang pertama dikunjungi pasti berbiaya minimum.</p>
 </details>
@@ -1669,7 +1669,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penegasan batas cakupan seri: TIDAK membahas detail implementasi Binary Heap, Indexed Heap, maupun Fibonacci Heap di Buku 02.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §6.1–§6.5; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
+<p>Menutup rangkaian Bab 15 dengan menyerahkan detail implementasi Binary Heap dan Fibonacci Heap ke Buku 05, lalu berlanjut ke varian queue khusus di Bab 16. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §6.1–§6.5; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §2.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menghafal atau mengimplementasikan kode sift-down/decrease-key sebelum memahami kontrak ADT dan sifat pohon lengkap.</p>
 </details>
@@ -1695,7 +1695,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola antrean tunda di memori; implementasi berbasis heap skala besar dibahas di Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
+<p>Mengembangkan konsep penjadwalan waktu tunda dari DLQ/backoff Bab 12.D dan mendahului struktur timer O(1) pada Subbab 16.B. Sumber: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan polling loop setiap 1 ms pada antrean delay kosong atau memakai wall clock yang rentan melompat mundur saat NTP aktif.</p>
 </details>
@@ -1716,7 +1716,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Hashed Timing Wheel satu lapis (single-level); hierarchical timing wheel multi-lapis adalah perluasan lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5; James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §3.5 (Timer Management).</p>
+<p>Mengoptimalkan pengelolaan timer dari Delay Queue Subbab 16.A menggunakan prinsip ring buffer Bab 2, sebelum membahas agregasi throughput di Subbab 16.C. Sumber: Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5; James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §3.5 (Timer Management).</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih resolusi Δt terlalu kecil (misal 1 µs) tanpa batas sehingga CPU habis hanya untuk memajukan jarum tick meskipun ember kosong.</p>
 </details>
@@ -1737,7 +1737,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada desain antrean batching/coalescing di sisi aplikasi.</p>
 <h4>Keterkaitan</h4>
-<p>Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2.</p>
+<p>Melengkapi strategi pengendalian beban Subbab 13.E dan berlanjut ke isolasi keadilan antrean multi-penyewa pada Subbab 16.D. Sumber: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan batching tanpa batas waktu tunggu T_max sehingga saat trafik sepi, item terakhir terjebak selamanya menunggu kuota B penuh.</p>
 </details>
@@ -1758,7 +1758,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Fair Queueing dan pengantar Deficit Round-Robin; Weighted Fair Queueing berbasis heap berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §4.3 / §9.3; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
+<p>Menerapkan gagasan Round-Robin Bab 11.B ke banyak antrean penyewa setelah optimasi batching Subbab 16.C dan dipakai pada studi kasus Worker Pool Bab 18.C. Sumber: James F. Kurose &amp; Keith W. Ross, Computer Networking, 8th Ed. (2020), §4.2; Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu antrean global untuk semua klien SaaS sehingga satu klien yang mengirim lonjakan skrip otomatis melumpuhkan semua klien lain.</p>
 </details>
@@ -1779,7 +1779,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengantar konseptual append-log file tunggal; replikasi partisi dan konsensus terdistribusi berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11 (Partitioned Logs); Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 13 (File-System Implementation).</p>
+<p>Menutup Bab 16 dengan memperluas antrean RAM dari Bab 13–16 ke persistensi disk, lalu berlanjut ke aspek keamanan dan pengujian di Bab 17. Sumber: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11 (Partitioned Logs); Abraham Silberschatz dkk., Operating System Concepts, 10th Ed. (2018), Bab 13 (File-System Implementation).</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpan committed_head_offset hanya di RAM tanpa menulisnya ke disk sehingga saat restart seluruh antrean diproses ulang dari awal.</p>
 </details>
@@ -1805,7 +1805,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada batas kedalaman parser dan rekursi; mitigasi eksploitasi buffer overflow biner dibahas di keamanan sistem.</p>
 <h4>Keterkaitan</h4>
-<p>Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §3.7 &amp; §3.10; Alfred V. Aho dkk., Compilers, 2nd Ed. (2006), §2.4.</p>
+<p>Mengamankan mekanisme Call Stack dan parser Bab 2–5 dari input berbahaya, serta dilanjutkan dengan pencegahan kebocoran memori pada Subbab 17.B. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, CS:APP, 3rd Ed. (2016), §3.7 &amp; §3.10; Alfred V. Aho dkk., Compilers, 2nd Ed. (2006), §2.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Mempercayai input pengguna selalu wajar sehingga parser rekursif atau stack dibiarkan tumbuh tanpa batas max_depth.</p>
 </details>
@@ -1826,7 +1826,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada bahasa dengan Garbage Collector maupun smart pointer (seperti std::shared_ptr di C++).</p>
 <h4>Keterkaitan</h4>
-<p>Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 7 (Heap Memory Best Practices); Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3 (Loitering).</p>
+<p>Melengkapi praktik aman implementasi array Bab 1.C dan Subbab 17.A sebelum membahas pemantauan antrean macet di Subbab 17.C. Sumber: Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 7 (Heap Memory Best Practices); Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3 (Loitering).</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya menurunkan indeks top-- pada stack berbasis array referensi lalu heran mengapa penggunaan heap RAM terus menanjak.</p>
 </details>
@@ -1847,7 +1847,7 @@
 <h4>Batas Cakupan</h4>
 <p>Observabilitas tingkat antrean aplikasi dan worker pool.</p>
 <h4>Keterkaitan</h4>
-<p>Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2 &amp; Bab 6; Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11.</p>
+<p>Menghubungkan metrik antrean Subbab 12.E dengan pertahanan produksi Subbab 17.B serta menjadi dasar validasi otomatis di Subbab 17.D. Sumber: Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 2 &amp; Bab 6; Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya memantau rata-rata panjang antrean (queue length) tanpa memantau usia item terlama di kepala antrean.</p>
 </details>
@@ -1868,7 +1868,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pengujian fungsional dan properti untuk modul stack, queue, parser, dan penjelajahan graf.</p>
 <h4>Keterkaitan</h4>
-<p>Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1–§6.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §7.6.</p>
+<p>Memvalidasi kebenaran parser Bab 4–5 dan BFS/DFS Bab 8–10 setelah aspek observabilitas Subbab 17.C, lalu diukur latensinya di Subbab 17.E. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6.1–§6.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §7.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya menguji skenario jalur mulus (happy path) seperti push 3 item lalu pop 3 item tanpa pernah menguji wrap-around saat penuh dan resize.</p>
 </details>
@@ -1889,7 +1889,7 @@
 <h4>Batas Cakupan</h4>
 <p>Profiling latensi dan alokasi memori pada implementasi stack/queue.</p>
 <h4>Keterkaitan</h4>
-<p>Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 12 (Benchmarking); Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 2 &amp; Bab 7.</p>
+<p>Menutup Bab 17 dengan menghubungkan alokasi memori Subbab 17.B dan pengujian Subbab 17.D ke dampak p99 produksi sebelum studi kasus terpadu di Bab 18. Sumber: Brendan Gregg, Systems Performance, 2nd Ed. (2020), Bab 12 (Benchmarking); Scott Oaks, Java Performance, 2nd Ed. (2020), Bab 2 &amp; Bab 7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengukur performa antrean hanya menggunakan rata-rata latensi pada beban rendah lalu terkejut saat p99 meledak di jam sibuk produksi.</p>
 </details>
@@ -1911,13 +1911,13 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Setiap operasi biner yang keluar dari stack operator mengambil dua sub-pohon (right = pop(val); left = pop(val)) lalu men-push simpul Node(op, left, right).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Masukan: '-(3 + 4 * 2) ^ 2'. Lexer mengenali '-' di awal sebagai uner u-. Shunting-Yard menghasilkan RPN: [3, 4, 2, *, +, u-, 2, ^]. Pembangunan AST menumpuk simpul hingga membentuk pohon berakar '^' dengan anak kiri 'u-(+(3, *(4, 2)))' = -11 dan anak kanan 2. Evaluasi menghasilkan (-11)^2 = 121. Jika masukan '3 + * 2', stack nilai hanya punya 1 operan saat '*' diproses sehingga galat SyntaxError pada token ke-3 langsung dilaporkan. Latihan: Telusuri isi stack operator dan stack simpul AST saat memproses ekspresi '2 ^ 3 ^ 2 - 1'.</p>
+<p>Masukan: '-(3 + 4 * 2) ^ 2'. Lexer mengenali '-' di awal sebagai uner u- dengan presedensi di bawah '^'. Shunting-Yard menghasilkan RPN: [3, 4, 2, *, +, 2, ^, u-]. Pembangunan AST menumpuk simpul hingga membentuk pohon berakar 'u-' dengan anak '^(+(3, *(4, 2)), 2)' = 11^2 = 121, lalu dinegasikan menjadi -121. Jika masukan '3 + * 2', stack nilai hanya punya 1 operan saat '*' diproses sehingga galat SyntaxError pada token ke-3 langsung dilaporkan. Latihan: Telusuri isi stack operator dan stack simpul AST saat memproses ekspresi '3 + 2 ^ 2 ^ 3 / -4'.</p>
 <h4>Batas Cakupan</h4>
 <p>Studi kasus integrasi compiler mini untuk ekspresi aritmetika; parsing bahasa pemrograman penuh menjadi cakupan buku teknik kompilasi.</p>
 <h4>Keterkaitan</h4>
-<p>Alfred V. Aho dkk., Compilers: Principles, Techniques, and Tools, 2nd Ed. (2006), §2.5; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
+<p>Menyatukan materi RPN, Shunting-Yard, dan AST dari Bab 4 serta stack mesin Bab 5.C–D, dan berlanjut ke studi kasus graf pada Subbab 18.B. Sumber: Alfred V. Aho dkk., Compilers: Principles, Techniques, and Tools, 2nd Ed. (2006), §2.5; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011), §1.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Memakai evaluator dua-stack murni tanpa membedakan minus uner dari minus biner sehingga ekspresi '-5 + 3' langsung gagal.</p>
+<p>Tidak memvalidasi kecukupan operan di stack nilai saat membentuk simpul AST operator biner atau mengabaikan sisa token setelah evaluasi sehingga ekspresi cacat gagal tanpa lokasi galat.</p>
 </details>
 <details>
 <summary><h3>B. Studi Kasus 2: Penyelesai Labirin Multi-Source BFS dan Rekonstruksi Jalur</h3></summary>
@@ -1936,7 +1936,7 @@
 <h4>Batas Cakupan</h4>
 <p>Studi kasus BFS grid tak berbobot; labirin berbobot biaya berbeda memerlukan 0-1 BFS (Deque) atau Dijkstra (Buku 05).</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §20.2 (Breadth-First Search); Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §7.6.</p>
+<p>Mengintegrasikan Multi-Source BFS dan rekonstruksi jalur Bab 8–9 setelah studi kasus compiler Subbab 18.A, lalu beralih ke arsitektur worker pada Subbab 18.C. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §20.2 (Breadth-First Search); Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §7.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjalankan BFS terpisah untuk setiap sumber hingga kompleksitas membengkak menjadi O(|S| × R × C), padahal cukup satu kali Multi-Source BFS.</p>
 </details>
@@ -1957,7 +1957,7 @@
 <h4>Batas Cakupan</h4>
 <p>Studi kasus desain worker pool dalam satu proses; sistem antrean terdistribusi lintas mesin dibahas di buku arsitektur sistem.</p>
 <h4>Keterkaitan</h4>
-<p>Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), Bab 9 (Thread Pools).</p>
+<p>Menyatukan DLQ Bab 12.D, backpressure Bab 13.E, dan Fair Queueing Bab 16.D sebelum merangkum seluruh struktur ke matriks keputusan Subbab 18.D. Sumber: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 11; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019), Bab 9 (Thread Pools).</p>
 <h4>Kesalahan umum</h4>
 <p>Membiarkan tugas gagal dikembalikan ke kepala antrean tanpa batas retry sehingga satu pesan rusak memblokir seluruh worker pool selamanya.</p>
 </details>
@@ -1978,7 +1978,7 @@
 <h4>Batas Cakupan</h4>
 <p>Sintesis seluruh struktur yang dibahas di Buku 02 beserta batasannya terhadap Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §3.1–§3.2.</p>
+<p>Mensintesis kriteria pemilihan dari Bab 1–17 setelah studi kasus Bab 18.A–C dan menjadi pijakan sebelum transisi ke Buku 03 pada Subbab 18.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020), §3.1–§3.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan satu struktur serbaguna (misal selalu memakai list/array dinamis dengan pop(0)) untuk semua kasus hingga muncul bottleneck O(n²).</p>
 </details>
@@ -1999,7 +1999,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penutup kurikulum Buku 02 dan pengantar ke Buku 03 dalam rumpun Struktur Data.</p>
 <h4>Keterkaitan</h4>
-<p>Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1–§10.4; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6–§8.</p>
+<p>Menutup keseluruhan Buku 02 dengan menghubungkan matriks keputusan Subbab 18.D ke Buku 03 (Linked List Lanjut dan Pohon Dasar) serta Buku 05 (Heap dan Priority Queue). Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022), §10.1–§10.4; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014), §6–§8.</p>
 <h4>Kesalahan umum</h4>
 <p>Melompat ke struktur pohon dan graf kompleks tanpa menguasai mekanisme eksplisit stack (DFS/backtracking) dan FIFO queue (BFS) terlebih dahulu.</p>
 </details>
