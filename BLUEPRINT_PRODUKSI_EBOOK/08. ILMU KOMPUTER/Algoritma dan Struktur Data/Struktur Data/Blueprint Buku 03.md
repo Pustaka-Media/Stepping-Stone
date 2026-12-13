@@ -261,7 +261,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Skema inti FNV-1a 32-bit: hash = 2166136261; untuk tiap byte b: hash = ((hash ^ b) × 16777619) mod 2³².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada FNV-1a 32-bit untuk 1 byte 'A' (0x41 = 65): hash awal = 0x811c9dc5; XOR 0x41 -&gt; 0x811c9d84; dikali 16777619 mod 2³² -&gt; 0x3b8c074c. Untuk 'B' (0x42): hasil menjadi 0x3e8c0bff; perubahan 2 bit input mengubah 11 bit keluaran 32-bit. Latihan: Jelaskan mengapa FNV-1a lebih baik daripada FNV-1 (kali dulu baru XOR) pada karakter terakhir string.</p>
+<p>Pada FNV-1a 32-bit untuk 1 byte 'A' (0x41 = 65): hash awal = 0x811c9dc5; XOR 0x41 -&gt; 0x811c9d84; dikali 16777619 (0x01000193) mod 2³² -&gt; 0xC40BF6CC. Untuk 'B' (0x42): hasil menjadi 0xC70BFB85; selisih XOR keluaran (0x03000D49) mengubah 8 bit pada input 1 byte (avalanche penuh tercapai pada input multi-byte). Latihan: Jelaskan mengapa FNV-1a lebih baik daripada FNV-1 (kali dulu baru XOR) pada karakter terakhir string.</p>
 <h4>Batas Cakupan</h4>
 <p>Hash non-kriptografis cepat untuk tabel RAM; tidak cocok untuk verifikasi integritas keamanan.</p>
 <h4>Keterkaitan</h4>
@@ -652,7 +652,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pilihan antara Chaining dan Open Addressing ditentukan oleh fungsi biaya (ukuran entri, rasio delete, sensitivitas α, dan kebutuhan pointer stability).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pada α = 0,75 untuk data 16-byte: Open Addressing memakan ~21 byte/entri (1 cache line), sedangkan Chaining memakan ~58 byte/entri (2–3 cache miss).</p>
+<p>Pada α = 0,75 untuk data 16-byte: Open Addressing memakan ~21 byte/entri (1 cache line), sedangkan Chaining dengan node 48 byte (termasuk alignment/header allocator) memakan ~58,7 byte/entri (2–3 cache miss).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dua kasus kontras: (1) Kamus koordinat 2D (int32, int32) berjumlah 1 juta tanpa banyak delete -&gt; Open Addressing (Linear/Robin Hood) hanya memakan ~11 MB dan unggul 3× lebih cepat karena L1 cache. (2) Peta sesi pengguna berisi struct 512 byte dengan 50% operasi delete -&gt; Separate Chaining (atau Open Addressing menyimpan pointer) menghindari penyalinan 512 byte dan penumpukan tombstone. Latihan: Tentukan strategi collision paling tepat untuk (a) set integer 64-bit statis berkapasitas 5 juta elemen dan (b) cache objek profil 2 KB dengan mutasi delete tinggi.</p>
 <h4>Batas Cakupan</h4>
@@ -749,7 +749,7 @@
 <h4>Keterkaitan</h4>
 <p>Melanjutkan pembuktian amortisasi pada Subbab C dan menjadi prasyarat manajemen memori pada kasus nyata Redis Bab 13 serta Memcached Bab 14. Rujukan: Cormen dkk., Introduction to Algorithms, Edisi ke-4 (2022), §17.4; Knuth, The Art of Computer Programming Vol. 3, Edisi ke-2 (1998), §6.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Memicu shrink tepat pada setengah kapasitas ekspansi (misal expand di n = m/2 dan shrink di n = m/4?—tunggu: jika expand di n = m dan shrink di n = m/2), yang menciptakan siklus osilasi berbiaya Θ(n) per operasi pada pola insert-delete bergantian.</p>
+<p>Memicu shrink tepat pada setengah kapasitas ekspansi (misalnya melakukan ekspansi ke 2m saat n = m, lalu langsung menyusutkan ke m/2 saat n = m/2), yang menciptakan siklus osilasi berbiaya Θ(n) per operasi pada pola insert-delete bergantian.</p>
 </details>
 <details>
 <summary><h3>E. Stop-the-World Spike vs Pengantar Incremental Rehashing</h3></summary>
@@ -921,7 +921,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan split saat bucket B (local depth i) penuh: (1) Jika i &lt; d, buat bucket B', naikkan i menjadi i + 1 pada B dan B', pisahkan rekaman B berdasarkan bit ke-(i+1), lalu arahkan setengah pointer direktori dari B ke B'. (2) Jika i == d, gandakan direktori (d ← d + 1, ukuran 2^d menjadi 2^(d+1) dengan menyalin pointer), lalu lakukan split seperti langkah (1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misal kapasitas bucket = 2, d = 1 (direktori [0, 1]), B₀ (i=1) berisi {0001, 0100} tidak—ambil 1 bit MSB: {001, 011} di B₀, {101} di B₁ (i=1). Sisip 010 ke B₀ (penuh, i=1 == d=1): direktori digandakan ke d=2 ([00, 01, 10, 11]), B₀ dipecah menjadi B₀₀ (i=2: prefiks 00 → {001}) dan B₀₁ (i=2: prefiks 01 → {011, 010}), sementara pointer 10 dan 11 tetap menunjuk B₁ (i=1). Latihan: Lakukan simulasi Extendible Hashing (kapasitas bucket = 2, pakai 3 bit MSB) untuk urutan penyisipan hash biner: 000, 001, 100, 010, 110.</p>
+<p>Misal kapasitas bucket = 2, d = 1 (direktori [0, 1]) memakai prefiks bit MSB 3-bit: B₀ (i=1) berisi {001, 011} dan B₁ (i=1) berisi {101}. Sisip 010 ke B₀ (penuh, i=1 == d=1): direktori digandakan ke d=2 ([00, 01, 10, 11]), B₀ dipecah menjadi B₀₀ (i=2: prefiks 00 → {001}) dan B₀₁ (i=2: prefiks 01 → {011, 010}), sementara pointer 10 dan 11 tetap menunjuk B₁ (i=1). Latihan: Lakukan simulasi Extendible Hashing (kapasitas bucket = 2, pakai 3 bit MSB) untuk urutan penyisipan hash biner: 000, 001, 100, 010, 110.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas direktori biner dinamis; penggabungan bucket (coalescing) saat penghapusan mengikuti aturan kebalikan dari split.</p>
 <h4>Keterkaitan</h4>
@@ -1847,7 +1847,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas bug penggunaan tingkat aplikasi; kontrak formal hash telah dibahas pada Bab 3 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan kontrak imutabilitas Bab 3 Subbab E dengan kasus debugging nyata. Rujukan: Goodrich dkk., Data Structures and Algorithms in Java, Edisi ke-6 (2014), §10.2.1; Oaks, Java Performance, Edisi ke-2 (2020), Bab 7.</p>
+<p>Mengaitkan kontrak equals/hashCode Bab 3 Subbab D dan imutabilitas Bab 3 Subbab E dengan kasus debugging nyata. Rujukan: Goodrich dkk., Data Structures and Algorithms in Java, Edisi ke-6 (2014), §10.2.1; Oaks, Java Performance, Edisi ke-2 (2020), Bab 7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan std::hash atau Python hash() sebagai checksum permanen di database atau protokol jaringan.</p>
 </details>
@@ -1883,7 +1883,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Tail Latency (p99/p99.9) mengukur batas latensi 1% atau 0,1% permintaan paling lambat; pada tabel hash dinamis, lonjakan umumnya berasal dari stop-the-world rehash.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jika 100.000 operasi memakan 0,1 µs dan operasi ke-100.000 memicu rehash 20 ms: p50 = 0,1 µs, rata-rata = 0,3 µs, namun p99.99 = 20.000 µs (200.000× lebih lambat dari p50).</p>
+<p>Jika 100.000 operasi memakan 0,1 µs dan operasi ke-100.000 memicu rehash 20 ms: p50 = 0,1 µs, rata-rata = 0,3 µs, namun latensi maksimum (p99.999) melonjak ke 20.000 µs (200.000× lebih lambat dari p50).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Batch JSON 500.000 item: memakai HashMap::with_capacity(670_000) langsung mengalokasikan kapasitas final sekali di awal, meniadakan 19 rehash beruntun dan memangkas waktu muat hingga 45%. Latihan: Layanan memproses 20.000 req/s dan mengalami stop-the-world rehash 40 ms. Hitung jumlah request yang tertahan di antrean selama satu kejadian rehash tersebut.</p>
 <h4>Batas Cakupan</h4>
