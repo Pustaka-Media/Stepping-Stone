@@ -178,7 +178,7 @@
 
 <p><strong>Fokus Bab:</strong> Pemisahan dan perluasan tak-terbelah</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan s: N → M dengan ps = id_N. Pembaca mampu membuktikan bahwa M ≅ L ⊕ N jika tersedia peta bagian. Pembaca mampu membuktikan bahwa retraksi r: M → L dengan ri = id memberikan peta bagian. Pembaca mampu menunjukkan bahwa tidak ada peta bagian untuk Z₂ → Z pada reduksi modulo 2. Pembaca mampu membangun peta bagian ketika N bebas dengan mengangkat basis.</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan s: N → M dengan ps = id_N. Pembaca mampu membuktikan bahwa M ≅ L ⊕ N jika tersedia peta bagian. Pembaca mampu membuktikan bahwa retraksi r: M → L dengan ri = id memberikan peta bagian. Pembaca mampu menunjukkan bahwa tidak ada peta bagian untuk ℤ → ℤ₂ pada reduksi modulo 2. Pembaca mampu membangun peta bagian ketika N bebas dengan mengangkat basis.</p>
 
 <p><strong>Batas Bab:</strong> 0 → L -i→ M -p→ N → 0 adalah barisan eksak pendek.</p>
 
@@ -189,21 +189,21 @@
   <p><strong>Catatan:</strong> Linearitas membatasi pilihan angkatan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan section kanan s:N→M bagi p:M→N dengan p∘s=id_N serta memeriksa linearitasnya.</p>
+<p>Pembaca mampu mendefinisikan penampang kanan s:N→M bagi p:M→N dengan p∘s=id_N serta memeriksa linearitasnya.</p>
 <h4>Poin bahasan</h4>
-<p>Section kanan bagi p memenuhi p∘s=id_N: setiap n∈N dikirim ke unsur M yang dipetakan kembali ke n. Section harus R-linear; pemilihan prapeta satu per satu belum menjamin linearitas. Dalam urutan eksak pendek 0→L→ᵢM→ᵖN→0, section kanan menjadi kriteria pemecahan.</p>
+<p>penampang kanan bagi p memenuhi p∘s=id_N: setiap n∈N dikirim ke unsur M yang dipetakan kembali ke n. penampang harus R-linear; pemilihan prapeta satu per satu belum menjamin linearitas. Dalam urutan eksak pendek 0→L→ᵢM→ᵖN→0, penampang kanan menjadi kriteria pemecahan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk p:M→N R-linear, section kanan ialah s:N→M R-linear dengan p∘s=id_N. Komposisi p∘s bertipe N→N, sedangkan s∘p bertipe M→M dan umumnya bukan identitas.</p>
+<p>Untuk p:M→N R-linear, penampang kanan ialah s:N→M R-linear dengan p∘s=id_N. Komposisi p∘s bertipe N→N, sedangkan s∘p bertipe M→M dan umumnya bukan identitas.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa sumber dan sasaran, lalu pastikan p∘s:N→N. Buktikan linearitas s dan hitung p(s(n))=n untuk setiap n∈N. Surjektivitas p menjamin prapeta setiap n, bukan pilihan prapeta yang linear.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk p:ℤ⊕ℤ→ℤ, p(a,b)=b, pemetaan s(n)=(0,n) linear dan memenuhi p(s(n))=n. Latihan: Hitung s(3) dan p(s(3)). (Kunci: s(3)=(0,3) dan p(s(3))=3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Di sini hanya dibahas keberadaan section kanan; kesetaraannya dengan pemecahan urutan eksak dibuktikan pada subbab terkait. Pemilihan prapeta sebagai pemetaan himpunan tidak cukup menyimpulkan pemecahan sebagai modul.</p>
+<p>Di sini hanya dibahas keberadaan penampang kanan; kesetaraannya dengan pemecahan urutan eksak dibuktikan pada subbab terkait. Pemilihan prapeta sebagai pemetaan himpunan tidak cukup menyimpulkan pemecahan sebagai modul.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-01D, B23-04D; Pemakai: B26-02B, B26-02D, B26-02E, B26-14D; Orientasi: tidak dinyatakan; Catatan: B26-01D; B23-04D. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Surjektivitas p hanya menjamin prapeta tiap unsur, bukan section kanan linear. Syaratnya p∘s=id_N, bukan s∘p=id_M.</p>
+<p>Surjektivitas p hanya menjamin prapeta tiap unsur, bukan penampang kanan linear. Syaratnya p∘s=id_N, bukan s∘p=id_M.</p>
 </details>
 
 <details>
@@ -215,17 +215,17 @@
   <p><strong>Catatan:</strong> Keeksakan menyediakan sisa angkatan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan urutan eksak pendek 0→L→ᵢM→ᵖN→0 terpecah jika p memiliki section kanan.</p>
+<p>Pembaca mampu membuktikan urutan eksak pendek 0→L→ᵢM→ᵖN→0 terpecah jika p memiliki penampang kanan.</p>
 <h4>Poin bahasan</h4>
 <p>Misalkan s:N→M R-linear dan p∘s=id_N. Definisikan Φ:L⊕N→M dengan Φ(l,n)=i(l)+s(n). Karena ker p=im i dan i injektif, m−s(p(m)) berada di im i untuk setiap m∈M. Unsur ini berasal dari tepat satu l∈L, sehingga Φ surjektif dan inversnya dapat ditentukan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Urutan 0→L→ᵢM→ᵖN→0 eksak berarti i injektif, im i=ker p, dan p surjektif. Jika p memiliki section s, Φ(l,n)=i(l)+s(n) merupakan isomorfisme L⊕N→M. Inversnya Φ⁻¹(m)=(i⁻¹(m−s(p(m))),p(m)); i⁻¹ hanya diterapkan pada im i.</p>
+<p>Urutan 0→L→ᵢM→ᵖN→0 eksak berarti i injektif, im i=ker p, dan p surjektif. Jika p memiliki penampang s, Φ(l,n)=i(l)+s(n) merupakan isomorfisme L⊕N→M. Inversnya Φ⁻¹(m)=(i⁻¹(m−s(p(m))),p(m)); i⁻¹ hanya diterapkan pada im i.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk m∈M, p(m−s(p(m)))=p(m)−p(s(p(m)))=0, sehingga m−s(p(m))∈im i. Ada l tunggal dengan i(l)=m−s(p(m)), karena i injektif; maka Φ(l,p(m))=m. Jika Φ(l,n)=0, penerapan p memberi n=0, lalu i(l)=0 dan l=0. Jadi Φ isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk 0→ℤ→ᵢℤ⊕ℤ→ᵖℤ→0 dengan i(a)=(a,0), p(a,b)=b, dan s(n)=(0,n), diperoleh Φ(a,n)=(a,n). Latihan: Hitung Φ⁻¹(4,−2). (Kunci: Φ⁻¹(4,−2)=(4,−2).)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus invers memakai i⁻¹ hanya pada m−s(p(m)), yang terbukti berada di im i. Tidak setiap urutan eksak pendek terpecah; lihat subbab terkait untuk kriteria retraction.</p>
+<p>Rumus invers memakai i⁻¹ hanya pada m−s(p(m)), yang terbukti berada di im i. Tidak setiap urutan eksak pendek terpecah; lihat subbab terkait untuk kriteria retraksi.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02A, B26-01D; Pemakai: B26-02C, B26-17A, B26-18B; Orientasi: tidak dinyatakan; Catatan: B26-02A, B26-01D. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -239,21 +239,21 @@
   <p><strong>Catatan:</strong> Dua bentuk pemisahan saling ekuivalen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membangun section kanan dari retraction r:M→L dengan r∘i=id_L dalam urutan eksak pendek.</p>
+<p>Pembaca mampu membangun penampang kanan dari retraksi r:M→L dengan r∘i=id_L dalam urutan eksak pendek.</p>
 <h4>Poin bahasan</h4>
-<p>Misalkan 0→L→ᵢM→ᵖN→0 eksak dan r:M→L R-linear dengan r∘i=id_L. Untuk n∈N, pilih lift m dengan p(m)=n, lalu tetapkan s(n)=m−i(r(m)). Koreksi ini menghapus komponen L. Lift lain berbeda sebesar unsur im i, sehingga s bebas dari pilihan; p∘s=id_N.</p>
+<p>Misalkan 0→L→ᵢM→ᵖN→0 eksak dan r:M→L R-linear dengan r∘i=id_L. Untuk n∈N, pilih pengangkatan m dengan p(m)=n, lalu tetapkan s(n)=m−i(r(m)). Koreksi ini menghapus komponen L. pengangkatan lain berbeda sebesar unsur im i, sehingga s bebas dari pilihan; p∘s=id_N.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Retraction bagi i ialah r:M→L dengan r∘i=id_L. Karena ker p=im i, dua lift m dan m′ bagi n berbeda sebesar i(l), untuk l∈L. Jadi s(n)=m−i(r(m)) tidak bergantung pada lift.</p>
+<p>retraksi bagi i ialah r:M→L dengan r∘i=id_L. Karena ker p=im i, dua pengangkatan m dan m′ bagi n berbeda sebesar i(l), untuk l∈L. Jadi s(n)=m−i(r(m)) tidak bergantung pada pengangkatan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih lift m bagi n dan definisikan s(n)=m−i(r(m)). Jika m′=m+i(l), maka m′−i(r(m′))=m+i(l)−i(r(m)+r(i(l)))=m−i(r(m)), sebab r(i(l))=l. Karena p(i(r(m)))=0, p(s(n))=n; linearitas s mengikuti linearitas pemetaan terkait dan keunikan nilainya.</p>
+<p>Pilih pengangkatan m bagi n dan definisikan s(n)=m−i(r(m)). Jika m′=m+i(l), maka m′−i(r(m′))=m+i(l)−i(r(m)+r(i(l)))=m−i(r(m)), sebab r(i(l))=l. Karena p(i(r(m)))=0, p(s(n))=n; linearitas s mengikuti linearitas pemetaan terkait dan keunikan nilainya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada ℤ⊕ℤ, ambil i(a)=(a,0), r(a,b)=a, dan p(a,b)=b. Lift (0,n) memberi s(n)=(0,n). Latihan: Gunakan lift (5,3) untuk menghitung s(3). (Kunci: (5,3)−i(r(5,3))=(5,3)−(5,0)=(0,3).)</p>
+<p>Pada ℤ⊕ℤ, ambil i(a)=(a,0), r(a,b)=a, dan p(a,b)=b. pengangkatan (0,n) memberi s(n)=(0,n). Latihan: Gunakan pengangkatan (5,3) untuk menghitung s(3). (Kunci: (5,3)−i(r(5,3))=(5,3)−(5,0)=(0,3).)</p>
 <h4>Batas Cakupan</h4>
-<p>Konstruksi memerlukan keeksakan di tengah agar selisih lift berada di im i. Tanpa syarat itu, formula belum tentu bebas dari pilihan lift atau mendefinisikan section.</p>
+<p>Konstruksi memerlukan keeksakan di tengah agar selisih pengangkatan berada di im i. Tanpa syarat itu, formula belum tentu bebas dari pilihan pengangkatan atau mendefinisikan penampang.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02B, B26-01D; Pemakai: B26-18E; Orientasi: tidak dinyatakan; Catatan: B26-02B, B26-01D. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Kebebasan dari pilihan lift belum terbukti sebelum dipastikan selisihnya berada di im i. Tanda koreksi harus minus: m+i(r(m)) umumnya tidak menghapus komponen L.</p>
+<p>Kebebasan dari pilihan pengangkatan belum terbukti sebelum dipastikan selisihnya berada di im i. Tanda koreksi harus minus: m+i(r(m)) umumnya tidak menghapus komponen L.</p>
 </details>
 
 <details>
@@ -265,17 +265,17 @@
   <p><strong>Catatan:</strong> Bebas torsi menghalangi penampang linear.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa reduksi modulo 2, ℤ→ℤ/2ℤ, tak memiliki section kanan sebagai pemetaan ℤ-modul.</p>
+<p>Pembaca mampu membuktikan bahwa reduksi modulo 2, ℤ→ℤ/2ℤ, tak memiliki penampang kanan sebagai pemetaan ℤ-modul.</p>
 <h4>Poin bahasan</h4>
-<p>Pertimbangkan urutan 0→ℤ→ᵏ²ℤ→ᵖℤ/2ℤ→0, dengan k²(n)=2n dan p reduksi modulo 2. Jika section ℤ-linear s ada, 2s([1])=s(2[1])=s([0])=0. Karena ℤ bebas torsi, s([1])=0, sehingga p(s([1]))=[0]. Ini bertentangan dengan p∘s=id, yang mengharuskan p(s([1]))=[1].</p>
+<p>Pertimbangkan urutan 0 → ℤ →ᶠ ℤ →ᵖ ℤ/2ℤ → 0, dengan f(n) = 2n dan p reduksi modulo 2. Jika penampang ℤ-linear s ada, 2s([1])=s(2[1])=s([0])=0. Karena ℤ bebas torsi, s([1])=0, sehingga p(s([1]))=[0]. Ini bertentangan dengan p∘s=id, yang mengharuskan p(s([1]))=[1].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>[n] menyatakan kelas n dalam ℤ/2ℤ; k² mengalikan unsur ℤ dengan 2 dan p(n)=[n]. Urutan eksak karena k² injektif, citranya 2ℤ=ker p, dan p surjektif. Tidak terpecah berarti p tak memiliki section kanan ℤ-linear.</p>
+<p>[n] menyatakan kelas n dalam ℤ/2ℤ; k² mengalikan unsur ℤ dengan 2 dan p(n)=[n]. Urutan eksak karena k² injektif, citranya 2ℤ=ker p, dan p surjektif. Tidak terpecah berarti p tak memiliki penampang kanan ℤ-linear.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan section s ada. Karena 2[1]=[0], linearitas memberi 2s([1])=s([0])=0. Satu-satunya z∈ℤ dengan 2z=0 ialah 0, sehingga s([1])=0. Maka p(s([1]))=[0], bukan [1]; urutan tidak terpecah.</p>
+<p>Andaikan penampang s ada. Karena 2[1]=[0], linearitas memberi 2s([1])=s([0])=0. Satu-satunya z∈ℤ dengan 2z=0 ialah 0, sehingga s([1])=0. Maka p(s([1]))=[0], bukan [1]; urutan tidak terpecah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam urutan itu, s([1]) harus memenuhi 2s([1])=0 di ℤ. Latihan: Tentukan semua z∈ℤ dengan 2z=0, lalu bandingkan p(z) dengan [1]. (Kunci: z=0 saja, dan p(0)=[0]≠[1].)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen berlaku untuk urutan ℤ-modul ini, bukan semua urutan eksak pendek; banyak urutan lain memiliki section.</p>
+<p>Argumen berlaku untuk urutan ℤ-modul ini, bukan semua urutan eksak pendek; banyak urutan lain memiliki penampang.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02A, B23-10C; Pemakai: B26-03E, B26-05D, B26-14D; Orientasi: tidak dinyatakan; Catatan: B26-02A; B23-10C. Sumber: D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -289,11 +289,11 @@
   <p><strong>Catatan:</strong> Hasil bagi bebas cukup; submodul tak harus bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membangun section untuk surjeksi dengan sasaran bebas.</p>
+<p>Membangun penampang untuk surjeksi dengan sasaran bebas.</p>
 <h4>Poin bahasan</h4>
 <p>Angkat setiap unsur basis sasaran melalui surjeksi, lalu perluas secara linear. Diperoleh p∘s=id.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Modul bebas memiliki basis dengan penyajian linear berhingga yang tunggal. Section dibangun dengan mengangkat basis.</p>
+<p>Modul bebas memiliki basis dengan penyajian linear berhingga yang tunggal. penampang dibangun dengan mengangkat basis.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih m_b dengan p(m_b)=b, lalu tetapkan s(∑r_bb)=∑r_bm_b. Maka p∘s=id.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -303,7 +303,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-02A, B23-12D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-02A; B23-12D. Sumber: Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengangkat unsur saja belum membentuk section. Kebebasan sasaran memungkinkan perluasan linear.</p>
+<p>Mengangkat unsur saja belum membentuk penampang. Kebebasan sasaran memungkinkan perluasan linear.</p>
 </details>
 
 </details>
@@ -651,7 +651,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pemetaan seimbang N × T → (N/im f) ⊗ T, (n,t) ↦ (n+im f) ⊗ t, menginduksi pemetaan dari (N ⊗ T)/im(f ⊗ id_T). Arah balik diinduksi oleh n ⊗ t ↦ (n ⊗ t)+im(f ⊗ id_T). Kedua komposisinya identitas pada tensor murni, yang membangkitkan modul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk f: ℤ → ℤ berupa perkalian 6 dan T = ℤ/8ℤ, (coker f) ⊗ T ≅ (ℤ/6ℤ) ⊗ (ℤ/8ℤ) ≅ ℤ/2ℤ. Latihan: Hitung T/6T untuk T = ℤ/8ℤ. (Kunci: T/6T ≅ ℤ/4ℤ.)</p>
+<p>Untuk f: ℤ → ℤ berupa perkalian 6 dan T = ℤ/8ℤ, (coker f) ⊗ T ≅ (ℤ/6ℤ) ⊗ (ℤ/8ℤ) ≅ ℤ/2ℤ. Latihan: Hitung T/6T untuk T = ℤ/8ℤ. (Kunci: T/6T ≅ ℤ/2ℤ, karena 6(ℤ/8ℤ) = {0, 2, 4, 6} berorde 4 sehingga hasil baginya berorde 8/4 = 2.)</p>
 <h4>Batas Cakupan</h4>
 <p>f tidak harus injektif. Hasil ini mengidentifikasi hasil bagi, bukan menyatakan tensor mempertahankan kernel.</p>
 <h4>Keterkaitan</h4>
@@ -767,7 +767,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tuliskan dua diferensial berturut-turut: Cᵢ →ᵈᵢ Cᵢ₋₁ →ᵈᵢ₋₁ Cᵢ₋₂. Periksa bahwa komposisi Cᵢ→Cᵢ₋₂ nol untuk setiap i.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil C₂=C₁=C₀=ℤ, d₂=0, d₁(n)=2n, dan d₀=0. Maka d₁∘d₂=0. Latihan: Untuk d₂(n)=3n dan d₁=0 pada kompleks ℤ³→ℤ²→ℤ, hitung d₁∘d₂. (Kunci: Pemetaan nol.)</p>
+<p>Ambil C₂=C₁=C₀=ℤ, d₂=0, d₁(n)=2n, dan d₀=0. Maka d₁∘d₂=0. Latihan: Untuk d₂(n)=3n dan d₁=0 pada kompleks ℤ → ℤ → ℤ (pada derajat 2, 1, dan 0), hitung d₁∘d₂. (Kunci: Pemetaan nol.)</p>
 <h4>Batas Cakupan</h4>
 <p>Urutan kompleks ditulis dari derajat tinggi ke rendah. Homologi dan pemecahan kompleks belum dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -855,7 +855,7 @@
 </details>
 
 <details>
-  <summary><h3>E. Konvensi kompleks ko-rantai</h3></summary>
+  <summary><h3>E. Konvensi kompleks korantai</h3></summary>
   <p><strong>ID:</strong> B26-06E</p>
 
   <p><strong>Peran:</strong> fondasi</p>
@@ -863,21 +863,21 @@
   <p><strong>Catatan:</strong> Arah pemetaan diferensial menentukan indeks batas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan kompleks rantai, yang diferensialnya menurunkan derajat, dari kompleks kokantai, yang diferensialnya menaikkan derajat.</p>
+<p>Pembaca mampu membedakan kompleks rantai, yang diferensialnya menurunkan derajat, dari kompleks korantai, yang diferensialnya menaikkan derajat.</p>
 <h4>Poin bahasan</h4>
-<p>Kompleks kokantai memakai indeks superskrip, diferensial berderajat satu, dan syarat komposisi nol. Pemetaan kokantai harus sesuai dengan diferensial yang menaikkan derajat.</p>
+<p>Kompleks korantai memakai indeks superskrip, diferensial berderajat satu, dan syarat komposisi nol. Pemetaan korantai harus sesuai dengan diferensial yang menaikkan derajat.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kompleks kokantai C• memiliki homomorfisme dⁱ:Cⁱ→Cⁱ⁺¹ dengan dⁱ⁺¹∘dⁱ=0. Kohomologi derajat i adalah Hⁱ=ker dⁱ/im dⁱ⁻¹.</p>
+<p>Kompleks korantai C• memiliki homomorfisme dⁱ:Cⁱ→Cⁱ⁺¹ dengan dⁱ⁺¹∘dⁱ=0. Kohomologi derajat i adalah Hⁱ=ker dⁱ/im dⁱ⁻¹.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk pemetaan kokantai α:C•→D•, syaratnya dᴰⁱ∘αⁱ=αⁱ⁺¹∘dᶜⁱ. Tentukan kernel dan citra dengan indeks tepat sebelum membentuk kuosien kohomologi.</p>
+<p>Untuk pemetaan korantai α:C•→D•, syaratnya dᴰⁱ∘αⁱ=αⁱ⁺¹∘dᶜⁱ. Tentukan kernel dan citra dengan indeks tepat sebelum membentuk kuosien kohomologi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil C⁰=ℤ, C¹=ℤ, d⁰(n)=2n, dan Cⁱ=0 untuk i selain 0 dan 1. Maka H¹=ℤ/2ℤ. Latihan: Tentukan H⁰ kompleks ini. (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Notasi homologi Hᵢ untuk kompleks rantai perlu disesuaikan indeksnya pada kompleks kokantai. Hubungan umum kompleks Hom dan kompleks kokantai tidak dibahas.</p>
+<p>Notasi homologi Hᵢ untuk kompleks rantai perlu disesuaikan indeksnya pada kompleks korantai. Hubungan umum kompleks Hom dan kompleks korantai tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-06A; Pemakai: B26-07E, B26-08E, B26-13A, B26-15F; Orientasi: tidak dinyatakan; Catatan: B26-06A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan Bab 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Pada kompleks kokantai dⁱ menuju derajat i+1, bukan i−1. Kohomologi Hⁱ memakai im dⁱ⁻¹ sebagai penyebut, bukan im dⁱ.</p>
+<p>Pada kompleks korantai dⁱ menuju derajat i+1, bukan i−1. Kohomologi Hⁱ memakai im dⁱ⁻¹ sebagai penyebut, bukan im dⁱ.</p>
 </details>
 
 </details>
@@ -888,7 +888,7 @@
 
 <p><strong>Fokus Bab:</strong> Homologi dan kohomologi konkret</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu membentuk hasil bagi siklus modulo batas. Pembaca mampu membuktikan bahwa H_i = 0 jika dan hanya jika kompleks eksak di C_i. Pembaca mampu membuktikan bahwa pemetaan rantai memberikan peta homologi H_i(α)[z] = [α_i z]. Pembaca mampu menghitung homologi Z₆ dengan peta perkalian 2, yaitu Z₆ → Z₆, pada derajat 1 dan 0. Pembaca mampu menghitung H₀ dan H₁ untuk kompleks kokantai N -×m→ N. Pembaca mampu membedakan jenis hasil bagi meskipun contoh-contoh siklik berhingga tampak serupa.</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu membentuk hasil bagi siklus modulo batas. Pembaca mampu membuktikan bahwa H_i = 0 jika dan hanya jika kompleks eksak di C_i. Pembaca mampu membuktikan bahwa pemetaan rantai memberikan peta homologi H_i(α)[z] = [α_i z]. Pembaca mampu menghitung homologi Z₆ dengan peta perkalian 2, yaitu Z₆ → Z₆, pada derajat 1 dan 0. Pembaca mampu menghitung H₀ dan H₁ untuk kompleks korantai N -×m→ N. Pembaca mampu membedakan jenis hasil bagi meskipun contoh-contoh siklik berhingga tampak serupa.</p>
 
 <p><strong>Batas Bab:</strong> H_i = Z_i/B_i; H^i = ker d^i/im d^(i−1).</p>
 
@@ -1002,12 +1002,12 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Kokernel berada pada derajat 1 untuk kompleks kokantai ini.</p>
+  <p><strong>Catatan:</strong> Kokernel berada pada derajat 1 untuk kompleks korantai ini.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung H⁰ dan H¹ kompleks kokantai dua suku N —×m→ N.</p>
+<p>Pembaca mampu menghitung H⁰ dan H¹ kompleks korantai dua suku N —×m→ N.</p>
 <h4>Poin bahasan</h4>
-<p>Diferensial kokantai menaikkan derajat. H⁰ adalah kernel diferensial keluar dari derajat 0; H¹ adalah kuosien suku derajat 1 oleh citra diferensial masuk.</p>
+<p>Diferensial korantai menaikkan derajat. H⁰ adalah kernel diferensial keluar dari derajat 0; H¹ adalah kuosien suku derajat 1 oleh citra diferensial masuk.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk N di derajat 0 dan 1 dengan δ⁰(n)=mn, definisikan N[m]={n∈N:mn=0}. Maka H⁰=N[m] dan H¹=N/mN.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1015,7 +1015,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk N=ℤ dan m=2, perkalian 2 berkernel nol dan bercitra 2ℤ, sehingga H⁰=0 dan H¹≅ℤ/2ℤ. Latihan: Hitung H⁰ dan H¹ untuk N=ℤ/6ℤ dan m=2. (Kunci: H⁰={[0],[3]}≅ℤ/2ℤ dan H¹≅ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada kompleks kokantai dua suku dengan satu diferensial perkalian m.</p>
+<p>Terbatas pada kompleks korantai dua suku dengan satu diferensial perkalian m.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-06E, B26-07A; Pemakai: B26-07F, B26-13B, B26-14A; Orientasi: tidak dinyatakan; Catatan: B26-06E, B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -1056,7 +1056,7 @@
 
 <p><strong>Fokus Bab:</strong> Homotopi sebagai sertifikat peta yang menginduksi peta homologi</p>
 
-<p><strong>Capaian Bab:</strong> Pembaca mampu menentukan h_i: C_i → D_(i+1) sehingga α − β = dh + hd. Pembaca mampu membuktikan bahwa peta-peta yang homotopik menginduksi peta homologi yang sama. Pembaca mampu menurunkan H_i = 0 jika id homotopik dengan peta nol. Pembaca mampu membuktikan bahwa h ⊗ id memberikan homotopi setelah dikenakan hasil kali tensor. Pembaca mampu membuktikan bahwa komposisi pra dengan h memberikan homotopi kokantai.</p>
+<p><strong>Capaian Bab:</strong> Pembaca mampu menentukan h_i: C_i → D_(i+1) sehingga α − β = dh + hd. Pembaca mampu membuktikan bahwa peta-peta yang homotopik menginduksi peta homologi yang sama. Pembaca mampu menurunkan H_i = 0 jika id homotopik dengan peta nol. Pembaca mampu membuktikan bahwa h ⊗ id memberikan homotopi setelah dikenakan hasil kali tensor. Pembaca mampu membuktikan bahwa komposisi pra dengan h memberikan homotopi korantai.</p>
 
 <p><strong>Batas Bab:</strong> α dan β adalah pemetaan rantai C → D.</p>
 
@@ -1079,7 +1079,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil C₁=ℤ, C₀=ℤ, d₁=id, dan C_i=0 untuk i∉{0,1}. Identitas C terhomotopi ke nol melalui h₀=id_ℤ dan h_i=0 untuk i≠0: d₁h₀=id pada indeks 0 dan h₀d₁=id pada indeks 1. Latihan: Tentukan h₀. (Kunci: h₀=id_ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Indeks mengikuti konvensi kompleks rantai d_i:C_i→C_{i−1}, sehingga h menaikkan indeks satu. Konvensi kompleks kokantai tidak dibahas.</p>
+<p>Indeks mengikuti konvensi kompleks rantai d_i:C_i→C_{i−1}, sehingga h menaikkan indeks satu. Konvensi kompleks korantai tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-06C; Pemakai: B26-08B, B26-08D, B26-08E, B26-10C; Orientasi: tidak dinyatakan; Catatan: B26-06C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan Bab 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -1173,7 +1173,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu memperoleh homotopi pada kompleks Hom melalui prakomposisi homotopi rantai, dengan memperhatikan arah peta.</p>
 <h4>Poin bahasan</h4>
-<p>Prakomposisi membalik arah: h:C_i→D_{i+1} diterapkan pada D→N untuk menghasilkan C→N. Derajat homotopi pada kompleks kokantai turun satu; tanda ditentukan diferensial Hom.</p>
+<p>Prakomposisi membalik arah: h:C_i→D_{i+1} diterapkan pada D→N untuk menghasilkan C→N. Derajat homotopi pada kompleks korantai turun satu; tanda ditentukan diferensial Hom.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk φ∈Hom_R(D_{i+1},N), prakomposisi h_i menghasilkan φh_i∈Hom_R(C_i,N). Dalam indeks kompleks Hom, k^i(φ)=φh_{i−1}; k berderajat −1.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1451,11 +1451,11 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk C₁=C₀=ℤ dengan d=id, H₀(C⊗ℤ/2ℤ)=0. Latihan: Hitung H₁(C⊗ℤ/2ℤ). (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ini menunjukkan invariansi terhadap summand kontraktibel, bukan bukti umum invariansi Tor atau Ext terhadap resolusi.</p>
+<p>Ini menunjukkan invariansi terhadap suku langsung kontraktibel, bukan bukti umum invariansi Tor atau Ext terhadap resolusi.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-10E, B26-08C; Pemakai dan Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Diferensial identitas bukan diferensial nol. Summand kontraktibel juga tidak membuat kompleks baru identik dengan F.</p>
+<p>Diferensial identitas bukan diferensial nol. suku langsung kontraktibel juga tidak membuat kompleks baru identik dengan F.</p>
 </details>
 
 </details>
@@ -1780,7 +1780,7 @@
 
   <p><strong>Peran:</strong> fondasi</p>
 
-  <p><strong>Catatan:</strong> Kontravarians mengubah kompleks rantai menjadi kompleks ko-rantai.</p>
+  <p><strong>Catatan:</strong> Kontravarians mengubah kompleks rantai menjadi kompleks korantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan δ² = 0 pada diferensial kompleks Hom dari resolusi.</p>
@@ -1806,7 +1806,7 @@
 
   <p><strong>Peran:</strong> fondasi</p>
 
-  <p><strong>Catatan:</strong> Definisi mengikuti pemberian derajat pada kompleks ko-rantai.</p>
+  <p><strong>Catatan:</strong> Definisi mengikuti pemberian derajat pada kompleks korantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendefinisikan Ext_Rⁱ(M,N) sebagai kohomologi Hom dari resolusi proyektif M.</p>
@@ -1891,7 +1891,7 @@
 <h4>Poin bahasan</h4>
 <p>Menerapkan g pada nilai pemetaan Hom menghasilkan peta kompleks searah dengan g, yang menginduksi peta kohomologi kovarian pada argumen kedua.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk resolusi proyektif F• → M, g:N → N′ menentukan Hom_R(Fᵢ,g):Hom_R(Fᵢ,N) → Hom_R(Fᵢ,N′), φ ↦ g ∘ φ. Pascaprakomposisi ini menginduksi Ext_Rⁱ(M,g):Ext_Rⁱ(M,N) → Ext_Rⁱ(M,N′).</p>
+<p>Untuk resolusi proyektif F• → M, g:N → N′ menentukan Hom_R(Fᵢ,g):Hom_R(Fᵢ,N) → Hom_R(Fᵢ,N′), φ ↦ g ∘ φ. Pascakomposisi ini menginduksi Ext_Rⁱ(M,g):Ext_Rⁱ(M,N) → Ext_Rⁱ(M,N′).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>δᵢ(g ∘ φ) = (g ∘ φ) ∘ dᵢ₊₁ = g ∘ (φ ∘ dᵢ₊₁). Jadi peta Hom berkomutasi dengan diferensial dan menginduksi peta kohomologi. Untuk g′:N′ → N″, Extⁱ(M,g′ ∘ g) = Extⁱ(M,g′) ∘ Extⁱ(M,g).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2001,21 +2001,21 @@
   <p><strong>Catatan:</strong> Hambatan pengangkatan dijelaskan tanpa mengklaim klasifikasi umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur ketergantungan kelas me ∈ N/mN pada lift e generator ℤ/mℤ dalam perluasan 0 → N → E → ℤ/mℤ → 0.</p>
+<p>Pembaca mampu mengukur ketergantungan kelas me ∈ N/mN pada pengangkatan e generator ℤ/mℤ dalam perluasan 0 → N → E → ℤ/mℤ → 0.</p>
 <h4>Poin bahasan</h4>
-<p>Lift generator menentukan n melalui me = i(n). Pergantian lift mengubah n sebesar kelipatan m, sehingga [n] di N/mN tetap. Kelas nol setara dengan pemecahan.</p>
+<p>pengangkatan generator menentukan n melalui me = i(n). Pergantian pengangkatan mengubah n sebesar kelipatan m, sehingga [n] di N/mN tetap. Kelas nol setara dengan pemecahan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam 0 → N → E → ℤ/mℤ → 0, ambil lift e dari kelas 1. Karena me ∈ im(i), ada n ∈ N dengan me = i(n). Lift e + i(t) memberi n + mt.</p>
+<p>Dalam 0 → N → E → ℤ/mℤ → 0, ambil pengangkatan e dari kelas 1. Karena me ∈ im(i), ada n ∈ N dengan me = i(n). pengangkatan e + i(t) memberi n + mt.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bentuk [n] ∈ N/mN dari me = i(n). Jika [n] = 0, tulis n = mt; lift e − i(t) dimatikan oleh m dan menentukan pemetaan ℤ/mℤ → E yang menjadi bagian proyeksi E → ℤ/mℤ. Sebaliknya, pemecahan memberi lift yang dimatikan oleh m, sehingga [n] = 0.</p>
+<p>Bentuk [n] ∈ N/mN dari me = i(n). Jika [n] = 0, tulis n = mt; pengangkatan e − i(t) dimatikan oleh m dan menentukan pemetaan ℤ/mℤ → E yang menjadi bagian proyeksi E → ℤ/mℤ. Sebaliknya, pemecahan memberi pengangkatan yang dimatikan oleh m, sehingga [n] = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, lift 1 memenuhi 2 · 1 = i(1); kelasnya 1 mod 2ℤ, tak nol. Latihan: Untuk 0 → ℤ/4ℤ → ℤ/8ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama x ↦ 2x dan kedua reduksi modulo 2, tentukan kelas lift generator. (Kunci: kelas 0 di (ℤ/4ℤ)/2(ℤ/4ℤ), sebab lift 1 dimatikan oleh 2.)</p>
+<p>Pada 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, pengangkatan 1 memenuhi 2 · 1 = i(1); kelasnya 1 mod 2ℤ, tak nol. Latihan: Untuk 0 → ℤ/4ℤ → ℤ/8ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama x ↦ 2x dan kedua reduksi modulo 2, tentukan kelas pengangkatan generator. (Kunci: kelas 1 (tak nol) di (ℤ/4ℤ)/2(ℤ/4ℤ), sebab untuk pengangkatan 1 ∈ ℤ/8ℤ berlaku 2 · 1 = 2 = i(1) ≠ 0, sehingga barisan tidak terbelah.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kriteria ini menguji pemecahan lewat lift generator pada hasil bagi siklik; klasifikasi perluasan melalui Ext Yoneda tak dibahas.</p>
+<p>Kriteria ini menguji pemecahan lewat pengangkatan generator pada hasil bagi siklik; klasifikasi perluasan melalui Ext Yoneda tak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-14A, B26-02A, B26-02D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-14A, B26-02A, B26-02D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3; D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
-<p>Unsur n dapat berubah saat lift diganti, yakni bertambah mt; kelasnya di N/mN tetap. Kelas nol setara dengan pemecahan, bukan sekadar adanya lift.</p>
+<p>Unsur n dapat berubah saat pengangkatan diganti, yakni bertambah mt; kelasnya di N/mN tetap. Kelas nol setara dengan pemecahan, bukan sekadar adanya pengangkatan.</p>
 </details>
 
 <details>
@@ -2065,21 +2065,21 @@
   <p><strong>Catatan:</strong> Siklus memberi alasan bahwa diferensial suatu angkatan jatuh ke A.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membangun homomorfisme penghubung δ:Hᵢ(C) → Hᵢ₋₁(A) melalui lift di B.</p>
+<p>Membangun homomorfisme penghubung δ:Hᵢ(C) → Hᵢ₋₁(A) melalui pengangkatan di B.</p>
 <h4>Poin bahasan</h4>
 <p>Pada barisan eksak pendek kompleks 0 → A ⟶ʲ B ⟶ᵖ C → 0, pᵢ surjektif. Untuk siklus c ∈ Cᵢ, pilih b ∈ Bᵢ dengan p(b)=c. Karena p(db)=0 dan ker p=im j, ada tepat satu a ∈ Aᵢ₋₁ dengan j(a)=db. Injektivitas j dan d²=0 memberi j(da)=d²b=0, sehingga da=0. Definisi δ([c])=[a] memakai wakil siklus ini.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Diferensial kompleks rantai dᵢ:Cᵢ → Cᵢ₋₁ memenuhi d²=0. Siklus c memenuhi dc=0; [c] adalah kelas modulo batas. Pemetaan j dan p masing-masing inklusi dan surjeksi pada setiap derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih b ∈ Bᵢ dengan p(b)=c, lalu tentukan a secara tunggal dari j(a)=db. Karena da=0, [a] ∈ Hᵢ₋₁(A). Kebebasan pilihan lift dan wakil dibuktikan terpisah.</p>
+<p>Pilih b ∈ Bᵢ dengan p(b)=c, lalu tentukan a secara tunggal dari j(a)=db. Karena da=0, [a] ∈ Hᵢ₋₁(A). Kebebasan pilihan pengangkatan dan wakil dibuktikan terpisah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A=B=ℤ dengan diferensial nol, j(a)=2a, C=ℤ/2ℤ, dan p reduksi modulo 2. Untuk c=0 dan lift b=3, db=0 sehingga a=0. Latihan: Tentukan a untuk c=0 dan b=−4. (Kunci: a=0.)</p>
+<p>Ambil A=B=ℤ dengan diferensial nol, j(a)=2a, C=ℤ/2ℤ, dan p reduksi modulo 2. Untuk c=0 dan pengangkatan b=3, db=0 sehingga a=0. Latihan: Tentukan a untuk c=0 dan b=−4. (Kunci: a=0.)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi mengangkat satu siklus pada satu derajat, bukan seluruh pemetaan rantai.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-07A, B26-01D; Pemakai: B26-15B, B26-15E, B26-16E; Orientasi: tidak dinyatakan; Catatan: B26-07A, B26-01D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Dari p(db)=0 disimpulkan db ∈ im j, bukan db=0. Unsur a unik untuk lift b yang dipilih, bukan untuk semua lift.</p>
+<p>Dari p(db)=0 disimpulkan db ∈ im j, bukan db=0. Unsur a unik untuk pengangkatan b yang dipilih, bukan untuk semua pengangkatan.</p>
 </details>
 
 <details>
@@ -2091,21 +2091,21 @@
   <p><strong>Catatan:</strong> Perbedaan angkatan menghasilkan batas, sehingga kelas homologi tidak berubah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bahwa pergantian lift mengubah a hanya sebesar batas, sehingga [a] tetap.</p>
+<p>Menunjukkan bahwa pergantian pengangkatan mengubah a hanya sebesar batas, sehingga [a] tetap.</p>
 <h4>Poin bahasan</h4>
-<p>Ambil dua lift b,b′ ∈ Bᵢ dari siklus c ∈ Cᵢ. Karena p(b′−b)=0, eksak pada Bᵢ memberi x ∈ Aᵢ dengan b′−b=j(x). Jika j(a)=db dan j(a′)=db′, maka j(a′−a)=d(b′−b)=dj(x)=j(dx). Injektivitas j memberi a′−a=dx. Jadi [a′]=[a] di Hᵢ₋₁(A).</p>
+<p>Ambil dua pengangkatan b,b′ ∈ Bᵢ dari siklus c ∈ Cᵢ. Karena p(b′−b)=0, eksak pada Bᵢ memberi x ∈ Aᵢ dengan b′−b=j(x). Jika j(a)=db dan j(a′)=db′, maka j(a′−a)=d(b′−b)=dj(x)=j(dx). Injektivitas j memberi a′−a=dx. Jadi [a′]=[a] di Hᵢ₋₁(A).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Lift b dari c memenuhi p(b)=c. Selisih lift ditulis b′−b=j(x), dengan x ∈ Aᵢ; batas di Aᵢ₋₁ berbentuk dx.</p>
+<p>pengangkatan b dari c memenuhi p(b)=c. Selisih pengangkatan ditulis b′−b=j(x), dengan x ∈ Aᵢ; batas di Aᵢ₋₁ berbentuk dx.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dari b′−b=j(x), diperoleh j(a′−a)=d(b′−b)=j(dx), sehingga a′−a=dx. Maka [a′]=[a], walau a dapat berubah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A=B=ℤ, j(x)=2x, C=ℤ/2ℤ, p reduksi modulo 2, dan diferensial nol. Untuk c=0, lift b=0 dan b′=2 memenuhi b′−b=j(1), sedangkan a=a′=0. Latihan: Hitung a′−a dan d(1). (Kunci: a′−a=0 dan d(1)=0.)</p>
+<p>Ambil A=B=ℤ, j(x)=2x, C=ℤ/2ℤ, p reduksi modulo 2, dan diferensial nol. Untuk c=0, pengangkatan b=0 dan b′=2 memenuhi b′−b=j(1), sedangkan a=a′=0. Latihan: Hitung a′−a dan d(1). (Kunci: a′−a=0 dan d(1)=0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Injektivitas j memberi keunikan a untuk lift tetap; kelas [a] bebas dari pilihan lift. Kebebasan wakil siklus dibahas terpisah.</p>
+<p>Injektivitas j memberi keunikan a untuk pengangkatan tetap; kelas [a] bebas dari pilihan pengangkatan. Kebebasan wakil siklus dibahas terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-15A; Pemakai: B26-15C; Orientasi: tidak dinyatakan; Catatan: B26-15A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesimpulannya [a′]=[a], bukan a′=a, sebab perubahan lift dapat mengubah a sebesar dx.</p>
+<p>Kesimpulannya [a′]=[a], bukan a′=a, sebab perubahan pengangkatan dapat mengubah a sebesar dx.</p>
 </details>
 
 <details>
@@ -2119,11 +2119,11 @@
 <h4>Tujuan</h4>
 <p>Menunjukkan bahwa pergantian wakil homolog c+dy tidak mengubah kelas penghubung.</p>
 <h4>Poin bahasan</h4>
-<p>Misalkan c ∈ Cᵢ siklus dan y ∈ Cᵢ₊₁. Pilih z ∈ Bᵢ₊₁ dengan p(z)=y dan lift b ∈ Bᵢ dari c. Maka b+dz adalah lift c+dy karena p(b+dz)=c+dy. Selain itu, d(b+dz)=db akibat d²z=0. Jadi unsur a dengan j(a)=db tidak berubah. Bersama kebebasan lift, δ hanya bergantung pada [c].</p>
+<p>Misalkan c ∈ Cᵢ siklus dan y ∈ Cᵢ₊₁. Pilih z ∈ Bᵢ₊₁ dengan p(z)=y dan pengangkatan b ∈ Bᵢ dari c. Maka b+dz adalah pengangkatan c+dy karena p(b+dz)=c+dy. Selain itu, d(b+dz)=db akibat d²z=0. Jadi unsur a dengan j(a)=db tidak berubah. Bersama kebebasan pengangkatan, δ hanya bergantung pada [c].</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Siklus homolog jika selisihnya berupa batas dy. Karena y berderajat i+1, dz dan b berderajat i.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Angkat y menjadi z dan gunakan b+dz sebagai lift c+dy. Kesamaan d(b+dz)=db mempertahankan a; untuk lift lain, gunakan hasil B26-15B.</p>
+<p>Angkat y menjadi z dan gunakan b+dz sebagai pengangkatan c+dy. Kesamaan d(b+dz)=db mempertahankan a; untuk pengangkatan lain, gunakan hasil B26-15B.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam kompleks C dengan C₁=C₀=ℤ dan d₁(n)=2n, ambil c=0 ∈ C₀ dan y=1 ∈ C₁. Maka c+dy=2. Latihan: Verifikasi bahwa c dan c+dy siklus homolog di C₀. (Kunci: Keduanya siklus dan selisihnya 2=d₁(1), sehingga kelasnya sama.)</p>
 <h4>Batas Cakupan</h4>
@@ -2131,7 +2131,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-15B; Pemakai: B26-15D; Orientasi: tidak dinyatakan; Catatan: B26-15B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Lift yang tepat ialah b+dz, bukan b+z; pilihan terakhir salah derajat dan tidak memberi proyeksi yang dimaksud.</p>
+<p>pengangkatan yang tepat ialah b+dz, bukan b+z; pilihan terakhir salah derajat dan tidak memberi proyeksi yang dimaksud.</p>
 </details>
 
 <details>
@@ -2171,11 +2171,11 @@
 <h4>Tujuan</h4>
 <p>Membuktikan keeksakan pada Hᵢ(C) dan Hᵢ₋₁(A): ker δ=im(Hᵢ(B) → Hᵢ(C)) serta ker(Hᵢ₋₁(A) → Hᵢ₋₁(B))=im δ.</p>
 <h4>Poin bahasan</h4>
-<p>Jika [c] berasal dari siklus b ∈ Bᵢ, maka lift b memberi db=0 dan δ([c])=0. Sebaliknya, jika δ([c])=[a]=0, tulis a=dx. Untuk lift b dengan db=j(a), b−j(x) adalah siklus yang tetap memetakan ke c; jadi [c] berasal dari Hᵢ(B). Pada posisi A, j(a)=db membuat [a] dipetakan ke nol. Sebaliknya, jika siklus a ∈ Aᵢ₋₁ memenuhi j(a)=dx untuk x ∈ Bᵢ, maka p(x) siklus dan δ([p(x)])=[a].</p>
+<p>Jika [c] berasal dari siklus b ∈ Bᵢ, maka pengangkatan b memberi db=0 dan δ([c])=0. Sebaliknya, jika δ([c])=[a]=0, tulis a=dx. Untuk pengangkatan b dengan db=j(a), b−j(x) adalah siklus yang tetap memetakan ke c; jadi [c] berasal dari Hᵢ(B). Pada posisi A, j(a)=db membuat [a] dipetakan ke nol. Sebaliknya, jika siklus a ∈ Aᵢ₋₁ memenuhi j(a)=dx untuk x ∈ Bᵢ, maka p(x) siklus dan δ([p(x)])=[a].</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Homomorfisme penghubung δ menurunkan derajat homologi satu tingkat. Kernel dan citra dibandingkan pada derajat yang sama.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk ker δ, koreksi lift dengan b−j(x). Untuk kernel H(A) → H(B), gunakan p(x) sebagai siklus di C yang dipetakan δ ke [a]. Buktikan kedua arah.</p>
+<p>Untuk ker δ, koreksi pengangkatan dengan b−j(x). Untuk kernel H(A) → H(B), gunakan p(x) sebagai siklus di C yang dipetakan δ ke [a]. Buktikan kedua arah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil A=B=ℤ dengan diferensial nol, j(a)=2a, C=ℤ/2ℤ, dan p reduksi modulo 2. Homologi hanya di derajat nol dan δ=0. Latihan: Tentukan ker(H₀(A) → H₀(B)). (Kunci: {0}.)</p>
 <h4>Batas Cakupan</h4>
@@ -2183,7 +2183,7 @@
 <h4>Keterkaitan</h4>
 <p>Alat: B26-15A, B26-15D; Pemakai: B26-15F; Orientasi: tidak dinyatakan; Catatan: B26-15A, B26-15D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Jika a=dx, lift menjadi siklus dengan b−j(x); tanda tambah umumnya tidak membatalkan db. Pada posisi A, p(x), bukan x, adalah siklus di C.</p>
+<p>Jika a=dx, pengangkatan menjadi siklus dengan b−j(x); tanda tambah umumnya tidak membatalkan db. Pada posisi A, p(x), bukan x, adalah siklus di C.</p>
 </details>
 
 <details>
@@ -2196,7 +2196,7 @@
 <h4>Poin bahasan</h4><p>Homologi: ⋯→Hᵢ(A)→Hᵢ(B)→Hᵢ(C)→δHᵢ₋₁(A)→⋯. Kohomologi: penghubung menaikkan derajat.</p>
 <h4>Definisi &amp; notasi</h4><p>Eksak berarti kernel sama dengan citra sebelumnya. δ menurunkan derajat homologi satu dan menaikkan derajat kohomologi satu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tetapkan derajat δ, lalu gunakan keeksakan pada tiap posisi. Kealamian diperiksa lewat komutativitas.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk kompleks ko-rantai A=B=ℤ, C=ℤ/2, j(n)=2n dan p reduksi modulo 2, H⁰(B)→H⁰(C) surjektif. Latihan: Dapatkah H⁰(C)→H¹(A) tak nol? (Kunci: Tidak; H¹(A)=0.)</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk kompleks korantai A=B=ℤ, C=ℤ/2, j(n)=2n dan p reduksi modulo 2, H⁰(B)→H⁰(C) surjektif. Latihan: Dapatkah H⁰(C)→H¹(A) tak nol? (Kunci: Tidak; H¹(A)=0.)</p>
 <h4>Batas Cakupan</h4><p>Barisan spektral tidak dibahas. Konvensi kompleks memengaruhi derajat Tor dan Ext.</p>
 <h4>Keterkaitan</h4><p>Alat: B26-15D, B26-15E, B26-06E; Pemakai: B26-16C, B26-16D, B26-17D, B26-17E, B26-19F; Orientasi: tidak dinyatakan; Catatan: B26-15D, B26-15E, B26-06E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 §1.3 dan Bab 2 §2.2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Jangan tertukar: δ homologi menuju i−1, sedangkan δ kohomologi menuju i+1.</p>
@@ -2303,7 +2303,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun barisan eksak panjang Ext dari barisan eksak pendek pada argumen kedua.</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan resolusi proyektif F• → M dan terapkan Hom di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks kokain, lalu homomorfisme penghubung dan barisan eksak panjang kohomologi.</p>
+<p>Gunakan resolusi proyektif F• → M dan terapkan Hom di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks korantai, lalu homomorfisme penghubung dan barisan eksak panjang kohomologi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk 0 → N′ → N → N″ → 0, projektivitas setiap Fᵢ memberi 0 → Homᵣ(F•, N′) → Homᵣ(F•, N) → Homᵣ(F•, N″) → 0. Extⁱᵣ(M, X) adalah kohomologi derajat i dari Homᵣ(F•, X).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2437,7 +2437,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil kohomologi dari barisan kompleks Hom tersebut. Dengan Extⁱ(X,N) = Hⁱ(Hom(Fˣ,N)), diperoleh 0 → Hom(M″,N) → Hom(M,N) → Hom(M′,N) → Ext¹(M″,N) → Ext¹(M,N) → Ext¹(M′,N) → …. Arah berbalik karena Hom kontravarian pada argumen pertama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2 dan N = ℤ, diperoleh Ext¹(ℤ/2ℤ,ℤ) ≅ ℤ/2ℤ. Latihan: Tentukan Ext¹(ℤ/2ℤ,ℤ) dari resolusi tersebut. (Kunci: ℤ/2ℤ.)</p>
+<p>Untuk 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2 dan N = ℤ, diperoleh Ext¹(ℤ/2ℤ,ℤ) ≅ ℤ/2ℤ. Latihan: Tentukan Ext¹(ℤ/3ℤ, ℤ) dari resolusi 0 → ℤ →³ ℤ → ℤ/3ℤ → 0. (Kunci: ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Barisan ini menggunakan Ext pada argumen pertama; arahnya berbeda dari barisan eksak panjang hasil fungsi kovarian.</p>
 <h4>Keterkaitan</h4>
@@ -2463,7 +2463,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil homologi barisan kompleks hasil tensor. Bagian awal barisan eksak panjangnya ialah Tor₁(M″,N) → M′ ⊗ N → M ⊗ N → M″ ⊗ N → 0. Berikutnya, suku Torᵢ(M′,N), Torᵢ(M,N), dan Torᵢ(M″,N) berulang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2 dan N = ℤ/2ℤ, penghubung Tor₁(ℤ/2ℤ,ℤ/2ℤ) → ℤ ⊗ ℤ/2ℤ merupakan isomorfisme. Latihan: Tentukan Tor₁(ℤ/2ℤ,ℤ/2ℤ). (Kunci: ℤ/2ℤ.)</p>
+<p>Pada 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2 dan N = ℤ/2ℤ, penghubung Tor₁(ℤ/2ℤ,ℤ/2ℤ) → ℤ ⊗ ℤ/2ℤ merupakan isomorfisme. Latihan: Tentukan Tor₁(ℤ/3ℤ, ℤ/6ℤ). (Kunci: ℤ/3ℤ, karena kernel ×3 pada ℤ/6ℤ adalah {0, 2, 4} ≅ ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi ini tidak memerlukan pembuktian sifat seimbang Tor.</p>
 <h4>Keterkaitan</h4>
@@ -2579,7 +2579,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika semua Tor₁(M, T) lenyap, barisan eksak panjang Tor untuk 0 → A → B → C → 0 memberi injeksi A ⊗ T → B ⊗ T. Sebaliknya, jika T datar, tensor mempertahankan keeksakan kernel dalam resolusi bebas, sehingga homologi positif, termasuk Tor₁, lenyap.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Tor₁(ℤ/2ℤ, ℤ/2ℤ) ≅ ℤ/2ℤ, sehingga ℤ/2ℤ tidak datar atas ℤ. Latihan: Hitung Tor₁(ℤ/2ℤ, ℤ/2ℤ) dari resolusi 0 → ℤ → ℤ → ℤ/2ℤ → 0 dengan pemetaan tengah perkalian 2. (Kunci: ℤ/2ℤ.)</p>
+<p>Tor₁(ℤ/2ℤ, ℤ/2ℤ) ≅ ℤ/2ℤ, sehingga ℤ/2ℤ tidak datar atas ℤ. Latihan: Hitung Tor₁(ℤ/5ℤ, ℤ/10ℤ) dari resolusi 0 → ℤ →⁵ ℤ → ℤ/5ℤ → 0. (Kunci: ℤ/5ℤ, sebab kernel ×5 pada ℤ/10ℤ adalah {0, 2, 4, 6, 8} ≅ ℤ/5ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kuantor M mencakup semua modul; lenyapnya Tor₁ untuk satu pasangan saja tidak cukup untuk menyimpulkan kedataran.</p>
 <h4>Keterkaitan</h4>
@@ -2605,7 +2605,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil 0 → K → F → P → 0 dengan F bebas. Jika Ext¹(P, K) = 0, barisan eksak Hom dan Ext membuat Hom(F, K) → Hom(K, K) surjektif. Pengangkatan identitas K memberi retraksi F → K; barisan terpecah dan P menjadi suku langsung F.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Resolusi 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, memberi Ext¹(ℤ/2ℤ, ℤ) ≅ ℤ/2ℤ. Jadi ℤ/2ℤ tidak proyektif. Latihan: Tentukan Ext¹(ℤ/2ℤ, ℤ) dari resolusi itu. (Kunci: ℤ/2ℤ.)</p>
+<p>Resolusi 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, memberi Ext¹(ℤ/2ℤ, ℤ) ≅ ℤ/2ℤ. Jadi ℤ/2ℤ tidak proyektif. Latihan: Tentukan Ext¹(ℤ/4ℤ, ℤ) dari resolusi 0 → ℤ →⁴ ℤ → ℤ/4ℤ → 0. (Kunci: ℤ/4ℤ, sehingga ℤ/4ℤ tidak proyektif.)</p>
 <h4>Batas Cakupan</h4>
 <p>Ext¹(P, N) harus lenyap untuk setiap N; lenyap untuk satu N tidak cukup. Pembuktian tidak mengasumsikan klasifikasi perluasan.</p>
 <h4>Keterkaitan</h4>
