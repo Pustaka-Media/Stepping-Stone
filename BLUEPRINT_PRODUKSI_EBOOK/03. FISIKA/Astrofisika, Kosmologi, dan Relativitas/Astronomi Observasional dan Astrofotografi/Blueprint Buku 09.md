@@ -87,7 +87,7 @@
 </details>
 <details>
 <summary><h3>B. Deklinasi (δ) dan konvensi tanda belahan langit</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa koordinat deklinasi sebagai padanan lintang geografis pada bola langit bedan penggunaannya dalam katalog bintang.</p>
+<p><strong>Catatan:</strong> Memeriksa koordinat deklinasi sebagai padanan lintang geografis pada bola langit beserta penggunaannya dalam katalog bintang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membaca, menuliskan, dan mengonversi deklinasi dalam format derajat–menit–detik busur (° ′ ″) atau derajat desimal.</p>
 <h4>Poin bahasan</h4><p>Definisi deklinasi sepanjang lingkaran jam; rentang nilai −90° hingga +90°; konversi format seksagesimal ke desimal dan sebaliknya; contoh deklinasi bintang terang utama.</p>
@@ -152,7 +152,7 @@
 </details>
 <details>
 <summary><h3>B. Segitiga astronomi (Kutub–Zenit–Bintang) dan sudut jam (H)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa konstruksi segitiga astronomi P–Z–S bedan definisi sudut jam (Hour Angle) sebagai penghubung rotasi Bumi terhadap bintang.</p>
+<p><strong>Catatan:</strong> Memeriksa konstruksi segitiga astronomi P–Z–S beserta definisi sudut jam (Hour Angle) sebagai penghubung rotasi Bumi terhadap bintang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menggambar segitiga P–Z–S untuk belahan bumi utara atau selatan dan menentukan nilai sudut jam H dari suatu bintang.</p>
 <h4>Poin bahasan</h4><p>Tiga titik sudut segitiga astronomi: Kutub Langit (P), Zenit (Z), dan Bintang (S); panjang ketiga sisi: colatitude (90° − φ), jarak zenit (90° − h), dan jarak kutub (90° − δ); definisi sudut jam H.</p>
@@ -442,7 +442,7 @@
 <h4>Poin bahasan</h4><p>Definisi massa udara X = 1 di zenit; pendekatan bidang datar X ≈ sec z; batas ketelitian sec z pada z lebih dari 60° (rumus Young 1994 atau Rozenberg); koefisien ekstingsi k (mag/airmass) untuk kondisi langit bersih vs lembap.</p>
 <h4>Definisi &amp; notasi</h4><p>Pendekatan sederhana (valid untuk h ≥ 20°): X ≈ sec z = 1 / sin h; rumus Rozenberg (1966) untuk ketinggian rendah: X = 1 / (sin h + 0,025 × exp(−11 × sin h)); Peredupan magnitudo: Δm = k × (X − 1) relatif terhadap zenit, atau m_tampak = m₀ + k × X. Sumber: Hannu Karttunen dkk. (2017), Fundamental Astronomy, Ed. 6, Bab 4 §4.5; C. R. Kitchin (2020), Astrophysical Techniques, Ed. 7, Bab 1.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur ketinggian bintang h (atau z = 90° − h). 2) Hitung massa udara X = 1 / sin h (atau gunakan rumus Rozenberg bila h kurang dari 20°). 3) Kalikan dengan koefisien ekstingsi visual k (sekitar 0,20–0,30 mag/airmass di dataran rendah tropis yang lembap). 4) Tambahkan Δm ke magnitudo katalog bintang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Bintang Canopus memiliki magnitudo katalog m₀ = −0,74. Pada ketinggian h = 10° (X_Rozenberg = 1 / (0,1736 + 0,025 × exp(−1,910)) = 1 / (0,1736 + 0,0037) = 5,64 airmass), dengan k = 0,25 mag/airmass, peredupan terhadap luar atmosfer ialah 0,25 × 5,64 = 1,41 mag (atau 1,16 mag lebih redup darisaat di zenit!). Jadi Canopus tampak secerah m ≈ +0,67. Latihan: Hitung berapa redupnya bintang berskala magnitudo +5,0 saat berada di h = 15° dibanding saat berada di zenit (h = 90°) dengan k = 0,25.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bintang Canopus memiliki magnitudo katalog m₀ = −0,74. Pada ketinggian h = 10° (X_Rozenberg = 1 / (0,1736 + 0,025 × exp(−1,910)) = 1 / (0,1736 + 0,0037) = 5,64 airmass), dengan k = 0,25 mag/airmass, peredupan terhadap luar atmosfer ialah 0,25 × 5,64 = 1,41 mag (atau 1,16 mag lebih redup dari saat di zenit!). Jadi Canopus tampak secerah m ≈ +0,67. Latihan: Hitung berapa redupnya bintang berskala magnitudo +5,0 saat berada di h = 15° dibanding saat berada di zenit (h = 90°) dengan k = 0,25.</p>
 <h4>Batas Cakupan</h4><p>Terbatas di ekstingsi pita visual (V) rata-rata untuk pengamatan visual; ekstingsi fotometri multiband UBVRI dengan CCD dibahas di Buku 10/12.</p>
 <h4>Keterkaitan</h4><p>Menjelaskan mengapa bintang redup di katalog hilang saat dekat horizon dan terhubung langsung dengan batas sensitivitas mata di Bab 8 dan 9.</p>
 </details>
@@ -513,7 +513,7 @@
 </details>
 <details>
 <summary><h3>E. Ilusi optik langit: ilusi Bulan di horizon dan ilusi kemiringan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengapa Bulan atau rasi bintang (seperti Orion atau Scorpius) tampak jauh lebih besar di dekat horizon darisaat berada di dekat zenit.</p>
+<p><strong>Catatan:</strong> Memeriksa mengapa Bulan atau rasi bintang (seperti Orion atau Scorpius) tampak jauh lebih besar di dekat horizon dari saat berada di dekat zenit.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan kuantitatif bahwa ukuran sudut Bulan di horizon sama dengan di zenit dan menjelaskan mekanisme psikofisik ilusi Bulan.</p>
 <h4>Poin bahasan</h4><p>Pengukuran diameter sudut Bulan (0,52° = setengah lebar jari kelingking) di horizon vs zenit; hipotesis jarak tampak (teori Ponzo/konteks medan horizon datar); mengapa kamera membuktikan tidak ada pembesaran optik atmosfer.</p>
@@ -633,7 +633,7 @@
 <summary><h3>D. Objek langit dalam (deep-sky) yang masih terlihat mata telanjang</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa daftar objek non-bintang (galaksi, nebula, gugus bintang terbuka dan bola) yang terlihat langsung tanpa alat pada berbagai kelas Bortle.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengidentifikasi minimal 6–8 objek langit dalam yang realistis diamati mata telanjang bedan kelas Bortle dan ketinggian minimum yang dibutuhkan.</p>
+<h4>Tujuan</h4><p>Mampu mengidentifikasi minimal 6–8 objek langit dalam yang realistis diamati mata telanjang beserta kelas Bortle dan ketinggian minimum yang dibutuhkan.</p>
 <h4>Poin bahasan</h4><p>Konsep kecerlangan permukaan vs magnitudo terintegrasi; objek mata telanjang di langit Indonesia: M42 (Nebula Orion), M45 (Pleiades), M44 (Praesepe), ω Centauri (NGC 5139), 47 Tucanae, M7 (Gugus Ptolemy), M31 (Andromeda), dan Awan Magellan Besar/Kecil (LMC/SMC) dan Coal Sack.</p>
 <h4>Definisi &amp; notasi</h4><p>Daftar patokan (magnitudo terintegrasi): Pleiades M45 (m ≈ +1,6), Gugus Ptolemy M7 (m ≈ +3,3), Omega Centauri (m ≈ +3,7), Nebula Orion M42 (m ≈ +4,0), Galaksi Andromeda M31 (m ≈ +3,4), LMC (m ≈ +0,9, ukuran 10°×9°). Sumber: Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Daftar Objek; Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 3 &amp; 9.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Sesuaikan target objek dengan kelas Bortle malam itu (misalnya M45 dan M42 untuk Bortle 5–6; M31, Omega Centauri, dan Coal Sack untuk Bortle 1–4). 2) Tunggu objek mencapai h ≥ 30°. 3) Gunakan averted vision untuk memisahkan gumpalan kabur dari bintang latar.</p>
@@ -649,14 +649,14 @@
 <h4>Poin bahasan</h4><p>Menempatkan sumber cahaya kota di belakang arah target utama (misalnya untuk melihat Scorpius di selatan, pilih lokasi di selatan kota); manfaat elevasi di atas lapisan inversi kabut lembap; menghindari lampu langsung.</p>
 <h4>Definisi &amp; notasi</h4><p>Aturan arah kubah cahaya: letakkan kota besar di arah yang berlawanan dengan target langit (misalnya di utara jika target di selatan); penurunan ketebalan uap air setiap naik ~1.000–1.500 m di pegunungan. Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 3; John E. Bortle (2001), Sky &amp; Telescope, Feb 2001.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan arah azimut target utama (misalnya inti Bima Sakti di tenggara–selatan). 2) Pilih lokasi di sisi selatan atau tenggara dari pusat kota terdekat agar kubah cahaya kota berada di punggung pengamat (utara). 3) Cek halangan horizon dan lampu sorot jalan setempat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pengamat dari Bandung yang ingin mengamati inti Bima Sakti dan Crux di langit selatan sebaiknya menuju kawasan selatan (seperti Pengalengan atau pesisir selatan Garut) alih-alih Lembang di sisi utara kota, sebab dari Lembang cahaya cekungan Bandung tepat memenuhi langit selatan hingga ketinggian 25°–30°. Latihan: Rancang pemilihan arah lokasi pengamatan di Surabaya yang ingin mengamati rasi utara (Biduk Besar/Cassiopeia) pada bulan Mei.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pengamat dari Bandung yang ingin mengamati inti Bima Sakti dan Crux di langit selatan sebaiknya menuju kawasan selatan (seperti Pangalengan atau pesisir selatan Garut) alih-alih Lembang di sisi utara kota, sebab dari Lembang cahaya cekungan Bandung tepat memenuhi langit selatan hingga ketinggian 25°–30°. Latihan: Rancang pemilihan arah lokasi pengamatan di Surabaya yang ingin mengamati rasi utara (Biduk Besar/Cassiopeia) pada bulan Mei.</p>
 <h4>Batas Cakupan</h4><p>Membahas strategi lokasi untuk astronom amatir visual tanpa alat berat; survei seeing untuk observatorium profesional di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 tentang gangguan cahaya dan melengkapi bekal teknis sebelum beralih ke pengenalan 88 rasi bintang di Bab 11.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 11: Rasi Bintang, Batas IAU, dan Asterisma Utama</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas sejarah dan sistem resmi 88 rasi bintang IAU bedan batas wilayahnya, sistem penamaan bintang Bayer–Flamsteed, dan asterisma penunjuk jalan di langit malam.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas sejarah dan sistem resmi 88 rasi bintang IAU beserta batas wilayahnya, sistem penamaan bintang Bayer–Flamsteed, dan asterisma penunjuk jalan di langit malam.</p>
 <details>
 <summary><h3>A. Sejarah 48 rasi Ptolemy hingga penetapan 88 rasi resmi IAU (1922–1930)</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa evolusi pembagian langit dari 48 rasi Yunani kuno dalam Almagest hingga standar internasional 88 wilayah rasi IAU.</p>
@@ -677,7 +677,7 @@
 <h4>Tujuan</h4><p>Mampu membaca dan menuliskan penamaan Bayer (α, β, γ + genitif rasi), penomoran Flamsteed (berurutan menurut α), dan nama diri resmi bintang IAU.</p>
 <h4>Poin bahasan</h4><p>Sistem Johann Bayer (Uranometria 1603, huruf Yunani α–ω + nama Latin genitif rasi); pengecualian urutan kecerlangan Bayer (misal Betelgeuse α Ori vs Rigel β Ori); sistem John Flamsteed (angka 1, 2, 3... dari barat ke timur dalam rasi); Working Group on Star Names IAU.</p>
 <h4>Definisi &amp; notasi</h4><p>Format Bayer: [huruf Yunani] + [genitif rasi] (contoh: α Centauri, β Orionis); Format Flamsteed: [bilangan bulat] + [genitif rasi] (contoh: 51 Pegasi, 61 Cygni); 24 huruf Yunani dari α (alpha) hingga ω (omega). Sumber: Hannu Karttunen dkk. (2017), Fundamental Astronomy, Ed. 6, Bab 2 §2.12; Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Lampiran E.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Kenali 24 huruf kecil Yunani bedan urutannya (α, β, γ, δ, ε, ...). 2) Pelajari bentuk genitif rasi populer (Orion → Orionis, Scorpius → Scorpii, Crux → Crucis, Centaurus → Centauri). 3) Verifikasi kecerlangan pada peta alih-alih berasumsi α selalu paling terang dari β.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Kenali 24 huruf kecil Yunani beserta urutannya (α, β, γ, δ, ε, ...). 2) Pelajari bentuk genitif rasi populer (Orion → Orionis, Scorpius → Scorpii, Crux → Crucis, Centaurus → Centauri). 3) Verifikasi kecerlangan pada peta alih-alih berasumsi α selalu paling terang dari β.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Di rasi Gemini, Pollux (β Geminorum, m = +1,14) sebenarnya sedikit lebih terang daripada Castor (α Geminorum, m = +1,58), sebab Bayer sering mengurutkan bintang berdekatan menurut posisi dari kepala ke kaki bila kecerlangannya mirip. Demikian pula Rigel (β Orionis, +0,13) lebih terang dari Betelgeuse (α Orionis, rata-rata +0,50). Latihan: Tuliskan nama Bayer dan arti genitifnya untuk bintang paling terang di Scorpius (Antares) dan di Canis Major (Sirius).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas katalog astrometri/astrofisika lanjut seperti HD, HIP, atau Gaia DR3 yang digunakan untuk bintang redup teleskopik.</p>
 <h4>Keterkaitan</h4><p>Melengkapi sistem klasifikasi rasi Subbab 11.A dan langsung dipakai dalam pembacaan peta bintang di Bab 12.</p>
@@ -698,7 +698,7 @@
 <summary><h3>D. Rasi dan asterisma utama langit kemarau: Scorpius, Sagittarius, Segitiga Musim Panas</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa pola bintang yang mendominasi malam cerah Mei–Oktober di Indonesia, meliputi kawasan pusat Bima Sakti hingga langit utara.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengenali rasi Scorpius, asterisma Teko (Teapot) Sagittarius, dan Segitiga Musim Panas (Summer Triangle) bedan kedudukannya terhadap pita Bima Sakti.</p>
+<h4>Tujuan</h4><p>Mampu mengenali rasi Scorpius, asterisma Teko (Teapot) Sagittarius, dan Segitiga Musim Panas (Summer Triangle) beserta kedudukannya terhadap pita Bima Sakti.</p>
 <h4>Poin bahasan</h4><p>Anatomi Scorpius (Antares sebagai jantung kalajengking, cakar di barat, ekor melengkung hingga Shaula/Lesath); asterisma Teko di Sagittarius mengarah ke inti Galaksi; Segitiga Musim Panas (Vega di Lyra, Deneb di Cygnus, Altair di Aquila) yang membelah Bima Sakti.</p>
 <h4>Definisi &amp; notasi</h4><p>Segitiga Musim Panas: Vega (α Lyr, +0,03), Altair (α Aql, +0,76), Deneb (α Cyg, +1,25); jarak Vega–Altair ≈ 34°, Altair–Deneb ≈ 38°, Deneb–Vega ≈ 24°. Arah 'cerat teko' Sagittarius menunjuk langsung ke pusat Galaksi (Sgr A*). Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 2; Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Peta 11–14.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Di langit selatan-zenit pada Juli–Agustus pukul 21:00, kenali kait huruf 'J' raksasa Scorpius dengan Antares kemerahan. 2) Geser ~15° ke timur untuk menemukan bentuk teko Sagittarius yang uapnya berupa awan bintang Bima Sakti. 3) Arahkan pandangan ke timur laut–utara untuk menemukan segitiga besar Vega–Deneb–Altair.</p>
@@ -884,7 +884,7 @@
 <h4>Tujuan</h4><p>Mampu membaca waktu surya lokal dengan ketelitian ~15–20 menit dari orientasi sudut jarum rasi Crux (di selatan) atau Biduk Besar (di utara) pada berbagai tanggal.</p>
 <h4>Poin bahasan</h4><p>Konsep jarum jam langit (garis Gacrux–Acrux berputar searah jarum jam mengelilingi KLS; garis Dubhe–Merak berputar berlawanan jarum jam mengelilingi KLU); rotasi 15°/jam + pergeseran kalender ~30°/bulan (2 jam/bulan).</p>
 <h4>Definisi &amp; notasi</h4><p>Sudut posisi jarum jam terhadap arah vertikal atas (posisi pukul 12 pada dial jam): sudut bertambah 15°/jam (1 jam dial setiap 2 jam sebenarnya sebab putaran penuh 24 jam!) dan bergeser 2 jam dial per bulan (30°/bulan). Untuk Crux: posisi tegak lurus di atas KLS (pukul 12) pada tengah malam terjadi sekitar awal April. Sumber: Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Pendahuluan; W. M. Smart (1977), Spherical Astronomy, Ed. 6, Bab VI.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Bayangkan dial jam 12 angka berpusat di KLS dengan angka 12 tepat di atas kutub (zenit) dan angka 6 di bawah (horizon). 2) Baca arah panah Acrux→Gacrux (menunjuk ke atas saat di atas kutub) seperti jarum jam tunggal. 3) Tambahkan koreksi kalender (+2 jam per bulan sejak tanggal acuan tegak tengah malam).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Bayangkan dial jam 12 angka berpusat di KLS dengan angka 12 tepat di atas kutub (zenit) dan angka 6 di bawah (horizon). 2) Baca arah panah Acrux→Gacrux (menunjuk ke atas saat di atas kutub) seperti jarum jam tunggal. 3) Kurangkan koreksi kalender (2 jam per bulan setelah tanggal acuan tegak tengah malam; atau t_lokal = t_dial − 2 jam × Δbulan).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Garis Acrux–Gacrux berdiri tegak di atas KLS (menunjuk angka 12 dial) pada pukul 00:00 (tengah malam) di awal April. Setiap 2 jam waktu nyata setelahnya, jarum berputar 30° searah jarum jam (1 angka pada dial 12 jam!). Maka pada awal April, jika Crux menunjuk angka 1,5 (miring 45° ke kanan/barat), waktu lokal ialah sekitar pukul 03:00 pagi. Pada awal Mei (1 bulan kemudian), Crux sudah mencapai angka 12 pada pukul 22:00 malam. Latihan: Pada bulan Juni (2 bulan setelah awal April), pukul berapakah jarum Crux berdiri tegak di atas KLS?</p>
 <h4>Batas Cakupan</h4><p>Memberikan taksiran jam visual ±15–20 menit di lapangan; penggunaan arloji sideris atau kronometer laut untuk penentuan bujur dibahas pada Subbab 14.E.</p>
 <h4>Keterkaitan</h4><p>Menggabungkan gerak diurnal Bab 5 dan pergeseran musiman Bab 6 menjadi teknik penunjuk waktu praktis tanpa alat elektronik.</p>
@@ -981,7 +981,7 @@
 </details>
 <details>
 <summary><h2>Bab 16: Planet Terang, Konjungsi, dan Gerak Retrograd di Langit Malam</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara menemukan, mengidentifikasi, dan melacak lima planet klasik (Merkurius, Venus, Mars, Jupiter, Saturnus) bedan fenomena konfigurasi dan gerak retrogradnya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menemukan, mengidentifikasi, dan melacak lima planet klasik (Merkurius, Venus, Mars, Jupiter, Saturnus) beserta fenomena konfigurasi dan gerak retrogradnya.</p>
 <details>
 <summary><h3>A. Pita zodiak dan cara membedakan lima planet klasik dari bintang latar</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa ciri visual langsung yang membedakan Merkurius, Venus, Mars, Jupiter, dan Saturnus dari bintang tetap tanpa perlu membuka aplikasi.</p>
@@ -1101,9 +1101,9 @@
 <p><strong>Catatan:</strong> Memeriksa fenomena cahaya non-bintang yang sering mengecoh pengamat pemula: halo 22°, korona difraksi awan, cahaya zodiak, dan pendar udara (airglow).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membedakan fenomena optik atmosfer (halo es 22° dan korona awan) dari fenomena astronomi sejati (cahaya zodiak di sepanjang ekliptika).</p>
-<h4>Poin bahasan</h4><p>Halo 22° akibat pembiasan kristal es heksagonal di awan sirustinggi (jarak sudut 22° ≈ 1 jengkal + 2 jari dari Bulan/Matahari); korona warna-warni rapat di dekat Bulan oleh difraksi tetes air; cahaya zodiak (hamburan debu antarplanet di bidang Tata Surya, tampak sebagai kerucut miring dari horizon barat setelah senja astronomis di Bortle 1–3).</p>
+<h4>Poin bahasan</h4><p>Halo 22° akibat pembiasan kristal es heksagonal di awan sirus tinggi (jarak sudut 22° ≈ 1 jengkal + 2 jari dari Bulan/Matahari); korona warna-warni rapat di dekat Bulan oleh difraksi tetes air; cahaya zodiak (hamburan debu antarplanet di bidang Tata Surya, tampak sebagai kerucut miring dari horizon barat setelah senja astronomis di Bortle 1–3).</p>
 <h4>Definisi &amp; notasi</h4><p>Radius sudut halo kristal es = 21,8° (≈ 22°, warna merah di tepi dalam, biru samar di tepi luar); cahaya zodiak membentang sepanjang ekliptika hingga elongasi 60°–90° dengan kecerlangan setara Bima Sakti redup di langit Bortle 1–2. Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 3 &amp; 8; A. E. Roy &amp; D. Clarke (2003), Astronomy: Principles &amp; Practice, Ed. 4, Bab 1.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Jika terlihat cincin besar di sekeliling Bulan, ukur jarak sudutnya dengan jengkal tangan (≈ 20°): jika pas ~22°, itu ialah halo es di awan sirius. 2) Di lokasi sangat gelap (Bortle 1–3), periksa pita kerucut cahaya samar tepat di atas titik terbenam Matahari setelah senja astronomis selesai (tegak lurus horizon di khatulistiwa) sebagai cahaya zodiak.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Jika terlihat cincin besar di sekeliling Bulan, ukur jarak sudutnya dengan jengkal tangan (≈ 20°): jika pas ~22°, itu ialah halo es di awan sirus. 2) Di lokasi sangat gelap (Bortle 1–3), periksa pita kerucut cahaya samar tepat di atas titik terbenam Matahari setelah senja astronomis selesai (tegak lurus horizon di khatulistiwa) sebagai cahaya zodiak.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada malam purnama yang diselimuti awan sirus tipis, tampak cincin terang mengelilingi Bulan berjari-jari tepat satu jengkal penuh plus dua jari (~22°). Itu ialah pembiasan indeks bias es (n ≈ 1,31) pada sudut deviasi minimum prisma 60°: δ_min = 2 arcsin(n sin 30°) − 60° = 2 arcsin(0,655) − 60° = 81,8° − 60° = 21,8°! Latihan: Mengapa cahaya zodiak di Indonesia tampak berdiri hampir tegak lurus terhadap horizon, berbeda dengan di Eropa yang miring rendah?</p>
 <h4>Batas Cakupan</h4><p>Membahas fenomena visual atmosferik dan debu ekliptika yang relevan bagi pengamat langit malam; meteorologi awan lanjut di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 17 tentang fenomena sementara dan atmosferik sebelum masuk ke panduan praktik menyeluruh dan transisi ke instrumen optik di Bab 18.</p>
@@ -1119,7 +1119,7 @@
 <h4>Tujuan</h4><p>Mampu menyusun daftar periksa perlengkapan lapangan dan mengisi entri logbook pengamatan astronomi yang lengkap dan sistematis.</p>
 <h4>Poin bahasan</h4><p>Perlengkapan wajib (senter merah redup lebih dari 630 nm, planisfer/peta bintang cetak, buku tulis tak bergaris + pensil, kursi lipat/tikar, jaket tahan angin/embun, air minum); 7 komponen wajib entri logbook (tanggal &amp; jam lokal/UT, lokasi &amp; koordinat/elevasi, kondisi Bortle/NELM/transparansi/seeing, objek target, deskripsi visual &amp; sketsa, catatan arah/tinggi).</p>
 <h4>Definisi &amp; notasi</h4><p>Format standar logbook per sesi: [Waktu UT &amp; Lokal] | [Lokasi (φ, λ)] | [NELM &amp; Bortle] | [Seeing &amp; Transparansi] | [Target &amp; Rasi] | [Deskripsi Visual / Sketsa]. Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 3 &amp; 4; Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Pendahuluan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Siapkan peralatan pada sore hari dan uji baterai senter merah. 2) Catat kondisi awal (NELM, awan, fase Bulan) setelah adaptasi gelap 30 menit. 3) Buat sketsa sederhana bintang patokan bedan posisi objek yang ditemukan, lengkap dengan panah arah Utara/Barat. 4) Tutup sesi dengan evaluasi hambatan cuaca atau cahaya.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Siapkan peralatan pada sore hari dan uji baterai senter merah. 2) Catat kondisi awal (NELM, awan, fase Bulan) setelah adaptasi gelap 30 menit. 3) Buat sketsa sederhana bintang patokan beserta posisi objek yang ditemukan, lengkap dengan panah arah Utara/Barat. 4) Tutup sesi dengan evaluasi hambatan cuaca atau cahaya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Entri logbook sesi: '2026-07-15, 21:30 WIB (14:30 UT), Pangalengan (7,18° LS, 107,57° BT), Bortle 4, NELM +6,2, Transparansi baik, Seeing tenang. Target: ω Centauri (NGC 5139). Terlihat sebagai bulatan kabut jelas ~0,5° dengan averted vision pada h ≈ 40° di barat daya, sedikit lebih terang di pusatnya dibanding tepi.' Catatan semacam ini bisa dibandingkan antar-tahun. Latihan: Buatlah templat halaman logbook 1 sesi untuk pengamatan hujan meteor Geminid.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada protokol pencatatan visual mata telanjang; pencatatan parameter teknis kamera (ISO, eksposur, kalibrasi dark/flat) ada di Buku 12.</p>
 <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh pengetahuan posisi, magnitudo, dan atmosfer Bab 1–17 ke dalam praktik lapangan, dan menjadi dasar penggunaan perangkat bantu di Subbab 18.B.</p>
@@ -1153,7 +1153,7 @@
 <summary><h3>D. Batas transisi ke teleskop dan mount (diserahkan ke Buku 10)</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa batas fisis pengamatan visual dan binokuler yang menandai saatnya beralih ke teleskop dan dudukan (mount) pada Buku 10.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu mengidentifikasi objek dan pertanyaan pengamatan yang tidak lagi dapat dijawab oleh mata telanjang hingga memerlukan sistem optik teleskop bedan dudukannya.</p>
+<h4>Tujuan</h4><p>Mampu mengidentifikasi objek dan pertanyaan pengamatan yang tidak lagi dapat dijawab oleh mata telanjang hingga memerlukan sistem optik teleskop beserta dudukannya.</p>
 <h4>Poin bahasan</h4><p>Batas resolusi mata (~60″–120″) vs kebutuhan melihat cincin Saturnus (40″), pita awan &amp; satelit Galilean Jupiter, fase Venus, kawah Bulan berdiameter kurang dari 100 km, dan bintang ganda rapat; konsekuensi medan pandang sempit teleskop (kurang dari 1°) yang menuntut mount stabil dan pelacakan rotasi Bumi.</p>
 <h4>Definisi &amp; notasi</h4><p>Batas resolusi mata ~1,5′ (90″); ukuran sudut target teleskopik: cincin Saturnus ~40″, cakram Jupiter ~45″, bintang ganda Albireo ~34″, komponen Trapezium M42 ~8″–20″; pergeseran gerak diurnal pada perbesaran 100× terasa 100× lebih cepat (~25′/menit, keluar dari bidang pandang dalam ~2 menit tanpa pelacakan). Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 5; A. E. Roy &amp; D. Clarke (2003), Astronomy: Principles &amp; Practice, Ed. 4, Bab 16 &amp; 21.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan target yang ingin diamati detailnya (misalnya pemisahan cincin Saturnus atau struktur inti nebula). 2) Bandingkan ukuran sudut target itu dengan batas resolusi mata (~90″) dan binokuler (~15″–20″). 3) Jika ukuran sudut kurang dari 30″ atau magnitudo lebih dari +10, lanjutkan mempelajari desain refraktor/reflektor dan mount ekuatorial/alt-az di Buku 10.</p>
@@ -1181,7 +1181,7 @@
 <h4>Poin bahasan</h4><p>Pembagian 4 kuartal pengamatan di Indonesia (Desember–Februari Orion/Sirius, Maret–Mei Crux/Centaurus, Juni–Agustus Scorpius/Sagittarius/Bima Sakti, September–November Pegasus/Andromeda/Fomalhaut); target proyek bulan dan planet; evaluasi logbook tahunan.</p>
 <h4>Definisi &amp; notasi</h4><p>Target minimal 1 tahun: 20 rasi utama, 5 planet klasik (termasuk elongasi Merkurius), 6 objek langit dalam mata telanjang (M42, M45, M7, ω Cen, M31, LMC), 2 hujan meteor utama, dan minimal 1 gerhana. Sumber: Terence Dickinson &amp; Alan Dyer (2021), Backyard Astronomer's Guide, Ed. 4, Bab 2 &amp; 9; Ian Ridpath (2004), Norton's Star Atlas, Ed. 20, Lampiran A.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan 3–4 target baru setiap bulan baru sesuai asensio rekta tengah malam (α ≈ α_Matahari + 12j). 2) Catat NELM, kelas Bortle, dan sketsa rute star-hopping di logbook setiap sesi. 3) Evaluasi progres di akhir bulan ke-12 sebelum beralih ke binokuler atau teleskop.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada kuartal Juni–Agustus, pengamat menargetkan ω Centauri (α = 13,4j) pada bulan Juni pukul 20:00 WIB, inti Bima Sakti Sagittarius &amp; M7 (α = 17,9j) pada Juli pukul 22:00 WIB, dan hujan meteor Perseid pada pertengahan Agustus dini hari. Latihan: Susun daftar 4 target mata telanjang bedan jam transitnya untuk bulan Oktober dan November di lokasi Anda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada kuartal Juni–Agustus, pengamat menargetkan ω Centauri (α = 13,4j) pada bulan Juni pukul 20:00 WIB, inti Bima Sakti Sagittarius &amp; M7 (α = 17,9j) pada Juli pukul 22:00 WIB, dan hujan meteor Perseid pada pertengahan Agustus dini hari. Latihan: Susun daftar 4 target mata telanjang beserta jam transitnya untuk bulan Oktober dan November di lokasi Anda.</p>
 <h4>Batas Cakupan</h4><p>Merangkum seluruh cakupan proyek lapangan mata telanjang Buku 09 tanpa instrumen teleskopik (Buku 10) atau kamera (Buku 12).</p>
 <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Bab 1–18 Buku 09 dengan rencana aksi tahunan yang siap dijalankan di lapangan.</p>
 </details>
