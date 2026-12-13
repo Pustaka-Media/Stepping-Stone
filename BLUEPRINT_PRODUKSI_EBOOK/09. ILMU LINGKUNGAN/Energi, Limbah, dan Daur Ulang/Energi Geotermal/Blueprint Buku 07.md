@@ -30,6 +30,7 @@
 <p><strong>Catatan:</strong> Bab ini meletakkan dasar pengertian sistem panas bumi, potensi 23,6 GW di Cincin Api Pasifik, peran beban dasar, pemanfaatan langsung vs tidak langsung, peta jalan hulu, serta batas cakupan Buku 07.</p>
 <details>
 <summary><h3>A. Definisi energi panas bumi dan sistem panas bumi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan definisi energi panas bumi dan sistem panas bumi beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan energi panas bumi dan sistem panas bumi serta menghitung kandungan kalor sensibel fluida reservoir.</p>
@@ -55,6 +56,7 @@
 </details>
 <details>
 <summary><h3>B. Kedudukan Indonesia dalam Cincin Api Pasifik dan potensi 23,6 GW</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan kedudukan Indonesia dalam Cincin Api Pasifik dan potensi 23,6 GW beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghubungkan pertemuan tiga lempeng di Indonesia dengan 362 titik potensi sebesar 23,6 GW dan menghitung rasio pemanfaatannya.</p>
@@ -69,7 +71,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Catat <i>P</i><sub>total</sub> (23.600 MW<sub>e</sub>); (2) catat <i>P</i><sub>terpasang</sub> (~2.356 MW<sub>e</sub>); (3) hitung <i>R</i><sub>u</sub> = (<i>P</i><sub>terpasang</sub> ÷ <i>P</i><sub>total</sub>) × 100% dan sisa potensi <i>P</i><sub>sisa</sub> = <i>P</i><sub>total</sub> − <i>P</i><sub>terpasang</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan <i>P</i><sub>total</sub> = 23.600 MW<sub>e</sub> dan <i>P</i><sub>terpasang</sub> = 2.356 MW<sub>e</sub>, diperoleh <i>R</i><sub>u</sub> = (2.356 ÷ 23.600) × 100% = 9,98% (~10–11%), dan sisa potensi 21.244 MW<sub>e</sub>. <strong>Verifikasi:</strong> 2.356 + 21.244 = 23.600 MW<sub>e</sub>. <strong>Latihan:</strong> Hitung <i>R</i><sub>u</sub> jika kapasitas terpasang naik menjadi 3.540 MW<sub>e</sub> (Jwb: 15,0%).</p>
+<p>Dengan <i>P</i><sub>total</sub> = 23.600 MW<sub>e</sub> dan <i>P</i><sub>terpasang</sub> = 2.356 MW<sub>e</sub>, diperoleh <i>R</i><sub>u</sub> = (2.356 ÷ 23.600) × 100% = 9,98% (~10%), dan sisa potensi 21.244 MW<sub>e</sub>. <strong>Verifikasi:</strong> 2.356 + 21.244 = 23.600 MW<sub>e</sub>. <strong>Latihan:</strong> Hitung <i>R</i><sub>u</sub> jika kapasitas terpasang naik menjadi 3.540 MW<sub>e</sub> (Jwb: 15,0%).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas angka agregat nasional; rincian per pulau dibahas pada Bab 9–11.</p>
 <h4>Keterkaitan</h4>
@@ -80,6 +82,7 @@
 </details>
 <details>
 <summary><h3>C. Peran panas bumi sebagai pembangkit beban dasar dalam bauran energi nasional</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peran panas bumi sebagai pembangkit beban dasar dalam bauran energi nasional beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan keunggulan PLTP sebagai pembangkit beban dasar dan menghitung produksi energi tahunannya.</p>
@@ -105,6 +108,7 @@
 </details>
 <details>
 <summary><h3>D. Pemanfaatan tidak langsung versus pemanfaatan langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pemanfaatan tidak langsung versus pemanfaatan langsung beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan pemanfaatan tidak langsung (PLTP) dan langsung (termal) menurut UU No. 21/2014 serta menghitung daya termal berguna.</p>
@@ -130,6 +134,7 @@
 </details>
 <details>
 <summary><h3>E. Peta jalan pengembangan hulu menuju produksi listrik nasional</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peta jalan pengembangan hulu menuju produksi listrik nasional beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengurutkan tahapan hulu panas bumi hingga COD (5–7 tahun) dan mengestimasi jumlah sumur yang dibutuhkan.</p>
@@ -155,6 +160,7 @@
 </details>
 <details>
 <summary><h3>F. Batas cakupan Buku 07 terhadap Buku 08 hingga Buku 11</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan batas cakupan Buku 07 terhadap Buku 08 hingga Buku 11 beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan pembagian topik di antara Buku 07 sampai Buku 11 dalam rumpun Energi Geotermal.</p>
@@ -176,7 +182,7 @@
 <p>Menutup Bab 1 dan mengantar masuk ke fisika termal Bumi pada Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencari detail desain kondensor atau prosedur survei MT di dalam buku pengantar potensi.</p>
-<p><strong>Sumber:</strong> DiPippo (2016), <i>Geothermal Power Plants</i>, Ed. 4, Bab 1; Tim Kurikulum Geotermal (2025), <i>Peta Cakupan Buku 07–11</i>.</p>
+<p><strong>Sumber:</strong> DiPippo (2016), <i>Geothermal Power Plants</i>, Ed. 4, Bab 1; Grant &amp; Bixley (2011), <i>Geothermal Reservoir Engineering</i>, Ed. 2, Bab 1.</p>
 </details>
 </details>
 
@@ -185,6 +191,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas fisika panas Bumi meliputi gradien geotermal, panas radiogenik, hukum Fourier konduktif-konvektif, anomali aliran bahang subduksi, serta neraca energi kerak.</p>
 <details>
 <summary><h3>A. Gradien geotermal dan konduktivitas termal batuan kerak</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan gradien geotermal dan konduktivitas termal batuan kerak beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung suhu bawah permukaan menggunakan gradien geotermal normal dan anomali.</p>
@@ -210,6 +217,7 @@
 </details>
 <details>
 <summary><h3>B. Sumber panas internal Bumi: peluruhan radioaktif dan panas sisa akresi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sumber panas internal Bumi: peluruhan radioaktif dan panas sisa akresi beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan asal panas internal Bumi dan menghitung kontribusi fluks bahang radiogenik lapisan kerak.</p>
@@ -235,6 +243,7 @@
 </details>
 <details>
 <summary><h3>C. Fluks bahang konduktif dan konvektif pada litosfer</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan fluks bahang konduktif dan konvektif pada litosfer beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan Hukum Fourier untuk menghitung fluks bahang konduktif dan membedakannya dengan konveksi fluida.</p>
@@ -260,6 +269,7 @@
 </details>
 <details>
 <summary><h3>D. Anomali aliran bahang di zona subduksi dan busur magmatik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan anomali aliran bahang di zona subduksi dan busur magmatik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan zona aliran bahang rendah di palung subduksi dari anomali tinggi di busur vulkanik Indonesia.</p>
@@ -285,6 +295,7 @@
 </details>
 <details>
 <summary><h3>E. Neraca energi termal kerak benua versus busur kepulauan Indonesia</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan neraca energi termal kerak benua versus busur kepulauan Indonesia beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan energi termal tersimpan per km<sup>2</sup> hingga kedalaman 3 km antara kerak stabil dan busur vulkanik.</p>
@@ -315,6 +326,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan pertemuan tiga lempeng utama, busur Sunda–Banda, subduksi ganda Sulawesi–Maluku, peran permeabilitas rekahan sesar, dan perbandingan tatanan barat vs timur Indonesia.</p>
 <details>
 <summary><h3>A. Pertemuan tiga lempeng utama: Eurasia, Indo-Australia, dan Pasifik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pertemuan tiga lempeng utama: Eurasia, Indo-Australia, dan Pasifik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung komponen kecepatan konvergensi subduksi miring di barat Sumatera dibanding subduksi tegak lurus di selatan Jawa.</p>
@@ -340,6 +352,7 @@
 </details>
 <details>
 <summary><h3>B. Busur vulkanik Sunda–Banda dan sebaran gunung api aktif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan busur vulkanik Sunda–Banda dan sebaran gunung api aktif beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan jalur Busur Sunda–Banda (&gt; 4.000 km) dan menghitung kerapatan titik prospek panas bumi per 100 km busur.</p>
@@ -365,6 +378,7 @@
 </details>
 <details>
 <summary><h3>C. Tatanan tektonik Sulawesi Utara, Halmahera, dan Maluku</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan tatanan tektonik Sulawesi Utara, Halmahera, dan Maluku beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan sistem busur vulkanik subduksi ganda Sulawesi Utara–Halmahera dengan sistem sesar nonvulkanik di Sulawesi bagian tengah.</p>
@@ -390,6 +404,7 @@
 </details>
 <details>
 <summary><h3>D. Peranan sesar aktif, zona rekahan, dan permeabilitas sekunder</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peranan sesar aktif, zona rekahan, dan permeabilitas sekunder beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan Hukum Kubik aliran rekahan untuk menunjukkan dominasi permeabilitas sekunder terhadap produktivitas sumur.</p>
@@ -415,6 +430,7 @@
 </details>
 <details>
 <summary><h3>E. Perbandingan tatanan geodinamika Sumatera, Jawa, dan Indonesia Timur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan tatanan geodinamika Sumatera, Jawa, dan Indonesia Timur beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan kontrol geodinamika serta rasio pemanfaatan potensi di Sumatera, Jawa, dan Indonesia Timur.</p>
@@ -445,6 +461,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah komponen vertikal sistem hidrotermal: intrusi magmatik, batuan reservoir, penudung lempung ubahan, sirkulasi air meteorik, serta manifestasi permukaan.</p>
 <details>
 <summary><h3>A. Sumber panas magmatik dan intrusi plutonik dangkal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sumber panas magmatik dan intrusi plutonik dangkal beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengestimasi waktu pendinginan konduktif intrusi plutonik dangkal sebagai sumber panas sistem hidrotermal.</p>
@@ -470,6 +487,7 @@
 </details>
 <details>
 <summary><h3>B. Batuan reservoir permeabel dan kapasitas simpan fluida</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan batuan reservoir permeabel dan kapasitas simpan fluida beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung volume pori dan massa air tersimpan dalam batuan reservoir vulkanik berpori dan terrekahkan.</p>
@@ -495,6 +513,7 @@
 </details>
 <details>
 <summary><h3>C. Batuan penudung lempung ubahan hidrotermal dan zona argilik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan batuan penudung lempung ubahan hidrotermal dan zona argilik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan pembentukan tudung lempung smektit-ilit dan menentukan ketebalannya dari profil suhu sumur landai.</p>
@@ -520,6 +539,7 @@
 </details>
 <details>
 <summary><h3>D. Daerah resapan air meteorik dan jalur sirkulasi konvektif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan daerah resapan air meteorik dan jalur sirkulasi konvektif beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gaya apung termal penggerak sirkulasi konvektif air meteorik antara daerah resapan dan zona aliran naik.</p>
@@ -545,6 +565,7 @@
 </details>
 <details>
 <summary><h3>E. Manifestasi permukaan: fumarol, solfatara, mata air panas, dan tanah beruap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan manifestasi permukaan: fumarol, solfatara, mata air panas, dan tanah beruap beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan jenis manifestasi permukaan serta menafsirkan posisi relatifnya terhadap zona <i>upflow</i> dan <i>outflow</i>.</p>
@@ -575,6 +596,7 @@
 <p><strong>Catatan:</strong> Bab ini mengelompokkan sistem panas bumi menurut skala entalpi (tinggi, sedang, rendah), membedakan dominasi air, dominasi uap, dan sistem konduktif/EGS, serta mencocokkan fase fluida terhadap pilihan pemanfaatan.</p>
 <details>
 <summary><h3>A. Klasifikasi entalpi tinggi, sedang, dan rendah menurut skala suhu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan klasifikasi entalpi tinggi, sedang, dan rendah menurut skala suhu beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengklasifikasikan sistem panas bumi menurut ambang suhu Indonesia dan memperkirakan entalpi air jenuhnya.</p>
@@ -600,6 +622,7 @@
 </details>
 <details>
 <summary><h3>B. Sistem dominasi air (liquid-dominated) dan kesetimbangan hidrostatik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem dominasi air (liquid-dominated) dan kesetimbangan hidrostatik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung tekanan hidrostatik reservoir dominasi air dan mengecek kondisi fasa cair terkompresi terhadap tekanan jenuh.</p>
@@ -625,6 +648,7 @@
 </details>
 <details>
 <summary><h3>C. Sistem dominasi uap (vapor-dominated) dan mekanisme tutup uap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem dominasi uap (vapor-dominated) dan mekanisme tutup uap beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gradien tekanan uap-statik yang sangat landai pada sistem dominasi uap seperti Kamojang dan Darajat.</p>
@@ -650,6 +674,7 @@
 </details>
 <details>
 <summary><h3>D. Sistem panas bumi konduktif dan batuan panas kering (EGS) pada kerangka konseptual</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem panas bumi konduktif dan batuan panas kering (EGS) pada kerangka konseptual beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan sistem konduktif dan EGS dari hidrotermal alami serta menghitung daya termal terpanen satu pasangan sumur EGS.</p>
@@ -675,6 +700,7 @@
 </details>
 <details>
 <summary><h3>E. Hubungan fase fluida reservoir terhadap pilihan pemanfaatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan hubungan fase fluida reservoir terhadap pilihan pemanfaatan beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung fraksi uap dan massa <i>brine</i> sumur dua fasa serta memetakannya ke opsi pembangkit atau pemanfaatan langsung.</p>
@@ -705,6 +731,7 @@
 <p><strong>Catatan:</strong> Bab ini membandingkan sistem vulkanik Kuarter di jalur busur aktif dengan sistem nonvulkanik di Kalimantan, Bangka Belitung, Sulawesi Tengah, dan Papua beserta implikasi pemanfaatannya.</p>
 <details>
 <summary><h3>A. Karakteristik sistem vulkanik Kuarter di busur Sunda–Banda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan karakteristik sistem vulkanik Kuarter di busur Sunda–Banda beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengidentifikasi ciri sistem vulkanik Kuarter dan menghitung pangsa kontribusinya terhadap potensi nasional.</p>
@@ -730,6 +757,7 @@
 </details>
 <details>
 <summary><h3>B. Sistem panas bumi nonvulkanik pada cekungan sedimen dan batuan granit</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem panas bumi nonvulkanik pada cekungan sedimen dan batuan granit beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme pemanasan nonvulkanik dan menghitung kedalaman sirkulasi minimum untuk suhu target.</p>
@@ -755,6 +783,7 @@
 </details>
 <details>
 <summary><h3>C. Sebaran titik panas bumi nonvulkanik di Kalimantan, Bangka Belitung, dan Papua</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sebaran titik panas bumi nonvulkanik di Kalimantan, Bangka Belitung, dan Papua beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan wilayah nonvulkanik utama Indonesia dan mengestimasi daya listrik biner indikatifnya.</p>
@@ -780,6 +809,7 @@
 </details>
 <details>
 <summary><h3>D. Perbedaan gradien suhu, kedalaman reservoir, dan kimia fluida dasar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan gradien suhu, kedalaman reservoir, dan kimia fluida dasar beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan rasio kedalaman pengeboran terhadap suhu antara sistem vulkanik dan nonvulkanik.</p>
@@ -805,6 +835,7 @@
 </details>
 <details>
 <summary><h3>E. Implikasi teknis pemanfaatan sumber nonvulkanik bersuhu sedang hingga rendah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan implikasi teknis pemanfaatan sumber nonvulkanik bersuhu sedang hingga rendah beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan hasil energi pemanfaatan langsung versus pembangkit listrik pada sumber nonvulkanik bersuhu di bawah 110 °C.</p>
@@ -835,6 +866,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan hierarki resmi klasifikasi potensi panas bumi Indonesia menurut SNI 13-6482-2000 dan SNI 6482:2018 dari Sumber Daya hingga Cadangan Terbukti.</p>
 <details>
 <summary><h3>A. Hierarki sumber daya dan cadangan panas bumi nasional</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan hierarki sumber daya dan cadangan panas bumi nasional beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan kelompok Sumber Daya dan kelompok Cadangan dalam neraca potensi panas bumi Indonesia.</p>
@@ -860,6 +892,7 @@
 </details>
 <details>
 <summary><h3>B. Sumber daya spekulatif dan sumber daya hipotetis pada tahap survei awal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sumber daya spekulatif dan sumber daya hipotetis pada tahap survei awal beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan syarat data Sumber Daya Spekulatif dan Hipotetis serta menghitung potensi awalnya dengan metode rapat daya.</p>
@@ -885,6 +918,7 @@
 </details>
 <details>
 <summary><h3>C. Cadangan terduga (possible reserve) dan dasar analogi geologi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cadangan terduga (possible reserve) dan dasar analogi geologi beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan syarat survei terpadu untuk menetapkan Cadangan Terduga dan menghitung volume reservoirnya.</p>
@@ -910,6 +944,7 @@
 </details>
 <details>
 <summary><h3>D. Cadangan mungkin (probable reserve) dan cadangan terbukti (proven reserve)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cadangan mungkin (probable reserve) dan cadangan terbukti (proven reserve) beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan syarat pengeboran antara Cadangan Mungkin dan Cadangan Terbukti untuk keputusan investasi PLTP.</p>
@@ -935,6 +970,7 @@
 </details>
 <details>
 <summary><h3>E. Perubahan metodologi pada SNI 6482:2018 dibanding SNI 13-6482-2000</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan perubahan metodologi pada SNI 6482:2018 dibanding SNI 13-6482-2000 beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan pembaruan parameter fisis dan pendekatan statistik dalam SNI 6482:2018 dibanding versi tahun 2000.</p>
@@ -965,6 +1001,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah metode perbandingan rapat daya (MW/km²), metode volumetrik energi tersimpan Muffler dan Cataldi, faktor perolehan, faktor konversi listrik, dan simulasi Monte Carlo.</p>
 <details>
 <summary><h3>A. Metode perbandingan luas prospek dan rapat daya rata-rata (MW/km2)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan metode perbandingan luas prospek dan rapat daya rata-rata (MW/km2) beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung potensi awal lapangan menggunakan luas prospek dan rapat daya listrik analog.</p>
@@ -990,6 +1027,7 @@
 </details>
 <details>
 <summary><h3>B. Persamaan energi tersimpan volumetrik (stored heat) Muffler dan Cataldi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan persamaan energi tersimpan volumetrik (stored heat) Muffler dan Cataldi beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung energi panas tersimpan reservoir menggunakan persamaan volumetrik Muffler dan Cataldi (1978).</p>
@@ -1004,7 +1042,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Hitung volume <i>V</i> = <i>A</i> × <i>h</i> (m<sup>3</sup>); (2) hitung kapasitas panas efektif <i>C</i><sub>eff</sub> (kJ/(m<sup>3</sup>·°C)); (3) kalikan <i>V</i> × <i>C</i><sub>eff</sub> × (<i>T</i><sub>i</sub> − <i>T</i><sub>f</sub>).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan <i>V</i> = 10<sup>10</sup> m<sup>3</sup>, <i>ϕ</i> = 0,10, <i>ρ</i><sub>r</sub><i>c</i><sub>r</sub> = 2.385 dan <i>ρ</i><sub>f</sub><i>c</i><sub>f</sub> = 3.680 kJ/(m<sup>3</sup>·°C), maka <i>C</i><sub>eff</sub> = 0,90(2.385) + 0,10(3.680) = 2.146,5 + 368 = 2.514,5 kJ/(m<sup>3</sup>·°C). Untuk <i>T</i><sub>i</sub> = 250 °C dan <i>T</i><sub>f</sub> = 150 °C, <i>H</i><sub>tot</sub> = 2,5145 × 10<sup>15</sup> kJ. <strong>Verifikasi:</strong> 2.146,5 ÷ 2.514,5 = 85,4% panas di batuan. <strong>Latihan:</strong> Hitung <i>C</i><sub>eff</sub> jika <i>ϕ</i> = 0,08, <i>ρ</i><sub>r</sub><i>c</i><sub>r</sub> = 2.295, <i>ρ</i><sub>f</sub><i>c</i><sub>f</sub> = 3.608 (Jwb: 2.399,76 kJ/(m<sup>3</sup>·°C)).</p>
+<p>Dengan <i>V</i> = 10<sup>10</sup> m<sup>3</sup>, <i>ϕ</i> = 0,10, <i>ρ</i><sub>r</sub><i>c</i><sub>r</sub> = 2.385 dan <i>ρ</i><sub>f</sub><i>c</i><sub>f</sub> = 3.680 kJ/(m<sup>3</sup>·°C), maka <i>C</i><sub>eff</sub> = 0,90(2.385) + 0,10(3.680) = 2.146,5 + 368 = 2.514,5 kJ/(m<sup>3</sup>·°C). Untuk <i>T</i><sub>i</sub> = 250 °C dan <i>T</i><sub>f</sub> = 150 °C, <i>H</i><sub>tot</sub> = 2,5145 × 10<sup>15</sup> kJ. <strong>Verifikasi:</strong> 2.146,5 ÷ 2.514,5 = 85,4% panas di batuan. <strong>Latihan:</strong> Hitung <i>C</i><sub>eff</sub> jika <i>ϕ</i> = 0,08, <i>ρ</i><sub>r</sub><i>c</i><sub>r</sub> = 2.295, <i>ρ</i><sub>f</sub><i>c</i><sub>f</sub> = 3.608 (Jwb: 2.400,04 kJ/(m<sup>3</sup>·°C)).</p>
 <h4>Batas Cakupan</h4>
 <p>Faktor perolehan dan konversi listrik dibahas terpisah di Subbab 8.C–8.D.</p>
 <h4>Keterkaitan</h4>
@@ -1015,6 +1053,7 @@
 </details>
 <details>
 <summary><h3>C. Penentuan faktor perolehan (recovery factor) berdasarkan porositas dan permeabilitas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan penentuan faktor perolehan (recovery factor) berdasarkan porositas dan permeabilitas beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih faktor perolehan panas <i>R</i><sub>g</sub> yang realistis dan menghitung energi termal terambil di kepala sumur.</p>
@@ -1040,6 +1079,7 @@
 </details>
 <details>
 <summary><h3>D. Faktor konversi energi termal menjadi daya listrik netto</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan faktor konversi energi termal menjadi daya listrik netto beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung potensi daya listrik neto (MW<sub>e</sub>) selama umur proyek 30 tahun dari energi terambil.</p>
@@ -1065,6 +1105,7 @@
 </details>
 <details>
 <summary><h3>E. Evaluasi ketidakpastian parameter dan simulasi Monte Carlo sederhana</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan evaluasi ketidakpastian parameter dan simulasi Monte Carlo sederhana beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan distribusi probabilistik P90, P50, dan P10 hasil simulasi Monte Carlo untuk menentukan ukuran unit PLTP aman.</p>
@@ -1095,6 +1136,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan potensi Sumatera (~40% nasional) di sepanjang Sesar Besar Sumatera, profil lapangan utara hingga Lampung, dan analisis kesenjangan kapasitas terpasang.</p>
 <details>
 <summary><h3>A. Tatanan tektonik busur Sunda bagian barat dan Sesar Besar Sumatera</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan tatanan tektonik busur Sunda bagian barat dan Sesar Besar Sumatera beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan kontrol Sesar Besar Sumatera terhadap sebaran cekungan <i>pull-apart</i> dan menghitung pangsa potensi Sumatera.</p>
@@ -1120,6 +1162,7 @@
 </details>
 <details>
 <summary><h3>B. Profil lapangan panas bumi Sumatera Utara: Sarulla dan Sibayak</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan profil lapangan panas bumi Sumatera Utara: Sarulla dan Sibayak beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan skala PLTP Sarulla (330 MW), Sibayak (12 MW), dan Sorik Marapi serta menghitung produksi listrik gabungannya.</p>
@@ -1134,7 +1177,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Jumlahkan kapasitas aktif (330 + 12 + 91 MW); (2) kalikan CF (0,90) dan 8.760 jam untuk GWh/tahun.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Total kapasitas ketiganya 433 MW<sub>e</sub> menghasilkan 433 × 0,90 × 8.760 = 3.413,8 GWh/tahun, dengan Sarulla menyumbang 330 ÷ 433 = 76,2%. <strong>Verifikasi:</strong> 330 + 12 + 91 = 433 MW. <strong>Latihan:</strong> Hitung produksi tahunan (GWh) khusus Sarulla 330 MW pada CF = 0,92 (Jwb: 2.659,5 GWh).</p>
+<p>Total kapasitas ketiganya 433 MW<sub>e</sub> menghasilkan 433 × 0,90 × 8.760 = 3.413,8 GWh/tahun, dengan Sarulla menyumbang 330 ÷ 433 = 76,2%. <strong>Verifikasi:</strong> 330 + 12 + 91 = 433 MW. <strong>Latihan:</strong> Hitung kontribusi energi tahunan (GWh) PLTP Sorik Marapi (91 MW) pada CF = 0,90 (Jwb: 717,44 GWh).</p>
 <h4>Batas Cakupan</h4>
 <p>Skema termodinamika <i>combined cycle</i> Sarulla dibahas pada Buku 08.</p>
 <h4>Keterkaitan</h4>
@@ -1145,6 +1188,7 @@
 </details>
 <details>
 <summary><h3>C. Profil lapangan Sumatera bagian tengah dan selatan: Muara Laboh dan Lumut Balai</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan profil lapangan Sumatera bagian tengah dan selatan: Muara Laboh dan Lumut Balai beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan profil PLTP Muara Laboh, Rantau Dedap, dan ekspansi Lumut Balai (110 MW) serta menghitung rumah tangga terlayani.</p>
@@ -1170,6 +1214,7 @@
 </details>
 <details>
 <summary><h3>D. Profil lapangan Lampung: Ulubelu dan prospek Way Ratai</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan profil lapangan Lampung: Ulubelu dan prospek Way Ratai beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peran PLTP Ulubelu (220 MW) dalam menopang sistem listrik Lampung serta prospek perluasannya.</p>
@@ -1195,6 +1240,7 @@
 </details>
 <details>
 <summary><h3>E. Analisis kesenjangan antara total potensi Sumatera dan kapasitas terpasang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan analisis kesenjangan antara total potensi Sumatera dan kapasitas terpasang beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menganalisis penyebab kesenjangan pemanfaatan Sumatera (~10% dari ~9,5 GW) dan menghitung laju pembangunan proyek tahunan yang dibutuhkan.</p>
@@ -1225,6 +1271,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan Pulau Jawa sebagai pusat produksi PLTP nasional (> 53% kapasitas terpasang) meliputi Kamojang, Darajat, Salak, Wayang Windu, Patuha, Karaha, Dieng, dan kedekatan pusat beban.</p>
 <details>
 <summary><h3>A. Karakteristik busur vulkanik Jawa dan konsentrasi lapangan dominasi uap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan karakteristik busur vulkanik Jawa dan konsentrasi lapangan dominasi uap beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung pangsa kapasitas terpasang Pulau Jawa terhadap total PLTP nasional dan menjelaskan konsentrasi lapangan aktif di Jawa Barat.</p>
@@ -1250,6 +1297,7 @@
 </details>
 <details>
 <summary><h3>B. Lapangan ikonik Jawa Barat: Kamojang dan Darajat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan lapangan ikonik Jawa Barat: Kamojang dan Darajat beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memaparkan profil kapasitas gabungan kawasan dominasi uap Kamojang (235 MW) dan Darajat (270 MW).</p>
@@ -1275,6 +1323,7 @@
 </details>
 <details>
 <summary><h3>C. Lapangan berkapasitas besar Jawa Barat: Salak dan Wayang Windu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan lapangan berkapasitas besar Jawa Barat: Salak dan Wayang Windu beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan profil PLTP Salak (377 MW) dan Wayang Windu (227 MW) serta menghitung kebutuhan pasokan uap totalnya.</p>
@@ -1300,6 +1349,7 @@
 </details>
 <details>
 <summary><h3>D. Lapangan Patuha, Karaha, serta prospek Dataran Tinggi Dieng di Jawa Tengah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan lapangan Patuha, Karaha, serta prospek Dataran Tinggi Dieng di Jawa Tengah beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan karakter Patuha (55 MW), Karaha (30 MW), dan Dieng (60 MW) beserta potensi ekspansinya.</p>
@@ -1325,6 +1375,7 @@
 </details>
 <details>
 <summary><h3>E. Keterkaitan pusat beban listrik Jawa–Bali terhadap pengembangan PLTP</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan keterkaitan pusat beban listrik Jawa–Bali terhadap pengembangan PLTP beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penghematan rugi-rugi transmisi dari lokasi PLTP Jawa Barat yang dekat dengan pusat beban utama.</p>
@@ -1355,6 +1406,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan potensi Indonesia Tengah dan Timur meliputi Bali–Nusa Tenggara, peran PLTP modular pulau kecil, Sulawesi Utara (Lahendong), Maluku–Halmahera (Jailolo, Tulehu), dan hambatan logistik.</p>
 <details>
 <summary><h3>A. Potensi busur vulkanik Bali dan Nusa Tenggara: Bedugul, Ulumbu, dan Mataloko</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan potensi busur vulkanik Bali dan Nusa Tenggara: Bedugul, Ulumbu, dan Mataloko beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan prospek Bali–Nusa Tenggara dan menghitung penghematan BBM solar dari PLTP skala kecil di Flores.</p>
@@ -1380,6 +1432,7 @@
 </details>
 <details>
 <summary><h3>B. Sistem kelistrikan pulau kecil dan peran PLTP skala modular 2,5–20 MW</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem kelistrikan pulau kecil dan peran PLTP skala modular 2,5–20 MW beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan batas ukuran unit PLTP modular yang aman terhadap kriteria keandalan N−1 pada jaringan pulau kecil.</p>
@@ -1405,6 +1458,7 @@
 </details>
 <details>
 <summary><h3>C. Busur vulkanik Sulawesi Utara dan Gorontalo: Lahendong, Tompaso, dan Kotamobagu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan busur vulkanik Sulawesi Utara dan Gorontalo: Lahendong, Tompaso, dan Kotamobagu beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peran PLTP Lahendong–Tompaso (120 MW + biner) dan menghitung pangsanya pada sistem Sulutgo.</p>
@@ -1430,6 +1484,7 @@
 </details>
 <details>
 <summary><h3>D. Potensi panas bumi Kepulauan Maluku dan Halmahera: Jailolo dan Tulehu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan potensi panas bumi Kepulauan Maluku dan Halmahera: Jailolo dan Tulehu beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan prospek Jailolo (Halmahera) dan Tulehu (Ambon) serta menghitung penghematan biaya pembangkitan substitusi PLTD.</p>
@@ -1455,6 +1510,7 @@
 </details>
 <details>
 <summary><h3>E. Tantangan infrastruktur transmisi dan aksesibilitas di Indonesia bagian timur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan tantangan infrastruktur transmisi dan aksesibilitas di Indonesia bagian timur beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung lonjakan beban biaya infrastruktur akses per MW pada proyek kecil di wilayah kepulauan timur.</p>
@@ -1485,6 +1541,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah sejarah dan performa reservoir tiga lapangan utama Indonesia: Kamojang, Darajat, dan Sarulla, serta menyarikan pelajaran operasionalnya.</p>
 <details>
 <summary><h3>A. Sejarah eksplorasi dan keunikan reservoir dominasi uap Kamojang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sejarah eksplorasi dan keunikan reservoir dominasi uap Kamojang beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan tonggak sejarah Kamojang (1926–sekarang, 235 MW) dan menghitung laju reinjeksi kondensatnya.</p>
@@ -1510,6 +1567,7 @@
 </details>
 <details>
 <summary><h3>B. Karakteristik uap kering Darajat dan strategi pemeliharaan tekanan reservoir</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan karakteristik uap kering Darajat dan strategi pemeliharaan tekanan reservoir beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan profil Lapangan Darajat (270 MW) dan menghitung laju penurunan tekanan tahunan reservoirnya.</p>
@@ -1535,6 +1593,7 @@
 </details>
 <details>
 <summary><h3>C. Sistem multi-unit Sarulla (Silangkitang dan Namora I Langit) berkapasitas 330 MW</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sistem multi-unit Sarulla (Silangkitang dan Namora I Langit) berkapasitas 330 MW beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan integrasi sektor Silangkitang dan Namora I Langit pada PLTP Sarulla (330 MW) serta menghitung porsi energinya.</p>
@@ -1560,6 +1619,7 @@
 </details>
 <details>
 <summary><h3>D. Perbandingan produktivitas sumur dan entalpi fluida ketiga lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan produktivitas sumur dan entalpi fluida ketiga lapangan beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan produktivitas daya per sumur serta beban aliran <i>brine</i> antara sumur uap kering dan sumur dominasi air.</p>
@@ -1585,6 +1645,7 @@
 </details>
 <details>
 <summary><h3>E. Pelajaran operasional untuk pengembangan lapangan baru di Indonesia</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pelajaran operasional untuk pengembangan lapangan baru di Indonesia beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu merumuskan strategi pengembangan bertahap dan menghitung tambahan daya dari pemanfaatan panas sisa <i>brine</i>.</p>
@@ -1615,6 +1676,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas gambaran umum pemanfaatan tidak langsung (PLTP) meliputi konsep konversi energi, peta kapasitas 2.356 MW dan operator utama, keandalan CF 85–95%, pemilihan skema PLTP, serta indikator LCOE.</p>
 <details>
 <summary><h3>A. Konsep dasar konversi energi panas bumi menjadi listrik pada PLTP</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan konsep dasar konversi energi panas bumi menjadi listrik pada PLTP beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan alur konversi energi di PLTP dan menghitung efisiensi termal keseluruhannya.</p>
@@ -1640,6 +1702,7 @@
 </details>
 <details>
 <summary><h3>B. Peta kapasitas terpasang nasional 2.356 MW dan kontribusi operator utama</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peta kapasitas terpasang nasional 2.356 MW dan kontribusi operator utama beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan kapasitas PLTP Indonesia (~2.356–2.411 MW) menurut tujuh operator utama dan menghitung pangsanya.</p>
@@ -1665,6 +1728,7 @@
 </details>
 <details>
 <summary><h3>C. Konsep faktor kapasitas (capacity factor) 85–95% dan keandalan pasokan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan konsep faktor kapasitas (capacity factor) 85–95% dan keandalan pasokan beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung faktor ketersediaan (<i>AF</i>) dan faktor kapasitas (<i>CF</i>) PLTP dengan memperhitungkan jadwal <i>overhaul</i>.</p>
@@ -1690,6 +1754,7 @@
 </details>
 <details>
 <summary><h3>D. Hubungan karakteristik fluida dengan pilihan skema PLTP secara ringkas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan hubungan karakteristik fluida dengan pilihan skema PLTP secara ringkas beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih skema PLTP yang tepat (<i>dry steam</i>, <i>flash</i>, atau <i>binary</i>) berdasarkan suhu dan fase fluida.</p>
@@ -1715,6 +1780,7 @@
 </details>
 <details>
 <summary><h3>E. Indikator keekonomian makro dan biaya pokok penyediaan listrik panas bumi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan indikator keekonomian makro dan biaya pokok penyediaan listrik panas bumi beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung estimasi LCOE PLTP dari CAPEX, faktor pemulihan modal (CRF), OPEX, dan faktor kapasitas.</p>
@@ -1745,6 +1811,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas Diagram Lindal (20–150 °C), pengeringan agrikultur (kopi, teh, kopra), akuakultur dan sterilisasi jamur, pemanasan industri ringan, serta skema pemanfaatan bertingkat.</p>
 <details>
 <summary><h3>A. Diagram Lindal dan pemetaan suhu 20–150 °C untuk penggunaan nonlistrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan diagram Lindal dan pemetaan suhu 20–150 °C untuk penggunaan nonlistrik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mencocokkan suhu kerja air panas bumi terhadap aplikasi pemanfaatan langsung pada Diagram Lindal.</p>
@@ -1770,6 +1837,7 @@
 </details>
 <details>
 <summary><h3>B. Pengeringan komoditas agrikultur: kopi, teh, kopra, dan kakao di sekitar WKP</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pengeringan komoditas agrikultur: kopi, teh, kopra, dan kakao di sekitar WKP beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung massa air yang diuapkan dan energi pengeringan komoditas perkebunan di sekitar WKP.</p>
@@ -1795,6 +1863,7 @@
 </details>
 <details>
 <summary><h3>C. Pemanfaatan untuk akuakultur, sterilisasi media jamur, dan rumah kaca</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pemanfaatan untuk akuakultur, sterilisasi media jamur, dan rumah kaca beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung beban kehilangan panas kolam akuakultur di dataran tinggi dingin dan debit air panas pemanasnya.</p>
@@ -1820,6 +1889,7 @@
 </details>
 <details>
 <summary><h3>D. Pemanasan ruangan dan proses industri ringan berbasis penukar kalor</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pemanasan ruangan dan proses industri ringan berbasis penukar kalor beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penghematan bahan bakar solar pada industri ringan (pasteurisasi susu, pengolahan teh) yang beralih ke panas bumi.</p>
@@ -1845,6 +1915,7 @@
 </details>
 <details>
 <summary><h3>E. Konsep pemanfaatan bertingkat (cascaded use) dari keluaran brine PLTP</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan konsep pemanfaatan bertingkat (cascaded use) dari keluaran brine PLTP beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu merancang skema pemanfaatan bertingkat dari keluaran <i>brine</i> PLTP hingga akuakultur untuk melipatgandakan pemanfaatan energi.</p>
@@ -1875,6 +1946,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas tipologi mata air panas wisata, kimia balneologi yang aman, studi kasus Ciater–Cipanas Garut–Dieng, kemitraan WKP dengan warga lokal, serta standar keselamatan termal.</p>
 <details>
 <summary><h3>A. Tipologi mata air panas alam dan kelayakan wisata pemandian di Indonesia</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan tipologi mata air panas alam dan kelayakan wisata pemandian di Indonesia beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menilai kelayakan debit mata air panas alam dan menghitung volume kolam maksimum yang higienis.</p>
@@ -1900,6 +1972,7 @@
 </details>
 <details>
 <summary><h3>B. Komposisi kimia air panas dan prinsip dasar balneologi yang aman</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan komposisi kimia air panas dan prinsip dasar balneologi yang aman beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memeriksa parameter keamanan air pemandian dan menghitung suhu serta kadar mineral hasil pencampuran air panas dan air dingin.</p>
@@ -1925,6 +1998,7 @@
 </details>
 <details>
 <summary><h3>C. Studi kasus kawasan wisata panas bumi: Ciater, Cipanas Garut, dan Dieng</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan studi kasus kawasan wisata panas bumi: Ciater, Cipanas Garut, dan Dieng beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan karakter sumber dan menghitung daya termal terpakai pada kawasan pemandian air panas besar seperti Ciater dan Cipanas Garut.</p>
@@ -1950,6 +2024,7 @@
 </details>
 <details>
 <summary><h3>D. Sinergi sosial-ekonomi antara pengembang WKP dan masyarakat lokal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sinergi sosial-ekonomi antara pengembang WKP dan masyarakat lokal beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu merancang kemitraan pemanfaatan langsung antara pengembang WKP dan koperasi desa serta menghitung periode balik modalnya.</p>
@@ -1975,6 +2050,7 @@
 </details>
 <details>
 <summary><h3>E. Standar keselamatan termal dan batas suhu aman kontak langsung manusia</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan standar keselamatan termal dan batas suhu aman kontak langsung manusia beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan batas suhu aman berendam (37–42 °C) dan menjelaskan fungsi katup pencampur termostatik pencegah luka bakar termal.</p>
@@ -2005,6 +2081,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan alur pengembangan menuju COD, risiko geologi sumur uji, kurva biaya eksplorasi hulu, penetapan WKP/PSPE, dan strategi mitigasi dengan slim hole.</p>
 <details>
 <summary><h3>A. Alur pengembangan dari survei pendahuluan hingga operasi komersial (COD)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan alur pengembangan dari survei pendahuluan hingga operasi komersial (COD) beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun urutan tahap pengembangan proyek panas bumi beserta penghematan jadwal melalui pekerjaan paralel menuju COD.</p>
@@ -2030,6 +2107,7 @@
 </details>
 <details>
 <summary><h3>B. Profil risiko geologi pada tahap eksplorasi dan pengeboran sumur uji</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan profil risiko geologi pada tahap eksplorasi dan pengeboran sumur uji beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung peluang keberhasilan kumulatif sumur eksplorasi dengan tingkat sukses tunggal 50–65%.</p>
@@ -2055,6 +2133,7 @@
 </details>
 <details>
 <summary><h3>C. Kurva biaya kumulatif dan kebutuhan pendanaan pada fase hulu (early-stage risk)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan kurva biaya kumulatif dan kebutuhan pendanaan pada fase hulu (early-stage risk) beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung porsi modal ekuitas berisiko tinggi yang dibutuhkan pada fase pengeboran eksplorasi sebelum bank memberi pinjaman.</p>
@@ -2080,6 +2159,7 @@
 </details>
 <details>
 <summary><h3>D. Penetapan Wilayah Kerja Panas Bumi (WKP) dan Wilayah Penugasan Survei Pendahuluan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan penetapan Wilayah Kerja Panas Bumi (WKP) dan Wilayah Penugasan Survei Pendahuluan beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peran 62 WKP dan 12 Wilayah Penugasan (2024) dalam mematangkan data potensi sebelum lelang.</p>
@@ -2105,6 +2185,7 @@
 </details>
 <details>
 <summary><h3>E. Strategi mitigasi risiko hulu melalui pengeboran slim hole dan dukungan data pemerintah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan strategi mitigasi risiko hulu melalui pengeboran slim hole dan dukungan data pemerintah beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penghematan biaya eksplorasi melalui penggunaan sumur berdiameter kecil (<i>slim hole</i>) dibanding sumur ukuran penuh.</p>
@@ -2135,6 +2216,7 @@
 <p><strong>Catatan:</strong> Bab ini mengevaluasi intensitas emisi PLTP vs fosil, perhitungan penghematan CO₂ nasional, sinergi beban dasar dengan PLTS/PLTB, target RUPTL dan NZE 2060, serta ketahanan energi domestik.</p>
 <details>
 <summary><h3>A. Intensitas emisi gas rumah kaca PLTP dibanding pembangkit fosil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan intensitas emisi gas rumah kaca PLTP dibanding pembangkit fosil beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan faktor emisi spesifik PLTP terhadap PLTU batu bara dan PLTGU gas alam.</p>
@@ -2160,6 +2242,7 @@
 </details>
 <details>
 <summary><h3>B. Perhitungan penghematan emisi CO2 tahunan dari operasi PLTP nasional</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan perhitungan penghematan emisi CO2 tahunan dari operasi PLTP nasional beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung total emisi CO<sub>2</sub> tahunan yang dihindari oleh armada PLTP Indonesia.</p>
@@ -2185,6 +2268,7 @@
 </details>
 <details>
 <summary><h3>C. Sinergi panas bumi sebagai beban dasar terhadap energi surya dan angin yang intermiten</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sinergi panas bumi sebagai beban dasar terhadap energi surya dan angin yang intermiten beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kapasitas baterai penyimpanan (BESS) yang dapat dihemat dengan menempatkan PLTP sebagai beban dasar pendamping PLTS.</p>
@@ -2210,6 +2294,7 @@
 </details>
 <details>
 <summary><h3>D. Target kapasitas panas bumi dalam RUPTL dan peta jalan Net Zero Emission (NZE) 2060</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan target kapasitas panas bumi dalam RUPTL dan peta jalan Net Zero Emission (NZE) 2060 beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung laju penambahan tahunan (MW/tahun) yang diperlukan untuk mencapai target peta jalan NZE dibanding tren historis.</p>
@@ -2235,6 +2320,7 @@
 </details>
 <details>
 <summary><h3>E. Pengurangan ketergantungan impor bahan bakar fosil dan ketahanan energi daerah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pengurangan ketergantungan impor bahan bakar fosil dan ketahanan energi daerah beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penghematan volume solar (barel/tahun) dan devisa impor dari substitusi pembangkit diesel oleh PLTP.</p>
@@ -2265,6 +2351,7 @@
 <p><strong>Catatan:</strong> Bab penutup ini mensintesis neraca 23,6 GW, hambatan nonteknis (hutan, infrastruktur, tarif), inovasi ekstraksi mineral & brine, klaster hidrogen hijau, serta jembatan ke Buku 08–11.</p>
 <details>
 <summary><h3>A. Sintesis neraca potensi 23,6 GW versus realisasi pemanfaatan sekitar 10–11%</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan sintesis neraca potensi 23,6 GW versus realisasi pemanfaatan sekitar 10–11% beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun neraca ringkas potensi nasional 23,6 GW dan menghitung portofolio WKP awal yang perlu dieksplorasi untuk target kapasitas baru.</p>
@@ -2290,6 +2377,7 @@
 </details>
 <details>
 <summary><h3>B. Hambatan struktural: tumpang tindih kawasan hutan, infrastruktur, dan tarif listrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan hambatan struktural: tumpang tindih kawasan hutan, infrastruktur, dan tarif listrik beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan hambatan nonteknis utama (kehutanan, akses gunung, tarif) dan menghitung tambahan CAPEX akibat jarak transmisi dan jalan.</p>
@@ -2315,6 +2403,7 @@
 </details>
 <details>
 <summary><h3>C. Peluang teknologi baru: pemanfaatan brine suhu rendah dan ekstraksi mineral ikutan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peluang teknologi baru: pemanfaatan brine suhu rendah dan ekstraksi mineral ikutan beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peluang ko-generasi <i>brine</i> suhu rendah dan menghitung potensi produksi tahunan mineral ikutan seperti silika atau litium.</p>
@@ -2340,6 +2429,7 @@
 </details>
 <details>
 <summary><h3>D. Pengembangan klaster energi terpadu berbasis panas bumi dan hidrogen hijau</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pengembangan klaster energi terpadu berbasis panas bumi dan hidrogen hijau beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kapasitas produksi hidrogen hijau tahunan dari listrik beban dasar PLTP di wilayah kaya potensi yang jauh dari pusat beban.</p>
@@ -2365,6 +2455,7 @@
 </details>
 <details>
 <summary><h3>E. Rangkuman kompetensi pembaca dan jembatan menuju Buku 08 hingga Buku 11</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan rangkuman kompetensi pembaca dan jembatan menuju Buku 08 hingga Buku 11 beserta parameter hitung dan rujukan resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengevaluasi penguasaan materi Buku 07 dan mengarahkan topik pendalaman ke Buku 08, 09, 10, atau 11 secara tepat.</p>
@@ -2377,7 +2468,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Peta kompetensi akhir merangkum capaian Buku 07 sebagai landasan memilih buku spesialisasi lanjutan dalam rumpun Energi Geotermal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>(1) Pastikan penguasaan hitung volumetrik dan klasifikasi SNI; (2) petakan pertanyaan lanjutan: siklus → Buku 08, survei → Buku 09, turbin/PLTP → Buku 10, hukum/lingkungan dibahas di Buku 11.</p>
+<p>(1) Pastikan penguasaan hitung volumetrik dan klasifikasi SNI; (2) petakan pertanyaan lanjutan: siklus menjadi Buku 08, survei menjadi Buku 09, turbin/PLTP menjadi Buku 10, hukum/lingkungan dibahas di Buku 11.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Analis yang telah menghitung potensi prospek Halmahera 45 MW<sub>e</sub> lewat SNI 6482:2018 akan merujuk Buku 09 untuk rancangan survei magnetotelurik dan Buku 11 untuk penyusunan AMDAL WKP. <strong>Verifikasi:</strong> Pemetaan buku menjaga spesialisasi tanpa tumpang tindih. <strong>Latihan:</strong> Tentukan nomor buku lanjutan untuk: (a) merancang siklus biner ORC, (b) mengkaji izin jasa lingkungan di hutan konservasi (Jwb: (a) Buku 08, (b) Buku 11).</p>
 <h4>Batas Cakupan</h4>
