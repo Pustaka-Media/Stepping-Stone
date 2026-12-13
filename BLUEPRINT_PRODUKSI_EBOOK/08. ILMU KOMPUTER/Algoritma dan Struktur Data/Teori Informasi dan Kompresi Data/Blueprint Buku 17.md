@@ -9,6 +9,7 @@
 <p><strong>Catatan:</strong> Bab pembuka ini memetakan ruang lingkup teori informasi Shannon—dari pengukuran ketidakpastian hingga batas kompresi dan kapasitas kanal—serta menyegarkan fondasi probabilitas diskret yang menjadi tulang punggung seluruh buku.</p>
 <details>
 <summary><h3>A. Kelahiran Teori Informasi Shannon (1948) dan Pemisahan Makna vs Sinyal</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Kelahiran Teori Informasi Shannon (1948) dan Pemisahan Makna vs Sinyal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan revolusi konseptual Claude Shannon yang memisahkan aspek semantik pesan dari problem rekayasa transmisi simbol serta memetakan alur buku ini.</p>
@@ -29,6 +30,7 @@
 </details>
 <details>
 <summary><h3>B. Peubah Acak Diskret, Fungsi Massa Probabilitas (PMF), dan Dukungan</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Peubah Acak Diskret, Fungsi Massa Probabilitas (PMF), dan Dukungan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memverifikasi aksioma distribusi probabilitas diskret dan mengidentifikasi himpunan dukungan (support) sebelum menghitung besaran informasi.</p>
@@ -49,6 +51,7 @@
 </details>
 <details>
 <summary><h3>C. Ekspektasi Matematis dan Hukum Logaritma Biner</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Ekspektasi Matematis dan Hukum Logaritma Biner.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung nilai harapan fungsi dari peubah acak serta mengonversi nilai logaritma basis `2`, `e`, dan `10` secara cepat dan tepat.</p>
@@ -69,6 +72,7 @@
 </details>
 <details>
 <summary><h3>D. Distribusi Gabungan, Marginal, dan Bersyarat sebagai Dasar Relasi Informasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Distribusi Gabungan, Marginal, dan Bersyarat sebagai Dasar Relasi Informasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan distribusi marginal dan distribusi bersyarat dari tabel distribusi gabungan `p(x, y)` serta menguji independensi dua peubah.</p>
@@ -89,6 +93,7 @@
 </details>
 <details>
 <summary><h3>E. Pemisahan Tegas: Ukuran Informasi (Buku 17) vs Konstruksi Kode (Buku 18)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Pemisahan Tegas: Ukuran Informasi (Buku 17) vs Konstruksi Kode (Buku 18).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan besaran batas teoretis (entropi, divergensi, kapasitas) dari algoritma konstruksi kode bit (Huffman, Arithmetic, LZ) agar cakupan belajar tidak tumpang tindih.</p>
@@ -114,6 +119,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan ukuran dasar informasi dari satu kejadian tunggal sebelum dirata-ratakan menjadi entropi, lengkap dengan aksioma logaritmik, satuan pengukuran, dan interpretasi keterkejutan.</p>
 <details>
 <summary><h3>A. Aksioma Ukuran Informasi Kejadian Tunggal</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aksioma Ukuran Informasi Kejadian Tunggal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan mengapa fungsi logaritma negatif menjadi satu-satunya fungsi kontinu yang memenuhi sifat aditif dan monotonik bagi ukuran informasi kejadian.</p>
@@ -134,6 +140,7 @@
 </details>
 <details>
 <summary><h3>B. Satuan Informasi: Bit (Shannon), Nat, dan Hartley (Ban)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Satuan Informasi: Bit (Shannon), Nat, dan Hartley (Ban).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih dan mengonversi satuan ukuran informasi antara bit (basis 2), nat (basis e), dan hartley/ban (basis 10) sesuai konteks komputasi atau statistik.</p>
@@ -154,6 +161,7 @@
 </details>
 <details>
 <summary><h3>C. Aditivitas Kejadian Independen vs Kejadian Bergantung</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aditivitas Kejadian Independen vs Kejadian Bergantung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung informasi gabungan dua kejadian independen sebagai penjumlahan langsung dan menjelaskan mengapa penjumlahan itu gagal saat kedua kejadian berkorelasi.</p>
@@ -174,6 +182,7 @@
 </details>
 <details>
 <summary><h3>D. Interpretasi Fisik: Jumlah Langkah Pencarian Biner dan Pertanyaan Ya/Tidak</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Interpretasi Fisik: Jumlah Langkah Pencarian Biner dan Pertanyaan Ya/Tidak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghubungkan nilai `I(x) = -log₂ p(x)` dengan kedalaman pohon keputusan biner optimal untuk menemukan kejadian `x`.</p>
@@ -194,6 +203,7 @@
 </details>
 <details>
 <summary><h3>E. Perilaku Batas dan Contoh Terhitung pada Distribusi Tak Seragam</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Perilaku Batas dan Contoh Terhitung pada Distribusi Tak Seragam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengevaluasi surprisal pada distribusi ekstrem (hampir pasti vs sangat langka) dan menghindari kesalahan domain saat `p(x) → 0`.</p>
@@ -219,6 +229,7 @@
 <p><strong>Catatan:</strong> Bab inti ini mendefinisikan Entropi Shannon sebagai nilai harapan dari surprisal, membedah kurva entropi biner, batas atas dan bawah, konvensi nol, serta interpretasi operasionalnya.</p>
 <details>
 <summary><h3>A. Definisi Entropi Shannon sebagai Ekspektasi Surprisal</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Entropi Shannon sebagai Ekspektasi Surprisal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung Entropi Shannon `H(X)` dari distribusi probabilitas diskret secara akurat dan menafsirkan nilainya dalam bit per simbol.</p>
@@ -239,6 +250,7 @@
 </details>
 <details>
 <summary><h3>B. Konvensi Limit 0 log 0 = 0 dan Dampak Simbol Berpeluang Nol</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Konvensi Limit 0 log 0 = 0 dan Dampak Simbol Berpeluang Nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan konvensi `0 log₂ 0 = 0` menggunakan limit kalkulus serta menjaga kestabilan komputasi entropi pada distribusi jarang (sparse).</p>
@@ -259,6 +271,7 @@
 </details>
 <details>
 <summary><h3>C. Fungsi Entropi Biner H₂(p) dan Simetri Terhadap p = 0,5</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Fungsi Entropi Biner H₂(p) dan Simetri Terhadap p = 0,5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung dan memetakan kurva fungsi entropi biner `H₂(p)` beserta sifat simetri dan kemiringan ekstremnya di dekat `0` dan `1`.</p>
@@ -279,6 +292,7 @@
 </details>
 <details>
 <summary><h3>D. Batas Bawah (0) dan Batas Atas (log₂ |𝒳|): Deterministik vs Seragam</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Batas Bawah (0) dan Batas Atas (log₂ |𝒳|): Deterministik vs Seragam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan rentang nilai wajar `0 ≤ H(X) ≤ log₂ |𝒳|` untuk mengaudit hasil perhitungan entropi secara cepat.</p>
@@ -299,6 +313,7 @@
 </details>
 <details>
 <summary><h3>E. Interpretasi Jumlah Pertanyaan Biner Rata-Rata dan Pohon Keputusan</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Interpretasi Jumlah Pertanyaan Biner Rata-Rata dan Pohon Keputusan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan `H(X)` sebagai batas bawah rata-rata jumlah pertanyaan Ya/Tidak untuk mengidentifikasi keluaran `X`.</p>
@@ -309,7 +324,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung `H(X)`. 2) Rancang pohon pertanyaan biner terurut dari peluang terbesar. 3) Hitung `E[L]` dan verifikasi `H(X) ≤ E[L] &lt; H(X) + 1`.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada `{A, B, C, D}` dengan peluang `[0,5; 0,25; 0,125; 0,125]`: tebak naif butuh `2` pertanyaan untuk setiap simbol (`E[L] = 2`). Jika bertanya bertahap ("Apakah A?" → 1; "Apakah B?" → 2; "Apakah C?" → 3), maka `E[L] = 0,5(1) + 0,25(2) + 0,125(3) + 0,125(3) = 1,75` pertanyaan—tepat sama dengan `H(X) = 1,75 bit`! Latihan: Untuk peluang `[0,7; 0,2; 0,1]`, hitung `E[L]` dengan pohon pertanyaan paling dangkal lalu bandingkan dengan `H(X) ≈ 1,156 bit`.</p>
+<p>Pada `{A, B, C, D, E}` dengan peluang `[0,5; 0,125; 0,125; 0,125; 0,125]` (`H(X) = 2,00 bit`): tebak naif butuh `3` pertanyaan per simbol (`E[L] = 3`). Jika bertahap ("Apakah A?" → 1; jika Tidak, belah `{B, C}` vs `{D, E}` → 2, lalu pilih satu → 3), maka `E[L] = 0,5(1) + 4 × 0,125(3) = 2,00` pertanyaan—tepat sama dengan `H(X) = 2,00 bit`! Latihan: Untuk peluang `[0,7; 0,2; 0,1]`, hitung `E[L]` dengan pohon pertanyaan paling dangkal lalu bandingkan dengan `H(X) ≈ 1,156 bit`.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya memakai pohon pertanyaan sebagai interpretasi konseptual `H(X)`; algoritma sistematis pengkodean prefix dibahas di Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -319,6 +334,7 @@
 </details>
 <details>
 <summary><h3>F. Invariansi Pelabelan dan Perilaku Entropi pada Gabungan Simbol (Lumping)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Invariansi Pelabelan dan Perilaku Entropi pada Gabungan Simbol (Lumping).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung perubahan entropi ketika dua simbol digabungkan menjadi satu kategori (grouping property) dan membedakan label simbol dari distribusinya.</p>
@@ -344,6 +360,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah geometri fungsi entropi—mengapa H(p) berbentuk cekung, bagaimana Ketaksamaan Jensen membuktikan batas atas entropi, serta mengapa pencampuran dua distribusi selalu memperbesar ketidakpastian.</p>
 <details>
 <summary><h3>A. Konveksitas dan Kecekungan Fungsi dalam Teori Informasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Konveksitas dan Kecekungan Fungsi dalam Teori Informasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan fungsi cembung (convex) dan fungsi cekung (concave) menggunakan uji garis tali busur dan turunan kedua.</p>
@@ -364,6 +381,7 @@
 </details>
 <details>
 <summary><h3>B. Ketaksamaan Jensen untuk Fungsi Logaritma</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Ketaksamaan Jensen untuk Fungsi Logaritma.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan Ketaksamaan Jensen `E[f(X)] ≥ f(E[X])` untuk fungsi cembung dan `E[g(X)] ≤ g(E[X])` untuk fungsi cekung secara tepat.</p>
@@ -384,6 +402,7 @@
 </details>
 <details>
 <summary><h3>C. Pembuktian Formal H(X) ≤ log₂ |𝒳| dan Kesetaraan Distribusi Seragam</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Pembuktian Formal H(X) ≤ log₂ |𝒳| dan Kesetaraan Distribusi Seragam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan secara formal bahwa distribusi seragam memaksimalkan entropi pada alfabet hingga menggunakan Ketaksamaan Jensen.</p>
@@ -404,6 +423,7 @@
 </details>
 <details>
 <summary><h3>D. Kecekungan H(p) terhadap Distribusi dan Efek Pencampuran (Mixing)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Kecekungan H(p) terhadap Distribusi dan Efek Pencampuran (Mixing).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan bahwa mencampur dua distribusi probabilitas menghasilkan entropi yang sekurang-kurangnya sama dengan rata-rata tertimbang entropi masing-masing.</p>
@@ -424,6 +444,7 @@
 </details>
 <details>
 <summary><h3>E. Teorema Keunikan Aksiomatik Shannon-Khinchin</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Teorema Keunikan Aksiomatik Shannon-Khinchin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan tiga aksioma Shannon-Khinchin yang memastikan fungsi H(X) merupakan satu-satunya ukuran entropi yang konsisten.</p>
@@ -449,6 +470,7 @@
 <p><strong>Catatan:</strong> Bab ini memperluas konsep entropi ke pasangan dua peubah acak (X, Y), membedah hubungan subaditivitas H(X, Y) ≤ H(X) + H(Y), serta menganalisis tabel distribusi gabungan.</p>
 <details>
 <summary><h3>A. Definisi Entropi Gabungan H(X, Y) untuk Pasangan Peubah Acak</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Entropi Gabungan H(X, Y) untuk Pasangan Peubah Acak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung Entropi Gabungan `H(X, Y)` langsung dari tabel PMF gabungan `p(x, y)`.</p>
@@ -469,6 +491,7 @@
 </details>
 <details>
 <summary><h3>B. Subaditivitas: H(X, Y) ≤ H(X) + H(Y) dan Kasus Independen</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Subaditivitas: H(X, Y) ≤ H(X) + H(Y) dan Kasus Independen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan dan membuktikan ketaksamaan subaditivitas serta menentukan kapan `H(X, Y)` tepat sama dengan `H(X) + H(Y)`.</p>
@@ -489,6 +512,7 @@
 </details>
 <details>
 <summary><h3>C. Batas Bawah H(X, Y) ≥ max(H(X), H(Y)) pada Peubah Diskret</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Batas Bawah H(X, Y) ≥ max(H(X), H(Y)) pada Peubah Diskret.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan mengapa ketidakpastian pasangan `(X, Y)` pada peubah diskret minimal sebesar ketidakpastian komponennya yang paling acak.</p>
@@ -509,6 +533,7 @@
 </details>
 <details>
 <summary><h3>D. Analisis Tabel Kontingensi 2×2 dan 2×3: Korelasi Sempurna vs Parsial</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Analisis Tabel Kontingensi 2×2 dan 2×3: Korelasi Sempurna vs Parsial.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `H(X)`, `H(Y)`, dan `H(X, Y)` secara sistematis pada tabel kontingensi berbagai ukuran serta menafsirkan derajat ketergantungannya.</p>
@@ -529,6 +554,7 @@
 </details>
 <details>
 <summary><h3>E. Aplikasi Entropi Gabungan pada Data Multivariat dan Pasangan Simbol (Bigram)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aplikasi Entropi Gabungan pada Data Multivariat dan Pasangan Simbol (Bigram).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan `H(X, Y)` untuk mengukur redundansi pasangan kata/karakter berurutan (bigram) maupun pasangan fitur sensor.</p>
@@ -554,6 +580,7 @@
 <p><strong>Catatan:</strong> Bab ini mengupas ketidakpastian yang tersisa pada peubah Y setelah nilai peubah X diketahui, termasuk ketaksamaan 'pengkondisian mengurangi entropi' dan jebakan nilai tunggal x.</p>
 <details>
 <summary><h3>A. Definisi Entropi Bersyarat H(Y | X) sebagai Rata-Rata Tertimbang</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Entropi Bersyarat H(Y | X) sebagai Rata-Rata Tertimbang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `H(Y | X)` sebagai ekspektasi `H(Y | X = x)` terhadap distribusi marginal `p(x)`.</p>
@@ -574,6 +601,7 @@
 </details>
 <details>
 <summary><h3>B. Sifat H(Y | X) ≤ H(Y): Pengkondisian Mengurangi Entropi Rata-Rata</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Sifat H(Y | X) ≤ H(Y): Pengkondisian Mengurangi Entropi Rata-Rata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan dan menafsirkan prinsip bahwa mengetahui informasi tambahan `X` secara rata-rata tidak pernah menambah ketidakpastian `Y`.</p>
@@ -594,6 +622,7 @@
 </details>
 <details>
 <summary><h3>C. Jebakan Klasik: H(Y | X = x) Bisa Lebih Besar dari H(Y) untuk Satu Nilai x</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Jebakan Klasik: H(Y | X = x) Bisa Lebih Besar dari H(Y) untuk Satu Nilai x.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memberikan contoh tandingan konkret di mana pengamatan spesifik `X = x` justru meningkatkan ketidakpastian `Y`, sementara rata-ratanya tetap turun.</p>
@@ -614,6 +643,7 @@
 </details>
 <details>
 <summary><h3>D. Kasus Deterministik Y = f(X) dan Pemrosesan Fungsi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Kasus Deterministik Y = f(X) dan Pemrosesan Fungsi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menganalisis entropi bersyarat ketika `Y` merupakan fungsi deterministik dari `X`, termasuk perbedaan fungsi bijektif dan banyak-ke-satu.</p>
@@ -634,6 +664,7 @@
 </details>
 <details>
 <summary><h3>E. Hubungan H(Y | X) dengan Ambiguitas Kanal (Equivocation) dan Error Decoding</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Hubungan H(Y | X) dengan Ambiguitas Kanal (Equivocation) dan Error Decoding.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan `H(X | Y)` sebagai ukuran ketidakpastian sinyal terkirim `X` setelah sinyal berderau `Y` diterima di ujung kanal.</p>
@@ -659,6 +690,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan aturan rantai untuk memecah entropi gabungan banyak peubah acak menjadi penjumlahan entropi bersyarat berurutan serta menerapkannya pada data berurutan.</p>
 <details>
 <summary><h3>A. Penurunan Aturan Rantai Dua Peubah: H(X, Y) = H(X) + H(Y | X)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Penurunan Aturan Rantai Dua Peubah: H(X, Y) = H(X) + H(Y | X).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan dan memverifikasi identitas `H(X, Y) = H(X) + H(Y | X) = H(Y) + H(X | Y)` secara aljabar maupun numerik.</p>
@@ -679,6 +711,7 @@
 </details>
 <details>
 <summary><h3>B. Generalisasi Aturan Rantai ke n Peubah Acak</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Generalisasi Aturan Rantai ke n Peubah Acak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjabarkan `H(X₁, X₂, ..., Xₙ)` menjadi deret penjumlahan `n` suku entropi bersyarat untuk sebarang urutan peubah.</p>
@@ -699,6 +732,7 @@
 </details>
 <details>
 <summary><h3>C. Aturan Rantai untuk Entropi Bersyarat H(X, Y | Z)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aturan Rantai untuk Entropi Bersyarat H(X, Y | Z).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menerapkan aturan rantai ketika seluruh besaran masih dikondisikan oleh peubah ketiga `Z`.</p>
@@ -719,6 +753,7 @@
 </details>
 <details>
 <summary><h3>D. Aplikasi pada Urutan Biner Bergantung (Rantai Ketergantungan Sederhana)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aplikasi pada Urutan Biner Bergantung (Rantai Ketergantungan Sederhana).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung entropi total pesan sekuensial di mana setiap simbol hanya bergantung pada simbol tepat sebelumnya.</p>
@@ -739,6 +774,7 @@
 </details>
 <details>
 <summary><h3>E. Mengurutkan Peubah untuk Menyederhanakan Perhitungan Entropi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Mengurutkan Peubah untuk Menyederhanakan Perhitungan Entropi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memilih urutan dekomposisi aturan rantai yang paling sederhana untuk menghindari perhitungan bersyarat yang rumit.</p>
@@ -764,6 +800,7 @@
 <p><strong>Catatan:</strong> Bab ini mengupas besaran sentral komunikasi: Informasi Timbal Balik I(X; Y) yang mengukur seberapa banyak informasi tentang X yang dibawa oleh Y (dan sebaliknya), lengkap dengan simetri, diagram Venn, dan batasannya.</p>
 <details>
 <summary><h3>A. Definisi I(X; Y) dan Kesetaraan Empat Bentuk Rumus</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi I(X; Y) dan Kesetaraan Empat Bentuk Rumus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `I(X; Y)` menggunakan keempat bentuk aljabar yang setara serta memverifikasi kekonsistenannya.</p>
@@ -784,6 +821,7 @@
 </details>
 <details>
 <summary><h3>B. Simetri I(X; Y) = I(Y; X), Non-Negativitas, dan Batas Atas</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Simetri I(X; Y) = I(Y; X), Non-Negativitas, dan Batas Atas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan bahwa `I(X; Y)` simetris, selalu non-negatif, dan dibatasi oleh `min(H(X), H(Y))`, serta mengidentifikasi kasus `I(X; X) = H(X)`.</p>
@@ -804,6 +842,7 @@
 </details>
 <details>
 <summary><h3>C. Diagram Venn Entropi dan Jebakan Tiga Peubah I(X; Y; Z)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Diagram Venn Entropi dan Jebakan Tiga Peubah I(X; Y; Z).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menggunakan diagram Venn dua peubah untuk memvisualisasikan `H(X)`, `H(Y)`, `H(X|Y)`, `H(Y|X)`, `H(X,Y)`, dan `I(X;Y)`, serta menyadari batasnya pada 3 peubah.</p>
@@ -824,6 +863,7 @@
 </details>
 <details>
 <summary><h3>D. Informasi Timbal Balik Bersyarat I(X; Y | Z) dan Aturan Rantai</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Informasi Timbal Balik Bersyarat I(X; Y | Z) dan Aturan Rantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `I(X; Y | Z)` dan menerapkan aturan rantai informasi timbal balik `I(X, Y; Z) = I(X; Z) + I(Y; Z | X)`.</p>
@@ -844,6 +884,7 @@
 </details>
 <details>
 <summary><h3>E. Pointwise Mutual Information (PMI) dan Aplikasi Seleksi Fitur</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Pointwise Mutual Information (PMI) dan Aplikasi Seleksi Fitur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung PMI untuk pasangan simbol spesifik `(x, y)` dan menerapkan `I(X; Y)` untuk menyaring fitur informatif dalam data.</p>
@@ -869,6 +910,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan ukuran ketidakcocokan antara distribusi sejati P dan distribusi model Q, membuktikan non-negativitasnya lewat Ketaksamaan Gibbs, serta membedahnya terhadap jarak metrik dan Jensen-Shannon.</p>
 <details>
 <summary><h3>A. Definisi Divergensi KL dan Makna Penalti Bit Pemodelan</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Divergensi KL dan Makna Penalti Bit Pemodelan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `D_KL(P || Q)` dan menafsirkannya sebagai rata-rata bit ekstra yang terbuang akibat memakai model `Q` padahal distribusi sejatinya `P`.</p>
@@ -889,6 +931,7 @@
 </details>
 <details>
 <summary><h3>B. Ketaksamaan Informasi (Gibbs): D_KL(P || Q) ≥ 0 dan Syarat Kesetaraan</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Ketaksamaan Informasi (Gibbs): D_KL(P || Q) ≥ 0 dan Syarat Kesetaraan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan `D_KL(P || Q) ≥ 0` dengan syarat kesetaraan `P = Q` menggunakan Ketaksamaan Jensen atau Log-Sum Inequality.</p>
@@ -909,6 +952,7 @@
 </details>
 <details>
 <summary><h3>C. Asimetri D_KL(P || Q) ≠ D_KL(Q || P) dan Alasan Bukan Metrik Jarak</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Asimetri D_KL(P || Q) ≠ D_KL(Q || P) dan Alasan Bukan Metrik Jarak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menunjukkan secara numerik mengapa `D_KL` tidak simetris serta tidak memenuhi ketaksamaan segitiga sehingga bukan jarak metrik sejati.</p>
@@ -929,6 +973,7 @@
 </details>
 <details>
 <summary><h3>D. Kasus Tak Berhingga (q(x) = 0 saat p(x) &gt; 0) dan Teknik Smoothing</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Kasus Tak Berhingga (q(x) = 0 saat p(x) &gt; 0) dan Teknik Smoothing.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menangani kasus `supp(P) ⊄ supp(Q)` yang menyebabkan `D_KL(P || Q) = +∞` serta menjelaskan peran Laplace smoothing.</p>
@@ -939,7 +984,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Uji syarat `supp(P) ⊆ supp(Q)`. 2) Jika dilanggar pada distribusi empiris akibat sampel terbatas, terapkan smoothing atau pakai Jensen-Shannon Divergence.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan `P = [0,5; 0,5]` dan `Q = [1,0; 0,0]`. Maka `D_KL(P || Q) = 0,5 log₂(0,5/1) + 0,5 log₂(0,5/0) = -0,5 + ∞ = +∞`. Sebaliknya, `D_KL(Q || P) = 1,0 log₂(1,0/0,5) + 0 = 1,0 bit` (berhingga!). Jika `Q` dihaluskan sedikit menjadi `[0,99; 0,01]`, `D_KL(P || Q) = -0,5 + 0,5 log₂(50) ≈ 2,822 bit` (berhingga). Latihan: Hitung `D_KL(P || Q)` setelah smoothing `Q = [0,9; 0,1]` terhadap `P = [0,5; 0,5]`.</p>
+<p>Misalkan `P = [0,5; 0,5]` dan `Q = [1,0; 0,0]`. Maka `D_KL(P || Q) = 0,5 log₂(0,5/1) + 0,5 log₂(0,5/0) = -0,5 + ∞ = +∞`. Sebaliknya, `D_KL(Q || P) = 1,0 log₂(1,0/0,5) + 0 = 1,0 bit` (berhingga!). Jika `Q` dihaluskan sedikit menjadi `[0,99; 0,01]`, `D_KL(P || Q) = 0,5 log₂(0,5 / 0,99) + 0,5 log₂(0,5 / 0,01) ≈ -0,493 + 2,822 = 2,329 bit` (berhingga). Latihan: Hitung `D_KL(P || Q)` setelah smoothing `Q = [0,9; 0,1]` terhadap `P = [0,5; 0,5]`.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas penanganan nol pada `D_KL`; estimasi entropi empiris dari sampel kecil dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -949,6 +994,7 @@
 </details>
 <details>
 <summary><h3>E. Hubungan I(X; Y) = D_KL(P_{X,Y} || P_X ⊗ P_Y)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Hubungan I(X; Y) = D_KL(P_{X,Y} || P_X ⊗ P_Y).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyatakan Informasi Timbal Balik sebagai Divergensi KL antara distribusi gabungan sejati dan produk marginalnya.</p>
@@ -969,6 +1015,7 @@
 </details>
 <details>
 <summary><h3>F. Divergensi Jensen-Shannon (JSD): Versi Simetris dan Berhingga</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Divergensi Jensen-Shannon (JSD): Versi Simetris dan Berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung Divergensi Jensen-Shannon `D_JS(P || Q)` dan menjelaskan mengapa `D_JS` selalu simetris, berhingga (`0 ≤ D_JS ≤ 1 bit`), dan akarnya menjadi metrik.</p>
@@ -994,6 +1041,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan Entropi Silang H(P, Q) sebagai biaya bit total ketika distribusi P dimodelkan dengan Q, beserta perannya sebagai fungsi kerugian standar dalam klasifikasi modern.</p>
 <details>
 <summary><h3>A. Definisi Entropi Silang H(P, Q) dan Dekomposisi H(P) + D_KL(P || Q)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Entropi Silang H(P, Q) dan Dekomposisi H(P) + D_KL(P || Q).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung `H(P, Q)` dan memecahnya menjadi entropi intrinsik `H(P)` ditambah penalti divergensi `D_KL(P || Q)`.</p>
@@ -1014,6 +1062,7 @@
 </details>
 <details>
 <summary><h3>B. Binary Cross-Entropy (Log-Loss) pada Klasifikasi Biner</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Binary Cross-Entropy (Log-Loss) pada Klasifikasi Biner.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerugian Binary Cross-Entropy (BCE) dalam bit maupun nat untuk prediksi probabilistik tunggal maupun batch.</p>
@@ -1034,6 +1083,7 @@
 </details>
 <details>
 <summary><h3>C. Categorical Cross-Entropy dan Perplexity pada Model Bahasa</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Categorical Cross-Entropy dan Perplexity pada Model Bahasa.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kerugian Categorical Cross-Entropy multi-kelas serta mengonversinya menjadi metrik Perplexity (`2^{H(P, Q)}` atau `e^{H_nat}`).</p>
@@ -1054,6 +1104,7 @@
 </details>
 <details>
 <summary><h3>D. Mengapa Meminimalkan Cross-Entropy Ekuivalen dengan Meminimalkan D_KL</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Mengapa Meminimalkan Cross-Entropy Ekuivalen dengan Meminimalkan D_KL.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan secara matematis bahwa optimasi parameter model `θ` pada fungsi kerugian `H(P_data, Q_θ)` menghasilkan solusi yang identik dengan meminimalkan `D_KL(P_data || Q_θ)` dan memaksimalkan Maximum Likelihood.</p>
@@ -1074,6 +1125,7 @@
 </details>
 <details>
 <summary><h3>E. Jebakan Kompresi Adaptif: Biaya Salah Estimasi Model Distribusi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Jebakan Kompresi Adaptif: Biaya Salah Estimasi Model Distribusi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penalti bit nyata dalam skema kompresi saat statistik pelatihan `Q` bergeser dari distribusi data uji `P` (distribution shift).</p>
@@ -1084,7 +1136,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung `H(P_aktual)` dan `H(P_aktual, Q_model)`. 2) Hitung selisih `D_KL`. 3) Bandingkan `H(P_aktual, Q_model)` dengan pengkodean seragam `log₂ |𝒳|`.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah sistem mengompres 4 simbol `{A, B, C, D}` memakai model usang `Q = [0,7; 0,2; 0,05; 0,05]`, padahal data baru berdistribusi `P = [0,1; 0,1; 0,4; 0,4]`. Entropi sejati `H(P) ≈ 1,846 bit/simbol`. Namun `H(P, Q) = -0,1 log₂ 0,7 - 0,1 log₂ 0,2 - 0,4 log₂ 0,05 - 0,4 log₂ 0,05 ≈ 0,051 + 0,232 + 1,729 + 1,729 = 3,741 bit/simbol`! Akibatnya kompresi justru membengkak jauh melampaui kode tetap `2 bit/simbol` (`log₂ 4`). Latihan: Hitung `D_KL(P || Q)` dari hasil di atas.</p>
+<p>Sebuah sistem mengompres 4 simbol `{A, B, C, D}` memakai model usang `Q = [0,7; 0,2; 0,05; 0,05]`, padahal data baru berdistribusi `P = [0,1; 0,1; 0,4; 0,4]`. Entropi sejati `H(P) ≈ 1,722 bit/simbol`. Namun `H(P, Q) = -0,1 log₂ 0,7 - 0,1 log₂ 0,2 - 0,4 log₂ 0,05 - 0,4 log₂ 0,05 ≈ 0,051 + 0,232 + 1,729 + 1,729 = 3,741 bit/simbol`! Akibatnya kompresi justru membengkak jauh melampaui kode tetap `2 bit/simbol` (`log₂ 4`). Latihan: Hitung `D_KL(P || Q)` dari hasil di atas.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengukur penalti secara teoretis lewat `H(P, Q)`; mekanisme adaptasi kamus/pohon dibahas di Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -1099,6 +1151,7 @@
 <p><strong>Catatan:</strong> Bab ini membuktikan dua batas ketaksamaan paling kuat dalam teori informasi: pemrosesan data tidak pernah menciptakan informasi baru, dan batas bawah peluang galat penebak lewat Ketaksamaan Fano.</p>
 <details>
 <summary><h3>A. Rantai Markov X → Y → Z dan Bukti Data-Processing Inequality (DPI)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Rantai Markov X → Y → Z dan Bukti Data-Processing Inequality (DPI).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendefinisikan rantai Markov `X → Y → Z` dan membuktikan bahwa `I(X; Z) ≤ I(X; Y)`.</p>
@@ -1119,6 +1172,7 @@
 </details>
 <details>
 <summary><h3>B. Statistik Cukup (Sufficient Statistics) dalam Perspektif Informasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Statistik Cukup (Sufficient Statistics) dalam Perspektif Informasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan apakah suatu ringkasan data `T(Y)` merupakan statistik cukup bagi parameter `θ` menggunakan kriteria kesetaraan `I(θ; T(Y)) = I(θ; Y)`.</p>
@@ -1139,6 +1193,7 @@
 </details>
 <details>
 <summary><h3>C. Aplikasi DPI pada Arsitektur Pipeline Data dan Pembelajaran Representasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Aplikasi DPI pada Arsitektur Pipeline Data dan Pembelajaran Representasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan penyusutan informasi bertahap pada pipeline bertingkat `X → Y₁ → Y₂ → ... → Yₖ` dan menjelaskan prinsip Information Bottleneck secara konseptual.</p>
@@ -1159,6 +1214,7 @@
 </details>
 <details>
 <summary><h3>D. Ketaksamaan Fano: Mengaitkan H(X | X̂) dengan Peluang Galat Pₑ</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Ketaksamaan Fano: Mengaitkan H(X | X̂) dengan Peluang Galat Pₑ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan dan menghitung batas atas entropi bersyarat `H(X | X̂)` menggunakan Ketaksamaan Fano dari peluang galat penebak `Pₑ`.</p>
@@ -1179,6 +1235,7 @@
 </details>
 <details>
 <summary><h3>E. Menggunakan Ketaksamaan Fano untuk Membuktikan Batas Bawah Peluang Galat</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Menggunakan Ketaksamaan Fano untuk Membuktikan Batas Bawah Peluang Galat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membalik Ketaksamaan Fano untuk membuktikan kapan suatu tugas klasifikasi atau transmisi secara matematis mustahil mencapai galat rendah.</p>
@@ -1204,6 +1261,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan teorema jembatan antara probabilitas dan teori informasi: Sifat Ekuipartisi Asimtotik (AEP), yang menjelaskan mengapa hampir seluruh peluang berkumpul pada himpunan kecil bernama himpunan tipikal.</p>
 <details>
 <summary><h3>A. Hukum Bilangan Besar Lemah untuk -1/n log₂ p(X₁, ..., Xₙ) → H(X)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Hukum Bilangan Besar Lemah untuk -1/n log₂ p(X₁, ..., Xₙ) → H(X).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan dan menjelaskan pernyataan utama AEP bahwa rata-rata log-peluang sampel i.i.d. konvergen dalam probabilitas menuju Entropi Shannon `H(X)`.</p>
@@ -1224,6 +1282,7 @@
 </details>
 <details>
 <summary><h3>B. Definisi Himpunan Tipikal A_ε^(n) dan Tiga Sifat Fundamentalnya</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Himpunan Tipikal A_ε^(n) dan Tiga Sifat Fundamentalnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menuliskan definisi himpunan tipikal `A_ε^(n)` dan menjelaskan tiga sifat batasnya (probabilitas total, batas peluang tiap elemen, dan batas ukuran himpunan).</p>
@@ -1244,6 +1303,7 @@
 </details>
 <details>
 <summary><h3>C. Paradoks Himpunan Tipikal vs Himpunan Berpeluang Tertinggi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Paradoks Himpunan Tipikal vs Himpunan Berpeluang Tertinggi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan perbedaan antara himpunan tipikal `A_ε^(n)` dan himpunan barisan paling mungkin (high-probability set) pada dimensi tinggi.</p>
@@ -1264,6 +1324,7 @@
 </details>
 <details>
 <summary><h3>D. Implikasi Langsung AEP untuk Kompresi Blok Tanpa Kode Prefix</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Implikasi Langsung AEP untuk Kompresi Blok Tanpa Kode Prefix.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme teoretis mengapa `n` simbol i.i.d. dapat dikompresi menjadi rata-rata `H(X) + ε` bit per simbol dengan galat mendekati nol.</p>
@@ -1284,6 +1345,7 @@
 </details>
 <details>
 <summary><h3>E. Batasan AEP: Sampel Kecil, Sumber Non-Stasioner, dan Ketergantungan</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Batasan AEP: Sampel Kecil, Sumber Non-Stasioner, dan Ketergantungan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali kondisi kapan asumsi AEP i.i.d. tidak berlaku (sampel pendek `n` kecil atau simbol berkorelasi kuat) dan mengantisipasinya.</p>
@@ -1309,6 +1371,7 @@
 <p><strong>Catatan:</strong> Bab ini memperluas entropi dari peubah independen ke proses stokastik bermemori, mendefinisikan laju entropi H(χ), menghitungnya pada Rantai Markov stasioner, serta membahas entropi bahasa alami.</p>
 <details>
 <summary><h3>A. Definisi Laju Entropi (Entropy Rate) H(χ) untuk Proses Stokastik</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Laju Entropi (Entropy Rate) H(χ) untuk Proses Stokastik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan dua definisi laju entropi (`lim (1/n) H(X₁,...,Xₙ)` vs `lim H(Xₙ | X₁,...,Xₙ₋₁)`) dan menjelaskan kapan keduanya bernilai sama.</p>
@@ -1329,6 +1392,7 @@
 </details>
 <details>
 <summary><h3>B. Rantai Markov Stasioner dan Distribusi Stasioner μ</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Rantai Markov Stasioner dan Distribusi Stasioner μ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung distribusi stasioner `μ` dari matriks transisi Rantai Markov 2-keadaan atau 3-keadaan sebagai syarat menghitung laju entropinya.</p>
@@ -1349,6 +1413,7 @@
 </details>
 <details>
 <summary><h3>C. Rumus Laju Entropi Rantai Markov: H(χ) = -Σᵢ μᵢ Σⱼ Pᵢⱼ log₂ Pᵢⱼ</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Rumus Laju Entropi Rantai Markov: H(χ) = -Σᵢ μᵢ Σⱼ Pᵢⱼ log₂ Pᵢⱼ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung laju entropi eksak dari Rantai Markov stasioner menggunakan distribusi stasioner `μ` dan entropi tiap baris transisi.</p>
@@ -1369,6 +1434,7 @@
 </details>
 <details>
 <summary><h3>D. Jalan Acak pada Graf Berbobot dan Prinsip Maksimum Laju Lokal</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Jalan Acak pada Graf Berbobot dan Prinsip Maksimum Laju Lokal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung laju entropi jalan acak (random walk) pada graf tak-berarah menggunakan rumus bobot sisi total.</p>
@@ -1389,6 +1455,7 @@
 </details>
 <details>
 <summary><h3>E. Laju Entropi Bahasa Alami dan Eksperimen Prediksi Shannon (1951)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Laju Entropi Bahasa Alami dan Eksperimen Prediksi Shannon (1951).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa entropi per huruf bahasa Inggris/Indonesia turun dari ~4,7 bit (seragam) ke ~1,0–1,5 bit saat konteks panjang diperhitungkan.</p>
@@ -1414,6 +1481,7 @@
 <p><strong>Catatan:</strong> Bab ini merumuskan Teorema Pengkodean Sumber sebagai batas fundamental kompresi nirkehilangan—membuktikan batas bawah L ≥ H(X) dan cara pengelompokan blok mendekatinya tanpa membahas konstruksi kode konkret.</p>
 <details>
 <summary><h3>A. Pernyataan Teorema Pengkodean Sumber (Lossless Source Coding Theorem)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Pernyataan Teorema Pengkodean Sumber (Lossless Source Coding Theorem).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyatakan batas fundamental Shannon `H(X) ≤ L* &lt; H(X) + 1` untuk kode simbol tunggal dan `H(X) ≤ L_n* &lt; H(X) + 1/n` untuk blok `n` simbol.</p>
@@ -1434,6 +1502,7 @@
 </details>
 <details>
 <summary><h3>B. Ketaksamaan Kraft-McMillan sebagai Prasyarat Batas Kompresi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Ketaksamaan Kraft-McMillan sebagai Prasyarat Batas Kompresi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menggunakan Ketaksamaan Kraft `Σ 2^{-lᵢ} ≤ 1` untuk menguji kelayakan panjang bit suatu skema kompresi serta membuktikan `L ≥ H(X)` secara singkat.</p>
@@ -1454,6 +1523,7 @@
 </details>
 <details>
 <summary><h3>C. Redam Penalti Pembulatan Lewat Pengelompokan Blok (Block Coding)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Redam Penalti Pembulatan Lewat Pengelompokan Blok (Block Coding).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung penyusutan penalti batas atas `+1 bit` menjadi `+1/n bit` saat `n` simbol dikelompokkan bersama.</p>
@@ -1474,6 +1544,7 @@
 </details>
 <details>
 <summary><h3>D. Mengukur Efisiensi dan Redundansi Sistem Kompresi Nyata</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Mengukur Efisiensi dan Redundansi Sistem Kompresi Nyata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung rasio kompresi maksimum teoretis, efisiensi kode `η = H(X)/L`, serta membedakan redundansi sumber dari redundansi kode.</p>
@@ -1494,6 +1565,7 @@
 </details>
 <details>
 <summary><h3>E. Mengapa Data Acak / Terenkripsi Tidak Dapat Dikompresi Lebih Lanjut</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Mengapa Data Acak / Terenkripsi Tidak Dapat Dikompresi Lebih Lanjut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan menggunakan Teorema Sumber Shannon dan argumen pencacahan bahwa berkas acak seragam atau terenkripsi AES memiliki `H ≈ 8 bit/byte` sehingga mustahil dimampatkan.</p>
@@ -1519,6 +1591,7 @@
 <p><strong>Catatan:</strong> Bab ini memodelkan transmisi data melewati kanal berderau sebagai masalah optimasi Informasi Timbal Balik, mendefinisikan Kapasitas Kanal C, menghitungnya pada BSC dan BEC, serta menjelaskan Teorema Pengkodean Kanal Berderau.</p>
 <details>
 <summary><h3>A. Model Kanal Tanpa Memori Diskret (DMC) dan Matriks Transisi p(y | x)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Model Kanal Tanpa Memori Diskret (DMC) dan Matriks Transisi p(y | x).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu merepresentasikan kanal komunikasi diskret melalui matriks transisi `p(y | x)` dan membedakan sifat tanpa memori dari kanal berkorelasi.</p>
@@ -1539,6 +1612,7 @@
 </details>
 <details>
 <summary><h3>B. Definisi Kapasitas Kanal Informasi C = max_{p(x)} I(X; Y)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Kapasitas Kanal Informasi C = max_{p(x)} I(X; Y).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendefinisikan kapasitas kanal informasi `C`, sifat kecekungannya terhadap `p(x)`, serta menghitung kapasitas untuk kanal tanpa derau dan kanal bersyarat simetris sederhana.</p>
@@ -1559,6 +1633,7 @@
 </details>
 <details>
 <summary><h3>C. Binary Symmetric Channel (BSC): Rumus C = 1 - H₂(p)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Binary Symmetric Channel (BSC): Rumus C = 1 - H₂(p).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan dan menghitung kapasitas Kanal Biner Simetris (BSC) dengan peluang bit terbalik `p`.</p>
@@ -1579,6 +1654,7 @@
 </details>
 <details>
 <summary><h3>D. Binary Erasure Channel (BEC): Rumus C = 1 - ε dan Perbandingan dengan BSC</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Binary Erasure Channel (BEC): Rumus C = 1 - ε dan Perbandingan dengan BSC.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan kapasitas Kanal Penghapusan Biner (BEC) `C = 1 - ε` dan menjelaskan mengapa penghapusan (erasure) jauh lebih ringan daripada pembalikan bit (error).</p>
@@ -1599,6 +1675,7 @@
 </details>
 <details>
 <summary><h3>E. Teorema Pengkodean Kanal Berderau dan Pemisahan Sumber-Kanal</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Teorema Pengkodean Kanal Berderau dan Pemisahan Sumber-Kanal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyatakan makna Teorema Pengkodean Kanal Berderau Shannon (R &lt; C memungkinkan galat → 0) serta syarat berlakunya Teorema Pemisahan Sumber-Kanal.</p>
@@ -1624,6 +1701,7 @@
 <p><strong>Catatan:</strong> Bab ini memperluas konsep entropi ke peubah acak kontinu (entropi diferensial), menyoroti perangkap nilai negatif dan ketergantungan skala, serta menurunkan Hukum Shannon-Hartley untuk kanal Gaussian.</p>
 <details>
 <summary><h3>A. Definisi Entropi Diferensial h(X) untuk Peubah Acak Kontinu</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Definisi Entropi Diferensial h(X) untuk Peubah Acak Kontinu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung entropi diferensial `h(X)` untuk distribusi seragam kontinu dan distribusi eksponensial.</p>
@@ -1644,6 +1722,7 @@
 </details>
 <details>
 <summary><h3>B. Perbedaan Krusial h(X) vs H(X): Nilai Negatif dan Ketergantungan Skala</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Perbedaan Krusial h(X) vs H(X): Nilai Negatif dan Ketergantungan Skala.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa `h(aX) = h(X) + log₂ |a|` dan mengapa hanya selisih entropi diferensial (seperti `I(X; Y) = h(X) - h(X | Y)`) yang invarian terhadap perubahan satuan.</p>
@@ -1664,6 +1743,7 @@
 </details>
 <details>
 <summary><h3>C. Entropi Diferensial Distribusi Normal dan Sifat Entropi Maksimum</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Entropi Diferensial Distribusi Normal dan Sifat Entropi Maksimum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung entropi diferensial distribusi Gaussian `𝓝(μ, σ²)` dan menjelaskan mengapa Gaussian memaksimalkan entropi untuk variansi `σ²` tetap.</p>
@@ -1684,6 +1764,7 @@
 </details>
 <details>
 <summary><h3>D. Kanal Gaussian (AWGN) dan Kapasitas per Penggunaan C = ½ log₂(1 + P/N)</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Kanal Gaussian (AWGN) dan Kapasitas per Penggunaan C = ½ log₂(1 + P/N).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan kapasitas kanal Additive White Gaussian Noise (AWGN) dengan batas daya sinyal `P` dan variansi derau `N`.</p>
@@ -1704,6 +1785,7 @@
 </details>
 <details>
 <summary><h3>E. Hukum Shannon-Hartley: C = B log₂(1 + SNR) dalam Bit per Detik</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Hukum Shannon-Hartley: C = B log₂(1 + SNR) dalam Bit per Detik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung kapasitas kanal kontinu berlebar pita `B` Hz menggunakan Hukum Shannon-Hartley dan menganalisis trade-off bandwidth vs daya.</p>
@@ -1729,6 +1811,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas transisi dari distribusi teoretis yang diketahui ke data mentah nyata: menghitung estimator entropi plug-in, memahami bias sampel kecil, koreksi Miller-Madow, serta membaca entropi file untuk deteksi enkripsi.</p>
 <details>
 <summary><h3>A. Estimator Plug-In (Maximum Likelihood) dari Frekuensi Sampel</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Estimator Plug-In (Maximum Likelihood) dari Frekuensi Sampel.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung estimasi entropi empiris `Ĥ_ML` langsung dari vektor frekuensi kemunculan simbol dalam sampel berukuran `N`.</p>
@@ -1749,6 +1832,7 @@
 </details>
 <details>
 <summary><h3>B. Bias ke Bawah (Underestimation Bias) pada Sampel Kecil</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Bias ke Bawah (Underestimation Bias) pada Sampel Kecil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa `E[Ĥ_ML] &lt; H(X)` dan mengidentifikasi rezim berbahaya di mana `N` sebanding dengan ukuran alfabet `|𝒳|`.</p>
@@ -1769,6 +1853,7 @@
 </details>
 <details>
 <summary><h3>C. Koreksi Bias Miller-Madow dan Kapan Harus Berhati-Hati</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Koreksi Bias Miller-Madow dan Kapan Harus Berhati-Hati.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung estimator terkoreksi Miller-Madow `Ĥ_MM` serta mengetahui batas kapan koreksi asimtotik itu mulai gagal.</p>
@@ -1783,12 +1868,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada koreksi Miller-Madow klasik; estimator Bayesian tingkat lanjut (NSB/Chao-Shen) di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi perbaikan langsung atas Subbab 17.B; rujukan: David J. C. MacKay, Information Theory, Inference, and Learning Algorithms (2003), §2.4 &amp; §8.</p>
+<p>Menjadi perbaikan langsung atas Subbab 17.B; rujukan: George A. Miller, "Note on the bias of information estimates" dalam Information Theory in Psychology (1955); Liam Paninski, "Estimation of entropy and mutual information", Neural Computation (2003), §2–§3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira `m̂` dalam rumus Miller-Madow adalah ukuran alfabet teoretis `|𝒳|` saat tidak semua simbol muncul; yang dimasukkan adalah jumlah kelas *yang teramati* `m̂` (meski beberapa pustaka memakai `|𝒳|` bila semua kelas sering muncul).</p>
 </details>
 <details>
 <summary><h3>D. Audit Entropi Berkas Byte (0..255) untuk Deteksi Kompresi dan Enkripsi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Audit Entropi Berkas Byte (0..255) untuk Deteksi Kompresi dan Enkripsi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan profil entropi tingkat-byte (`0` hingga `8 bit/byte`) untuk membedakan teks polos, kode program, data terkompresi, dan data terenkripsi atau ransomware.</p>
@@ -1809,6 +1895,7 @@
 </details>
 <details>
 <summary><h3>E. Uji Kewajaran Data Acak dan Batas Entropi Terhadap Urutan Terstruktur</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Uji Kewajaran Data Acak dan Batas Entropi Terhadap Urutan Terstruktur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi kelemahan entropi unigram dengan menguji urutan berulang sederhana dan memverifikasi keacakan memakai entropi blok/n-gram.</p>
@@ -1834,6 +1921,7 @@
 <p><strong>Catatan:</strong> Bab penutup ini merangkum jaring relasi seluruh besaran informasi Shannon, menyajikan studi kasus terpadu sumber-kanal, menyediakan daftar periksa audit matematis, serta menyiapkan pijakan langsung menuju konstruksi Kode Prefix di Buku 18.</p>
 <details>
 <summary><h3>A. Peta Relasi Terpadu: H(X), H(X|Y), H(X,Y), I(X;Y), D_KL, dan C</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Peta Relasi Terpadu: H(X), H(X|Y), H(X,Y), I(X;Y), D_KL, dan C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu merekonstruksi seluruh besaran informasi lainnya hanya dari himpunan minimal besaran yang diketahui serta memverifikasi identitasnya.</p>
@@ -1854,6 +1942,7 @@
 </details>
 <details>
 <summary><h3>B. Studi Kasus Terpadu: Evaluasi Rantai Kompresi dan Kanal Berderau</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Studi Kasus Terpadu: Evaluasi Rantai Kompresi dan Kanal Berderau.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengevaluasi anggaran bit end-to-end dari sumber Markov ke kanal BSC/AWGN menggunakan teori Shannon secara menyeluruh.</p>
@@ -1874,6 +1963,7 @@
 </details>
 <details>
 <summary><h3>C. Daftar Periksa Audit Kewajaran Angka dan Ketaksamaan Informasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Daftar Periksa Audit Kewajaran Angka dan Ketaksamaan Informasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mendeteksi kekeliruan perhitungan atau klaim palsu menggunakan tujuh hukum ketidakmungkinan teori informasi.</p>
@@ -1894,6 +1984,7 @@
 </details>
 <details>
 <summary><h3>D. Rangkuman Jebakan Konseptual Terbesar Sepanjang Buku 17</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Rangkuman Jebakan Konseptual Terbesar Sepanjang Buku 17.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengenali dan menghindari enam miskonsepsi paling umum dalam penggunaan entropi, divergensi, dan kapasitas kanal.</p>
@@ -1914,6 +2005,7 @@
 </details>
 <details>
 <summary><h3>E. Jembatan ke Buku 18: Dari Batas Entropi Menuju Kode Prefix Nyata</h3></summary>
+<p><strong>Catatan:</strong> Fokus: Jembatan ke Buku 18: Dari Batas Entropi Menuju Kode Prefix Nyata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan bagaimana batas teoretis Buku 17 (`H(X)`, `H(χ)`, `D_KL`, `1/n`) diwujudkan oleh algoritma pengkodean praktis di Buku 18 (Huffman, Arithmetic Coding, LZ77, dan LZW).</p>
