@@ -266,7 +266,7 @@
 <li>Konversi ke sudut langit dengan skala pelat s = 206.265 / f<sub>mm</sub>.</li>
 <li>Untuk θ<sub>medan</sub> tertentu, ekor koma tangensial: θ<sub>koma</sub> = 3·θ<sub>medan</sub> / (16·N²).</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Newton f/4 dengan D = 250 mm (f = 1.000 mm) memiliki bidang bebas koma d<sub>DL</sub> = 0,022 × 4³ = 1,41 mm (sudut 1,41 × 206,27″ = 290″ atau 4,8′). Pada θ<sub>medan</sub> = 0,5° (1.800″), ekor koma ialah θ<sub>koma</sub> = 3 × 1.800″ / (16 × 16) = 5.400″ / 256 = 21,1″—sekitar 38 kali diameter cakram Airy.</p>
+<h4>Contoh &amp; latihan</h4><p>Newton f/4 dengan D = 250 mm (f = 1.000 mm) memiliki bidang bebas koma d<sub>DL</sub> = 0,022 × 4³ = 1,41 mm (sudut 1,41 × 206,27″ = 290″ atau 4,8′). Pada θ<sub>medan</sub> = 0,5° (1.800″), ekor koma ialah θ<sub>koma</sub> = 3 × 1.800″ / (16 × 16) = 5.400″ / 256 = 21,1″—sekitar 19 kali diameter cakram Airy (atau 38 kali jari-jari Airy).</p>
 <ul>
 <li>Latihan meniru: Hitung d<sub>DL</sub> dan koma pada θ<sub>medan</sub> = 0,5° untuk Newton D = 200 mm f/6 (f = 1.200 mm).</li>
 <li>Latihan mengubah: Tentukan rasio fokus paraboloid dengan bidang bebas koma 11,2 mm.</li>
@@ -472,9 +472,9 @@
 <ul>
 <li>Galilean: L = f<sub>o</sub> − |f<sub>e</sub>| untuk f<sub>e</sub> &lt; 0; M = +f<sub>o</sub>/|f<sub>e</sub>|.</li>
 <li>Keplerian: L = f<sub>o</sub> + f<sub>e</sub> untuk f<sub>e</sub> &gt; 0; M = −f<sub>o</sub>/f<sub>e</sub>.</li>
-<li>Perkiraan medan Galilean: θ<sub>max</sub> ≈ D<sub>obj</sub>/(2·f<sub>o</sub>·(M − 1)); medan dibatasi pupil mata.</li>
+<li>Perkiraan medan Galilean: θ<sub>max</sub> ≈ D<sub>obj</sub> / [M²·(e + |f<sub>e</sub>|·(1 − 1/M))] dengan e jarak mata ke okuler.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Untuk f<sub>o</sub> = 600 mm dan pembesaran 20× (|f<sub>e</sub>| = 30 mm), Galilean: L = 600 − 30 = 570 mm, citra tegak. Pupil keluar di dalam tabung membatasi medan sekitar 0,6° untuk pupil mata 5 mm, berjarak 15 mm di belakang okuler. Keplerian: L = 600 + 30 = 630 mm; pupil keluar di luar okuler. Field stop 27 mm menghasilkan TFOV = 2,58°, lebih dari empat kali lebih lebar.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk D<sub>obj</sub> = 80 mm, f<sub>o</sub> = 600 mm, dan M = 20× (|f<sub>e</sub>| = 30 mm, jarak mata e = 10 mm), Galilean memiliki L = 570 mm (citra tegak) dengan TFOV ≈ 80 / [400·(10 + 28,5)] = 0,00519 rad = 0,30°. Keplerian memiliki L = 630 mm dan field stop 27 mm menghasilkan TFOV = 2,58° (8,6× lebih lebar).</p>
 <ul>
 <li>Latihan meniru: Hitung L dan M Galilean serta Keplerian untuk f<sub>o</sub> = 800 mm dan |f<sub>e</sub>| = 40 mm.</li>
 <li>Latihan mengubah: Mengapa kacamata opera modern memakai Galilean 3×, sedangkan pencari bintang (<em>finderscope</em>) 8×50 memakai Keplerian?</li>
@@ -572,26 +572,25 @@
 <p><strong>Sumber:</strong> 1) Philip S. Harrington (2007), <em>Star Ware</em>, Ed. 4, Bab 3 &amp; Bab 7. 2) Jean Texereau (1984), <em>How to Make a Telescope</em>, Ed. 2, Bab I (§I-5).</p>
 </details>
 <details>
-<summary><h3>F. Aksesori Optik Refraktor: Diagonal Bintang, Flattener, dan Dew Shield</h3></summary>
-<p><strong>Catatan:</strong> Aksesori optik dan termal mengoptimalkan fokus, kerataan medan, dan perlindungan embun.</p>
+<summary><h3>F. Field Flattener, Focal Reducer, dan Manajemen Backfocus Refraktor</h3></summary>
+<p><strong>Catatan:</strong> Koreksi kelengkungan medan Petzval dan pengelolaan ruang gerak fokus (<em>backfocus</em>) pada refraktor cepat.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Hitung kebutuhan jalur optik belakang; pilih flattener menurut panjang fokus dan tentukan panjang dew shield.</p>
-<h4>Poin bahasan</h4><p>Diagonal cermin dielektrik (99% reflektivitas) vs. prisma Amici/zenit dan dampaknya pada <em>backfocus</em>; <em>Field flattener</em> mengoreksi kelengkungan medan Petzval refraktor dublet/triplet; <em>Dew shield</em> mencegah embun dan meredam cahaya nyasar pada objektif.</p>
-<h4>Definisi &amp; notasi</h4><p><em>Optical path length</em> (OPL): jarak optik setara udara yang ditempuh berkas; <em>backfocus</em>: jarak dudukan fokus ke bidang fokus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Evaluasi kecocokan aksesori refraktor:</p>
-<ul>
-<li>OPL prisma = d<sub>kaca</sub> / n. BK7, n ≈ 1,52; lintasan 100 mm setara ~66 mm di udara.</li>
-<li>Sisa <em>backfocus</em> fokusator harus melebihi OPL diagonal ditambah jarak fokus okuler atau flattener.</li>
-<li>Panjang <em>dew shield</em> minimal L<sub>dew</sub> ≥ 1,5·D hingga 2·D di depan sel objektif.</li>
+<h4>Tujuan</h4><p>Menghitung kelengkungan medan Petzval refraktor, jarak kerja <em>field flattener</em>, dan pergeseran fokus akibat elemen kaca datar.</p>
+<h4>Poin bahasan</h4><p>Radius kelengkungan Petzval refraktor dublet/triplet umumnya R<sub>P</sub> ≈ −f / 3 sehingga bintang tepi membesar akibat defokus lengkung; <em>Field flattener</em> ditempatkan dekat bidang fokus dengan jarak kerja (<em>backfocus</em>) spesifik (umumnya 55 mm); Elemen kaca datar (filter) tebal d menggeser fokus ke belakang sejauh Δz = d·(n − 1)/n.</p>
+<h4>Definisi &amp; notasi</h4><p>R<sub>P</sub>: radius kurva Petzval (mm); sagita defokus s<sub>P</sub> = y² / (2·|R<sub>P</sub>|); <em>backfocus</em> mekanis: jarak dari flensa belakang ke bidang fokus.</p>
+<h4>Rumus &amp; prosedur</h4><ul>
+<li>Hitung sagita kelengkungan medan pada jarak sumbu y: s<sub>P</sub> ≈ 3·y² / (2·f).</li>
+<li>Hitung pergeseran titik fokus oleh pelat kaca tebal d dan indeks n: Δz = d·(n − 1) / n.</li>
+<li>Pastikan total lintasan fokus aksesori plus jarak kerja flattener tidak melampaui rentang tarik fokusator.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Refraktor D = 100 mm f/7 (f = 700 mm), sisa jarak fokus 140 mm, memakai diagonal cermin 2 inci (OPL = 105 mm); sisa gerak fokusator 35 mm. Panjang <em>dew shield</em> optimal 150–200 mm.</p>
+<h4>Contoh &amp; latihan</h4><p>Refraktor D = 100 mm f/6 (f = 600 mm) memiliki R<sub>P</sub> ≈ −200 mm. Pada tepi medan y = 18 mm, sagita kelengkungan mencapai s<sub>P</sub> = 18² / (2 × 200) = 0,81 mm, menghasilkan buram f/6 sebesar 0,81 / 6 = 0,135 mm (46″) tanpa flattener.</p>
 <ul>
-<li>Latihan meniru: Hitung sisa <em>backfocus</em> jika diagonal cermin diganti prisma 2 inci, lintasan kaca 110 mm (n = 1,52).</li>
-<li>Latihan mengubah: Mengapa refraktor f/5 lebih membutuhkan <em>field flattener</em> daripada refraktor f/11?</li>
+<li>Latihan meniru: Hitung pergeseran fokus Δz akibat filter kaca kuarsa tebal d = 3,0 mm (n = 1,46).</li>
+<li>Latihan mengubah: Mengapa refraktor f/5 memerlukan <em>field flattener</em> jauh lebih mendesak daripada refraktor f/12?</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Adapter kamera dan roda filter tidak dibahas (Buku 11).</p>
-<h4>Keterkaitan</h4><p>Melengkapi sistem refraktor Bab 5 sebelum sistem reflektor Newton Bab 6.</p>
-<p><strong>Sumber:</strong> 1) Philip S. Harrington (2007), <em>Star Ware</em>, Ed. 4, Bab 3 &amp; 7. 2) Harrie Rutten &amp; Martin van Venrooij (1988), <em>Telescope Optics</em>, Bab 5 &amp; 13.</p>
+<h4>Batas Cakupan</h4><p>Jenis diagonal bintang dibahas di Subbab 10.E; pencegahan embun di 8.E; sensor kamera di Buku 11.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 5 sebelum beralih ke reflektor Newton pada Bab 6.</p>
+<p><strong>Sumber:</strong> 1) Harrie Rutten &amp; Martin van Venrooij (1988), <em>Telescope Optics</em>, Bab 13 (§13.2). 2) Philip S. Harrington (2007), <em>Star Ware</em>, Ed. 4, Bab 3.</p>
 </details>
 
 </details>
@@ -789,7 +788,7 @@
 <li>Tarik batas cahaya nyasar dari tepi bidang terang melalui bibir tabung pusat.</li>
 <li>Pastikan garis mengenai sisi dalam corong (D<sub>s</sub>), bukan langit terbuka.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Cassegrain D = 250 mm f/12 (f<sub>eff</sub> = 3.000 mm), fokus belakang 200 mm di belakang primer, bidang terang penuh d<sub>0</sub> = 30 mm, dan tabung pusat L<sub>p</sub> = 280 mm di depan primer (jarak total dari fokus = 480 mm). Berkas di mulut tabung: 30 + (250? bukan: berkas konvergen f/12 pada jarak 480 mm berdiameter 480/12 = 40 mm, ditambah proyeksi tepi medan ≈ 25 mm → D<sub>p</sub> = 65 mm). Corong sekunder D<sub>s</sub> = 82 mm memblokir cahaya langit langsung di bibir tabung.</p>
+<h4>Contoh &amp; latihan</h4><p>Cassegrain D = 250 mm f/12 (f<sub>eff</sub> = 3.000 mm), fokus belakang 200 mm di belakang primer, bidang terang penuh d<sub>0</sub> = 30 mm, dan tabung pusat L<sub>p</sub> = 280 mm di depan primer (jarak total dari fokus = 480 mm). Dengan d<sub>0</sub> = 30 mm di bidang fokus dan jarak mulut tabung 480 mm di depan fokus pada f/12, lebar berkas tanpa vinyet adalah d<sub>0</sub> + 480/12 = 30 + 40 = 70 mm (atau D<sub>p</sub> = 65 mm bila vinyet ringan di tepi 30 mm ditoleransi). Corong sekunder D<sub>s</sub> = 82 mm memblokir cahaya langit langsung di bibir tabung.</p>
 <ul>
 <li>Latihan meniru: Hitung lebar berkas aksial f/10 pada jarak 400 mm di depan fokus untuk memperkirakan diameter minimum baffle pusat.</li>
 <li>Latihan mengubah: Mengapa corong sekunder lebih lebar meningkatkan obstruksi sentral dan menurunkan kontras MTF?</li>
@@ -1173,15 +1172,15 @@
 <p><strong>Catatan:</strong> Laju motor azimut dan ketinggian saat melacak gerak harian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung laju azimut dan ketinggian bintang serta menjelaskan lonjakan dekat zenit.</p>
-<h4>Poin bahasan</h4><p>Gerak langit seragam terhadap sumbu kutub (ω<sub>Bumi</sub> = 15,041″/s) terproyeksi tak merata pada sumbu A dan h; Laju ketinggian: dh/dt = ω<sub>Bumi</sub>·cos(φ)·sin(A); Laju azimut: dA/dt = ω<sub>Bumi</sub>·[sin(φ) + cos(φ)·tan(h)·cos(A)]; Faktor tan(h) membuat laju azimut menuju tak hingga saat h mendekati 90°.</p>
+<h4>Poin bahasan</h4><p>Gerak langit seragam terhadap sumbu kutub (ω<sub>Bumi</sub> = 15,041″/s) terproyeksi tak merata pada sumbu A dan h; Laju ketinggian: dh/dt = ω<sub>Bumi</sub>·cos(φ)·sin(A); Laju azimut: dA/dt = ω<sub>Bumi</sub>·[sin(φ) − cos(φ)·tan(h)·cos(A)]; Faktor tan(h) membuat laju azimut menuju tak hingga saat h mendekati 90°.</p>
 <h4>Definisi &amp; notasi</h4><p>ω<sub>Bumi</sub> = 15,041″/detik; φ lintang, A azimut dari Utara ke Timur, h ketinggian.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung laju kedua sumbu alt-azimut:</p>
 <ul>
 <li>Tentukan lintang φ dan posisi objek (A, h).</li>
 <li>Hitung dh/dt = 15,041 × cos(φ) × sin(A) dalam ″/s.</li>
-<li>Hitung dA/dt = 15,041 × [sin(φ) + cos(φ)·tan(h)·cos(A)] dalam ″/s.</li>
+<li>Hitung dA/dt = 15,041 × [sin(φ) − cos(φ)·tan(h)·cos(A)] dalam ″/s.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Di Observatorium Bosscha, Lembang (φ = −6,82°), bintang melintas di Selatan pada h = 80°, A = 180° (cos 180° = −1, sin 180° = 0): dh/dt = 0″/s (kulminasi); dA/dt = 15,041 × [sin(−6,82°) + cos(−6,82°) × tan(80°) × (−1)] = 15,041 × [−0,1187 − 0,9929 × 5,6713] = 15,041 × (−5,750) = −86,48″/s (hampir 6× laju sideris normal!). Pada h = 88°, dA/dt = −431″/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Di Observatorium Bosscha, Lembang (φ = −6,82°), bintang melintas di Selatan pada h = 80°, A = 180° (cos 180° = −1, sin 180° = 0): dh/dt = 0″/s (kulminasi); dA/dt = 15,041 × [sin(−6,82°) − cos(−6,82°) × tan(80°) × (−1)] = 15,041 × [−0,1187 + 0,9929 × 5,6713] = 15,041 × (+5,512) = +82,91″/s (sekitar 5,5× laju sideris normal). Pada h = 88°, dA/dt = +425,9″/s.</p>
 <ul>
 <li>Latihan meniru: Hitung dh/dt dan dA/dt di Lembang (φ = −6,82°), untuk A = 90° dan h = 45°.</li>
 <li>Latihan mengubah: Mengapa VLT dan Keck mengatasi laju tinggi dekat zenit, sementara dudukan ekuatorial berat kesulitan?</li>
@@ -1247,7 +1246,7 @@
 <li>Pilih dua bintang berjarak 60°–120°, tidak berdekatan atau dekat zenit.</li>
 <li>Pusatkan tiap bintang dengan retikel atau pembesaran tinggi; akhiri gerak tombol ke kanan dan atas untuk menghilangkan <em>backlash</em>.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Di Yogyakarta (110,37° BT, 7,80° LS), dudukan GoTo alt-azimut miring 3,0° ke Timur karena tanah tidak rata. Kalibrasi Sirius dan Capella (terpisah 77°) memungkinkan mikrokontroler menyelesaikan matriks Taki 3×3 dalam milidetik dan mengoreksi kemiringan 3,0° secara matematis. Akurasi bidik mencapai lingkaran 10′ (muat di okuler pembesaran 80×) tanpa meratakan gelembung waterpass sempurna.</p>
+<h4>Contoh &amp; latihan</h4><p>Di Yogyakarta (110,37° BT, 7,80° LS), dudukan GoTo alt-azimut miring 3,0° ke Timur karena tanah tidak rata. Kalibrasi Sirius dan Capella (terpisah 66°) memungkinkan mikrokontroler menyelesaikan matriks Taki 3×3 dalam milidetik dan mengoreksi kemiringan 3,0° secara matematis. Akurasi bidik mencapai lingkaran 10′ (muat di okuler pembesaran 80×) tanpa meratakan gelembung waterpass sempurna.</p>
 <ul>
 <li>Latihan meniru: Mengapa jarak hanya 12° antara dua bintang kalibrasi menimbulkan kesalahan GoTo besar di sisi langit berlawanan?</li>
 <li>Latihan mengubah: Mengapa kesalahan input jam 4 menit pada kontroler GoTo menyebabkan selisih azimut awal 1°?</li>
@@ -1401,17 +1400,17 @@
 <p><strong>Catatan:</strong> Diagnosis aberasi sferis, koma, astigmatisme, dan arus termal dari cincin difraksi defokus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menilai kesimetrian pola Fresnel intra- dan ekstra-fokal untuk mendeteksi cacat optik dan kolimasi.</p>
-<h4>Poin bahasan</h4><p>Bintang magnitudo 2–3, ketinggian &gt; 45°, pembesaran ~1–1,5× D<sub>mm</sub>, defokus 4–8 gelombang; Koma aksial: bayangan sekunder bergeser dari pusat cincin ke arah sama di kedua sisi fokus; Aberasi sferis: cincin tepi terang-tajam di satu sisi, berbulu di sisi lain; Astigmatisme: elips berputar 90° saat melintasi fokus; cermin terjepit (<em>pinched optics</em>): pola segitiga.</p>
-<h4>Definisi &amp; notasi</h4><p>Defokus Δz = ±8·λ·N² (mm), untuk sekitar 4 gelombang OPD; rasio obstruksi mengukur bayangan sekunder pada pola defokus.</p>
+<h4>Poin bahasan</h4><p>Bintang magnitudo 2–3, ketinggian &gt; 45°, pembesaran ~1–1,5× D<sub>mm</sub>, defokus 1 gelombang (±8·λ·N²) hingga 4 gelombang (±32·λ·N²); Koma aksial: bayangan sekunder bergeser dari pusat cincin ke arah sama di kedua sisi fokus; Aberasi sferis: cincin tepi terang-tajam di satu sisi, berbulu di sisi lain; Astigmatisme: elips berputar 90° saat melintasi fokus; cermin terjepit (<em>pinched optics</em>): pola segitiga.</p>
+<h4>Definisi &amp; notasi</h4><p>Defokus Δz = ±8·λ·N² (mm) menghasilkan 1 gelombang OPD (untuk 4 gelombang OPD, Δz = ±32·λ·N²); rasio obstruksi mengukur bayangan sekunder pada pola defokus.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji bintang kuantitatif:</p>
 <ul>
-<li>Defokus 4 gelombang: Δz = 8 × λ<sub>mm</sub> × N² (misal 0,44 mm pada f/10).</li>
+<li>Defokus 1 gelombang: Δz = 8 × λ<sub>mm</sub> × N² (0,44 mm pada f/10); untuk 4 gelombang: Δz = 32 × λ<sub>mm</sub> × N² (1,76 mm pada f/10).</li>
 <li>Pusatkan bintang; bandingkan ketajaman cincin terluar dan ukuran bayangan sekunder intra- serta ekstra-fokus.</li>
 <li>Bayangan sekunder tak konsentris: kolimasikan sebelum menilai aberasi sferis.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Refraktor 100 mm f/8 (λ = 0,00055 mm) memerlukan defokus 4 gelombang Δz = 8 × 0,00055 × 64 = 0,282 mm tiap sisi fokus. Tepi intra-fokus terang-tajam dan ekstra-fokus kabur menandakan over-koreksi aberasi sferis.</p>
+<h4>Contoh &amp; latihan</h4><p>Refraktor 100 mm f/8 (λ = 0,00055 mm) memerlukan defokus 1 gelombang Δz = 8 × 0,00055 × 64 = 0,282 mm tiap sisi fokus (atau 1,13 mm untuk 4 gelombang). Tepi intra-fokus terang-tajam dan ekstra-fokus kabur menandakan over-koreksi aberasi sferis.</p>
 <ul>
-<li>Latihan meniru: Hitung Δz defokus 4 gelombang untuk Newton 200 mm f/5.</li>
+<li>Latihan meniru: Hitung Δz defokus 1 gelombang (8·λ·N²) dan 4 gelombang (32·λ·N²) untuk Newton 200 mm f/5.</li>
 <li>Latihan mengubah: Bedakan astigmatisme cermin dari astigmatisme mata pengamat.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Penyetelan sekrup kolimasi Newton dan SCT: Subbab 13.B dan 13.C.</p>
@@ -1568,7 +1567,7 @@
 <li>X = 1 / cos(z); rasio simpangan sintilasi ~ (X<sub>2</sub>/X<sub>1</sub>)<sup>1,5</sup>.</li>
 <li>Untuk D &gt; r<sub>F</sub> dan eksposur sama, rasio peredaman ~ (D<sub>2</sub>/D<sub>1</sub>)<sup>−7/6</sup> (atau D<sup>−2/3</sup> pada eksposur integrasi).</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Pada h = 10.000 m, λ = 550 nm: r<sub>F</sub> = √(5,5×10<sup>−7</sup> × 10.000) = 0,074 m = 7,4 cm. Mata (D = 0,7 cm ≪ 7,4 cm) melihat kedipan kuat. Teleskop D = 200 mm (20 cm &gt; 7,4 cm) meredam fluktuasi: (20 / 0,7)<sup>−7/6</sup> ≈ 33,4<sup>−1,167</sup> ≈ 0,017, hampir 60 kali.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada h = 10.000 m, λ = 550 nm: r<sub>F</sub> = √(5,5×10<sup>−7</sup> × 10.000) = 0,074 m = 7,4 cm. Mata (D = 0,7 cm ≪ 7,4 cm) melihat kedipan kuat. Teleskop D = 200 mm (20 cm &gt; 7,4 cm) meredam fluktuasi: (20 / 0,7)<sup>−7/6</sup> = 28,57<sup>−1,167</sup> ≈ 0,020, sekitar 50 kali.</p>
 <ul>
 <li>Latihan meniru: Hitung r<sub>F</sub> pada λ = 500 nm untuk turbulensi di ketinggian 8.000 m dan 16.000 m.</li>
 <li>Latihan mengubah: Mengapa Sirius pada ketinggian 15° tampak berkedip merah-biru-hijau, tetapi tenang dekat zenit?</li>
@@ -1660,7 +1659,7 @@
 <li>Bagi pupil D menjadi sub-bukaan berdiameter setara r<sub>0</sub>; tiap sub-bukaan dipetakan ke 1 lenslet.</li>
 <li>Untuk simpangan sudut θ<sub>lokal</sub>, hitung Δx = f<sub>lenslet</sub> × θ<sub>lokal</sub>; konversikan ke mikrometer untuk rentang dinamis sub-array WFS.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>SHWFS: f<sub>lenslet</sub> = 12 mm (0,012 m), lenslet 0,30 mm, d<sub>sub</sub> = 0,15 m, teleskop 8 m (pembesaran pupil 8 / 0,015? bukan, skala sudut pupil tereduksi M<sub>p</sub> = D / D<sub>pupil_WFS</sub> = 8.000 / 16 = 500×). θ<sub>langit</sub> = 0,5″ menjadi θ<sub>WFS</sub> = 500 × 0,5″ = 250″ = 0,00121 rad. Maka Δx = 12.000 μm × 0,00121 = 14,5 μm.</p>
+<h4>Contoh &amp; latihan</h4><p>SHWFS: f<sub>lenslet</sub> = 12 mm (0,012 m), lenslet 0,30 mm, d<sub>sub</sub> = 0,15 m, teleskop 8 m (perbesaran sudut pupil tereduksi M<sub>p</sub> = D / D<sub>pupil_WFS</sub> = 8.000 / 16 = 500×, dengan 53×53 lenslet 0,30 mm memetakan d<sub>sub</sub> = 0,15 m). θ<sub>langit</sub> = 0,5″ menjadi θ<sub>WFS</sub> = 500 × 0,5″ = 250″ = 0,00121 rad. Maka Δx = 12.000 μm × 0,00121 = 14,5 μm.</p>
 <ul>
 <li>Latihan meniru: Hitung Δx (μm) untuk f<sub>lenslet</sub> = 10 mm, M<sub>p</sub> = 400×, dan θ<sub>langit</sub> = 0,4″.</li>
 <li>Latihan mengubah: Mengapa sensor piramida lebih sensitif daripada Shack-Hartmann pada bintang pandu redup setelah loop AO tertutup?</li>
@@ -1726,7 +1725,7 @@
 <li>Hitung S<sub>akhir</sub> ≈ exp(−σ<sub>tot</sub>²).</li>
 <li>Pada sudut θ dari bintang pandu: S(θ) ≈ S<sub>0</sub>·exp[−(θ / θ<sub>0</sub>)<sup>5/3</sup>].</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Pita K (2,2 μm), SCAO: σ<sub>fit</sub>² = 0,15 rad², σ<sub>temp</sub>² = 0,08 rad², σ<sub>WFS</sub>² = 0,10 rad². Pada bintang pandu, σ<sub>aniso</sub>² = 0; jadi σ<sub>tot</sub>² = 0,15 + 0,08 + 0,10 = 0,33 rad² dan S<sub>akhir</sub> ≈ exp(−0,33) = 0,719 (71,9%). Citra mendekati batas difraksi 0,055″ pada teleskop 8 m. Pada 0,55 μm (varians skala λ<sup>−2</sup>? skala r<sub>0</sub><sup>−5/3</sup>, yaitu (4)<sup>2</sup> ≈ 16× lebih besar), Strehl turun di bawah 0,01.</p>
+<h4>Contoh &amp; latihan</h4><p>Pita K (2,2 μm), SCAO: σ<sub>fit</sub>² = 0,15 rad², σ<sub>temp</sub>² = 0,08 rad², σ<sub>WFS</sub>² = 0,10 rad². Pada bintang pandu, σ<sub>aniso</sub>² = 0; jadi σ<sub>tot</sub>² = 0,15 + 0,08 + 0,10 = 0,33 rad² dan S<sub>akhir</sub> ≈ exp(−0,33) = 0,719 (71,9%). Citra mendekati batas difraksi 0,069″ pada teleskop 8,0 m. Pada 0,55 μm (r<sub>0</sub> skala λ<sup>6/5</sup>, sehingga varians fase skala λ<sup>−2</sup>, yaitu 4² = 16× lebih besar), Strehl turun di bawah 0,01.</p>
 <ul>
 <li>Latihan meniru: Hitung S<sub>akhir</sub> untuk MCAO dengan σ<sub>tot</sub>² = 0,48 rad² merata pada medan 90″.</li>
 <li>Latihan mengubah: Mengapa GLAO (koreksi lapisan tanah saja) disukai untuk survei spektroskopi medan lebar meski tidak mencapai batas difraksi penuh?</li>
@@ -1795,7 +1794,7 @@
 <ul>
 <li>Ukur statistik seeing jangka panjang (kuartil 25%, median 50%, 75%) memakai DIMM dua-lubang yang kebal getaran dudukan.</li>
 <li>Pantau persentase malam fotometrik (bebas awan penuh) dan spektroskopik.</li>
-<li>Periksa kesesuaian angin dominan dan orientasi bukaan ventilasi.</li>
+<li>Periksa kesesuaian angin dominan, orientasi ventilasi, serta jaga |ΔT| &lt; 0,5 °C agar <em>mirror seeing</em> θ<sub>mirror</sub> ≈ 0,4″ × |ΔT|<sup>1,2</sup> &lt; 0,2″.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4><p>Cerro Paranal (2.635 m, Gurun Atacama) mencatat median seeing 0,66″, lebih dari 85% malam cerah per tahun, dan PWV tipikal ~2,5 mm. Pendingin kubah VLT menjaga suhu dalam ~11 °C pada siang hari; akibatnya, ΔT cermin 8,2 m dan udara malam mendekati 0 °C saat celah dibuka.</p>
 <ul>
@@ -1849,28 +1848,6 @@
 <h4>Keterkaitan</h4><p>Penutup observatorium darat sebelum orbit pada Bab 17.</p>
 <p><strong>Sumber:</strong> 1) C. R. Kitchin (2020), <em>Astrophysical Techniques</em>, Ed. 7, Bab 1 (§1.1.23). 2) Pierre Léna dkk. (2012), <em>Observational Astrophysics</em>, Ed. 3, Bab 5 (§5.5).</p>
 </details>
-<details>
-<summary><h3>F. Kubah Observatorium, Pengendalian Termal, dan Pemilihan Lokasi</h3></summary>
-<p><strong>Catatan:</strong> Integrasi pelindung, kendali termal kubah, dan kriteria lokasi untuk menjaga <em>seeing</em> instrumen besar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai dampak gradien suhu kubah (<em>dome seeing</em>) pada citra dan menetapkan kriteria lokasi observatorium.</p>
-<h4>Poin bahasan</h4><p>Sumber <em>dome seeing</em>: beda suhu udara kubah, cermin primer, dan atmosfer luar; Dampak ventilasi pasif/aktif, pendinginan cermin, dan celah kubah (<em>slit</em>) pada turbulensi angin; Kriteria lokasi: ketinggian, inversi termal, fraksi malam cerah, dan polusi cahaya.</p>
-<h4>Definisi &amp; notasi</h4><p><em>Dome seeing</em>: degradasi PSF oleh turbulensi konvektif di celah kubah dan permukaan cermin; ΔT: beda suhu cermin-udara (°C).</p>
-<h4>Rumus &amp; prosedur</h4><p>Kendali turbulensi kubah:</p>
-<ul>
-<li>Jaga |ΔT| &lt; 0,5 °C terhadap udara luar agar <em>mirror seeing</em> &lt; 0,2″.</li>
-<li>Estimasi empiris, untuk ΔT positif (cermin lebih hangat): θ<sub>mirror</sub> ≈ 0,4″ × |ΔT|<sup>1,2</sup>.</li>
-<li>Atur ventilasi beberapa pergantian udara per jam tanpa menggetarkan tabung.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4><p>Cermin primer 4 m dengan ΔT = +2,0 °C: θ<sub>mirror</sub> ≈ 0,4″ × 2,0<sup>1,2</sup> ≈ 0,92″, lebih buruk daripada <em>seeing</em> atmosfer Mauna Kea (~0,5″).</p>
-<ul>
-<li>Latihan meniru: Hitung <em>mirror seeing</em> jika pendingin aktif menurunkan ΔT dari +2,0 °C menjadi +0,4 °C.</li>
-<li>Latihan mengubah: Mengapa observatorium modern di puncak gunung memilih struktur kisi terbuka berventilasi penuh daripada kubah tertutup rapat?</li>
-</ul>
-<h4>Batas Cakupan</h4><p>Infrastruktur jaringan data observatorium tidak dibahas (milik Buku 15).</p>
-<h4>Keterkaitan</h4><p>Menghubungkan desain teleskop besar Bab 16 dengan persyaratan operasional observatorium ruang angkasa Bab 17.</p>
-<p><strong>Sumber:</strong> 1) C. R. Kitchin (2020), <em>Astrophysical Techniques</em>, Ed. 7, Bab 1 (§1.1.24). 2) Pierre Léna dkk. (2012), <em>Observational Astrophysics</em>, Ed. 3, Bab 2.</p>
-</details>
 
 </details>
 
@@ -1890,7 +1867,7 @@
 <li>Untuk IR dekat (1–2,5 μm), bandingkan pendar OH darat dan latar zodiak.</li>
 <li>Perhitungkan batas bukaan roket: monolitik ≤ 4 m atau lipat tersegmentasi.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Pada 10 μm, atmosfer dan cermin darat ~285 K memancarkan benda hitam berpuncak dekat 10 μm; latar langit jutaan kali lebih terang daripada bintang redup. Cermin ruang 40 K menurunkan emisi termal jutaan kali; teleskop 6,5 m mendeteksi galaksi awal yang luput dari teleskop darat 30 m pada panjang gelombang &gt; 3 μm.</p>
+<h4>Contoh &amp; latihan</h4><p>Berdasarkan hukum Wien (λ<sub>max</sub> = 2.898 / T μm), atmosfer dan cermin darat 285 K berpuncak di λ<sub>max</sub> = 10,17 μm, sedangkan cermin ruang 40 K bergeser ke 72,45 μm. Cermin ruang 40 K menurunkan emisi termal jutaan kali; teleskop 6,5 m mendeteksi galaksi awal yang luput dari teleskop darat 30 m pada panjang gelombang &gt; 3 μm.</p>
 <ul>
 <li>Latihan meniru: Hitung puncak benda hitam memakai hukum Wien λ<sub>max</sub> = 2.898 / T μm untuk cermin 285 K dan 40 K.</li>
 <li>Latihan mengubah: Mengapa HST 2,4 m menghasilkan citra tampak lebih tajam daripada teleskop darat 4 m tanpa AO?</li>
