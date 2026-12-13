@@ -231,7 +231,7 @@
   <p>1) Hitung p = ⊕ᵢ₌₁..ₖ dᵢ. 2) Bentuk c = (d₁..dₖ, p). 3) Di penerima hitung S = ⊕ᵢ₌₁..ₙ rᵢ; jika S = 1 tolak blok.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>ASCII 'A' = 1000001 berbobot 2 (genap) → p = 0, frame 8-bit 10000010. Pada BSC(0,01), peluang 2 galat lolos adalah C(8,2)(0,01)²(0,99)⁶ ≈ 0,00263. Latihan: Hitung peluang total galat genap lolos (2, 4, 6, 8) pada blok 8 bit BSC(0,02).</p>
+  <p>ASCII 'A' = 1000001 berbobot 2 (genap) → p = 0, frame 8-bit 10000010. Pada BSC(0,01), peluang 2 galat lolos adalah C(8,2)(0,01)²(0,99)⁶ ≈ 0,00264. Latihan: Hitung peluang total galat genap lolos (2, 4, 6, 8) pada blok 8 bit BSC(0,02).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada deteksi 1-bit per blok; deteksi burst diserahkan ke CRC di Bab 7.</p>
@@ -504,7 +504,7 @@
   <p>1) Pilih m. 2) Hitung n = 2ᵐ − 1 dan k = n − m. 3) Isi kolom H dengan bilangan biner 1..n. 4) Tukar kolom identitas ke kanan untuk bentuk sistematis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>m=3: (7,4) R=57,1%; m=4: (15,11) R=73,3%; m=5: (31,26) R=83,9%; m=7: (127,120) R=94,5%. Namun pada BSC(0,01), blok 127-bit memiliki peluang ≥2 galat sebesar 1 − 0,99¹²⁷ − 127(0,01)(0,99)¹²⁶ ≈ 36,1%. Latihan: Hitung (n, k) dan R untuk m = 6.</p>
+  <p>m=3: (7,4) R=57,1%; m=4: (15,11) R=73,3%; m=5: (31,26) R=83,9%; m=7: (127,120) R=94,5%. Namun pada BSC(0,01), blok 127-bit memiliki peluang ≥2 galat sebesar 1 − 0,99¹²⁷ − 127(0,01)(0,99)¹²⁶ ≈ 36,3%. Latihan: Hitung (n, k) dan R untuk m = 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada kode Hamming biner atas F₂; Hamming q-ary di luar cakupan subbab ini.</p>
@@ -1451,7 +1451,7 @@
   <p>1) Faktorkan xⁿ − 1 di F₂[x]. 2) Pilih g(x) | (xⁿ − 1) berderajat r. 3) Tetapkan k = n − r. 4) Bangkitkan kata sandi non-sistematis c(x) = u(x)·g(x).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>x⁷ + 1 = (x+1)(x³+x+1)(x³+x²+1). Memilih g(x) = x³+x+1 menghasilkan kode siklik [7, 4]. Untuk u(x) = 1+x²+x³, c(x) = u(x)g(x) = 1+x+x²+x⁴+x⁶ = (1,1,1,0,1,0,1). Latihan: Sebutkan semua dimensi k kode siklik biner n = 7.</p>
+  <p>x⁷ + 1 = (x+1)(x³+x+1)(x³+x²+1). Memilih g(x) = x³+x+1 menghasilkan kode siklik [7, 4]. Untuk u(x) = 1+x²+x³, c(x) = u(x)g(x) = 1+x+x²+x³+x⁴+x⁵+x⁶ = (1,1,1,1,1,1,1). Latihan: Sebutkan semua dimensi k kode siklik biner n = 7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada kode siklik biner panjang ganjil; kode kuasi-siklik dibahas di Bab 16.E.</p>
@@ -1921,7 +1921,7 @@
   <p>1) Geser u(x) sebesar 8 bit menjadi x⁸u(x). 2) Bagi x⁸u(x) dengan g(x) = x⁸ + x⁷ + x⁶ + x⁴ + 1 di F₂[x] untuk mendapat sisa b(x). 3) Gabungkan c(x) = b(x) + x⁸u(x). 4) Uji c(α) = 0 di GF(2⁴).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk pesan tunggal u(x) = 1 (vektor 0000001), x⁸ mod g(x) = x⁷ + x⁶ + x⁴ + 1, sehingga c(x) = x⁸ + x⁷ + x⁶ + x⁴ + 1 = g(x) berbobot tepat 5 = d_min. Untuk u(x) = 1 + x⁶ (1000001), x⁸u(x) = x¹⁴ + x⁸ dibagi g(x) memberi sisa b(x) = x⁶ + x⁴ + x³ + x + 1, sehingga c(x) = x¹⁴ + x⁸ + x⁶ + x⁴ + x³ + x + 1. Latihan: Hitung kata sandi sistematis BCH(15, 7, 5) untuk pesan u(x) = x + x².</p>
+  <p>Untuk pesan tunggal u(x) = 1 (vektor 0000001), x⁸ mod g(x) = x⁷ + x⁶ + x⁴ + 1, sehingga c(x) = x⁸ + x⁷ + x⁶ + x⁴ + 1 = g(x) berbobot tepat 5 = d_min. Untuk u(x) = 1 + x⁶ (1000001), x⁸u(x) = x¹⁴ + x⁸ dibagi g(x) memberi sisa b(x) = x⁵ + x⁴ + x³ + 1, sehingga c(x) = x¹⁴ + x⁸ + x⁵ + x⁴ + x³ + 1. Latihan: Hitung kata sandi sistematis BCH(15, 7, 5) untuk pesan u(x) = x + x².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pengkodean sistematis BCH biner; penguraiannya dibahas di Subbab 10.D.</p>
@@ -2042,7 +2042,7 @@
   <p>1) Pilih GF(2ᵐ) (n = 2ᵐ − 1) dan target t simbol. 2) Tetapkan eksponen awal b (1 untuk narrow-sense atau 0). 3) Kalikan 2t faktor linear (x + αᵇ)...(x + αᵇ⁺²ᵗ⁻¹) di GF(2ᵐ). 4) Hitung k = n − 2t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk RS(7, 3) (t = 2, b = 1) atas GF(2³) (p(x) = x³+x+1): (x+α)(x+α²) = x²+α⁴x+α³ dan (x+α³)(x+α⁴) = x²+α⁵x+1. Perkalian keduanya memberi g(x) = x⁴ + α³x³ + x² + αx + α³ (deg = 4, k = 3). Latihan: Hitung g(x) untuk RS(7, 5) (t = 1, b = 1) atas GF(2³).</p>
+  <p>Untuk RS(7, 3) (t = 2, b = 1) atas GF(2³) (p(x) = x³+x+1): (x+α)(x+α²) = x²+α⁴x+α³ dan (x+α³)(x+α⁴) = x²+α⁶x+1. Perkalian keduanya memberi g(x) = x⁴ + α³x³ + x² + αx + α³ (deg = 4, k = 3). Latihan: Hitung g(x) untuk RS(7, 5) (t = 1, b = 1) atas GF(2³).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada RS primitif panjang n = 2ᵐ − 1; versi terpendek dibahas di Subbab 11.E dan RS perluasan ganda-paritas di luar cakupan.</p>
@@ -3421,7 +3421,7 @@
   <p>1) Ambil (n_i, k_i) per blok dari tabel Versi &amp; level ISO/IEC 18004. 2) Hitung byte ECC memakai g(x) dengan b = 0. 3) Interleave byte data antar-blok lalu byte ECC antar-blok. 4) Masking pola optimal (0..7) dan kodekan format info via BCH(15, 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>QR Versi 1-M memakai 1 blok RS(26, 16) (16 byte data, 10 ECC, t = 5 byte). Versi 5-Q (134 byte) memecah payload menjadi 2 blok RS(33, 15) + 2 blok RS(34, 16) (masing-masing 18 byte ECC, t = 9 byte/blok, total tahan 36 byte rusak). Latihan: Mengapa pada rumus Forney dekoder QR Code faktor pengali Xₗ^(1−b) bernilai Xₗ?</p>
+  <p>QR Versi 1-M memakai 1 blok RS(26, 16) (16 byte data, 10 ECC, t = 5 byte). Versi 5-Q (total 134 byte codeword: 62 byte data + 72 byte ECC) memecah blok menjadi 2 blok RS(33, 15) + 2 blok RS(34, 16) (masing-masing 18 byte ECC, t = 9 byte/blok, total tahan 36 byte rusak). Latihan: Mengapa pada rumus Forney dekoder QR Code faktor pengali Xₗ^(1−b) bernilai Xₗ?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada arsitektur ECC dan format info QR Code; mode encoding Kanji/alfanumerik dan detail penalti masking di luar cakupan.</p>
