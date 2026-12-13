@@ -583,7 +583,7 @@
   <ul>
     <li>Determinan nol sebagai kasus tak pasti</li>
     <li>Kebutuhan uji alternatif</li>
-    <li>Contoh f(x, y) = x⁴ + y⁴ dan x y di titik asal</li>
+    <li>Contoh f(x, y) = x⁴ + y⁴ dan x³ + y² di titik asal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Determinan Hessian nol membuat uji turunan kedua tidak memberi kesimpulan. Jenis titik kritis harus ditentukan dengan pemeriksaan lain di sekitar titik itu.</p>
@@ -620,7 +620,7 @@
   <ul>
     <li>Tiga kemungkinan pada determinan nol</li>
     <li>Lembah, puncak, pelana, atau datar</li>
-    <li>Contoh x⁴ + y⁴, −x⁴ − y⁴, dan x y</li>
+    <li>Contoh x⁴ + y⁴, −x⁴ − y⁴, dan x³ − y⁴</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Determinan nol dapat terjadi pada lembah, puncak, pelana, bahkan bagian permukaan yang datar. Karena itu hasil uji belum menentukan apa pun sebelum pemeriksaan lanjutan dilakukan.</p>
@@ -676,7 +676,7 @@
   <ul>
     <li>Penampang pada dua arah utama</li>
     <li>Bentuk potongan yang berbeda-beda</li>
-    <li>Contoh f(x, y) = x² y² di titik asal</li>
+    <li>Contoh f(x, y) = (y − x²)² di titik asal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penampang potong melalui titik kritis memperlihatkan bentuk permukaan pada arah yang dipotong. Bila dua arah memberi bentuk berbeda, titik itu bukan ekstrem.</p>
@@ -739,7 +739,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Permukaan dapat memiliki lembah datar sepanjang kurva tempat f bernilai konstan: (1) identifikasi garis atau kurva tempat Δf = 0; (2) periksa tanda Δf di luar kurva tersebut; (3) bedakan minimum lokal taktegas (Δf ≥ 0) dari titik pelana (Δf berganti tanda).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² y² bernilai 0 di sepanjang sumbu x dan sumbu y, tetapi positif di seluruh kuadran lain, sehingga titik asal merupakan minimum lokal taktegas (bukan pelana). Latihan: periksa titik asal pada f(x, y) = x³ − 3xy². Kunci: D(0, 0) = 0; pada sumbu y (x = 0) nilainya 0, sedangkan f(0,1; 0) = 0,001 &gt; 0 dan f(−0,1; 0) = −0,001 &lt; 0, sehingga titik asal adalah pelana.</p>
+  <p>Contoh: f(x, y) = (y − x²)² bernilai 0 di sepanjang parabola y = x² dan positif di luar parabola itu, sehingga titik asal merupakan minimum lokal taktegas (bukan pelana). Latihan: periksa titik asal pada f(x, y) = x³ − 3xy². Kunci: D(0, 0) = 0; pada sumbu y (x = 0) nilainya 0, sedangkan f(0,1; 0) = 0,001 &gt; 0 dan f(−0,1; 0) = −0,001 &lt; 0, sehingga titik asal adalah pelana.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas klasifikasi formal untuk kasus datar; kesimpulan dinyatakan secara deskriptif.</p>
   <h4>Keterkaitan</h4>
@@ -769,7 +769,7 @@
   <ul>
     <li>Titik kritis yang terletak di dalam domain</li>
     <li>Nilai fungsi di titik kritis sebagai pembanding</li>
-    <li>Contoh f(x, y) = x² + y² pada cakram x² + y² ≤ 4</li>
+    <li>Contoh f(x, y) = x² + y² − 2x pada cakram x² + y² ≤ 4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Titik kritis di interior domain diperiksa lebih dahulu, dan nilainya dicatat sebagai pembanding. Titik kritis di luar domain diabaikan.</p>
@@ -797,7 +797,7 @@
   <ul>
     <li>Substitusi persamaan batas ke fungsi</li>
     <li>Fungsi satu peubah pada batas</li>
-    <li>Contoh f(x, y) = x² + y² pada lingkaran x² + y² = 4</li>
+    <li>Contoh f(x, y) = x² − y² pada lingkaran x² + y² = 4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada batas domain, fungsi dua peubah berubah menjadi fungsi satu peubah setelah persamaan batas disubstitusikan. Nilai ekstremnya dicari dengan alat satu peubah.</p>
@@ -1067,7 +1067,7 @@
   <ul>
     <li>Bentuk ∇f = λ ∇g</li>
     <li>Tiga persamaan dengan tiga bilangan tak diketahui</li>
-    <li>Contoh f(x, y) = x² + y² dengan x + y = 4</li>
+    <li>Contoh f(x, y) = x² + 4y² dengan 2x + 8y = 20</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Metode pengali Lagrange menyatakan bahwa gradien fungsi sasaran sejajar gradien kendala di titik kandidat. Persamaannya ditulis ∇f = λ ∇g dengan λ sebagai pengali.</p>
@@ -1365,7 +1365,7 @@
   <ul>
     <li>Kurva tingkat yang bersinggungan dengan kendala</li>
     <li>Gradien sejajar di titik singgung</li>
-    <li>Contoh f(x, y) = x² + y² dengan x + y = 4</li>
+    <li>Contoh f(x, y) = x² + 2y² pada kendala x + y = 6</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Di titik kandidat, kurva tingkat fungsi sasaran bersinggungan dengan kurva kendala. Pada singgungan itu, gradien keduanya sejajar.</p>
@@ -1421,7 +1421,7 @@
   <ul>
     <li>Kendala sebagai lingkaran berjari-jari tetap</li>
     <li>Kandidat di titik terjauh dan terdekat dari pusat</li>
-    <li>Contoh f(x, y) = x + y dengan x² + y² = 2</li>
+    <li>Contoh f(x, y) = 2x + 3y pada elips 2x² + 3y² = 15</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kendala lingkaran, kandidat Lagrange terletak di titik terjauh atau terdekat dari pusat menurut arah fungsi sasaran. Kedua titik itu berseberangan pada diameter.</p>
@@ -1542,14 +1542,14 @@
   <ul>
     <li>Ujung kendala sebagai kandidat tambahan</li>
     <li>Pemeriksaan nilai di setiap ujung</li>
-    <li>Contoh ruas garis x + y = 4 dengan 0 ≤ x ≤ 4</li>
+    <li>Contoh ruas garis 2x + y = 6 dengan 0 ≤ x ≤ 3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kendala berbentuk ruas garis memiliki ujung yang dapat menjadi tempat optimum. Ujung itu diperiksa terpisah karena tidak selalu memenuhi syarat gradien sejajar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada kendala terbatas berujung (interval tertutup), syarat ∇f = λ ∇g hanya berlaku di titik interior kurva kendala: (1) cari kandidat Lagrange di interior kurva; (2) evaluasi f secara terpisah di semua titik ujung kendala; (3) pilih nilai maksimum dan minimum dari gabungan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x pada segmen x + y = 4 dengan 0 ≤ x ≤ 4 memiliki ∇f = (1, 0) ≠ λ(1, 1), sehingga nilai terbesar 4 dicapai di ujung (4, 0) dan terkecil 0 di ujung (0, 4). Latihan: tentukan nilai maksimum dan minimum f(x, y) = 2x + 5y pada segmen x = 1 dengan 0 ≤ y ≤ 3. Kunci: tidak ada titik dalam yang stasioner terhadap y (f(1, y) = 2 + 5y); ujung y = 0 memberi minimum 2 di (1, 0) dan ujung y = 3 memberi maksimum 17 di (1, 3).</p>
+  <p>Contoh: f(x, y) = x pada segmen 2x + y = 6 dengan 0 ≤ x ≤ 3 memiliki ∇f = (1, 0) ≠ λ(2, 1), sehingga nilai terbesar 3 dicapai di ujung (3, 0) dan terkecil 0 di ujung (0, 6). Latihan: tentukan nilai maksimum dan minimum f(x, y) = 2x + 5y pada segmen x = 1 dengan 0 ≤ y ≤ 3. Kunci: tidak ada titik dalam yang stasioner terhadap y (f(1, y) = 2 + 5y); ujung y = 0 memberi minimum 2 di (1, 0) dan ujung y = 3 memberi maksimum 17 di (1, 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kendala dengan ujung lengkung; seluruh contoh memakai ruas garis.</p>
   <h4>Keterkaitan</h4>
@@ -2045,7 +2045,7 @@
   <ul>
     <li>Dua pengali untuk tiga peubah</li>
     <li>Lima persamaan yang diselesaikan bersama</li>
-    <li>Contoh f(x, y, z) = x² + y² + z² dengan x + y = 1 dan y + z = 1</li>
+    <li>Contoh f(x, y, z) = x² + y² + z² dengan x + y + z = 6 dan x − y = 0</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sistem dua kendala pada fungsi tiga peubah diselesaikan dengan dua pengali. Banyaknya persamaan selalu sama dengan banyaknya bilangan tak diketahui.</p>
@@ -2427,7 +2427,7 @@
   <ul>
     <li>Nilai fungsi pada kandidat</li>
     <li>Pengali sebagai kepekaan kendala</li>
-    <li>Contoh pengali 4 dengan nilai fungsi 8</li>
+    <li>Contoh pengali 4 dengan nilai fungsi 12</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengali menyatakan kepekaan nilai optimum terhadap kendalanya, bukan nilai fungsi pada kandidat. Kedua besaran itu memiliki satuan dan tafsir yang berbeda.</p>
@@ -2846,7 +2846,7 @@
   <ul>
     <li>Gradien nol sebagai syarat kandidat</li>
     <li>Hessian sebagai penentu jenis</li>
-    <li>Contoh f(x, y) = x² + 4y² − 2x</li>
+    <li>Contoh f(x, y) = x² + 9y² − 6x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Gradien nol hanya menghasilkan kandidat, sedangkan jenisnya ditentukan matriks Hessian. Kedua alat itu dipakai berurutan dan tidak dapat saling menggantikan.</p>
