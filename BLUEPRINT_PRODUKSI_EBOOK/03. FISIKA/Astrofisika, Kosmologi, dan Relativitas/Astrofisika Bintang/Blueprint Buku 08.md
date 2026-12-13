@@ -19,7 +19,7 @@
 <h4>Poin bahasan</h4>
 <p>Persamaan kesetimbangan hidrostatik dP/dr = −G M_r ρ / r², hubungan teorema virial 2 K_int + U_grav = 0 untuk gas ideal monoatomik, energi total negatif E_tot = U_grav / 2, dan perkiraan suhu rata-rata interior bintang.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema virial bintang menyatakan dalam kesetimbangan hidrostatik untuk gas ideal (γ = 5/3), total energi kinetik termal internal K_int sama dengan setengah dari besar energi potensial gravitasi |U_grav|, sehingga energi total ikat bintang bernilai E_tot = −K_int = U_grav / 2.</p>
+<p>Teorema virial bintang menyatakan bahwa dalam kesetimbangan hidrostatik untuk gas ideal (γ = 5/3), total energi kinetik termal internal K_int sama dengan setengah dari besar energi potensial gravitasi |U_grav|, sehingga energi total ikat bintang bernilai E_tot = −K_int = U_grav / 2.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Taksir energi gravitasi U_grav ≈ −(3/5) G M² / R untuk bola seragam. 2) Terapkan 2 K_int = −U_grav dengan K_int = (3/2) N k_B T̄, di mana N = M / (μ m_H). 3) Hitung suhu rata-rata interior T̄ ≈ G M μ m_H / (5 k_B R).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -227,7 +227,7 @@
 <h4>Tujuan</h4>
 <p>Membedakan mekanisme fisis gelombang mode-p dan mode-g serta menjelaskan spektrum frekuensi osilasi 5-menit Matahari dipetakan memakai harmonik bola (n, ℓ, m).</p>
 <h4>Poin bahasan</h4>
-<p>Osilasi 5-menit fotosfer (ν ≈ 3 mHz, amplitudo kecepatan permukaan tiap mode ~cm/s hingga total ratusan m/s), gaya pemulih gradien tekanan (mode-p) vs gaya apung Brunt–Väisälä (mode-g), serta bilangan kuantum osilasi (orde radial n, derajat sudut ℓ, orde azimut m).</p>
+<p>Osilasi 5-menit fotosfer (ν ≈ 3 mHz, amplitudo kecepatan permukaan tiap mode sekitar cm/s hingga total ratusan m/s), gaya pemulih gradien tekanan (mode-p) vs gaya apung Brunt–Väisälä (mode-g), serta bilangan kuantum osilasi (orde radial n, derajat sudut ℓ, orde azimut m).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Mode-p adalah gelombang akustik berdiri dalam Matahari yang gaya pemulihnya berasal dari gradien tekanan, dicirikan oleh frekuensi ν_{n,ℓ,m} yang meningkat terhadap orde radial n dan derajat sudut ℓ.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -265,7 +265,7 @@
 <p><strong>Catatan:</strong> Memperlihatkan tingkat kesesuaian tinggi antara profil c_s(r) terukur dari GONG/SOHO dan prediksi Model Matahari Standar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan bagaimana inversi frekuensi helioseismik mengukur kecepatan suara c_s(r) di semua Matahari dan mengunci posisi dasar zona konveksi pada r_bc = 0,713 ± 0,001 R☉.</p>
+<p>Menjelaskan bagaimana inversi frekuensi helioseismik mengukur kecepatan suara c_s(r) di seluruh interior Matahari dan mengunci posisi dasar zona konveksi pada r_bc = 0,713 ± 0,001 R☉.</p>
 <h4>Poin bahasan</h4>
 <p>Hubungan c_s² = Γ₁ P / ρ ≈ Γ₁ k_B T / (μ m_H), tekukan tajam pada turunan gradien c_s(r) tepat di batas zona radiatif–konveksi, serta deviasi relatif Δc_s/c_s antara observasi SOHO/GONG dan SSM yang kurang dari ~0,2% di sebagian besar interior.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -273,11 +273,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung c_s = √(Γ₁ k_B T / (μ m_H)) di lapisan interior tertentu. 2) Identifikasi perubahan gradien d(c_s²)/dr akibat peralihan dari ∇_rad ke ∇_ad pada r_bc. 3) Bandingkan δc_s / c_s dengan ketidakpastian model.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di pusat Matahari (T_c = 1,57 × 10⁷ K, Γ₁ = 5/3, μ_c = 0,83), kecepatan suara adiabatiknya adalah c_s = √((5/3 × 1,381×10⁻²³ × 1,57×10⁷) / (0,83 × 1,673×10⁻²⁷)) ≈ 5,10 × 10⁵ m/s (~510 km/s). Sedangkan di fotosfer (T ≈ 5.772 K, μ ≈ 1,28, Γ₁ ≈ 1,6), c_s turun drastis menjadi ~7,7 km/s. Pengukuran puncak perubahan gradien c_s(r) menempatkan dasar zona konveksi presisi di r_bc = 0,713 R☉. Latihan: Jika helioseismologi mendeteksi bahwa c_s observasi tepat di bawah 0,713 R☉ sedikit lebih tinggi (+0,5%) daripada model, apakah rasio (T/μ) nyata di daerah itu lebih tinggi atau lebih rendah dari model?</p>
+<p>Contoh: Di pusat Matahari (T_c = 1,57 × 10⁷ K, Γ₁ = 5/3, μ_c = 0,83), kecepatan suara adiabatiknya adalah c_s = √((5/3 × 1,381×10⁻²³ × 1,57×10⁷) / (0,83 × 1,673×10⁻²⁷)) ≈ 5,10 × 10⁵ m/s (~510 km/s). Sedangkan di fotosfer (T ≈ 5.772 K, μ ≈ 1,28, Γ₁ ≈ 1,6), c_s turun drastis menjadi ~7,7 km/s. Pengukuran puncak perubahan gradien c_s(r) menempatkan dasar zona konveksi secara presisi di r_bc = 0,713 R☉. Latihan: Jika helioseismologi mendeteksi bahwa c_s observasi tepat di bawah 0,713 R☉ sedikit lebih tinggi (+0,5%) daripada model, apakah rasio (T/μ) nyata di daerah itu lebih tinggi atau lebih rendah dari model?</p>
 <h4>Batas Cakupan</h4>
 <p>Interpretasi profil c_s(r) Matahari; aplikasi pada bintang lain hanya dibahas sebagai pembanding; instrumentasi surya rinci di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Mengonfirmasi lokasi takoklin yang diperkenalkan di Subbab 2.C dan menyediakan profil rotasi internal di Subbab 3.D. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 §11.1–11.3; Kippenhahn et al. (2012) Bab 29 dan Kippenhahn, Weigert &amp; Weiss (2012) Bab 29.</p>
+<p>Mengonfirmasi lokasi takoklin yang diperkenalkan di Subbab 2.C dan menyediakan profil rotasi internal di Subbab 3.D. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 (§11.1–11.3), Phillips (2013) Bab 6 (§6.4), dan Kippenhahn, Weigert &amp; Weiss (2012) Bab 29.</p>
 </details>
 
 <details>
@@ -297,7 +297,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemetaan rotasi internal Matahari; dinamika dinamo magnetik yang digerakkan takoklin dibahas di Bab 5.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan struktur takoklin (Bab 2–3) langsung ke mesin dinamo α-Ω pembangkit siklus 11 tahun di Bab 5. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 §11.1–11.3; Kippenhahn et al. (2012) Bab 29 dan Carroll &amp; Ostlie (2017) Bab 11 (§11.1, §11.3).</p>
+<p>Menghubungkan struktur takoklin (Bab 2–3) langsung ke mesin dinamo α-Ω pembangkit siklus 11 tahun di Bab 5. Rujukan: Phillips (2013) Bab 6 (§6.5), Carroll &amp; Ostlie (2017) Bab 11 (§11.1, §11.3), dan Kippenhahn, Weigert &amp; Weiss (2012) Bab 29.</p>
 </details>
 
 <details>
@@ -305,11 +305,11 @@
 <p><strong>Catatan:</strong> Mengukur fraksi massa helium Y_surf ≈ 0,248 lewat perubahan Γ₁ di zona ionisasi He II tanpa garis spektrum fotosfer.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan bagaimana helioseismologi mengukur kelimpahan helium Y di zona konveksi Matahari presisi meskipun garis spektrum He tidak tampak di fotosfer dingin 5.772 K.</p>
+<p>Menjelaskan bagaimana helioseismologi mengukur kelimpahan helium Y di zona konveksi Matahari secara presisi meskipun garis spektrum He tidak tampak di fotosfer dingin 5.772 K.</p>
 <h4>Poin bahasan</h4>
 <p>Ketidaktampakan garis serapan He I/II pada spektrum fotosfer Matahari yang suhunya hanya 5.772 K, penurunan lokal Γ₁ di zona ionisasi He II (r ≈ 0,98 R☉), pengukuran Y_cz = 0,248 ± 0,003, serta bukti pengendapan gravitasi helium dari nilai awal Y_0 ≈ 0,273.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pengendapan gravitasi (<em>gravitational settling</em>) adalah difusi perlahan atom helium dan unsur berat lebih rapat ke bawah dasar zona konveksi selama 4,57 miliar tahun, menurunkan Y permukaan ~0,025 dari komposisi awal ZAMS.</p>
+<p>Pengendapan gravitasi (<em>gravitational settling</em>) adalah difusi perlahan atom helium dan unsur berat yang lebih rapat ke bawah dasar zona konveksi selama 4,57 miliar tahun, menurunkan Y permukaan ~0,025 dari komposisi awal ZAMS.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ekstrak profil penurunan fungsi adiabatik Γ₁(r) di ~0,98 R☉ dari inversi mode-p berderajat menengah-tinggi. 2) Cocokkan kedalaman cekungan Γ₁ dengan persamaan keadaan untuk mendapatkan Y_cz. 3) Bandingkan Y_cz dengan Y_0 awal dari kalibrasi SSM.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -317,7 +317,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengukuran kelimpahan helium surya via helioseismologi; instrumentasi surya rinci di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 3 dengan mengonfirmasi evolusi komposisi SSM (Subbab 2.E) dan menyiapkan pembahasan fotosfer serta foton Matahari di Bab 4. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 §11.1–11.3; Kippenhahn et al. (2012) Bab 29 dan Kippenhahn, Weigert &amp; Weiss (2012) Bab 29.</p>
+<p>Menutup Bab 3 dengan mengonfirmasi evolusi komposisi SSM (Subbab 2.E) dan menyiapkan pembahasan fotosfer serta foton Matahari di Bab 4. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 (§11.1–11.3), Phillips (2013) Bab 6 (§6.4), dan Kippenhahn, Weigert &amp; Weiss (2012) Bab 29.</p>
 </details>
 </details>
 <details>
@@ -353,7 +353,7 @@
 <h4>Poin bahasan</h4>
 <p>Ketebalan fotosfer (~400 km, τ = 2/3), pola sel granulasi konvektif berdiameter ~1.000 km berumur ~10 menit (sel terang naik panas vs celah gelap turun dingin), peran ion H⁻ (energi ikat 0,754 eV) sebagai sumber opasitas kontinu optik–inframerah, dan gradien suhu ke atas yang memunculkan penggelapan tepi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Penggelapan tepi fotosfer adalah penurunan intensitas spesifik I(μ) dari pusat cakram (μ = cos θ = 1) menuju tepi cakram (μ → 0) karena garis pandang miring berhenti pada ketinggian τ ≈ 2/3 lebih tinggi dan lebih dingin.</p>
+<p>Penggelapan tepi fotosfer adalah penurunan intensitas spesifik I(μ) dari pusat cakram (μ = cos θ = 1) menuju tepi cakram (μ → 0) karena garis pandang miring berhenti pada ketinggian τ ≈ 2/3 yang lebih tinggi dan lebih dingin.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan pendekatan Eddington–Barbier I(μ) ≈ B_λ(T(τ = μ)). 2) Nyatakan profil empiris I(μ)/I(1) = 1 − u(1 − μ) dengan u ≈ 0,6 pada pita optik V. 3) Hitung kontras suhu antara pusat cakram (τ = 1) dan tepi (μ = 0,2).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -462,7 +462,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung waktu tempuh aliran meridional permukaan dari ekuator ke lintang 75° (jarak s ≈ 1,31 R☉) pada kecepatan v_m ≈ 15 m/s. 2) Bandingkan waktu tempuh ini dengan setengah periode siklus 11 tahun (~5,5–11 tahun) dalam model dinamo Babcock–Leighton. 3) Analisis sudut kemiringan Joy sebagai akibat gaya Coriolis pada tabung fluks naik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jarak permukaan dari ekuator ke lintang 75° di Matahari adalah s = (75°/180°) π R☉ ≈ 1,309 × 6,957×10⁸ m ≈ 9,11 × 10⁸ m. Dengan kecepatan aliran meridional rata-rata v_m = 15 m/s, waktu angkut fluks magnetik ke kutub adalah t = 9,11×10⁸ / 15 ≈ 6,07 × 10⁷ s ≈ 1,92 tahun (dan siklus balik di dasar zona konveksi memakan waktu ~11 tahun). Latihan: Mengapa sudut kemiringan kelompok bintik (Hukum Joy) di lintang 30° &gt; di lintang 10°?</p>
+<p>Contoh: Jarak permukaan dari ekuator ke lintang 75° di Matahari adalah s = (75°/180°) π R☉ ≈ 1,309 × 6,957×10⁸ m ≈ 9,11 × 10⁸ m. Dengan kecepatan aliran meridional rata-rata v_m = 15 m/s, waktu angkut fluks magnetik ke kutub adalah t = 9,11×10⁸ / 15 ≈ 6,07 × 10⁷ s ≈ 1,92 tahun (dan siklus balik di dasar zona konveksi memakan waktu ~11 tahun). Latihan: Mengapa sudut kemiringan kelompok bintik (Hukum Joy) di lintang 30° lebih besar daripada di lintang 10°?</p>
 <h4>Batas Cakupan</h4>
 <p>Pola migrasi siklus magnetik Matahari; simulasi MHD 3D lengkap dinamo global di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -498,7 +498,7 @@
 <h4>Poin bahasan</h4>
 <p>Rekoneksi garis medan magnetik terpuntir di korona bawah, konversi energi magnetik (B²/(2μ₀)) × V menjadi panas, partikel berenergi tinggi, dan energi kinetik CME (~10²⁴–10²⁵ J), serta kontras antara efek peredupan bintik gelap dengan kelebihan emisi fakula terang yang membuat TSI justru naik ~0,1% saat maksimum siklus.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Fakula (<em>faculae</em>) adalah daerah terang berstruktur tabung fluks magnetik tipis di fotosfer ~bintik yang dindingnya memancarkan kelebihan fluks radiasi, mengompensasi kekurangan fluks dari umbra bintik gelap.</p>
+<p>Fakula (<em>faculae</em>) adalah daerah terang berstruktur tabung fluks magnetik tipis di fotosfer di sekitar bintik yang dindingnya memancarkan kelebihan fluks radiasi, mengompensasi kekurangan fluks dari umbra bintik gelap.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung kerapatan energi magnetik u_B = B² / (2 μ₀) di daerah aktif korona (B ≈ 0,03 T). 2) Kalikan dengan volume rekoneksi V = L³ untuk menaksir energi total suar kelas X. 3) Evaluasi ΔTSI = ΔS_fakula − ΔS_bintik ≈ +1,4 W/m² (~0,1%).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -543,7 +543,7 @@
 <h4>Poin bahasan</h4>
 <p>Pelepasan 2 ν_e per pembentukan satu inti ⁴He (total energi Q = 26,73 MeV dengan ~2% dibawa neutrino), perhitungan fluks neutrino pp total Φ_ν ≈ 6,0 × 10¹⁰ cm⁻² s⁻¹, reaksi tangkapan ³⁷Cl + ν_e → ³⁷Ar + e⁻ (ambang 0,814 MeV, peka terutama terhadap ν_e ⁸B), serta defisit ~1/3 dari prediksi teori Bahcall (2,56 SNU vs ~8 SNU).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>SNU (<em>Solar Neutrino Unit</em>) didefinisikan sebagai 10⁻³⁶ interaksi tangkapan neutrino per atom target per detik; 1 SNU berarti satu tangki berisi ~10³⁰ atom target hanya menangkap ~satu neutrino setiap 10 hari.</p>
+<p>SNU (<em>Solar Neutrino Unit</em>) didefinisikan sebagai 10⁻³⁶ interaksi tangkapan neutrino per atom target per detik; 1 SNU berarti satu tangki berisi ~10³⁰ atom target hanya menangkap sekitar satu neutrino setiap 10 hari.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung laju pembentukan ⁴He di inti Matahari Ṅ_He = L☉ / (26,1 MeV dalam Joule). 2) Kalikan 2 untuk mendapat laju produksi neutrino total Ṅ_ν. 3) Bagi dengan 4π (1 AU)² untuk mendapatkan fluks di Bumi Φ_ν.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -583,7 +583,7 @@
 <h4>Poin bahasan</h4>
 <p>Target 1.000 ton air berat (D₂O), kanal Arus Bermuatan (CC: ν_e + d → p + p + e⁻, khusus ν_e), kanal Arus Netral (NC: ν_x + d → p + n + ν_x, peka sama kuat terhadap semua rasa ν_e, ν_μ, ν_τ), dan kanal Hamburan Elastis (ES), dengan hasil Φ_CC ≈ 1,76 × 10⁶ cm⁻² s⁻¹ namun Φ_NC ≈ 5,09 × 10⁶ cm⁻² s⁻¹ untuk neutrino ⁸B.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Rasio CC/NC adalah perbandingan fluks neutrino elektron murni (Φ_CC) terhadap fluks gabungan semua rasa neutrino aktif (Φ_NC); nilai CC/NC ≈ 0,34 membuktikan ~dua pertiga ν_e Matahari berubah rasa menjadi ν_μ atau ν_τ dalam perjalanan.</p>
+<p>Rasio CC/NC adalah perbandingan fluks neutrino elektron murni (Φ_CC) terhadap fluks gabungan semua rasa neutrino aktif (Φ_NC); nilai CC/NC ≈ 0,34 membuktikan sekitar dua pertiga ν_e Matahari berubah rasa menjadi ν_μ atau ν_τ dalam perjalanan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ukur Φ_CC = Φ(ν_e) dari sinyal elektron CC. 2) Ukur Φ_NC = Φ(ν_e) + Φ(ν_μ,τ) dari penangkapan neutron yang dilepaskan oleh disintegrasi deuterium. 3) Hitung fraksi neutrino non-elektron Φ(ν_μ,τ) = Φ_NC − Φ_CC dan bandingkan Φ_NC dengan prediksi SSM.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -731,7 +731,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan relasi massa–radius pendekatan katai putih non-relativistik: R_WD ≈ 0,0126 R☉ (M_WD / 0,6 M☉)^(−1/3) (untuk μ_e = 2). 2) Hitung kepadatan rata-rata ρ̄ = 3 M_WD / (4π R_WD³). 3) Terapkan skala pendinginan Mestel t_cool ∝ (M_WD / L_WD)^(5/7).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Matahari masa depan akan meninggalkan katai putih C/O bermassa M_WD ≈ 0,54 M☉. Dengan relasi skala di atas, radiusnya R_WD ≈ 0,0126 × (0,54 / 0,60)^(−1/3) ≈ 0,0131 R☉ ≈ 9.100 km (hanya ~1,4 kali radius Bumi!). Volume kecil ini memberi kepadatan rata-rata ρ̄ = 3 × (0,54 × 1,989×10³⁰) / (4π (9,1×10⁶)³) ≈ 3,4 × 10⁸ kg/m³ (~340 kg per sentimeter kubik). Pada luminositas L_WD = 10⁻³ L☉, ia membutuhkan miliaran tahun untuk mendingin ke suhu 5.000 K. Latihan: Jika suatu katai putih bermassa 1,0 M☉ punya radius &lt; katai putih 0,5 M☉, berapa kira-kira perbandingan kepadatan rata-rata keduanya?</p>
+<p>Contoh: Matahari masa depan akan meninggalkan katai putih C/O bermassa M_WD ≈ 0,54 M☉. Dengan relasi skala di atas, radiusnya R_WD ≈ 0,0126 × (0,54 / 0,60)^(−1/3) ≈ 0,0131 R☉ ≈ 9.100 km (hanya ~1,4 kali radius Bumi!). Volume kecil ini memberi kepadatan rata-rata ρ̄ = 3 × (0,54 × 1,989×10³⁰) / (4π (9,1×10⁶)³) ≈ 3,4 × 10⁸ kg/m³ (~340 kg per sentimeter kubik). Pada luminositas L_WD = 10⁻³ L☉, ia membutuhkan miliaran tahun untuk mendingin ke suhu 5.000 K. Latihan: Jika suatu katai putih bermassa 1,0 M☉ memiliki radius lebih kecil daripada katai putih 0,5 M☉, berapa kira-kira perbandingan kepadatan rata-rata keduanya?</p>
 <h4>Batas Cakupan</h4>
 <p>Sifat katai putih tunggal hasil evolusi bintang rendah–menengah; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
@@ -857,7 +857,7 @@
 <h4>Poin bahasan</h4>
 <p>Kegagalan degenerasi elektron menghentikan kontraksi pada bintang masif (suhu pusat selalu mampu menembus penghalang Coulomb lebih tinggi), urutan lapisan luar ke dalam: selubung H → cangkang He → C/O → Ne/Mg → O/Si → Si/S → inti Fe/Ni, serta kontras kerapatan ekstrem antara selubung superraksasa (~10⁻⁶ kg/m³) dan inti besi (~10¹² kg/m³).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Struktur kulit bawang pra-supernova adalah susunan cangkang-cangkang fusi konsentris yang menyala serentak di ~inti besi inert pada jam-jam terakhir sebelum keruntuhan inti.</p>
+<p>Struktur kulit bawang pra-supernova adalah susunan cangkang-cangkang fusi konsentris yang menyala serentak di sekitar inti besi inert pada jam-jam terakhir sebelum keruntuhan inti.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Kaitkan suhu nyala minimum tiap tahap fusi dengan meningkatnya muatan inti Z₁ Z₂ (H ~1,5×10⁷ K; He ~1,5×10⁸ K; C ~6×10⁸ K; Ne ~1,2×10⁹ K; O ~1,8×10⁹ K; Si ~3×10⁹ K). 2) Bandingkan energi termal rata-rata ~k_B T pada T = 3 × 10⁹ K (~0,26 MeV) dengan energi foton ekor Wien. 3) Petakan massa tiap cangkang pada bintang model 15–20 M☉.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -981,7 +981,7 @@
 <h4>Poin bahasan</h4>
 <p>Kehilangan energi kejut (~1,5 × 10⁴⁴ J per 0,1 M☉ besi yang terfotodisintegrasi), pembentukan neutrinosphere di kepadatan ~10¹⁴ kg/m³, penyerapan ~1% energi neutrino oleh proton/neutron bebas di lapisan pemanasan (<em>gain region</em>), serta peran ketidakstabilan konveksi multidimensi dan SASI (<em>Standing Accretion Shock Instability</em>).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Neutrinosphere adalah permukaan optis efektif (kedalaman optis neutrino τ_ν ≈ 2/3) di ~proto-bintang neutron yang teramat rapat tempat neutrino terjebak lalu berdifusi keluar dalam skala waktu beberapa detik.</p>
+<p>Neutrinosphere adalah permukaan optis efektif (kedalaman optis neutrino τ_ν ≈ 2/3) di sekitar proto-bintang neutron yang teramat rapat tempat neutrino terjebak lalu berdifusi keluar dalam skala waktu beberapa detik.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung energi yang habis dipakai untuk mendisintegrasi 0,5 M☉ inti besi luar yang dilalui gelombang kejut (0,5 × 1,989×10³⁰ kg × 2,22 MeV/nukleon ≈ 2,1 × 10⁴⁴ J). 2) Bandingkan dengan energi ledakan kinetik standar ~10⁴⁴ J. 3) Taksir fraksi penyerapan neutrino (~1% dari 3 × 10⁴⁶ J = 3 × 10⁴⁴ J) yang dibutuhkan untuk menghidupkan ulang kejut.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1023,7 +1023,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Fase plateau SN II-P adalah periode ~80–120 hari dengan kecerlangan nyaris konstan yang dipertahankan oleh gelombang rekombinasi hidrogen terionisasi (T_rek ≈ 5.500–6.000 K) yang bergerak mundur dalam koordinat massa saat ejekta mengembang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa spektrum optik di ~puncak cahaya: cari garis Hα (656,3 nm) untuk memisahkan Tipe II dari Tipe I. 2) Bila H absen dan garis Si II 635,5 nm juga absen, cek garis He I 587,6 nm (Ib) atau ketiadaannya (Ic). 3) Kelompokkan subkelas II-P vs II-L dari kemiringan kurva cahaya pasca-puncak.</p>
+<p>1) Periksa spektrum optik di sekitar puncak cahaya: cari garis Hα (656,3 nm) untuk memisahkan Tipe II dari Tipe I. 2) Bila H absen dan garis Si II 635,5 nm juga absen, cek garis He I 587,6 nm (Ib) atau ketiadaannya (Ic). 3) Kelompokkan subkelas II-P vs II-L dari kemiringan kurva cahaya pasca-puncak.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Suatu SN II-P pada M_V ≈ −16,8 mag punya L_V ≈ 10^(0,4 × (4,83 − (−16,8))) L☉ ≈ 4,5 × 10⁸ L☉ ≈ 1,7 × 10³⁵ W selama dataran Δt = 95 hari (8,2 × 10⁶ s), memancarkan energi optik terintegrasi E_rad ≈ 1,4 × 10⁴² J dari rekombinasi selubung H (~8–10 M☉). Sebaliknya, bintang masif dalam biner dekat yang semua selubung H-nya terlucuti sebelum meledak akan tampak sebagai SN Ib (jika lapisan He masih utuh) atau SN Ic (jika lapisan He juga terlucuti)! Latihan: Mengapa meskipun spektrum SN Ib dan Ic tidak punya garis hidrogen seperti SN Ia, mekanisme ledakan keduanya tetap berupa keruntuhan inti bintang masif, bukan ledakan termonuklir katai putih?</p>
 <h4>Batas Cakupan</h4>
@@ -1070,7 +1070,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung radius progenitor R_* dari L = 1,3 × 10⁵ L☉ dan T_eff = 16.000 K memakai R_*/R☉ = √(L/L☉) × (5.772 / T_eff)². 2) Hitung waktu tempuh kejut ke permukaan Δt ≈ R_* / v_shock. 3) Jelaskan mengapa radius awal kecil menguras lebih banyak energi kejut untuk ekspansi adiabatik awal (lebih redup di minggu pertama).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari pengamatan pra-ledakan L ≈ 1,3 × 10⁵ L☉ dan T_eff ≈ 16.000 K, radius Sanduleak −69° 202 adalah R_* / R☉ = √(1,3×10⁵) × (5.772 / 16.000)² = 360,6 × 0,130 ≈ 47 R☉ (3,27 × 10¹⁰ m—sepuluh kali &lt; superraksasa merah!). Dengan v_shock ≈ 4.500 km/s, gelombang kejut hanya perlu Δt ≈ 3,27×10¹⁰ / 4,5×10⁶ ≈ 7.270 s ≈ 2–3 jam untuk mencapai permukaan, cocok tepat dengan jeda ~3 jam antara deteksi neutrino (07:35 UT) dan penemuan optik awal! Latihan: Mengapa SN 1987A saat awal ledakan jauh lebih redup daripada SN II-P biasa sebelum akhirnya memuncak ke m_V ≈ +2,9 mag pada hari ke-85?</p>
+<p>Contoh: Dari pengamatan pra-ledakan L ≈ 1,3 × 10⁵ L☉ dan T_eff ≈ 16.000 K, radius Sanduleak −69° 202 adalah R_* / R☉ = √(1,3×10⁵) × (5.772 / 16.000)² = 360,6 × 0,130 ≈ 47 R☉ (3,27 × 10¹⁰ m—sepuluh kali lebih kecil daripada superraksasa merah!). Dengan v_shock ≈ 4.500 km/s, gelombang kejut hanya perlu Δt ≈ 3,27×10¹⁰ / 4,5×10⁶ ≈ 7.270 s ≈ 2–3 jam untuk mencapai permukaan, cocok tepat dengan jeda ~3 jam antara deteksi neutrino (07:35 UT) dan penemuan optik awal! Latihan: Mengapa SN 1987A saat awal ledakan jauh lebih redup daripada SN II-P biasa sebelum akhirnya memuncak ke m_V ≈ +2,9 mag pada hari ke-85?</p>
 <h4>Batas Cakupan</h4>
 <p>Karakteristik progenitor SN 1987A; model hidrodinamika merger biner 3D pembentuknya diabaikan rinciannya; metode biner gerhana milik Buku 07.</p>
 <h4>Keterkaitan</h4>
@@ -1142,7 +1142,7 @@
 <p><strong>Catatan:</strong> Membedakan cincin gas pra-ledakan yang diterangi kilatan UV dari interaksi ejekta-medium jangka panjang yang menjadi domain Buku 29.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan asal-usul tiga cincin jam pasir di ~SN 1987A, pengukuran jarak geometris LMC via gema cahaya cincin, serta batas cakupan menuju sisa supernova (Buku 29).</p>
+<p>Menjelaskan asal-usul tiga cincin jam pasir di sekitar SN 1987A, pengukuran jarak geometris LMC via gema cahaya cincin, serta batas cakupan menuju sisa supernova (Buku 29).</p>
 <h4>Poin bahasan</h4>
 <p>Struktur tiga cincin (satu cincin ekuatorial dalam berdiameter ~1,3 tahun cahaya dan dua cincin luar) yang dilontarkan ~20.000 tahun sebelum ledakan, penyalaan cincin akibat kilatan UV awal (terang 80–400 hari sesudah ledakan sehingga memberi jarak geometris LMC ~51 kpc), serta hantaman ejekta cepat (~4.000 km/s) menabrak cincin dalam mulai akhir 1990-an (awal fase sisa supernova).</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1150,7 +1150,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung waktu tempuh ejekta berkecepatan v_ej = 4.000 km/s untuk mencapai cincin dalam beradius R_ring = 0,65 tahun cahaya (6,15 × 10¹⁵ m). 2) Cek kecocokan dengan tahun mulainya titik-titik panas (hotspots) di cincin pada 1997–2005 (~10–18 tahun pasca-1987). 3) Tandai batas perpindahan topik ke Buku 29.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Cincin ekuatorial dalam SN 1987A beradius R_ring ≈ 0,65 tahun cahaya (6,15 × 10¹⁵ m). Sinar UV dari ledakan mencapai sisi terdekat cincin dalam ~83 hari dan sisi terjauh ~413 hari (memberi diameter fisik langsung 2 R_ring ≈ c × (t₁ + t₂) ≈ 1,36 tahun cahaya, dengan inklinasi sin i = (t₂ − t₁)/(t₂ + t₁) = 330/496 ≈ 0,665 → i ≈ 41,7°!). Sementara itu, ejekta fisik yang melaju pada v_ej ≈ 10.000 km/s (materi terluar paling cepat) baru mulai menghantam bagian dalam cincin tersebut setelah Δt ≈ 6,15×10¹⁵ / 10⁷ ≈ 6,15 × 10⁸ s ≈ 19,5 tahun (~tahun 2006, dengan simpul tercepat sudah menyentuh sejak 1997). Latihan: Mengapa keberadaan cincin ekuatorial simetris di ~SN 1987A menjadi petunjuk kuat bahwa Sanduleak −69° 202 dulunya ialah sistem biner yang bergabung sebelum meledak?</p>
+<p>Contoh: Cincin ekuatorial dalam SN 1987A beradius R_ring ≈ 0,65 tahun cahaya (6,15 × 10¹⁵ m). Sinar UV dari ledakan mencapai sisi terdekat cincin dalam ~83 hari dan sisi terjauh ~413 hari (memberi diameter fisik langsung 2 R_ring ≈ c × (t₁ + t₂) ≈ 1,36 tahun cahaya, dengan inklinasi sin i = (t₂ − t₁)/(t₂ + t₁) = 330/496 ≈ 0,665 → i ≈ 41,7°!). Sementara itu, ejekta fisik yang melaju pada v_ej ≈ 10.000 km/s (materi terluar paling cepat) baru mulai menghantam bagian dalam cincin tersebut setelah Δt ≈ 6,15×10¹⁵ / 10⁷ ≈ 6,15 × 10⁸ s ≈ 19,5 tahun (sekitar tahun 2006, dengan simpul tercepat sudah menyentuh sejak 1997). Latihan: Mengapa keberadaan cincin ekuatorial simetris di sekitar SN 1987A menjadi petunjuk kuat bahwa Sanduleak −69° 202 dulunya ialah sistem biner yang bergabung sebelum meledak?</p>
 <h4>Batas Cakupan</h4>
 <p>Asal-usul cincin pra-ledakan dan awal tumbukan; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
@@ -1164,7 +1164,7 @@
 
 <details>
 <summary><h3>A. Skenario Progenitor: Tunggal-Degenerat (SD) vs Ganda-Degenerat (DD)</h3></summary>
-<p><strong>Catatan:</strong> Membandingkan dua jalur biner menuju peledakan katai putih C/O di ~batas massa Chandrasekhar.</p>
+<p><strong>Catatan:</strong> Membandingkan dua jalur biner menuju peledakan katai putih C/O di sekitar batas massa Chandrasekhar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan model progenitor tunggal-degenerat (akresi dari bintang pendamping) dan ganda-degenerat (penggabungan dua katai putih) bagi Supernova Tipe Ia.</p>
@@ -1244,7 +1244,7 @@
 
 <details>
 <summary><h3>E. Ciri Spektral SN Ia (Garis Silikon II 635,5 nm) vs Garis Hidrogen SN II</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan spektroskopi optik di ~puncak cahaya untuk mengidentifikasi SN Ia dari profil P-Cygni Si II berkecepatan ~10.000 km/s.</p>
+<p><strong>Catatan:</strong> Menggunakan spektroskopi optik di sekitar puncak cahaya untuk mengidentifikasi SN Ia dari profil P-Cygni Si II berkecepatan ~10.000 km/s.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan identifikasi spektroskopis SN Ia melalui absennya garis hidrogen/helium dan hadirnya lembah serapan kuat Si II (635,5 nm) yang tergeser biru oleh ekspansi ejekta.</p>
@@ -1255,7 +1255,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ukur panjang gelombang minimum lembah serapan Si II teramati (λ_obs) relatif terhadap panjang gelombang diam λ₀ = 635,5 nm (dalam kerangka diam galaksi induk). 2) Hitung kecepatan ekspansi fotosfer supernova v_exp ≈ c (λ₀ − λ_obs) / λ₀. 3) Verifikasi tidak adanya Hα maupun He I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam spektrum SN Ia di ~puncak cahaya (setelah dikoreksi pergeseran merah galaksi induknya), lembah serapan terdalam Si II (λ₀ = 635,5 nm) teramati pada λ_obs = 613,5 nm (tergeser biru Δλ = −22,0 nm). Kecepatan ekspansi cangkang silikonnya adalah v_exp ≈ 2,998×10⁵ × (22,0 / 635,5) ≈ 10.380 km/s—langsung mengonfirmasi kecepatan ejekta ~10.000 km/s hasil perhitungan energi nuklir pada Subbab 12.B! Latihan: Mengapa pada fase lanjut (~200 hari pasca-ledakan), garis serapan Si II menghilang dan spektrum SN Ia berubah menjadi dominasi garis emisi terlarang [Fe II] dan [Fe III]?</p>
+<p>Contoh: Dalam spektrum SN Ia di sekitar puncak cahaya (setelah dikoreksi pergeseran merah galaksi induknya), lembah serapan terdalam Si II (λ₀ = 635,5 nm) teramati pada λ_obs = 613,5 nm (tergeser biru Δλ = −22,0 nm). Kecepatan ekspansi cangkang silikonnya adalah v_exp ≈ 2,998×10⁵ × (22,0 / 635,5) ≈ 10.380 km/s—langsung mengonfirmasi kecepatan ejekta ~10.000 km/s hasil perhitungan energi nuklir pada Subbab 12.B! Latihan: Mengapa pada fase lanjut (~200 hari pasca-ledakan), garis serapan Si II menghilang dan spektrum SN Ia berubah menjadi dominasi garis emisi terlarang [Fe II] dan [Fe III]?</p>
 <h4>Batas Cakupan</h4>
 <p>Diagnostik spektral SN Ia; analisis radiatif non-LTE lengkap spektrum supernova di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -1273,7 +1273,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan asal-usul dan distribusi energi antara Supernova Tipe Ia (energi nuklir) dan Tipe II (energi ikat gravitasi).</p>
 <h4>Poin bahasan</h4>
-<p>Sumber energi SN Ia vs SN II, sehingga rasio fluks neutrino SN II/Ia melebihi 10³ kali lipat.</p>
+<p>Sumber energi utama (fusi termonuklir C/O ~2 × 10⁴⁴ J pada SN Ia vs energi ikat gravitasi ~3 × 10⁴⁶ J pada SN II), pelepasan 99% energi sebagai neutrino pada SN II, serta rasio fluks neutrino SN II/Ia melebihi 10³ kali lipat.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Rasio efisiensi radiasi optik terhadap energi total ledakan (E_rad / E_tot) bernilai ~5% pada SN Ia (E_rad ~ 10⁴³ J dari E_nuc ~ 2×10⁴⁴ J) namun hanya ~0,01% pada SN II (E_rad ~ 10⁴² J dari E_bind ~ 3×10⁴⁶ J).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1299,7 +1299,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek syarat disrupsi total: energi bersih E_tot = E_nuc − |U_grav| &gt; 0 di semua bola bintang. 2) Untuk SN II dengan progenitor M_pre = 15 M☉ dan sisa bintang neutron M_NS = 1,4 M☉, hitung massa ejekta M_ej = M_pre − M_NS = 13,6 M☉. 3) Hitung kecepatan lontar pendamping pada skenario SD jika orbit terganggu seketika (<em>Blaauw kick</em>).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam SN Ia tunggal-degenerat, sebuah bintang pendamping mirip Matahari (M₂ = 1,0 M☉) mengorbit katai putih 1,38 M☉ pada jarak rapat a = 3 R☉ (kecepatan orbital relatif v_orb ≈ √(G × 2,38 M☉ / 3 R☉) ≈ 389 km/s, kecepatan komponen 2 v₂ ≈ (1,38/2,38) × 389 ≈ 225 km/s). Begitu katai putih meledak hancur total dalam hitungan detik, gaya tarik pusat menghilang seketika dan bintang pendamping terlempar bebas melintasi galaksi sebagai bintang pelari (<em>runaway star</em>) berkecepatan ~225 km/s—tidak ada pulsar di pusat sisa SN Ia! Latihan: Mengapa di pusat sisa supernova Kepiting (SN 1054) ditemukan pulsar berputar cepat, sedangkan di pusat sisa supernova Tycho (SN 1572, Tipe Ia) tidak ditemukan objek kompak sama sekali?</p>
+<p>Contoh: Dalam SN Ia tunggal-degenerat, sebuah bintang pendamping mirip Matahari (M₂ = 1,0 M☉) mengorbit katai putih 1,38 M☉ pada jarak rapat a = 3 R☉ (kecepatan orbital relatif v_orb ≈ √(G × 2,38 M☉ / 3 R☉) ≈ 389 km/s, kecepatan komponen sekunder, v₂ ≈ (1,38/2,38) × 389 ≈ 225 km/s). Begitu katai putih meledak hancur total dalam hitungan detik, gaya tarik pusat menghilang seketika dan bintang pendamping terlempar bebas melintasi galaksi sebagai bintang pelari (<em>runaway star</em>) berkecepatan ~225 km/s—tidak ada pulsar di pusat sisa SN Ia! Latihan: Mengapa di pusat sisa supernova Kepiting (SN 1054) ditemukan pulsar berputar cepat, sedangkan di pusat sisa supernova Tycho (SN 1572, Tipe Ia) tidak ditemukan objek kompak sama sekali?</p>
 <h4>Batas Cakupan</h4>
 <p>Identifikasi keberadaan sisa kompak pasca-SN; sifat pulsar dan lubang hitam dibahas mendalam pada rumpun objek kompak; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
@@ -1355,7 +1355,7 @@
 <h4>Poin bahasan</h4>
 <p>Langkah uji berurutan: (1) deteksi garis Balmer H; (2) bila Tipe I, cek serapan kuat Si II 635,5 nm tergeser biru; (3) cek kurva cahaya, lingkungan galaksi, serta keberadaan semburan neutrino MeV jika terjadi di Local Group.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Klasifikasi spektral supernova klasik Minkowski–Zwicky mengelompokkan supernova lewat ada tidaknya hidrogen di ~maksimum cahaya, sementara fisika modern memisahkannya lewat mekanisme ledakan (termonuklir vs keruntuhan inti).</p>
+<p>Klasifikasi spektral supernova klasik Minkowski–Zwicky mengelompokkan supernova lewat ada tidaknya hidrogen di sekitar maksimum cahaya, sementara fisika modern memisahkannya lewat mekanisme ledakan (termonuklir vs keruntuhan inti).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek eksistensi Hα (656,3 nm) dan pergeseran Doppler lebar (FWHM ~10.000 km/s vs sempit ~100 km/s pada IIn). 2) Bila H absen, ukur panjang gelombang lembah Si II (~615 nm untuk Ia) dan He I (~570 nm untuk Ib). 3) Verifikasi konsistensi antara kelas spektral, magnitudo mutlak puncak, dan jenis galaksi induk.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1418,7 +1418,7 @@
 <h4>Tujuan</h4>
 <p>Menunjukkan bagaimana pengamatan sisa supernova muda seperti Nebula Kepiting (M1 / SN 1054) dan Cassiopeia A merekonstruksi sifat progenitor dan energi ledakan asalnya.</p>
 <h4>Poin bahasan</h4>
-<p>Nebula Kepiting, dan Cassiopeia A.</p>
+<p>Nebula Kepiting (SN 1054, nebula angin pulsar dengan pulsar pusat penanda keruntuhan inti) dan Cassiopeia A (ejekta kaya O–Si, struktur kejut terbalik, dan spektrum gema cahaya SN IIb).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Usia kinematis sisa supernova adalah perkiraan umur ledakan yang dihitung dari ukuran radius nebula saat ini dibagi kecepatan ekspansi filamennya (dikoreksi faktor perlambatan).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1436,7 +1436,7 @@
 <p><strong>Catatan:</strong> Membedakan sisa supernova historis Tipe Ia (Tycho/Kepler) dari sisa Tipe II (Cas A) memakai spektroskopi sinar-X plasma terkejut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan bagaimana spektroskopi sinar-X pada sisa supernova historis mengukur rasio kelimpahan Fe/O ejekta menentukan apakah ledakan asalnya Tipe Ia atau Tipe II.</p>
+<p>Menjelaskan bagaimana spektroskopi sinar-X pada sisa supernova historis mengukur rasio kelimpahan Fe/O ejekta untuk menentukan apakah ledakan asalnya Tipe Ia atau Tipe II.</p>
 <h4>Poin bahasan</h4>
 <p>Pemanasan ejekta oleh gelombang kejut balik hingga T ~ 10⁷ K yang memancarkan garis emisi sinar-X terionisasi tinggi, dominasi garis Fe/Si tanpa bintang neutron pada sisa Tycho (SN 1572) dan SN 1006 (Tipe Ia), serta dominasi garis O/Ne/Mg pada sisa Cas A dan SN 1987A.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1444,7 +1444,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung energi kinetik rata-rata per proton saat ejekta berkecepatan v = 5.000 km/s alami termalisasi oleh gelombang kejut balik: (3/2) k_B T_s ≈ (1/2) m_p v² (atau T_s ≈ (3/16) μ m_H v² / k_B untuk kejut kuat). 2) Verifikasi bahwa T_s berada di orde 10⁷–10⁸ K (pita sinar-X keV). 3) Bandingkan rasio garis emisi Fe terhadap O.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ketika ejekta sisa supernova berkecepatan v = 5.000 km/s (5 × 10⁶ m/s) terhenti oleh gelombang kejut kuat (μ ≈ 0,6), suhu pasca-kejutnya mencapai T_s ≈ (3/16)(0,6 × 1,673×10⁻²⁷)(5×10⁶)² / (1,381×10⁻²³) ≈ 3,4 × 10⁸ K (energi termal elektron–ion ~keV)! Plasma jutaan kelvin ini menyinari teleskop sinar-X Chandra/XMM-Newton dengan garis Fe Kα terang pada sisa SN 1572 (Tycho), membuktikan asalnya sebagai SN Ia meski terjadi 400 tahun sebelum penemuan spektroskopi modern! Latihan: Mengapa gema cahaya (<em>light echo</em>) dari ledakan SN 1572 (Tycho) menunjukkan spektrum Si II yang memastikan klasifikasinya sebagai SN Ia?</p>
+<p>Contoh: Ketika ejekta sisa supernova berkecepatan v = 5.000 km/s (5 × 10⁶ m/s) terhenti oleh gelombang kejut kuat (μ ≈ 0,6), suhu pasca-kejutnya mencapai T_s ≈ (3/16)(0,6 × 1,673×10⁻²⁷)(5×10⁶)² / (1,381×10⁻²³) ≈ 3,4 × 10⁸ K (energi termal elektron–ion sekitar keV)! Plasma jutaan kelvin ini menyinari teleskop sinar-X Chandra/XMM-Newton dengan garis Fe Kα terang pada sisa SN 1572 (Tycho), membuktikan asalnya sebagai SN Ia meski terjadi 400 tahun sebelum penemuan spektroskopi modern! Latihan: Mengapa gema cahaya (<em>light echo</em>) dari ledakan SN 1572 (Tycho) menunjukkan spektrum Si II yang memastikan klasifikasinya sebagai SN Ia?</p>
 <h4>Batas Cakupan</h4>
 <p>Diagnostik forensik penghubung antara supernova dan sisa supernova; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
@@ -1458,7 +1458,7 @@
 <h4>Tujuan</h4>
 <p>Menegaskan batasan topik antara akhir hidup bintang (Buku 08) dan evolusi hidrodinamika sisa supernova jangka panjang (Buku 29) agar tidak terjadi tumpang tindih kurikulum.</p>
 <h4>Poin bahasan</h4>
-<p>Domain Buku 08 vs Domain Buku 29, fase radiatif/snowplow, akselerasi difusif Fermi sinar kosmik di muka kejut, serta disipasi ke medium antarbintang dalam 10⁴–10⁵ tahun).</p>
+<p>Domain Buku 08 (evolusi bintang, mekanisme ledakan, dan ejeksi fase ekspansi bebas awal) vs Domain Buku 29 (gelombang kejut Sedov–Taylor, fase radiatif/snowplow, akselerasi sinar kosmik, dan disipasi dalam 10⁴–10⁵ tahun).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Parameter serah terima (<em>handoff parameters</em>) ke Buku 29 adalah tiga kondisi awal ejekta supernova setelah fase optis meredup: energi kinetik awal E₀ (~10⁴⁴ J), massa ejekta M_ej, dan profil komposisi kimia ejekta.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1529,7 +1529,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Bandingkan energi pelepasan fusi per kg C→Fe (~8,7 × 10¹³ J/kg) dengan energi ikat gravitasi spesifik |U_grav|/M pada inti RGB (R ~ 14.000 km) vs katai putih M_Ch (R ~ 2.000 km). 2) Cek rasio E_nuc / |U_grav| pada kedua kasus. 3) Identifikasi ambang transisi pencairan degenerasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada inti RGB (M_core = 0,47 M☉, R_core ≈ 14.000 km), energi ikat gravitasi total bintang meliputi selubungnya cukup besar dan fusi 3α hanya melepas ~5,8 × 10¹³ J/kg untuk sebagian kecil massa inti sebelum suhu ~3,5 × 10⁸ K mencairkan degenerasi (k_B T ≈ 30 keV ~ E_F) dan memulihkan termostat gas ideal! Sebaliknya, di pusat katai putih M_Ch saat nyala karbon (ρ_c ~ 2 × 10¹² kg/m³, n_e ≈ 6 × 10³⁸ m⁻³), energi Fermi elektronnya mencapai E_F ≈ 4 MeV (~4,6 × 10¹⁰ K!), sehingga saat ¹²C+¹²C menyala, fusi harus membakar habis hampir semua bintang sebelum suhu sempat mencairkan degenerasi—memberi E_nuc ≈ 2,1 × 10⁴⁴ J &gt; |U_grav| ≈ 5 × 10⁴³ J! Latihan: Mengapa katai putih yang meledak sebagai SN Ia tidak pernah kembali ke kondisi stabil seperti inti RGB pasca-kilatan helium?</p>
+<p>Contoh: Berbeda dari kasus inti RGB (Bab 7.B) dan penyalaan karbon (Bab 12.B), kestabilan ditentukan oleh rasio energi nuklir spesifik ε_nuc terhadap energi ikat spesifik |u_grav| = 3GM/(5R): pada inti RGB (M_core/R_core ≈ 6,7 × 10²² kg/m), ε_nuc,3α (~5,8 × 10¹³ J/kg untuk fraksi inti kecil) jauh di bawah ikatan total saat degenerasi mencair di T_melt ≈ 3,5 × 10⁸ K, sedangkan pada katai putih M_Ch (M/R ≈ 1,4 × 10²⁴ kg/m), ε_nuc,C/O (~5 × 10¹³ J/kg) melampaui |u_grav| sebelum suhu mencapai T_melt ≈ 4 × 10¹⁰ K! Latihan: Mengapa katai putih yang meledak sebagai SN Ia tidak pernah kembali ke kondisi stabil seperti inti RGB pasca-kilatan helium?</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan termodinamika dua kejadian pelarian termal degenerat; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
@@ -1597,7 +1597,7 @@
 <h4>Batas Cakupan</h4>
 <p>Skala global; detail fusi milik Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi hukum skala dasar Bab 1.D dengan perilaku batas bintang masif progenitor supernova. Rujukan: Carroll &amp; Ostlie (2017) Bab 10; Prialnik (2009) Bab 2.</p>
+<p>Melengkapi hukum skala dasar Bab 1.D dengan perilaku batas bintang masif progenitor supernova. Rujukan: Carroll &amp; Ostlie (2017) Bab 10 (§10.6); Prialnik (2009) Bab 2 (§2.4–2.5).</p>
 </details>
 
 <details>
@@ -1617,7 +1617,7 @@
 <h4>Batas Cakupan</h4>
 <p>Efek Z; nukleosintesis big bang milik Buku 37.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan komposisi kimia Matahari dengan keragaman spektrum supernova. Rujukan: Kippenhahn et al. (2012) Bab 31; Prialnik (2009) Bab 7.</p>
+<p>Menghubungkan komposisi kimia Matahari dengan keragaman spektrum supernova. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012) Bab 31 (§31.1–31.3); Prialnik (2009) Bab 7 (§7.3).</p>
 </details>
 
 <details>
@@ -1637,7 +1637,7 @@
 <h4>Batas Cakupan</h4>
 <p>Batas evolusi; sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi garis batas antara bintang mirip Matahari dan progenitor SN II. Rujukan: Prialnik (2009) Bab 9 §9.2–9.4; Kippenhahn et al. (2012) Bab 34.</p>
+<p>Menjadi garis batas antara bintang mirip Matahari dan progenitor SN II. Rujukan: Prialnik (2009) Bab 9 (§9.2–9.4); Kippenhahn, Weigert &amp; Weiss (2012) Bab 34 (§34.1–34.2).</p>
 </details>
 
 <details>
@@ -1657,7 +1657,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dinamika progenitor; MHD sisa SN milik Buku 29.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan rotasi diferensial Matahari dengan asimetri keruntuhan inti. Rujukan: Kippenhahn et al. (2012) Bab 37; Phillips (2013) Bab 6.</p>
+<p>Menghubungkan rotasi diferensial Matahari dengan asimetri keruntuhan inti. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012) Bab 37 (§37.1–37.2); Phillips (2013) Bab 6 (§6.4).</p>
 </details>
 
 <details>
@@ -1673,11 +1673,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan rumus Eggleton pada Bab 8.A untuk R_L/a. 2) Saat R_1 &gt; R_L, selubung H mengalir ke pendamping. 3) Evaluasi fraksi SN Ib/Ic = N_biner × f_RLOF terhadap total keruntuhan inti.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk q = 1 dan separasi a = 100 R☉, R_L/a ≈ 0,379 sehingga R_L ≈ 37,9 R☉; donor kehilangan selubung H sebelum menjadi raksasa merah penuh. Latihan: Hitung R_L untuk q = 2 dan a = 50 R☉.</p>
+<p>Contoh: Jika fraksi bintang masif dalam biner berinteraksi f_bin = 0,70 dan peluang transfer massa mengupas selubung H sebelum ledakan f_RLOF = 0,45, maka fraksi SN selubung terkupas (IIb/Ib/Ic) dari jalur biner mencapai f_strip = 0,70 × 0,45 = 31,5% dari seluruh keruntuhan inti—melampaui jalur bintang tunggal Wolf-Rayet (~6%). Latihan: Hitung fraksi total SN Ib/Ic bila f_bin = 0,65, f_RLOF = 0,40, dan kontribusi bintang tunggal 6%.</p>
 <h4>Batas Cakupan</h4>
 <p>Efek biner pada SN; biner gerhana milik Buku 07.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan mekanika biner dekat (Buku 07) dengan statistik SN Ib/Ic dan Ia. Rujukan: Carroll &amp; Ostlie (2017) Bab 15 §15.3 &amp; 18; Prialnik (2009) Bab 9.</p>
+<p>Menyatukan mekanika biner dekat (Buku 07) dengan statistik SN Ib/Ic dan Ia. Rujukan: Carroll &amp; Ostlie (2017) Bab 15 (§15.3) &amp; Bab 18 (§18.1–18.5); Prialnik (2009) Bab 9 (§9.5).</p>
 </details>
 
 </details>
@@ -1703,7 +1703,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ringkasan cabang (Buku 01–08); sisa SN milik Buku 29.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup peta keilmuan cabang sebelum transisi ke rumpun berikutnya. Rujukan: Carroll &amp; Ostlie (2017) Bab 7–16; Ryden &amp; Peterson (2021) Bab 15–17.</p>
+<p>Menutup peta keilmuan cabang sebelum transisi ke rumpun berikutnya. Rujukan: Carroll &amp; Ostlie (2017) Bab 7 (§7.3) &amp; Bab 11 (§11.1); Ryden &amp; Peterson (2021) Bab 15 (§15.1–15.3).</p>
 </details>
 
 <details>
@@ -1723,7 +1723,7 @@
 <h4>Batas Cakupan</h4>
 <p>Koneksi Buku 07 ke 08; teknik gerhana milik Buku 07.</p>
 <h4>Keterkaitan</h4>
-<p>Mengunci kesinambungan antar-buku dalam rumpun Astrofisika Bintang. Rujukan: Carroll &amp; Ostlie (2017) Bab 7; Phillips (2013) Bab 1.</p>
+<p>Mengunci kesinambungan antar-buku dalam rumpun Astrofisika Bintang. Rujukan: Carroll &amp; Ostlie (2017) Bab 7 (§7.1–7.3); Phillips (2013) Bab 1 (§1.3).</p>
 </details>
 
 <details>
@@ -1743,7 +1743,7 @@
 <h4>Batas Cakupan</h4>
 <p>Parameter objek kompak; relativitas rinci milik cabang relativitas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi peta akhir hidup bintang sebelum studi sisa supernova (Buku 29). Rujukan: Carroll &amp; Ostlie (2017) Bab 16; Prialnik (2009) Bab 9.</p>
+<p>Melengkapi peta akhir hidup bintang sebelum studi sisa supernova (Buku 29). Rujukan: Carroll &amp; Ostlie (2017) Bab 16 (§16.1–16.6); Prialnik (2009) Bab 9 (§9.1–9.4).</p>
 </details>
 
 <details>
@@ -1763,7 +1763,7 @@
 <h4>Batas Cakupan</h4>
 <p>Nukleosintesis bintang/SN; big bang milik Buku 37.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan evolusi bintang dengan siklus materi sisa supernova (Buku 29). Rujukan: Ryden &amp; Peterson (2021) Bab 17; Prialnik (2009) Bab 9.</p>
+<p>Menghubungkan evolusi bintang dengan siklus materi sisa supernova (Buku 29). Rujukan: Ryden &amp; Peterson (2021) Bab 17 (§17.2–17.3); Prialnik (2009) Bab 9 (§9.6–9.8).</p>
 </details>
 
 <details>
@@ -1777,13 +1777,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Astrofisika multi-pembawa menggabungkan kanal foton, neutrino, osilasi akustik, dan gelombang gravitasi; t_diff adalah waktu difusi foton.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan waktu keluar neutrino (~detik) vs t_diff foton (~10^5 tahun). 2) Gunakan selisih waktu neutrino dan cahaya SN 1987A (~2–3 jam) untuk menaksir jari-jari selubung.</p>
+<p>1) Bandingkan waktu keluar neutrino (sekitar detik) vs t_diff foton (~10^5 tahun). 2) Gunakan selisih waktu neutrino dan cahaya SN 1987A (~2–3 jam) untuk menaksir jari-jari selubung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada SN 1987A, gelombang kejut berkecepatan ~4.000 km/s menembus selubung R ≈ 3 × 10^10 m dalam ~2 jam setelah kilatan neutrino meninggalkan inti. Latihan: Hitung jeda kejut jika R = 5 × 10^11 m dan kecepatan kejut 5.000 km/s.</p>
+<p>Contoh: Untuk Matahari pada 1 AU, kanal foton membawa TSI = 1.361 W/m² dari fotosfer (t_diff ~ 10⁵ tahun), kanal seismik membaca zona konveksi lewat Δν = 135 μHz (t_travel ~ 1 jam), dan kanal neutrino membawa Φ_ν = 6,5 × 10¹⁰ cm⁻² s⁻¹ dari inti (t_travel ≈ 499 s). Latihan: Bandingkan waktu tempuh informasi dari inti Matahari ke Bumi antara foton dan neutrino.</p>
 <h4>Batas Cakupan</h4>
 <p>Sintesis multi-pembawa; detail detektor milik fisika eksperimental.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan semua metode pengukuran Matahari dan supernova dalam Buku 08. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 &amp; 15; Phillips (2013) Bab 4 &amp; 6.</p>
+<p>Menyatukan semua metode pengukuran Matahari dan supernova dalam Buku 08. Rujukan: Carroll &amp; Ostlie (2017) Bab 11 (§11.1–11.2) &amp; Bab 15 (§15.3); Phillips (2013) Bab 4 (§4.3) &amp; Bab 6 (§6.4).</p>
 </details>
 
 </details>
@@ -1809,7 +1809,7 @@
 <h4>Batas Cakupan</h4>
 <p>Koreksi konsep Buku 08; di luar fisika BSM.</p>
 <h4>Keterkaitan</h4>
-<p>Memastikan ketepatan konsep sebelum mengerjakan studi kasus hitung terpadu. Rujukan: Prialnik (2009) Bab 5 &amp; 9; Carroll &amp; Ostlie (2017) Bab 15 &amp; 16.</p>
+<p>Memastikan ketepatan konsep sebelum mengerjakan studi kasus hitung terpadu. Rujukan: Prialnik (2009) Bab 5 (§5.4–5.5) &amp; Bab 9 (§9.2); Carroll &amp; Ostlie (2017) Bab 15 (§15.3) &amp; Bab 16 (§16.3).</p>
 </details>
 
 <details>
@@ -1829,7 +1829,7 @@
 <h4>Batas Cakupan</h4>
 <p>Energi dan fluks makro; reaksi fusi milik Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi analisis fluks p-p Bab 6.A dengan anggaran konsumsi massa dan neutrino CNO. Rujukan: Carroll &amp; Ostlie (2017) Bab 10 &amp; 11; Phillips (2013) Bab 2 &amp; 4.</p>
+<p>Melengkapi analisis fluks p-p Bab 6.A dengan anggaran konsumsi massa dan neutrino CNO. Rujukan: Carroll &amp; Ostlie (2017) Bab 10 (§10.3) &amp; Bab 11 (§11.1); Phillips (2013) Bab 2 (§2.2) &amp; Bab 4 (§4.3).</p>
 </details>
 
 <details>
@@ -1849,7 +1849,7 @@
 <h4>Batas Cakupan</h4>
 <p>Struktur katai putih masif menuju batas Chandrasekhar; evolusi sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi kasus katai putih C-O 0,54 M☉ pada Bab 7.E menuju kondisi kritis SN Ia. Rujukan: Prialnik (2009) Bab 5 &amp; 9; Carroll &amp; Ostlie (2017) Bab 16.</p>
+<p>Melengkapi kasus katai putih C-O 0,54 M☉ pada Bab 7.E menuju kondisi kritis SN Ia. Rujukan: Prialnik (2009) Bab 5 (§5.5) &amp; Bab 9 (§9.1); Carroll &amp; Ostlie (2017) Bab 16 (§16.3–16.4).</p>
 </details>
 
 <details>
@@ -1869,7 +1869,7 @@
 <h4>Batas Cakupan</h4>
 <p>Deteksi SN II; sisa supernova milik Buku 29.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas studi kasus SN 1987A Bab 10.C dan 11.B ke skenario pengamatan modern di Bima Sakti. Rujukan: Carroll &amp; Ostlie (2017) Bab 15 §15.3; Phillips (2013) Bab 6.</p>
+<p>Memperluas studi kasus SN 1987A Bab 10.C dan 11.B ke skenario pengamatan modern di Bima Sakti. Rujukan: Carroll &amp; Ostlie (2017) Bab 15 (§15.3); Phillips (2013) Bab 6 (§6.4).</p>
 </details>
 
 <details>
@@ -1909,7 +1909,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penutup Buku 08; di luar Buku 03, 29, dan 37.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup cabang Astrofisika Bintang dan menyiapkan transisi ke cabang atau rumpun berikutnya. Rujukan: Carroll &amp; Ostlie (2017) Bab 10–18; Prialnik (2009) Bab 1–9.</p>
+<p>Menutup cabang Astrofisika Bintang dan menyiapkan transisi ke cabang atau rumpun berikutnya. Rujukan: Carroll &amp; Ostlie (2017) Bab 10 (§10.6), Bab 11 (§11.1) &amp; Bab 15 (§15.3); Prialnik (2009) Bab 9 (§9.1–9.8).</p>
 </details>
 
 </details>
