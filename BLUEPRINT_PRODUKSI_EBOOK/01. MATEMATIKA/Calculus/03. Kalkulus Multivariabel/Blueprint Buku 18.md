@@ -1400,7 +1400,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengali λ adalah faktor skala yang menyamakan ∇f dengan ∇g di titik singgung: (1) hitung vektor ∇f(x₀, y₀) dan ∇g(x₀, y₀); (2) bagi setiap komponen ∇f oleh komponen seletak ∇g (jika ≠ 0); (3) kesamaan rasio pada semua komponen memastikan kesejajaran dengan nilai λ tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di (2, 2) untuk f = x² + y² dan g = x + y, ∇f(2, 2) = (4, 4) dan ∇g(2, 2) = (1, 1), sehingga λ = 4/1 = 4 pada kedua komponen. Latihan: tentukan nilai λ dari perbandingan gradien di titik (3, 4) untuk f(x, y) = x² + y² dan g(x, y) = 3x + 4y. Kunci: ∇f(3, 4) = (6, 8) dan ∇g(3, 4) = (3, 4), sehingga rasio kedua komponen 6/3 = 8/4 = 2 memberi λ = 2.</p>
+  <p>Contoh: di (2, 2) untuk f(x, y) = x² + 4y² dan kendala 2x + 8y = 20, ∇f(2, 2) = (4, 16) dan ∇g(2, 2) = (2, 8), sehingga λ = 4/2 = 16/8 = 2 pada kedua komponen. Latihan: tentukan nilai λ dari perbandingan gradien di titik (3, 4) untuk f(x, y) = x² + y² dan g(x, y) = 3x + 4y. Kunci: ∇f(3, 4) = (6, 8) dan ∇g(3, 4) = (3, 4), sehingga rasio kedua komponen 6/3 = 8/4 = 2 memberi λ = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembagian komponen yang bernilai nol; kasus itu diperiksa dengan komponen lain.</p>
   <h4>Keterkaitan</h4>
@@ -1570,14 +1570,14 @@
   <ul>
     <li>Syarat ∇g tidak nol yang gagal</li>
     <li>Pemeriksaan langsung pada titik itu</li>
-    <li>Contoh kendala x² + y² = 0</li>
+    <li>Contoh kurva lancip y² − x³ = 0 di (0, 0) pada f(x, y) = x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan ∇f = λ ∇g tidak bermakna bila ∇g nol di titik yang diperiksa. Pemeriksaan dilakukan langsung pada titiknya, bukan melalui pengali.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Titik kandidat dengan ∇g(P₀) = (0, 0) melanggar syarat keteraturan sehingga dapat terlewat oleh ∇f = λ ∇g: (1) selesaikan sistem ∇g = (0, 0) dan g = c secara terpisah; (2) masukkan titik singular kendala itu ke daftar kandidat; (3) evaluasi f(P₀) langsung dan bandingkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kendala g(x, y) = x² + y² = 0 hanya dipenuhi di (0, 0) dengan ∇g(0, 0) = (0, 0), sehingga f dievaluasi langsung di (0, 0). Latihan: selesaikan optimasi f(x, y) = 3x − y² pada kendala (x − 1)² + y² = 0. Kunci: kendala hanya dipenuhi di titik tunggal (1, 0) dengan ∇g(1, 0) = (0, 0), sehingga nilai optimum tunggalnya f(1, 0) = 3(1) − 0 = 3.</p>
+  <p>Contoh: meminimumkan f(x, y) = x pada kurva lancip g(x, y) = y² − x³ = 0 memberi ∇f = (1, 0) dan ∇g(0, 0) = (0, 0), sehingga ∇f = λ ∇g tidak punya solusi di (0, 0), padahal y² = x³ ≥ 0 membuktikan x = 0 di (0, 0) adalah minimum global. Latihan: selesaikan optimasi f(x, y) = 3x − y² pada kendala (x − 1)² + y² = 0. Kunci: kendala hanya dipenuhi di titik tunggal (1, 0) dengan ∇g(1, 0) = (0, 0), sehingga nilai optimum tunggalnya f(1, 0) = 3(1) − 0 = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kendala singular yang membentuk kurva; pembahasan dibatasi pada satu titik.</p>
   <h4>Keterkaitan</h4>
@@ -1605,7 +1605,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Keputusan akhir optimasi berkendala menggabungkan tiga sumber kandidat: (1) semua solusi sah sistem ∇f = λ ∇g dengan ∇g ≠ 0; (2) semua titik singular kendala dengan ∇g = 0; (3) semua titik ujung/sudut batas kendala, lalu dibandingkan nilainya (dan uji titik sekitar jika hanya ada satu kandidat).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kendala lingkaran dengan satu belahan atau segmen berujung, kandidat dalam (2, 2) bernilai 8 dibandingkan terhadap ujung (0, 4) bernilai 16 dan (4, 0) bernilai 16 sebelum menetapkan 8 sebagai minimum global. Latihan: susun urutan tiga pemeriksaan untuk memaksimumkan f(x, y) = x² + y pada segmen x + y = 2 dengan 0 ≤ x ≤ 2. Kunci: (1) interior Lagrange/substitusi g(x) = x² + 2 − x → g'(x) = 2x − 1 = 0 di x = 1/2 (titik (1/2, 3/2), nilai 7/4); (2) cek titik singular kendala: tidak ada karena ∇g = (1, 1) ≠ 0; (3) cek ujung (0, 2) bernilai 2 dan (2, 0) bernilai 4, sehingga maksimum 4 di (2, 0) dan minimum 7/4 di (1/2, 3/2).</p>
+  <p>Contoh: meminimumkan f(x, y) = x² + y² pada segmen berujung x + y = 4 (0 ≤ x ≤ 4) menghasilkan kandidat interior (2, 2) bernilai 8, yang dibandingkan terhadap titik ujung (0, 4) bernilai 16 dan (4, 0) bernilai 16 sebelum menetapkan 8 sebagai minimum global. Latihan: susun urutan tiga pemeriksaan untuk memaksimumkan f(x, y) = x² + y pada segmen x + y = 2 dengan 0 ≤ x ≤ 2. Kunci: (1) interior Lagrange/substitusi g(x) = x² + 2 − x → g'(x) = 2x − 1 = 0 di x = 1/2 (titik (1/2, 3/2), nilai 7/4); (2) cek titik singular kendala: tidak ada karena ∇g = (1, 1) ≠ 0; (3) cek ujung (0, 2) bernilai 2 dan (2, 0) bernilai 4, sehingga maksimum 4 di (2, 0) dan minimum 7/4 di (1/2, 3/2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk orde dua berkendala secara penuh; uji orde dua dipakai pada arah bebas saja.</p>
   <h4>Keterkaitan</h4>
@@ -1633,7 +1633,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aljabar sistem Lagrange sering memunculkan akar ganda atau cabang simetris yang mengarah ke titik sama: (1) kumpulkan seluruh pasangan (x, y) dari semua cabang kasus; (2) gabungkan titik yang koordinatnya berimpit menjadi satu entri; (3) evaluasi f tepat sekali per titik unik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua cabang solusi aljabar yang sama-sama menghasilkan (1, 1) cukup dicatat sekali dalam daftar kandidat dengan nilai f(1, 1). Latihan: sederhanakan daftar kandidat f(x, y) = x² + y² pada x² + y² = 9 yang muncul dari cabang x = y dan cabang y = −x? Lebih tepat: untuk f(x, y) = x⁴ + y⁴ pada x² + y² = 2. Kunci: cabang x = ±y memberi 4 titik unik (±1, ±1) bernilai 2, sedangkan cabang x = 0 atau y = 0 memberi 4 titik unik (0, ±√2) dan (±√2, 0) bernilai 4; seluruh 8 titik unik dievaluasi tanpa duplikasi.</p>
+  <p>Contoh: dua cabang solusi aljabar yang sama-sama menghasilkan (1, 1) cukup dicatat sekali dalam daftar kandidat dengan nilai f(1, 1). Latihan: sederhanakan daftar kandidat untuk meminimumkan dan memaksimumkan f(x, y) = x⁴ + y⁴ pada kendala x² + y² = 2. Kunci: cabang x = ±y memberi 4 titik unik (±1, ±1) bernilai 2, sedangkan cabang x = 0 atau y = 0 memberi 4 titik unik (0, ±√2) dan (±√2, 0) bernilai 4; seluruh 8 titik unik dievaluasi tanpa duplikasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri kendala secara formal; pemeriksaan dilakukan dengan membandingkan koordinat.</p>
   <h4>Keterkaitan</h4>
@@ -2101,14 +2101,14 @@
   <ul>
     <li>Titik potong dua permukaan kendala</li>
     <li>Pemeriksaan gradien kendala yang sejajar</li>
-    <li>Contoh kendala x + y = 1 dan 2x + 2y = 2</li>
+    <li>Contoh bidang berimpit x + y + z = 2 dan 2x + 2y + 2z = 4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dua kendala yang berpotongan pada satu titik memberi kandidat tunggal tanpa perlu menyelesaikan sistem panjang. Bila gradiennya sejajar, perpotongannya bukan titik melainkan kosong atau seluruh bidang.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kandidat sistem dua kendala wajib berada tepat di perpotongan kedua permukaan kendala: (1) periksa peringkat/kesejajaran ∇g dan ∇h; (2) jika berimpit (∇g = k ∇h dan c₁ = kc₂), kurangi menjadi satu kendala; (3) jika berpotongan melintang, pastikan kandidat memenuhi kedua kendala sekaligus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kendala x + y = 1 dan 2x + 2y = 2 berimpit menjadi satu bidang sehingga perpotongannya berupa bidang, bukan kurva, dan cukup diselesaikan dengan satu pengali. Latihan: tentukan himpunan irisan kendala x + y + z = 3 dan x − y = 1 lalu cari titiknya pada z = 0. Kunci: kendala berpotongan melintang karena ∇g = (1, 1, 1) tidak sejajar ∇h = (1, −1, 0); substitusi z = 0 memberi x + y = 3 dan x − y = 1 → x = 2, y = 1, sehingga titik irisannya (2, 1, 0).</p>
+  <p>Contoh: kendala ruang x + y + z = 2 dan 2x + 2y + 2z = 4 berimpit menjadi satu bidang di ℝ³ karena ∇h = (2, 2, 2) = 2∇g, sehingga cukup diselesaikan dengan satu pengali. Latihan: tentukan himpunan irisan kendala x + y + z = 3 dan x − y = 1 lalu cari titiknya pada z = 0. Kunci: kendala berpotongan melintang karena ∇g = (1, 1, 1) tidak sejajar ∇h = (1, −1, 0); substitusi z = 0 memberi x + y = 3 dan x − y = 1 → x = 2, y = 1, sehingga titik irisannya (2, 1, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tiga permukaan yang berpotongan di satu titik; bentuk itu disebut sebagai perluasan.</p>
   <h4>Keterkaitan</h4>
@@ -2792,7 +2792,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan bantuan perangkat lunak; pemeriksaan dilakukan secara manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan terjadi. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.8; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.8.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan terpadu. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.8; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima jawaban yang tidak memenuhi kendala karena perhitungan turunannya sudah benar.</p>
 
