@@ -278,7 +278,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika dalam M_PET = 20 kg ditemukan M_PVC = 0,8 gram, maka K_PVC = 40 ppm (memenuhi batas < 50 ppm). Verifikasi: (0,8 × 1.000) ÷ 20 = 40 ppm. Latihan: Dalam 25 kg PET terdapat 1,5 gram PVC; hitung K_PVC (Jwb: 60 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 2.D membatasi bahasan pada aspek teknis "Kontaminasi Silang PVC dalam Aliran PET dan Degradasi Termal" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 2.D membatasi bahasan pada deteksi awal kontaminasi PVC di aliran PET saat penerimaan bal; kontaminasi plastik komposabel PLA dibahas di Bab 11.C. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Sensitivitas tinggi terhadap PVC menuntut penggunaan sensor optik NIR pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -792,7 +792,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika pengukur vakum membaca P_vac = 973 mbar di bawah atmosfer, maka P_abs = 40 mbar. Verifikasi: 1.013 - 973 = 40. Latihan: P_vac = 963 mbar; hitung P_abs (Jwb: 50 mbar).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 6.B membatasi bahasan pada aspek teknis "Pengendalian Suhu Lelehan, Tekanan, dan Degassing Vakum" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 6.B membatasi bahasan pada kontrol suhu, tekanan, dan degassing vakum di dalam ekstruder; penghilangan bau lanjutan pada pelet poliolefin dibahas di Bab 9.E. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Efektivitas degassing berperan besar dalam mengurangi bau pada poliolefin (Bab 9) dan asetaldehida pada rPET (Bab 8).</p>
 <h4>Kesalahan umum</h4>
@@ -805,7 +805,7 @@
 <p><strong>Catatan:</strong> Saringan lelehan menahan partikel kertas hangus, aluminium, pasir, dan polimer tak meleleh seperti PET di dalam aliran PE/PP.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung persentase luas aliran terbuka efektif dan penurunan laju filtrasi saat saringan mulai tersumbat.</p>
+<p>Menghitung beda tekanan (pressure drop) melintasi saringan lelehan untuk menentukan waktu penggantian atau pembersihan saringan.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Jenis screen changer: manual, pelat geser hidrolik, piston ganda, hingga laser filter kontinyu</li>
@@ -934,7 +934,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika resin HDPE virgin memiliki E_virgin = 400% dan resin daur ulangnya memiliki E_daur = 260%, maka R_elong = 65%. Verifikasi: (260 ÷ 400) × 100% = 65%. Latihan: E_virgin = 300% dan E_daur = 225%; hitung R_elong (Jwb: 75%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.B membatasi bahasan pada aspek teknis "Pengaruh Siklus Daur Ulang Berulang terhadap Viskositas Intrinsik dan Kekuatan Tarik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 7.B membatasi bahasan pada mekanisme penurunan sifat mekanik akibat siklus daur ulang berulang; prosedur baku uji tarik dan impak laboratorium dibahas di Bab 16.A. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penurunan sifat mekanik menjadi alasan perlunya pemulih rantai pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -1035,7 +1035,7 @@
 <p><strong>Catatan:</strong> Botol PET pascakonsumsi berpotensi disalahgunakan konsumen untuk menyimpan bahan non-pangan sehingga dekontaminasi mendalam wajib dilakukan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung laju pengeringan pra-ekstrusi untuk menurunkan kadar air serpihan PET hingga batas aman hidrolisis (< 50 ppm).</p>
+<p>Menghitung massa air maksimum yang boleh tersisa pada sejumlah massa serpihan PET sebelum ekstrusi (< 50 ppm).</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Sifat higroskopis PET dan pemutusan rantai ester oleh air pada suhu 280 °C</li>
@@ -1043,11 +1043,11 @@
 <li>Pentingnya penyortiran sumber botol minuman (food-grade feedstock)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_air_sisa adalah massa air tersisa dalam 1 ton serpihan PET (gram), dan c_ppm adalah kadar air dalam satuan ppm (mg/kg).</p>
+<p>M_air_sisa adalah massa air maksimum tersisa dalam serpihan PET (gram), c_ppm adalah kadar air target dalam satuan ppm (mg/kg), dan M_PET adalah massa serpihan PET kering (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>M_air_sisa = c_ppm × 1,0 (karena 1 ppm = 1 mg/kg = 1 gram/ton). Pastikan kadar air turun di bawah 50 ppm (50 gram per ton) sebelum serpihan memasuki zona leleh ekstruder.</p>
+<p>M_air_sisa = c_ppm × M_PET (karena 1 ppm = 1 mg/kg = 1 gram/ton). Pastikan kadar air turun di bawah 50 ppm sebelum serpihan memasuki zona leleh ekstruder.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada kadar air target c_ppm = 40 ppm, dalam 1 ton serpihan PET hanya boleh tersisa M_air_sisa = 40 gram air. Verifikasi: 40 × 1,0 = 40 gram. Latihan: Hitung massa air tersisa dalam 2,5 ton serpihan PET pada kadar 30 ppm (Jwb: 75 gram).</p>
+<p>Untuk M_PET = 1,0 ton serpihan PET dengan kadar air target c_ppm = 40 ppm, massa air tersisa maksimum M_air_sisa = 40 gram. Verifikasi: 40 × 1,0 = 40 gram. Latihan: Hitung massa air tersisa dalam M_PET = 2,5 ton serpihan PET pada kadar 30 ppm (Jwb: 75 gram).</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab 8.A membatasi bahasan pada aspek teknis "Karakteristik PET Pascakonsumsi dan Tantangan Kontaminasi Migrasi Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
@@ -1299,7 +1299,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kadar TVOC awal sebesar 250 ppm turun menjadi 25 ppm setelah degassing vakum dan silo termal, maka R_bau = 90%. Verifikasi: ((250 - 25) ÷ 250) × 100% = 90%. Latihan: TVOC_awal = 300 ppm dan TVOC_akhir = 45 ppm; hitung R_bau (Jwb: 85%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.E membatasi bahasan pada aspek teknis "Dekontaminasi Bau (Deodorization) pada Resin HDPE dan PP Pascakonsumsi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 9.E memfokuskan bahasan pada teknik deodorisasi senyawa bau spesifik pada rHDPE/rPP pasca-ekstrusi; prinsip dasar degassing vakum ekstruder dibahas di Bab 6.B. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengurangan bau memperluas penyerapan pasar rHDPE/rPP ke produk kemasan kosmetik dan rumah tangga.</p>
 <h4>Kesalahan umum</h4>
@@ -1354,7 +1354,7 @@
 <li>Pemisahan PVC berplastisizer (fleksibel) dari PVC kaku (uPVC)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>M_stab adalah massa stabilisator Ca-Zn tambahan (kg), M_pvc adalah massa serpihan uPVC (kg), dan d_phr adalah dosis tambahan dalam bagian per seratus resin (phr).</p>
+<p>M_stab adalah massa stabilisator Ca-Zn tambahan (kg), M_pvc adalah massa basis resin PVC murni di dalam serpihan uPVC (kg), dan d_phr adalah dosis tambahan dalam bagian per seratus resin murni (phr).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>M_stab = M_pvc × (d_phr ÷ 100). Tambahkan stabilisator sebelum ekstrusi ulang serta jaga suhu barel di bawah 195 °C untuk mencegah pelepasan HCl.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1529,7 +1529,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika dalam M_PET = 50 kg serpihan PET ditemukan M_PLA = 15 gram, maka K_PLA = 300 ppm. Verifikasi: (15 × 1.000) ÷ 50 = 300 ppm. Latihan: M_PET = 40 kg dan M_PLA = 24 gram; hitung K_PLA (Jwb: 600 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 11.C membatasi bahasan pada aspek teknis "Daur Ulang Plastik Berlabel Compostable/PLA yang Tercampur di Aliran Konvensional" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 11.C membatasi bahasan pada gangguan leleh dan pemisahan plastik PLA dari aliran PET; kontaminasi PVC di penerimaan bal dibahas di Bab 2.D. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Deteksi PLA mengandalkan penyortir optik NIR yang telah dibahas pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -1698,7 +1698,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_pyro = 500 ton minyak pirolisis diumpankan ke cracker dengan rendemen menjadi olefin/polimer Y_conv = 72%, maka M_klaim = 360 ton. Verifikasi: 500 × 0,72 = 360. Latihan: M_pyro = 400 ton dan Y_conv = 75%; hitung M_klaim (Jwb: 300 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 12.D membatasi bahasan pada aspek teknis "Konsep Mass Balance untuk Atribusi Kandungan Daur Ulang Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 12.D membatasi bahasan pada konsep alokasi neraca massa (mass balance) untuk daur ulang kimia; sertifikasi ketertelusuran konten daur ulang mekanik EN 15343 dibahas di Bab 16.D. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Sistem ketertelusuran sertifikasi kandungan daur ulang dibandingkan lebih lanjut dengan EN 15343 pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1772,7 +1772,7 @@
 <p><strong>Catatan:</strong> Katalis asam padat seperti zeolit ZSM-5 atau katalis FCC menurunkan energi aktivasi reaksi sehingga pirolisis berlangsung pada suhu lebih rendah dan menghasilkan hidrokarbon lebih ringan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung persentase penurunan suhu operasi dan rasio katalis-terhadap-plastik (C/P ratio) dalam reaktor.</p>
+<p>Menghitung massa katalis zeolit/FCC yang dibutuhkan per batch umpan berdasarkan rasio katalis-terhadap-plastik (C/P ratio).</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Mekanisme perengkahan ion karbenium pada situs asam katalis zeolit</li>
@@ -1840,7 +1840,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kadar klorin minyak mentah Cl_mentah = 200 ppm turun menjadi Cl_murni = 2 ppm setelah hydrotreating, maka E_Cl = 99%. Verifikasi: ((200 - 2) ÷ 200) × 100% = 99%. Latihan: Cl_mentah = 150 ppm dan Cl_murni = 3 ppm; hitung E_Cl (Jwb: 98%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 13.D membatasi bahasan pada aspek teknis "Pemurnian Minyak Pirolisis (Hydrotreating dan Penghilangan Klorin) untuk Steam Cracker" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 13.D membatasi bahasan pada pemurnian minyak pirolisis (hydrotreating dan deklorinasi) menuju spesifikasi steam cracker; proses hidrogenasi langsung plastik padat dibahas di Bab 15.C. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Minyak pirolisis yang telah dimurnikan siap diatribusikan ke polimer baru melalui sistem mass balance Bab 12.</p>
 <h4>Kesalahan umum</h4>
@@ -2097,7 +2097,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk menjenuhkan n_olefin = 50 kmol ikatan rangkap olefin, dibutuhkan M_H2 = 100 kg gas hidrogen. Verifikasi: 50 × 2 = 100. Latihan: n_olefin = 75 kmol; hitung M_H2 (Jwb: 150 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 15.C membatasi bahasan pada aspek teknis "Proses Hidrogenasi (Hydrocracking) untuk Fraksi Hidrokarbon Jenuh" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 15.C membatasi bahasan pada hidrogenasi bertekanan tinggi langsung terhadap lelehan plastik; hydrotreating sekunder terhadap minyak pirolisis dibahas di Bab 13.D. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Prinsip hidrogenasi juga digunakan pada skala lebih ringan dalam tahap hydrotreating minyak pirolisis di Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -2185,12 +2185,12 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Spesimen rPP berpenampang A_0 = 40 mm² (10 mm × 4 mm) patah pada gaya puncak F_max = 1.120 N; maka sigma_max = 28 MPa. Verifikasi: 1.120 ÷ 40 = 28. Latihan: A_0 = 40 mm² dan F_max = 1.280 N; hitung sigma_max (Jwb: 32 MPa).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.A membatasi bahasan pada aspek teknis "Pengujian Sifat Mekanik Resin Daur Ulang: Uji Tarik, Impak, dan Lentur" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 16.A membatasi bahasan pada metode pengujian standar laboratorium untuk sifat mekanik pelet; mekanisme degradasi rantai selama ekstrusi dibahas di Bab 7.B. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Hasil uji mekanik melengkapi evaluasi degradasi yang telah dibahas pada Bab 7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menguji spesimen hasil cetak yang masih memiliki rongga udara atau cacat penyusutan sehingga kekuatan tarik terbaca lebih rendah dari mutu resin sebenarnya.</p>
-<p><strong>Sumber:</strong> Scheirs (1998), <em>Polymer Recycling: Science, Technology and Applications</em>; Ragaert, Delva, &amp; Van Geem (2017), <em>Mechanical and chemical recycling of solid plastic waste (Waste Management, 69, 24-58)</em>.</p>
+<p><strong>Sumber:</strong> ISO (2019), <em>ISO 527-1:2019: Plastics - Determination of tensile properties</em>; ASTM (2022), <em>ASTM D638-22: Standard Test Method for Tensile Properties of Plastics</em>; Scheirs (1998), <em>Polymer Recycling: Science, Technology and Applications</em>.</p>
 </details>
 
 <details>
@@ -2217,7 +2217,7 @@
 <p>Deteksi kontaminasi silang PP/PE via DSC memvalidasi keberhasilan proses pemilahan pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan siklus pemanasan pertama DSC tanpa menghapus riwayat termal pencetakan sebelumnya.</p>
-<p><strong>Sumber:</strong> Ragaert, Delva, &amp; Van Geem (2017), <em>Mechanical and chemical recycling of solid plastic waste (Waste Management, 69, 24-58)</em>; Scheirs (1998), <em>Polymer Recycling: Science, Technology and Applications</em>.</p>
+<p><strong>Sumber:</strong> ISO (2023), <em>ISO 11357-1:2023: Plastics - Differential scanning calorimetry (DSC)</em>; ASTM (2021), <em>ASTM D3418-21: Standard Test Method for Transition Temperatures and Enthalpies of Fusion and Crystallization of Polymers by DSC</em>; Ragaert, Delva, &amp; Van Geem (2017), <em>Mechanical and chemical recycling of solid plastic waste (Waste Management, 69, 24-58)</em>.</p>
 </details>
 
 <details>
@@ -2244,7 +2244,7 @@
 <p>Uji GC-MS menjadi instrumen verifikasi wajib bagi pemenuhan standar BPOM pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
 <p>Menimbang cawan abu saat masih panas atau tanpa desikator sehingga hasil penimbangan meleset akibat arus konveksi dan penyerapan kelembapan.</p>
-<p><strong>Sumber:</strong> BPOM RI (2026), <em>Peraturan BPOM Nomor 11 Tahun 2026 tentang Kemasan Pangan</em>; Scheirs (1998), <em>Polymer Recycling: Science, Technology and Applications</em>.</p>
+<p><strong>Sumber:</strong> ISO (2019), <em>ISO 3451-1:2019: Plastics - Determination of ash</em>; BPOM RI (2026), <em>Peraturan BPOM Nomor 11 Tahun 2026 tentang Kemasan Pangan</em>; Scheirs (1998), <em>Polymer Recycling: Science, Technology and Applications</em>.</p>
 </details>
 
 <details>
@@ -2266,7 +2266,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Formulasi botol menggunakan M_rec = 18 kg pelet rPET bersertifikat dalam total M_prod = 60 kg campuran resin dan aditif; maka RC_persen = 30%. Verifikasi: (18 ÷ 60) × 100% = 30%. Latihan: M_rec = 36 kg dan M_prod = 80 kg; hitung RC_persen (Jwb: 45%).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 16.D membatasi bahasan pada aspek teknis "Sistem Sertifikasi Ketertelusuran dan Perhitungan Kandungan Daur Ulang EN 15343" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
+<p>Subbab 16.D membatasi bahasan pada sistem audit dan perhitungan konten daur ulang EN 15343; alokasi neraca massa pada steam cracker kimia dibahas di Bab 12.D. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Ketertelusuran EN 15343 memperkuat klaim mutu saat dipasarkan ke industri merek di Indonesia pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
