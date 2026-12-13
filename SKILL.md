@@ -6,8 +6,8 @@ panduan-menulis-naskah
 <details>
 <summary><strong>A. Tiga peran utama</strong></summary>
 
-- EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan produk.
-- AUDITOR   : Arena Agent — memeriksa, mengaudit, dan melaporkan tanpa mengubah produk.
+- EKSEKUTOR : Gemini (Akun Penulis) — menulis, memperbaiki, memvalidasi, dan menghasilkan naskah di Google Docs dengan membaca Blueprint di GitHub serta Google Drive.
+- AUDITOR   : AI Pihak Ketiga (via Composio MCP) — memeriksa, mengaudit naskah di Google Docs terhadap Blueprint di GitHub serta verifikasi web, dan melaporkan tanpa mengubah produk.
 - OPERATOR  : User (Juragan) — memberikan perintah, meneruskan instruksi dan laporan, keputusan, dan otorisasi.
 
 </details>
@@ -94,7 +94,7 @@ ___
 <details>
 <summary><h2>2. TUJUAN</h2></summary>
 
-Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Inggris American (en-US) di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
+Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Inggris American (en-US) di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Eksekutor dan Auditor; setiap AI atau agen yang bertugas wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
 </details>
 
@@ -264,7 +264,7 @@ ___
 - Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
 - Setiap bab wajib memiliki 4.800 sampai 7.000 kata.
 - Setiap materi wajib dijelaskan secara teknis, terstruktur, rinci, dan mudah dipahami.
-- Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
+- Setiap subbab wajib memenuhi 8 label Brief pada Blueprint-nya, yaitu: Tujuan, Poin bahasan, Definisi & notasi, Rumus & prosedur, Contoh & latihan, Batas Cakupan, Keterkaitan, dan Kesalahan umum (opsional, bila tercantum pada Blueprint).
 - Pada naskah: H1 memuat nama elemen tanpa nomor, H2 memuat judul bab dan didahului angka, H3 memuat judul subbab dan didahului nomor bab lalu huruf urut subbab, misalnya 1.A., 1.B., 2.A. Tingkat keempat tidak memakai judul, melainkan senarai berbutir.
 
 </details>
