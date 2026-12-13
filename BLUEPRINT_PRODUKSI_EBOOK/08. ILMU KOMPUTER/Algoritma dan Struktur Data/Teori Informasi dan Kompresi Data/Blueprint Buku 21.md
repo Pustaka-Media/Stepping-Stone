@@ -250,7 +250,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Mulai dengan p⁽⁰⁾(x) seragam (&gt; 0 untuk semua x). 2) Hitung p(y) dan c(x) = exp(∑_y p(y|x) ln(p(y|x)/p(y))). 3) Perbarui p⁽ᵗ⁺¹⁾(x) = p⁽ᵗ⁾(x)·c(x) / ∑_{x'} p⁽ᵗ⁾(x')·c(x'). 4) Cek batas bawah ∑ p(x) log₂ c(x) dan batas atas max_x log₂ c(x) hingga selisih &lt; ε.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Z-Channel(e = 0,5), mulai dari p⁽⁰⁾ = (0,5; 0,5): D₀ = 0,4150 bit, D₁ = 0,2075 bit; batas bawah I = 0,3113 bit, batas atas max D_x = 0,4150 bit. Setelah satu pembaruan p⁽¹⁾(x) ∝ p⁽⁰⁾(x)·2^{D_x}, diperoleh p⁽¹⁾(0) ≈ 0,536, p⁽¹⁾(1) ≈ 0,464 dan dalam beberapa iterasi konvergen ke p*(1) = 0,4000, C = 0,16993 bit. Latihan: Jalankan 1 iterasi Blahut-Arimoto untuk kanal asimetris p(0|0)=0,8, p(1|1)=0,9 mulai dari p⁽⁰⁾=(0,5; 0,5).</p>
+<p>Pada Z-Channel(e = 0,5), mulai dari p⁽⁰⁾ = (0,5; 0,5): D₀ = 0,4150 bit, D₁ = 0,2075 bit; batas bawah I = 0,3113 bit, batas atas max D_x = 0,4150 bit. Setelah satu pembaruan p⁽¹⁾(x) ∝ p⁽⁰⁾(x)·2^{D_x}, diperoleh p⁽¹⁾(0) ≈ 0,536, p⁽¹⁾(1) ≈ 0,464 dan dalam beberapa iterasi konvergen ke p*(1) = 0,4000, C = log₂(1,25) ≈ 0,32193 bit. Latihan: Jalankan 1 iterasi Blahut-Arimoto untuk kanal asimetris p(0|0)=0,8, p(1|1)=0,9 mulai dari p⁽⁰⁾=(0,5; 0,5).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada algoritma Blahut-Arimoto tanpa kendala biaya; varian dengan kendala biaya masukan rata-rata (constrained capacity) diulas singkat.</p>
 <h4>Keterkaitan</h4>
@@ -325,11 +325,11 @@
 <li>Rujukan: MacKay (2003, ITILA) Bab 9 (Soal 9.10); Cover &amp; Thomas (2006, Ed. 2) Bab 7.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk Z-Channel dengan p(0|1) = e dan p₁ = p(X=1), berlaku p(Y=1) = p₁(1 − e) dan I(X; Y) = H₂(p₁(1 − e)) − p₁ H₂(e). Memaksimalkan terhadap p₁ memberi p₁* = 1 / ((1 − e)(1 + 2^{H₂(e)/(1−e)})) dan C = log₂(1 + (1 − e)·2^{−H₂(e)/(1−e)}).</p>
+<p>Untuk Z-Channel dengan p(0|1) = e dan p₁ = p(X=1), berlaku p(Y=1) = p₁(1 − e) dan I(X; Y) = H₂(p₁(1 − e)) − p₁ H₂(e). Memaksimalkan terhadap p₁ memberi p₁* = 1 / ((1 − e)(1 + 2^{H₂(e)/(1−e)})) dan C = log₂(1 + 2^{−H₂(e)/(1−e)}).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tulis I(p₁) = H₂(p₁(1−e)) − p₁H₂(e). 2) Turunkan dI/dp₁ = (1−e) log₂((1 − p₁(1−e))/(p₁(1−e))) − H₂(e) = 0. 3) Selesaikan p₁* dan substitusikan ke I(p₁*).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Z-Channel dengan e = 0,5: H₂(0,5) = 1, sehingga 2^{H₂(e)/(1−e)} = 2^{1/0,5} = 4. Diperoleh p₁* = 1 / (0,5 × (1 + 4)) = 1 / 2,5 = 0,4000, dan kapasitasnya C = log₂(1 + 0,5 × 0,25) = log₂(1,125) ≈ 0,16993 bit (lebih tinggi daripada p₁ = 0,5 yang hanya memberi 0,1613 bit!). Latihan: Hitung p₁* dan C saat e → 1 (mendekati 1) dan verifikasi bahwa p₁* → 1/e · ... → 1/(e·...) = 1/e? Cek limit p₁* saat e → 1.</p>
+<p>Untuk Z-Channel dengan e = 0,5: H₂(0,5) = 1, sehingga 2^{H₂(e)/(1−e)} = 2^{1/0,5} = 4. Diperoleh p₁* = 1 / (0,5 × (1 + 4)) = 1 / 2,5 = 0,4000, dan kapasitasnya C = log₂(1 + 0,25) = log₂(1,25) ≈ 0,32193 bit (lebih tinggi daripada p₁ = 0,5 yang hanya memberi I(X; Y) = H₂(0,25) − 0,5 = 0,31128 bit!). Latihan: Gunakan notasi ε untuk peluang transisi salah pada Z-Channel, lalu hitung limit p₁* saat ε → 1 dan tunjukkan bahwa p₁* → 1/e_Euler ≈ 0,3679 (dengan e_Euler ≈ 2,71828).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada Z-Channel sebagai prototipe kanal asimetris (seperti komunikasi optik OOK atau memori Flash); kanal asimetris umum memakai Blahut-Arimoto (Bab 2.E).</p>
 <h4>Keterkaitan</h4>
@@ -612,7 +612,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tetapkan R &lt; C dan pilih R' ∈ (R, C). 2) Bangkitkan buku kode pada laju R' dengan p*(x) dan n cukup besar sehingga 1/n &lt; R' − R dan P_e^(n) ≤ ε/2. 3) Pilih C* terbaik lalu buang separuh kata kode terburuk sehingga laju ≥ R dan λ_max ≤ ε.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Z-channel(e = 0,5), distribusi seragam hanya memberi I(X;Y) = 0,16096 bit, sedangkan p*(1) = 0,4 memberi C ≈ 0,16993 bit. Jika buku kode dibangkitkan secara seragam alih-alih p*(1) = 0,4, pembuktian acak gagal mencapai laju di antara 0,16096 dan 0,16993 bit. Latihan: Jelaskan urutan kuantifikasi ε, δ, dan n dalam bukti formal agar tidak melingkar.</p>
+<p>Pada Z-channel(e = 0,5), distribusi seragam hanya memberi I(X;Y) = 0,31128 bit, sedangkan p*(1) = 0,4 memberi C = log₂(1,25) ≈ 0,32193 bit. Jika buku kode dibangkitkan secara seragam alih-alih p*(1) = 0,4, pembuktian acak gagal mencapai laju di antara 0,31128 dan 0,32193 bit. Latihan: Jelaskan urutan kuantifikasi ε, δ, dan n dalam bukti formal agar tidak melingkar.</p>
 <h4>Batas Cakupan</h4>
 <p>Bukti ini menjamin eksistensi, bukan memberi algoritma pencarian deterministik yang efisien untuk menemukan C*.</p>
 <h4>Keterkaitan</h4>
@@ -759,7 +759,7 @@
 <li>Kode berpanjang variabel dengan umpan balik (Burnashev exponent): peluruhan galat lebih cepat daripada eksponen bola-pengepakan tanpa umpan balik.</li>
 <li>Skema Schalkwijk-Kailath (1966) pada AWGN: mengirim ulang selisih estimasi MMSE melalui umpan balik memberi peluruhan galat ganda-eksponensial (doubly exponential) terhadap n.</li>
 <li>Kompromi skema umpan balik praktis: sensitivitas terhadap derau pada kanal balik dan batasan daya puncak.</li>
-<li>Rujukan: Schalkwijk &amp; Kailath (1966, A Coding Scheme for Additive Noise Channels with Feedback, IEEE Trans. Inf. Theory 12(2):172–182); Cover &amp; Thomas (2006, Ed. 2) Bab 17 (Soal) &amp; Bab 9.</li>
+<li>Rujukan: Schalkwijk &amp; Kailath (1966, A Coding Scheme for Additive Noise Channels with Feedback, IEEE Trans. Inf. Theory 12(2):172–182); El Gamal &amp; Kim (2011) Bab 17 §17.2.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada kanal AWGN berkapasitas C dengan umpan balik sempurna, skema Schalkwijk-Kailath memetakan pesan W ke titik PAM θ ∈ [−0,5, 0,5] lalu pada setiap langkah mengirimkan galat estimasi penerima yang diskalakan. Dengan n penggunaan kanal, peluang galat meluruh ganda-eksponensial ~ exp(−a·exp(b·n)), jauh lebih cepat daripada eksponensial tunggal exp(−n·E(R)) tanpa umpan balik.</p>
@@ -813,7 +813,7 @@
 <li>Batas Gallager (1968): P_e^(n) ≤ 2^(−n·E_r(R)) dengan E_r(R) = max_{p(x)} max_{0≤ρ≤1} [E₀(ρ, p) − ρ·R].</li>
 <li>Definisi E₀(ρ, p) = −log₂ Σ_y (Σ_x p(x)·p(y|x)^(1/(1+ρ)))^(1+ρ).</li>
 <li>Sifat dasar E₀(ρ, p): E₀(0, p) = 0, turunan di ρ = 0 sama dengan I(X;Y), dan cekung terhadap ρ.</li>
-<li>Rujukan: Gallager (1968) Bab 5 §5.6; Cover &amp; Thomas (2006, Ed. 2) Bab 7.</li>
+<li>Rujukan: Gallager (1968) Bab 5 §5.6; Csiszár &amp; Körner (2011, Ed. 2) Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Dengan menaikkan rasio likelihood ke pangkat s = 1/(1 + ρ) untuk ρ ∈ [0, 1], Gallager memperoleh batas atas P_e^(n) ≤ (M − 1)^ρ · Σ_y (Σ_x p(x)·p(y|x)^(1/(1+ρ)))^(1+ρ) untuk n = 1, lalu menurunkannya ke blok n i.i.d. menjadi 2^(−n(E₀(ρ,p) − ρR)). Eksponen pengkodean acak E_r(R) bernilai positif tepat untuk semua 0 ≤ R &lt; C.</p>
@@ -870,7 +870,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cari ρ* ≥ 0 yang memaksimalkan E₀(ρ, p*) − ρR. 2) Untuk BSC(p), hitung δ_ρ = p^(1/(1+ρ)) / (p^(1/(1+ρ)) + (1−p)^(1/(1+ρ))) sehingga R = 1 − H₂(δ_ρ) dan E_sp(R) = D(δ_ρ || p). 3) Cek apakah ρ* ≤ 1 (jika ya, E(R) eksak).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BSC(0,11) dan R = 0,25 bit (&gt; R_crit = 0,1731), terdapat δ_ρ ≈ 0,2145 sehingga 1 − H₂(0,2145) = 0,25 dan E_sp(0,25) = E_r(0,25) = D(0,2145 || 0,11) ≈ 0,0641 bit. Artinya kode terbaik mana pun untuk laju 0,25 di BSC(0,11) pasti memiliki peluruhan galat asimtotik persis 2^(−0,0641·n). Latihan: Mengapa pada BEC(e), E_sp(R) bernilai ∞ untuk R &lt; 1 − e?</p>
+<p>Pada BSC(0,11) dan R = 0,25 bit (&gt; R_crit = 0,1731), terdapat δ_ρ ≈ 0,2145 sehingga 1 − H₂(0,2145) = 0,25 dan E_sp(0,25) = E_r(0,25) = D(0,2145 || 0,11) ≈ 0,0651 bit. Artinya kode terbaik mana pun untuk laju 0,25 di BSC(0,11) pasti memiliki peluruhan galat asimtotik persis 2^(−0,0651·n). Latihan: Mengapa pada BEC(e), E_sp(R) bernilai ∞ untuk R &lt; 1 − e?</p>
 <h4>Batas Cakupan</h4>
 <p>Faktor sub-eksponensial (polinomial terhadap n) diabaikan dalam definisi E(R) asimtotik; analisis presisi hingga orde n⁻¹/² dibahas pada Bab 18.</p>
 <h4>Keterkaitan</h4>
@@ -895,7 +895,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung jarak Bhattacharyya antara simbol x dan x': B(x, x') = Σ_y √(p(y|x)p(y|x')). 2) Evaluasi E_x(ρ, p) untuk ρ ≥ 1. 3) Maksimalkan E_x(ρ, p) − ρR atas ρ ≥ 1 dan p(x).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BSC(0,11) saat R → 0, batas pengkodean acak hanya memberi E_r(0) = E₀(1) ≈ 0,2989 bit, sedangkan batas expurgated memberi E_ex(0) = −0,5·log₂(4 × 0,11 × 0,89) ≈ 0,6836 bit (lebih dari dua kali lipat!). Latihan: Jelaskan hubungan antara koefisien 1/2 pada −0,5·log₂(4p(1−p)) dengan batas Plotkin pada jarak Hamming minimum.</p>
+<p>Pada BSC(0,11) saat R → 0, batas pengkodean acak hanya memberi E_r(0) = E₀(1) ≈ 0,2989 bit, sedangkan batas expurgated memberi E_ex(0) = −0,5·log₂(4 × 0,11 × 0,89) ≈ 0,6763 bit (lebih dari dua kali lipat!). Latihan: Jelaskan hubungan antara koefisien 1/2 pada −0,5·log₂(4p(1−p)) dengan batas Plotkin pada jarak Hamming minimum.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konstruksi eksistensi teoretis untuk DMC; jarak minimum kode aljabar eksplisit (BCH, Reed-Solomon) dibahas pada buku terpisah.</p>
 <h4>Keterkaitan</h4>
@@ -920,7 +920,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung E_r(R) untuk laju target R &lt; C. 2) Taksir n_min ≈ −log₂(ε) / E_r(R). 3) Bandingkan n_min pada R₁ = 0,5C dan R₂ = 0,85C untuk target ε = 10⁻⁶.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada BSC(0,11) (C ≈ 0,5001), untuk mencapai P_e ≈ 10⁻⁶ (−log₂(10⁻⁶) ≈ 19,93 bit) pada R = 0,25 (E ≈ 0,0641), dibutuhkan n ≈ 19,93 / 0,0641 ≈ 311 penggunaan kanal. Jika laju dinaikkan ke R = 0,40 (E_r ≈ 0,0119), panjang blok melonjak menjadi n ≈ 19,93 / 0,0119 ≈ 1675 penggunaan kanal (lebih dari 5× lebih panjang!). Latihan: Hitung rasio panjang blok jika target galat diperketat dari 10⁻⁴ ke 10⁻⁸ pada laju tetap.</p>
+<p>Pada BSC(0,11) (C ≈ 0,5001), untuk mencapai P_e ≈ 10⁻⁶ (−log₂(10⁻⁶) ≈ 19,93 bit) pada R = 0,25 (E ≈ 0,0651), dibutuhkan n ≈ 19,93 / 0,0651 ≈ 306 penggunaan kanal. Jika laju dinaikkan ke R = 0,40 (E_r = D(0,1461 || 0,11) ≈ 0,0088 bit), panjang blok melonjak menjadi n ≈ 19,93 / 0,0088 ≈ 2265 penggunaan kanal (~7,4× lebih panjang!). Latihan: Hitung rasio panjang blok jika target galat diperketat dari 10⁻⁴ ke 10⁻⁸ pada laju tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Taksiran ini mengabaikan koreksi orde pertama √n dari dispersi kanal yang penting saat n &lt; 1000 (akan disempurnakan di Bab 18).</p>
 <h4>Keterkaitan</h4>
@@ -931,7 +931,7 @@
 </details>
 <details>
 <summary><h2>Bab 8: Teorema Pemisahan Sumber-Kanal (Source-Channel Separation)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyatukan teori kompresi data (Buku 20) dengan teori pengkodean kanal (Buku 21): membuktikan bahwa pemisahan menjadi enkoder sumber dan enkoder kanal optimal secara asimtotik untuk sistem titik-ke-titik, sekaligus menelaah kasus pengecualiannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan teori kompresi data (Buku 18–19) dengan teori pengkodean kanal (Buku 21): membuktikan bahwa pemisahan menjadi enkoder sumber dan enkoder kanal optimal secara asimtotik untuk sistem titik-ke-titik, sekaligus menelaah kasus pengecualiannya.</p>
 <details>
 <summary><h3>A. Pernyataan dan Pembuktian Teorema Pemisahan Sumber-Kanal</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -953,7 +953,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk sumber ergodik stasioner dan DMC titik-ke-titik dengan blok tak terbatas (n → ∞).</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan seluruh materi Buku 20 (kompresi) dengan Bab 3–7 Buku 21.</p>
+<p>Menghubungkan seluruh materi Buku 18–19 (kompresi) dengan Bab 3–7 Buku 21 (dan fondasi koreksi galat Buku 20).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira pemisahan sumber-kanal membuat desain terpadu (JSCC) tidak pernah berguna; pada panjang blok pendek, kanal multi-pengguna, atau latensi ketat, desain terpadu dapat mengungguli desain terpisah.</p>
 </details>
@@ -978,7 +978,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada sumber memori-nol dengan ukuran distorsi aditif per-simbol; penyandian video adaptif modern dibahas di tingkat aplikasi.</p>
 <h4>Keterkaitan</h4>
-<p>Menjembatani Rate-Distortion (Buku 20) dengan kanal AWGN (Bab 10).</p>
+<p>Menjembatani Rate-Distortion (Buku 18–19) dengan kanal AWGN (Bab 10).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira pengiriman analog langsung X = √(P/σ²)·V selalu suboptimal; untuk sumber Gaussian dan kanal AWGN dengan κ = 1 (bandwidth match), transmisi analog murni tanpa kode digital ternyata mencapai D_min = σ²/(1 + SNR) secara eksak!</p>
 </details>
@@ -1024,7 +1024,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Periksa 4 asumsi pemisahan: titik-ke-titik, stasioner ergodik, panjang blok n → ∞, sumber independen antar-pengirim. 2) Jika satu asumsi dilanggar, bandingkan kinerja JSCC dengan pemisahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam contoh klasik Cover-El Gamal-Salehi (1980), dua pengirim mengamati bit berkorelasi (U, V) dengan P(U=V=0)=P(U=0,V=1)=P(U=1,V=0)=1/3, sehingga H(U,V) = log₂ 3 ≈ 1,585 bit, dan mengirim ke MAC biner penjumlah Y = X₁ + X₂ dengan batas kapasitas total hanya 1,5 bit. Arsitektur terpisah (Slepian-Wolf + MAC) gagal karena 1,585 &gt; 1,5, namun JSCC X₁ = U, X₂ = V mengirimnya tanpa galat dengan mengawetkan korelasi masukan! Latihan: Mengapa sumber berkorelasi pada MAC mematahkan pemisahan?</p>
+<p>Dalam contoh klasik Cover-El Gamal-Salehi (1980), dua pengirim mengamati bit berkorelasi (U, V) dengan P(U=V=0)=P(U=0,V=1)=P(U=1,V=0)=1/3, sehingga H(U,V) = log₂ 3 ≈ 1,585 bit, dan mengirim ke MAC biner penjumlah Y = X₁ + X₂ dengan batas kapasitas total hanya 1,5 bit. Arsitektur terpisah (Slepian-Wolf + MAC) gagal karena 1,585 &gt; 1,5, namun JSCC X₁ = U, X₂ = 1 − V memetakan (0,1) → Y = 0, (0,0) → Y = 1, dan (1,0) → Y = 2 secara satu-ke-satu sehingga terkirim tanpa galat! Latihan: Mengapa sumber berkorelasi pada MAC mematahkan pemisahan?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada identifikasi batas berlakunya teorema pemisahan; rincian daerah kapasitas MAC dan Slepian-Wolf dikupas pada Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1128,7 +1128,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tetapkan PDF referensi φ ~ N(0, K). 2) Tulis 0 ≤ D(f || φ) = ∫ f log₂(f/φ) dx = −h(f) − ∫ f log₂ φ dx. 3) Gunakan kesamaan momen orde kedua E_f[XXᵀ] = E_φ[XXᵀ] = K untuk mengganti f dengan φ di integral kedua. 4) Simpulkan h(f) ≤ h(φ).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bandingkan tiga distribusi dengan varians sama persis σ² = 1: (1) Gaussian N(0,1) memiliki h = 2,0471 bit; (2) Uniform(−√3, √3) memiliki h = log₂(2√3) ≈ 1,7925 bit; (3) Laplace(b = 1/√2) memiliki h = log₂(e√2) ≈ 1,9420 bit. Semuanya di bawah 2,0471 bit! Latihan: Buktikan dengan metode pengali Lagrange bahwa distribusi dengan batas support [a, b] tanpa kendala varians yang memaksimalkan h(X) adalah Uniform(a, b).</p>
+<p>Bandingkan tiga distribusi dengan varians sama persis σ² = 1: (1) Gaussian N(0,1) memiliki h = 2,0471 bit; (2) Uniform(−√3, √3) memiliki h = log₂(2√3) ≈ 1,7925 bit; (3) Laplace(b = 1/√2) memiliki h = log₂(e√2) ≈ 1,9427 bit. Semuanya di bawah 2,0471 bit! Latihan: Buktikan dengan metode pengali Lagrange bahwa distribusi dengan batas support [a, b] tanpa kendala varians yang memaksimalkan h(X) adalah Uniform(a, b).</p>
 <h4>Batas Cakupan</h4>
 <p>Kendala yang diasumsikan adalah momen kedua E[X²] ≤ P; untuk kendala amplitudo puncak |X| ≤ A, distribusi pemaksimal entropi adalah seragam, bukan Gaussian.</p>
 <h4>Keterkaitan</h4>
@@ -1436,7 +1436,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung C/N₀ = EIRP − L_tot + (G/T) + 228,6 dB-Hz. 2) Hitung (E_b/N₀)_terima = C/N₀ − 10·log₁₀(R_b). 3) Hitung η = R_b / W dan (E_b/N₀)_min(η). 4) Tentukan selisih margin fisik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah satelit memiliki C/N₀ = 70 dB-Hz dan harus mengirim R_b = 10 Mbps (10·log₁₀(10⁷) = 70 dB-Hz) di pita W = 5 MHz (η = 2 bps/Hz). Diperoleh (E_b/N₀)_terima = 70 − 70 = 0,0 dB. Karena batas Shannon untuk η = 2 bps/Hz adalah +1,76 dB, margin Shannon bernilai −1,76 dB: tautan ini mustahil secara fisika informasi! Agar layak dengan margin kode +2 dB di atas batas Shannon (butuh 3,76 dB), laju harus diturunkan ke ≤ 4,2 Mbps atau lebar pita diperluas. Latihan: Hitung laju maksimum teoretis jika C/N₀ = 70 dB-Hz dan W = 5 MHz.</p>
+<p>Sebuah satelit memiliki C/N₀ = 70 dB-Hz dan harus mengirim R_b = 10 Mbps (10·log₁₀(10⁷) = 70 dB-Hz) di pita W = 5 MHz (η = 2 bps/Hz). Diperoleh (E_b/N₀)_terima = 70 − 70 = 0,0 dB. Karena batas Shannon untuk η = 2 bps/Hz adalah +1,76 dB, margin Shannon bernilai −1,76 dB: tautan ini mustahil secara fisika informasi! Agar layak dengan margin SNR +2 dB pada W = 5 MHz (SNR = 2 diturunkan oleh margin 2 dB menjadi 2/10^{0,2} ≈ 1,262), laju maksimum adalah 5·log₂(1 + 1,262) ≈ 5,89 Mbps (atau bila diturunkan ke R_b = 4,2 Mbps dengan η = 0,84 bps/Hz, batas Shannon turun ke −0,27 dB sehingga (E_b/N₀)_terima = 3,77 dB memberi margin ~4,04 dB). Latihan: Hitung laju maksimum teoretis (margin 0 dB) jika C/N₀ = 70 dB-Hz dan W = 5 MHz (kunci: C = 5·log₂(1 + 2) ≈ 7,92 Mbps).</p>
 <h4>Batas Cakupan</h4>
 <p>Menggunakan model kanal AWGN ruang bebas tanpa fading multipath; fading dan outage dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
@@ -1717,7 +1717,7 @@
 <li>Kanal sintetis pertama (buruk): W⁻(y₁, y₂ | u₁) = (1/2)·Σ_{u₂∈{0,1}} W(y₁ | u₁⊕u₂)·W(y₂ | u₂).</li>
 <li>Kanal sintetis kedua (baik, dengan u₁ diketahui): W⁺(y₁, y₂, u₁ | u₂) = (1/2)·W(y₁ | u₁⊕u₂)·W(y₂ | u₂).</li>
 <li>Konservasi kapasitas dan polarisasi satu langkah: I(W⁻) + I(W⁺) = 2·I(W), dengan I(W⁻) ≤ I(W) ≤ I(W⁺).</li>
-<li>Rujukan: Arıkan (2009, Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels, IEEE Trans. Inf. Theory 55(7):3051–3073); MacKay (2003) / literatur modern.</li>
+<li>Rujukan: Arıkan (2009, Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels, IEEE Trans. Inf. Theory 55(7):3051–3073); Şaşoğlu (2012, Polarization and Polar Codes, Found. Trends Commun. Inf. Theory 8(4):259–381).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Dengan aturan rantai informasi bersama pada bijeksi (U₁, U₂) ↔ (X₁, X₂), berlaku I(U₁, U₂; Y₁, Y₂) = I(U₁; Y₁, Y₂) + I(U₂; Y₁, Y₂, U₁) = I(W⁻) + I(W⁺) = 2·I(W). Transformasi ini tidak menciptakan maupun membuang kapasitas total, melainkan menggeser keandalan ke satu kanal lebih kuat (W⁺) dan satu lebih lemah (W⁻).</p>
@@ -1742,7 +1742,7 @@
 <li>Definisi parameter Bhattacharyya B-DMC simetris: Z(W) = Σ_{y∈Y} √(W(y|0)·W(y|1)) ∈ [0, 1].</li>
 <li>Hubungan invers dengan keandalan: Z(W) ≈ 0 berarti kanal nyaris tanpa galat (I(W) ≈ 1); Z(W) ≈ 1 berarti kanal nyaris murni derau (I(W) ≈ 0).</li>
 <li>Relasi rekursif Arıkan: Z(W⁺) = Z(W)² (eksak untuk semua B-DMC) dan Z(W)√(2−Z(W)²) ≤ Z(W⁻) ≤ 2·Z(W) − Z(W)² (kesamaan tepat di BEC).</li>
-<li>Rujukan: Arıkan (2009, IEEE Trans. Inf. Theory 55(7):3051–3073) Proposisi 5; Richardson &amp; Urbanke (2008).</li>
+<li>Rujukan: Arıkan (2009, IEEE Trans. Inf. Theory 55(7):3051–3073) Proposisi 5; Tal &amp; Vardy (2013, How to Construct Polar Codes, IEEE Trans. Inf. Theory 59(10):6562–6582).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Menghitung kapasitas eksak I(W_N^(i)) untuk N = 2ⁿ besar pada BSC atau BI-AWGN mahal secara komputasi karena ukuran alfabet keluaran membengkak kuadratik di setiap langkah. Arıkan memantau batas atas Bhattacharyya Z(W) secara efisien melalui pohon biner kedalaman n = log₂ N dengan pembaruan dua baris Z⁺ = Z² dan Z⁻ ≈ 2Z − Z².</p>
@@ -1799,7 +1799,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pilih panjang N = 2ⁿ dan jumlah bit informasi k (laju R = k/N). 2) Hitung keandalan N sub-kanal (Z_N^(i) atau GA) dan pilih k indeks terbaik sebagai A. 3) Isi u_A = pesan, u_{Aᶜ} = 0. 4) Lakukan log₂ N tahap XOR berpasangan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk kode Polar (N=4, k=2) pada BEC(0,5) dari contoh 14.B, dua indeks terbaik (0-indeks) adalah {2, 3} (yaitu u₂, u₃ bebas; u₀ = u₁ = 0 beku). Jika pesan adalah (1, 0), maka u = (0, 0, 1, 0). Menggunakan G₄ = F^(⊗2) (tanpa bit-reversal atau dengan bit-reversal): tahap 1 XOR memberi (0,0,1,1), tahap 2 memberi x = (1,1,1,0) (hanya 4 operasi XOR!). Latihan: Gambarkan sirkuit kupu-kupu untuk N = 8 dan hitung jumlah gerbang XOR totalnya.</p>
+<p>Untuk kode Polar (N=4, k=2) pada BEC(0,5) dari contoh 14.B, dua indeks terbaik (0-indeks) adalah {2, 3} (yaitu u₂, u₃ bebas; u₀ = u₁ = 0 beku). Jika pesan adalah (1, 0), maka u = (0, 0, 1, 0). Menggunakan G₄ = F^(⊗2) tanpa bit-reversal (aturan kupu-kupu (a, b) ↦ (a ⊕ b, b)): tahap 1 memberi (0,0,1,0), tahap 2 memberi x = (1,0,1,0) — hanya 4 operasi XOR (atau jika memakai bit-reversal B₄·F^(⊗2), u·B₄ = (0,1,0,0) menghasilkan x = (1,1,0,0)). Latihan: Gambarkan sirkuit kupu-kupu untuk N = 8 dan hitung jumlah gerbang XOR totalnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Kode Polar alami berpanjang N = 2ⁿ; teknik rate-matching (puncturing/shortening) untuk panjang N sembarang seperti di 5G NR dibahas secara ringkas.</p>
 <h4>Keterkaitan</h4>
@@ -2029,7 +2029,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tetapkan P̄/N₀. 2) Cari ambang g₀ dari ∫_{g₀}^∞ (1/g₀ − 1/g)f(g) dg = P̄/N₀. 3) Hitung C = E_{g≥g₀}[log₂(g/g₀)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Rayleigh SNR rata-rata 0 dB, g₀ ≈ 0,506 memberi kapasitas ~0,69 bps/Hz, mengalahkan CSIR-only (~0,59 bps/Hz). Latihan: Mengapa keuntungan water-filling waktu menyusut di SNR tinggi?</p>
+<p>Pada kanal kompleks Rayleigh dengan SNR rata-rata 0 dB (SNR = 1), solusi KKT e^(−g₀)/g₀ − E₁(g₀) = 1 memberi ambang g₀ ≈ 0,394 dengan kapasitas C_WF = E₁(0,394)/ln 2 ≈ 1,029 bps/Hz, mengalahkan CSIR-only (e·E₁(1)/ln 2 ≈ 0,860 bps/Hz) bahkan melampaui kanal AWGN pada SNR yang sama (1,000 bps/Hz). Latihan: Mengapa keuntungan water-filling waktu menyusut di SNR tinggi?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan CSIT sempurna tanpa jeda umpan balik dan buffer tak terbatas.</p>
 <h4>Keterkaitan</h4>
@@ -2222,7 +2222,7 @@
 <ul>
 <li>Aproksimasi Normal (PPV 2010): R*(n, ε) = C − √(V/n)·Q⁻¹(ε) + O((log n)/n).</li>
 <li>Dispersi V_BEC = e(1−e); V_BSC = p(1−p)[log₂((1−p)/p)]²; V_AWGN = (P(P+2N)/(2(P+N)²))·(log₂ e)².</li>
-<li>Rujukan: Polyanskiy, Poor &amp; Verdú (2010, IEEE Trans. Inf. Theory 56(5):2307–2359); Cover &amp; Thomas (2006) Bab 7.</li>
+<li>Rujukan: Polyanskiy, Poor &amp; Verdú (2010, IEEE Trans. Inf. Theory 56(5):2307–2359); Tan (2014, Asymptotic Estimates in Information Theory with Non-Vanishing Error Probabilities, Found. Trends Commun. Inf. Theory 11(1–2):1–184).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada panjang blok berhingga n, varians kerapatan informasi i(X; Y) menghasilkan penalti laju sebesar √(V/n)·Q⁻¹(ε) di bawah kapasitas asimtotik C (ditambah suku kecil O((log n)/n)).</p>
@@ -2316,7 +2316,7 @@
 <p>Merangkum kesatuan Hukum Sumber H(S) dan Kapasitas C serta menghubungkan kompleksitas dekoding ke kelas kompleksitas P vs NP.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sintesis Buku 20–21: Entropi H(S) membatasi kompresi, Kapasitas C membatasi transmisi andal, dan H(S) &lt; C menyatukan keduanya.</li>
+<li>Sintesis Buku 18–21: Entropi H(S) membatasi kompresi (Buku 18–19), kode koreksi galat nyata dibangun di Buku 20, sedangkan Kapasitas C membatasi transmisi andal (Buku 21) dengan H(S) &lt; C menyatukan keduanya.</li>
 <li>Jembatan ke Teori Komputasi: dekoding kode linier umum adalah NP-complete (Berlekamp-McEliece-van Tilborg 1978), sehingga kode modern (Polar O(N log N), LDPC BP) hadir untuk menaklukkan kompleksitas waktu polinomial.</li>
 <li>Rujukan: Cover &amp; Thomas (2006) Bab 14; Sipser (2012, Introduction to the Theory of Computation, Ed. 3, ISBN 978-1133187790) Bab 1 &amp; Bab 7.</li>
 </ul>
