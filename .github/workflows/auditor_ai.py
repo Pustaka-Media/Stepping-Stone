@@ -6,8 +6,26 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-PRIMARY_MODEL = "gemini-4-hydrogen"
-FALLBACK_MODEL = "gemini-3.8-flash"
+MODEL_PRIORITY = [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-2.5-flash-lite",
+]
+
+NO_TEMPERATURE_MODELS = {
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+}
+
+NO_THINKING_LEVEL_MODELS = {
+    "gemini-2.5-flash-lite",
+}
 
 
 def run_cmd(cmd: list[str]) -> tuple[int, str]:
@@ -34,11 +52,9 @@ def collect_api_keys() -> list[tuple[str, str]]:
 
 def resolve_models() -> list[str]:
     choice = (os.environ.get("INPUT_MODEL", "") or "auto").strip().lower()
-    if choice == FALLBACK_MODEL:
-        return [FALLBACK_MODEL]
-    if choice == PRIMARY_MODEL:
-        return [PRIMARY_MODEL]
-    return [PRIMARY_MODEL, FALLBACK_MODEL]
+    if choice in MODEL_PRIORITY:
+        return [choice]
+    return list(MODEL_PRIORITY)
 
 
 def get_diff_range() -> tuple[str, str]:
@@ -67,13 +83,10 @@ def find_target_files() -> list[str]:
 
 
 def build_generation_config(model_id: str, use_thinking: bool) -> dict:
-    # Gemini 3.8 Flash tidak mendukung parameter temperature; gunakan thinkingConfig saja
-    if model_id == FALLBACK_MODEL:
-        if use_thinking:
-            return {"thinkingConfig": {"thinkingLevel": "high"}}
-        return {}
-    cfg: dict = {"temperature": 0.2}
-    if use_thinking:
+    cfg: dict = {}
+    if model_id not in NO_TEMPERATURE_MODELS:
+        cfg["temperature"] = 0.2
+    if use_thinking and model_id not in NO_THINKING_LEVEL_MODELS:
         cfg["thinkingConfig"] = {"thinkingLevel": "high"}
     return cfg
 
@@ -82,8 +95,9 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
     last_err = ""
     for model_id in models:
         api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+        thinking_modes = (False,) if model_id in NO_THINKING_LEVEL_MODELS else (True, False)
         for key_name, api_key in keys:
-            for use_thinking in (True, False):
+            for use_thinking in thinking_modes:
                 gen_cfg = build_generation_config(model_id, use_thinking)
                 payload: dict = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
                 if gen_cfg:
@@ -146,7 +160,7 @@ def main() -> int:
         print("ERROR: Tidak ada GEMINI_API_KEY_01..54 yang terpasang di Secrets.", file=sys.stderr)
         return 1
     models = resolve_models()
-    print(f"Urutan rotasi key ({len(keys)} key, mulai dari {keys[0][0]}), model: {models}")
+    print(f"Urutan rotasi key ({len(keys)} key, mulai dari {keys[0][0]}), prioritas model: {models}")
     targets = find_target_files()
     if not targets:
         print("Tidak ada berkas BLUEPRINT_PRODUKSI_EBOOK/*.md yang berubah untuk diaudit.")
