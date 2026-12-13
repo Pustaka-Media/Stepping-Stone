@@ -104,7 +104,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan struktur linear Buku 01 sebagai blok pembangun sebelum melangkah ke struktur indeks bercabang atau algoritma graf.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saat merancang penjadwal proses, array dinamis dan circular deque di Buku 01 menangani antrean FIFO/LIFO berkecepatan konstan O(1). Ketika kebutuhan berubah menjadi 'ambil tugas berprioritas tertinggi', sistem beralih ke Binary Heap di Buku 03. Ketika perlu pencarian kunci O(1) rata-rata, sistem memakai Hash Table di Buku 02. Latihan: Jelaskan mengapa materi Binary Search Tree tidak dimasukkan ke dalam Buku 01 meskipun memakai pointer antar-simpul seperti Linked List.</p>
+<p>Saat merancang penjadwal proses, array dinamis dan circular deque di Buku 01 menangani antrean FIFO/LIFO O(1). Namun untuk N = 1.000.000 entri, pencarian kunci di array/linked list butuh ~500.000 langkah rata-rata, sehingga sistem beralih ke Hash Table (Buku 02, O(1)) atau Binary Heap (Buku 03, log2(10^6) ≈ 20 langkah) untuk prioritas tertinggi. Latihan: Jelaskan mengapa materi Binary Search Tree tidak dimasukkan ke dalam Buku 01 meskipun memakai pointer antar-simpul seperti Linked List.</p>
 <h4>Batas Cakupan</h4>
 <p>Berperan sebagai peta navigasi kurikulum; tidak mengajarkan materi pohon, graf, atau tabel hash secara mendalam.</p>
 <h4>Keterkaitan</h4>
@@ -218,7 +218,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Prefix Sum dan Difference Array 1D di atas array statik; struktur dinamis Fenwick/Segment Tree untuk pembaruan dan kueri campur berada di Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi teknik manipulasi array Bab 2 sebelum masuk ke alokasi dinamis pada Bab 3. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.</p>
+<p>Melengkapi teknik manipulasi array Bab 2 sebelum masuk ke alokasi dinamis pada Bab 3. Sumber: Antti Laaksonen, Competitive Programmer's Handbook (2018) Bab 9; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa memakai P berukuran n + 1 dengan P[0] = 0 sehingga harus menulis kondisi khusus if (L == 0) di setiap kueri dan rawan off-by-one.</p>
 </details>
@@ -1162,7 +1162,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>push_front(x): if size == N: resize(2*N); head = (head - 1 + N) % N; buf[head] = x; size += 1. pop_back(): tail = (tail - 1 + N) % N; val = buf[tail]; size -= 1; return val.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misal N = 4, head = 0, tail = 2, isi [10, 20, _, _]. push_front(5) memundurkan head = (0 - 1 + 4) % 4 = 3 dan menaruh 5 di buf[3]. Jika dipanggil push_back(30) lalu push_back(40) (penuh, size=4), push_front(1) memicu resize ke N = 8 dengan urutan baru [5, 10, 20, 30, 40, _, _, _], head = 0, tail = 5. Latihan: Mengapa saat resize dari N ke 2N elemen tidak boleh disalin mentah indeks-per-indeks tanpa membuka putaran (unwrapping) dari head?</p>
+<p>Misal N = 4, head = 0, tail = 2, isi [10, 20, _, _]. push_front(5) memundurkan head = (0 - 1 + 4) % 4 = 3 dan menaruh 5 di buf[3] (size = 3). push_back(30) menaruh 30 di buf[2], tail = 3 (penuh, size = 4, isi fisik [10, 20, 30, 5]). Pemanggilan push_back(40) memicu resize ke N = 8 dengan membuka putaran dari head = 3 menjadi [5, 10, 20, 30, 40, _, _, _], head = 0, tail = 5. Latihan: Mengapa saat resize dari N ke 2N elemen tidak boleh disalin mentah indeks-per-indeks tanpa membuka putaran (unwrapping) dari head?</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas array melingkar dinamis dengan amortisasi O(1); varian tanpa pembagian modulo memakai masking 2^k seperti Bab 10.C.</p>
 <h4>Keterkaitan</h4>
@@ -1691,7 +1691,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Invarian: panjang teks = N - (gap_end - gap_start). Sisip karakter c: jika gap penuh, perbesar celah O(n); lalu buf[gap_start++] = c. Hapus mundur (Backspace): gap_start = max(0, gap_start - 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Buffer berkapasitas 10 menampung kata 'HALO' dengan kursor di indeks 2: ['H','A', _, _, _, _, 'L','O'] (gap_start=2, gap_end=6). Mengetik 'I' dan 'J' langsung mengisi indeks 2 dan 3 dalam O(1) -&gt; ['H','A','I','J', _, _, 'L','O'] tanpa menggeser 'L' dan 'O'. Latihan: Berapa banyak pergeseran karakter jika kursor berpindah dari indeks 1.000 ke indeks 950 pada Gap Buffer?</p>
+<p>Buffer berkapasitas 8 menampung kata 'HALO' dengan kursor di indeks 2: ['H','A', _, _, _, _, 'L','O'] (gap_start=2, gap_end=6). Mengetik 'I' dan 'J' langsung mengisi indeks 2 dan 3 dalam O(1) -&gt; ['H','A','I','J', _, _, 'L','O'] tanpa menggeser 'L' dan 'O'. Latihan: Berapa banyak pergeseran karakter jika kursor berpindah dari indeks 1.000 ke indeks 950 pada Gap Buffer?</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas Gap Buffer dan konsep Rope blok-array linear; Rope berbasis pohon seimbang penuh dibahas di buku struktur pohon.</p>
 <h4>Keterkaitan</h4>
