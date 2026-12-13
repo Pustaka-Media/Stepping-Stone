@@ -2886,7 +2886,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Struktur laporan analisis model 5 unsur: (1) nilai model T(P₀); (2) vektor gradien ∇T(P₀) dan ‖∇T(P₀)‖; (3) arah naik/turun tercepat bersatuan; (4) bidang singgung/linearisasi; (5) verifikasi arah sumbu (1, 0) dan (0, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan titik (2, 1) pada T(x, y) = 100 − x² − 2y² mencatat T = 94, ∇T = (−4, −4), laju maksimum 4√2 ≈ 5,66, arah pendinginan (0,71; 0,71), bidang singgung z = 106 − 4x − 4y, dan cek D_(1,0)T = −4, D_(0,1)T = −4. Latihan: susun poin nilai, gradien, dan arah pendinginan untuk titik (1, 2). Kunci: T(1, 2) = 91, ∇T(1, 2) = (−2, −8), arah pendinginan (1/√17, 4/√17) ≈ (0,24; 0,97).</p>
+  <p>Contoh: laporan titik (2, 1) pada T(x, y) = 100 − x² − 2y² mencatat T = 94, ∇T = (−4, −4), laju maksimum 4√2 ≈ 5,66, arah pendinginan (0,71; 0,71), bidang singgung z = 106 − 4x − 4y, dan cek D_(1,0)T = −4, D_(0,1)T = −4. Latihan: susun poin nilai, gradien, dan arah pendinginan untuk titik (1, 2). Kunci: T(1, 2) = 91, ∇T(1, 2) = (−2, −8), arah pendinginan tercepat (1/√17, 4/√17) ≈ (0,24; 0,97).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan formal; empat bagian itu sudah cukup untuk keperluan belajar.</p>
   <h4>Keterkaitan</h4>
