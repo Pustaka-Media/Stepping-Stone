@@ -129,7 +129,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Uji prefix-free via trie: tolak jika jalur berakhir di simpul internal atau melewati daun. 2. Bandingkan tunda dekode: O(1) bit untuk prefix-free vs berpotensi O(|pesan|) untuk UD non-prefix.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bandingkan C1 = {0, 10, 11} (prefix-free) dengan C2 = {0, 01, 011} (suffix-free UD). Pada aliran '0111111...', dekoder C2 harus menunggu bit '0' berikutnya atau akhir pesan, sedangkan C1 langsung memutus '0', '11', '11', '11' seketika. Latihan: Tunjukkan satu-satunya pemecahan aliran '010101' memakai C2 = {0, 01, 011}.</p>
+<p>Bandingkan C1 = {0, 10, 11} (prefix-free) dengan C2 = {0, 01, 011} (suffix-free UD). Pada aliran '010101...', dekoder C2 yang membaca '01' harus menunggu bit berikutnya untuk memastikan bukan '011', sedangkan C1 langsung memutus '0', '10', '10' seketika. Latihan: Tunjukkan satu-satunya pemecahan aliran '010101' memakai C2 = {0, 01, 011}.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada sifat struktural kata kode; sinkronisasi fisik lapis tautan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -410,7 +410,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Pakai pasangan kunci (bobot, tinggi_subpohon) pada min-heap atau dua antrean. 2. Saat bobot seri, pilih simpul dengan tinggi_subpohon lebih kecil agar simpul gabungan tidak terdorong makin dalam.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk P = [0,40; 0,20; 0,20; 0,10; 0,10]: setelah D+E=0,20, menggabungkan B+C=0,40 lebih dulu (keduanya daun) lalu DE+A=0,60 menghasilkan panjang [2, 2, 2, 3, 3] (l_max = 3). Menggabungkan DE dengan B lalu C memberi [1, 3, 3, 4, 4] (l_max = 4). Keduanya L = 2,200 bit, tetapi variansi [2,2,2,3,3] jauh lebih kecil. Latihan: Hitung variansi Σ p_i (l_i - L)² untuk [2, 2, 2, 3, 3] vs [1, 3, 3, 4, 4] pada distribusi di atas.</p>
+<p>Untuk P = [0,40; 0,20; 0,20; 0,10; 0,10]: setelah D+E=0,20, menggabungkan B+C=0,40 lebih dulu (keduanya daun) lalu DE+A=0,60 menghasilkan panjang [2, 2, 2, 3, 3] (l_max = 3). Menggabungkan DE dengan B lalu C memberi [1, 3, 2, 4, 4] (l_max = 4). Keduanya L = 2,200 bit, tetapi variansi [2,2,2,3,3] jauh lebih kecil. Latihan: Hitung variansi Σ p_i (l_i - L)² untuk [2, 2, 2, 3, 3] vs [1, 3, 2, 4, 4] pada distribusi di atas.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas tie-breaking konstruksi pohon; batas keras L_max dibahas lewat Package-Merge di Bab 5.D.</p>
 <h4>Keterkaitan</h4>
@@ -561,7 +561,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Hitung k dari sisa pembagian (n - 1) oleh (D - 1). 2. Tambahkan k daun berbobot 0. 3. Gabungkan D simpul terkecil secara berulang hingga tersisa 1 akar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk n = 6 simbol [0,30; 0,25; 0,15; 0,12; 0,10; 0,08] dengan D = 3: (6-1) mod 2 = 1 → perlu k = 1 simbol semu (0,00). Langkah 1: gabung (0,00; 0,08; 0,10)=0,18. Langkah 2: gabung (0,12; 0,15; 0,18)=0,45. Langkah 3: gabung (0,25; 0,30; 0,45)=1,00. Panjang [1, 1, 2, 2, 2, 2], L_3 = 1,45 trit/simbol. Latihan: Tentukan k untuk n = 10, D = 4 lalu bangun pohonnya untuk [0,20; 0,15; 0,12; 0,10; 0,10; 0,09; 0,08; 0,07; 0,05; 0,04].</p>
+<p>Untuk n = 6 simbol [0,30; 0,25; 0,15; 0,12; 0,10; 0,08] dengan D = 3: (6-1) mod 2 = 1 → perlu k = 1 simbol semu (0,00). Langkah 1: gabung (0,00; 0,08; 0,10)=0,18. Langkah 2: gabung (0,12; 0,15; 0,18)=0,45. Langkah 3: gabung (0,25; 0,30; 0,45)=1,00. Panjang [1, 1, 2, 2, 3, 3] (simbol semu juga di kedalaman 3), L_3 = 1,63 trit/simbol. Latihan: Tentukan k untuk n = 10, D = 4 lalu bangun pohonnya untuk [0,20; 0,15; 0,12; 0,10; 0,10; 0,09; 0,08; 0,07; 0,05; 0,04].</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada kode simbol D-ary; modulasi kanal fisik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
