@@ -235,7 +235,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ukur pasangan koordinat polar langit (ρ_k, θ_k) pada berbagai epok t_k. 2) Plot pada bidang (x = ρ cos θ, y = ρ sin θ) dan cocokkan elips tampak yang memenuhi hukum luas Kepler II terhadap bintang primer di titik asal. 3) Ekstrak P, T₀, e, dan sudut orientasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika suatu biner visual memiliki i = 0° (orbit berhadapan muka/face-on), elips tampak di langit sebangun persis dengan elips sejati sehingga sumbu semimayor sudutnya langsung terbaca sebagai setengah sumbu panjang elips tampak dan garis simpul Ω menjadi tak terdefinisi. Latihan: Bagaimana orientasi lintasan tampak di langit apabila sudut inklinasi orbitnya tepat i = 90° (edge-on)?</p>
+<p>Contoh: Sebuah biner visual pada jarak d = 10,0 pc terukur memiliki separasi ρ = 2,50″ pada sudut posisi θ = 120°. Proyeksi kartesian langitnya adalah x = ρ cos θ = 2,50 cos 120° = −1,25″ (Selatan) dan y = ρ sin θ = 2,50 sin 120° = +2,17″ (Timur), bersesuaian dengan jarak proyeksi fisik r_proj = ρ × d = 25,0 AU; sedangkan bila i = 0° (face-on), elips tampak sebangun dengan elips sejati dan Ω menjadi tak terdefinisi. Latihan: Bagaimana orientasi lintasan tampak di langit apabila sudut inklinasi orbitnya tepat i = 90° (edge-on)?</p>
 <h4>Batas Cakupan</h4>
 <p>Geometri elemen orbit visual; teknik fitting kuadrat terkecil non-linear dibahas di buku astrometri.</p>
 <h4>Keterkaitan</h4>
@@ -381,7 +381,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung fungsi massa dari data SB1: f(M) = 1,0361×10⁻⁷ (1 − e²)^(3/2) K₁³ P (M☉). 2) Gunakan sifat (M₂ sin i)³ / (M₁ + M₂)² = f(M) sehingga M₂ &gt; f(M) adalah batas bawah absolut. 3) Jika M₁ diketahui dari spektrum, selesaikan persamaan kubik M₂³ sin³ i − f(M) (M₁ + M₂)² = 0 untuk mendapat M₂_min (saat sin i = 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah biner SB1 berorbit lingkaran memiliki P = 10,0 hari dan K₁ = 50,0 km/s. Fungsi massanya adalah f(M) = 1,0361×10⁻⁷ × 50,0³ × 10,0 = 0,1295 M☉. Jika bintang primer bertipe G2V (M₁ ≈ 1,0 M☉) dan sin i = 1, penyelesaian kubik M₂³ = 0,1295 (1 + M₂)² memberi batas bawah M₂_min ≈ 0,68 M☉. Latihan: Jika suatu sistem SB1 memiliki f(M) = 4,5 M☉ dan M₁ ≈ 1,0 M☉, mengapa pendampingnya patut dicurigai bukan bintang deret utama biasa?</p>
+<p>Contoh: Sebuah biner SB1 berorbit lingkaran memiliki P = 10,0 hari dan K₁ = 50,0 km/s. Fungsi massanya adalah f(M) = 1,0361×10⁻⁷ × 50,0³ × 10,0 = 0,1295 M☉. Jika bintang primer bertipe G2V (M₁ ≈ 1,0 M☉) dan sin i = 1, penyelesaian kubik M₂³ = 0,1295 (1 + M₂)² memberi batas bawah M₂_min ≈ 0,73 M☉ (karena 0,729³ = 0,3874 ≈ 0,1295 × 1,729² = 0,3871). Latihan: Jika suatu sistem SB1 memiliki f(M) = 4,5 M☉ dan M₁ ≈ 1,0 M☉, mengapa pendampingnya patut dicurigai bukan bintang deret utama biasa?</p>
 <h4>Batas Cakupan</h4>
 <p>Fungsi massa SB1 pada bintang normal; penerapan pada biner sinar-X/lubang hitam dibahas di rumpun Bintang Kompak.</p>
 <h4>Keterkaitan</h4>
@@ -699,7 +699,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Integrasikan intensitas lokal × kecepatan radial proyeksi v_z di seluruh elemen permukaan tampak bintang terdistorsi. 2) Bandingkan kecepatan radial rata-rata tertimbang fluks dengan kecepatan orbital pusat massa. 3) Terapkan koreksi non-Keplerian dalam pemodelan simultan RV + kurva cahaya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika bintang sekunder dingin menerima pemanasan refleksi kuat di belahan mukanya yang menghadap bintang primer panas, pusat cahayanya bergeser mendekati pusat massa sistem sebesar ~0,05 R₂. Karena jari-jari orbit efektif pusat cahayanya mengecil, semi-amplitudo K₂ yang terukur dari garis serapan ikut mengecil beberapa persen dan akan membuat massa M₁ terhitung terlalu kecil jika tidak dikoreksi! Latihan: Mengapa koreksi pergeseran pusat cahaya jauh lebih kritis pada sistem semiterpisah/kontak daripada pada biner terpisah berperiode lebih dari 5 hari?</p>
+<p>Contoh: Misalkan biner SB2 berorbit lingkaran memiliki K₁ = 80,0 km/s dan kecepatan orbital sejati pusat massa sekunder K₂ = 120,0 km/s, tetapi pemanasan refleksi di belahan muka menggeser pusat cahaya sebesar ~0,05 R₂ sehingga K₂ terukur turun 3,3% menjadi 116,0 km/s. Karena M₁ ∝ K₂ (K₁ + K₂)², rasio (116/120) × (196/200)² = 0,929 menyebabkan massa M₁ terhitung bias turun sebesar 7,1% jika tidak dikoreksi! Latihan: Mengapa koreksi pergeseran pusat cahaya jauh lebih kritis pada sistem semiterpisah/kontak daripada pada biner terpisah berperiode lebih dari 5 hari?</p>
 <h4>Batas Cakupan</h4>
 <p>Efek non-Keplerian pada RV biner rapat; gangguan aktivitas magnetik bintik dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
@@ -871,7 +871,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Normalisasi jarak dalam satuan separasi orbit a dan massa dalam (M₁ + M₂), mendefinisikan rasio massa q = M₂ / M₁. 2) Nyatakan potensial tak berdimensi Ω(X, Y, Z) pada koordinat korotasi dengan Bintang 1 di (0,0,0) dan Bintang 2 di (1,0,0). 3) Plot kontur permukaan ekwipotensial Ω = konstan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dekat pusat masing-masing bintang (r ≪ a), suku −G M_k / r_k jauh mendominasi suku pasang surut bintang pasangan maupun suku sentrifugal sehingga permukaan ekwipotensialnya hampir bulat sempurna; semakin menjauh dari pusat, kontur memanjang menuju bintang pasangan dan melebar di bidang ekuator akibat gaya sentrifugal. Latihan: Mengapa asumsi "konsentrasi massa terpusat di inti" (indeks politrop tinggi) cukup akurat untuk menggambarkan permukaan luar bintang deret utama dan raksasa dalam model Roche?</p>
+<p>Contoh: Untuk rasio massa q = 0,25 pada sumbu-x (y = z = 0) dengan potensial tak berdimensi Ω(x) = 1/x + q/|1 − x| + 0,5(1 + q)(x − q/(1 + q))², di dekat Bintang 1 (x = 0,10) diperoleh Ω = 10,00 + 0,278 + 0,006 = 10,284 (suku gravitasi 1/x mendominasi mutlak sehingga kontur nyaris bulat), sedangkan di titik tengah x = 0,50 diperoleh Ω = 2,00 + 0,50 + 0,056 = 2,556 di mana suku pasang surut dan sentrifugal mulai memanjangkan kontur. Latihan: Mengapa asumsi "konsentrasi massa terpusat di inti" (indeks politrop tinggi) cukup akurat untuk menggambarkan permukaan luar bintang deret utama dan raksasa dalam model Roche?</p>
 <h4>Batas Cakupan</h4>
 <p>Formulasi potensial Roche untuk biner normal; dinamika piringan akresi di sekitar lubang hitam/bintang neutron dibahas di rumpun Bintang Kompak.</p>
 <h4>Keterkaitan</h4>
@@ -891,7 +891,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cari akar persamaan gaya satu dimensi sepanjang sumbu-x antara x = 0 dan x = 1: −1/x² + q/(1 − x)² + (1 + q)(x − q/(1 + q)) = 0. 2) Tentukan posisi L₁ (x_L1) dari pusat Bintang 1. 3) Evaluasi potensial kritis Ω_crit = Ω(x_L1, 0, 0) yang mendefinisikan permukaan lobus Roche.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk biner bermassa sama (q = M₂ / M₁ = 1,0), simetri sistem langsung menempatkan titik L₁ tepat di tengah-tengah kedua bintang pada x_L1 = 0,500 a; sedangkan jika M₁ = 4 M₂ (q = 0,25), tarikan Bintang 1 lebih kuat sehingga L₁ bergeser jauh mendekati bintang ringan di x_L1 ≈ 0,641 a dari Bintang 1 (hanya 0,359 a dari Bintang 2). Latihan: Apa yang terjadi jika sebuah bintang mengembang melebihi potensial kritis Ω_crit di titik L₂ dibandingkan jika hanya menyentuh Ω_crit di titik L₁?</p>
+<p>Contoh: Untuk biner bermassa sama (q = M₂ / M₁ = 1,0), simetri sistem langsung menempatkan titik L₁ tepat di tengah-tengah kedua bintang pada x_L1 = 0,500 a; sedangkan jika M₁ = 4 M₂ (q = 0,25), tarikan Bintang 1 lebih kuat sehingga L₁ bergeser jauh mendekati bintang ringan di x_L1 ≈ 0,638 a dari Bintang 1 (hanya 0,362 a dari Bintang 2). Latihan: Apa yang terjadi jika sebuah bintang mengembang melebihi potensial kritis Ω_crit di titik L₂ dibandingkan jika hanya menyentuh Ω_crit di titik L₁?</p>
 <h4>Batas Cakupan</h4>
 <p>Geometri titik Lagrange pada biner; stabilitas trojan di Tata Surya dibahas di buku mekanika benda langit.</p>
 <h4>Keterkaitan</h4>
@@ -1055,9 +1055,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jari-jari sirkularisasi (r_min) adalah jarak minimum pendekatan aliran gas dari L₁ terhadap pusat bintang akretor; bila R_acc &gt; r_min, aliran menghantam permukaan bintang langsung (kasus Algol), sedangkan bila R_acc ≪ r_min, terbentuk piringan akresi Keplerian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio radius akretor r_acc = R_acc / a dan bandingkan dengan aproksimasi jari-jari sirkularisasi r_min / a ≈ 0,0859 q⁻⁰,²⁴ (Lubow–Shu, untuk q = M_donor/M_acc). 2) Jika r_acc &gt; r_min, sistem hanya membentuk cincin sementara/titik panas tumbukan di fotosfer bintang normal. 3) Alihkan kajian piringan akresi di sekitar katai putih, bintang neutron, dan lubang hitam ke rumpun Bintang Kompak.</p>
+<p>1) Hitung rasio radius akretor r_acc = R_acc / a dan bandingkan dengan aproksimasi jarak pendekatan minimum Lubow–Shu r_min / a ≈ 0,0488 q⁻⁰,⁴⁶⁴ (untuk 0,05 < q = M_donor/M_acc < 1). 2) Jika r_acc &gt; r_min, sistem hanya membentuk cincin sementara/titik panas tumbukan di fotosfer bintang normal. 3) Alihkan kajian piringan akresi di sekitar katai putih, bintang neutron, dan lubang hitam ke rumpun Bintang Kompak.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Algol (M_donor = 0,70 M☉, M_acc = 3,17 M☉ → q = 0,221, a ≈ 14,0 R☉), jari-jari sirkularisasinya r_min / a ≈ 0,0859 × (0,221)⁻⁰,²⁴ ≈ 0,124 (1,74 R☉). Karena jari-jari bintang B8V akretornya R_acc ≈ 2,73 R☉ lebih besar daripada 1,74 R☉, aliran gas langsung menghantam sisi samping bintang B8V alih-alih membentuk piringan akresi stasioner penuh! Latihan: Mengapa pada biner dengan akretor seukuran Bumi (katai putih), aliran gas dari L₁ selalu membentuk piringan akresi besar, bukan tumbukan langsung?</p>
+<p>Contoh: Pada Algol (M_donor = 0,70 M☉, M_acc = 3,17 M☉ → q = 0,221, a ≈ 14,0 R☉), jarak pendekatan minimumnya r_min / a ≈ 0,0488 × (0,221)⁻⁰,⁴⁶⁴ ≈ 0,099 (1,38 R☉). Karena jari-jari bintang B8V akretornya R_acc ≈ 2,73 R☉ lebih besar daripada 1,38 R☉, aliran gas langsung menghantam sisi samping bintang B8V alih-alih membentuk piringan akresi stasioner penuh! Latihan: Mengapa pada biner dengan akretor seukuran Bumi (katai putih), aliran gas dari L₁ selalu membentuk piringan akresi besar, bukan tumbukan langsung?</p>
 <h4>Batas Cakupan</h4>
 <p>Kriteria tumbukan aliran pada biner bintang normal; fisika biner kompak, CV, XRB, dan akresi relativistik BUKAN cakupan Buku 07 (milik rumpun Lubang Hitam dan Bintang Neutron).</p>
 <h4>Keterkaitan</h4>
@@ -1229,7 +1229,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Kumpulkan deret waktu minimum gerhana O_k pada siklus E_k selama puluhan tahun. 2) Cocokkan fungsi kuadrat O − C = c₀ + c₁ E + c₂ E². 3) Ekstrak laju perubahan periode dari koefisien kuadratik: Ṗ = 2 c₂ / P (atau Ṗ/P = 2 (O − C)_parabola / t²), lalu konversi ke Ṁ memakai rumus Subbab 12.A.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Suatu biner gerhana berperiode P = 2,00 hari diamati selama t = 50 tahun (sekitar E = 9.125 siklus) dan memperlihatkan kurva O − C parabolik dengan kenaikan c₂ E² = +0,030 hari. Maka Ṗ / P = 2 × 0,030 / (50 × 365,25 × 50) ... lebih langsung memakai satuan hari/siklus: dari (1/2) P Ṗ E² = +0,030 hari dengan P = 2,00 dan E = 9.125, diperoleh Ṗ = 2 × 0,030 / (2,00 × 9.125²) = 3,60 × 10⁻¹⁰ hari/hari = +1,31 × 10⁻⁷ hari/tahun. Latihan: Jika parabola O − C pada suatu sistem kontak terbuka ke bawah (c₂ &lt; 0), apa arti fisisnya bagi periode dan separasi orbit sistem tersebut?</p>
+<p>Contoh: Suatu biner gerhana berperiode P = 2,00 hari diamati selama t = 50 tahun (sekitar E = 9.125 siklus) dan memperlihatkan kurva O − C parabolik dengan kenaikan c₂ E² = +0,030 hari. Dari (1/2) P Ṗ E² = +0,030 hari dengan P = 2,00 hari dan E = 9.125, diperoleh Ṗ = 2 × 0,030 / (2,00 × 9.125²) = 3,60 × 10⁻¹⁰ hari/hari = +1,31 × 10⁻⁷ hari/tahun. Latihan: Jika parabola O − C pada suatu sistem kontak terbuka ke bawah (c₂ &lt; 0), apa arti fisisnya bagi periode dan separasi orbit sistem tersebut?</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis O − C untuk perubahan periode sekuler transfer massa; sinyal O − C akibat bintang ketiga dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1269,7 +1269,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan formulasi energi Webbink (formalism α_CE): ΔE_bind = α_CE ΔE_orb. 2) Nyatakan energi ikat selubung E_bind ≈ G M_donor M_env / (λ R_donor). 3) Samakan dengan perubahan energi orbit α_CE [G M_core M_acc / (2 a_f) − G M_donor M_acc / (2 a_i)] untuk menaksir separasi akhir a_f.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ketika suatu biner lebar dengan a_i = 200 R☉ memasuki fase CE karena donor 2,0 M☉ (M_core = 0,5 M☉, M_env = 1,5 M☉, R = 100 R☉) meluap tak stabil terhadap akretor 1,0 M☉, energi ikat selubungnya yang besar hanya dapat dilunasi oleh penyusutan orbit ekstrem hingga a_f turun ke beberapa R☉ (periode kurang dari 1 hari)! Latihan: Mengapa fase selubung bersama berlangsung sangat singkat (ribuan tahun) sehingga hampir mustahil diamati langsung secara statistik, meskipun produk pasca-CE-nya berlimpah?</p>
+<p>Contoh: Ketika suatu biner lebar dengan a_i = 200 R☉ memasuki fase CE karena donor 2,0 M☉ (M_core = 0,5 M☉, M_env = 1,5 M☉, R = 100 R☉) meluap tak stabil terhadap akretor 1,0 M☉, dengan α_CE = 1,0 dan λ = 0,5 diperoleh energi ikat E_bind = 2,0 × 1,5 / (0,5 × 100) = 0,060 G M☉² / R☉. Menyamakannya dengan ΔE_orb = (0,5 × 1,0)/(2 a_f) − (2,0 × 1,0)/(2 × 200) = 0,25/a_f − 0,005 menghasilkan 0,25/a_f = 0,065, sehingga separasi akhir menyusut ekstrem menjadi a_f ≈ 3,85 R☉ (periode sekitar 0,71 hari)! Latihan: Mengapa fase selubung bersama berlangsung sangat singkat (ribuan tahun) sehingga hampir mustahil diamati langsung secara statistik, meskipun produk pasca-CE-nya berlimpah?</p>
 <h4>Batas Cakupan</h4>
 <p>Konsep dasar anggaran energi CE; pembentukan biner kompak pasca-CE (katai putih ganda, progenitor SN Ia, atau sumber gelombang gravitasi) dibahas di rumpun Lubang Hitam dan Bintang Neutron.</p>
 <h4>Keterkaitan</h4>
@@ -1657,7 +1657,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pelensaan mikro gravitasi antar-komponen pada biner lebar non-akresi; tidak membahas mikrolensing galaksi maupun biner kompak berakresi.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas geometri konjungsi Bab 5 ke rezim orbit lebar berinklinasi tinggi dengan efek relativistik ringan. Rujukan: Carroll &amp; Ostlie (2017) Bab 16 (§16.1) dan Ryden &amp; Peterson (2021) Bab 13 (§13.4).</p>
+<p>Memperluas geometri konjungsi Bab 5 ke rezim orbit lebar berinklinasi tinggi dengan efek relativistik ringan. Rujukan: Carroll &amp; Ostlie (2017) Bab 16 (§16.1) dan Bab 27 (§27.1–27.2); Ryden &amp; Peterson (2021) Bab 13 (§13.4); serta Kruse &amp; Agol (2014) untuk kasus KOI-3278.</p>
 </details>
 
 <details>
@@ -1923,7 +1923,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Dari P, K₁, K₂ → q = K₁/K₂ dan a sin i. 2) Dari kurva cahaya → i, r₁, r₂, dan T₂/T₁. 3) Dari sin³ i dan a → M₁, M₂, R₁, R₂ absolut. 4) Dari T_eff dan R → L dan jarak d, lalu uji isokron di diagram HR dan M–R.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Diberikan P = 4,00 hari, K₁ = 80 km/s, K₂ = 100 km/s, i = 90°, e = 0, durasi kontak t₄ − t₁ = 0,25 hari, dan durasi totalitas t₃ − t₂ = 0,05 hari. Diperoleh q = 0,80, a = 1,42 × 10⁷ km (20,4 R☉), M₁ = 1,47 M☉, M₂ = 1,18 M☉, R₁ + R₂ ≈ 4,0 R☉, R₁ − R₂ ≈ 0,8 R☉, sehingga R₁ ≈ 2,4 R☉ dan R₂ ≈ 1,6 R☉. Latihan: Buktikan perhitungan R₁ ≈ 2,4 R☉ dan R₂ ≈ 1,6 R☉ dari t₄ − t₁ = 0,25 hari dan t₃ − t₂ = 0,05 hari pada P = 4,00 hari dan a = 20,4 R☉.</p>
+<p>Contoh: Diberikan P = 4,00 hari, K₁ = 80 km/s, K₂ = 100 km/s, i = 90°, e = 0, durasi kontak t₄ − t₁ = 0,25 hari, dan durasi totalitas t₃ − t₂ = 0,05 hari. Diperoleh q = 0,80, a = 9,90 × 10⁶ km (14,23 R☉), M₁ = 1,34 M☉, M₂ = 1,07 M☉, R₁ + R₂ ≈ 2,79 R☉, R₁ − R₂ ≈ 0,56 R☉, sehingga R₁ ≈ 1,68 R☉ dan R₂ ≈ 1,12 R☉. Latihan: Buktikan perhitungan R₁ ≈ 1,68 R☉ dan R₂ ≈ 1,12 R☉ dari t₄ − t₁ = 0,25 hari dan t₃ − t₂ = 0,05 hari pada P = 4,00 hari dan a = 14,23 R☉.</p>
 <h4>Batas Cakupan</h4>
 <p>Penutup lengkap Buku 07 (Biner Gerhana); topik biner kompak berakresi dilanjutkan pada rumpun Lubang Hitam dan Bintang Neutron, sedangkan dinamika galaksi pada Buku 26.</p>
 <h4>Keterkaitan</h4>
