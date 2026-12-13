@@ -297,7 +297,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek A(0) = 0 sehingga 0 ∈ Sol_0(A). 2) Ambil u, v ∈ Sol_0(A) dan r ∈ R; hitung A(ru + v) = r(Au) + Av = r(0) + 0 = 0. 3) Untuk mencari bentuk eksplisit atas ℤ, selesaikan dengan FPB (gcd).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ, tinjau N = {(x, y) ∈ ℤ² : 4x + 6y = 0}. Pertama, (0, 0) ∈ N. Kedua, jika 4x₁ + 6y₁ = 0 dan 4x₂ + 6y₂ = 0, maka 4(rx₁+x₂) + 6(ry₁+y₂) = r(0) + 0 = 0. Menyelesaikan 2x + 3y = 0 di ℤ memberi x = 3k, y = -2k untuk k ∈ ℤ, sehingga N = ℤ · (3, -2) ≤ ℤ². Latihan: Buktikan bahwa N = {(x, y, z) ∈ (ℤ/6ℤ)³ : 2x + 3y + z = [0]} adalah ℤ/6ℤ-submodul dari (ℤ/6ℤ)³ dan cari tiga elemen tak-nolnya.</p>
+<p>Contoh: Pada R = ℤ, tinjau N = {(x, y) ∈ ℤ² : 4x + 6y = 0}. Pertama, (0, 0) ∈ N. Kedua, jika 4x₁ + 6y₁ = 0 dan 4x₂ + 6y₂ = 0, maka 4(rx₁+x₂) + 6(ry₁+y₂) = r(0) + 0 = 0. Menyelesaikan 2x + 3y = 0 di ℤ memberi x = 3k, y = -2k untuk k ∈ ℤ, sehingga N = ℤ · (3, -2) ≤ ℤ². Latihan: Buktikan bahwa N = {(x, y, z) ∈ (ℤ/6ℤ)³ : 2x + 3y + z = [0]} adalah ℤ/6ℤ-submodul dari (ℤ/6ℤ)³ dan cari tiga elemen tak-nolnya (contoh tiga elemen tak-nol: ([1], [0], [4]), ([0], [2], [0]), ([3], [0], [0])).</p>
 <h4>Batas Cakupan</h4>
 <p>Teori umum matriks dan kernel atas gelanggang dibahas mendalam di Bab 13C.</p>
 <h4>Keterkaitan</h4>
@@ -972,7 +972,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Definisikan φ_m : R → Rm dengan φ_m(r) = rm. 2) Cek φ_m R-linear dan surjektif (Bab 9A), dengan ker(φ_m) = Ann_R(m) (Bab 9B). 3) Terapkan Teorema Isomorfisme I (Bab 7E) guna mendapat R/Ann_R(m) ≅ Rm. 4) Untuk ketunggalan ideal, perhatikan Ann_R(R/I) = I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ[x] dan ideal utama M = (2, x) tidak siklik, sedangkan M = ℤ[x]/(x² + 1, 5) siklik sebagai ℤ[x]-modul dengan I = (x² + 1, 5). Pada M = ℤ · m dengan m = ([1]_2, [1]_3) ∈ ℤ/2ℤ ⊕ ℤ/3ℤ, kita peroleh Ann_ℤ(m) = 2ℤ ∩ 3ℤ = 6ℤ, sehingga M ≅ ℤ/6ℤ. Latihan: Tunjukkan bahwa R/I ≅ R/J sebagai R-modul memaksa I = J (petunjuk: ambil pemusnah dari seluruh modul R/I yaitu I dan R/J yaitu J, yang harus sama di bawah isomorfisme).</p>
+<p>Contoh: Pada R = ℤ[x], ideal tak-utama M = (2, x) tidak siklik, sedangkan M = ℤ[x]/(x² + 1, 5) siklik sebagai ℤ[x]-modul dengan I = (x² + 1, 5). Pada M = ℤ · m dengan m = ([1]_2, [1]_3) ∈ ℤ/2ℤ ⊕ ℤ/3ℤ, kita peroleh Ann_ℤ(m) = 2ℤ ∩ 3ℤ = 6ℤ, sehingga M ≅ ℤ/6ℤ. Latihan: Tunjukkan bahwa R/I ≅ R/J sebagai R-modul memaksa I = J (petunjuk: ambil pemusnah dari seluruh modul R/I yaitu I dan R/J yaitu J, yang harus sama di bawah isomorfisme).</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk gelanggang komutatif R; untuk gelanggang tak-komutatif hanya memberi R/Ann_kiri(m) dengan ideal kiri.</p>
 <h4>Keterkaitan</h4>
@@ -1169,7 +1169,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Untuk sebarang v = (r₁, …, r_n) ∈ R^n, verifikasi v = ∑_{i=1}^n r_i e_i (syarat membangkitkan). 2) Jika ∑_{i=1}^n r_i e_i = (0_R, …, 0_R), pembacaan langsung tiap koordinat ke-i memberi r_i = 0_R (syarat bebas linear). 3) Catat bahwa jika R = {0}, maka R^n = {0} dan e_i = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ/6ℤ dan M = (ℤ/6ℤ)³, basis standarnya adalah e₁ = ([1], [0], [0]), e₂ = ([0], [1], [0]), e₃ = ([0], [0], [1]). Vektor ([2], [5], [4]) diekspansi secara tunggal sebagai [2]e₁ + [5]e₂ + [4]e₃. Perhatikan bahwa meskipun R = ℤ/6ℤ memiliki pembagi nol (2 · 3 = 0), R³ tetap modul bebas atas R = ℤ/6ℤ! Namun R³ bukan modul bebas atas ℤ karena 6 · v = 0. Latihan: Nyatakan polinomial 3x³ - 2x + 5 sebagai kombinasi ℤ-linear basis standar {1, x, x², x³} dari modul bebas polinomial berderajat ≤ 3 atas ℤ.</p>
+<p>Contoh: Pada R = ℤ/6ℤ dan M = (ℤ/6ℤ)³, basis standarnya adalah e₁ = ([1], [0], [0]), e₂ = ([0], [1], [0]), e₃ = ([0], [0], [1]). Vektor ([2], [5], [4]) diekspansi secara tunggal sebagai [2]e₁ + [5]e₂ + [4]e₃. Perhatikan bahwa meskipun R = ℤ/6ℤ memiliki pembagi nol (2 · 3 = 0), R³ tetap modul bebas atas R = ℤ/6ℤ! Namun R³ bukan modul bebas atas ℤ karena 6 · v = 0. Latihan: Nyatakan polinomial 3x³ - 2x + 5 sebagai kombinasi ℤ-linear basis standar {1, x, x², x³} dari modul bebas polinomial berderajat ≤ 3 atas ℤ (jawaban: 5 · 1 + (-2) · x + 0 · x² + 3 · x³, dengan tupel koordinat (5, -2, 0, 3)).</p>
 <h4>Batas Cakupan</h4>
 <p>Memeriksa kasus basis standar berhingga; ruang berindeks tak-berhingga dibahas di Bab 12B.</p>
 <h4>Keterkaitan</h4>
@@ -1257,7 +1257,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Fungsi nol 0_S memiliki supp(0_S) = ∅ (berhingga), jadi 0_S ∈ R^(S). 2) Gunakan inklusi supp(f + g) ⊆ supp(f) ∪ supp(g) dan supp(rf) ⊆ supp(f). 3) Karena gabungan berhingga dua himpunan berhingga tetap berhingga, R^(S) adalah R-submodul dari Fun(S, R).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil S = ℕ dan R = ℤ. Fungsi f(n) = n untuk n ≤ 3 dan f(n) = 0 untuk n &gt; 3 memiliki supp(f) = {0, 1, 2, 3} (berhingga), jadi f ∈ ℤ^(ℕ) (dapat ditulis (0, 1, 2, 3, 0, 0, …)). Sebaliknya, barisan konstan g(n) = 1 memiliki supp(g) = ℕ (tak-berhingga), sehingga g ∉ ℤ^(ℕ). Latihan: Untuk S = {1, 2, …, n}, tunjukkan bahwa syarat penopang berhingga otomatis terpenuhi sehingga R^({1,…,n}) = R^n.</p>
+<p>Contoh: Ambil S = ℕ dan R = ℤ. Fungsi f(n) = n untuk n ≤ 3 dan f(n) = 0 untuk n &gt; 3 memiliki supp(f) = {1, 2, 3} (berhingga), jadi f ∈ ℤ^(ℕ) (dapat ditulis (0, 1, 2, 3, 0, 0, …)). Sebaliknya, barisan konstan g(n) = 1 memiliki supp(g) = ℕ (tak-berhingga), sehingga g ∉ ℤ^(ℕ). Latihan: Untuk S = {1, 2, …, n}, tunjukkan bahwa syarat penopang berhingga otomatis terpenuhi sehingga R^({1,…,n}) = R^n.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengonstruksi R^(S) tanpa mengasumsikan S berhingga.</p>
 <h4>Keterkaitan</h4>
