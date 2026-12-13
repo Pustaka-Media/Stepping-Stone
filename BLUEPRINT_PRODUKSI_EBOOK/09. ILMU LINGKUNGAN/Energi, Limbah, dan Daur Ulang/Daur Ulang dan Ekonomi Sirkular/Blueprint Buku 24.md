@@ -28,7 +28,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dengan kapasitas terpasang K = 3,16 juta ton/tahun dan produksi aktual P = 1,5168 juta ton/tahun, utilisasi U = 48%. Verifikasi: (1,5168 ÷ 3,16) × 100% = 48%. Latihan: Jika kapasitas K = 2,50 juta ton/tahun dan produksi aktual P = 1,50 juta ton/tahun, hitung U (Jwb: 60%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.A membatasi bahasan pada aspek teknis "Potensi dan Kesenjangan Bahan Baku Daur Ulang Plastik di Indonesia" sesuai alur unit prosesnya. Data kapasitas dan utilisasi di sini dibatasi pada pemetaan garis dasar nasional; strategi perluasan rantai pasok dan pemenuhan bahan bakunya dibahas di Bab 18A. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesenjangan pasokan bahan baku terpilah menentukan strategi penerimaan dan pemilahan pada Bab 2 dan Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -55,7 +55,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari sampel M_tot = 500 kg, ditemukan M_tp = 440 kg berupa PET, HDPE, PP, dan LDPE; maka F_tp = 88%. Verifikasi: (440 ÷ 500) × 100% = 88%. Latihan: Dari 250 kg sampel terdapat 215 kg termoplastik; hitung F_tp (Jwb: 86%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.B membatasi bahasan pada aspek teknis "Klasifikasi Termoplastik vs Termoset dan Kode Identifikasi Resin (ASTM D7611)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemahaman jenis resin menjadi dasar pemisahan densitas dan sensor optik pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -82,7 +82,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_in = 1.000 ton dengan M_mek = 620 ton dan M_kim = 180 ton, maka R_mat = 80%. Verifikasi: ((620 + 180) ÷ 1.000) × 100% = 80%. Latihan: M_in = 800 ton, M_mek = 480 ton, M_kim = 160 ton; hitung R_mat (Jwb: 80%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.C membatasi bahasan pada aspek teknis "Hierarki Jalur Pemulihan Plastik Menurut ISO 15270: Primer, Sekunder, Kimia, dan Energi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kerangka hierarki ini menghubungkan jalur mekanik pada Bab 2-11 dengan jalur kimia pada Bab 12-15.</p>
 <h4>Kesalahan umum</h4>
@@ -109,7 +109,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila Y_PIR = 94% dan Y_PCR = 72%, maka Delta_Y = 22 poin %. Verifikasi: 94 - 72 = 22. Latihan: Jika Y_PIR = 91% dan Y_PCR = 68%, hitung Delta_Y (Jwb: 23 poin %).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.D membatasi bahasan pada aspek teknis "Perbedaan Aliran Limbah Pascaindustri (PIR) dan Pascakonsumsi (PCR)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Perbedaan profil pengotor PIR dan PCR menentukan desain lini pencucian pada Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -136,7 +136,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk PET dengan rho_p = 1,38 g/cm³, Delta_rho = +0,38 g/cm³ (tenggelam); untuk PP dengan rho_p = 0,90 g/cm³, Delta_rho = -0,10 g/cm³ (mengapung). Verifikasi: 1,38 - 1,00 = +0,38 dan 0,90 - 1,00 = -0,10. Latihan: Hitung Delta_rho HDPE dengan rho_p = 0,95 g/cm³ (Jwb: -0,05 g/cm³).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.E membatasi bahasan pada aspek teknis "Karakteristik Fisik-Kimia PET, HDPE, dan PP dalam Pemrosesan Ulang" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Data densitas ini diterapkan langsung pada bak sink-float di Bab 3 dan Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -163,7 +163,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_masuk = 500 ton dengan f_tolak = 18%, maka M_layak = 410 ton. Verifikasi: 500 × (1 - 0,18) = 410. Latihan: M_masuk = 300 ton dan f_tolak = 15%; hitung M_layak (Jwb: 255 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 1.F membatasi bahasan pada aspek teknis "Batas Teknis Daur Ulang Mekanik-Kimia Terhadap Kebijakan dan Desain Produk" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Menjaga batas cakupan teknis dari awal memfokuskan seluruh bab berikutnya pada rekayasa pemrosesan plastik.</p>
 <h4>Kesalahan umum</h4>
@@ -197,7 +197,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Satu pengiriman M_bruto = 10.000 kg memiliki k_air = 4% dan k_asing = 6%; maka M_bayar = 9.000 kg. Verifikasi: 10.000 × (1 - 0,10) = 9.000. Latihan: M_bruto = 8.000 kg, k_air = 3%, k_asing = 5%; hitung M_bayar (Jwb: 7.360 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 2.A membatasi bahasan pada aspek teknis "Spesifikasi Bal Plastik Pascakonsumsi dan Standar Kadar Pengotor Awal" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Spesifikasi penerimaan yang ketat mengurangi beban pencucian dan filtrasi pada Bab 5 dan Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -224,7 +224,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari sampel M_sampel = 150 kg bal HDPE, ditemukan M_nt = 13,5 kg berupa PP, logam, dan sisa pasir; maka C_nt = 9%. Verifikasi: (13,5 ÷ 150) × 100% = 9%. Latihan: M_sampel = 200 kg dan M_nt = 14 kg; hitung C_nt (Jwb: 7%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 2.B membatasi bahasan pada aspek teknis "Penilaian Mutu Visual, Kadar Air, dan Kontaminasi Non-Target" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Hasil inspeksi awal menentukan kecepatan umpan konveyor pada tahap pra-pemilahan di Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -251,7 +251,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_terima = 25 ton bal, terkumpul M_susut = 2,25 ton pengotor kasar; maka M_cacah = 22,75 ton dan E_ps = 91%. Verifikasi: (22,75 ÷ 25) × 100% = 91%. Latihan: M_terima = 40 ton, M_susut = 4,8 ton; hitung E_ps (Jwb: 88%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 2.C membatasi bahasan pada aspek teknis "Neraca Massa Penerimaan Bahan Baku dan Susut Sortir Awal" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Angka laju alir M_cacah menjadi input kapasitas desain granulator pada Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -278,7 +278,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika dalam M_PET = 20 kg ditemukan M_PVC = 0,8 gram, maka K_PVC = 40 ppm (memenuhi batas < 50 ppm). Verifikasi: (0,8 × 1.000) ÷ 20 = 40 ppm. Latihan: Dalam 25 kg PET terdapat 1,5 gram PVC; hitung K_PVC (Jwb: 60 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 2.D membatasi bahasan pada aspek teknis "Kontaminasi Silang PVC dalam Aliran PET dan Degradasi Termal" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Sensitivitas tinggi terhadap PVC menuntut penggunaan sensor optik NIR pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -305,7 +305,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pencampuran M_1 = 12 ton (k_1 = 4%) dengan M_2 = 8 ton (k_2 = 9%) menghasilkan K_camp = 6%. Verifikasi: ((12 × 4) + (8 × 9)) ÷ 20 = (48 + 72) ÷ 20 = 6%. Latihan: Campur 15 ton (k_1 = 3%) dan 10 ton (k_2 = 8%); hitung K_camp (Jwb: 5%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 2.E membatasi bahasan pada aspek teknis "Manajemen Inventori Bal dan Pencampuran Lot Umpan Pabrik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pencampuran lot yang konsisten menjaga kestabilan beban umpan pada sistem pemilahan Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -339,7 +339,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_3D_masuk = 1.200 kg botol, sebanyak M_3D_keluar = 1.104 kg masuk ke aliran 3D; maka E_3D = 92%. Verifikasi: (1.104 ÷ 1.200) × 100% = 92%. Latihan: M_3D_masuk = 1.500 kg, M_3D_keluar = 1.350 kg; hitung E_3D (Jwb: 90%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 3.A membatasi bahasan pada aspek teknis "Pemilahan Manual vs Mekanis Berbasis Ukuran dan Balistik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan awal bentuk 2D dan 3D mencegah film menyumbat sensor optik pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -366,7 +366,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika aliran atas berbobot M_atas_tot = 400 kg mengandung M_PO = 392 kg HDPE/PP, maka P_apung = 98%. Verifikasi: (392 ÷ 400) × 100% = 98%. Latihan: M_atas_tot = 500 kg dengan M_PO = 485 kg; hitung P_apung (Jwb: 97%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 3.B membatasi bahasan pada aspek teknis "Pemilahan Densitas Hidrostatik dan Sink-Float untuk Poliolefin vs PET/PVC" sesuai alur unit prosesnya. Pemisahan densitas pada subbab ini dibatasi pada tahap pemilahan awal; pemisahan apung-tenggelam lanjutan pasca-pencucian dibahas di Bab 5C. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Tahap pemisahan densitas ini juga diintegrasikan dalam jalur pencucian basah pada Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -393,7 +393,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada L_umpan = 2.000 kg/jam dengan fraksi kontaminan PVC/PS f_target = 6%, maka L_ejeksi = 120 kg/jam. Verifikasi: 2.000 × 0,06 = 120. Latihan: L_umpan = 2.500 kg/jam, f_target = 8%; hitung L_ejeksi (Jwb: 200 kg/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 3.C membatasi bahasan pada aspek teknis "Spektroskopi Near-Infrared (NIR) dan Keterbatasannya pada Plastik Hitam Karbon" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilahan NIR menentukan kemurnian resin sebelum pencacahan dan ekstrusi pada Bab 4 dan Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -420,7 +420,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_bening_in = 900 kg PET bening, sebanyak M_bening_out = 846 kg berhasil dipulihkan ke aliran bening; maka R_bening = 94%. Verifikasi: (846 ÷ 900) × 100% = 94%. Latihan: M_bening_in = 750 kg dan M_bening_out = 690 kg; hitung R_bening (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 3.D membatasi bahasan pada aspek teknis "Pemilahan Berbasis Warna (Optical Color Sorting) dan Sensor XRF" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kemurnian warna tinggi menjadi syarat utama produksi rPET food-grade pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -447,7 +447,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika tahap NIR memiliki R_1 = 95% dan tahap pemilah warna memiliki R_2 = 90%, maka R_tot = 85,5%. Verifikasi: (95 × 90) ÷ 100 = 85,5%. Latihan: R_1 = 92% dan R_2 = 95%; hitung R_tot (Jwb: 87,4%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 3.E membatasi bahasan pada aspek teknis "Efisiensi Pemulihan dan Kemurnian Sistem Pemilahan Bertingkat" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Nilai R_tot menjadi basis perencanaan kapasitas umpan untuk unit pencacahan Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -481,7 +481,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Botol berdiameter D_in = 120 mm dicacah melewati saringan D_out = 10 mm; maka R_red = 12. Verifikasi: 120 ÷ 10 = 12. Latihan: D_in = 96 mm dan D_out = 8 mm; hitung R_red (Jwb: 12).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 4.A membatasi bahasan pada aspek teknis "Prinsip Kerja Shredder Poros Tunggal/Ganda vs Granulator Pisau Putar" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Ukuran serpihan seragam 8-12 mm mengoptimalkan kontak larutan cuci panas pada Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -508,7 +508,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari sampel M_uji = 500 gram serpihan PP, sebanyak M_lolos = 12,5 gram lolos ayakan 2 mm; maka F_halus = 2,5%. Verifikasi: (12,5 ÷ 500) × 100% = 2,5%. Latihan: M_uji = 400 gram dan M_lolos = 16 gram; hitung F_halus (Jwb: 4%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 4.B membatasi bahasan pada aspek teknis "Distribusi Ukuran Partikel (Flake Size) dan Pengendalian Fraksi Halus (Fines)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengendalian fraksi halus menekan susut material pada tangki pencucian Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -535,7 +535,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Granulator menyerap P_daya = 54 kW dengan laju produksi Q_prod = 1,2 ton/jam; maka SEC = 45 kWh/ton. Verifikasi: 54 ÷ 1,2 = 45. Latihan: P_daya = 72 kW dan Q_prod = 1,5 ton/jam; hitung SEC (Jwb: 48 kWh/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 4.C membatasi bahasan pada aspek teknis "Konsumsi Energi Spesifik Pencacahan dan Keausan Pisau Pemotong" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Efisiensi energi pencacahan berkontribusi langsung pada perhitungan OPEX pabrik di Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -562,7 +562,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila terdapat M_ringan_awal = 40 kg serpihan label dalam umpan dan siklon menangkap M_ringan_buang = 36 kg, maka E_udara = 90%. Verifikasi: (36 ÷ 40) × 100% = 90%. Latihan: M_ringan_awal = 50 kg dan M_ringan_buang = 44 kg; hitung E_udara (Jwb: 88%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 4.D membatasi bahasan pada aspek teknis "Pemisahan Debu, Label Kertas, dan Logam Ikutan (Elutriation dan Magnetik)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penghilangan label kertas sebelum tangki cuci mengurangi beban padatan tersuspensi pada pengolahan air Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -589,7 +589,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dengan batas daya tetap, lini memproses botol tipis Q_lama = 1.200 kg/jam (SEC_lama = 40 kWh/ton); saat beralih ke drum tebal (SEC_baru = 60 kWh/ton), Q_baru = 800 kg/jam. Verifikasi: 1.200 × (40 ÷ 60) = 800. Latihan: Q_lama = 1.000 kg/jam, SEC_lama = 45 kWh/ton, SEC_baru = 50 kWh/ton; hitung Q_baru (Jwb: 900 kg/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 4.E membatasi bahasan pada aspek teknis "Pengaruh Ketebalan Dinding dan Kerapuhan Polimer pada Laju Umpan Granulator" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Serpihan hasil granulasi dengan ukuran dan kebersihan terkontrol siap masuk ke sistem pencucian Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -623,7 +623,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk menyiapkan bak V_bak = 4.000 liter dengan konsentrasi C_persen = 1,5% NaOH, dibutuhkan M_NaOH = 60 kg. Verifikasi: 4.000 × 0,015 = 60. Latihan: V_bak = 2.500 liter dan C_persen = 2%; hitung M_NaOH (Jwb: 50 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 5.A membatasi bahasan pada aspek teknis "Pencucian Dingin vs Pencucian Panas Kaustik (Hot Caustic Wash)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pencucian panas kaustik merupakan prasyarat mutu bagi bahan baku rPET food-grade pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -650,7 +650,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika bak menampung M_isi = 300 kg serpihan pada laju umpan L_cuci = 25 kg/menit (1.500 kg/jam), maka t_tinggal = 12 menit. Verifikasi: 300 ÷ 25 = 12. Latihan: M_isi = 450 kg dan L_cuci = 30 kg/menit; hitung t_tinggal (Jwb: 15 menit).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 5.B membatasi bahasan pada aspek teknis "Kontrol Suhu, pH, Surfaktan, dan Waktu Tinggal dalam Friction Washer" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Waktu tinggal dan aksi gesekan yang cukup menurunkan beban penyaringan lelehan pada Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -677,7 +677,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kadar poliolefin turun dari C_awal = 4.000 ppm menjadi C_akhir = 120 ppm, maka R_turun = 97%. Verifikasi: ((4.000 - 120) ÷ 4.000) × 100% = 97%. Latihan: C_awal = 5.000 ppm dan C_akhir = 250 ppm; hitung R_turun (Jwb: 95%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 5.C membatasi bahasan pada aspek teknis "Pemisahan Sink-Float Lanjutan Pasca-Pencucian" sesuai alur unit prosesnya. Subbab ini memfokuskan pemisahan densitas pada serpihan pasca-cuci panas untuk melepas poliolefin tersisa setelah pemilahan awal di Bab 3B. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengurangan poliolefin di aliran PET mencegah kekeruhan (haze) pada produk rPET di Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -704,7 +704,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada L_basah = 1.000 kg/jam dengan w_in = 2,0% menuju w_out = 0,4%, maka M_uap ≈ 16,06 kg/jam. Verifikasi: 1.000 × ((2,0 - 0,4) ÷ 99,6) = 1.600 ÷ 99,6 ≈ 16,06 kg/jam. Latihan: L_basah = 1.000 kg/jam, w_in = 2,5%, w_out = 0,5%; hitung M_uap (Jwb: 20,10 kg/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 5.D membatasi bahasan pada aspek teknis "Pengeringan Mekanis Sentrifugal dan Termal Hingga Kadar Air Target" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kadar air yang rendah mencegah terbentuknya gelembung uap dan porositas pelet di ekstruder Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -731,7 +731,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kebutuhan sirkulasi W_total = 4,0 m³/ton dan sistem mendaur ulang r_air = 80%, maka air bersih yang dibutuhkan W_spes = 0,8 m³/ton. Verifikasi: 4,0 × (1 - 0,80) = 0,8. Latihan: W_total = 5,0 m³/ton dan r_air = 85%; hitung W_spes (Jwb: 0,75 m³/ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 5.E membatasi bahasan pada aspek teknis "Konsumsi Air Spesifik dan Resirkulasi Pengolahan Air Limbah Cuci" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Efisiensi air dan pengolahan limbah cair menjadi komponen penting dalam analisis biaya operasional dan LCA di Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -765,7 +765,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Ekstruder menghasilkan Q_eks = 600 kg/jam pada putaran N_rpm = 120 rpm; maka Q_rpm = 5 kg/(jam·rpm). Verifikasi: 600 ÷ 120 = 5. Latihan: Q_eks = 750 kg/jam pada N_rpm = 150 rpm; hitung Q_rpm (Jwb: 5 kg/(jam·rpm)).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 6.A membatasi bahasan pada aspek teknis "Ekstruder Sekrup Tunggal vs Sekrup Ganda dalam Re-melting Polimer" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan profil suhu ekstrusi menentukan tingkat degradasi termomekanik yang dibahas di Bab 7.</p>
 <h4>Kesalahan umum</h4>
@@ -792,7 +792,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika pengukur vakum membaca P_vac = 973 mbar di bawah atmosfer, maka P_abs = 40 mbar. Verifikasi: 1.013 - 973 = 40. Latihan: P_vac = 963 mbar; hitung P_abs (Jwb: 50 mbar).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 6.B membatasi bahasan pada aspek teknis "Pengendalian Suhu Lelehan, Tekanan, dan Degassing Vakum" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Efektivitas degassing berperan besar dalam mengurangi bau pada poliolefin (Bab 9) dan asetaldehida pada rPET (Bab 8).</p>
 <h4>Kesalahan umum</h4>
@@ -819,7 +819,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila P_masuk = 185 bar dan P_keluar = 55 bar, maka Delta_P = 130 bar. Verifikasi: 185 - 55 = 130. Latihan: P_masuk = 210 bar dan P_keluar = 65 bar; hitung Delta_P (Jwb: 145 bar).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 6.C membatasi bahasan pada aspek teknis "Filtrasi Lelehan (Screen Changer dan Laser Filter) untuk Partikel Padat" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Ukuran mesh filtrasi menentukan keberadaan cacat titik gelap (black specks) yang diuji pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -846,7 +846,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika massa rata-rata satu butir pelet HDPE adalah m_butir = 28 mg, maka W_100 = 2,8 gram. Verifikasi: (28 × 100) ÷ 1.000 = 2,8. Latihan: m_butir = 32 mg; hitung W_100 (Jwb: 3,2 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 6.D membatasi bahasan pada aspek teknis "Metode Pemotongan Pelet (Strand vs Underwater Pelletizing) dan Keseragaman" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Keseragaman dimensi pelet menjamin konsistensi pelelehan di mesin injection molding atau blow molding pelanggan.</p>
 <h4>Kesalahan umum</h4>
@@ -873,7 +873,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Campuran w_1 = 0,50 (MFI_1 = 4,0 g/10 menit) dan w_2 = 0,50 (MFI_2 = 16,0 g/10 menit) menghasilkan MFI_camp = 8,0 g/10 menit. Verifikasi: 0,5 × ln(4) + 0,5 × ln(16) = ln(√(4 × 16)) = ln(8); exp(ln(8)) = 8,0. Latihan: Hitung MFI_camp untuk campuran 50:50 dari MFI_1 = 2,0 dan MFI_2 = 18,0 (Jwb: 6,0 g/10 menit).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 6.E membatasi bahasan pada aspek teknis "Pengendalian Melt Flow Index (MFI) dan Rasio Pencampuran Resin" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengukuran MFI di laboratorium kontrol mutu dibahas lebih lanjut sebagai parameter uji rutin di Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -907,7 +907,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>PP dengan MFI_0 = 10,0 g/10 menit meningkat menjadi MFI_1 = 12,5 g/10 menit setelah re-ekstrusi; maka Delta_MFI = +25%. Verifikasi: ((12,5 - 10,0) ÷ 10,0) × 100% = +25%. Latihan: MFI_0 = 8,0 menjadi MFI_1 = 9,6 g/10 menit; hitung Delta_MFI (Jwb: +20%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 7.A membatasi bahasan pada aspek teknis "Mekanisme Pemutusan Rantai (Chain Scission) vs Ikatan Silang pada Poliolefin" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Perubahan struktur rantai ini langsung memengaruhi kekuatan impak dan tarik yang dibahas pada subbab B dan Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -934,7 +934,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika resin HDPE virgin memiliki E_virgin = 400% dan resin daur ulangnya memiliki E_daur = 260%, maka R_elong = 65%. Verifikasi: (260 ÷ 400) × 100% = 65%. Latihan: E_virgin = 300% dan E_daur = 225%; hitung R_elong (Jwb: 75%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 7.B membatasi bahasan pada aspek teknis "Pengaruh Siklus Daur Ulang Berulang terhadap Viskositas Intrinsik dan Kekuatan Tarik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penurunan sifat mekanik menjadi alasan perlunya pemulih rantai pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -961,7 +961,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk batch M_batch = 2.000 kg dengan dosis antioksidan total d_persen = 0,25%, dibutuhkan M_aditif = 5 kg. Verifikasi: 2.000 × 0,0025 = 5. Latihan: M_batch = 1.600 kg dan dosis d_persen = 0,5%; hitung M_aditif (Jwb: 8 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 7.C membatasi bahasan pada aspek teknis "Peran Antioksidan dan Pemulih Rantai (Chain Extender) dalam Re-komponding" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penambahan stabilisator yang tepat memperpanjang masa pakai produk dan mendukung teknologi rPET pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -988,7 +988,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila resin awal memiliki YI_awal = 2,4 dan setelah ekstrusi meningkat menjadi YI_akhir = 6,1, maka Delta_YI = 3,7. Verifikasi: 6,1 - 2,4 = 3,7. Latihan: YI_awal = 1,8 dan YI_akhir = 4,9; hitung Delta_YI (Jwb: 3,1).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 7.D membatasi bahasan pada aspek teknis "Penanganan Kontaminan Aditif, Pigmen, dan Perubahan Warna (Yellowing Index)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengukuran warna optik menjadi bagian standar sertifikat mutu pelet pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1015,7 +1015,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kekuatan impak minimum S_target = 8,5 kJ/m², sedangkan S_daur = 6,0 kJ/m² dan S_v = 11,0 kJ/m², maka f_v = 50%. Verifikasi: ((8,5 - 6,0) ÷ (11,0 - 6,0)) × 100% = (2,5 ÷ 5,0) × 100% = 50%. Latihan: S_target = 9,0, S_daur = 7,0, S_v = 11,0 kJ/m²; hitung f_v (Jwb: 50%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 7.E membatasi bahasan pada aspek teknis "Batas Teknis Jumlah Siklus Daur Ulang Mekanik Sebelum Downcycling" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Batas siklus mekanik menjelaskan mengapa teknologi daur ulang kimia pada Bab 12-14 dibutuhkan untuk menutup siklus plastik.</p>
 <h4>Kesalahan umum</h4>
@@ -1049,7 +1049,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada kadar air target c_ppm = 40 ppm, dalam 1 ton serpihan PET hanya boleh tersisa M_air_sisa = 40 gram air. Verifikasi: 40 × 1,0 = 40 gram. Latihan: Hitung massa air tersisa dalam 2,5 ton serpihan PET pada kadar 30 ppm (Jwb: 75 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 8.A membatasi bahasan pada aspek teknis "Karakteristik PET Pascakonsumsi dan Tantangan Kontaminasi Migrasi Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kadar air di bawah 50 ppm menjaga viskositas intrinsik sebelum ditingkatkan kembali melalui proses SSP pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -1076,7 +1076,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika pelet masuk memiliki IV_awal = 0,68 dL/g dan keluar dengan IV_akhir = 0,80 dL/g, maka Delta_IV = 0,12 dL/g. Verifikasi: 0,80 - 0,68 = 0,12. Latihan: IV_awal = 0,66 dL/g dan IV_akhir = 0,81 dL/g; hitung Delta_IV (Jwb: 0,15 dL/g).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 8.B membatasi bahasan pada aspek teknis "Proses Solid-State Polymerization (SSP) untuk Viskositas Intrinsik rPET" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kenaikan IV melalui SSP berjalan beriringan dengan dekontaminasi yang divalidasi pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -1103,7 +1103,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika serpihan dibubuhi toluena C_spike = 1.000 ppm dan residu akhir setelah SSP adalah C_res = 0,5 ppm, maka E_dek = 99,95%. Verifikasi: ((1.000 - 0,5) ÷ 1.000) × 100% = 99,95%. Latihan: C_spike = 500 ppm dan C_res = 1,0 ppm; hitung E_dek (Jwb: 99,8%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 8.C membatasi bahasan pada aspek teknis "Uji Tantangan Dekontaminasi (Challenge Test) dan Ambang Batas Aman Pangan" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Hasil challenge test menjadi dokumen teknis utama pengajuan izin kemasan pangan pada subbab D.</p>
 <h4>Kesalahan umum</h4>
@@ -1130,7 +1130,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk memproduksi M_tot_pref = 5.000 kg preform dengan kandungan rPET p_rPET = 30%, dibutuhkan M_rPET = 1.500 kg. Verifikasi: 5.000 × 0,30 = 1.500. Latihan: M_tot_pref = 4.000 kg dan p_rPET = 50%; hitung M_rPET (Jwb: 2.000 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 8.D membatasi bahasan pada aspek teknis "Pemenuhan Standar Kontak Pangan Menurut Peraturan BPOM No. 11 Tahun 2026" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Studi kasus implementasi pabrik bottle-to-bottle di Indonesia dibahas lebih mendalam pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -1157,7 +1157,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dengan batas pelanggan B_max = 10,0 ppm dan hasil uji AA_ukur = 6,2 ppm, margin keamanan M_AA = 3,8 ppm. Verifikasi: 10,0 - 6,2 = 3,8. Latihan: B_max = 8,0 ppm dan AA_ukur = 5,5 ppm; hitung M_AA (Jwb: 2,5 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 8.E membatasi bahasan pada aspek teknis "Pengendalian Cacat Acetaldehyde, Black Specks, dan Kejernihan Optik rPET" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengukuran GC-MS untuk residu volatil seperti AA dijelaskan metodenya di Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1174,24 +1174,24 @@
 
 <details>
 <summary><h3>A. Perbedaan Reologi HDPE Blow Molding vs Injection Molding</h3></summary>
-<p><strong>Catatan:</strong> HDPE botol tiup memiliki berat molekul tinggi (MFI rendah ~0,3-0,8 g/10 menit), sedangkan HDPE tutup atau ember injeksi memiliki MFI jauh lebih tinggi (~5-20 g/10 menit).</p>
+<p><strong>Catatan:</strong> HDPE botol tiup memiliki berat molekul tinggi dengan viskositas lelehan tinggi, sedangkan HDPE cetakan injeksi memiliki rantai lebih pendek dan mengalir encer.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung proporsi pencampuran HDPE blow molding dan injection molding untuk mencapai MFI target produk pipa atau botol non-pangan.</p>
+<p>Menghitung rasio pengembangan lelehan (die swell ratio) ekstrudat rHDPE untuk menilai kesesuaian reologi pada proses blow molding.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Pemisahan aliran HDPE blow molding (botol susu/sampo) dari aliran injeksi</li>
-<li>Pengaruh distribusi berat molekul terhadap ketahanan retak tekan lingkungan (ESCR)</li>
-<li>Dampak pencampuran MFI tinggi terhadap kendurnya lelehan parison pada blow molding</li>
+<li>Pengaruh elastisitas lelehan terhadap pembengkakan parison (die swell) dan ketebalan dinding botol</li>
+<li>Risiko turunnya ketahanan retak tekan lingkungan (ESCR) akibat kontaminasi HDPE injeksi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>MFI_mix adalah perkiraan MFI campuran logaritmik (g/10 menit), w_bm adalah fraksi massa HDPE blow molding, dan w_im adalah fraksi massa HDPE injection molding.</p>
+<p>B_swell adalah rasio pengembangan lelehan (tanpa satuan), D_ekstrudat adalah diameter untaian lelehan setelah keluar dari celah die (mm), dan D_die adalah diameter lubang kapiler die (mm).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>MFI_mix = exp(w_bm × ln(MFI_bm) + w_im × ln(MFI_im)). Jaga pemisahan aliran sejak tahap sortir bal agar mutu HDPE blow molding bernilai tinggi tidak turun.</p>
+<p>B_swell = D_ekstrudat ÷ D_die. Ukur diameter ekstrudat pada laju geser standar; penurunan B_swell drastis menandakan aliran blow molding telah tercampur fraksi injection molding atau mengalami pemutusan rantai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Campuran w_bm = 0,75 (MFI_bm = 0,5 g/10 menit) dan w_im = 0,25 (MFI_im = 8,0 g/10 menit) menghasilkan MFI_mix ≈ 1,0 g/10 menit. Verifikasi: 0,75 × ln(0,5) + 0,25 × ln(8) = -0,5199 + 0,5199 = 0; exp(0) = 1,0. Latihan: w_bm = 0,5 (MFI = 0,5) dan w_im = 0,5 (MFI = 8,0); hitung MFI_mix (Jwb: 2,0 g/10 menit).</p>
+<p>Ekstrudat rHDPE keluar dari lubang die D_die = 4,0 mm dengan diameter terukur D_ekstrudat = 5,4 mm; maka B_swell = 1,35. Verifikasi: 5,4 ÷ 4,0 = 1,35. Latihan: D_die = 5,0 mm dan D_ekstrudat = 6,5 mm; hitung B_swell (Jwb: 1,30).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 9.A membatasi bahasan pada aspek teknis "Perbedaan Reologi HDPE Blow Molding vs Injection Molding" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengendalian MFI ini sejalan dengan teknik blending ekstrusi pada Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -1218,7 +1218,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Penambahan 8% POE menaikkan kuat impak rPP dari I_awal = 4,5 kJ/m² menjadi I_mod = 7,2 kJ/m²; maka P_impak = 60%. Verifikasi: ((7,2 - 4,5) ÷ 4,5) × 100% = 60%. Latihan: I_awal = 5,0 kJ/m² menjadi I_mod = 7,5 kJ/m²; hitung P_impak (Jwb: 50%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 9.B membatasi bahasan pada aspek teknis "Daur Ulang PP Kaku (Rigid PP) dan Pengendalian Impact Modifier" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Verifikasi sifat mekanik lanjutan dibahas pada pengujian laboratorium Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1245,7 +1245,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika serpihan film awal memiliki rho_film = 45 kg/m³ dan setelah diaglomerasi meningkat menjadi rho_aglo = 360 kg/m³, maka R_dens = 8 kali. Verifikasi: 360 ÷ 45 = 8. Latihan: rho_film = 50 kg/m³ dan rho_aglo = 400 kg/m³; hitung R_dens (Jwb: 8 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 9.C membatasi bahasan pada aspek teknis "Tantangan Daur Ulang Film Fleksibel LDPE/LLDPE: Densifikasi dan Aglomerasi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Densitas curah yang memadai menjaga kestabilan laju umpan ekstruder pada Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -1272,7 +1272,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk mengomponda M_camp = 1.500 kg campuran 70% PP / 30% PE dengan dosis d_komp = 4%, dibutuhkan M_komp = 60 kg. Verifikasi: 1.500 × 0,04 = 60. Latihan: M_camp = 2.000 kg dan d_komp = 3%; hitung M_komp (Jwb: 60 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 9.D membatasi bahasan pada aspek teknis "Kompatibilisasi Campuran Poliolefin Tak Tercampurkan (PE/PP)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Jika tingkat kontaminasi silang tetap terlalu tinggi untuk aplikasi mekanik, jalur kimia di Bab 12 menjadi alternatif.</p>
 <h4>Kesalahan umum</h4>
@@ -1299,7 +1299,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kadar TVOC awal sebesar 250 ppm turun menjadi 25 ppm setelah degassing vakum dan silo termal, maka R_bau = 90%. Verifikasi: ((250 - 25) ÷ 250) × 100% = 90%. Latihan: TVOC_awal = 300 ppm dan TVOC_akhir = 45 ppm; hitung R_bau (Jwb: 85%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 9.E membatasi bahasan pada aspek teknis "Dekontaminasi Bau (Deodorization) pada Resin HDPE dan PP Pascakonsumsi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pengurangan bau memperluas penyerapan pasar rHDPE/rPP ke produk kemasan kosmetik dan rumah tangga.</p>
 <h4>Kesalahan umum</h4>
@@ -1333,7 +1333,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Busa EPS bervolume V_awal = 40 m³ dipadatkan menjadi balok V_padat = 1 m³; maka R_vol = 40 kali. Verifikasi: 40 ÷ 1 = 40. Latihan: V_awal = 54 m³ dipadatkan menjadi V_padat = 1,5 m³; hitung R_vol (Jwb: 36 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 10.A membatasi bahasan pada aspek teknis "Daur Ulang PS dan EPS melalui Pemadatan Termal maupun Pelarutan Selektif" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Prinsip pelarutan selektif juga diterapkan pada kemasan multilapis di Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1360,7 +1360,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk M_pvc = 1.000 kg serpihan pipa uPVC dengan dosis tambahan d_phr = 1,5 phr, diperlukan M_stab = 15 kg. Verifikasi: 1.000 × (1,5 ÷ 100) = 15. Latihan: M_pvc = 800 kg dan d_phr = 2,0 phr; hitung M_stab (Jwb: 16 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 10.B membatasi bahasan pada aspek teknis "Tantangan Degradasi HCl dan Stabilisasi Termal pada Daur Ulang PVC Kaku" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kontrol korosi akibat klorin juga menjadi syarat ketat umpan pirolisis pada Bab 12 dan Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -1387,7 +1387,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila kuat tarik PC awal T_awal = 60 MPa turun menjadi T_basah = 45 MPa karena tidak dikeringkan, maka L_tarik = 25%. Verifikasi: ((60 - 45) ÷ 60) × 100% = 25%. Latihan: T_awal = 65 MPa dan T_basah = 52 MPa; hitung L_tarik (Jwb: 20%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 10.C membatasi bahasan pada aspek teknis "Daur Ulang Plastik Teknik ABS, PC, dan PA serta Sensitivitas Hidrolisis" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Karakterisasi termal dan mekanik lanjutan polimer teknik diuji pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1414,7 +1414,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika sampel M_samp = 2 kg mengandung M_Br = 800 mg bromin, maka K_Br = 400 ppm (di bawah batas 1.000 ppm). Verifikasi: 800 ÷ 2 = 400. Latihan: M_samp = 5 kg mengandung M_Br = 6.000 mg; hitung K_Br (Jwb: 1.200 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 10.D membatasi bahasan pada aspek teknis "Masalah Aditif Terlarang (Brominated Flame Retardants Lawas) pada Plastik Teknik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan fraksi berhalogen menjaga keselamatan proses pirolisis pada Bab 13 (tidak membahas pembongkaran e-waste di Buku 25).</p>
 <h4>Kesalahan umum</h4>
@@ -1441,7 +1441,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika harga rPC bermutu baik H_tek = Rp28 juta/ton dan rPP H_po = Rp14 juta/ton, maka R_nilai = 2,0 kali. Verifikasi: 28 ÷ 14 = 2,0. Latihan: H_tek = Rp33 juta/ton dan H_po = Rp15 juta/ton; hitung R_nilai (Jwb: 2,2 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 10.E membatasi bahasan pada aspek teknis "Perbandingan Nilai Ekonomi Pemulihan Polimer Teknik vs Poliolefin Komoditas" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Analisis kelayakan finansial lengkap pabrik dibahas pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -1475,7 +1475,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Film multilapis memiliki gramatur total M_film = 100 gram/m² yang terdiri atas 70 gram/m² PE, 20 gram/m² PET, dan 10 gram/m² aluminium; maka F_dom (PE) = 70%. Verifikasi: (70 ÷ 100) × 100% = 70%. Latihan: M_film = 80 gram/m² dengan 60 gram/m² PP; hitung F_dom (Jwb: 75%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 11.A membatasi bahasan pada aspek teknis "Struktur Kemasan Multilapis (PET/PE, PA/PE, Metalized) dan Hambatan Mekanik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Komposisi lapisan menentukan pemilihan pelarut selektif pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -1502,7 +1502,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari V_pakai = 5.000 liter pelarut dalam satu siklus, berhasil dipulihkan V_pulih = 4.925 liter; maka R_pel = 98,5%. Verifikasi: (4.925 ÷ 5.000) × 100% = 98,5%. Latihan: V_pakai = 4.000 liter dan V_pulih = 3.960 liter; hitung R_pel (Jwb: 99%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 11.B membatasi bahasan pada aspek teknis "Teknik Delaminasi Kimia dan Pemisahan Berbasis Pelarut (Dissolution-Precipitation)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Berbeda dari daur ulang kimia Bab 12, proses ini menjaga rantai polimer tetap utuh secara fisik.</p>
 <h4>Kesalahan umum</h4>
@@ -1529,7 +1529,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika dalam M_PET = 50 kg serpihan PET ditemukan M_PLA = 15 gram, maka K_PLA = 300 ppm. Verifikasi: (15 × 1.000) ÷ 50 = 300 ppm. Latihan: M_PET = 40 kg dan M_PLA = 24 gram; hitung K_PLA (Jwb: 600 ppm).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 11.C membatasi bahasan pada aspek teknis "Daur Ulang Plastik Berlabel Compostable/PLA yang Tercampur di Aliran Konvensional" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Deteksi PLA mengandalkan penyortir optik NIR yang telah dibahas pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -1556,7 +1556,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika luas permukaan bertinta turun dari A_tinta_awal = 100 cm² menjadi A_tinta_sisa = 6 cm², maka E_tinta = 94%. Verifikasi: ((100 - 6) ÷ 100) × 100% = 94%. Latihan: A_tinta_awal = 200 cm² dan A_tinta_sisa = 16 cm²; hitung E_tinta (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 11.D membatasi bahasan pada aspek teknis "Pengaruh Tinta Cetak, Penghalang Oksigen (EVOH), dan Perekat Reaktif" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Peningkatan efisiensi de-inking memulihkan kejernihan dan harga jual pelet film di Bab 9.</p>
 <h4>Kesalahan umum</h4>
@@ -1583,7 +1583,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_residu = 100 ton residu akhir pabrik sortir, terdapat f_layak = 55% fraksi kaya film PP/PE; maka M_kimia = 55 ton. Verifikasi: 100 × 0,55 = 55. Latihan: M_residu = 120 ton dan f_layak = 60%; hitung M_kimia (Jwb: 72 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 11.E membatasi bahasan pada aspek teknis "Kriteria Teknis Pengalihan Residu Multilapis dari Jalur Mekanik ke Jalur Kimia atau SRF" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kriteria pengalihan ini menjadi jembatan langsung menuju teknologi daur ulang kimia pada Bab 12 hingga Bab 15.</p>
 <h4>Kesalahan umum</h4>
@@ -1600,24 +1600,24 @@
 
 <details>
 <summary><h3>A. Definisi Daur Ulang Kimia Menurut ISO 15270 dan Perannya Melengkapi Jalur Mekanik</h3></summary>
-<p><strong>Catatan:</strong> Daur ulang kimia memutus rantai polimer menjadi molekul kecil (monomer, oligomer, atau hidrokarbon) untuk disintesis kembali menjadi plastik berkualitas setara virgin.</p>
+<p><strong>Catatan:</strong> Daur ulang kimia memutus rantai polimer menjadi molekul kecil (monomer atau hidrokarbon) untuk menyelamatkan fraksi limbah yang tidak lagi tertangani jalur mekanik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung kontribusi gabungan daur ulang mekanik dan kimia terhadap pengalihan limbah dari TPA.</p>
+<p>Menghitung rasio penangkapan residu non-mekanik yang berhasil dialihkan melalui jalur daur ulang kimia.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Definisi feedstock/chemical recycling dalam standar ISO 15270</li>
 <li>Peran komplementer untuk plastik tercampur, multilapis, dan terdegradasi</li>
-<li>Kemampuan mencapai kualitas food-grade melalui pemurnian tingkat molekul</li>
+<li>Kemampuan mencapai kualitas setara virgin melalui pemurnian tingkat molekul</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>T_div adalah total tingkat pengalihan daur ulang (% massa), M_mek adalah massa keluaran mekanik (ton), M_kim adalah massa umpan terkonversi di daur ulang kimia (ton), dan M_tot adalah total sampah plastik tersedia (ton).</p>
+<p>R_res_kim adalah rasio penangkapan residu non-mekanik oleh jalur kimia (%), M_kim adalah massa plastik terkonversi di unit daur ulang kimia (ton), M_tot adalah total sampah plastik masuk sistem (ton), dan M_mek adalah massa yang sudah terserap jalur mekanik (ton).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>T_div = ((M_mek + M_kim) ÷ M_tot) × 100%. Pastikan daur ulang kimia diposisikan setelah aliran yang layak secara mekanik diolah terlebih dahulu.</p>
+<p>R_res_kim = (M_kim ÷ (M_tot - M_mek)) × 100%. Kurangkan dahulu porsi aliran bersih yang telah diolah secara mekanik agar daur ulang kimia terukur murni pada fraksi residunya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari M_tot = 1.000 ton sampah plastik, M_mek = 450 ton diolah mekanik dan M_kim = 300 ton diolah kimia; maka T_div = 75%. Verifikasi: ((450 + 300) ÷ 1.000) × 100% = 75%. Latihan: M_tot = 800 ton, M_mek = 360 ton, M_kim = 240 ton; hitung T_div (Jwb: 75%).</p>
+<p>Dari M_tot = 1.200 ton sampah plastik, sebanyak M_mek = 480 ton diolah mekanik (menyisakan 720 ton residu non-mekanik), lalu M_kim = 432 ton diproses kimia; maka R_res_kim = 60%. Verifikasi: (432 ÷ (1.200 - 480)) × 100% = (432 ÷ 720) × 100% = 60%. Latihan: M_tot = 900 ton, M_mek = 300 ton, dan M_kim = 390 ton; hitung R_res_kim (Jwb: 65%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 12.A membatasi bahasan pada aspek teknis "Definisi Daur Ulang Kimia Menurut ISO 15270 dan Perannya Melengkapi Jalur Mekanik" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Konsep dasar ini diperinci ke dalam tiga rute utama: pirolisis (Bab 13), solvolisis (Bab 14), dan gasifikasi (Bab 15).</p>
 <h4>Kesalahan umum</h4>
@@ -1644,7 +1644,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk umpan PET, solvolisis menghasilkan R_sol = 90% monomer BHET/TPA, sedangkan pirolisis hanya memberi R_termo = 35% fraksi cair (sisanya arang/gas asam); maka Delta_R = 55 poin %. Verifikasi: 90 - 35 = 55. Latihan: R_sol = 88% dan R_termo = 32%; hitung Delta_R (Jwb: 56 poin %).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 12.B membatasi bahasan pada aspek teknis "Perbandingan Jalur Termokimia (Pirolisis, Gasifikasi) vs Solvolisis/Depolimerisasi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan jalur tepat menghindarkan pemborosan energi dan pembentukan residu padat di Bab 13 dan Bab 14.</p>
 <h4>Kesalahan umum</h4>
@@ -1671,7 +1671,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk menjaga kadar klorin di bawah Cl_max = 1.134 ppm dengan Cl_PVC = 567.000 ppm, maka f_PVC_max = 0,20%. Verifikasi: (1.134 ÷ 567.000) × 100% = 0,20%. Latihan: Cl_max = 2.835 ppm dan Cl_PVC = 567.000 ppm; hitung f_PVC_max (Jwb: 0,50%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 12.C membatasi bahasan pada aspek teknis "Persyaratan Pra-perlakuan Umpan untuk Reaktor Daur Ulang Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Ketatnya batas klorin dan abu menentukan desain unit pemurnian minyak pada Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -1698,7 +1698,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_pyro = 500 ton minyak pirolisis diumpankan ke cracker dengan rendemen menjadi olefin/polimer Y_conv = 72%, maka M_klaim = 360 ton. Verifikasi: 500 × 0,72 = 360. Latihan: M_pyro = 400 ton dan Y_conv = 75%; hitung M_klaim (Jwb: 300 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 12.D membatasi bahasan pada aspek teknis "Konsep Mass Balance untuk Atribusi Kandungan Daur Ulang Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Sistem ketertelusuran sertifikasi kandungan daur ulang dibandingkan lebih lanjut dengan EN 15343 pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -1725,7 +1725,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Bila jalur mekanik menyerap E_mek = 6 MJ/kg sedangkan jalur kimia penuh hingga polimerisasi kembali membutuhkan E_kim = 24 MJ/kg, maka R_energi = 4,0 kali. Verifikasi: 24 ÷ 6 = 4,0. Latihan: E_mek = 5 MJ/kg dan E_kim = 22,5 MJ/kg; hitung R_energi (Jwb: 4,5 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 12.E membatasi bahasan pada aspek teknis "Analisis Kelayakan Energi Bersih (Net Energy Ratio) Mekanik vs Kimia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Parameter kebutuhan energi ini menjadi bagian dari evaluasi jejak karbon LCA pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -1759,7 +1759,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_umpan = 1.000 kg plastik PP/PE kering dihasilkan M_cair = 720 kg minyak, 180 kg gas, dan 100 kg arang; maka Y_cair = 72%. Verifikasi: (720 ÷ 1.000) × 100% = 72% dan 72 + 18 + 10 = 100%. Latihan: M_umpan = 800 kg menghasilkan M_cair = 560 kg; hitung Y_cair (Jwb: 70%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 13.A membatasi bahasan pada aspek teknis "Mekanisme Perengkahan Termal Poliolefin pada Suhu 400-550 °C Tanpa Oksigen" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Fraksi minyak mentah hasil pirolisis memerlukan pemurnian lebih lanjut pada subbab D.</p>
 <h4>Kesalahan umum</h4>
@@ -1786,7 +1786,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk mengolah M_plastik = 500 kg dengan rasio R_cp = 0,05 (5%), dibutuhkan M_kat = 25 kg katalis. Verifikasi: 500 × 0,05 = 25. Latihan: M_plastik = 1.200 kg dan R_cp = 0,04; hitung M_kat (Jwb: 48 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 13.B membatasi bahasan pada aspek teknis "Pirolisis Katalitik Menggunakan Zeolit/FCC untuk Menurunkan Suhu" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penggunaan katalis memengaruhi desain reaktor unggun terfluidisasi pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -1813,7 +1813,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Reaktor auger berkapasitas K_jam = 250 kg/jam beroperasi selama t_op = 20 jam/hari mengolah L_reaktor = 5,0 ton/hari. Verifikasi: (250 × 20) ÷ 1.000 = 5,0. Latihan: K_jam = 400 kg/jam dan t_op = 22 jam/hari; hitung L_reaktor (Jwb: 8,8 ton/hari).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 13.C membatasi bahasan pada aspek teknis "Pengaruh Jenis Reaktor (Fluidized Bed, Rotary Kiln, Auger) terhadap Rendemen" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kapasitas harian reaktor menjadi dasar penyusunan neraca massa dan ekonomi pabrik pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -1840,7 +1840,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika kadar klorin minyak mentah Cl_mentah = 200 ppm turun menjadi Cl_murni = 2 ppm setelah hydrotreating, maka E_Cl = 99%. Verifikasi: ((200 - 2) ÷ 200) × 100% = 99%. Latihan: Cl_mentah = 150 ppm dan Cl_murni = 3 ppm; hitung E_Cl (Jwb: 98%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 13.D membatasi bahasan pada aspek teknis "Pemurnian Minyak Pirolisis (Hydrotreating dan Penghilangan Klorin) untuk Steam Cracker" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Minyak pirolisis yang telah dimurnikan siap diatribusikan ke polimer baru melalui sistem mass balance Bab 12.</p>
 <h4>Kesalahan umum</h4>
@@ -1867,7 +1867,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada umpan harian M_umpan_hari = 4.000 kg/hari dengan f_kokas = 0,5%, terbentuk M_kokas = 20 kg/hari. Verifikasi: 4.000 × 0,005 = 20. Latihan: M_umpan_hari = 6.000 kg/hari dan f_kokas = 0,4%; hitung M_kokas (Jwb: 24 kg/hari).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 13.E membatasi bahasan pada aspek teknis "Pengendalian Risiko Korosi, Pembentukan Kokas (Coking), dan Keselamatan Proses" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Prosedur keselamatan gas hidrokarbon melengkapi protokol K3 pabrik secara menyeluruh pada Bab 17.</p>
 <h4>Kesalahan umum</h4>
@@ -1901,7 +1901,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Depolimerisasi sempurna M_PET = 192 kg menghasilkan M_BHET_teo = 254 kg monomer BHET. Verifikasi: 192 × (254 ÷ 192) = 254. Latihan: Hitung massa teoretis BHET dari M_PET = 384 kg (Jwb: 508 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 14.A membatasi bahasan pada aspek teknis "Prinsip Pemutusan Ikatan Ester pada PET Menjadi Monomer BHET, DMT, atau TPA" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Konsep stoikiometri monomer ini menjadi dasar perhitungan efisiensi glikolisis pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -1928,7 +1928,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_BHET_teo = 254 kg dan hasil kristal murni yang diperoleh M_BHET_akt = 215,9 kg, maka Y_BHET = 85%. Verifikasi: (215,9 ÷ 254) × 100% = 85%. Latihan: M_BHET_teo = 508 kg dan M_BHET_akt = 406,4 kg; hitung Y_BHET (Jwb: 80%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 14.B membatasi bahasan pada aspek teknis "Proses Glikolisis PET Menggunakan Etilen Glikol dan Katalis" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>BHET hasil glikolisis perlu dimurnikan dari pewarna dan katalis pada subbab D sebelum repolimerisasi.</p>
 <h4>Kesalahan umum</h4>
@@ -1955,7 +1955,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk menghidrolisis M_limbah = 480 kg serpihan PET berwarna, diperlukan M_NaOH_hid = 200 kg NaOH murni. Verifikasi: 480 × (80 ÷ 192) = 200. Latihan: M_limbah = 720 kg; hitung M_NaOH_hid (Jwb: 300 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 14.C membatasi bahasan pada aspek teknis "Metanolisis dan Hidrolisis untuk Umpan PET Berwarna dan Terkontaminasi Tinggi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Umpan PET berwarna dan terkontaminasi yang ditolak dari jalur bottle-to-bottle Bab 8 dapat diproses melalui rute ini.</p>
 <h4>Kesalahan umum</h4>
@@ -1982,7 +1982,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika total pengotor tersisa pada kristal BHET sebesar K_imp = 0,4%, maka kemurniannya P_mono = 99,6%. Verifikasi: 100% - 0,4% = 99,6%. Latihan: K_imp = 0,25%; hitung P_mono (Jwb: 99,75%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 14.D membatasi bahasan pada aspek teknis "Pemurnian Monomer Hasil Depolimerisasi Menuju Resin Virgin-Grade" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kemurnian monomer di atas 99,5% memungkinkan produksi resin rPET yang memenuhi standar BPOM pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2009,7 +2009,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_PMMA = 600 kg skrap lembaran akrilik menghasilkan M_MMA_pulih = 540 kg monomer MMA murni, maka Y_MMA = 90%. Verifikasi: (540 ÷ 600) × 100% = 90%. Latihan: M_PMMA = 500 kg dan M_MMA_pulih = 460 kg; hitung Y_MMA (Jwb: 92%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 14.E membatasi bahasan pada aspek teknis "Depolimerisasi Poliamida (PA6 menjadi Kaprolaktam) dan PMMA" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Keberhasilan depolimerisasi PMMA dan PA6 melengkapi cakupan teknologi kimia setelah pirolisis poliolefin pada Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -2043,7 +2043,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika syngas mengandung n_H2 = 42% dan n_CO = 28%, maka R_HC = 1,5. Verifikasi: 42 ÷ 28 = 1,5. Latihan: n_H2 = 46% dan n_CO = 23%; hitung R_HC (Jwb: 2,0).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 15.A membatasi bahasan pada aspek teknis "Gasifikasi Plastik Campuran Menjadi Syngas (CO + H2) dan Pembersihan Gas" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Syngas bersih menjadi bahan baku sintesis kimia pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -2070,7 +2070,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Konversi sempurna M_CO = 280 kg dalam syngas menghasilkan M_MeOH_teo = 320 kg metanol. Verifikasi: 280 × (32 ÷ 28) = 320. Latihan: Hitung massa metanol teoretis dari M_CO = 420 kg (Jwb: 480 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 15.B membatasi bahasan pada aspek teknis "Konversi Syngas Melalui Sintesis Metanol atau Fischer-Tropsch" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Jalur syngas-ke-metanol menutup siklus kimia bahkan untuk plastik tercampur yang tidak cocok bagi pirolisis Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -2097,7 +2097,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk menjenuhkan n_olefin = 50 kmol ikatan rangkap olefin, dibutuhkan M_H2 = 100 kg gas hidrogen. Verifikasi: 50 × 2 = 100. Latihan: n_olefin = 75 kmol; hitung M_H2 (Jwb: 150 kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 15.C membatasi bahasan pada aspek teknis "Proses Hidrogenasi (Hydrocracking) untuk Fraksi Hidrokarbon Jenuh" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Prinsip hidrogenasi juga digunakan pada skala lebih ringan dalam tahap hydrotreating minyak pirolisis di Bab 13.</p>
 <h4>Kesalahan umum</h4>
@@ -2124,7 +2124,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pembakaran M_SRF = 100 ton (NCV_SRF = 24 MJ/kg) menggantikan batu bara (NCV_bb = 20 MJ/kg) sebesar M_batubara = 120 ton. Verifikasi: 100 × (24 ÷ 20) = 120. Latihan: M_SRF = 150 ton, NCV_SRF = 22 MJ/kg, NCV_bb = 22 MJ/kg; hitung M_batubara (Jwb: 150 ton).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 15.D membatasi bahasan pada aspek teknis "Pemanfaatan Fraksi Residu sebagai Solid Recovered Fuel (SRF/RDF) di Industri Semen" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemanfaatan residu menjadi SRF menuntaskan sisa aliran yang tidak masuk jalur mekanik maupun kimia pada Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -2151,7 +2151,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dari M_tot_out = 100 ton produk pirolisis, sebanyak M_bahan_kim = 65 ton minyak dikirim ke steam cracker dan 35 ton menjadi bahan bakar proses/arang; maka R_mat_kim = 65%. Verifikasi: (65 ÷ 100) × 100% = 65%. Latihan: M_tot_out = 200 ton dan M_bahan_kim = 136 ton; hitung R_mat_kim (Jwb: 68%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 15.E membatasi bahasan pada aspek teknis "Batas Regulasi dan Klasifikasi Teknis: Daur Ulang Kimia vs Pemulihan Energi" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Klasifikasi yang jujur menjadi dasar pelaporan sertifikat ketertelusuran pada Bab 16.</p>
 <h4>Kesalahan umum</h4>
@@ -2185,7 +2185,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Spesimen rPP berpenampang A_0 = 40 mm² (10 mm × 4 mm) patah pada gaya puncak F_max = 1.120 N; maka sigma_max = 28 MPa. Verifikasi: 1.120 ÷ 40 = 28. Latihan: A_0 = 40 mm² dan F_max = 1.280 N; hitung sigma_max (Jwb: 32 MPa).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 16.A membatasi bahasan pada aspek teknis "Pengujian Sifat Mekanik Resin Daur Ulang: Uji Tarik, Impak, dan Lentur" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Hasil uji mekanik melengkapi evaluasi degradasi yang telah dibahas pada Bab 7.</p>
 <h4>Kesalahan umum</h4>
@@ -2212,7 +2212,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika puncak leleh di sekitar 165 °C pada sampel rHDPE memiliki Delta_H_ukur = 4,5 J/g dengan Delta_H_100 = 100 J/g, maka estimasi f_PP = 4,5%. Verifikasi: (4,5 ÷ 100) × 100% = 4,5%. Latihan: Delta_H_ukur = 3,2 J/g dan Delta_H_100 = 100 J/g; hitung f_PP (Jwb: 3,2%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 16.B membatasi bahasan pada aspek teknis "Analisis Termal dan Spektroskopi: DSC, TGA, FTIR, serta Penentuan MFI" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Deteksi kontaminasi silang PP/PE via DSC memvalidasi keberhasilan proses pemilahan pada Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -2239,7 +2239,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika M_sampel = 10,0 gram pelet rHDPE menyisakan M_abu = 0,15 gram setelah pembakaran di tanur, maka K_abu = 1,5%. Verifikasi: (0,15 ÷ 10,0) × 100% = 1,5%. Latihan: M_sampel = 8,0 gram dan M_abu = 0,16 gram; hitung K_abu (Jwb: 2,0%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 16.C membatasi bahasan pada aspek teknis "Penentuan Kadar Pengotor, Abu, Kelembapan, dan Uji Migrasi Volatil (GC-MS)" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Uji GC-MS menjadi instrumen verifikasi wajib bagi pemenuhan standar BPOM pada Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2266,7 +2266,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Formulasi botol menggunakan M_rec = 18 kg pelet rPET bersertifikat dalam total M_prod = 60 kg campuran resin dan aditif; maka RC_persen = 30%. Verifikasi: (18 ÷ 60) × 100% = 30%. Latihan: M_rec = 36 kg dan M_prod = 80 kg; hitung RC_persen (Jwb: 45%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 16.D membatasi bahasan pada aspek teknis "Sistem Sertifikasi Ketertelusuran dan Perhitungan Kandungan Daur Ulang EN 15343" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Ketertelusuran EN 15343 memperkuat klaim mutu saat dipasarkan ke industri merek di Indonesia pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2293,7 +2293,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk target MFI_nom = 10,0 g/10 menit dengan toleransi tol = 15%, maka B_atas = 11,5 g/10 menit dan B_bawah = 8,5 g/10 menit. Verifikasi: 10 × 1,15 = 11,5 dan 10 × 0,85 = 8,5. Latihan: MFI_nom = 12,0 dan tol = 10%; hitung B_atas dan B_bawah (Jwb: 13,2 dan 10,8 g/10 menit).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 16.E membatasi bahasan pada aspek teknis "Dokumentasi Lot Produksi dan Certificate of Analysis (CoA) Industri" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Konsistensi CoA menjadi syarat utama penetrasi pasar industri besar pada Bab 17 dan Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2327,7 +2327,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk memproduksi M_pelet_thn = 7.500 ton/tahun pelet rPET dengan rendemen keseluruhan Y_tot = 75%, pabrik membutuhkan umpan M_bal_thn = 10.000 ton/tahun. Verifikasi: 7.500 ÷ 0,75 = 10.000. Latihan: M_pelet_thn = 9.000 ton/tahun dan Y_tot = 72%; hitung M_bal_thn (Jwb: 12.500 ton/tahun).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 17.A membatasi bahasan pada aspek teknis "Penyusunan Neraca Massa dan Neraca Energi Total Lini Daur Ulang" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Angka kebutuhan umpan tahunan ini menjadi dasar perhitungan biaya bahan baku pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -2354,7 +2354,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika harga bal PET H_bal = Rp6.000/kg dan rendemen pabrik Y_tot = 75%, maka C_baku_pelet = Rp8.000/kg pelet. Verifikasi: 6.000 ÷ 0,75 = 8.000. Latihan: H_bal = Rp5.400/kg dan Y_tot = 72%; hitung C_baku_pelet (Jwb: Rp7.500/kg).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 17.B membatasi bahasan pada aspek teknis "Analisis Struktur Biaya Modal (CAPEX) dan Biaya Operasional (OPEX) per Ton" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Perhitungan HPP per kg menentukan titik impas dan daya saing terhadap resin virgin pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -2381,7 +2381,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dengan B_tetap = Rp300 juta/bulan, H_jual = Rp15 juta/ton, dan B_var = Rp11 juta/ton, maka margin kontribusi Rp4 juta/ton dan BEP_ton = 75 ton/bulan. Verifikasi: 300 ÷ (15 - 11) = 75. Latihan: B_tetap = Rp450 juta/bulan, H_jual = Rp16 juta/ton, B_var = Rp11 juta/ton; hitung BEP_ton (Jwb: 90 ton/bulan).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 17.C membatasi bahasan pada aspek teknis "Penentuan Titik Impas (Break-Even Point) dan Sensitivitas Harga Resin Virgin" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Analisis finansial ini melengkapi peta kesenjangan utilisasi industri nasional di Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2408,7 +2408,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika PET virgin memiliki E_virgin = 2,50 kg CO2e/kg dan rPET mekanik memiliki E_daur = 0,65 kg CO2e/kg, maka P_emisi = 74%. Verifikasi: ((2,50 - 0,65) ÷ 2,50) × 100% = 74%. Latihan: E_virgin = 2,00 dan E_daur = 0,60 kg CO2e/kg; hitung P_emisi (Jwb: 70%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 17.D membatasi bahasan pada aspek teknis "Evaluasi Jejak Karbon (Life Cycle Assessment) Komparatif" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Keunggulan jejak karbon menjadi pendorong utama adopsi kemasan daur ulang di Indonesia pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2435,7 +2435,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Ruang ekstrusi bervolume V_ruang = 3.000 m³ dilengkapi sistem exhaust berkapasitas total Q_kipas = 24.000 m³/jam; maka ACH = 8 kali/jam. Verifikasi: 24.000 ÷ 3.000 = 8. Latihan: V_ruang = 2.500 m³ dan Q_kipas = 22.500 m³/jam; hitung ACH (Jwb: 9 kali/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 17.E membatasi bahasan pada aspek teknis "Pengelolaan K3 Pabrik Daur Ulang: Debu Polimer, Uap Termal, dan Kebakaran Bal" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Standar K3 yang ketat wajib dipenuhi oleh seluruh fasilitas daur ulang modern di Indonesia pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
@@ -2469,7 +2469,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Dengan K_nas = 3,16 juta ton/tahun, kenaikan utilisasi dari U_kini = 48% menjadi U_target = 78% menghasilkan tambahan Delta_P = 0,948 juta ton/tahun. Verifikasi: 3,16 × ((78 - 48) ÷ 100) = 3,16 × 0,30 = 0,948. Latihan: K_nas = 2,54 juta ton/tahun, U_kini = 50%, U_target = 80%; hitung Delta_P (Jwb: 0,762 juta ton/tahun).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 18.A membatasi bahasan pada aspek teknis "Pemetaan Kapasitas Terpasang, Utilisasi 48%, dan Kesenjangan Bahan Baku Nasional" sesuai alur unit prosesnya. Pembahasan di sini memfokuskan analisis pada skenario peningkatan utilisasi pasokan daerah terhadap garis dasar yang dipetakan di Bab 1A. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Peningkatan utilisasi ini bergantung pada penguatan rantai pengumpulan pada subbab B.</p>
 <h4>Kesalahan umum</h4>
@@ -2496,7 +2496,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika harga botol PET campur H_campur = Rp3.500/kg meningkat menjadi H_pilah = Rp4.900/kg setelah dipilah bersih tanpa label, maka P_harga = 40%. Verifikasi: ((4.900 - 3.500) ÷ 3.500) × 100% = 40%. Latihan: H_campur = Rp4.000/kg dan H_pilah = Rp5.200/kg; hitung P_harga (Jwb: 30%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 18.B membatasi bahasan pada aspek teknis "Integrasi Rantai Pasok Agregator, Bank Sampah, dan Pelapak dengan Pabrik Modern" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Kualitas pasokan terpilah dari hulu langsung menaikkan rendemen pabrik bottle-to-bottle pada subbab C.</p>
 <h4>Kesalahan umum</h4>
@@ -2523,7 +2523,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pabrik berkapasitas M_pelet = 22.000 ton/tahun dengan rendemen Y_rpet = 75% membutuhkan umpan 29.333,3 ton botol; untuk berat rata-rata m_botol = 20 gram, N_botol ≈ 1,47 miliar botol/tahun. Verifikasi: (29.333,3 × 10^6) ÷ (20 × 10^9) ≈ 1,467 miliar. Latihan: M_pelet = 15.000 ton, Y_rpet = 75%, m_botol = 20 gram; hitung N_botol (Jwb: 1,0 miliar botol/tahun).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 18.C membatasi bahasan pada aspek teknis "Studi Kasus Pengembangan Fasilitas Bottle-to-Bottle rPET Berstandar Pangan di Indonesia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Keberhasilan jalur bottle-to-bottle menjadi model peningkatan mutu menuju substitusi impor pada subbab E.</p>
 <h4>Kesalahan umum</h4>
@@ -2550,7 +2550,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk memenuhi kapasitas reaktor M_kering_target = 30 ton/hari dari sampah berkadar air k_air = 25%, dibutuhkan pasokan basah M_basah_hari = 40 ton/hari. Verifikasi: 30 ÷ (1 - 0,25) = 40. Latihan: M_kering_target = 42 ton/hari dan k_air = 30%; hitung M_basah_hari (Jwb: 60 ton/hari).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 18.D membatasi bahasan pada aspek teknis "Peluang dan Tantangan Komersialisasi Daur Ulang Kimia untuk Sampah Tercampur Indonesia" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Sinergi teknologi pirolisis dan pemurnian minyak pada Bab 13 menentukan kelayakan proyek komersial di Indonesia.</p>
 <h4>Kesalahan umum</h4>
@@ -2577,7 +2577,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika tambahan pasokan domestik bermutu tinggi mencapai M_dom_baru = 157.800 ton/tahun terhadap impor awal M_impor = 263.000 ton/tahun, maka R_sub = 60%. Verifikasi: (157.800 ÷ 263.000) × 100% = 60%. Latihan: M_dom_baru = 105.200 ton/tahun dan M_impor = 263.000 ton/tahun; hitung R_sub (Jwb: 40%).</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknologi dan proses daur ulang plastik mekanik hingga kimia serta aplikasinya di industri Indonesia; tidak membahas kebijakan EPR makro (Buku 21 dan Buku 23), pengolahan e-waste (Buku 25), upcycling tekstil (Buku 26), daur ulang C&amp;D (Buku 27), atau ecodesign produk umum (Buku 28).</p>
+<p>Subbab 18.E membatasi bahasan pada aspek teknis "Peta Jalan Peningkatan Mutu Produk Daur Ulang Menuju Substitusi Impor Bahan Baku" sesuai alur unit prosesnya. Cakupan buku mengecualikan EPR (Buku 21, 23), e-waste (Buku 25), tekstil (Buku 26), C&amp;D (Buku 27), dan ecodesign (Buku 28).</p>
 <h4>Keterkaitan</h4>
 <p>Penutup ini merangkum seluruh rantai teknologi mekanik dan kimia yang dibahas sejak Bab 1 hingga Bab 17 untuk kemajuan industri nasional.</p>
 <h4>Kesalahan umum</h4>
