@@ -12,6 +12,15 @@ on:
         description: "Jalur berkas Blueprint target (opsional)"
         required: false
         type: string
+      model:
+        description: "Model AI (auto = coba Gemini 4 Hydrogen dulu, lalu cadangan Gemini 3.8 Flash)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - "auto"
+          - "gemini-4-hydrogen"
+          - "gemini-3.8-flash"
 
 permissions:
   contents: write
@@ -34,11 +43,12 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Jalankan Auditor AI (Gemini 4 Hydrogen)
+      - name: Jalankan Auditor AI (Gemini 4 Hydrogen & Cadangan 3.8 Flash)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_BEFORE: ${{ github.event.before }}
           INPUT_FILE_PATH: ${{ github.event.inputs.file_path }}
+          INPUT_MODEL: ${{ github.event.inputs.model }}
           GEMINI_API_KEY_01: ${{ secrets.GEMINI_API_KEY_01 }}
           GEMINI_API_KEY_02: ${{ secrets.GEMINI_API_KEY_02 }}
           GEMINI_API_KEY_03: ${{ secrets.GEMINI_API_KEY_03 }}
@@ -54,4 +64,43 @@ jobs:
           GEMINI_API_KEY_13: ${{ secrets.GEMINI_API_KEY_13 }}
           GEMINI_API_KEY_14: ${{ secrets.GEMINI_API_KEY_14 }}
           GEMINI_API_KEY_15: ${{ secrets.GEMINI_API_KEY_15 }}
+          GEMINI_API_KEY_16: ${{ secrets.GEMINI_API_KEY_16 }}
+          GEMINI_API_KEY_17: ${{ secrets.GEMINI_API_KEY_17 }}
+          GEMINI_API_KEY_18: ${{ secrets.GEMINI_API_KEY_18 }}
+          GEMINI_API_KEY_19: ${{ secrets.GEMINI_API_KEY_19 }}
+          GEMINI_API_KEY_20: ${{ secrets.GEMINI_API_KEY_20 }}
+          GEMINI_API_KEY_21: ${{ secrets.GEMINI_API_KEY_21 }}
+          GEMINI_API_KEY_22: ${{ secrets.GEMINI_API_KEY_22 }}
+          GEMINI_API_KEY_23: ${{ secrets.GEMINI_API_KEY_23 }}
+          GEMINI_API_KEY_24: ${{ secrets.GEMINI_API_KEY_24 }}
+          GEMINI_API_KEY_25: ${{ secrets.GEMINI_API_KEY_25 }}
+          GEMINI_API_KEY_26: ${{ secrets.GEMINI_API_KEY_26 }}
+          GEMINI_API_KEY_27: ${{ secrets.GEMINI_API_KEY_27 }}
+          GEMINI_API_KEY_28: ${{ secrets.GEMINI_API_KEY_28 }}
+          GEMINI_API_KEY_29: ${{ secrets.GEMINI_API_KEY_29 }}
+          GEMINI_API_KEY_30: ${{ secrets.GEMINI_API_KEY_30 }}
+          GEMINI_API_KEY_31: ${{ secrets.GEMINI_API_KEY_31 }}
+          GEMINI_API_KEY_32: ${{ secrets.GEMINI_API_KEY_32 }}
+          GEMINI_API_KEY_33: ${{ secrets.GEMINI_API_KEY_33 }}
+          GEMINI_API_KEY_34: ${{ secrets.GEMINI_API_KEY_34 }}
+          GEMINI_API_KEY_35: ${{ secrets.GEMINI_API_KEY_35 }}
+          GEMINI_API_KEY_36: ${{ secrets.GEMINI_API_KEY_36 }}
+          GEMINI_API_KEY_37: ${{ secrets.GEMINI_API_KEY_37 }}
+          GEMINI_API_KEY_38: ${{ secrets.GEMINI_API_KEY_38 }}
+          GEMINI_API_KEY_39: ${{ secrets.GEMINI_API_KEY_39 }}
+          GEMINI_API_KEY_40: ${{ secrets.GEMINI_API_KEY_40 }}
+          GEMINI_API_KEY_41: ${{ secrets.GEMINI_API_KEY_41 }}
+          GEMINI_API_KEY_42: ${{ secrets.GEMINI_API_KEY_42 }}
+          GEMINI_API_KEY_43: ${{ secrets.GEMINI_API_KEY_43 }}
+          GEMINI_API_KEY_44: ${{ secrets.GEMINI_API_KEY_44 }}
+          GEMINI_API_KEY_45: ${{ secrets.GEMINI_API_KEY_45 }}
+          GEMINI_API_KEY_46: ${{ secrets.GEMINI_API_KEY_46 }}
+          GEMINI_API_KEY_47: ${{ secrets.GEMINI_API_KEY_47 }}
+          GEMINI_API_KEY_48: ${{ secrets.GEMINI_API_KEY_48 }}
+          GEMINI_API_KEY_49: ${{ secrets.GEMINI_API_KEY_49 }}
+          GEMINI_API_KEY_50: ${{ secrets.GEMINI_API_KEY_50 }}
+          GEMINI_API_KEY_51: ${{ secrets.GEMINI_API_KEY_51 }}
+          GEMINI_API_KEY_52: ${{ secrets.GEMINI_API_KEY_52 }}
+          GEMINI_API_KEY_53: ${{ secrets.GEMINI_API_KEY_53 }}
+          GEMINI_API_KEY_54: ${{ secrets.GEMINI_API_KEY_54 }}
         run: python3 .github/workflows/auditor_ai.py
