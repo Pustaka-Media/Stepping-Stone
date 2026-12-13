@@ -20,7 +20,7 @@
 
  <p><strong>cakupan:</strong> ["Ideal terbangkit berhingga dan Noetherian", "ACC, gabungan rantai dan elemen maksimal", "Modul Noetherian dan penggabungan pembangun", "Modul berhingga atas gelanggang Noetherian", "pelestarian sifat melalui hasil bagi dan hasil kali", "Koefisien utama untuk teorema Hilbert", "Pengurangan derajat dan pembuktian Basis Hilbert", "Variabel berhingga dan aljabar bertipe berhingga", "gelanggang non-Noetherian dan batas rantai", "radikal ideal dan nilpotensi hasil bagi", "kolon ideal dan saksi pangkat", "Ideal primer dan radikal prima", "Primer melalui nol-pembagi hasil bagi", "Ideal tak-tereduksi dan irisan berhingga", "tak-tereduksi menjadi primer pada Noetherian", "Dekomposisi primer berhingga dan minimalitas", "Sertifikat dekomposisi monomial", "Prima terkait melalui anihilator", "ketunggalan yang benar dan komponen yang berubah"]</p>
 
- <p><strong>hasil_belajar:</strong> [["Pembaca mampu membedakan daftar pembangun ideal dari daftar anggota dengan menulis seluruh kombinasi.", "Pembaca mampu menyatakan Noetherian dengan kuantor setiap ideal dan membedakannya dari satu ideal terbangkit berhingga.", "Pembaca mampu menurunkan PID⇒Noetherian dan menjelaskan arah balik belum sah.", "Pembaca mampu membuktikan gelanggang berhingga Noetherian tanpa menyamakan kedua istilah.", "Pembaca mampu mengangkat ideal hasil bagi untuk menyiapkan pembuktian Noetherian turun."], ["Pembaca mampu menerjemahkan stabilitas rantai sebagai satu indeks setelah semua ideal sama.", "Pembaca mampu membuktikan gabungan rantai ideal terbangkit berhingga sudah tertampung satu anggotanya.", "Pembaca mampu membangun rantai ketat jika suatu ideal tidak terbangkit berhingga.", "Pembaca mampu membuktikan ACC ekuivalen setiap keluarga tak-kosong ideal mempunyai anggota maksimal terhadap inklusi.", "Pembaca mampu menolak klaim Noetherian memaksa rantai (x^n) berhenti."], ["Pembaca mampu membedakan M terbangkit berhingga dari semua submodul M terbangkit berhingga.", "Pembaca mampu mengulang argumen gabungan dan pilihan pembangun untuk membuktikan ekuivalensi modul Noetherian dengan ACC submodul.", "Pembaca mampu membuktikan N≤M Noetherian bila M Noetherian karena submodul N juga submodul M.", "Pembaca mampu membuktikan M/N Noetherian memakai lift submodul proyeksi.", "Pembaca mampu membuktikan M Noetherian jika N dan M/N Noetherian dengan mengangkat pembangun."], ["Pembaca mampu membuktikan R^n Noetherian dengan induksi jumlah koordinat.", "Pembaca mampu membuktikan M terbangkit berhingga Noetherian sebagai hasil bagi R^n.", "Pembaca mampu menurunkan keterhinggaan setiap N≤M dari sifat Noetherian M.", "Pembaca mampu membuktikan kernel R^n→M terbangkit berhingga tanpa membutuhkan target bebas.", "Pembaca mampu membuktikan terbangkit berhingga⇒terpresentasi berhingga atas gelanggang Noetherian dengan menjadikan pembangun kernel sebagai kolom."], ["Pembaca mampu membuktikan R/I Noetherian dengan memetakan berhingga pembangun lift ideal.", "Pembaca mampu membuktikan homomorfisme gelanggang surjektif membawa Noetherian domain peta ke target Noetherian.", "Pembaca mampu membuktikan setiap ideal J⊆R×S berbentuk I×K memakai idempoten koordinat.", "Pembaca mampu membuktikan R×S Noetherian jika dan hanya jika R dan S Noetherian.", "Pembaca mampu membedakan arah pelestarian sifat yang terbukti dari dugaan subgelanggang sebarang."], ["Pembaca mampu mendefinisikan L_d ideal koefisien x^d dari anggota J berderajat≤d.", "Pembaca mampu membuktikan ketertutupan selisih dan pengali L_d walau suku-suku teratas bisa lenyap.", "Pembaca mampu membuktikan L_d⊆L_(d+1) dengan mengalikan wakil oleh x.", "Pembaca mampu memilih d0 sehingga semua L_d dengan d≥d0 sama.", "Pembaca mampu mengangkat pembangun berhingga L_d ke polinomial f_(d,i)∈J untuk setiap d≤d0.", "Pembaca mampu menjelaskan mengapa konstruksi koefisien tetap sah di gelanggang non-domain."], ["Pembaca mampu membentuk K dari berhingga kumpulan f_(d,i) dan membuktikan K⊆J.", "Pembaca mampu menulis polinomial pembanding di K yang koefisien derajat e sama dengan f∈J.", "Pembaca mampu membuktikan setiap f∈J berada di K lewat induksi derajat, termasuk konstan dan nol.", "Pembaca mampu menggabungkan dua ketercakupan dan menyimpulkan semua ideal R[x] terbangkit berhingga.", "Pembaca mampu menilai daftar periksa Hilbert pada Z4[x] dan menghindari kesimpulan PID."], ["Pembaca mampu membuktikan R[x1,…,xn] Noetherian dengan n tahap teorema satu variabel.", "Pembaca mampu membuktikan R-aljabar terbangkit berhingga Noetherian melalui peta polinomial onto.", "Pembaca mampu menunjukkan k[x] terbangkit satu unsur sebagai k-aljabar tetapi bukan terbangkit berhingga sebagai k-modul.", "Pembaca mampu membuktikan hasil bagi k[x,y]/(xy) Noetherian tanpa mengklaim domain.", "Pembaca mampu membuktikan ideal (x,y) di k[x,y] tidak utama meski gelanggang Noetherian."], ["Pembaca mampu membuktikan (x1)⊊(x1,x2)⊊⋯ ketat di k[x1,x2,…].", "Pembaca mampu menolak berhingga pembangun ideal J=(x1,x2,…) lewat gabungan pendukung calon pembangun.", "Pembaca mampu membuktikan M=R/J≅k siklik atas R tak-berhingga variables tetapi bukan terpresentasi berhingga.", "Pembaca mampu membuktikan rantai (x^n) turun ketat walau k[x] Noetherian.", "Pembaca mampu menjelaskan J≤R dengan R siklik tetapi J tidak terbangkit berhingga sehingga syarat Noetherian pada teorema submodul diperlukan."], ["Pembaca mampu menyatakan keanggotaan √I melalui satu pangkat positif dan menguji contoh integer.", "Pembaca mampu membuktikan ketertutupan jumlah memakai binomial dan memilih eksponen m+n.", "Pembaca mampu membuktikan √√I=√I dengan mengalikan eksponen yang muncul.", "Pembaca mampu membuktikan √(I1∩⋯∩It)=∩√I_i dengan memilih eksponen bersama.", "Pembaca mampu membuktikan (xy)=(x)∩(y) radikal tetapi bukan prima di k[x,y].", "Pembaca mampu mengidentifikasi √I/I sebagai kumpulan nilpoten R/I."], ["Pembaca mampu membuktikan (I:a)={r:ra∈I} ideal dan menghubungkannya dengan anihilator kelas.", "Pembaca mampu membuktikan (I:a^n) membentuk rantai naik dan ((I:a^m):a^n)=(I:a^(m+n)).", "Pembaca mampu membuktikan I:a^∞=∪_(n≥0)(I:a^n) menjadi satu kolon pada tahap stabil.", "Pembaca mampu menyiapkan stabilisasi Ann(a^n) sebagai kasus I=0 dari kolon rantai.", "Pembaca mampu membedakan (I:u)=I untuk u unit dari (I:a)=R bila a∈I."], ["Pembaca mampu menguji Q primer dengan kuantor ab∈Q,a∉Q⇒b^n∈Q.", "Pembaca mampu membuktikan setiap ideal prima primer dengan eksponen 1 dan memberi konvers gagal.", "Pembaca mampu membuktikan p=√Q prima memakai hasil kali powers dan definisi primer.", "Pembaca mampu menentukan makna p-primer melalui dua syarat terpisah.", "Pembaca mampu menolak I=(xy) sebagai primer dengan x,y dan semua pangkat y."], ["Pembaca mampu membuktikan Q primer jika dan hanya jika setiap tak-nol nol-pembagi R/Q nilpoten.", "Pembaca mampu membuktikan (t³) primer di k[t] dengan mengklasifikasikan unit serta nol-pembagi hasil bagi.", "Pembaca mampu membuktikan Q=(x²,y) primer melalui iso hasil bagi ke k[x]/(x²).", "Pembaca mampu membuktikan √Q=m maksimal memaksa Q primer tanpa asumsi Noetherian.", "Pembaca mampu menolak I=(x²,xy) sebagai primer walau √I=(x)."], ["Pembaca mampu membedakan tak-tereduksi ideal dari tak-tereduksi polinomial serta prima.", "Pembaca mampu membangun keluarga ideal yang tidak dapat ditulis sebagai irisan berhingga tak-tereduksi ideal.", "Pembaca mampu membuktikan Q tereduksi menghasilkan J,K yang masing-masing punya berhingga dekomposisi.", "Pembaca mampu menyimpulkan setiap ideal sejati irisan berhingga tak-tereduksi dan memisahkannya dari primer.", "Pembaca mampu membuktikan Q tak-tereduksi jika dan hanya jika ideal nol R/Q tak-tereduksi menggunakan korespondensi."], ["Pembaca mampu mengubah ab∈Q,a∉Q menjadi āb̄=0 dengan ā≠0 di R/Q.", "Pembaca mampu memilih n≥1 dengan Ann(b^n)=Ann(b^(n+1)) untuk hasil kali ab=0.", "Pembaca mampu membuktikan (a)∩(b^n)=0 dari ab=0 dan anihilator stabil.", "Pembaca mampu menyimpulkan b^n=0 karena 0=(a)∩(b^n) tak-tereduksi dan a≠0.", "Pembaca mampu mengangkat hasil hasil bagi untuk membuktikan tak-tereduksi ideal dalam Noetherian gelanggang primer.", "Pembaca mampu memeriksa setiap hipotesis yang diperlukan pada stabilisasi dan irisan pembuktian."], ["Pembaca mampu membuktikan I irisan berhingga primer ideal dari dekomposisi tak-tereduksi.", "Pembaca mampu membuktikan irisan berhingga p-primer ideal tetap p-primer.", "Pembaca mampu membentuk dekomposisi tak-berlebih dengan radikal berpasangan berbeda.", "Pembaca mampu membuktikan √I=∩p_i serta minimal prima atas I berasal minimal anggota daftar p_i.", "Pembaca mampu membedakan I dari √I dengan ideal yang memuat data nilpoten tambahan."], ["Pembaca mampu menetapkan kandidat Q1=(x),Q2=(x²,y) dan memisahkan tiga gerbang verifikasi.", "Pembaca mampu membuktikan polinomial ada dalam ideal monomial jika dan hanya jika setiap monomial berkoefisien tak-nol habis dibagi pembangun.", "Pembaca mampu membuktikan (x)∩(x²,y)=(x²,xy) dengan kriteria eksponen.", "Pembaca mampu memverifikasi Q1 prima dan Q2 primer dengan radikal (x,y).", "Pembaca mampu membuktikan kedua komponen diperlukan lewat saksi masing-masing di luar I.", "Pembaca mampu membandingkan Q=(x²,y³) primer dengan ideal I yang tak-primer.", "Pembaca mampu menghitung (I:y^∞)=(x) lewat kriteria monomial dan menyatakan komponen tertanam hilang."], ["Pembaca mampu menyatakan p∈Ass_R(M) bila p=Ann(m) untuk m tak-nol dan p prima.", "Pembaca mampu membuktikan Ass(R/I)⊆{p_i} memakai injeksi ke jumlah hasil bagi komponen.", "Pembaca mampu membuktikan Ann_R([x]∈R/I)=(x,y) secara koefisien.", "Pembaca mampu membuktikan Ann_R([y])=(x) dan membandingkan dengan saksi sebelumnya.", "Pembaca mampu mengklasifikasikan (x) sebagai minimal dan (x,y) sebagai tertanam melalui inklusi sejati."], ["Pembaca mampu membuktikan anihilator maksimal di antara unsur tak-nol submodul tertentu adalah prima.", "Pembaca mampu membuktikan p_i∈Ass(R/I) dengan saksi irredundansi dan anihilator maksimal.", "Pembaca mampu menyimpulkan {√Q_i}=Ass(R/I) sehingga himpunan radikal dan minimal prima tidak bergantung dekomposisi.", "Pembaca mampu membuktikan I=(x)∩(x²,y−λx) untuk setiap λ∈k dan komponen kedua benar-benar dapat berubah.", "Pembaca mampu membuktikan komponen Q_i dengan radikal p_i minimal dapat dipulihkan dari I dan p_i.", "Pembaca mampu membedakan data unik, data nonunik dan materi yang belum dibangun sebagai prasyarat."]]</p>
+ <p><strong>hasil_belajar:</strong> [["Pembaca mampu membedakan daftar pembangun ideal dari daftar anggota dengan menulis seluruh kombinasi.", "Pembaca mampu menyatakan Noetherian dengan kuantor setiap ideal dan membedakannya dari satu ideal terbangkit berhingga.", "Pembaca mampu menurunkan PID⇒Noetherian dan menjelaskan arah balik belum sah.", "Pembaca mampu membuktikan gelanggang berhingga Noetherian tanpa menyamakan kedua istilah.", "Pembaca mampu mengangkat ideal hasil bagi untuk menyiapkan pembuktian Noetherian turun."], ["Pembaca mampu menerjemahkan stabilitas rantai sebagai satu indeks setelah semua ideal sama.", "Pembaca mampu membuktikan gabungan rantai ideal terbangkit berhingga sudah tertampung satu anggotanya.", "Pembaca mampu membangun rantai ketat jika suatu ideal tidak terbangkit berhingga.", "Pembaca mampu membuktikan ACC ekuivalen setiap keluarga tak-kosong ideal mempunyai anggota maksimal terhadap inklusi.", "Pembaca mampu menolak klaim Noetherian memaksa rantai (x^n) berhenti."], ["Pembaca mampu membedakan M terbangkit berhingga dari semua submodul M terbangkit berhingga.", "Pembaca mampu mengulang argumen gabungan dan pilihan pembangun untuk membuktikan ekuivalensi modul Noetherian dengan ACC submodul.", "Pembaca mampu membuktikan N≤M Noetherian bila M Noetherian karena submodul N juga submodul M.", "Pembaca mampu membuktikan M/N Noetherian memakai lift submodul proyeksi.", "Pembaca mampu membuktikan M Noetherian jika N dan M/N Noetherian dengan mengangkat pembangun."], ["Pembaca mampu membuktikan R^n Noetherian dengan induksi jumlah koordinat.", "Pembaca mampu membuktikan M terbangkit berhingga Noetherian sebagai hasil bagi R^n.", "Pembaca mampu menurunkan keterhinggaan setiap N≤M dari sifat Noetherian M.", "Pembaca mampu membuktikan kernel R^n→M terbangkit berhingga tanpa membutuhkan target bebas.", "Pembaca mampu membuktikan terbangkit berhingga⇒terpresentasi berhingga atas gelanggang Noetherian dengan menjadikan pembangun kernel sebagai kolom."], ["Pembaca mampu membuktikan R/I Noetherian dengan memetakan berhingga pembangun lift ideal.", "Pembaca mampu membuktikan homomorfisme gelanggang surjektif membawa Noetherian domain peta ke target Noetherian.", "Pembaca mampu membuktikan setiap ideal J⊆R×S berbentuk I×K memakai idempoten koordinat.", "Pembaca mampu membuktikan R×S Noetherian jika dan hanya jika R dan S Noetherian.", "Pembaca mampu membedakan arah pelestarian sifat yang terbukti dari dugaan subgelanggang sebarang."], ["Pembaca mampu mendefinisikan L_d ideal koefisien x^d dari anggota J berderajat≤d.", "Pembaca mampu membuktikan ketertutupan selisih dan pengali L_d walau suku-suku teratas bisa lenyap.", "Pembaca mampu membuktikan L_d⊆L_(d+1) dengan mengalikan wakil oleh x.", "Pembaca mampu memilih d0 sehingga semua L_d dengan d≥d0 sama.", "Pembaca mampu mengangkat pembangun berhingga L_d ke polinomial f_(d,i)∈J untuk setiap d≤d0.", "Pembaca mampu menjelaskan mengapa konstruksi koefisien tetap sah di gelanggang non-domain."], ["Pembaca mampu membentuk K dari berhingga kumpulan f_(d,i) dan membuktikan K⊆J.", "Pembaca mampu menulis polinomial pembanding di K yang koefisien derajat e sama dengan f∈J.", "Pembaca mampu membuktikan setiap f∈J berada di K lewat induksi derajat, termasuk konstan dan nol.", "Pembaca mampu menggabungkan dua ketercakupan dan menyimpulkan semua ideal R[x] terbangkit berhingga.", "Pembaca mampu menilai daftar periksa Hilbert pada Z4[x] dan menghindari kesimpulan PID."], ["Pembaca mampu membuktikan R[x1,…,xn] Noetherian dengan n tahap teorema satu variabel.", "Pembaca mampu membuktikan R-aljabar terbangkit berhingga Noetherian melalui peta polinomial onto.", "Pembaca mampu menunjukkan k[x] terbangkit satu unsur sebagai k-aljabar tetapi bukan terbangkit berhingga sebagai k-modul.", "Pembaca mampu membuktikan hasil bagi k[x,y]/(xy) Noetherian tanpa mengklaim domain.", "Pembaca mampu membuktikan ideal (x,y) di k[x,y] tidak utama meski gelanggang Noetherian."], ["Pembaca mampu membuktikan (x1)⊊(x1,x2)⊊⋯ ketat di k[x1,x2,…].", "Pembaca mampu menolak berhingga pembangun ideal J=(x1,x2,…) lewat gabungan pendukung calon pembangun.", "Pembaca mampu membuktikan M=R/J≅k siklik atas R tak-berhingga peubah tetapi bukan terpresentasi berhingga.", "Pembaca mampu membuktikan rantai (x^n) turun ketat walau k[x] Noetherian.", "Pembaca mampu menjelaskan J≤R dengan R siklik tetapi J tidak terbangkit berhingga sehingga syarat Noetherian pada teorema submodul diperlukan."], ["Pembaca mampu menyatakan keanggotaan √I melalui satu pangkat positif dan menguji contoh integer.", "Pembaca mampu membuktikan ketertutupan jumlah memakai binomial dan memilih eksponen m+n.", "Pembaca mampu membuktikan √√I=√I dengan mengalikan eksponen yang muncul.", "Pembaca mampu membuktikan √(I1∩⋯∩It)=∩√I_i dengan memilih eksponen bersama.", "Pembaca mampu membuktikan (xy)=(x)∩(y) radikal tetapi bukan prima di k[x,y].", "Pembaca mampu mengidentifikasi √I/I sebagai kumpulan nilpoten R/I."], ["Pembaca mampu membuktikan (I:a)={r:ra∈I} ideal dan menghubungkannya dengan anihilator kelas.", "Pembaca mampu membuktikan (I:a^n) membentuk rantai naik dan ((I:a^m):a^n)=(I:a^(m+n)).", "Pembaca mampu membuktikan I:a^∞=∪_(n≥0)(I:a^n) menjadi satu kolon pada tahap stabil.", "Pembaca mampu menyiapkan stabilisasi Ann(a^n) sebagai kasus I=0 dari kolon rantai.", "Pembaca mampu membedakan (I:u)=I untuk u unit dari (I:a)=R bila a∈I."], ["Pembaca mampu menguji Q primer dengan kuantor ab∈Q,a∉Q⇒b^n∈Q.", "Pembaca mampu membuktikan setiap ideal prima primer dengan eksponen 1 dan memberi konvers gagal.", "Pembaca mampu membuktikan p=√Q prima memakai hasil kali pangkat dan definisi primer.", "Pembaca mampu menentukan makna p-primer melalui dua syarat terpisah.", "Pembaca mampu menolak I=(xy) sebagai primer dengan x,y dan semua pangkat y."], ["Pembaca mampu membuktikan Q primer jika dan hanya jika setiap tak-nol nol-pembagi R/Q nilpoten.", "Pembaca mampu membuktikan (t³) primer di k[t] dengan mengklasifikasikan unit serta nol-pembagi hasil bagi.", "Pembaca mampu membuktikan Q=(x²,y) primer melalui iso hasil bagi ke k[x]/(x²).", "Pembaca mampu membuktikan √Q=m maksimal memaksa Q primer tanpa asumsi Noetherian.", "Pembaca mampu menolak I=(x²,xy) sebagai primer walau √I=(x)."], ["Pembaca mampu membedakan tak-tereduksi ideal dari tak-tereduksi polinomial serta prima.", "Pembaca mampu membangun keluarga ideal yang tidak dapat ditulis sebagai irisan berhingga tak-tereduksi ideal.", "Pembaca mampu membuktikan Q tereduksi menghasilkan J,K yang masing-masing punya berhingga dekomposisi.", "Pembaca mampu menyimpulkan setiap ideal sejati irisan berhingga tak-tereduksi dan memisahkannya dari primer.", "Pembaca mampu membuktikan Q tak-tereduksi jika dan hanya jika ideal nol R/Q tak-tereduksi menggunakan korespondensi."], ["Pembaca mampu mengubah ab∈Q,a∉Q menjadi āb̄=0 dengan ā≠0 di R/Q.", "Pembaca mampu memilih n≥1 dengan Ann(b^n)=Ann(b^(n+1)) untuk hasil kali ab=0.", "Pembaca mampu membuktikan (a)∩(b^n)=0 dari ab=0 dan anihilator stabil.", "Pembaca mampu menyimpulkan b^n=0 karena 0=(a)∩(b^n) tak-tereduksi dan a≠0.", "Pembaca mampu mengangkat hasil hasil bagi untuk membuktikan tak-tereduksi ideal dalam Noetherian gelanggang primer.", "Pembaca mampu memeriksa setiap hipotesis yang diperlukan pada stabilisasi dan irisan pembuktian."], ["Pembaca mampu membuktikan I irisan berhingga primer ideal dari dekomposisi tak-tereduksi.", "Pembaca mampu membuktikan irisan berhingga p-primer ideal tetap p-primer.", "Pembaca mampu membentuk dekomposisi tak-berlebih dengan radikal berpasangan berbeda.", "Pembaca mampu membuktikan √I=∩p_i serta minimal prima atas I berasal minimal anggota daftar p_i.", "Pembaca mampu membedakan I dari √I dengan ideal yang memuat data nilpoten tambahan."], ["Pembaca mampu menetapkan kandidat Q1=(x),Q2=(x²,y) dan memisahkan tiga gerbang verifikasi.", "Pembaca mampu membuktikan polinomial ada dalam ideal monomial jika dan hanya jika setiap monomial berkoefisien tak-nol habis dibagi pembangun.", "Pembaca mampu membuktikan (x)∩(x²,y)=(x²,xy) dengan kriteria eksponen.", "Pembaca mampu memverifikasi Q1 prima dan Q2 primer dengan radikal (x,y).", "Pembaca mampu membuktikan kedua komponen diperlukan lewat saksi masing-masing di luar I.", "Pembaca mampu membandingkan Q=(x²,y³) primer dengan ideal I yang tak-primer.", "Pembaca mampu menghitung (I:y^∞)=(x) lewat kriteria monomial dan menyatakan komponen tertanam hilang."], ["Pembaca mampu menyatakan p∈Ass_R(M) bila p=Ann(m) untuk m tak-nol dan p prima.", "Pembaca mampu membuktikan Ass(R/I)⊆{p_i} memakai injeksi ke jumlah hasil bagi komponen.", "Pembaca mampu membuktikan Ann_R([x]∈R/I)=(x,y) secara koefisien.", "Pembaca mampu membuktikan Ann_R([y])=(x) dan membandingkan dengan saksi sebelumnya.", "Pembaca mampu mengklasifikasikan (x) sebagai minimal dan (x,y) sebagai tertanam melalui inklusi sejati."], ["Pembaca mampu membuktikan anihilator maksimal di antara unsur tak-nol submodul tertentu adalah prima.", "Pembaca mampu membuktikan p_i∈Ass(R/I) dengan saksi irredundansi dan anihilator maksimal.", "Pembaca mampu menyimpulkan {√Q_i}=Ass(R/I) sehingga himpunan radikal dan minimal prima tidak bergantung dekomposisi.", "Pembaca mampu membuktikan I=(x)∩(x²,y−λx) untuk setiap λ∈k dan komponen kedua benar-benar dapat berubah.", "Pembaca mampu membuktikan komponen Q_i dengan radikal p_i minimal dapat dipulihkan dari I dan p_i.", "Pembaca mampu membedakan data unik, data nonunik dan materi yang belum dibangun sebagai prasyarat."]]</p>
 
  <p><strong>pola_evaluasi:</strong> pembuktian dengan kuantor, sertifikat pemetaan/ideal dan contoh penyangkal; kisi berhingga hanya cross-check.</p>
 
@@ -36,21 +36,21 @@
     <li>Bab 2: ACC, gabungan rantai dan elemen maksimal</li>
     <li>Bab 3: Modul Noetherian dan penggabungan pembangun</li>
     <li>Bab 4: Modul berhingga atas gelanggang Noetherian</li>
-    <li>Bab 5: pelestarian sifat melalui hasil bagi dan hasil kali</li>
+    <li>Bab 5: Pelestarian sifat melalui hasil bagi dan hasil kali</li>
     <li>Bab 6: Koefisien utama untuk Teorema Basis Hilbert</li>
     <li>Bab 7: Pengurangan derajat dan pembuktian Teorema Basis Hilbert</li>
     <li>Bab 8: Variabel berhingga dan aljabar bertipe berhingga</li>
-    <li>Bab 9: gelanggang non-Noetherian dan batas rantai</li>
-    <li>Bab 10: radikal ideal dan nilpotensi hasil bagi</li>
-    <li>Bab 11: kolon ideal dan saksi pangkat</li>
+    <li>Bab 9: Gelanggang non-Noetherian dan batas rantai</li>
+    <li>Bab 10: Radikal ideal dan nilpotensi hasil bagi</li>
+    <li>Bab 11: Kolon ideal dan saksi pangkat</li>
     <li>Bab 12: Ideal primer dan radikal prima</li>
     <li>Bab 13: Primer melalui nol-pembagi hasil bagi</li>
     <li>Bab 14: Ideal tak-tereduksi dan irisan berhingga</li>
-    <li>Bab 15: tak-tereduksi menjadi primer pada Noetherian</li>
+    <li>Bab 15: Tak-tereduksi menjadi primer pada Noetherian</li>
     <li>Bab 16: Dekomposisi primer berhingga dan minimalitas</li>
     <li>Bab 17: Sertifikat dekomposisi monomial</li>
     <li>Bab 18: Prima terkait melalui anihilator</li>
-    <li>Bab 19: ketunggalan yang benar dan komponen yang berubah</li>
+    <li>Bab 19: Ketunggalan yang benar dan komponen yang berubah</li>
   </ul>
 </details>
 
@@ -145,7 +145,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan gelanggang berhingga Noetherian tanpa menyamakan kedua istilah.</p>
   <h4>Poin bahasan</h4>
-  <p>• Ideal berhingga set; • Memakai semua anggota; • tak-berhingga example</p>
+  <p>• Ideal berhingga set; • Memakai semua anggota; • contoh tak-berhingga</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika R berhingga, tiap ideal I dibangkitkan seluruh anggota I yang berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -223,7 +223,7 @@
   <h3>B. Terbangkit berhingga ideal memberi ACC</h3></summary>
   <p><strong>ID:</strong> B24-02B</p>
   <p><strong>Peran:</strong> inti</p>
-  <p><strong>Catatan:</strong> Finiteness pembangun mengubah gabungan menjadi satu tahap.</p>
+  <p><strong>Catatan:</strong> Keterhinggaan pembangun mengubah gabungan menjadi satu tahap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan gabungan rantai ideal terbangkit berhingga sudah tertampung satu anggotanya.</p>
@@ -303,7 +303,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menolak klaim Noetherian memaksa rantai (x^n) berhenti.</p>
   <h4>Poin bahasan</h4>
-  <p>• Rantai turun; • ketat lewat derajat; • Batas implication</p>
+  <p>• Rantai turun; • ketat lewat derajat; • Batas implikasi</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Di k[x],(x)⊋(x²)⊋⋯ ketat karena x^n∉(x^(n+1)).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -365,7 +365,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk M, ACC submodul jika dan hanya jika setiap submodul terbangkit berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Adaptasi B24-02B,C dengan scalar span, bukan hasil kali ideal.</p>
+  <p>Adaptasi B24-02B,C dengan rentang skalar, bukan hasil kali ideal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada rantai submodul di ℤ², nyatakan kondisi stabilitasnya terlebih dahulu. Latihan: Untuk rantai submodul ⟨(4, 0)⟩ ⊆ ⟨(2, 0), (0, 6)⟩ ⊆ ⟨(2, 0), (0, 3)⟩ di ℤ², tentukan apakah inklusinya ketat. (Kunci: Ya, ketiganya inklusi ketat karena (0, 6) ∉ ⟨(4, 0)⟩ dan (0, 3) ∉ ⟨(2, 0), (0, 6)⟩.)</p>
   <h4>Batas Cakupan</h4>
@@ -386,13 +386,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan N≤M Noetherian bila M Noetherian karena submodul N juga submodul M.</p>
   <h4>Poin bahasan</h4>
-  <p>• Dua ambien; • Closure warisan; • Finiteness</p>
+  <p>• Dua ambien; • Ketertutupan warisan; • Keterhinggaan</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika P≤N≤M, maka P≤M.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan definisi M Noetherian pada setiap P.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan2Z≤Z; jelaskan sifat ini tidak menuntut N bebas. Latihan: Ambil submodul N = 3ℤ ⊕ 2ℤ ≤ ℤ²; tunjukkan mengapa N juga Noetherian tanpa mengklaim N bebas. (Kunci: Setiap submodul L ≤ N juga merupakan submodul ℤ², sehingga L terbangkit berhingga oleh sifat Noetherian ℤ².)</p>
+  <p>Gunakan 2ℤ ≤ ℤ; jelaskan sifat ini tidak menuntut N bebas. Latihan: Ambil submodul N = 3ℤ ⊕ 2ℤ ≤ ℤ²; tunjukkan mengapa N juga Noetherian tanpa mengklaim N bebas. (Kunci: Setiap submodul L ≤ N juga merupakan submodul ℤ², sehingga L terbangkit berhingga oleh sifat Noetherian ℤ².)</p>
   <h4>Batas Cakupan</h4>
   <p>R sebarang; M Noetherian dan N submodul.</p>
   <h4>Keterkaitan</h4>
@@ -544,7 +544,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan kernel R^n→M terbangkit berhingga tanpa membutuhkan target bebas.</p>
   <h4>Poin bahasan</h4>
-  <p>• Kernel submodul; • Noetherian ambien; • pembangun relation</p>
+  <p>• Kernel submodul; • Noetherian ambien; • pembangun relasi</p>
   <h4>Definisi &amp; notasi</h4>
   <p>K=kerπ≤R^n sehingga terbangkit berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -564,12 +564,12 @@
   <h3>E. Terbangkit berhingga menjadi terpresentasi berhingga</h3></summary>
   <p><strong>ID:</strong> B24-04E</p>
   <p><strong>Peran:</strong> inti</p>
-  <p><strong>Catatan:</strong> Syarat gelanggang menutup celah berhingga relations.</p>
+  <p><strong>Catatan:</strong> Syarat gelanggang menutup celah relasi berhingga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan terbangkit berhingga⇒terpresentasi berhingga atas gelanggang Noetherian dengan menjadikan pembangun kernel sebagai kolom.</p>
   <h4>Poin bahasan</h4>
-  <p>• pembangun M; • Kernel berhingga; • Matriks relation; • hasil bagi</p>
+  <p>• pembangun M; • Kernel berhingga; • Matriks relasi; • hasil bagi</p>
   <h4>Definisi &amp; notasi</h4>
   <p>π:R^n→M onto; jika K=im A dengan A:R^m→R^n, M≅coker A.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -627,7 +627,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan homomorfisme gelanggang surjektif membawa Noetherian domain peta ke target Noetherian.</p>
   <h4>Poin bahasan</h4>
-  <p>• Kernel ideal; • First iso; • Transport</p>
+  <p>• Kernel ideal; • Isomorfisme pertama; • Transport</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika f:R→S onto,R Noetherian maka S≅R/ker f Noetherian.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -741,7 +741,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan bentuk koefisien batas, bukan hanya polinomial berderajat tepat d.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk J=(2,x)⊂Z[x], tentukan L0=2Z dan L1=Z. Latihan: Untuk ideal J = (6, 3x, 3x² + 6x) ⊂ ℤ[x], tentukan himpunan koefisien utama polinomial berderajat ≤ 1 di J. (Kunci: Karena pembangun berderajat 2 memiliki koefisien kelipatan 3 dan setiap unsur berderajat ≤ 1 di J berbentuk a·6 + b·3x, maka L₁ = (6, 3) = 3ℤ.)</p>
+  <p>Untuk J=(2,x)⊂Z[x], tentukan L0=2Z dan L1=Z. Latihan: Untuk ideal J = (6, 3x, 3x² + 6x) ⊂ ℤ[x], tentukan himpunan koefisien utama polinomial berderajat ≤ 1 di J. (Kunci: Karena semua koefisien pembangun J merupakan kelipatan 3, setiap anggota J juga berkoefisien kelipatan 3 sehingga L₁ ⊆ 3ℤ; sebaliknya 3x ∈ J memberi 3 ∈ L₁, maka L₁ = 3ℤ.)</p>
   <h4>Batas Cakupan</h4>
   <p>derajat 0 polinomial nol tak didefinisikan;0 dimasukkan eksplisit.</p>
   <h4>Keterkaitan</h4>
@@ -755,12 +755,12 @@
   <h3>B. L_d adalah ideal</h3></summary>
   <p><strong>ID:</strong> B24-06B</p>
   <p><strong>Peran:</strong> inti</p>
-  <p><strong>Catatan:</strong> derajat batas lebih aman daripada derajat exact.</p>
+  <p><strong>Catatan:</strong> derajat batas lebih aman daripada derajat tepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan ketertutupan selisih dan pengali L_d walau suku-suku teratas bisa lenyap.</p>
   <h4>Poin bahasan</h4>
-  <p>• Wakil polinomial; • Selisih; • pengali scalar</p>
+  <p>• Wakil polinomial; • Selisih; • pengali skalar</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika a,b di L_d, pilih f,g berderajat ≤ d; f−g,rf tetap derajat≤d atau nol.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -791,9 +791,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan xf∈J dan derajat batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk J=(2,x), rantai2Z⊆Z=Z=⋯. Latihan: Untuk J = (3, x² + x) ⊂ ℤ[x], tuliskan tiga suku pertama rantai ideal L₀ ⊆ L₁ ⊆ L₂. (Kunci: L₀ = 3ℤ, L₁ = 3ℤ (karena x(3) = 3x), dan L₂ = ℤ (karena x² + x ∈ J).)</p>
+  <p>Untuk J=(2,x), rantai 2ℤ ⊆ ℤ = ℤ = ⋯. Latihan: Untuk J = (3, x² + x) ⊂ ℤ[x], tuliskan tiga suku pertama rantai ideal L₀ ⊆ L₁ ⊆ L₂. (Kunci: L₀ = 3ℤ, L₁ = 3ℤ (karena x(3) = 3x), dan L₂ = ℤ (karena x² + x ∈ J).)</p>
   <h4>Batas Cakupan</h4>
-  <p>x indeterminate; pengali x menjaga anggota J.</p>
+  <p>x peubah tak-tentu; pengali x menjaga anggota J.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-06A,B24-06B.; Pemakai: B24-06D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 7 (Noetherian Rings); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.1 (Teorema Basis Hilbert).</p>
   <h4>Kesalahan umum</h4>
@@ -866,7 +866,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Telusuri B pada R=Z4 dan J=(2x); L0=0,L1=(2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buktikan pembuktian tidak membagi koefisien utama oleh bukan unit. Latihan: Pada (ℤ/4ℤ)[x], tunjukkan bahwa pengali 2x + 1 terhadap x² tetap menurunkan derajat suku teratas tanpa membagi koefisien 2. (Kunci: Di (ℤ/4ℤ)[x], koefisien utama 2 tidak dapat dibalik, namun kombinasi linear 1·(2x²) − (2x² + x) menurunkan derajat ke 1 tanpa pembagian.)</p>
+  <p>Buktikan pembuktian tidak membagi koefisien utama oleh bukan unit. Latihan: Pada (ℤ/4ℤ)[x], tunjukkan bahwa polinomial 2x² dapat direduksi derajatnya menggunakan f = 2x + 1 tanpa membagi koefisien utama 2. (Kunci: Di (ℤ/4ℤ)[x], koefisien utama 2 bukan unit sehingga tidak dapat dibalik, namun kombinasi linear 1·(2x²) − x(2x + 1) = −x ≡ 3x (mod 4) menurunkan derajat dari 2 ke 1 tanpa pembagian.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memakai algoritme Euclid polinomial di atas gelanggang sebarang.</p>
   <h4>Keterkaitan</h4>
@@ -918,9 +918,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menulis polinomial pembanding di K yang koefisien derajat e sama dengan f∈J.</p>
   <h4>Poin bahasan</h4>
-  <p>• Kasus e≤d0; • Kasus e lebih dari d0; • Scalar combination</p>
+  <p>• Kasus e≤d0; • Kasus e lebih dari d0; • Kombinasi skalar</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika e≤d0, lc(f)=Σr_i a_(e,i); bila e lebih dari d0 gunakan L_e=L_d0 dan x^(e−d0)f_(d0,i).</p>
+  <p>Jika e≤d0, koefisien utama f (lc(f))=Σr_i a_(e,i); bila e lebih dari d0 gunakan L_e=L_d0 dan x^(e−d0)f_(d0,i).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bentuk g sebagai kombinasi tersebut sehingga f−g derajat kurang dari e atau nol.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -947,11 +947,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>f=g+(f−g),g∈K dan sisa lebih kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kasus e=0 sisa harus 0; langkah umum gunakan induction hipotesis.</p>
+  <p>Kasus e=0 sisa harus 0; langkah umum gunakan hipotesis induksi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk f=2+x², sisa 2 sudah pembangun K. Latihan: Selesaikan langkah induksi derajat untuk f = x⁴ + 2x² + 4 terhadap K = (2, x²) ⊂ ℤ[x]. (Kunci: f − x²(x²) = 2x² + 4; kurangi x²(2) menghasilkan sisa 4 = 2·2 ∈ K.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggunakan berhingga-dimensional vector space R[x]; R sebarang Noetherian.</p>
+  <p>Tidak menggunakan ruang vektor berdimensi berhingga R[x]; R sebarang Noetherian.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-07B.; Pemakai: B24-07D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 7 (Noetherian Rings); David Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995), Bab 1 §1.4.</p>
   <h4>Kesalahan umum</h4>
@@ -1034,7 +1034,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>k[x,y,z] dan Z[x,y] Noetherian. Latihan: Dengan induksi pada jumlah variabel, nyatakan mengapa ℚ[x, y, z, w] adalah gelanggang Noetherian. (Kunci: ℚ medan ⇒ Noetherian; berturut-turut ℚ[x], ℚ[x, y], ℚ[x, y, z], dan ℚ[x, y, z, w] Noetherian lewat Teorema Basis Hilbert.)</p>
   <h4>Batas Cakupan</h4>
-  <p>n berhingga; tak ada kesimpulan untuk countably tak-berhingga variables.</p>
+  <p>n berhingga; tak ada kesimpulan untuk tak-berhingga terhitung peubah.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-07D, B24-01C.; Pemakai: B24-08B, B24-09A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 7 (Noetherian Rings); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.1.</p>
   <h4>Kesalahan umum</h4>
@@ -1055,7 +1055,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>A=R[a1,…,an] citra R[x1,…,xn] dengan xi↦ai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa onto dari definisi generating algebra; pakai pelestarian sifat surjektif.</p>
+  <p>Periksa onto dari definisi pembangkit aljabar; pakai pelestarian sifat surjektif.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>k[x,y]/(x²,xy) Noetherian. Latihan: Periksa apakah gelanggang koordinat ℂ[x, y, z]/(xy − z²) Noetherian dan berikan alasannya. (Kunci: Ya, ℂ[x, y, z] Noetherian menurut Hilbert, dan hasil bagi gelanggang Noetherian tetap Noetherian.)</p>
   <h4>Batas Cakupan</h4>
@@ -1184,9 +1184,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menolak berhingga pembangun ideal J=(x1,x2,…) lewat gabungan pendukung calon pembangun.</p>
   <h4>Poin bahasan</h4>
-  <p>• berhingga calon; • berhingga gabungan variabel; • Variable luar</p>
+  <p>• berhingga calon; • berhingga gabungan variabel; • Peubah luar</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap berhingga family f_i∈J memakai berhingga set variabel T.</p>
+  <p>Setiap keluarga berhingga f_i∈J memakai berhingga set variabel T.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih x_j di luar T; evaluasi semua variabel T ke 0 sehingga semua f_i hilang tetapi x_j tidak.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1207,7 +1207,7 @@
   <p><strong>Catatan:</strong> Satu pembangun tidak menjamin relation berhingga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan M=R/J≅k siklik atas R tak-berhingga variables tetapi bukan terpresentasi berhingga.</p>
+  <p>Pembaca mampu membuktikan M=R/J≅k siklik atas R tak-berhingga peubah tetapi bukan terpresentasi berhingga.</p>
   <h4>Poin bahasan</h4>
   <p>• pembangun 1; • Kernel J; • kriteria relation</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1244,7 +1244,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyebut gelanggang Artinian tanpa kebutuhan definisi baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Alat: B24-02E,B24-07D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri arah rantai condition. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 7 (Noetherian Rings); Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 1 §3.</p>
+  <p>Alat: B24-02E,B24-07D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri arah kondisi rantai. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 7 (Noetherian Rings); Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 1 §3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira gelanggang Noetherian otomatis bersifat Artinian (memenuhi DCC), padahal itu hanya berlaku pada kasus berdimensi Krull 0.</p>
 </details>
@@ -1261,7 +1261,7 @@
   <h4>Poin bahasan</h4>
   <p>• ambien siklik; • submodul J; • Syarat teorema</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada gelanggang R tak-berhingga variables, R terbangkit 1 sebagai modul, J semua variabel bukan terbangkit berhingga.</p>
+  <p>Pada gelanggang R tak-berhingga peubah, R terbangkit 1 sebagai modul, J semua variabel bukan terbangkit berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan B24-09B, lalu tandai hipotesis hilang dari B24-04C.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1298,7 +1298,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan I⊆√I dan monoton terhadap inklusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>√(12Z)=6Z; verifikasi6²∈12Z dan kriteria prima 2,3. Latihan: Hitung radikal dari ideal (72) di ℤ dan verifikasi pangkat terkecil yang masuk ke (72). (Kunci: 72 = 2³·3², sehingga √(72) = (6); 6³ = 216 ∈ (72) sedangkan 6² = 36 ∉ (72).)</p>
+  <p>√(12Z)=6Z; verifikasi 6² ∈ 12ℤ dan kriteria prima 2,3. Latihan: Hitung radikal dari ideal (72) di ℤ dan verifikasi pangkat terkecil yang masuk ke (72). (Kunci: 72 = 2³·3², sehingga √(72) = (6); 6³ = 216 ∈ (72) sedangkan 6² = 36 ∉ (72).)</p>
   <h4>Batas Cakupan</h4>
   <p>R komutatif; n dapat berbeda tiap r.</p>
   <h4>Keterkaitan</h4>
@@ -1348,7 +1348,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Arah sebaliknya dari inklusi ideal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di Z,(4) dan (2) punya radikal sama2Z meski ideal berbeda. Latihan: Verifikasi √(√(x³, y²)) = √(x³, y²) di k[x, y]. (Kunci: √(x³, y²) = (x, y) yang sudah prima, sehingga radikal keduanya tetap (x, y).)</p>
+  <p>Di Z,(4) dan (2) punya radikal sama 2ℤ meski ideal berbeda. Latihan: Verifikasi √(√(x³, y²)) = √(x³, y²) di k[x, y]. (Kunci: √(x³, y²) = (x, y) yang sudah prima, sehingga radikal keduanya tetap (x, y).)</p>
   <h4>Batas Cakupan</h4>
   <p>R komutatif; tidak mengklaim ideal ditentukan radikal.</p>
   <h4>Keterkaitan</h4>
@@ -1362,7 +1362,7 @@
   <h3>D. Radikal irisan berhingga</h3></summary>
   <p><strong>ID:</strong> B24-10D</p>
   <p><strong>Peran:</strong> inti</p>
-  <p><strong>Catatan:</strong> Finiteness memungkinkan satu eksponen bersama.</p>
+  <p><strong>Catatan:</strong> Keterhinggaan memungkinkan satu eksponen bersama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan √(I1∩⋯∩It)=∩√I_i dengan memilih eksponen bersama.</p>
@@ -1373,7 +1373,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jelaskan mengapa eksponen lebih tinggi tetap di ideal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk (4),(9) di Z, radikal intersection36Z ialah6Z. Latihan: Hitung √((12) ∩ (18)) di ℤ dengan dua cara: langsung dari irisannya dan lewat irisan radikal. (Kunci: (12) ∩ (18) = (36) ⇒ √(36) = (6); sementara √(12) ∩ √(18) = (6) ∩ (6) = (6).)</p>
+  <p>Untuk (4),(9) di Z, radikal irisan 36ℤ ialah 6ℤ. Latihan: Hitung √((12) ∩ (18)) di ℤ dengan dua cara: langsung dari irisannya dan lewat irisan radikal. (Kunci: (12) ∩ (18) = (36) ⇒ √(36) = (6); sementara √(12) ∩ √(18) = (6) ∩ (6) = (6).)</p>
   <h4>Batas Cakupan</h4>
   <p>t berhingga; kesamaan untuk irisan tak-berhingga tidak diambil begitu saja.</p>
   <h4>Keterkaitan</h4>
@@ -1550,7 +1550,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan (I:u)=I untuk u unit dari (I:a)=R bila a∈I.</p>
   <h4>Poin bahasan</h4>
-  <p>• Unit invers; • Absorpsi; • Dua extreme</p>
+  <p>• Unit invers; • Absorpsi; • Dua kasus ekstrem</p>
   <h4>Definisi &amp; notasi</h4>
   <p>u unit⇒ru∈I jika dan hanya jika r∈I; a∈I⇒ra∈I semua r.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1583,7 +1583,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menguji Q primer dengan kuantor ab∈Q,a∉Q⇒b^n∈Q.</p>
   <h4>Poin bahasan</h4>
-  <p>• sejati; • hasil kali; • Exponent existential</p>
+  <p>• sejati; • hasil kali; • Eksponen eksistensial</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Q primer jika dan hanya jika Q≠R dan untuk semua a,b, ab∈Q,a∉Q memberi ada n≥1,b^n∈Q.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1591,7 +1591,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di Z,(8) primer: ab kelipatan 8 dan a bukan kelipatan 8 memaksa b genap sehingga b³∈(8). Latihan: Periksa apakah ideal (9) ⊂ ℤ primer dan berikan saksi pangkatnya. (Kunci: Ya; jika ab ∈ 9ℤ dan 9 ∤ a, maka 3 | b sehingga b² ∈ 9ℤ.)</p>
   <h4>Batas Cakupan</h4>
-  <p>pembuktian contoh perlu juga kasus a odd: bila b odd maka a kelipatan 8, kontradiksi.</p>
+  <p>pembuktian contoh perlu juga kasus a ganjil: bila b ganjil maka a kelipatan 8, kontradiksi.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: keterbagian integer Buku 19 dan B24-10A.; Pemakai: B24-12C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4 (Primary Decomposition of Ideals).</p>
   <h4>Kesalahan umum</h4>
@@ -1631,7 +1631,7 @@
   <p><strong>Catatan:</strong> radikal prima diturunkan, bukan dimasukkan sebagai aksioma.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan p=√Q prima memakai hasil kali powers dan definisi primer.</p>
+  <p>Pembaca mampu membuktikan p=√Q prima memakai hasil kali pangkat dan definisi primer.</p>
   <h4>Poin bahasan</h4>
   <p>• sejati radikal; • Pangkat hasil kali; • Dua faktor</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1720,7 +1720,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>[a][b]=0,[a]≠0 memberi b^n∈Q jika dan hanya jika[b] nilpoten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Arah balik jika[b]=0 sudah nilpoten; jika tidak nol, [a] saksi zero divisor.</p>
+  <p>Arah balik jika[b]=0 sudah nilpoten; jika tidak nol, [a] saksi pembagi nol.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Terapkan pada k[t]/(t³). Latihan: Gunakan kriteria hasil bagi untuk mengecek apakah (t⁴) ⊂ k[t] primer. (Kunci: Pada k[t]/(t⁴), setiap pembagi nol merupakan kelipatan [t], dan ([t]f)⁴ = 0, sehingga semua pembagi nol nilpoten ⇒ (t⁴) primer.)</p>
   <h4>Batas Cakupan</h4>
@@ -1853,7 +1853,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Q tak-tereduksi bila Q=J∩K memaksa Q=J atau Q=K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tafsirkan tereduksi sebagai Q=J∩K dengan J,K strictly lebih besar.</p>
+  <p>Tafsirkan tereduksi sebagai Q=J∩K dengan J,K lebih besar secara ketat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Di Z,(6)=(2)∩(3) tereduksi. Latihan: Periksa apakah ideal (12) ⊂ ℤ tak-tereduksi atau tereduksi. (Kunci: Tereduksi karena (12) = (4) ∩ (3) dengan (12) ⊊ (4) dan (12) ⊊ (3).)</p>
   <h4>Batas Cakupan</h4>
@@ -2165,13 +2165,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan irisan berhingga p-primer ideal tetap p-primer.</p>
   <h4>Poin bahasan</h4>
-  <p>• Contrapositive primer; • radikal irisan; • Exponent bersama</p>
+  <p>• Kontraposisi primer; • radikal irisan; • Exponent bersama</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika ab∈∩Q_i dan b∉p, maka a∈semua Q_i; jika b∈p, beberapa pangkat b masuk setiap Q_i.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih maximum eksponen; gunakan radikal irisan berhingga untuk radikal p.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di Z,(4)∩(8)=(8), keduanya2Z-primer. Latihan: Jika Q₁ = (x², y) dan Q₂ = (x, y²) keduanya (x, y)-primer di k[x, y], buktikan Q₁ ∩ Q₂ juga (x, y)-primer. (Kunci: Q₁ ∩ Q₂ = (x², xy, y²) yang radikalnya (x, y) maksimal ⇒ (x, y)-primer.)</p>
+  <p>Di Z,(4)∩(8)=(8), keduanya 2ℤ-primer. Latihan: Jika Q₁ = (x², y) dan Q₂ = (x, y²) keduanya (x, y)-primer di k[x, y], buktikan Q₁ ∩ Q₂ juga (x, y)-primer. (Kunci: Q₁ ∩ Q₂ = (x², xy, y²) yang radikalnya (x, y) maksimal ⇒ (x, y)-primer.)</p>
   <h4>Batas Cakupan</h4>
   <p>Daftar berhingga, radikal sama; irisan berbeda radikal belum primer.</p>
   <h4>Keterkaitan</h4>
@@ -2198,7 +2198,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>(4)∩(8)∩(3) direduksi menjadi (8)∩(3) di Z. Latihan: Periksa apakah (x) ∩ (x², y) ∩ (x², y²) di k[x, y] sudah minimal atau masih ada komponen berlebih. (Kunci: (x², y²) ⊆ (x², y), sehingga (x², y) berlebih dan dapat dibuang menjadi (x) ∩ (x², y²).)</p>
   <h4>Batas Cakupan</h4>
-  <p>minimal bukan jumlah koefisien minimal suatu generating set ideal.</p>
+  <p>minimal bukan jumlah koefisien minimal suatu himpunan pembangun ideal.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-16A,B24-16B, B24-10D, B24-12C.; Pemakai: B24-19B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); David S. Dummit dan Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 15 §15.4 (Primary Decomposition of Ideals).</p>
   <h4>Kesalahan umum</h4>
@@ -2275,7 +2275,7 @@
   <h4>Poin bahasan</h4>
   <p>• kesamaan irisan; • primer komponen; • Irredundant</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Candidate I=Q1∩Q2.</p>
+  <p>Kandidat I=Q1∩Q2.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Nyatakan tiga tugas, bukan menyimpulkan hanya dari radikal.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2300,9 +2300,9 @@
   <h4>Poin bahasan</h4>
   <p>• Spanning monomial; • Independen k; • Dua inklusi; • Tidak memakai Gröbner</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ideal(m1,…,ms) mempunyai k-basis semua monomial divisible oleh suatu m_i.</p>
+  <p>Ideal(m1,…,ms) mempunyai k-basis semua monomial habis dibagi oleh suatu m_i.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ekspansi pengali polinomial menghasilkan hanya monomial tersebut; setiap monomial divisible jelas masuk ideal.</p>
+  <p>Ekspansi pengali polinomial menghasilkan hanya monomial tersebut; setiap monomial habis dibagi jelas masuk ideal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk I, x^a y^b masuk jika dan hanya jika a≥2 atau (a≥1,b≥1). Latihan: Gunakan kriteria eksponen monomial untuk menentukan apakah x³y² + x²y ∈ (x³, x²y). (Kunci: Suku x³y² memiliki a ≥ 3 dan x²y memiliki (a ≥ 2, b ≥ 1), sehingga keduanya masuk ideal.)</p>
   <h4>Batas Cakupan</h4>
@@ -2327,7 +2327,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>monomial di (x) jika dan hanya jika a≥1; di (x²,y) jika dan hanya jika a≥2 atau b≥1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gabungkan dua predicate menjadi a≥2 atau (a≥1,b≥1), lalu B.</p>
+  <p>Gabungkan dua predikat menjadi a≥2 atau (a≥1,b≥1), lalu B.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji unsur x, y, xy, dan x² untuk memperjelas inklusi ketatnya. Latihan: Untuk (x) ∩ (x², y) di k[x, y], buktikan f ∈ (x) ∩ (x², y) memaksa setiap suku f masuk ke (x², xy). (Kunci: f ∈ (x) berarti setiap suku punya pangkat x ≥ 1; jika pangkat x = 1, keanggotaan di (x², y) memaksa pangkat y ≥ 1.)</p>
   <h4>Batas Cakupan</h4>
@@ -2379,7 +2379,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Menghapus salah satu memperbesar ideal; radikal berbeda memenuhi kondisi minimal dekomposisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tulis dua inklusi I⊊Q1 dan I⊊Q2. Latihan: Buktikan bahwa dekomposisi (x²y, xy²) = (x) ∩ (y) ∩ (x², y²) bersifat tak-berlebih (tak-berlebih). (Kunci: Pilih y² ∈ (y) ∩ (x², y²) ∖ (x), x² ∈ (x) ∩ (x², y²) ∖ (y), dan xy ∈ (x) ∩ (y) ∖ (x², y²).)</p>
+  <p>Tulis dua inklusi I⊊Q1 dan I⊊Q2. Latihan: Buktikan bahwa dekomposisi (x²y, xy²) = (x) ∩ (y) ∩ (x², y²) bersifat tak-berlebih. (Kunci: Pilih y² ∈ (y) ∩ (x², y²) ∖ (x), x² ∈ (x) ∩ (x², y²) ∖ (y), dan xy ∈ (x) ∩ (y) ∖ (x², y²).)</p>
   <h4>Batas Cakupan</h4>
   <p>minimal tidak menyatakan ketunggalan Q2; diuji Bab 19.</p>
   <h4>Keterkaitan</h4>
@@ -2431,7 +2431,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa operasi ini tidak menghasilkan seluruh dekomposisi primer. Latihan: Hitung saturasi ((x²y, xy²) : (xy)^∞) di k[x, y] dan identifikasi komponen yang tersisa. (Kunci: Setiap suku di x^a y^b dikali (xy)^k masuk (x²y, xy²) untuk k ≥ 2, sehingga saturasinya (1) = k[x, y]; sedangkan ((x²y, xy²) : y^∞) memberi (x) karena x·y² ∈ I namun y^k ∉ I untuk setiap k ≥ 1, sehingga komponen (y) dan (x², y²) tereliminasi.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya saksi powers; gelanggang localization Buku 25 tidak dikonstruksi di sini.</p>
+  <p>Hanya saksi pangkat; gelanggang lokalisasi Buku 25 tidak dikonstruksi di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-11C,B24-17B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan uji mandiri pemisahan komponen. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); David Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995), Bab 3 §3.1–§3.2.</p>
   <h4>Kesalahan umum</h4>
@@ -2460,7 +2460,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ass_R(M)={Ann_R(m):m≠0,Ann_R(m) prima}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bedakan seluruh annihilators dari yang prima; untuk M=0 himpunan kosong.</p>
+  <p>Bedakan seluruh anihilator dari yang prima; untuk M=0 himpunan kosong.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk R/Q,Q p-primer, Ann([a]) dengan[a]≠0 mempunyai radikal p. Latihan: Untuk M = ℤ/12ℤ sebagai ℤ-modul, tentukan seluruh prima terkait Ass(M) beserta saksinya. (Kunci: Ann([6̄]) = (2) dan Ann([4̄]) = (3), sehingga Ass(ℤ/12ℤ) = {(2), (3)}.)</p>
   <h4>Batas Cakupan</h4>
@@ -2531,7 +2531,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan Ann_R([y])=(x) dan membandingkan dengan saksi sebelumnya.</p>
   <h4>Poin bahasan</h4>
-  <p>• Kelas y tak-nol; • Divisibility x; • minimal prima</p>
+  <p>• Kelas y tak-nol; • Keterbagian x; • minimal prima</p>
   <h4>Definisi &amp; notasi</h4>
   <p>fy∈I jika dan hanya jika semua monomial f punya faktor x.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2539,7 +2539,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dua saksi memberi (x),(x,y)⊆Ass(R/I); B menutup kemungkinan lain. Latihan: Pada R/I dengan I = (x², xy) ⊂ k[x, y], hitung Ann([y]) dan buktikan ia sama dengan (x). (Kunci: f·y ∈ (x², xy) ⇔ f ∈ (x) karena koefisien y di pembangun I hanya muncul di xy; (x) prima.)</p>
   <h4>Batas Cakupan</h4>
-  <p>Jangan menyamakan kedua annihilators karena sama-sama sejati.</p>
+  <p>Jangan menyamakan kedua anihilator karena sama-sama sejati.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-17B,B24-18B.; Pemakai: B24-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); David Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry (1995), Bab 3 §3.1.</p>
   <h4>Kesalahan umum</h4>
@@ -2672,7 +2672,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan λ=0 dan 1; keduanya minimal dekomposisi dengan radikal sama. Latihan: Verifikasi bahwa untuk setiap c ∈ k, I = (x², xy) sama dengan (x) ∩ (x², y + cx). (Kunci: Kedua sisi memuat x² dan xy, dan tulis xg = x²p + (y + cx)q; substitusi x = 0 memberi 0 = y·q(0, y), sehingga q = xh dan g = xp + (y + cx)h ∈ (x, y), yang memaksa f = xg ∈ (x², xy).)</p>
   <h4>Batas Cakupan</h4>
-  <p>k medan, tidak perlu secara aljabar closed; ketaktunggalan komponen tertanam, bukan himpunan radikal.</p>
+  <p>k medan, tidak perlu tertutup secara aljabar; ketaktunggalan komponen tertanam, bukan himpunan radikal.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-13C,B24-17E,B24-18E,B24-19C.; Pemakai: B24-19F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 2 §6.</p>
   <h4>Kesalahan umum</h4>
@@ -2697,7 +2697,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada I=(x²,xy), komponen terisolasi (x) dipulihkan dengan s=y; komponen tertanam tidak memenuhi minimalitas. Latihan: Pulihkan komponen terisolasi (x) dari I = (x², xy) melalui rumus saturasi (I : y^∞) dan melalui (I : s) dengan s = y. (Kunci: (I : y) = (x), dan karena y ∉ (x) serta y ∈ (x, y), maka (I : y^∞) = (x).)</p>
   <h4>Batas Cakupan</h4>
-  <p>Noetherian memberi dekomposisi; pembuktian saksi ini tidak membangun localization gelanggang, yang tetap Buku 25.</p>
+  <p>Noetherian memberi dekomposisi; pembuktian saksi ini tidak membangun lokalisasi gelanggang, yang tetap Buku 25.</p>
   <h4>Keterkaitan</h4>
   <p>Alat: B24-12A,B24-16D dan saksi B24-19B.; Pemakai: B24-19F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan. Sumber: Michael F. Atiyah dan Ian G. Macdonald, Introduction to Commutative Algebra (1969), Bab 4 (Primary Decomposition); Hideyuki Matsumura, Commutative Ring Theory, Ed. ke-2 (1989), Bab 2 §6.</p>
   <h4>Kesalahan umum</h4>
@@ -2714,11 +2714,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan data unik, data nonunik dan materi yang belum dibangun sebagai prasyarat.</p>
   <h4>Poin bahasan</h4>
-  <p>• Set radikal; • terisolasi komponen; • tertanam freedom; • Ownership</p>
+  <p>• Set radikal; • terisolasi komponen; • kebebasan tertanam; • Kepemilikan</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Radikal minimal dekomposisi intrinsik; terisolasi komponen intrinsik; tertanam komponen tidak selalu unik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Minta tiga sertifikat: kesamaan set dari C, saksi recovery dari E, family Qλ dari D.</p>
+  <p>Minta tiga sertifikat: kesamaan set dari C, saksi pemulihan dari E, keluarga Qλ dari D.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa tertanam prima bukan komponen titik baru; jangan mulai teori skema. Latihan: Untuk I = (x³, x²y) = (x²) ∩ (x³, y) ⊂ k[x, y], bedakan komponen primer terisolasi dan tertanam serta tentukan himpunan Ass(k[x, y]/I). (Kunci: Ass(k[x, y]/I) = {(x), (x, y)}; komponen (x²) terisolasi karena (x) minimal, sedangkan komponen (x³, y) tertanam karena (x) ⊊ (x, y).)</p>
   <h4>Batas Cakupan</h4>
