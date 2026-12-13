@@ -16,11 +16,11 @@
   <details>
   <summary><h3>A. Vektor dasar: komponen, norma, dan perkalian titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah operasi aljabar vektor bidang (komponen, norma, perkalian titik) sebagai prasyarat langsung gradien; perkalian silang tidak dibahas.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah operasi aljabar vektor bidang (komponen, norma, perkalian titik) sebagai prasyarat langsung gradien; perkalian silang tidak dibahas.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung norma dan perkalian titik dua vektor bidang, lalu menafsirkan hasilnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -46,11 +46,11 @@
   <details>
   <summary><h3>B. Vektor arah dan vektor satuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menekankan pembagian vektor taknol dengan normanya agar panjangnya tepat 1 sebelum dipakai dalam turunan berarah.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menekankan pembagian vektor taknol dengan normanya agar panjangnya tepat 1 sebelum dipakai dalam turunan berarah.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun vektor satuan dari sebuah arah, lalu memeriksa panjangnya satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -76,11 +76,11 @@
   <details>
   <summary><h3>C. Definisi dan notasi gradien</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan definisi dan notasi gradien ∇f sebagai vektor dua komponen dari turunan parsial orde satu.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memperkenalkan definisi dan notasi gradien ∇f sebagai vektor dua komponen dari turunan parsial orde satu.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun gradien sebuah fungsi dua peubah, lalu membacanya sebagai vektor dua komponen.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -106,11 +106,11 @@
   <details>
   <summary><h3>D. Membaca gradien sebagai vektor laju</h3></summary>
 
+  <p><strong>Catatan:</strong> Membaca setiap komponen gradien sebagai laju perubahan per satuan perubahan peubah pada arah sumbu koordinat.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membaca setiap komponen gradien sebagai laju perubahan per satuan perubahan peubah pada arah sumbu koordinat.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca gradien sebagai vektor laju pada satu titik, lalu menafsirkan tandanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -136,11 +136,11 @@
   <details>
   <summary><h3>E. Gradien di titik tertentu dan pemeriksaannya</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung nilai numerik gradien di satu titik tertentu dan memverifikasi tiap komponennya dengan turunan parsial.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghitung nilai numerik gradien di satu titik tertentu dan memverifikasi tiap komponennya dengan turunan parsial.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung gradien di satu titik, lalu memeriksanya dengan turunan berarah pada arah sumbu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -166,11 +166,11 @@
   <details>
   <summary><h3>F. Kasus batas: gradien nol</h3></summary>
 
+  <p><strong>Catatan:</strong> Membahas kasus batas gradien nol ∇f = (0, 0) di mana bidang singgung mendatar dan semua laju sumbu bernilai nol.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membahas kasus batas gradien nol ∇f = (0, 0) di mana bidang singgung mendatar dan semua laju sumbu bernilai nol.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali gradien nol, lalu menjelaskan arti permukaan yang datar di titik itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -205,11 +205,11 @@
   <details>
   <summary><h3>A. Arah gradien dan arah kenaikan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa arah kenaikan tercepat selalu searah dengan gradien dan dinyatakan sebagai vektor satuan ∇f / ‖∇f‖.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan bahwa arah kenaikan tercepat selalu searah dengan gradien dan dinyatakan sebagai vektor satuan ∇f / ‖∇f‖.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah kenaikan tercepat dari gradien, lalu menyatakannya sebagai vektor satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -235,11 +235,11 @@
   <details>
   <summary><h3>B. Besar laju kenaikan tercepat</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan besar laju kenaikan tercepat sama persis dengan norma gradien ‖∇f‖ dan selalu tidak lebih kecil dari tiap komponennya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memastikan besar laju kenaikan tercepat sama persis dengan norma gradien ‖∇f‖ dan selalu tidak lebih kecil dari tiap komponennya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung besar laju kenaikan tercepat, lalu membandingkannya dengan laju pada arah sumbu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -265,11 +265,11 @@
   <details>
   <summary><h3>C. Arah penurunan tercepat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan arah penurunan tercepat sebagai lawan arah gradien (−∇f / ‖∇f‖) dengan besar laju penurunan −‖∇f‖.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menetapkan arah penurunan tercepat sebagai lawan arah gradien (−∇f / ‖∇f‖) dengan besar laju penurunan −‖∇f‖.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah penurunan tercepat, lalu menjelaskan hubungannya dengan arah kenaikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -295,11 +295,11 @@
   <details>
   <summary><h3>D. Membaca gradien pada peta kurva level</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan gradien dengan kurva level: ∇f tegak lurus kurva level dan mengarah ke nilai kontur yang lebih tinggi.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghubungkan gradien dengan kurva level: ∇f tegak lurus kurva level dan mengarah ke nilai kontur yang lebih tinggi.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca arah gradien pada peta kurva level, lalu menjelaskan mengapa arahnya tegak lurus kurva.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -325,11 +325,11 @@
   <details>
   <summary><h3>E. Kasus batas: gradien nol dan arah yang tidak terdefinisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa arah kenaikan tercepat tidak terdefinisi ketika ∇f = (0, 0) atau salah satu turunan parsial tidak ada.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menjelaskan mengapa arah kenaikan tercepat tidak terdefinisi ketika ∇f = (0, 0) atau salah satu turunan parsial tidak ada.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menangani titik dengan gradien nol, lalu menjelaskan mengapa arah tercepat tidak terdefinisi di titik itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -364,11 +364,11 @@
   <details>
   <summary><h3>A. Rumus turunan berarah dengan vektor satuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung turunan berarah D_u f = ∇f · u dengan syarat mutlak u adalah vektor satuan (‖u‖ = 1).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghitung turunan berarah D_u f = ∇f · u dengan syarat mutlak u adalah vektor satuan (‖u‖ = 1).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung turunan berarah dengan rumus perkalian titik, lalu memeriksa syarat vektor satuannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -394,11 +394,11 @@
   <details>
   <summary><h3>B. Menormalkan vektor arah sebelum menghitung</h3></summary>
 
+  <p><strong>Catatan:</strong> Membiasakan langkah penormalan vektor arah v menjadi u = v / ‖v‖ sebelum melakukan perkalian titik dengan gradien.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membiasakan langkah penormalan vektor arah v menjadi u = v / ‖v‖ sebelum melakukan perkalian titik dengan gradien.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menormalkan vektor arah, lalu menunjukkan akibatnya bila langkah itu terlewat.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -424,11 +424,11 @@
   <details>
   <summary><h3>C. Turunan berarah sebagai proyeksi gradien</h3></summary>
 
+  <p><strong>Catatan:</strong> Memaknai turunan berarah sebagai proyeksi skalar gradien pada arah u: D_u f = ‖∇f‖ cos θ yang selalu berada di selang [−‖∇f‖, ‖∇f‖].</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memaknai turunan berarah sebagai proyeksi skalar gradien pada arah u: D_u f = ‖∇f‖ cos θ yang selalu berada di selang [−‖∇f‖, ‖∇f‖].</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca turunan berarah sebagai proyeksi gradien pada arah, lalu menjelaskan nilainya yang terbatas.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -454,11 +454,11 @@
   <details>
   <summary><h3>D. Membaca tanda turunan berarah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menafsirkan tanda D_u f (positif = naik, negatif = turun, nol = sesaat datar) sebagai laju perubahan per satuan panjang lintasan.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menafsirkan tanda D_u f (positif = naik, negatif = turun, nol = sesaat datar) sebagai laju perubahan per satuan panjang lintasan.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menafsirkan tanda turunan berarah, lalu menyimpulkan arah naik atau turunnya nilai fungsi.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -484,11 +484,11 @@
   <details>
   <summary><h3>E. Kasus batas: arah sumbu dan arah berlawanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa arah sumbu koordinat memulihkan turunan parsial (±f_x dan ±f_y) sebagai kasus khusus turunan berarah.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan bahwa arah sumbu koordinat memulihkan turunan parsial (±f_x dan ±f_y) sebagai kasus khusus turunan berarah.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa turunan berarah pada arah sumbu dan arah berlawanan, lalu membandingkannya dengan turunan parsial.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -523,11 +523,11 @@
   <details>
   <summary><h3>A. Turunan berarah nol pada satu arah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan arah dengan laju sesaat nol dengan mencari vektor satuan yang tegak lurus gradien taknol.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menentukan arah dengan laju sesaat nol dengan mencari vektor satuan yang tegak lurus gradien taknol.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah yang memberi turunan berarah nol, lalu menghubungkannya dengan arah tegak lurus gradien.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -553,11 +553,11 @@
   <details>
   <summary><h3>B. Turunan berarah nol pada semua arah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan ∇f = (0, 0) dengan D_u f = 0 untuk seluruh arah vektor satuan sekaligus.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghubungkan ∇f = (0, 0) dengan D_u f = 0 untuk seluruh arah vektor satuan sekaligus.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyimpulkan bahwa turunan berarah nol pada semua arah hanya terjadi bila gradien nol, lalu menuliskannya sebagai syarat.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -583,11 +583,11 @@
   <details>
   <summary><h3>C. Kondisi stasioner dan tafsirnya</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan makna kondisi stasioner ∇f = (0, 0) sebagai titik datar lokal yang masih bisa berupa minimum, maksimum, atau pelana.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membedakan makna kondisi stasioner ∇f = (0, 0) sebagai titik datar lokal yang masih bisa berupa minimum, maksimum, atau pelana.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menafsirkan kondisi stasioner sebagai kandidat puncak, lembah, atau bidang datar, lalu menyebutkan keterbatasannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -613,11 +613,11 @@
   <details>
   <summary><h3>D. Contoh lawan: gradien nol tetapi bukan ekstrem</h3></summary>
 
+  <p><strong>Catatan:</strong> Menegaskan lewat contoh lawan bahwa syarat ∇f = (0, 0) perlu tetapi tidak cukup untuk menjamin ekstrem lokal.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menegaskan lewat contoh lawan bahwa syarat ∇f = (0, 0) perlu tetapi tidak cukup untuk menjamin ekstrem lokal.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menunjukkan fungsi yang gradiennya nol di satu titik tetapi titik itu bukan ekstrem, lalu menjelaskan sebabnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -643,11 +643,11 @@
   <details>
   <summary><h3>E. Kasus batas: gradien nol di sepanjang garis</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali kasus batas himpunan titik stasioner takterhingga yang membentuk garis atau kurva datar.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mengenali kasus batas himpunan titik stasioner takterhingga yang membentuk garis atau kurva datar.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali gradien nol di sepanjang garis, lalu menjelaskan arti permukaan yang datar di daerah itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -682,11 +682,11 @@
   <details>
   <summary><h3>A. Persamaan bidang singgung dari turunan parsial</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan persamaan bidang singgung permukaan grafik z = f(x, y) secara langsung dari nilai fungsi dan kedua turunan parsialnya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menurunkan persamaan bidang singgung permukaan grafik z = f(x, y) secara langsung dari nilai fungsi dan kedua turunan parsialnya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun persamaan bidang singgung permukaan grafik, lalu memeriksanya dengan titik singgung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk permukaan z = f(x, y) yang terdiferensialkan di (x₀, y₀): (1) hitung z₀ = f(x₀, y₀); (2) hitung f_x(x₀, y₀) dan f_y(x₀, y₀); (3) tulis z = z₀ + f_x(x₀, y₀)(x − x₀) + f_y(x₀, y₀)(y − y₀).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + y² di (1, 2) memberi z₀ = 5, f_x(1, 2) = 2, dan f_y(1, 2) = 4, sehingga bidang singgungnya z = 5 + 2(x − 1) + 4(y − 2) = 2x + 4y − 5. Latihan: susun bidang singgung f(x, y) = xy di (2, 3). Kunci: z = 3x + 2y − 6.</p>
+  <p>Contoh: f(x, y) = x² + y² di (1, 2) memberi z₀ = 5, f_x(1, 2) = 2, dan f_y(1, 2) = 4, sehingga bidang singgungnya z = 5 + 2(x − 1) + 4(y − 2) = 2x + 4y − 5. Latihan: susun bidang singgung f(x, y) = x²y − y² di (2, 1). Kunci: z = 4x + 2y − 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bidang singgung di titik yang tidak terdiferensialkan; titik seperti itu dibahas pada Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -712,11 +712,11 @@
   <details>
   <summary><h3>B. Membaca kemiringan bidang singgung</h3></summary>
 
+  <p><strong>Catatan:</strong> Membaca koefisien x dan y pada persamaan bidang singgung sebagai kemiringan penampang pada arah sumbu koordinat.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membaca koefisien x dan y pada persamaan bidang singgung sebagai kemiringan penampang pada arah sumbu koordinat.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca kemiringan bidang singgung pada dua arah, lalu menghubungkannya dengan turunan parsial.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -729,7 +729,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari bentuk eksplisit z = ax + by + c: (1) koefisien a = ∂z/∂x adalah kemiringan bidang pada arah sumbu x; (2) koefisien b = ∂z/∂y adalah kemiringan pada arah sumbu y; (3) keduanya harus sama dengan f_x(x₀, y₀) dan f_y(x₀, y₀).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk f(x, y) = 2x² + y² di (1, 2), f(1, 2) = 6, f_x = 4, dan f_y = 4, sehingga bidang singgungnya z = 4x + 4y − 6 yang bermiring 4 pada arah x dan 4 pada arah y. Latihan: baca kemiringan bidang singgung f(x, y) = xy di (2, 3). Kunci: kemiringan arah x = 3, kemiringan arah y = 2.</p>
+  <p>Contoh: untuk f(x, y) = 2x² + y² di (1, 2), f(1, 2) = 6, f_x = 4, dan f_y = 4, sehingga bidang singgungnya z = 4x + 4y − 6 yang bermiring 4 pada arah x dan 4 pada arah y. Latihan: baca kemiringan bidang singgung f(x, y) = √(x + 2y) di (1, 4). Kunci: kemiringan arah x = 1/6, kemiringan arah y = 1/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas arah kemiringan miring; arah itu dihitung dengan turunan berarah Bab 3.</p>
   <h4>Keterkaitan</h4>
@@ -742,11 +742,11 @@
   <details>
   <summary><h3>C. Membandingkan bidang singgung dengan permukaan</h3></summary>
 
+  <p><strong>Catatan:</strong> Membandingkan ketinggian bidang singgung dan ketinggian permukaan di sekitar titik singgung untuk melihat kedekatan lokal.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membandingkan ketinggian bidang singgung dan ketinggian permukaan di sekitar titik singgung untuk melihat kedekatan lokal.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan nilai bidang singgung dengan nilai permukaan di sekitar titik, lalu menjelaskan arah penyimpangannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -759,7 +759,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membandingkan bidang singgung L(x, y) dan f(x, y) di titik dekat (x₁, y₁): (1) hitung L(x₁, y₁); (2) hitung f(x₁, y₁); (3) hitung selisih f(x₁, y₁) − L(x₁, y₁) untuk melihat apakah permukaan melengkung di atas atau di bawah bidang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + 2y² di (2, 1) bernilai 6 dengan bidang singgung L(x, y) = 4x + 4y − 6; di (2,1; 0,9) diperoleh L = 4(2,1) + 4(0,9) − 6 = 6,0 sedangkan f = 2,1² + 2(0,9)² = 6,03 (permukaan di atas bidang). Latihan: bandingkan nilai bidang singgung dan permukaan xy di (2,1; 3,1). Kunci: L(2,1; 3,1) = 6,5; f(2,1; 3,1) = 6,51.</p>
+  <p>Contoh: f(x, y) = x² + 2y² di (2, 1) bernilai 6 dengan bidang singgung L(x, y) = 4x + 4y − 6; di (2,1; 0,9) diperoleh L = 4(2,1) + 4(0,9) − 6 = 6,0 sedangkan f = 2,1² + 2(0,9)² = 6,03 (permukaan di atas bidang). Latihan: bandingkan nilai bidang singgung dan permukaan f(x, y) = x²y di (2,1; 0,9). Kunci: L(2,1; 0,9) = 4,0; f(2,1; 0,9) = 3,969.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas galat secara terukur; ukuran galat menjadi bahan Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -772,11 +772,11 @@
   <details>
   <summary><h3>D. Bidang singgung pada permukaan datar dan bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan kasus khusus bidang singgung pada permukaan datar (identik dengan bidang itu sendiri) dan bola (tegak lurus jari-jari).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan kasus khusus bidang singgung pada permukaan datar (identik dengan bidang itu sendiri) dan bola (tegak lurus jari-jari).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun bidang singgung pada permukaan datar dan pada belahan bola, lalu membedakan keduanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -802,11 +802,11 @@
   <details>
   <summary><h3>E. Kasus batas: bidang singgung tegak dan tidak ada</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi kegagalan bentuk eksplisit z = f(x, y) saat turunan parsial menuju takhingga sehingga bidang singgung menjadi tegak.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mengidentifikasi kegagalan bentuk eksplisit z = f(x, y) saat turunan parsial menuju takhingga sehingga bidang singgung menjadi tegak.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan kapan bidang singgung tegak atau tidak ada, lalu menjelaskan sebabnya dari turunan parsial.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -841,11 +841,11 @@
   <details>
   <summary><h3>A. Gradien ruang dari permukaan implisit</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan gradien ruang ∇F = (F_x, F_y, F_z) untuk permukaan implisit F(x, y, z) = k sebagai arah normal permukaan.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memperkenalkan gradien ruang ∇F = (F_x, F_y, F_z) untuk permukaan implisit F(x, y, z) = k sebagai arah normal permukaan.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun gradien ruang dari permukaan implisit, lalu menghitungnya di satu titik.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -856,7 +856,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Gradien ruang permukaan implisit berkomponen F_x, F_y, dan F_z. Permukaan ditulis lebih dahulu sebagai F = 0 agar ketiga komponennya terbaca.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk permukaan implisit F(x, y, z) = k: (1) pindahkan semua suku ke satu sisi menjadi F(x, y, z) = k; (2) hitung F_x, F_y, F_z; (3) susun ∇F(x₀, y₀, z₀) = (F_x, F_y, F_z) di titik permukaan.</p>
+  <p>Untuk permukaan implisit F(x, y, z) = k: (1) pisahkan suku berpeubah ke satu sisi dan konstanta ke sisi lain dalam bentuk F(x, y, z) = k (atau pindahkan semua suku ke satu sisi menjadi G(x, y, z) = 0); (2) hitung F_x, F_y, F_z; (3) susun ∇F(x₀, y₀, z₀) = (F_x, F_y, F_z) di titik permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: permukaan x² + y² + z² = 9 memiliki F(x, y, z) = x² + y² + z² dan ∇F = (2x, 2y, 2z), sehingga di (1, 2, 2) nilainya ∇F(1, 2, 2) = (2, 4, 4). Latihan: susun gradien ruang permukaan x y z = 6. Kunci: ∇F(x, y, z) = (yz, xz, xy).</p>
   <h4>Batas Cakupan</h4>
@@ -871,11 +871,11 @@
   <details>
   <summary><h3>B. Persamaan bidang singgung dari gradien ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun persamaan bidang singgung permukaan implisit dari perkalian titik ∇F(P₀) · (r − r₀) = 0.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyusun persamaan bidang singgung permukaan implisit dari perkalian titik ∇F(P₀) · (r − r₀) = 0.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun persamaan bidang singgung implisit, lalu memeriksanya dengan tiga titik koordinat.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -901,11 +901,11 @@
   <details>
   <summary><h3>C. Bidang singgung bola dan pemeriksaan jari-jari</h3></summary>
 
+  <p><strong>Catatan:</strong> Memverifikasi bidang singgung bola dengan memeriksa jarak dari pusat bola ke bidang singgung harus tepat sama dengan jari-jari R.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memverifikasi bidang singgung bola dengan memeriksa jarak dari pusat bola ke bidang singgung harus tepat sama dengan jari-jari R.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun bidang singgung bola, lalu memeriksa jarak pusat ke bidang itu sama dengan jari-jarinya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -931,11 +931,11 @@
   <details>
   <summary><h3>D. Bidang singgung silinder dan kerucut</h3></summary>
 
+  <p><strong>Catatan:</strong> Menangani permukaan implisit silinder dan kerucut pada titik mulusnya menggunakan gradien ruang ∇F.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menangani permukaan implisit silinder dan kerucut pada titik mulusnya menggunakan gradien ruang ∇F.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun bidang singgung silinder dan kerucut, lalu membedakan bentuknya dari bidang singgung bola.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -961,11 +961,11 @@
   <details>
   <summary><h3>E. Kasus batas: gradien ruang nol dan permukaan singular</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan kondisi singular di mana ∇F = (0, 0, 0) di titik permukaan sehingga bidang singgung tunggal tidak ada.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menjelaskan kondisi singular di mana ∇F = (0, 0, 0) di titik permukaan sehingga bidang singgung tunggal tidak ada.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan titik dengan gradien ruang nol, lalu menjelaskan mengapa bidang singgungnya tidak terjamin.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1000,11 +1000,11 @@
   <details>
   <summary><h3>A. Linearisasi permukaan di titik kerja</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyatakan ulang persamaan bidang singgung sebagai fungsi hampiran linear L(x, y) di sekitar titik kerja (x₀, y₀).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyatakan ulang persamaan bidang singgung sebagai fungsi hampiran linear L(x, y) di sekitar titik kerja (x₀, y₀).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun linearisasi permukaan di satu titik kerja, lalu menuliskannya sebagai fungsi dua peubah.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1017,7 +1017,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menyusun linearisasi L(x, y) di (x₀, y₀): (1) hitung f(x₀, y₀), f_x(x₀, y₀), dan f_y(x₀, y₀); (2) tulis L(x, y) = f(x₀, y₀) + f_x(x₀, y₀)(x − x₀) + f_y(x₀, y₀)(y − y₀); (3) sederhanakan ke bentuk ax + by + c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = 2x² + y² di titik kerja (1, 1) memiliki f(1, 1) = 3, f_x(1, 1) = 4, dan f_y(1, 1) = 2, sehingga L(x, y) = 3 + 4(x − 1) + 2(y − 1) = 4x + 2y − 3. Latihan: susun linearisasi f(x, y) = xy di (2, 3). Kunci: L(x, y) = 3x + 2y − 6.</p>
+  <p>Contoh: f(x, y) = 2x² + y² di titik kerja (1, 1) memiliki f(1, 1) = 3, f_x(1, 1) = 4, dan f_y(1, 1) = 2, sehingga L(x, y) = 3 + 4(x − 1) + 2(y − 1) = 4x + 2y − 3. Latihan: susun linearisasi f(x, y) = ln(x² + y²) di (1, 0). Kunci: L(x, y) = 2x − 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas linearisasi pada titik dengan turunan tak hingga; titik itu dibahas pada Bab 5.</p>
   <h4>Keterkaitan</h4>
@@ -1030,24 +1030,24 @@
   <details>
   <summary><h3>B. Memperkirakan nilai dengan linearisasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan fungsi linearisasi L(x, y) untuk menaksir nilai f(x, y) pada titik tetangga yang sulit dihitung langsung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menggunakan fungsi linearisasi L(x, y) untuk menaksir nilai f(x, y) pada titik tetangga yang sulit dihitung langsung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memperkirakan nilai fungsi dengan linearisasi, lalu membandingkannya dengan nilai sebenarnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Substitusi titik dekat ke fungsi linear</li>
     <li>Perbandingan dengan nilai sebenarnya</li>
-    <li>Contoh f(x, y) = x² + 2y² di (2,1; 0,9) ditaksir 6,0 dengan nilai asli 6,03</li>
+    <li>Contoh f(x, y) = √(x² + y²) di (3,02; 3,96) ditaksir 4,98 dari (3, 4)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai pendekatan diperoleh dengan memasukkan titik dekat ke fungsi linearisasi. Selisihnya terhadap nilai sebenarnya mengecil bila titiknya makin dekat ke titik kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memperkirakan f(x₁, y₁): (1) pilih titik kerja dekat (x₀, y₀) yang mudah dihitung; (2) susun L(x, y) di (x₀, y₀); (3) hitung L(x₁, y₁) sebagai taksiran f(x₁, y₁).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x² + 2y² dengan titik kerja (2, 1), L(x, y) = 4x + 4y − 6; di (2,1; 0,9) diperoleh taksiran L(2,1; 0,9) = 4(2,1) + 4(0,9) − 6 = 6,0, sedangkan nilai sebenarnya 2,1² + 2(0,9)² = 6,03. Latihan: perkirakan nilai xy di (2,1; 3,1) dengan linearisasi di (2, 3). Kunci: 6,5 (nilai asli 6,51).</p>
+  <p>Contoh: pada f(x, y) = √(x² + y²) di titik kerja (3, 4), f(3, 4) = 5, f_x = 0,6, dan f_y = 0,8 sehingga L(x, y) = 5 + 0,6(x − 3) + 0,8(y − 4); di (3,02; 3,96) diperoleh taksiran L = 5 + 0,6(0,02) + 0,8(−0,04) = 4,98 (nilai asli ≈ 4,9802). Latihan: perkirakan nilai f(x, y) = e^x cos y di (0,05; 0,1) dengan linearisasi di (0, 0). Kunci: 1,05.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan titik kerja yang paling tepat; titik kerja selalu diberikan pada soal.</p>
   <h4>Keterkaitan</h4>
@@ -1060,11 +1060,11 @@
   <details>
   <summary><h3>C. Membaca linearisasi sebagai perkiraan perubahan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan linearisasi dengan diferensial total Δf ≈ df = f_x Δx + f_y Δy untuk memperkirakan perubahan nilai fungsi.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghubungkan linearisasi dengan diferensial total Δf ≈ df = f_x Δx + f_y Δy untuk memperkirakan perubahan nilai fungsi.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca linearisasi sebagai perkiraan perubahan nilai, lalu menghubungkannya dengan diferensial total.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1077,7 +1077,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memperkirakan perubahan Δf = f(x₀ + Δx, y₀ + Δy) − f(x₀, y₀): (1) hitung f_x(x₀, y₀) dan f_y(x₀, y₀); (2) hitung df = f_x(x₀, y₀)Δx + f_y(x₀, y₀)Δy; (3) gunakan Δf ≈ df untuk Δx, Δy kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = 3x² + y² di (1, 2) memiliki f_x = 6 dan f_y = 4, sehingga perubahan dari (1, 2) ditaksir oleh df = 6Δx + 4Δy; untuk Δx = 0,05 dan Δy = −0,1 diperoleh df = 0,3 − 0,4 = −0,1. Latihan: tentukan perkiraan perubahan xy dari (2, 3) dengan Δx = 0,1 dan Δy = 0,1. Kunci: 0,5.</p>
+  <p>Contoh: f(x, y) = 3x² + y² di (1, 2) memiliki f_x = 6 dan f_y = 4, sehingga perubahan dari (1, 2) ditaksir oleh df = 6Δx + 4Δy; untuk Δx = 0,05 dan Δy = −0,1 diperoleh df = 0,3 − 0,4 = −0,1. Latihan: tentukan perkiraan perubahan f(x, y) = x²y dari (2, 1) dengan Δx = 0,1 dan Δy = −0,1. Kunci: 0,0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perubahan besar; bentuk itu dibahas pada Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -1090,11 +1090,11 @@
   <details>
   <summary><h3>D. Memilih titik kerja yang tepat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan kriteria pemilihan titik kerja (x₀, y₀): terdekat ke titik sasaran dan membuat evaluasi f, f_x, f_y tepat serta mudah.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menetapkan kriteria pemilihan titik kerja (x₀, y₀): terdekat ke titik sasaran dan membuat evaluasi f, f_x, f_y tepat serta mudah.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memilih titik kerja yang membuat perhitungan mudah, lalu memeriksa ketepatan perkiraannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1120,11 +1120,11 @@
   <details>
   <summary><h3>E. Kasus batas: perkiraan yang menyimpang jauh</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan batas keberlakuan hampiran linear: galat tumbuh sebanding kuadrat jarak saat titik sasaran menjauhi titik kerja.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan batas keberlakuan hampiran linear: galat tumbuh sebanding kuadrat jarak saat titik sasaran menjauhi titik kerja.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan kapan perkiraan linear menyimpang jauh, lalu menjelaskan sebabnya dari kelengkungan permukaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1137,7 +1137,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa penyimpangan hampiran linear: (1) hitung nilai linearisasi L(x₁, y₁); (2) hitung nilai sejati f(x₁, y₁); (3) hitung galat mutlak |f(x₁, y₁) − L(x₁, y₁)| yang umumnya sebanding dengan (Δx² + Δy²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x² + y² di titik kerja (1, 2), L(x, y) = 2x + 4y − 5; di titik jauh (3, 4), L(3, 4) = 6 + 16 − 5 = 17, sedangkan f(3, 4) = 9 + 16 = 25, sehingga menyimpang 8 satuan. Latihan: bandingkan perkiraan dan nilai sebenarnya untuk xy dari (2, 3) ke (4, 5). Kunci: L(4, 5) = 16, f(4, 5) = 20, galat = 4.</p>
+  <p>Contoh: pada f(x, y) = x² + y² di titik kerja (1, 2), L(x, y) = 2x + 4y − 5; di titik jauh (3, 4), L(3, 4) = 6 + 16 − 5 = 17, sedangkan f(3, 4) = 9 + 16 = 25, sehingga menyimpang 8 satuan. Latihan: bandingkan perkiraan dan nilai sebenarnya untuk f(x, y) = x²y dari (1, 2) ke (3, 4). Kunci: L(3, 4) = 12, f(3, 4) = 36, galat = 24.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat terukur; batas itu menjadi bahan Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -1159,11 +1159,11 @@
   <details>
   <summary><h3>A. Vektor normal permukaan grafik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan vektor normal permukaan grafik z = f(x, y) dengan mengubahnya menjadi F(x, y, z) = f(x, y) − z = 0.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menurunkan vektor normal permukaan grafik z = f(x, y) dengan mengubahnya menjadi F(x, y, z) = f(x, y) − z = 0.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun vektor normal permukaan grafik, lalu memeriksanya tegak lurus bidang singgung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1176,7 +1176,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk z = f(x, y) di (x₀, y₀, z₀): (1) hitung f_x(x₀, y₀) dan f_y(x₀, y₀); (2) susun vektor normal n = (−f_x(x₀, y₀), −f_y(x₀, y₀), 1) atau lawannya (f_x, f_y, −1); (3) cek tegak lurus terhadap arah singgung (1, 0, f_x) dan (0, 1, f_y).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan z = x² + xy di (2, 1, 6) memiliki f_x = 2x + y = 5 dan f_y = x = 2, sehingga normalnya n = (−5, −2, 1) dan n · (1, 0, 5) = −5 + 5 = 0 (tegak lurus bidang singgung). Latihan: susun normal permukaan z = xy di (2, 3). Kunci: (−3, −2, 1) atau (3, 2, −1).</p>
+  <p>Contoh: permukaan z = x² + xy di (2, 1, 6) memiliki f_x = 2x + y = 5 dan f_y = x = 2, sehingga normalnya n = (−5, −2, 1) dan n · (1, 0, 5) = −5 + 5 = 0 (tegak lurus bidang singgung). Latihan: susun normal permukaan z = x²y − y² di (2, 1). Kunci: (−4, −2, 1) atau (4, 2, −1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan tanda normal; kedua arah normal sama-sama sah karena hanya arahnya yang dibutuhkan.</p>
   <h4>Keterkaitan</h4>
@@ -1189,11 +1189,11 @@
   <details>
   <summary><h3>B. Vektor normal permukaan implisit</h3></summary>
 
+  <p><strong>Catatan:</strong> Membaca vektor normal permukaan implisit F(x, y, z) = k langsung sebagai ∇F(x₀, y₀, z₀) dan mencocokkannya dengan koefisien bidang singgung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membaca vektor normal permukaan implisit F(x, y, z) = k langsung sebagai ∇F(x₀, y₀, z₀) dan mencocokkannya dengan koefisien bidang singgung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun vektor normal permukaan implisit, lalu memeriksanya dengan bidang singgungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1219,11 +1219,11 @@
   <details>
   <summary><h3>C. Menuliskan persamaan garis normal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menuliskan persamaan garis normal tegak lurus permukaan dalam bentuk parametrik maupun simetris melalui titik singgung dan vektor normal.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menuliskan persamaan garis normal tegak lurus permukaan dalam bentuk parametrik maupun simetris melalui titik singgung dan vektor normal.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menuliskan persamaan garis normal permukaan, lalu memeriksanya melalui titik singgung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1232,13 +1232,13 @@
     <li>Contoh bola x² + y² + z² = 14 di (1, 2, 3) bergaris normal r(t) = (1+t, 2+2t, 3+3t)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Garis normal adalah garis yang melalui titik singgung dengan arah vektor normal permukaan. Persamaannya ditulis sebagai perbandingan selisih koordinat terhadap komponen normal.</p>
+  <p>Garis normal adalah garis yang melalui titik singgung dengan arah vektor normal permukaan. Persamaannya dapat ditulis dalam bentuk parametrik maupun bentuk simetris sebagai perbandingan selisih koordinat terhadap komponen normal.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Melalui P₀(x₀, y₀, z₀) dengan vektor normal n = (a, b, c) ≠ (0, 0, 0): (1) tulis bentuk parametrik x = x₀ + at, y = y₀ + bt, z = z₀ + ct; (2) jika a, b, c ≠ 0, dapat ditulis simetris (x − x₀)/a = (y − y₀)/b = (z − z₀)/c.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bola x² + y² + z² = 14 di (1, 2, 3) memiliki normal (2, 4, 6) atau arah sederhana (1, 2, 3), sehingga garis normalnya x = 1 + t, y = 2 + 2t, z = 3 + 3t yang melewati pusat (0, 0, 0) saat t = −1. Latihan: tuliskan garis normal permukaan z = x² + y² di (1, 2). Kunci: x = 1 − 2t, y = 2 − 4t, z = 5 + t.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak memakai bentuk parameter garis normal; persamaan ditulis sebagai perbandingan selisih koordinat.</p>
+  <p>Pembahasan dibatasi pada bentuk parametrik dan simetris garis normal tanpa membahas reparametrisasi panjang busur.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan B serta garis dalam ruang Bab 13 Buku 15. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.6 turunan berarah dan gradien; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.6 turunan berarah dan vektor gradien.</p>
   <h4>Kesalahan umum</h4>
@@ -1249,11 +1249,11 @@
   <details>
   <summary><h3>D. Menghitung jarak titik ke permukaan sepanjang garis normal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung jarak tegak lurus dari sebuah titik luar Q ke bidang singgung di P₀ menggunakan proyeksi vektor QP₀ pada vektor normal.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghitung jarak tegak lurus dari sebuah titik luar Q ke bidang singgung di P₀ menggunakan proyeksi vektor QP₀ pada vektor normal.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung jarak sebuah titik ke permukaan sepanjang garis normal, lalu menafsirkan hasilnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1279,24 +1279,24 @@
   <details>
   <summary><h3>E. Kasus batas: normal nol pada permukaan singular</h3></summary>
 
+  <p><strong>Catatan:</strong> Menegaskan bahwa garis normal tidak terdefinisi ketika vektor normal bernilai nol di titik singular permukaan.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menegaskan bahwa garis normal tidak terdefinisi ketika vektor normal bernilai nol di titik singular permukaan.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan titik dengan vektor normal nol, lalu menjelaskan akibatnya bagi garis normal.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gradien ruang nol pada titik singular</li>
     <li>Garis normal yang tidak terdefinisi</li>
-    <li>Contoh kerucut z² = x² + y² di (0, 0, 0) tidak memiliki garis normal</li>
+    <li>Contoh kerucut eliptis z² = 4x² + y² di (0, 0, 0) tidak memiliki garis normal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Vektor normal permukaan implisit sama dengan gradien ruangnya. Bila gradien itu nol, vektor normalnya nol dan garis normal tidak terdefinisi di titik tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa keberlakuan garis normal di P₀: (1) hitung n = ∇F(P₀); (2) jika n = (0, 0, 0), tidak ada arah vektor taknol sehingga persamaan garis parametrik merosot menjadi satu titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut x² + y² − z² = 0 di (0, 0, 0) memiliki n = (0, 0, 0), sehingga x = 0 + 0·t, y = 0 + 0·t, z = 0 + 0·t hanya menghasilkan titik asal, bukan garis. Latihan: periksa normal silinder x² + z² = 9 di (0, 0, 0). Kunci: n(0, 0, 0) = (0, 0, 0) dan titik (0, 0, 0) tidak berada di silinder.</p>
+  <p>Contoh: kerucut eliptis 4x² + y² − z² = 0 di (0, 0, 0) memiliki n = ∇F(0, 0, 0) = (8x, 2y, −2z)|_(0,0,0) = (0, 0, 0), sehingga persamaan garis normalnya merosot menjadi titik asal. Latihan: periksa normal silinder y² + z² = 4 di (0, 0, 0). Kunci: n(0, 0, 0) = (0, 0, 0) dan titik (0, 0, 0) tidak terletak pada silinder.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas normal sepihak di titik singular; pembahasan dibatasi pada pernyataan tidak terdefinisi.</p>
   <h4>Keterkaitan</h4>
@@ -1318,11 +1318,11 @@
   <details>
   <summary><h3>A. Gradien tiga komponen</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperluas gradien ke fungsi tiga peubah f(x, y, z) sebagai vektor tiga komponen (f_x, f_y, f_z).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memperluas gradien ke fungsi tiga peubah f(x, y, z) sebagai vektor tiga komponen (f_x, f_y, f_z).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun gradien fungsi tiga peubah, lalu menghitungnya di satu titik ruang.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1348,11 +1348,11 @@
   <details>
   <summary><h3>B. Turunan berarah ruang dengan vektor arah bersatuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung turunan berarah ruang dengan memastikan vektor arah berdimensi tiga telah dinormalkan menjadi vektor satuan.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghitung turunan berarah ruang dengan memastikan vektor arah berdimensi tiga telah dinormalkan menjadi vektor satuan.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung turunan berarah fungsi tiga peubah, lalu memeriksa syarat vektor satuannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1378,11 +1378,11 @@
   <details>
   <summary><h3>C. Arah tercepat pada ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan arah kenaikan tercepat dan besar laju maksimum fungsi tiga peubah langsung dari ∇f / ‖∇f‖ dan ‖∇f‖.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menentukan arah kenaikan tercepat dan besar laju maksimum fungsi tiga peubah langsung dari ∇f / ‖∇f‖ dan ‖∇f‖.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah kenaikan tercepat fungsi tiga peubah, lalu menyebutkan besar lajunya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1408,11 +1408,11 @@
   <details>
   <summary><h3>D. Membaca turunan berarah pada medan suhu ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengaplikasikan gradien ruang pada medan suhu T(x, y, z) untuk membaca arah pemanasan tercepat (+∇T) dan pendinginan tercepat (−∇T).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mengaplikasikan gradien ruang pada medan suhu T(x, y, z) untuk membaca arah pemanasan tercepat (+∇T) dan pendinginan tercepat (−∇T).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca turunan berarah pada medan suhu ruang, lalu menyimpulkan arah pendinginan pada satu titik.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1438,11 +1438,11 @@
   <details>
   <summary><h3>E. Kasus batas: arah pada sumbu ruang dan gradien nol</h3></summary>
 
+  <p><strong>Catatan:</strong> Menangani kasus batas arah sumbu ruang dan titik bergradien nol pada fungsi tiga peubah.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menangani kasus batas arah sumbu ruang dan titik bergradien nol pada fungsi tiga peubah.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa turunan berarah pada arah sumbu ruang dan pada gradien nol, lalu menyimpulkan hasilnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1477,11 +1477,11 @@
   <details>
   <summary><h3>A. Medan suhu dan arah perubahan tercepat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan gradien pada medan suhu T(x, y) untuk menentukan arah kenaikan suhu (+∇T) dan arah penurunan suhu tercepat (−∇T).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menerapkan gradien pada medan suhu T(x, y) untuk menentukan arah kenaikan suhu (+∇T) dan arah penurunan suhu tercepat (−∇T).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah perubahan suhu tercepat pada pelat, lalu menafsirkan lajunya dengan satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1507,11 +1507,11 @@
   <details>
   <summary><h3>B. Medan potensial dan gaya</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan medan gaya konservatif dengan negatif gradien energi potensial (F = −∇V) dalam fisika.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghubungkan medan gaya konservatif dengan negatif gradien energi potensial (F = −∇V) dalam fisika.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca medan potensial melalui gradiennya, lalu menyimpulkan arah gaya yang bekerja.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1537,11 +1537,11 @@
   <details>
   <summary><h3>C. Fungsi biaya bermasukan banyak</h3></summary>
 
+  <p><strong>Catatan:</strong> Membaca laju perubahan fungsi biaya C(x, y) ketika dua masukan diubah serempak menurut arah vektor satuan u.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membaca laju perubahan fungsi biaya C(x, y) ketika dua masukan diubah serempak menurut arah vektor satuan u.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung turunan berarah fungsi biaya bermasukan banyak, lalu menafsirkan hasilnya sebagai laju biaya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1567,11 +1567,11 @@
   <details>
   <summary><h3>D. Arah perubahan dengan laju nol pada model</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan arah perubahan proporsi masukan yang menjaga nilai model sesaat tetap (D_u C = 0) dengan mencari arah ortogonal terhadap ∇C.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menentukan arah perubahan proporsi masukan yang menjaga nilai model sesaat tetap (D_u C = 0) dengan mencari arah ortogonal terhadap ∇C.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah perubahan yang membuat laju model nol, lalu menafsirkannya sebagai arah tanpa perubahan biaya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1597,11 +1597,11 @@
   <details>
   <summary><h3>E. Kasus batas: model yang tidak dapat diturunkan di satu titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menangani model terapan bertarif bertingkat yang memiliki sudut tajam sehingga turunan berarah hanya dibaca terpisah di kiri dan kanan batas.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menangani model terapan bertarif bertingkat yang memiliki sudut tajam sehingga turunan berarah hanya dibaca terpisah di kiri dan kanan batas.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali model yang tidak dapat diturunkan di satu titik, lalu memilih cara membaca yang tetap sah.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1636,11 +1636,11 @@
   <details>
   <summary><h3>A. Vektor arah yang belum dinormalkan</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperbaiki kesalahan klasik berupa lupa membagi vektor arah v dengan normanya ‖v‖ sebelum mengalikan titik dengan gradien.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memperbaiki kesalahan klasik berupa lupa membagi vektor arah v dengan normanya ‖v‖ sebelum mengalikan titik dengan gradien.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menemukan kekeliruan vektor arah yang belum dinormalkan, lalu memperbaikinya dengan membagi normanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1666,11 +1666,11 @@
   <details>
   <summary><h3>B. Komponen gradien yang tertukar</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah tertukarnya urutan komponen (f_x, f_y) saat menyusun vektor gradien ∇f.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mencegah tertukarnya urutan komponen (f_x, f_y) saat menyusun vektor gradien ∇f.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menemukan kekeliruan komponen gradien yang tertukar, lalu memperbaikinya dengan urutan turunan parsialnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1696,11 +1696,11 @@
   <details>
   <summary><h3>C. Bidang singgung yang kehilangan nilai fungsi</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperbaiki kesalahan lupa memasukkan konstanta z₀ = f(x₀, y₀) dan pengurangan (x − x₀), (y − y₀) pada bidang singgung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memperbaiki kesalahan lupa memasukkan konstanta z₀ = f(x₀, y₀) dan pengurangan (x − x₀), (y − y₀) pada bidang singgung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menemukan kekeliruan bidang singgung tanpa nilai fungsi, lalu memperbaikinya dengan menambahkan nilai di titik singgung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1713,11 +1713,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menguji kelengkapan persamaan bidang singgung: (1) substitusikan titik (x₀, y₀) ke persamaan bidang; (2) pastikan hasilnya tepat sama dengan z₀ = f(x₀, y₀); (3) jika tidak sama, perbaiki suku konstantanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x² + 3y² di (2, 1), f(2, 1) = 7, f_x = 4, dan f_y = 6; bidang yang benar adalah z = 7 + 4(x − 2) + 6(y − 1) = 4x + 6y − 7 (bernilai 7 di (2, 1)), bukan z = 4x + 6y yang bernilai 14. Latihan: perbaiki bidang singgung z = 3x + 2y untuk f(x, y) = xy di (2, 3). Kunci: z = 3x + 2y − 6.</p>
+  <p>Contoh: pada f(x, y) = x² + 3y² di (2, 1), f(2, 1) = 7, f_x = 4, dan f_y = 6; bidang yang benar adalah z = 7 + 4(x − 2) + 6(y − 1) = 4x + 6y − 7 (bernilai 7 di (2, 1)), bukan z = 4x + 6y yang bernilai 14. Latihan: perbaiki bidang singgung z = 4x + 2y untuk f(x, y) = x²y di (2, 1). Kunci: z = 4x + 4y − 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kekeliruan tanda pada konstanta; pemeriksaan titik singgung sudah menangkapnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai bidang singgung Bab 5. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.6 turunan berarah dan gradien; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.6 turunan berarah dan vektor gradien.</p>
+  <p>Subbab ini memakai bidang singgung Bab 5. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.4 linearisasi dan bidang singgung; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.4 bidang singgung dan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang konstanta karena tampak tidak perlu, sehingga bidangnya bergeser.</p>
 
@@ -1726,11 +1726,11 @@
   <details>
   <summary><h3>D. Kesalahan tanda pada arah penurunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari kesalahan tanda sebagian (hanya membalik satu komponen) ketika membentuk arah penurunan tercepat −∇f / ‖∇f‖.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghindari kesalahan tanda sebagian (hanya membalik satu komponen) ketika membentuk arah penurunan tercepat −∇f / ‖∇f‖.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menemukan kekeliruan tanda pada arah penurunan tercepat, lalu memperbaikinya dengan membalik kedua komponen.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1756,11 +1756,11 @@
   <details>
   <summary><h3>E. Daftar periksa sebelum jawaban dikumpulkan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun daftar periksa lima langkah wajib sebelum jawaban gradien, turunan berarah, dan bidang singgung dinyatakan final.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyusun daftar periksa lima langkah wajib sebelum jawaban gradien, turunan berarah, dan bidang singgung dinyatakan final.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menjalankan daftar periksa akhir, lalu memutuskan apakah jawaban gradien sudah layak dikumpulkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1769,7 +1769,7 @@
     <li>Contoh ∇f = (5, 12) pada arah (5/13, 12/13) lolos semua butir daftar periksa</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar periksa akhir memuat empat butir: norma vektor arah, urutan komponen, titik singgung, dan tanda arah. Keempatnya menangkap sebagian besar kekeliruan pada bab ini.</p>
+  <p>Daftar periksa akhir memuat lima butir: urutan komponen, norma vektor arah, batas nilai |D_u f| ≤ ‖∇f‖, tanda arah, dan titik singgung. Kelimanya menangkap sebagian besar kekeliruan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Daftar periksa 5 butir: (1) cek urutan komponen (f_x, f_y); (2) cek ‖u‖ = 1 untuk turunan berarah; (3) cek |D_u f| ≤ ‖∇f‖; (4) cek tanda naik (+) vs turun (−); (5) cek titik singgung (x₀, y₀, z₀) memenuhi bidang singgung.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1795,11 +1795,11 @@
   <details>
   <summary><h3>A. Gradien dan turunan berarah pada satu titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggabungkan perhitungan gradien dan turunan berarah pada satu titik kerja secara berurutan dan terverifikasi.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menggabungkan perhitungan gradien dan turunan berarah pada satu titik kerja secara berurutan dan terverifikasi.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung gradien dan turunan berarah pada satu titik, lalu memeriksa hasilnya dengan batas norma gradien.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1825,11 +1825,11 @@
   <details>
   <summary><h3>B. Bidang singgung dan linearisasi pada satu titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggabungkan penyusunan bidang singgung z = L(x, y) dan pengecekan nilai di titik singgung dalam satu alur kerja.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menggabungkan penyusunan bidang singgung z = L(x, y) dan pengecekan nilai di titik singgung dalam satu alur kerja.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun bidang singgung dan linearisasi, lalu memeriksa keduanya memberi nilai yang sama di satu titik.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1846,7 +1846,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas galat linearisasi; galat itu menjadi bahan Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai bidang singgung Bab 5 dan linearisasi Bab 7. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §4.6 turunan berarah dan gradien; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.6 turunan berarah dan vektor gradien.</p>
+  <p>Subbab ini memakai bidang singgung Bab 5 dan linearisasi Bab 7. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §4.4 bidang singgung dan hampiran linear; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.4 bidang singgung dan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan linearisasi dengan koefisien tertukar, sehingga bidangnya bukan bidang singgung.</p>
 
@@ -1855,11 +1855,11 @@
   <details>
   <summary><h3>C. Vektor normal dan garis normal pada satu titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun vektor normal dan garis normal permukaan grafik secara langsung dari turunan parsial di satu titik.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyusun vektor normal dan garis normal permukaan grafik secara langsung dari turunan parsial di satu titik.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun vektor normal dan garis normal, lalu memeriksa keduanya saling sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1872,7 +1872,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk z = f(x, y) di (x₀, y₀, z₀): (1) hitung f_x dan f_y di (x₀, y₀); (2) bentuk normal n = (−f_x, −f_y, 1); (3) tulis garis normal x = x₀ − f_x t, y = y₀ − f_y t, z = z₀ + t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan z = 2x² + 3y di (1, 2, 8) memiliki f_x(1, 2) = 4 dan f_y(1, 2) = 3, sehingga normalnya n = (−4, −3, 1) dan garis normalnya x = 1 − 4t, y = 2 − 3t, z = 8 + t. Latihan: susun normal dan garis normal permukaan z = xy di (2, 3). Kunci: normal (−3, −2, 1), garis x = 2 − 3t, y = 3 − 2t, z = 6 + t.</p>
+  <p>Contoh: permukaan z = 2x² + 3y di (1, 2, 8) memiliki f_x(1, 2) = 4 dan f_y(1, 2) = 3, sehingga normalnya n = (−4, −3, 1) dan garis normalnya x = 1 − 4t, y = 2 − 3t, z = 8 + t. Latihan: susun normal dan garis normal permukaan z = x² + 2y di (2, 1). Kunci: normal (−4, −2, 1), garis x = 2 − 4t, y = 1 − 2t, z = 6 + t.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas normal pada permukaan implisit selain sebagai pembanding; bentuk itu dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -1885,11 +1885,11 @@
   <details>
   <summary><h3>D. Latihan pada permukaan implisit dan normal ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih perhitungan normal ruang dan turunan berarah fungsi tiga peubah pada permukaan implisit F(x, y, z) = k.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Melatih perhitungan normal ruang dan turunan berarah fungsi tiga peubah pada permukaan implisit F(x, y, z) = k.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung normal permukaan implisit dan turunan berarah ruang, lalu memeriksa hasilnya di satu titik.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1915,11 +1915,11 @@
   <details>
   <summary><h3>E. Soal berjenjang dengan pemeriksaan seragam</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih penyelesaian paket soal berjenjang dengan satu protokol pemeriksaan seragam di setiap butir.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Melatih penyelesaian paket soal berjenjang dengan satu protokol pemeriksaan seragam di setiap butir.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu mengerjakan satu set soal berjenjang, lalu memeriksa seluruh butir di satu titik yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1954,11 +1954,11 @@
   <details>
   <summary><h3>A. Syarat gradien nol sebagai penyaring calon</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan syarat perlu ∇f = (0, 0) sebagai penyaring awal calon titik optimum di bagian dalam domain sebelum uji lanjutan di Buku 18.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menggunakan syarat perlu ∇f = (0, 0) sebagai penyaring awal calon titik optimum di bagian dalam domain sebelum uji lanjutan di Buku 18.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyaring titik calon optimum dengan syarat gradien nol, lalu menyebutkan keterbatasan penyaringan itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -1984,11 +1984,11 @@
   <details>
   <summary><h3>B. Arah gerak menuju nilai yang lebih tinggi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan secara numerik bahwa bergerak langkah kecil searah +∇f menaikkan nilai fungsi dan searah −∇f menurunkannya (prinsip pendakian gradien).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan secara numerik bahwa bergerak langkah kecil searah +∇f menaikkan nilai fungsi dan searah −∇f menurunkannya (prinsip pendakian gradien).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memilih arah gerak yang menaikkan nilai fungsi, lalu menjelaskan hubungannya dengan gradien.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2014,11 +2014,11 @@
   <details>
   <summary><h3>C. Titik optimum di dalam dan di batas domain</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan calon optimum di dalam domain (∇f = 0) dan titik batas domain ketika gradien tidak pernah nol di bagian dalam.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membedakan calon optimum di dalam domain (∇f = 0) dan titik batas domain ketika gradien tidak pernah nol di bagian dalam.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan pencarian titik optimum di dalam domain dari pencarian di batasnya, lalu menyebutkan alat untuk masing-masing.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2044,11 +2044,11 @@
   <details>
   <summary><h3>D. Membaca permukaan level sebagai calon optimum</h3></summary>
 
+  <p><strong>Catatan:</strong> Menafsirkan syarat kesejajaran gradien ∇f = λ∇g secara geometris melalui persinggungan kurva level f dengan kurva batas g = c.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menafsirkan syarat kesejajaran gradien ∇f = λ∇g secara geometris melalui persinggungan kurva level f dengan kurva batas g = c.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membaca permukaan level fungsi tiga peubah sebagai calon optimum, lalu menjelaskan perannya pada pencarian nilai optimum.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2074,11 +2074,11 @@
   <details>
   <summary><h3>E. Menyiapkan daftar calon untuk Buku 18</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun daftar calon lengkap (interior + batas) secara rapi sebagai input langsung bagi klasifikasi turunan kedua di Buku 18.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyusun daftar calon lengkap (interior + batas) secara rapi sebagai input langsung bagi klasifikasi turunan kedua di Buku 18.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun daftar calon optimum, lalu menandai alat yang akan menentukan jenis tiap calonnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2113,24 +2113,24 @@
   <details>
   <summary><h3>A. Perkiraan linear dan galatnya</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung selisih mutlak antara nilai sejati dan nilai linearisasi di sekitar titik kerja sebagai ukuran galat hampiran.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghitung selisih mutlak antara nilai sejati dan nilai linearisasi di sekitar titik kerja sebagai ukuran galat hampiran.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung perkiraan linear beserta galatnya, lalu menyatakan hasilnya dengan batas galat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perkiraan linear di titik kerja</li>
     <li>Galat sebagai selisih nilai sebenarnya</li>
-    <li>Contoh f(x, y) = x² + 2y² di (2,1; 0,9) memberi taksiran 6,0 dengan galat 0,03</li>
+    <li>Contoh f(x, y) = x³ − xy di (2,05; 0,98) memberi L = 6,59 dan galat bertanda +0,016</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Galat perkiraan linear adalah selisih antara nilai sebenarnya dan nilai perkiraan. Hasilnya dinyatakan sebagai nilai perkiraan beserta besar galatnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur galat estimasi linear: (1) hitung L(x₁, y₁) di titik sasaran; (2) hitung nilai sejati f(x₁, y₁); (3) hitung galat mutlak E = |f(x₁, y₁) − L(x₁, y₁)|.</p>
+  <p>Untuk mengukur galat estimasi linear: (1) hitung L(x₁, y₁) di titik sasaran; (2) hitung nilai sejati f(x₁, y₁); (3) hitung galat bertanda ε = f(x₁, y₁) − L(x₁, y₁) untuk arah penyimpangan dan galat mutlak E = |ε| untuk besarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + 2y² di titik kerja (2, 1) memiliki L(x, y) = 4x + 4y − 6; di (2,1; 0,9), L = 6,0 dan f = 2,1² + 2(0,9)² = 6,03, sehingga galatnya E = |6,03 − 6,0| = 0,03. Latihan: hitung perkiraan dan galat untuk f(x, y) = xy di (2,1; 3,1) dengan titik kerja (2, 3). Kunci: perkiraan 6,5; nilai asli 6,51; galat 0,01.</p>
+  <p>Contoh: f(x, y) = x³ − xy di titik kerja (2, 1) memiliki f(2, 1) = 6, f_x = 11, dan f_y = −2, sehingga L(2,05; 0,98) = 6 + 11(0,05) − 2(−0,02) = 6,59; nilai sejati f(2,05; 0,98) = 6,606125 memberi galat bertanda ε = +0,016125 (E ≈ 0,016). Latihan: hitung perkiraan, nilai asli, dan galat bertanda untuk f(x, y) = x²y − y² di (2,1; 1,1) dari titik kerja (2, 1). Kunci: L = 3,6; f = 3,641; ε = +0,041.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan batas galat secara formal; galat dihitung langsung dari selisih nilai.</p>
   <h4>Keterkaitan</h4>
@@ -2143,26 +2143,26 @@
   <details>
   <summary><h3>B. Batas galat dari jarak titik ke titik kerja</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan pola kuadratik galat: menggandakan jarak dari titik kerja membuat galat estimasi linear membesar sekitar empat kali lipat.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan pola kuadratik galat: menggandakan jarak dari titik kerja membuat galat estimasi linear membesar sekitar empat kali lipat.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menaksir batas galat dari jarak titik ke titik kerja, lalu menjelaskan hubungan keduanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jarak titik ke titik kerja</li>
-    <li>Batas galat yang membesar sebanding jarak</li>
+    <li>Batas galat yang membesar sebanding kuadrat jarak (r²)</li>
     <li>Contoh f(x, y) = 2x² + y² di (1, 1) memberi galat 0,02 pada jarak 0,1 dan 0,50 pada 0,5</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas galat perkiraan linear membesar sebanding jarak titik ke titik kerja. Makin jauh titiknya, makin besar kemungkinan penyimpangan.</p>
+  <p>Batas galat perkiraan linear untuk fungsi mulus membesar sebanding kuadrat jarak (r²) dari titik ke titik kerja. Makin jauh titiknya, makin besar kemungkinan penyimpangan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membandingkan galat menurut jarak r = √(Δx² + Δy²): (1) amati suku sisa f − L yang berorde O(r²); (2) jika jarak dikalikan k, galat berubah sekitar k² kali.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada f(x, y) = 2x² + y² di titik kerja (1, 1), galat tepatnya 2Δx² + Δy²; untuk Δx = 0,1, Δy = 0 (jarak 0,1) galatnya 0,02, sedangkan untuk Δx = 0,5, Δy = 0 (jarak 0,5) galatnya 0,50 (25 kali lebih besar). Latihan: bandingkan galat untuk Δx = 0,2 dan Δx = 0,4 (Δy = 0) pada fungsi yang sama. Kunci: 0,08 dan 0,32 (naik 4 kali).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak memakai konstanta pembanding tetap; batas galat hanya dinyatakan membesar sebanding jarak.</p>
+  <p>Pembahasan tidak memakai konstanta pembanding tetap; batas galat hanya dinyatakan membesar sebanding kuadrat jarak (r²).</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan jarak ruang Bab 3 Buku 15. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §4.4 hampiran linear dan galat; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.4 hampiran linear dan galat.</p>
   <h4>Kesalahan umum</h4>
@@ -2173,11 +2173,11 @@
   <details>
   <summary><h3>C. Memilih titik kerja untuk galat terkecil</h3></summary>
 
+  <p><strong>Catatan:</strong> Memilih titik kerja yang paling dekat dengan titik sasaran dan mudah dihitung secara eksak untuk menekan galat kuadratik.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memilih titik kerja yang paling dekat dengan titik sasaran dan mudah dihitung secara eksak untuk menekan galat kuadratik.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memilih titik kerja yang memberi galat lebih kecil, lalu memeriksanya dengan satu hitungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2203,11 +2203,11 @@
   <details>
   <summary><h3>D. Membandingkan estimasi linear dengan diferensial total</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan kesetaraan aljabar antara L(x₀ + Δx, y₀ + Δy) dan f(x₀, y₀) + df dalam satu perhitungan ganda.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membuktikan kesetaraan aljabar antara L(x₀ + Δx, y₀ + Δy) dan f(x₀, y₀) + df dalam satu perhitungan ganda.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan hasil estimasi linear dengan diferensial total, lalu menjelaskan mengapa keduanya sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2233,11 +2233,11 @@
   <details>
   <summary><h3>E. Menyatakan hasil estimasi secara jujur</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan hasil perkiraan secara jujur dengan menyertakan nilai taksiran dan selang batas galatnya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyajikan hasil perkiraan secara jujur dengan menyertakan nilai taksiran dan selang batas galatnya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyatakan hasil estimasi beserta batas galatnya, lalu menjelaskan arti batas itu bagi pembaca hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2272,11 +2272,11 @@
   <details>
   <summary><h3>A. Pemeriksaan satuan gradien</h3></summary>
 
+  <p><strong>Catatan:</strong> Memeriksa satuan fisik setiap komponen gradien sebagai [satuan keluaran] per [satuan masukan masing-masing].</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memeriksa satuan fisik setiap komponen gradien sebagai [satuan keluaran] per [satuan masukan masing-masing].</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa satuan gradien, lalu menyimpulkan apakah hasilnya masuk akal untuk modelnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2302,11 +2302,11 @@
   <details>
   <summary><h3>B. Pemeriksaan tanda gradien</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan intuisi tanda (naik = positif, turun = negatif) untuk menangkap kesalahan tanda komponen gradien pada model nyata.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menggunakan intuisi tanda (naik = positif, turun = negatif) untuk menangkap kesalahan tanda komponen gradien pada model nyata.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa tanda tiap komponen gradien, lalu mencocokkannya dengan perilaku fungsi pada model.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2332,11 +2332,11 @@
   <details>
   <summary><h3>C. Pemeriksaan geometris bidang singgung</h3></summary>
 
+  <p><strong>Catatan:</strong> Memverifikasi bidang singgung dengan dua syarat geometris: melewati titik singgung dan memiliki kemiringan yang tepat pada sumbu x dan y.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memverifikasi bidang singgung dengan dua syarat geometris: melewati titik singgung dan memiliki kemiringan yang tepat pada sumbu x dan y.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa bidang singgung secara geometris, lalu menyimpulkan apakah bidangnya benar-benar menyinggung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2353,7 +2353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan gambar tiga dimensi; pemeriksaan memakai angka dan persamaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai bidang singgung Bab 5 dan kemiringan Bab 5 Subbab B. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.6 turunan berarah dan gradien; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.6 turunan berarah dan vektor gradien.</p>
+  <p>Subbab ini memakai bidang singgung Bab 5 dan kemiringan Bab 5 Subbab B. Sumber: Boelkins, Austin, &amp; Schlicker, <em>Active Calculus: Multivariable</em> (2018), §10.4 linearisasi dan bidang singgung; Pembanding: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §14.4 bidang singgung dan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa titik singgungnya saja tanpa memeriksa kemiringannya, sehingga bidang miring yang salah tetap lolos.</p>
 
@@ -2362,11 +2362,11 @@
   <details>
   <summary><h3>D. Pemeriksaan kekoherensian arah normal</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan koherensi arah normal dengan memeriksa perkalian titiknya bernilai nol terhadap dua vektor arah bebas di bidang singgung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memastikan koherensi arah normal dengan memeriksa perkalian titiknya bernilai nol terhadap dua vektor arah bebas di bidang singgung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa kekoherensian arah normal dengan bidang singgung, lalu menyimpulkan apakah keduanya sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2392,11 +2392,11 @@
   <details>
   <summary><h3>E. Kasus batas: pemeriksaan yang tidak dapat dipakai</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali kapan pemeriksaan tanda atau satuan tidak informatif (seperti di titik gradien nol atau model nirdimensi) dan menggantinya dengan cek penampang.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mengenali kapan pemeriksaan tanda atau satuan tidak informatif (seperti di titik gradien nol atau model nirdimensi) dan menggantinya dengan cek penampang.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan keadaan ketika pemeriksaan dimensi dan tanda tidak dapat dipakai, lalu memilih pemeriksaan pengganti.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2431,11 +2431,11 @@
   <details>
   <summary><h3>A. Empat alat dan keluarannya</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan empat alat utama Buku 17 beserta jenis keluaran masing-masing agar tidak tertukar antara skalar, vektor, bidang, dan garis.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memetakan empat alat utama Buku 17 beserta jenis keluaran masing-masing agar tidak tertukar antara skalar, vektor, bidang, dan garis.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyebutkan keluaran tiap alat, lalu memilih alat berdasarkan bentuk keluaran yang diminta.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2461,11 +2461,11 @@
   <details>
   <summary><h3>B. Hubungan gradien dengan bidang singgung</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa satu vektor gradien ∇f(x₀, y₀) = (f_x, f_y) langsung melahirkan bidang singgung maupun vektor normal permukaan z = f(x, y).</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menunjukkan bahwa satu vektor gradien ∇f(x₀, y₀) = (f_x, f_y) langsung melahirkan bidang singgung maupun vektor normal permukaan z = f(x, y).</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan hubungan gradien dengan bidang singgung, lalu memakainya memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2478,7 +2478,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari ∇f(x₀, y₀) = (a, b) dan z₀ = f(x₀, y₀): (1) bidang singgung langsung berbentuk z = z₀ + a(x − x₀) + b(y − y₀); (2) vektor normalnya langsung berbentuk n = (−a, −b, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + 2xy di (1, 2) bernilai z₀ = 5 dengan ∇f(1, 2) = (6, 2); dari sini langsung diperoleh bidang singgung z = 5 + 6(x − 1) + 2(y − 2) = 6x + 2y − 5 dan normal (−6, −2, 1). Latihan: hubungkan gradien f(x, y) = xy di (2, 3) dengan bidang singgung dan normalnya. Kunci: ∇f = (3, 2) memberi z = 3x + 2y − 6 dan normal (−3, −2, 1).</p>
+  <p>Contoh: f(x, y) = x² + 2xy di (1, 2) bernilai z₀ = 5 dengan ∇f(1, 2) = (6, 2); dari sini langsung diperoleh bidang singgung z = 5 + 6(x − 1) + 2(y − 2) = 6x + 2y − 5 dan normal (−6, −2, 1). Latihan: hubungkan gradien f(x, y) = x³ + y² di (1, 2) dengan bidang singgung dan normalnya. Kunci: ∇f = (3, 4) memberi z = 3x + 4y − 6 dan normal (−3, −4, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kelengkungan permukaan; kelengkungan itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2491,11 +2491,11 @@
   <details>
   <summary><h3>C. Gambar geometris tiap alat</h3></summary>
 
+  <p><strong>Catatan:</strong> Memisahkan ruang tempat tiap objek hidup: gradien di bidang domain xy, sedangkan bidang singgung dan normal di ruang tiga dimensi xyz.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memisahkan ruang tempat tiap objek hidup: gradien di bidang domain xy, sedangkan bidang singgung dan normal di ruang tiga dimensi xyz.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menggambarkan kedudukan keempat alat pada satu titik, lalu menjelaskan arah masing-masing.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2508,7 +2508,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Posisi geometris tiga objek: (1) ∇f(x₀, y₀) adalah panah 2D pada bidang xy tegak lurus kurva level; (2) bidang singgung adalah bidang datar 3D yang menempel di (x₀, y₀, z₀); (3) normal n adalah panah 3D tegak lurus bidang singgung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x² + 3y di (2, 1, 7), gradien (4, 3) tergambar di bidang xy, bidang singgung z = 4x + 3y − 4 menempel di (2, 1, 7), dan normal (−4, −3, 1) menjulang tegak lurus bidang itu di ruang. Latihan: bedakan dimensi tempat ketiga unsur berada untuk f(x, y) = xy di (2, 3). Kunci: ∇f = (3, 2) di bidang 2D; bidang z = 3x + 2y − 6 dan normal (−3, −2, 1) di ruang 3D.</p>
+  <p>Contoh: pada f(x, y) = x² + 3y di (2, 1, 7), gradien (4, 3) tergambar di bidang xy, bidang singgung z = 4x + 3y − 4 menempel di (2, 1, 7), dan normal (−4, −3, 1) menjulang tegak lurus bidang itu di ruang. Latihan: bedakan dimensi tempat ketiga unsur berada untuk f(x, y) = x² + 4y di (1, 2). Kunci: ∇f = (2, 4) di bidang 2D; bidang z = 2x + 4y − 1 dan normal (−2, −4, 1) di ruang 3D.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai perangkat lunak penggambar; sketsa dibuat dari angka yang dihitung.</p>
   <h4>Keterkaitan</h4>
@@ -2521,17 +2521,17 @@
   <details>
   <summary><h3>D. Meninjau kembali hasil yang mencurigakan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendiagnosis hasil yang mencurigakan (seperti |D_u f| &gt; ‖∇f‖ atau titik singgung gagal masuk bidang) langsung ke sumber kesalahannya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Mendiagnosis hasil yang mencurigakan (seperti |D_u f| &gt; ‖∇f‖ atau titik singgung gagal masuk bidang) langsung ke sumber kesalahannya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menandai hasil yang mencurigakan pada keempat alat, lalu menelusuri penyebabnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ciri hasil mencurigakan pada vektor, bilangan, dan persamaan</li>
     <li>Penelusuran dari keluaran ke alat</li>
-    <li>Contoh D_u f = 11 saat ‖∇f‖ = 2 menandakan arah belum dinormalkan</li>
+    <li>Contoh D_u f = 11 saat ‖∇f‖ = √5 ≈ 2,24 menandakan arah belum dinormalkan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil mencurigakan pada bab ini berbentuk vektor dengan panjang tidak wajar, bilangan yang melebihi norma gradien, atau persamaan bidang yang tidak melalui titik singgung. Penelusuran dimulai dari keluaran yang menyimpang.</p>
@@ -2551,11 +2551,11 @@
   <details>
   <summary><h3>E. Peta keputusan pemakaian alat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun peta keputusan satu halaman yang menghubungkan kata kunci soal dengan alat hitung dan pemeriksa pasangannya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyusun peta keputusan satu halaman yang menghubungkan kata kunci soal dengan alat hitung dan pemeriksa pasangannya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memakai peta keputusan pemakaian alat, lalu memeriksa hasilnya dengan alat kedua.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2590,11 +2590,11 @@
   <details>
   <summary><h3>A. Memilih alat dari kata kunci soal</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih identifikasi cepat alat kalkulus yang tepat dari kata kunci dalam soal lintas topik.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Melatih identifikasi cepat alat kalkulus yang tepat dari kata kunci dalam soal lintas topik.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu memilih alat dari kata kunci soal, lalu menyebutkan keluarannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2620,11 +2620,11 @@
   <details>
   <summary><h3>B. Soal gabungan gradien dan normal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyelesaikan soal gabungan gradien dua peubah dan vektor normal permukaan grafik dalam satu rangkaian hitung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyelesaikan soal gabungan gradien dua peubah dan vektor normal permukaan grafik dalam satu rangkaian hitung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyelesaikan soal gabungan gradien dan normal, lalu memeriksa keduanya saling sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2650,11 +2650,11 @@
   <details>
   <summary><h3>C. Soal gabungan turunan berarah dan bidang singgung</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan laju terbesar ‖∇f‖ dengan kemiringan bidang singgung pada permukaan linear maupun lengkung.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menghubungkan laju terbesar ‖∇f‖ dengan kemiringan bidang singgung pada permukaan linear maupun lengkung.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyelesaikan soal gabungan turunan berarah dan bidang singgung, lalu menjelaskan hubungan keduanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2680,11 +2680,11 @@
   <details>
   <summary><h3>D. Soal dengan permukaan implisit</h3></summary>
 
+  <p><strong>Catatan:</strong> Memecahkan soal permukaan implisit F(x, y, z) = k untuk memperoleh vektor normal, bidang singgung, dan garis normal sekaligus.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memecahkan soal permukaan implisit F(x, y, z) = k untuk memperoleh vektor normal, bidang singgung, dan garis normal sekaligus.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyelesaikan soal permukaan implisit dengan memilih gradien ruang, lalu memeriksa hasilnya dengan titik singgung.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2710,11 +2710,11 @@
   <details>
   <summary><h3>E. Soal berjenjang dengan satu pemeriksa akhir</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyelesaikan soal lintas topik berjenjang dengan satu pemeriksa akhir untuk memastikan konsistensi semua jawaban.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Menyelesaikan soal lintas topik berjenjang dengan satu pemeriksa akhir untuk memastikan konsistensi semua jawaban.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu mengerjakan satu set soal lintas topik, lalu memeriksa seluruhnya dengan satu daftar periksa akhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2749,11 +2749,11 @@
   <details>
   <summary><h3>A. Kasus suhu pada permukaan paraboloid</h3></summary>
 
+  <p><strong>Catatan:</strong> Memulai studi kasus terpadu pada model suhu paraboloid T(x, y) = 100 − x² − 2y² dengan menghitung nilai suhu, gradien, dan arah pendinginan.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Memulai studi kasus terpadu pada model suhu paraboloid T(x, y) = 100 − x² − 2y² dengan menghitung nilai suhu, gradien, dan arah pendinginan.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menganalisis suhu pada permukaan paraboloid di satu titik, lalu menyimpulkan arah pendinginan tercepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2779,20 +2779,20 @@
   <details>
   <summary><h3>B. Bidang singgung dan garis normal pada titik khas</h3></summary>
 
+  <p><strong>Catatan:</strong> Melengkapi studi kasus paraboloid suhu dengan menyusun bidang singgung untuk hampiran suhu lokal dan garis normal permukaannya.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Melengkapi studi kasus paraboloid suhu dengan menyusun bidang singgung untuk hampiran suhu lokal dan garis normal permukaannya.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun bidang singgung dan garis normal permukaan suhu, lalu menafsirkan kemiringannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bidang singgung pada titik khas</li>
-    <li>Garis normal sebagai arah perubahan tercepat</li>
+    <li>Garis normal tegak lurus bidang singgung dengan proyeksi sejajar −∇T</li>
     <li>Contoh di (2, 1, 94) bidang singgung z = 106 − 4x − 4y dan garis normal berarah (4, 4, 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bidang singgung permukaan suhu memberi gambaran kemiringan suhu di sekitar titik. Garis normalnya sejajar arah perubahan suhu tercepat.</p>
+  <p>Bidang singgung permukaan suhu memberi gambaran kemiringan suhu di sekitar titik. Garis normal tegak lurus bidang singgung permukaan suhu, dan proyeksinya pada bidang domain-xy sejajar dengan arah penurunan suhu tercepat (−∇T).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk permukaan z = T(x, y) di (x₀, y₀, z₀): (1) tulis bidang singgung z = z₀ + T_x(x − x₀) + T_y(y − y₀); (2) tulis normal n = (−T_x, −T_y, 1); (3) bentuk garis normal x = x₀ − T_x t, y = y₀ − T_y t, z = z₀ + t.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2809,11 +2809,11 @@
   <details>
   <summary><h3>C. Analisis arah pada beberapa titik sekaligus</h3></summary>
 
+  <p><strong>Catatan:</strong> Membandingkan besar perubahan suhu ‖∇T‖ di beberapa titik pengamatan sekaligus untuk menentukan lokasi paling curam.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membandingkan besar perubahan suhu ‖∇T‖ di beberapa titik pengamatan sekaligus untuk menentukan lokasi paling curam.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menganalisis arah perubahan suhu di beberapa titik, lalu membandingkan titik mana yang paling cepat berubah.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2839,11 +2839,11 @@
   <details>
   <summary><h3>D. Kasus perbandingan dua model suhu</h3></summary>
 
+  <p><strong>Catatan:</strong> Membandingkan sensitivitas dua model suhu berbeda (T₁ vs T₂) di titik uji yang sama menggunakan norma gradien.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Membandingkan sensitivitas dua model suhu berbeda (T₁ vs T₂) di titik uji yang sama menggunakan norma gradien.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan dua model suhu pada titik yang sama, lalu menyimpulkan model mana yang lebih cepat berubah.</p>
   <h4>Poin bahasan</h4>
   <ul>
@@ -2869,11 +2869,11 @@
   <details>
   <summary><h3>E. Laporan analisis model singkat</h3></summary>
 
+  <p><strong>Catatan:</strong> Merangkum seluruh temuan analisis model (nilai, gradien, arah pendinginan, bidang singgung, dan uji sumbu) dalam format laporan ringkas siap pakai.</p>
+
   <p><strong>Brief:</strong></p>
 
-  
-  <p><strong>Catatan:</strong> Merangkum seluruh temuan analisis model (nilai, gradien, arah pendinginan, bidang singgung, dan uji sumbu) dalam format laporan ringkas siap pakai.</p>
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun laporan analisis model singkat, lalu memeriksa kelengkapan bagiannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
