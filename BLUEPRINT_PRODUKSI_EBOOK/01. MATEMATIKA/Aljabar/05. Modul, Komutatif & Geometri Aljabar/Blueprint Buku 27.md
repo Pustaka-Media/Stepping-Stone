@@ -8,7 +8,7 @@
 
   <p><strong>posisi:</strong> Aljabar — Rumpun05, Buku27</p>
 
-  <p><strong>prasyarat:</strong> Buku18 gelanggang/ideal/kuosien; B24-08A Hilbert/ACC, B25-04C universal localization; fungsi polinomial serta linear algebra Buku09. Nullstellensatz dibuktikan lokal B27-05A–07F, tidak memakai Chevalley.</p>
+  <p><strong>prasyarat:</strong> Buku18 gelanggang/ideal/kuosien; B24-08A Hilbert/ACC, B25-04C lokalisasi semesta; fungsi polinomial serta aljabar linear Buku09. Nullstellensatz dibuktikan lokal B27-05A–07F, tidak memakai Chevalley.</p>
 
   <p><strong>konvensi:</strong> R komutatif ber-1; modul beridentitas. Gelanggang nol diizinkan, tetapi prima/maksimal sejati dan daerah integral/medan nonnol. Jika R=0 semua modul beridentitas nol; konstruksi bebas/homologi mereduksi ke objek nol. Medan k dan karakteristik disebut pada unit terkait.</p>
 
@@ -16,15 +16,15 @@
 
   <p><strong>pengayaan:</strong> Contoh penyangkal, pemetaan saksi dan tugas verifikasi; tidak membuka skema/berkas, kategori terturun, barisan spektral atau kriptografi kurva.</p>
 
-  <p><strong>tujuan:</strong> ["Titik dipisahkan dari ideal; syarat medan menentukan himpunan nol yang terlihat.", "Himpunan nol bergantung medan dan ideal dibangun oleh persamaan.", "Ideal lenyap selalu radikal, sementara ideal presentasi sembarang dapat menyimpan nilpoten.", "Closed sets adalah himpunan aljabar di k^n; ruang biasanya tidak Hausdorff.", "Proof dipilih elementer agar tidak mengimpor Chevalley atau Zorn tersembunyi.", "Maksimal ideals polinomial gelanggang atas k tertutup secara aljabar tepat ideal titik.", "Rabinowitsch trick menambahkan satu variabel untuk mendeteksi pangkat.", "Gelanggang coordinate klasik tereduksi karena memakai ideal lenyap, bukan sembarang ideal pendefinisi.", "Ketakteruraian topologis diterjemahkan ke ideal prima lenyap.", "Berhingga dekomposisi himpunan tutup menggunakan ACC ideal tanpa mengambil primary dekomposisi ulang.", "Regular pemetaan global didefinisikan komponen demi komponen sebagai polinomial functions.", "Panah fungsi berlawanan dengan pemetaan titik; dibuktikan dari coordinates.", "Sertifikat iso memerlukan pemetaan dua arah dan dua composites.", "Kernel substitusi dibuktikan untuk sembarang polinomial, bukan sampel parameter.", "Contoh kurva menguji reducibility, parametrisasi dan invers polinomial.", "Singgung space diperoleh linearisasi; singularitas dibatasi kurva contoh dengan sertifikat lokal.", "Gelanggang lokal menyimpan fractions yang penyebut tidak lenyap pada titik.", "Rasional functions memakai medan hasil bagi domain; rasional pemetaan tidak selalu global morfisma.", "Contoh tambahan menguji syarat ketakteruraian serta informasi gelanggang yang tidak diberikan gambar.", "Tugas akhir menggabungkan seluruh sertifikat tanpa memasuki kriptografi kurva atau geometri bilangan."]</p>
+  <p><strong>tujuan:</strong> ["Titik dipisahkan dari ideal; syarat medan menentukan himpunan nol yang terlihat.", "Himpunan nol bergantung medan dan ideal dibangun oleh persamaan.", "Ideal lenyap selalu radikal, sementara ideal presentasi sembarang dapat menyimpan nilpoten.", "Himpunan tutup adalah himpunan aljabar di k^n; ruang biasanya tidak Hausdorff.", "Bukti dipilih elementer agar tidak mengimpor Chevalley atau Zorn tersembunyi.", "Ideal maksimal polinomial gelanggang atas k tertutup secara aljabar tepat ideal titik.", "trik Rabinowitsch menambahkan satu variabel untuk mendeteksi pangkat.", "Gelanggang koordinat klasik tereduksi karena memakai ideal lenyap, bukan sembarang ideal pendefinisi.", "Ketakteruraian topologis diterjemahkan ke ideal prima lenyap.", "Berhingga dekomposisi himpunan tutup menggunakan ACC ideal tanpa mengambil dekomposisi primer ulang.", "Reguler pemetaan global didefinisikan komponen demi komponen sebagai polinomial fungsi.", "Panah fungsi berlawanan dengan pemetaan titik; dibuktikan dari koordinat.", "Sertifikat isomorfisma memerlukan pemetaan dua arah dan dua komposisi.", "Kernel substitusi dibuktikan untuk sembarang polinomial, bukan sampel parameter.", "Contoh kurva menguji keteruraian, parametrisasi dan invers polinomial.", "Ruang singgung diperoleh linearisasi; singularitas dibatasi kurva contoh dengan sertifikat lokal.", "Gelanggang lokal menyimpan pecahan yang penyebut tidak lenyap pada titik.", "Rasional fungsi memakai medan hasil bagi domain; rasional pemetaan tidak selalu global morfisma.", "Contoh tambahan menguji syarat ketakteruraian serta informasi gelanggang yang tidak diberikan gambar.", "Tugas akhir menggabungkan seluruh sertifikat tanpa memasuki kriptografi kurva atau geometri bilangan."]</p>
 
-  <p><strong>cakupan:</strong> ["Ruang afin dan evaluasi polinomial", "Himpunan aljabar dari persamaan", "Ideal lenyap dan fungsi polinomial", "Topologi Zariski klasik", "Lema aljabar untuk Nullstellensatz", "Weak Nullstellensatz dengan maksimal keberadaan yang tersedia", "Strong Nullstellensatz dan radikal", "Gelanggang koordinat dan data fungsi", "Ketakteruraian dan daerah integral", "Noether topologi dan berhingga komponen", "Morfisma afin melalui polinomial functions", "Tarikan balik dan dualitas afin terbatas", "Isomorfisme dan perubahan koordinat", "Parabola sebagai sertifikat lengkap", "Kurva bidang dan titik runcing (cusp)", "Ruang singgung dari persamaan", "Fungsi lokal dan gelanggang lokal kurva", "Fungsi rasional dan himpunan buka", "Sertifikat persamaan kurva dan karakteristik", "Penutup: audit medan, gelanggang dan peta"]</p>
+  <p><strong>cakupan:</strong> ["Ruang afin dan evaluasi polinomial", "Himpunan aljabar dari persamaan", "Ideal lenyap dan fungsi polinomial", "Topologi Zariski klasik", "Lema aljabar untuk Nullstellensatz", "Nullstellensatz Lemah dengan maksimal keberadaan yang tersedia", "Nullstellensatz Kuat dan radikal", "Gelanggang koordinat dan data fungsi", "Ketakteruraian dan daerah integral", "Noether topologi dan berhingga komponen", "Morfisma afin melalui polinomial fungsi", "Tarikan balik dan dualitas afin terbatas", "Isomorfisme dan perubahan koordinat", "Parabola sebagai sertifikat lengkap", "Kurva bidang dan titik runcing (cusp)", "Ruang singgung dari persamaan", "Fungsi lokal dan gelanggang lokal kurva", "Fungsi rasional dan himpunan buka", "Sertifikat persamaan kurva dan karakteristik", "Penutup: audit medan, gelanggang dan peta"]</p>
 
-  <p><strong>hasil_belajar:</strong> [["Pembaca mampu menentukan A_k^n=k^n dan koordinat suatu titik.", "Pembaca mampu membuktikan ev_a:k[x1,…,xn]→k beridentitas k-aljabar pemetaan.", "Pembaca mampu membuktikan ker ev_a=(x1−a1,…,xn−an).", "Pembaca mampu menurunkan m_a maksimal karena kuosien sama k.", "Pembaca mampu membuktikan medan tertutup secara aljabar tidak berhingga."], ["Pembaca mampu menentukan V(F) dengan kuantor semua persamaan.", "Pembaca mampu membuktikan V(F)=V((F)).", "Pembaca mampu membuktikan ∩V(Iλ)=V(sum Iλ).", "Pembaca mampu membuktikan V(I)∪V(J)=V(IJ).", "Pembaca mampu membandingkan V_R(x²+1) dan V_C(x²+1)."], ["Pembaca mampu menentukan semua polinomial lenyap pada X.", "Pembaca mampu membuktikan f^m∈I(X) memaksa f∈I(X).", "Pembaca mampu membuktikan J⊆I(V(J)) dan X⊆V(I(X)).", "Pembaca mampu mendefinisikan algebra k[X] sebagai citra pembatasan polinomial→k^X.", "Pembaca mampu membuktikan x²−x lenyap pada seluruh F2 walau polinomial tak nol.", "Pembaca mampu membedakan k[x]/(x²) dari gelanggang koordinat V(x²)."], ["Pembaca mampu membuktikan keluarga V(I) menjadi himpunan tutup topologi.", "Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}.", "Pembaca mampu membuktikan sejati subhimpunan tutup A_k¹ berhingga bila k tak berhingga.", "Pembaca mampu menolak pemisahan dua titik oleh saling lepas tak kosong himpunan buka.", "Pembaca mampu membuktikan subhimpunan tutup X berwujud V_X(J) dan f∈k[X] menentukan D_X(f)."], ["Pembaca mampu memisahkan generator transendental dan aljabar pada medan bertipe berhingga.", "Pembaca mampu membuat generator aljabar integral atas A=k[t1,…,tr,1/f].", "Pembaca mampu membuktikan jika medan L=A[b1,…,bs] dengan b_i integral maka A medan.", "Pembaca mampu membuktikan k[t1,…,tr,1/f] bukan medan untuk r≥1 dan k tak berhingga.", "Pembaca mampu membuktikan medan terbangun secara berhingga sebagai k-aljabar sama k bila k tertutup secara aljabar."], ["Pembaca mampu membuktikan ideal sejati J termuat maksimal m dengan ACC.", "Pembaca mampu membuktikan polinomial gelanggang modulo maksimal sama k.", "Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di medan residu.", "Pembaca mampu menurunkan V(J) tak kosong untuk J sejati.", "Pembaca mampu membuktikan V(J)=∅ jika dan hanya jika1∈J."], ["Pembaca mampu membuktikan √J⊆I(V(J)).", "Pembaca mampu membangun K=(J,1−tf) dan membuktikan V(K)=∅ bila f lenyap pada V(J).", "Pembaca mampu menurunkan f^N∈J dari 1∈(J,1−tf).", "Pembaca mampu menggabungkan dua inklusi dan menyatakan semua hipotesis.", "Pembaca mampu menolak equality klasik pada J=(x²+1)⊂R[x].", "Pembaca mampu membuktikan V dan I invers inklusi-reversing antara ideal radikal dan subhimpunan aljabar."], ["Pembaca mampu menetapkan k[X]=k[x]/I(X) dengan interpretasi fungsi.", "Pembaca mampu membaca Y⊆X closed dari ideal gelanggang koordinat.", "Pembaca mampu membuktikan k[X]→k evaluasi a punya kernel maksimal.", "Pembaca mampu membuktikan gelanggang koordinat dua sumbu tereduksi bukan daerah integral.", "Pembaca mampu membuktikan gelanggang fungsi polinomial pada r titik berbeda di A¹ adalah k^r."], ["Pembaca mampu membedakan tidak terurai dari sekadar satu persamaan.", "Pembaca mampu membuktikan X tak teruraikan jika dan hanya jika I(X) prima.", "Pembaca mampu menurunkan X tak teruraikan jika dan hanya jika k[X] daerah integral.", "Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relative himpunan buka beririsan.", "Pembaca mampu membuktikan penutupan U=X bila U tak kosong open dan X tak teruraikan."], ["Pembaca mampu membuktikan Zariski closed chains stabil melalui naik ideal lenyap.", "Pembaca mampu membuktikan setiap tak kosong closed set berhingga gabungan tak teruraikan closed.", "Pembaca mampu membuktikan dekomposisi tanpa komponen berlebih mempunyai komponen maksimal tak teruraikan dan unik.", "Pembaca mampu menghubungkan komponen dengan ideal prima minimal atas I(X).", "Pembaca mampu mengurai V(xy(x−y)) menjadi tiga komponen."], ["Pembaca mampu mendefinisikan F:X→Y dengan fungsi koordinat dari k[X].", "Pembaca mampu membuktikan F(X)⊆Y jika dan hanya jika h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y).", "Pembaca mampu membuktikan composite morfisma polinomial lewat substitusi.", "Pembaca mampu membuktikan prapeta closed aljabar di Y closed di X.", "Pembaca mampu menolak reciprocal pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial."], ["Pembaca mampu membangun F*:k[Y]→k[X] dengan h↦h∘F.", "Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]).", "Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]).", "Pembaca mampu membuktikan (G∘F)*=F*∘G*.", "Pembaca mampu membuktikan Y closed dalam X memberi surjeksi k[X]→k[Y].", "Pembaca mampu menjelaskan mengapa bijective morfisma belum tentu invers polinomial."], ["Pembaca mampu menentukan F dengan invers polinomial G.", "Pembaca mampu membuktikan X≅Y jika dan hanya jika k[X]≅k[Y] sebagai k-algebras.", "Pembaca mampu membuktikan a↦Aa+b iso A^n bila A dapat dibalik.", "Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan iso A^n.", "Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin iso."], ["Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t².", "Pembaca mampu membuktikan setiap f yang φ(f)=0 habis dibagi y−x².", "Pembaca mampu membuktikan k[x,y]/(y−x²)≅k[t] serta I(parabola)=(y−x²).", "Pembaca mampu membuktikan t↦(t,t²) iso garis ke parabola.", "Pembaca mampu mengubah problem fungsi parabola menjadi polinomial satu variabel."], ["Pembaca mampu membuktikan V(xy) dua garis dengan gelanggang tereduksi bukan daerah integral.", "Pembaca mampu membangun pemetaan t↦(t²,t³) menuju V(y²−x³).", "Pembaca mampu membuktikan k[x,y]/(y²−x³)≅k[t²,t³].", "Pembaca mampu membuktikan tarikan balik k[titik runcing (cusp)]→k[t] tidak surjektif karena t hilang.", "Pembaca mampu mengubah x²+y²=1 ke uv=1 bila char k≠2 dan i∈k."], ["Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi linear terms semua f∈I(X).", "Pembaca mampu membuktikan gradien generator I(X) cukup untuk singgung constraints.", "Pembaca mampu menghitung singgung dimension parabola 1 dan perpotongan asal 2.", "Pembaca mampu menghitung singgung titik runcing (cusp) serta membandingkan titik tak nol.", "Pembaca mampu membuktikan a+εv menjadi zero persamaan modε² jika dan hanya jika v∈T_aX.", "Pembaca mampu mengidentifikasi ruang dual (m_a/m_a²) dengan singgung melalui evaluasi turunan."], ["Pembaca mampu mendefinisikan O_(X,a)=A_(m_a).", "Pembaca mampu membuktikan f/g↦f(a)/g(a) mempunyai kernel m_a A_(m_a).", "Pembaca mampu membuktikan1/t tidak berada k[t]_(t).", "Pembaca mampu mengirim gelanggang lokal parabola di(c,c²) ke k[t]_(t−c).", "Pembaca mampu membuktikan t=y/x regular pada titik runcing (cusp) di semua titik tak nol."], ["Pembaca mampu mendefinisikan k(X)=Frac k[X].", "Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0.", "Pembaca mampu membuktikan D_X(g) iso closed grafik z g(x)=1 dalam X×A¹.", "Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong open modulo agreement pada smaller dense open.", "Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global iso."], ["Pembaca mampu membuktikan k[x,y]/(xy−1)≅k[t,t⁻¹].", "Pembaca mampu menolak iso k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit.", "Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi kuosien persamaan tak tereduksi.", "Pembaca mampu menghitung bentuk awal kuadratik kurva y²−x²(x+1) di titik asal.", "Pembaca mampu memverifikasi citra grafik t↦(t,t²,t³) dengan kernel(y−x²,z−x³)."], ["Pembaca mampu memilah mana klaim perlu tertutup secara aljabar dan mana tidak.", "Pembaca mampu membandingkan parabola, dua sumbu dan titik runcing (cusp) melalui gelanggang.", "Pembaca mampu membedakan morfisma, bijective morfisma, iso dan pemetaan rasional.", "Pembaca mampu mengidentifikasi classical points dengan ideal maksimal aljabar koordinat tanpa menghapus nonmaximal primes.", "Pembaca mampu memeriksa sertifikat setiap klaim tanpa mengambil materi cabang lain."]]</p>
+  <p><strong>hasil_belajar:</strong> [["Pembaca mampu menentukan A_k^n=k^n dan koordinat suatu titik.", "Pembaca mampu membuktikan ev_a:k[x1,…,xn]→k beridentitas k-aljabar pemetaan.", "Pembaca mampu membuktikan ker ev_a=(x1−a1,…,xn−an).", "Pembaca mampu menurunkan m_a maksimal karena kuosien sama k.", "Pembaca mampu membuktikan medan tertutup secara aljabar tidak berhingga."], ["Pembaca mampu menentukan V(F) dengan kuantor semua persamaan.", "Pembaca mampu membuktikan V(F)=V((F)).", "Pembaca mampu membuktikan ∩V(Iλ)=V(sum Iλ).", "Pembaca mampu membuktikan V(I)∪V(J)=V(IJ).", "Pembaca mampu membandingkan V_R(x²+1) dan V_C(x²+1)."], ["Pembaca mampu menentukan semua polinomial lenyap pada X.", "Pembaca mampu membuktikan f^m∈I(X) memaksa f∈I(X).", "Pembaca mampu membuktikan J⊆I(V(J)) dan X⊆V(I(X)).", "Pembaca mampu mendefinisikan aljabar k[X] sebagai citra pembatasan polinomial→k^X.", "Pembaca mampu membuktikan x²−x lenyap pada seluruh F2 walau polinomial tak nol.", "Pembaca mampu membedakan k[x]/(x²) dari gelanggang koordinat V(x²)."], ["Pembaca mampu membuktikan keluarga V(I) menjadi himpunan tutup topologi.", "Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}.", "Pembaca mampu membuktikan subhimpunan tutup sejati A_k¹ berhingga bila k tak berhingga.", "Pembaca mampu menolak pemisahan dua titik oleh saling lepas tak kosong himpunan buka.", "Pembaca mampu membuktikan subhimpunan tutup X berwujud V_X(J) dan f∈k[X] menentukan D_X(f)."], ["Pembaca mampu memisahkan pembangkit transendental dan aljabar pada medan bertipe berhingga.", "Pembaca mampu membuat pembangkit aljabar integral atas A=k[t1,…,tr,1/f].", "Pembaca mampu membuktikan jika medan L=A[b1,…,bs] dengan b_i integral maka A medan.", "Pembaca mampu membuktikan k[t1,…,tr,1/f] bukan medan untuk r≥1 dan k tak berhingga.", "Pembaca mampu membuktikan medan terbangun secara berhingga sebagai k-aljabar sama k bila k tertutup secara aljabar."], ["Pembaca mampu membuktikan ideal sejati J termuat maksimal m dengan ACC.", "Pembaca mampu membuktikan gelanggang polinomial modulo ideal maksimal isomorfik dengan k.", "Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di medan residu.", "Pembaca mampu menurunkan V(J) tak kosong untuk J sejati.", "Pembaca mampu membuktikan V(J)=∅ jika dan hanya jika1∈J."], ["Pembaca mampu membuktikan √J⊆I(V(J)).", "Pembaca mampu membangun K=(J,1−tf) dan membuktikan V(K)=∅ bila f lenyap pada V(J).", "Pembaca mampu menurunkan f^N∈J dari 1∈(J,1−tf).", "Pembaca mampu menggabungkan dua inklusi dan menyatakan semua hipotesis.", "Pembaca mampu menolak equality klasik pada J=(x²+1)⊂R[x].", "Pembaca mampu membuktikan V dan I invers inklusi-reversing antara ideal radikal dan subhimpunan aljabar."], ["Pembaca mampu menetapkan k[X]=k[x]/I(X) dengan interpretasi fungsi.", "Pembaca mampu membaca Y⊆X tutup dari ideal gelanggang koordinat.", "Pembaca mampu membuktikan pemetaan evaluasi k[X] → k pada titik a mempunyai kernel maksimal.", "Pembaca mampu membuktikan gelanggang koordinat dua sumbu tereduksi bukan daerah integral.", "Pembaca mampu membuktikan gelanggang fungsi polinomial pada r titik berbeda di A¹ adalah k^r."], ["Pembaca mampu membedakan tidak terurai dari sekadar satu persamaan.", "Pembaca mampu membuktikan X tak teruraikan jika dan hanya jika I(X) prima.", "Pembaca mampu menurunkan X tak teruraikan jika dan hanya jika k[X] daerah integral.", "Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relatif himpunan buka beririsan.", "Pembaca mampu membuktikan penutupan U=X bila U tak kosong himpunan buka dan X tak teruraikan."], ["Pembaca mampu membuktikan Zariski tutup rantai stabil melalui naik ideal lenyap.", "Pembaca mampu membuktikan setiap tak kosong tutup himpunan berhingga gabungan tak teruraikan tutup.", "Pembaca mampu membuktikan dekomposisi tanpa komponen berlebih mempunyai komponen maksimal tak teruraikan dan unik.", "Pembaca mampu menghubungkan komponen dengan ideal prima minimal atas I(X).", "Pembaca mampu mengurai V(xy(x−y)) menjadi tiga komponen."], ["Pembaca mampu mendefinisikan F:X→Y dengan fungsi koordinat dari k[X].", "Pembaca mampu membuktikan F(X)⊆Y jika dan hanya jika h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y).", "Pembaca mampu membuktikan komposisi morfisma polinomial lewat substitusi.", "Pembaca mampu membuktikan prapeta tutup aljabar di Y tutup di X.", "Pembaca mampu menolak kebalikan pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial."], ["Pembaca mampu membangun F*:k[Y]→k[X] dengan h↦h∘F.", "Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]).", "Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]).", "Pembaca mampu membuktikan (G∘F)*=F*∘G*.", "Pembaca mampu membuktikan Y tutup dalam X memberi surjeksi k[X]→k[Y].", "Pembaca mampu menjelaskan mengapa bijektif morfisma belum tentu invers polinomial."], ["Pembaca mampu menentukan F dengan invers polinomial G.", "Pembaca mampu membuktikan X≅Y jika dan hanya jika k[X]≅k[Y] sebagai k-algebras.", "Pembaca mampu membuktikan a↦Aa+b isomorfisma A^n bila A dapat dibalik.", "Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan isomorfisma A^n.", "Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin isomorfisma."], ["Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t².", "Pembaca mampu membuktikan setiap f yang φ(f)=0 habis dibagi y−x².", "Pembaca mampu membuktikan k[x,y]/(y−x²)≅k[t] serta I(parabola)=(y−x²).", "Pembaca mampu membuktikan t↦(t,t²) isomorfisma garis ke parabola.", "Pembaca mampu mengubah problem fungsi parabola menjadi polinomial satu variabel."], ["Pembaca mampu membuktikan V(xy) dua garis dengan gelanggang tereduksi bukan daerah integral.", "Pembaca mampu membangun pemetaan t↦(t²,t³) menuju V(y²−x³).", "Pembaca mampu membuktikan k[x,y]/(y²−x³)≅k[t²,t³].", "Pembaca mampu membuktikan tarikan balik k[titik runcing (cusp)]→k[t] tidak surjektif karena t hilang.", "Pembaca mampu mengubah x²+y²=1 ke uv=1 bila kar(k) ≠ 2 dan i∈k."], ["Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi linear terms semua f∈I(X).", "Pembaca mampu membuktikan gradien pembangkit I(X) cukup untuk singgung kendala.", "Pembaca mampu menghitung singgung dimension parabola 1 dan perpotongan asal 2.", "Pembaca mampu menghitung singgung titik runcing (cusp) serta membandingkan titik tak nol.", "Pembaca mampu membuktikan a+εv menjadi nol persamaan modε² jika dan hanya jika v∈T_aX.", "Pembaca mampu mengidentifikasi ruang dual (m_a/m_a²) dengan singgung melalui evaluasi turunan."], ["Pembaca mampu mendefinisikan O_(X,a)=A_(m_a).", "Pembaca mampu membuktikan f/g↦f(a)/g(a) mempunyai kernel m_a A_(m_a).", "Pembaca mampu membuktikan1/t tidak berada k[t]_(t).", "Pembaca mampu mengirim gelanggang lokal parabola di(c,c²) ke k[t]_(t−c).", "Pembaca mampu membuktikan t=y/x reguler pada titik runcing (cusp) di semua titik tak nol."], ["Pembaca mampu mendefinisikan k(X)=Frac k[X].", "Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0.", "Pembaca mampu membuktikan D_X(g) isomorfisma tutup grafik z g(x)=1 dalam X×A¹.", "Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong himpunan buka modulo agreement pada smaller dense himpunan buka.", "Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global isomorfisma."], ["Pembaca mampu membuktikan k[x,y]/(xy−1)≅k[t,t⁻¹].", "Pembaca mampu menolak isomorfisma k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit.", "Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi persamaan kuosien tidak tereduksi.", "Pembaca mampu menghitung bentuk awal kuadratik kurva y²−x²(x+1) di titik asal.", "Pembaca mampu memverifikasi citra grafik t↦(t,t²,t³) dengan kernel(y−x²,z−x³)."], ["Pembaca mampu memilah mana klaim perlu tertutup secara aljabar dan mana tidak.", "Pembaca mampu membandingkan parabola, dua sumbu dan titik runcing (cusp) melalui gelanggang.", "Pembaca mampu membedakan morfisma, bijektif morfisma, isomorfisma dan pemetaan rasional.", "Pembaca mampu mengidentifikasi classical titik dengan ideal maksimal aljabar koordinat tanpa menghapus ideal prima tak maksimal.", "Pembaca mampu memeriksa sertifikat setiap klaim tanpa mengambil materi cabang lain."]]</p>
 
   <p><strong>batas_cakupan:</strong> Batas: himpunan aljabar afin, kurva, dan gelanggang koordinat. Fondasi komutatifnya dirujuk ke Buku 24–25; geometri bilangan menjadi milik cabang Teori Bilangan; kriptografi kurva di Buku 36.</p>
 
-  <p><strong>pola_evaluasi:</strong> Sebut gelanggang/medan, domain-codomain, saksi, kernel/citra dan hipotesis; teorema umum tidak disahkan oleh fixture berhingga.</p>
+  <p><strong>pola_evaluasi:</strong> Sebut gelanggang/medan, domain-codomain, saksi, kernel/citra dan hipotesis; teorema umum tidak disahkan oleh kasus uji berhingga.</p>
 
   <p><strong>rujukan:</strong> D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1–5; W. Fulton, Algebraic Curves: An Introduction to Algebraic Geometry (2008), Bab 1–3 dan Bab 6; D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.4).</p>
 
@@ -56,10 +56,10 @@
   <p>• Struktur medan; • Tupel koordinat; • Koordinat titik</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>a=(a1,…,an)∈k^n.</p>
+  <p>Ruang afin berdimensi n atas medan k didefinisikan sebagai himpunan tupel terurut A<sub>k</sub><sup>n</sup> = k<sup>n</sup> = {(a₁, …, aₙ) : aᵢ ∈ k}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan xi sebagai variabel dari ai sebagai skalar.</p>
+  <p>Langkah 1: Tetapkan medan skalar k dan dimensi n. Langkah 2: Bedakan peubah formal x₁, …, xₙ dalam k[x₁, …, xₙ] dari koordinat skalar a₁, …, aₙ ∈ k. Langkah 3: Uji keanggotaan titik pada persamaan dengan mensubstitusikan xᵢ = aᵢ.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Titik a = (2, 4) ∈ A<sub>ℂ</sub>² memiliki koordinat x = 2 dan y = 4, sehingga memenuhi y − x² = 4 − 2² = 0, sedangkan b = (3, 5) memberi 5 − 3² = −4 ≠ 0. Latihan: Periksa apakah titik (2, −3, 1) ∈ A<sub>ℝ</sub>³ memenuhi persamaan x² + y − z = 0. (Kunci: 2² + (−3) − 1 = 0, jadi titik tersebut memenuhi persamaan.)</p>
@@ -88,10 +88,10 @@
   <p>• Substitusi polinomial; • Pelestarian penjumlahan; • Perkalian unsur</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ev_a(f)=f(a).</p>
+  <p>Untuk a = (a₁, …, aₙ) ∈ k<sup>n</sup>, pemetaan evaluasi ev<sub>a</sub>: k[x₁, …, xₙ] → k didefinisikan oleh ev<sub>a</sub>(f) = f(a₁, …, aₙ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi pada ekspansi monomial sembarang.</p>
+  <p>Langkah 1: Tulis f = Σ c<sub>α</sub>x<sup>α</sup> dan g = Σ d<sub>β</sub>x<sup>β</sup>. Langkah 2: Gunakan sifat komutatif dan distributif di medan k untuk membuktikan ev<sub>a</sub>(f + g) = f(a) + g(a) dan ev<sub>a</sub>(fg) = f(a)g(a). Langkah 3: Pastikan ev<sub>a</sub>(1) = 1 sehingga ev<sub>a</sub> homomorfisma k-aljabar beridentitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk f = x²y + y² ∈ ℂ[x, y] dan a = (2, 4), evaluasi menghasilkan ev<sub>a</sub>(f) = 2²·4 + 4² = 16 + 16 = 32. Jika g = x − y, maka ev<sub>a</sub>(fg) = ev<sub>a</sub>(f)ev<sub>a</sub>(g) = 32·(−2) = −64. Latihan: Hitung ev<sub>(3, 2)</sub>(x²y + y²) dan ev<sub>(3, 2)</sub>(x + y). (Kunci: 3²·2 + 2² = 22 dan 3 + 2 = 5.)</p>
@@ -117,7 +117,7 @@
   <p>Pembaca mampu membuktikan ker ev_a=(x1−a1,…,xn−an).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Identitas teleskopik; • Constant remainder; • Kernel peta</p>
+  <p>• Identitas teleskopik; • Sisa konstan; • Kernel peta</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>f(x)−f(a) ditulisΣ(xi−ai)g_i dengan substitusi variabel satu per satu.</p>
@@ -149,13 +149,13 @@
   <p>Pembaca mampu menurunkan m_a maksimal karena kuosien sama k.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Evaluasi surjektif; • First iso; • Medan kuosien</p>
+  <p>• Evaluasi surjektif; • Teorema Isomorfisma Pertama; • Medan kuosien</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>k[x]/m_a≅k via evaluasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Constant polinomial menunjukkan surjektif; pakai criterion B18-18B.</p>
+  <p>Constant polinomial menunjukkan surjektif; pakai kriteria B18-18B.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di ℂ[x, y], ideal m<sub>(2, 3)</sub> = (x − 2, y − 3) maksimal karena ℂ[x, y]/m<sub>(2, 3)</sub> ≅ ℂ. Sebaliknya, di ℝ[x], ideal (x² + 1) maksimal (karena ℝ[x]/(x² + 1) ≅ ℂ adalah medan) namun bukan ideal titik m<sub>a</sub> untuk a ∈ ℝ manapun. Latihan: Tentukan apakah ideal (x² − 4) maksimal di ℝ[x]. (Kunci: Tidak, karena x² − 4 = (x − 2)(x + 2) dan (x² − 4) ⊊ (x − 2) ⊊ ℝ[x].)</p>
@@ -173,7 +173,7 @@
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Infinitude akan dipakai pada lema aljabar berikutnya.</p>
+  <p><strong>Catatan:</strong> Ketakberhinggaan akan dipakai pada lema aljabar berikutnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -187,13 +187,13 @@
   <p>Bila k berhingga, P(T)=∏_(a∈k)(T−a)−1 bernilai−1 pada semua unsur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>P nonconstant tidak punya akar, contradiction tertutup secara aljabar.</p>
+  <p>P nonconstant tidak punya akar, kontradiksi tertutup secara aljabar.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Andaikan 𝔽₂ = {0, 1} tertutup secara aljabar; polinomial p(x) = x(x − 1) + 1 = x² − x + 1 memenuhi p(0) = 1 ≠ 0 dan p(1) = 1 ≠ 0, kontradiksi karena p tak punya akar di 𝔽₂. Latihan: Bangun polinomial berderajat 3 di 𝔽₃[x] yang tidak memiliki akar di 𝔽₃ = {0, 1, 2}. (Kunci: p(x) = x(x − 1)(x − 2) + 1 = x³ − x + 1, karena p(0) = p(1) = p(2) = 1 ≠ 0 di 𝔽₃.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengklasifikasi berhingga fields.</p>
+  <p>Tidak mengklasifikasi medan berhingga.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-01A; Pemakai: B27-05D, B27-10E, B27-11E; Orientasi: tidak dinyatakan; Catatan: B27-01A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.1–§1.2); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.1–§1.2).</p>
@@ -224,7 +224,7 @@
   <p>Pembaca mampu menentukan V(F) dengan kuantor semua persamaan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Keluarga persamaan; • Nol simultan; • Kosong family</p>
+  <p>• Keluarga persamaan; • Nol simultan; • Keluarga kosong</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>V(∅)=k^n;V(1)=∅.</p>
@@ -288,19 +288,19 @@
   <p>Pembaca mampu membuktikan ∩V(Iλ)=V(sum Iλ).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Lingkup kuantor; • Ideal sum; • Tak berhingga family</p>
+  <p>• Lingkup kuantor; • Jumlah ideal; • Keluarga tak berhingga</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik memenuhi semua ideal jika dan hanya jika memenuhi gabungan generator.</p>
+  <p>Titik memenuhi semua ideal jika dan hanya jika memenuhi gabungan pembangkit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan B untuk jumlah ideal.</p>
+  <p>Langkah 1: Ambil a ∈ ⋂<sub>λ</sub> V(I<sub>λ</sub>), sehingga f(a) = 0 untuk setiap f ∈ I<sub>λ</sub> dan setiap λ. Langkah 2: Karena unsur dalam Σ<sub>λ</sub> I<sub>λ</sub> merupakan jumlah berhingga dari unsur-unsur I<sub>λ</sub>, evaluasi di a tetap bernilai 0, sehingga a ∈ V(Σ<sub>λ</sub> I<sub>λ</sub>). Langkah 3: Arah balik mengikuti I<sub>μ</sub> ⊆ Σ<sub>λ</sub> I<sub>λ</sub> untuk setiap μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di A<sub>ℂ</sub>², V(x − 1) adalah garis x = 1 dan V(y − 2x) adalah garis y = 2x. Irisannya V(x − 1) ∩ V(y − 2x) = V(x − 1, y − 2x) = {(1, 2)}. Latihan: Hitung V(x² + y² − 5) ∩ V(y − 2) di A<sub>ℝ</sub>². (Kunci: V(x² + y² − 5, y − 2) = {(1, 2), (−1, 2)}.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Arbitrary irisan sah; sum ideal selalu kombinasi berhingga.</p>
+  <p>Irisan sembarang sah; jumlah ideal selalu kombinasi berhingga.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-02B; Pemakai: B27-04A; Orientasi: tidak dinyatakan; Catatan: B27-02B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.2, §1.4) dan Bab 4 (§4.3); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.2).</p>
@@ -358,7 +358,7 @@
   <p>V_R kosong;V_C={i,−i}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan kuadrat real≥0 dan factorization kompleks.</p>
+  <p>Gunakan kuadrat real≥0 dan faktorisasi kompleks.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk persamaan x² + 1 = 0, di medan ℝ diperoleh V<sub>ℝ</sub>(x² + 1) = ∅, sedangkan di medan ℂ diperoleh V<sub>ℂ</sub>(x² + 1) = {i, −i}. Latihan: Bandingkan V<sub>ℝ</sub>(x² − 2) dan V<sub>ℚ</sub>(x² − 2). (Kunci: V<sub>ℝ</sub>(x² − 2) = {√2, −√2}, sedangkan V<sub>ℚ</sub>(x² − 2) = ∅.)</p>
@@ -377,9 +377,9 @@
 
   <p><strong>Fokus Bab:</strong> Ideal lenyap dan fungsi polinomial</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu menentukan semua polinomial lenyap pada X. Pembaca mampu membuktikan f^m∈I(X) memaksa f∈I(X). Pembaca mampu membuktikan J⊆I(V(J)) dan X⊆V(I(X)). Pembaca mampu mendefinisikan algebra k[X] sebagai citra pembatasan polinomial→k^X. Pembaca mampu membuktikan x²−x lenyap pada seluruh F2 walau polinomial tak nol. Pembaca mampu membedakan k[x]/(x²) dari gelanggang koordinat V(x²).</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu menentukan semua polinomial lenyap pada X. Pembaca mampu membuktikan f^m∈I(X) memaksa f∈I(X). Pembaca mampu membuktikan J⊆I(V(J)) dan X⊆V(I(X)). Pembaca mampu mendefinisikan aljabar k[X] sebagai citra pembatasan polinomial→k^X. Pembaca mampu membuktikan x²−x lenyap pada seluruh F2 walau polinomial tak nol. Pembaca mampu membedakan k[x]/(x²) dari gelanggang koordinat V(x²).</p>
 
-  <p><strong>Batas Bab:</strong> k medan, X subset k^n.</p>
+  <p><strong>Batas Bab:</strong> k medan, X subhimpunan k^n.</p>
 
   <details>
   <summary><h3>A. Definisi I(X)</h3></summary>
@@ -488,16 +488,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendefinisikan algebra k[X] sebagai citra pembatasan polinomial→k^X.</p>
+  <p>Pembaca mampu mendefinisikan aljabar k[X] sebagai citra pembatasan polinomial→k^X.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Pembatasan fungsi; • Pointwise gelanggang; • Kernel I(X)</p>
+  <p>• Pembatasan fungsi; • Gelanggang titik demi titik; • Kernel I(X)</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>k[X]≅k[x1,…,xn]/I(X).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kernel pembatasan tepat I(X); first iso.</p>
+  <p>Kernel pembatasan tepat I(X); Teorema Isomorfisma Pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada X = {0, 1} ⊂ A<sub>ℝ</sub>¹, polinomial x² dan x berbeda di ℝ[x], namun x² − x = x(x − 1) lenyap di 0 dan 1 sehingga x² − x ∈ I(X). Oleh karena itu keduanya mendefinisikan fungsi yang sama pada k[X] = ℝ[x]/(x² − x). Latihan: Tentukan apakah f(x) = x³ dan g(x) = x mewakili fungsi yang sama pada X = {−1, 0, 1} ⊂ A<sub>ℝ</sub>¹. (Kunci: Ya, karena x³ − x = x(x − 1)(x + 1) lenyap di −1, 0, dan 1.)</p>
@@ -506,7 +506,7 @@
   <p>k sembarang untuk definisi; gelanggang koordinat classical memakai ideal lenyap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-03A, B23-07E; Pemakai: B27-03E, B27-03F, B27-04E, B27-08A, B27-11B, B27-12C; Orientasi: tidak dinyatakan; Catatan: B27-03A; B23-07E; first iso gelanggang Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.4) dan Bab 4 (§4.2); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.3) dan Bab 2 (§2.1).</p>
+  <p>Alat: B27-03A, B23-07E; Pemakai: B27-03E, B27-03F, B27-04E, B27-08A, B27-11B, B27-12C; Orientasi: tidak dinyatakan; Catatan: B27-03A; B23-07E; Teorema Isomorfisma Pertama gelanggang Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.4) dan Bab 4 (§4.2); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.3) dan Bab 2 (§2.1).</p>
 
 </details>
   <details>
@@ -526,16 +526,16 @@
   <p>• Dua unsur; • Evaluasi polinomial; • Polinomial formal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>F2={0,1}; polinomial x²−x mempunyai coefficient x² tak nol.</p>
+  <p>F2={0,1}; polinomial x²−x mempunyai koefisien x² tak nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi0²−0=0 dan1²−1=0 mencakup semua unsur, jadi pemetaan polinomial ke fungsi F2 tidak injective.</p>
+  <p>Evaluasi0²−0=0 dan1²−1=0 mencakup semua unsur, jadi pemetaan polinomial ke fungsi F2 tidak injektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Atas medan berhingga 𝔽₂ = {0, 1}, polinomial p(x) = x² − x tak nol di 𝔽₂[x] (koefisien derajat 2 adalah 1), namun p(0) = 0² − 0 = 0 dan p(1) = 1² − 1 = 0, sehingga p ∈ I(A<sub>𝔽₂</sub>¹). Latihan: Temukan polinomial tak nol berderajat 3 di 𝔽₃[x] yang lenyap pada seluruh A<sub>𝔽₃</sub>¹. (Kunci: x³ − x = x(x − 1)(x − 2), karena setiap unsur di 𝔽₃ memenuhi x³ = x.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Hanya F2; tidak memakai teori general berhingga fields Buku22 yang belum dibangun.</p>
+  <p>Hanya F2; tidak memakai teori general medan berhingga Buku22 yang belum dibangun.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-03D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-03D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.4) dan Bab 4 (§4.2); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.3) dan Bab 2 (§2.1).</p>
@@ -576,11 +576,11 @@
 </details>
 <details>
 <summary><h2>Bab 4: Topologi Zariski klasik</h2></summary>
-  <p><strong>Catatan:</strong> Closed sets adalah himpunan aljabar di k^n; ruang biasanya tidak Hausdorff.</p>
+  <p><strong>Catatan:</strong> Himpunan tutup adalah himpunan aljabar di k^n; ruang biasanya tidak Hausdorff.</p>
 
   <p><strong>Fokus Bab:</strong> Topologi Zariski klasik</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan keluarga V(I) menjadi himpunan tutup topologi. Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}. Pembaca mampu membuktikan sejati subhimpunan tutup A_k¹ berhingga bila k tak berhingga. Pembaca mampu menolak pemisahan dua titik oleh saling lepas tak kosong himpunan buka. Pembaca mampu membuktikan subhimpunan tutup X berwujud V_X(J) dan f∈k[X] menentukan D_X(f).</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan keluarga V(I) menjadi himpunan tutup topologi. Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}. Pembaca mampu membuktikan subhimpunan tutup sejati A_k¹ berhingga bila k tak berhingga. Pembaca mampu menolak pemisahan dua titik oleh saling lepas tak kosong himpunan buka. Pembaca mampu membuktikan subhimpunan tutup X berwujud V_X(J) dan f∈k[X] menentukan D_X(f).</p>
 
   <p><strong>Batas Bab:</strong> Tidak mengambil topologi Spec dari Buku25 sebagai definisi ulang.</p>
 
@@ -601,10 +601,10 @@
   <p>• Himpunan kosong; • Seluruh ruang afin; • Irisan himpunan; • Gabungan berhingga</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan2C/D dan extreme2A.</p>
+  <p>Keluarga himpunan tutup Zariski pada A<sub>k</sub><sup>n</sup> adalah {V(I) : I ideal di k[x₁, …, xₙ]}, dengan V(∅) = A<sub>k</sub><sup>n</sup> dan V(1) = ∅.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan open ialah complement closed.</p>
+  <p>Langkah 1: Verifikasi ∅ = V(1) dan A<sub>k</sub><sup>n</sup> = V(0) tutup. Langkah 2: Terapkan B27-02C untuk menunjukkan irisan sembarang himpunan tutup berbentuk V(Σ I<sub>λ</sub>) tetap tutup. Langkah 3: Terapkan B27-02D untuk gabungan berhingga V(I) ∪ V(J) = V(IJ); definisikan himpunan buka sebagai komplemen himpunan tutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada A<sub>ℂ</sub>², V(∅) = A<sub>ℂ</sub>² dan V(1) = ∅ adalah himpunan tutup. Irisan V(x) ∩ V(y − 1) = V(x, y − 1) = {(0, 1)} tutup, dan gabungan V(x) ∪ V(y − 1) = V(x(y − 1)) juga tutup. Latihan: Tuliskan komplemen dari himpunan buka U = (A<sub>ℂ</sub>² \ V(x)) ∪ (A<sub>ℂ</sub>² \ V(y)) sebagai himpunan tutup V(I). (Kunci: U<sup>c</sup> = V(x) ∩ V(y) = V(x, y) = {(0, 0)}.)</p>
@@ -613,7 +613,7 @@
   <p>Bukan metric topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-02A, B27-02C, B27-02D; Pemakai: B27-04B, B27-04C, B27-09A; Orientasi: tidak dinyatakan; Catatan: B27-02A,B27-02C,B27-02D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4); W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1).</p>
+  <p>Alat: B27-02A, B27-02C, B27-02D; Pemakai: B27-04B, B27-04C, B27-09A; Orientasi: tidak dinyatakan; Catatan: B27-02A,B27-02C,B27-02D. Sumber: W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.2); serta D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4 penutupan Zariski).</p>
 
 </details>
   <details>
@@ -630,7 +630,7 @@
   <p>Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Himpunan komplemen; • Relative topologi; • Basis open utama</p>
+  <p>• Himpunan komplemen; • Relative topologi; • Basis himpunan buka utama</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>D_X(f)=X\V_X(f).</p>
@@ -645,7 +645,7 @@
   <p>Notasi menyerupai D pada Spec tetapi domain adalah titik klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-04A, B27-01B; Pemakai: B27-04E, B27-09D, B27-18B; Orientasi: tidak dinyatakan; Catatan: B27-04A,B27-01B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4); W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1).</p>
+  <p>Alat: B27-04A, B27-01B; Pemakai: B27-04E, B27-09D, B27-18B; Orientasi: tidak dinyatakan; Catatan: B27-04A,B27-01B. Sumber: W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.2); serta D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4 penutupan Zariski).</p>
 
 </details>
   <details>
@@ -659,16 +659,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan sejati subhimpunan tutup A_k¹ berhingga bila k tak berhingga.</p>
+  <p>Pembaca mampu membuktikan subhimpunan tutup sejati A_k¹ berhingga bila k tak berhingga.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Akar polinomial; • Nonzero ideal; • Berhingga zeros</p>
+  <p>• Akar polinomial; • Nonzero ideal; • Berhingga titik nol</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika V(I) sejati, ada tak nol f∈I; zeros f berhingga.</p>
+  <p>Jika V(I) sejati, ada tak nol f∈I; titik nol f berhingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap berhingga set closed melalui hasil kali(T−a), jadi topologi cofinite.</p>
+  <p>Setiap berhingga himpunan tutup melalui hasil kali(T−a), jadi topologi cofinite.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada A<sub>ℂ</sub>¹, setiap ideal tak nol di ℂ[x] utama dan dibangun oleh polinomial f ≠ 0 berderajat d ≥ 0, sehingga V(f) memiliki paling banyak d titik. Maka setiap subhimpunan tutup sejati di A<sub>ℂ</sub>¹ berhingga; misalnya V(x² − 9) = {3, −3}. Latihan: Tunjukkan bahwa himpunan bilangan bulat ℤ ⊂ A<sub>ℂ</sub>¹ bukan subhimpunan tutup sejati Zariski. (Kunci: ℤ tak berhingga dan ℤ ≠ ℂ, sedangkan subhimpunan tutup sejati A<sub>ℂ</sub>¹ harus berhingga.)</p>
@@ -677,7 +677,7 @@
   <p>Prasyarat bound jumlah akar polinomial dari pembagian linear; tidak berlaku discrete untuk tak berhingga k.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-04A, B27-01C; Pemakai: B27-04D, B27-09E, B27-11E; Orientasi: tidak dinyatakan; Catatan: B27-04A,B27-01C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4); W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1).</p>
+  <p>Alat: B27-04A, B27-01C; Pemakai: B27-04D, B27-09E, B27-11E; Orientasi: tidak dinyatakan; Catatan: B27-04A,B27-01C. Sumber: W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.2); serta D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4 penutupan Zariski).</p>
 
 </details>
   <details>
@@ -697,10 +697,10 @@
   <p>• Topologi kofinite; • Tak berhingga medan; • Dua titik</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua cofinite tak kosong himpunan buka berintersection tak kosong.</p>
+  <p>Dua cofinite tak kosong himpunan buka beririsan tak kosong.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan B27-04C untuk closed berhingga: dua open tak kosong kofinite pada k tak berhingga beririsan karena gabungan komplemennya berhingga, jadi dua titik tidak terpisahkan; bukan memakai intuisi gambar.</p>
+  <p>Gunakan B27-04C untuk tutup berhingga: dua himpunan buka tak kosong kofinite pada k tak berhingga beririsan karena gabungan komplemennya berhingga, jadi dua titik tidak terpisahkan; bukan memakai intuisi gambar.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Titik 0 dan 1 di A<sub>ℂ</sub>¹ tidak dapat dipisahkan oleh dua himpunan buka tak kosong yang saling lepas, karena setiap himpunan buka tak kosong berbentuk ℂ \ S dengan S berhingga, sehingga irisan dua himpunan buka tak kosong berbentuk ℂ \ (S₁ ∪ S₂) yang selalu tak kosong. Latihan: Tunjukkan pada A<sub>ℂ</sub>¹ bahwa himpunan buka D(x − 1) dan D(x² − 4) tidak saling lepas. (Kunci: Irisannya D((x − 1)(x² − 4)) = ℂ \ {1, 2, −2} ≠ ∅, misalnya memuat titik 0.)</p>
@@ -709,7 +709,7 @@
   <p>Tidak menyatakan semua afin himpunan aljabar non-Hausdorff; berhingga sets dapat discrete.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-04C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-04C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4); W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1).</p>
+  <p>Alat: B27-04C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-04C. Sumber: W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.2); serta D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4 penutupan Zariski).</p>
 
 </details>
   <details>
@@ -726,37 +726,37 @@
   <p>Pembaca mampu membuktikan subhimpunan tutup X berwujud V_X(J) dan f∈k[X] menentukan D_X(f).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Wakil modulo I(X); • Relative closed; • Well-defined open</p>
+  <p>• Wakil modulo I(X); • Relative tutup; • Well-didefinisikan himpunan buka</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika f−g∈I(X),f(a)=g(a) semua a sehingga D_X(f)=D_X(g).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Angkat fungsi ke polinomial dan gunakan relative topologi.</p>
+  <p>Angkat fungsi ke polinomial dan gunakan relatif topologi.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada parabola X = V(y − x²) ⊂ A<sub>ℂ</sub>², kesamaan y = x² di ℂ[X] menyebabkan D<sub>X</sub>(y) = {(a, a²) : a² ≠ 0} = {(a, a²) : a ≠ 0} = D<sub>X</sub>(x). Latihan: Pada X = V(y − x²) ⊂ A<sub>ℂ</sub>², tentukan V<sub>X</sub>(y − 4) sebagai himpunan titik. (Kunci: {(2, 4), (−2, 4)}.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Belum mengasumsikan parabola gelanggang iso; identitas nilai cukup.</p>
+  <p>Belum mengasumsikan parabola gelanggang isomorfisma; identitas nilai cukup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-03D, B27-04B; Pemakai: B27-08B, B27-11D, B27-14E; Orientasi: tidak dinyatakan; Catatan: B27-03D,B27-04B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4); W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1).</p>
+  <p>Alat: B27-03D, B27-04B; Pemakai: B27-08B, B27-11D, B27-14E; Orientasi: tidak dinyatakan; Catatan: B27-03D,B27-04B. Sumber: W. Fulton, Algebraic Curves (2008), Bab 6 (§6.1); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.1–§15.2); serta D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.4 penutupan Zariski).</p>
 
 </details>
 </details>
 <details>
 <summary><h2>Bab 5: Lema aljabar untuk Nullstellensatz</h2></summary>
-  <p><strong>Catatan:</strong> Proof dipilih elementer agar tidak mengimpor Chevalley atau Zorn tersembunyi.</p>
+  <p><strong>Catatan:</strong> Bukti dipilih elementer agar tidak mengimpor Chevalley atau Zorn tersembunyi.</p>
 
   <p><strong>Fokus Bab:</strong> Lema aljabar untuk Nullstellensatz</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu memisahkan generator transendental dan aljabar pada medan bertipe berhingga. Pembaca mampu membuat generator aljabar integral atas A=k[t1,…,tr,1/f]. Pembaca mampu membuktikan jika medan L=A[b1,…,bs] dengan b_i integral maka A medan. Pembaca mampu membuktikan k[t1,…,tr,1/f] bukan medan untuk r≥1 dan k tak berhingga. Pembaca mampu membuktikan medan terbangun secara berhingga sebagai k-aljabar sama k bila k tertutup secara aljabar.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu memisahkan pembangkit transendental dan aljabar pada medan bertipe berhingga. Pembaca mampu membuat pembangkit aljabar integral atas A=k[t1,…,tr,1/f]. Pembaca mampu membuktikan jika medan L=A[b1,…,bs] dengan b_i integral maka A medan. Pembaca mampu membuktikan k[t1,…,tr,1/f] bukan medan untuk r≥1 dan k tak berhingga. Pembaca mampu membuktikan medan terbangun secara berhingga sebagai k-aljabar sama k bila k tertutup secara aljabar.</p>
 
   <p><strong>Batas Bab:</strong> k tertutup secara aljabar; berhingga lists; konsep aljabar independence dirumuskan eksplisit.</p>
 
   <details>
-  <summary><h3>A. Memilih subset bebas aljabar</h3></summary>
+  <summary><h3>A. Memilih subhimpunan bebas aljabar</h3></summary>
   <p><strong>ID:</strong> B27-05A</p>
 
   <p><strong>Peran:</strong> fondasi</p>
@@ -766,25 +766,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memisahkan generator transendental dan aljabar pada medan bertipe berhingga.</p>
+  <p>Pembaca mampu memisahkan pembangkit transendental dan aljabar pada medan bertipe berhingga.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Kebebasan aljabar; • Maksimal berhingga subset; • Algebraic remainder</p>
+  <p>• Kebebasan aljabar; • Maksimal berhingga subhimpunan; • Algebraic remainder</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>t1,…,tr algebraically independent bila pemetaan k[T]→k[t] injective.</p>
+  <p>t1,…,tr algebraically bebas bila pemetaan k[T]→k[t] injektif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari berhingga generators medan L pilih subset maksimal independent; tiap generator lain aljabar atas k(t1,…,tr), sebab dependence dengan subset memberi polinomial persamaan tak nol dalam generator itu.</p>
+  <p>Dari berhingga pembangkit medan L pilih subhimpunan maksimal bebas; tiap pembangkit lain aljabar atas k(t1,…,tr), sebab dependence dengan subhimpunan memberi polinomial persamaan tak nol dalam pembangkit itu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk aljabar L = ℂ(t, u) yang dibangkitkan secara terbatas atas ℂ, himpunan {t} bebas secara aljabar jika u memenuhi u² − t = 0; di sini r = 1, t₁ = t, dan u aljabar atas ℂ(t). Latihan: Untuk L = ℚ(x, y) dengan hubungan y³ − x² − 1 = 0, pilih basis transendensi dan nyatakan ketergantungan aljabar generator sisanya. (Kunci: Pilih t₁ = x bebas aljabar atas ℚ, lalu y memenuhi polinomial monik y³ − (x² + 1) = 0 atas ℚ(x).)</p>
+  <p>Contoh: Dalam skenario pengandaian Lema Zariski, misalkan L = k[g₁, g₂] merupakan medan yang terbangun secara berhingga sebagai k-aljabar dengan g₁ bebas secara aljabar atas k (r = 1) dan g₂ memenuhi relasi aljabar g₂² − g₁ = 0 atas k(g₁); maka {g₁} dipilih sebagai subhimpunan bebas aljabar maksimal (yang kelak berujung kontradiksi di B27-05D). Bila r = 0, semua pembangkit aljabar atas k, seperti pada ℚ[√2]. Latihan: Pada skenario pengandaian serupa dengan L = k[g₁, g₂] dan relasi g₂³ − g₁² − 1 = 0 dengan g₁ bebas secara aljabar atas k, tentukan nilai r dan tuliskan polinomial monik ketergantungan aljabar g₂ atas k(g₁). (Kunci: r = 1 dengan subhimpunan bebas aljabar {g₁}, dan g₂ memenuhi polinomial monik T³ − (g₁² + 1) = 0 atas k(g₁).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pemilihan dari berhingga set tidak memakai general transcendence basis teorema.</p>
+  <p>Pemilihan dari berhingga himpunan tidak memakai general transcendence basis teorema.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-01B; Pemakai: B27-05B, B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-01B. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7, §1.9–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
+  <p>Alat: B27-01B; Pemakai: B27-05B, B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-01B. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
 
 </details>
   <details>
@@ -793,39 +793,39 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Satu penyebut mengendalikan berhingga equations.</p>
+  <p><strong>Catatan:</strong> Satu penyebut mengendalikan berhingga persamaan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat generator aljabar integral atas A=k[t1,…,tr,1/f].</p>
+  <p>Pembaca mampu membuat pembangkit aljabar integral atas A=k[t1,…,tr,1/f].</p>
 
   <h4>Poin bahasan</h4>
   <p>• Monic persamaan; • Berhingga denominators; • Satu hasil kali</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk tiap b aljabar atas k(t), monic persamaan koefisien rasional; hasil kali f semua penyebut membuat koefisien di A.</p>
+  <p>Untuk tiap b aljabar atas k(t), monik persamaan koefisien rasional; hasil kali f semua penyebut membuat koefisien di A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil f tak nol; b integral berarti memenuhi monic persamaan coefficients A.</p>
+  <p>Ambil f tak nol; b integral berarti memenuhi monik persamaan koefisien A.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Misalkan b aljabar atas A₀ = k[t] dengan persamaan tb² − 1 = 0 (koefisien utama f = t). Dengan melokalisasi pada f = t menjadi A = k[t, 1/t], persamaan menjadi monik b² − (1/t) = 0, sehingga b integral atas A. Latihan: Tentukan pengali/penyebut f yang perlu dibalik di k[t] agar unsur b yang memenuhi (t² − 1)b³ + tb − 2 = 0 menjadi integral atas k[t, 1/f]. (Kunci: Balik f = t² − 1, sehingga b³ + (t/(t² − 1))b − 2/(t² − 1) = 0 monik atas k[t, 1/(t² − 1)].)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Berhingga generator lists penting; tidak membagi unsur sembarang tanpa localization.</p>
+  <p>Berhingga pembangkit lists penting; tidak membagi unsur sembarang tanpa localization.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-05A, B25-05D, B25-04A; Pemakai: B27-05C, B27-05D, B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-05A; B25-05D,B25-04A. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7, §1.9–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
+  <p>Alat: B27-05A, B25-05D, B25-04A; Pemakai: B27-05C, B27-05D, B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-05A; B25-05D,B25-04A. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
 
 </details>
   <details>
-  <summary><h3>C. Berhingga integral algebra dan medan descent</h3></summary>
+  <summary><h3>C. Berhingga integral aljabar dan medan penurunan</h3></summary>
   <p><strong>ID:</strong> B27-05C</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Medan descent diturunkan, bukan dikutip tanpa lema.</p>
+  <p><strong>Catatan:</strong> Medan penurunan diturunkan, bukan dikutip tanpa lema.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -833,10 +833,10 @@
   <p>Pembaca mampu membuktikan jika medan L=A[b1,…,bs] dengan b_i integral maka A medan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Pangkat terbatas; • Berhingga module; • Determinant trick; • Inverse persamaan</p>
+  <p>• Pangkat terbatas; • Berhingga module; • Determinant trick; • Invers persamaan</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Powers below monic degrees span L sebagai A-modul. Untuk c∈L, multiplication c pada berhingga spanning set memberi monic persamaan via det(cI−C); gunakan generator1 untuk faithfulness.</p>
+  <p>Powers below monik degrees span L sebagai A-modul. Untuk c∈L, multiplication c pada berhingga pembangunan himpunan memberi monik persamaan via det(cI−C); gunakan generator1 untuk faithfulness.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika0≠a∈A, a⁻¹ integral: (a⁻¹)^n+c1(a⁻¹)^(n−1)+⋯+cn=0; kali a^(n−1) memberi a⁻¹∈A.</p>
@@ -848,11 +848,11 @@
   <p>Jangan menyamakan integral dan aljabar untuk sembarang base gelanggang; determinant identitas dibuktikan via adjugate Buku08.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-05B, B23-13D; Pemakai: B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-05B,B23-13D untuk identitas adjugate; determinant Buku08. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7, §1.9–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
+  <p>Alat: B27-05B, B23-13D; Pemakai: B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-05B,B23-13D untuk identitas adjugate; determinant Buku08. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
 
 </details>
   <details>
-  <summary><h3>D. Polinomial localized bukan medan bila ada variabel</h3></summary>
+  <summary><h3>D. Polinomial terlokalisasi bukan medan bila ada variabel</h3></summary>
   <p><strong>ID:</strong> B27-05D</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -868,10 +868,10 @@
   <p>• Pilih c; • Linear factor; • Proper ideal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pilih c∈k sehingga t1−c tidak membagi f; hanya finitely many c terlarang karena degree t1.</p>
+  <p>Pilih c∈k sehingga t1−c tidak membagi f; hanya finitely many c terlarang karena derajat t1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi t1=c memberi kuosien k[t2,…,tr,1/f(c,t2,…)] tak nol, maka(t1−c) sejati. Karena localization domain injective, t1−c sendiri tak nol, jadi A bukan medan.</p>
+  <p>Evaluasi t1=c memberi kuosien k[t2,…,tr,1/f(c,t2,…)] tak nol, maka(t1−c) sejati. Karena localization domain injektif, t1−c sendiri tak nol, jadi A bukan medan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk r = 1 dan f = t₁ di k[t₁, 1/t₁] (dengan k = ℂ tak berhingga), pilih c = 1 ∈ ℂ sehingga t₁ − 1 tidak habis membagi t₁ⁿ manapun; maka (t₁ − 1)⁻¹ ∉ ℂ[t₁, 1/t₁] karena jika (t₁ − 1)g(t₁)/t₁ⁿ = 1, substitusi t₁ = 1 menghasilkan 0 = 1. Latihan: Buktikan bahwa t₁ + 2 tidak memiliki invers di ℝ[t₁, 1/(t₁ − 1)]. (Kunci: Jika (t₁ + 2)g(t₁)/(t₁ − 1)ⁿ = 1 di ℝ(t₁), substitusi t₁ = −2 menghasilkan 0 = (−3)ⁿ, kontradiksi.)</p>
@@ -880,7 +880,7 @@
   <p>k tak berhingga dari1E; f tak nol dan variabel independent5A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-01E, B27-05B, B25-12B, B25-03F; Pemakai: B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-01E,B27-05B; B25-12B,B25-03F. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7, §1.9–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
+  <p>Alat: B27-01E, B27-05B, B25-12B, B25-03F; Pemakai: B27-05E; Orientasi: tidak dinyatakan; Catatan: B27-01E,B27-05B; B25-12B,B25-03F. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
 
 </details>
   <details>
@@ -897,7 +897,7 @@
   <p>Pembaca mampu membuktikan medan terbangun secara berhingga sebagai k-aljabar sama k bila k tertutup secara aljabar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Subset independent; • Integral berhingga; • Contradiction r lebih dari 0</p>
+  <p>• Subset bebas; • Integral berhingga; • Contradiction r lebih dari 0</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>L=k[t,b] medan; A=k[t,1/f]⊂L dan L=A[b] karena L=k[t,b] serta1/f∈L.</p>
@@ -909,20 +909,20 @@
   <p>Contoh: Jika L = ℂ[x, y]/m adalah medan dan terbangun secara berhingga sebagai ℂ-aljabar, Lema Zariski menyimpulkan [L : ℂ] berhingga; karena ℂ tertutup secara aljabar, L = ℂ. Sebaliknya atas ℝ, L = ℝ[x]/(x² + 1) ≅ ℂ adalah perluasan berderajat 2 ≠ 1. Latihan: Berikan contoh medan L yang merupakan ℚ-aljabar terbangun secara berhingga namun L ≠ ℚ. (Kunci: L = ℚ[x]/(x² − 2) ≅ ℚ(√2), karena ℚ tidak tertutup secara aljabar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak memakai constructibility/Chevalley dari proof sumber Stacks; derivasi lokal untuk k tertutup secara aljabar saja.</p>
+  <p>Tidak memakai constructibility/Chevalley dari bukti sumber Stacks; derivasi lokal untuk k tertutup secara aljabar saja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-05A, B27-05B, B27-05C, B27-05D; Pemakai: B27-06B, B27-20A; Orientasi: tidak dinyatakan; Catatan: B27-05A,B27-05B,B27-05C,B27-05D. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7, §1.9–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
+  <p>Alat: B27-05A, B27-05B, B27-05C, B27-05D; Pemakai: B27-06B, B27-20A; Orientasi: tidak dinyatakan; Catatan: B27-05A,B27-05B,B27-05C,B27-05D. Sumber: W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7–§1.10); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.3).</p>
 
 </details>
 </details>
 <details>
-<summary><h2>Bab 6: Weak Nullstellensatz dengan maksimal keberadaan yang tersedia</h2></summary>
-  <p><strong>Catatan:</strong> Maksimal ideals polinomial gelanggang atas k tertutup secara aljabar tepat ideal titik.</p>
+<summary><h2>Bab 6: Nullstellensatz Lemah dengan maksimal keberadaan yang tersedia</h2></summary>
+  <p><strong>Catatan:</strong> Ideal maksimal polinomial gelanggang atas k tertutup secara aljabar tepat ideal titik.</p>
 
-  <p><strong>Fokus Bab:</strong> Weak Nullstellensatz dengan maksimal keberadaan yang tersedia</p>
+  <p><strong>Fokus Bab:</strong> Nullstellensatz Lemah dengan maksimal keberadaan yang tersedia</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan ideal sejati J termuat maksimal m dengan ACC. Pembaca mampu membuktikan polinomial gelanggang modulo maksimal sama k. Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di medan residu. Pembaca mampu menurunkan V(J) tak kosong untuk J sejati. Pembaca mampu membuktikan V(J)=∅ jika dan hanya jika1∈J.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan ideal sejati J termuat maksimal m dengan ACC. Pembaca mampu membuktikan gelanggang polinomial modulo ideal maksimal isomorfik dengan k. Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di medan residu. Pembaca mampu menurunkan V(J) tak kosong untuk J sejati. Pembaca mampu membuktikan V(J)=∅ jika dan hanya jika1∈J.</p>
 
   <p><strong>Batas Bab:</strong> k tertutup secara aljabar; n berhingga.</p>
 
@@ -959,7 +959,7 @@
 
 </details>
   <details>
-  <summary><h3>B. Residue algebra maksimal</h3></summary>
+  <summary><h3>B. Residue aljabar maksimal</h3></summary>
   <p><strong>ID:</strong> B27-06B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -969,7 +969,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan polinomial gelanggang modulo maksimal sama k.</p>
+  <p>Pembaca mampu membuktikan gelanggang polinomial modulo ideal maksimal isomorfik dengan k.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Kuosien medan; • Berhingga type; • Zariski lema</p>
@@ -984,7 +984,7 @@
   <p>Contoh: Untuk ideal maksimal m = (x − 1, y + 2) ⊂ ℂ[x, y], kuosien ℂ[x, y]/m adalah medan yang merupakan ℂ-aljabar terbangun secara berhingga oleh kelas x̄, ȳ; menurut Lema Zariski, kelas x̄ = 1 dan ȳ = −2 berada di ℂ sehingga ℂ[x, y]/m ≅ ℂ. Latihan: Tentukan medan kuosien ℝ[x]/(x² + 4) dan bandingkan dengan kasus atas ℂ. (Kunci: ℝ[x]/(x² + 4) ≅ ℂ ≠ ℝ karena ℝ tidak tertutup secara aljabar; di ℂ[x], (x² + 4) tidak maksimal karena terfaktor menjadi (x − 2i)(x + 2i).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Algebraically closed wajib pada hasil L=k.</p>
+  <p>Algebraically tutup wajib pada hasil L=k.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-06A, B27-05E; Pemakai: B27-06C; Orientasi: tidak dinyatakan; Catatan: B27-06A,B27-05E; B18-18B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7).</p>
@@ -1004,7 +1004,7 @@
   <p>Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di medan residu.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Coordinate images; • Arah inklusi; • Sifat ideal maksimal</p>
+  <p>• Koordinat images; • Arah inklusi; • Sifat ideal maksimal</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>xi−ai∈m dan m_a maksimal dari1D.</p>
@@ -1013,7 +1013,7 @@
   <p>Karena m_a⊆m dan sejati, equality.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika π: ℂ[x, y] → ℂ[x, y]/m ≅ ℂ mengirim x ↦ 5 dan y ↦ −1, maka x − 5 ∈ ker π = m dan y + 1 ∈ m, sehingga (x − 5, y + 1) ⊆ m; karena (x − 5, y + 1) sudah maksimal, haruslah m = (x − 5, y + 1). Latihan: Jika m ⊂ ℂ[x, y, z] ideal maksimal dengan π(x) = 0, π(y) = 2, π(z) = −3, tuliskan generator m. (Kunci: m = (x, y − 2, z + 3).)</p>
+  <p>Contoh: Jika π: ℂ[x, y] → ℂ[x, y]/m ≅ ℂ mengirim x ↦ 5 dan y ↦ −1, maka x − 5 ∈ ker π = m dan y + 1 ∈ m, sehingga (x − 5, y + 1) ⊆ m; karena (x − 5, y + 1) sudah maksimal, haruslah m = (x − 5, y + 1). Latihan: Jika m ⊂ ℂ[x, y, z] ideal maksimal dengan π(x) = 0, π(y) = 2, π(z) = −3, tuliskan pembangkit m. (Kunci: m = (x, y − 2, z + 3).)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukan seluruh ideal prima berbentuk m_a.</p>
@@ -1039,7 +1039,7 @@
   <p>• Maksimal pemuat; • Ideal titik; • Evaluasi pada titik</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pilih m_a⊇J; maka semua f∈J vanish pada a.</p>
+  <p>Pilih m_a⊇J; maka semua f∈J lenyap pada a.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Converse V(J) tak kosong⇒J sejati karena1 tidak lenyap.</p>
@@ -1048,7 +1048,7 @@
   <p>Contoh: Ideal J = (y − x², x + y − 2) ⊂ ℂ[x, y] sejati karena jika 1 ∈ J maka pada (1, 1) haruslah 1 = 0; ideal maksimal m = (x − 1, y − 1) memuat J dan menghasilkan titik nol (1, 1) ∈ V<sub>ℂ</sub>(J). Latihan: Tunjukkan bahwa J = (x² + 1, y − x) ⊂ ℂ[x, y] sejati dan tentukan V<sub>ℂ</sub>(J). (Kunci: V<sub>ℂ</sub>(J) = {(i, i), (−i, −i)} ≠ ∅, sehingga 1 ∉ J.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema k tertutup secara aljabar; contoh bukan proof umum.</p>
+  <p>Teorema k tertutup secara aljabar; contoh bukan bukti umum.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-06A, B27-06C, B27-02B; Pemakai: B27-06E; Orientasi: tidak dinyatakan; Catatan: B27-06A,B27-06C,B27-02B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.7).</p>
@@ -1071,13 +1071,13 @@
   <p>• Contrapositive weak; • Unsur satuan; • Sertifikat kombinasi ideal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>J sejati jika dan hanya jika ada zero point, jadi kosong jika dan hanya jika J=gelanggang.</p>
+  <p>J sejati jika dan hanya jika ada nol titik, jadi kosong jika dan hanya jika J=gelanggang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Mintakan berhingga combination1=Σh_i f_i bila J dibangun oleh f_i.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk J = (x − y, x − y + 1) ⊂ ℂ[x, y], selisih kedua generator memberi (x − y + 1) − (x − y) = 1 ∈ J, sehingga V<sub>ℂ</sub>(J) = ∅. Latihan: Buktikan bahwa V<sub>ℂ</sub>(x + y − 1, 2x + 2y − 5) = ∅ dengan menunjukkan 1 ∈ J. (Kunci: −2(x + y − 1) + (2x + 2y − 5) = −3 ∈ J, sehingga (−1/3)(−3) = 1 ∈ J.)</p>
+  <p>Contoh: Untuk J = (x − y, x − y + 1) ⊂ ℂ[x, y], selisih kedua pembangkit memberi (x − y + 1) − (x − y) = 1 ∈ J, sehingga V<sub>ℂ</sub>(J) = ∅. Latihan: Buktikan bahwa V<sub>ℂ</sub>(x + y − 1, 2x + 2y − 5) = ∅ dengan menunjukkan 1 ∈ J. (Kunci: −2(x + y − 1) + (2x + 2y − 5) = −3 ∈ J, sehingga (−1/3)(−3) = 1 ∈ J.)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memberi algoritme mencari sertifikat; Gröbner Buku38.</p>
@@ -1088,14 +1088,14 @@
 </details>
 </details>
 <details>
-<summary><h2>Bab 7: Strong Nullstellensatz dan radikal</h2></summary>
-  <p><strong>Catatan:</strong> Rabinowitsch trick menambahkan satu variabel untuk mendeteksi pangkat.</p>
+<summary><h2>Bab 7: Nullstellensatz Kuat dan radikal</h2></summary>
+  <p><strong>Catatan:</strong> trik Rabinowitsch menambahkan satu variabel untuk mendeteksi pangkat.</p>
 
-  <p><strong>Fokus Bab:</strong> Strong Nullstellensatz dan radikal</p>
+  <p><strong>Fokus Bab:</strong> Nullstellensatz Kuat dan radikal</p>
 
   <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan √J⊆I(V(J)). Pembaca mampu membangun K=(J,1−tf) dan membuktikan V(K)=∅ bila f lenyap pada V(J). Pembaca mampu menurunkan f^N∈J dari 1∈(J,1−tf). Pembaca mampu menggabungkan dua inklusi dan menyatakan semua hipotesis. Pembaca mampu menolak equality klasik pada J=(x²+1)⊂R[x]. Pembaca mampu membuktikan V dan I invers inklusi-reversing antara ideal radikal dan subhimpunan aljabar.</p>
 
-  <p><strong>Batas Bab:</strong> k tertutup secara aljabar, polinomial gelanggang dengan berhingga variables.</p>
+  <p><strong>Batas Bab:</strong> k tertutup secara aljabar, polinomial gelanggang dengan berhingga peubah.</p>
 
   <details>
   <summary><h3>A. Inklusi radikal ke ideal lenyap</h3></summary>
@@ -1135,7 +1135,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Variabel baru memaksa invers yang mustahil di semua zero points.</p>
+  <p><strong>Catatan:</strong> Variabel baru memaksa invers yang mustahil di semua nol titik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1143,10 +1143,10 @@
   <p>Pembaca mampu membangun K=(J,1−tf) dan membuktikan V(K)=∅ bila f lenyap pada V(J).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Variabel baru; • Dua equations; • Kontradiksi asumsi</p>
+  <p>• Variabel baru; • Dua persamaan; • Kontradiksi asumsi</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika(a,b) zero K, a∈V(J),f(a)=0 tetapi1−bf(a)=1.</p>
+  <p>Jika(a,b) nol K, a∈V(J),f(a)=0 tetapi1−bf(a)=1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pakai weak teorema untuk menyimpulkan1∈K.</p>
@@ -1155,7 +1155,7 @@
   <p>Contoh: Ambil J = (x² − 1) ⊂ ℂ[x] dan f = x − 1 yang lenyap di 1 ∈ V(J) = {1, −1}, padahal f tidak lenyap di −1. Untuk f yang benar-benar lenyap pada seluruh V(J), misal g = x² − 1 atau g = (x² − 1)², ideal Rabinowitsch K = (x² − 1, 1 − t(x² − 1)) memiliki V(K) = ∅ karena jika x² − 1 = 0 maka 1 − t·0 = 1 ≠ 0. Latihan: Bangun ideal Rabinowitsch K untuk J = (x², y − 1) ⊂ ℂ[x, y] dan f = x, lalu periksa V<sub>ℂ</sub>(K). (Kunci: K = (x², y − 1, 1 − tx); pada titik nol J yaitu (0, 1), persamaan ketiga menjadi 1 = 0 sehingga V<sub>ℂ</sub>(K) = ∅.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema weak diterapkan pada n+1 berhingga variables.</p>
+  <p>Teorema weak diterapkan pada n+1 berhingga peubah.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-07A, B27-06E; Pemakai: B27-07C; Orientasi: tidak dinyatakan; Catatan: B27-07A,B27-06E. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.1–§4.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.2–§15.3).</p>
@@ -1181,7 +1181,7 @@
   <p>Tulis1=Σh_i(x,t)g_i(x)+q(x,t)(1−tf),g_i∈J berhingga; substitute t=1/f di R_f memberi1∈J R_f.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contraction criterion B25-06D memberi f^N∈J; bila f=0 immediate.</p>
+  <p>Contraction kriteria B25-06D memberi f^N∈J; bila f=0 seketika.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari 1 ∈ (x², 1 − tx) di ℂ[x, t], misalnya dengan identitas 1 = t²x² + (1 + tx)(1 − tx), substitusikan t = 1/x dan kalikan kedua ruas dengan x² untuk memperoleh x² = x²(1/x²)x² + 0·... = 1·x² ∈ (x²). Latihan: Dari identitas 1 = (1 − tx)(1 + tx + t²x²) + t³x³ di ℂ[x, t], substitusikan t = 1/x dan bersihkan penyebut untuk memperoleh pangkat x yang masuk ke (x³). (Kunci: Kalikan dengan x³ setelah substitusi t = 1/x menghasilkan x³ ∈ (x³) dengan N = 3.)</p>
@@ -1207,10 +1207,10 @@
   <p>Pembaca mampu menggabungkan dua inklusi dan menyatakan semua hipotesis.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Arah mudah; • Trik Rabinowitsch; • Berhingga variables; • Penutupan medan</p>
+  <p>• Arah mudah; • Trik Rabinowitsch; • Berhingga peubah; • Penutupan medan</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Strong Nullstellensatz: I(V(J))=√J.</p>
+  <p>Nullstellensatz Kuat: I(V(J))=√J.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gabungkan A–C untuk setiap f; jangan menyimpulkan I(V(J))=J jika J nonradical.</p>
@@ -1239,13 +1239,13 @@
   <p>Pembaca mampu menolak equality klasik pada J=(x²+1)⊂R[x].</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Kosong real zero; • Unit ideal lenyap; • Radikal sejati</p>
+  <p>• Kosong real nol; • Unit ideal lenyap; • Radikal sejati</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>I(V_R(J))=R[x] tetapi√J=J karena kuosien R[x]/(x²+1) medan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan ketakteruraian quadratic real dan criterion prime/radikal dari Buku18/24.</p>
+  <p>Gunakan ketakteruraian quadratic real dan kriteria prima/radikal dari Buku18/24.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di ℝ[x], J = (x² + 1) adalah ideal maksimal sehingga √J = J = (x² + 1). Namun V<sub>ℝ</sub>(J) = ∅, sehingga I(V<sub>ℝ</sub>(J)) = ℝ[x] ≠ √J. Ini menunjukkan hipotesis medan tertutup secara aljabar mutlak diperlukan. Latihan: Berikan contoh ideal sejati J ⊂ ℚ[x] sehingga √J ≠ I(V<sub>ℚ</sub>(J)). (Kunci: J = (x² − 2); √J = (x² − 2) karena x² − 2 tak tereduksi di ℚ[x], namun V<sub>ℚ</sub>(J) = ∅ sehingga I(V<sub>ℚ</sub>(J)) = ℚ[x].)</p>
@@ -1283,7 +1283,7 @@
   <p>Contoh: Di A<sub>ℂ</sub>¹, garis V(0) = A<sub>ℂ</sub>¹ berkorespondensi dengan (0), titik V(x − 2) = {2} berkorespondensi dengan (x − 2), dan himpunan kosong V(1) = ∅ berkorespondensi dengan ℂ[x]. Inklusi terbalik terlihat dari {2} ⊂ A<sub>ℂ</sub>¹ berpadanan dengan (0) ⊂ (x − 2). Latihan: Pasangkan subhimpunan aljabar X₁ = {(0, 0)} dan X₂ = V(y − x) di A<sub>ℂ</sub>² dengan ideal radikalnya, lalu bandingkan arah inklusinya. (Kunci: X₁ ⊂ X₂ berkorespondensi dengan I(X₂) = (y − x) ⊂ I(X₁) = (x, y).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengganti prime spektrum semua titik dengan maksimal point set tanpa penjelasan.</p>
+  <p>Tidak mengganti prima spektrum semua titik dengan maksimal titik himpunan tanpa penjelasan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-07D, B27-03C; Pemakai: B27-08B, B27-09B, B27-10A, B27-10D; Orientasi: tidak dinyatakan; Catatan: B27-07D,B27-03C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.1–§4.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.2–§15.3).</p>
@@ -1292,13 +1292,13 @@
 </details>
 <details>
 <summary><h2>Bab 8: Gelanggang koordinat dan data fungsi</h2></summary>
-  <p><strong>Catatan:</strong> Gelanggang coordinate klasik tereduksi karena memakai ideal lenyap, bukan sembarang ideal pendefinisi.</p>
+  <p><strong>Catatan:</strong> Gelanggang koordinat klasik tereduksi karena memakai ideal lenyap, bukan sembarang ideal pendefinisi.</p>
 
   <p><strong>Fokus Bab:</strong> Gelanggang koordinat dan data fungsi</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu menetapkan k[X]=k[x]/I(X) dengan interpretasi fungsi. Pembaca mampu membaca Y⊆X closed dari ideal gelanggang koordinat. Pembaca mampu membuktikan k[X]→k evaluasi a punya kernel maksimal. Pembaca mampu membuktikan gelanggang koordinat dua sumbu tereduksi bukan daerah integral. Pembaca mampu membuktikan gelanggang fungsi polinomial pada r titik berbeda di A¹ adalah k^r.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu menetapkan k[X]=k[x]/I(X) dengan interpretasi fungsi. Pembaca mampu membaca Y⊆X tutup dari ideal gelanggang koordinat. Pembaca mampu membuktikan pemetaan evaluasi k[X] → k pada titik a mempunyai kernel maksimal. Pembaca mampu membuktikan gelanggang koordinat dua sumbu tereduksi bukan daerah integral. Pembaca mampu membuktikan gelanggang fungsi polinomial pada r titik berbeda di A¹ adalah k^r.</p>
 
-  <p><strong>Batas Bab:</strong> X aljabar afin; k tertutup secara aljabar untuk korespondensi ideal-set.</p>
+  <p><strong>Batas Bab:</strong> X aljabar afin; k tertutup secara aljabar untuk korespondensi ideal-himpunan.</p>
 
   <details>
   <summary><h3>A. Definisi aljabar koordinat</h3></summary>
@@ -1320,7 +1320,7 @@
   <p>Gunakan restriction03D dan radical03B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan nilpoten fungsi harus nol pointwise.</p>
+  <p>Tunjukkan nilpoten fungsi harus nol titik demi titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk himpunan X = V(y − x²) ⊂ A<sub>ℂ</sub>², I(X) = (y − x²) dan gelanggang koordinatnya adalah ℂ[X] = ℂ[x, y]/(y − x²). Pada ℂ[X], polinomial x² dan y mewakili fungsi yang identik di setiap titik (t, t²) ∈ X. Latihan: Tentukan gelanggang koordinat ℂ[X] untuk garis X = V(2x + y − 4) ⊂ A<sub>ℂ</sub>² dan nyatakan kelas ȳ dalam x̄. (Kunci: ℂ[X] = ℂ[x, y]/(2x + y − 4) ≅ ℂ[x], dengan ȳ = 4 − 2x̄.)</p>
@@ -1343,7 +1343,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca Y⊆X closed dari ideal gelanggang koordinat.</p>
+  <p>Pembaca mampu membaca Y⊆X tutup dari ideal gelanggang koordinat.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Lift ideal; • Containment I(X); • Himpunan nol relatif</p>
@@ -1352,7 +1352,7 @@
   <p>Ideal Jbar⊆k[X] berasal J⊇I(X); V_X(Jbar)=V(J)⊆X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bebas wakil karena beda polinomial vanish pada X.</p>
+  <p>Bebas wakil karena beda polinomial lenyap pada X.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada parabola X = V(y − x²) ⊂ A<sub>ℂ</sub>², ideal J̄ = (x̄² − 1) ⊂ ℂ[X] mendefinisikan subhimpunan tutup V<sub>X</sub>(J̄) = {(1, 1), (−1, 1)} ⊂ X. Latihan: Tentukan subhimpunan tutup V<sub>X</sub>(x̄ − 2, ȳ − 4) dan V<sub>X</sub>(x̄ − 2, ȳ − 5) pada X = V(y − x²) ⊂ A<sub>ℂ</sub>². (Kunci: V<sub>X</sub>(x̄ − 2, ȳ − 4) = {(2, 4)}, sedangkan V<sub>X</sub>(x̄ − 2, ȳ − 5) = ∅ karena 5 ≠ 2².)</p>
@@ -1365,7 +1365,7 @@
 
 </details>
   <details>
-  <summary><h3>C. Evaluation point pada gelanggang koordinat</h3></summary>
+  <summary><h3>C. Evaluation titik pada gelanggang koordinat</h3></summary>
   <p><strong>ID:</strong> B27-08C</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -1375,7 +1375,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan k[X]→k evaluasi a punya kernel maksimal.</p>
+  <p>Pembaca mampu membuktikan pemetaan evaluasi k[X] → k pada titik a mempunyai kernel maksimal.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Wakil fungsi; • Onto constants; • Kernel peta</p>
@@ -1387,10 +1387,10 @@
   <p>Gunakan1D dan kuosien korespondensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk X = V(y − x²) ⊂ A<sub>ℂ</sub>² dan titik a = (2, 4) ∈ X, peta evaluasi ev<sub>a</sub>: ℂ[X] → ℂ mengirim x̄ ↦ 2 dan ȳ ↦ 4. Kernelnya adalah ideal maksimal m<sub>a</sub> = (x̄ − 2, ȳ − 4) = (x̄ − 2) karena ȳ − 4 = (x̄² − 4) = (x̄ − 2)(x̄ + 2) di ℂ[X]. Latihan: Tuliskan generator ideal maksimal titik (1, 1) pada gelanggang koordinat lingkaran X = V(x² + y² − 2) ⊂ A<sub>ℂ</sub>². (Kunci: m<sub>(1, 1)</sub> = (x̄ − 1, ȳ − 1) ⊂ ℂ[x, y]/(x² + y² − 2).)</p>
+  <p>Contoh: Untuk X = V(y − x²) ⊂ A<sub>ℂ</sub>² dan titik a = (2, 4) ∈ X, peta evaluasi ev<sub>a</sub>: ℂ[X] → ℂ mengirim x̄ ↦ 2 dan ȳ ↦ 4. Kernelnya adalah ideal maksimal m<sub>a</sub> = (x̄ − 2, ȳ − 4) = (x̄ − 2) karena ȳ − 4 = (x̄² − 4) = (x̄ − 2)(x̄ + 2) di ℂ[X]. Latihan: Tuliskan pembangkit ideal maksimal titik (1, 1) pada gelanggang koordinat lingkaran X = V(x² + y² − 2) ⊂ A<sub>ℂ</sub>². (Kunci: m<sub>(1, 1)</sub> = (x̄ − 1, ȳ − 1) ⊂ ℂ[x, y]/(x² + y² − 2).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak semua prime gelanggang koordinat harus maksimal.</p>
+  <p>Tidak semua prima gelanggang koordinat harus maksimal.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-08A, B27-01D; Pemakai: B27-16F, B27-17A, B27-20D; Orientasi: tidak dinyatakan; Catatan: B27-08A,B27-01D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.2, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1).</p>
@@ -1416,25 +1416,25 @@
   <p>k[x,y]/(xy) tereduksi karena(xy) radikal, tetapi[x][y]=0 dan keduanya tak nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan equality(xy)=(x)∩(y) dan prime komponen Buku24.</p>
+  <p>Gunakan equality(xy)=(x)∩(y) dan prima komponen Buku24.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk dua sumbu X = V(xy) ⊂ A<sub>ℂ</sub>², gelanggang koordinatnya ℂ[X] = ℂ[x, y]/(xy). Gelanggang ini tereduksi (tak ada unsur f ≠ 0 dengan f<sup>m</sup> = 0 di X), tetapi bukan daerah integral karena x̄ ≠ 0 dan ȳ ≠ 0 memenuhi x̄·ȳ = 0. Latihan: Periksa apakah gelanggang koordinat X = V(x² − y²) ⊂ A<sub>ℂ</sub>² merupakan daerah integral. (Kunci: Bukan daerah integral, karena (x̄ − ȳ)(x̄ + ȳ) = 0 di ℂ[X] sementara x̄ − ȳ ≠ 0 dan x̄ + ȳ ≠ 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Algebraically closed untuk menyebut gelanggang koordinat exact dari persamaan; aljabar kuosien statement medan sembarang.</p>
+  <p>Algebraically tutup untuk menyebut gelanggang koordinat exact dari persamaan; aljabar kuosien statement medan sembarang.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-08A, B24-10E, B24-17B; Pemakai: B27-15A, B27-20B; Orientasi: tidak dinyatakan; Catatan: B27-08A; B24-10E,B24-17B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.2, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1).</p>
 
 </details>
   <details>
-  <summary><h3>E. Berhingga set aljabar koordinat</h3></summary>
+  <summary><h3>E. Berhingga himpunan aljabar koordinat</h3></summary>
   <p><strong>ID:</strong> B27-08E</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Interpolation memberi seluruh fungsi berhingga set.</p>
+  <p><strong>Catatan:</strong> Interpolation memberi seluruh fungsi berhingga himpunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1448,7 +1448,7 @@
   <p>Untuk berbeda a_i, L_i(T)=∏_(j≠i)(T−a_j)/(a_i−a_j) bernilai delta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemetaan evaluasi surjektif k^r; kernel I(X), first iso.</p>
+  <p>Pemetaan evaluasi surjektif k^r; kernel I(X), Teorema Isomorfisma Pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk X = {0, 1, 2} ⊂ A<sub>ℂ</sub>¹, peta φ: ℂ[x] → ℂ³ yang mengirim f ↦ (f(0), f(1), f(2)) surjektif melalui interpolasi Lagrange (misal ½x(x − 1) ↦ (0, 0, 1)) dengan kernel I(X) = (x(x − 1)(x − 2)), sehingga ℂ[X] ≅ ℂ³. Latihan: Tentukan polinomial interpolasi di ℝ[x] yang menghasilkan (f(0), f(1), f(2)) = (1, 3, 7) sebagai bukti ke-surjektifan φ. (Kunci: f(x) = x² + x + 1, karena f(0) = 1, f(1) = 3, f(2) = 7.)</p>
@@ -1467,12 +1467,12 @@
 
   <p><strong>Fokus Bab:</strong> Ketakteruraian dan daerah integral</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membedakan tidak terurai dari sekadar satu persamaan. Pembaca mampu membuktikan X tak teruraikan jika dan hanya jika I(X) prima. Pembaca mampu menurunkan X tak teruraikan jika dan hanya jika k[X] daerah integral. Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relative himpunan buka beririsan. Pembaca mampu membuktikan penutupan U=X bila U tak kosong open dan X tak teruraikan.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membedakan tidak terurai dari sekadar satu persamaan. Pembaca mampu membuktikan X tak teruraikan jika dan hanya jika I(X) prima. Pembaca mampu menurunkan X tak teruraikan jika dan hanya jika k[X] daerah integral. Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relatif himpunan buka beririsan. Pembaca mampu membuktikan penutupan U=X bila U tak kosong himpunan buka dan X tak teruraikan.</p>
 
   <p><strong>Batas Bab:</strong> X tak kosong aljabar; k tertutup secara aljabar untuk converse yang memakai I/V.</p>
 
   <details>
-  <summary><h3>A. Definisi tak teruraikan closed set</h3></summary>
+  <summary><h3>A. Definisi tak teruraikan tutup himpunan</h3></summary>
   <p><strong>ID:</strong> B27-09A</p>
 
   <p><strong>Peran:</strong> fondasi</p>
@@ -1485,10 +1485,10 @@
   <p>Pembaca mampu membedakan tidak terurai dari sekadar satu persamaan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Himpunan tidak kosong; • Gabungan closed; • Inklusi closed ketat</p>
+  <p>• Himpunan tidak kosong; • Gabungan tutup; • Inklusi tutup ketat</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>X tak teruraikan bila X=Y∪Z closed relatif memaksa X=Y atau X=Z.</p>
+  <p>X tak teruraikan bila X=Y∪Z tutup relatif memaksa X=Y atau X=Z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tolak dua sumbu sebagai contoh penyangkal.</p>
@@ -1497,7 +1497,7 @@
   <p>Contoh: Himpunan X = V(x², y − x) di A<sub>ℂ</sub>² hanya titik {(0, 0)} yang tak teruraikan, sedangkan X = V(x² − 1) di A<sub>ℂ</sub>¹ ditentukan oleh satu persamaan tetapi terurai menjadi {1} ∪ {−1}. Latihan: Tentukan apakah V(x² + y² − 1) ⊂ A<sub>ℂ</sub>² teruraikan atau tak teruraikan, serta bandingkan dengan V(x² − y²). (Kunci: V(x² + y² − 1) tak teruraikan karena x² + y² − 1 tak tereduksi di ℂ[x, y], sedangkan V(x² − y²) = V(x − y) ∪ V(x + y) teruraikan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kosong set tidak disebut tak teruraikan.</p>
+  <p>Kosong himpunan tidak disebut tak teruraikan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-04A, B27-02D; Pemakai: B27-09B, B27-09D, B27-10B, B27-10C; Orientasi: tidak dinyatakan; Catatan: B27-04A,B27-02D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.5); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.5) dan Bab 2 (§2.1).</p>
@@ -1517,13 +1517,13 @@
   <p>Pembaca mampu membuktikan X tak teruraikan jika dan hanya jika I(X) prima.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Hasil kali lenyap; • Gabungan zero; • Saksi di luar; • Pembuktian arah balik</p>
+  <p>• Hasil kali lenyap; • Gabungan nol; • Saksi di luar; • Pembuktian arah balik</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika fg vanish pada X, X⊆V(f)∪V(g) sehingga ketakteruraian memaksa salah satu vanish. Jika X=Y∪Z sejati, pilih f vanish Y tetapi tidak X dan g vanish Z tetapi tidak X memakai ideal-set korespondensi.</p>
+  <p>Jika fg lenyap pada X, X⊆V(f)∪V(g) sehingga ketakteruraian memaksa salah satu lenyap. Jika X=Y∪Z sejati, pilih f lenyap Y tetapi tidak X dan g lenyap Z tetapi tidak X memakai ideal-himpunan korespondensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hasil kali fg vanish pada X, contradict primacy.</p>
+  <p>Hasil kali fg lenyap pada X, bertentangan dengan keprimaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk X = V(y − x²) ⊂ A<sub>ℂ</sub>², I(X) = (y − x²) adalah ideal prima karena ℂ[x, y]/(y − x²) ≅ ℂ[x] daerah integral, sehingga X tak teruraikan. Sebaliknya, untuk X = V(xy), x ∉ I(X) dan y ∉ I(X) namun xy ∈ I(X), sehingga I(X) bukan prima dan X = V(x) ∪ V(y) teruraikan. Latihan: Periksa apakah ideal I(X) = (y² − x³) ⊂ ℂ[x, y] prima dan simpulkan ketakteruraian X. (Kunci: Karena y² − x³ tak tereduksi di ℂ[x, y], ideal (y² − x³) prima, sehingga X tak teruraikan.)</p>
@@ -1555,7 +1555,7 @@
   <p>I(X) prima jika dan hanya jika polinomial kuosien domain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan B dan criterion prime kuosien Buku18.</p>
+  <p>Gunakan B27-09B dan kriteria ideal prima melalui gelanggang kuosien (Buku 18).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Gelanggang koordinat hiperbola ℂ[V(xy − 1)] = ℂ[x, y]/(xy − 1) ≅ ℂ[t, t⁻¹] merupakan subgelanggang medan ℂ(t), sehingga merupakan daerah integral; akibatnya V(xy − 1) tak teruraikan. Latihan: Tentukan apakah X = V(x(y − 1)) ⊂ A<sub>ℂ</sub>² tak teruraikan melalui sifat daerah integral dari ℂ[X]. (Kunci: Di ℂ[X], x̄ ≠ 0 dan ȳ − 1 ≠ 0 namun x̄(ȳ − 1) = 0, jadi ℂ[X] bukan daerah integral dan X teruraikan.)</p>
@@ -1564,11 +1564,11 @@
   <p>k[X] bukan kuosien sembarang nonradical.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-09B, B27-08A; Pemakai: B27-10E, B27-13E, B27-18A; Orientasi: tidak dinyatakan; Catatan: B27-09B,B27-08A; prime kuosien Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.5); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.5) dan Bab 2 (§2.1).</p>
+  <p>Alat: B27-09B, B27-08A; Pemakai: B27-10E, B27-13E, B27-18A; Orientasi: tidak dinyatakan; Catatan: B27-09B,B27-08A; prima kuosien Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.5); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.5) dan Bab 2 (§2.1).</p>
 
 </details>
   <details>
-  <summary><h3>D. Open subsets tak kosong beririsan</h3></summary>
+  <summary><h3>D. Open subhimpunan tak kosong beririsan</h3></summary>
   <p><strong>ID:</strong> B27-09D</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -1578,13 +1578,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relative himpunan buka beririsan.</p>
+  <p>Pembaca mampu membuktikan tak teruraikan jika dan hanya jika setiap dua tak kosong relatif himpunan buka beririsan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Himpunan komplemen; • Gabungan closed; • Negasi pernyataan himpunan</p>
+  <p>• Himpunan komplemen; • Gabungan tutup; • Negasi pernyataan himpunan</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Disjoint tak kosong himpunan buka memberi gabungan dua sejati closed X.</p>
+  <p>Disjoint tak kosong himpunan buka memberi gabungan dua sejati tutup X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis dua arah dengan de Morgan.</p>
@@ -1600,7 +1600,7 @@
 
 </details>
   <details>
-  <summary><h3>E. Dense tak kosong open pada tak teruraikan</h3></summary>
+  <summary><h3>E. Dense tak kosong himpunan buka pada tak teruraikan</h3></summary>
   <p><strong>ID:</strong> B27-09E</p>
 
   <p><strong>Peran:</strong> uji</p>
@@ -1610,13 +1610,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan penutupan U=X bila U tak kosong open dan X tak teruraikan.</p>
+  <p>Pembaca mampu membuktikan penutupan U=X bila U tak kosong himpunan buka dan X tak teruraikan.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Closed penutupan; • Open complement; • Irisan himpunan</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika penutupan U sejati, complement tak kosong open saling lepas U, contradiction D.</p>
+  <p>Jika penutupan U sejati, complement tak kosong himpunan buka saling lepas U, kontradiksi D.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan untuk domain rasional pemetaan nanti.</p>
@@ -1625,7 +1625,7 @@
   <p>Contoh: Pada parabola tak teruraikan X = V(y − x²) ⊂ A<sub>ℂ</sub>², himpunan buka U = D<sub>X</sub>(x) = X \ {(0, 0)} mempunyai penutupan Zariski ū = X karena setiap polinomial yang lenyap pada X \ {(0, 0)} juga harus lenyap di (0, 0) oleh kekontinuan atau sifat daerah integral. Latihan: Pada X = A<sub>ℂ</sub>², buktikan bahwa penutupan Zariski dari U = D(xy) adalah seluruh A<sub>ℂ</sub>². (Kunci: Jika f ∈ ℂ[x, y] lenyap pada setiap (a, b) dengan ab ≠ 0, maka x·y·f lenyap di seluruh A<sub>ℂ</sub>²; karena ℂ[x, y] daerah integral dan xy ≠ 0, f = 0 sehingga penutupan U adalah V(0) = A<sub>ℂ</sub>².)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menyatakan dense open sama seluruh set.</p>
+  <p>Tidak menyatakan dense himpunan buka sama seluruh himpunan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-09D, B27-04C; Pemakai: B27-18B; Orientasi: tidak dinyatakan; Catatan: B27-09D,B27-04C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.5); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.5) dan Bab 2 (§2.1).</p>
@@ -1634,13 +1634,13 @@
 </details>
 <details>
 <summary><h2>Bab 10: Noether topologi dan berhingga komponen</h2></summary>
-  <p><strong>Catatan:</strong> Berhingga dekomposisi himpunan tutup menggunakan ACC ideal tanpa mengambil primary dekomposisi ulang.</p>
+  <p><strong>Catatan:</strong> Berhingga dekomposisi himpunan tutup menggunakan ACC ideal tanpa mengambil dekomposisi primer ulang.</p>
 
   <p><strong>Fokus Bab:</strong> Noether topologi dan berhingga komponen</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan Zariski closed chains stabil melalui naik ideal lenyap. Pembaca mampu membuktikan setiap tak kosong closed set berhingga gabungan tak teruraikan closed. Pembaca mampu membuktikan dekomposisi tanpa komponen berlebih mempunyai komponen maksimal tak teruraikan dan unik. Pembaca mampu menghubungkan komponen dengan ideal prima minimal atas I(X). Pembaca mampu mengurai V(xy(x−y)) menjadi tiga komponen.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan Zariski tutup rantai stabil melalui naik ideal lenyap. Pembaca mampu membuktikan setiap tak kosong tutup himpunan berhingga gabungan tak teruraikan tutup. Pembaca mampu membuktikan dekomposisi tanpa komponen berlebih mempunyai komponen maksimal tak teruraikan dan unik. Pembaca mampu menghubungkan komponen dengan ideal prima minimal atas I(X). Pembaca mampu mengurai V(xy(x−y)) menjadi tiga komponen.</p>
 
-  <p><strong>Batas Bab:</strong> k tertutup secara aljabar; ambient berhingga variables.</p>
+  <p><strong>Batas Bab:</strong> k tertutup secara aljabar; ambient berhingga peubah.</p>
 
   <details>
   <summary><h3>A. Rantai turun himpunan tutup</h3></summary>
@@ -1648,34 +1648,34 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Noether topologi memakai DCC closed.</p>
+  <p><strong>Catatan:</strong> Noether topologi memakai DCC tutup.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan Zariski closed chains stabil melalui naik ideal lenyap.</p>
+  <p>Pembaca mampu membuktikan Zariski tutup rantai stabil melalui naik ideal lenyap.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• I/V reversal; • Teorema Basis Hilbert; • Kondisi rantai naik ideal</p>
+  <p>• I/V pembalikan; • Teorema Basis Hilbert; • Kondisi rantai naik ideal</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>X1⊇X2⊇⋯ memberi I(X1)⊆I(X2)⊆⋯ stabil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan7F untuk kembali dari equality ideal ke equality closed.</p>
+  <p>Gunakan7F untuk kembali dari equality ideal ke equality tutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rantai turun himpunan tutup A<sub>ℂ</sub>² ⊇ V(x) ⊇ V(x, y) ⊇ ∅ menghasilkan rantai naik ideal lenyap (0) ⊊ (x) ⊊ (x, y) ⊊ ℂ[x, y] yang berhenti karena ℂ[x, y] Noether. Latihan: Tuliskan rantai naik ideal lenyap yang berpadanan dengan rantai turun V(xy(x − 1)) ⊃ V(x(x − 1), y) ⊃ V(x, y) di A<sub>ℂ</sub>². (Kunci: (xy(x − 1)) ⊊ (x(x − 1), y) ⊊ (x, y).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menyamakan gelanggang ACC ideal dengan ACC closed; arah berbalik.</p>
+  <p>Tidak menyamakan gelanggang ACC ideal dengan ACC tutup; arah berbalik.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-07F, B24-08A, B24-02A; Pemakai: B27-10B; Orientasi: tidak dinyatakan; Catatan: B27-07F; B24-08A,B24-02A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 2 (§2.5) dan Bab 4 (§4.6); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.4–§1.5).</p>
 
 </details>
   <details>
-  <summary><h3>B. Berhingga tak teruraikan dekomposisi closed</h3></summary>
+  <summary><h3>B. Berhingga tak teruraikan dekomposisi tutup</h3></summary>
   <p><strong>ID:</strong> B27-10B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -1685,22 +1685,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan setiap tak kosong closed set berhingga gabungan tak teruraikan closed.</p>
+  <p>Pembaca mampu membuktikan setiap tak kosong tutup himpunan berhingga gabungan tak teruraikan tutup.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Minimal bad closed; • Reducible split; • Strict subsets</p>
+  <p>• Minimal bad tutup; • Reducible split; • Strict subhimpunan</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika ada contoh penyangkal, DCC memberi yang minimal; teruraikan X=Y∪Z dengan dua closed sejati yang masing-masing good.</p>
+  <p>Jika ada contoh penyangkal, DCC memberi yang minimal; teruraikan X=Y∪Z dengan dua tutup sejati yang masing-masing good.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gabungkan berhingga decompositions Y,Z untuk contradiction.</p>
+  <p>Gabungkan berhingga decompositions Y,Z untuk kontradiksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Himpunan aljabar X = V(x² − y², xz) ⊂ A<sub>ℂ</sub>³ terurai: dari xz = 0 diperoleh x = 0 atau z = 0; bila x = 0 maka y = 0; bila z = 0 maka x = y atau x = −y. Maka X = V(x, y) ∪ V(z, x − y) ∪ V(z, x + y). Latihan: Uraikan V(x² − 1, y(y − x)) ⊂ A<sub>ℂ</sub>² menjadi gabungan berhingga himpunan tutup tak teruraikan. (Kunci: {(1, 0), (1, 1), (−1, 0), (−1, −1)}.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>DCC minimal-bad principle via descending ketat chain; classical choice untuk urutan jika perlu.</p>
+  <p>DCC minimal-bad principle via descending ketat rantai; classical choice untuk urutan jika perlu.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-10A, B27-09A; Pemakai: B27-10C; Orientasi: tidak dinyatakan; Catatan: B27-10A,B27-09A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 2 (§2.5) dan Bab 4 (§4.6); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.4–§1.5).</p>
@@ -1712,7 +1712,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Geometric komponen unik, embedded primary data berbeda.</p>
+  <p><strong>Catatan:</strong> Geometric komponen unik, tertanam primary data berbeda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1752,19 +1752,19 @@
   <p>Pembaca mampu menghubungkan komponen dengan ideal prima minimal atas I(X).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Inklusi reversal; • Prime tak teruraikan; • Pembalikan maksimal dan minimal</p>
+  <p>• Inklusi pembalikan; • Prime tak teruraikan; • Pembalikan maksimal dan minimal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tak teruraikan closed maksimal di X sesuai ideal prima minimal pemuat I(X).</p>
+  <p>Tak teruraikan tutup maksimal di X sesuai ideal prima minimal pemuat I(X).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan9B dan7F.</p>
+  <p>Langkah 1: Untuk setiap komponen tak teruraikan maksimal Y ⊆ X, terapkan B27-09B untuk menyimpulkan I(Y) ideal prima yang memuat I(X). Langkah 2: Gunakan pembalikan inklusi pada B27-07F untuk membuktikan bahwa maksimalnya Y setara dengan minimalnya I(Y) di atas I(X). Langkah 3: Sebaliknya, setiap ideal prima minimal P ⊇ I(X) mendefinisikan komponen tak teruraikan V(P).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk X = V(x(y² − 1)) ⊂ A<sub>ℂ</sub>², ideal I(X) = (x(y − 1)(y + 1)) memiliki tiga ideal prima minimal: (x), (y − 1), dan (y + 1), yang tepat berpadanan dengan tiga garis komponen tak teruraikan X = V(x) ∪ V(y − 1) ∪ V(y + 1). Latihan: Tentukan ideal prima minimal di atas ideal I(X) = ((x − 2)(y − x²)) ⊂ ℂ[x, y]. (Kunci: (x − 2) dan (y − x²), yang berpadanan dengan garis x = 2 dan parabola y = x².)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Embedded associated prime bukan component baru.</p>
+  <p>Embedded associated prima bukan component baru.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-10C, B27-09B, B27-07F, B24-18E; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-10C,B27-09B,B27-07F; B24-18E. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 2 (§2.5) dan Bab 4 (§4.6); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.4–§1.5).</p>
@@ -1776,7 +1776,7 @@
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Irisan point bukan otomatis component.</p>
+  <p><strong>Catatan:</strong> Irisan titik bukan otomatis component.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1784,7 +1784,7 @@
   <p>Pembaca mampu mengurai V(xy(x−y)) menjadi tiga komponen.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Hasil kali zeros; • Garis berbeda; • Komponen tidak redundant</p>
+  <p>• Hasil kali titik nol; • Garis berbeda; • Komponen tidak redundant</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>V(x),V(y),V(x−y) masing-masing garis tak teruraikan karena kuosien k[t].</p>
@@ -1804,22 +1804,22 @@
 </details>
 </details>
 <details>
-<summary><h2>Bab 11: Morfisma afin melalui polinomial functions</h2></summary>
-  <p><strong>Catatan:</strong> Regular pemetaan global didefinisikan komponen demi komponen sebagai polinomial functions.</p>
+<summary><h2>Bab 11: Morfisma afin melalui polinomial fungsi</h2></summary>
+  <p><strong>Catatan:</strong> Reguler pemetaan global didefinisikan komponen demi komponen sebagai polinomial fungsi.</p>
 
-  <p><strong>Fokus Bab:</strong> Morfisma afin melalui polinomial functions</p>
+  <p><strong>Fokus Bab:</strong> Morfisma afin melalui polinomial fungsi</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan F:X→Y dengan fungsi koordinat dari k[X]. Pembaca mampu membuktikan F(X)⊆Y jika dan hanya jika h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y). Pembaca mampu membuktikan composite morfisma polinomial lewat substitusi. Pembaca mampu membuktikan prapeta closed aljabar di Y closed di X. Pembaca mampu menolak reciprocal pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan F:X→Y dengan fungsi koordinat dari k[X]. Pembaca mampu membuktikan F(X)⊆Y jika dan hanya jika h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y). Pembaca mampu membuktikan komposisi morfisma polinomial lewat substitusi. Pembaca mampu membuktikan prapeta tutup aljabar di Y tutup di X. Pembaca mampu menolak kebalikan pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial.</p>
 
   <p><strong>Batas Bab:</strong> X⊆k^n,Y⊆k^m aljabar; classical afin setting.</p>
 
   <details>
-  <summary><h3>A. Definisi polinomial morfisma</h3></summary>
+  <summary><h3>A. Definisi morfisma polinomial</h3></summary>
   <p><strong>ID:</strong> B27-11A</p>
 
   <p><strong>Peran:</strong> fondasi</p>
 
-  <p><strong>Catatan:</strong> Codomain equations adalah bagian validasi pemetaan.</p>
+  <p><strong>Catatan:</strong> Codomain persamaan adalah bagian validasi pemetaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1827,16 +1827,16 @@
   <p>Pembaca mampu mendefinisikan F:X→Y dengan fungsi koordinat dari k[X].</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Fungsi koordinat; • Image constraint; • Function classes</p>
+  <p>• Fungsi koordinat; • Image constraint; • Fungsi classes</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>F(a)=(f1(a),…,fm(a)),f_i∈k[X], dan semua citra di Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jangan cukup menulis tupel polinomial tanpa memeriksa citra equations.</p>
+  <p>Jangan cukup menulis tupel polinomial tanpa memeriksa citra persamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemetaan F: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>² yang didefinisikan oleh F(t) = (t², t³) memiliki fungsi koordinat f₁(t) = t² dan f₂(t) = t³ ∈ ℂ[t], sehingga F merupakan morfisma afin. Latihan: Tentukan nilai F(2) dan fungsi koordinat dari pemetaan F: A<sub>ℝ</sub>² → A<sub>ℝ</sub>² dengan F(x, y) = (x + y, x² − y). (Kunci: F(2) tidak berlaku di sini karena domainnya A<sub>ℝ</sub>², misal F(2, 1) = (3, 3); fungsi koordinatnya f₁ = x + y dan f₂ = x² − y ∈ ℝ[x, y].)</p>
+  <p>Contoh: Pemetaan F: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>² yang didefinisikan oleh F(t) = (t², t³) memiliki fungsi koordinat f₁(t) = t² dan f₂(t) = t³ ∈ ℂ[t], sehingga F merupakan morfisma afin. Latihan: Tentukan nilai F(2, 1) dan fungsi koordinat dari pemetaan F: A<sub>ℝ</sub>² → A<sub>ℝ</sub>² dengan F(x, y) = (x + y, x² − y). (Kunci: F(2, 1) = (3, 3); fungsi koordinatnya f₁ = x + y dan f₂ = x² − y ∈ ℝ[x, y].)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Istilah morfisma di buku ini global polinomial afin, tidak sheaf-based definition.</p>
@@ -1851,7 +1851,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Constraint citra diterjemahkan ke relations target.</p>
+  <p><strong>Catatan:</strong> Constraint citra diterjemahkan ke relasi target.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1859,13 +1859,13 @@
   <p>Pembaca mampu membuktikan F(X)⊆Y jika dan hanya jika h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Substitusi polinomial; • Function equality; • Ideal relasi target</p>
+  <p>• Substitusi polinomial; • Fungsi equality; • Ideal relasi target</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>h(F(a))=0 semua a jika dan hanya jika substituted function zero.</p>
+  <p>h(F(a))=0 semua a jika dan hanya jika substituted fungsi nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cukup cek generators I(Y) bila tersedia.</p>
+  <p>Cukup cek pembangkit I(Y) bila tersedia.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk F: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>² dengan F(t) = (t, t²) dan Y = V(y − x²) ⊂ A<sub>ℂ</sub>², substitusi menghasilkan h(f₁, f₂) = t² − (t)² = 0 di ℂ[t], sehingga F(A<sub>ℂ</sub>¹) ⊆ Y. Sebaliknya jika Y = V(y − x), maka t² − t ≠ 0 sehingga citranya tidak termuat dalam Y. Latihan: Uji apakah F(t) = (t², t⁴ − 1) memetakan A<sub>ℂ</sub>¹ ke dalam Y = V(y − x² + 1) ⊂ A<sub>ℂ</sub>². (Kunci: Ya, karena f₂ − f₁² + 1 = (t⁴ − 1) − (t²)² + 1 = 0 di ℂ[t].)</p>
@@ -1878,32 +1878,32 @@
 
 </details>
   <details>
-  <summary><h3>C. Composition morfisma</h3></summary>
+  <summary><h3>C. Komposisi morfisma</h3></summary>
   <p><strong>ID:</strong> B27-11C</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Substitution menyediakan composition geometric.</p>
+  <p><strong>Catatan:</strong> Substitution menyediakan komposisi geometric.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan composite morfisma polinomial lewat substitusi.</p>
+  <p>Pembaca mampu membuktikan komposisi morfisma polinomial lewat substitusi.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Nested polinomial; • Domain peta; • Image peta</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>G∘F mempunyai coordinate g_j(f1,…,fm).</p>
+  <p>G∘F mempunyai koordinat g_j(f1,…,fm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa representatives independent modulo I(X) memakai11B.</p>
+  <p>Periksa wakil bebas modulo I(X) memakai11B.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika F(t) = (t, t²) dari A<sub>ℂ</sub>¹ ke parabola Y = V(y − x²) dan G(x, y) = x + y dari Y ke A<sub>ℂ</sub>¹, maka komposisi (G ∘ F)(t) = t + t² yang tetap berupa polinomial dalam t. Latihan: Hitung komposisi (G ∘ F)(x, y) untuk F(x, y) = (x − y, xy) dan G(u, v) = u² − 2v. (Kunci: (G ∘ F)(x, y) = (x − y)² − 2xy = x² − 4xy + y².)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak semua set pemetaan polinomial.</p>
+  <p>Tidak semua himpunan pemetaan polinomial.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-11A, B27-11B; Pemakai: B27-12D, B27-13A; Orientasi: tidak dinyatakan; Catatan: B27-11A,B27-11B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.1); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2) dan Bab 6 (§6.3).</p>
@@ -1920,7 +1920,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan prapeta closed aljabar di Y closed di X.</p>
+  <p>Pembaca mampu membuktikan prapeta tutup aljabar di Y tutup di X.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Equations pulled back; • Himpunan nol; • Topologi Zariski</p>
@@ -1952,16 +1952,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menolak reciprocal pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial.</p>
+  <p>Pembaca mampu menolak kebalikan pemetaan A¹→A¹ yang diberi nilai 0 di titik asal sebagai polinomial.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Tak berhingga medan; • Polinomial identitas; • Missing point</p>
+  <p>• Tak berhingga medan; • Polinomial identitas; • Missing titik</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika p(t)=1/t untuk t≠0, tp(t)−1 punya infinitely many roots, jadi polinomial nol; evaluasi0 memberi−1=0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemetaan reciprocal hanya regular pada punctured garis.</p>
+  <p>Pemetaan kebalikan hanya reguler pada garis berlubang.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemetaan φ: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>¹ dengan φ(t) = 1/t untuk t ≠ 0 dan φ(0) = 0 bukan morfisma polinomial, sebab jika φ(t) = p(t) suatu polinomial, maka tp(t) − 1 lenyap untuk semua t ≠ 0 (tak berhingga banyaknya di ℂ), memaksa polinomial tp(t) − 1 = 0 yang kontradiktif pada t = 0. Latihan: Tunjukkan bahwa pemetaan bagian f: A<sub>ℝ</sub>¹ → A<sub>ℝ</sub>¹ dengan f(x) = |x| bukan morfisma polinomial. (Kunci: Jika |x| = p(x), maka p(x) − x lenyap untuk semua x ≥ 0 sehingga p(x) = x identik, yang gagal di x = −1 karena p(−1) = −1 ≠ 1.)</p>
@@ -1976,11 +1976,11 @@
 </details>
 <details>
 <summary><h2>Bab 12: Tarikan balik dan dualitas afin terbatas</h2></summary>
-  <p><strong>Catatan:</strong> Panah fungsi berlawanan dengan pemetaan titik; dibuktikan dari coordinates.</p>
+  <p><strong>Catatan:</strong> Panah fungsi berlawanan dengan pemetaan titik; dibuktikan dari koordinat.</p>
 
   <p><strong>Fokus Bab:</strong> Tarikan balik dan dualitas afin terbatas</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membangun F*:k[Y]→k[X] dengan h↦h∘F. Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]). Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]). Pembaca mampu membuktikan (G∘F)*=F*∘G*. Pembaca mampu membuktikan Y closed dalam X memberi surjeksi k[X]→k[Y]. Pembaca mampu menjelaskan mengapa bijective morfisma belum tentu invers polinomial.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membangun F*:k[Y]→k[X] dengan h↦h∘F. Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]). Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]). Pembaca mampu membuktikan (G∘F)*=F*∘G*. Pembaca mampu membuktikan Y tutup dalam X memberi surjeksi k[X]→k[Y]. Pembaca mampu menjelaskan mengapa bijektif morfisma belum tentu invers polinomial.</p>
 
   <p><strong>Batas Bab:</strong> k tertutup secara aljabar; k-aljabar pemetaan beridentitas dan fixing k.</p>
 
@@ -2004,20 +2004,20 @@
   <p>F*([h])=[h(f1,…,fm)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>11B menjamin ideal I(Y) terbunuh, sehingga well-defined.</p>
+  <p>11B menjamin ideal I(Y) terbunuh, sehingga well-didefinisikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk F: A<sub>ℂ</sub>¹ → V(y − x²) dengan F(t) = (t, t²), tarikan balik F*: ℂ[x, y]/(y − x²) → ℂ[t] mengirim h(x̄, ȳ) ke h(t, t²); misalnya F*(x̄ + 3ȳ) = t + 3t². Latihan: Untuk G: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>² dengan G(t) = (2t, t − 1), hitung G*(x² − y). (Kunci: G*(x² − y) = (2t)² − (t − 1) = 4t² − t + 1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Arah X→Y menghasilkan algebra pemetaan Y→X.</p>
+  <p>Arah X→Y menghasilkan aljabar pemetaan Y→X.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-11B, B23-07D; Pemakai: B27-12B, B27-12C, B27-12E, B27-14A; Orientasi: tidak dinyatakan; Catatan: B27-11B; B23-07D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2).</p>
 
 </details>
   <details>
-  <summary><h3>B. Pemetaan algebra menentukan coordinates</h3></summary>
+  <summary><h3>B. Pemetaan aljabar menentukan koordinat</h3></summary>
   <p><strong>ID:</strong> B27-12B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -2030,7 +2030,7 @@
   <p>Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Generators coordinate; • Image relations; • Evaluasi fungsi</p>
+  <p>• Generators koordinat; • Image relasi; • Evaluasi fungsi</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>f_j=ψ([y_j]); untuk semua h∈I(Y),h(f)=ψ([h])=0.</p>
@@ -2054,7 +2054,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Dualitas dibuktikan pada generators dan evaluations.</p>
+  <p><strong>Catatan:</strong> Dualitas dibuktikan pada pembangkit dan evaluations.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2062,13 +2062,13 @@
   <p>Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Coordinate recovery; • Generator recovery; • Keunikan peta</p>
+  <p>• Koordinat recovery; • Generator recovery; • Keunikan peta</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mulai F, tarikan balik coordinate memulihkan f_j; mulai ψ, generators memulihkan ψ.</p>
+  <p>Mulai F, tarikan balik koordinat memulihkan f_j; mulai ψ, pembangkit memulihkan ψ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Equality fungsi di k[X] sama pointwise pada X dari3D.</p>
+  <p>Equality fungsi di k[X] sama titik demi titik pada X dari3D.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk X = A<sub>ℂ</sub>¹ dan Y = V(xy − 1) ⊂ A<sub>ℂ</sub>², setiap morfisma F: X → Y berpadanan 1-1 dengan ψ: ℂ[u, v]/(uv − 1) → ℂ[t] yang memenuhi ψ(ū)ψ(v̄) = 1. Karena unit di ℂ[t] hanya konstanta tak nol ℂ*, setiap morfisma F harus konstan. Latihan: Tentukan semua morfisma F: A<sub>ℂ</sub>¹ → V(x² + y²) atas ℂ (di mana x² + y² = (x + iy)(x − iy)). (Kunci: ℂ[x, y]/(x² + y²) memetakan x̄ ↦ f(t), ȳ ↦ g(t) dengan f(t)² + g(t)² = 0, sehingga g(t) = ±i·f(t) untuk sembarang f ∈ ℂ[t].)</p>
@@ -2081,12 +2081,12 @@
 
 </details>
   <details>
-  <summary><h3>D. Composition berbalik</h3></summary>
+  <summary><h3>D. Komposisi berbalik</h3></summary>
   <p><strong>ID:</strong> B27-12D</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Contravariance adalah konsekuensi composition fungsi.</p>
+  <p><strong>Catatan:</strong> Contravariance adalah konsekuensi komposisi fungsi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2100,7 +2100,7 @@
   <p>h∘G∘F=(h∘G)∘F.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis domain algebra dari setiap composite.</p>
+  <p>Tulis domain aljabar dari setiap komposisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Misalkan F: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>² dengan F(t) = (t, t²) dan G: A<sub>ℂ</sub>² → A<sub>ℂ</sub>¹ dengan G(x, y) = x + y. Komposisi (G ∘ F)(t) = t + t², sehingga (G ∘ F)*(z) = t + t², sama dengan F*(G*(z)) = F*(x + y) = t + t². Latihan: Verifikasi (G ∘ F)*(w) = F*(G*(w)) untuk F(t) = (t − 1, 2t), G(x, y) = xy, dan w = z². (Kunci: (G ∘ F)*(z²) = ((t − 1)·2t)² = 4t²(t − 1)²; sementara G*(z²) = x²y² lalu F*(x²y²) = (t − 1)²(2t)² = 4t²(t − 1)².)</p>
@@ -2118,12 +2118,12 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Closed inklusi lebih kuat dari injective point pemetaan.</p>
+  <p><strong>Catatan:</strong> Closed inklusi lebih kuat dari injektif titik pemetaan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan Y closed dalam X memberi surjeksi k[X]→k[Y].</p>
+  <p>Pembaca mampu membuktikan Y tutup dalam X memberi surjeksi k[X]→k[Y].</p>
 
   <h4>Poin bahasan</h4>
   <p>• Vanishing ideals; • Pembatasan fungsi; • Konstruksi hasil bagi</p>
@@ -2138,39 +2138,39 @@
   <p>Contoh: Inklusi tutup i: Y = V(y − x²) ↪ X = A<sub>ℂ</sub>² menginduksi i*: ℂ[x, y] → ℂ[x, y]/(y − x²), yang berupa pemetaan kuosien kanonis dan jelas surjektif karena setiap fungsi polinomial pada Y berasal dari pembatasan polinomial di A<sub>ℂ</sub>². Latihan: Tuliskan kernel dari surjeksi i*: ℂ[x, y, z] → ℂ[Y] untuk Y = V(z − x, y − 1) ⊂ A<sub>ℂ</sub>³. (Kunci: ker(i*) = I(Y) = (z − x, y − 1).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengatakan sembarang injective morfisma memberi surjeksi gelanggang.</p>
+  <p>Tidak mengatakan sembarang injektif morfisma memberi surjeksi gelanggang.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-12A, B27-08B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-12A,B27-08B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2).</p>
 
 </details>
   <details>
-  <summary><h3>F. Membedakan bijeksi dan iso</h3></summary>
+  <summary><h3>F. Membedakan bijeksi dan isomorfisma</h3></summary>
   <p><strong>ID:</strong> B27-12F</p>
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Algebra pemetaan dapat mendeteksi invers yang hilang.</p>
+  <p><strong>Catatan:</strong> Aljabar pemetaan dapat mendeteksi invers yang hilang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa bijective morfisma belum tentu invers polinomial.</p>
+  <p>Pembaca mampu menjelaskan mengapa bijektif morfisma belum tentu invers polinomial.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Inverse set; • Gelanggang koordinat; • Kriteria isomorfisme</p>
+  <p>• Invers himpunan; • Gelanggang koordinat; • Kriteria isomorfisme</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Iso memerlukan invers morfisma, bukan hanya invers function set.</p>
+  <p>Isomorfisma memerlukan invers morfisma, bukan hanya invers fungsi himpunan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Siapkan titik runcing (cusp) normalization Bab15 yang bijective tetapi algebra pemetaan tidak surjektif.</p>
+  <p>Siapkan titik runcing (cusp) normalization Bab15 yang bijektif tetapi aljabar pemetaan tidak surjektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Morfisma F: A<sub>ℂ</sub>¹ → V(y² − x³) dengan F(t) = (t², t³) bijektif (invers himpunannya mengirim (0, 0) ↦ 0 dan (x, y) ≠ (0, 0) ↦ y/x), tetapi F*: ℂ[t², t³] ↪ ℂ[t] tidak surjektif karena t ∉ ℂ[t², t³], sehingga F bukan isomorfisma afin. Latihan: Atas medan berkarakteristik p = 2, periksa apakah morfisma Frobenius F: A<sub>𝔽₂̄</sub>¹ → A<sub>𝔽₂̄</sub>¹ dengan F(t) = t² bijektif namun bukan isomorfisma afin. (Kunci: Ya; F bijektif karena setiap elemen medan tertutup secara aljabar berkarakteristik 2 punya akar kuadrat tunggal, tetapi F*(x) = t² hanya mencakup ℂ[t²] ⊊ ℂ[t].)</p>
+  <p>Contoh: Atas medan tertutup secara aljabar berkarakteristik 2, morfisma Frobenius F: A<sub>𝔽₂̄</sub>¹ → A<sub>𝔽₂̄</sub>¹ dengan F(t) = t² bersifat bijektif (setiap elemen punya akar kuadrat tunggal), namun tarikan baliknya F*: 𝔽₂̄[x] → 𝔽₂̄[t] yang mengirim x ↦ t² memiliki citra 𝔽₂̄[t²] ⊊ 𝔽₂̄[t] sehingga tidak surjektif dan F bukan isomorfisma afin. Latihan: Periksa apakah morfisma Frobenius G: A<sub>𝔽₃̄</sub>¹ → A<sub>𝔽₃̄</sub>¹ dengan G(t) = t³ bijektif dan tentukan citra tarikan balik G*. (Kunci: G bijektif di karakteristik 3 karena a³ = b³ ⟹ (a − b)³ = 0 ⟹ a = b dan setiap unsur punya akar pangkat tiga, tetapi citra G* adalah 𝔽₃̄[t³] ⊊ 𝔽₃̄[t] sehingga G bukan isomorfisma.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Titik runcing (cusp) example memakai characteristic0 pada pembahasan singgung; bijective parametrisasi sendiri semua medan algclosed.</p>
+  <p>Menjelaskan mengapa bijeksi morfisma belum tentu menjamin keberadaan invers polinomial; contoh klasik kurva titik runcing t ↦ (t², t³) atas ℂ dibahas khusus pada B27-15D.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-12C, B27-11A; Pemakai: B27-13A, B27-15B, B27-15D; Orientasi: tidak dinyatakan; Catatan: B27-12C,B27-11A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2).</p>
@@ -2179,13 +2179,13 @@
 </details>
 <details>
 <summary><h2>Bab 13: Isomorfisme dan perubahan koordinat</h2></summary>
-  <p><strong>Catatan:</strong> Sertifikat iso memerlukan pemetaan dua arah dan dua composites.</p>
+  <p><strong>Catatan:</strong> Sertifikat isomorfisma memerlukan pemetaan dua arah dan dua komposisi.</p>
 
   <p><strong>Fokus Bab:</strong> Isomorfisme dan perubahan koordinat</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu menentukan F dengan invers polinomial G. Pembaca mampu membuktikan X≅Y jika dan hanya jika k[X]≅k[Y] sebagai k-algebras. Pembaca mampu membuktikan a↦Aa+b iso A^n bila A dapat dibalik. Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan iso A^n. Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin iso.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu menentukan F dengan invers polinomial G. Pembaca mampu membuktikan X≅Y jika dan hanya jika k[X]≅k[Y] sebagai k-algebras. Pembaca mampu membuktikan a↦Aa+b isomorfisma A^n bila A dapat dibalik. Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan isomorfisma A^n. Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin isomorfisma.</p>
 
-  <p><strong>Batas Bab:</strong> Coordinate algebra tetap k-aljabar, skalar medan sama.</p>
+  <p><strong>Batas Bab:</strong> Koordinat aljabar tetap k-aljabar, skalar medan sama.</p>
 
   <details>
   <summary><h3>A. Definisi afin isomorfisma</h3></summary>
@@ -2193,7 +2193,7 @@
 
   <p><strong>Peran:</strong> fondasi</p>
 
-  <p><strong>Catatan:</strong> Inverse harus berada kelas morfisma yang sama.</p>
+  <p><strong>Catatan:</strong> Invers harus berada kelas morfisma yang sama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2201,26 +2201,26 @@
   <p>Pembaca mampu menentukan F dengan invers polinomial G.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Dua morfisma; • Dua composites; • Domain dan codomain</p>
+  <p>• Dua morfisma; • Dua komposisi; • Domain dan codomain</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>GF=id_X,FG=id_Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi pada points atau coordinate generators dengan12C.</p>
+  <p>Verifikasi pada titik atau koordinat pembangkit dengan12C.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemetaan F: A<sub>ℂ</sub>² → A<sub>ℂ</sub>² dengan F(x, y) = (x, y + x²) adalah isomorfisma afin karena memiliki invers polinomial eksplisit G(u, v) = (u, v − u²): G(F(x, y)) = (x, y + x² − x²) = (x, y) dan F(G(u, v)) = (u, v). Latihan: Tentukan invers polinomial dari F(x, y) = (x + 2y, y − 3) di A<sub>ℝ</sub>². (Kunci: G(u, v) = (u − 2(v + 3), v + 3) = (u − 2v − 6, v + 3).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Bijective saja tidak cukup.</p>
+  <p>Bijektif saja tidak cukup.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-12F, B27-11C; Pemakai: B27-13B, B27-13C, B27-13D, B27-14D, B27-20C; Orientasi: tidak dinyatakan; Catatan: B27-12F,B27-11C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2–§2.3) dan Bab 6 (§6.4).</p>
 
 </details>
   <details>
-  <summary><h3>B. Criterion gelanggang iso</h3></summary>
+  <summary><h3>B. Kriteria gelanggang isomorfisma</h3></summary>
   <p><strong>ID:</strong> B27-13B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -2233,19 +2233,19 @@
   <p>Pembaca mampu membuktikan X≅Y jika dan hanya jika k[X]≅k[Y] sebagai k-algebras.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Tarikan balik fungsi; • Inverse algebra pemetaan; • Rekonstruksi morfisma</p>
+  <p>• Tarikan balik fungsi; • Invers aljabar pemetaan; • Rekonstruksi morfisma</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Iso morfisma memberi invers pullbacks; iso algebras memberi invers morfisma lewat12B/C.</p>
+  <p>Isomorfisma morfisma memberi invers tarikan balik; isomorfisma algebras memberi invers morfisma lewat12B/C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Composition reversal tidak mengganggu identitas.</p>
+  <p>Komposisi pembalikan tidak mengganggu identitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Parabola Y = V(y − x²) isomorfik dengan garis X = A<sub>ℂ</sub>¹ karena F*: ℂ[x, y]/(y − x²) → ℂ[t] mengirim x̄ ↦ t, ȳ ↦ t² dengan invers ℂ[t] → ℂ[x, y]/(y − x²) yang mengirim t ↦ x̄. Latihan: Buktikan bahwa hiperbola H = V(xy − 1) tidak isomorfik dengan garis A<sub>ℂ</sub>¹ melalui gelanggang koordinatnya. (Kunci: ℂ[H] ≅ ℂ[t, t⁻¹] memiliki unit tak konstan t, sedangkan unit di ℂ[A¹] = ℂ[t] hanya ℂ*.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Medan k fixed; abstract gelanggang iso tidak otomatis cukup.</p>
+  <p>Medan k fixed; abstract gelanggang isomorfisma tidak otomatis cukup.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-13A, B27-12C, B27-12D; Pemakai: B27-13E, B27-15D, B27-19B; Orientasi: tidak dinyatakan; Catatan: B27-13A,B27-12C,B27-12D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2–§2.3) dan Bab 6 (§6.4).</p>
@@ -2262,16 +2262,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan a↦Aa+b iso A^n bila A dapat dibalik.</p>
+  <p>Pembaca mampu membuktikan a↦Aa+b isomorfisma A^n bila A dapat dibalik.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Matrix invers; • Constant shift; • Polinomial invers</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Inverse x↦A⁻¹(x−b).</p>
+  <p>Invers x↦A⁻¹(x−b).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek dua composites; semua coefficients di k.</p>
+  <p>Cek dua komposisi; semua koefisien di k.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Transformasi afin F(x, y) = (2x + y + 1, x + y − 3) memiliki matriks A = [[2, 1], [1, 1]] dengan det(A) = 1 ≠ 0, sehingga A⁻¹ = [[1, −1], [−1, 2]] dan inversnya G(u, v) = (u − v − 4, −u + 2v + 7). Latihan: Tentukan invers dari transformasi afin F(x, y) = (3x + y, 2x + y + 1) di A<sub>ℝ</sub>². (Kunci: det(A) = 1; G(u, v) = (u − v + 1, −2u + 3v − 3).)</p>
@@ -2289,53 +2289,53 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Persamaan grafik memberi invers coordinate projection.</p>
+  <p><strong>Catatan:</strong> Persamaan grafik memberi invers koordinat proyeksi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan iso A^n.</p>
+  <p>Pembaca mampu membuktikan grafik F:A^n→A^m aljabar dan isomorfisma A^n.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Equations y_j−f_j(x); • Peta proyeksi; • Peta invers</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Grafik defined oleh y_j=f_j(x).</p>
+  <p>Grafik didefinisikan oleh y_j=f_j(x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemetaan x↦(x,F(x)),invers projection, cek composites.</p>
+  <p>Pemetaan x↦(x,F(x)),invers proyeksi, cek komposisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk f: A<sub>ℂ</sub>¹ → A<sub>ℂ</sub>¹ dengan f(x) = x³, grafiknya Γ<sub>f</sub> = V(y − x³) ⊂ A<sub>ℂ</sub>² dipetakan isomorfik oleh π(x, y) = x ke A<sub>ℂ</sub>¹ dengan invers σ(x) = (x, x³). Latihan: Tuliskan persamaan ideal penentu grafik Γ<sub>F</sub> untuk F: A<sub>ℂ</sub>² → A<sub>ℂ</sub>¹ dengan F(x, y) = x² + y dan nyatakan isomorfismanya dengan A<sub>ℂ</sub>². (Kunci: Γ<sub>F</sub> = V(z − x² − y) ⊂ A<sub>ℂ</sub>³, dengan π(x, y, z) = (x, y) dan σ(x, y) = (x, y, x² + y).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Grafik bukan semua bijective projections dari sembarang himpunan tutup.</p>
+  <p>Grafik bukan semua bijektif projections dari sembarang himpunan tutup.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-13A, B27-11B; Pemakai: B27-19E; Orientasi: tidak dinyatakan; Catatan: B27-13A,B27-11B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2–§2.3) dan Bab 6 (§6.4).</p>
 
 </details>
   <details>
-  <summary><h3>E. Invarian gelanggang untuk menolak iso</h3></summary>
+  <summary><h3>E. Invarian gelanggang untuk menolak isomorfisma</h3></summary>
   <p><strong>ID:</strong> B27-13E</p>
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Satu invarian berbeda cukup menolak iso.</p>
+  <p><strong>Catatan:</strong> Satu invarian berbeda cukup menolak isomorfisma.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin iso.</p>
+  <p>Pembaca mampu menggunakan sifat daerah integral dan idempoten sebagai invarian afin isomorfisma.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Gelanggang iso; • Gelanggang domain; • Hasil kali idempoten</p>
+  <p>• Gelanggang isomorfisma; • Gelanggang domain; • Hasil kali idempoten</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Domain k[t] tidak isomorphic k×k karena latter punya tak nol zero divisors/idempoten nontrivial.</p>
+  <p>Domain k[t] tidak isomorphic k×k karena latter punya tak nol nol divisors/idempoten nontrivial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gelanggang iso menjaga equations e²=e dan ab=0.</p>
+  <p>Gelanggang isomorfisma menjaga persamaan e²=e dan ab=0.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Gelanggang koordinat ℂ[V(xy)] = ℂ[x, y]/(xy) bukan daerah integral (x̄·ȳ = 0), sementara ℂ[A<sub>ℂ</sub>¹] = ℂ[t] daerah integral, sehingga V(xy) ≇ A<sub>ℂ</sub>¹. Selain itu pada ℂ[V(x(x − 1))], kelas x̄ memenuhi x̄² = x̄ (idempoten tak trivial ∉ {0, 1}), yang mustahil ada di daerah integral. Latihan: Gunakan invarian idempoten untuk membedakan himpunan dua titik X = {0, 1} ⊂ A<sub>ℂ</sub>¹ dari garis A<sub>ℂ</sub>¹. (Kunci: ℂ[X] ≅ ℂ × ℂ memiliki idempoten tak trivial (1, 0), sedangkan ℂ[A¹] = ℂ[t] daerah integral sehingga idempotennya hanya 0 dan 1.)</p>
@@ -2354,9 +2354,9 @@
 
   <p><strong>Fokus Bab:</strong> Parabola sebagai sertifikat lengkap</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t². Pembaca mampu membuktikan setiap f yang φ(f)=0 habis dibagi y−x². Pembaca mampu membuktikan k[x,y]/(y−x²)≅k[t] serta I(parabola)=(y−x²). Pembaca mampu membuktikan t↦(t,t²) iso garis ke parabola. Pembaca mampu mengubah problem fungsi parabola menjadi polinomial satu variabel.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t². Pembaca mampu membuktikan setiap f yang φ(f)=0 habis dibagi y−x². Pembaca mampu membuktikan k[x,y]/(y−x²)≅k[t] serta I(parabola)=(y−x²). Pembaca mampu membuktikan t↦(t,t²) isomorfisma garis ke parabola. Pembaca mampu mengubah problem fungsi parabola menjadi polinomial satu variabel.</p>
 
-  <p><strong>Batas Bab:</strong> k tertutup secara aljabar untuk gelanggang koordinat set; aljabar kuosien iso sah semua medan.</p>
+  <p><strong>Batas Bab:</strong> k tertutup secara aljabar untuk gelanggang koordinat himpunan; aljabar kuosien isomorfisma sah semua medan.</p>
 
   <details>
   <summary><h3>A. Pemetaan substitusi ke k[t]</h3></summary>
@@ -2372,7 +2372,7 @@
   <p>Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t².</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Citra generator; • Algebra pemetaan; • Surjektivitas peta</p>
+  <p>• Citra pembangkit; • Aljabar pemetaan; • Surjektivitas peta</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemetaan surjektif karena t citra x.</p>
@@ -2410,7 +2410,7 @@
   <p>Untuk f=Σa_j(x)y^j, identitas y^j−x^(2j) habis dibagi y−x² memberi f=q(y−x²)+r(x),r=f(x,x²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>φ(f)=r(t); jika0, seluruh coefficients r nol, maka kernel tepat ideal.</p>
+  <p>φ(f)=r(t); jika0, seluruh koefisien r nol, maka kernel tepat ideal.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ambil f(x, y) = y² − x⁴ + 3(y − x²). Pembagian terhadap y − x² memberikan f(x, y) = (y + x² + 3)(y − x²) + 0, sehingga sisa r(x) = φ(f) = 0 dan terbukti f ∈ (y − x²). Latihan: Gunakan pembagian terhadap y − x² untuk menuliskan f(x, y) = xy − x³ + y − 1 dalam bentuk q(x, y)(y − x²) + r(x). (Kunci: f(x, y) = (x + 1)(y − x²) + (x² − 1), sehingga sisa r(x) = x² − 1.)</p>
@@ -2419,7 +2419,7 @@
   <p>Tidak memakai Gröbner basis untuk sertifikat ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-14A, B27-01C; Pemakai: B27-14C, B27-15C, B27-19E; Orientasi: tidak dinyatakan; Catatan: B27-14A,B27-01C; identitas selisih pangkat, bukan pembagian medan pada coefficient gelanggang k[x]. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1–§2.3).</p>
+  <p>Alat: B27-14A, B27-01C; Pemakai: B27-14C, B27-15C, B27-19E; Orientasi: tidak dinyatakan; Catatan: B27-14A,B27-01C; identitas selisih pangkat, bukan pembagian medan pada koefisien gelanggang k[x]. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1–§2.3).</p>
 
 </details>
   <details>
@@ -2436,26 +2436,26 @@
   <p>Pembaca mampu membuktikan k[x,y]/(y−x²)≅k[t] serta I(parabola)=(y−x²).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• First iso; • Domain kuosien; • Strong teorema</p>
+  <p>• Teorema Isomorfisma Pertama; • Domain kuosien; • Strong teorema</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kernel B memberi iso; ideal prima sehingga radikal, lalu7D memberi ideal lenyap sama.</p>
+  <p>Kernel B memberi isomorfisma; ideal prima sehingga radikal, lalu7D memberi ideal lenyap sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Inverse k[t]→kuosien mengirim t ke[x].</p>
+  <p>Invers k[t]→kuosien mengirim t ke[x].</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena φ: ℂ[x, y] → ℂ[t] surjektif (setiap p(t) adalah φ(p(x))) dan ker φ = (y − x²), Teorema Isomorfisma Pertama memberi ℂ[x, y]/(y − x²) ≅ ℂ[t]. Karena ℂ[t] tereduksi, (y − x²) radikal sehingga I(V(y − x²)) = (y − x²) tanpa memerlukan Nullstellensatz. Latihan: Gunakan argumen serupa untuk membuktikan ℂ[x, y]/(y − x³) ≅ ℂ[t] dan I(V(y − x³)) = (y − x³). (Kunci: Pemetaan ψ(x) = t, ψ(y) = t³ surjektif dengan kernel (y − x³) karena setiap polinomial dapat dibagi oleh y − x³ menyisakan polinomial dalam x saja.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>k tertutup secara aljabar untuk I(V) equality; kuosien iso medan sembarang.</p>
+  <p>k tertutup secara aljabar untuk I(V) equality; kuosien isomorfisma medan sembarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-14B, B27-07D; Pemakai: B27-14D, B27-16A, B27-17D, B27-18A, B27-20B; Orientasi: tidak dinyatakan; Catatan: B27-14B,B27-07D; prime kuosien Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1–§2.3).</p>
+  <p>Alat: B27-14B, B27-07D; Pemakai: B27-14D, B27-16A, B27-17D, B27-18A, B27-20B; Orientasi: tidak dinyatakan; Catatan: B27-14B,B27-07D; prima kuosien Buku18. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1–§2.3).</p>
 
 </details>
   <details>
-  <summary><h3>D. Parametrisasi dan projection invers</h3></summary>
+  <summary><h3>D. Parametrisasi dan proyeksi invers</h3></summary>
   <p><strong>ID:</strong> B27-14D</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -2465,22 +2465,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan t↦(t,t²) iso garis ke parabola.</p>
+  <p>Pembaca mampu membuktikan t↦(t,t²) isomorfisma garis ke parabola.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Image persamaan; • Peta proyeksi; • Dua composites</p>
+  <p>• Image persamaan; • Peta proyeksi; • Dua komposisi</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Inverse(a,b)↦a karena b=a² pada parabola.</p>
+  <p>Invers(a,b)↦a karena b=a² pada parabola.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek polinomial coordinates dan composites.</p>
+  <p>Cek polinomial koordinat dan komposisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Parametrisasi F: A<sub>ℂ</sub>¹ → V(y − x²) dengan F(t) = (t, t²) dan proyeksi G: V(y − x²) → A<sub>ℂ</sub>¹ dengan G(x, y) = x memenuhi G(F(t)) = t dan F(G(x, y)) = (x, x²) = (x, y) pada V(y − x²). Latihan: Tentukan pasangan isomorfisma antara parabola miring X = V(x − y²) ⊂ A<sub>ℂ</sub>² dan garis A<sub>ℂ</sub>¹. (Kunci: F(t) = (t², t) dan G(x, y) = y.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Bukan cukup bijective; kedua pemetaan polinomial.</p>
+  <p>Bukan cukup bijektif; kedua pemetaan polinomial.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-14C, B27-13A; Pemakai: B27-14E; Orientasi: tidak dinyatakan; Catatan: B27-14C,B27-13A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1, §5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.1–§2.3).</p>
@@ -2492,7 +2492,7 @@
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Iso memindahkan tugas fungsi tanpa menggambar ulang.</p>
+  <p><strong>Catatan:</strong> Isomorfisma memindahkan tugas fungsi tanpa menggambar ulang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2503,10 +2503,10 @@
   <p>• Gelanggang transport; • Akar fungsi; • Himpunan terbuka</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Function[x+y] menjadi t+t².</p>
+  <p>Fungsi[x+y] menjadi t+t².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Zero points parameter t=0,−1; di char2 kedua tetap0,1 berbeda.</p>
+  <p>Zero titik parameter t=0,−1; di karakteristik 2 kedua tetap0,1 berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk mencari titik nol fungsi g(x, y) = x² + y − 2 pada parabola X = V(y − x²), tarik balik ke ℂ[t] memberi g(t, t²) = 2t² − 2 = 0, yakni t = ±1, yang menghasilkan titik (1, 1) dan (−1, 1) pada X; demikian pula D<sub>X</sub>(y − 1) berpadanan dengan t² − 1 ≠ 0. Latihan: Tentukan himpunan nol dari fungsi h(x, y) = y² − 5x² + 4 pada parabola X = V(y − x²) ⊂ A<sub>ℝ</sub>². (Kunci: Tarikan balik memberi t⁴ − 5t² + 4 = (t² − 1)(t² − 4) = 0, sehingga titiknya (±1, 1) dan (±2, 4).)</p>
@@ -2521,21 +2521,21 @@
 </details>
 <details>
 <summary><h2>Bab 15: Kurva bidang dan titik runcing (cusp)</h2></summary>
-  <p><strong>Catatan:</strong> Contoh kurva menguji reducibility, parametrisasi dan invers polinomial.</p>
+  <p><strong>Catatan:</strong> Contoh kurva menguji keteruraian, parametrisasi dan invers polinomial.</p>
 
   <p><strong>Fokus Bab:</strong> Kurva bidang dan titik runcing (cusp)</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan V(xy) dua garis dengan gelanggang tereduksi bukan daerah integral. Pembaca mampu membangun pemetaan t↦(t²,t³) menuju V(y²−x³). Pembaca mampu membuktikan k[x,y]/(y²−x³)≅k[t²,t³]. Pembaca mampu membuktikan tarikan balik k[titik runcing (cusp)]→k[t] tidak surjektif karena t hilang. Pembaca mampu mengubah x²+y²=1 ke uv=1 bila char k≠2 dan i∈k.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan V(xy) dua garis dengan gelanggang tereduksi bukan daerah integral. Pembaca mampu membangun pemetaan t↦(t²,t³) menuju V(y²−x³). Pembaca mampu membuktikan k[x,y]/(y²−x³)≅k[t²,t³]. Pembaca mampu membuktikan tarikan balik k[titik runcing (cusp)]→k[t] tidak surjektif karena t hilang. Pembaca mampu mengubah x²+y²=1 ke uv=1 bila kar(k) ≠ 2 dan i∈k.</p>
 
   <p><strong>Batas Bab:</strong> Kurva bidang di sini V(f) dengan f nonconstant tak nol; tidak membangun genus/dimensi umum. Untuk kesimpulan geometrik Bab 15D, k diasumsikan tertutup secara aljabar (karenanya tak berhingga); klaim himpunan titik Bab 15B tetap sah untuk medan apa pun.</p>
 
   <details>
-  <summary><h3>A. Dua sumbu sebagai teruraikan curve</h3></summary>
+  <summary><h3>A. Dua sumbu sebagai teruraikan kurva</h3></summary>
   <p><strong>ID:</strong> B27-15A</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Reducible curve berbeda dari thickened component.</p>
+  <p><strong>Catatan:</strong> Reducible kurva berbeda dari thickened component.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2546,16 +2546,16 @@
   <p>• Komponen tak teruraikan; • Konstruksi hasil bagi; • Perpotongan dua garis</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rujuk8D dan10C; kedua komponen garis.</p>
+  <p>Kurva dua sumbu didefinisikan sebagai X = V(xy) ⊂ A<sub>k</sub>², dengan gelanggang koordinat k[X] = k[x, y]/(xy) dan dekomposisi komponen tak teruraikan X = V(x) ∪ V(y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jelaskan titik asal irisan, bukan embedded component tambahan.</p>
+  <p>Langkah 1: Tunjukkan (xy) = (x) ∩ (y) merupakan irisan dua ideal prima sehingga radikal (k[X] tereduksi). Langkah 2: Tunjukkan x̄ ≠ 0 dan ȳ ≠ 0 tetapi x̄ȳ = 0 di k[X] sehingga bukan daerah integral. Langkah 3: Jelaskan bahwa titik asal (0, 0) adalah titik perpotongan kedua garis komponen, bukan komponen tertanam tambahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada X = V(xy) ⊂ A<sub>ℂ</sub>², ℂ[X] = ℂ[x, y]/(xy). Unsur tak nol x̄ dan ȳ memenuhi x̄ȳ = 0 sehingga bukan daerah integral; namun jika f<sup>m</sup> ∈ (xy) maka x | f dan y | f sehingga xy | f, membuktikan (xy) radikal dan ℂ[X] tereduksi. Latihan: Tunjukkan bahwa pada X = V(x(y − 2)) ⊂ A<sub>ℂ</sub>², gelanggang koordinat ℂ[X] tereduksi tetapi bukan daerah integral. (Kunci: x̄(ȳ − 2) = 0 dengan x̄ ≠ 0 dan ȳ − 2 ≠ 0, sementara (x(y − 2)) adalah irisan dua ideal prima (x) ∩ (y − 2) sehingga radikal.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang proof ideal monomial Buku24.</p>
+  <p>Tidak mengulang bukti ideal monomial Buku24.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-08D, B27-10C, B24-18E; Pemakai: B27-16C; Orientasi: tidak dinyatakan; Catatan: B27-08D,B27-10C; B24-18E. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.6) dan Bab 2 (§2.2–§2.3).</p>
@@ -2567,7 +2567,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Rasional invers pada open belum invers global.</p>
+  <p><strong>Catatan:</strong> Rasional invers pada himpunan buka belum invers global.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2575,26 +2575,26 @@
   <p>Pembaca mampu membangun pemetaan t↦(t²,t³) menuju V(y²−x³).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Persamaan kurva; • Image peta; • Inverse set</p>
+  <p>• Persamaan kurva; • Image peta; • Invers himpunan</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika x≠0, t=y/x memberi t²=x,t³=y; bila x=0 maka y=0,t=0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jadi bijective pada points titik runcing (cusp), dengan t=0 pada titik asal.</p>
+  <p>Jadi bijektif pada titik titik runcing (cusp), dengan t=0 pada titik asal.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk kurva titik runcing C = V(y² − x³) ⊂ A<sub>ℂ</sub>², parametrisasi F(t) = (t², t³) memenuhi (t³)² − (t²)³ = t⁶ − t⁶ = 0, sehingga F(A<sub>ℂ</sub>¹) ⊆ C; untuk sebarang (a, b) ∈ C dengan a ≠ 0, pilih t = b/a sehingga t² = b²/a² = a³/a² = a dan t³ = (a)·(b/a) = b. Latihan: Verifikasi titik (4, −8) ∈ V(y² − x³) dan tentukan parameter t tunggal yang memenuhinya. (Kunci: (−8)² − 4³ = 64 − 64 = 0; t = −8/4 = −2, dan memang ((−2)², (−2)³) = (4, −8).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Bukti set sah medan apa pun; tidak menyatakan invers polinomial. Penanda lingkup: klaim himpunan titik ini berlaku tanpa hipotesis pada k, tetapi kesimpulan geometrik Bab 15D menuntut k tertutup secara aljabar.</p>
+  <p>Bukti himpunan sah medan apa pun; tidak menyatakan invers polinomial. Penanda lingkup: klaim himpunan titik ini berlaku tanpa hipotesis pada k, tetapi kesimpulan geometrik Bab 15D menuntut k tertutup secara aljabar.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-11A, B27-12F; Pemakai: B27-15C, B27-16D, B27-17E; Orientasi: tidak dinyatakan; Catatan: B27-11A,B27-12F. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.6) dan Bab 2 (§2.2–§2.3).</p>
 
 </details>
   <details>
-  <summary><h3>C. Kernel titik runcing (cusp) dan subalgebra</h3></summary>
+  <summary><h3>C. Kernel titik runcing (cusp) dan subaljabar</h3></summary>
   <p><strong>ID:</strong> B27-15C</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -2619,19 +2619,19 @@
   <p>Contoh: Tarikan balik F*: ℂ[x, y] → ℂ[t] dengan x ↦ t², y ↦ t³ memiliki citra subaljabar ℂ[t², t³] (semua polinomial tanpa suku derajat 1). Setiap polinomial f(x, y) dapat direduksi modulo (y² − x³) menjadi a(x) + b(x)y; syarat a(t²) + b(t²)t³ = 0 memaksa a = 0 dan b = 0 karena pangkat genap dan ganjil terpisah. Latihan: Reduksi polinomial f(x, y) = y³ − x³y + 2x² modulo (y² − x³) ke bentuk a(x) + b(x)y dan hitung F*(f). (Kunci: y³ = y·y² ≡ x³y, sehingga f ≡ 2x²; F*(f) = 2t⁴.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Statement kuosien formal sah untuk medan sembarang; pembacaan gelanggang koordinat sebagai gelanggang fungsi pada titik memakai k tertutup secara aljabar beserta prime/radikal Bab 7D.</p>
+  <p>Statement kuosien formal sah untuk medan sembarang; pembacaan gelanggang koordinat sebagai gelanggang fungsi pada titik memakai k tertutup secara aljabar beserta prima/radikal Bab 7D.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-15B, B27-14B; Pemakai: B27-15D, B27-16D, B27-17E, B27-18E; Orientasi: tidak dinyatakan; Catatan: B27-15B,B27-14B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.6) dan Bab 2 (§2.2–§2.3).</p>
 
 </details>
   <details>
-  <summary><h3>D. Bijective titik runcing (cusp) pemetaan bukan iso</h3></summary>
+  <summary><h3>D. Bijektif titik runcing (cusp) pemetaan bukan isomorfisma</h3></summary>
   <p><strong>ID:</strong> B27-15D</p>
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Bijeksi tertentu tidak cukup untuk iso.</p>
+  <p><strong>Catatan:</strong> Bijeksi tertentu tidak cukup untuk isomorfisma.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2639,10 +2639,10 @@
   <p>Pembaca mampu membuktikan tarikan balik k[titik runcing (cusp)]→k[t] tidak surjektif karena t hilang.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Semigroup exponent; • Tidak ada t¹; • Iso criterion</p>
+  <p>• Semigroup exponent; • Tidak ada t¹; • Isomorfisma kriteria</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subalgebra k[t²,t³] hanya memakai exponents0 dan≥2.</p>
+  <p>Subaljabar k[t²,t³] hanya memakai exponents0 dan≥2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Linear independence monomials membuat t di luar citra.</p>
@@ -2658,7 +2658,7 @@
 
 </details>
   <details>
-  <summary><h3>E. Lingkaran complex dan bentuk persamaan</h3></summary>
+  <summary><h3>E. Lingkaran kompleks dan perubahan bentuk persamaan</h3></summary>
   <p><strong>ID:</strong> B27-15E</p>
 
   <p><strong>Peran:</strong> uji</p>
@@ -2668,7 +2668,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah x²+y²=1 ke uv=1 bila char k≠2 dan i∈k.</p>
+  <p>Pembaca mampu mengubah x²+y²=1 ke uv=1 bila kar(k) ≠ 2 dan i∈k.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Linear substitusi; • Syarat karakteristik medan; • Peta invers</p>
@@ -2677,13 +2677,13 @@
   <p>u=x+iy,v=x−iy memberi uv=x²+y².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Inverse x=(u+v)/2,y=(u−v)/(2i).</p>
+  <p>Invers x=(u+v)/2,y=(u−v)/(2i).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Atas medan k dengan kar(k) ≠ 2 dan i ∈ k (misal k = ℂ), substitusi u = x + iy dan v = x − iy mengubah x² + y² = 1 menjadi uv = 1; transformasi ini linear dan dapat dibalik dengan x = (u + v)/2, y = (u − v)/(2i), sehingga lingkaran x² + y² = 1 isomorfik dengan hiperbola uv = 1 atas ℂ. Latihan: Tunjukkan mengapa perubahan koordinat yang sama gagal mendefinisikan isomorfisma antara V<sub>ℝ</sub>(x² + y² − 1) dan V<sub>ℝ</sub>(uv − 1) atas ℝ. (Kunci: Di ℝ tidak ada i dengan i² = −1; lingkaran real kompak/terbatas di ℝ² sedangkan hiperbola real tak terbatas sehingga ℂ[x, y]/(x² + y² − 1) atas ℝ tak memuat pembagi nol yang dapat dipecah menjadi faktor linear seperti u, v.)</p>
+  <p>Contoh: Atas medan k dengan kar(k) ≠ 2 dan i ∈ k (misal k = ℂ), substitusi u = x + iy dan v = x − iy mengubah x² + y² = 1 menjadi uv = 1; transformasi ini linear dan dapat dibalik dengan x = (u + v)/2, y = (u − v)/(2i), sehingga lingkaran x² + y² = 1 isomorfik dengan hiperbola uv = 1 atas ℂ. Latihan: Jelaskan secara aljabar mengapa transformasi tersebut gagal mengisomorfikkan V<sub>ℝ</sub>(x² + y² − 1) dan V<sub>ℝ</sub>(uv − 1) atas ℝ. (Kunci: Di ℝ tidak ada elemen i dengan i² = −1 sehingga u = x + iy, v = x − iy tidak terdefinisi atas ℝ. Secara aljabar, di ℝ[u, v]/(uv − 1) ≅ ℝ[t, t⁻¹] terdapat unit tak konstan t, sedangkan di ℝ[x, y]/(x² + y² − 1) grup unitnya hanyalah konstanta ℝ* karena tak ada faktorisasi linear atas ℝ, sehingga kedua ℝ-aljabar tidak isomorfik.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>k algclosed char≠2; jangan pakai formula pembagian2 pada char2.</p>
+  <p>k algclosed char≠2; jangan pakai formula pembagian2 pada karakteristik 2.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-13C, B25-05D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-13C; B25-05D. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 1 (§1.3) dan Bab 5 (§5.1); W. Fulton, Algebraic Curves (2008), Bab 1 (§1.6) dan Bab 2 (§2.2–§2.3).</p>
@@ -2692,11 +2692,11 @@
 </details>
 <details>
 <summary><h2>Bab 16: Ruang singgung dari persamaan</h2></summary>
-  <p><strong>Catatan:</strong> Singgung space diperoleh linearisasi; singularitas dibatasi kurva contoh dengan sertifikat lokal.</p>
+  <p><strong>Catatan:</strong> Ruang singgung diperoleh linearisasi; singularitas dibatasi kurva contoh dengan sertifikat lokal.</p>
 
   <p><strong>Fokus Bab:</strong> Ruang singgung dari persamaan</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi linear terms semua f∈I(X). Pembaca mampu membuktikan gradien generator I(X) cukup untuk singgung constraints. Pembaca mampu menghitung singgung dimension parabola 1 dan perpotongan asal 2. Pembaca mampu menghitung singgung titik runcing (cusp) serta membandingkan titik tak nol. Pembaca mampu membuktikan a+εv menjadi zero persamaan modε² jika dan hanya jika v∈T_aX. Pembaca mampu mengidentifikasi ruang dual (m_a/m_a²) dengan singgung melalui evaluasi turunan.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi linear terms semua f∈I(X). Pembaca mampu membuktikan gradien pembangkit I(X) cukup untuk singgung kendala. Pembaca mampu menghitung singgung dimension parabola 1 dan perpotongan asal 2. Pembaca mampu menghitung singgung titik runcing (cusp) serta membandingkan titik tak nol. Pembaca mampu membuktikan a+εv menjadi nol persamaan modε² jika dan hanya jika v∈T_aX. Pembaca mampu mengidentifikasi ruang dual (m_a/m_a²) dengan singgung melalui evaluasi turunan.</p>
 
   <p><strong>Batas Bab:</strong> k tertutup secara aljabar, characteristic0 untuk kriteria kurva yang dipakai di Bab ini.</p>
 
@@ -2714,13 +2714,13 @@
   <p>Pembaca mampu mendefinisikan T_aX sebagai v yang memenuhi linear terms semua f∈I(X).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Derivative polinomial; • Semua relations; • Vector subruang</p>
+  <p>• Derivative polinomial; • Semua relasi; • Vector subruang</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>T_aX={v:Σ_j ∂f/∂x_j(a)v_j=0 semua f∈I(X)}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan penutupan vector via homogeneous linear constraints.</p>
+  <p>Buktikan penutupan vektor via homogen linear kendala.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk f(x, y) = y − x² di titik a = (1, 1), pergeseran f(1 + v₁, 1 + v₂) = (1 + v₂) − (1 + v₁)² = (v₂ − 2v₁) − v₁²; bagian linearnya v₂ − 2v₁ = 0, sehingga T<sub>(1, 1)</sub>X = {(v₁, v₂) ∈ ℂ² : v₂ = 2v₁}. Latihan: Hitung persamaan ruang singgung T<sub>(2, 1)</sub>X untuk X = V(xy − 2) ⊂ A<sub>ℂ</sub>² menggunakan ekspansi di sekitar (2, 1). (Kunci: f(2 + v₁, 1 + v₂) = (2 + v₁)(1 + v₂) − 2 = v₁ + 2v₂ + v₁v₂, sehingga T<sub>(2, 1)</sub>X = {(v₁, v₂) : v₁ + 2v₂ = 0}.)</p>
@@ -2729,11 +2729,11 @@
   <p>Tidak memakai sembarang nonradical ideal pendefinisi tanpa I(X) sertifikat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B27-14C; Pemakai: B27-16B, B27-16E; Orientasi: tidak dinyatakan; Catatan: B27-14C; turunan polinomial dan linear algebra Buku09. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
+  <p>Alat: B27-14C; Pemakai: B27-16B, B27-16E; Orientasi: tidak dinyatakan; Catatan: B27-14C; turunan polinomial dan aljabar linear Buku09. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
 
 </details>
   <details>
-  <summary><h3>B. Cukup cek generator ideal</h3></summary>
+  <summary><h3>B. Cukup cek pembangkit ideal</h3></summary>
   <p><strong>ID:</strong> B27-16B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -2743,7 +2743,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan gradien generator I(X) cukup untuk singgung constraints.</p>
+  <p>Pembaca mampu membuktikan gradien pembangkit I(X) cukup untuk singgung kendala.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Hasil kali rule; • Generator combination; • Nilai nol</p>
@@ -2752,7 +2752,7 @@
   <p>Jika f=Σh_i g_i,df(a)=Σh_i(a)dg_i(a) karena g_i(a)=0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jadi kernel Jacobian generator sama definition A.</p>
+  <p>Jadi kernel Jacobian pembangkit sama definition A.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika I(X) = (y − x²) ⊂ ℂ[x, y], maka sebarang g ∈ I(X) berbentuk g = q(x, y)(y − x²). Pada titik a = (1, 1) di mana (y − x²)|<sub>a</sub> = 0, aturan produk memberi ∇g(a) = q(a)·∇(y − x²)(a) = q(1, 1)·(−2, 1), sehingga syarat ∇g(a)·v = 0 otomatis dipenuhi oleh −2v₁ + v₂ = 0. Latihan: Untuk I(X) = (x² + y² − 5, x − 2y), tentukan matriks gradien di titik a = (2, 1) dan ruang singgung T<sub>a</sub>X. (Kunci: ∇(x² + y² − 5)(2, 1) = (4, 2) dan ∇(x − 2y)(2, 1) = (1, −2); kedua vektor bebas linear sehingga T<sub>(2, 1)</sub>X = {(0, 0)}.)</p>
@@ -2790,7 +2790,7 @@
   <p>Contoh: Untuk parabola P = V(y − x²) di a = (0, 0), ∇(y − x²)(0, 0) = (0, 1) ≠ (0, 0), sehingga dim T<sub>(0, 0)</sub>P = 2 − 1 = 1 (garis v₂ = 0). Untuk dua sumbu S = V(xy) di (0, 0), ∇(xy)(0, 0) = (0, 0), sehingga 0·v₁ + 0·v₂ = 0 memberi T<sub>(0, 0)</sub>S = ℂ² berdimensi 2. Latihan: Hitung dim T<sub>a</sub>S untuk S = V(xy) pada titik bukan asal a = (3, 0). (Kunci: ∇(xy)(3, 0) = (0, 3) ≠ (0, 0), sehingga T<sub>(3, 0)</sub>S = {(v₁, 0) : v₁ ∈ ℂ} berdimensi 1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kriteria singular curve dibatasi contoh dengan generically1-dimensional parameter pieces.</p>
+  <p>Kriteria singular kurva dibatasi contoh dengan generically1-dimensional parameter pieces.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-16B, B27-15A; Pemakai: B27-19D; Orientasi: tidak dinyatakan; Catatan: B27-16B,B27-15A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
@@ -2819,10 +2819,10 @@
   <p>Gunakan kernel equation15C sebagai ideal lenyap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk kurva titik runcing C = V(y² − x³), ∇(y² − x³) = (−3x², 2y). Di titik asal (0, 0), gradiennya (0, 0), sehingga dim T<sub>(0, 0)</sub>C = 2 (titik singular). Di titik tak nol (1, 1) ∈ C, gradiennya (−3, 2) ≠ (0, 0), sehingga T<sub>(1, 1)</sub>C = {(v₁, v₂) : −3v₁ + 2v₂ = 0} berdimensi 1 (titik halus). Latihan: Periksa kesingularan titik (1, −1) dan (0, 0) pada kurva C′ = V(y² − x⁴ − x³). (Kunci: ∇f = (−4x³ − 3x², 2y); di (0, 0) gradien (0, 0) sehingga singular berdimensi 2; di (1, −1) bukan titik kurva karena (−1)² ≠ 1 + 1, coba di (1, √2) gradiennya (−7, 2√2) ≠ (0, 0) sehingga halus berdimensi 1.)</p>
+  <p>Contoh: Untuk kurva titik runcing C = V(y² − x³), ∇(y² − x³) = (−3x², 2y). Di titik asal (0, 0), gradiennya (0, 0), sehingga dim T<sub>(0, 0)</sub>C = 2 (titik singular). Di titik tak nol (1, 1) ∈ C, gradiennya (−3, 2) ≠ (0, 0), sehingga T<sub>(1, 1)</sub>C = {(v₁, v₂) : −3v₁ + 2v₂ = 0} berdimensi 1 (titik halus). Latihan: Periksa kesingularan titik (−1, 0) dan (0, 0) pada kurva C′ = V(y² − x⁴ − x³). (Kunci: Kedua titik terletak di C′; ∇f(x, y) = (−4x³ − 3x², 2y). Di (0, 0), gradiennya (0, 0) sehingga singular berdimensi singgung 2; di (−1, 0), gradiennya (4 − 3, 0) = (1, 0) ≠ (0, 0) sehingga halus berdimensi singgung 1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim Jacobian criterion sembarang karakteristik tanpa proof.</p>
+  <p>Tidak mengklaim Jacobian kriteria sembarang karakteristik tanpa bukti.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-16B, B27-15C, B27-15B; Pemakai: B27-19D; Orientasi: tidak dinyatakan; Catatan: B27-16B,B27-15C,B27-15B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
@@ -2839,7 +2839,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan a+εv menjadi zero persamaan modε² jika dan hanya jika v∈T_aX.</p>
+  <p>Pembaca mampu membuktikan a+εv menjadi nol persamaan modε² jika dan hanya jika v∈T_aX.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Taylor order1; • ε²=0; • Relasi persamaan</p>
@@ -2848,13 +2848,13 @@
   <p>f(a+εv)=f(a)+εΣ∂f(a)v.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ekspansi monomial memberi identitas; karena f(a)=0, syarat tepat linearized constraints.</p>
+  <p>Ekspansi monomial memberi identitas; karena f(a)=0, syarat tepat linearized kendala.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada X = V(y − x²) dan a = (1, 1), substitusi (1 + εv₁, 1 + εv₂) dengan ε² = 0 ke y − x² memberi (1 + εv₂) − (1 + 2εv₁ + ε²v₁²) = ε(v₂ − 2v₁) ≡ 0 (mod ε²) tepat ketika v₂ = 2v₁, yakni v ∈ T<sub>(1, 1)</sub>X. Latihan: Gunakan bilangan dual a + εv untuk menentukan ruang singgung T<sub>(1, 2)</sub>X pada X = V(x²y − 2). (Kunci: (1 + εv₁)²(2 + εv₂) − 2 ≡ ε(4v₁ + v₂) (mod ε²), sehingga 4v₁ + v₂ = 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ini penggunaan gelanggang bilangan dual, bukan pembukaan scheme functor points umum.</p>
+  <p>Ini penggunaan gelanggang bilangan dual, bukan pembukaan scheme functor titik umum.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-16A, B23-18A; Pemakai: B27-16F; Orientasi: tidak dinyatakan; Catatan: B27-16A; B23-18A. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
@@ -2877,16 +2877,16 @@
   <p>• Derivation at a; • Hasil kali rule; • Linear dual</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>v memberi ℓ([f])=df(a)v untuk f∈m_a; hasil kali dua lenyap functions punya derivative0.</p>
+  <p>v memberi ℓ([f])=df(a)v untuk f∈m_a; hasil kali dua lenyap fungsi punya derivative0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Converse linear ℓ menentukan v_j=ℓ([xj−aj]); expansion polinomial modulo m² memberi semua values, constraints I(X) memastikan well-defined.</p>
+  <p>Converse linear ℓ menentukan v_j=ℓ([xj−aj]); expansion polinomial modulo m² memberi semua values, kendala I(X) memastikan well-didefinisikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada parabola X = V(y − x²) dengan A = ℂ[X] ≅ ℂ[x] dan titik a = (0, 0), ideal maksimalnya m<sub>a</sub> = (x̄) sehingga m<sub>a</sub>/m<sub>a</sub>² berdimensi 1 dengan basis x̄ mod m<sub>a</sub>²; ruang dualnya Hom<sub>ℂ</sub>(m<sub>a</sub>/m<sub>a</sub>², ℂ) berdimensi 1, cocok dengan dim T<sub>(0, 0)</sub>X = 1. Latihan: Untuk dua sumbu S = V(xy) di (0, 0), tentukan dimensi m<sub>(0,0)</sub>/m<sub>(0,0)</sub>² di ℂ[S] = ℂ[x, y]/(xy). (Kunci: m = (x̄, ȳ) dan m² = (x̄², ȳ²) karena x̄ȳ = 0; kelas x̄ dan ȳ bebas linear di m/m² sehingga dim m/m² = 2.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Berhingga generators aljabar koordinat; no general smoothness teorema claimed.</p>
+  <p>Berhingga pembangkit aljabar koordinat; no general smoothness teorema claimed.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-16B, B27-16E, B27-08C; Pemakai: B27-17D, B27-20B; Orientasi: tidak dinyatakan; Catatan: B27-16B,B27-16E,B27-08C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.4); W. Fulton, Algebraic Curves (2008), Bab 3 (§3.1).</p>
@@ -2895,11 +2895,11 @@
 </details>
 <details>
 <summary><h2>Bab 17: Fungsi lokal dan gelanggang lokal kurva</h2></summary>
-  <p><strong>Catatan:</strong> Gelanggang lokal menyimpan fractions yang penyebut tidak lenyap pada titik.</p>
+  <p><strong>Catatan:</strong> Gelanggang lokal menyimpan pecahan yang penyebut tidak lenyap pada titik.</p>
 
   <p><strong>Fokus Bab:</strong> Fungsi lokal dan gelanggang lokal kurva</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan O_(X,a)=A_(m_a). Pembaca mampu membuktikan f/g↦f(a)/g(a) mempunyai kernel m_a A_(m_a). Pembaca mampu membuktikan1/t tidak berada k[t]_(t). Pembaca mampu mengirim gelanggang lokal parabola di(c,c²) ke k[t]_(t−c). Pembaca mampu membuktikan t=y/x regular pada titik runcing (cusp) di semua titik tak nol.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan O_(X,a)=A_(m_a). Pembaca mampu membuktikan f/g↦f(a)/g(a) mempunyai kernel m_a A_(m_a). Pembaca mampu membuktikan1/t tidak berada k[t]_(t). Pembaca mampu mengirim gelanggang lokal parabola di(c,c²) ke k[t]_(t−c). Pembaca mampu membuktikan t=y/x reguler pada titik runcing (cusp) di semua titik tak nol.</p>
 
   <p><strong>Batas Bab:</strong> X tak teruraikan classical afin, A=k[X] daerah integral; a∈X.</p>
 
@@ -2941,7 +2941,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Residue pemetaan berbeda dari equality fractions.</p>
+  <p><strong>Catatan:</strong> Residue pemetaan berbeda dari equality pecahan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2955,7 +2955,7 @@
   <p>Evaluation A→k mengirim g∉m_a ke unit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perluas via universal localization; kernel fractions numerator lenyap.</p>
+  <p>Perluas via lokalisasi semesta; kernel pecahan numerator lenyap.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada 𝒪<sub>(A¹, 2)</sub> = ℂ[t]<sub>(t − 2)</sub>, pemetaan evaluasi ev₂(f/g) = f(2)/g(2) mengirim (t² + 1)/(t + 3) ke 5/5 = 1, sedangkan pecahan (t² − 4)/(t + 1) dipetakan ke 0/3 = 0 karena pembilangnya berada di m₂ = (t − 2); jadi ker(ev₂) = m₂·ℂ[t]<sub>(t − 2)</sub>. Latihan: Hitung nilai ev<sub>(1, 2)</sub>((x² − y)/(x + y)) dan tentukan apakah fungsi tersebut berada di ideal maksimal gelanggang lokal 𝒪<sub>(A², (1, 2))</sub>. (Kunci: (1² − 2)/(1 + 2) = −1/3 ≠ 0, sehingga bukan anggota ideal maksimal dan merupakan unit di 𝒪<sub>(A², (1, 2))</sub>.)</p>
@@ -2968,12 +2968,12 @@
 
 </details>
   <details>
-  <summary><h3>C. Fungsi rasional tidak regular di semua titik</h3></summary>
+  <summary><h3>C. Fungsi rasional tidak reguler di semua titik</h3></summary>
   <p><strong>ID:</strong> B27-17C</p>
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Sertifikat nonregular memeriksa semua fractions.</p>
+  <p><strong>Catatan:</strong> Sertifikat nonregular memeriksa semua pecahan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2984,7 +2984,7 @@
   <p>• Domain fraction equality; • Keterbagian integer; • Denominator value</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika1/t=f/g,g(0)≠0 maka g=tf sehingga g(0)=0 contradiction.</p>
+  <p>Jika1/t=f/g,g(0)≠0 maka g=tf sehingga g(0)=0 kontradiksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan cross hasil kali sah karena domain.</p>
@@ -3005,7 +3005,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Global iso membawa struktur lokal.</p>
+  <p><strong>Catatan:</strong> Global isomorfisma membawa struktur lokal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3013,51 +3013,51 @@
   <p>Pembaca mampu mengirim gelanggang lokal parabola di(c,c²) ke k[t]_(t−c).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Iso gelanggang; • Maksimal transport; • Universal property</p>
+  <p>• Isomorfisma gelanggang; • Maksimal transport; • Universal property</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gelanggang iso14C mengirim m_a ke(t−c).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Formula fractions menjaga penyebut tak lenyap dan punya invers.</p>
+  <p>Formula pecahan menjaga penyebut tak lenyap dan punya invers.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Isomorfisma φ*: ℂ[x, y]/(y − x²) → ℂ[t] (x̄ ↦ t, ȳ ↦ t²) memetakan ideal maksimal m<sub>(c, c²)</sub> = (x̄ − c, ȳ − c²) ke (t − c), sehingga menginduksi isomorfisma gelanggang lokal 𝒪<sub>(P, (c, c²))</sub> ≅ ℂ[t]<sub>(t − c)</sub>; misalnya fungsi (y + 1)/(x − 1) di dekat (2, 4) dipetakan ke (t² + 1)/(t − 1) ∈ ℂ[t]<sub>(t − 1)</sub> yang terdefinisi di t = 2. Latihan: Terjemahkan fungsi lokal (x² + y)/(y + 2) di dekat titik (1, 1) pada parabola P = V(y − x²) ke dalam ℂ[t]<sub>(t − 1)</sub> dan hitung nilainya di (1, 1). (Kunci: Dipetakan ke 2t²/(t² + 2) ∈ ℂ[t]<sub>(t − 1)</sub>, bernilai 2/3 di t = 1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim semua curve gelanggang lokal PID tanpa hipotesis.</p>
+  <p>Tidak mengklaim semua kurva gelanggang lokal PID tanpa hipotesis.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-14C, B27-17A, B27-16F; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-14C,B27-17A,B27-16F. Sumber: W. Fulton, Algebraic Curves (2008), Bab 2 (§2.4) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.4).</p>
 
 </details>
   <details>
-  <summary><h3>E. Titik runcing (cusp) open invers menjadi regular lokal</h3></summary>
+  <summary><h3>E. Titik runcing (cusp) himpunan buka invers menjadi reguler lokal</h3></summary>
   <p><strong>ID:</strong> B27-17E</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Kegagalan invers terkonsentrasi di singular point.</p>
+  <p><strong>Catatan:</strong> Kegagalan invers terkonsentrasi di singular titik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan t=y/x regular pada titik runcing (cusp) di semua titik tak nol.</p>
+  <p>Pembaca mampu membuktikan t=y/x reguler pada titik runcing (cusp) di semua titik tak nol.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Denominator x; • Himpunan terbuka; • Inverse morfisma</p>
+  <p>• Denominator x; • Himpunan terbuka; • Invers morfisma</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada titik runcing (cusp) tak nol x≠0, jadi y/x∈gelanggang lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Di titik asal tidak ada expression lokal untuk parameter t: jika t=f(t²,t³)/g(t²,t³) dengan g(0)≠0, ruas t g punya coefficient t tak nol sedangkan f tidak.</p>
+  <p>Di titik asal tidak ada expression lokal untuk parameter t: jika t=f(t²,t³)/g(t²,t³) dengan g(0)≠0, ruas t g punya koefisien t tak nol sedangkan f tidak.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada kurva titik runcing C = V(y² − x³) di titik (a, b) ≠ (0, 0), parameter t = y/x terdefinisi di 𝒪<sub>(C, (a, b))</sub> bila a ≠ 0. Bila a = 0 maka b² = 0 memaksa b = 0, sehingga untuk semua (a, b) ∈ C \ {(0, 0)} berlaku a ≠ 0 dan t = y/x reguler pada setiap titik tak nol C. Latihan: Periksa representasi lokal parameter t = y/x di titik (4, 8) ∈ V(y² − x³) dan juga tunjukkan bahwa x/y juga reguler di (4, 8) karena y² = x³ memberi y/x = x²/y. (Kunci: Di (4, 8), y/x = 8/4 = 2; karena y² = x³ pada C, berlaku y/x = x²/y = 16/8 = 2 yang juga reguler karena penyebut y = 8 ≠ 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Gunakan embedding A⊂k[t] dari15C dan coefficient comparison.</p>
+  <p>Gunakan embedding A⊂k[t] dari15C dan koefisien comparison.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-17A, B27-15C, B27-15B; Pemakai: B27-18E; Orientasi: tidak dinyatakan; Catatan: B27-17A,B27-15C,B27-15B. Sumber: W. Fulton, Algebraic Curves (2008), Bab 2 (§2.4) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.4).</p>
@@ -3066,11 +3066,11 @@
 </details>
 <details>
 <summary><h2>Bab 18: Fungsi rasional dan himpunan buka</h2></summary>
-  <p><strong>Catatan:</strong> Rasional functions memakai medan hasil bagi domain; rasional pemetaan tidak selalu global morfisma.</p>
+  <p><strong>Catatan:</strong> Rasional fungsi memakai medan hasil bagi domain; rasional pemetaan tidak selalu global morfisma.</p>
 
   <p><strong>Fokus Bab:</strong> Fungsi rasional dan himpunan buka</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan k(X)=Frac k[X]. Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0. Pembaca mampu membuktikan D_X(g) iso closed grafik z g(x)=1 dalam X×A¹. Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong open modulo agreement pada smaller dense open. Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global iso.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu mendefinisikan k(X)=Frac k[X]. Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0. Pembaca mampu membuktikan D_X(g) isomorfisma tutup grafik z g(x)=1 dalam X×A¹. Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong himpunan buka modulo agreement pada smaller dense himpunan buka. Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global isomorfisma.</p>
 
   <p><strong>Batas Bab:</strong> X tak teruraikan, A=k[X] daerah integral; k tertutup secara aljabar.</p>
 
@@ -3091,10 +3091,10 @@
   <p>• Gelanggang domain; • Pecahan dalam domain; • Gelanggang asal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Regular polinomial functions masuk medan secara injective.</p>
+  <p>Reguler polinomial fungsi masuk medan secara injektif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pakai medan fractions sebagai bekal; tidak ulang konstruksi domain lengkap.</p>
+  <p>Pakai medan pecahan sebagai bekal; tidak ulang konstruksi domain lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena parabola P = V(y − x²) tak teruraikan dengan ℂ[P] ≅ ℂ[t], medan fungsinya adalah ℂ(P) = Frac(ℂ[P]) ≅ ℂ(t). Unsur seperti (x̄² + 1)/(ȳ − 1) ∈ ℂ(P) bersesuaian dengan (t² + 1)/(t² − 1) ∈ ℂ(t). Latihan: Tentukan medan fungsi ℂ(H) untuk hiperbola H = V(xy − 1) ⊂ A<sub>ℂ</sub>². (Kunci: Karena ℂ[H] ≅ ℂ[t, t⁻¹], medan hasil baginya adalah Frac(ℂ[t, t⁻¹]) = ℂ(t).)</p>
@@ -3107,7 +3107,7 @@
 
 </details>
   <details>
-  <summary><h3>B. Rasional function pada himpunan buka utama</h3></summary>
+  <summary><h3>B. Rasional fungsi pada himpunan buka utama</h3></summary>
   <p><strong>ID:</strong> B27-18B</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -3120,26 +3120,26 @@
   <p>Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Dense open; • Fraction equality; • Evaluasi pada titik</p>
+  <p>• Dense himpunan buka; • Fraction equality; • Evaluasi pada titik</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>g tak nol sebagai fungsi berarti D(g) tak kosong;9E memberi dense.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dua fractions equal dalam medan memberi nilai sama di overlap penyebut tak nol.</p>
+  <p>Dua pecahan equal dalam medan memberi nilai sama di overlap penyebut tak nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada P = V(y − x²) dengan g = x̄ − 1 ≠ 0, fungsi rasional f = (ȳ + 2)/(x̄ − 1) terdefinisi di seluruh himpunan buka utama D<sub>P</sub>(x̄ − 1) = P \ {(1, 1)}; di titik (2, 4) nilainya (4 + 2)/(2 − 1) = 6. Latihan: Tentukan himpunan buka utama terbesar tempat fungsi rasional (x̄ + ȳ)/(ȳ − 4) terdefinisi pada parabola P = V(y − x²) ⊂ A<sub>ℂ</sub>². (Kunci: D<sub>P</sub>(ȳ − 4) = D<sub>P</sub>(x̄² − 4) = P \ {(2, 4), (−2, 4)}.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengeklaim equality medan menentukan nilai di zeros penyebut.</p>
+  <p>Tidak mengeklaim equality medan menentukan nilai di titik nol penyebut.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-18A, B27-09E, B27-04B; Pemakai: B27-18C, B27-18D; Orientasi: tidak dinyatakan; Catatan: B27-18A,B27-09E,B27-04B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.5); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.4) dan Bab 6 (§6.5–§6.6).</p>
 
 </details>
   <details>
-  <summary><h3>C. Coordinate algebra himpunan buka utama sebagai afin model</h3></summary>
+  <summary><h3>C. Koordinat aljabar himpunan buka utama sebagai afin model</h3></summary>
   <p><strong>ID:</strong> B27-18C</p>
 
   <p><strong>Peran:</strong> inti</p>
@@ -3149,22 +3149,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan D_X(g) iso closed grafik z g(x)=1 dalam X×A¹.</p>
+  <p>Pembaca mampu membuktikan D_X(g) isomorfisma tutup grafik z g(x)=1 dalam X×A¹.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Tambahan invers variable; • Peta proyeksi; • Formula invers</p>
+  <p>• Tambahan invers peubah; • Peta proyeksi; • Formula invers</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Y={(a,b):a∈X,bg(a)=1}; projection Y→D_X(g) invers a↦(a,1/g(a)).</p>
+  <p>Y={(a,b):a∈X,bg(a)=1}; proyeksi Y→D_X(g) invers a↦(a,1/g(a)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada open, regular coordinates dimaknai locally fractions; algebra A[z]/(zg−1)≅A_g lewat universal property.</p>
+  <p>Pada himpunan buka, reguler koordinat dimaknai locally pecahan; aljabar A[z]/(zg−1)≅A_g lewat universal property.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Himpunan buka utama D<sub>A¹</sub>(x) = A<sub>ℂ</sub>¹ \ {0} isomorfik dengan hiperbola V(xz − 1) ⊂ A<sub>ℂ</sub>² melalui x ↦ (x, 1/x) dengan invers proyeksi (x, z) ↦ x, sehingga D<sub>A¹</sub>(x) memiliki model afin dengan gelanggang koordinat ℂ[x, z]/(xz − 1) ≅ ℂ[x, x⁻¹]. Latihan: Tuliskan persamaan grafik tertutup di A<sub>ℂ</sub>³ untuk memodelkan himpunan buka utama D<sub>A²</sub>(x² + y − 1) sebagai himpunan aljabar afin. (Kunci: V(z(x² + y − 1) − 1) ⊂ A<sub>ℂ</sub>³.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>g≠0 di domain A. Pada open, morfisma diartikan coordinate locally fractions, perluasan eksplisit dari morfisma afin global Bab11. Equality presentation ideal dengan full lenyap memakai domain A_g dan strong teorema; bukan asumsi set-only.</p>
+  <p>g≠0 di domain A. Pada himpunan buka, morfisma diartikan koordinat locally pecahan, perluasan eksplisit dari morfisma afin global Bab11. Equality presentation ideal dengan full lenyap memakai domain A_g dan strong teorema; bukan asumsi himpunan-only.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-18B, B27-07D, B25-04C; Pemakai: B27-18D, B27-19A; Orientasi: tidak dinyatakan; Catatan: B27-18B,B27-07D; B25-04C. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.5); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.4) dan Bab 6 (§6.5–§6.6).</p>
@@ -3181,22 +3181,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong open modulo agreement pada smaller dense open.</p>
+  <p>Pembaca mampu mendefinisikan pemetaan rasional sebagai morfisma pada tak kosong himpunan buka modulo agreement pada smaller dense himpunan buka.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Domain open; • Coordinates fractions; • Pembuktian ekuivalensi</p>
+  <p>• Domain himpunan buka; • Coordinates pecahan; • Pembuktian ekuivalensi</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk afin target, tupel fungsi rasional yang memenuhi relations di medan memberi pemetaan pada common penyebut open.</p>
+  <p>Untuk afin target, tupel fungsi rasional yang memenuhi relasi di medan memberi pemetaan pada common penyebut himpunan buka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Berhingga denominators hasil kali tak nol domain memastikan open tak kosong.</p>
+  <p>Berhingga denominators hasil kali tak nol domain memastikan himpunan buka tak kosong.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada kurva titik runcing C = V(y² − x³), pemetaan rasional G: C ⇢ A<sub>ℂ</sub>¹ diberikan oleh (U₁ = D<sub>C</sub>(x), (x, y) ↦ y/x) dan juga oleh (U₂ = D<sub>C</sub>(y), (x, y) ↦ x²/y). Pada irisan rapat U₁ ∩ U₂ = D<sub>C</sub>(xy), keduanya setuju karena y² = x³ ⟹ y/x = x²/y, sehingga keduanya mewakili kelas pemetaan rasional yang sama. Latihan: Tentukan dua wakil pada himpunan buka berbeda untuk pemetaan rasional G: V(x² + y² − 1) ⇢ A<sub>ℂ</sub>¹ yang mengirim (x, y) ↦ (1 − y)/x. (Kunci: Pada D(x) diberikan oleh (1 − y)/x, dan pada D(1 + y) oleh x/(1 + y), karena (1 − y)(1 + y) = 1 − y² = x² pada lingkaran.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Definisi morfisma pada open di sini via lokal fractions sebagaimana18B/C, bukan global polinomial pembatasan saja.</p>
+  <p>Definisi morfisma pada himpunan buka di sini via lokal pecahan sebagaimana18B/C, bukan global polinomial pembatasan saja.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-18B, B27-18C, B27-11B; Pemakai: B27-18E, B27-20C; Orientasi: tidak dinyatakan; Catatan: B27-18B,B27-18C,B27-11B. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 5 (§5.5); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.4) dan Bab 6 (§6.5–§6.6).</p>
@@ -3208,15 +3208,15 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Sama function medan lebih lemah dari sama afin gelanggang.</p>
+  <p><strong>Catatan:</strong> Sama fungsi medan lebih lemah dari sama afin gelanggang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global iso.</p>
+  <p>Pembaca mampu membuktikan titik runcing (cusp) dan garis birasional tanpa global isomorfisma.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Function medan; • Punctured himpunan buka; • Rasional invers</p>
+  <p>• Fungsi medan; • Punctured himpunan buka; • Rasional invers</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>k(t²,t³)=k(t) karena t=t³/t².</p>
@@ -3241,7 +3241,7 @@
 
   <p><strong>Fokus Bab:</strong> Sertifikat persamaan kurva dan karakteristik</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan k[x,y]/(xy−1)≅k[t,t⁻¹]. Pembaca mampu menolak iso k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit. Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi kuosien persamaan tak tereduksi. Pembaca mampu menghitung bentuk awal kuadratik kurva y²−x²(x+1) di titik asal. Pembaca mampu memverifikasi citra grafik t↦(t,t²,t³) dengan kernel(y−x²,z−x³).</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu membuktikan k[x,y]/(xy−1)≅k[t,t⁻¹]. Pembaca mampu menolak isomorfisma k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit. Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi persamaan kuosien tidak tereduksi. Pembaca mampu menghitung bentuk awal kuadratik kurva y²−x²(x+1) di titik asal. Pembaca mampu memverifikasi citra grafik t↦(t,t²,t³) dengan kernel(y−x²,z−x³).</p>
 
   <p><strong>Batas Bab:</strong> k tertutup secara aljabar; syarat karakteristik dinyatakan per contoh.</p>
 
@@ -3251,7 +3251,7 @@
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Inverse coordinate mengubah algebra global.</p>
+  <p><strong>Catatan:</strong> Invers koordinat mengubah aljabar global.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3265,7 +3265,7 @@
   <p>x↦t,y↦t⁻¹, invers t↦[x],t⁻¹↦[y].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Relation[x][y]=1 memberi algebra pemetaan invers; composites fix generators.</p>
+  <p>Relation[x][y]=1 memberi aljabar pemetaan invers; komposisi fix pembangkit.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk hiperbola H = V(xy − 1) ⊂ A<sub>ℂ</sub>², pemetaan ψ: ℂ[x, y] → ℂ[t, t⁻¹] dengan ψ(x) = t dan ψ(y) = t⁻¹ surjektif dengan kernel (xy − 1), karena setiap polinomial dalam x, y modulo (xy − 1) direduksi menjadi a(x) + b(y)y yang terpetakan tunggal ke polinomial Laurent. Latihan: Hitung citra dari x³y − 2xy² + 5 ∈ ℂ[x, y]/(xy − 1) dalam ℂ[t, t⁻¹]. (Kunci: t³·t⁻¹ − 2t·t⁻² + 5 = t² − 2t⁻¹ + 5.)</p>
@@ -3283,21 +3283,21 @@
 
   <p><strong>Peran:</strong> uji</p>
 
-  <p><strong>Catatan:</strong> Units memberi invarian selain zero divisors.</p>
+  <p><strong>Catatan:</strong> Unit memberi invarian selain nol divisors.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menolak iso k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit.</p>
+  <p>Pembaca mampu menolak isomorfisma k[t] dan k[t,t⁻¹] sebagai k-algebras melalui unit.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Unit polinomial; • Unit nonconstant; • Iso invarian</p>
+  <p>• Unit polinomial; • Unit nonconstant; • Isomorfisma invarian</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Units k[t] tepat k×; t unit Laurent tetapi bukan skalar.</p>
+  <p>Unit k[t] tepat k×; t unit Laurent tetapi bukan skalar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika k-aljabar iso dari Laurent ke polinomial, citra t skalar unit dan pemetaan tidak injective karena t−c tak nol.</p>
+  <p>Jika k-aljabar isomorfisma dari Laurent ke polinomial, citra t skalar unit dan pemetaan tidak injektif karena t−c tak nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Unit di ℂ[t] hanyalah elemen tak nol dari ℂ*, sedangkan di ℂ[t, t⁻¹] unsur t merupakan unit nonkonstan (inversnya t⁻¹), sehingga ℂ[t] ≇ ℂ[t, t⁻¹] sebagai ℂ-aljabar; akibatnya A<sub>ℂ</sub>¹ ≇ V(xy − 1). Latihan: Gunakan himpunan unit untuk memeriksa apakah V(x(y − 1) − 1) isomorfik dengan V(xy − 1) atas ℂ. (Kunci: Ya, perubahan koordinat u = x, v = y − 1 memberi ℂ[x, y]/(x(y − 1) − 1) ≅ ℂ[u, v]/(uv − 1) ≅ ℂ[t, t⁻¹].)</p>
@@ -3320,22 +3320,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi kuosien persamaan tak tereduksi.</p>
+  <p>Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi persamaan kuosien tidak tereduksi.</p>
 
   <h4>Poin bahasan</h4>
   <p>• Freshman identitas; • Radikal ideal; • Ideal lenyap</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Di char p,y^p−x^p=(y−x)^p.</p>
+  <p>Di karakteristik p,y^p−x^p=(y−x)^p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Underlying set garis; gelanggang koordinat klasik kuosien(y−x), bukan kuosien power.</p>
+  <p>Underlying himpunan garis; gelanggang koordinat klasik kuosien(y−x), bukan kuosien power.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Atas medan k = 𝔽<sub>p</sub>̄ berkarakteristik p > 0, identitas (y − x)<sup>p</sup> = y<sup>p</sup> − x<sup>p</sup> berlaku sehingga V(y<sup>p</sup> − x<sup>p</sup>) = V(y − x). Namun dalam gelanggang kuosien A = k[x, y]/(y<sup>p</sup> − x<sup>p</sup>), unsur z̄ = ȳ − x̄ ≠ 0 memenuhi z̄<sup>p</sup> = 0, sehingga A tak tereduksi dan berbeda dari gelanggang koordinat k[V(y − x)] ≅ k[x]. Latihan: Untuk p = 3, periksa nilai (ȳ − x̄)³ di 𝔽₃[x, y]/(y³ − x³). (Kunci: (ȳ − x̄)³ = ȳ³ − 3ȳ²x̄ + 3ȳx̄² − x̄³ = ȳ³ − x̄³ = 0, sedangkan ȳ − x̄ ≠ 0.)</p>
+  <p>Contoh: Atas medan k = 𝔽<sub>p</sub>̄ berkarakteristik p > 0, identitas (y − x)<sup>p</sup> = y<sup>p</sup> − x<sup>p</sup> berlaku sehingga V(y<sup>p</sup> − x<sup>p</sup>) = V(y − x). Namun dalam gelanggang kuosien A = k[x, y]/(y<sup>p</sup> − x<sup>p</sup>), unsur z̄ = ȳ − x̄ ≠ 0 memenuhi z̄<sup>p</sup> = 0, sehingga A tidak tereduksi (memuat unsur nilpoten) dan berbeda dari gelanggang koordinat k[V(y − x)] ≅ k[x]. Latihan: Untuk p = 3, periksa nilai (ȳ − x̄)³ di 𝔽₃[x, y]/(y³ − x³). (Kunci: (ȳ − x̄)³ = ȳ³ − 3ȳ²x̄ + 3ȳx̄² − x̄³ = ȳ³ − x̄³ = 0, sedangkan ȳ − x̄ ≠ 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>p prime karakteristik medan; Bab16 memakai ideal lenyap.</p>
+  <p>p prima karakteristik medan; Bab16 memakai ideal lenyap.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-03F, B27-16B, B24-10F; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B27-03F,B27-16B; B24-10F. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 3 (§3.3–§3.4) dan Bab 5 (§5.4); W. Fulton, Algebraic Curves (2008), Bab 2 (§2.2–§2.3) dan Bab 3 (§3.1).</p>
@@ -3358,10 +3358,10 @@
   <p>• Constant/linear terms; • Quadratic part; • Faktor linear</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Di char0, initial degree2 ialah y²−x²=(y−x)(y+x).</p>
+  <p>Di char0, awal degree2 ialah y²−x²=(y−x)(y+x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gradient origin0 sehingga singgung vector space k²; dua linear factors hanya singgung-cone directions, bukan dua komponen curve otomatis.</p>
+  <p>Gradient origin0 sehingga singgung vektor ruang k²; dua linear factors hanya singgung-cone directions, bukan dua komponen kurva otomatis.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk kurva simpul C = V(y² − x²(x + 1)) di titik asal (0, 0), ekspansi polinomialnya adalah (y² − x²) − x³. Bentuk awal derajat terendah ialah y² − x² = (y − x)(y + x) yang terfaktor menjadi dua garis singgung berbeda y = x dan y = −x, sehingga (0, 0) merupakan simpul (node). Latihan: Tentukan bentuk awal di titik asal dan klasifikasi titik asal untuk kurva V(y² − x² − x⁴) dan V(y² − x³). (Kunci: Pada y² − x² − x⁴, bentuk awalnya y² − x² = (y − x)(y + x) memberi dua arah singgung berbeda (simpul); pada y² − x³, bentuk awalnya y² memberi satu arah singgung berlipat dua (titik runcing).)</p>
@@ -3387,13 +3387,13 @@
   <p>Pembaca mampu memverifikasi citra grafik t↦(t,t²,t³) dengan kernel(y−x²,z−x³).</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Successive monic reduction; • Remainder k[x]; • Surjektivitas peta</p>
+  <p>• Successive monik reduction; • Remainder k[x]; • Surjektivitas peta</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurangi f oleh y−x² dan z−x³; remainder r(x), substitusi memberi r(t).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kernel tepat dua relations; kuosien k[t].</p>
+  <p>Kernel tepat dua relasi; kuosien k[t].</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk kubik terpilin Γ = {(t, t², t³) : t ∈ ℂ} ⊂ A<sub>ℂ</sub>³, pemetaan ψ: ℂ[x, y, z] → ℂ[t] (x ↦ t, y ↦ t², z ↦ t³) memiliki kernel J = (y − x², z − x³) karena pembagian bertahap oleh z − x³ lalu y − x² menyisakan polinomial dalam x saja; sehingga Γ = V(y − x², z − x³) dan I(Γ) = J. Latihan: Tentukan ideal lenyap I(C) untuk grafik kurva C = {(t, t², t⁴) : t ∈ ℂ} ⊂ A<sub>ℂ</sub>³ melalui metode substitusi yang sama. (Kunci: I(C) = (y − x², z − x⁴) = (y − x², z − y²).)</p>
@@ -3412,7 +3412,7 @@
 
   <p><strong>Fokus Bab:</strong> Penutup: audit medan, gelanggang dan peta</p>
 
-  <p><strong>Capaian Bab:</strong> Pembaca mampu memilah mana klaim perlu tertutup secara aljabar dan mana tidak. Pembaca mampu membandingkan parabola, dua sumbu dan titik runcing (cusp) melalui gelanggang. Pembaca mampu membedakan morfisma, bijective morfisma, iso dan pemetaan rasional. Pembaca mampu mengidentifikasi classical points dengan ideal maksimal aljabar koordinat tanpa menghapus nonmaximal primes. Pembaca mampu memeriksa sertifikat setiap klaim tanpa mengambil materi cabang lain.</p>
+  <p><strong>Capaian Bab:</strong> Pembaca mampu memilah mana klaim perlu tertutup secara aljabar dan mana tidak. Pembaca mampu membandingkan parabola, dua sumbu dan titik runcing (cusp) melalui gelanggang. Pembaca mampu membedakan morfisma, bijektif morfisma, isomorfisma dan pemetaan rasional. Pembaca mampu mengidentifikasi classical titik dengan ideal maksimal aljabar koordinat tanpa menghapus ideal prima tak maksimal. Pembaca mampu memeriksa sertifikat setiap klaim tanpa mengambil materi cabang lain.</p>
 
   <p><strong>Batas Bab:</strong> Classical afin geometry; no schemes, genus, projective geometry lengkap.</p>
 
@@ -3433,16 +3433,16 @@
   <p>• Easy inklusi; • Weak keberadaan; • Radikal equality; • Contoh penyangkal</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>J⊆I(V(J)) selalu; I(V(J))=√J memakai k algclosed berhingga variables.</p>
+  <p>J⊆I(V(J)) selalu; I(V(J))=√J memakai k algclosed berhingga peubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Minta proof chain5E→6C→7D dan contoh penyangkal real7E.</p>
+  <p>Minta bukti chain5E→6C→7D dan contoh penyangkal real7E.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Klaim "m<sub>a</sub> = (x₁ − a₁, …, x<sub>n</sub> − a<sub>n</sub>) maksimal" dan "I(X) radikal" berlaku untuk sembarang medan k (termasuk ℝ dan ℚ), sedangkan klaim "setiap ideal maksimal di k[x₁, …, x<sub>n</sub>] berbentuk m<sub>a</sub>" serta "I(V(J)) = √J" menuntut k tertutup secara aljabar (gagal untuk J = (x² + 1) di ℝ[x]). Latihan: Klasifikasikan mana pernyataan berikut yang tetap berlaku atas ℝ dan mana yang menuntut ℂ: (i) V(I) ∪ V(J) = V(IJ); (ii) V(J) = ∅ ⟹ 1 ∈ J. (Kunci: (i) berlaku atas sembarang medan termasuk ℝ; (ii) gagal atas ℝ, misal J = (x² + 1) ⊂ ℝ[x] memiliki V<sub>ℝ</sub>(J) = ∅ namun 1 ∉ J.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Proof lokal Zariski lema dan ACC disediakan; triangulasi teoretis kedua belum diklaim.</p>
+  <p>Bukti lokal Zariski lema dan ACC disediakan; triangulasi teoretis kedua belum diklaim.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-05E, B27-06C, B27-07D, B27-07E; Pemakai: B27-20E; Orientasi: tidak dinyatakan; Catatan: B27-05E,B27-06C,B27-07D,B27-07E. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.8) dan Bab 5 (§5.4–§5.5); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.2, §15.5).</p>
@@ -3462,7 +3462,7 @@
   <p>Pembaca mampu membandingkan parabola, dua sumbu dan titik runcing (cusp) melalui gelanggang.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Gelanggang domain; • Kurva yang teruraikan; • Bijective noniso</p>
+  <p>• Gelanggang domain; • Kurva yang teruraikan; • Bijektif noniso</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Parabola k[t]; dua sumbu k[x,y]/xy tereduksi bukan daerah integral; titik runcing (cusp) k[t²,t³] domain dengan normalization pemetaan noniso.</p>
@@ -3474,7 +3474,7 @@
   <p>Contoh: Perbandingan tiga kurva atas ℂ: parabola P = V(y − x²) memiliki ℂ[P] ≅ ℂ[t] (daerah integral, halus di setiap titik); dua sumbu S = V(xy) memiliki ℂ[S] = ℂ[x, y]/(xy) (tereduksi namun bukan daerah integral, singular di (0, 0)); titik runcing C = V(y² − x³) memiliki ℂ[C] ≅ ℂ[t², t³] (daerah integral, singular di (0, 0), birasional namun tak isomorfik dengan P). Latihan: Bandingkan ℂ[H] untuk hiperbola H = V(xy − 1) dengan ketiga kurva di atas dari segi daerah integral, kesingularan, dan isomorfisma ke A<sub>ℂ</sub>¹. (Kunci: ℂ[H] ≅ ℂ[t, t⁻¹] adalah daerah integral dan H halus di semua titik, tetapi H ≇ A<sub>ℂ</sub>¹ karena ℂ[H] memiliki unit tak konstan t.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menebak dari sketsa atau jumlah equations.</p>
+  <p>Tidak menebak dari sketsa atau jumlah persamaan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-14C, B27-08D, B27-15D, B27-16F; Pemakai: B27-20E; Orientasi: tidak dinyatakan; Catatan: B27-14C,B27-08D,B27-15D,B27-16F. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.8) dan Bab 5 (§5.4–§5.5); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.2, §15.5).</p>
@@ -3491,13 +3491,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan morfisma, bijective morfisma, iso dan pemetaan rasional.</p>
+  <p>Pembaca mampu membedakan morfisma, bijektif morfisma, isomorfisma dan pemetaan rasional.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Global functions; • Peta invers; • Dense domain</p>
+  <p>• Global fungsi; • Peta invers; • Dense domain</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Parametrisasi titik runcing (cusp) bijective morfisma noniso; reciprocal garis rasional non-global; parabola parametrisasi iso.</p>
+  <p>Parametrisasi titik runcing (cusp) bijektif morfisma noniso; kebalikan garis rasional non-global; parabola parametrisasi isomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tuliskan domain, codomain dan tarikan balik direction setiap pemetaan.</p>
@@ -3506,33 +3506,33 @@
   <p>Contoh: F(t) = (t, t²) adalah isomorfisma A<sub>ℂ</sub>¹ → P; G(t) = (t², t³) adalah morfisma bijektif A<sub>ℂ</sub>¹ → C namun bukan isomorfisma; H(x, y) = y/x adalah pemetaan rasional C ⇢ A<sub>ℂ</sub>¹ yang bukan morfisma global (gagal di (0, 0)); φ(t) = 1/t (φ(0)=0) bahkan bukan morfisma maupun pemetaan rasional yang terdefinisi di 0. Latihan: Klasifikasikan pemetaan F: A<sub>ℂ</sub>¹ → V(y² − x²(x + 1)) dengan F(t) = (t² − 1, t(t² − 1)) sebagai morfisma, bijeksi, isomorfisma, atau pemetaan birasional. (Kunci: F adalah morfisma dan ekuivalensi birasional, tetapi bukan bijeksi (sebab F(1) = F(−1) = (0, 0)) dan bukan isomorfisma.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak menyamakan function-medan iso dengan coordinate-gelanggang iso.</p>
+  <p>Tidak menyamakan fungsi-medan isomorfisma dengan koordinat-gelanggang isomorfisma.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B27-13A, B27-15D, B27-18D, B27-18E; Pemakai: B27-20E; Orientasi: tidak dinyatakan; Catatan: B27-13A,B27-15D,B27-18D,B27-18E. Sumber: D. A. Cox, J. Little, &amp; D. O'Shea, Ideals, Varieties, and Algorithms, Ed. 4 (2015), Bab 4 (§4.8) dan Bab 5 (§5.4–§5.5); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 15 (§15.2, §15.5).</p>
 
 </details>
   <details>
-  <summary><h3>D. Jembatan Spec dan points</h3></summary>
+  <summary><h3>D. Jembatan Spec dan titik</h3></summary>
   <p><strong>ID:</strong> B27-20D</p>
 
   <p><strong>Peran:</strong> inti</p>
 
-  <p><strong>Catatan:</strong> Classical points bukan seluruh prime spektrum.</p>
+  <p><strong>Catatan:</strong> Classical titik bukan seluruh prima spektrum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi classical points dengan ideal maksimal aljabar koordinat tanpa menghapus nonmaximal primes.</p>
+  <p>Pembaca mampu mengidentifikasi classical titik dengan ideal maksimal aljabar koordinat tanpa menghapus ideal prima tak maksimal.</p>
 
   <h4>Poin bahasan</h4>
-  <p>• Weak teorema; • Kuosien ideals; • Generic primes</p>
+  <p>• Weak teorema; • Kuosien ideals; • Generic ideal prima</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Max k[X] sesuai a∈X dari6C; Spec k[X] juga berisi nonmaximal primes, misalnya0 pada tak teruraikan positive-dimensional examples.</p>
+  <p>Max k[X] sesuai a∈X dari6C; Spec k[X] juga berisi ideal prima tak maksimal, misalnya0 pada tak teruraikan positive-dimensional examples.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada garis, prime0 generic di Spec tetapi bukan point tupel baru di A_k¹.</p>
+  <p>Pada garis, prime0 generic di Spec tetapi bukan titik tupel baru di A_k¹.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di ℂ[x, y], ideal maksimal m<sub>(1, 2)</sub> = (x − 1, y − 2) berkorespondensi dengan titik klasik (1, 2) ∈ A<sub>ℂ</sub>², sedangkan ideal prima tak maksimal p = (y − x²) berkorespondensi dengan kurva tak teruraikan P = V(y − x²) dalam perspektif Spec(ℂ[x, y]). Latihan: Bedakan makna geometris dari (x − 3, y + 1) dan (x − 3) di dalam ℂ[x, y]. (Kunci: (x − 3, y + 1) ideal maksimal yang mewakili titik klasik (3, −1), sedangkan (x − 3) ideal prima tak maksimal yang mewakili garis vertikal V(x − 3).)</p>
@@ -3564,7 +3564,7 @@
   <p>Jawaban final menyebut medan, ideal lenyap, gelanggang koordinat, pemetaan dan hipotesis yang dipakai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Minta saksi nilpoten atau penyebut bila claim membedakan set dan gelanggang.</p>
+  <p>Minta saksi nilpoten atau penyebut bila claim membedakan himpunan dan gelanggang.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Audit menyeluruh atas klaim "V<sub>ℂ</sub>(y² − x³) ≇ A<sub>ℂ</sub>¹" merangkai sertifikat: (1) definisi gelanggang koordinat ℂ[C] ≅ ℂ[t², t³] (Bab 15); (2) ketidak-surjektifan tarikan balik ℂ[t², t³] ↪ ℂ[t] atau perbedaan dimensi ruang singgung di (0, 0) yaitu dim T<sub>(0,0)</sub>C = 2 ≠ 1 (Bab 16); tanpa memakai skema atau kurva eliptik Buku 36. Latihan: Susun tiga sertifikat berurutan untuk membuktikan V<sub>ℂ</sub>(xy − 1) tak teruraikan, halus, dan tidak isomorfik dengan A<sub>ℂ</sub>¹. (Kunci: (1) ℂ[V(xy − 1)] ≅ ℂ[t, t⁻¹] daerah integral ⟹ tak teruraikan; (2) ∇(xy − 1) = (y, x) ≠ (0, 0) pada xy = 1 ⟹ halus di semua titik; (3) t unit nonkonstan di ℂ[t, t⁻¹] ⟹ ≇ ℂ[t] sehingga ≇ A<sub>ℂ</sub>¹.)</p>
