@@ -753,15 +753,15 @@
 </details>
 <details>
 <summary><h3>F. Kasus batas: permukaan dengan titik terisolasi dan permukaan datar</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pengenalan permukaan grafik khusus berupa bidang datar dan belahan bola berbatas akar.</p>
+<p><strong>Catatan:</strong> Memeriksa pengenalan permukaan grafik khusus berupa bidang datar dan permukaan yang menyusut menjadi satu titik terisolasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membedakan permukaan yang memiliki titik terisolasi dari permukaan datar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Permukaan datar sebagai fungsi linear dua peubah</li>
-<li>Titik terisolasi pada permukaan</li>
-<li>Contoh z = 2x + 3y dan z = √(1 − x² − y²)</li>
+<li>Permukaan datar sebagai grafik fungsi linear dua peubah</li>
+<li>Titik terisolasi pada permukaan akibat syarat akar kuadrat</li>
+<li>Contoh z = 2x + 3y dan z = √(−x² − y²)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Permukaan datar (bidang z = ax + by + c) terdefinisi di seluruh R², sedangkan titik terisolasi muncul saat syarat akar hanya dipenuhi satu pasangan (x, y) tunggal.</p>
@@ -1577,7 +1577,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas permukaan bagian bola yang terpotong.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bola Bab 2 dan penampang Bab 6; irisan bidang miring umum dibahas pada Bab 15 setelah jarak bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bola Bab 2 dan penampang Bab 6; luas dan tali busur lingkaran potong bola oleh bidang datar dibahas lebih lanjut pada Bab 15, sedangkan jarak titik ke bidang miring umum dibahas pada Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengurangkan jarak dari jari-jari secara langsung, padahal hubungannya melalui kuadrat.</p>
 </details>
@@ -2637,7 +2637,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang memanjang searah garis miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari silinder Bab 7 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari silinder Bab 7 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar silinder sebagai kurva datar karena peubah yang hilang dianggap nol.</p>
 </details>
