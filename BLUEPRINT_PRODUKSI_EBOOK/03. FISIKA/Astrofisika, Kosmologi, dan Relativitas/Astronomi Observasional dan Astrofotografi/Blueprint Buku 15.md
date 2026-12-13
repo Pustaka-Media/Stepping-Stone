@@ -1,5146 +1,621 @@
 <h1>Pengolahan Data Astronomi: Dari RAW ke Katalog</h1>
-
 <h2>Daftar Bab Buku 15</h2>
-
-<p><strong>Batas Cakupan:</strong> Alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; fotometri diferensial; koreksi aberasi dan noise; software pengantar (AstroImageJ, PixInsight, IRAF sekilas); ekspor katalog (RA, Dec, mag); prinsip reproducibility; etika data publik ESO/MAST. TIDAK membahas fisika sensor (milik Buku 11 (Astrofisika, Kosmologi, dan Relativitas)), dan tidak membahas metode statistik untuk memodelkan kurva cahaya (bidang 01 MATEMATIKA)</p>
-
+<p><strong>Batas Cakupan:</strong> Alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; fotometri diferensial; koreksi aberasi dan noise; software pengantar (AstroImageJ, PixInsight, IRAF sekilas); ekspor katalog (RA, Dec, mag); prinsip reproducibility; etika data publik ESO/MAST. TIDAK membahas fisika sensor (milik Buku 11 (Astrofisika, Kosmologi, dan Relativitas)), dan tidak membahas metode statistik untuk memodelkan kurva cahaya (bidang 01 MATEMATIKA).</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: pengolahan Data Astronomi: Dari RAW ke Katalog untuk dipakai pada bab berikutnya, "Bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Peta Alur Pengolahan Data Astronomi: Dari FITS Mentah ke Katalog Sains</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka memetakan arsitektur lengkap pengolahan data astronomi dari berkas FITS mentah (RAW) hingga katalog sains (RA, Dec, magnitudo), mencakup anatomi HDU, kata kunci header, orientasi sumbu piksel, dan garis demarkasi terhadap Buku 11 serta Bidang 01.</p>
+<details>
+<summary><h3>A. Anatomi Berkas FITS, HDU, dan Konvensi Data Numerik</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan HDU primer dan ekstensi pada FITS serta mengonversi ADU mentah memakai BSCALE dan BZERO.</p><h4>Poin bahasan</h4><ul><li>Blok FITS: 2.880 byte</li><li>Primary HDU vs Image Extension vs Binary Table</li><li>Makna BITPIX, NAXIS, BSCALE, BZERO pada citra mentah</li></ul><h4>Definisi &amp; notasi</h4><p>FITS (Flexible Image Transport System) memuat satu atau lebih HDU, masing-masing berisi header ASCII (kartu 80 karakter) dan larik data biner. Nilai fisik piksel P dihitung dari nilai tersimpan Q dengan skala BSCALE dan offset BZERO (BSCALE &ne; 0).</p><h4>Rumus &amp; prosedur</h4><p>P = BZERO + BSCALE &times; Q, dengan BSCALE &gt; 0 untuk peta intensitas baku. Ukuran larik piksel dalam byte adalah N_byte = (|BITPIX| / 8) &times; NAXIS1 &times; NAXIS2, dengan NAXIS1 &gt; 0 dan NAXIS2 &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra kamera 16-bit bertipe integer bertanda (BITPIX = 16, NAXIS1 = 4096, NAXIS2 = 4096) menyimpan Q = -12.400 dengan BZERO = 32768 dan BSCALE = 1. Nilai fisik ADU adalah P = 32768 + 1 &times; (-12400) = 20368 ADU. Ukuran data murni = (16/8) &times; 4096 &times; 4096 = 33.554.432 byte (32 MiB), memerlukan 11.651 blok 2.880 byte.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung nilai fisik P dan ukuran byte data jika Q = 5.120, BZERO = 32768, BSCALE = 1, BITPIX = 16, NAXIS1 = 2048, dan NAXIS2 = 2048.</li><li><strong>Latihan mengubah:</strong> Jika kamera dikonfigurasi ke BITPIX = -32 (float 32-bit, BZERO = 0, BSCALE = 1), bandingkan kebutuhan ruang penyimpanan per bingkai untuk ukuran piksel sama.</li></ul><h4>Batas Cakupan</h4><p>Membahas struktur FITS dan pembacaan ADU, bukan desain elektronik ADC atau fisika pengumpulan muatan sensor (Buku 11).</p><h4>Keterkaitan</h4><p>Pemahaman HDU dan BSCALE/BZERO wajib sebelum membaca metadata waktu dan koordinat di subbab 1B.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 2: Bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pada akhir subbab, pembaca sanggup membedakan alur pengolahan: kalibrasi bias/dark/flat dari registrasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alur pengolahan: kalibrasi bias/dark/flat dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur pengolahan: kalibrasi bias/dark/flat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok kegagalan model alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur pengolahan: kalibrasi bias/dark/flat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur pengolahan: kalibrasi bias/dark/flat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Metadata Header FITS: Waktu, Filter, dan Parameter Paparan</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengekstrak dan memverifikasi kata kunci header kritis (DATE-OBS, EXPTIME, FILTER, GAIN, RDNOISE) untuk mengelompokkan bingkai kalibrasi dan sains otomatis.</p><h4>Poin bahasan</h4><ul><li>Waktu UTC ISO-8601 pada DATE-OBS dan MJD-OBS</li><li>Tipe bingkai via IMAGETYP: BIAS, DARK, FLAT, LIGHT</li><li>Verifikasi GAIN (e-/ADU) dan RDNOISE (e-)</li></ul><h4>Definisi &amp; notasi</h4><p>Header FITS menyimpan metadata observasi sebagai pasangan kata kunci-nilai. EXPTIME ialah lama paparan dalam detik (&gt; 0 untuk DARK/FLAT/LIGHT, 0 untuk BIAS). GAIN (g &gt; 0) mengonversi ADU ke elektron (e-).</p><h4>Rumus &amp; prosedur</h4><p>Konversi sinyal dari ADU ke elektron adalah S_e = g &times; S_ADU (dengan g &gt; 0). Titik tengah paparan dalam Modified Julian Date (MJD) adalah MJD_mid = MJD_obs + (EXPTIME / 86400) / 2.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra sains memiliki DATE-OBS = '2026-08-14T18:20:00', MJD-OBS = 61266.763889, EXPTIME = 120 s, dan GAIN = 0,75 e-/ADU. Titik tengah paparan adalah MJD_mid = 61266.763889 + (120 / 86400) / 2 = 61266.763889 + 0,000694 = 61266.764583. Jika piksel bintang puncak terbaca 40.000 ADU, jumlah elektronnya adalah 0,75 &times; 40.000 = 30.000 e-.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung MJD_mid dan jumlah elektron untuk bingkai dengan MJD-OBS = 61300.500000, EXPTIME = 300 s, GAIN = 1,4 e-/ADU, dan pembacaan piksel 25.000 ADU.</li><li><strong>Latihan mengubah:</strong> Ubah EXPTIME menjadi 30 s pada pengamatan bintang cepat dan jelaskan dampak kesalahan pembacaan titik tengah paparan terhadap penandaan fase.</li></ul><h4>Batas Cakupan</h4><p>Membahas pembacaan dan validasi header FITS, bukan kalibrasi jam atomik GPS atau relativitas waktu (cabang Kosmologi/Relativitas).</p><h4>Keterkaitan</h4><p>Header tervalidasi dipakai untuk menyusun alur kalibrasi berurutan di subbab 1C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag); Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata; Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag); Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspor katalog (RA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok hubungan dasar ekspor katalog (RA pada subbab ini</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspor katalog (RA, Dec, mag) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ke depan, hasilnya diteruskan ke "Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspor katalog (RA, Dec, mag) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ekspor katalog (RA dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ekspor katalog (RA, Dec, mag), kekeliruan khas pembaca adalah tertukar antara ekspor katalog (RA dan mag), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok kegagalan model ekspor katalog (RA pada subbab ini</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — ekspor katalog (RA; mag) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekspor katalog (RA, Dec, mag) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspor katalog (RA dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — ekspor katalog (RA; mag) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dengan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ekspor katalog (RA, Dec, mag), kekeliruan khas pembaca adalah tertukar antara ekspor katalog (RA dan mag), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekspor katalog (RA dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspor katalog (RA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ekspor katalog (RA dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ekspor katalog (RA, Dec, mag), kekeliruan khas pembaca adalah tertukar antara ekspor katalog (RA dan mag), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspor katalog (RA dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada ekspor katalog (RA, Dec, mag) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>C. Urutan Kanonik Alur Reduksi Data: Dari RAW ke Katalog</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun diagram alir pengolahan data astronomi yang benar secara matematis, dari citra mentah hingga ekspor katalog.</p><h4>Poin bahasan</h4><ul><li>Urutan wajib: Overscan/Bias &rarr; Dark &rarr; Flat-Field &rarr; Pembersihan Artefak</li><li>Tahap spasial: Astrometri WCS &rarr; Registrasi &rarr; Stacking</li><li>Ekstraksi: Fotometri/Astrometri &rarr; Kontrol Mutu &rarr; Katalog</li></ul><h4>Definisi &amp; notasi</h4><p>Reduksi citra (image reduction) mentransformasi citra mentah R(x,y) berurutan menjadi citra terkalibrasi C(x,y), sebanding dengan fluks foton langit sebenarnya. Operasinya tidak komutatif: bias aditif, sedangkan flat multiplikatif.</p><h4>Rumus &amp; prosedur</h4><p>Persamaan reduksi baku adalah C(x,y) = [R(x,y) - B(x,y) - D(x,y,t)] / F_norm(x,y), dengan F_norm(x,y) &gt; 0 di seluruh area aktif detektor dan t &ge; 0 adalah waktu paparan.</p><h4>Contoh &amp; latihan</h4><p>Misalkan pada piksel (500, 500) terbaca R = 12.500 ADU, Master Bias B = 1.000 ADU, Master Dark terskala D = 50 ADU, dan Master Flat ternormalisasi F_norm = 0,92. Maka C = (12.500 - 1.000 - 50) / 0,92 = 11.450 / 0,92 = 12.445,65 ADU. Jika seseorang salah membagi flat sebelum mengurangi bias, hasilnya (12.500/0,92) - 1.050 = 12.536,96 ADU, menghasilkan galat sistematis +91,31 ADU (+0,73%).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung C(x,y) jika R = 8.400 ADU, B = 950 ADU, D = 35 ADU, dan F_norm = 1,05; hitung pula galat jika flat dibagi lebih dulu.</li><li><strong>Latihan mengubah:</strong> Simulasikan kasus F_norm = 0,75 di sudut vignetting dan tunjukkan mengapa kesalahan urutan menghasilkan gradien latar buatan.</li></ul><h4>Batas Cakupan</h4><p>Memetakan alur logis dan persamaan reduksi makro; pembuatan tiap master frame dibahas di Bab 3 hingga Bab 5.</p><h4>Keterkaitan</h4><p>Persamaan C(x,y) menghubungkan kalibrasi fotometrik awal dengan registrasi spasial di Bab 8 dan fotometri di Bab 11.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag); Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah; Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag); Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Pada akhir subbab, pembaca sanggup membedakan ekspor katalog (RA dari mag) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok hubungan dasar ekspor katalog (RA pada subbab ini</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Ruang subbab berikutnya ("Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspor katalog (RA, Dec, mag) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Ke depan, hasilnya diteruskan ke "Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspor katalog (RA, Dec, mag) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ekspor katalog (RA dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspor katalog (RA, Dec, mag) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ekspor katalog (RA dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dimensi hitung terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Pada akhir subbab, pembaca sanggup membedakan ekspor katalog (RA dari mag) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ekspor katalog (RA dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekspor katalog (RA, Dec, mag) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspor katalog (RA dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — ekspor katalog (RA; mag) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekspor katalog (RA dalam pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar ekspor katalog (RA, Dec, mag) untuk dipakai pada bab berikutnya, "Pendalaman: etika data publik ESO/MAST". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Konvensi Orientasi Piksel, Sistem Koordinat Citra, dan Skala Pelat</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyelaraskan koordinat piksel FITS (1-based) dengan Python/NumPy (0-based) serta menghitung skala pelat (plate scale) instrumen.</p><h4>Poin bahasan</h4><ul><li>Indeks piksel FITS (1,1 di pusat kiri-bawah) vs NumPy (0,0)</li><li>Panjang fokus dan ukuran piksel menentukan skala pelat</li><li>Dampak binning N &times; N pada skala pelat dan SNR per piksel</li></ul><h4>Definisi &amp; notasi</h4><p>Skala pelat p (detik busur per piksel, arcsec/px) menyatakan sudut langit yang dipetakan satu piksel detektor berukuran fisik d_px (&mu;m) pada panjang fokus efektif f (mm).</p><h4>Rumus &amp; prosedur</h4><p>p = 206,265 &times; (d_px / f), dengan f &gt; 0 dan d_px &gt; 0 (dalam satuan konsisten, misalnya d_px dalam &mu;m dan f dalam mm karena 206.265 arcsec/rad &times; 10^-3 mm/&mu;m = 206,265). Untuk binning b &times; b (b &ge; 1), p_bin = b &times; p.</p><h4>Contoh &amp; latihan</h4><p>Sebuah teleskop dengan panjang fokus f = 1.600 mm dipasangi kamera dengan piksel d_px = 3,76 &mu;m pada mode 1&times;1. Skala pelat p = 206,265 &times; (3,76 / 1.600) = 0,4847 arcsec/px. Jika dipakai binning 2&times;2, skala pelat menjadi p_bin = 2 &times; 0,4847 = 0,9694 arcsec/px. Bintang berjarak sudut 14,54 arcsec di langit akan terpisah sejauh 14,54 / 0,9694 = 15,0 piksel pada citra 2&times;2.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung skala pelat (1&times;1 dan 2&times;2) untuk teleskop f = 1.000 mm dengan ukuran piksel d_px = 4,63 &mu;m.</li><li><strong>Latihan mengubah:</strong> Tentukan binning maksimum yang masih aman agar bintang dengan FWHM seeing 2,4 arcsec tetap tersampel minimal 2,5 piksel per FWHM.</li></ul><h4>Batas Cakupan</h4><p>Tidak membahas desain optik cermin atau teori aberasi Seidel mendalam; dampak PSF dibahas di Bab 10.</p><h4>Keterkaitan</h4><p>Skala pelat penting untuk kalibrasi astrometri WCS di Bab 7 dan menentukan radius apertur fotometri di Bab 11.</p>
+<p><strong>Sumber:</strong> Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Pendalaman: etika data publik ESO/MAST</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini; Mekanisme etika data publik ESO/MAST langkah demi langkah; Bukti, data, dan contoh pendukung etika data publik ESO/MAST; Batas keabsahan dan kegagalan model etika data publik ESO/MAST. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: etika data publik ESO/MAST sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian etika data publik ESO/MAST dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: etika data publik ESO/MAST. Ruang subbab berikutnya ("Mekanisme etika data publik ESO/MAST langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, etika data publik ESO/MAST meletakkan bekal bagi seluruh rangkaian pendalaman: etika data publik ESO/MAST. Ke depan, hasilnya diteruskan ke "Mekanisme etika data publik ESO/MAST langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme etika data publik ESO/MAST langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme etika data publik ESO/MAST langkah demi langkah dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: etika data publik ESO/MAST dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada etika data publik ESO/MAST bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal etika data publik ESO/MAST dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: etika data publik ESO/MAST diambil kasus yang memuat etika data publik ESO/MAST, lalu etika data publik ESO/MAST dikerjakan mengikuti pakem kurva rotasi galaksi yang datar menuntut halo materi gelap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data etika data publik ESO/MAST dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga etika data publik ESO/MAST harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: etika data publik ESO/MAST. Ruang subbab sebelumnya ("Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan pendalaman: etika data publik ESO/MAST dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada etika data publik ESO/MAST, kekeliruan khas pembaca adalah tertukar antara etika data publik ESO/MAST dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: etika data publik ESO/MAST. Ruang subbab sebelumnya ("Mekanisme etika data publik ESO/MAST langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme etika data publik ESO/MAST langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Pokok kegagalan model etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (etika data publik ESO/MAST) diurai lebih dulu, sebab kekeliruan pada pendalaman: etika data publik ESO/MAST umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: etika data publik ESO/MAST. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan etika data publik ESO/MAST dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (etika data publik ESO/MAST) diurai lebih dulu, sebab kekeliruan pada pendalaman: etika data publik ESO/MAST umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: etika data publik ESO/MAST. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model etika data publik ESO/MAST") dan subbab berikutnya ("Sintesis sementara mengenai etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada etika data publik ESO/MAST rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: etika data publik ESO/MAST. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian pendalaman: etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai etika data publik ESO/MAST dalam pendalaman: etika data publik ESO/MAST</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — etika data publik ESO/MAST — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: etika data publik ESO/MAST. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: etika data publik ESO/MAST. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: etika data publik ESO/MAST untuk dipakai pada bab berikutnya, "Keterkaitan fotometri diferensial dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Garis Demarkasi Cakupan: Reduksi Data vs Fisika Sensor dan Pemodelan Kurva Cahaya</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan tugas praktisi pengolahan data (RAW ke katalog) dari fisika detektor (Buku 11) dan inferensi statistik lanjutan (Bidang 01).</p><h4>Poin bahasan</h4><ul><li>Masukan Buku 11: gain, read noise, dark current, kapasitas sumur penuh</li><li>Keluaran Buku 15: katalog bersih (RA, Dec, mag, mag_err, flag)</li><li>Serah terima ke Bidang 01 untuk pemodelan deret waktu/kurva cahaya</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam produksi buku, Buku 15 mengolah berkas FITS mentah dan parameter karakterisasi kamera menjadi katalog terkalibrasi beserta ketidakpastiannya, tanpa membahas fisika pita terlarang semikonduktor atau model regresi/MCMC kurva cahaya.</p><h4>Rumus &amp; prosedur</h4><p>Anggaran ketidakpastian minimum katalog pada keluaran Buku 15 memenuhi &sigma;_total = sqrt(&sigma;_fot^2 + &sigma;_zp^2), dengan &sigma;_fot &gt; 0 (ralat fotometri) dan &sigma;_zp &ge; 0 (ralat titik nol).</p><h4>Contoh &amp; latihan</h4><p>Sebuah pengukuran menghasilkan ralat fotometri diferensial &sigma;_fot = 0,012 mag dan ralat titik nol kalibrasi terhadap katalog referensi &sigma;_zp = 0,016 mag. Maka ketidakpastian total yang dilaporkan dalam kolom mag_err katalog adalah &sigma;_total = sqrt(0,012^2 + 0,016^2) = sqrt(0,000144 + 0,000256) = sqrt(0,000400) = 0,020 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_total untuk katalog jika &sigma;_fot = 0,009 mag dan &sigma;_zp = 0,012 mag.</li><li><strong>Latihan mengubah:</strong> Jika sebuah bintang terukur pada katalog hanya dipakai untuk fotometri diferensial relatif terhadap bintang pembanding di medan sama (&sigma;_zp diabaikan = 0), hitung ulang &sigma;_total dan jelaskan konsekuensinya.</li></ul><h4>Batas Cakupan</h4><p>Menegaskan cakupan Buku 15 agar tidak tumpang tindih dengan Buku 11 atau Bidang 01 Matematika.</p><h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar analisis statistik piksel serta persamaan SNR observasional di Bab 2.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 1.</p>
 </details>
-
-<details>
-<summary><h2>Bab 6: Keterkaitan fotometri diferensial dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian fotometri diferensial dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fotometri diferensial; Bukti, data, dan contoh pendukung fotometri diferensial; Penerapan fotometri diferensial pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan fotometri diferensial dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fotometri diferensial dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotometri diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fotometri diferensial dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotometri diferensial sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — fotometri diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fotometri diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotometri diferensial diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotometri diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotometri diferensial dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada fotometri diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotometri diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotometri diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotometri diferensial meletakkan bekal bagi seluruh rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fotometri diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotometri diferensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fotometri diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fotometri diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar fotometri diferensial pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; dimensi hitung terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotometri diferensial, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Pembaca dikenalkan pada kosakata pokoknya — fotometri diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fotometri diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotometri diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotometri diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan fotometri diferensial dengan bahasan lain di buku ini yang memuat fotometri diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada fotometri diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotometri diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotometri diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian fotometri diferensial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fotometri diferensial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fotometri diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotometri diferensial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung fotometri diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotometri diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fotometri diferensial pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotometri diferensial dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (fotometri diferensial) diurai lebih dulu, sebab kekeliruan pada keterkaitan fotometri diferensial dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotometri diferensial bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotometri diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fotometri diferensial dengan bahasan lain di buku ini diambil kasus yang memuat fotometri diferensial, lalu fotometri diferensial dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotometri diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotometri diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fotometri diferensial") dan subbab berikutnya ("Penerapan fotometri diferensial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fotometri diferensial" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fotometri diferensial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan fotometri diferensial dengan bahasan lain di buku ini dengan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan fotometri diferensial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotometri diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fotometri diferensial pada kasus nyata dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotometri diferensial sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — fotometri diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fotometri diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotometri diferensial diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotometri diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotometri diferensial dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada fotometri diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotometri diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotometri diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fotometri diferensial") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fotometri diferensial" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fotometri diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotometri diferensial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fotometri diferensial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fotometri diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotometri diferensial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fotometri diferensial dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotometri diferensial, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — fotometri diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fotometri diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotometri diferensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotometri diferensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan fotometri diferensial dengan bahasan lain di buku ini yang memuat fotometri diferensial: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik diterapkan pada fotometri diferensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotometri diferensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotometri diferensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan fotometri diferensial pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fotometri diferensial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotometri diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fotometri diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotometri diferensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotometri diferensial dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotometri diferensial sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — fotometri diferensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotometri diferensial diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotometri diferensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotometri diferensial dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada fotometri diferensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotometri diferensial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotometri diferensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fotometri diferensial") dan subbab berikutnya ("Sintesis sementara mengenai fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fotometri diferensial" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotometri diferensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotometri diferensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai fotometri diferensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotometri diferensial secara tepat dalam rangkaian keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fotometri diferensial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotometri diferensial dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotometri diferensial dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — fotometri diferensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fotometri diferensial dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotometri diferensial bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotometri diferensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fotometri diferensial dengan bahasan lain di buku ini diambil kasus yang memuat fotometri diferensial, lalu fotometri diferensial dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotometri diferensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotometri diferensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan fotometri diferensial dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fotometri diferensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fotometri diferensial" sebagai bekal masuk; tanpa bekal itu, fotometri diferensial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan fotometri diferensial dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan keterkaitan fotometri diferensial dengan bahasan lain di buku ini dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas); Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas); Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian software pengantar (AstroImageJ dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok software pengantar (AstroImageJ tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok hubungan dasar software pengantar (AstroImageJ pada subbab ini</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus software pengantar (AstroImageJ dari awal sampai akhir: rumusan soal, penerapan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data software pengantar (AstroImageJ yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil software pengantar (AstroImageJ dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung software pengantar (AstroImageJ pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus software pengantar (AstroImageJ dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data software pengantar (AstroImageJ yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan software pengantar (AstroImageJ dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus software pengantar (AstroImageJ dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data software pengantar (AstroImageJ yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai software pengantar (AstroImageJ — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait software pengantar (AstroImageJ dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil software pengantar (AstroImageJ dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok software pengantar (AstroImageJ tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai software pengantar (AstroImageJ dalam perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem kurva rotasi galaksi yang datar menuntut halo materi gelap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Statistik Piksel, Derau Citra, dan Persamaan SNR Observasional</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perilaku statistik nilai piksel pada citra astronomi, meliputi distribusi Poisson foton, penggunaan parameter derau baca dan arus gelap dalam anggaran derau, serta batas linearitas/saturasi ADU untuk mencegah data korup masuk ke katalog.</p>
+<details>
+<summary><h3>A. Distribusi Poisson Foton dan Statistik Tembakan (Shot Noise)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung derau tembakan foton dari sinyal bintang dan latar langit dalam elektron, serta membedakannya dari ADU mentah.</p><h4>Poin bahasan</h4><ul><li>Statistik Poisson berlaku pada elektron, bukan langsung ADU</li><li>Varians terkait rerata sinyal foton</li><li>GAIN memulihkan skala statistik sebenarnya</li></ul><h4>Definisi &amp; notasi</h4><p>Kedatangan foton objek astronomi dan latar langit mengikuti Poisson dengan rerata N_e elektron. Simpangan baku derau tembakan (shot noise) ialah &sigma;_shot = sqrt(N_e) elektron, untuk N_e &ge; 0.</p><h4>Rumus &amp; prosedur</h4><p>Jika sinyal terukur adalah S_ADU (setelah dikurangi bias) dan gain adalah g &gt; 0 (e-/ADU), maka N_e = g &times; S_ADU, dan &sigma;_shot(e-) = sqrt(g &times; S_ADU), sehingga dalam ADU adalah &sigma;_shot(ADU) = sqrt(S_ADU / g).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang menghasilkan fluks bersih 25.000 ADU dalam apertur pada kamera dengan gain g = 1,6 e-/ADU. Jumlah elektron sebenarnya adalah N_e = 1,6 &times; 25.000 = 40.000 e-. Derau tembakan adalah &sigma;_shot = sqrt(40.000) = 200 e-, atau setara 200 / 1,6 = 125 ADU. Jika seseorang keliru menghitung sqrt(25.000) = 158,11 ADU tanpa gain, derau akan ditaksir terlalu tinggi sebesar 26,5%.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung N_e dan &sigma;_shot (dalam elektron dan ADU) untuk fluks bersih S_ADU = 18.000 ADU dengan gain g = 0,8 e-/ADU.</li><li><strong>Latihan mengubah:</strong> Bandingkan &sigma;_shot dalam ADU antara kamera ber-gain 0,5 e-/ADU dan 2,0 e-/ADU untuk jumlah elektron sama N_e = 10.000 e-.</li></ul><h4>Batas Cakupan</h4><p>Membahas statistik hitungan elektron dalam pengolahan data, bukan teori mekanika kuantum fotoelektron (Buku 11).</p><h4>Keterkaitan</h4><p>Statistik shot noise menjadi suku utama persamaan SNR observasional penuh di subbab 2C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 3; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 2.</p>
 </details>
-
 <details>
-<summary><h2>Bab 8: Sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah; Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata; Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas); Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok software pengantar (AstroImageJ tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme software pengantar (AstroImageJ dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab berikutnya ("Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ke depan, hasilnya diteruskan ke "Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), kekeliruan khas pembaca adalah tertukar antara software pengantar (AstroImageJ dan pixInsight, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil software pengantar (AstroImageJ dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan software pengantar (AstroImageJ dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai software pengantar (AstroImageJ — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai software pengantar (AstroImageJ dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), kekeliruan khas pembaca adalah tertukar antara software pengantar (AstroImageJ dan pixInsight, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan software pengantar (AstroImageJ dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), kekeliruan khas pembaca adalah tertukar antara software pengantar (AstroImageJ dan pixInsight, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok software pengantar (AstroImageJ tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam software pengantar (AstroImageJ dalam sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) untuk dipakai pada bab berikutnya, "Mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Derau Baca, Latar Langit, dan Parameter Arus Gelap dalam Anggaran Data</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menggabungkan derau per piksel (read noise, sky background, dark current) untuk menentukan rezim read-noise-limited atau sky-limited.</p><h4>Poin bahasan</h4><ul><li>Varians total per piksel (elektron kuadrat)</li><li>Kriteria sky-limited untuk lama paparan minimum</li><li>Dampak n_pix apertur pada akumulasi derau</li></ul><h4>Definisi &amp; notasi</h4><p>Tiap piksel memiliki varians dari tiga sumber independen: kuadrat derau baca R_N^2 (e-^2), sinyal latar langit S_sky (e-/px), dan sinyal arus gelap D (e-/px). Semua dihitung dalam elektron agar dapat dijumlahkan secara kuadratik.</p><h4>Rumus &amp; prosedur</h4><p>Varians per piksel: &sigma;_px^2 = S_sky + D + R_N^2 (dengan S_sky &ge; 0, D &ge; 0, R_N &ge; 0). Syarat rezim sky-limited dicapai saat S_sky &ge; 4 &times; R_N^2 (derau langit minimal dua kali lipat derau baca).</p><h4>Contoh &amp; latihan</h4><p>Sebuah kamera memiliki R_N = 5 e-, laju latar langit 1,2 e-/px/s, dan arus gelap 0,02 e-/px/s. Pada paparan t = 60 s, S_sky = 72 e-/px dan D = 1,2 e-/px. Varians per piksel adalah &sigma;_px^2 = 72 + 1,2 + 25 = 98,2 e-^2, sehingga &sigma;_px = 9,91 e-. Karena S_sky = 72 &lt; 4 &times; 25 = 100, citra belum sepenuhnya sky-limited; batas paparan minimum untuk sky-limited adalah t_min = 100 / 1,2 = 83,3 s.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_px dan t_min untuk kondisi sky-limited jika R_N = 3,5 e-, laju langit = 0,9 e-/px/s, D = 0,01 e-/px/s, dan t = 45 s.</li><li><strong>Latihan mengubah:</strong> Jika pengamat berpindah ke filter sempit H-alpha sehingga laju langit turun 10 kali lipat menjadi 0,09 e-/px/s, hitung lama paparan baru agar tetap sky-limited.</li></ul><h4>Batas Cakupan</h4><p>R_N dan D menjadi masukan dari header/karakterisasi kamera; fisika perangkap silikon tidak dimodelkan.</p><h4>Keterkaitan</h4><p>Anggaran varians per piksel digabungkan dengan sinyal target N_* di subbab 2C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui bukti, data, dan contoh pendukung alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata; Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab berikutnya ("Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking meletakkan bekal bagi seluruh rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ke depan, hasilnya diteruskan ke "Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pada akhir subbab, pembaca sanggup membedakan alur pengolahan: kalibrasi bias/dark/flat dari registrasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan alur pengolahan: kalibrasi bias/dark/flat dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok kegagalan model alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur pengolahan: kalibrasi bias/dark/flat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang prinsip reproducibility". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>C. Persamaan SNR CCD/CMOS Lengkap dan Estimasi Ralat Magnitudo</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan persamaan Signal-to-Noise Ratio (SNR) observasional penuh dan mengubahnya menjadi perkiraan ralat fotometri dalam magnitudo.</p><h4>Poin bahasan</h4><ul><li>Persamaan SNR dengan n_pix dan n_B (piksel anulus langit)</li><li>Konversi SNR ke ketidakpastian magnitudo &sigma;_m</li><li>Dampak ukuran n_B pada derau latar</li></ul><h4>Definisi &amp; notasi</h4><p>SNR sumber bintang dengan fluks bersih N_* (e-) dalam apertur n_pix piksel dan taksiran latar dari anulus n_B piksel menggabungkan derau sumber, latar, dan detektor.</p><h4>Rumus &amp; prosedur</h4><p>SNR = N_* / sqrt(N_* + n_pix &times; (1 + n_pix/n_B) &times; (S_sky + D + R_N^2)), dengan penyebut &gt; 0 dan n_B &gt; 0. Ralat magnitudo hampiran adalah &sigma;_m = 1,0857 / SNR (untuk SNR &gt;&gt; 1).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang memiliki N_* = 32.000 e- dalam apertur n_pix = 28 piksel, diukur terhadap anulus langit n_B = 280 piksel. Diketahui S_sky = 180 e-/px, D = 2 e-/px, dan R_N = 4 e- (R_N^2 = 16). Faktor geometri adalah (1 + 28/280) = 1,1. Penyebut akar = sqrt(32.000 + 28 &times; 1,1 &times; (180 + 2 + 16)) = sqrt(32.000 + 30,8 &times; 198) = sqrt(32.000 + 6.098,4) = sqrt(38.098,4) = 195,19 e-. Maka SNR = 32.000 / 195,19 = 163,94, dan &sigma;_m = 1,0857 / 163,94 = 0,0066 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung SNR dan &sigma;_m jika N_* = 15.000 e-, n_pix = 20, n_B = 100, S_sky = 120 e-/px, D = 1 e-/px, dan R_N = 5 e-.</li><li><strong>Latihan mengubah:</strong> Jika ukuran anulus langit diperkecil dari n_B = 280 menjadi n_B = 28 pada kasus contoh, hitung ulang SNR dan jelaskan mengapa n_B harus jauh lebih besar dari n_pix.</li></ul><h4>Batas Cakupan</h4><p>Berfokus pada penerapan SNR untuk reduksi fotometri dan perencanaan paparan, bukan pemodelan statistik lanjutan kurva cahaya (Bidang 01).</p><h4>Keterkaitan</h4><p>Persamaan SNR dipakai untuk memilih jari-jari apertur optimal di Bab 11 dan menyaring sumber berderau di Bab 15.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang prinsip reproducibility</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian prinsip reproducibility dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar prinsip reproducibility; Mekanisme prinsip reproducibility langkah demi langkah; Bukti, data, dan contoh pendukung prinsip reproducibility. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang prinsip reproducibility sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian prinsip reproducibility dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip reproducibility dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian prinsip reproducibility dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip reproducibility, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — prinsip reproducibility — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang prinsip reproducibility. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip reproducibility.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip reproducibility, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang prinsip reproducibility yang memuat prinsip reproducibility: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada prinsip reproducibility baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip reproducibility diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip reproducibility, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar prinsip reproducibility") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip reproducibility meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang prinsip reproducibility. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar prinsip reproducibility", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar prinsip reproducibility</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip reproducibility tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Pokok hubungan dasar prinsip reproducibility pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip reproducibility, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — prinsip reproducibility — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang prinsip reproducibility. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip reproducibility.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip reproducibility, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang prinsip reproducibility yang memuat prinsip reproducibility: diketahui dan ditanyakan ditulis lebih dulu, pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) diterapkan pada prinsip reproducibility baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip reproducibility diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip reproducibility, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab sebelumnya ("Pengertian prinsip reproducibility dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme prinsip reproducibility langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian prinsip reproducibility dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, prinsip reproducibility kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme prinsip reproducibility langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip reproducibility ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme prinsip reproducibility langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip reproducibility dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme prinsip reproducibility langkah demi langkah dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip reproducibility, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Istilah penyusunnya — prinsip reproducibility — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang prinsip reproducibility. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip reproducibility.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip reproducibility, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang prinsip reproducibility yang memuat prinsip reproducibility: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada prinsip reproducibility baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip reproducibility diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip reproducibility, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip reproducibility") dan subbab berikutnya ("Bukti, data, dan contoh pendukung prinsip reproducibility") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip reproducibility" sebagai bekal masuk; tanpa bekal itu, prinsip reproducibility kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung prinsip reproducibility", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip reproducibility ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva rotasi galaksi yang datar menuntut halo materi gelap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung prinsip reproducibility</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip reproducibility — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung prinsip reproducibility pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip reproducibility sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — prinsip reproducibility — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip reproducibility, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip reproducibility diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip reproducibility pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip reproducibility dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada prinsip reproducibility, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip reproducibility yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip reproducibility dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab sebelumnya ("Mekanisme prinsip reproducibility langkah demi langkah") dan subbab berikutnya ("Penerapan prinsip reproducibility pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme prinsip reproducibility langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, prinsip reproducibility kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip reproducibility pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem anomali presesi perihelion Merkurius 43 detik busur per abad; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip reproducibility sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan prinsip reproducibility pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip reproducibility — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip reproducibility pada kasus nyata dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip reproducibility sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Unsur istilah yang menyusunnya (prinsip reproducibility) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang prinsip reproducibility umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip reproducibility diringkas oleh pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip reproducibility pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip reproducibility dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada prinsip reproducibility, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip reproducibility yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip reproducibility dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung prinsip reproducibility") dan subbab berikutnya ("Batas keabsahan dan kegagalan model prinsip reproducibility") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung prinsip reproducibility" sebagai bekal masuk; tanpa bekal itu, prinsip reproducibility kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model prinsip reproducibility", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip reproducibility sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip reproducibility rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang prinsip reproducibility. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model prinsip reproducibility</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip reproducibility secara tepat dalam rangkaian batas keabsahan uraian tentang prinsip reproducibility. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip reproducibility — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang prinsip reproducibility</li>
-    <li>Pokok kegagalan model prinsip reproducibility pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip reproducibility, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Pembaca dikenalkan pada kosakata pokoknya — prinsip reproducibility — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang prinsip reproducibility, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip reproducibility.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip reproducibility, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang prinsip reproducibility yang memuat prinsip reproducibility: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada prinsip reproducibility baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip reproducibility diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip reproducibility, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang prinsip reproducibility. Ruang subbab sebelumnya ("Penerapan prinsip reproducibility pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip reproducibility pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip reproducibility kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang prinsip reproducibility untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang etika data publik ESO/MAST". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Deteksi Saturasi, Batas Linearitas, dan Penandaan Piksel Rusak (Masking)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menetapkan ambang saturasi ADU dan batas linearitas respons dalam pipeline agar bintang jenuh tidak merusak zero-point katalog.</p><h4>Poin bahasan</h4><ul><li>Saturasi ADC (misal 65.535 ADU) vs batas linearitas sensor</li><li>Susun peta masker piksel: bad pixel mask/saturation mask</li><li>Cegah artefak blooming pada bintang pembanding</li></ul><h4>Definisi &amp; notasi</h4><p>Ambang saturasi efektif ADU_max ialah minimum kapasitas sumur penuh dalam ADU dan batas atas linearitas detektor. Piksel mentah R(x,y) &ge; ADU_max ditandai pada masker biner M(x,y) = 1.</p><h4>Rumus &amp; prosedur</h4><p>Batas aman linier: R_raw(x,y) &lt; f_lin &times; (FWC / g) dan R_raw(x,y) &lt; 2^BITPIX - 1 (untuk integer tak bertanda), dengan 0 &lt; f_lin &le; 1 (umumnya f_lin = 0,85 hingga 0,95) dan g &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Kamera 16-bit memiliki batas ADC 65.535 ADU, kapasitas sumur penuh FWC = 50.000 e-, gain g = 0,8 e-/ADU, dan batas linearitas f_lin = 0,90. Kapasitas sumur penuh dalam ADU adalah 50.000 / 0,8 = 62.500 ADU. Batas aman linier adalah 0,90 &times; 62.500 = 56.250 ADU. Karena 56.250 &lt; 65.535, setiap piksel dengan nilai mentah &ge; 56.250 ADU harus diberi flag saturasi sebelum fotometri.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan batas aman ADU jika kamera 16-bit memiliki FWC = 60.000 e-, gain g = 1,2 e-/ADU, dan batas linearitas 88%.</li><li><strong>Latihan mengubah:</strong> Jelaskan apa yang terjadi pada magnitudo hasil ukur sebuah bintang pembanding jika piksel pusatnya mencapai 65.535 ADU tetapi pipeline tidak memakai masker saturasi.</li></ul><h4>Batas Cakupan</h4><p>Membahas ambang dan bitmask dalam perangkat lunak reduksi, bukan uji laboratorium fisika CCD (Buku 11).</p><h4>Keterkaitan</h4><p>Masker saturasi dan piksel mati dipadukan dengan peta piksel panas di Bab 4 serta penolakan sinar kosmik di Bab 6.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang etika data publik ESO/MAST</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar etika data publik ESO/MAST; Mekanisme etika data publik ESO/MAST langkah demi langkah; Bukti, data, dan contoh pendukung etika data publik ESO/MAST. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang etika data publik ESO/MAST sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian etika data publik ESO/MAST dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Unsur istilah yang menyusunnya (etika data publik ESO/MAST) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang etika data publik ESO/MAST umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, etika data publik ESO/MAST meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Pokok hubungan dasar etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang etika data publik ESO/MAST dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme etika data publik ESO/MAST langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian etika data publik ESO/MAST dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme etika data publik ESO/MAST langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada etika data publik ESO/MAST ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme etika data publik ESO/MAST langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Pada akhir subbab, pembaca sanggup membedakan etika data publik ESO/MAST dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme etika data publik ESO/MAST langkah demi langkah dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang etika data publik ESO/MAST dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar etika data publik ESO/MAST") dan subbab berikutnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada etika data publik ESO/MAST ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anomali presesi perihelion Merkurius 43 detik busur per abad); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil etika data publik ESO/MAST dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Istilah penyusunnya — etika data publik ESO/MAST — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Ruang subbab sebelumnya ("Mekanisme etika data publik ESO/MAST langkah demi langkah") dan subbab berikutnya ("Penerapan etika data publik ESO/MAST pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme etika data publik ESO/MAST langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan etika data publik ESO/MAST pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan etika data publik ESO/MAST pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil etika data publik ESO/MAST dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan etika data publik ESO/MAST pada kasus nyata dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") dan subbab berikutnya ("Sejarah singkat pemahaman tentang etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada etika data publik ESO/MAST ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang etika data publik ESO/MAST dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — etika data publik ESO/MAST — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Ruang subbab sebelumnya ("Penerapan etika data publik ESO/MAST pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan etika data publik ESO/MAST pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian salah tafsir yang lazim tentang etika data publik ESO/MAST. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil etika data publik ESO/MAST dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam etika data publik ESO/MAST dalam salah tafsir yang lazim tentang etika data publik ESO/MAST</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — etika data publik ESO/MAST — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang etika data publik ESO/MAST. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang etika data publik ESO/MAST dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang etika data publik ESO/MAST untuk dipakai pada bab berikutnya, "Teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem anomali presesi perihelion Merkurius 43 detik busur per abad dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Histogram Piksel, Statistik Kekar (Robust), dan Sigma-Clipping Dasar</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung rerata terpotong (sigma-clipped mean) dan Median Absolute Deviation (MAD) untuk mengestimasi latar yang kebal terhadap bintang dan sinar kosmik.</p><h4>Poin bahasan</h4><ul><li>Rerata aritmetika rentan ekor positif dari bintang</li><li>Hubungan MAD dan simpangan baku distribusi Normal</li><li>Sigma-clipping iteratif pada larik piksel 2D</li></ul><h4>Definisi &amp; notasi</h4><p>Piksel latar murni mendekati kurva Normal, tetapi bintang membentuk ekor positif ke kanan. Estimator kekar memakai median m dan MAD = median(|x_i - m|).</p><h4>Rumus &amp; prosedur</h4><p>Simpangan baku kekar untuk distribusi Normal adalah &sigma;_MAD = 1,4826 &times; MAD (dengan MAD &ge; 0). Pada iterasi sigma-clipping, piksel dipertahankan jika |x_i - m| &le; k &times; &sigma;_MAD (umumnya k = 2,5 atau 3,0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah kotak latar 9 piksel berisi nilai ADU: [1010, 1014, 1012, 1015, 1011, 1013, 1016, 1012, 2450] (satu piksel terkena sinar kosmik). Rerata biasa = 1171,44 ADU (bias +158 ADU). Nilai terurut: [1010, 1011, 1012, 1012, 1013, 1014, 1015, 1016, 2450], sehingga median m = 1013 ADU. Deviasi mutlak: [3, 2, 1, 1, 0, 1, 2, 3, 1437], diurutkan menjadi [0, 1, 1, 1, 2, 2, 3, 3, 1437] dengan MAD = 2 ADU. Maka &sigma;_MAD = 1,4826 &times; 2 = 2,965 ADU. Dengan k = 3, batas atas = 1013 + 3 &times; 2,965 = 1021,90 ADU, sehingga nilai 2450 terbuang. Rerata bersih 8 piksel sisanya = 1012,88 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung median, MAD, &sigma;_MAD, dan rerata bersih (k = 3) untuk sampel piksel: [840, 842, 839, 841, 844, 840, 1520, 843, 841].</li><li><strong>Latihan mengubah:</strong> Uji kembali himpunan data sama jika terdapat dua piksel bintang bernilai 1520 dan 1890, lalu amati apakah median tetap stabil.</li></ul><h4>Batas Cakupan</h4><p>Membahas estimator kekar praktis untuk citra, bukan pembuktian asimtotik statistik non-parametrik (Bidang 01).</p><h4>Keterkaitan</h4><p>Sigma-clipping menjadi metode utama penggabungan master frame di Bab 3–5 dan penumpukan citra di Bab 9.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
 </details>
-
-<details>
-<summary><h2>Bab 12: Teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas); Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah; Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas); Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok hubungan dasar software pengantar (AstroImageJ pada subbab ini</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva rotasi galaksi yang datar menuntut halo materi gelap diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab berikutnya ("Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ke depan, hasilnya diteruskan ke "Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anomali presesi perihelion Merkurius 43 detik busur per abad); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme software pengantar (AstroImageJ dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), kekeliruan khas pembaca adalah tertukar antara software pengantar (AstroImageJ dan pixInsight, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai software pengantar (AstroImageJ — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung software pengantar (AstroImageJ pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) bertumpu pada pakem cabang ini: kurva rotasi galaksi yang datar menuntut halo materi gelap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diambil kasus yang memuat software pengantar (AstroImageJ, lalu software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dikerjakan mengikuti pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data software pengantar (AstroImageJ dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga software pengantar (AstroImageJ, PixInsight, IRAF sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme software pengantar (AstroImageJ, PixInsight, IRAF sekilas) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dengan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait software pengantar (AstroImageJ dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai software pengantar (AstroImageJ — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang software pengantar (AstroImageJ dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (software pengantar (AstroImageJ; pixInsight; IRAF sekilas)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pada akhir subbab, pembaca sanggup membedakan software pengantar (AstroImageJ dari pixInsight dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan software pengantar (AstroImageJ dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur software pengantar (AstroImageJ, PixInsight, IRAF sekilas) diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi software pengantar (AstroImageJ, PixInsight, IRAF sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus software pengantar (AstroImageJ dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data software pengantar (AstroImageJ yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") dan subbab berikutnya ("Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil software pengantar (AstroImageJ, PixInsight, IRAF sekilas) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan software pengantar (AstroImageJ, PixInsight, IRAF sekilas) secara tepat dalam rangkaian teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil software pengantar (AstroImageJ dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai software pengantar (AstroImageJ dalam teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas)</li>
-    <li>Pokok pixInsight pada subbab ini</li>
-    <li>Pokok IRAF sekilas) pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah software pengantar (AstroImageJ, PixInsight, IRAF sekilas), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — software pengantar (AstroImageJ; pixInsight; IRAF sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks software pengantar (AstroImageJ, PixInsight, IRAF sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) yang memuat software pengantar (AstroImageJ: diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada software pengantar (AstroImageJ diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada software pengantar (AstroImageJ, PixInsight, IRAF sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan software pengantar (AstroImageJ, PixInsight, IRAF sekilas)" sebagai bekal masuk; tanpa bekal itu, software pengantar (AstroImageJ, PixInsight, IRAF sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait software pengantar (AstroImageJ, PixInsight, IRAF sekilas) untuk dipakai pada bab berikutnya, "Mekanisme di balik ekspor katalog (RA, Dec, mag)". Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Mekanisme di balik ekspor katalog (RA, Dec, mag)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag); Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag); Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag); Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik ekspor katalog (RA, Dec, mag) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspor katalog (RA dalam mekanisme di balik ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem kurva rotasi galaksi yang datar menuntut halo materi gelap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Ruang subbab berikutnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspor katalog (RA, Dec, mag) meletakkan bekal bagi seluruh rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik ekspor katalog (RA, Dec, mag) dengan pakem anomali presesi perihelion Merkurius 43 detik busur per abad; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ekspor katalog (RA, Dec, mag), kekeliruan khas pembaca adalah tertukar antara ekspor katalog (RA dan mag), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekspor katalog (RA dalam mekanisme di balik ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Pada akhir subbab, pembaca sanggup membedakan ekspor katalog (RA dari mag) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik ekspor katalog (RA, Dec, mag).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ekspor katalog (RA dalam mekanisme di balik ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; dimensi hitung terkait: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik ekspor katalog (RA, Dec, mag) dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ekspor katalog (RA, Dec, mag), kekeliruan khas pembaca adalah tertukar antara ekspor katalog (RA dan mag), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspor katalog (RA dalam mekanisme di balik ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: batas Chandrasekhar 1,4 massa Matahari bagi katai putih; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — anomali presesi perihelion Merkurius 43 detik busur per abad. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan mekanisme di balik ekspor katalog (RA, Dec, mag) dengan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian mekanisme di balik ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekspor katalog (RA dalam mekanisme di balik ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik ekspor katalog (RA, Dec, mag) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada etika data publik ESO/MAST". Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Bingkai Kalibrasi Nol: Bias, Overscan, dan Pedestal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghilangan offset elektronik nol detik (bias) melalui dua mekanisme komplementer: pemodelan wilayah overscan per bingkai dan penggabungan sejumlah bingkai bias menjadi Master Bias.</p>
+<details>
+<summary><h3>A. Karakteristik Bingkai Bias dan Efek Pedestal dalam Pengurangan</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan offset bias positif pada citra mentah dan menambahkan pedestal agar nilai negatif tidak terpotong pada format integer.</p><h4>Poin bahasan</h4><ul><li>Offset bias mencegah derau baca memotong nilai negatif</li><li>Pola fixed-pattern pada Master Bias</li><li>Pedestal konstan untuk kalibrasi aritmetika</li></ul><h4>Definisi &amp; notasi</h4><p>Bingkai bias ialah eksposur nol detik (EXPTIME = 0) dengan rana tertutup. Nilai bias B(x,y) terdiri atas level dasar konstan (pedestal elektronik) dan variasi kecil pola kolom/baris akibat pembacaan.</p><h4>Rumus &amp; prosedur</h4><p>Pengurangan bias dengan pedestal P_ped (&ge; 0) pada tipe data integer adalah C_b(x,y) = R(x,y) - B_master(x,y) + P_ped. Untuk tipe data float 32-bit (BITPIX = -32), P_ped = 0.</p><h4>Contoh &amp; latihan</h4><p>Sebuah piksel gelap memiliki nilai mentah R = 994 ADU karena fluktuasi derau baca negatif, sementara Master Bias bernilai B_master = 1.000 ADU. Pada penyimpanan integer tak bertanda (unsigned 16-bit) tanpa pedestal, R - B_master = -6 ADU akan terpotong menjadi 0 (clipping) atau melingkar menjadi 65.530 (underflow). Dengan menambahkan P_ped = 100 ADU, hasilnya menjadi 994 - 1.000 + 100 = 94 ADU sehingga informasi derau tetap utuh.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung C_b jika R = 1.185 ADU, B_master = 1.200 ADU, dan P_ped = 500 ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa penyimpanan citra terkalibrasi dalam format float 32-bit menghilangkan kebutuhan pedestal dan mencegah galat pembulatan bertingkat.</li></ul><h4>Batas Cakupan</h4><p>Membahas data numerik bias dalam pipeline reduksi, bukan desain rangkaian bias tegangan pada papan penggerak CCD (Buku 11).</p><h4>Keterkaitan</h4><p>Struktur bias menjadi dasar pemisahan komponen konstan melalui overscan di subbab 3B.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4.</p>
 </details>
-
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada etika data publik ESO/MAST</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar etika data publik ESO/MAST; Bukti, data, dan contoh pendukung etika data publik ESO/MAST; Penerapan etika data publik ESO/MAST pada kasus nyata; Salah tafsir yang lazim mengenai etika data publik ESO/MAST. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada etika data publik ESO/MAST sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada etika data publik ESO/MAST</li>
-    <li>Pokok hubungan dasar etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah etika data publik ESO/MAST, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Unsur istilah yang menyusunnya (etika data publik ESO/MAST) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada etika data publik ESO/MAST umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks etika data publik ESO/MAST.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada etika data publik ESO/MAST, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada etika data publik ESO/MAST yang memuat etika data publik ESO/MAST: diketahui dan ditanyakan ditulis lebih dulu, pakem anomali presesi perihelion Merkurius 43 detik busur per abad diterapkan pada etika data publik ESO/MAST baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada etika data publik ESO/MAST diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada etika data publik ESO/MAST, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, etika data publik ESO/MAST meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada etika data publik ESO/MAST ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada etika data publik ESO/MAST</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung etika data publik ESO/MAST pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Unsur istilah yang menyusunnya (etika data publik ESO/MAST) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada etika data publik ESO/MAST umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar etika data publik ESO/MAST") dan subbab berikutnya ("Penerapan etika data publik ESO/MAST pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan etika data publik ESO/MAST pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan etika data publik ESO/MAST pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok etika data publik ESO/MAST tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan etika data publik ESO/MAST pada kasus nyata dalam besaran dan hubungan kunci pada etika data publik ESO/MAST</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: anomali presesi perihelion Merkurius 43 detik busur per abad</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada etika data publik ESO/MAST dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung etika data publik ESO/MAST") dan subbab berikutnya ("Salah tafsir yang lazim mengenai etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada etika data publik ESO/MAST rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai etika data publik ESO/MAST — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai etika data publik ESO/MAST dalam besaran dan hubungan kunci pada etika data publik ESO/MAST</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: deret utama menampung ±90% bintang; titik belok gugus menandai umur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti etika data publik ESO/MAST sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — etika data publik ESO/MAST — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada etika data publik ESO/MAST, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur etika data publik ESO/MAST diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi etika data publik ESO/MAST pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus etika data publik ESO/MAST dari awal sampai akhir: rumusan soal, penerapan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik pada etika data publik ESO/MAST, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data etika data publik ESO/MAST yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang etika data publik ESO/MAST dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Ruang subbab sebelumnya ("Penerapan etika data publik ESO/MAST pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan etika data publik ESO/MAST pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait etika data publik ESO/MAST", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil etika data publik ESO/MAST sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada etika data publik ESO/MAST rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait etika data publik ESO/MAST</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan etika data publik ESO/MAST secara tepat dalam rangkaian besaran dan hubungan kunci pada etika data publik ESO/MAST. Pada akhir subbab, pembaca sanggup membedakan etika data publik ESO/MAST dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait etika data publik ESO/MAST dalam besaran dan hubungan kunci pada etika data publik ESO/MAST</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: etika data publik ESO/MAST dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Istilah penyusunnya — etika data publik ESO/MAST — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada etika data publik ESO/MAST bertumpu pada pakem cabang ini: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal etika data publik ESO/MAST dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada etika data publik ESO/MAST diambil kasus yang memuat etika data publik ESO/MAST, lalu etika data publik ESO/MAST dikerjakan mengikuti pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data etika data publik ESO/MAST dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga etika data publik ESO/MAST harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada etika data publik ESO/MAST. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai etika data publik ESO/MAST") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai etika data publik ESO/MAST" sebagai bekal masuk; tanpa bekal itu, etika data publik ESO/MAST kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada etika data publik ESO/MAST untuk dipakai pada bab berikutnya, "Model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada etika data publik ESO/MAST dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Wilayah Overscan: Estimasi Offset Per Bingkai dan Pemotongan (Trimming)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung offset bias sesaat dari overscan kolom/baris dan memangkas area aktif sesuai kata kunci BIASSEC dan TRIMSEC.</p><h4>Poin bahasan</h4><ul><li>Identifikasi overscan (BIASSEC) dan area aktif (TRIMSEC) pada FITS</li><li>Atasi pergeseran suhu bias antarbingkai sepanjang malam</li><li>Modelkan overscan konstan atau polinomial per baris</li></ul><h4>Definisi &amp; notasi</h4><p>Overscan ialah piksel virtual dari pembacaan ekstra setelah baris atau kolom fisik sensor berakhir. Nilainya mencerminkan bias sesaat B_ov saat bingkai dibaca; area ini dibuang (trim) setelah dikurangkan.</p><h4>Rumus &amp; prosedur</h4><p>Untuk baris ke-y, koreksi overscan adalah R_corr(x,y) = R(x,y) - B_ov(y), dengan B_ov(y) sebagai median atau rerata terpotong dari piksel pada rentang kolom BIASSEC = [x1:x2, y1:y2] (x2 &gt; x1).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra berukuran 2098 &times; 2048 memiliki TRIMSEC = [1:2048, 1:2048] dan BIASSEC = [2055:2095, 1:2048]. Pada malam dingin, level bias bergeser turun dari 1.020 ADU menjadi 1.011 ADU. Pada baris y = 100, rerata terpotong kolom overscan [2055:2095] terukur B_ov(100) = 1.011,4 ADU. Jika piksel aktif (500, 100) bernilai 1.450 ADU, nilai setelah koreksi overscan adalah 1.450 - 1.011,4 = 438,6 ADU, dan ukuran citra dipangkas menjadi 2048 &times; 2048.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung nilai piksel aktif (250, 400) bernilai 2.310 ADU jika kolom overscan baris 400 memiliki nilai [980, 982, 979, 981, 983] ADU.</li><li><strong>Latihan mengubah:</strong> Bandingkan dampak kesalahan jika pengamat hanya mengurangkan Master Bias awal malam (1.020 ADU) tanpa koreksi overscan pada citra di atas.</li></ul><h4>Batas Cakupan</h4><p>Membahas overscan pada citra FITS yang menyediakannya; kamera CMOS modern tanpa overscan mengandalkan Master Bias murni (subbab 3C).</p><h4>Keterkaitan</h4><p>Koreksi overscan mendahului penggabungan Master Bias (3C) dan pengurangan Master Dark (Bab 4).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alur pengolahan: kalibrasi bias/dark/flat dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking meletakkan bekal bagi seluruh rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem kurva rotasi galaksi yang datar menuntut halo materi gelap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur pengolahan: kalibrasi bias/dark/flat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok kegagalan model alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); dimensi hitung terkait: batas Chandrasekhar 1,4 massa Matahari bagi katai putih</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm. Pembaca dikenalkan pada kosakata pokoknya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur pengolahan: kalibrasi bias/dark/flat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam alur pengolahan: kalibrasi bias/dark/flat dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; dimensi hitung terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — kurva rotasi galaksi yang datar menuntut halo materi gelap. Pembaca dikenalkan pada kosakata pokoknya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem anomali presesi perihelion Merkurius 43 detik busur per abad sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking untuk dipakai pada bab berikutnya, "Bukti dan data mengenai ekspor katalog (RA, Dec, mag)". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan model teoretis untuk alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>C. Pembuatan Master Bias dengan Median vs Rerata Sigma-Clipped</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membangun Master Bias dari N bingkai bias dan menghitung penurunan derau baca efektif setelah penggabungan.</p><h4>Poin bahasan</h4><ul><li>Derau turun proporsional 1 / sqrt(N)</li><li>Pilih jumlah minimum bingkai bias N, umumnya 15 hingga 30</li><li>Bandingkan efisiensi varians median dan sigma-clipped mean</li></ul><h4>Definisi &amp; notasi</h4><p>Mengurangkan satu bingkai bias menambah derau baca sebesar faktor sqrt(2). Karena itu, N bingkai digabung menjadi Master Bias B_master(x,y) agar derau tambahannya dapat diabaikan.</p><h4>Rumus &amp; prosedur</h4><p>Derau baca pada Master Bias adalah &sigma;_master = R_N / sqrt(N) untuk rerata (dengan N &gt; 0), atau &sigma;_master,med &approx; 1,253 &times; R_N / sqrt(N) untuk median. Total derau baca setelah pengurangan adalah R_eff = sqrt(R_N^2 + &sigma;_master^2).</p><h4>Contoh &amp; latihan</h4><p>Sebuah kamera memiliki R_N = 6,0 e-. Jika dibuat Master Bias dari N = 25 bingkai memakai sigma-clipped mean, derau Master Bias turun menjadi &sigma;_master = 6,0 / sqrt(25) = 1,20 e-. Ketika Master Bias ini dikurangkan dari satu citra sains, derau baca efektif menjadi R_eff = sqrt(6,0^2 + 1,20^2) = sqrt(36 + 1,44) = 6,12 e- (kenaikan hanya 2,0%, dibandingkan kenaikan 41,4% jika hanya memakai N = 1 bingkai).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_master dan R_eff jika R_N = 4,5 e- dan digabung dari N = 16 bingkai bias dengan metode rerata terpotong.</li><li><strong>Latihan mengubah:</strong> Hitung berapa banyak bingkai bias N minimum yang dibutuhkan agar kenaikan derau baca efektif (R_eff - R_N) / R_N tidak melebihi 1%.</li></ul><h4>Batas Cakupan</h4><p>Berfokus pada konstruksi Master Bias 2D; pengurangan arus gelap dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>Master Bias menjadi masukan wajib untuk kalibrasi bingkai dark (Bab 4) dan flat (Bab 5).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Bukti dan data mengenai ekspor katalog (RA, Dec, mag)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian ekspor katalog (RA, Dec, mag) dan kedudukannya dalam bab ini; Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah; Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag); Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai ekspor katalog (RA, Dec, mag) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian ekspor katalog (RA, Dec, mag) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspor katalog (RA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Pembaca dikenalkan pada kosakata pokoknya — ekspor katalog (RA; mag) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ekspor katalog (RA, Dec, mag), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab berikutnya ("Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekspor katalog (RA, Dec, mag) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ke depan, hasilnya diteruskan ke "Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: deret utama menampung ±90% bintang; titik belok gugus menandai umur; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Pengertian ekspor katalog (RA, Dec, mag) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekspor katalog (RA, Dec, mag) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekspor katalog (RA, Dec, mag) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Pada akhir subbab, pembaca sanggup membedakan ekspor katalog (RA dari mag) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok kegagalan model ekspor katalog (RA pada subbab ini</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; kerangka kerja terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ekspor katalog (RA, Dec, mag) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekspor katalog (RA, Dec, mag) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai ekspor katalog (RA, Dec, mag) dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekspor katalog (RA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekspor katalog (RA, Dec, mag), dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: kurva rotasi galaksi yang datar menuntut halo materi gelap. Unsur istilah yang menyusunnya (ekspor katalog (RA; mag)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ekspor katalog (RA, Dec, mag) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekspor katalog (RA, Dec, mag).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekspor katalog (RA, Dec, mag), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ekspor katalog (RA, Dec, mag) yang memuat ekspor katalog (RA: diketahui dan ditanyakan ditulis lebih dulu, pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih diterapkan pada ekspor katalog (RA, Dec, mag) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekspor katalog (RA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekspor katalog (RA, Dec, mag), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekspor katalog (RA, Dec, mag) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekspor katalog (RA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekspor katalog (RA, Dec, mag) sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — ekspor katalog (RA; mag) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekspor katalog (RA, Dec, mag) diringkas oleh pakem cabang berikut: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekspor katalog (RA, Dec, mag) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekspor katalog (RA dari awal sampai akhir: rumusan soal, penerapan pakem deret utama menampung ±90% bintang; titik belok gugus menandai umur pada ekspor katalog (RA, Dec, mag), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekspor katalog (RA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekspor katalog (RA, Dec, mag) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekspor katalog (RA, Dec, mag) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam ekspor katalog (RA, Dec, mag)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekspor katalog (RA, Dec, mag) secara tepat dalam rangkaian bukti dan data mengenai ekspor katalog (RA, Dec, mag). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekspor katalog (RA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekspor katalog (RA dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag)</li>
-    <li>Pokok mag) pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekspor katalog (RA, Dec, mag) dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Pembaca dikenalkan pada kosakata pokoknya — ekspor katalog (RA; mag) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ekspor katalog (RA, Dec, mag), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekspor katalog (RA, Dec, mag) bertumpu pada pakem cabang ini: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekspor katalog (RA, Dec, mag) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai ekspor katalog (RA, Dec, mag) diambil kasus yang memuat ekspor katalog (RA, lalu ekspor katalog (RA, Dec, mag) dikerjakan mengikuti pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekspor katalog (RA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekspor katalog (RA, Dec, mag) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai ekspor katalog (RA, Dec, mag). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekspor katalog (RA, Dec, mag)" sebagai bekal masuk; tanpa bekal itu, ekspor katalog (RA, Dec, mag) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai ekspor katalog (RA, Dec, mag) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai ekspor katalog (RA, Dec, mag) dengan pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>D. Validasi Kualitas Master Bias dan Deteksi Pola Interferensi Readout</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengevaluasi kualitas Master Bias dengan statistik spasial dan perbandingan dua sub-tumpukan (split-stack) untuk mendeteksi derau koheren.</p><h4>Poin bahasan</h4><ul><li>Uji split-stack separuh awal vs akhir bingkai bias</li><li>Deteksi pita horizontal/vertikal (banding noise) pada citra bias</li><li>Periksa kestabilan level bias terhadap suhu lingkungan</li></ul><h4>Definisi &amp; notasi</h4><p>Master Bias sehat hanya menyisakan pola tetap mikroskopis dan derau acak yang turun sesuai 1/sqrt(N). Uji membagi N bingkai menjadi dua kelompok lalu membandingkannya melalui selisih.</p><h4>Rumus &amp; prosedur</h4><p>Untuk dua sub-tumpukan masing-masing berisi N/2 bingkai (N genap &gt; 2), simpangan baku selisihnya adalah &sigma;_diff = sqrt(2) &times; R_N / sqrt(N/2) = 2 &times; R_N / sqrt(N).</p><h4>Contoh &amp; latihan</h4><p>Dari N = 20 bingkai bias (R_N = 5 e-, gain g = 1,0 e-/ADU), dibuat dua sub-tumpukan masing-masing 10 bingkai. Simpangan baku teoretis selisih keduanya adalah &sigma;_diff = 2 &times; 5 / sqrt(10) = 3,16 ADU? Periksa rumus: 2 &times; R_N / sqrt(N) = 2 &times; 5 / sqrt(20) = 10 / 4,472 = 2,236 ADU. Jika hasil ukur pada citra selisih justru 4,10 ADU, artinya terdapat derau pola koheren (banding) atau pergeseran suhu yang gagal terkompensasi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_diff teoretis untuk N = 36 bingkai bias pada kamera dengan R_N = 4,2 e- dan gain g = 0,7 e-/ADU (nyatakan dalam ADU).</li><li><strong>Latihan mengubah:</strong> Jelaskan langkah diagnostik jika ditemukan garis terang berulang tiap 16 baris pada peta selisih sub-tumpukan Master Bias.</li></ul><h4>Batas Cakupan</h4><p>Membahas uji kualitas Master Bias dalam pipeline, bukan perbaikan perangkat keras catu daya kamera.</p><h4>Keterkaitan</h4><p>Penilaian kualitas bias melengkapi kontrol kualitas Master Dark yang memiliki pola piksel panas di Bab 4.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 3; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui besaran penentu dan hubungan dasar alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah; Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking; Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur pengolahan: kalibrasi bias/dark/flat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok hubungan dasar alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Kerangka: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang; kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Pembaca dikenalkan pada kosakata pokoknya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab berikutnya ("Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ke depan, hasilnya diteruskan ke "Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, kekeliruan khas pembaca adalah tertukar antara alur pengolahan: kalibrasi bias/dark/flat dan registrasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pada akhir subbab, pembaca sanggup membedakan alur pengolahan: kalibrasi bias/dark/flat dari registrasi dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme alur pengolahan: kalibrasi bias/dark/flat dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — deret utama menampung ±90% bintang; titik belok gugus menandai umur. Unsur istilah yang menyusunnya (alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: anomali presesi perihelion Merkurius 43 detik busur per abad. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, kekeliruan khas pembaca adalah tertukar antara alur pengolahan: kalibrasi bias/dark/flat dan registrasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok kegagalan model alur pengolahan: kalibrasi bias/dark/flat pada subbab ini</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Kerangka: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dimensi hitung terkait: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem kurva rotasi galaksi yang datar menuntut halo materi gelap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur pengolahan: kalibrasi bias/dark/flat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; kerangka kerja terkait: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diringkas oleh pakem cabang berikut: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur pengolahan: kalibrasi bias/dark/flat dari awal sampai akhir: rumusan soal, penerapan pakem anomali presesi perihelion Merkurius 43 detik busur per abad pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur pengolahan: kalibrasi bias/dark/flat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur pengolahan: kalibrasi bias/dark/flat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: kurva rotasi galaksi yang datar menuntut halo materi gelap; dimensi hitung terkait: GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: deret utama menampung ±90% bintang; titik belok gugus menandai umur. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking yang memuat alur pengolahan: kalibrasi bias/dark/flat: diketahui dan ditanyakan ditulis lebih dulu, pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari diterapkan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur pengolahan: kalibrasi bias/dark/flat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") dan subbab berikutnya ("Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (batas Chandrasekhar 1,4 massa Matahari bagi katai putih); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking secara tepat dalam rangkaian salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur pengolahan: kalibrasi bias/dark/flat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai alur pengolahan: kalibrasi bias/dark/flat dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking</li>
-    <li>Pokok registrasi pada subbab ini</li>
-    <li>Pokok stacking pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc. Istilah penyusunnya — alur pengolahan: kalibrasi bias/dark/flat; registrasi; stacking — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking diambil kasus yang memuat alur pengolahan: kalibrasi bias/dark/flat, lalu alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dikerjakan mengikuti pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur pengolahan: kalibrasi bias/dark/flat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking" sebagai bekal masuk; tanpa bekal itu, alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog". Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alur pengolahan: kalibrasi bias/dark/flat, registrasi, stacking dengan pakem cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Superbias vs Nilai Bias Skalar pada Kamera CMOS Berderau Rendah</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan kapan Master Bias 2D perlu dipertahankan dan kapan pengurangan konstanta skalar lebih baik untuk menjaga SNR.</p><h4>Poin bahasan</h4><ul><li>Bandingkan fixed pattern dan derau baca pada CMOS modern</li><li>Syarat statistik untuk bias skalar konstan</li><li>Dampak salah pilih pada fotometri latar rendah</li></ul><h4>Definisi &amp; notasi</h4><p>Jika variasi spasial sejati struktur bias (sigma_struktur) jauh di bawah derau acak Master Bias (&sigma;_master), pengurangan Master Bias 2D menyuntikkan sedikit derau spasial tanpa memperbaiki pola.</p><h4>Rumus &amp; prosedur</h4><p>Syarat Master Bias 2D bermanfaat: &sigma;_struktur &gt; &sigma;_master, dengan &sigma;_struktur = sqrt(max(0, &sigma;_B_master^2 - (R_N^2 / N))), dan N &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Sebuah kamera CMOS memiliki R_N = 1,5 e- dan N = 25 bingkai bias sehingga &sigma;_master = 1,5 / 5 = 0,30 e-. Pengukuran simpangan baku total citra Master Bias menghasilkan &sigma;_B_master = 0,32 e-. Maka &sigma;_struktur = sqrt(0,32^2 - 0,30^2) = sqrt(0,1024 - 0,0900) = 0,11 e-. Karena &sigma;_struktur (0,11 e-) &lt; &sigma;_master (0,30 e-), penggunaan bias skalar tunggal (misal 500,0 ADU) justru lebih bersih 0,28 e- dibanding Master Bias 2D.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_master dan &sigma;_struktur jika R_N = 2,0 e-, N = 16, dan &sigma;_B_master terukur sebesar 0,85 e-; tentukan apakah Master Bias 2D diperlukan.</li><li><strong>Latihan mengubah:</strong> Jelaskan skenario ketika kamera sama menghasilkan amp-glow atau gradien kolom 3,0 e- sehingga Master Bias 2D kembali wajib digunakan.</li></ul><h4>Batas Cakupan</h4><p>Menilai keputusan pipeline reduksi dari statistik bingkai bias, bukan arsitektur sirkuit CMOS (Buku 11).</p><h4>Keterkaitan</h4><p>Pengurangan bias yang bersih menjadi prasyarat sebelum memisahkan arus gelap termal di Bab 4.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3.</p>
 </details>
-
+</details>
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengolahan Data Astronomi: Dari RAW ke Katalog" (Bidang Fisika, cabang Astrofisika, Kosmologi, dan Relativitas, kelompok Astronomi Observasional dan Astrofotografi). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm; dimensi hitung terkait: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Astrofisika, Kosmologi, dan Relativitas: anomali presesi perihelion Merkurius 43 detik busur per abad. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem GW150914: gabungan 36+29 menjadi 62 massa Matahari pada 410 Mpc diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Astrofisika, Kosmologi, dan Relativitas, pokok ini bertumpu pada pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; dimensi hitung terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem batas Chandrasekhar 1,4 massa Matahari bagi katai putih pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem anomali presesi perihelion Merkurius 43 detik busur per abad; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CMB 2,725 K (Penzias dan Wilson, 1965) sebagai pilar Big Bang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; kerangka kerja terkait: kurva rotasi galaksi yang datar menuntut halo materi gelap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: anomali presesi perihelion Merkurius 43 detik busur per abad. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anomali presesi perihelion Merkurius 43 detik busur per abad, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022); kerangka kerja terkait: urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Astrofisika, Kosmologi, dan Relativitas — relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: batas Chandrasekhar 1,4 massa Matahari bagi katai putih. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kedalaman transit (Rp/R*) kuadrat; Bumi hanya memberi ±100 ppm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Astrofisika, Kosmologi, dan Relativitas, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog dengan pakem rantai proton-proton ±26,2 MeV per siklus pada inti di bawah 18 juta K; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: anomali presesi perihelion Merkurius 43 detik busur per abad; kerangka kerja terkait: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: cincin EHT Sagittarius A* 51,8 mikrodetik busur (rilis Mei 2022). Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: kurva rotasi galaksi yang datar menuntut halo materi gelap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva rotasi galaksi yang datar menuntut halo materi gelap, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari; kerangka kerja terkait: rekombinasi ±380 ribu tahun; inflasi menjawab soal horizon</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Astrofisika, Kosmologi, dan Relativitas: koreksi jam GPS: SR -7 dan GR +45 mikrodetik per hari. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: parameter Planck 2018: H0 67,4 km/s/Mpc, Omega-m 0,315, Omega-Lambda 0,685. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem urutan spektrum OBAFGKM, suhu menurun ke kanan pada diagram H-R pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pengolahan Data Astronomi: Dari RAW ke Katalog. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Astronomi Observasional dan Astrofotografi. Kedudukan subbab ini pada cabang Astrofisika, Kosmologi, dan Relativitas ditopang oleh pakem relasi periode-luminositas Cepheid sebagai lilin standar jarak kosmik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Kalibrasi Arus Gelap (Dark Frame) dan Penskalaan Eksposur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghilangan sinyal termal akumulatif (dark current) dan amp-glow melalui pembuatan Master Dark, pembuatan peta piksel panas (bad pixel mask), serta teknik penskalaan dark ketika durasi paparan dark tidak persis sama dengan citra sains.</p>
+<details>
+<summary><h3>A. Pembuatan Master Dark Bebas Bias dan Karakterisasi Laju Arus Gelap</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengurangi Master Bias dari bingkai dark mentah, menggabungkannya menjadi Master Dark, dan menaksir laju arus gelap rata-rata.</p><h4>Poin bahasan</h4><ul><li>Kurangi Master Bias sebelum menggabungkan bingkai dark</li><li>Hapus jejak sinar kosmik saat stacking dark</li><li>Samakan suhu sensor (SET-TEMP / CCD-TEMP) antarbingkai</li></ul><h4>Definisi &amp; notasi</h4><p>Bingkai dark D_raw(x,y,t_d) memuat bias B(x,y) dan sinyal termal selama t_d (&gt; 0). Kurangi Master Bias sebelum menggabungkannya menjadi D_master(x,y,t_d).</p><h4>Rumus &amp; prosedur</h4><p>D_net,i(x,y) = D_raw,i(x,y) - B_master(x,y). Master Dark adalah D_master(x,y,t_d) = ClipMean_i[D_net,i(x,y)]. Laju arus gelap median adalah r_dark = (g &times; median(D_master)) / t_d (dalam e-/px/s, dengan t_d &gt; 0, g &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebanyak 15 bingkai dark berdurasi t_d = 300 s diambil pada suhu -10 C dengan gain g = 1,2 e-/ADU. Setelah dikurangi Master Bias dan digabung memakai sigma-clipped mean, nilai median D_master adalah 7,5 ADU. Maka laju arus gelap rata-rata adalah r_dark = (1,2 &times; 7,5) / 300 = 9,0 / 300 = 0,030 e-/px/s. Dalam paparan sains t_s = 180 s, kontribusi arus gelap rata-rata adalah 0,030 &times; 180 = 5,4 e-/px.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung r_dark (e-/px/s) dan perkiraan sinyal dark pada paparan 240 s jika median D_master pada t_d = 120 s bernilai 4,0 ADU dengan gain g = 0,9 e-/ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan apa yang terjadi jika pengamat lupa mengurangi Master Bias dari bingkai dark sebelum membuat Master Dark lalu mengurangkannya ke citra sains.</li></ul><h4>Batas Cakupan</h4><p>Pengolahan numerik dark dan pemeriksaan suhu pada header FITS; bukan generasi pembawa muatan termal (Buku 11).</p><h4>Keterkaitan</h4><p>Master Dark bebas bias digunakan untuk penskalaan durasi (subbab 4B) dan deteksi piksel panas (4C).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4.</p>
+</details>
+<details>
+<summary><h3>B. Penskalaan Dark (Dark Scaling) dan Keterbatasannya pada Amp-Glow</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menskalakan Master Dark dari t_d ke durasi citra sains t_s dan mengenali kegagalan akibat amp-glow non-linier.</p><h4>Poin bahasan</h4><ul><li>Rumus penskalaan rasio waktu t_s / t_d</li><li>Syarat: sinyal dark linear terhadap waktu dan suhu stabil</li><li>Hindari dark scaling untuk amp-glow CMOS atau beda suhu &gt; 1 C</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk Master Dark berdurasi t_d (&gt; 0) pada suhu sama, taksir sinyal dark citra berdurasi t_s secara linier dengan k = t_s / t_d, jika tidak ada amp-glow non-linier.</p><h4>Rumus &amp; prosedur</h4><p>D_scaled(x,y,t_s) = (t_s / t_d) &times; D_master(x,y,t_d), dengan t_d &gt; 0. Varians derau tambahan akibat penskalaan meningkat sebesar k^2 &times; &sigma;_D_master^2.</p><h4>Contoh &amp; latihan</h4><p>Master Dark berdurasi t_d = 600 s memiliki sinyal 20 ADU pada sebuah piksel hangat dan derau &sigma;_D_master = 0,50 ADU. Citra sains berdurasi t_s = 150 s memiliki k = 150 / 600 = 0,25. Nilai dark terskala adalah 0,25 &times; 20 = 5,0 ADU dengan tambahan derau 0,25 &times; 0,50 = 0,125 ADU. Sebaliknya, jika citra 600 s dikalibrasi dengan Master Dark 150 s (k = 4,0), derau dark melonjak menjadi 4,0 &times; 0,50 = 2,0 ADU (varians 16 kali lipat).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung nilai dark terskala dan tambahan derau jika t_d = 300 s, nilai piksel Master Dark = 48 ADU, &sigma;_D_master = 0,60 ADU, dan t_s = 180 s.</li><li><strong>Latihan mengubah:</strong> Evaluasi risiko penskalaan jika kamera menunjukkan amp-glow sebesar 120 ADU di sudut kanan bawah yang tumbuh secara eksponensial terhadap waktu.</li></ul><h4>Batas Cakupan</h4><p>Algoritma penskalaan linear dan kriteria penolakan amp-glow; bukan desain rangkaian penguat readout.</p><h4>Keterkaitan</h4><p>Penskalaan digunakan bila durasi dark pustaka berbeda, sebelum penambalan piksel panas (subbab 4C).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4.</p>
+</details>
+<details>
+<summary><h3>C. Deteksi Piksel Panas (Hot Pixels), Peta Piksel Rusak, dan Kosmetik Piksel</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun Bad Pixel Mask (BPM) dari Master Dark dan menerapkan interpolasi tetangga terdekat (kosmetik) tanpa merusak fotometri.</p><h4>Poin bahasan</h4><ul><li>Ambang statistik piksel panas dan dingin/mati</li><li>Buat peta biner Bad Pixel Mask (BPM)</li><li>Interpolasi median 8-tetangga; hindari pusat bintang</li></ul><h4>Definisi &amp; notasi</h4><p>Piksel panas memiliki laju arus gelap jauh di atas median, sehingga cepat jenuh atau menambah derau. Tandai pada BPM dengan nilai 1 jika melebihi median + k &times; &sigma;_MAD.</p><h4>Rumus &amp; prosedur</h4><p>Piksel (x,y) masuk BPM jika D_master(x,y) &gt; m_D + k &times; &sigma;_MAD (misal k = 5 atau 8). Nilai pengganti kosmetik memakai median 8 piksel tetangga valid: C_fix(x,y) = median(tetangga dengan BPM = 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah Master Dark memiliki median m_D = 6,0 ADU dan &sigma;_MAD = 1,8 ADU. Dengan ambang k = 6, batas deteksi piksel panas adalah 6,0 + 6 &times; 1,8 = 16,8 ADU. Piksel (120, 340) bernilai 450 ADU sehingga masuk BPM. Kedelapan tetangganya bernilai [6, 7, 5, 8, 6, 7, 5, 9] pada citra sains setelah dikurangi dark. Nilai kosmetik pengganti adalah median([5, 5, 6, 6, 7, 7, 8, 9]) = 6,5 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan ambang piksel panas (k = 5) jika m_D = 12,0 ADU dan &sigma;_MAD = 2,2 ADU, lalu hitung nilai interpolasi jika 8 tetangganya bernilai [105, 108, 104, 110, 106, 107, 109, 105].</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa piksel dalam inti bintang terang yang ditambal kosmetik harus diberi flag kualitas di katalog (Bab 15) meskipun nilainya sudah diinterpolasi.</li></ul><h4>Batas Cakupan</h4><p>Identifikasi dan kosmetik piksel rusak dari citra dark; bukan analisis cacat kisi kristal silikon (Buku 11).</p><h4>Keterkaitan</h4><p>Gabungkan BPM dengan peta piksel mati dari flat-field (Bab 5) dan peta sinar kosmik (Bab 6).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4.</p>
+</details>
+<details>
+<summary><h3>D. Dark Optimization (Optimasi Entropi/Varians) untuk Suhu Tidak Stabil</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengoptimalkan faktor skala dark (k_opt) saat kamera tanpa pendingin aktif mengalami pergeseran suhu ringan.</p><h4>Poin bahasan</h4><ul><li>Minimalkan varians pada latar langit bebas bintang</li><li>Rumus k_opt berbasis kovarians citra sains dan Master Dark</li><li>Optimasi terbatas jika citra didominasi nebulositas terang</li></ul><h4>Definisi &amp; notasi</h4><p>Pada kamera tanpa pendingin Peltier teratur, suhu sensor berubah sepanjang malam dan menggeser laju dark. Cari k_opt yang meminimalkan varians residu latar R_b(x,y) - k &times; D_master(x,y) pada piksel latar bersih.</p><h4>Rumus &amp; prosedur</h4><p>Dengan meniadakan turunan varians terhadap k, diperoleh k_opt = Cov(R_b, D_master) / Var(D_master) pada piksel latar yang telah dimasker dari bintang, dengan syarat Var(D_master) &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Pada sebuah wilayah latar langit bersih seluas 10.000 piksel, varians Master Dark adalah Var(D_master) = 25,0 ADU^2 dan kovarians antara citra sains (sudah dikurangi bias) dan Master Dark adalah Cov(R_b, D_master) = 32,5 ADU^2. Faktor skala optimal adalah k_opt = 32,5 / 25,0 = 1,30. Pengurangan memakai 1,30 &times; D_master menurunkan residu piksel panas sebesar 30% dibanding memakai faktor 1,0.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung k_opt jika Var(D_master) = 16,0 ADU^2 dan Cov(R_b, D_master) = 13,6 ADU^2; tafsirkan apakah suhu sensor saat pengambilan citra sains lebih hangat atau lebih dingin dari Master Dark.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa k_opt akan menjadi bias jika dihitung di area yang masih memuat bintang atau sinar kosmik yang tidak dimasker.</li></ul><h4>Batas Cakupan</h4><p>Algoritma kalibrasi adaptif praktis dalam pipeline reduksi (misalnya PixInsight); bukan termodinamika pendingin Peltier.</p><h4>Keterkaitan</h4><p>Jika optimasi masih menyisakan derau termal tinggi, gunakan dithering dan sigma-clipping (Bab 9).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>E. Alternatif Dithering dan Dark-Bias Bias-Only pada Arus Gelap Sangat Rendah</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menilai kuantitatif kapan pengurangan Master Dark penuh dapat diganti pengurangan bias, dithering, dan peta piksel panas.</p><h4>Poin bahasan</h4><ul><li>Bandingkan varians derau dark murni dan Master Dark</li><li>Dithering menghapus residu piksel hangat saat stacking</li><li>Tentukan desain pipeline untuk paparan pendek berpendingin dalam</li></ul><h4>Definisi &amp; notasi</h4><p>Jika arus gelap total D sangat kecil dibanding kuadrat derau baca (D &lt;&lt; R_N^2) dan tanpa amp-glow, Master Dark dengan N sedikit dapat menambah varians tanpa manfaat berarti, kecuali untuk menandai piksel panas.</p><h4>Rumus &amp; prosedur</h4><p>Pengurangan Master Dark menguntungkan secara varians hanya jika variasi spasial pola dark &sigma;_D_struktur^2 &gt; Var(D_master) = (D + R_N^2)/N, dengan N &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Sebuah kamera berpendingin -20 C memiliki R_N = 3,0 e- (R_N^2 = 9,0) dan arus gelap rata-rata 0,002 e-/px/s. Untuk paparan 60 s, D = 0,12 e-/px. Tambahan derau dari arus gelap murni pada satu bingkai hanya sqrt(9,12) - 3,0 = 0,02 e-. Jika dibuat Master Dark dari hanya N = 5 bingkai, derau Master Dark sendiri adalah sqrt(9,12 / 5) = 1,35 e-, sehingga mengurangkannya justru menaikkan derau total menjadi sqrt(9,12 + 1,82) = 3,31 e-. Solusinya adalah memakai BPM + dithering atau memperbanyak N &ge; 25.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung tambahan derau jika D = 0,25 e-, R_N = 2,5 e-, dan Master Dark hanya dibangun dari N = 4 bingkai.</li><li><strong>Latihan mengubah:</strong> Hitung jumlah bingkai dark N minimum agar tambahan derau dari Master Dark kurang dari 0,05 e- pada kondisi di atas.</li></ul><h4>Batas Cakupan</h4><p>Evaluasi trade-off derau pada reduksi data setelah karakteristik kamera diketahui dari header atau Buku 11.</p><h4>Keterkaitan</h4><p>Setelah bias dan dark sebagai offset aditif ditangani, lanjutkan ke koreksi respons multiplikatif melalui flat-fielding (Bab 5).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 4.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Kalibrasi Flat-Fielding: Vignetting, Debu Optik, dan Gradien Langit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghilangan variasi sensitivitas antar-piksel dan penurunan iluminasi optik (vignetting serta bayangan debu) memakai bingkai flat-field yang dinormalisasi, pemilihan sumber cahaya flat, dan pembuatan superflat dari langit malam.</p>
+<details>
+<summary><h3>A. Prinsip Multiplikatif Flat-Field, Normalisasi, dan Anggaran SNR Flat</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengkalibrasi flat mentah dengan bias/dark, menormalkan terhadap median/modus, dan menguji kecukupan elektron agar tidak menambah derau citra sains.</p><h4>Poin bahasan</h4><ul><li>Kurangi bias dan dark tiap bingkai flat sebelum normalisasi</li><li>Normalisasi: F_norm(x,y) = F(x,y) / m_F</li><li>Anggaran elektron/piksel Master Flat agar derau tambahan &lt; 0,3%</li></ul><h4>Definisi &amp; notasi</h4><p>Flat-field mengoreksi variasi multiplikatif Q(x,y), yaitu respons piksel dan transmisi optik (vignetting dan donat debu). Agar kecerahan rata-rata citra sains tetap, bagi Master Flat F_master(x,y) dengan nilai pusat representatif m_F (median atau rerata terpotong wilayah tengah).</p><h4>Rumus &amp; prosedur</h4><p>F_norm(x,y) = F_master(x,y) / m_F, dengan m_F &gt; 0 dan F_master(x,y) &gt; 0. Galat fraksional dari N bingkai flat masing-masing berfluks S_flat (e-/px) adalah &sigma;_F/F = 1 / sqrt(N &times; S_flat) (dengan N &gt; 0, S_flat &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebanyak N = 20 bingkai flat diambil pada level median 28.000 ADU dengan gain g = 1,0 e-/ADU (S_flat = 28.000 e-/px). Total elektron per piksel pada Master Flat adalah 20 &times; 28.000 = 560.000 e-, sehingga galat acak fraksional flat adalah 1 / sqrt(560.000) = 0,00134 (0,134% atau 0,0015 mag). Jika sebuah piksel di area donat debu memiliki F_norm = 0,80 dan sinyal sains setelah bias/dark adalah 1.000 ADU, nilai terkalibrasi menjadi 1.000 / 0,80 = 1.250 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung galat fraksional Master Flat (%) dan ekuivalen mag jika N = 12 bingkai flat memiliki S_flat = 20.000 e-/px.</li><li><strong>Latihan mengubah:</strong> Tentukan berapa banyak bingkai flat N yang dibutuhkan pada S_flat = 15.000 e-/px agar galat fotometri akibat flat tidak melebihi 0,001 mag.</li></ul><h4>Batas Cakupan</h4><p>Kalibrasi numerik dan kecukupan SNR flat; bukan fisika efisiensi kuantum silikon (Buku 11).</p><h4>Keterkaitan</h4><p>Flat ternormalisasi menentukan keberhasilan ekstraksi fluks fotometri apertur (Bab 11).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Perbandingan Twilight Flat, Dome Flat, dan Sky Superflat</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih sumber flat-field sesuai presisi fotometri dan mengompensasi kelemahannya.</p><h4>Poin bahasan</h4><ul><li>Kelebihan dan gradien pencahayaan twilight flat (langit senja)</li><li>Stabilitas intensitas dan risiko warna dome flat</li><li>Night-sky superflat dari citra sains berdither</li></ul><h4>Definisi &amp; notasi</h4><p>Flat-field perlu menerangi bukaan teleskop secara seragam dengan spektrum mendekati langit malam. Sumber utama: langit senja (twilight), layar kubah/panel EL (dome/panel), dan gabungan citra langit malam (superflat).</p><h4>Rumus &amp; prosedur</h4><p>Pada twilight flat berdurasi pendek t_f, laju pergeseran kecerahan langit harus memenuhi |&Delta;S / S| &lt; 0,10 selama satu bingkai dan jarak sudut dari Matahari &gt; 90 derajat untuk menekan gradien terpolarisasi.</p><h4>Contoh &amp; latihan</h4><p>Sebuah kubah observatorium diterangi lampu berfluks 2.500 e-/px/s, sedangkan langit senja 15 menit setelah Matahari terbenam menurun dengan laju 12% per menit (0,2%/s). Untuk mencapai 25.000 e-/px dengan dome flat, dibutuhkan t_f = 25.000 / 2.500 = 10 s dan fluks konstan sepanjang malam. Dengan twilight flat, t_f = 5 s hanya mengalami pergeseran kecerahan 5 &times; 0,2% = 1,0% per bingkai, namun memaksa penyesuaian t_f dari 2 s ke 12 s seiring langit makin gelap.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung durasi paparan flat untuk mencapai 30.000 e-/px jika panel EL memberikan laju 1.500 ADU/s pada gain 0,8 e-/ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa twilight flat membutuhkan dithering antar-bingkai flat dan filter median/sigma-clipping agar bintang terang yang mulai tampak tidak tercetak pada Master Flat.</li></ul><h4>Batas Cakupan</h4><p>Pemilihan dan pengolahan operasional flat-field per filter; bukan desain mekanis lampu kalibrasi.</p><h4>Keterkaitan</h4><p>Jika twilight atau dome flat menyisakan gradien latar luas, gunakan sky superflat (subbab 5C).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. Pembuatan Superflat Malam (Night-Sky Flat) dan Pemodelan Gradien Latar</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun night-sky superflat dari citra sains yang dimasker objeknya dan mengoreksi gradien iluminasi orde rendah.</p><h4>Poin bahasan</h4><ul><li>Masking bintang dan galaksi sebelum stacking citra langit malam</li><li>Normalisasi kecerahan antar-bingkai sebelum median stacking</li><li>Pisahkan gradien langit (aditif) dari respons flat (multiplikatif)</li></ul><h4>Definisi &amp; notasi</h4><p>Bentuk night-sky superflat dari N citra sains dithered. Setelah memasker objek dan halo bintang, normalkan tiap citra dengan median m_i (&gt; 0), lalu gabungkan dengan median.</p><h4>Rumus &amp; prosedur</h4><p>F_super(x,y) = median_i[ C_masked,i(x,y) / m_i ], dengan m_i &gt; 0. Jika terdapat gradien cahaya polusi aditif G(x,y), pemodelan permukaan polinomial orde 1–2 harus dikurangkan secara aditif sebelum membagi flat.</p><h4>Contoh &amp; latihan</h4><p>Empat citra sains berdither memiliki median latar langit masing-masing [800, 820, 850, 790] ADU. Pada piksel (100, 200), citra ke-1 sampai ke-4 bernilai [760, 779, 1.950 (bintang), 750] ADU. Setelah dibagi median masing-masing, rasionya menjadi [0,9500, 0,9500, termasker, 0,9494]. Median dari nilai tak termasker adalah 0,9500, yang langsung merekam respons flat piksel (100, 200) di langit malam sebenarnya.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung nilai superflat pada piksel (300, 400) dari 5 citra berdither dengan median [1000, 1050, 1100, 980, 1020] ADU dan pembacaan piksel berturut-turut [1040, 1092, 4500 (bintang), 1019, 1061] ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa kesalahan menganggap gradien polusi cahaya aditif sebagai vignetting multiplikatif dapat merusak rasio fluks bintang di tepi medan.</li></ul><h4>Batas Cakupan</h4><p>Konstruksi superflat dan koreksi iluminasi skala besar; bukan pemodelan latar 2D untuk ekstraksi PSF (Bab 10).</p><h4>Keterkaitan</h4><p>Gabungkan superflat dan dome flat untuk memisahkan komponen frekuensi rendah dan tinggi, menghasilkan Master Flat terbaik.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>D. Debayering dan Flat-Fielding pada Kamera Warna (OSC / Bayer CFA)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan urutan kalibrasi kamera One-Shot Color dengan memisahkan kanal Bayer sebelum atau sesudah normalisasi flat.</p><h4>Poin bahasan</h4><ul><li>Matriks Bayer RGGB pada citra mentah 2D</li><li>Terapkan flat-field pada citra RAW sebelum debayering</li><li>Normalisasi Master Flat terpisah per kanal R, G1, G2, B</li></ul><h4>Definisi &amp; notasi</h4><p>Pada kamera CFA (Color Filter Array), tiap piksel merekam satu pita warna, misalnya pola 2&times;2 RGGB. Kalibrasikan bias, dark, dan flat pada bingkai mentah sebelum debayering agar nilai antarkanal tidak tercemar.</p><h4>Rumus &amp; prosedur</h4><p>Untuk setiap sub-larik kanal c dalam {R, G1, G2, B}, Master Flat dinormalisasi terpisah: F_norm,c(x,y) = F_c(x,y) / m_c (dengan m_c &gt; 0) sehingga keseimbangan warna langit tidak terdistorsi oleh spektrum lampu flat.</p><h4>Contoh &amp; latihan</h4><p>Sebuah Master Flat kamera OSC memiliki nilai median per kanal: m_R = 18.000 ADU, m_G1 = 30.000 ADU, m_G2 = 29.800 ADU, dan m_B = 14.000 ADU. Jika seluruh citra dinormalisasi dengan median global (sekitar 24.000 ADU), piksel merah di pusat akan mendapat faktor 18.000/24.000 = 0,75 sehingga seluruh citra sains menjadi terlalu merah sebesar 33%. Dengan normalisasi per kanal, piksel pusat setiap kanal bernilai 1,00 dan variasi vignetting tetap terkoreksi.</p>
+<ul><li><strong>Latihan meniru:</strong> Sebuah piksel merah (R) di sudut citra bernilai 14.400 ADU pada Master Flat yang memiliki m_R = 18.000 ADU. Hitung nilai F_norm,R piksel tersebut dan nilai citra sains terkoreksi jika pembacaan bersihnya 900 ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan dampak fotometrik jika pengguna melakukan debayering terlebih dahulu pada citra mentah sebelum mengurangi dark dan membagi flat.</li></ul><h4>Batas Cakupan</h4><p>Kalibrasi numerik citra CFA/OSC dalam alur reduksi; bukan algoritma interpolasi warna artistik tingkat lanjut.</p><h4>Keterkaitan</h4><p>Setelah kanal Bayer dikalibrasi dan citra dipecah atau di-debayer, lanjutkan pembersihan artefak (Bab 6).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 17; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>E. Audit Kualitas Master Flat dan Deteksi Pergeseran Debu Antar-Malam</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengevaluasi keseragaman citra terkalibrasi dan mendeteksi pergeseran debu optik dari residu flat.</p><h4>Poin bahasan</h4><ul><li>Uji pembagian flat malam pertama dengan malam kedua</li><li>Deteksi pola donat emboss akibat pergeseran roda filter</li><li>Tangani dead pixels dengan F_norm mendekati nol</li></ul><h4>Definisi &amp; notasi</h4><p>Posisi roda filter yang tidak presisi atau perpindahan debu menggeser bayangan donat pada Master Flat. Hasil bagi Master Flat dari dua malam, F_1 / F_2, menampakkan relief terang-gelap di lokasi debu.</p><h4>Rumus &amp; prosedur</h4><p>Rasio diagnostik R_flat(x,y) = F_norm,1(x,y) / F_norm,2(x,y) dengan F_norm,2 &gt; 0 seharusnya rata di sekitar 1,00 &plusmn; 0,005 pada area bersih. Piksel dengan F_norm &lt; 0,20 ditandai sebagai piksel mati di BPM.</p><h4>Contoh &amp; latihan</h4><p>Pada lokasi (800, 600), sebuah donat debu menurunkan F_norm sebesar 12% (0,88). Pada malam ke-2, debu bergeser 4 piksel ke kanan sehingga F_norm,1(800,600) = 0,88 sedangkan F_norm,2(800,600) = 1,00. Rasio diagnostik bernilai 0,88 / 1,00 = 0,88 (-12%), dan 4 piksel di kanannya bernilai 1,00 / 0,88 = 1,136 (+13,6%). Temuan ini membuktikan Master Flat malam ke-1 tidak boleh dipakai mengkalibrasi data malam ke-2.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung rasio diagnostik R_flat di kedua sisi debu bergeser jika penurunan transmisi debu sebesar 18%.</li><li><strong>Latihan mengubah:</strong> Tentukan langkah korektif jika flat baru tidak sempat diambil dan donat debu bergeser tepat di atas bintang target fotometri.</li></ul><h4>Batas Cakupan</h4><p>Kontrol mutu flat sebelum pembersihan artefak dan registrasi; bukan perawatan mekanis roda filter.</p><h4>Keterkaitan</h4><p>Menutup kalibrasi detektor dasar (Bab 3–5) dan mengantar ke pembersihan artefak non-sistematis (Bab 6).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Pengurangan Artefak Non-Sistematis: Sinar Kosmik, Jalur Satelit, dan Fringe</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penanganan gangguan sesaat dan artefak optik non-sistematis pada citra tunggal terkalibrasi bias, dark, dan flat, meliputi jejak sinar kosmik, goresan satelit atau pesawat, serta pola interferensi tipis (fringing) pada pita merah/inframerah-dekat.</p>
+<details>
+<summary><h3>A. Identifikasi dan Penolakan Sinar Kosmik dengan L.A.Cosmic (Laplacian Edge)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan profil sinar kosmik dari PSF bintang dan mendeteksinya pada citra tunggal dengan algoritma Laplacian.</p><h4>Poin bahasan</h4><ul><li>Ketajaman tepi: sinar kosmik tidak melalui PSF atmosfer</li><li>Operator Laplacian 2D dan rasio terhadap derau lokal</li><li>Tambal selektif hanya piksel terdeteksi kosmik</li></ul><h4>Definisi &amp; notasi</h4><p>Sinar kosmik menumbuk silikon dan menghasilkan lonjakan muatan tajam, selebar 1 hingga beberapa piksel; cahaya bintang melebar akibat seeing atmosfer (FWHM umumnya &ge; 2 piksel). L.A.Cosmic membedakan keduanya dengan tapis Laplacian beresolusi sub-piksel.</p><h4>Rumus &amp; prosedur</h4><p>Nilai Laplacian diskrit L(x,y) dibandingkan terhadap taksiran derau piksel lokal &sigma;(x,y) = sqrt(max(0, C_bg + R_N^2)) / g, serta rasio kontras terhadap struktur halus F_fine: deteksi positif bila L / (&sigma; &times; F_fine) &gt; &tau;_lap (umumnya &tau;_lap = 4,5 hingga 5,0, dengan penyebut &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra memiliki seeing FWHM = 3,2 piksel dan derau latar &sigma; = 8 ADU. Sebuah bintang redup puncak 250 ADU menyebar pada 3&times;3 piksel menghasilkan rasio kontras Laplacian terhadap struktur halus sekitar 1,4 (di bawah ambang). Sebaliknya, sebuah sinar kosmik tunggal bernilai 3.200 ADU di piksel (412, 709) dikelilingi latar 100 ADU menghasilkan skor Laplacian ternormalisasi 18,5 (&gt; 5,0) dan rasio struktur halus 9,2, sehingga piksel (412, 709) langsung ditandai sebagai kosmik dan ditambal median tetangga.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung skor rasio Laplacian jika nilai puncak lonjakan 1.200 ADU berada di latar 80 ADU dengan derau lokal &sigma; = 10 ADU dan faktor struktur halus F_fine = 1,2, lalu tentukan apakah lolos ambang 5,0.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa ambang &tau;_lap yang disetel terlalu rendah (misal 1,5) berbahaya bagi citra dengan seeing sangat tajam (undersampled, FWHM &lt; 1,8 piksel).</li></ul><h4>Batas Cakupan</h4><p>Deteksi dan masking sinar kosmik pada citra tunggal; bukan fisika radiasi partikel kosmik.</p><h4>Keterkaitan</h4><p>Gabungkan masker sinar kosmik dan piksel rusak sebelum registrasi serta penumpukan (Bab 8–9).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4.</p>
+</details>
+<details>
+<summary><h3>B. Deteksi dan Masking Jalur Satelit serta Pesawat (Line Masking)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mendeteksi jalur lurus satelit atau pesawat dengan transformasi Radon/Hough dan membuat masker aman bagi fotometri.</p><h4>Poin bahasan</h4><ul><li>Jalur satelit linier melintasi seluruh medan pandang</li><li>Transformasi Hough/Radon mencari parameter garis (rho, theta)</li><li>Dilation masker menutupi sayap jalur yang redup</li></ul><h4>Definisi &amp; notasi</h4><p>Satelit orbit rendah dan pesawat membentuk garis terang selebar beberapa piksel. Pada citra residu, deteksi garis di atas ambang latar lalu lebarkan masker beberapa piksel (dilation) agar sayap pantulan tertutup.</p><h4>Rumus &amp; prosedur</h4><p>Persamaan garis normal adalah x cos(&theta;) + y sin(&theta;) = &rho; (dengan &rho; jarak dari titik asal dan &theta; dalam [0, &pi;)). Masker diperluas sejauh r_dil &ge; 2 &times; FWHM piksel dari sumbu garis.</p><h4>Contoh &amp; latihan</h4><p>Pada citra ber-FWHM = 2,5 piksel, sebuah satelit melintas membentuk garis pada &theta; = 35 derajat dan &rho; = 620 piksel. Jika hanya piksel inti selebar 3 piksel yang dimasker, sayap pantulan satelit selebar 8 piksel masih menyumbang +45 ADU per piksel di jalur tersebut. Dengan pelebaran masker r_dil = 2 &times; 2,5 = 5 piksel di kiri dan kanan garis (total lebar masker 11 piksel), seluruh fluks satelit terisolasi dan aman dibuang saat stacking.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan lebar total masker jalur satelit (dalam piksel) jika citra memiliki seeing FWHM = 3,0 piksel dan jarak aman pelebaran ditetapkan 2,5 &times; FWHM di tiap sisi.</li><li><strong>Latihan mengubah:</strong> Bandingkan strategi membuang seluruh bingkai yang terkena satelit vs me-masking jalur satelit saat jumlah bingkai total hanya N = 5 vs N = 40.</li></ul><h4>Batas Cakupan</h4><p>Teknik masking jalur pada citra astronomi; bukan pelacakan orbit satelit atau hukum antariksa.</p><h4>Keterkaitan</h4><p>Algoritma stacking berbobot mengabaikan piksel termasker secara selektif (Bab 9).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>C. Koreksi Pola Fringing (Interferensi Lapisan Tipis) pada Pita Merah/NIR</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memisahkan fringe aditif dari flat-field multiplikatif dan menguranginya secara skalabel pada citra sains filter R, I, atau z.</p><h4>Poin bahasan</h4><ul><li>Fringe empiris dari garis emisi langit monokromatik pada filter merah/NIR</li><li>Fringe bersifat aditif, bukan bagian Master Flat biasa</li><li>Susun Master Fringe Frame dari citra dither dan skala pengurangan optimal</li></ul><h4>Definisi &amp; notasi</h4><p>Fringing berupa pita gelap-terang bergelombang akibat interferensi garis emisi atmosfer (misalnya OH) di lapisan tipis detektor. Karena intensitas emisi berubah sepanjang malam, fringe berskala terhadap waktu dan dikurangkan secara aditif.</p><h4>Rumus &amp; prosedur</h4><p>C_defringed(x,y) = C_cal(x,y) - &alpha;_f &times; F_fringe(x,y), dengan F_fringe(x,y) adalah Master Fringe ber-median nol dan &alpha;_f = Cov(C_bg, F_fringe) / Var(F_fringe) (Var(F_fringe) &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra pada filter I memiliki amplitudo fringe 60 ADU puncak-ke-lembah di Master Fringe (Var(F_fringe) = 450 ADU^2). Pada citra sains tertentu di tengah malam saat emisi OH menguat, kovarians antara latar langit bersih dan Master Fringe terukur Cov(C_bg, F_fringe) = 630 ADU^2. Maka faktor skala fringe adalah &alpha;_f = 630 / 450 = 1,40. Mengurangkan 1,40 &times; F_fringe meredam amplitudo gelombang latar dari 84 ADU menjadi di bawah 4 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &alpha;_f jika Var(F_fringe) = 320 ADU^2 dan Cov(C_bg, F_fringe) = 256 ADU^2; berapakah amplitudo fringe tersisa jika pengamat keliru memakai &alpha;_f = 1,0?</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa Master Fringe tidak dapat dibuat dari dome flat lampu kontinu meskipun memakai filter I sama.</li></ul><h4>Batas Cakupan</h4><p>Pengolahan dan pengurangan fringe empiris pada citra terkalibrasi; bukan fisika interferensi lapisan tipis (Buku 11).</p><h4>Keterkaitan</h4><p>Pembersihan fringe mencegah bias sistematis estimasi anulus langit pada fotometri pita merah (Bab 11).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>D. Penanganan Cahaya Hambur (Scattered Light) dan Pantulan Bintang Terang</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali halo dan pantulan internal (ghost images) di sekitar bintang terang agar tidak merusak estimasi latar lokal atau katalog.</p><h4>Poin bahasan</h4><ul><li>Identifikasi halo simetris dan pantulan terbalik (optical ghosts)</li><li>Pisahkan latar lokal skala menengah dari fitur objek sains</li><li>Tandai area sekitar bintang sangat terang pada masker kualitas</li></ul><h4>Definisi &amp; notasi</h4><p>Bintang sangat terang di dalam atau dekat medan pandang menghasilkan cahaya hambur asimetris dan pantulan sekunder (ghost) dari pantulan ganda kaca filter atau korektor. Fitur lokal ini bukan struktur langit target.</p><h4>Rumus &amp; prosedur</h4><p>Radius zona terpengaruh di sekitar bintang jenuh bermagnitudo m &lt; m_bright ditaksir dengan r_halo = r_0 &times; 10^(0,2 &times; (m_bright - m)), dengan r_0 &gt; 0 adalah radius dasar pada batas terang m_bright.</p><h4>Contoh &amp; latihan</h4><p>Misalkan kamera mulai menghasilkan halo mengganggu pada bintang bermagnitudo m_bright = 7,0 dengan radius zona terpengaruh r_0 = 40 piksel. Jika terdapat bintang magnitudo m = 4,5 di dekat medan target, radius masker halo menjadi r_halo = 40 &times; 10^(0,2 &times; (7,0 - 4,5)) = 40 &times; 10^(0,5) = 40 &times; 3,162 = 126,5 piksel. Seluruh deteksi sumber redup palsu dalam radius 127 piksel dari pusat bintang terang tersebut wajib diberi flag kontaminasi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung r_halo jika m_bright = 8,0, r_0 = 30 piksel, dan bintang pengganggu bermagnitudo m = 5,5.</li><li><strong>Latihan mengubah:</strong> Diskusikan bagaimana cara membedakan ghost optik dari galaksi redup sejati memakai teknik dithering dua posisi teleskop.</li></ul><h4>Batas Cakupan</h4><p>Identifikasi dan penandaan artefak cahaya hambur pada citra tereduksi; bukan desain baffle optik teleskop.</p><h4>Keterkaitan</h4><p>Radius zona halo digunakan untuk pemodelan latar 2D (Bab 10) dan flag kualitas katalog (Bab 16).</p>
+<p><strong>Sumber:</strong> Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 4.</p>
+</details>
+<details>
+<summary><h3>E. Konsolidasi Masker Kualitas Piksel (DQ Mask) Per Bingkai</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menggabungkan masker biner saturasi, piksel mati/panas, kosmik, dan satelit dalam peta bitmask kualitas Data Quality (DQ).</p><h4>Poin bahasan</h4><ul><li>Bitmask pangkat 2 (1, 2, 4, 8, 16) untuk tiap cacat</li><li>Gabungkan masker antar-tahap dengan bitwise OR</li><li>Simpan ekstensi DQ dalam berkas FITS multi-ekstensi</li></ul><h4>Definisi &amp; notasi</h4><p>Pertahankan riwayat cacat tiap piksel dengan mengodekan masker sebagai bilangan bulat bitmask DQ(x,y). Tiap gangguan memakai bit unik (2^k), sehingga satu piksel dapat memiliki beberapa penanda.</p><h4>Rumus &amp; prosedur</h4><p>DQ(x,y) = sum(b_k &times; 2^k), misalnya bit 0 (1) = piksel mati/panas, bit 1 (2) = saturasi, bit 2 (4) = sinar kosmik, bit 3 (8) = jalur satelit, bit 4 (16) = halo bintang terang.</p><h4>Contoh &amp; latihan</h4><p>Pada sebuah citra terkalibrasi, piksel (550, 810) sebelumnya ditandai masuk Bad Pixel Mask (bit 0 = 1) dan pada paparan ini juga dilalui jalur satelit (bit 3 = 8). Maka nilai DQ pada piksel tersebut adalah 1 + 8 = 9 (biner 01001). Ketika algoritma stacking atau fotometri membaca DQ = 9 (&ne; 0), ia dapat segera mengecek apakah bit 1 (saturasi) atau bit 3 (satelit) aktif melalui operasi AND bitwise.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan nilai bilangan bulat DQ jika sebuah piksel mengalami saturasi (bit 1 = 2), terkena sinar kosmik (bit 2 = 4), dan berada di tepi halo bintang terang (bit 4 = 16).</li><li><strong>Latihan mengubah:</strong> Uraikan kode biner dari nilai DQ = 13 dan sebutkan jenis cacat apa saja yang terjadi pada piksel tersebut.</li></ul><h4>Batas Cakupan</h4><p>Pengkodean bitmask DQ standar FITS untuk menjaga keutuhan data reduksi; bukan kompresi berkas.</p><h4>Keterkaitan</h4><p>Sertakan ekstensi DQ bersama citra terkalibrasi saat registrasi (Bab 8), stacking (Bab 9), dan penerbitan flag katalog (Bab 15).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 7: Kalibrasi Astrometri dan World Coordinate System (WCS)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemetaan posisi piksel (x,y) ke koordinat ekuatorial langit (RA, Dec) standar ICRS memakai proyeksi tangensial TAN, pencocokan pola segitiga bintang (plate solving), dan koreksi distorsi optik polinomial SIP.</p>
+<details>
+<summary><h3>A. Proyeksi Tangensial (Gnomonic / TAN) antara Koordinat Piksel dan Langit</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menurunkan posisi bidang standar (xi, eta) dari piksel (x,y) memakai matriks CD, lalu memproyeksikannya ke (RA, Dec).</p><h4>Poin bahasan</h4><ul><li>Titik referensi CRPIX1/CRPIX2 dan CRVAL1/CRVAL2</li><li>Konversi vektor piksel ke koordinat standar (xi, eta) via matriks CD</li><li>Transformasi bola ke bidang singgung dengan proyeksi TAN</li></ul><h4>Definisi &amp; notasi</h4><p>WCS FITS memetakan piksel (x,y) ke bidang singgung (&xi;, &eta;) dalam derajat, berpusat di (CRVAL1 = &alpha;₀, CRVAL2 = &delta;₀) pada piksel (CRPIX1 = x₀, CRPIX2 = y₀).</p><h4>Rumus &amp; prosedur</h4><p>[&xi;, &eta;]^T = CD &times; [x - x₀, y - y₀]^T, dengan det(CD) &ne; 0. Koordinat langit (&alpha;, &delta;) memenuhi tan(&alpha; - &alpha;₀) = &xi;_rad / (cos(&delta;₀) - &eta;_rad &times; sin(&delta;₀)), dengan penyebut &ne; 0.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra memiliki CRPIX = (1000, 1000), CRVAL = (180,0000 deg, 0,0000 deg), dan matriks CD diagonal murni CD1_1 = -0,0002 deg/px, CD2_2 = +0,0002 deg/px (skala 0,72 arcsec/px). Bintang pada piksel (1100, 1050) memiliki &Delta;x = +100, &Delta;y = +50, sehingga &xi; = -0,0002 &times; 100 = -0,0200 deg (-72 arcsec) dan &eta; = +0,0002 &times; 50 = +0,0100 deg (+36 arcsec). Karena &delta;₀ = 0, &alpha; &approx; 180,0000 - 0,0200 = 179,9800 deg dan &delta; &approx; +0,0100 deg.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung (&xi;, &eta;) dalam detik busur dan perkiraan (&alpha;, &delta;) untuk bintang di piksel (920, 1120) jika CRPIX = (1000, 1000), CRVAL = (90,0000, +30,0000), CD1_1 = -0,00025 deg/px, dan CD2_2 = +0,00025 deg/px (perhatikan faktor 1/cos(30 deg) pada RA).</li><li><strong>Latihan mengubah:</strong> Jika kamera diputar 90 derajat berlawanan arah jarum jam, tuliskan bentuk baru matriks CD dan hitung ulang posisi bintang di (1100, 1050).</li></ul><h4>Batas Cakupan</h4><p>Pemetaan WCS FITS pada citra terkalibrasi, bukan penurunan sistem referensi inersia benda langit (Buku Astrometri).</p><h4>Keterkaitan</h4><p>WCS tepat mendukung pencocokan katalog (subbab 7C) dan penyelarasan citra (Bab 8).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 3; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Algoritma Plate Solving: Invariansi Pola Bintang dan Quad Hashing</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan plate solver menemukan solusi astrometri buta (blind solving) tanpa perkiraan koordinat teleskop.</p><h4>Poin bahasan</h4><ul><li>Ekstrak bintang paling terang, bentuk poligon segitiga/quad</li><li>Invarian geometris terhadap translasi, rotasi, skala seragam</li><li>Verifikasi kecocokan global lewat uji probabilitas kesalahan positif</li></ul><h4>Definisi &amp; notasi</h4><p>Plate solving mencocokkan pola bintang pada citra dengan indeks katalog langit, seperti Gaia atau Tycho-2. Rasio koordinat internal quad 4 bintang (ABCD) invarian terhadap posisi, orientasi, dan skala.</p><h4>Rumus &amp; prosedur</h4><p>Untuk pasangan bintang terluar (A, B) berjarak L (&gt; 0), vektor basis lokal didefinisikan sepanjang AB sehingga koordinat ternormalisasi bintang C dan D memenuhi (x_C, y_C, x_D, y_D) dalam [0, 1]^4.</p><h4>Contoh &amp; latihan</h4><p>Dua bintang terluar pada citra berada di A = (100, 100) dan B = (500, 400). Jarak basis L = sqrt(400^2 + 300^2) = 500 piksel. Bintang C berada di tengah-tengah pada (300, 250), sehingga koordinat ternormalisasi sepanjang sumbu AB bernilai x_C = 0,500 dan y_C = 0,000. Jika citra diputar atau diperbesar 2 kali lipat, nilai (0,500, 0,000) tetap identik sehingga cocok langsung dengan indeks hash katalog.</p>
+<ul><li><strong>Latihan meniru:</strong> Tiga bintang pada citra terletak di A = (200, 200), B = (800, 200), dan C = (500, 500). Hitung panjang basis L dan koordinat ternormalisasi (x_C, y_C) terhadap sumbu AB.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa rasio jarak segitiga tetap rentan terhadap distorsi optik parah di sudut lensa sudut lebar, dan bagaimana toleransi pencocokan mengatasinya.</li></ul><h4>Batas Cakupan</h4><p>Prinsip pencocokan pola astrometri dalam pipeline, bukan membangun indeks biner Astrometry.net dari nol.</p><h4>Keterkaitan</h4><p>Solusi linier awal disempurnakan dengan distorsi non-linier SIP (subbab 7D).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 6; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>C. Pencocokan Katalog Referensi Gaia DR3 dan Penentuan Ralat Astrometri</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mencocokkan bintang citra dengan Gaia DR3, mengoreksi gerak diri ke epok observasi, dan menghitung RMS residu astrometri.</p><h4>Poin bahasan</h4><ul><li>Koreksi proper motion dari epok katalog J2016.0 ke epok observasi</li><li>Radius cross-match berbasis FWHM</li><li>Hitung RMS residu &Delta;RA cos(Dec) dan &Delta;Dec</li></ul><h4>Definisi &amp; notasi</h4><p>Validasi solusi astrometri memadankan bintang citra dengan Gaia DR3 (epok J2016.0). Posisi acuan digeser ke epok citra t_obs sebelum menghitung jarak sudut residu.</p><h4>Rumus &amp; prosedur</h4><p>&alpha;(t_obs) = &alpha;₀ + (&mu;_&alpha;* / cos(&delta;₀)) &times; &Delta;t dan &delta;(t_obs) = &delta;₀ + &mu;_&delta; &times; &Delta;t (dengan cos(&delta;₀) &ne; 0 dan &Delta;t = t_obs - 2016,0 dalam tahun). RMS residu: &sigma;_ast = sqrt(mean(&Delta;&alpha;*^2 + &Delta;&delta;^2)).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang referensi pada J2016.0 memiliki &delta;₀ = 0 deg, &mu;_&alpha;* = +150 mas/yr, &mu;_&delta; = -80 mas/yr, dan diamati pada t_obs = 2026,5 (&Delta;t = 10,5 tahun). Pergeseran posisinya adalah &Delta;&alpha;* = 150 &times; 10,5 = +1.575 mas (+1,575 arcsec) dan &Delta;&delta; = -840 mas (-0,840 arcsec). Jika setelah mencocokkan 50 bintang diperoleh rata-rata kuadrat residu 0,0144 arcsec^2, maka RMS astrometri adalah sqrt(0,0144) = 0,12 arcsec.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung pergeseran posisi Gaia dari epok 2016,0 ke 2026,0 jika bintang berada di &delta;₀ = +60 deg (cos 60 = 0,5) dengan &mu;_&alpha;* = +40 mas/yr dan &mu;_&delta; = +30 mas/yr.</li><li><strong>Latihan mengubah:</strong> Hitung RMS astrometri dari 4 bintang uji dengan residu jarak sudut [0,08; 0,12; 0,10; 0,14] arcsec.</li></ul><h4>Batas Cakupan</h4><p>Pemakaian katalog referensi untuk validasi astrometri, bukan pengukuran paralaks trigonometri.</p><h4>Keterkaitan</h4><p>Residu tinggi menandakan perlunya pemodelan distorsi polinomial (subbab 7D).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 3.</p>
+</details>
+<details>
+<summary><h3>D. Pemodelan Distorsi Optik Non-Linier dengan Konvensi SIP (Simple Imaging Polynomial)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menambahkan suku polinomial SIP orde 2–3 ke header WCS FITS untuk mengoreksi pergeseran bintang di tepi medan pandang.</p><h4>Poin bahasan</h4><ul><li>Konvensi CTYPE1 = 'RA---TAN-SIP', CTYPE2 = 'DEC--TAN-SIP'</li><li>Koefisien polinomial maju A_p_q, B_p_q mengoreksi sebelum matriks CD</li><li>Cegah overfitting saat bintang acuan terlalu sedikit</li></ul><h4>Definisi &amp; notasi</h4><p>Distorsi bantal/tong teleskop bermedan lebar membuat transformasi linier meleset beberapa piksel di sudut citra. SIP menambahkan koreksi polinomial f(u,v) dan g(u,v) pada u = x - CRPIX1 dan v = y - CRPIX2 sebelum perkalian matriks CD.</p><h4>Rumus &amp; prosedur</h4><p>[&xi;, &eta;]^T = CD &times; [u + f(u,v), v + g(u,v)]^T, dengan f(u,v) = sum_{p+q &le; n} A_p_q &times; u^p &times; v^q (2 &le; p+q &le; n). Derajat kebebasan N_star harus jauh lebih besar dari jumlah koefisien polinomial (N_star &gt; 3 &times; N_koef).</p><h4>Contoh &amp; latihan</h4><p>Pada sudut citra berjarak u = 1.000 px dan v = 1.000 px dari pusat optik, distorsi radial orde ke-3 memiliki koefisien A_3_0 = -1,2 &times; 10^-9 px^-2 dan A_1_2 = -1,2 &times; 10^-9 px^-2. Koreksi piksel sepanjang sumbu x adalah f(1000,1000) = -1,2e-9 &times; 10^9 + (-1,2e-9) &times; 10^9 = -2,40 piksel. Pada skala pelat 0,8 arcsec/px, pemakaian SIP menyelamatkan posisi bintang sudut dari galat sistematis sebesar 2,40 &times; 0,8 = 1,92 arcsec.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung koreksi f(u,v) jika u = 800 px, v = -500 px, A_2_0 = 2,0 &times; 10^-6 px^-1, dan A_0_2 = 1,0 &times; 10^-6 px^-1 (suku lain nol).</li><li><strong>Latihan mengubah:</strong> Tentukan jumlah minimum bintang acuan yang disarankan jika pengguna memilih polinomial SIP orde 4 (12 koefisien per sumbu).</li></ul><h4>Batas Cakupan</h4><p>Penerapan standar SIP pada header WCS, bukan desain korektor koma atau perata medan optik.</p><h4>Keterkaitan</h4><p>WCS ber-SIP menjaga akurasi pemetaan piksel-langit saat proyeksi ulang (Bab 8) dan ekspor katalog (Bab 15).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 3; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 6.</p>
+</details>
+<details>
+<summary><h3>E. Penanganan Rotasi Meridian Flip dan Pemeriksaan Konsistensi Multi-Malam</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mendiagnosis pembalikan orientasi 180 derajat akibat meridian flip dan menyelaraskan metadata WCS lintas sesi.</p><h4>Poin bahasan</h4><ul><li>Tanda determinan matriks CD: parity positif atau negatif</li><li>Deteksi beda orientasi 180 derajat antar-bingkai semalam</li><li>Verifikasi orientasi Utara-atas Timur-kiri (standard astronomical orientation)</li></ul><h4>Definisi &amp; notasi</h4><p>Dudukan ekuatorial Jerman membalik teleskop 180 derajat saat meridian flip. Arah sumbu +x dan +y pada citra berbalik tanda sebelum WCS diselesaikan, tetapi paritas (tanda determinan CD) tetap.</p><h4>Rumus &amp; prosedur</h4><p>Paritas citra ditentukan oleh sgn(det(CD)), dengan det(CD) = CD1_1 &times; CD2_2 - CD1_2 &times; CD2_1 (&ne; 0). Sudut posisi Utara (PA) dihitung dari atan2(-CD1_2, CD2_2) atau pasangan sumbu sesuai konvensi.</p><h4>Contoh &amp; latihan</h4><p>Sebelum meridian flip, citra memiliki CD1_1 = -0,0002, CD2_2 = +0,0002, CD1_2 = 0, CD2_1 = 0, sehingga det(CD) = -4 &times; 10^-8 (&lt; 0, paritas normal). Setelah flip 180 derajat, matriks CD berubah menjadi CD1_1 = +0,0002, CD2_2 = -0,0002, dengan det(CD) = -4 &times; 10^-8 sama. Jika citra diselaraskan tanpa menyertakan WCS atau rotasi 180 derajat, seluruh bintang di tepi tidak akan cocok.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung det(CD) dan sudut rotasi jika CD1_1 = 0, CD1_2 = -0,0003, CD2_1 = -0,0003, dan CD2_2 = 0.</li><li><strong>Latihan mengubah:</strong> Jelaskan langkah otomatis di pipeline agar bingkai pra-flip dan pasca-flip dapat diregistrasi bersama tanpa gagal pencocokan bintang.</li></ul><h4>Batas Cakupan</h4><p>Penanganan orientasi matriks WCS dalam reduksi data, bukan mekanika dudukan ekuatorial.</p><h4>Keterkaitan</h4><p>WCS tuntas dari Bab 7 menjadi dasar registrasi geometris dan resampling piksel (Bab 8).</p>
+<p><strong>Sumber:</strong> Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 3; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 5.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Registrasi Citra, Interpolasi Piksel, dan Resampling</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penyelarasan spasial seluruh bingkai sains ke satu kerangka acuan geometris sama memakai transformasi afin maupun proyeksi berbasis WCS, pemilihan kernel interpolasi, serta pelestarian fluks total bintang.</p>
+<details>
+<summary><h3>A. Transformasi Afin dan Homografi untuk Penyelarasan Bingkai</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung transformasi afin 6-parameter dari pasangan bintang dan mengevaluasi galat registrasi sub-piksel.</p><h4>Poin bahasan</h4><ul><li>Transformasi afin translasi-rotasi-skala-geser (6 parameter)</li><li>Minimal 3 pasangan bintang tidak segaris; gunakan kuadrat terkecil</li><li>Kapan reprojection WCS lebih unggul dari afin lokal</li></ul><h4>Definisi &amp; notasi</h4><p>Registrasi memetakan piksel (x,y) pada citra sasaran ke (x',y') pada citra referensi. Untuk medan kecil atau tanpa beda skala besar, transformasi afin memodelkan pergeseran, rotasi, skala, dan kemiringan.</p><h4>Rumus &amp; prosedur</h4><p>x' = a₀ + a₁x + a₂y dan y' = b₀ + b₁x + b₂y. Dibutuhkan N &ge; 3 pasangan titik tidak kolinear agar sistem persamaan normal dapat diselesaikan (determinan matriks desain &ne; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra mengalami pergeseran murni (+4,35 px di x, -2,10 px di y) dan rotasi sangat kecil (sin &theta; = 0,002, cos &theta; &approx; 1). Titik bintang referensi (500, 500) dipetakan ke x' = 4,35 + 1(500) - 0,002(500) = 503,35 dan y' = -2,10 + 0,002(500) + 1(500) = 498,90. Residu kuadrat terkecil di 40 bintang terukur 0,04 piksel RMS, menandakan registrasi sub-piksel berhasil.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung koordinat (x', y') untuk titik (300, 400) dengan parameter a₀ = +10,0, a₁ = 1,0, a₂ = -0,005, b₀ = -5,0, b₁ = 0,005, dan b₂ = 1,0.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa registrasi afin sederhana gagal ketika menggabungkan citra dari dua teleskop berbeda atau citra bermedan sangat lebar dengan distorsi SIP berbeda.</li></ul><h4>Batas Cakupan</h4><p>Transformasi geometris antarcitra astronomi, bukan aljabar linier umum.</p><h4>Keterkaitan</h4><p>Koordinat pemetaan menentukan nilai piksel baru melalui kernel interpolasi (subbab 8B).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>B. Kernel Interpolasi: Nearest Neighbor, Bilinear, Bicubic, dan Lanczos</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih kernel interpolasi berdasarkan kompromi ketajaman PSF, artefak dering (ringing), dan pengaburan derau.</p><h4>Poin bahasan</h4><ul><li>Fungsi bobot bilinear (segitiga), bicubic, dan Lanczos-3</li><li>Dampak smoothing pada pelebaran FWHM dan korelasi derau antar-piksel</li><li>Cincin negatif (Gibbs ringing) di sekitar bintang tajam pada Lanczos</li></ul><h4>Definisi &amp; notasi</h4><p>Koordinat hasil pemetaan biasanya pecahan, sehingga nilai piksel baru ditaksir lewat konvolusi diskrit dengan kernel K(dx, dy). Kernel menentukan kompromi ketajaman dan penyebaran derau.</p><h4>Rumus &amp; prosedur</h4><p>Nilai terinterpolasi adalah I'(x',y') = sum_i sum_j I(i,j) &times; K(x'-i) &times; K(y'-j), dengan syarat normalisasi sum K = 1 agar tingkat kecerahan konstan tidak berubah.</p><h4>Contoh &amp; latihan</h4><p>Sebuah garis tepi piksel bernilai [0, 0, 1000, 0] (bintang tajam undersampled) digeser sejauh 0,5 piksel. Dengan interpolasi Nearest Neighbor, nilainya tetap [0, 0, 1000, 0] (posisi meleset 0,5 px). Dengan Bilinear, nilai menjadi [0, 500, 500, 0] sehingga puncak turun 50% dan FWHM melebar. Dengan Lanczos-3, puncak menjadi sekitar 636, namun dua piksel tetangga bernilai negatif sekitar -127 (ringing) jika latar belum dikurangi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung nilai interpolasi bilinear di titik (x = 10,4, y = 20,7) jika empat piksel sudut bernilai I(10,20)=100, I(11,20)=120, I(10,21)=140, I(11,21)=160.</li><li><strong>Latihan mengubah:</strong> Bandingkan risiko artefak ringing antara Lanczos-3 dan interpolasi spline kubik pada citra yang masih memiliki sinar kosmik tak terhapus.</li></ul><h4>Batas Cakupan</h4><p>Perilaku praktis kernel interpolasi pada registrasi citra astronomi, bukan teori transformasi Fourier kontinu.</p><h4>Keterkaitan</h4><p>Dalam fotometri presisi, pelestarian fluks total lebih penting daripada ketajaman visual (subbab 8C).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. Pelestarian Fluks (Flux Conservation) dan Koreksi Jacobian Resampling</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan interpolasi intensitas permukaan dari resampling pelestari fluks (flux-conserving) saat ukuran piksel berubah atau ada distorsi spasial.</p><h4>Poin bahasan</h4><ul><li>Kecerahan permukaan (ADU/arcsec^2) vs fluks total (ADU)</li><li>Faktor determinan Jacobian lokal saat pemetaan piksel ke grid baru</li><li>Tumpang-tindih poligon piksel (exact pixel overlap / Drizzle)</li></ul><h4>Definisi &amp; notasi</h4><p>Perubahan ukuran piksel atau distorsi membuat interpolasi titik biasa mempertahankan kecerahan permukaan, tetapi mengubah fluks terintegrasi bintang. Fotometri memerlukan koreksi rasio luas piksel, yakni determinan Jacobian |J|.</p><h4>Rumus &amp; prosedur</h4><p>I_flux_conserved(x',y') = I_interp(x,y) &times; |det(J)|, dengan |det(J)| = (luas piksel baru / luas piksel lama) &gt; 0. Jika ukuran piksel berubah dari p_1 ke p_2, faktor skalanya adalah (p_2 / p_1)^2.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra dengan skala pelat p_1 = 0,50 arcsec/px (fluks total bintang 10.000 ADU) diproyeksikan ulang ke grid referensi ber-skala p_2 = 1,00 arcsec/px. Satu piksel baru mencakup luas 4 piksel lama. Jika hanya diinterpolasi biasa tanpa koreksi fluks, kecerahan per piksel tetap sama tetapi luas apertur dalam piksel menyusut 4 kali, sehingga fluks terukur turun menjadi 2.500 ADU (-1,505 mag!). Dengan faktor fluks (1,00/0,50)^2 = 4 atau penjumlahan overlap, fluks 10.000 ADU tetap lestari.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung faktor koreksi fluks jika citra berskala p_1 = 0,75 arcsec/px diproyeksikan ulang ke grid p_2 = 0,50 arcsec/px.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa metode fotometri pada citra tunggal terkalibrasi (sebelum resampling) sering lebih akurat dibanding fotometri pada citra hasil registrasi interpolasi.</li></ul><h4>Batas Cakupan</h4><p>Pelestarian fluks saat resampling dalam pipeline, bukan penurunan kalkulus tensor Jacobian.</p><h4>Keterkaitan</h4><p>Korelasi derau akibat interpolasi memengaruhi perhitungan ralat (subbab 8D dan Bab 9).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>D. Korelasi Derau Spasial Akibat Resampling dan Dampaknya pada SNR</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengukur penurunan semu simpangan baku piksel akibat korelasi interpolasi dan mengoreksi ralat fotometri yang terlalu optimistis.</p><h4>Poin bahasan</h4><ul><li>Interpolasi mengubah derau piksel independen menjadi berkorelasi</li><li>Varians piksel tunggal turun semu, derau apertur tetap</li><li>Faktor koreksi korelasi derau untuk deteksi sumber</li></ul><h4>Definisi &amp; notasi</h4><p>Interpolasi merata-ratakan piksel tetangga sehingga simpangan baku satu piksel (&sigma;_px) tampak turun. Namun derau dalam apertur n_pix tetap berkorelasi, sehingga ralat sebenarnya melebihi n_pix &times; &sigma;_px^2.</p><h4>Rumus &amp; prosedur</h4><p>Untuk interpolasi bilinear dengan pergeseran acak seragam, varians per piksel menyusut rata-rata oleh faktor 4/9 (&sigma;_interp &approx; 0,67 &sigma;_asal), namun varians terintegrasi pada apertur luas hampir tidak berubah. Faktor koreksi derau berkorelasi f_corr (&ge; 1) memenuhi &sigma;_real = f_corr &times; sqrt(n_pix) &times; &sigma;_interp.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra latar murni memiliki derau &sigma;_asal = 10 ADU sebelum registrasi. Setelah digeser 0,5 piksel dengan interpolasi bilinear, simpangan baku piksel tunggal terukur turun menjadi &sigma;_interp = 5,0 ADU (karena tiap piksel baru adalah rerata 4 piksel lama, 10 / sqrt(4) = 5,0 ADU). Jika seseorang memakai 5,0 ADU untuk memprediksi derau apertur 25 piksel tanpa koreksi, hasilnya 5 &times; 5 = 25 ADU, padahal derau riil mendekati 50 ADU (keliru 2 kali lipat).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung perkiraan &sigma;_interp rata-rata untuk derau acak &sigma;_asal = 12 ADU setelah mengalami pergeseran bilinear acak (faktor 2/3).</li><li><strong>Latihan mengubah:</strong> Jelaskan bagaimana strategi dithering ditambah Drizzle (Bab 9) menekan masalah korelasi derau antar-piksel.</li></ul><h4>Batas Cakupan</h4><p>Efek statistik interpolasi pada anggaran ralat citra, bukan pemodelan kovarians derau tingkat lanjut (Bidang 01).</p><h4>Keterkaitan</h4><p>Memahami korelasi derau mencegah deteksi palsu dari ambang N-sigma saat ekstraksi sumber (Bab 15).</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>E. Penyelarasan Masker Data Quality (DQ) dan Pembentukan Peta Bobot (Weight Map)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memproyeksikan peta DQ biner dan varians terbalik (inverse variance) agar sejajar dengan citra sains saat registrasi.</p><h4>Poin bahasan</h4><ul><li>Peta bitmask DQ wajib memakai interpolasi Nearest Neighbor</li><li>Bangun peta bobot mosaik dari varians terbalik</li><li>Tangani piksel batas kosong (NaN / zero-weight) di luar tepi bingkai</li></ul><h4>Definisi &amp; notasi</h4><p>Peta bitmask DQ tak boleh diinterpolasi linier saat citra sains digeser: perataan merusak arti bit pangkat 2 (misal rerata bit 2 dan 8 menjadi 5, keliru berarti bit 1 + bit 4). Gunakan Nearest Neighbor atau propagasi mask.</p><h4>Rumus &amp; prosedur</h4><p>Jika peta bobot W(x,y) = 1 / &sigma;^2(x,y) (dengan &sigma; &gt; 0) ikut diresampling, piksel di luar cakupan bingkai diberi W = 0 dan nilai NaN atau 0 agar tidak mencemari rata-rata saat stacking.</p><h4>Contoh &amp; latihan</h4><p>Sebuah piksel memiliki bitmask DQ = 8 (jalur satelit) di sebelah piksel bersih DQ = 0. Jika diinterpolasi bilinear pada pergeseran 0,5 piksel, nilainya menjadi 4 (yang malah diartikan sebagai sinar kosmik!). Dengan Nearest Neighbor atau propagasi ambang, piksel sasaran menerima bit 8 secara utuh, dan peta bobotnya disetel W = 0 agar terabaikan saat penumpukan.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika empat piksel tetangga pada peta DQ memiliki nilai [0, 2, 0, 2] (saturasi), jelaskan mengapa mengambil operasi OR bitwise (menghasilkan 2) lebih aman daripada mengambil rata-rata.</li><li><strong>Latihan mengubah:</strong> Tentukan nilai peta bobot relatif untuk dua bingkai yang memiliki waktu paparan sama tetapi derau latar langit masing-masing 10 ADU dan 20 ADU.</li></ul><h4>Batas Cakupan</h4><p>Manajemen peta DQ dan bobot saat registrasi sebelum stacking, bukan mosaik survei skala petabyte.</p><h4>Keterkaitan</h4><p>Citra terregistrasi beserta peta bobot dan DQ siap untuk stacking (Bab 9).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Penumpukan Citra (Stacking), Sigma-Clipping, dan Drizzle</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggabungan banyak bingkai terregistrasi untuk meningkatkan rasio sinyal-terhadap-derau (SNR), metode penolakan pencilan (Winsorized sigma-clipping), pembobotan adaptif berdasarkan FWHM dan transparansi, serta teknik Drizzle untuk memulihkan resolusi spasial.</p>
+<details>
+<summary><h3>A. Peningkatan SNR melalui Penumpukan Rerata vs Median</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung peningkatan SNR dan jangkauan magnitudo batas dari N bingkai identik serta menjelaskan penalti varians median.</p><h4>Poin bahasan</h4><ul><li>Hukum akar N untuk gabungan N bingkai berbobot seragam</li><li>Efisiensi statistik median: faktor 1,253 pada distribusi Normal</li><li>Kenaikan limiting magnitude dalam skala logaritmik</li></ul><h4>Definisi &amp; notasi</h4><p>Penumpukan N bingkai independen menurunkan simpangan baku latar sebesar sqrt(N) dan menaikkan SNR sebesar sqrt(N). Median tahan pencilan, tetapi membuang informasi sehingga lebih berderau daripada rerata.</p><h4>Rumus &amp; prosedur</h4><p>SNR_stack = sqrt(N) &times; SNR_1 (untuk rerata, N &gt; 0). Untuk median pada data Normal, SNR_med &approx; SNR_stack / 1,253 (setara kehilangan sekitar 36% waktu paparan efektif). Tambahan kedalaman magnitudo adalah &Delta;m = 1,25 &times; log10(N) (pada rezim sky-limited).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra tunggal 60 s mencapai SNR = 5 untuk bintang bermagnitudo 19,0. Jika ditumpuk N = 16 bingkai memakai rerata (dengan penolakan pencilan yang bersih), SNR meningkat menjadi sqrt(16) &times; 5 = 20, dan batas magnitudo pada SNR = 5 bertambah dalam sebesar &Delta;m = 1,25 &times; log10(16) = 1,25 &times; 1,204 = +1,505 mag (mencapai mag 20,505). Jika memakai median murni, kedalaman hanya setara 16 / 1,57 = 10,2 bingkai.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung kenaikan SNR dan tambahan kedalaman magnitudo (&Delta;m) jika menumpuk N = 36 bingkai dengan metode rerata berbobot.</li><li><strong>Latihan mengubah:</strong> Hitung berapa banyak bingkai N yang harus ditumpuk dengan metode median agar setara dengan SNR dari 25 bingkai yang ditumpuk memakai rerata.</li></ul><h4>Batas Cakupan</h4><p>Efisiensi statistik stacking, bukan pembuktian teorema limit pusat (Bidang 01).</p><h4>Keterkaitan</h4><p>Winsorized sigma-clipping menggabungkan ketahanan median terhadap sinar kosmik dengan efisiensi rerata (subbab 9B).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Penolakan Pencilan: Sigma-Clipping Iteratif dan Winsorized Sigma-Clipping</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan Winsorized sigma-clipping untuk menolak jejak satelit dan sinar kosmik tanpa memangkas puncak bintang terang.</p><h4>Poin bahasan</h4><ul><li>Normalisasi skala dan offset latar antarbingkai sebelum clipping</li><li>Clipping vs Winsorization: nilai ekstrem diganti sementara</li><li>Pemilihan ambang sigma rendah/tinggi (&kappa;_low, &kappa;_high)</li></ul><h4>Definisi &amp; notasi</h4><p>Sebelum membandingkan piksel (x,y) pada N bingkai, normalisasi variasi kecerahan langit dan transparansi. Dalam Winsorized sigma-clipping, nilai di luar batas sementara dijepit (clamped), bukan dibuang saat menghitung rerata-sigma iterasi, agar estimator tak bias untuk N kecil.</p><h4>Rumus &amp; prosedur</h4><p>Jika median tumpukan piksel adalah m dan simpangan baku awal adalah s₀, nilai dijepit ke rentang [m - c &times; s₀, m + c &times; s₀] untuk menghitung &sigma;_W yang lebih stabil. Piksel i ditolak jika (x_i - m) &gt; &kappa;_high &times; &sigma;_W atau (m - x_i) &gt; &kappa;_low &times; &sigma;_W (dengan &sigma;_W &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Pada satu posisi piksel dari N = 7 bingkai terregistrasi dan ternormalisasi, terbaca nilai [100, 102, 99, 101, 103, 98, 850] (bingkai ke-7 terkena jalur satelit). Median m = 101 dan simpangan baku mentah sangat membengkak menjadi s₀ = 283 ADU sehingga clipping standar 3-sigma (101 + 3&times;283 = 950) gagal menolak 850! Dengan MAD (&sigma;_MAD = 1,4826 &times; 2 = 2,97) atau Winsorization batas 1,5 &times; &sigma;_MAD, nilai 850 melampaui batas atas 101 + 3 &times; 2,97 = 109,9 ADU dan langsung terbuang, menyisakan rerata bersih 100,5 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Uji tumpukan 7 piksel [210, 214, 208, 211, 212, 209, 620]: hitung median, &sigma;_MAD, batas penolakan k = 3, dan rerata akhir setelah penolakan.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa parameter &kappa;_high pada bintang sangat tajam yang memiliki fluktuasi seeing antar-bingkai perlu dijaga agar puncak PSF bintang tidak ikut terpotong.</li></ul><h4>Batas Cakupan</h4><p>Logika penolakan pencilan tumpukan piksel, bukan estimasi robust multivariat.</p><h4>Keterkaitan</h4><p>Piksel yang lolos digabung dengan bobot kualitas bingkai (subbab 9C).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. Pembobotan Kualitas Bingkai (SNR, FWHM, dan Transparansi)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung bobot optimal bingkai berdasarkan transparansi atmosfer, varians latar langit, dan ketajaman seeing (FWHM).</p><h4>Poin bahasan</h4><ul><li>Bobot ∝ kuadrat rasio transmisi/derau (T^2 / &sigma;_bg^2)</li><li>Optimasi SNR sumber titik: faktor bobot 1 / FWHM^2</li><li>Normalisasi bobot menjaga skala fluks citra gabungan</li></ul><h4>Definisi &amp; notasi</h4><p>Bobot setara untuk bingkai berawan atau seeing buruk menurunkan SNR total. Bobot optimal memaksimalkan SNR sumber titik pada citra gabungan.</p><h4>Rumus &amp; prosedur</h4><p>Untuk sumber titik, bobot bingkai ke-i adalah w_i = T_i^2 / (&sigma;_bg,i^2 &times; FWHM_i^2) (dengan &sigma;_bg,i &gt; 0 dan FWHM_i &gt; 0). Nilai akhir piksel adalah sum(w_i &times; C_i) / sum(w_i), dengan sum(w_i) &gt; 0.</p><h4>Contoh &amp; latihan</h4><p>Dua bingkai target diamati berurutan: Bingkai 1 cerah dan tajam (T₁ = 1,0, &sigma;_bg,1 = 10 ADU, FWHM₁ = 2,0 px), sedangkan Bingkai 2 melewati awan tipis dan seeing memburuk (T₂ = 0,7, &sigma;_bg,2 = 12 ADU, FWHM₂ = 3,0 px). Bobot tak ternormalisasi w₁ = 1,0^2 / (10^2 &times; 2,0^2) = 1 / 400 = 0,00250, dan w₂ = 0,7^2 / (12^2 &times; 3,0^2) = 0,49 / 1296 = 0,000378. Rasio bobot w₁ : w₂ adalah 6,6 : 1, artinya Bingkai 1 mendominasi 86,9% kontribusi hasil tumpukan.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung rasio bobot w₁ : w₂ jika Bingkai 1 memiliki (T₁=1,0, &sigma;=8, FWHM=2,2) dan Bingkai 2 memiliki (T₂=0,85, &sigma;=10, FWHM=2,5).</li><li><strong>Latihan mengubah:</strong> Diskusikan apakah pembobotan berbasis FWHM di atas tepat digunakan bila target sains adalah nebula redup yang membentang luas (bukan sumber titik).</li></ul><h4>Batas Cakupan</h4><p>Pembobotan kualitas bingkai untuk stacking ilmiah, bukan penilaian estetika citra.</p><h4>Keterkaitan</h4><p>Jika semua bingkai ber-FWHM sangat kecil (undersampled), gunakan Drizzle, bukan penggabungan biasa (subbab 9D).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>D. Dithering dan Algoritma Drizzle untuk Citra Undersampled</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun dithering sub-piksel serta mengatur pixfrac dan scale pada Drizzle untuk memulihkan resolusi spasial.</p><h4>Poin bahasan</h4><ul><li>Citra undersampled (FWHM &lt; 2 piksel) memerlukan dithering</li><li>Penyusutan jejak piksel (pixfrac / drop size) dan grid output (scale)</li><li>Keseimbangan resolusi tajam dan korelasi derau peta bobot</li></ul><h4>Definisi &amp; notasi</h4><p>Piksel detektor terlalu besar dibanding PSF (undersampled) menghilangkan detail. Dithering menggeser teleskop antar-paparan sejauh fraksi piksel; Drizzle memproyeksikan piksel yang diperkecil (pixfrac p dalam (0, 1]) ke grid lebih halus (scale s &lt; 1), memulihkan resolusi tanpa pengaburan interpolasi biasa.</p><h4>Rumus &amp; prosedur</h4><p>Jejak piksel masukan menyusut ke sisi p piksel, lalu fluksnya dibagi proporsional ke luas tumpang-tindih dengan piksel keluaran bersisi s. Syarat cakupan penuh agar tidak muncul piksel kosong membutuhkan N_dither cukup besar ketika p dan s diperkecil (s &gt; 0, p &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah kamera menghasilkan citra dengan skala 1,2 arcsec/px dan seeing 1,8 arcsec (FWHM = 1,5 px, undersampled). Sebanyak 16 bingkai diambil dengan pola dither acak beradius 5 piksel, lalu di-drizzle dengan scale s = 0,5 (skala baru 0,6 arcsec/px) dan pixfrac p = 0,7. Luas piksel turun menjadi 0,25 kali luas asal. Setiap piksel keluaran menerima rata-rata 16 &times; (0,7)^2 = 7,84 kontribusi sehingga peta bobot seragam dan FWHM efektif naik ke 3,0 piksel baru.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika tersedia N = 9 bingkai berdither dengan s = 0,5 dan p = 0,8, hitung rata-rata jumlah kontribusi piksel masukan per piksel keluaran.</li><li><strong>Latihan mengubah:</strong> Jelaskan apa yang terjadi pada peta bobot dan citra hasil jika pengguna menyetel pixfrac = 0,2 pada jumlah bingkai hanya N = 4.</li></ul><h4>Batas Cakupan</h4><p>Mekanisme praktis parameter Drizzle dalam pipeline reduksi, bukan implementasi kode C tingkat rendah.</p><h4>Keterkaitan</h4><p>Citra hasil stacking atau drizzle siap untuk analisis profil bintang dan latar langit (Bab 10).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18.</p>
+</details>
+<details>
+<summary><h3>E. Validasi Citra Master Stack dan Pengukuran Kedalaman Survei</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengaudit stacking dengan membandingkan derau latar teoretis dan terukur serta memverifikasi pelestarian titik nol fluks.</p><h4>Poin bahasan</h4><ul><li>Bandingkan derau terukur &sigma;_stack dengan prediksi &sigma;_1 / sqrt(N)</li><li>Periksa residu bintang tak bergerak dan artefak tepi dithering</li><li>Pangkas tepi berbobot rendah sebelum ekstraksi katalog</li></ul><h4>Definisi &amp; notasi</h4><p>Audit citra tumpukan sebelum fotometri atau pembuatan katalog. Derau terukur yang jauh melebihi prediksi 1/sqrt(N) dapat menandakan gradien latar, korelasi derau tinggi, atau bobot keliru.</p><h4>Rumus &amp; prosedur</h4><p>Efisiensi pengurangan derau diukur dengan rasio E_noise = (&sigma;_1 / sqrt(N)) / &sigma;_stack (ideal mendekati 1,0 dengan &sigma;_stack &gt; 0). Zona tepi dengan cakupan bingkai N_eff &lt; 0,5 &times; N harus dimasker.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra tunggal memiliki derau latar &sigma;_1 = 15,0 ADU. Setelah menumpuk N = 25 bingkai, prediksi teoretis adalah 15,0 / 5 = 3,00 ADU. Hasil ukur pada kotak latar kosong citra tumpukan adalah &sigma;_stack = 3,15 ADU, menghasilkan efisiensi E_noise = 3,00 / 3,15 = 0,952 (95,2%). Penurunan kecil 4,8% ini wajar akibat korelasi interpolasi registrasi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung E_noise jika &sigma;_1 = 18,0 ADU, N = 36, dan &sigma;_stack terukur bernilai 3,60 ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan dua penyebab utama jika E_noise turun drastis di bawah 0,60 pada citra tumpukan.</li></ul><h4>Batas Cakupan</h4><p>Verifikasi hasil tumpukan sebelum koreksi aberasi dan pemodelan latar (Bab 10).</p><h4>Keterkaitan</h4><p>Menutup penyusunan citra gabungan (Bab 7–9), lalu beralih ke pemodelan latar 2D, PSF, dan koreksi aberasi (Bab 10).</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Aberasi Optik-Atmosfer, Pembentukan PSF, dan Koreksi Background Latar Langit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemodelan dan pengurangan latar belakang langit 2D (mesh interpolation), karakterisasi Point Spread Function (PSF) melalui profil Gaussian dan Moffat, diagnosis variasi aberasi optik di seluruh medan (koma, astigmatisme, kemiringan sensor), serta pengantar dekonvolusi Richardson-Lucy yang aman.</p>
+<details>
+<summary><h3>A. Pemodelan dan Pengurangan Latar Belakang Langit 2D (Mesh Grid)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu membagi citra menjadi kisi kotak (mesh), mengestimasi latar tiap kotak secara kekar setelah masking objek, dan menginterpolasi permukaan latar 2D halus.</p><h4>Poin bahasan</h4><ul><li>Ukuran kotak mesh disesuaikan dengan objek terbesar</li><li>Estimator modus SExtractor: 2,5 &times; median - 1,5 &times; rerata</li><li>Interpolasi bicubic mesh membersihkan latar skala besar tanpa memakan halo galaksi</li></ul><h4>Definisi &amp; notasi</h4><p>Gradien polusi cahaya, cahaya Bulan, atau sisa vignetting membentuk latar B_bg(x,y) yang bervariasi mulus. Pengurangan latar 2D membagi citra menjadi kotak M &times; M piksel, memasker sumber, lalu mengestimasi latar tiap kotak.</p><h4>Rumus &amp; prosedur</h4><p>Estimator kekar SExtractor pada kotak miring (skewed): B_box = 2,5 &times; median - 1,5 &times; mean (bila |mean - median| / &sigma; &le; 0,3) atau median (bila lebih miring). Ukuran kotak M harus memenuhi M &gt; 3 &times; D_objek terbesar.</p><h4>Contoh &amp; latihan</h4><p>Pada sebuah kotak mesh 128&times;128 piksel, setelah masking bintang diperoleh median = 450,0 ADU, mean = 452,0 ADU, dan &sigma; = 10,0 ADU. Rasio kemiringan |452,0 - 450,0| / 10,0 = 0,20 (&le; 0,3). Maka taksiran latar kotak adalah B_box = 2,5(450,0) - 1,5(452,0) = 1.125,0 - 678,0 = 447,0 ADU. Jika ukuran kotak diperkecil ke 32&times;32 piksel pada medan galaksi berdiameter 60 piksel, sayap galaksi akan ikut terukur sebagai latar dan terhapus.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung B_box memakai rumus di atas jika median = 820,0 ADU, mean = 823,0 ADU, dan &sigma; = 15,0 ADU.</li><li><strong>Latihan mengubah:</strong> Tentukan ukuran kotak mesh M minimum yang aman jika dalam citra terdapat galaksi elips berdiameter tampak 90 piksel.</li></ul><h4>Batas Cakupan</h4><p>Pemodelan latar 2D untuk reduksi citra dan persiapan ekstraksi sumber, bukan fisika hamburan cahaya atmosfer.</p><h4>Keterkaitan</h4><p>Latar 2D bersih wajib sebelum pengukuran profil PSF bintang pada subbab 10B.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 5.</p>
+</details>
+<details>
+<summary><h3>B. Karakterisasi PSF: Profil Gaussian, Moffat, dan Pengukuran FWHM</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu memodelkan profil bintang 2D dengan Gaussian dan Moffat, serta menghitung Full Width at Half Maximum (FWHM) dan eliptisitas.</p><h4>Poin bahasan</h4><ul><li>Gaussian vs Moffat untuk menangkap sayap PSF atmosfer</li><li>Hubungan FWHM dengan &sigma; (Gaussian) dan (&alpha;, &beta;) (Moffat)</li><li>Eliptisitas e = 1 - b/a menandai gangguan guiding dan aberasi</li></ul><h4>Definisi &amp; notasi</h4><p>Turbulensi atmosfer dan difraksi optik menyebarkan cahaya bintang menjadi Point Spread Function (PSF). Gaussian cocok untuk inti, Moffat lebih akurat untuk sayap lebar (aureole) akibat seeing.</p><h4>Rumus &amp; prosedur</h4><p>Untuk Gaussian 1D: I(r) = I₀ exp(-r^2 / (2&sigma;^2)), dengan FWHM_G = 2,3548 &times; &sigma; (&sigma; &gt; 0). Untuk Moffat: I(r) = I₀ [1 + (r/&alpha;)^2]^(-&beta;), dengan FWHM_M = 2 &times; &alpha; &times; sqrt(2^(1/&beta;) - 1) (&alpha; &gt; 0, &beta; &gt; 1).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang terukur memiliki profil Gaussian dengan &sigma; = 1,40 piksel pada skala pelat 0,60 arcsec/px. Maka FWHM_G = 2,3548 &times; 1,40 = 3,297 piksel, atau 3,297 &times; 0,60 = 1,98 arcsec. Untuk bintang sama dengan model Moffat berparameter &beta; = 3,0 dan &alpha; = 3,23 px, FWHM_M = 2 &times; 3,23 &times; sqrt(2^(1/3) - 1) = 6,46 &times; sqrt(0,2599) = 6,46 &times; 0,5098 = 3,29 piksel.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung FWHM dalam piksel dan detik busur jika profil Gaussian memiliki &sigma; = 1,80 piksel dan skala pelat 0,45 arcsec/px.</li><li><strong>Latihan mengubah:</strong> Hitung FWHM_M (dalam piksel) untuk model Moffat dengan &alpha; = 2,5 piksel dan &beta; = 2,5.</li></ul><h4>Batas Cakupan</h4><p>Pemodelan profil PSF empiris pada citra hasil reduksi, bukan teori optik gelombang difraksi (Buku 11/Optik).</p><h4>Keterkaitan</h4><p>FWHM dan eliptisitas di seluruh bidang citra mendiagnosis aberasi optik pada subbab 10C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. Pemetaan Variasi Aberasi Spasial: Koma, Astigmatisme, dan Sensor Tilt</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu mendiagnosis aberasi medan optik (koma radial, astigmatisme tangensial/sagital, kemiringan bidang detektor) dari peta vektor eliptisitas bintang.</p><h4>Poin bahasan</h4><ul><li>Kesalahan pelacakan: eliptisitas seragam; aberasi optik: berubah terhadap radius</li><li>Eliptisitas radial menandai koma; asimetri kiri-kanan menandai tilt sensor</li><li>Ambang eliptisitas untuk memerlukan PSF bervariasi spasial</li></ul><h4>Definisi &amp; notasi</h4><p>Kesalahan pelacakan membuat bintang lonjong dengan arah dan eliptisitas seragam. Aberasi optik menghasilkan peta eliptisitas e = 1 - b/a (a &gt; 0) yang berubah terhadap (x,y), sehingga PSF tunggal tak cukup untuk fotometri PSF presisi.</p><h4>Rumus &amp; prosedur</h4><p>Eliptisitas e = 1 - (FWHM_min / FWHM_max) dengan 0 &le; e &lt; 1 dan FWHM_max &gt; 0. Jika variasi &Delta;FWHM / FWHM_pusat &gt; 15% atau eliptisitas sudut e &gt; 0,20, pipeline wajib memakai model PSF polinomial spasial PSF(x,y).</p><h4>Contoh &amp; latihan</h4><p>Pada sebuah citra berdiameter medan 4000 px, bintang pusat memiliki FWHM = 2,20 &times; 2,24 px (e = 1 - 2,20/2,24 = 0,018). Di sudut kanan atas, bintang memanjang ke arah pusat dengan FWHM = 2,30 &times; 3,10 px (e = 1 - 2,30/3,10 = 0,258), sedangkan di sudut kiri bawah hanya FWHM = 2,25 &times; 2,40 px (e = 0,062). Asimetri antara dua sudut berlawanan menunjukkan kemiringan sensor (tilt) sekaligus koma, dengan variasi FWHM 40% (&gt; 15%), sehingga wajib memakai PSF bervariasi spasial di Bab 13.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung eliptisitas e jika bintang memiliki sumbu panjang 3,40 piksel dan sumbu pendek 2,55 piksel; tentukan apakah ambang 0,20 terlampaui.</li><li><strong>Latihan mengubah:</strong> Jelaskan cara membedakan masalah guiding teleskop dari kemiringan kamera (sensor tilt) hanya bermodalkan peta vektor eliptisitas.</li></ul><h4>Batas Cakupan</h4><p>Diagnosis aberasi dari citra bintang yang telah direkam, bukan kalibrasi kolimasi teleskop di lapangan.</p><h4>Keterkaitan</h4><p>Variasi PSF menentukan perlunya koreksi homogenisasi PSF (10E) atau PSF variabel (Bab 13).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 5; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>D. Koreksi Aberasi Kromatik Atmosfer (DCR) dan Pembesaran Diferensial</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung pergeseran posisi semu akibat dispersi atmosfer diferensial (Differential Chromatic Refraction) bintang biru dan merah pada jarak zenit besar.</p><h4>Poin bahasan</h4><ul><li>Indeks bias atmosfer bergantung pada panjang gelombang &lambda; dan sudut zenit z</li><li>Pergeseran mengarah ke zenit menurut parallactic angle</li><li>Koreksi posisi astrometri katalog memakai indeks warna bintang</li></ul><h4>Definisi &amp; notasi</h4><p>Atmosfer seperti prisma tipis membelokkan foton biru lebih kuat ke zenit daripada foton merah. Pada filter pita lebar (misalnya V atau tanpa filter) dan airmass tinggi, centroid bintang biru bergeser relatif terhadap bintang merah.</p><h4>Rumus &amp; prosedur</h4><p>Pergeseran refraksi diferensial &Delta;R = (n(&lambda;₁) - n(&lambda;₂)) &times; tan(z) dalam radian, dengan z dalam [0, 80 deg) dan airmass X &approx; sec(z). Arah pergeseran mengikuti sudut paralaktik menuju zenit.</p><h4>Contoh &amp; latihan</h4><p>Pada pengamatan filter biru-hijau dengan selisih koefisien dispersi 0,45 arcsec/tan(z) pada sudut zenit z = 60 deg (tan 60 = 1,732, airmass X = 2,0), bintang O yang sangat biru bergeser relatif terhadap bintang M merah sebesar &Delta;R = 0,45 &times; 1,732 = 0,78 arcsec. Pada skala pelat 0,39 arcsec/px, pergeseran mencapai 2,0 piksel penuh dan menciptakan ralat sistematis pada katalog RA/Dec jika tidak dikoreksi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung pergeseran refraksi diferensial &Delta;R (dalam arcsec dan piksel pada skala 0,50 arcsec/px) jika selisih dispersi antar-bintang 0,30 arcsec/tan(z) dan z = 45 deg.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa penggunaan filter pita sempit (seperti H-alpha) atau korektor dispersi atmosfer (ADC) menekan efek DCR secara drastis.</li></ul><h4>Batas Cakupan</h4><p>Dampak DCR pada posisi centroid dan pemisahan astrometri katalog, bukan fisika refraksi atmosfer menyeluruh.</p><h4>Keterkaitan</h4><p>Pergeseran centroid akibat DCR perlu dipahami sebelum menguji residu posisi katalog pada Bab 16.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 3; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 7.</p>
+</details>
+<details>
+<summary><h3>E. Pengantar Dekonvolusi Terregulasi: Algoritma Richardson-Lucy</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menjelaskan iterasi dekonvolusi Richardson-Lucy dengan PSF empiris dan batas berhenti agar derau citra tak menguat.</p><h4>Poin bahasan</h4><ul><li>Model citra: I_obs = I_true * PSF + noise</li><li>Persamaan iterasi multiplikatif Richardson-Lucy (RL)</li><li>Tentukan kriteria henti; hindari fotometri langsung pada citra terdekonvolusi</li></ul><h4>Definisi &amp; notasi</h4><p>Dekonvolusi memulihkan distribusi fluks sejati I_true yang dikaburkan konvolusi PSF. Richardson-Lucy (RL) memperbarui taksiran citra secara iteratif, menjaga piksel non-negatif dan fluks total.</p><h4>Rumus &amp; prosedur</h4><p>I^(k+1) = I^(k) &times; [ (I_obs / (I^(k) * PSF)) * PSF_flipped ], dengan PSF dinormalisasi (sum(PSF) = 1) dan penyebut (I^(k) * PSF) &gt; 0. Jumlah iterasi k dibatasi (misal k = 5 hingga 20) sebelum derau latar pecah menjadi bintik palsu.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra bintang ganda berjarak 1,8 arcsec dengan seeing 2,0 arcsec tampak sebagai satu gumpalan lonjong. Setelah mengekstrak PSF empiris ber-FWHM = 2,0 arcsec dari bintang terisolasi dan menjalankan 10 iterasi Richardson-Lucy dengan masker bintang (atau regularisasi derau), puncak kedua komponen terpisah menjadi dua inti dengan FWHM efektif 1,2 arcsec dan jumlah total fluks gabungan tetap 100,0% (45.000 ADU). Namun, derau latar di sekitar bintang meningkat dari 10 ADU menjadi 24 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika sebuah citra memiliki jumlah total fluks 80.000 ADU sebelum dekonvolusi RL, berapakah jumlah total fluks teoretis setelah 15 iterasi jika penormalan sum(PSF) = 1 terpenuhi?</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa pengukuran fotometri presisi wajib dilakukan pada citra terkalibrasi asli (atau memakai PSF fitting) dan bukan pada citra hasil dekonvolusi.</li></ul><h4>Batas Cakupan</h4><p>Pengantar dekonvolusi iteratif untuk penajaman struktural dan pemisahan sumber dekat, bukan inversi matriks Tikhonov/Wiener tingkat lanjut.</p><h4>Keterkaitan</h4><p>Pengenalan PSF dan dekonvolusi menjembatani fotometri apertur (Bab 11) dan fotometri PSF (Bab 13).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 18; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>F. Homogenisasi PSF (PSF Matching) untuk Pengurangan Citra dan Fotometri Warna</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menyamakan resolusi dua citra beda filter atau malam dengan kernel konvolusi pencocokan PSF agar warna apertur tak bias.</p><h4>Poin bahasan</h4><ul><li>FWHM filter B dan V berbeda menimbulkan warna apertur palsu</li><li>Bangun kernel pencocokan K dari PSF_tajam ke PSF_lebar</li><li>Fotometri warna pada citra dengan FWHM seragam</li></ul><h4>Definisi &amp; notasi</h4><p>Jika seeing filter biru 1,5 arcsec dan merah 2,2 arcsec, apertur tetap berjari-jari 2,0 arcsec menangkap fraksi cahaya biru lebih besar. Konvolusikan citra tertajam dengan kernel K agar PSF identik.</p><h4>Rumus &amp; prosedur</h4><p>Untuk model Gaussian murni, lebar kernel konvolusi K memenuhi &sigma;_K = sqrt(&sigma;_target^2 - &sigma;_tajam^2), dengan &sigma;_target &gt; &sigma;_tajam dan sum(K) = 1 agar fluks total tetap sama.</p><h4>Contoh &amp; latihan</h4><p>Citra filter V memiliki FWHM_V = 1,50 arcsec (&sigma;_V = 0,637 arcsec) dan citra filter R memiliki FWHM_R = 2,50 arcsec (&sigma;_R = 1,062 arcsec). Lebar kernel Gaussian pencocokan yang harus dikonvolusikan ke citra V adalah &sigma;_K = sqrt(1,062^2 - 0,637^2) = sqrt(1,128 - 0,406) = sqrt(0,722) = 0,850 arcsec (atau FWHM_K = 2,00 arcsec). Setelah homogenisasi, kedua citra memiliki FWHM = 2,50 arcsec sehingga indeks warna (V - R) dalam apertur kecil bebas dari bias ukuran PSF.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung FWHM_K kernel pencocokan jika citra B memiliki FWHM = 1,80 arcsec dan citra I memiliki FWHM = 2,40 arcsec.</li><li><strong>Latihan mengubah:</strong> Jelaskan kapan kita tetap tidak perlu melakukan homogenisasi PSF jika hanya mengukur fluks total lewat kurva pertumbuhan apertur besar (Bab 11).</li></ul><h4>Batas Cakupan</h4><p>PSF matching antar-filter untuk reduksi fotometri warna dan pengantar image subtraction.</p><h4>Keterkaitan</h4><p>Menutup Bab 10 dan mengantar pengukuran fluks bintang dengan fotometri apertur pada Bab 11.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9–10; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Fotometri Apertur: Jari-jari Apertur, Anulus Langit, dan Kurva Pertumbuhan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode baku pengukuran fluks bintang terisolasi memakai apertur lingkaran, estimasi latar lokal pada anulus konsentris, optimasi jari-jari apertur demi SNR maksimal, serta koreksi apertur melalui kurva pertumbuhan.</p>
+<details>
+<summary><h3>A. Penentuan Centroid Sub-Piksel dan Pengukuran Fluks Apertur</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung centroid bintang berpresisi sub-piksel serta fluks bersih dan magnitudo instrumental.</p><h4>Poin bahasan</h4><ul><li>Centroid berbobot intensitas (center of mass) vs pencocokan Gaussian</li><li>Hitung sub-pixel overlap piksel pada tepi lingkaran apertur</li><li>Konversi fluks bersih elektron/ADU menjadi magnitudo instrumental m_inst</li></ul><h4>Definisi &amp; notasi</h4><p>Fotometri apertur menjumlahkan fluks dalam lingkaran berjari-jari r_ap berpusat di centroid (x_c, y_c), lalu mengurangi latar lokal B_sky per piksel dikali luas efektif n_pix = &pi; &times; r_ap^2.</p><h4>Rumus &amp; prosedur</h4><p>F_net = sum_{i in ap} w_i &times; I_i - n_pix &times; B_sky (dengan F_net &gt; 0). Magnitudo instrumental adalah m_inst = -2,5 &times; log10(F_net / t_exp) + ZP_0 (dengan t_exp &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang dengan paparan t_exp = 60 s diukur dalam apertur r_ap = 4,0 px (n_pix = &pi; &times; 16 = 50,27 px). Jumlah total nilai piksel dalam apertur adalah 45.200 ADU, dan median anulus langit adalah B_sky = 120,0 ADU/px. Fluks bersihnya adalah F_net = 45.200 - (50,27 &times; 120,0) = 45.200 - 6.032,4 = 39.167,6 ADU. Laju fluks = 39.167,6 / 60 = 652,79 ADU/s. Dengan ZP_0 = 25,00, magnitudo instrumentalnya adalah m_inst = -2,5 &times; log10(652,79) + 25,00 = -2,5(2,8148) + 25,00 = 17,963 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung F_net dan m_inst (ZP_0 = 25,00) jika jumlah fluks total dalam apertur r_ap = 3,0 px (n_pix = 28,27 px) adalah 22.827 ADU, B_sky = 100,0 ADU/px, dan t_exp = 30 s.</li><li><strong>Latihan mengubah:</strong> Hitung selisih magnitudo jika penentuan centroid meleset sejauh 1,2 piksel pada bintang dengan FWHM = 2,5 piksel dan r_ap = 2,5 piksel.</li></ul><h4>Batas Cakupan</h4><p>Prinsip komputasi fotometri apertur lingkaran, bukan fotometri elips Kron untuk galaksi.</p><h4>Keterkaitan</h4><p>Akurasi B_sky bergantung pada rancangan anulus langit di subbab 11B.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Rancangan Anulus Langit (Sky Annulus) dan Penolakan Bintang Pengganggu</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu memilih r_in dan r_out anulus langit agar bebas dari sayap bintang target, serta memakai estimator modus/sigma-clipped untuk latar.</p><h4>Poin bahasan</h4><ul><li>Jarak aman r_in minimal 3 hingga 4 kali FWHM dari pusat bintang</li><li>Pilih lebar anulus r_out agar n_B &ge; 5 &times; n_pix</li><li>Estimator latar: median, modus MMM, atau sigma-clipped mean; perhatikan bintang tetangga</li></ul><h4>Definisi &amp; notasi</h4><p>Anulus langit adalah cincin berjari-jari r_in hingga r_out (&gt; r_in). r_in terlalu kecil membuat sayap PSF mencemari latar (over-subtraction), sehingga bintang tampak redup.</p><h4>Rumus &amp; prosedur</h4><p>Luas anulus n_B = &pi; &times; (r_out^2 - r_in^2) dengan r_out &gt; r_in &ge; 2,5 &times; FWHM. Estimator modus MMM (Mean-Median-Mode): B_sky = 3 &times; median - 2 &times; mean (ketika bintang redup mencemari ekor kanan histogram).</p><h4>Contoh &amp; latihan</h4><p>Pada bintang dengan FWHM = 3,0 px dan apertur r_ap = 4,5 px (n_pix = 63,6 px), ditetapkan r_in = 12,0 px (4 &times; FWHM) dan r_out = 20,0 px. Luas anulus adalah n_B = &pi; &times; (400 - 144) = 804,2 px (12,6 kali n_pix). Dalam anulus tersebut, sebuah bintang redup menggeser rerata ke 152,0 ADU sementara median tetap 150,0 ADU. Estimator MMM memberikan B_sky = 3(150,0) - 2(152,0) = 146,0 ADU, atau setelah sigma-clipping 2,5-sigma diperoleh 149,8 ADU.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung luas anulus n_B dan rasio n_B / n_pix jika r_ap = 5,0 px, r_in = 15,0 px, dan r_out = 25,0 px.</li><li><strong>Latihan mengubah:</strong> Bandingkan nilai B_sky antara median dan rumus MMM jika sebuah bintang terang masuk ke tepi anulus sehingga mean = 215 ADU dan median = 200 ADU; jelaskan kapan MMM bisa berlebihan (overshoot) dan sigma-clipping lebih aman.</li></ul><h4>Batas Cakupan</h4><p>Desain anulus langit konsentris untuk fotometri apertur terisolasi, bukan pengurangan latar 2D global (Bab 10A).</p><h4>Keterkaitan</h4><p>Setelah latar bersih dikurangi, pilih r_ap optimal pada subbab 11C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10.</p>
+</details>
+<details>
+<summary><h3>C. Optimasi Jari-jari Apertur untuk Memaksimalkan SNR Bintang Redup</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung kurva SNR terhadap r_ap dan memilih radius optimal (~0,67 &times; FWHM untuk bintang latar-terbatas) pada target redup.</p><h4>Poin bahasan</h4><ul><li>Kompromi fluks sayap hilang (r kecil) dan derau latar (r besar)</li><li>Pada rezim sky-limited, r_opt &approx; 0,67 &times; FWHM (1,6 &sigma;)</li><li>Bintang terang lebih tahan terhadap apertur lebar daripada bintang redup</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk Gaussian berlebar &sigma;, fraksi cahaya dalam r ialah F(r) = 1 - exp(-r^2 / (2&sigma;^2)); derau latar tumbuh sebanding r, sebab sqrt(&pi; &times; r^2) proporsional r. Maksimum F(r)/r memberi r_opt &approx; 1,585 &sigma; = 0,673 &times; FWHM untuk bintang redup.</p><h4>Rumus &amp; prosedur</h4><p>Pada rezim dominan latar (N_* &lt;&lt; n_pix &times; S_sky), SNR(r) proporsional terhadap [1 - exp(-r^2 / (2&sigma;^2))] / r (untuk r &gt; 0), mencapai maksimum di r_opt &approx; 0,673 &times; FWHM.</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang redup (N_* = 2.000 e-, latar S_sky + R_N^2 = 300 e-/px) diamati pada seeing FWHM = 3,0 px (&sigma; = 1,274 px). Jika dipakai apertur besar r = 4,5 px (1,5 &times; FWHM, menangkap 99,8% fluks), n_pix = 63,6 px sehingga derau latar = sqrt(63,6 &times; 300) = 138,1 e- dan SNR = 1996 / sqrt(1996 + 19080) = 13,75. Jika dipakai r_opt = 0,673 &times; 3,0 = 2,02 px (menangkap 71,6% fluks = 1.432 e-, n_pix = 12,8 px), derau latar turun ke sqrt(3.840) = 62,0 e- dan SNR melonjak menjadi 1.432 / sqrt(1.432 + 3.840) = 19,72 (+43% lebih tinggi!).</p>
+<ul><li><strong>Latihan meniru:</strong> Bandingkan SNR bintang redup (N_* = 1.500 e-, latar total 250 e-/px, FWHM = 3,0 px) antara r = 2,0 px (fraksi fluks 71%) dan r = 4,0 px (fraksi fluks 99%).</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa untuk bintang terang (N_* = 200.000 e-), r = 1,5 &times; FWHM justru hampir menyamai atau mengalahkan r = 0,67 &times; FWHM.</li></ul><h4>Batas Cakupan</h4><p>Optimasi jari-jari apertur fotometri, bukan pemodelan kurva cahaya.</p><h4>Keterkaitan</h4><p>Apertur kecil menangkap ~72% fluks total; sisanya dikembalikan dengan koreksi apertur pada subbab 11D.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3.</p>
+</details>
+<details>
+<summary><h3>D. Kurva Pertumbuhan (Curve of Growth) dan Koreksi Apertur</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu membangun kurva pertumbuhan dari bintang terang terisolasi untuk menghitung koreksi apertur &Delta;m_ap saat memakai apertur kecil.</p><h4>Poin bahasan</h4><ul><li>Ukur m(r) pada radius 0,5 hingga 4 &times; FWHM</li><li>Tentukan radius asimtotik r_ref saat fluks mencapai 99,5%+</li><li>Terapkan &Delta;m_ap yang sama pada semua bintang di bingkai ber-PSF seragam</li></ul><h4>Definisi &amp; notasi</h4><p>Apertur optimal r_small kehilangan sebagian sayap PSF. Kurva pertumbuhan memetakan magnitudo m(r) terhadap r untuk bintang terang terisolasi hingga pelataran asimtotik di r_large.</p><h4>Rumus &amp; prosedur</h4><p>Koreksi apertur adalah &Delta;m_ap = m(r_large) - m(r_small) (&lt; 0), sehingga magnitudo total bintang redup adalah m_total = m_redup(r_small) + &Delta;m_ap, dengan asumsi PSF konstan di medan.</p><h4>Contoh &amp; latihan</h4><p>Pada 5 bintang terang terisolasi, diukur selisih rata-rata antara magnitudo pada r_large = 12 px dan r_small = 3 px: m(12) - m(3) = -0,315 &plusmn; 0,004 mag (artinya apertur 3 px menangkap 10^(-0,315/2,5) = 74,8% cahaya total). Sebuah bintang target redup diukur pada r_small = 3 px menghasilkan m_redup(3) = 19,820 mag. Setelah ditambah koreksi apertur, magnitudo totalnya adalah 19,820 + (-0,315) = 19,505 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &Delta;m_ap dan magnitudo total bintang redup (m_redup(r_small) = 18,450 mag) jika bintang terang memiliki F(r_small) = 40.000 ADU dan F(r_large) = 50.000 ADU.</li><li><strong>Latihan mengubah:</strong> Jelaskan apa yang terjadi pada akurasi &Delta;m_ap jika citra mengalami koma optik parah sehingga fraksi cahaya dalam r_small di tepi citra berbeda dari pusat citra.</li></ul><h4>Batas Cakupan</h4><p>Koreksi apertur homogen antar-bintang dalam satu bingkai, bukan pemodelan PSF penuh (Bab 13).</p><h4>Keterkaitan</h4><p>Koreksi apertur wajib saat membandingkan magnitudo apertur kecil dengan standar katalog eksternal pada Bab 12.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>E. Fotometri Apertur Beradaptasi Seeing (Variable Aperture) vs Apertur Tetap</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu memilih apertur tetap (fixed radius) atau proporsional FWHM (k &times; FWHM) untuk deret waktu dengan seeing berubah.</p><h4>Poin bahasan</h4><ul><li>FWHM berubah sepanjang malam, sehingga apertur piksel tetap berdampak</li><li>Apertur proporsional, misalnya 1,2 &times; FWHM_sesaat</li><li>FWHM yang tiba-tiba membesar berisiko memasukkan bintang tetangga</li></ul><h4>Definisi &amp; notasi</h4><p>Seeing dapat berubah dari 1,5 menjadi 3,0 arcsec selama pengamatan. Apertur tetap dalam piksel mengubah fraksi cahaya tertangkap antar-bingkai. Pada fotometri diferensial dengan PSF seragam, perubahan itu sama pada target dan pembanding, kecuali ada kontaminasi tetangga.</p><h4>Rumus &amp; prosedur</h4><p>Pada apertur adaptif, r_ap(t) = k_ap &times; FWHM(t) (dengan k_ap &gt; 0, misal k_ap = 1,0 hingga 1,5), sehingga fraksi fluks dalam apertur tetap konstan sepanjang malam.</p><h4>Contoh &amp; latihan</h4><p>Pada awal malam FWHM = 2,0 px dan r_ap tetap disetel ke 3,0 px (1,5 &times; FWHM, menangkap ~98% fluks). Tengah malam, seeing memburuk ke FWHM = 4,0 px sehingga r_ap = 3,0 px kini hanya 0,75 &times; FWHM (menangkap ~77% fluks, turun 0,26 mag). Meski penurunan ini sama-sama dialami bintang pembanding, SNR tetap anjlok karena hilangnya 21% foton. Dengan r_ap(t) = 1,2 &times; FWHM(t) = 4,8 px, fraksi fluks terjaga konstan di ~92%.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika seeing berubah dari 2,2 px ke 3,3 px sepanjang malam, hitung radius apertur adaptif pada kedua waktu tersebut jika dipilih k_ap = 1,3.</li><li><strong>Latihan mengubah:</strong> Tentukan skenario ketika apertur tetap lebih aman dibanding apertur adaptif meskipun seeing memburuk (petunjuk: bintang ganda dekat).</li></ul><h4>Batas Cakupan</h4><p>Strategi memilih jari-jari apertur pada deret bingkai, tanpa memodelkan variabilitas fisik bintang (Bidang 01).</p><h4>Keterkaitan</h4><p>Setelah fluks dan magnitudo instrumental diperoleh, lanjutkan ke fotometri diferensial dan kalibrasi atmosfer pada Bab 12.</p>
+<p><strong>Sumber:</strong> Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Fotometri Diferensial dan Koreksi Ekstingsi Atmosfer</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghilangan perubahan transparansi atmosfer melalui fotometri diferensial terhadap bintang pembanding (comparison stars) dan metode ensemble, perhitungan airmass serta koefisien ekstingsi orde 1 dan 2, dan transformasi sistem warna standar.</p>
+<details>
+<summary><h3>A. Prinsip Fotometri Diferensial dan Pemilihan Bintang Pembanding (Comp Stars)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung magnitudo diferensial target terhadap pembanding serta menyeleksi pembanding stabil dan tidak jenuh.</p><h4>Poin bahasan</h4><ul><li>Hilangkan pengaruh awan tipis dan perubahan ekstingsi abu-abu</li><li>Pilih pembanding non-variabel, tak jenuh, berwarna mirip, dan terisolasi</li><li>Gunakan bintang cek (check star) untuk memverifikasi kestabilan pembanding</li></ul><h4>Definisi &amp; notasi</h4><p>Fotometri diferensial mengukur selisih kecerahan target (V) dan satu atau lebih pembanding (C) dalam bingkai sama. Karena melewati kolom atmosfer dan optik hampir identik bersamaan, perubahan transmisi saling meniadakan.</p><h4>Rumus &amp; prosedur</h4><p>&Delta;m = m_V - m_C = -2,5 &times; log10(F_V / F_C), dengan F_V &gt; 0 dan F_C &gt; 0. Jika magnitudo katalog pembanding adalah M_C, maka M_V = M_C + &Delta;m (sebelum koreksi warna kecil).</p><h4>Contoh &amp; latihan</h4><p>Pada dua bingkai berurutan, awan tipis menurunkan fluks sebesar 20%. Pada bingkai ke-1 (cerah): F_V = 50.000 ADU dan F_C = 100.000 ADU, sehingga &Delta;m₁ = -2,5 &times; log10(0,50) = +0,7526 mag. Pada bingkai ke-2 (berawan): F_V = 40.000 ADU dan F_C = 80.000 ADU, sehingga &Delta;m₂ = -2,5 &times; log10(0,50) = +0,7526 mag. Fluks mutlak turun 0,24 mag, tetapi magnitudo diferensial tetap stabil hingga 0,0000 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &Delta;m dan M_V jika F_V = 36.000 ADU, F_C = 72.000 ADU, dan magnitudo katalog pembanding M_C = 12,450 mag.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa bintang pembanding dengan warna sangat merah (B-V = 1,6) kurang ideal untuk bintang target sangat biru (B-V = 0,0) saat ketinggian teleskop berubah drastis.</li></ul><h4>Batas Cakupan</h4><p>Komputasi fotometri diferensial pada citra, bukan pemodelan periodogram atau transit eksoplanet (Bidang 01).</p><h4>Keterkaitan</h4><p>Satu pembanding berisiko ternyata variabel; gunakan ensemble photometry pada subbab 12B.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 7.</p>
+</details>
+<details>
+<summary><h3>B. Ensemble Photometry Berbobot untuk Menekan Ralat Acak Pembanding</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menggabungkan fluks atau magnitudo K pembanding menjadi referensi sintetis berbobot untuk mengurangi derau acak dan mendeteksi pembanding variabel.</p><h4>Poin bahasan</h4><ul><li>Bobot invers varians pembanding: w_j = 1 / &sigma;_j^2</li><li>Derau referensi turun seiring jumlah total foton ensemble</li><li>Deteksi otomatis pembanding yang menyimpang dari rata-rata ensemble</li></ul><h4>Definisi &amp; notasi</h4><p>Ensemble photometry menggabungkan fluks atau magnitudo K pembanding stabil; bintang lebih terang dan berderau rendah mendapat bobot lebih besar.</p><h4>Rumus &amp; prosedur</h4><p>Dengan bobot w_j = 1 / &sigma;_j^2 (&sigma;_j &gt; 0), magnitudo referensi sintetis per bingkai t adalah M_ens(t) = sum(w_j &times; m_j(t)) / sum(w_j) (dengan sum(w_j) &gt; 0). Ralat acak referensi adalah &sigma;_ens = 1 / sqrt(sum(w_j)).</p><h4>Contoh &amp; latihan</h4><p>Tiga bintang pembanding memiliki ketidakpastian fotometri masing-masing &sigma;₁ = 0,005 mag, &sigma;₂ = 0,008 mag, dan &sigma;₃ = 0,012 mag. Bobotnya: w₁ = 1/0,000025 = 40.000; w₂ = 1/0,000064 = 15.625; w₃ = 1/0,000144 = 6.944. Jumlah bobot = 62.569. Ralat acak referensi sintetis turun menjadi &sigma;_ens = 1 / sqrt(62.569) = 0,0040 mag (lebih presisi dibanding pembanding terbaik sekalipun).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung bobot dan &sigma;_ens untuk 3 pembanding dengan ralat masing-masing 0,006 mag, 0,006 mag, dan 0,012 mag.</li><li><strong>Latihan mengubah:</strong> Jelaskan langkah iteratif mengeluarkan satu anggota ensemble jika kurva selisihnya terhadap rata-rata ensemble menunjukkan simpangan baku 5 kali lipat ralat fotometrinya.</li></ul><h4>Batas Cakupan</h4><p>Penggabungan statistik referensi fotometri pada reduksi data, tanpa analisis deret waktu lanjutan.</p><h4>Keterkaitan</h4><p>Jika medan pengamatan melintasi rentang sudut zenit luas, perhitungkan airmass (subbab 12C).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>C. Airmass dan Koreksi Ekstingsi Atmosfer Orde Pertama dan Kedua</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung airmass dari sudut zenit dengan hampiran Hardie serta menentukan koefisien ekstingsi utama k' dan orde warna k''.</p><h4>Poin bahasan</h4><ul><li>Hitung airmass X = sec(z) dan koreksi kelengkungan atmosfer (Hardie)</li><li>Regresikan m_inst - M_std terhadap X untuk memperoleh k' (mag/airmass)</li><li>Ekstingsi orde kedua k'' &times; X &times; (B-V) pada filter biru</li></ul><h4>Definisi &amp; notasi</h4><p>Atmosfer menyerap dan menghamburkan cahaya sebanding panjang lintasan optik atau airmass X (&ge; 1,0 di zenit). Cahaya biru lebih terhambur Rayleigh, sehingga k' lebih besar daripada cahaya merah dan sedikit bergantung pada warna bintang (suku orde kedua k'').</p><h4>Rumus &amp; prosedur</h4><p>Hampiran Hardie: X = sec(z) - 0,0018167(sec(z)-1) - 0,002875(sec(z)-1)^2 - 0,0008083(sec(z)-1)^3 (untuk z &lt; 85 deg). Model ekstingsi: m_inst = M_std + ZP + k' &times; X + k'' &times; X &times; C_color.</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang standar filter V (M_V = 10,000) diamati pada dua ketinggian: di dekat zenit (X₁ = 1,05) terukur m_inst,1 = -14,320, dan di ufuk rendah (X₂ = 2,55) terukur m_inst,2 = -14,080. Koefisien ekstingsi utama adalah k' = (m_inst,2 - m_inst,1) / (X₂ - X₁) = (-14,080 - (-14,320)) / (2,55 - 1,05) = +0,240 / 1,50 = +0,160 mag/airmass. Jika tidak dikoreksi pada X = 2,55, kecerahan bintang meleset 0,408 mag dibanding luar atmosfer (X = 0).</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung k' jika bintang standar filter B terukur m_inst = -13,800 pada X = 1,10 dan m_inst = -13,380 pada X = 2,30.</li><li><strong>Latihan mengubah:</strong> Hitung selisih serapan atmosfer akibat suku orde kedua k'' = -0,03 mag/airmass/mag pada X = 2,0 antara bintang sangat biru (B-V = 0,0) dan bintang sangat merah (B-V = 1,5).</li></ul><h4>Batas Cakupan</h4><p>Kalibrasi ekstingsi atmosfer pada data fotometri, bukan fisika hamburan Mie/Rayleigh atmosfer.</p><h4>Keterkaitan</h4><p>Setelah ekstingsi dihilangkan, samakan respons warna kamera dengan sistem standar pada subbab 12D.</p>
+<p><strong>Sumber:</strong> Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 7 & 10; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 7.</p>
+</details>
+<details>
+<summary><h3>D. Transformasi Warna ke Sistem Fotometri Standar (Johnson-Cousins / Sloan)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mampu menghitung koefisien transformasi warna instrumen (T_color) dari medan bintang standar Landolt atau katalog survei dan menerapkannya pada katalog target.</p><h4>Poin bahasan</h4><ul><li>Filter kamera nyata tak persis cocok dengan kurva transmisi standar</li><li>Transformasi linier: M_std - m_0 = &zeta; + &epsilon; &times; (B - V)_std</li><li>Terapkan transformasi warna dua-filter simultan pada katalog</li></ul><h4>Definisi &amp; notasi</h4><p>Setelah koreksi atmosfer, kaca filter dan efisiensi detektor masih menggeser titik nol menurut warna bintang. Transformasi warna memetakan magnitudo instrumental bebas-atmosfer m_0 ke sistem standar (misalnya V, B-V atau g, g-r).</p><h4>Rumus &amp; prosedur</h4><p>V_std - v_0 = ZP_V + T_V &times; (B - V)_std dan (B - V)_std = &mu;_BV &times; [(b_0 - v_0) - ZP_BV], dengan koefisien T_V dan &mu;_BV (umumnya mendekati 1,0) dikalibrasi dari minimal 10 bintang standar berentang warna lebar.</p><h4>Contoh &amp; latihan</h4><p>Kalibrasi terhadap bintang standar Landolt memberikan T_V = -0,045 dan ZP_V = 25,120. Untuk sebuah bintang target biru dengan (B-V) = -0,20 dan magnitudo bebas-atmosfer v_0 = -12,500, koreksi warnanya adalah T_V &times; (B-V) = (-0,045) &times; (-0,20) = +0,009 mag. Maka magnitudo standar V_std = -12,500 + 25,120 + 0,009 = 12,629 mag. Tanpa transformasi warna, bintang merah (B-V = +1,5) akan meleset sejauh 0,077 mag relatif terhadap bintang biru.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung V_std jika v_0 = -11,200, ZP_V = 24,800, T_V = +0,060, dan (B-V) = +1,40.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa untuk mengubah dua magnitudo instrumental (b_0, v_0) menjadi (B_std, V_std) tanpa mengetahui (B-V)_std di muka, keduanya harus diamati pada malam sama dan diselesaikan berpasangan.</li></ul><h4>Batas Cakupan</h4><p>Kalibrasi transformasi warna empiris untuk katalog, bukan perancangan kurva transmisi filter interferensi.</p><h4>Keterkaitan</h4><p>Transformasi warna penting untuk memvalidasi titik nol katalog terhadap Pan-STARRS atau Gaia di Bab 16.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10.</p>
+</details>
+<details>
+<summary><h3>E. Anggaran Ketidakpastian Akhir Fotometri Diferensial dan Kalibrasi Titik Nol</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merambatkan semua sumber ralat (fotometri target, ensemble pembanding, residu ekstingsi, transformasi warna) ke kolom ralat katalog.</p><h4>Poin bahasan</h4><ul><li>Pisahkan ralat acak relatif (internal) dari ralat sistematis absolut (titik nol)</li><li>Rambatkan komponen ralat independen secara kuadratik</li><li>Laporkan jujur ralat diferensial vs ralat standar di metadata katalog</li></ul><h4>Definisi &amp; notasi</h4><p>Katalog kerap hanya melaporkan ralat Poisson/SNR target, padahal ketidakpastian titik nol atau bintang pembanding bisa lebih besar. Perambatan ralat membedakan ralat internal antar-bintang di medan sama dari ralat absolut terhadap skala standar langit.</p><h4>Rumus &amp; prosedur</h4><p>&sigma;_rel = sqrt(&sigma;_target^2 + &sigma;_ens^2). Untuk magnitudo absolut standar: &sigma;_abs = sqrt(&sigma;_rel^2 + &sigma;_ZP^2 + (X &times; &sigma;_k')^2 + (C &times; &sigma;_T)^2).</p><h4>Contoh &amp; latihan</h4><p>Sebuah bintang target memiliki ralat fotometri &sigma;_target = 0,008 mag dan ralat ensemble pembanding &sigma;_ens = 0,004 mag. Ralat diferensial relatifnya adalah &sigma;_rel = sqrt(0,008^2 + 0,004^2) = 0,0089 mag. Jika hasil itu juga dipetakan ke sistem standar dengan ralat titik nol katalog acuan &sigma;_ZP = 0,018 mag dan ralat transformasi warna 0,006 mag, maka ralat absolutnya adalah &sigma;_abs = sqrt(0,0089^2 + 0,018^2 + 0,006^2) = sqrt(0,000080 + 0,000324 + 0,000036) = 0,0210 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &sigma;_rel dan &sigma;_abs jika &sigma;_target = 0,012 mag, &sigma;_ens = 0,005 mag, &sigma;_ZP = 0,015 mag, dan ralat ekstingsi/warna total 0,008 mag.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa pada laporan deret waktu bintang tunggal (misalnya pencarian eksoplanet), praktisi memakai &sigma;_rel dan tidak memasukkan &sigma;_ZP.</li></ul><h4>Batas Cakupan</h4><p>Perambatan ralat fotometri ke kolom ketidakpastian katalog, bukan inferensi Bayesian (Bidang 01).</p><h4>Keterkaitan</h4><p>Menutup fotometri apertur dan diferensial (Bab 11–12), lalu beralih ke fotometri PSF di medan padat (Bab 13).</p>
+<p><strong>Sumber:</strong> Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 7; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 4.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Pengenalan Fotometri PSF untuk Medan Bintang Padat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas batasan fotometri apertur pada gugus bintang padat, pembangunan model PSF empiris, pencocokan kuadrat terkecil berbobot untuk bintang tumpang-tindih, dan evaluasi residu pasca-pengurangan.</p>
+<details>
+<summary><h3>A. Kapan Fotometri Apertur Gagal: Medan Padat dan Kontaminasi Tetangga</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung jarak pisah minimum antar-bintang untuk fotometri apertur bersih dan menentukan kapan beralih ke fotometri PSF.</p><h4>Poin bahasan</h4><ul><li>Tumpang-tindih sayap bintang di gugus bola dan bidang galaksi</li><li>Cahaya tetangga masuk apertur/anulus menimbulkan bias positif</li><li>Tentukan pemisahan sudut berdasarkan kelipatan FWHM</li></ul><h4>Definisi &amp; notasi</h4><p>Di medan padat, sayap PSF tetangga mencemari apertur target dan anulus langit, sehingga fluks terukur terlalu terang atau latar terlalu tinggi.</p><h4>Rumus &amp; prosedur</h4><p>Batas aman fotometri apertur menuntut jarak pisah antar-centroid d &gt; r_ap + 2,5 &times; FWHM (dengan FWHM &gt; 0). Bila d &lt; 2,5 &times; FWHM, pencocokan model PSF wajib digunakan.</p><h4>Contoh &amp; latihan</h4><p>Dua bintang terpisah sejauh d = 4,0 px pada citra dengan seeing FWHM = 2,5 px. Jika r_ap = 3,0 px, syarat aman menuntut d &gt; 3,0 + 6,25 = 9,25 px. Karena d = 4,0 &lt; 9,25 px, fotometri apertur terkontaminasi sekitar 18% fluks tetangga (+0,18 mag bias terang), sehingga fotometri PSF wajib dipakai.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan batas aman d (dalam piksel dan detik busur pada skala 0,5 arcsec/px) jika FWHM = 3,0 px dan r_ap = 3,6 px.</li><li><strong>Latihan mengubah:</strong> Ukur dampak bias magnitudo jika bintang redup mag 18 berada 3 px dari bintang terang mag 14 yang menyumbang 10% fluks ke dalam apertur target.</li></ul><h4>Batas Cakupan</h4><p>Kriteria transisi ke fotometri PSF, bukan teori pembentukan gugus bintang.</p><h4>Keterkaitan</h4><p>Kepadatan medan memicu penyusunan PSF empiris pada subbab 13B.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10.</p>
+</details>
+<details>
+<summary><h3>B. Konstruksi Model PSF Empiris dari Bintang Terisolasi</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih bintang PSF bersih, menormalisasi fluks, dan menyusun model PSF empiris beserta tabel residu sub-piksel.</p><h4>Poin bahasan</h4><ul><li>Pilih bintang PSF tak jenuh, terisolasi, SNR &gt; 50, tanpa cacat DQ</li><li>Normalisasi fluks dan sejajarkan centroid sub-piksel</li><li>Gabungkan fungsi analitik (Moffat) dengan peta residu lookup table</li></ul><h4>Definisi &amp; notasi</h4><p>PSF empiris (gaya DAOPHOT/Photutils ePSF) memadukan bentuk analitik halus (misal Moffat) dengan tabel residu 2D untuk menangkap struktur asimetris optik yang tak terwakili kurva simetris.</p><h4>Rumus &amp; prosedur</h4><p>Model PSF ternormalisasi memenuhi P(x - x₀, y - y₀) = A_model + R_lookup, dengan sum P = 1 dan bobot tiap bintang kandidat w_k = SNR_k^2 (SNR_k &gt; 50).</p><h4>Contoh &amp; latihan</h4><p>Sebanyak 12 bintang terisolasi ber-SNR antara 80 hingga 250 dipilih untuk membangun ePSF. Setiap potongan citra 21&times;21 px dikurangi latar lokal, digeser ke pusat (10,5; 10,5), lalu dibagi fluks totalnya (misal 120.000 ADU) sehingga jumlah piksel ternormalisasi = 1,000. Penggabungan median menghasilkan model ePSF dengan ralat internal 0,4%.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika sebuah bintang kandidat PSF memiliki fluks bersih 85.000 ADU dan piksel pusatnya bernilai 12.750 ADU, hitung nilai puncak ternormalisasi P(0,0).</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa menyertakan satu bintang ganda rapat yang tak sengaja lolos seleksi akan merusak fotometri seluruh bintang di citra.</li></ul><h4>Batas Cakupan</h4><p>Pembangunan ePSF dari citra sains, bukan simulasi ray-tracing optik.</p><h4>Keterkaitan</h4><p>PSF empiris dipakai untuk pencocokan simultan pada subbab 13C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 8.</p>
+</details>
+<details>
+<summary><h3>C. Pencocokan PSF Berbobot (Weighted PSF Fitting) dan Simultan Bintang Ganda</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyelesaikan kuadrat terkecil berbobot untuk memperoleh fluks F dan posisi (x₀, y₀) bintang tumpang-tindih.</p><h4>Poin bahasan</h4><ul><li>Minimalkan &chi;^2 berbobot invers varians terhadap model PSF</li><li>Pecahkan grup bintang bertetangga secara simultan</li><li>Konversi amplitudo F menjadi magnitudo PSF</li></ul><h4>Definisi &amp; notasi</h4><p>Fotometri PSF mencari (x₀, y₀) dan fluks F yang meminimalkan selisih berbobot piksel I(x,y) terhadap model B_sky + F &times; P(x-x₀, y-y₀). Untuk dua bintang berdekatan, F₁ dan F₂ diselesaikan serentak dalam satu matriks desain.</p><h4>Rumus &amp; prosedur</h4><p>&chi;^2 = sum_i [I_i - B_sky - sum_{k=1}^M F_k &times; P(x_i - x_k, y_i - y_k)]^2 / &sigma;_i^2, dengan &sigma;_i^2 &gt; 0 dan radius pencocokan r_fit &approx; 1,0 &times; FWHM.</p><h4>Contoh &amp; latihan</h4><p>Pada satu piksel di antara dua bintang berjarak 2,8 px, kontribusi model PSF bintang A adalah P_A = 0,040 dan bintang B adalah P_B = 0,025. Pembacaan bersih piksel adalah 1.450 ADU. Pencocokan simultan seluruh 49 piksel di sekitar pasangan tersebut menghasilkan F_A = 25.000 ADU dan F_B = 18.000 ADU (prediksi piksel tersebut = 25.000(0,040) + 18.000(0,025) = 1.000 + 450 = 1.450 ADU) dengan &chi;^2_red = 1,05.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung prediksi kontribusi total dua bintang di piksel tumpang-tindih jika F_A = 40.000 ADU, P_A = 0,030, F_B = 12.000 ADU, dan P_B = 0,050.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa jari-jari pencocokan r_fit dipilih dekat 1 &times; FWHM, bukan seluas 4 &times; FWHM seperti apertur total.</li></ul><h4>Batas Cakupan</h4><p>Logika pencocokan PSF linier/non-linier pada citra astronomi, bukan optimasi numerik umum.</p><h4>Keterkaitan</h4><p>Mutu pencocokan PSF dievaluasi lewat citra residu pada subbab 13D.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>D. Evaluasi Citra Residu, &chi;^2 Tereduksi, dan Deteksi Bintang Tersembunyi</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memeriksa citra residu serta &chi;^2_red dan sharpness untuk menemukan sumber tersembunyi atau galaksi.</p><h4>Poin bahasan</h4><ul><li>Buat residu I_res = I_obs - model_PSF</li><li>Tafsirkan &chi;^2_red (&approx; 1 baik, &gt;&gt; 1: tetangga/galaksi/saturasi)</li><li>Deteksi iteratif pada residu: find-fit-subtract</li></ul><h4>Definisi &amp; notasi</h4><p>Setelah bintang dikurangkan dengan model PSF, residu idealnya hanya derau latar acak (&chi;^2_red &approx; 1). Pola donat terang-gelap menandakan kesalahan posisi atau variasi PSF spasial; gumpalan positif menandakan bintang redup tersembunyi.</p><h4>Rumus &amp; prosedur</h4><p>&chi;^2_red = &chi;^2 / (N_pix - N_param), dengan N_pix &gt; N_param. Parameter ketajaman (sharpness) membandingkan lebar sumber terhadap FWHM PSF untuk memisahkan bintang dari sinar kosmik atau galaksi.</p><h4>Contoh &amp; latihan</h4><p>Pencocokan PSF pada sebuah sumber di atas 49 piksel (N_param = 3: x, y, F; derajat bebas = 46) menghasilkan &chi;^2 = 50,6, sehingga &chi;^2_red = 50,6 / 46 = 1,10 (cocok baik). Pada sumber lain, &chi;^2_red = 6,8 dan citra residu memperlihatkan puncak baru 8-sigma berjarak 2,1 px di sebelah selatan, menandakan bintang pendamping redup yang siap dimasukkan ke putaran kedua.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung &chi;^2_red jika N_pix = 36, N_param = 3, dan total &chi;^2 terukur = 42,9.</li><li><strong>Latihan mengubah:</strong> Tafsirkan arti fisis atau teknis bila nilai sharpness jauh di bawah 0,3 vs jauh di atas 1,5 pada katalog hasil PSF.</li></ul><h4>Batas Cakupan</h4><p>Diagnostik mutu fotometri PSF dalam pipeline reduksi, bukan klasifikasi morfologi galaksi.</p><h4>Keterkaitan</h4><p>Magnitudo PSF selanjutnya ditautkan ke skala magnitudo apertur total pada subbab 13E.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>E. Kalibrasi Titik Nol PSF terhadap Kurva Pertumbuhan Apertur</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengonversi magnitudo instrumental PSF ke skala magnitudo apertur total agar konsisten dengan katalog standar.</p><h4>Poin bahasan</h4><ul><li>Bedakan konstanta normalisasi model PSF dari apertur tak hingga</li><li>Hitung offset tetap &Delta;m_PSF-ap dari bintang terang terisolasi</li><li>Verifikasi konsistensi fotometri apertur dan PSF pada bintang terisolasi dan padat</li></ul><h4>Definisi &amp; notasi</h4><p>PSF biasanya dinormalisasi dalam kotak terbatas (misal 21&times;21 px), sehingga fluks terintegrasi sedikit berbeda dari magnitudo apertur besar. Selisih sistematis diukur dari bintang terang terisolasi di medan sama.</p><h4>Rumus &amp; prosedur</h4><p>Offset &Delta;_PSF = median_i(m_ap_total,i - m_PSF,i). Magnitudo akhir sumber padat adalah m_total = m_PSF + &Delta;_PSF (dengan syarat minimal 5 bintang kalibrasi bersih).</p><h4>Contoh &amp; latihan</h4><p>Lima bintang terang terisolasi memiliki selisih (m_ap_total - m_PSF) masing-masing [-0,042, -0,045, -0,041, -0,044, -0,043] mag. Mediannya adalah &Delta;_PSF = -0,043 &plusmn; 0,001 mag. Bintang target di pusat gugus padat memiliki m_PSF = 16,520 mag, sehingga magnitudo terkoreksinya adalah 16,520 - 0,043 = 16,477 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung m_total bintang target ber-m_PSF = 17,810 mag jika 3 bintang terang memiliki m_ap_total = [12,100; 13,250; 14,000] dan m_PSF = [12,152; 13,300; 14,054].</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa kelalaian menerapkan &Delta;_PSF menghasilkan pergeseran sistematis titik nol di seluruh katalog.</li></ul><h4>Batas Cakupan</h4><p>Menutup fotometri PSF sebelum pengenalan perangkat lunak pengolahan data astronomi di Bab 14.</p><h4>Keterkaitan</h4><p>Alur kalibrasi dan fotometri Bab 3–13 kini dipetakan ke perangkat lunak nyata di Bab 14.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Perangkat Lunak Pengolahan Data Astronomi: AstroImageJ, PixInsight, IRAF, dan Astropy</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengenalan praktis ekosistem perangkat lunak reduksi data astronomi sesuai Batas Cakupan: AstroImageJ untuk fotometri diferensial dan eksoplanet, PixInsight untuk kalibrasi/stacking berbasis bobot, warisan IRAF/PyRAF sekilas, serta alur terprogram Python/Astropy.</p>
+<details>
+<summary><h3>A. AstroImageJ (AIJ): Alur Reduksi dan Multi-Aperture Differential Photometry</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjalankan Data Processor (DP) dan Multi-Aperture Photometry di AstroImageJ untuk menghasilkan tabel pengukuran fluks deret waktu.</p><h4>Poin bahasan</h4><ul><li>Atur Data Processor: Master Bias, Dark, Flat, dan penamaan FITS</li><li>Tempatkan apertur target (T1) dan pembanding (C2, C3, ...) dengan centroid otomatis</li><li>Ekspor .tbl/.csv berisi BJD_TDB, rel_flux_T1, airmass</li></ul><h4>Definisi &amp; notasi</h4><p>AstroImageJ (AIJ), berbasis ImageJ, dirancang untuk kalibrasi cepat dan fotometri diferensial presisi tinggi. DP melakukan kalibrasi berurutan; Multi-Aperture mengekstrak fluks relatif target terhadap jumlah fluks bintang pembanding.</p><h4>Rumus &amp; prosedur</h4><p>Fluks relatif di AIJ didefinisikan sebagai rel_flux_T1 = F_T1 / sum_{j=2}^K F_Cj (dengan sum F_Cj &gt; 0). Magnitudo relatif adalah &Delta;m = -2,5 &times; log10(rel_flux_T1).</p><h4>Contoh &amp; latihan</h4><p>Pada AIJ Multi-Aperture, bintang target T1 memiliki F_T1 = 42.000 ADU, sedangkan tiga pembanding memiliki F_C2 = 60.000, F_C3 = 50.000, dan F_C4 = 30.000 ADU. Jumlah fluks pembanding = 140.000 ADU, sehingga rel_flux_T1 = 42.000 / 140.000 = 0,3000. Jika pada bingkai ke-50 transparansi merata turun 10%, F_T1 = 37.800 dan sum F_C = 126.000, namun rel_flux_T1 tetap 0,3000.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung rel_flux_T1 dan ralat relatifnya jika F_T1 = 50.000 &plusmn; 300 ADU dan jumlah 2 pembanding adalah 200.000 &plusmn; 500 ADU (gunakan rambatan fraksional).</li><li><strong>Latihan mengubah:</strong> Jelaskan peran fitur variable aperture (berbasis FWHM per bingkai) di AIJ ketika target diamati sepanjang malam dari airmass 1,0 ke 2,2.</li></ul><h4>Batas Cakupan</h4><p>Alur reduksi dan fotometri AstroImageJ hingga ekspor tabel, bukan pemodelan kurva transit di AIJ (Bidang 01).</p><h4>Keterkaitan</h4><p>AIJ unggul untuk fotometri deret waktu; tumpukan citra dalam dan koreksi aberasi skala luas dibahas di PixInsight (subbab 14B).</p>
+<p><strong>Sumber:</strong> Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 3; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 10.</p>
+</details>
+<details>
+<summary><h3>B. PixInsight: WeightedBatchPreprocessing (WBPP), ImageIntegration, dan DBE</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memetakan reduksi FITS di PixInsight melalui WBPP, CosmeticCorrection, SubframeSelector, ImageIntegration, dan DynamicBackgroundExtraction (DBE).</p><h4>Poin bahasan</h4><ul><li>Otomatiskan WBPP: kalibrasi, kosmetik, debayer, plate solving, registrasi</li><li>Bobotkan SubframeSelector dengan ekspresi PSFSignalWeight dan FWHM</li><li>Gunakan DBE hati-hati demi integritas fotometrik</li></ul><h4>Definisi &amp; notasi</h4><p>PixInsight mengolah citra dalam float 32-bit ternormalisasi [0, 1]. WBPP mengorkestrasi kalibrasi hingga stacking berbobot otomatis; ImageIntegration dan DBE memberi kontrol matematis atas penolakan pencilan dan penghapusan gradien latar.</p><h4>Rumus &amp; prosedur</h4><p>Di PixInsight, nilai piksel FITS 16-bit ADU dinormalisasi ke [0, 1] dengan membagi 65.535 (atau 2^16 - 1 &gt; 0). Ekspresi pembobotan dapat mengutamakan FWHM kecil dan SNR tinggi.</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra 16-bit dengan latar 1.310 ADU dan puncak bintang 32.768 ADU dinormalisasi di PixInsight menjadi 1.310 / 65.535 = 0,0200 dan 32.768 / 65.535 = 0,5000. Jika pengguna menjalankan DBE memakai metode pembagian (Division) pada gradien cahaya kota yang bersifat aditif, sinyal bintang di tepi citra akan ikut terbagi sehingga meleset dari skala fotometri; karena itu DBE untuk gradien langit wajib memakai mode Subtraction.</p>
+<ul><li><strong>Latihan meniru:</strong> Konversikan pembacaan 16-bit sebesar 19.660 ADU ke skala float [0, 1] PixInsight, lalu hitung kembali nilai ADU jika sebuah proses menghasilkan 0,6500.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa dalam alur kerja ilmiah, tahap pemodelan latar DBE ditunda hingga setelah ekstraksi fotometri atau dicatat parameternya secara ketat.</li></ul><h4>Batas Cakupan</h4><p>Alur reduksi PixInsight untuk data ilmiah, bukan peregangan histogram (stretching) artistik non-linier.</p><h4>Keterkaitan</h4><p>PixInsight memakai antarmuka grafis modular; sejarah dan sintaks baris perintah observatorium dibahas lewat IRAF (subbab 14C).</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. IRAF / PyRAF Sekilas: Konsep Paket ccdproc, apphot, dan Warisannya</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca log parameter IRAF klasik (ccdproc, imcombine, phot) di arsip observatorium dan memetakan padanannya ke perangkat lunak modern.</p><h4>Poin bahasan</h4><ul><li>Struktur IRAF: noao.imred.ccdred (ccdproc), noao.digiphot.apphot</li><li>Baca parameter epar/lpar dan arsip keluaran .mag IRAF</li><li>IRAF berstatus warisan (32-bit/legacy); beralih ke PyRAF/Astropy</li></ul><h4>Definisi &amp; notasi</h4><p>IRAF (Image Reduction and Analysis Facility) membentuk banyak konvensi FITS dan alur reduksi selama empat dekade: ccdproc untuk bias/dark/flat, imcombine untuk stacking, daophot/apphot untuk fotometri. Terminologinya penting untuk membaca makalah observasional dan arsip lama.</p><h4>Rumus &amp; prosedur</h4><p>Pemetaan padanan: ccdproc (overscan/trim/zero/dark/flat) setara ccdproc di Astropy; imcombine(reject=avsigclip) setara Winsorized/sigma-clipped stacking; phot/txdump mengekstrak tabel (XCENTER, YCENTER, MAG, MERR).</p><h4>Contoh &amp; latihan</h4><p>Pada header FITS arsip tahun 2008 ditemukan riwayat: 'CCDPROC: Overscan section [2050:2098,1:2048] subtracted; Zero=MasterBias.fits; Flat=MasterFlat_V.fits'. Dari satu baris catatan IRAF tersebut, praktisi langsung tahu bahwa citra telah dipotong ke area aktif, dikurangi overscan dan bias, serta dibagi flat filter V, tetapi belum tentu dikurangi dark.</p>
+<ul><li><strong>Latihan meniru:</strong> Petakan tugas IRAF berikut ke tahap Bab 3–13 yang sesuai: (a) zerocombine, (b) darkcombine, (c) flatcombine, (d) imalign, (e) psf + allstar.</li><li><strong>Latihan mengubah:</strong> Jelaskan alasan utama mengapa observatorium modern memigrasikan skrip IRAF CL ke Python/Astropy untuk proyek baru.</li></ul><h4>Batas Cakupan</h4><p>Pengenalan konvensi IRAF sesuai Batas Cakupan, bukan tutorial instalasi sistem warisan 32-bit.</p><h4>Keterkaitan</h4><p>Pemetaan IRAF mengantar ke pipeline modern berbasis Python pada subbab 14D.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4–5; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>D. Pipeline Terprogram dengan Ekosistem Python (Astropy, ccdproc, Photutils)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang skrip Python yang memadukan astropy.io.fits, ccdproc, dan photutils untuk reduksi otomatis yang dapat diaudit.</p><h4>Poin bahasan</h4><ul><li>Baca kumpulan FITS dengan ImageFileCollection</li><li>Kalibrasi batch berbasis unit fisik via ccdproc.CCDData</li><li>Ekstrak sumber dan fotometri apertur/PSF otomatis via Photutils</li></ul><h4>Definisi &amp; notasi</h4><p>Ekosistem Python/Astropy mengganti alur klik-antarmuka manual dengan kode yang dapat diuji dan diulang. CCDData menyimpan larik data, unit fisik (ADU atau elektron), masker ketidakpastian, dan WCS dalam satu struktur.</p><h4>Rumus &amp; prosedur</h4><p>Konversi unit dalam pipeline: data_e = ccdproc.gain_correct(ccd_raw, gain * u.electron / u.adu), diikuti ccdproc.subtract_bias, subtract_dark, dan flat_correct (dengan nilai flat &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Sebuah ImageFileCollection memindai 120 berkas FITS dalam 1 folder dan mengelompokkannya otomatis berdasar kata kunci IMAGETYP dan FILTER. Skrip memanggil combine() dengan sigma_clip(sigma=3) untuk membangun Master Bias, mengkalibrasi 40 citra filter V, dan menjalankan CircularAperture dengan radius 4,0 px untuk menghasilkan tabel 250 bintang dalam waktu eksekusi di bawah 15 detik.</p>
+<ul><li><strong>Latihan meniru:</strong> Tuliskan urutan 4 fungsi konseptual dalam ccdproc untuk mengolah sebuah citra mentah dari gain_correct hingga flat_correct.</li><li><strong>Latihan mengubah:</strong> Bandingkan kemudahan audit kesalahan antara alur klik GUI dan skrip Python saat ditemukan 1 berkas flat korup di tengah 500 berkas.</li></ul><h4>Batas Cakupan</h4><p>Arsitektur pustaka Astropy untuk reduksi data, bukan dasar pemrograman Python.</p><h4>Keterkaitan</h4><p>Pemilihan alat terbaik dipadukan dengan perbandingan objektif pada subbab 14E.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9–10; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>E. Matriks Pemilihan Perangkat Lunak Berdasarkan Target Sains dan Skala Data</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih kombinasi perangkat lunak optimal untuk fotometri deret waktu, pencitraan dalam, atau survei ribuan objek.</p><h4>Poin bahasan</h4><ul><li>Pilih AIJ untuk kurva cahaya bintang tunggal/transit cepat</li><li>Pilih PixInsight untuk stacking dalam, mosaik, koreksi gradien kompleks</li><li>Pilih Python/Astropy + SExtractor untuk survei besar dan katalog otomatis</li></ul><h4>Definisi &amp; notasi</h4><p>Tak ada perangkat lunak unggul di semua skenario. Pilihan bergantung pada jumlah bingkai dan objek target per bingkai, kebutuhan otomatisasi katalog, serta tuntutan reproduksibilitas.</p><h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: Jika N_objek &lt; 20 dan fokus deret waktu &rarr; AIJ; jika N_bingkai besar dengan mosaik/gradien &rarr; PixInsight; jika N_objek &gt; 500 atau pipeline otomatis berulang &rarr; Python/Astropy/SExtractor.</p><h4>Contoh &amp; latihan</h4><p>Untuk memantau 1 bintang variabel selama 4 jam (240 bingkai), AIJ selesai dalam 5 menit dengan grafik fluks instan. Namun untuk membuat katalog 15.000 bintang dari survei 3 filter di 20 bidang langit, AIJ terlalu lambat secara manual, sehingga pipeline Python + Astropy + SExtractor adalah pilihan rasional.</p>
+<ul><li><strong>Latihan meniru:</strong> Rekomendasikan perangkat lunak utama untuk dua kasus: (a) 180 bingkai pengamatan okultasi asteroid tunggal, (b) ekstraksi katalog 50.000 sumber dari arsip survei 400 bingkai.</li><li><strong>Latihan mengubah:</strong> Rancang alur hibrida: kalibrasi dan registrasi di PixInsight/ccdproc lalu fotometri di AIJ atau Photutils.</li></ul><h4>Batas Cakupan</h4><p>Menutup pengenalan perangkat lunak Bab 14 dan mengantar ke ekstraksi sumber serta ekspor katalog Bab 15.</p><h4>Keterkaitan</h4><p>Katalog dari perangkat lunak pilihan harus memenuhi standar format dan kolom Bab 15.</p>
+<p><strong>Sumber:</strong> Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Ekstraksi Sumber dan Ekspor Katalog Astronomi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pendeteksian sumber otomatis di atas ambang derau latar (SExtractor/Photutils), pemisahan sumber berdekatan (deblending), pemberian flag kualitas, serta ekspor katalog berstandar RA, Dec, magnitudo, dan ralatnya dalam format CSV, FITS Table, dan VOTable.</p>
+<details>
+<summary><h3>A. Ambang Deteksi Sumber (N-Sigma Thresholding) dan Konvolusi Filter</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan ambang deteksi berdasarkan kelipatan derau latar &sigma;_bg dan memilih kernel matched filter untuk memaksimalkan deteksi bintang redup.</p><h4>Poin bahasan</h4><ul><li>Tetapkan ambang per piksel DETECT_THRESH = k &times; &sigma;_bg</li><li>Gunakan DETECT_MINAREA untuk menolak noise piksel tunggal</li><li>Konvolusikan tapis Gaussian seukuran FWHM sebagai matched filter</li></ul><h4>Definisi &amp; notasi</h4><p>Setelah latar 2D dikurangkan, detektor mencari gugusan piksel terhubung di atas k &times; &sigma;_bg. Kernel Gaussian seukuran PSF meningkatkan SNR sumber titik; DETECT_MINAREA mencegah piksel panas terdeteksi sebagai bintang.</p><h4>Rumus &amp; prosedur</h4><p>Ambang deteksi T_det = k &times; &sigma;_bg (dengan &sigma;_bg &gt; 0, umumnya k = 1,5 hingga 3,0 setelah konvolusi filter; jumlah piksel terhubung n_conn &ge; DETECT_MINAREA, misal 5 piksel).</p><h4>Contoh &amp; latihan</h4><p>Sebuah citra berlatar nol memiliki &sigma;_bg = 12,0 ADU dan FWHM = 3,0 px. Dengan ambang k = 2,5 dan DETECT_MINAREA = 5, hanya gugusan minimal 5 piksel terhubung bernilai &ge; 30,0 ADU yang tercatat sebagai sumber. Sebuah sinar kosmik sisa seluas 2 piksel (n_conn = 2 &lt; 5) otomatis ditolak oleh syarat luas minimum.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung ambang T_det dalam ADU jika &sigma;_bg = 8,5 ADU dan k = 3,0; tentukan pula syarat luas minimum yang masuk akal untuk FWHM = 2,5 px.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa menurunkan DETECT_THRESH dari 3,0 ke 1,2 meningkatkan jumlah deteksi bintang redup sekaligus menaikkan laju deteksi palsu (false positives).</li></ul><h4>Batas Cakupan</h4><p>Algoritma ambang deteksi sumber pada citra reduksi, bukan klasifikasi bintang-galaksi lanjutan.</p><h4>Keterkaitan</h4><p>Sumber berdempetan dipisahkan melalui deblending pada subbab 15B.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>B. Deblending Sumber Berdekatan (Pemisahan Bintang Ganda dan Gugus)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengatur DEBLEND_NTHRESH dan DEBLEND_MINCONT di SExtractor/Photutils untuk memisahkan objek berdekatan tanpa memecah galaksi besar.</p><h4>Poin bahasan</h4><ul><li>Potong pohon intensitas sumber bertingkat (multi-thresholding)</li><li>Gunakan DEBLEND_MINCONT untuk membedakan dua puncak sejati</li><li>Waspadai over-deblending di nebula atau galaksi berstruktur</li></ul><h4>Definisi &amp; notasi</h4><p>Profil dua bintang berdekatan dapat menyatu di atas ambang dasar dan terdeteksi sebagai satu objek. Deblending membagi rentang ambang dasar hingga puncak menjadi N tingkat logaritmik untuk menguji puncak terpisah yang masing-masing membawa fraksi fluks cukup besar.</p><h4>Rumus &amp; prosedur</h4><p>Cabang sekunder dipisahkan menjadi objek tersendiri jika fluks di atas titik pelana F_branch memenuhi F_branch / F_total &ge; DEBLEND_MINCONT (dengan F_total &gt; 0, nilai baku 0,001 hingga 0,005).</p><h4>Contoh &amp; latihan</h4><p>Sebuah pulau deteksi memiliki fluks total F_total = 100.000 ADU dan dua puncak: puncak utama 98.000 ADU dan puncak kedua di tepi sayapnya memiliki fluks di atas titik pelana sebesar F_branch = 800 ADU. Rasio kontrasnya 800 / 100.000 = 0,008. Dengan DEBLEND_MINCONT = 0,005, karena 0,008 &ge; 0,005, algoritma memisahkan keduanya menjadi 2 entri katalog terpisah dan membagi fluks sayap secara proporsional.</p>
+<ul><li><strong>Latihan meniru:</strong> Uji apakah puncak kedua dengan F_branch = 250 ADU pada total pulau F_total = 80.000 ADU akan dipisahkan jika DEBLEND_MINCONT = 0,005.</li><li><strong>Latihan mengubah:</strong> Jelaskan masalah yang muncul jika DEBLEND_MINCONT disetel terlalu kecil (0,00001) pada citra yang memuat galaksi spiral berbintik H II.</li></ul><h4>Batas Cakupan</h4><p>Pemisahan sumber saat ekstraksi katalog, bukan fotometri PSF simultan (Bab 13).</p><h4>Keterkaitan</h4><p>Objek hasil deblending harus membawa flag status deblending saat diekspor (subbab 15C–D).</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>C. Skema Kolom Katalog Baku: RA, Dec, Magnitudo, Ralat, dan Flag Kualitas</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang skema katalog astronomi lengkap dan tidak ambigu, sesuai konvensi penamaan serta satuan standar (ICRS derajat, mag, mag_err).</p><h4>Poin bahasan</h4><ul><li>Kolom wajib: SOURCE_ID, RA (deg ICRS), DEC (deg ICRS), MAG, MAG_ERR, FLAGS</li><li>Gunakan bitmask FLAGS untuk saturasi, deblending, tepi, cacat DQ</li><li>Pisahkan kolom per filter, mis. MAG_V, MAGERR_V, MAG_R, MAGERR_R</li></ul><h4>Definisi &amp; notasi</h4><p>Katalog sains memuat koordinat, kecerahan, ralat terkalibrasi, identitas unik, dan bitmask FLAGS agar pengguna dapat menyaring objek bermasalah secara terprogram.</p><h4>Rumus &amp; prosedur</h4><p>Skema inti minimal: SOURCE_ID (string/int unik), RA (float64, deg, [0, 360)), DEC (float64, deg, [-90, +90]), MAG (float32, mag), MAG_ERR (float32, &gt; 0), SNR (&gt; 0), FLAGS (int bitmask, 0 = bersih sempurna).</p><h4>Contoh &amp; latihan</h4><p>Sebuah baris katalog bersih memiliki SOURCE_ID = 'OBJ_0042', RA = 150,123456 deg, DEC = +2,345678 deg, MAG_V = 18,452 mag, MAGERR_V = 0,018 mag, SNR_V = 60,3, dan FLAGS = 0. Baris lain di sebelah bintang jenuh memiliki FLAGS = 3 (bit 1: tercampur deblending = 1, bit 2: piksel jenuh/terpotong = 2), menandakan nilainya harus dikeluarkan dari kalibrasi titik nol.</p>
+<ul><li><strong>Latihan meniru:</strong> Tentukan nilai FLAGS jika sebuah objek mengalami deblending (bit 0 = 1), menyentuh tepi citra (bit 3 = 8), tetapi tidak jenuh.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa koordinat RA dan Dec dalam katalog elektronik modern wajib disimpan dalam derajat desimal float64, bukan string seksagesimal 'HH:MM:SS'.</li></ul><h4>Batas Cakupan</h4><p>Skema dan metadata kolom katalog hasil ekstraksi, bukan desain basis data SQL terdistribusi.</p><h4>Keterkaitan</h4><p>Setelah skema ditetapkan, tabel diekspor ke format pertukaran standar pada subbab 15D.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>D. Format Ekspor Katalog: CSV, FITS Binary Table, dan VOTable (IVOA)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih format ekspor katalog dan menyematkan metadata satuan (UCD, unit) pada FITS Table dan VOTable.</p><h4>Poin bahasan</h4><ul><li>CSV mudah dibaca, tetapi miskin metadata satuan</li><li>FITS Binary Table (.fits): efisien dalam biner, mendukung header metadata</li><li>VOTable (.xml): standar Virtual Observatory untuk TOPCAT, Aladin, UCD</li></ul><h4>Definisi &amp; notasi</h4><p>CSV cocok untuk inspeksi cepat, tetapi kehilangan tipe data presisi, sistem koordinat (ICRS), dan satuan kolom. FITS Binary Table dan VOTable (standar IVOA) menyimpan skema satuan, epok, dan Unified Content Descriptors (UCD) yang terbaca otomatis di perangkat lunak seperti TOPCAT.</p><h4>Rumus &amp; prosedur</h4><p>Pada VOTable, setiap FIELD wajib mencantumkan atribut name, datatype, unit (misal 'deg' atau 'mag'), dan ucd (misal 'pos.eq.ra;meta.main' untuk RA).</p><h4>Contoh &amp; latihan</h4><p>Sebuah katalog berisi 100.000 baris dengan 15 kolom memakan ruang 18 MB dalam CSV (teks ASCII, dengan risiko pemotongan desimal RA jika dibuka Excel), namun hanya 6,2 MB dalam FITS Binary Table dengan presisi penuh 64-bit IEEE-754 untuk RA/Dec dan metadata EPOCH = 2026.5, EQUINOX = 'ICRS' tertanam di header.</p>
+<ul><li><strong>Latihan meniru:</strong> Sebutkan tiga metadata penting yang hilang jika sebuah katalog astronomi hanya diekspor sebagai berkas CSV polos tanpa header dokumentasi.</li><li><strong>Latihan mengubah:</strong> Bandingkan kegunaan FITS Binary Table vs VOTable saat berkas tersebut hendak dibagikan melalui layanan Virtual Observatory atau dibuka di TOPCAT.</li></ul><h4>Batas Cakupan</h4><p>Format ekspor katalog hasil reduksi Buku 15, bukan pemodelan statistik katalog di Bidang 01.</p><h4>Keterkaitan</h4><p>Nilai sentinel dan penanganan deteksi batas pada katalog ekspor dibahas di subbab 15E.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>E. Penanganan Non-Deteksi, Nilai Sentinel (NaN/99.0), dan Batas Atas Fluks</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Melaporkan sumber yang terdeteksi di satu filter tetapi tak terlihat di filter lain secara jujur dengan NaN atau batas atas fluks (upper limit), bukan nol.</p><h4>Poin bahasan</h4><ul><li>Jangan tulis magnitudo 0,0 untuk objek tak terdeteksi</li><li>Pakai sentinel NaN atau 99,000 mag dan flag non-deteksi</li><li>Hitung batas atas 3-sigma/5-sigma dengan forced photometry</li></ul><h4>Definisi &amp; notasi</h4><p>Objek merah dapat terang di filter I tetapi tak terlihat di B. MAG_B = 0,0 menyesatkan karena magnitudo 0 berarti sangat terang. Praktik baku: forced photometry (ukur fluks pada koordinat sama), atau tandai NaN/99,0 dengan batas atas N-sigma.</p><h4>Rumus &amp; prosedur</h4><p>Batas atas fluks 3-sigma dalam apertur n_pix pada lokasi kosong adalah F_lim = 3 &times; sqrt(n_pix) &times; &sigma;_bg (dengan &sigma;_bg &gt; 0), lalu dikonversi ke m_lim = -2,5 &times; log10(F_lim / t_exp) + ZP.</p><h4>Contoh &amp; latihan</h4><p>Pada posisi bintang merah di filter B, derau latar &sigma;_bg = 10 ADU/px dalam apertur n_pix = 28 px memberi simpangan baku apertur = sqrt(28) &times; 10 = 52,9 ADU. Batas atas 3-sigma adalah F_lim = 3 &times; 52,9 = 158,7 ADU. Jika t_exp = 100 s dan ZP = 25,00, batas atas kecerahan adalah m_lim = -2,5 &times; log10(1,587) + 25,00 = 24,50 mag. Katalog mencatat MAG_B = NaN (atau &gt; 24,50) dengan MAGERR_B = NaN.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung m_lim 5-sigma jika &sigma;_bg = 8,0 ADU/px, n_pix = 20 px, t_exp = 60 s, dan ZP = 24,50.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa forced photometry (melaporkan fluks bersih + ralatnya meskipun negatif atau SNR = 1,5) sering lebih disukai oleh peneliti statistik dibanding memotong tabel ke NaN.</li></ul><h4>Batas Cakupan</h4><p>Menutup ekstraksi dan ekspor katalog Bab 15 sebelum kontrol mutu Bab 16.</p><h4>Keterkaitan</h4><p>Katalog ekspor siap diuji kelengkapan, residu titik nol, dan anomali sistematis di Bab 16.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1 & 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Kontrol Mutu Katalog, Validasi Silang, dan Pelacakan Ralat Sistematis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas audit mutu katalog yang sudah diekspor: pencocokan silang (cross-matching) dengan survei referensi (Gaia DR3, Pan-STARRS), pengujian residu titik nol terhadap posisi dan magnitudo, pengukuran batas kelengkapan (completeness), serta pelacakan artefak palsu.</p>
+<details>
+<summary><h3>A. Validasi Silang Astrometri dan Fotometri terhadap Survei Referensi</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mencocokkan katalog dengan Gaia DR3 atau Pan-STARRS memakai radius adaptif dan memeriksa grafik residu.</p><h4>Poin bahasan</h4><ul><li>Pilih radius pencocokan silang (mis. 1,0 arcsec); hindari salah padan</li><li>Uji residu &Delta;RA cos(Dec) dan &Delta;Dec terhadap posisi detektor (x,y)</li><li>Uji residu &Delta;mag terhadap magnitudo dan indeks warna</li></ul><h4>Definisi &amp; notasi</h4><p>Validasi eksternal membandingkan katalog dengan survei terkalibrasi: Gaia DR3 untuk astrometri dan fotometri G/BP/RP, atau Pan-STARRS/SDSS untuk pita griz. Residu terhadap posisi mengungkap distorsi SIP tersisa; terhadap magnitudo, ketidaklinieran atau kesalahan latar.</p><h4>Rumus &amp; prosedur</h4><p>Jarak sudut antar-katalog d_ij &approx; sqrt((&Delta;&alpha; &times; cos(&delta;))^2 + &Delta;&delta;^2) dalam arcsec. Pasangan valid memenuhi d_ij &le; r_match (misal r_match = 3 &times; &sigma;_ast).</p><h4>Contoh &amp; latihan</h4><p>Pencocokan silang 1.200 bintang katalog dengan Gaia DR3 pada radius 1,0 arcsec menemukan 1.150 pasangan. Median offset astrometri adalah &Delta;&alpha;* = +0,02 arcsec dan &Delta;&delta; = -0,01 arcsec dengan sebaran RMS 0,08 arcsec. Namun pada bintang terang (&lt; 13 mag), grafik residu fotometri melonjak +0,35 mag lebih redup dari Gaia, mengungkap bahwa batas saturasi ADU pada Bab 2D disetel terlalu tinggi.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung jarak sudut d_ij (dalam arcsec) antara dua koordinat: (RA = 120,0000 deg, Dec = 0,0000 deg) dan (RA = 120,0002 deg, Dec = +0,00015 deg) (ingat 1 deg = 3.600 arcsec).</li><li><strong>Latihan mengubah:</strong> Diagnosa penyebab fisik jika grafik residu &Delta;mag terhadap posisi x pada detektor menunjukkan kemiringan linier sebesar 0,08 mag dari tepi kiri ke tepi kanan.</li></ul><h4>Batas Cakupan</h4><p>Mengaudit mutu katalog terhadap survei referensi, bukan menganalisis astrofisika populasi bintang.</p><h4>Keterkaitan</h4><p>Setelah akurasi posisi dan magnitudo tervalidasi, uji kedalaman deteksi bintang redup pada subbab 16B.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>B. Uji Kelengkapan Katalog (Completeness Curve) dengan Bintang Buatan</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengukur fungsi kelengkapan katalog C(m) lewat artificial star test dengan bintang sintetis berprofil PSF, serta menentukan batas kelengkapan 50% dan 90%.</p><h4>Poin bahasan</h4><ul><li>Hitungan bintang mentah (number counts) kurang akurat untuk batas kedalaman</li><li>Injeksikan bintang sintetis dengan model PSF dan derau Poisson</li><li>Tentukan batas kelengkapan m_90% dan m_50%</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk mengetahui magnitudo saat detektor gagal menemukan bintang redup, suntikkan ratusan bintang sintetis bermagnitudo diketahui memakai PSF citra pada posisi acak. Jalankan ulang ekstraktor sumber dan hitung fraksi yang ditemukan kembali.</p><h4>Rumus &amp; prosedur</h4><p>Kelengkapan per bin magnitudo adalah C(m) = N_recovered(m) / N_injected(m) (dengan N_injected &gt; 0). Batas 50% dan 90% dicari dari kurva sigmoid C(m) = 1 / [1 + exp((m - m_50) / w)].</p><h4>Contoh &amp; latihan</h4><p>Sebanyak 500 bintang buatan disuntikkan ke dalam citra per rentang 0,5 mag. Pada bin 20,0–20,5 mag ditemukan kembali 460 bintang (C = 460/500 = 92%), pada bin 20,5–21,0 mag ditemukan 380 bintang (76%), dan pada bin 21,0–21,5 mag ditemukan 220 bintang (44%). Interpolasi linier antara 76% (di 20,75) dan 44% (di 21,25) menempatkan batas kelengkapan 50% pada m_50% = 20,75 + [(0,76 - 0,50)/(0,76 - 0,44)] &times; 0,50 = 21,16 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung persentase kelengkapan C(m) dan taksir m_50% jika pada bin berpusat di 19,5 mag ditemukan 170 dari 200 bintang buatan dan pada bin 20,0 mag ditemukan 70 dari 200 bintang buatan.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa jumlah bintang buatan yang disuntikkan sekaligus dalam satu uji tidak boleh terlalu banyak (misal 50.000 sekaligus) pada medan yang sudah cukup padat.</li></ul><h4>Batas Cakupan</h4><p>Membahas artificial star test untuk validasi katalog, bukan pemodelan fungsi luminositas galaksi (Bidang 01).</p><h4>Keterkaitan</h4><p>Selain incompleteness, katalog perlu diaudit untuk deteksi palsu (contamination) pada subbab 16C.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>C. Uji Kemurnian (Purity) dan Penapisan Deteksi Palsu (False Positives)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menaksir laju deteksi palsu dengan menjalankan ekstraktor sumber pada citra terbalik (negative image) dan menentukan ambang penyaringan katalog.</p><h4>Poin bahasan</h4><ul><li>Gunakan negative-image test untuk mengukur deteksi derau murni</li><li>Identifikasi artefak tepi, diffraction spikes, dan sisa sinar kosmik</li><li>Hitung kemurnian katalog: P(m) = 1 - (N_false / N_total)</li></ul><h4>Definisi &amp; notasi</h4><p>Derau acak, sayap bintang terang, atau artefak tepi dapat memicu deteksi palsu. Balik citra berlatar nol menjadi -I(x,y), lalu jalankan detektor dengan parameter identik. Deteksi pada citra negatif, yang bebas artefak pengurangan latar, menaksir deteksi palsu akibat derau.</p><h4>Rumus &amp; prosedur</h4><p>Kemurnian pada bin magnitudo ke-m adalah Purity(m) = 1 - [N_neg(m) / N_pos(m)], dengan N_pos(m) &gt; 0. Deteksi di dekat bintang terang berjarak &lt; r_halo (Bab 6D) diberi flag kontaminasi.</p><h4>Contoh &amp; latihan</h4><p>Pada citra asli ditemukan N_pos = 420 objek di rentang mag 20,5–21,0. Ketika citra dikalikan -1 dan diekstrak ulang dengan konfigurasi sama, muncul N_neg = 21 deteksi palsu di rentang fluks ekuivalen. Maka taksiran kemurnian pada bin tersebut adalah Purity = 1 - (21 / 420) = 0,950 (95,0%). Jika di dekat bintang terang ditemukan 15 paku difraksi palsu, penapisan radius r_halo membuangnya sehingga kemurnian bersih naik di atas 98%.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung kemurnian katalog pada bin mag 21,0–21,5 jika N_pos = 180 dan hasil ekstraksi citra negatif menghasilkan N_neg = 36.</li><li><strong>Latihan mengubah:</strong> Jelaskan kapan citra negatif dapat menghasilkan deteksi palsu yang berasal bukan dari derau acak, melainkan dari lubang hitam negatif (over-subtraction) di sekitar bintang atau galaksi terang.</li></ul><h4>Batas Cakupan</h4><p>Mengaudit kemurnian deteksi katalog hasil reduksi, bukan algoritma klasifikasi machine learning kompleks.</p><h4>Keterkaitan</h4><p>Uji kelengkapan (16B) dan kemurnian (16C) melengkapi kontrol mutu internal sebelum audit ralat fotometri tersembunyi di 16D.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 3–4; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>D. Diagnostik Internal: Uji Replikasi Antar-Bingkai dan Kesesuaian Ralat</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menguji apakah MAG_ERR katalog mencerminkan sebaran aktual pengukuran berulang antar-bingkai.</p><h4>Poin bahasan</h4><ul><li>Bandingkan &sigma;_obs dengan prediksi MAG_ERR teoretis</li><li>Plot rasio (m_1 - m_2) / sqrt(&sigma;_1^2 + &sigma;_2^2) terhadap magnitudo</li><li>Identifikasi error floor sistematis dari flat-field atau sintilasi</li></ul><h4>Definisi &amp; notasi</h4><p>Pengukuran berulang bintang non-variabel pada dua bingkai atau sesi menguji akurasi MAG_ERR. Simpangan baku rasio selisih ternormalisasi &gt; 1,0 menandakan sumber ralat sistematis, misalnya galat flat atau sintilasi atmosfer, belum tercakup dalam anggaran MAG_ERR.</p><h4>Rumus &amp; prosedur</h4><p>Skor-z selisih dua pengukuran independen adalah z_i = (m_1,i - m_2,i) / sqrt(&sigma;_1,i^2 + &sigma;_2,i^2) (penyebut &gt; 0). Simpangan baku z_i seharusnya mendekati 1,0; jika terukur &sigma;_z &gt; 1, lantai ralat sistematis &sigma;_sys ditambahkan: &sigma;_total = sqrt(&sigma;_teori^2 + &sigma;_sys^2).</p><h4>Contoh &amp; latihan</h4><p>Untuk bintang terang mag 12–13, model derau foton memprediksi ralat sangat kecil &sigma;_teori = 0,001 mag, sehingga selisih dua bingkai seharusnya bersimpangan baku sqrt(2) &times; 0,001 = 0,0014 mag. Namun pengukuran aktual pada 50 bintang terang menghasilkan sebaran selisih 0,0071 mag (per bingkai = 0,0071 / sqrt(2) = 0,0050 mag). Artinya terdapat lantai ralat sistematis (seperti sintilasi atau sisa flat) sebesar &sigma;_sys = sqrt(0,0050^2 - 0,0010^2) = 0,0049 mag yang wajib ditambahkan ke kolom MAG_ERR.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung lantai ralat sistematis per bingkai jika sebaran selisih dua bingkai identik pada bintang terang adalah 0,0085 mag, sedangkan ralat foton teoretis &sigma;_teori = 0,0020 mag.</li><li><strong>Latihan mengubah:</strong> Tafsirkan jika simpangan baku skor-z justru bernilai 0,65 (&lt; 1,0) pada seluruh bintang di citra hasil Drizzle.</li></ul><h4>Batas Cakupan</h4><p>Membahas kalibrasi ralat internal katalog hasil reduksi, tanpa memodelkan variabilitas fisik bintang (Bidang 01).</p><h4>Keterkaitan</h4><p>Audit mutu Bab 16 memastikan katalog siap didokumentasikan secara reproduksibel pada Bab 17.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 4; Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 5.</p>
+</details>
+<details>
+<summary><h3>E. Daftar Periksa Lolos Mutu (Release Gate) Sebelum Publikasi Katalog</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan daftar periksa akhir kuantitatif: astrometri RMS, zero-point scatter, kemurnian, dan kelengkapan metadata, sebelum katalog dirilis.</p><h4>Poin bahasan</h4><ul><li>Ambang RMS astrometri lolos (&lt; 0,2 piksel atau &lt; 0,15 arcsec dari Gaia)</li><li>Konsistensi zero-point dan pemeriksaan duplikat sumber</li><li>Kelengkapan header deskriptif dan tiadanya NaN ilegal pada ID/RA/Dec</li></ul><h4>Definisi &amp; notasi</h4><p>Sebelum publikasi atau pemodelan statistik, pipeline menjalankan gerbang verifikasi otomatis. Tolak baris dengan RA/Dec NaN, SOURCE_ID duplikat, atau magnitudo positif tak wajar akibat kesalahan konstanta titik nol.</p><h4>Rumus &amp; prosedur</h4><p>Syarat lolos rilis: N_dup_ID = 0, fraksi NaN pada (RA, Dec) = 0%, RMS_ast &lt; 0,3 &times; FWHM, dan median(&Delta;ZP_Gaia) terkalibrasi dengan galat standar &lt; 0,02 mag.</p><h4>Contoh &amp; latihan</h4><p>Sebuah katalog kandidat berisi 8.450 baris diperiksa gerbang rilis otomatis: ditemukan 0 duplikat ID, 0 NaN pada RA/Dec, RMS astrometri 0,09 arcsec (pada FWHM = 1,8 arcsec, rasio 0,05 &lt; 0,3), dan offset zero-point terhadap Pan-STARRS terukur +0,004 &plusmn; 0,003 mag. Namun 12 baris memiliki MAGERR = 0,000 akibat pembulatan awal; setelah diperbaiki ke ralat lantai 0,005 mag, katalog dinyatakan lolos rilis.</p>
+<ul><li><strong>Latihan meniru:</strong> Periksa apakah katalog dengan FWHM = 2,0 arcsec dan RMS_ast = 0,75 arcsec memenuhi syarat RMS_ast &lt; 0,3 &times; FWHM; jika gagal, sebutkan langkah perbaikan dari Bab 7.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa pengecekan duplikat spasial (misal dua baris berjarak &lt; 0,2 arcsec pada bidang tumpang-tindih mosaik) wajib masuk daftar periksa rilis.</li></ul><h4>Batas Cakupan</h4><p>Membahas gerbang validasi akhir katalog dalam pipeline reduksi.</p><h4>Keterkaitan</h4><p>Katalog yang lolos kontrol mutu Bab 16 perlu catatan jejak proses (provenance) yang dapat diulang pada Bab 17.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Prinsip Reproducibility, Manajemen Pipeline, dan Dokumentasi Provenance</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan alur kerja pengolahan data astronomi yang dapat diulang sepenuhnya (reproducible): struktur direktori tidak destruktif, pencatatan provenance pada header FITS, pengendalian versi skrip dan benih acak, serta pengemasan artefak produksi.</p>
+<details>
+<summary><h3>A. Arsitektur Direktori Non-Destruktif: RAW, Calibration, Reduced, dan Catalog</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang struktur folder proyek astronomi yang memisahkan data mentah (read-only), produk antara, dan katalog akhir.</p><h4>Poin bahasan</h4><ul><li>Immutability: berkas RAW tak pernah ditimpa atau diubah</li><li>Pisahkan folder raw/, masters/, calibrated/, stacked/, catalogs/</li><li>Nama berkas deterministik: tanggal, objek, filter, tahap</li></ul><h4>Definisi &amp; notasi</h4><p>Menimpa FITS mentah atau mencampur bingkai terkalibrasi dari malam berbeda adalah kesalahan fatal. Struktur direktori non-destruktif memungkinkan proses diulang dari awal saat ditemukan bug kalibrasi atau parameter baru.</p><h4>Rumus &amp; prosedur</h4><p>Pola penamaan baku: &lt;objek&gt;_&lt;YYYYMMDD&gt;_&lt;filter&gt;_&lt;seq&gt;_&lt;stage&gt;.fits (misal M42_20260814_V_001_bdf.fits menandakan telah dikurangi bias, dark, dan dibagi flat).</p><h4>Contoh &amp; latihan</h4><p>Sebuah proyek pengamatan 3 malam menghasilkan 180 berkas RAW (total 5,8 GB). Dengan menyetel folder 00_raw/ sebagai read-only dan menyimpan hasil tiap tahap ke 01_masters/, 02_calibrated/, 03_stacked/, dan 04_catalogs/, ketika diketahui salah satu flat malam ke-2 bermasalah, peneliti cukup menghapus isi 02_calibrated/malam2 dan menjalankan ulang skrip tanpa perlu mengunduh ulang 5,8 GB data mentah.</p>
+<ul><li><strong>Latihan meniru:</strong> Rancang pohon direktori bersih dan konvensi nama berkas untuk pengamatan dua target (NGC7000, M31) pada filter R dan Ha selama 2 malam.</li><li><strong>Latihan mengubah:</strong> Jelaskan kerugian praktis dan risiko ilmiah jika pipeline hanya menyimpan file akhir tanpa menjaga berkas konfigurasi atau memisahkan folder raw.</li></ul><h4>Batas Cakupan</h4><p>Membahas tata kelola berkas lokal/server dalam pipeline reduksi astronomi, bukan administrasi cloud.</p><h4>Keterkaitan</h4><p>Struktur rapi memudahkan pencatatan riwayat pemrosesan (provenance) di header FITS pada subbab 17B.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Berry, R. & Burnell, J. (2005), Handbook of Astronomical Image Processing, ed. 2, Willmann-Bell, Bab 3.</p>
+</details>
+<details>
+<summary><h3>B. Pencatatan Provenance pada Header FITS dan Berkas Konfigurasi</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyisipkan kartu HISTORY, nama master frame, versi perangkat lunak, dan checksum berkas ke header FITS serta metadata katalog.</p><h4>Poin bahasan</h4><ul><li>Kartu HISTORY bertanda waktu UTC di tiap tahap reduksi</li><li>Catat nama dan hash SHA-256 Master Bias/Dark/Flat yang digunakan</li><li>Simpan berkas parameter (YAML/JSON) bersama katalog</li></ul><h4>Definisi &amp; notasi</h4><p>Provenance menjelaskan asal angka katalog. Tanpanya di header FITS, peneliti mungkin lupa apakah Master Dark dikurangi, ambang sigma-clipping yang dipakai, atau versi katalog Gaia acuannya.</p><h4>Rumus &amp; prosedur</h4><p>Setiap tahap menulis kartu header: HISTORY [YYYY-MM-DDTHH:MM:SSZ] &lt;operasi&gt; &lt;parameter_utama&gt; &lt;versi_skrip&gt;, serta kata kunci spesifik seperti BIASCORR, DARKCORR, FLATCORR, dan WCSAXES.</p><h4>Contoh &amp; latihan</h4><p>Header FITS citra tumpukan akhir mencatat: HISTORY 2026-08-15T02:10:00Z Calibrated with MasterBias_20260814.fits (N=25), MasterFlat_V_20260814.fits (N=20); HISTORY 2026-08-15T02:14:22Z Stacked N=32 frames, Winsorized sigma-clip (low=3.0, high=3.0), Astropy v6.1 / ccdproc v2.4. Jika suatu saat ditemukan bias sistematis 0,02 mag, riwayat ini langsung melacak sumbernya ke set flat tersebut.</p>
+<ul><li><strong>Latihan meniru:</strong> Tuliskan 3 baris kartu HISTORY FITS yang lengkap untuk mencatat tahap astrometri SIP orde-3 dan fotometri apertur r = 4,0 px.</li><li><strong>Latihan mengubah:</strong> Jelaskan mengapa menyertakan hash SHA-256 berkas masukan di berkas log provenance jauh lebih kuat daripada sekadar mencatat nama berkas.</li></ul><h4>Batas Cakupan</h4><p>Membahas dokumentasi metadata teknis reduksi astronomi.</p><h4>Keterkaitan</h4><p>Provenance di header perlu dikunci bersama versi kode dan lingkungan komputasi pada subbab 17C.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4 & 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>C. Pengendalian Versi Pipeline, Lingkungan Komputasi, dan Benih Acak (Seed)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjamin keluaran pipeline identik bit-demi-bit atau dalam batas presisi mesin dengan mengunci versi pustaka, skrip Git, dan random seed.</p><h4>Poin bahasan</h4><ul><li>Lacak skrip reduksi dengan Git dan tandai rilis (git tag)</li><li>Kunci versi dependensi (requirements.txt / environment.yml)</li><li>Tetapkan random seed pada uji kelengkapan bintang buatan</li></ul><h4>Definisi &amp; notasi</h4><p>Pembaruan Photutils atau Astropy dapat mengubah default estimasi latar atau deblending. Kunci versi perangkat lunak, sematkan commit hash Git di metadata katalog, dan tetapkan benih acak tetap untuk proses stokastik, seperti penempatan bintang buatan pada Bab 16B.</p><h4>Rumus &amp; prosedur</h4><p>Deklarasi deterministik: rng = np.random.default_rng(seed=20260814), serta pencatatan PIPE_VER = git describe --always --dirty di header katalog.</p><h4>Contoh &amp; latihan</h4><p>Pada uji kelengkapan 500 bintang buatan, peneliti pertama tidak mengunci random seed sehingga tiap kali skrip dijalankan m_50% bergeser antara 21,12 dan 21,18 mag, menyulitkan verifikasi perbaikan bug. Setelah menetapkan seed = 42 dan mengunci Photutils 1.13.0, hasil eksekusi ulang pada dua komputer berbeda menghasilkan nilai m_50% yang identik persis hingga 4 angka di belakang koma (21,1580 mag).</p>
+<ul><li><strong>Latihan meniru:</strong> Jelaskan dua hal yang terjadi jika seorang peneliti memperbarui versi pustaka utama di tengah proyek reduksi survei tanpa merekam perubahan versinya.</li><li><strong>Latihan mengubah:</strong> Tuliskan daftar informasi minimal yang harus ada di berkas manifest.json agar rekan tim lain dapat mereproduksi katalog persis sama 2 tahun kemudian.</li></ul><h4>Batas Cakupan</h4><p>Membahas rekayasa reproduksibilitas pipeline reduksi astronomi.</p><h4>Keterkaitan</h4><p>Uji ketahanan lingkungan terkunci melalui pengujian regresi dan checksum pada subbab 17D.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9.</p>
+</details>
+<details>
+<summary><h3>D. Pengujian Regresi Pipeline dan Verifikasi Integritas Berkas (Checksum)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun golden dataset untuk menguji perubahan kode pipeline serta memakai checksum MD5/SHA-256 saat memindahkan berkas besar.</p><h4>Poin bahasan</h4><ul><li>Dataset uji sintetis kecil untuk uji otomatis (unit/regression test)</li><li>Deteksi bit rot transfer data dengan SHA-256</li><li>Otomatiskan laporan diagnostik (QA plots) tiap sesi reduksi</li></ul><h4>Definisi &amp; notasi</h4><p>Perubahan skrip, misalnya estimator latar, dapat merusak astrometri atau fotometri. Jalankan pengujian regresi pada set data mini dengan jawaban diketahui untuk memastikan semua metrik tetap dalam toleransi.</p><h4>Rumus &amp; prosedur</h4><p>Uji regresi lolos jika |&Delta;RA_test| &lt; 0,05 arcsec, |&Delta;mag_test| &lt; 0,002 mag, dan SHA-256 berkas keluaran cocok saat kode tidak mengubah logika numerik.</p><h4>Contoh &amp; latihan</h4><p>Sebuah tim memindahkan 400 berkas FITS (12 GB) dari observatorium ke server kampus. Dengan membandingkan berkas manifest SHA-256 sebelum dan sesudah transfer, ditemukan 1 berkas (M51_R_044.fits) memiliki hash berbeda akibat koneksi terputus di tengah jalan; berkas korup itu langsung diunduh ulang sebelum mencemari Master Stack.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika satu bit berubah pada berkas FITS berukuran 32 MB saat diunduh, mengapa pemeriksaan ukuran file (byte count) saja gagal mendeteksinya sedangkan SHA-256 langsung menangkapnya?</li><li><strong>Latihan mengubah:</strong> Rancang 3 metrik uji regresi otomatis yang harus dicek setelah mengubah parameter sigma-clipping di pipeline.</li></ul><h4>Batas Cakupan</h4><p>Membahas jaminan mutu operasional pipeline reduksi data.</p><h4>Keterkaitan</h4><p>Katalog, log provenance, dan checksum teruji dari Bab 17 siap dipublikasikan atau dipadukan dengan arsip publik dunia pada Bab 18.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>E. Pengemasan Arsip Siap Rilis (Data Release Package) dan Dokumentasi Pengguna</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun paket rilis data berisi katalog, citra tumpukan, peta bobot, README teknis, dan log QA sesuai standar observatorium.</p><h4>Poin bahasan</h4><ul><li>Paket rilis wajib: citra FITS, weight map, DQ mask, katalog, README</li><li>Dokumentasikan batas data (limiting mag, seeing rata-rata, anomali)</li><li>Gunakan standar nama DOI dan repositori arsip jangka panjang</li></ul><h4>Definisi &amp; notasi</h4><p>Tanpa dokumentasi, katalog rawan disalahartikan. Paket Data Release perlu README teks biasa yang menjelaskan instrumen, filter, sistem magnitudo (Vega vs AB), definisi bitmask FLAGS, dan ringkasan statistik kualitas malam pengamatan.</p><h4>Rumus &amp; prosedur</h4><p>Perbedaan sistem magnitudo yang wajib didokumentasikan: m_AB - m_Vega = &Delta;_filter (misal di pita V sekitar +0,02 mag, di pita J sekitar +0,91 mag; salah menukar sistem menimbulkan galat hampir 1 magnitudo di inframerah dekat!).</p><h4>Contoh &amp; latihan</h4><p>Sebuah paket rilis katalog survei gugus terbuka menyertakan 4 komponen: cluster_V_stack.fits, cluster_V_weight.fits, cluster_catalog.vot, dan README_DR1.txt. Di dalam README tertulis jelas: sistem magnitudo adalah AB, ralat mencakup lantai sistematis 0,005 mag, kedalaman 90% adalah 20,4 mag, dan sumber dengan FLAGS &gt; 0 sebaiknya disaring untuk analisis warna presisi.</p>
+<ul><li><strong>Latihan meniru:</strong> Sebutkan empat elemen wajib yang harus dicantumkan di README_DR1.txt agar peneliti lain dapat memakai katalog Anda tanpa menebak-nebak asumsi kalibrasi.</li><li><strong>Latihan mengubah:</strong> Jelaskan dampak serius jika README lupa menyatakan apakah magnitudo katalog berada dalam sistem Vega atau AB pada filter z atau J.</li></ul><h4>Batas Cakupan</h4><p>Menutup reproduksibilitas Bab 17 dan mengantar pemanfaatan arsip publik ESO/MAST serta etika data Bab 18.</p><h4>Keterkaitan</h4><p>Standar pengemasan ini sejalan dengan arsip ESO, MAST, dan Gaia yang dibahas di Bab 18.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Arsip Data Publik (ESO, MAST, Gaia Archive), Etika Sitasi Data, dan Peta Lintas Bahasan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup membahas pemanfaatan arsip data astronomi publik kelas dunia (ESO Science Archive, MAST, dan Gaia Archive) melalui kueri Virtual Observatory (TAP/ADQL), etika penggunaan data publik (periode embargo, acknowledgement misi, dan DOI dataset), serta jembatan serah terima katalog ke Bidang 01 Matematika.</p>
+<details>
+<summary><h3>A. Navigasi Arsip Publik ESO Science Archive dan STScI MAST</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mencari, menyaring, dan mengunduh data mentah atau terkalibrasi (Level 1 vs Level 2/3) dari portal ESO dan MAST menurut koordinat langit dan filter.</p><h4>Poin bahasan</h4><ul><li>Bedakan produk data: Raw (Level 0/1) dan Science-Ready Calibrated (Level 2/3)</li><li>Cari dengan kerucut koordinat (cone search: RA, Dec, radius)</li><li>Saring menurut instrumen, filter, waktu paparan, kualitas seeing</li></ul><h4>Definisi &amp; notasi</h4><p>ESO menyimpan data teleskop darat seperti VLT dan VISTA; MAST menyimpan data misi ruang angkasa seperti HST, JWST, TESS, dan Kepler. Bedakan berkas mentah yang perlu kalibrasi Bab 3–5 dari berkas terkalibrasi siap-fotometri.</p><h4>Rumus &amp; prosedur</h4><p>Luas cakupan kueri kerucut beradius r_cone (derajat) adalah A_search = &pi; &times; r_cone^2 (r_cone &gt; 0). Jumlah berkas diunduh harus dibatasi filter kualitas dan batas radius agar efisien.</p><h4>Contoh &amp; latihan</h4><p>Untuk memvalidasi fotometri pada gugus bintang di (RA = 83,82 deg, Dec = -5,39 deg), praktisi melakukan cone search beradius r_cone = 0,10 deg di arsip ESO (luas cakupan = &pi; &times; 0,01 = 0,0314 deg^2), memilih produk tipe 'PHASE3' (sudah terkalibrasi astrometri dan fluks) pada filter V, sehingga langsung memperoleh citra acuan tanpa perlu mengunduh puluhan bingkai bias/flat mentah.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung luas cakupan langit (dalam arcmin^2, ingat 1 deg = 60 arcmin) untuk cone search beradius 5,0 arcmin di portal MAST.</li><li><strong>Latihan mengubah:</strong> Jelaskan kapan seorang peneliti justru sengaja memilih mengunduh produk mentah (RAW) beserta bingkai kalibrasinya dari arsip ESO daripada mengambil produk terkalibrasi otomatis.</li></ul><h4>Batas Cakupan</h4><p>Membahas akses operasional ESO dan MAST untuk validasi atau reduksi ulang, bukan arsitektur server arsip.</p><h4>Keterkaitan</h4><p>Kueri arsip skala besar juga dapat dilakukan terprogram lewat protokol VO/TAP pada subbab 18B.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1.</p>
+</details>
+<details>
+<summary><h3>B. Kueri Katalog Terprogram via Virtual Observatory (TAP / ADQL) dan Gaia Archive</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menulis kueri ADQL dasar melalui Table Access Protocol (TAP) untuk mengambil irisan katalog bersih Gaia DR3 sebagai acuan astrometri dan fotometri.</p><h4>Poin bahasan</h4><ul><li>Prinsip TAP dan ADQL astronomi (CONTAINS, POINT, CIRCLE)</li><li>Saring kualitas di server (ruwe &lt; 1,4, parallax_over_error)</li><li>Unduh hasil kueri langsung sebagai VOTable/FITS</li></ul><h4>Definisi &amp; notasi</h4><p>Mengunduh seluruh Gaia DR3 (1,8 miliar bintang) tidak praktis. IVOA TAP memungkinkan kueri ADQL ke server arsip untuk menyaring bintang acuan di sekitar medan target dan mengunduh hanya beberapa kilobyte.</p><h4>Rumus &amp; prosedur</h4><p>Kueri geometri ADQL: WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', &alpha;₀, &delta;₀, r_deg)) AND phot_g_mean_mag &lt; 19 AND ruwe &lt; 1,4 (dengan r_deg &gt; 0).</p><h4>Contoh &amp; latihan</h4><p>Pada medan berukuran 0,5 &times; 0,5 deg, kueri TAP dengan radius 0,4 deg dan batas G &lt; 18 mag serta ruwe &lt; 1,4 (memastikan bintang tunggal non-ganda) mengembalikan tepat 842 bintang acuan dalam waktu 1,2 detik dalam format VOTable (ukuran 180 KB), siap dipakai untuk kalibrasi WCS Bab 7 dan uji titik nol Bab 16.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung perkiraan jumlah bintang acuan jika kerapatan bintang tervalidasi pada lintang galaksi menengah adalah 3.200 bintang/deg^2 dan radius kueri TAP disetel ke r_deg = 0,25 deg.</li><li><strong>Latihan mengubah:</strong> Jelaskan fungsi syarat penyaringan 'ruwe &lt; 1,4' dan 'phot_g_mean_flux_over_error &gt; 50' saat memilih bintang standar kalibrasi dari Gaia Archive.</li></ul><h4>Batas Cakupan</h4><p>Membahas TAP/ADQL dasar untuk mengambil data referensi reduksi, bukan administrasi basis data SQL.</p><h4>Keterkaitan</h4><p>Penggunaan arsip publik disertai kewajiban etis dan hukum yang dibahas pada subbab 18C.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4.</p>
+</details>
+<details>
+<summary><h3>C. Etika Data Publik: Periode Embargo (Proprietary Period), Sitasi, dan Acknowledgement</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mematuhi periode kepemilikan eksklusif (proprietary period), menyitasi makalah instrumen/survei yang sah, dan menyertakan DOI dataset resmi.</p><h4>Poin bahasan</h4><ul><li>Patuhi embargo (umumnya 12 bulan di observatorium besar)</li><li>Sitasi makalah survei/instrumen dan beri acknowledgement penyandang dana</li><li>Gunakan DOI dataset (misalnya MAST DOI) untuk melacak dampak ilmiah</li></ul><h4>Definisi &amp; notasi</h4><p>Data observatorium publik didanai masyarakat, tetapi tim pengusul (PI) biasanya mendapat embargo, sering 12 bulan, untuk analisis lebih dulu. Setelah data terbuka, beri kredit ilmiah kepada teleskop, pembuat instrumen, pengelola arsip, dan tim pengusul.</p><h4>Rumus &amp; prosedur</h4><p>Kredit lengkap data publik terdiri atas tiga pilar: (1) Sitasi makalah instrumen/survei, (2) Kalimat Acknowledgement baku arsip (ESO/MAST/ESA Gaia), dan (3) Pengenal persisten dataset (DOI atau kode proposal observasi).</p><h4>Contoh &amp; latihan</h4><p>Sebuah proposal HST/MAST diamati pada 10 Januari 2026 dengan periode eksklusif standar 12 bulan. Maka data tersebut berstatus tertutup hingga 10 Januari 2027 dan baru boleh diunduh bebas mulai 11 Januari 2027. Saat menerbitkan katalog turunan dari data tersebut, penulis wajib menyertakan kode program observasi (misal HST-GO-17420) dan DOI MAST resmi di bagian Acknowledgement.</p>
+<ul><li><strong>Latihan meniru:</strong> Jika sebuah set data VLT di arsip ESO memiliki tanggal rilis publik 2027-06-01, bolehkah seorang peneliti luar yang bukan anggota tim pengusul mengunduh dan menerbitkan hasilnya pada Desember 2026? Jelaskan prinsip etisnya.</li><li><strong>Latihan mengubah:</strong> Susun format lengkap 3 pilar sitasi/acknowledgement yang harus dicantumkan ketika memakai data publik Gaia DR3 dan citra arsip JWST dari MAST.</li></ul><h4>Batas Cakupan</h4><p>Membahas etika penggunaan dan sitasi data observasi publik astronomi, bukan hukum hak cipta umum.</p><h4>Keterkaitan</h4><p>Etika sitasi dan keterbukaan melengkapi dokumentasi teknis produksi katalog untuk pemodelan pada subbab 18D.</p>
+<p><strong>Sumber:</strong> Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 4; Birney, D. S., Gonzalez, G. & Oesper, D. (2006), Observational Astronomy, ed. 2, Cambridge UP, Bab 3.</p>
+</details>
+<details>
+<summary><h3>D. Studi Kasus Ujung-ke-Ujung: Dari 40 Berkas FITS Mentah ke Katalog Terkalibrasi</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menelusuri alur produksi 40 berkas mentah (bias, dark, flat, light) hingga katalog bersih ber-WCS dan tervalidasi Gaia.</p><h4>Poin bahasan</h4><ul><li>Integrasi berurutan: kalibrasi (Bab 3–5) &rarr; artefak/WCS (Bab 6–7) &rarr; stack (Bab 8–9)</li><li>Ekstraksi fotometri diferensial dan kontrol mutu (Bab 10–16)</li><li>Audit ringkasan waktu komputasi dan verifikasi gerbang rilis</li></ul><h4>Definisi &amp; notasi</h4><p>Kasus terpadu merangkai reduksi: 10 bias, 10 dark, 10 flat V, dan 10 bingkai sains ber-dither 120 s. Tiap tahap menghasilkan produk antara terverifikasi hingga tabel VOTable berisi RA, Dec, V_mag, V_err, dan FLAGS.</p><h4>Rumus &amp; prosedur</h4><p>Anggaran ralat akhir di tabel: &sigma;_total = sqrt(&sigma;_fot^2 + &sigma;_sys^2 + &sigma;_ZP^2) (semua suku &ge; 0), dan peningkatan SNR tumpukan 10 bingkai bersih adalah sqrt(10) &approx; 3,162 kali lipat.</p><h4>Contoh &amp; latihan</h4><p>Dari 10 bingkai sains 120 s (total paparan 1.200 s), kalibrasi bias/dark/flat menurunkan derau tetap, plate solving SIP menghasilkan RMS 0,07 arcsec terhadap Gaia, stacking Winsorized menaikkan SNR 3,05 kali (efisiensi 96,5%), fotometri apertur + koreksi -0,18 mag + titik nol Pan-STARRS menghasilkan 642 sumber ber-FLAGS = 0 dengan kelengkapan 90% di V = 20,6 mag.</p>
+<ul><li><strong>Latihan meniru:</strong> Hitung kenaikan SNR teoretis dan kedalaman magnitudo tambahan (&Delta;m = 1,25 &times; log10(N)) untuk tumpukan 10 bingkai dibanding 1 bingkai tunggal.</li><li><strong>Latihan mengubah:</strong> Jika di tengah 10 bingkai sains ditemukan 1 bingkai mengalami kesalahan pelacakan parah (FWHM = 5,5 px vs rata-rata 2,2 px), jelaskan keputusan terbaik pada tahap stacking.</li></ul><h4>Batas Cakupan</h4><p>Menyatukan alur praktis pengolahan data Buku 15 dari RAW hingga katalog.</p><h4>Keterkaitan</h4><p>Katalog studi kasus siap untuk analisis statistik dan pemodelan lanjutan pada subbab 18E.</p>
+<p><strong>Sumber:</strong> Howell, S. B. (2006), Handbook of CCD Astronomy, ed. 2, Cambridge UP, Bab 4–5; Chromey, F. R. (2016), To Measure the Sky, ed. 2, Cambridge UP, Bab 9–10.</p>
+</details>
+<details>
+<summary><h3>E. Peta Lintas Bahasan: Serah Terima Katalog ke Pemodelan Statistik (Bidang 01)</h3></summary>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merangkum batas serah terima produk Buku 15 (katalog bersih beserta ralat) ke pemodelan statistik kurva cahaya, regresi, dan inferensi di Bidang 01 Matematika.</p><h4>Poin bahasan</h4><ul><li>Katalog (t_BJD, RA, Dec, mag, mag_err, FLAGS) menjadi masukan murni Bidang 01</li><li>Alasan pemodelan periodogram, MCMC, dan klasifikasi masuk Bidang 01</li><li>Keterhubungan Buku 11 (Fisika Sensor) &rarr; Buku 15 (Reduksi) &rarr; Bidang 01 (Statistik)</li></ul><h4>Definisi &amp; notasi</h4><p>Pengolahan data astronomi berakhir setelah bias instrumen, artefak optik-atmosfer, dan koreksi kalibrasi diselesaikan serta dikemas dalam katalog yang jujur terhadap ketidakpastian. Analisis kurva cahaya atau distribusi multivariat katalog termasuk metode statistik (Bidang 01 Matematika).</p><h4>Rumus &amp; prosedur</h4><p>Keluaran siap serah terima memiliki vektor keadaan lengkap per pengamatan: y_i = (BJD_TDB,i, mag_i, &sigma;_total,i) dengan syarat &sigma;_total,i &gt; 0 dan FLAGS = 0 agar uji kecocokan model &chi;^2 di Bidang 01 tidak bias.</p><h4>Contoh &amp; latihan</h4><p>Sebuah tabel deret waktu 180 titik hasil pipeline Buku 15 memiliki waktu terkoreksi BJD_TDB, magnitudo diferensial V, dan ralat rata-rata &sigma;_total = 0,0065 mag (telah mencakup ralat foton 0,0042 mag, ralat ensemble 0,0025 mag, dan lantai sistematis 0,0043 mag: sqrt(0,0042^2 + 0,0025^2 + 0,0043^2) = 0,0065 mag). Data bersih ini langsung siap dipasok ke algoritma periodogram Lomb-Scargle atau pemodelan MCMC di Bidang 01.</p>
+<ul><li><strong>Latihan meniru:</strong> Verifikasi perhitungan &sigma;_total untuk satu titik data deret waktu jika &sigma;_foton = 0,0060 mag, &sigma;_ensemble = 0,0030 mag, dan lantai sistematis = 0,0050 mag.</li><li><strong>Latihan mengubah:</strong> Jelaskan apa yang terjadi jika praktisi di Buku 15 menyerahkan nilai magnitudo tanpa kolom &sigma;_total (atau lupa mengonversi UTC ke BJD_TDB) ke tim pemodelan statistik Bidang 01.</li></ul><h4>Batas Cakupan</h4><p>Menutup Cakupan Buku 15, tanpa merambah pemodelan statistik kurva cahaya (Bidang 01) atau fisika detektor (Buku 11).</p><h4>Keterkaitan</h4><p>Menuntaskan Buku 15 dan menghubungkan alur data observasional ke buku lanjutan di Bidang 01 dan cabang Astrofisika.</p>
+<p><strong>Sumber:</strong> Ivezić, Ž. et al. (2020), Statistics, Data Mining & ML in Astronomy, Princeton UP, Bab 1 & 4; Romanishin, W. (2006), Intro. Astronomical Photometry Using CCDs, Bab 7.</p>
+</details>
 </details>
