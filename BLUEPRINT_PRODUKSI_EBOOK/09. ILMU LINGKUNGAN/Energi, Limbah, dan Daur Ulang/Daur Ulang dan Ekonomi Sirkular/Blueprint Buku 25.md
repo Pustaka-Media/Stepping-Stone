@@ -1008,7 +1008,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Jika serbuk PCB umpan berkadar logam C<sub>umpan</sub> = 28% ditingkatkan oleh air table menjadi konsentrat berkadar C<sub>kons</sub> = 84%, maka E<sub>meja</sub> = 3,0 kali. Verifikasi: 84 ÷ 28 = 3,0. Latihan: C<sub>umpan</sub> = 25% dan C<sub>kons</sub> = 80%; hitung E<sub>meja</sub> (Jwb: 3,2 kali).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 7.D membatasi pada pemisahan gravitasi partikel PCB halus; pemisahan densitas plastik selongsong e-waste dibahas di Bab 15.B.</p>
+<p>Subbab 7.D membatasi pada pemisahan gravitasi partikel PCB halus; pemisahan densitas plastik selongsong e-waste dibahas di Bab 15.A.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan gravitasi dapat bekerja berurutan bersama pemisah elektrostatik untuk memaksimalkan kemurnian konsentrat.</p>
 <h4>Kesalahan umum</h4>
@@ -1292,7 +1292,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Sel elektrorefining beroperasi pada I<sub>arus</sub> = 1.000 A selama t<sub>detik</sub> = 3.600 detik (1 jam) dengan efisiensi eta = 95%; maka M<sub>Cu_kat</sub> ≈ 1.126,3 gram (1,126 kg). Verifikasi: ((1.000 × 3.600 × 63,55) ÷ (2 × 96.485)) × 0,95 = 1.185,57 × 0,95 ≈ 1.126,3 gram. Latihan: I<sub>arus</sub> = 2.000 A, t<sub>detik</sub> = 3.600 detik, eta = 96%; hitung M<sub>Cu_kat</sub> (Jwb: 2.276,3 gram).</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab 9.D membatasi pada pemurnian anoda hasil pirometalurgi; proses electrowinning dari larutan lindi kimia dibahas di Bab 10.E.</p>
+<p>Subbab 9.D membatasi pada pemurnian anoda hasil pirometalurgi; proses electrowinning dari larutan lindi kimia dibahas di Bab 10.D.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan lumpur anoda menghubungkan jalur pirometalurgi dengan pemurnian hidrometalurgi logam mulia di Bab 11.</p>
 <h4>Kesalahan umum</h4>
@@ -1838,7 +1838,7 @@
 <p>Larutan kaya Co, Ni, Mn, dan Li selanjutnya dimurnikan menjadi prekursor katoda NCM atau garam Li<sub>2</sub>CO<sub>3</sub>.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan asam sulfat tanpa zat reduktor sehingga oksida Co<sup>3+</sup> tetap sukar larut dan tertinggal bersama residu grafit.</p>
-<p><strong>Sumber:</strong> Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>; Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>.</p>
+<p><strong>Sumber:</strong> Harper dkk. (2019), <em>Recycling lithium-ion batteries from electric vehicles (Nature, 575, 75-86)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
 </details>
 
 <details>
@@ -1953,7 +1953,7 @@
 <p>Jalur Hydrogen Decrepitation menghemat energi dan bahan kimia secara drastis dibandingkan pelindian hidrometalurgi penuh.</p>
 <h4>Kesalahan umum</h4>
 <p>Membiarkan magnet berkarat parah masuk ke reaktor HD tanpa pembersihan karena oksida besi menghambat difusi hidrogen dan merusak koersivitas magnet baru.</p>
-<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
 </details>
 
 <details>
@@ -1980,7 +1980,7 @@
 <p>Produk REO murni dapat direduksi kembali menjadi logam paduan untuk pembuatan magnet generasi baru.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan pelindian pada serbuk magnet mentah dengan asam pekat tanpa pemanggangan sehingga 65% massa besi ikut larut dan memboroskan reagen.</p>
-<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
 </details>
 
 <details>
@@ -2007,7 +2007,7 @@
 <p>Faktor pemisahan menentukan jumlah tahap mixer-settler yang diperlukan untuk mencapai kemurnian REO 99%.</p>
 <h4>Kesalahan umum</h4>
 <p>Tidak mengendalikan keasaman fase berair saat ekstraksi sehingga ion H<sup>+</sup> yang dilepas menekan rasio distribusi secara tiba-tiba.</p>
-<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>.</p>
+<p><strong>Sumber:</strong> Binnemans dkk. (2013), <em>Recycling of rare earths: a critical review (J. Clean. Prod., 51, 1-22)</em>; Kaya (2016), <em>Recovery of metals and nonmetals from e-waste (Waste Manag., 57)</em>.</p>
 </details>
 
 <details>
@@ -2291,7 +2291,7 @@
 <p>Program K3 yang ketat melindungi tenaga kerja sekaligus memenuhi syarat sertifikasi fasilitas EN 50625.</p>
 <h4>Kesalahan umum</h4>
 <p>Memperbolehkan pekerja makan atau merokok di area pembongkaran tanpa mencuci tangan sehingga terjadi ingesti debu timbal.</p>
-<p><strong>Sumber:</strong> CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>; Basel Convention (2023), <em>Technical Guidelines on E-Waste</em>.</p>
+<p><strong>Sumber:</strong> Kemnaker RI (2018), <em>Permenaker No. 5/2018 (K3 Lingkungan Kerja)</em>; CEN-CENELEC (2014), <em>EN 50625-1:2014 (WEEE Treatment)</em>; Basel Convention (2023), <em>Technical Guidelines on E-Waste</em>.</p>
 </details>
 
 <details>
