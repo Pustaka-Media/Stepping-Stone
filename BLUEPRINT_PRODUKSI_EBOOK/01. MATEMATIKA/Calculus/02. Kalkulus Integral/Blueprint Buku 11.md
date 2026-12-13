@@ -248,7 +248,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan dengan sekawan penyebutnya, lalu sederhanakan, kemudian integrasikan, misalnya 1/(√(x + 1) + √x) dengan sekawan √(x + 1) − √x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan mengalikan sekawan √(x + 1) − √x pada ∫dx/(√(x + 1) + √x), diperoleh ∫(√(x + 1) − √x) dx = (2/3)(x + 1)^{3/2} − (2/3)x^{3/2} + C. Latihan: kerjakan ∫dx/(√(x + 2) + √x).</p>
+  <p>Contoh: dengan mengalikan sekawan √(x + 1) − √x pada ∫dx/(√(x + 1) + √x), diperoleh ∫(√(x + 1) − √x) dx = (2/3)(x + 1)^{3/2} − (2/3)x^{3/2} + C. Latihan: kerjakan ∫dx/(√(3x + 4) − √(3x + 1)).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekawan yang memuat akar pangkat tiga; bentuk itu dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -1213,12 +1213,12 @@
   <ul>
     <li>Penguraian menuntut derajat pembilang lebih kecil</li>
     <li>Pembagian polinomial bila syarat tidak terpenuhi</li>
-    <li>Contoh (x² + 1)/(x − 1)</li>
+    <li>Contoh (x³ + x)/(x² − 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penguraian pecahan parsial hanya berlaku bila derajat pembilang lebih kecil daripada derajat penyebut. Bila tidak, pembagian polinomial dilakukan lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x² + 1)/(x − 1).</p>
+  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x³ + x)/(x² − 1).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (x² + 1)/(x − 1) dibagi lebih dahulu menjadi x + 1 + 2/(x − 1). Latihan: periksa derajat (x³ + 1)/(x² + 1).</p>
   <h4>Batas Cakupan</h4>
@@ -2094,7 +2094,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan hasilnya, lalu sederhanakan, kemudian bandingkan dengan integran, misalnya hasil Subbab A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil 2√x − 2 ln(1 + √x) diturunkan kembali menghasilkan 1/(1 + √x). Latihan: periksa hasil ∫∛(x + 1) dx.</p>
+  <p>Contoh: hasil (1/12)[(2x + 3)^(3/2) + (2x − 1)^(3/2)] diturunkan dengan aturan rantai menghasilkan ¼[√(2x + 3) + √(2x − 1)], yang setelah dikalikan (√(2x + 3) − √(2x − 1))/(√(2x + 3) − √(2x − 1)) menjadi 1/(√(2x + 3) − √(2x − 1)) untuk x ≥ ½. Latihan: periksa hasil ∫∛(x + 1) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -2154,14 +2154,14 @@
   <ul>
     <li>Urutan empat tingkat pemilihan</li>
     <li>Alasan menunda teknik khusus</li>
-    <li>Contoh 2x/(x² + 1) dan x eˣ</li>
+    <li>Contoh 2x/(x² + 1) dan x sec²x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hierarki pemilihan menyusun teknik dari yang paling murah ke yang paling mahal. Teknik khusus baru dipakai setelah tingkat sebelumnya gagal.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama sederhanakan integrannya, lalu coba substitusi, kemudian parsial, baru teknik khusus, misalnya 2x/(x² + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫2x/(x² + 1) dx = ln(x² + 1) + C selesai di tingkat substitusi u = x² + 1, sedangkan ∫x eˣ dx = (x − 1)eˣ + C memerlukan tingkat parsial. Latihan: hitung ∫x²/(x³ + 1) dx.</p>
+  <p>Contoh: ∫2x/(x² + 1) dx = ln(x² + 1) + C selesai di tingkat substitusi u = x² + 1, sedangkan ∫x sec²x dx = x tan x + ln|cos x| + C memerlukan tingkat parsial (u = x, dv = sec²x dx). Latihan: hitung ∫x²/(x³ + 1) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan melalui perangkat lunak; hierarki ini dipakai untuk perhitungan tangan.</p>
   <h4>Keterkaitan</h4>
@@ -3156,7 +3156,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan peubah yang dipakai, lalu tulis seluruh tahap dalam peubah itu, kemudian kembalikan di akhir, misalnya hasil antara substitusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ∫x e^{x²} dx, menulis ∫x e^u du mencampurkan x dan u; bentuk sah setelah u = x², du = 2x dx ialah ½∫e^u du = ½e^u + C = ½e^{x²} + C. Latihan: rapikan langkah campuran pada ∫(2x + 1)√(x² + x) dx.</p>
+  <p>Contoh: pada ∫x² cos(x³) dx, menulis ∫x² cos u du mencampurkan x dan u; bentuk sah setelah u = x³, du = 3x² dx ialah (1/3)∫cos u du = (1/3) sin u + C = (1/3) sin(x³) + C. Latihan: rapikan langkah campuran pada ∫(2x + 1)√(x² + x) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencampuran peubah melalui notasi turunan; prinsipnya sama, yaitu satu peubah per tahap.</p>
   <h4>Keterkaitan</h4>
