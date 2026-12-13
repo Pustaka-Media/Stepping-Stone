@@ -973,7 +973,7 @@
 <h4>Poin bahasan</h4>
 <p>Sistem Terpisah (Detached: kedua bintang jauh di dalam lobus Rochenya, Ω₁, Ω₂ &gt; Ω_L1), Semiterpisah (Semidetached: tepat satu bintang mengisi lobus Rochenya, Ω₂ = Ω_L1), dan Kontak (Overcontact: kedua bintang melampaui L₁ berbagi satu selubung bersama, Ω_L2 &lt; Ω₁ = Ω₂ &lt; Ω_L1).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Klasifikasi Kopal adalah pengelompokan fisik biner rapat berdasarkan derajat pengisian lobus Roche f_k = (Ω_k − Ω_L2) atau R_k / R_L,k, yang memisahkan fase evolusi pra-interaksi, fase transfer massa, dan fase selubung bersama.</p>
+<p>Klasifikasi Kopal adalah pengelompokan fisik biner rapat berdasarkan derajat pengisian lobus Roche R_k / R_L,k atau potensial permukaan Ω_k terhadap batas kritis Ω_L1 dan Ω_L2 (dengan faktor pengisian kontak f = (Ω_L1 − Ω) / (Ω_L1 − Ω_L2) untuk sistem berselubung bersama), yang memisahkan fase evolusi pra-interaksi, fase transfer massa, dan fase selubung bersama.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung R_L1 dan R_L2 dari rasio massa q dan separasi a (Bab 9). 2) Bandingkan dengan R₁ dan R₂ hasil pemodelan kurva cahaya. 3) Tetapkan kelas: R₁ &lt; R_L1 dan R₂ &lt; R_L2 → Terpisah; tepat satu R_k ≈ R_L,k → Semiterpisah; kedua R_k ≥ R_L,k dengan suhu seragam → Kontak.</p>
 <h4>Contoh &amp; latihan</h4>
