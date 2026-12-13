@@ -1693,7 +1693,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Definisikan π : R^n → M melalui π(e_i) = m_i. 2) Cari semua tupel (r₁, …, r_n) ∈ R^n yang memenuhi ∑ r_i m_i = 0_M. 3) Karena ker(π) submodul (Bab 6A), himpunan semua relasi ini membentuk R-submodul dari R^n (bukan dari M!).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil dua generator m₁ = [2]_6 dan m₂ = [3]_6 dari M = ℤ/6ℤ (karena [3] - [2] = [1]). Peta π : ℤ² → ℤ/6ℤ mengirim (a, b) ↦ [2a + 3b]_6. Relasinya adalah pasangan (a, b) ∈ ℤ² dengan 2a + 3b ≡ 0 (mod 6). Karena 2a genap dan 3b kelipatan 3, wajib 3 | a (misal a = 3u) dan 2 | b (misal b = 2v), lalu 6u + 6v ≡ 0 (mod 6) selalu terpenuhi! Jadi Rel([2], [3]) = ℤ(3, 0) + ℤ(0, 2) ≤ ℤ². Latihan: Hitung modul relasi Rel(1, x) pada ℤ[x] atas ℤ[x] untuk ideal I = (x, 2) ≤ ℤ[x] dengan generator m₁ = 2, m₂ = x (jawaban: {(p, q) ∈ ℤ[x]² : 2p + xq = 0} = ℤ[x](-x, 2)).</p>
+<p>Contoh: Ambil dua generator m₁ = [2]_6 dan m₂ = [3]_6 dari M = ℤ/6ℤ (karena [3] - [2] = [1]). Peta π : ℤ² → ℤ/6ℤ mengirim (a, b) ↦ [2a + 3b]_6. Relasinya adalah pasangan (a, b) ∈ ℤ² dengan 2a + 3b ≡ 0 (mod 6). Karena 2a genap dan 3b kelipatan 3, wajib 3 | a (misal a = 3u) dan 2 | b (misal b = 2v), lalu 6u + 6v ≡ 0 (mod 6) selalu terpenuhi! Jadi Rel([2], [3]) = ℤ(3, 0) + ℤ(0, 2) ≤ ℤ². Latihan: Hitung modul relasi Rel(2, x) pada ℤ[x] atas ℤ[x] untuk ideal I = (x, 2) ≤ ℤ[x] dengan generator m₁ = 2, m₂ = x (jawaban: {(p, q) ∈ ℤ[x]² : 2p + xq = 0} = ℤ[x](-x, 2)).</p>
 <h4>Batas Cakupan</h4>
 <p>Relasi bergantung pada urutan dan pilihan daftar generator (m₁, …, m_n), bukan invarian M semata.</p>
 <h4>Keterkaitan</h4>
