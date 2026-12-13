@@ -301,7 +301,7 @@
 <h4>Batas Cakupan</h4>
 <p>Surjeksi terbelah jika sasarannya bebas. Basis tak berhingga memerlukan pilihan prapeta.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-02A, B23-12D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-02A; B23-12D. Sumber: Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
+<p>Alat: B26-02A, B23-12D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-02A; B23-12D. Sumber: D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengangkat unsur saja belum membentuk penampang. Kebebasan sasaran memungkinkan perluasan linear.</p>
 </details>
@@ -496,7 +496,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Terapkan m⊗n aditif di tiap slot dan rm⊗n=m⊗rn; unsur berupa jumlah tensor murni berhingga.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: (ℤ/2)⊗ℤ(ℤ/2)≅ℤ/2, dibangkitkan [1]⊗[1]. Latihan: Hitung 2([1]⊗[1]). (Kunci: 0.)</p>
 <h4>Batas Cakupan</h4><p>Unsur tak harus tensor murni tunggal; representasinya belum tentu unik.</p>
-<h4>Keterkaitan</h4><p>Alat: B26-04A, B23-12E/07C; Pemakai: B26-04C, B26-05B. Sumber: Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
+<h4>Keterkaitan</h4><p>Alat: B26-04A, B23-12E/07C; Pemakai: B26-04C, B26-05B. Sumber: D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4–§10.5); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4><p>Relasi aditif saja tak cukup: keseimbangan skalar wajib. Kombinasi bebas selalu berhingga.</p>
 </details>
 
@@ -519,7 +519,7 @@
 <h4>Batas Cakupan</h4>
 <p>Modul memakai gelanggang R yang sama; turun ke tensor hanya pemetaan bilinear seimbang.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-04B, B23-12C, B23-07D; Pemakai: B26-04D–F, B26-05B, B26-05E, B26-18C. Sumber: D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
+<p>Alat: B26-04B, B23-12C, B23-07D; Pemakai: B26-04D–F, B26-05B, B26-05E, B26-18C. Sumber: D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Relasi aditif saja tak cukup: harus berlaku keseimbangan. Keunikan pemetaan tidak berarti representasi tensor murni tunggal.</p>
 </details>
@@ -913,7 +913,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada homologi kompleks rantai modul, bukan homologi ruang topologis.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-06B, Buku 23-07A; Pemakai: B26-07B, B26-07C, B26-07D, B26-07E, B26-11A, B26-15A; Orientasi: tidak dinyatakan; Catatan: B26-06B; Buku 23-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-06B, Buku 23-07A; Pemakai: B26-07B, B26-07C, B26-07D, B26-07E, B26-11A, B26-15A; Orientasi: tidak dinyatakan; Catatan: B26-06B; Buku 23-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>ker dᵢ tanpa dibagi im dᵢ₊₁ menghasilkan siklus, bukan kelas homologi. Kuosien ker dᵢ/im dᵢ₊₁ sah hanya jika im dᵢ₊₁⊆ker dᵢ.</p>
 </details>
@@ -939,7 +939,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menghubungkan homologi nol dengan keeksakan pada derajat terkait; tidak menyatakan setiap kompleks asiklik terkontraksi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-07A, B26-01A, Buku 23-07E; Pemakai: B26-08C, B26-09A, B26-09E; Orientasi: tidak dinyatakan; Catatan: B26-07A, B26-01A; Buku 23-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-07A, B26-01A, Buku 23-07E; Pemakai: B26-08C, B26-09A, B26-09E; Orientasi: tidak dinyatakan; Catatan: B26-07A, B26-01A; Buku 23-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Hᵢ=0 berarti ker dᵢ=im dᵢ₊₁, bukan ker dᵢ=0. Kompleks dapat eksak meski kernelnya tak nol.</p>
 </details>
@@ -965,7 +965,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemetaan modul tiap derajat bukan otomatis pemetaan rantai; harus komutatif dengan diferensial.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-06C, B26-07A; Pemakai: B26-08B, B26-11D, B26-15D; Orientasi: tidak dinyatakan; Catatan: B26-06C, B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-06C, B26-07A; Pemakai: B26-08B, B26-11D, B26-15D; Orientasi: tidak dinyatakan; Catatan: B26-06C, B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Rumus [z]↦[αᵢz] mendefinisikan pemetaan homologi hanya jika α menjaga batas. Pemetaan yang tak komutatif dengan diferensial dapat mengirim siklus ke unsur bukan siklus.</p>
 </details>
@@ -991,7 +991,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perhitungan ini tidak menyatakan setiap kompleks dua suku merupakan resolusi ℤ/2ℤ atas ℤ/6ℤ.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-07A; Pemakai: B26-07F; Orientasi: tidak dinyatakan; Catatan: B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-07A; Pemakai: B26-07F; Orientasi: tidak dinyatakan; Catatan: B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Citra perkalian 2 pada ℤ/6ℤ ialah {[0],[2],[4]}, bukan seluruh ℤ/6ℤ. H₀ adalah kuosien oleh citra; H₁ adalah kernel.</p>
 </details>
@@ -1017,7 +1017,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada kompleks korantai dua suku dengan satu diferensial perkalian m.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-06E, B26-07A; Pemakai: B26-07F, B26-13B, B26-14A; Orientasi: tidak dinyatakan; Catatan: B26-06E, B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-06E, B26-07A; Pemakai: B26-07F, B26-13B, B26-14A; Orientasi: tidak dinyatakan; Catatan: B26-06E, B26-07A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menukar kernel dan kuosien citra: untuk N=ℤ, m=2, H⁰=0 sedangkan H¹≅ℤ/2ℤ.</p>
 </details>
@@ -1043,7 +1043,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membandingkan kernel dan kuosien pada contoh; definisi Tor dan Ext belum diberikan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-07D, B26-07E; Pemakai: B26-12F; Orientasi: tidak dinyatakan; Catatan: B26-07D, B26-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-07D, B26-07E; Pemakai: B26-12F; Orientasi: tidak dinyatakan; Catatan: B26-07D, B26-07E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Kernel dan kokernel perkalian 2 pada ℤ berbeda: kernel nol, kokernel ℤ/2ℤ. Hasil isomorfik pada contoh ℤ/4ℤ tak membenarkan penyamaan konstruksi atau identifikasi Tor dengan Ext.</p>
 </details>
@@ -1103,7 +1103,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih wakil siklus z dan substitusikan ke persamaan homotopi. Karena d^C_i z=0, α_i z−β_i z adalah batas di D_i, sehingga [α_i z]=[β_i z]. Citra z memang siklus karena α dan β pemetaan rantai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil C₁=ℤ, C₀=ℤ, d₁=id, dan suku lain nol. Identitas dan pemetaan nol terhomotopi; homologi kompleks ini nol, maka keduanya menginduksi pemetaan nol pada tiap H_i(C). Latihan: Hitung H₀(C). (Kunci: H₀(C)=ℤ/im(d₁)=0.)</p>
+<p>Ambil kompleks C dengan C₁ = C₀ = ℤ dan d₁(n) = 2n, serta pemetaan rantai α₁(n) = 3n, α₀(n) = 3n dan β₁(n) = n, β₀(n) = n. Homotopi h₀(n) = n memenuhi α₀ − β₀ = 2n = d₁h₀ dan α₁ − β₁ = 2n = h₀d₁, sehingga α dan β menginduksi pemetaan sama pada H₀(C) = ℤ/2ℤ, yakni [3x] = [x]. Latihan: Untuk pemetaan rantai α′₀(n) = 5n dan β′₀(n) = n pada kompleks yang sama, tentukan h₀(n) agar α′₀ − β′₀ = d₁h₀. (Kunci: h₀(n) = 2n, dan pada H₀(C) = ℤ/2ℤ berlaku [5x] = [x].)</p>
 <h4>Batas Cakupan</h4>
 <p>Argumen membuktikan kesamaan pemetaan homologi yang diinduksi pemetaan rantai terhomotopi. Kebalikannya, bahwa kompleks asiklik selalu terkontraksi, tidak dibahas dan tidak berlaku tanpa syarat tambahan.</p>
 <h4>Keterkaitan</h4>
@@ -1153,7 +1153,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk kompleks rantai C dan N atas gelanggang komutatif, d(c⊗n)=d_C(c)⊗n+(−1)^i c⊗d_N(n), jika c∈C_i. Jika h:C→D berderajat satu, h⊗id_N mengirim C_i⊗N_j ke D_{i+1}⊗N_j.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tensorisasikan α−β=d_Dh+hd_C dengan id_N. Pada c⊗n, suku d_N saling menghapus karena tanda (−1)^i dan (−1)^{i+1}. Suku tersisa ialah (d_D⊗id)(h⊗id)+(h⊗id)(d_C⊗id); jadi α⊗id dan β⊗id terhomotopi.</p>
+<p>Tensorisasikan α − β = d_D h + h d_C dengan id_N. Hitung d_{D⊗N}(h ⊗ id_N) + (h ⊗ id_N)d_{C⊗N} pada c ⊗ n; suku yang memuat d_N saling menghapus karena tanda (−1)^i dan (−1)^{i+1}, sehingga tersisa (d_D h + h d_C) ⊗ id_N = (α − β) ⊗ id_N; jadi α ⊗ id_N dan β ⊗ id_N terhomotopi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil C₁=C₀=ℤ, d₁=id, kontraksi h₀=id, serta N₀=ℤ dan N_j=0 untuk j≠0. C⊗N beridentifikasi dengan C, sehingga terkontraksi oleh h⊗id. Latihan: Tentukan komponen derajat nol C₀⊗N₀. (Kunci: C₀⊗N₀≅ℤ.)</p>
 <h4>Batas Cakupan</h4>
@@ -1175,7 +1175,7 @@
 <h4>Poin bahasan</h4>
 <p>Prakomposisi membalik arah: h:C_i→D_{i+1} diterapkan pada D→N untuk menghasilkan C→N. Derajat homotopi pada kompleks korantai turun satu; tanda ditentukan diferensial Hom.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk φ∈Hom_R(D_{i+1},N), prakomposisi h_i menghasilkan φh_i∈Hom_R(C_i,N). Dalam indeks kompleks Hom, k^i(φ)=φh_{i−1}; k berderajat −1.</p>
+<p>Untuk φ ∈ Hom_R(D_i, N), prakomposisi dengan h_{i−1}: C_{i−1} → D_i menghasilkan k^i(φ) = φh_{i−1} ∈ Hom_R(C_{i−1}, N), sehingga k berderajat −1.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tulis diferensial Hom dengan konvensi tanda yang dipakai, lalu hitung δk+kδ. Ganti k dengan prakomposisi h dan kelompokkan komposisi. Persamaan α−β=dh+hd menyederhanakan hasil menjadi prakomposisi α−β; periksa tanda suku silang.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1183,7 +1183,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada homotopi dari prakomposisi di kompleks Hom dan mengandaikan konvensi tanda konsisten. Jangan menukar prakomposisi dengan pasakomposisi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-08A, B26-03B, B26-06E; Pemakai: B26-10E, B26-13D; Orientasi: tidak dinyatakan; Catatan: B26-08A, B26-03B, B26-06E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-08A, B26-03B, B26-06E; Pemakai: B26-10E, B26-13D; Orientasi: tidak dinyatakan; Catatan: B26-08A, B26-03B, B26-06E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan prakomposisikan h dengan pemetaan berdomain selain D_{i+1}; periksa domain dan kodomain k. Kesalahan tanda pada δk+kδ dapat mengubah hasil α−β.</p>
 </details>
@@ -1219,7 +1219,7 @@
 <h4>Batas Cakupan</h4>
 <p>Resolusi boleh tak berhingga dan bersuku dengan pembangkit tak berhingga. Panjang berhingga adalah syarat tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-07B, B26-01D; Pemakai: B26-09B, B26-09E, B26-10A, B26-12A, B26-13A; Orientasi: tidak dinyatakan; Catatan: B26-07B, B26-01D. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-07B, B26-01D; Pemakai: B26-09B, B26-09E, B26-10A, B26-12A, B26-13A; Orientasi: tidak dinyatakan; Catatan: B26-07B, B26-01D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>H₀≅M belum menjamin resolusi; semua Hᵢ positif harus nol. Perhatikan indeks im dᵢ₊₁=ker dᵢ.</p>
 </details>
@@ -1236,7 +1236,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Komposisikan surjeksi ke kernel dengan penyertaannya. Maka im dᵢ₊₁=ker dᵢ, tanpa syarat Noether.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: ℤ→ℤ/6ℤ punya kernel 6ℤ. Latihan: Tentukan kernel augmentasi itu. (Kunci: 6ℤ.)</p>
 <h4>Batas Cakupan</h4><p>Resolusi tak harus berperingkat atau panjang berhingga; pemilihan umum memakai aksioma pilihan.</p>
-<h4>Keterkaitan</h4><p>Alat: B26-09A, B23-12E; Pemakai: B26-09D, B26-17C. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<h4>Keterkaitan</h4><p>Alat: B26-09A, B23-12E; Pemakai: B26-09D, B26-17C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.3) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Kernel tak harus punya penutup bebas berperingkat berhingga. Diferensial wajib melalui penyertaan kernel.</p>
 </details>
 
@@ -1252,7 +1252,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pilih p(nₛ)=f(eₛ), lalu tetapkan g(Σrₛeₛ)=Σrₛnₛ. Linearitas memberi p∘g=f.</p>
 <h4>Contoh &amp; latihan</h4><p>Reduksi p:ℤ→ℤ/5ℤ dan f(1)=[2] diangkat oleh g(n)=2n. Latihan: Tentukan g(3). (Kunci: 6.)</p>
 <h4>Batas Cakupan</h4><p>Untuk S sebarang diperlukan aksioma pilihan; domain bukan modul bebas belum tentu dapat diangkat.</p>
-<h4>Keterkaitan</h4><p>Alat: B23-12C, B23-12D; Pemakai: B26-10A, B26-10B, B26-16B, B26-17A, B26-18A; Orientasi: tidak dinyatakan; Catatan: B23-12C, B23-12D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<h4>Keterkaitan</h4><p>Alat: B23-12C, B23-12D; Pemakai: B26-10A, B26-10B, B26-16B, B26-17A, B26-18A; Orientasi: tidak dinyatakan; Catatan: B23-12C, B23-12D. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Perluas nilai basis secara R-linear dan pastikan p(nₛ)=f(eₛ) untuk setiap s.</p>
 </details>
 
@@ -1406,7 +1406,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bangun u,v dengan pengangkatan induktif. Bandingkan komposisinya dengan identitas menggunakan keunikan hingga homotopi.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk resolusi ℤ/5ℤ dengan F₁=F₀=ℤ dan d(1)=5, ambil G=F dan u=v=id. Latihan: Berikan homotopi vu dan id_F. (Kunci: hᵢ=0 untuk semua i.)</p>
 <h4>Batas Cakupan</h4><p>Berlaku bagi resolusi bebas modul sama; kesamaan homologi saja tidak cukup. uᵢ tak harus isomorfisme.</p>
-<h4>Keterkaitan</h4><p>Alat: B26-10C; Pemakai: B26-10E; Orientasi: tidak dinyatakan; Catatan: B26-10C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 dan 2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<h4>Keterkaitan</h4><p>Alat: B26-10C; Pemakai: B26-10E; Orientasi: tidak dinyatakan; Catatan: B26-10C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Invers hingga homotopi bukan invers tepat. Kesamaan homologi tanpa hipotesis resolusi tidak cukup.</p>
 </details>
 
@@ -1453,7 +1453,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ini menunjukkan invariansi terhadap suku langsung terkontraksi, bukan bukti umum invariansi Tor atau Ext terhadap resolusi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-10E, B26-08C; Pemakai dan Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-10E, B26-08C; Pemakai dan Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Diferensial identitas bukan diferensial nol. Suku langsung terkontraksi juga tidak membuat kompleks baru identik dengan F.</p>
 </details>
@@ -1537,7 +1537,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokusnya kovariansi argumen pertama, bukan pemetaan penghubung. Arah Tor tidak dibalik.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-10B, B26-10C, B26-08D, B26-11A; Pemakai: B26-19D; Orientasi: tidak dinyatakan; Catatan: B26-10B, B26-10C, B26-08D, B26-11A. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 3; Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 17.</p>
+<p>Alat: B26-10B, B26-10C, B26-08D, B26-11A; Pemakai: B26-19D; Orientasi: tidak dinyatakan; Catatan: B26-10B, B26-10C, B26-08D, B26-11A. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 3 (§3.1–§3.3); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan membalik arah Tor pada argumen pertama. Pilihan pengangkatan memberi peta homologi sama.</p>
 </details>
@@ -2073,7 +2073,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih b ∈ Bᵢ dengan p(b)=c, lalu tentukan a secara tunggal dari j(a)=db. Karena da=0, [a] ∈ Hᵢ₋₁(A). Kebebasan pilihan pengangkatan dan wakil dibuktikan terpisah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A=B=ℤ dengan diferensial nol, j(a)=2a, C=ℤ/2ℤ, dan p reduksi modulo 2. Untuk c=0 dan pengangkatan b=3, db=0 sehingga a=0. Latihan: Tentukan a untuk c=0 dan b=−4. (Kunci: a=0.)</p>
+<p>Ambil A₁ = A₀ = ℤ dengan d_A(x) = 3x, B₁ = B₀ = ℤ dengan d_B(y) = y, j₁(x) = 3x, j₀ = id_ℤ, C₁ = ℤ/3ℤ, C₀ = 0, dan p₁ reduksi modulo 3. Untuk siklus c = [1] ∈ C₁, pengangkatan b = 1 ∈ B₁ memberi d_B(1) = 1 = j₀(1), sehingga a = 1 ∈ A₀ dan δ([1]) = [1] ≠ 0 di H₀(A) = ℤ/3ℤ. Latihan: Untuk siklus c = [2] ∈ C₁ dan pengangkatan b = 2 ∈ B₁, tentukan a ∈ A₀ dan kelas δ([2]) di H₀(A). (Kunci: a = 2 dan δ([2]) = [2] ≠ 0 di ℤ/3ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi mengangkat satu siklus pada satu derajat, bukan seluruh pemetaan rantai.</p>
 <h4>Keterkaitan</h4>
@@ -2309,7 +2309,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Teorema barisan eksak panjang kohomologi memberi 0 → Homᵣ(M, N′) → Homᵣ(M, N) → Homᵣ(M, N″) → Ext¹ᵣ(M, N′) → Ext¹ᵣ(M, N) → Ext¹ᵣ(M, N″) → …. Gunakan Ext⁰ᵣ(M, X) ≅ Homᵣ(M, X). Pemetaan mengikuti arah barisan target; penghubung menaikkan derajat Ext.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk M = ℤ/2ℤ dan barisan target 0 → ℤ → ℤ → ℤ/2ℤ → 0, dengan pemetaan pertama perkalian 2, penghubung Homℤ(M, ℤ/2ℤ) → Ext¹ℤ(M, ℤ) mengisomorfiskan dua salinan ℤ/2ℤ. Latihan: Tentukan Ext¹ℤ(ℤ/2ℤ, ℤ). (Kunci: ℤ/2ℤ.)</p>
+<p>Untuk M = ℤ/4ℤ dan barisan target 0 → ℤ —×2→ ℤ → ℤ/2ℤ → 0, barisan eksak panjang memberi Hom_ℤ(ℤ/4ℤ, ℤ) → Hom_ℤ(ℤ/4ℤ, ℤ/2ℤ) → Ext¹_ℤ(ℤ/4ℤ, ℤ) → Ext¹_ℤ(ℤ/4ℤ, ℤ) —×2→ Ext¹_ℤ(ℤ/4ℤ, ℤ). Karena Hom_ℤ(ℤ/4ℤ, ℤ) = 0, penghubung memetakan Hom_ℤ(ℤ/4ℤ, ℤ/2ℤ) ≅ ℤ/2ℤ secara injektif ke kernel perkalian 2 pada Ext¹_ℤ(ℤ/4ℤ, ℤ) ≅ ℤ/4ℤ, yakni {0, 2} ≅ ℤ/2ℤ. Latihan: Tentukan citra pemetaan penghubung Hom_ℤ(ℤ/4ℤ, ℤ/2ℤ) → Ext¹_ℤ(ℤ/4ℤ, ℤ) pada barisan target tersebut. (Kunci: subgrup berorde 2 di ℤ/4ℤ, yakni {0, 2} ≅ ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan mengubah argumen kedua Ext. Pemetaan target mempertahankan arah saat dikenai Hom; panah tidak dibalik.</p>
 <h4>Keterkaitan</h4>
@@ -2326,7 +2326,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung penghubung dengan mengangkat unsur dan menerapkan diferensial.</p>
 <h4>Poin bahasan</h4><p>Angkat generator, terapkan diferensial, lalu tarik balik melalui inklusi untuk memperoleh kelas Ext.</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk M=ℤ/2ℤ, barisan 0→ℤ→²ℤ→ℤ/2ℤ→0 memberi Ext¹ℤ(M,ℤ)≅ℤ/2ℤ.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk M = ℤ/2ℤ, barisan 0 → ℤ —×2→ ℤ → ℤ/2ℤ → 0 memberi Ext¹_ℤ(M, ℤ) ≅ ℤ/2ℤ.</p>
 <h4>Rumus &amp; prosedur</h4><p>Angkat [1̅] ke nilai 1; diferensial menghasilkan 2. Tarik balik melalui perkalian 2: diperoleh [1] di Ext¹.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk barisan tersebut, δ([1̅])=[1]≠0. Latihan: Tentukan δ([0̅]). (Kunci: [0].)</p>
 <h4>Batas Cakupan</h4><p>Tarik balik 2 melalui perkalian 2 menghasilkan 1; ini bukan pembagian umum.</p>
@@ -2365,7 +2365,7 @@
 <h4>Batas Cakupan</h4>
 <p>Konstruksi ini tidak menyatakan barisan 0→M′→M→M″→0 terbelah.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-09C, B26-02B, B26-01D; Pemakai: B26-17B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-09C, B26-02B, B26-01D; Pemakai: B26-17B. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Pengangkatan ada karena F₀″ bebas, tetapi tidak harus tunggal. Surjektivitas memakai koreksi di M′, bukan pemecahan barisan.</p>
 </details>
@@ -2415,7 +2415,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemecahan berlaku sebagai modul tiap derajat, bukan sebagai kompleks; diferensial tak harus diagonal blok.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-17B, B26-09B; Pemakai: B26-17D, B26-17E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1–2; J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
+<p>Alat: B26-17B, B26-09B; Pemakai: B26-17D, B26-17E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 1 (§1.4) dan Bab 2 (§2.2); J. J. Rotman, An Introduction to Homological Algebra, Ed. 2 (2009), Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Pemecahan tiap derajat bukan pemecahan kompleks. Komponen silang diferensial dapat diperlukan agar pemetaan rantai komutatif.</p>
 </details>
@@ -2693,7 +2693,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil berlaku untuk pasangan k,k ini, bukan semua modul atas R.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B26-09E, B26-12E, B26-14E; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-09E, B26-12E, B26-14E. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 2–3; Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 dan 17.</p>
+<p>Alat: B26-09E, B26-12E, B26-14E; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-09E, B26-12E, B26-14E. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
 <p>×ε bukan nol pada resolusi, tetapi menjadi nol setelah tensor atau Hom dengan k. Resolusi tak boleh dihentikan dini.</p>
 </details>
@@ -2708,9 +2708,9 @@
 <h4>Poin bahasan</h4><p>Tor kovarian pada kedua argumen; Ext kontravarian pada argumen pertama dan kovarian pada kedua.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk f:M→M′ dan g:N→N′, Extⁱ(M′,N)→Extⁱ(M,N′).</p>
 <h4>Rumus &amp; prosedur</h4><p>Ext memakai prakomposisi di argumen pertama dan pascakomposisi di kedua; Tor kovarian pada keduanya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: f=×2 dan g=×3 pada ℤ. Latihan: Nyatakan arah peta Ext¹. (Kunci: Ext¹(ℤ,ℤ)→Ext¹(ℤ,ℤ); kedua grup nol.)</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f: ℤ/4ℤ → ℤ/2ℤ (reduksi modulo 2) dan N = ℤ, pemetaan terinduksi Ext¹(ℤ/2ℤ, ℤ) → Ext¹(ℤ/4ℤ, ℤ) berbalik arah (mengirim [1] ke [2]), sedangkan Tor₁(ℤ/4ℤ, ℤ/2ℤ) → Tor₁(ℤ/2ℤ, ℤ/2ℤ) searah dengan f. Latihan: Tentukan arah pemetaan yang diinduksi oleh f: ℤ/6ℤ → ℤ/3ℤ pada Ext¹(−, ℤ). (Kunci: Ext¹(ℤ/3ℤ, ℤ) → Ext¹(ℤ/6ℤ, ℤ), berbalik arah dari f.)</p>
 <h4>Batas Cakupan</h4><p>Fokus pada arah peta dan pemeriksaan wakil, bukan teori bifunktor umum.</p>
-<h4>Keterkaitan</h4><p>Alat: B26-11C/D, B26-13D/E; Pemakai: B26-19F; Orientasi: tidak dinyatakan. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 2–3; Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10, 17.</p>
+<h4>Keterkaitan</h4><p>Alat: B26-11C/D, B26-13D/E; Pemakai: B26-19F; Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4><p>Jangan membalik argumen pertama Ext: arah yang benar ialah Extⁱ(M′,N)→Extⁱ(M,N′).</p>
 </details>
 
@@ -2726,7 +2726,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan keeksakan lokalisasi; invers ×2 ialah ×1/2, dan S⁻¹(ℤ/2ℤ)=0.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: ×2 pada S⁻¹ℤ adalah isomorfisme. Latihan: Lokalisasikan barisan tersebut. (Kunci: 0→S⁻¹ℤ —×2→S⁻¹ℤ→0→0.)</p>
 <h4>Batas Cakupan</h4><p>Bukti dirujuk ke Buku 25; kaitan dengan kedataran hanya orientasi.</p>
-<h4>Keterkaitan</h4><p>Alat: B25-11B/C/E, B26-01D, B26-18C; Pemakai/Orientasi: tidak dinyatakan. Sumber: Weibel, An Introduction to Homological Algebra (1994), Bab 2–3; Dummit &amp; Foote, Abstract Algebra, Ed. 3 (2004), Bab 10, 17.</p>
+<h4>Keterkaitan</h4><p>Alat: B25-11B/C/E, B26-01D, B26-18C; Pemakai/Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4><p>ℤ/2ℤ menjadi nol, bukan ℤ. Periksa keeksakan di suku tengah.</p>
 </details>
 
