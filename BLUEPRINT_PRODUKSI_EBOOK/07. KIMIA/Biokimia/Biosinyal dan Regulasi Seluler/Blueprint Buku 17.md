@@ -346,7 +346,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Panjang pengenalan efektif pasangan ZFN masing-masing k jari = 6k bp.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Sepasang ZFN memakai masing-masing 4 jari seng (12 bp kiri + spacer 6 bp + 12 bp kanan = 24 bp basa spesifik). Hitung ekspektasi kemunculan situs acak eksak pada genom 3,1·10<sup>9</sup> bp.<br><em>Penyelesaian:</em> 4<sup>24</sup> = 2,815·10<sup>14</sup> → N<sub>acak</sub> = 3,1·10<sup>9</sup> / 2,815·10<sup>14</sup> = <strong>1,10·10<sup>-5</sup> situs/genom</strong> (praktis nol).<br><em>Latihan:</em> Hitung jumlah situs acak dalam genom 3,1·10<sup>9</sup> bp untuk sepasang ZFN yang hanya memakai 3 jari per lengan (total 18 bp spesifik).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada prinsip desain domain pengikat DNA ZFN; perbandingan detail dengan CRISPR-Cas9 dibahas di bioteknologi molekuler.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5C menuju demarkasi struktural dengan reseptor nukleus pada Subbab 5E. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 8; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 20.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5C menuju demarkasi struktural dengan reseptor nukleus pada Subbab 5E. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 8; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 7.</p>
 </details>
 
 <details>
@@ -560,15 +560,15 @@
 </details>
 
 <details>
-<summary><h3>E. Pengukuran Kuantitatif Kekuatan Aktivasi Transkripsi (Reporter Luciferase & ChIP-qPCR)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa desain eksperimen fungsional untuk mengukur kekuatan TAD/enhancer serta okupansi protein pada kromatin.</p>
+<summary><h3>E. Pengukuran Kuantitatif Kekuatan Aktivasi Transkripsi (Uji Reporter Dual-Luciferase)</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa desain eksperimen fungsional untuk mengukur kekuatan TAD dan enhancer melalui uji reporter Dual-Luciferase serta mutagenesis terarah.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung rasio aktivitas Dual-Luciferase ternormalisasi dan persen input (% Input) serta Fold Enrichment dari data ChIP-qPCR.</p>
-<h4>Poin bahasan</h4><ul><li>Uji Dual-Luciferase menormalkan <em>Firefly</em> (promotor uji) terhadap <em>Renilla</em> (kontrol konstitutif).</li><li>ChIP-qPCR mengukur okupansi protein pada lokus target dengan kontrol input dan IgG nonspesifik.</li></ul>
-<h4>Definisi &amp; notasi</h4><p><strong>% Input</strong> = 100 · 2<sup>(Ct<sub>input,terkoreksi</sub> - Ct<sub>ChIP</sub>)</sup>.</p>
-<h4>Rumus &amp; prosedur</h4><ul><li>Koreksi input 10% (faktor pengenceran 10): Ct<sub>input,terkoreksi</sub> = Ct<sub>input</sub> - log<sub>2</sub>(10) = Ct<sub>input</sub> - 3,322.</li></ul>
-<h4>Contoh &amp; latihan</h4><p>Sampel Input 10% memberikan Ct = 24,322, ChIP anti-p300 memberikan Ct = 25,000, dan IgG memberikan Ct = 30,000 (efisiensi 100%). Hitung % Input anti-p300, % Input IgG, dan Fold Enrichment.<br><em>Penyelesaian:</em> Ct<sub>input,koreksi</sub> = 21,000. % Input anti-p300 = 100·2<sup>-4</sup> = <strong>6,25%</strong>. % Input IgG = 100·2<sup>-9</sup> = <strong>0,195%</strong>. Fold Enrichment = 6,25 / 0,195 = <strong>32,0 kali lipat</strong>.<br><em>Latihan:</em> Jika promotor mutan menurunkan Firefly dari 450.000 ke 45.000 RLU sementara Renilla tetap 30.000 RLU, hitung persentase penurunannya.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada kalkulasi Dual-Luciferase dan ChIP-qPCR; protokol pemetaan genom penuh (ChIP-seq/ATAC-seq) dibahas di Bab 18.</p>
+<h4>Tujuan</h4><p>Menghitung rasio aktivitas Dual-Luciferase ternormalisasi dan faktor aktivasi enhancer tipe liar dibanding varian mutan situs pengikatan.</p>
+<h4>Poin bahasan</h4><ul><li>Uji Dual-Luciferase menormalkan pendaran <em>Firefly</em> (didorong promotor/enhancer uji) terhadap <em>Renilla</em> (kontrol transfeksi konstitutif).</li><li>Mutagenesis terarah pada motif enhancer (misalnya kotak E atau kotak GC) memvalidasi kontribusi spesifik faktor transkripsi terhadap perekrutan Mediator/p300.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><strong>RLU<sub>norm</sub></strong> = RLU<sub>Firefly</sub> / RLU<sub>Renilla</sub>; <strong>Fold Aktivasi</strong> = RLU<sub>norm,uji</sub> / RLU<sub>norm,kosong</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><ul><li>Persentase penurunan akibat mutasi situs: % Penurunan = (1 - Fold<sub>mutan</sub> / Fold<sub>WT</sub>) · 100%.</li></ul>
+<h4>Contoh &amp; latihan</h4><p>Vektor kosong memberi Firefly = 12.000 RLU dan Renilla = 30.000 RLU. Enhancer tipe liar memberi Firefly = 480.000 RLU dan Renilla = 25.000 RLU, sedangkan enhancer mutan delesi situs p300 memberi Firefly = 54.000 RLU dan Renilla = 30.000 RLU. Hitung Fold Aktivasi tipe liar, mutan, dan persentase penurunannya.<br><em>Penyelesaian:</em> RLU<sub>norm,kosong</sub> = 12.000/30.000 = 0,40. RLU<sub>norm,WT</sub> = 480.000/25.000 = 19,20 → Fold<sub>WT</sub> = 19,20/0,40 = <strong>48,0 kali lipat</strong>. RLU<sub>norm,mutan</sub> = 54.000/30.000 = 1,80 → Fold<sub>mutan</sub> = 1,80/0,40 = <strong>4,5 kali lipat</strong> (turun <strong>90,6%</strong>).<br><em>Latihan:</em> Hitung Fold Aktivasi bila mutasi ganda menurunkan Firefly menjadi 15.000 RLU dengan Renilla = 25.000 RLU.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kalkulasi reporter Dual-Luciferase dan mutagenesis enhancer; perhitungan ChIP-qPCR (% Input/Fold Enrichment) serta ChIP-seq/ATAC-seq dibahas di Bab 18B.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 8 dan mengantarkan pembahasan represi dan korepresor pada Bab 9. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 8; Kennelly et al. (2023) <em>Harper's</em> Ed. 32 Bab 38.</p>
 </details>
 
@@ -893,7 +893,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Dinamika autoregulasi: d[X]/dt = k<sub>auto</sub>·[X]<sup>n</sup>/(K<sup>n</sup> + [X]<sup>n</sup>) - &gamma;·[X].</li><li>Syarat sakelar bistabel: koefisien Hill n &gt; 1 dan rasio kapasitas sintesis k<sub>auto</sub> / (&gamma;·K) &ge; 2 untuk n = 2.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Sebuah sirkuit autoregulasi Oct4 dimodelkan dengan n = 2, K = 50 nmol/L, dan &gamma; = 0,20 jam<sup>-1</sup>. Tentukan nilai minimum k<sub>auto</sub> agar sistem mampu mempertahankan keadaan tunak pluripoten tinggi (bistabel).<br><em>Jawab:</em> Syarat minimum k<sub>auto</sub> = 2·&gamma;·K = 2 &times; 0,20 jam<sup>-1</sup> &times; 50 nmol/L = <strong>20,0 nmol/(L·jam)</strong>. Pada nilai di bawah 20,0, sel hanya memiliki satu titik stabil nol (diferensiasi).<br><em>Latihan:</em> Jika degradasi meningkat menjadi &gamma; = 0,30 jam<sup>-1</sup> saat sinyal diferensiasi masuk, hitung k<sub>auto</sub> minimum baru.</p>
 <h4>Batas Cakupan</h4><p>Menelaah dinamika sirkuit faktor transkripsi pluripotensi; aplikasi kultur sel punca klinis di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan kooperasi enhancer (Bab 4) dengan pemrograman ulang sel somatik pada Subbab 13E. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 22; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 22.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan kooperasi enhancer (Bab 1D) dan domain POU-HTH (Bab 4C) dengan pemrograman ulang sel somatik pada Subbab 13E. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 22; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 22.</p>
 </details>
 
 <details>
@@ -906,7 +906,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Keseimbangan dosis kromosom X: Satu Xa aktif per set diploid autosom (2A), sehingga jumlah Xi = N<sub>X</sub> - 1 pada sel diploid normal.</li><li>Blokade insulator: Afinitas CTCF turun &gt;100 kali lipat bila residu CpG pada motif pengikatan mengalami 5-metilsitosin.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Pada individu dengan kariotipe sindrom Klinefelter (47,XXY) dan sindrom Turner (45,X), tentukan jumlah kromosom X aktif (Xa) dan badan Barr (Xi) per sel somatik diploid, serta prediksi ekspresi <em>Igf2</em> bila terjadi hipermetilasi bialelik pada ICR <em>H19/Igf2</em>.<br><em>Jawab:</em> Karena jumlah Xa dipertahankan = 1 per sel diploid (2A): pada 47,XXY terdapat <strong>1 Xa dan 1 Xi (1 badan Barr)</strong>; pada 45,X terdapat <strong>1 Xa dan 0 Xi (0 badan Barr)</strong>. Hipermetilasi bialelik ICR mencegah pengikatan CTCF pada kedua alel, menyebabkan <strong>ekspresi berlebih <em>Igf2</em> bialelik</strong> (terkait sindrom Beckwith-Wiedemann).<br><em>Latihan:</em> Hitung jumlah badan Barr pada sel somatik dengan kariotipe 47,XXX.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada mekanisme biokimia CTCF, metilasi ICR, dan rekrutmen PRC2 oleh <em>Xist</em>; patologi klinis dibahas ringkas sebagai ilustrasi mekanistik.</p>
-<h4>Keterkaitan</h4><p>Memperdalam penerapan metilasi DNA (Bab 9) dan kompleks Polycomb (Bab 10). Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 16 &amp; Bab 17; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 4 &amp; Bab 7.</p>
+<h4>Keterkaitan</h4><p>Memperdalam penerapan metilasi DNA (Bab 11) dan kompleks Polycomb (Bab 12). Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 16 &amp; Bab 17; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 4 &amp; Bab 7.</p>
 </details>
 
 <details>
@@ -926,7 +926,7 @@
 
 <details>
 <summary><h2>Bab 14: Regulasi Transkripsi dan Epigenetik dalam Siklus Sel, Stres, serta Ritme Sirkadian</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengendalian transisi siklus sel G1 ke S oleh sakelar Rb-E2F, respons transkripsi terhadap hipoksia melalui HIF-1alfa, aktivasi antioksidan Keap1-Nrf2, osilator umpan balik negatif sirkadian CLOCK-BMAL1, serta keterkaitan metabolit NAD+ melalui SIRT1.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kendali transisi G1 ke S oleh sakelar Rb-E2F, respons hipoksia HIF-1alfa, jalur antioksidan Keap1-Nrf2, osilator sirkadian CLOCK-BMAL1, dan kopling metabolik NAD+-SIRT1.</p>
 <details>
 <summary><h3>A. Sakelar Transkripsi E2F-Rb dan Perekrutan HDAC/HAT pada Transisi G1 ke S</h3></summary>
 <p><strong>Catatan:</strong> Mengulas mekanisme penekanan gen fase S oleh protein Retinoblastoma (Rb) hipofosforilasi dan pembukaannya oleh kompleks Siklin D-CDK4/6.</p>
@@ -937,7 +937,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Fraksi E2F bebas (pendekatan kesetimbangan): f<sub>bebas</sub> = K<sub>d</sub> / (K<sub>d</sub> + [Rb]<sub>aktif</sub>) untuk [Rb]<sub>aktif</sub> &gt;&gt; [E2F]<sub>tot</sub>.</li><li>Keseimbangan laju transkripsi promotor E2F: v<sub>tx</sub> = v<sub>maks</sub>·f<sub>bebas</sub>.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Di sel G1 awal, [Rb]<sub>aktif</sub> = 240 nmol/L dan K<sub>d</sub> kompleks Rb-E2F adalah 12 nmol/L. Setelah aktivasi Siklin D-CDK4/6, [Rb]<sub>aktif</sub> turun 90% menjadi 24 nmol/L. Hitung fraksi E2F bebas pada kedua kondisi tersebut.<br><em>Jawab:</em> G1 awal: f<sub>bebas</sub> = 12 / (12 + 240) = 12 / 252 = <strong>0,0476 (4,8%)</strong>. Pasca-fosforilasi Rb: f<sub>bebas</sub> = 12 / (12 + 24) = 12 / 36 = <strong>0,333 (33,3%)</strong> (naik <strong>7,0 kali lipat</strong>).<br><em>Latihan:</em> Hitung konsentrasi [Rb]<sub>aktif</sub> yang diperlukan agar f<sub>bebas</sub> mencapai 50%.</p>
 <h4>Batas Cakupan</h4><p>Terbatas pada regulasi transkripsi dan kromatin pada titik restriksi G1/S; mekanisme replikasi DNA dan pemisahan kromosom mitosis berada di biologi sel.</p>
-<h4>Keterkaitan</h4><p>Menerapkan konsep korepresor HDAC (Bab 10) pada kendali siklus sel sebelum respons stres hipoksia di Subbab 14B. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 17; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 19.</p>
+<h4>Keterkaitan</h4><p>Menerapkan konsep korepresor dan HDAC (Bab 9 dan Bab 10) pada kendali siklus sel sebelum respons stres hipoksia di Subbab 14B. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 17; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 19.</p>
 </details>
 
 <details>
@@ -950,7 +950,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Laju relatif hidroksilasi PHD: v / V<sub>maks</sub> = [O<sub>2</sub>] / (K<sub>m,O2</sub> + [O<sub>2</sub>]).</li><li>Konsentrasi tunak HIF-1alfa berbanding terbalik dengan laju hidroksilasi-degradasi: [HIF-1alfa]<sub>ss</sub> = k<sub>sin</sub> / (k<sub>basal</sub> + k<sub>VHL</sub>·(v/V<sub>maks</sub>)).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Enzim PHD2 memiliki K<sub>m,O2</sub> = 230 &mu;mol/L. Pada jaringan normoksia ([O<sub>2</sub>] = 100 &mu;mol/L) vs jaringan hipoksia tumor ([O<sub>2</sub>] = 10 &mu;mol/L), hitung persentase kejenuhan aktivitas PHD2 (v/V<sub>maks</sub>).<br><em>Jawab:</em> Normoksia: v/V<sub>maks</sub> = 100 / (230 + 100) = 100 / 330 = <strong>0,303 (30,3%)</strong>. Hipoksia: v/V<sub>maks</sub> = 10 / (230 + 10) = 10 / 240 = <strong>0,0417 (4,2%)</strong>, sehingga laju degradasi bergantung-VHL turun lebih dari <strong>7,2 kali lipat</strong> dan HIF-1alfa berakumulasi.<br><em>Latihan:</em> Hitung v/V<sub>maks</sub> pada kondisi anoksia parsial dengan [O<sub>2</sub>] = 2,0 &mu;mol/L.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada sensor oksigen metabolik dan perekrutan p300 oleh heterodimer HIF-1alfa/HIF-1beta pada elemen HRE; fisiologi angiogenesis dibahas ringkas.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan koaktivator HAT (Bab 5) dan kofaktor alfa-ketoglutarat (Bab 16B) dengan jalur stres oksidatif pada Subbab 14C. Rujukan: Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 19 &amp; Bab 28; Kennelly et al. (2023) <em>Harper's</em> Ed. 32 Bab 38.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan koaktivator CBP/p300 (Bab 8C), HAT (Bab 10), dan kofaktor alfa-ketoglutarat (Bab 16B) dengan jalur stres oksidatif pada Subbab 14C. Rujukan: Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 14 &amp; Bab 28; Kennelly et al. (2023) <em>Harper's</em> Ed. 32 Bab 38.</p>
 </details>
 
 <details>
@@ -987,7 +987,7 @@
 <h4>Poin bahasan</h4><ul><li>CLOCK-BMAL1 mengaktifkan transkripsi gen enzim pembatas laju jalur penyelamatan NAD<sup>+</sup>, yaitu nikotinamid fosforibosiltransferase (NAMPT).</li><li>Osilasi kadar NAD<sup>+</sup> memicu aktivasi ritmik deasetilase SIRT1, yang mendeasetilasi Lys537 pada BMAL1 dan histon H3 pada promotor gen target sirkadian.</li><li>Deasetilasi SIRT1 melemahkan aktivitas transkripsi CLOCK-BMAL1 dan memfasilitasi degradasi PER2, menutup loop umpan balik metabolik-epigenetik.</li></ul>
 <h4>Definisi &amp; notasi</h4><p><strong>NAMPT</strong> = nikotinamid fosforibosiltransferase; <strong>SIRT1</strong> = sirtuin deasetilase bergantung-NAD<sup>+</sup>; <strong>K<sub>m,NAD</sub></strong> = konstanta Michaelis SIRT1 untuk NAD<sup>+</sup>.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Kejenuhan aktivitas SIRT1: v / V<sub>maks</sub> = [NAD<sup>+</sup>] / (K<sub>m,NAD</sub> + [NAD<sup>+</sup>]) dengan koreksi inhibisi kompetitif nikotinamid (NAM): K<sub>m,app</sub> = K<sub>m,NAD</sub>·(1 + [NAM]/K<sub>i</sub>).</li></ul>
-<h4>Contoh &amp; latihan</h4><p>Enzim SIRT1 memiliki K<sub>m,NAD</sub> = 150 &mu;mol/L dan K<sub>i,NAM</sub> = 50 &mu;mol/L. Pada puncak ekspresi NAMPT, [NAD<sup>+</sup>] nuklear mencapai 450 &mu;mol/L dan [NAM] rendah (10 &mu;mol/L). Saat puasa/stres metabolik, [NAD<sup>+</sup>] turun menjadi 150 &mu;mol/L sementara [NAM] naik menjadi 50 &mu;mol/L. Hitung rasio aktivitas relatif SIRT1 (v/V<sub>maks</sub>) pada kedua kondisi.<br><em>Jawab:</em> Puncak NAMPT: K<sub>m,app</sub> = 150 &times; (1 + 10/50) = 180 &mu;mol/L &rarr; v/V<sub>maks</sub> = 450 / (180 + 450) = <strong>0,714 (71,4%)</strong>. Kondisi [NAM] tinggi: K<sub>m,app</sub> = 150 &times; (1 + 50/50) = 300 &mu;mol/L &rarr; v/V<sub>maks</sub> = 150 / (300 + 150) = <strong>0,333 (33,3%)</strong>.<br><em>Latihan:</em> Hitung v/V<sub>maks</sub> jika [NAD<sup>+</sup>] = 300 &mu;mol/L dan [NAM] = 25 &mu;mol/L.</p>
+<h4>Contoh &amp; latihan</h4><p>Enzim SIRT1 memiliki K<sub>m,NAD</sub> = 180 &mu;mol/L dan K<sub>i,NAM</sub> = 45 &mu;mol/L. Pada palung ekspresi NAMPT sirkadian (ZT0), [NAD<sup>+</sup>] nuklear = 120 &mu;mol/L dan [NAM] = 60 &mu;mol/L; pada puncak NAMPT (ZT12), [NAD<sup>+</sup>] naik menjadi 360 &mu;mol/L dan [NAM] turun menjadi 15 &mu;mol/L. Hitung rasio aktivitas deasetilasi BMAL1 oleh SIRT1 (v/V<sub>maks</sub>) pada ZT0 vs ZT12 serta rasio peningkatannya.<br><em>Jawab:</em> ZT0: K<sub>m,app</sub> = 180 &times; (1 + 60/45) = 420 &mu;mol/L &rarr; v/V<sub>maks</sub> = 120 / (420 + 120) = <strong>0,222 (22,2%)</strong>. ZT12: K<sub>m,app</sub> = 180 &times; (1 + 15/45) = 240 &mu;mol/L &rarr; v/V<sub>maks</sub> = 360 / (240 + 360) = <strong>0,600 (60,0%)</strong> (naik <strong>2,70 kali lipat</strong> saat puncak sirkadian).<br><em>Latihan:</em> Hitung v/V<sub>maks</sub> saat [NAD<sup>+</sup>] = 270 &mu;mol/L dan [NAM] = 45 &mu;mol/L.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada mekanisme biokimia NAD<sup>+</sup>-SIRT1 terhadap asetilasi BMAL1 dan histon; jalur metabolisme energi umum dibahas di buku biokimia metabolisme.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan deasetilasi sirtuin (Bab 10) dengan ritme sirkadian (14D) sebelum memasuki patologi disregulasi faktor transkripsi di Bab 15. Rujukan: Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 28; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 18.</p>
 </details>
@@ -996,7 +996,7 @@
 
 <details>
 <summary><h2>Bab 15: Disregulasi Faktor Transkripsi pada Penyakit Manusia dan Kanker</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas mekanisme molekuler mutasi p53 pada kanker, fusi onkoprotein PML-RARalfa pada leukemia promielositik akut, aktivasi konstitutif MYC, NF-kB, dan STAT3, mutasi faktor transkripsi penyebab penyakit perkembangan dan diabetes MODY, serta kuantifikasi ekspresi gen dengan RT-qPCR Delta-Delta Ct.</p>
+<p><strong>Catatan:</strong> Bab ini membahas mutasi missense p53 pada kanker, fusi PML-RARalfa pada APL, aktivasi konstitutif MYC/NF-kB/STAT3, haploinsufisiensi faktor transkripsi pada diabetes MODY, dan kuantifikasi ekspresi gen dengan RT-qPCR Delta-Delta Ct.</p>
 <details>
 <summary><h3>A. Mutasi Missense p53 pada Domain Pengikat DNA dan Efek Dominan-Negatif Tetramer</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa hilangnya fungsi pengikatan DNA oleh mutasi titik residu kontak DNA (R248W, R273H) dan efek dominan-negatif pada sel heterozigot TP53.</p>
@@ -1020,7 +1020,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Ambang pelepasan korepresor bergantung pada okupansi ligan ganda: &theta;<sub>ganda</sub> = ([ATRA] / (K<sub>d,eff</sub> + [ATRA]))<sup>2</sup>.</li><li>Peningkatan K<sub>d,eff</sub> korepresor oleh homodimer membutuhkan kenaikan [ATRA] farmakologis (100-1000 nmol/L) untuk memicu pelepasan NCoR/HDAC.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Pada RARalfa normal, 50% pelepasan korepresor tercapai pada [ATRA] = 5,0 nmol/L. Pada homodimer PML-RARalfa, afinitas korepresor NCoR meningkat sehingga memerlukan okupansi ganda dengan K<sub>d,eff</sub> = 120 nmol/L per situs. Hitung fraksi kompleks PML-RARalfa yang melepaskan korepresor pada kadar fisiologis [ATRA] = 5,0 nmol/L dibanding kadar terapi [ATRA] = 1.000 nmol/L.<br><em>Jawab:</em> Fisiologis (5,0 nmol/L): &theta;<sub>ganda</sub> = (5 / (120 + 5))<sup>2</sup> = (0,040)<sup>2</sup> = <strong>0,0016 (0,16%)</strong>. Terapi (1.000 nmol/L): &theta;<sub>ganda</sub> = (1000 / (120 + 1000))<sup>2</sup> = (0,893)<sup>2</sup> = <strong>0,797 (79,7%)</strong>.<br><em>Latihan:</em> Hitung [ATRA] yang diperlukan agar &theta;<sub>ganda</sub> mencapai 50% (0,50).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada biokimia pertukaran korepresor-koaktivator PML-RARalfa; protokol kemoterapi klinis dibahas di Bab 17D.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan reseptor inti dan korepresor (Bab 10) dengan terapi diferensiasi ATRA pada Bab 17D. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan reseptor inti (Buku 13) dan pertukaran korepresor (Bab 9B dan 9E) dengan terapi diferensiasi ATRA pada Bab 17D. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21.</p>
 </details>
 
 <details>
@@ -1032,8 +1032,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>MYC-MAX</strong> = heterodimer bHLH-LZ; <strong>P-TEFb</strong> = faktor elongasi transkripsi positif (fosforilasi Ser2 CTD); <strong>k<sub>rel</sub></strong> = laju pelepasan jeda Pol II.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Peningkatan okupansi promotor afinitas rendah: &theta;<sub>rendah</sub> = [MYC] / (K<sub>d,rendah</sub> + [MYC]).</li><li>Produksi transkrip total meningkat sebanding dengan peningkatan laju pelepasan jeda k<sub>rel</sub>.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Promotor gen target MYC afinitas tinggi memiliki K<sub>d,tinggi</sub> = 5 nmol/L, sedangkan enhancer proliferasi afinitas rendah memiliki K<sub>d,rendah</sub> = 150 nmol/L. Saat sel normal ([MYC] = 15 nmol/L) berubah menjadi sel limfoma dengan amplifikasi MYC ([MYC] = 300 nmol/L), hitung okupansi kedua kelas situs tersebut.<br><em>Jawab:</em> Sel normal: &theta;<sub>tinggi</sub> = 15/(5+15) = <strong>75,0%</strong>; &theta;<sub>rendah</sub> = 15/(150+15) = <strong>9,1%</strong>. Sel tumor: &theta;<sub>tinggi</sub> = 300/(5+300) = <strong>98,4%</strong>; &theta;<sub>rendah</sub> = 300/(150+300) = <strong>66,7%</strong> (melonjak <strong>7,3 kali lipat</strong> pada situs afinitas rendah).<br><em>Latihan:</em> Hitung rasio okupansi situs afinitas rendah jika [MYC] = 100 nmol/L.</p>
-<h4>Batas Cakupan</h4><p>Membahas mekanika molekuler elongasi Pol II oleh MYC dan aktivasi NF-kB/STAT3; patofisiologi kanker spesifik organ di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan pelepasan jeda Pol II (Bab 3C) dan motif bHLH-LZ (Bab 6) dalam onkogenesis. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 19.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada elongasi Pol II oleh MYC dan aktivasi NF-kB/STAT3; patofisiologi organ di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan pelepasan jeda Pol II (Bab 3D) dan motif bHLH-LZ (Bab 6) dalam onkogenesis. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20; Watson et al. (2014) <em>MBOG</em> Ed. 7 Bab 19.</p>
 </details>
 
 <details>
@@ -1045,7 +1045,7 @@
 <h4>Definisi &amp; notasi</h4><p><strong>Haploinsufisiensi</strong> = kondisi ketika satu alel tipe liar (50% dosis gen) tidak mencukupi untuk mempertahankan fenotipe normal; <strong>n<sub>H</sub></strong> = koefisien Hill promotor target.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Sensitivitas terhadap penurunan dosis 50% pada kurva Hill: &theta;(0,5·[TF]<sub>WT</sub>) = (0,5·[TF]<sub>WT</sub>)<sup>n</sup> / (K<sub>d</sub><sup>n</sup> + (0,5·[TF]<sub>WT</sub>)<sup>n</sup>).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Faktor transkripsi HNF1alfa mengaktifkan promotor gen target di sel beta pankreas dengan K<sub>d</sub> = 40 nmol/L dan koefisien Hill n = 3 (kooperativitas tinggi). Pada sel normal ([HNF1alfa] = 50 nmol/L) vs sel mutan heterozigot MODY3 ([HNF1alfa] = 25 nmol/L), hitung aktivitas transkripsi relatif (&theta;).<br><em>Jawab:</em> Normal: &theta;<sub>WT</sub> = 50<sup>3</sup> / (40<sup>3</sup> + 50<sup>3</sup>) = 125.000 / 189.000 = <strong>0,661 (66,1%)</strong>. Heterozigot: &theta;<sub>het</sub> = 25<sup>3</sup> / (40<sup>3</sup> + 25<sup>3</sup>) = 15.625 / 79.625 = <strong>0,196 (19,6%)</strong>. Penurunan dosis 50% menjatuhkan ekspresi gen target sebesar <strong>70,3%</strong>.<br><em>Latihan:</em> Hitung &theta;<sub>het</sub> jika promotor memiliki n = 1 (non-kooperatif) pada [HNF1alfa] = 25 nmol/L dan K<sub>d</sub> = 40 nmol/L.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada dasar molekuler haploinsufisiensi dan spesifisitas jaringan HNF/PAX6/SOX9; tata laksana klinis diabetes atau kelainan bawaan di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada haploinsufisiensi dan spesifisitas HNF/PAX6/SOX9; tata laksana klinis di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menunjukkan mengapa regulasi kooperatif (Bab 1) rentan terhadap mutasi heterozigot. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 7; Kennelly et al. (2023) <em>Harper's</em> Ed. 32 Bab 38.</p>
 </details>
 
@@ -1077,7 +1077,7 @@
 <h4>Rumus &amp; prosedur</h4><ul><li>Perhitungan &beta;-value array metilasi: &beta; = I<sub>metil</sub> / (I<sub>metil</sub> + I<sub>unmetil</sub> + 100).</li><li>Perubahan metilasi diferensial: &Delta;&beta; = &beta;<sub>tumor</sub> - &beta;<sub>normal</sub>.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Pada pulau CpG promotor <em>CDKN2A (p16)</em>, intensitas sinyal probe termetilasi (M) pada jaringan normal adalah 400 dan tidak termetilasi (U) adalah 4.500; pada jaringan tumor diperoleh M = 3.800 dan U = 900. Hitung &beta;-value normal, &beta;-value tumor, dan &Delta;&beta;.<br><em>Jawab:</em> Normal: &beta;<sub>normal</sub> = 400 / (400 + 4.500 + 100) = 400 / 5.000 = <strong>0,080 (8,0%)</strong>. Tumor: &beta;<sub>tumor</sub> = 3.800 / (3.800 + 900 + 100) = 3.800 / 4.800 = <strong>0,792 (79,2%)</strong>. Selisih &Delta;&beta; = 0,792 - 0,080 = <strong>+0,712 (+71,2%)</strong>.<br><em>Latihan:</em> Hitung &beta;-value sebuah lokus LINE-1 jika pada tumor diperoleh M = 1.400 dan U = 3.500.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada pola metilasi CpG dan konsekuensi pembungkaman TSG; klasifikasi histopatologi tumor di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan metilasi DNA (Bab 9) dengan mekanisme inhibisi demetilase metabolik pada Subbab 16B. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 28.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan metilasi DNA dan pulau CpG (Bab 11C) dengan mekanisme inhibisi demetilase metabolik pada Subbab 16B. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 28.</p>
 </details>
 
 <details>
@@ -1089,8 +1089,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>&alpha;-KG</strong> = alfa-ketoglutarat; <strong>D-2-HG</strong> = D-2-hidroksiglutarat; <strong>K<sub>i</sub></strong> = konstanta inhibisi kompetitif D-2-HG terhadap TET2.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Kinetika inhibisi kompetitif: v / V<sub>maks</sub> = [&alpha;-KG] / (K<sub>m</sub>·(1 + [2-HG]/K<sub>i</sub>) + [&alpha;-KG]).</li><li>Fraksi inhibisi relatif: I = 1 - (v<sub>inhibisi</sub> / v<sub>normal</sub>).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Enzim TET2 memiliki K<sub>m</sub> terhadap &alpha;-KG sebesar 50 &mu;mol/L dan K<sub>i</sub> terhadap D-2-HG sebesar 100 &mu;mol/L. Jika konsentrasi intraseluler [&alpha;-KG] = 200 &mu;mol/L, bandingkan aktivitas TET2 pada sel normal ([2-HG] = 10 &mu;mol/L) dengan sel glioma mutan IDH1 ([2-HG] = 5.000 &mu;mol/L).<br><em>Jawab:</em> Normal: K<sub>m,app</sub> = 50 &times; (1 + 10/100) = 55 &mu;mol/L &rarr; v/V<sub>maks</sub> = 200 / (55 + 200) = <strong>0,784 (78,4%)</strong>. Mutan IDH1: K<sub>m,app</sub> = 50 &times; (1 + 5000/100) = 2.550 &mu;mol/L &rarr; v/V<sub>maks</sub> = 200 / (2550 + 200) = <strong>0,0727 (7,3%)</strong>. Aktivitas TET2 terhambat sebesar <strong>90,7%</strong>.<br><em>Latihan:</em> Hitung aktivitas TET2 jika terapi inhibitor IDH1 menurunkan [2-HG] menjadi 200 &mu;mol/L.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada hubungan metabolit siklus asam sitrat dengan enzim penghapus epigenetik TET/JmjC; desain obat inhibitor IDH dibahas ringkas.</p>
-<h4>Keterkaitan</h4><p>Mengaitkan demetilasi aktif TET (Bab 9C) dan enzim JmjC (Bab 11C) dengan metabolisme kanker. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 16 &amp; Bab 28.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kaitan metabolit siklus sitrat dan enzim TET/JmjC; desain obat inhibitor IDH di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Mengaitkan demetilasi aktif TET (Bab 11E) dan enzim JmjC (Bab 12B) dengan metabolisme kanker. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 16 &amp; Bab 28.</p>
 </details>
 
 <details>
@@ -1102,8 +1102,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>SWI/SNF (BAF)</strong> = kompleks remodelasi kromatin bergantung-ATP; <strong>EZH2</strong> = subunit katalitik metiltransferase H3K27 kompleks PRC2.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Sinergi tipe liar dan mutan Y641: EZH2 WT efisien mengkatalisis H3K27me0 &rarr; me1 &rarr; me2 (k<sub>cat</sub> tinggi untuk me0/me1), sedangkan EZH2 Y641F sangat efisien mengkatalisis H3K27me2 &rarr; me3.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Suatu sel limfoma heterozigot memiliki EZH2 WT dengan laju k<sub>1</sub> (me0&rarr;me2) = 12 menit<sup>-1</sup> dan laju k<sub>2</sub> (me2&rarr;me3) = 0,5 menit<sup>-1</sup>, sedangkan alel mutan EZH2 Y641F memiliki k<sub>1</sub> = 0,2 menit<sup>-1</sup> dan k<sub>2</sub> = 18 menit<sup>-1</sup>. Hitung laju total konversi me2&rarr;me3 pada sel heterozigot (50% WT + 50% mutan) dibanding sel homozigot WT (100% WT).<br><em>Jawab:</em> Sel normal (100% WT): k<sub>eff,me2&rarr;me3</sub> = <strong>0,50 menit<sup>-1</sup></strong>. Sel heterozigot (50% WT + 50% Y641F): k<sub>eff,me2&rarr;me3</sub> = 0,5&times;0,5 + 0,5&times;18 = 0,25 + 9,0 = <strong>9,25 menit<sup>-1</sup></strong> (meningkat <strong>18,5 kali lipat</strong>).<br><em>Latihan:</em> Hitung persentase kontribusi alel mutan Y641F terhadap total laju H3K27me2&rarr;me3.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada biokimia remodelasi nukleosom dan kinetika metilasi H3K27; histologi limfoma atau sarkoma rabdoid di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menerapkan mekanisme SWI/SNF (Bab 2) dan PRC2 (Bab 11) pada onkogenesis sebelum membahas target obat tazemetostat di Bab 17C. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada remodelasi nukleosom dan kinetika H3K27; histologi tumor di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan mekanisme SWI/SNF (Bab 2C) dan PRC2 (Bab 12D) pada onkogenesis sebelum membahas target obat tazemetostat di Bab 17C. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 4.</p>
 </details>
 
 <details>
@@ -1115,8 +1115,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>MeCP2</strong> = <em>methyl-CpG-binding protein 2</em>; <strong>NID</strong> = <em>NCoR interaction domain</em>; <strong>FMR1</strong> = gen <em>fragile X mental retardation 1</em>; <strong>CGG<sub>n</sub></strong> = jumlah ulangan trinukleotida CGG.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Klasifikasi alel <em>FMR1</em> sesuai jumlah ulangan CGG: Normal (5-44 ulangan), Zona abu-abu (45-54), Premutasi (55-200, mRNA naik namun tak termetilasi), Mutasi penuh (&gt;200, hipermetilasi promotor dan pembungkaman total).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Analisis Southern blot/PCR pada sebuah keluarga menunjukkan alel <em>FMR1</em> dengan panjang daerah ulangan CGG bertambah dari normal (30 ulangan = 90 bp) menjadi alel sepanjang 810 bp pada bagian ulangannya saja. Hitung jumlah ulangan CGG alel tersebut, tentukan status metilasi promotornya, dan prediksi arah ekspresi mRNA <em>FMR1</em>.<br><em>Jawab:</em> Jumlah ulangan = 810 bp / 3 bp per triplet = <strong>270 ulangan CGG</strong>. Karena 270 &gt; 200 ulangan (kategori mutasi penuh), daerah promotor dan ulangan CGG mengalami <strong>hipermetilasi CpG masif serta kondensasi H3K9me3</strong>, mengakibatkan <strong>hilangnya transkripsi mRNA FMR1 (ekspresi &approx; 0)</strong>.<br><em>Latihan:</em> Tentukan kategori dan status metilasi untuk alel dengan panjang bagian ulangan 360 bp.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada interaksi molekuler MeCP2-NCoR dan pembungkaman promotor <em>FMR1</em> oleh metilasi de novo; rehabilitasi neurologis di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Mengaitkan pembaca metilasi MBD (Bab 9D) dan pembungkaman heterokromatin (Bab 11) pada fungsi neuron. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 19; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada interaksi MeCP2-NCoR dan pembungkaman <em>FMR1</em>; rehabilitasi klinis di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Mengaitkan pembaca metilasi MBD/MeCP2 (Bab 11D) dan pembungkaman heterokromatin (Bab 12C) pada fungsi neuron. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 19; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 7.</p>
 </details>
 
 <details>
@@ -1128,7 +1128,7 @@
 <h4>Definisi &amp; notasi</h4><p><strong>DNAmAge</strong> = usia epigenetik terprediksi (tahun); <strong>w<sub>i</sub></strong> = bobot regresi situs CpG ke-i; <strong>&beta;<sub>i</sub></strong> = tingkat metilasi situs ke-i; <strong>&Delta;Age</strong> = DNAmAge - Usia Kronologis.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Model jam epigenetik linear sederhana: DNAmAge = &beta;<sub>0</sub> + &Sigma;<sub>i=1..k</sub> w<sub>i</sub>·&beta;<sub>i</sub> (dengan transformasi kalibrasi untuk usia dewasa).</li><li>Percepatan usia epigenetik: &Delta;Age = DNAmAge - Usia<sub>kronologis</sub>.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Sebuah model jam epigenetik mini 3-lokus memiliki intersep &beta;<sub>0</sub> = 12,0 tahun dengan bobot w<sub>1</sub> = +45,0 (CpG1, ELOVL2), w<sub>2</sub> = +30,0 (CpG2, FHL2), dan w<sub>3</sub> = -20,0 (CpG3, KLF14). Pada sampel seorang individu berusia kronologis 45,0 tahun, terukur &beta;<sub>1</sub> = 0,68, &beta;<sub>2</sub> = 0,42, dan &beta;<sub>3</sub> = 0,25. Hitung DNAmAge dan &Delta;Age.<br><em>Jawab:</em> DNAmAge = 12,0 + (45,0&times;0,68) + (30,0&times;0,42) + (-20,0&times;0,25) = 12,0 + 30,6 + 12,6 - 5,0 = <strong>50,2 tahun</strong>. Percepatan usia &Delta;Age = 50,2 - 45,0 = <strong>+5,2 tahun</strong>.<br><em>Latihan:</em> Hitung DNAmAge bila intervensi gaya hidup menurunkan &beta;<sub>1</sub> menjadi 0,60 dan menaikkan &beta;<sub>3</sub> menjadi 0,30.</p>
-<h4>Batas Cakupan</h4><p>Membahas mekanika pergeseran metilasi DNA dan pemodelan matematis jam epigenetik; produk komersial atau klaim anti-penuaan di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada pergeseran metilasi DNA dan model jam epigenetik; klaim komersial di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menutup analisis patologi epigenetik sebelum beralih ke intervensi farmakologi epigenetik di Bab 17. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 20; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 4.</p>
 </details>
 
@@ -1136,7 +1136,7 @@
 
 <details>
 <summary><h2>Bab 17: Farmakologi Epigenetik dan Terapi Target Faktor Transkripsi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas mekanisme molekuler obat penghambat DNMT (azasitidin dan desitabin), penghambat HDAC (vorinostat dan romidepsin), penghambat pembaca bromodomain BET dan metiltransferase EZH2, terapi diferensiasi ATRA dan arsenik trioksida pada PML-RARalfa, serta degradasi target dengan PROTAC dan pengeditan epigenom dCas9.</p>
+<p><strong>Catatan:</strong> Bab ini membahas mekanisme inhibitor DNMT (azasitidin/desitabin), inhibitor HDAC (vorinostat/romidepsin), inhibitor BET (JQ1) dan EZH2 (tazemetostat), terapi diferensiasi ATRA/ATO pada PML-RARalfa, serta PROTAC dan pengeditan epigenom dCas9.</p>
 <details>
 <summary><h3>A. Inhibitor DNMT Generasi Pertama: Mekanisme Kovalen Azasitidin dan Desitabin</h3></summary>
 <p><strong>Catatan:</strong> Memeriksa inkorporasi analog nukleosida 5-azasitidin dan 5-aza-2'-deoksisitidin (desitabin) ke dalam DNA serta penjebakan kovalen DNMT1.</p>
@@ -1146,8 +1146,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>5-aza-dC</strong> = desitabin; <strong>5-aza-CR</strong> = azasitidin; <strong>DNMT1<sub>bebas</sub></strong> = enzim pemeliharaan metilasi yang tersedia.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Penurunan metilasi pasif per siklus replikasi dengan blokade DNMT1 sempurna (efisiensi inhibisi &eta;): M<sub>n</sub> = M<sub>0</sub>·(1 - 0,5·&eta;)<sup>n</sup>.</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Sebuah lokus gen supresor tumor memiliki tingkat metilasi awal M<sub>0</sub> = 0,88 (88%). Sel tumor diobati dengan desitabin yang menghambat aktivitas DNMT1 dengan efisiensi &eta; = 0,90 selama 3 siklus pembelahan sel. Hitung tingkat metilasi tersisa M<sub>3</sub>.<br><em>Jawab:</em> Faktor retensi per siklus = 1 - 0,5 &times; 0,90 = 0,55. Setelah 3 siklus: M<sub>3</sub> = 0,88 &times; (0,55)<sup>3</sup> = 0,88 &times; 0,1664 = <strong>0,146 (14,6%)</strong>.<br><em>Latihan:</em> Berapa siklus pembelahan sel yang dibutuhkan agar M<sub>n</sub> turun di bawah 10% (0,10) bila &eta; = 0,80 dan M<sub>0</sub> = 0,80?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada kimia kovalen analog 5-azapirimidin dan kinetika demetilasi pasif; dosis infus klinis di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menerapkan mekanisme katalitik DNMT1 (Bab 9A) ke farmakologi epigenetik sebelum membahas inhibitor HDAC pada Subbab 17B. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 28.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kimia kovalen 5-azapirimidin dan demetilasi pasif; dosis klinis di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan mekanisme katalitik dan pemeliharaan DNMT1 (Bab 11A dan 11B) ke farmakologi epigenetik sebelum membahas inhibitor HDAC pada Subbab 17B. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Nelson &amp; Cox (2021) <em>Lehninger</em> Ed. 8 Bab 28.</p>
 </details>
 
 <details>
@@ -1159,7 +1159,7 @@
 <h4>Definisi &amp; notasi</h4><p><strong>ZBG</strong> = <em>zinc-binding group</em>; <strong>IC<sub>50</sub></strong> = konsentrasi inhibitor yang menghambat 50% aktivitas HDAC; <strong>K<sub>d,asetil</sub></strong> = peningkatan asetilasi relatif.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Aktivitas tersisa HDAC (pendekatan Hill n=1): f<sub>HDAC</sub> = IC<sub>50</sub> / (IC<sub>50</sub> + [HDACi]).</li><li>Kadar asetilasi tunak: [Ac-H]<sub>ss</sub> = k<sub>HAT</sub> / (k<sub>HDAC,maks</sub>·f<sub>HDAC</sub>).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Vorinostat menghambat HDAC1 dengan IC<sub>50</sub> = 0,10 &mu;mol/L. Pada kondisi tanpa obat, kesetimbangan menghasilkan tingkat asetilasi histon basal sebesar 10% pada promotor <em>p21</em>. Jika konsentrasi intraseluler vorinostat mencapai 0,40 &mu;mol/L (asumsi laju HAT konstan dan kejenuhan belum tercapai), hitung sisa aktivitas HDAC1 dan faktor kenaikan laju asetilasi bersih.<br><em>Jawab:</em> Sisa aktivitas f<sub>HDAC</sub> = 0,10 / (0,10 + 0,40) = <strong>0,20 (20%)</strong>. Karena laju deasetilasi turun menjadi 1/5 dari semula, rasio [Ac-H]<sub>ss</sub> meningkat <strong>5,0 kali lipat</strong> (sehingga asetilasi naik menuju ~50%).<br><em>Latihan:</em> Hitung konsentrasi vorinostat yang diperlukan untuk menurunkan aktivitas HDAC1 menjadi 10%.</p>
-<h4>Batas Cakupan</h4><p>Membahas interaksi koordinasi Zn<sup>2+</sup> pada situs aktif HDAC; profil efek samping klinis di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada koordinasi Zn<sup>2+</sup> di situs aktif HDAC; efek samping klinis di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan mekanisme katalitik HDAC bergantung-Zn<sup>2+</sup> (Bab 10) dengan terapi target pembaca asetilasi pada Subbab 17C. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Kennelly et al. (2023) <em>Harper's</em> Ed. 32 Bab 38.</p>
 </details>
 
@@ -1172,8 +1172,8 @@
 <h4>Definisi &amp; notasi</h4><p><strong>BET</strong> = <em>bromodomain and extra-terminal domain</em>; <strong>K<sub>d,AcK</sub></strong> = afinitas BRD4 terhadap histon terasetilasi; <strong>K<sub>i,JQ1</sub></strong> = konstanta inhibisi JQ1.</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Penurunan okupansi BRD4 oleh JQ1: &theta;<sub>BRD4-kromatin</sub> = [AcK] / (K<sub>d,AcK</sub>·(1 + [JQ1]/K<sub>i,JQ1</sub>) + [AcK]).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Bromodomain BD1 BRD4 berikatan pada histon terasetilasi dengan K<sub>d,AcK</sub> = 5,0 &mu;mol/L (konsentrasi lokal [AcK] = 20 &mu;mol/L pada super-enhancer <em>MYC</em>). Inhibitor JQ1 memiliki K<sub>i,JQ1</sub> = 50 nmol/L (0,050 &mu;mol/L). Hitung fraksi BRD4 yang terikat kromatin sebelum dan sesudah pemberian [JQ1] = 0,50 &mu;mol/L.<br><em>Jawab:</em> Tanpa JQ1: &theta; = 20 / (5,0 + 20) = <strong>0,80 (80,0%)</strong>. Dengan JQ1 (0,50 &mu;mol/L): K<sub>d,app</sub> = 5,0 &times; (1 + 0,50/0,050) = 55 &mu;mol/L &rarr; &theta; = 20 / (55 + 20) = <strong>0,267 (26,7%)</strong> (pengusiran 2/3 BRD4 dari super-enhancer).<br><em>Latihan:</em> Hitung konsentrasi JQ1 yang dibutuhkan untuk menekan okupansi BRD4 di bawah 10%.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada farmakologi molekuler blokade pembaca bromodomain dan penulis EZH2; uji klinis fase lanjut di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan pembaca bromodomain (Bab 11D) dan mutasi EZH2 (Bab 16C) dengan terapi target faktor transkripsi pada Subbab 17D. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada blokade pembaca bromodomain dan penulis EZH2; uji klinis di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan pembaca bromodomain BRD4 (Bab 10D) dan mutasi EZH2 (Bab 16C) dengan terapi target faktor transkripsi pada Subbab 17D. Rujukan: Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21; Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20.</p>
 </details>
 
 <details>
@@ -1185,7 +1185,7 @@
 <h4>Definisi &amp; notasi</h4><p><strong>ATRA</strong> = asam retinoat all-trans; <strong>ATO</strong> = arsenik trioksida (As<sub>2</sub>O<sub>3</sub>); <strong>RNF4</strong> = <em>SUMO-targeted ubiquitin ligase</em> (STUbL).</p>
 <h4>Rumus &amp; prosedur</h4><ul><li>Peluruhan protein fusi oleh kombinasi ATRA + ATO: [PML-RARalfa](t) = [PML-RARalfa]<sub>0</sub>·exp(-k<sub>deg,terapi</sub>·t).</li></ul>
 <h4>Contoh &amp; latihan</h4><p>Sebelum terapi, protein PML-RARalfa sangat stabil dengan waktu paruh t<sub>1/2</sub> = 18 jam. Pemberian kombinasi ATRA dan arsenik trioksida memicu degradasi RNF4-proteasomal sehingga waktu paruh memendek menjadi t<sub>1/2</sub> = 1,5 jam. Berapa jam yang dibutuhkan untuk menurunkan kadar PML-RARalfa sebesar 93,75% (tersisa 6,25%)?<br><em>Jawab:</em> Sisa 6,25% = 1/16 = (1/2)<sup>4</sup>, yang setara dengan tepat <strong>4 waktu paruh</strong>. Dengan t<sub>1/2</sub> = 1,5 jam, waktu yang dibutuhkan t = 4 &times; 1,5 = <strong>6,0 jam</strong> (dibanding 72 jam tanpa ATO).<br><em>Latihan:</em> Hitung persentase protein PML-RARalfa yang tersisa setelah 9,0 jam terapi kombinasi.</p>
-<h4>Batas Cakupan</h4><p>Membahas mekanisme biokimia pertukaran kompleks transkripsi dan degradasi berpelantar SUMO; protokol hematologi klinis di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada pertukaran kompleks transkripsi dan degradasi SUMO; protokol klinis di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menutup kasus PML-RARalfa (Bab 15B) sebagai paradigma keberhasilan penargetan langsung faktor transkripsi sebelum teknologi PROTAC dan dCas9 di Subbab 17E. Rujukan: Alberts et al. (2022) <em>MBOC</em> Ed. 7 Bab 20; Allis et al. (2015) <em>Epigenetics</em> Ed. 2 Bab 21.</p>
 </details>
 
