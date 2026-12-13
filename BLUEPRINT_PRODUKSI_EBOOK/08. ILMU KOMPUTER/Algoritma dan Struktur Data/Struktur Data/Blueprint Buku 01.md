@@ -24,7 +24,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada taksonomi linear dasar; struktur non-linear seperti pohon dan graf dibahas di Buku 04 dan Buku 11.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi kerangka perbandingan untuk seluruh Bab 2 hingga Bab 15. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1–§10.2.</p>
+<p>Menjadi kerangka perbandingan untuk seluruh Bab 2 hingga Bab 18. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1–§10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira linked list selalu lebih hemat memori daripada array karena tidak mengalokasikan kapasitas cadangan.</p>
 </details>
@@ -33,19 +33,19 @@
 <p><strong>Catatan:</strong> Menjelaskan mengapa hierarki cache CPU modern sangat memengaruhi performa struktur data linear.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menganalisis dampak spatial locality dan cache line 64 byte terhadap kecepatan iterasi array dibanding linked list.</p>
+<p>Membedakan peran hierarki memori CPU serta prinsip Temporal Locality dan Spatial Locality pada akses struktur data.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Hierarki memori: Register (~0,3 ns), L1 Cache (~1 ns), L2/L3 Cache (~4–15 ns), dan RAM (~80–100 ns)</li><li>Cache Line (umumnya 64 byte): CPU menarik satu blok kontigu sekaligus saat terjadi cache miss</li><li>Spatial Locality tinggi pada array memicu hardware prefetcher, sedangkan pointer chasing pada linked list sering memicu cache miss</li></ul>
+<ul><li>Hierarki memori: Register (~0,3 ns), L1 Cache (~1 ns), L2/L3 Cache (~4–15 ns), hingga RAM utama (~80–100 ns)</li><li>Temporal Locality: data yang baru diakses cenderung diakses ulang dalam waktu dekat (misalnya variabel loop atau puncak Stack)</li><li>Spatial Locality: data yang berdekatan secara fisik di RAM berpeluang besar diakses berurutan (misalnya elemen array bertetangga)</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Spatial Locality ialah kecenderungan program mengakses alamat memori yang berdekatan secara fisik dengan alamat yang baru saja diakses dalam rentang waktu singkat.</p>
+<p>Prinsip Lokalitas Referensi terdiri atas Temporal Locality (penggunaan ulang alamat yang sama) dan Spatial Locality (penggunaan alamat-alamat yang berdekatan secara fisik).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jumlah cache line yang dimuat untuk memindai N elemen berukuran s byte berurutan di array ialah ⌈(N × s) / 64⌉.</p>
+<p>Prioritaskan tata letak kontigu agar akses berurutan memanfaatkan blok cache CPU, sementara variabel panas dijaga di register/L1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Memindai larik 1.024 bilangan int32 (masing-masing 4 byte, total 4.096 byte) hanya memicu 4.096 / 64 = 64 kali muat cache line (~6,4 µs jika seluruhnya cold miss dari RAM, bahkan lebih cepat berkat prefetcher). Sebaliknya, menelusuri 1.024 simpul linked list yang tersebar acak di heap dapat memicu hingga 1.024 kali cache miss terpisah (~102,4 µs atau 16× lebih lambat). Latihan: Hitung berapa banyak elemen bertipe double (8 byte) yang otomatis termuat dalam satu cache line 64 byte.</p>
+<p>Dalam sebuah loop penjumlahan A[0..999], variabel akumulator sum diakses ulang 1.000 kali di alamat yang sama (Temporal Locality tinggi sehingga bertahan di register), sedangkan pembacaan A[0], A[1], A[2] bergerak maju secara berurutan di alamat bertetangga (Spatial Locality tinggi). Sebaliknya, melompati pointer simpul acak di heap tidak memiliki kedua lokalitas tersebut sehingga tiap langkah harus menunggu RAM. Latihan: Berikan masing-masing satu contoh pola akses Temporal Locality dan Spatial Locality pada operasi Stack berbasis Array!</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas pengaruh cache CPU terhadap struktur data; arsitektur set instruksi CPU tingkat rendah di luar cakupan.</p>
+<p>Membahas gambaran makro hierarki memori; perhitungan cache miss 64 byte dan prefetcher dibahas rinci di Bab 15.B.</p>
 <h4>Keterkaitan</h4>
-<p>Diperdalam secara empiris pada Bab 15.A–15.B. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.4.</p>
+<p>Diperdalam secara empiris pada Bab 15.A–15.B. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §6.2–§6.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan faktor cache miss ketika membandingkan traversal O(n) array dengan traversal O(n) linked list.</p>
 </details>
@@ -81,9 +81,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Overhead Memori Struktur Data ialah selisih antara total bita memori yang dialokasikan struktur dengan ukuran murni seluruh data muatan yang disimpannya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung rasio efisiensi memori: Efisiensi = Ukuran_Data / (Ukuran_Data + Ukuran_Pointer + Overhead_Allocator).</p>
+<p>Hitung rasio efisiensi pointer teoretis: Efisiensi = Ukuran_Data / (Ukuran_Data + Ukuran_Pointer).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk menyimpan 100.000 karakter ASCII (1 byte per karakter = 100 KB data murni) pada doubly linked list di sistem 64-bit, tiap simpul memerlukan 1 byte data + 7 byte padding + 8 byte prev + 8 byte next = 24 byte (belum termasuk header allocator ~8–16 byte). Total memori mencapai 2,4 MB, artinya efisiensi penyimpanan hanya 100 KB / 2.400 KB ≈ 4,17%! Latihan: Hitung rasio efisiensi memori singly linked list pada arsitektur 64-bit jika data tiap simpul bertipe int32 (4 byte) dengan padding 4 byte.</p>
+<p>Untuk menyimpan 100.000 bilangan bulat 64-bit (8 byte data murni = 800 KB) pada doubly linked list di sistem 64-bit, tiap simpul membutuhkan 8 byte data + 8 byte prev + 8 byte next = 24 byte struktur. Efisiensi pointer murninya hanya 8 / 24 = 33,3%, karena dua pertiga ruang habis untuk tautan alamat. Latihan: Hitung rasio efisiensi pointer teoretis singly linked list pada arsitektur 64-bit jika data tiap simpul bertipe int64 (8 byte)!</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas analisis kompleksitas dasar untuk struktur linear; pembuktian rekurensi Master Theorem dibahas di buku algoritma.</p>
 <h4>Keterkaitan</h4>
@@ -176,7 +176,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pemetaan array multi-dimensi pada memori 1D; perkalian matriks blok (tiling) lanjutan dibahas di komputasi numerik.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan secara konkret prinsip Spatial Locality dari Bab 1.B pada data 2D. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.1.</p>
+<p>Menjelaskan secara konkret prinsip Spatial Locality dari Bab 1.B pada data 2D. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §3.8; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengiterasi matriks Row-Major secara kolom-demi-kolom sehingga memicu lonjakan cache miss di setiap langkah.</p>
 </details>
@@ -654,7 +654,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika proses membutuhkan total waktu eksekusi T dan kuanta waktu = q, proses tersebut mengalami maksimal ⌈T / q⌉ kali giliran (rotasi) di dalam cincin.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Tiga proses P1 (butuh 10 ms), P2 (4 ms), P3 (7 ms) dijadwalkan dengan Round-Robin q = 4 ms pada cincin [P1, P2, P3]. Putaran 1: P1 jalan 4 ms (sisa 6 ms, rotate ke belakang); P2 jalan 4 ms (sisa 0 ms, hapus dari cincin dalam O(1)); P3 jalan 4 ms (sisa 3 ms, rotate). Tersisa [P1, P3]. Putaran 2: P1 jalan 4 ms (sisa 2 ms, rotate); P3 jalan 3 ms (sisa 0 ms, hapus). Putaran 3: P1 jalan 2 ms (selesai). Total pergantian konteks hanya 6 kali. Latihan: Apa yang terjadi jika nilai kuanta waktu q ditetapkan terlalu kecil (misal q = 0,1 ms padahal biaya context switch 0,05 ms) atau terlalu besar (q = 10 detik)?</p>
+<p>Tiga proses P1 (butuh 10 ms), P2 (4 ms), P3 (7 ms) dijadwalkan dengan Round-Robin q = 4 ms pada cincin [P1, P2, P3]. Putaran 1: P1 jalan 4 ms (sisa 6 ms, rotate ke belakang); P2 jalan 4 ms (sisa 0 ms, hapus dari cincin dalam O(1)); P3 jalan 4 ms (sisa 3 ms, rotate). Tersisa [P1, P3]. Putaran 2: P1 jalan 4 ms (sisa 2 ms, rotate); P3 jalan 3 ms (sisa 0 ms, hapus). Putaran 3: P1 jalan 2 ms (selesai). Total terjadi 6 irisan eksekusi (5 kali pergantian konteks antar-proses). Latihan: Apa yang terjadi jika nilai kuanta waktu q ditetapkan terlalu kecil (misal q = 0,1 ms padahal biaya context switch 0,05 ms) atau terlalu besar (q = 10 detik)?</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 6 mengenai Circular Linked List; implementasi penjadwal proses OS lengkap di tingkat kernel di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -684,7 +684,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Unrolled Linked List; struktur pohon B-Tree untuk indeks cakram dibahas di buku basis data.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan keunggulan Array Bab 2 dan Linked List Bab 4, serta menjadi fondasi Gap/Rope di Bab 16.A. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2–§10.3.</p>
+<p>Menggabungkan keunggulan Array Bab 2 dan Linked List Bab 4, serta menjadi fondasi Gap/Rope di Bab 16.A. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih kapasitas blok K terlalu besar (misal K = 10.000) sehingga penyisipan lokal kehilangan keunggulannya karena menggeser ribuan elemen.</p>
 </details>
@@ -701,11 +701,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Sifat identitas XOR: A ⊕ A = 0 dan A ⊕ 0 = A. Dari simpul prev dan curr, alamat penerus ialah next = prev ⊕ curr.link; arah sebaliknya ialah prev = next ⊕ curr.link.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan tiga simpul beralamat desimal A = 100, B = 200, C = 300 (NULL = 0). Nilai link tersimpan: A.link = 0 ⊕ 200 = 200; B.link = 100 ⊕ 300 = 392; C.link = 200 ⊕ 0 = 200. Saat berjalan maju dari A ke B (prev = 100, curr = 200), hitung penerus B: next = 100 ⊕ B.link = 100 ⊕ 392 = 300 (alamat C!). Total pointer per simpul berkurang dari 16 byte menjadi 8 byte (hemat 50% porsi pointer). Latihan: Mengapa pemakaian XOR Linked List dilarang pada bahasa ber-Garbage Collector seperti Java atau Go?</p>
+<p>Misalkan tiga simpul beralamat desimal A = 100, B = 200, C = 300 (NULL = 0). Nilai link tersimpan: A.link = 0 ⊕ 200 = 200; B.link = 100 ⊕ 300 = 328; C.link = 200 ⊕ 0 = 200. Saat berjalan maju dari A ke B (prev = 100, curr = 200), hitung penerus B: next = 100 ⊕ B.link = 100 ⊕ 328 = 300 (alamat C!). Total pointer per simpul berkurang dari 16 byte menjadi 8 byte (hemat 50% porsi pointer). Latihan: Mengapa pemakaian XOR Linked List dilarang pada bahasa ber-Garbage Collector seperti Java atau Go?</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas teknik kompresi alamat XOR Linked List untuk sistem C/C++ tertanam; tidak dipakai di aplikasi umum.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi variasi lanjutan dari Doubly Linked List Bab 5.A dan terkait dengan manajemen memori Bab 13. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2–§10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
+<p>Menjadi variasi lanjutan dari Doubly Linked List Bab 5.A dan terkait dengan manajemen memori Bab 13. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 3rd Ed. (2009) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menghapus sebuah simpul pada XOR Linked List hanya dengan menerima satu pointer simpul tengah tanpa mengetahui alamat salah satu tetangganya.</p>
 </details>
@@ -737,7 +737,7 @@
 <h4>Tujuan</h4>
 <p>Membangun Cursor-Based Linked List memakai dua larik paralel (data[] dan next[]) serta tumpukan Free List untuk manajemen slot kosong.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Representasi Multiple-Array (Cormen §10.3): indeks integer menggantikan pointer memori fisik (nilai -1 berarti NULL)</li><li>Free List: senarai tertaut khusus yang merangkai semua indeks slot kosong agar alokasi dan pembebasan berjalan O(1)</li><li>Keunggulan: nol fragmentasi heap, seluruh simpul berdampingan di blok array tunggal (ramah cache)</li></ul>
+<ul><li>Representasi Multiple-Array (Cormen 3rd Ed. §10.3): indeks integer menggantikan pointer memori fisik (nilai -1 berarti NULL)</li><li>Free List: senarai tertaut khusus yang merangkai semua indeks slot kosong agar alokasi dan pembebasan berjalan O(1)</li><li>Keunggulan: nol fragmentasi heap, seluruh simpul berdampingan di blok array tunggal (ramah cache)</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Cursor-Based Linked List ialah simulasi senarai berantai di atas larik statik di mana tautan antar-simpul direpresentasikan oleh indeks integer larik dan slot kosong dikelola oleh Free List.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -745,9 +745,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah sistem tertanam mengalokasikan larik data[5] dan next[5], dengan free_head = 0 dan next awal = [1, 2, 3, 4, -1] (semua slot bebas). Alokasi 2 simpul untuk nilai 50 dan 80 mengambil indeks 0 dan 1 (free_head menjadi 2) dengan head = 0, next[0] = 1, next[1] = -1. Saat simpul di indeks 0 dihapus, ia dikembalikan ke Free List: next[0] = 2 dan free_head = 0, sehingga bebas dipakai lagi tanpa memanggil malloc/free. Latihan: Hitung penghematan memori Cursor-Based List berkapasitas maksimal 50.000 simpul int32 apabila next[] cukup memakai tipe uint16_t (2 byte) alih-alih pointer 64-bit (8 byte).</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas representasi array untuk objek tertaut (Cormen §10.3); Memory Pool/Slab Allocator umum dibahas di Bab 13.C.</p>
+<p>Membahas representasi array untuk objek tertaut (Cormen 3rd Ed. §10.3); Memory Pool/Slab Allocator umum dibahas di Bab 13.C.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi teknik dasar bagi Memory Pool Bab 13.C dan lingkungan sistem tanpa heap. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.</p>
+<p>Menjadi teknik dasar bagi Memory Pool Bab 13.C dan lingkungan sistem tanpa heap. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 3rd Ed. (2009) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menandai slot kosong dengan memindai seluruh larik secara linear O(n) setiap kali ingin mengalokasikan simpul baru alih-alih memakai Free List O(1).</p>
 </details>
@@ -768,7 +768,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perbandingan Intrusive vs. Non-Intrusive di tingkat struktur data; makro spesifik C preprocessor Kernel Linux tidak ditulis lengkap.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 7 varian lanjutan dan melengkapi studi kasus penjadwal OS Bab 6.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2–§10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.</p>
+<p>Menutup Bab 7 varian lanjutan dan melengkapi studi kasus penjadwal OS Bab 6.E. Sumber: Robert Love, Linux Kernel Development, 3rd Ed. (2010) Bab 6; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira container_of memakan waktu pencarian linear padahal offsetof dihitung pada saat kompilasi (konstan 0 ns di runtime).</p>
 </details>
@@ -1014,7 +1014,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas indeks melingkar satu produsen dan satu konsumen berurutan; sinkronisasi multi-utas dibahas pada subbab 10.E.</p>
 <h4>Keterkaitan</h4>
-<p>Menuntaskan masalah false overflow dari Bab 9.A dan menjadi dasar Deque sirkular pada Bab 11.B. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1.</p>
+<p>Menuntaskan masalah false overflow dari Bab 9.B dan menjadi dasar Deque sirkular pada Bab 11.B. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis (idx - 1) % N saat bergerak mundur di bahasa C/C++ atau Java yang menghasilkan nilai negatif ketika idx = 0, memicu akses indeks di luar batas.</p>
 </details>
@@ -1098,7 +1098,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada model tepat 1 produsen dan 1 konsumen; model MPMC dengan CAS ABA tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan masking Bab 10.C dengan kesadaran cache line Bab 15.B serta dibandingkan dengan antrean terblokir Bab 16.C. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.1.</p>
+<p>Menggabungkan masking Bab 10.C dengan kesadaran cache line Bab 15.B serta dibandingkan dengan antrean terblokir Bab 16.C. Sumber: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming, 2nd Ed. (2020) §3 &amp; §10; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019) §5.3 &amp; §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Meletakkan head dan tail bersebelahan dalam struct yang sama sehingga memicu false sharing antar-inti CPU, atau memakai relaxed ordering yang menyebabkan konsumen membaca data mentah.</p>
 </details>
@@ -1225,11 +1225,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk masukan berurutan 1, 2, ..., n, Queue menghasilkan tepat 1 permutasi (identitas), Stack menghasilkan bilangan Catalan C_n = (1/(n+1)) * C(2n, n), sedangkan Input/Output-Restricted Deque menghasilkan lebih banyak permutasi tetapi masih melarang pola tertentu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan masukan berurutan [1, 2, 3] ke Input-Restricted Deque (sisip hanya di belakang): kita bisa memperoleh keluaran [2, 3, 1] dengan langkah push_back(1), push_back(2), pop_front()-&gt;2? Tunggu: setelah push_back(1), push_back(2) isi=[1,2]; pop_back()-&gt;2; push_back(3) isi=[1,3]; pop_back()-&gt;3; pop_front()-&gt;1! Keluaran [2, 3, 1] berhasil, padahal Queue maupun Stack tak bisa menghasilkan [3, 1, 2] untuk Stack (bisa via Deque: push 1,2,3 -&gt; pop_back 3 -&gt; pop_front 1 -&gt; pop_front 2). Latihan: Mengapa urutan [3, 1, 2] dari masukan [1, 2, 3] tidak mungkin dihasilkan oleh Stack, tetapi mudah dihasilkan oleh Input-Restricted Deque?</p>
+<p>Dari masukan berurutan [1, 2, 3], Input-Restricted Deque (sisip hanya di belakang) dapat menghasilkan keluaran [3, 1, 2] melalui langkah push_back(1), push_back(2), push_back(3) -&gt; [1, 2, 3], lalu pop_back() -&gt; 3, pop_front() -&gt; 1, dan pop_front() -&gt; 2. Sebaliknya, baik Queue maupun Stack tidak dapat menghasilkan [3, 1, 2] (pada Stack, mengeluarkan 3 pertama memaksa 2 keluar sebelum 1). Latihan: Mengapa urutan [3, 1, 2] dari masukan [1, 2, 3] tidak mungkin dihasilkan oleh Stack, tetapi mudah dihasilkan oleh Input-Restricted Deque?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada semantik pembatasan ujung dan simulasi linear; teori enumerasi permutasi Schröder tingkat lanjut di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan konsep Stack Bab 8, Queue Bab 9, dan Deque Bab 11.A, serta mengantar pola Work-Stealing pada Bab 12.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.3.</p>
+<p>Menyatukan konsep Stack Bab 8, Queue Bab 9, dan Deque Bab 11.A, serta mengantar pola Work-Stealing pada Bab 12.E. Sumber: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming, 2nd Ed. (2020) §16; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019) §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan antarmuka Deque penuh secara langsung tanpa membungkusnya dengan adaptor Stack/Queue ketika aturan bisnis sebenarnya hanya mengizinkan satu arah.</p>
 </details>
@@ -1274,9 +1274,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk n = 1.000.000 elemen dan K = 50.000: pendekatan naif melakukan 1.000.000 × 50.000 = 5 × 10^10 perbandingan (~50 detik). Monotonic Deque melakukan maksimal 1.000.000 push + 1.000.000 pop = 2 × 10^6 operasi (~3 milidetik), lebih cepat &gt;10.000×. Latihan: Berikan contoh array berukuran n = 6 di mana satu iterasi tunggal melakukan 5 kali pop_back, namun total pop di seluruh array tetap &lt;= 6!</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas pembuktian agregat dan metode potensial sederhana untuk Monotonic Deque; teorema amortisasi umum dibahas di Bab 3.B.</p>
+<p>Membahas pembuktian agregat dan metode potensial sederhana untuk Monotonic Deque; teorema amortisasi umum dibahas di Bab 3.C.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan metode analisis amortisasi Bab 3.B pada algoritma Bab 12.A. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §16.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.4.</p>
+<p>Menerapkan metode analisis amortisasi Bab 3.C pada algoritma Bab 12.A. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §16.1; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira kompleksitas menjadi O(n * K) hanya karena melihat blok while bersarang di dalam loop for tanpa mengecek masa hidup setiap elemen.</p>
 </details>
@@ -1297,7 +1297,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada panjang terpendek dengan jumlah &gt;= K pada bilangan bulat bertanda; masalah DP berjarak jendela dibahas di buku pemrograman dinamis.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Prefix Sum Bab 2.D dengan Monotonic Deque Bab 12.A–B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.2.</p>
+<p>Menggabungkan Prefix Sum Bab 2.E dengan Monotonic Deque Bab 12.A–B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai Two Pointers biasa [L, R] pada array yang berisi nilai negatif lalu menggeser L terlalu dini saat melihat jumlah turun sementara.</p>
 </details>
@@ -1318,7 +1318,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas kecocokan simetri dua ujung; algoritma Manacher atau suffix array untuk palindrom terpanjang di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Membandingkan pendekatan Deque Bab 11.A dengan Two Pointers pada array statik Bab 2.C. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
+<p>Membandingkan pendekatan Deque Bab 11.A dengan Two Pointers pada array statik Bab 2.D. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa kondisi berhenti size() &gt; 1 (malah menulis !dq.is_empty()), sehingga ketika panjang string ganjil sisa 1 karakter tengah memanggil pop_front() dan pop_back() secara bersamaan memicu error.</p>
 </details>
@@ -1365,7 +1365,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada model memori proses user-space; manajemen memori virtual kernel OS tidak dibahas rinci.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan model memori Bab 1.B dan mendasari analisis overhead alokator Bab 13.B. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3.</p>
+<p>Melanjutkan model memori Bab 1.B dan mendasari analisis overhead alokator Bab 13.B. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §9.9; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalokasikan array jutaan elemen di stack atau memanggil malloc berulang kali di dalam loop ketat padahal ukuran buffer sudah diketahui.</p>
 </details>
@@ -1386,7 +1386,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas alokator heap umum; algoritma internal glibc ptmalloc atau jemalloc tidak dibedah.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi motivasi utama penggunaan Memory Pool Bab 13.C dan dasar perbandingan empiris Bab 15.C. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
+<p>Menjadi motivasi utama penggunaan Memory Pool Bab 13.C dan dasar perbandingan empiris Bab 15.C. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §9.9; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung kebutuhan memori Linked List hanya dari sizeof(data) + sizeof(pointer) tanpa memasukkan header alokator dan padding alignment.</p>
 </details>
@@ -1407,7 +1407,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pool ukuran simpul tetap untuk struktur linear; alokator serbaguna multi-ukuran di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengimplementasikan gagasan Cursor-Based List Bab 7.D untuk mengatasi masalah Bab 13.B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
+<p>Mengimplementasikan gagasan Cursor-Based List Bab 7.D untuk mengatasi masalah Bab 13.B. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 3rd Ed. (2009) §10.3; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Tetap menyimpan pointer mentah ke slot arena setelah arena di-reset, yang diam-diam menimpa data baru di lokasi yang sama.</p>
 </details>
@@ -1428,7 +1428,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kesalahan logika pointer pada bahasa manual seperti C/C++; teknik eksploitasi keamanan siber tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi operasi hapus Bab 4–5 dan mengantar solusi kepemilikan otomatis pada Bab 13.E. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2.</p>
+<p>Melengkapi operasi hapus Bab 4–5 dan mengantar solusi kepemilikan otomatis pada Bab 13.E. Sumber: Bjarne Stroustrup, The C++ Programming Language, 4th Ed. (2013) §5.2 &amp; §13.1; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis free(node) terlebih dahulu baru membaca node-&gt;next di baris berikutnya.</p>
 </details>
@@ -1449,7 +1449,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pola kepemilikan tingkat aplikasi; algoritma internal generational GC atau borrow checker lanjutan di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menjawab masalah keamanan pointer Bab 13.D dan terhubung dengan struktur persisten imutabel Bab 17. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.3.</p>
+<p>Menjawab masalah keamanan pointer Bab 13.D dan terhubung dengan struktur persisten imutabel Bab 17. Sumber: Bjarne Stroustrup, The C++ Programming Language, 4th Ed. (2013) §13.1 &amp; §34.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membuat Doubly Linked List dengan shared_ptr dua arah sehingga terbentuk siklus kepemilikan yang membocorkan seluruh daftar.</p>
 </details>
@@ -1585,7 +1585,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada dampak latensi hierarki cache pada struktur linear; arsitektur pipeline CPU mendalam di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengoreksi pemahaman naif notasi Big-O dari Bab 1.C dan menjadi pengantar mekanisme cache line Bab 15.B. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §3.1.</p>
+<p>Mengoreksi pemahaman naif notasi Big-O dari Bab 1.D dan menjadi pengantar mekanisme cache line Bab 15.B. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §6.2–§6.5; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih Linked List secara otomatis hanya karena melihat tabel Big-O menuliskan O(1) untuk sisip tengah, tanpa menghitung biaya O(n) penelusuran mencari posisinya.</p>
 </details>
@@ -1606,12 +1606,12 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas CPU x86-64/ARM64 umum dengan ukuran cache line 64 byte; cache koherensi multi-soket NUMA di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan secara fisik mengapa Unrolled Linked List Bab 7.A dan Chunked Deque Bab 11.D jauh lebih cepat daripada Linked List biasa. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.1.</p>
+<p>Menjelaskan secara fisik mengapa Unrolled Linked List Bab 7.A dan Chunked Deque Bab 11.D jauh lebih cepat daripada Linked List biasa. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §6.2–§6.5; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan tata letak memori dan menganggap dua loop while dengan jumlah iterasi N yang sama akan selesai dalam durasi waktu yang sama.</p>
 </details>
 <details>
-<summary><h3>C. Perbandingan Overhead Memori Nyata: Payload, Padding Struktur, dan Metadata Alokator</h3></summary>
+<summary><h3>C. Titik Impas Overhead Memori Nyata: Cadangan Dynamic Array vs. Simpul Linked List</h3></summary>
 <p><strong>Catatan:</strong> Menghitung jejak memori total secara jujur agar arsitek sistem tidak terkecoh oleh estimasi teoretis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -1627,7 +1627,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perhitungan memori struktur dasar di arsitektur 64-bit; teknik kompresi pointer (pointer compression) JVM tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi analisis fragmentasi Bab 13.B dan menyempurnakan pilihan struktur pada Bab 15.D. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2.</p>
+<p>Melengkapi analisis fragmentasi Bab 13.B dan menyempurnakan pilihan struktur pada Bab 15.D. Sumber: Randal E. Bryant &amp; David R. O'Hallaron, Computer Systems: A Programmer's Perspective, 3rd Ed. (2016) §9.9; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpan struct berukuran beberapa kilobyte langsung di dalam std::vector lalu membiarkannya melakukan relokasi penyalinan besar-besaran alih-alih menyimpan array pointer atau Linked List.</p>
 </details>
@@ -1669,7 +1669,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas metodologi eksperimen perangkat lunak; penggunaan profiler hardware spesifik seperti perf atau VTune di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 15 dengan alat verifikasi empiris bagi semua klaim kinerja Bab 15.A–D. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.4.</p>
+<p>Menutup Bab 15 dengan alat verifikasi empiris bagi semua klaim kinerja Bab 15.A–D. Sumber: Brendan Gregg, Systems Performance, 2nd Ed. (2020) Bab 12; Scott Oaks, Java Performance, 2nd Ed. (2020) Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan hasil benchmark mode Debug (-O0) tanpa optimasi kompiler atau lupa mengacak memori Linked List sebelum mengukur cache miss.</p>
 </details>
@@ -1695,13 +1695,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas Gap Buffer dan konsep Rope blok-array linear; Rope berbasis pohon seimbang penuh dibahas di buku struktur pohon.</p>
 <h4>Keterkaitan</h4>
-<p>Mengadaptasi Dynamic Array Bab 3 dan Chunked Array Bab 11.D untuk penyuntingan teks. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.1; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §7.2.</p>
+<p>Mengadaptasi Dynamic Array Bab 3 dan Chunked Array Bab 11.D untuk penyuntingan teks. Sumber: Charles Crowley, 'Data Structures for Text Sequences' (1998); Hans-J. Boehm dkk., 'Ropes: an Alternative to Strings', Software: Practice and Experience (1995).</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan satu array string tanpa gap sehingga setiap ketikan di awal file 10 MB menggeser 10 juta byte.</p>
 </details>
 <details>
 <summary><h3>B. Double Buffering dan Triple Buffering dalam Rendering Grafis dan I/O Disk</h3></summary>
-<p><strong>Catatan:</strong> Mencegah tampilan robek (screen tearing) dan kemacetan baca-tulis melalui pertukaran pointer buffer.</p>
+<p><strong>Catatan:</strong> Mencegah screen tearing dan kemacetan baca-tulis melalui pertukaran pointer buffer.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menjelaskan siklus pertukaran front/back buffer pada Double dan Triple Buffering.</p>
@@ -1716,13 +1716,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola antrean 2–3 slot array statik; API driver grafis spesifik seperti Vulkan/DirectX di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Merupakan kasus khusus Ring Buffer berkapasitas N = 2 dan N = 3 dari Bab 10. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.1.</p>
+<p>Merupakan kasus khusus Ring Buffer berkapasitas N = 2 dan N = 3 dari Bab 10. Sumber: Bryant &amp; O'Hallaron, CS:APP, 3rd Ed. (2016) §6.2; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar langsung ke front buffer yang sedang dipindai monitor, menyebabkan separuh atas menampilkan frame lama dan separuh bawah frame baru.</p>
 </details>
 <details>
 <summary><h3>C. Bounded Blocking Queue Sederhana sebagai Penyangga Produsen–Konsumen</h3></summary>
-<p><strong>Catatan:</strong> Menggabungkan Circular Buffer dengan mekanisme tunggu-bangun untuk menerapkan tekanan balik (backpressure).</p>
+<p><strong>Catatan:</strong> Menggabungkan Circular Buffer dengan mekanisme tunggu-bangun untuk menerapkan backpressure.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu merancang logika Bounded Blocking Queue dengan kondisi not_full dan not_empty.</p>
@@ -1737,13 +1737,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas antrean terikat lokal satu proses; antrean terdistribusi lintas jaringan (Kafka/RabbitMQ) di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menambahkan sinkronisasi kondisi pada Circular Buffer Bab 10.A–B. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1.</p>
+<p>Menambahkan sinkronisasi kondisi pada Circular Buffer Bab 10.A–B. Sumber: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming, 2nd Ed. (2020) §10; Anthony Williams, C++ Concurrency in Action, 2nd Ed. (2019) §4.1 &amp; §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan busy-waiting (while(full){}) yang membakar 100% CPU atau membiarkan antrean tumbuh tanpa batas hingga server kehabisan memori.</p>
 </details>
 <details>
 <summary><h3>D. Sliding-Window Rate Limiter Menggunakan Queue / Deque Berbasis Timestamp</h3></summary>
-<p><strong>Catatan:</strong> Membatasi jumlah permintaan API per pengguna dalam rentang waktu T detik terakhir secara akurat.</p>
+<p><strong>Catatan:</strong> Membatasi jumlah permintaan API per pengguna dalam rentang waktu T detik terakhir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mengimplementasikan Sliding Window Log Rate Limiter menggunakan Queue/Deque timestamp.</p>
@@ -1758,13 +1758,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pembatas laju log jendela geser satu simpul; token bucket terdistribusi berbasis Redis di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan pola jendela geser Bab 12 dan Queue Bab 9 untuk keandalan layanan web. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.2.</p>
+<p>Mengaplikasikan pola jendela geser Bab 12 dan Queue Bab 9 untuk keandalan layanan web. Sumber: Alex Xu, System Design Interview, Vol. 1 (2020) Bab 4; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan penghitung jendela tetap (fixed window) per menit yang mengizinkan lonjakan 2×L permintaan di perbatasan detik 59 dan detik 01.</p>
 </details>
 <details>
 <summary><h3>E. Manajemen State Undo/Redo Multi-Level Berbasis Dual-Stack atau Circular History</h3></summary>
-<p><strong>Catatan:</strong> Merancang riwayat pembatalan dan pengulangan aksi yang konsisten dengan batas memori aman.</p>
+<p><strong>Catatan:</strong> Merancang riwayat pembatalan dan pengulangan aksi secara konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mengimplementasikan mesin Undo/Redo memakai Dual-Stack maupun Bounded Deque.</p>
@@ -1779,7 +1779,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola Dual-Stack dan Bounded Deque untuk riwayat linear; riwayat bercabang (undo tree) di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup aplikasi sistem Bab 16 dengan memadukan Stack Bab 8 dan Overwriting/Bounded Deque Bab 10.D &amp; 11. Sumber: Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.1 &amp; §6.3.</p>
+<p>Menutup aplikasi sistem Bab 16 dengan memadukan Stack Bab 8 dan Overwriting/Bounded Deque Bab 10.D &amp; 11. Sumber: Sedgewick &amp; Wayne, Algorithms, 4th Ed. (2011) §1.3; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §6.1 &amp; §6.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengosongkan redo_stack saat pengguna melakukan aksi baru setelah undo, sehingga tombol Redo memunculkan kembali aksi dari cabang waktu lama.</p>
 </details>
@@ -1790,7 +1790,7 @@
 <p><strong>Catatan:</strong> Mempelajari bagaimana struktur linear imutabel mempertahankan versi historisnya secara efisien tanpa menyalin seluruh data.</p>
 <details>
 <summary><h3>A. Konsep Imutabilitas &amp; Structural Sharing pada Cons-List (Singly Linked List Fungsional)</h3></summary>
-<p><strong>Catatan:</strong> Menciptakan versi baru dari sebuah daftar berantai tanpa merusak referensi versi sebelumnya.</p>
+<p><strong>Catatan:</strong> Menciptakan versi baru daftar berantai tanpa merusak referensi versi lama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menggambarkan berbagi struktural pada Cons-List saat melakukan operasi prepend dan tail.</p>
@@ -1805,13 +1805,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas struktur persisten parsial dan penuh pada daftar linear; persistent segment tree atau RRB-tree di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengadaptasi Singly Linked List Bab 4 dengan prinsip keamanan kepemilikan Bab 13.E. Sumber: Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2.</p>
+<p>Mengadaptasi Singly Linked List Bab 4 dengan prinsip keamanan kepemilikan Bab 13.E. Sumber: Chris Okasaki, Purely Functional Data Structures (1998) §2; Sedgewick &amp; Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira bahwa menyalin seluruh array setiap kali berubah adalah satu-satunya cara membuat struktur data bersifat imutabel.</p>
 </details>
 <details>
 <summary><h3>B. Operasi Kepala O(1) vs. Ekor O(n) pada Persistent Linked List dan Peran Garbage Collector</h3></summary>
-<p><strong>Catatan:</strong> Memahami asimetri biaya ujung depan dan belakang serta daur ulang simpul versi lama yang tak lagi dirujuk.</p>
+<p><strong>Catatan:</strong> Memahami asimetri biaya ujung depan dan belakang serta daur ulang simpul lama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menghitung jumlah simpul baru yang dialokasikan saat memodifikasi elemen ke-k pada Persistent Linked List.</p>
@@ -1826,13 +1826,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada Cons-List sederhana; teknik Chunked Persistent Vector (bit-partitioned trie) di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan batas efisiensi Bab 17.A dan memotivasi desain Persistent Queue dua-daftar pada Bab 17.C. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2.</p>
+<p>Menjelaskan batas efisiensi Bab 17.A dan memotivasi desain Persistent Queue dua-daftar pada Bab 17.C. Sumber: Chris Okasaki, Purely Functional Data Structures (1998) §2; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §3.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan pembaruan di ujung belakang Cons-List imutabel di dalam loop N kali sehingga kompleksitas membengkak diam-diam menjadi O(n^2).</p>
 </details>
 <details>
 <summary><h3>C. Persistent Stack dan Persistent Queue Menggunakan Dua Daftar (Front &amp; Rear)</h3></summary>
-<p><strong>Catatan:</strong> Mewujudkan antrean FIFO imutabel berkinerja amortisasi O(1) dengan membalik daftar belakang secara berkala.</p>
+<p><strong>Catatan:</strong> Mewujudkan antrean FIFO imutabel berkinerja amortisasi O(1) dengan dua daftar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mensimulasikan operasi enqueue dan dequeue pada Banker's Queue (Dua Daftar Imutabel).</p>
@@ -1847,13 +1847,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas versi dasar amortisasi dua-daftar; Real-Time Queue dengan evaluasi malas (lazy suspension) tingkat lanjut diringkas di Bab 17.D.</p>
 <h4>Keterkaitan</h4>
-<p>Mengadaptasi Two-Stack Queue Bab 9.D ke paradigma imutabel Bab 17.A–B. Sumber: Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.2.</p>
+<p>Mengadaptasi Two-Stack Queue Bab 9.D ke paradigma imutabel Bab 17.A–B. Sumber: Chris Okasaki, Purely Functional Data Structures (1998) §3 &amp; §5; Sedgewick &amp; Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Membalik daftar rear pada setiap panggilan enqueue sehingga biaya setiap sisipan melonjak menjadi O(n).</p>
 </details>
 <details>
 <summary><h3>D. Persistent Deque dan Trade-Off Ruang-Waktu Dibandingkan Versi Mutabel</h3></summary>
-<p><strong>Catatan:</strong> Memahami batas kinerja struktur persisten dan kapan kecepatan mutabel tetap tak tergantikan.</p>
+<p><strong>Catatan:</strong> Memahami batas kinerja struktur persisten dibanding struktur mutabel.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membandingkan biaya alokasi heap, lokalitas cache, dan keuntungan keamanan struktur persisten versus mutabel.</p>
@@ -1868,13 +1868,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas prinsip keseimbangan dua daftar dan trade-off praktis; finger tree atau catenable deque tingkat lanjut di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Membandingkan langsung efisiensi empiris Bab 15 dengan konsep persisten Bab 17.A–C. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.3.</p>
+<p>Membandingkan langsung efisiensi empiris Bab 15 dengan konsep persisten Bab 17.A–C. Sumber: Chris Okasaki, Purely Functional Data Structures (1998) §5; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §6.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai struktur imutabel di dalam loop komputasi numerik ketat (inner loop) yang tidak pernah membutuhkan riwayat versi atau pembacaan paralel.</p>
 </details>
 <details>
 <summary><h3>E. Aplikasi Modern: Manajemen State UI, Time-Travel Debugging, dan Undo Tanpa Salin Penuh</h3></summary>
-<p><strong>Catatan:</strong> Melihat penerapan nyata struktur persisten imutabel pada kerangka kerja antarmuka pengguna modern.</p>
+<p><strong>Catatan:</strong> Menerapkan struktur persisten imutabel pada kerangka kerja UI modern.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menjelaskan bagaimana snapshot riwayat imutabel mempermudah perbandingan perubahan UI dan time-travel debugging.</p>
@@ -1889,7 +1889,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemanfaatan struktur linear imutabel di level aplikasi; detail rendering DOM spesifik framework di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan structural equality/reference equality Bab 14.C dan Undo/Redo Bab 16.E ke paradigma imutabel Bab 17. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
+<p>Menghubungkan structural equality/reference equality Bab 14.C dan Undo/Redo Bab 16.E ke paradigma imutabel Bab 17. Sumber: Chris Okasaki, Purely Functional Data Structures (1998) §2–§3; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §3.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memutasi array state secara langsung di tempat (in-place push/splice) pada aplikasi bergaya imutabel sehingga pengecekan old === new keliru menganggap data tidak berubah.</p>
 </details>
@@ -1900,7 +1900,7 @@
 <p><strong>Catatan:</strong> Mengonsolidasikan seluruh materi ke dalam daftar uji kasus tepi, teknik invariant testing, pola algoritmik, dan peta keputusan final.</p>
 <details>
 <summary><h3>A. Daftar Periksa Kasus Tepi (Edge-Case Checklist) Wajib untuk Struktur Data Linear</h3></summary>
-<p><strong>Catatan:</strong> Memastikan implementasi Array, Linked List, Stack, Queue, dan Deque kebal terhadap kondisi batas ekstrem.</p>
+<p><strong>Catatan:</strong> Memastikan implementasi struktur linear kebal terhadap kondisi batas ekstrem.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu memverifikasi implementasi struktur linear terhadap 6 kategori kasus tepi standar sebelum masuk produksi.</p>
@@ -1915,13 +1915,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kasus tepi struktur linear Buku 01; pengujian konkurensi formal model checking di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengumpulkan seluruh peringatan kesalahan umum dari Bab 2–17 ke dalam satu prosedur verifikasi praktis. Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §3.2–3.4.</p>
+<p>Mengumpulkan seluruh peringatan kesalahan umum dari Bab 2–17 ke dalam satu prosedur verifikasi praktis. Sumber: Steven S. Skiena, Algorithm Design Manual, 3rd Ed. (2020) §3.1.2; Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §3.2–3.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya menguji struktur data dengan contoh kasus normal berisi 4–5 elemen di tengah daftar dan melewatkan kasus N = 0 atau N = 1.</p>
 </details>
 <details>
 <summary><h3>B. Pengujian Berbasis Invarian &amp; Property-Based Testing terhadap Model Referensi</h3></summary>
-<p><strong>Catatan:</strong> Membuktikan kebenaran implementasi struktur data kompleks melalui ribuan operasi acak otomatis.</p>
+<p><strong>Catatan:</strong> Memverifikasi kebenaran struktur data melalui ribuan operasi acak otomatis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menulis fungsi check_invariants() dan oracle differential testing untuk memvalidasi struktur linear.</p>
@@ -1936,13 +1936,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pengujian unit dan property-based tingkat pengembang; pembuktian formal menggunakan Coq/Isabelle di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan deteksi siklus Bab 4.E dan kesetaraan struktural Bab 14.C untuk memvalidasi seluruh implementasi Bab 3–12. Sumber: Robert Sedgewick &amp; Kevin Wayne, Algorithms, 4th Ed. (2011) §1.3; Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.3.</p>
+<p>Memanfaatkan deteksi siklus Bab 4.E dan kesetaraan struktural Bab 14.C untuk memvalidasi seluruh implementasi Bab 3–12. Sumber: Koen Claessen &amp; John Hughes, 'QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs', ICFP (2000); Sedgewick &amp; Wayne, Algorithms, 4th Ed. (2011) §1.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya menulis 3–4 unit test statis buatan tangan yang sering melewatkan interaksi halus antara operasi wrap-around dan resize.</p>
 </details>
 <details>
 <summary><h3>C. Pola Gabung, Pisah, dan Partisi (Merge, Split, &amp; Partition) pada Linked List</h3></summary>
-<p><strong>Catatan:</strong> Menguasai manipulasi pointer tingkat menengah untuk menyusun ulang daftar berantai dalam O(1) ruang tambahan.</p>
+<p><strong>Catatan:</strong> Menyusun ulang daftar berantai dalam O(1) ruang tambahan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menggabungkan dua daftar terurut, membelah daftar menjadi dua di tengah, dan mempartisi daftar terhadap pivot.</p>
@@ -1957,13 +1957,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas operasi dasar gabung, pisah, dan partisi; algoritma Merge Sort penuh pada Linked List dibahas pada buku pengurutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan teknik Sentinel Bab 5.B dan Fast-Slow Pointer Bab 4.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2; Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
+<p>Menggabungkan teknik Sentinel Bab 5.B dan Fast-Slow Pointer Bab 4.E. Sumber: Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.2; Steven S. Skiena, Algorithm Design Manual, 3rd Ed. (2020) §3.1.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa memutus tautan next pada ujung akhir daftar hasil partisi sehingga simpul terakhir masih menunjuk kembali ke simpul sebelumnya dan membentuk siklus tak hingga.</p>
 </details>
 <details>
-<summary><h3>D. Merancang Struktur Data Gabungan O(1): Min-Stack, Max-Queue, dan AllOne</h3></summary>
-<p><strong>Catatan:</strong> Mengombinasikan beberapa struktur linear sederhana untuk memenuhi kendala kompleksitas O(1) multi-operasi.</p>
+<summary><h3>D. Merancang Struktur Data Gabungan O(1): Komposisi Max-Queue dan Min-Stack</h3></summary>
+<p><strong>Catatan:</strong> Mengombinasikan struktur linear untuk memenuhi kendala O(1) multi-operasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu merancang Max-Queue O(1) amortisasi menggunakan gabungan Queue dan Monotonic Decreasing Deque.</p>
@@ -1978,13 +1978,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada komposisi struktur linear murni; struktur gabungan dengan Hash Table (seperti LRU Cache penuh atau AllOne lengkap) dijelaskan lebih lanjut di Buku 02.</p>
 <h4>Keterkaitan</h4>
-<p>Mengintegrasikan Min-Stack Bab 8.E, Queue Bab 9, dan Monotonic Deque Bab 12.A–B. Sumber: Michael T. Goodrich dkk., Data Structures and Algorithms in Java, 6th Ed. (2014) §6.1–6.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1.</p>
+<p>Mengintegrasikan Min-Stack Bab 8.E, Queue Bab 9, dan Monotonic Deque Bab 12.A–B. Sumber: Michael T. Goodrich dkk., Data Structures &amp; Algorithms in Java, 6th Ed. (2014) §6.1–6.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Membuang elemen bernilai sama dari Monotonic Deque saat push sehingga ketika salah satunya keluar lewat pop(), elemen duplikat sisanya tidak lagi tercatat sebagai maksimum.</p>
 </details>
 <details>
 <summary><h3>E. Peta Keputusan Final &amp; Transisi Menuju Buku 02 (Hash Table, Set, &amp; Dictionary)</h3></summary>
-<p><strong>Catatan:</strong> Merangkum seluruh kekuatan dan batas struktur data linear sekaligus membuka jalan menuju akses berbasis kunci.</p>
+<p><strong>Catatan:</strong> Merangkum batas struktur linear dan membuka jalan menuju akses berbasis kunci.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu memilih struktur data linear yang tepat dari keseluruhan Buku 01 dan mengenali kapan pencarian O(n) menuntut Hash Table.</p>
@@ -1999,7 +1999,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup seluruh rangkaian 18 bab Buku 01 (Array, Linked List, dan Deque) dan mengarahkan ke Buku 02 dalam rumpun Struktur Data.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum Bab 1–18 Buku 01 dan menjadi jembatan langsung ke Buku 02 (Hash Table, Set, dan Dictionary) serta Buku 03 (Heap). Sumber: Steven S. Skiena, The Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1–10.2.</p>
+<p>Merangkum Bab 1–18 Buku 01 dan menjadi jembatan langsung ke Buku 02 (Hash Table, Set, dan Dictionary) serta Buku 03 (Heap). Sumber: Steven S. Skiena, Algorithm Design Manual, 3rd Ed. (2020) §3.1.3; Thomas H. Cormen dkk., Introduction to Algorithms, 4th Ed. (2022) §10.1–10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memaksakan pencarian linear O(n) di dalam Array atau Linked List untuk operasi lookup ribuan kali per detik padahal masalah tersebut menuntut struktur asosiatif O(1).</p>
 </details>
