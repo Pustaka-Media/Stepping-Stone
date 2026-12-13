@@ -497,7 +497,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung luas domain L(D), lalu tentukan nilai integran terkecil m dan terbesar M pada D, kemudian apit hasilnya dengan m · L(D) ≤ ∬_D f(r, θ) r dr dθ ≤ M · L(D), misalnya r² pada cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil π/2 untuk r² pada cakram satuan terletak antara 0 dan π, sehingga masuk akal. Latihan: periksa apakah hasil 12 masuk akal untuk integran r² pada cakram berjari-jari 2 (luas 4π). Kunci: karena 0 ≤ r² ≤ 4, nilainya harus di [0, 16π] ≈ [0, 50,27], dan nilai eksaknya 8π ≈ 25,13, sehingga 12 terlalu kecil (salah hitung).</p>
+  <p>Contoh: hasil π/2 untuk r² pada cakram satuan terletak antara 0 dan π, sehingga masuk akal. Latihan: periksa apakah hasil 60 masuk akal untuk integran r² pada cakram berjari-jari 2 (luas 4π). Kunci: karena 0 ≤ r² ≤ 4, nilainya wajib berada di selang apit [0·4π, 4·4π] = [0, 16π] ≈ [0, 50,27], sehingga 60 pasti salah karena melampaui batas atas 16π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; pemeriksaan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
@@ -2062,7 +2062,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya berukuran 3×3 dan hitung determinan ∂(x, y, z)/∂(ρ, φ, θ) = ρ² sin φ, lalu periksa hasilnya pada unsur volume ρ² sin φ dρ dφ dθ dengan volume bola, misalnya bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: determinan 3×3 peta bola x = ρ sin φ cos θ, y = ρ sin φ sin θ, z = ρ cos φ adalah ρ² sin φ, yang di titik (ρ, φ, θ) = (2, π/6, 0) bernilai 2² sin(π/6) = 2. Latihan: hitung nilai faktor Jacobian bola pada titik (3, π/3, π/4). Kunci: ρ² sin φ = 3² sin(π/3) = 9√3/2 ≈ 7,794.</p>
+  <p>Contoh: determinan 3×3 peta bola x = ρ sin φ cos θ, y = ρ sin φ sin θ, z = ρ cos φ adalah ρ² sin φ, yang di titik (ρ, θ, φ) = (2, 0, π/6) bernilai 2² sin(π/6) = 2. Latihan: hitung nilai faktor Jacobian bola pada titik (ρ, θ, φ) = (3, π/4, π/3). Kunci: dengan konvensi (ρ, θ, φ) sehingga φ = π/3, ρ² sin φ = 3² sin(π/3) = 9√3/2 ≈ 7,794.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan determinan baris demi baris; hasilnya diperiksa lewat volume bola.</p>
   <h4>Keterkaitan</h4>
@@ -2720,7 +2720,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai integral silinder Bab 6 dan volume Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.7; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai batas r sampai 9, padahal batas itu berasal dari z = 9 dan harus diakar.</p>
+  <p>Memakai batas r sampai 16, padahal batas itu berasal dari z = 16 dan harus diakar menjadi r = 4.</p>
 
   </details>
 
