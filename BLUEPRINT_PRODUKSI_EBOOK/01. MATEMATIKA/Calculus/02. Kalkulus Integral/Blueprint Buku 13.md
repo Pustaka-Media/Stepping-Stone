@@ -185,7 +185,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penilaian integral tak wajar; cara itu sudah dibahas pada Buku 12 Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 1 dan menjadi jembatan ke Buku 12. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.1. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.1.</p>
+<p>Menutup Bab 1 dan menjadi jembatan ke Buku 12. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.1. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung luas daerah tak terbatas dengan integral biasa, sehingga hasilnya tidak sah.</p>
 
@@ -308,7 +308,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: V = π∫ₐᵇ [f(x) − k]² dx untuk pemutaran terhadap garis mendatar y = k. Tentukan posisi kurva terhadap y = k, tulis R(x) = |f(x) − k|, kuadratkan, lalu integralkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: memutar y = √x pada [0, 4] terhadap y = −1 memberi volume 68π/3. Latihan: hitung volume untuk y = x² pada [0, 1] terhadap y = −2.</p>
+<p>Contoh: daerah yang dibatasi y = √x, y = −1, dan x = 4 pada [0, 4] diputar terhadap y = −1 memberi V = π∫₀⁴ (√x + 1)² dx = 68π/3. Latihan: hitung volume daerah antara y = x², y = −2, x = 0, dan x = 1 terhadap y = −2 (hasil = 83π/15).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemutaran terhadap garis yang memotong daerah; dibahas di Bab 4 Subbab F dan Bab 20 Subbab F.</p>
 <h4>Keterkaitan</h4>
@@ -372,7 +372,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas daerah dengan sisi yang hanya menyinggung sumbu di satu titik; bentuk itu tetap pejal.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 2 dan menjadi jembatan ke Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2.</p>
+<p>Menutup Bab 2 dan menjadi jembatan ke Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai rumus cakram pada daerah berlubang, sehingga volumenya terlalu besar.</p>
 
@@ -559,7 +559,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bentuk yang meruncing pada seluruh selang; bentuk itu menjadi kasus cakram.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 3 dan menjadi peringatan sebelum Bab 4 Subbab F. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2.</p>
+<p>Menutup Bab 3 dan menjadi peringatan sebelum Bab 4 Subbab F. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan titik tempat jari-jari dalam nol, sehingga bentuk benda yang dilaporkan tidak sesuai.</p>
 
@@ -654,7 +654,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: volume y = x² pada [0, 1] terhadap x = 2 adalah 5π/6. Latihan: hitung volume y = x pada [0, 1] terhadap x = 3.</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas garis putar yang memotong daerah; dibahas di Bab 10.</p>
+<p>Tidak membahas garis putar yang memotong daerah; dibahas di Subbab F dan Bab 20 Subbab F.</p>
 <h4>Keterkaitan</h4>
 <p>Memakai Subbab B untuk selimut pada garis putar x = k. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.3 Volumes by Cylindrical Shells. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.3 Volumes of Revolution: Cylindrical Shells.</p>
 <h4>Kesalahan umum</h4>
@@ -746,7 +746,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemecahan menjadi dua selimut berlawanan arah; bentuk itu jarang dan di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 4 dan menjadi pengingat bagi Bab 20 Subbab F. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.3.</p>
+<p>Menutup Bab 4 dan menjadi pengingat bagi Bab 20 Subbab F. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai rumus selimut pada daerah yang melintasi garis putar, sehingga sebagian volumenya terhitung dua kali.</p>
 
@@ -933,7 +933,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penampang yang luasnya nol di seluruh selang; bentuk itu berarti bendanya tidak ada.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2.</p>
+<p>Menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap luas penampang nol di satu ujung membuat volumenya tak wajar, sehingga rumusnya ditinggalkan.</p>
 
@@ -1090,7 +1090,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemilihan melalui perangkat lunak; pilihan tetap dibuat oleh perancang soal.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 6 dan menjadi jembatan ke Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2.</p>
+<p>Menutup Bab 6 dan menjadi jembatan ke Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih metode yang lebih rawan keliru hanya karena tampak lebih singkat pada awalnya.</p>
 
@@ -1277,7 +1277,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik sudut yang tak terhingga jumlahnya; bentuk itu di luar buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §8.1.</p>
+<p>Menutup Bab 7 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §8.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengintegralkan melewati titik sudut, sehingga turunan di titik itu dianggap ada padahal tidak.</p>
 
@@ -1464,7 +1464,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan batas melalui analisis simetri; cara itu menjadi pilihan yang lebih singkat.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4.</p>
+<p>Menutup Bab 8 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai batas 0 sampai 2π pada kurva yang menutup lebih awal, sehingga panjangnya terhitung dua kali.</p>
 
@@ -1651,7 +1651,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang hanya menyinggung sumbu di sepanjang selang; bentuk itu berarti jari-jarinya nol di seluruh selang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 9 dan menjadi jembatan ke Bab 10. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §8.2.</p>
+<p>Menutup Bab 9 dan menjadi jembatan ke Bab 10. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §8.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap jari-jari nol membuat rumusnya tidak berlaku, sehingga bagian permukaannya dilewati.</p>
 
@@ -1808,7 +1808,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemecahan lebih dari dua bagian; polanya sama dan diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.4.</p>
+<p>Menutup Bab 10 dan menjadi peringatan bagi Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu rumus untuk batas bercampur, sehingga sebagian daerah tidak terhitung.</p>
 
@@ -2367,7 +2367,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada y = 2x² dengan koefisien 2 berdimensi m⁻¹, mengganti x menjadi 2x tanpa mengubah koefisien menjadi 1 m⁻¹ membuat uji skala gagal; dengan skala seragam y/2 = (x/2)²·2, luas 0 ≤ x ≤ 1, 0 ≤ y ≤ 2x² = 2/3 naik 4 kali menjadi 8/3. Latihan: tentukan dimensi koefisien a pada y = ax³ (hasil = [L]⁻²).</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas pemeriksaan numerik secara rinci; cara itu sudah dibahas pada Bab 14.</p>
+<p>Tidak membahas pemeriksaan numerik secara rinci; cara itu akan dibahas pada Bab 14.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 13 menuju integrasi numerik. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.1–6.2. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.1–2.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2402,7 +2402,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek apakah integran geometri seperti √(1 + (f′)²) atau [e^{−x²}]² tidak memiliki antiturunan elementer; jika tidak ada, pilih aturan titik tengah, trapesium, atau Simpson.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: panjang busur y = sin x pada [0, π] menghasilkan integral eliptik ∫₀^π √(1 + cos²x) dx yang tak elementer, dengan nilai numerik ≈ 3,8202. Latihan: cek mengapa luas permukaan y = eˣ pada [0, 1] memakai numerik (integran 2πeˣ√(1 + e^{2x}) bisa disubstitusi, sedangkan panjang busur y = x³ menghasilkan √(1 + 9x⁴) yang tak elementer).</p>
+<p>Contoh: panjang busur y = sin x pada [0, π] menghasilkan integral eliptik ∫₀^π √(1 + cos²x) dx yang tak elementer, dengan nilai numerik ≈ 3,8202. Latihan: bandingkan mengapa luas permukaan y = eˣ pada [0, 1] dapat diselesaikan analitik dengan substitusi pada 2πeˣ√(1 + e^{2x}), sedangkan panjang busur y = x³ menghasilkan √(1 + 9x⁴) yang memerlukan metode numerik.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas integrasi numerik adaptif; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
 <h4>Keterkaitan</h4>
