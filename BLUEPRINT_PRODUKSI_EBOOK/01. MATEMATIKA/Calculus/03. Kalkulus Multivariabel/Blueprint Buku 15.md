@@ -14,7 +14,7 @@
 <p>Mampu menyebutkan oktan tempat sebuah titik berada.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penyusunan tiga sumbu x, y</li>
+<li>Penyusunan tiga sumbu x, y, dan z yang saling tegak lurus di titik asal</li>
 <li>Delapan oktan sebagai delapan kombinasi tanda koordinat</li>
 <li>Contoh titik (2, −3, 4) yang berada di oktan IV</li>
 </ul>
@@ -27,7 +27,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada ruang tiga dimensi berkoordinat real.</p>
 <h4>Keterkaitan</h4>
-<p>Dari garis bilangan Buku 01 Bab 1. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 ruang koordinat tiga dimensi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari garis bilangan Buku 01 Bab 1. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menukar urutan koordinat sehingga titik ditempatkan pada kedudukan yang salah, misalnya membaca (2, −3, 4) sebagai y = 2 dan x = −3.</p>
 </details>
@@ -36,15 +36,15 @@
 <p><strong>Catatan:</strong> Memeriksa pembacaan koordinat ruang dan proyeksi titik ke bidang koordinat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menempatkan sebuah titik di ruang dengan berjalan menurut urutan x, y.</p>
+<p>Mampu menempatkan titik di ruang menurut urutan x, y, lalu z.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Urutan berjalan: sejauh x ke arah sumbu x</li>
+<li>Urutan berjalan: sejauh x pada sumbu x, y sejajar sumbu y, lalu z sejajar sumbu z</li>
 <li>Bidang bantu xz, yz, dan xy sebagai pemeriksa letak</li>
-<li>Contoh titik (3, 2, 5) dan bayangannya pada bidang xy</li>
+<li>Contoh titik (3, 2, 5) dan proyeksinya pada bidang xy</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Menempatkan titik dilakukan berurutan: berjalan sejauh koordinat pertama.</p>
+<p>Menempatkan titik dilakukan berurutan: berjalan x pada sumbu x, y sejajar sumbu y, lalu z sejajar sumbu z.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Proyeksi bidang: bayangan P(x, y, z) pada bidang xy adalah (x, y, 0), pada xz adalah (x, 0, z), pada yz adalah (0, y, z). Prosedur: geser x sejajar sumbu x, y sejajar sumbu y, lalu z sejajar sumbu z.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -52,7 +52,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai gambar perspektif berskala.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.1 titik dalam ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan menjadi dasar Subbab C sampai E. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar titik dengan mengukur jarak miring pada gambar, sehingga letak titiknya tidak sesuai dengan koordinat yang ditulis.</p>
 </details>
@@ -77,7 +77,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai hasil kali titik sebagai alat bantu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan jarak bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 rumus jarak ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan jarak bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan selisih tanpa mengkuadratkannya, sehingga hasilnya bisa negatif atau terlalu kecil.</p>
 </details>
@@ -102,7 +102,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik pembagi dengan perbandingan selain 1 : 1.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan titik tengah bidang Buku 01 Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.1 titik tengah ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan titik tengah bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi jumlah dengan tiga, sehingga titik tengahnya bergeser ke dalam ruang dan jaraknya tidak lagi sama.</p>
 </details>
@@ -114,9 +114,9 @@
 <p>Mampu menuliskan persamaan bola dari pusat dan jari-jarinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bentuk baku (x − a)² + (y − b)² + (z − c)² = r²</li>
-<li>Pembacaan pusat dan jari-jari dari bentuk baku</li>
-<li>Contoh bola berpusat (1, −2, 3) berjari-jari 4</li>
+<li>Pusat (a, b, c) dan jari-jari r pada (x − a)² + (y − b)² + (z − c)² = r²</li>
+<li>Uji kedudukan titik terhadap r²</li>
+<li>Contoh bola berpusat (2, −1, 4) berjari-jari 3</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bola adalah himpunan titik yang berjarak sama dari satu titik pusat.</p>
@@ -127,7 +127,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bola sebagai permukaan berorientasi.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan menjadi dasar seluruh geometri permukaan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 persamaan bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan menjadi dasar seluruh geometri permukaan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis ruas kanan sebagai jari-jari, bukan kuadrat jari-jari, sehingga jari-jarinya tampak terlalu besar.</p>
 </details>
@@ -152,7 +152,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik pada bidang miring seperti x + y = 1.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan C serta menyiapkan Bab 13. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.1 bidang dan sumbu koordinat. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan C serta menyiapkan Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut titik (3, 4, 0) berada di sumbu x karena dua koordinat lainnya bukan nol pada posisi yang salah.</p>
 </details>
@@ -169,9 +169,9 @@
 <p>Mampu mengenali persamaan yang berbentuk bola dari kesamaan koefisien kuadrat ketiga peubah, lalu menyiapkan pelengkapan kuadratnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ciri koefisien x², y², dan z² yang sama</li>
-<li>Ketiadaan suku hasil kali xy, xz, dan yz</li>
-<li>Contoh x² + y² + z² − 2x + 4y − 6z − 2 = 0</li>
+<li>Mengelompokkan suku x, y, dan z sebelum melengkapkan kuadrat</li>
+<li>Menambah (k/2)² pada kedua ruas secara seimbang</li>
+<li>Contoh x² + y² + z² + 4x − 6y + 2z − 2 = 0 menjadi r = 4</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Persamaan bola selalu memuat kuadrat ketiga peubah dengan koefisien sama dan tanpa suku hasil kali.</p>
@@ -182,7 +182,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bola dalam ruang berdimensi lebih tinggi maupun bola dengan jari-jari nol; keduanya hanya disebut sebagai kasus tepi.</p>
 <h4>Keterkaitan</h4>
-<p>Dari persamaan bola Bab 1 Subbab E dan menjadi langkah pertama pelengkapan kuadrat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 bentuk umum bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari persamaan bola Bab 1 Subbab E dan menjadi langkah pertama pelengkapan kuadrat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap persamaan yang memuat tiga suku kuadrat sebagai bola tanpa memeriksa koefisiennya.</p>
 </details>
@@ -207,7 +207,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai cara matriks.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pelengkapan kuadrat bidang Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 pelengkapan kuadrat tiga peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pelengkapan kuadrat bidang Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menambahkan kuadrat pada ruas kiri tanpa menambahkannya pada ruas kanan, sehingga jari-jarinya keliru.</p>
 </details>
@@ -232,7 +232,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bola yang ruas kanannya negatif.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan menjadi pemeriksa seluruh hasil pelengkapan kuadrat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 pusat dan jari-jari bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan menjadi pemeriksa seluruh hasil pelengkapan kuadrat. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis pusat dengan tanda yang sama seperti di dalam kurung, sehingga tandanya terbalik.</p>
 </details>
@@ -244,20 +244,20 @@
 <p>Mampu menafsirkan persamaan bola sebagai himpunan titik berjarak sama.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tafsir jarak sebagai dasar persamaan</li>
-<li>Penyusunan persamaan dari uraian jarak yang diberikan</li>
-<li>Contoh titik yang berjarak 5 dari (2, 1, 0)</li>
+<li>Menentukan bola dari dua titik ujung diameter A dan B</li>
+<li>Pusat sebagai titik tengah M dan jari-jari r = ½ d(A, B)</li>
+<li>Contoh diameter berujung A(1, 2, 3) dan B(5, 6, 7)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Persamaan bola adalah pernyataan bahwa jarak setiap titik pada permukaan ke pusat sama dengan jari-jarinya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tempat kedudukan: d(P, C) = r ⇔ (x − a)² + (y − b)² + (z − c)² = r². Prosedur: tulis jarak (x, y, z) ke C(a, b, c) sama dengan r, lalu kuadratkan kedua ruas.</p>
+<p>Hitung pusat C = ((x₁+x₂)/2, (y₁+y₂)/2, (z₁+z₂)/2) dan r² = ¼[(x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²], lalu tulis (x − a)² + (y − b)² + (z − c)² = r².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: titik berjarak r = 5 dari C(2, 1, 0) memenuhi (x − 2)² + (y − 1)² + z² = 25, memuat (5, 5, 0) karena 3² + 4² + 0 = 25. Latihan: susun persamaan titik berjarak 3 dari (−1, 2, 4). Kunci: (x + 1)² + (y − 2)² + (z − 4)² = 9.</p>
+<p>Contoh: ujung diameter A(1, 2, 3) dan B(5, 6, 7) memberi pusat (3, 4, 5) dan r² = 4 + 4 + 4 = 12, sehingga (x − 3)² + (y − 4)² + (z − 5)² = 12. Latihan: susun bola berdiameter (0, 0, 2) ke (4, 2, 6). Kunci: (x − 2)² + (y − 1)² + (z − 4)² = 9.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tempat kedudukan dengan perbandingan jarak dua pusat berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan rumus jarak Bab 1 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 bola sebagai tempat kedudukan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan rumus jarak Bab 1 Subbab C. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengkuadratkan hanya salah satu ruas, sehingga persamaannya tidak lagi menyatakan jarak yang sama.</p>
 </details>
@@ -282,7 +282,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas volume maupun luas permukaan bola.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan pertidaksamaan Buku 01 Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 daerah di dalam bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan pertidaksamaan Buku 01 Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan kuadrat jarak dengan jari-jari, bukan dengan kuadrat jari-jari, sehingga batasnya bergeser.</p>
 </details>
@@ -307,7 +307,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bola berjari-jari imaginer.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan menutup seluruh rangkaian bola. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kasus tepi persamaan bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan menutup seluruh rangkaian bola. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menarik akar ruas kanan negatif lalu menuliskan jari-jari sebagai bilangan negatif, padahal jari-jari selalu tak negatif.</p>
 </details>
@@ -324,20 +324,20 @@
 <p>Mampu menghitung jarak dua titik ruang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kuadrat selisih tiga koordinat sebagai satu jumlah</li>
-<li>Penyederhanaan akar dengan memisahkan faktor kuadrat</li>
-<li>Contoh jarak (1, 1, 1) ke (3, 4, 5) yang bernilai √29</li>
+<li>Penyederhanaan bentuk akar jarak menjadi k√m</li>
+<li>Pemeriksaan ketaksamaan segitiga d(P, R) ≤ d(P, Q) + d(Q, R)</li>
+<li>Contoh jarak (0, 1, 2), (2, 3, 4), dan (3, 4, 5) dalam kelipatan √3</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Jarak dua titik adalah akar jumlah kuadrat selisih ketiga koordinatnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Penyederhanaan akar: √(k² · m) = k√m dengan k &gt; 0 dan m bebas kuadrat. Prosedur: jumlahkan kuadrat selisih koordinat, faktorkan kuadrat sempurna terbesar di dalam akar.</p>
+<p>Sederhanakan √(a²·m) = a√m lalu uji ketaksamaan segitiga d(P, R) ≤ d(P, Q) + d(Q, R) tanpa mengubah ke desimal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: jarak (1, 2, 0) ke (3, 6, 2) adalah √(4 + 16 + 4) = √24 = 2√6 ≈ 4,90. Latihan: hitung jarak (2, 1, 0) ke (4, 4, 4) dan sederhanakan. Kunci: √(4 + 9 + 16) = √29 ≈ 5,39 (sudah sederhana).</p>
+<p>Contoh: P(0, 1, 2), Q(2, 3, 4), R(3, 4, 5) memberi d(P, Q) = √12 = 2√3, d(Q, R) = √3, dan d(P, R) = √27 = 3√3 = 2√3 + √3 (segaris). Latihan: sederhanakan jarak (0, 0, 0) ke (2, 4, 4) dan ke (1, 2, 2). Kunci: 6 dan 3.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak titik ke kurva dalam ruang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari rumus jarak Bab 1 Subbab C dan penyederhanaan akar Buku 01 Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 jarak ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari rumus jarak Bab 1 Subbab C dan penyederhanaan akar Buku 01 Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan selisih koordinat lalu mengkuadratkan jumlahnya, sehingga hasilnya berbeda dari jumlah kuadrat.</p>
 </details>
@@ -349,20 +349,20 @@
 <p>Mampu menentukan titik tengah ruas garis ruang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rata-rata tiga pasang koordinat</li>
-<li>Pemeriksaan kesamaan dua jarak bagian</li>
-<li>Contoh titik tengah (2, 0, 4) dan (6, 2, 8)</li>
+<li>Titik tengah M dan rasio jarak bentuk akar d(P, M) = ½ d(P, Q)</li>
+<li>Penyederhanaan faktor akar pada verifikasi simetri dua ruas</li>
+<li>Contoh titik (1, −2, 3) dan (5, 2, 7) dengan d(P, Q) = 4√3</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Titik tengah ruas garis ruang adalah rata-rata koordinat kedua ujungnya.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji titik tengah: M = ½(P + Q) harus memenuhi d(P, M) = d(M, Q) = ½ d(P, Q). Prosedur: hitung M lalu cek kesamaan d(P, M) dan d(M, Q).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: titik tengah (1, −2, 3) dan (5, 2, 7) adalah M = (3, 0, 5), dengan d(P, M) = d(M, Q) = √(4 + 4 + 4) = 2√3. Latihan: tentukan titik tengah (0, 0, 0) dan (4, 6, 8) serta panjang separuh ruasnya. Kunci: M = (2, 3, 4), jarak = √29.</p>
+<p>Contoh: titik tengah (1, −2, 3) dan (5, 2, 7) adalah M = (3, 0, 5); d(P, Q) = √48 = 4√3 dan d(P, M) = √12 = 2√3 = ½ d(P, Q). Latihan: cari M dan d(P, M) untuk (0, 2, −1) dan (4, 6, 3). Kunci: M = (2, 4, 1), d(P, M) = √12 = 2√3.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik pembagi dengan perbandingan m : n.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan titik tengah Bab 1 Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.1 titik tengah dan pemeriksaan jarak. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan titik tengah Bab 1 Subbab D. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi dengan tiga karena ada tiga koordinat, padahal pembaginya tetap dua untuk titik tengah.</p>
 </details>
@@ -387,7 +387,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan berjarak tetap dari dua titik berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan persamaan bola Bab 1 Subbab E. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 jarak ke titik asal. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan persamaan bola Bab 1 Subbab E. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari pada ruas kanan tanpa dikuadratkan, sehingga permukaannya bukan bola berjari-jari yang dimaksud.</p>
 </details>
@@ -399,9 +399,9 @@
 <p>Mampu menaksir nilai jarak berbentuk akar sebelum menghitung tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengapitan akar oleh dua bilangan bulat berurutan</li>
-<li>Taksiran desimal satu tempat sebagai pemeriksa</li>
-<li>Contoh √29 yang terletak di antara 5 dan 6</li>
+<li>Menaksir nilai √m di antara dua bilangan bulat berurutan</li>
+<li>Membandingkan kuadrat titik uji dengan m</li>
+<li>Contoh √29 antara 5 dan 6 (25 &lt; 29 &lt; 36)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Nilai jarak berbentuk akar dapat ditaksir dengan mengapitnya di antara dua bilangan bulat berurutan.</p>
@@ -412,7 +412,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai kalkulator sebagai alat utama.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan penaksiran akar Buku 01 Bab 4. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 taksiran bentuk akar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan penaksiran akar Buku 01 Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima hasil akar yang berada di luar pengapitnya karena tidak memeriksa kisaran nilainya.</p>
 </details>
@@ -437,7 +437,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak pada bidang miring seperti x + y + z = 1.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan jarak bidang Buku 01 Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.1 jarak bidang sebagai kasus khusus. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan jarak bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai rumus bidang dua suku untuk titik yang tidak sebidang, sehingga salah satu selisih koordinat terlewat.</p>
 </details>
@@ -462,7 +462,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak bernilai negatif karena jarak selalu tak negatif.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan D serta menutup rangkaian jarak. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 bentuk jawaban jarak. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan D serta menutup rangkaian jarak. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membulatkan akar terlalu awal sehingga selisih hasil akhir melebihi ketelitian yang diminta.</p>
 </details>
@@ -492,7 +492,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas domain fungsi tiga peubah yang memerlukan gambar ruang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari domain fungsi satu peubah Buku 01 Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 domain fungsi dua peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari domain fungsi satu peubah Buku 01 Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan syarat penyebut sehingga domainnya ditulis sebagai seluruh bidang.</p>
 </details>
@@ -504,9 +504,9 @@
 <p>Mampu menggambar domain fungsi dua peubah sebagai daerah pada bidang xy.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Batas domain sebagai kurva pada bidang</li>
-<li>Garis penuh untuk batas</li>
-<li>Contoh domain 4 ≤ x² + y² ≤ 16</li>
+<li>Daerah terbuka (&lt;, &gt;) versus daerah tertutup (≤, ≥)</li>
+<li>Garis penuh untuk batas termuat dan garis putus-putus untuk batas tak termuat</li>
+<li>Contoh x² + y² &lt; 4 (batas putus-putus) vs x² + y² ≤ 4</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Domain fungsi dua peubah digambar sebagai daerah pada bidang xy.</p>
@@ -517,7 +517,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai perangkat lunak penggambar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pertidaksamaan Buku 01 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 gambar domain bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pertidaksamaan Buku 01 Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengarsir sisi yang salah karena tidak menguji satu titik contoh di dalam daerah.</p>
 </details>
@@ -542,7 +542,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gradien sebagai vektor tegak lurus kurva level.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan B serta menyiapkan Bab 17. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 kurva level. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A dan B serta menyiapkan Bab 17. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kurva level sebagai grafik fungsi, sehingga gambar bidang disalahartikan sebagai permukaan ruang.</p>
 </details>
@@ -567,7 +567,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fungsi yang tandanya berganti tanpa kurva nol.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan tabel tanda Buku 01 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 peta tanda fungsi dua peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan tabel tanda Buku 01 Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menguji satu titik saja lalu menyimpulkan tanda seluruh domain, padahal kurva nolnya membagi domain menjadi beberapa bagian.</p>
 </details>
@@ -592,7 +592,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas komposisi fungsi dua peubah secara mendalam.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan operasi fungsi Buku 01 Bab 13. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §12.1 domain gabungan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan operasi fungsi Buku 01 Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil gabungan domain sebagai ganti irisan, sehingga titik yang tidak terdefinisi pada salah satu fungsi ikut masuk.</p>
 </details>
@@ -617,7 +617,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas domain pada bilangan kompleks.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan menutup rangkaian domain. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 kasus domain tepi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A dan menutup rangkaian domain. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan domain seluruh bidang karena tidak memeriksa apakah syaratnya dapat dipenuhi bersama.</p>
 </details>
@@ -634,9 +634,9 @@
 <p>Mampu menyusun himpunan titik ruang dari rumus fungsi dua peubah.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pasangan (x, y) sebagai masukan dan z = f(x, y) sebagai ketinggian</li>
-<li>Tabel ketinggian pada beberapa titik domain</li>
-<li>Contoh f(x, y) = x² + y² pada (0, 0), (1, 0)</li>
+<li>Menyusun tabel pasangan (x, y) dan nilai z = f(x, y)</li>
+<li>Memetakan titik (x, y, z) ke ruang tiga dimensi</li>
+<li>Contoh f(x, y) = x² + y² pada (0, 0), (1, 0), dan (1, 1)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Grafik fungsi dua peubah adalah himpunan titik (x, y, f(x, y)) di ruang.</p>
@@ -647,7 +647,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang diberikan sebagai persamaan implisit.</p>
 <h4>Keterkaitan</h4>
-<p>Dari domain Bab 4 dan koordinat ruang Bab 1. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 grafik fungsi dua peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari domain Bab 4 dan koordinat ruang Bab 1. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menukar peran z dengan salah satu peubah bebas, sehingga permukaannya digambar pada arah yang salah.</p>
 </details>
@@ -672,7 +672,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai uji turunan untuk memastikan jenis titik ekstrem.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pelengkapan kuadrat Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 membaca ketinggian permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pelengkapan kuadrat Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan titik terendah dari koefisien tanpa membalik tandanya, sehingga titiknya bergeser arah.</p>
 </details>
@@ -684,20 +684,20 @@
 <p>Mampu memotong permukaan dengan bidang sejajar bidang koordinat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Potongan dengan bidang y = c</li>
-<li>Potongan dengan bidang x = c</li>
-<li>Contoh z = x² + y² yang dipotong y = 1</li>
+<li>Penampang fungsi non-kuadrik oleh bidang y = c dan x = c</li>
+<li>Membaca perubahan bentuk kurva potong saat peubah lain tetap</li>
+<li>Contoh penampang z = x²y pada y = 1 dan x = 2</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Memotong permukaan dengan bidang sejajar koordinat menghasilkan kurva bidang yang lebih mudah dibaca.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Penampang tegak: substitusi x = c ke z = f(x, y) memberi kurva z = f(c, y); y = c memberi z = f(x, c). Prosedur: bekukan satu peubah sebagai konstanta lalu identifikasi kurva 2D.</p>
+<p>Substitusikan y = c untuk memperoleh kurva z(x) pada bidang xz tergeser, atau x = c untuk memperoleh kurva z(y) pada bidang yz tergeser.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: z = 2x² + y² dipotong y = 1 memberi parabola z = 2x² + 1; dipotong x = 0 memberi parabola z = y². Latihan: potong z = 2x² + y² dengan y = 2. Kunci: z = 2x² + 4, parabola membuka ke atas dengan puncak (0, 2, 4).</p>
+<p>Contoh: pada z = x²y, irisan y = 1 berupa parabola z = x², sedangkan irisan x = 2 berupa garis z = 4y. Latihan: tentukan kurva potong z = x²y pada y = −2 dan x = 3. Kunci: parabola z = −2x² dan garis z = 9y.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas potongan dengan bidang miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 penampang potong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A dan parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memotong dengan bidang tegak lalu menganggap hasilnya garis lurus, padahal potongannya dapat melengkung.</p>
 </details>
@@ -709,20 +709,20 @@
 <p>Mampu mengenali fungsi dua peubah yang grafiknya tidak dapat digambar penuh.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Permukaan dengan domain tak terbatas</li>
-<li>Pemakaian kurva level sebagai pengganti gambar</li>
-<li>Contoh z = x² − y² yang membuka ke dua arah</li>
+<li>Membaca permukaan kubik z = x³ − 3xy lewat irisan sumbu</li>
+<li>Perbandingan bentuk kurva kubik dan garis pada dua arah tegak lurus</li>
+<li>Contoh penampang z = x³ − 3xy pada y = 0 dan x = 1</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Sebagian permukaan tidak dapat digambar penuh karena domainnya tak terbatas atau bentuknya berpelana.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Analisis dua arah: bandingkan penampang x = 0 dan y = 0 untuk melihat arah bukaan searah (mangkuk) atau berlawanan (pelana). Prosedur: amati tanda koefisien kuadrat di kedua irisan utama.</p>
+<p>Iris permukaan non-kuadrik dengan bidang y = 0 dan x = c untuk melihat perbedaan kelengkungan pada dua arah saling tegak lurus.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: z = x² − y² naik pada irisan y = 0 (z = x²) dan turun pada x = 0 (z = −y²), membentuk pelana di (0, 0, 0). Latihan: tuliskan dua potongan utama untuk z = y² − 4x². Kunci: x = 0 → z = y² (ke atas) dan y = 0 → z = −4x² (ke bawah).</p>
+<p>Contoh: pada z = x³ − 3xy, irisan y = 0 memberi kubik z = x³ (melalui (1, 0, 1)), sedangkan irisan x = 1 memberi garis turun z = 1 − 3y. Latihan: tentukan nilai z dan jenis kurva pada x = 2. Kunci: garis z = 8 − 6y; di (2, 1) bernilai z = 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas klasifikasi titik pelana secara formal.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan C serta kurva level Bab 4. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 permukaan yang sukar digambar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan C serta kurva level Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar potongan pada dua arah lalu menyimpulkan bentuk permukaan tanpa memeriksa arah ketiga.</p>
 </details>
@@ -747,7 +747,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai pengali Lagrange.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan B serta menyiapkan Buku 18. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.7 nilai ekstrem pada domain terbatas. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan B serta menyiapkan Buku 18. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa titik dalam saja lalu menyimpulkan nilai terbesar, padahal nilai terbesar dapat muncul di batas.</p>
 </details>
@@ -764,15 +764,15 @@
 <li>Contoh z = 2x + 3y dan z = √(1 − x² − y²)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi linear dua peubah menghasilkan permukaan datar.</p>
+<p>Titik terisolasi muncul saat syarat akar atau kuadrat hanya dipenuhi oleh satu pasangan (x, y) tunggal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bentuk khusus grafik: z = ax + by + c adalah bidang datar; z = √(R² − x² − y²) adalah belahan atas bola jari-jari R. Prosedur: periksa pangkat peubah dan tanda akar pada z.</p>
+<p>Uji syarat domain: untuk z = √(−(x − a)² − (y − b)²), syarat ≥ 0 memaksa (x − a)² + (y − b)² ≤ 0 sehingga hanya satu titik (a, b, 0) yang memenuhi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: z = 2x + 3y adalah bidang miring; z = √(1 − x² − y²) adalah belahan atas bola r = 1. Latihan: sebutkan bentuk z = 4 − x² − y² pada x² + y² ≤ 4. Kunci: paraboloid membuka ke bawah dari (0, 0, 4) hingga z = 0.</p>
+<p>Contoh: z = √(−x² − y²) hanya terdefinisi saat x² + y² = 0, memberi satu titik terisolasi (0, 0, 0). Latihan: tentukan titik terisolasi z = √(−(x − 1)² − (y + 2)²). Kunci: titik tunggal (1, −2, 0).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan dengan tepi tajam sebagai akibat fungsi sepotong.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai E dan menutup rangkaian grafik permukaan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 permukaan datar dan terpotong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai E dan menutup rangkaian grafik permukaan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap grafik fungsi dua peubah sebagai bidang datar karena hanya melihat dua potongan lurus.</p>
 </details>
@@ -802,7 +802,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas potongan miring sebagai jalan pintas.</p>
 <h4>Keterkaitan</h4>
-<p>Dari grafik permukaan Bab 5 dan lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 penampang potong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari grafik permukaan Bab 5 dan lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap potongan datar sebagai garis lurus sehingga bentuk lengkungnya terlewat.</p>
 </details>
@@ -827,7 +827,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang penampang mendatarnya elips.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan kurva level Bab 4. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 penampang mendatar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan kurva level Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari sama dengan ketinggian tanpa menarik akar, sehingga urutannya keliru.</p>
 </details>
@@ -852,7 +852,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penampang berbentuk hiperbola.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 arah bukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A dan parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan arah bukaan dari gambar potongan tanpa memeriksa tanda koefisiennya.</p>
 </details>
@@ -877,7 +877,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengklasifikasikan permukaan secara formal.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan B serta elips Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 membandingkan penampang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan B serta elips Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan dua permukaan sama karena penampang pada satu arah kebetulan berbentuk sama.</p>
 </details>
@@ -889,9 +889,9 @@
 <p>Mampu memakai penampang miring secara terbatas.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Potongan dengan bidang x + y = c</li>
-<li>Kurva potong yang lebih rumit daripada potongan utama</li>
-<li>Contoh z = x² + y² yang dipotong x + y = 1</li>
+<li>Irisan bidang tegak umum ax + by = c pada permukaan</li>
+<li>Substitusi satu peubah dalam parameter garis potong</li>
+<li>Contoh z = 2x² + y² dipotong bidang x + y = 1</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Penampang miring kadang memperlihatkan ciri yang tidak tampak pada potongan utama, tetapi sering menghasilkan kurva yang lebih rumit. Potongan miring dipakai hanya bila potongan utama belum cukup.</p>
@@ -902,7 +902,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai penampang miring untuk menghitung luas irisan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan menjadi batas pemakaian penampang. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 penampang miring. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan menjadi batas pemakaian penampang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai penampang miring lebih dahulu sehingga kurvanya rumit dan kekeliruan hitung lebih sukar dilacak.</p>
 </details>
@@ -927,7 +927,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penampang pada ketinggian tak hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan menutup rangkaian penampang potong. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 penampang kosong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab B dan menutup rangkaian penampang potong. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap penampang kosong sebagai kekeliruan hitung, padahal permukaannya memang tidak mencapai ketinggian itu.</p>
 </details>
@@ -944,9 +944,9 @@
 <p>Mampu mengenali persamaan silinder dari peubah yang tidak muncul.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Peubah yang hilang sebagai arah geser</li>
-<li>Kurva bidang sebagai acuan bentuk</li>
-<li>Contoh x² + z² = 9 tanpa peubah y</li>
+<li>Mengenali peubah yang hilang dari persamaan dua peubah</li>
+<li>Menggeser kurva dasar sejajar sumbu peubah bebas</li>
+<li>Contoh silinder lingkaran x² + z² = 4 sejajar sumbu y</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Persamaan yang tidak memuat salah satu peubah menyatakan permukaan silinder.</p>
@@ -957,7 +957,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas silinder miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 silinder. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap peubah yang hilang sebagai peubah bernilai nol, sehingga permukaannya disalahartikan sebagai kurva.</p>
 </details>
@@ -969,9 +969,9 @@
 <p>Mampu menentukan jari-jari silinder lingkaran dari persamaannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jari-jari sebagai akar konstanta ruas kanan</li>
-<li>Sumbu silinder dari peubah yang hilang</li>
-<li>Contoh x² + z² = 9 dengan jari-jari 3</li>
+<li>Kurva dasar lingkaran pada bidang koordinat tertentu</li>
+<li>Menentukan jari-jari dan arah perpanjangan sumbu bebas</li>
+<li>Contoh silinder x² + z² = 16 berjari-jari 4 sejajar sumbu y</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Silinder lingkaran memiliki persamaan dua kuadrat berjumlah tetap, dengan jari-jari sebesar akar konstanta itu.</p>
@@ -982,7 +982,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas silinder dengan penampang elips.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan lingkaran Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 silinder lingkaran. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap jari-jarinya sama dengan konstanta ruas kanan tanpa menarik akar.</p>
 </details>
@@ -1007,7 +1007,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas silinder hiperbola.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan elips serta parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 silinder elips. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab B dan elips serta parabola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut silinder elips sebagai silinder lingkaran karena bentuk penampangnya dianggap serupa.</p>
 </details>
@@ -1019,9 +1019,9 @@
 <p>Mampu memeriksa apakah sebuah titik terletak pada silinder.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Substitusi dua koordinat yang tersisa</li>
-<li>Peubah yang hilang tidak memengaruhi keanggotaan</li>
-<li>Contoh titik (3, 7, 0) pada x² + z² = 9</li>
+<li>Syarat keanggotaan titik pada silinder: memenuhi persamaan kurva dasar</li>
+<li>Peubah bebas boleh bernilai real sembarang</li>
+<li>Contoh titik (4, 7, 0) pada silinder x² + z² = 16</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Sebuah titik terletak pada silinder bila koordinat pada dua peubah yang tersisa memenuhi persamaannya.</p>
@@ -1032,7 +1032,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak titik ke silinder.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan C serta pemeriksaan titik pada bola Bab 2. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §12.1 pemeriksaan titik pada permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan C serta pemeriksaan titik pada bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memasukkan koordinat peubah yang hilang ke dalam persamaan lalu menyimpulkan titik tidak terletak pada silinder.</p>
 </details>
@@ -1057,7 +1057,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas silinder dengan ruas kanan negatif.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan kasus batas bola Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kasus tepi silinder. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan kasus batas bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan himpunan kosong untuk ruas kanan nol, padahal himpunannya berupa satu garis.</p>
 </details>
@@ -1087,7 +1087,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kerucut dengan sumbu miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari silinder Bab 7 dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 kerucut. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari silinder Bab 7 dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kerucut hanya memiliki satu arah bukaan, padahal persamaan kuadrat memberi dua arah.</p>
 </details>
@@ -1112,7 +1112,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas daerah di antara dua penampang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan penampang mendatar Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 penampang kerucut. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan penampang mendatar Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari sebagai c² karena lupa menarik akar setelah memotong.</p>
 </details>
@@ -1137,7 +1137,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas permukaan kerucut.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan luas lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 luas penampang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab B dan luas lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai jari-jari kuadrat pada rumus luas, sehingga hasilnya menjadi pangkat empat.</p>
 </details>
@@ -1162,7 +1162,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menurunkan persamaan umum irisan konik dengan rotasi sumbu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan elips serta hiperbola Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 irisan konik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab B dan elips serta hiperbola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan jenis konik dari gambar potongan tanpa memeriksa persamaannya.</p>
 </details>
@@ -1187,7 +1187,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kerucut dengan penampang yang berputar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan silinder elips Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 kerucut elips. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab B dan silinder elips Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kedua jari-jari penampang sama karena persamaannya masih tampak simetris.</p>
 </details>
@@ -1212,7 +1212,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kerucut yang diputar terhadap sumbu miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai E dan pelengkapan kuadrat Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kerucut tergeser. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai E dan pelengkapan kuadrat Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Membaca puncak dari tanda di dalam kurung tanpa membalik tandanya.</p>
 </details>
@@ -1242,7 +1242,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas paraboloid dengan puncak tergeser selain melalui pelengkapan kuadrat sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Dari kerucut Bab 8 dan penampang mendatar Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 paraboloid elips. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari kerucut Bab 8 dan penampang mendatar Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut kedua paraboloid sebagai kerucut karena penampang mendatarnya sama-sama lingkaran.</p>
 </details>
@@ -1254,9 +1254,9 @@
 <p>Mampu menghitung jari-jari penampang mendatar paraboloid pada ketinggian tertentu.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Potongan z = c yang memberi x² + y² = c</li>
-<li>Jari-jari sebagai akar ketinggian</li>
-<li>Contoh z = x² + y² pada z = 9 dengan jari-jari 3</li>
+<li>Irisan mendatar z = k menghasilkan elips atau lingkaran</li>
+<li>Menentukan sumbu elips dari koefisien kuadrat</li>
+<li>Contoh z = 2(x² + y²) pada z = 8 berjari-jari r = 2</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Penampang mendatar paraboloid z = x² + y² pada ketinggian c adalah lingkaran berjari-jari √c.</p>
@@ -1267,7 +1267,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas penampang paraboloid terpancung.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan penampang mendatar kerucut Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 penampang paraboloid. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan penampang mendatar kerucut Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari sama dengan setengah ketinggian, padahal hubungannya berbentuk akar.</p>
 </details>
@@ -1292,7 +1292,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas garis lurus pada hiperboloid satu lembar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan hiperbola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 hiperboloid satu lembar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A dan hiperbola Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut permukaan ini hiperboloid dua lembar karena melihat tanda negatif tanpa memeriksa ruas kanannya.</p>
 </details>
@@ -1317,7 +1317,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak terpendek antara dua lembar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan penampang kosong Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 hiperboloid dua lembar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan penampang kosong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap penampang kosong di antara dua lembar sebagai kekeliruan hitung.</p>
 </details>
@@ -1342,7 +1342,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai uji turunan kedua untuk memastikan titik pelana.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan C serta permukaan pelana Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 paraboloid hiperbolik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A dan C serta permukaan pelana Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut titik pelana sebagai titik terendah karena nilainya nol di titik asal.</p>
 </details>
@@ -1367,7 +1367,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pergeseran ruas kanan secara kontinu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 8 dan menutup rangkaian paraboloid serta hiperboloid. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kasus tepi hiperboloid. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 8 dan menutup rangkaian paraboloid serta hiperboloid. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap ruas kanan nol sebagai permukaan kosong, padahal himpunannya berupa kerucut.</p>
 </details>
@@ -1397,7 +1397,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kuadrik dengan suku hasil kali antarpeubah.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum silinder Bab 7 sampai hiperboloid Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 tabel kuadrik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Merangkum silinder Bab 7 sampai hiperboloid Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa tanda lebih dahulu sebelum memeriksa peubah yang muncul, sehingga silinder salah digolongkan.</p>
 </details>
@@ -1422,7 +1422,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bentuk baku dengan ruas kanan selain satu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pelengkapan kuadrat Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 bentuk baku kuadrik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pelengkapan kuadrat Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi hanya satu ruas sehingga persamaannya tidak lagi setara.</p>
 </details>
@@ -1447,7 +1447,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas permukaan elipsoid.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab B dan bola Bab 2 sebagai kasus khusus. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 elipsoid. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab B dan bola Bab 2 sebagai kasus khusus. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai penyebut sebagai panjang setengah sumbu tanpa menarik akarnya.</p>
 </details>
@@ -1472,7 +1472,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai lebih dari satu potongan sebagai pemeriksa.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai C dan penampang potong Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 klasifikasi berdasarkan penampang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai C dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih potongan pada ketinggian nol saja, padahal pada ketinggian itu beberapa jenis permukaan tampak sama.</p>
 </details>
@@ -1497,7 +1497,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang diputar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan pemeriksaan titik pada bola Bab 2. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), Bab 9 bentuk kuadrat dan penyelesaiannya. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan pemeriksaan titik pada bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan setengah sumbu langsung sebagai penyebut, padahal penyebutnya kuadrat setengah sumbu itu.</p>
 </details>
@@ -1522,7 +1522,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kuadrik pada ruang berdimensi lebih tinggi.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai E dan menutup rangkaian klasifikasi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 kuadrik merosot. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A sampai E dan menutup rangkaian klasifikasi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan kuadrik merosot sebagai kekeliruan penulisan soal, padahal bentuknya sah dan perlu dikenali.</p>
 </details>
@@ -1552,7 +1552,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perpotongan tiga permukaan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari persamaan bola Bab 2 dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 perpotongan permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari persamaan bola Bab 2 dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut perpotongan dua permukaan sebagai bidang, padahal hasilnya umumnya kurva ruang.</p>
 </details>
@@ -1564,20 +1564,20 @@
 <p>Mampu menentukan jari-jari lingkaran perpotongan bola dengan bidang datar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jari-jari lingkaran potong sebagai akar selisih kuadrat</li>
-<li>Hubungan jari-jari potong dengan jarak pusat</li>
-<li>Contoh bola berjari-jari 5 dipotong bidang berjarak 3 dari pusat</li>
+<li>Irisan bola x² + y² + z² = R² oleh bidang miring ax + by + cz = c₀</li>
+<li>Jarak pusat ke bidang d = |c₀|/√(a² + b² + c²) dan jari-jari r = √(R² − d²)</li>
+<li>Contoh bola R = 13 dipotong bidang 2x + 2y + z = 15 berjari-jari 12</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bola berjari-jari R yang dipotong bidang berjarak d dari pusatnya memberi lingkaran berjari-jari √(R² − d²).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Teorema Pythagoras potong bola: r = √(R² − d²) untuk 0 ≤ d ≤ R. Prosedur: hitung jarak bidang ke pusat bola d, pastikan d ≤ R, lalu hitung √(R² − d²).</p>
+<p>Hitung jarak pusat (0, 0, 0) ke bidang ax + by + cz = c₀ dengan d = |c₀|/√(a² + b² + c²); jika d &lt; R, irisan berupa lingkaran berjari-jari r = √(R² − d²).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: bola R = 5 dipotong bidang berjarak d = 3 memberi lingkaran berjari-jari r = √(25 − 9) = 4. Latihan: hitung jari-jari potong bola R = 5 oleh bidang berjarak d = 4 dari pusat. Kunci: r = √(25 − 16) = 3.</p>
+<p>Contoh: bola x² + y² + z² = 169 (R = 13) dipotong 2x + 2y + z = 15 memberi d = 15/√9 = 5 sehingga r = √(169 − 25) = 12. Latihan: cari r irisan x² + y² + z² = 100 oleh x + 2y + 2z = 18. Kunci: d = 18/3 = 6, r = √(100 − 36) = 8.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas permukaan bagian bola yang terpotong.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan jarak titik ke bidang Bab 14. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kurva perpotongan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan jarak titik ke bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengurangkan jarak dari jari-jari secara langsung, padahal hubungannya melalui kuadrat.</p>
 </details>
@@ -1602,7 +1602,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menghitung panjang kurva perpotongan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari silinder Bab 7 dan Subbab A. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 kurva dalam ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari silinder Bab 7 dan Subbab A. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §13.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §3.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap perpotongan dua silinder berupa elips datar, padahal kurvanya melengkung di ruang.</p>
 </details>
@@ -1627,7 +1627,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas parameterisasi kurva ruang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai C dan substitusi Buku 01 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 substitusi dua persamaan permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai C dan substitusi Buku 01 Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan hasil substitusi sebagai satu persamaan saja tanpa menyebut bidang tempatnya, sehingga kurvanya tidak jelas.</p>
 </details>
@@ -1639,9 +1639,9 @@
 <p>Mampu membaca gambar perpotongan dua permukaan sebagai kurva bersama.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kurva gambar sebagai himpunan titik bersama</li>
-<li>Pemeriksaan titik pada kurva dengan dua persamaan</li>
-<li>Contoh titik (1, 0, 1) pada dua silinder</li>
+<li>Menguji koordinat titik terhadap kedua persamaan permukaan sekaligus</li>
+<li>Syarat berada pada kurva potong: memenuhi kedua ruas</li>
+<li>Contoh uji (0, 1, 1) dan (1, 1, 1) pada z = x² + y² dan z = 2</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada gambar, kurva perpotongan tampak sebagai garis tempat kedua permukaan bertemu.</p>
@@ -1652,7 +1652,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gambar tiga dimensi yang diproyeksikan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan C serta pemeriksaan titik Bab 7. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 membaca kurva perpotongan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan C serta pemeriksaan titik Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Membaca gambar proyeksi lalu menyimpulkan letak titik tanpa memeriksa persamaannya.</p>
 </details>
@@ -1677,7 +1677,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perpotongan pada bilangan kompleks.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan kasus batas bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 perpotongan tanpa titik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A dan kasus batas bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan lingkaran berjari-jari imaginer sebagai hasil perpotongan, padahal himpunannya kosong.</p>
 </details>
@@ -1707,7 +1707,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fungsi bernilai vektor.</p>
 <h4>Keterkaitan</h4>
-<p>Dari fungsi dua peubah Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 fungsi tiga peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari fungsi dua peubah Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung dengan tiga suku padahal salah satu koordinat belum dimasukkan, sehingga hasilnya keliru.</p>
 </details>
@@ -1732,7 +1732,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas domain yang dibatasi beberapa syarat sekaligus secara rumit.</p>
 <h4>Keterkaitan</h4>
-<p>Dari domain Bab 4 dan persamaan bola Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 domain fungsi tiga peubah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari domain Bab 4 dan persamaan bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan domain sebagai daerah bidang karena terlanjur memakai kebiasaan dua peubah.</p>
 </details>
@@ -1757,7 +1757,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan level yang saling berpotongan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan kurva level Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 permukaan level. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A dan kurva level Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut permukaan level sebagai grafik fungsi, sehingga dianggap berada di ruang empat dimensi.</p>
 </details>
@@ -1776,13 +1776,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Permukaan level yang rapat menandakan perubahan nilai yang cepat, sedangkan yang renggang menandakan perubahan lambat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Kerapatan permukaan level: selang Δk tetap menghasilkan jarak Δs ≈ Δk / |∇f|; makin rapat permukaan level, makin cepat perubahan f. Prosedur: bandingkan jarak antar-permukaan untuk Δk yang sama.</p>
+<p>Laju kenaikan rata-rata antar-permukaan level adalah Δk / Δs, yaitu selisih nilai level Δk dibagi jarak tegak lurus Δs; makin rapat permukaan (Δs kecil), makin besar lajunya.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: bola x² + y² + z² = 1, 4, 9 (Δk tak sama) vs k = 1, 2, 3 berjarak 1, 0,41, 0,32 (makin rapat saat menjauhi asal, menandakan fungsi naik makin cepat). Latihan: bandingkan kerapatan permukaan level f(x, y, z) = z untuk k = 1, 2, 3. Kunci: jarak seragam Δz = 1 (laju perubahan konstan).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai gradien untuk menyatakan arah kenaikan tercepat.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan kurva level Bab 4. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 permukaan level dan medan nilai. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan kurva level Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan arah kenaikan dari satu permukaan level saja, padahal arahnya dibaca dari perbandingan dua permukaan.</p>
 </details>
@@ -1807,7 +1807,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perpindahan panas.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 suhu dan rapat sebagai medan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab C dan D. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap permukaan isoterm sebagai bidang mendatar untuk semua medan suhu, padahal bentuknya bergantung pada rumusnya.</p>
 </details>
@@ -1832,7 +1832,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan level yang berimpit.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab C dan menutup rangkaian fungsi tiga peubah. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 permukaan level kosong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab C dan menutup rangkaian fungsi tiga peubah. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap permukaan level kosong sebagai kekeliruan hitung tanpa memeriksa jangkauan fungsinya.</p>
 </details>
@@ -1862,7 +1862,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sudut antara dua bidang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bidang datar Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 persamaan bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari bidang datar Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap bidang dengan tiga koefisien berbeda sebagai permukaan lengkung, padahal persamaannya linear.</p>
 </details>
@@ -1874,9 +1874,9 @@
 <p>Mampu menentukan persamaan bidang yang melalui tiga titik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penyusunan tiga persamaan dari tiga titik</li>
-<li>Penyelesaian koefisien secara berurutan</li>
-<li>Contoh bidang melalui (1, 0, 0), (0, 2, 0)</li>
+<li>Tiga titik tak segaris yang menentukan dua vektor arah bidang</li>
+<li>Syarat persamaan ax + by + cz = d dipenuhi ketiga titik</li>
+<li>Contoh bidang melalui (1, 0, 0), (0, 2, 0), dan (0, 0, 3)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bidang melalui tiga titik ditentukan dengan menyusun tiga persamaan dari ketiga titik itu.</p>
@@ -1887,7 +1887,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai determinan untuk menyelesaikan sistem tiga persamaan; penyelesaian dikerjakan dengan eliminasi sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan sistem persamaan linear Buku 01 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 bidang melalui tiga titik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan sistem persamaan linear Buku 01 Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai dua titik saja lalu menyimpulkan bidangnya, padahal tak hingga bidang melewati dua titik.</p>
 </details>
@@ -1899,9 +1899,9 @@
 <p>Mampu menentukan jejak sebuah bidang pada ketiga bidang koordinat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jejak pada bidang xy dengan z = 0</li>
-<li>Jejak berupa garis pada tiap bidang koordinat</li>
-<li>Contoh jejak bidang 2x + 3y + 6z = 12</li>
+<li>Titik potong sumbu x, y, z dengan menyetel dua koordinat nol</li>
+<li>Menghubungkan ketiga titik potong menjadi segitiga jejak bidang</li>
+<li>Contoh bidang 3x + 4y + 2z = 12 memotong (4, 0, 0), (0, 3, 0), (0, 0, 6)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Jejak bidang pada bidang koordinat diperoleh dengan menetapkan satu peubah nol.</p>
@@ -1912,7 +1912,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jejak bidang pada bidang miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan garis pada bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 jejak bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari Subbab A dan garis pada bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menetapkan dua peubah nol sekaligus, sehingga jejaknya menyusut menjadi satu titik.</p>
 </details>
@@ -1937,7 +1937,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai notasi vektor arah.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan garis pada bidang Buku 01 Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 garis dalam ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan garis pada bidang Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap garis dalam ruang selalu dapat ditulis sebagai satu persamaan tunggal, padahal umumnya perlu dua persamaan.</p>
 </details>
@@ -1946,7 +1946,7 @@
 <p><strong>Catatan:</strong> Memeriksa pembedaan bidang sejajar dan bidang berimpit melalui perbandingan koefisien (a, b, c) dan konstanta d.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membedakan bidang sejajar dari bidang berimpit dengan membandingkan koefisiennya, lalu menentukan jarak antara dua bidang sejajar sederhana.</p>
+<p>Mampu menguji apakah dua bidang sejajar atau berimpit dari perbandingan koefisiennya.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Perbandingan koefisien yang sebanding</li>
@@ -1962,7 +1962,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak dua bidang sejajar secara umum.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan menutup rangkaian garis serta bidang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 bidang sejajar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari Subbab A sampai D dan menutup rangkaian garis serta bidang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut dua bidang berimpit karena koefisiennya sebanding, padahal konstantanya tidak sebanding dengan faktor yang sama.</p>
 </details>
@@ -1992,7 +1992,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak berarah.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bidang datar Bab 13 dan jarak ruang Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 jarak titik ke bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari bidang datar Bab 13 dan jarak ruang Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi dengan jumlah kuadrat koefisien tanpa menarik akar, sehingga hasilnya terlalu kecil.</p>
 </details>
@@ -2017,7 +2017,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bidang yang melalui titik asal sebagai kasus khusus.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan menyederhanakan hasil bagi. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 rumus jarak titik ke bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan menyederhanakan hasil bagi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengambil nilai mutlak sehingga jarak dilaporkan negatif untuk bidang dengan d negatif.</p>
 </details>
@@ -2029,20 +2029,20 @@
 <p>Mampu menyetarakan koefisien dua bidang sejajar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penyetaraan koefisien dengan faktor pengali</li>
-<li>Jarak dua bidang sejajar sebagai selisih konstanta</li>
-<li>Contoh 2x + 3y + 6z = 12 dan 4x + 6y + 12z = 36</li>
+<li>Menyamakan vektor normal dua bidang sejajar sebelum menghitung jarak</li>
+<li>Rumus jarak d = |d₂ − d₁| / √(a² + b² + c²)</li>
+<li>Contoh jarak 3x − 4y + 12z = 26 dan 6x − 8y + 24z = 78</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Jarak dua bidang sejajar dihitung setelah koefisien keduanya disetarakan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jarak dua bidang sejajar ax + by + cz = d<sub>1</sub> dan ax + by + cz = d<sub>2</sub>: D = |d<sub>2</sub> − d<sub>1</sub>| / √(a² + b² + c²). Prosedur: bagi atau kalikan salah satu bidang agar koefisien x, y, z identik sebelum mengurangkan d.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 2x + 3y + 6z = 12 dan 4x + 6y + 12z = 36 (dibagi 2 menjadi 2x + 3y + 6z = 18) berjarak |18 − 12| / √(4 + 9 + 36) = 6/7 ≈ 0,86. Latihan: hitung jarak x + y + z = 3 dan 2x + 2y + 2z = 10. Kunci: samakan menjadi x + y + z = 5; D = |5 − 3| / √3 = 2/√3 ≈ 1,15.</p>
+<p>Contoh: bagi bidang kedua dengan 2 menjadi 3x − 4y + 12z = 39, lalu d = |39 − 26| / √(9 + 16 + 144) = 13/13 = 1. Latihan: hitung jarak 2x + y − 2z = 6 dan 4x + 2y − 4z = 24. Kunci: 2x + y − 2z = 12 memberi d = |12 − 6|/3 = 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak bidang yang tidak sejajar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan bidang sejajar Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 jarak ke bidang melalui koefisien ternormalisasi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari Subbab A dan bidang sejajar Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung selisih konstanta tanpa menyetarakan koefisien lebih dahulu, sehingga hasilnya bukan jarak.</p>
 </details>
@@ -2067,7 +2067,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas proyeksi titik ke bidang.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan jarak ruang Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 pemeriksaan jarak dengan titik pada bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan jarak ruang Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap pergeseran menjaga jarak, padahal hanya pergeseran sejajar bidang yang tidak mengubahnya.</p>
 </details>
@@ -2092,7 +2092,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bidang miring dengan satu koefisien nol lainnya.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan bidang datar Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 jarak dua bidang sejajar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari Subbab A dan bidang datar Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil selisih koordinat yang salah untuk bidang tegak, sehingga jaraknya tertukar dengan koordinat lain.</p>
 </details>
@@ -2117,7 +2117,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jarak titik ke permukaan lengkung.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai E dan menutup rangkaian jarak titik ke bidang. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 kasus titik pada bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai E dan menutup rangkaian jarak titik ke bidang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan jarak nol sebagai kekeliruan hitung, padahal titiknya memang terletak pada bidang.</p>
 </details>
@@ -2134,20 +2134,20 @@
 <p>Mampu menentukan pusat dan jari-jari lingkaran potong bola oleh bidang datar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pusat lingkaran potong sebagai titik pada bidang</li>
-<li>Jari-jari potong dari akar selisih kuadrat</li>
-<li>Contoh bola berjari-jari 5 dipotong bidang berjarak 3 dari pusat</li>
+<li>Irisan mendatar atau tegak pada bola x² + y² + z² = R²</li>
+<li>Jari-jari lingkaran potong r = √(R² − k²) pada bidang z = k atau y = k</li>
+<li>Contoh bola R = 10 dipotong bidang z = 6 berjari-jari 8</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bola yang dipotong bidang datar menghasilkan lingkaran.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Lingkaran potong bola x² + y² + z² = R² oleh z = c (|c| &lt; R): x² + y² = R² − c², berpusat (0, 0, c), berjari-jari r = √(R² − c²). Prosedur: substitusi z = c lalu baca pusat dan r.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: bola x² + y² + z² = 25 dipotong z = 3 memberi lingkaran x² + y² = 16 berpusat (0, 0, 3) dengan r = 4. Latihan: tentukan pusat dan jari-jari potong x² + y² + z² = 25 oleh z = 4. Kunci: pusat (0, 0, 4), r = √(25 − 16) = 3.</p>
+<p>Contoh: bola x² + y² + z² = 100 dipotong bidang z = 6 menghasilkan x² + y² = 100 − 36 = 64, yaitu lingkaran berjari-jari r = 8. Latihan: tentukan r irisan x² + y² + z² = 289 oleh bidang y = 8. Kunci: r = √(289 − 64) = √225 = 15.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas bagian bola yang terpotong.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bola Bab 2 dan perpotongan Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 potongan bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bola Bab 2 dan perpotongan Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap jari-jari lingkaran potong sama dengan jari-jari bola untuk setiap ketinggian bidang.</p>
 </details>
@@ -2159,9 +2159,9 @@
 <p>Mampu memeriksa apakah sebuah titik terletak pada lingkaran potong.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Syarat titik pada bola dan pada bidang sekaligus</li>
-<li>Pemeriksaan dengan dua persamaan</li>
-<li>Contoh titik (4, 0, 3) pada potongan bola x² + y² + z² = 25</li>
+<li>Mencari pusat dan jari-jari lingkaran potong pada bidang datar</li>
+<li>Titik terdekat ke pusat bola pada bidang potong</li>
+<li>Contoh bola R = 10 dipotong z = 6 berpusat (0, 0, 6), r = 8</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Titik terletak pada lingkaran potong bila memenuhi persamaan bola dan persamaan bidang pemotongnya sekaligus.</p>
@@ -2172,7 +2172,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemeriksaan dengan gambar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pemeriksaan titik pada bola Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 lingkaran potong bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pemeriksaan titik pada bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa titik hanya pada persamaan bidangnya, sehingga titik di luar bola tetap dilaporkan terletak pada lingkaran potong.</p>
 </details>
@@ -2197,7 +2197,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menghitung luas sabuk bola.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan pertidaksamaan Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 sabuk bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan pertidaksamaan Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap jari-jari sabuk tetap sepanjang ketinggian, padahal potongannya mengecil.</p>
 </details>
@@ -2209,9 +2209,9 @@
 <p>Mampu menghitung luas lingkaran potong pada beberapa ketinggian.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Luas potong sebagai π(R² − d²)</li>
-<li>Luas terbesar pada bidang melalui pusat</li>
-<li>Contoh bola berjari-jari 5 pada z = 0, 3, dan 4</li>
+<li>Menentukan sumbu mendatar/tegak elips atau lingkaran potong</li>
+<li>Menentukan titik ekstrem koordinat pada lingkaran batas</li>
+<li>Contoh irisan x² + y² + z² = 169 oleh z = 5 berjari-jari r = 12</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Luas lingkaran potong adalah π(R² − d²), dengan d jarak bidang ke pusat bola.</p>
@@ -2222,7 +2222,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas luas irisan bola dengan bidang miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan luas lingkaran Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 luas penampang potong. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan luas lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai jari-jari bola langsung pada rumus luas, sehingga luas potong selalu dilaporkan terbesar.</p>
 </details>
@@ -2234,9 +2234,9 @@
 <p>Mampu menghitung panjang tali busur pada lingkaran potong.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tali busur sebagai jarak dua titik pada lingkaran potong</li>
-<li>Tali busur terpanjang sebagai diameter potong</li>
-<li>Contoh titik (4, 0, 3) dan (0, 4, 3) pada potongan bola</li>
+<li>Menghitung panjang tali busur 2√(r² − d²) pada lingkaran potong</li>
+<li>Mengubah syarat jarak ke pusat lingkaran menjadi panjang segmen</li>
+<li>Contoh tali busur jarak 5 pada lingkaran r = 13 sepanjang 24</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Tali busur lingkaran potong adalah jarak dua titik pada lingkaran itu.</p>
@@ -2247,7 +2247,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas busur lingkaran dan panjangnya.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan B serta jarak ruang Bab 3. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), Bab 9 tali busur dan jarak titik pada lingkaran. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan B serta jarak ruang Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut tali busur sebagai diameter untuk setiap pasangan titik, padahal hanya pasangan berhadapan yang mencapai diameter.</p>
 </details>
@@ -2259,9 +2259,9 @@
 <p>Mampu menentukan kapan bidang menyinggung bola dan kapan potongannya kosong.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bidang singgung saat jarak pusat sama dengan jari-jari</li>
-<li>Potongan kosong saat jarak pusat lebih besar daripada jari-jari</li>
-<li>Contoh bidang z = 5 pada bola berjari-jari 5</li>
+<li>Menghitung luas daerah cakram potong πr² dari bola R</li>
+<li>Membandingkan luas irisan pada jarak potong berbeda</li>
+<li>Contoh luas irisan bola R = 10 oleh z = 8 sebesar 36π</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bidang menyinggung bola bila jaraknya ke pusat sama dengan jari-jari, sehingga lingkaran potongnya menyusut menjadi satu titik. Bila jaraknya lebih besar, potongannya kosong.</p>
@@ -2272,7 +2272,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bidang singgung pada permukaan lengkung lain.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan kasus batas bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 bidang singgung bola. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan kasus batas bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut potongan kosong sebagai lingkaran berjari-jari nol, padahal jari-jari nol hanya terjadi pada penyinggungan.</p>
 </details>
@@ -2302,7 +2302,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pertidaksamaan dengan suku hasil kali xy.</p>
 <h4>Keterkaitan</h4>
-<p>Dari kurva level Bab 4 dan garis bilangan Buku 01 Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 daerah pertidaksamaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari kurva level Bab 4 dan garis bilangan Buku 01 Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengarsir sisi yang salah karena tidak menguji satu titik contoh di dalam daerah.</p>
 </details>
@@ -2311,7 +2311,7 @@
 <p><strong>Catatan:</strong> Memeriksa identifikasi daerah bidang standar berupa cakram, cincin (annulus), dan pita sejajar sumbu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membedakan cakram, cincin.</p>
+<p>Mampu membedakan cakram, cincin, dan pita beserta batas penuh atau putus-putus.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Cakram x² + y² ≤ R²</li>
@@ -2323,13 +2323,13 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bentuk standar: x² + y² ≤ R² (cakram), r<sub>1</sub>² ≤ x² + y² ≤ r<sub>2</sub>² (cincin), a ≤ y ≤ b (pita mendatar). Prosedur: kenali jenis batas kurva lalu cek tanda ketaksamaan pada kedua tepi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 1 ≤ x² + y² ≤ 4 adalah cincin berbatas penuh yang memuat (2, 0) (1 ≤ 4 ≤ 4) dan menolak (0, 0) (0 &lt; 1); 0 ≤ y ≤ 2 adalah pita mendatar. Latihan: jelaskan daerah x² + y² &lt; 1. Kunci: cakram terbuka berjari-jari 1 (lingkaran batas putus-putus).</p>
+<p>Contoh: 1 ≤ x² + y² ≤ 4 adalah cincin memuat (2, 0) (1 ≤ 4 ≤ 4); pita 0 ≤ y ≤ 2 memuat (5, 1) (0 ≤ 1 ≤ 2) dan menolak (5, 3). Latihan: uji (2, 1) dan (−1, 3) pada pita 0 &lt; y ≤ 2. Kunci: (2, 1) masuk (0 &lt; 1 ≤ 2); (−1, 3) ditolak (3 &gt; 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menghitung luas daerah itu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan lingkaran Buku 01 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 pertidaksamaan dua peubah di bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan lingkaran Buku 01 Bab 9. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Menuliskan cakram dengan tanda < lalu menyebutnya memuat lingkaran batasnya.</p>
+<p>Menuliskan cakram dengan tanda &lt; lalu menyebutnya memuat lingkaran batasnya.</p>
 </details>
 <details>
 <summary><h3>C. Setengah bidang dari pertidaksamaan linear</h3></summary>
@@ -2352,7 +2352,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik sudut daerah yang dibentuk beberapa garis.</p>
 <h4>Keterkaitan</h4>
-<p>Dari garis pada bidang Buku 01 Bab 8 dan Subbab A. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 setengah bidang dan daerah arsir. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari garis pada bidang Buku 01 Bab 8 dan Subbab A. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menguji titik yang terletak pada garis pembatas, sehingga tandanya nol dan sisinya tidak dapat ditentukan.</p>
 </details>
@@ -2377,7 +2377,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas irisan lebih dari tiga pertidaksamaan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai C dan irisan himpunan Buku 01 Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 irisan dua pertidaksamaan bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai C dan irisan himpunan Buku 01 Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil gabungan dua pertidaksamaan sebagai ganti irisan, sehingga daerahnya menjadi terlalu luas.</p>
 </details>
@@ -2402,7 +2402,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik uji yang terletak pada dua batas sekaligus.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan pemeriksaan titik pada pertidaksamaan Buku 01 Bab 3. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), Bab 3 pertidaksamaan dan garis bilangan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan pemeriksaan titik pada pertidaksamaan Buku 01 Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Hughes-Hallett dkk., <em>Calculus: Multivariable</em> 7e (2017), §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menguji satu titik saja lalu menyimpulkan seluruh daerah, sehingga batas yang salah tetap lolos.</p>
 </details>
@@ -2423,11 +2423,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kasus batas &amp; 3D: syarat bertentangan memberi ∅; y ≥ c dan y ≤ c memberi garis y = c; pertidaksamaan tiga peubah membentuk wilayah pejal di R³. Prosedur: periksa konsistensi batas atau tambah sumbu z.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: x² + y² ≤ 1 dan x² + y² ≥ 4 beririsan ∅; di R³, x² + y² + z² ≤ 9 adalah bola pejal. Latihan: tentukan irisan y ≥ 1 dan y ≤ 1. Kunci: garis mendatar y = 1.</p>
+<p>Contoh: x² + y² ≤ −1 kosong (tidak ada kuadrat real ≤ −1); x² + y² ≤ 0 hanya berisi satu titik (0, 0); (y − 1)² ≤ 0 hanya garis y = 1. Latihan: tentukan solusi (x − 2)² + (y + 1)² ≤ 0. Kunci: satu titik tunggal (2, −1).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas daerah ruang secara mendalam.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai E dan menutup rangkaian daerah solusi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 daerah tanpa titik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A sampai E dan menutup rangkaian daerah solusi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan daerah kosong sebagai kekeliruan penulisan soal tanpa memeriksa pertentangan syaratnya.</p>
 </details>
@@ -2457,7 +2457,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemilihan skala gambar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari seluruh pemeriksaan bab sebelumnya. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 pemeriksaan dengan perangkat lunak grafik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari seluruh pemeriksaan bab sebelumnya. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima gambar perangkat lunak sebagai bukti jawaban tanpa memeriksa alasan hitungnya.</p>
 </details>
@@ -2482,7 +2482,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai tabel besar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan tabel nilai Buku 01 Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 tabel nilai sebagai pemeriksa. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan tabel nilai Buku 01 Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih pasangan masukan yang semuanya bernilai nol, sehingga kekeliruan pada suku lain tidak terlihat.</p>
 </details>
@@ -2507,7 +2507,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gambar tiga dimensi yang diputar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan penampang potong Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 pemeriksaan hasil gambar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan gambar secara keseluruhan tanpa memotong, sehingga kemiripan bentuk menutupi kekeliruan rumus.</p>
 </details>
@@ -2532,7 +2532,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pengaturan resolusi gambar.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan C serta permukaan Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 batas perangkat lunak. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari Subbab A dan C serta permukaan Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan permukaan berhenti naik karena gambarnya terpotong di tepi jendela.</p>
 </details>
@@ -2557,7 +2557,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penggunaan perangkat lunak untuk menghitung jawaban dari nol.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan menutup rangkaian verifikasi. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 urutan pemeriksaan hasil. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan menutup rangkaian verifikasi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Melompat langsung ke gambar tanpa memeriksa taksiran, sehingga kekeliruan besar tidak terdeteksi.</p>
 </details>
@@ -2587,7 +2587,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kekeliruan tanda pada trigonometri.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bola Bab 2 dan kuadrik Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 kekeliruan tanda koordinat. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bola Bab 2 dan kuadrik Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membalik tanda pusat tanpa memeriksa kembali bentuk bakunya.</p>
 </details>
@@ -2612,7 +2612,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aturan angka penting secara rinci.</p>
 <h4>Keterkaitan</h4>
-<p>Dari jarak Bab 3 dan bola Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kekeliruan penarikan akar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari jarak Bab 3 dan bola Bab 2. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan konstanta ruas kanan sebagai jari-jari karena lupa menarik akar.</p>
 </details>
@@ -2637,7 +2637,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang memanjang searah garis miring.</p>
 <h4>Keterkaitan</h4>
-<p>Dari silinder Bab 7 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 kekeliruan peubah yang hilang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari silinder Bab 7 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar silinder sebagai kurva datar karena peubah yang hilang dianggap nol.</p>
 </details>
@@ -2649,9 +2649,9 @@
 <p>Mampu menemukan kekeliruan penulisan persamaan bidang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tanda koefisien yang tertukar</li>
-<li>Konstanta ruas kanan yang tidak sesuai titik</li>
-<li>Contoh bidang melalui (1, 0, 0), (0, 2, 0)</li>
+<li>Kekeliruan koefisien x, y, z pada persamaan bidang</li>
+<li>Pemeriksaan dengan menyubstitusikan ketiga titik pembentuk bidang</li>
+<li>Contoh bidang melalui (1, 0, 0), (0, 2, 0), dan (0, 0, 3)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kekeliruan penulisan bidang paling mudah ditemukan dengan memasukkan tiga titik yang diketahui terletak pada bidang itu.</p>
@@ -2662,7 +2662,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bidang yang ditulis dalam bentuk parameter.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bidang Bab 13 dan jarak titik ke bidang Bab 14. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 kekeliruan penulisan bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bidang Bab 13 dan jarak titik ke bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis konstanta ruas kanan dari satu titik saja tanpa memeriksa dua titik lainnya.</p>
 </details>
@@ -2687,7 +2687,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas keterbatasan proyeksi gambar tiga dimensi secara teknis.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan penampang potong Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 kekeliruan pembacaan gambar. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan penampang potong Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan dua permukaan sama hanya karena gambarnya mirip pada satu sudut pandang.</p>
 </details>
@@ -2706,13 +2706,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Sebelum jawaban dikumpulkan, lima hal diperiksa: tanda, urutan koordinat, bentuk akar atau pecahan, satuan, dan satu titik uji. Daftar periksa itu menangkap sebagian besar kekeliruan pada bab ini.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Daftar periksa akhir: (1) tanda jarak/jari-jari &gt; 0; (2) akar kuadrat sudah ditarik; (3) semua peubah/dimensi R³ terbaca; (4) uji satu titik sampel ke persamaan asal. Prosedur: centang keempat butir secara berurutan.</p>
+<p>Daftar periksa lima butir: (1) cek dimensi &amp; oktan titik, (2) cek tanda pusat &amp; r² pada bola, (3) cek peubah bebas kuadrik, (4) cek arah normal bidang/garis, (5) cek tanda &lt;/&gt; batas daerah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: jawaban jarak D = 1 dari (1, 2, 3) ke 2x + 2y + z = 6 lolos uji tanda (+), pembagi √9 = 3, dan substitusi |2+4+3−6|/3 = 1. Latihan: audit hasil jarak D = 3 dari titik asal ke x + 2y + 2z = 9. Kunci: tanda (+), pembagi √(1+4+4) = 3, |0 − 9|/3 = 3 (lolos semua butir).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penilaian jawaban secara formal.</p>
 <h4>Keterkaitan</h4>
-<p>Dari seluruh bab dan menutup rangkaian kesalahan umum. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §12.1 kekeliruan penarikan kesimpulan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari seluruh bab dan menutup rangkaian kesalahan umum. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Melampaui daftar periksa karena jawaban sudah tampak wajar, sehingga kekeliruan tanda tetap lolos.</p>
 </details>
@@ -2742,7 +2742,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menambah rumus baru.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum Bab 1 sampai Bab 18. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 tinjauan koordinat. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Merangkum Bab 1 sampai Bab 18. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih rumus jarak ruang untuk soal jarak titik ke bidang, sehingga hasilnya terlalu besar.</p>
 </details>
@@ -2751,7 +2751,7 @@
 <p><strong>Catatan:</strong> Memeriksa pembacaan satu persamaan ruang dari tiga sudut pandang: jenis kuadrik, penampang, dan pertidaksamaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membaca satu soal permukaan dari tiga sudut, yaitu persamaan, penampang.</p>
+<p>Mampu membaca satu soal dari tiga sudut: persamaan, penampang, dan daerah.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Sudut persamaan: jenis dan bentuk baku</li>
@@ -2767,7 +2767,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang tidak dapat ditulis sebagai z = f(x, y).</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 5, Bab 6, dan Bab 16. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 tinjauan permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 5, Bab 6, dan Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Membaca persamaan saja lalu melaporkan jenis permukaan tanpa memeriksa penampangnya.</p>
 </details>
@@ -2792,7 +2792,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas soal dengan lebih dari empat langkah.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 13 dan Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5 tinjauan bidang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
+<p>Dari Bab 13 dan Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengerjakan seluruh soal dalam satu langkah besar, sehingga kekeliruan di tengah sukar dilacak.</p>
 </details>
@@ -2817,7 +2817,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konversi satuan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 8 dan Bab 15. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 tinjauan domain dan permukaan level. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 8 dan Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan luas dengan satuan panjang karena rumus luas dihafal tanpa satuannya.</p>
 </details>
@@ -2842,7 +2842,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemeriksaan dengan perangkat lunak pada subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 18 dan menutup rangkaian tinjauan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 tinjauan terpadu. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 18 dan menutup rangkaian tinjauan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima hasil mencurigakan karena sudah ditulis rapi, tanpa menelusuri penyebabnya.</p>
 </details>
@@ -2859,20 +2859,20 @@
 <p>Mampu menyusun persamaan permukaan yang memiliki jari-jari, pusat, atau luas tertentu.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penyusunan dari ciri pusat dan jari-jari</li>
-<li>Penyusunan dari ciri luas penampang</li>
-<li>Contoh bola berpusat (2, −1, 0) berjari-jari 3</li>
+<li>Menyusun persamaan elipsoid dari titik potong ketiga sumbu</li>
+<li>Penentuan setengah sumbu a, b, c dari jarak ke titik asal</li>
+<li>Contoh elipsoid memotong (±3, 0, 0), (0, ±2, 0), (0, 0, ±4)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Menyusun persamaan dari jawaban berarti menuliskan bentuk baku yang cirinya sesuai dengan yang diminta.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Sintesis persamaan: substitusikan parameter sasaran ke templat baku (x − a)² + (y − b)² + (z − c)² = r² atau x/p + y/q + z/r = 1. Prosedur: bangun persamaan lalu uji balik apakah parameter awalnya terbaca benar.</p>
+<p>Dari titik potong (±a, 0, 0), (0, ±b, 0), (0, 0, ±c), bentuk x²/a² + y²/b² + z²/c² = 1 dengan tanda plus pada ketiga suku kuadrat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: bola berpusat (2, −1, 0) berjari-jari 3 disusun menjadi (x − 2)² + (y + 1)² + z² = 9. Latihan: susun persamaan bola berpusat (−1, 3, 2) berjari-jari 4. Kunci: (x + 1)² + (y − 3)² + (z − 2)² = 16.</p>
+<p>Contoh: titik potong (±3, 0, 0), (0, ±2, 0), (0, 0, ±4) menghasilkan a = 3, b = 2, c = 4, yaitu x²/9 + y²/4 + z²/16 = 1. Latihan: susun elipsoid dengan titik potong (±2, 0, 0), (0, ±5, 0), (0, 0, ±1). Kunci: x²/4 + y²/25 + z² = 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penyusunan persamaan dengan syarat berlebih.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bola Bab 2 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 soal konstruksi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bola Bab 2 dan klasifikasi Bab 10. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari sebagai konstanta ruas kanan tanpa mengkuadratkannya.</p>
 </details>
@@ -2897,7 +2897,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pembuktian umum.</p>
 <h4>Keterkaitan</h4>
-<p>Dari klasifikasi Bab 10 dan silinder Bab 7. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 menyusun contoh tandingan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari klasifikasi Bab 10 dan silinder Bab 7. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun contoh yang tidak memenuhi syarat pernyataan, sehingga bukan contoh tandingan.</p>
 </details>
@@ -2922,7 +2922,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penampang yang berubah bentuk dari lingkaran menjadi elips.</p>
 <h4>Keterkaitan</h4>
-<p>Dari kerucut Bab 8 dan penampang Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 menyusun persamaan permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari kerucut Bab 8 dan penampang Bab 6. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih permukaan yang penampangnya sesuai pada satu ketinggian saja tanpa memeriksa ketinggian lain.</p>
 </details>
@@ -2947,7 +2947,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas seluruh bidang yang berjarak sama dari satu titik.</p>
 <h4>Keterkaitan</h4>
-<p>Dari jarak titik ke bidang Bab 14. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 menyusun bidang dari syarat. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari jarak titik ke bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun satu bidang saja padahal syarat jarak umumnya memberi dua bidang yang berlawanan sisi.</p>
 </details>
@@ -2972,7 +2972,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas soal dengan jawaban tunggal yang unik.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 3 dan Bab 15. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 penalaran balik dari jawaban. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 3 dan Bab 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun soal yang jawabannya kebetulan sama tanpa memeriksa langkah yang menghasilkannya.</p>
 </details>
@@ -2997,7 +2997,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas soal dengan syarat yang saling bergantung secara rumit.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 11 dan menutup rangkaian latihan konstruksi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 soal terbuka. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 11 dan menutup rangkaian latihan konstruksi. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memaksakan jawaban pada soal yang syaratnya bertentangan, sehingga muncul jari-jari imaginer.</p>
 </details>
@@ -3014,20 +3014,20 @@
 <p>Mampu menerjemahkan kondisi berjarak tetap dari satu titik menjadi persamaan bola.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembacaan kata berjarak tetap sebagai jari-jari</li>
-<li>Penyusunan persamaan dari pusat dan jarak</li>
-<li>Contoh menara pemancar berjangkauan 8 km</li>
+<li>Pemodelan jangkauan sensor ruang dengan syarat batas oktan</li>
+<li>Pertidaksamaan (x − a)² + (y − b)² + (z − c)² ≤ R² dengan x, y, z ≥ 0</li>
+<li>Contoh jangkauan radius 15 dari menara (10, 20, 5) di oktan I</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kata berjarak tetap dari satu titik menyatakan bola dengan pusat di titik itu dan jari-jari sebesar jaraknya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Model jangkauan/jarak tetap: titik P(x, y, z) berjarak R dari C(a, b, c) memenuhi (x − a)² + (y − b)² + (z − c)² = R². Prosedur: tetapkan pusat C sebagai koordinat sumber dan R sebagai jari-jari.</p>
+<p>Terjemahkan posisi pemancar (a, b, c) dan jarak maks R menjadi (x − a)² + (y − b)² + (z − c)² ≤ R², lalu tambahkan syarat batas oktan (x ≥ 0, y ≥ 0, z ≥ 0).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pemancar di (0, 0, 0) berjangkauan 8 km memiliki batas permukaan x² + y² + z² = 64 dan memuat (8, 0, 0). Latihan: susun persamaan batas jangkauan 5 km dari menara di (1, 2, 0). Kunci: (x − 1)² + (y − 2)² + z² = 25.</p>
+<p>Contoh: menara di (10, 20, 5) berjangkau 15 di oktan I dimodelkan (x − 10)² + (y − 20)² + (z − 5)² ≤ 225 dengan x, y, z ≥ 0; titik (14, 22, 10) berjarak √(16+4+25) = √45 ≤ 15 (terjangkau). Latihan: uji (25, 20, 5) pada model itu. Kunci: d² = 225 ≤ 225 (tepat di batas).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jangkauan yang dibatasi medan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari bola Bab 2 dan jarak Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.1 penerjemahan kondisi ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari bola Bab 2 dan jarak Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan jari-jari pada ruas kanan tanpa dikuadratkan, sehingga jangkauannya menjadi terlalu besar.</p>
 </details>
@@ -3052,7 +3052,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bidang bagi untuk tiga titik atau lebih.</p>
 <h4>Keterkaitan</h4>
-<p>Dari jarak Bab 3 dan bidang datar Bab 13. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.2 kondisi berjarak tetap. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari jarak Bab 3 dan bidang datar Bab 13. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Berhenti pada bentuk kuadrat yang belum disederhanakan, sehingga bidangnya tidak terlihat.</p>
 </details>
@@ -3077,7 +3077,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas lapisan yang dibatasi bidang miring dengan koefisien berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Dari jarak titik ke bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.6 permukaan dari kondisi verba. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.6.</p>
+<p>Dari jarak titik ke bidang Bab 14. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §12.5. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun satu bidang saja padahal syarat jarak memberi dua bidang pada sisi berlawanan.</p>
 </details>
@@ -3102,7 +3102,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas permukaan yang dibatasi dua kondisi sekaligus selain contoh tangki; bentuk itu disusun sebagai irisan dua syarat.</p>
 <h4>Keterkaitan</h4>
-<p>Dari silinder Bab 7 dan kerucut Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 studi kasus permukaan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari silinder Bab 7 dan kerucut Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih jenis permukaan dari gambar soal tanpa memeriksa kata kuncinya, sehingga salah memilih persamaan.</p>
 </details>
@@ -3127,7 +3127,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perhitungan luas permukaan maupun volume daerah itu.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Bab 16 dan menutup rangkaian studi kasus. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §2.3 studi kasus daerah ruang. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Bab 16 dan menutup rangkaian studi kasus. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan daerah sebagai satu pertidaksamaan saja, sehingga batas lantainya hilang.</p>
 </details>
@@ -3157,7 +3157,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memakai notasi turunan.</p>
 <h4>Keterkaitan</h4>
-<p>Dari fungsi dua peubah Bab 4 dan grafik permukaan Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3 laju perubahan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3.</p>
+<p>Dari fungsi dua peubah Bab 4 dan grafik permukaan Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung perubahan dengan kedua peubah bergerak sekaligus, padahal pertanyaannya hanya tentang satu arah.</p>
 </details>
@@ -3182,7 +3182,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas limit selisih.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan selisih fungsi Buku 01 Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §4.3 turunan parsial sebagai jembatan. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A dan selisih fungsi Buku 01 Bab 11. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan laju dari satu selang lebar lalu menganggapnya berlaku untuk semua selang.</p>
 </details>
@@ -3207,7 +3207,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menentukan arah tercepat secara umum.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A dan B serta menyiapkan Buku 17. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 fungsi dua peubah sebagai persiapan laju. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari Subbab A dan B serta menyiapkan Buku 17. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap laju pada arah x selalu sama dengan laju pada arah y karena rumusnya tampak serupa.</p>
 </details>
@@ -3232,7 +3232,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas soal dengan lebih dari dua besaran bergerak.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai C dan fungsi dua peubah Bab 4. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.2 laju pada satu arah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai C dan fungsi dua peubah Bab 4. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3. Pembanding: Boelkins dkk., <em>Active Calculus: Multivariable</em> (2018), §10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengubah kedua besaran sekaligus sehingga perubahan yang dilaporkan bukan laju pada satu arah.</p>
 </details>
@@ -3257,7 +3257,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aturan turunan secara rinci.</p>
 <h4>Keterkaitan</h4>
-<p>Dari Subbab A sampai D dan menutup rangkaian jembatan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §12.3 kemiringan pada satu arah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §2.2.</p>
+<p>Dari Subbab A sampai D dan menutup rangkaian jembatan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan lambang turunan tanpa menyebut peubah yang tetap, sehingga artinya menjadi kabur.</p>
 </details>
@@ -3274,7 +3274,7 @@
 <li>Pertanyaan tentang nilai terbesar dan terkecil</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bab ini meninggalkan tiga pertanyaan terbuka: laju pada satu arah, arah perubahan tercepat.</p>
+<p>Bab ini meninggalkan tiga pertanyaan terbuka: laju pada satu arah, arah perubahan tercepat, serta nilai terbesar dan terkecil.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Peta estafet Kalkulus Multivariabel: limit &amp; turunan parsial → Buku 16; gradien, arah tercepat, &amp; bidang singgung → Buku 17; optimasi ekstrem &amp; Lagrange → Buku 18; integral lipat (volume/luas) → Buku 19. Prosedur: cocokkan jenis pertanyaan (laju, arah, ekstrem, atau volume) dengan buku tujuannya.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -3282,7 +3282,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menjawab pertanyaan itu di bab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Dari seluruh bab dan menutup Buku 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.1 pertanyaan laju tanpa jawaban. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.1.</p>
+<p>Dari seluruh bab dan menutup Buku 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3 &amp; §14.7. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3 &amp; §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap pertanyaan laju sudah terjawab oleh taksiran selisih, sehingga jawaban Buku 16 terasa berlebihan.</p>
 </details>
