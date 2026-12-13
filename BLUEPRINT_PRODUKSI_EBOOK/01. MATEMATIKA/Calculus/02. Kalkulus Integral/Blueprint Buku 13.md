@@ -779,7 +779,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: V = ∫ₐᵇ A(x) dx dengan A(x) luas penampang tegak lurus sumbu x di posisi x. Tentukan sisi alas w(x) pada bidang xy, nyatakan A(x) dalam w(x), lalu integralkan dari a ke b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: alas persegi [0, 2] × [0, 2] dengan penampang persegi bersisi s = 2 − x memiliki A(x) = (2 − x)², sehingga V = ∫₀² (2 − x)² dx = 8/3. Latihan: hitung volume jika s = 3 − x pada [0, 3] (hasil = 9).</p>
+<p>Contoh: alas segitiga 0 ≤ x ≤ 1, 0 ≤ y ≤ 1 − x dengan penampang persegi bersisi s = 1 − x memiliki A(x) = (1 − x)², sehingga V = ∫₀¹ (1 − x)² dx = 1/3. Latihan: hitung volume alas segitiga 0 ≤ x ≤ 3, 0 ≤ y ≤ 3 − x berpenampang persegi (hasil = 9).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas benda dengan penampang yang berubah arah; bentuk itu di luar buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -1058,7 +1058,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: daerah antara y = x², y = 2 − x, dan sumbu y di kuadran I (x ∈ [0, 1]) tidak melintasi sumbu putar x = 0 sehingga selimut memberi V = 2π∫₀¹ x(2 − x − x²) dx = 5π/6 dalam satu integral, sedangkan cincin perlu dipecah di y = 1. Latihan: hitung volume daerah antara y = √x dan y = x² pada [0, 1] terhadap sumbu y (hasil = 3π/10).</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan tidak mengukur panjang pekerjaan secara kuantitatif; yang dibandingkan adalah jumlah langkah.</p>
+<p>Tidak mengukur panjang pekerjaan secara kuantitatif; yang dibandingkan adalah jumlah langkah.</p>
 <h4>Keterkaitan</h4>
 <p>Memakai Subbab B dan menjadi latihan pemilihan. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1236,7 +1236,7 @@
 <ul>
 <li>Integran yang tidak memiliki antiturunan dasar</li>
 <li>Aturan trapesium atau Simpson sebagai alat</li>
-<li>Contoh y = x² pada [0, 1]</li>
+<li>Contoh y = sin x pada [0, π]</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Sebagian integran panjang busur tidak memiliki antiturunan dasar. Pada keadaan itu, panjang busurnya ditaksir melalui integrasi numerik dengan ketelitian yang dinyatakan.</p>
@@ -1557,7 +1557,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: S = 2π∫ₐᵇ x√(1 + [f′(x)]²) dx atau S = 2π∫_c^d g(y)√(1 + [g′(y)]²) dy. Pilih bentuk yang paling mudah diintegralkan, lalu hitung hasilnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kurva x = y² pada [0, 1] diputar terhadap sumbu y memiliki r = y² dan ds = √(1 + 4y²) dy, sehingga S = 2π∫₀¹ y²√(1 + 4y²) dy ≈ 3,8097. Latihan: hitung luas jika y = x² pada [0, 1] diputar terhadap sumbu y (hasil = π(5√5 − 1)/6 ≈ 5,3304).</p>
+<p>Contoh: kurva x = y² pada [0, 1] diputar terhadap sumbu y memiliki r = y² dan ds = √(1 + 4y²) dy, sehingga S = 2π∫₀¹ y²√(1 + 4y²) dy ≈ 3,8097. Latihan: hitung luas jika x = y³/3 pada [0, 1] diputar terhadap sumbu y (hasil = π(2√2 − 1)/9 ≈ 0,6382).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kurva yang tidak dapat ditulis sebagai satu fungsi peubah; bentuk itu dipecah lebih dahulu.</p>
 <h4>Keterkaitan</h4>
@@ -2395,7 +2395,7 @@
 <ul>
 <li>Integran tanpa antiturunan dasar</li>
 <li>Integran yang antiturunannya terlalu rumit</li>
-<li>Contoh panjang busur y = x²</li>
+<li>Contoh panjang busur y = sin x pada [0, π]</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Integrasi numerik diperlukan ketika antiturunannya tidak tersedia atau terlalu rumit untuk dipakai. Keputusan itu diambil setelah pemeriksaan ketersediaan antiturunan, bukan sebelumnya.</p>
@@ -2425,14 +2425,14 @@
 <ul>
 <li>Partisi selang menjadi n bagian</li>
 <li>Selisih kedua aturan pada fungsi melengkung</li>
-<li>Contoh luas di bawah y = x² pada [0, 1]</li>
+<li>Contoh panjang busur y = x³ pada [0, 1]</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Aturan titik tengah dan trapesium mendekati luas dengan potongan sederhana. Pada fungsi melengkung, titik tengah dan trapesium memberi hasil dari sisi yang berlawanan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: Mₙ = Δx Σ f(x̄ᵢ) dan Tₙ = (Δx/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)] dengan Δx = (b − a)/n pada integran geometri f(x).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk panjang busur y = x³ pada [0, 1], ∫₀¹ √(1 + 9x⁴) dx (nilai eksak ≈ 1,5479) dihampiri dengan n = 4 menghasilkan M₄ ≈ 1,5330 dan T₄ ≈ 1,5775. Latihan: hitung kedua aturan untuk y = x³ pada [0, 1].</p>
+<p>Contoh: panjang busur y = x³ pada [0, 1], ∫₀¹ √(1 + 9x⁴) dx (eksak ≈ 1,5479), memberi M₄ ≈ 1,5330 dan T₄ ≈ 1,5775. Latihan: hitung M₄ dan T₄ untuk panjang busur y = x⁴ pada [0, 1] (eksak ≈ 1,6002; M₄ ≈ 1,5700; T₄ ≈ 1,6608).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas batas galat kedua aturan; batas itu sudah dibahas pada Buku 10 Bab 15.</p>
 <h4>Keterkaitan</h4>
@@ -2455,14 +2455,14 @@
 <ul>
 <li>Simpson memakai potongan parabola</li>
 <li>Tepat untuk polinomial berderajat tiga</li>
-<li>Contoh volume benda putar y = x²</li>
+<li>Contoh volume benda putar y = e^{−x²}</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Aturan Simpson mendekati integran dengan potongan parabola sehingga jauh lebih teliti daripada trapesium. Aturan itu tepat untuk polinomial berderajat tiga.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: Sₙ = (Δx/3)[g(x₀) + 4g(x₁) + 2g(x₂) + … + 4g(xₙ₋₁) + g(xₙ)] untuk n genap, dengan g(x) = π[R(x)]² atau 2πr(x)h(x).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: volume benda putar kurva y = e^{−x²} pada [0, 1] terhadap sumbu x adalah V = π∫₀¹ e^{−2x²} dx ≈ 1,8791 (tak elementer), dan aturan Simpson n = 4 memberi S₄ ≈ 1,8789. Latihan: hitung volume y = x³ pada [0, 2] dengan Simpson n = 4.</p>
+<p>Contoh: volume benda putar kurva y = e^{−x²} pada [0, 1] terhadap sumbu x adalah V = π∫₀¹ e^{−2x²} dx ≈ 1,8791 (tak elementer), dan aturan Simpson n = 4 memberi S₄ ≈ 1,8789. Latihan: hitung volume y = cos(x²) pada [0, 1] terhadap sumbu x dengan Simpson n = 4 (S₄ ≈ 2,6223).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas batas galat Simpson; batas itu sudah dibahas pada Buku 10 Bab 16.</p>
 <h4>Keterkaitan</h4>
@@ -2490,9 +2490,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Taksiran numerik harus disajikan dengan jumlah angka yang sesuai ketelitiannya. Menuliskan banyak angka di luar ketelitian memberi kesan presisi yang tidak ada.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung batas atas |f″| (untuk Mₙ/Tₙ) atau |f⁽⁴⁾| (untuk Sₙ) pada [a, b], terapkan rumus batas galat, lalu bulatkan taksiran sesuai ketelitian yang dijamin.</p>
+<p>Gunakan batas galat dari Buku 10 Bab 15–16 atau selisih |S₂ₙ − Sₙ| sebagai batas ketelitian, lalu bulatkan sesuai angka signifikan yang terjamin.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: panjang busur y = eˣ pada [0, 1] adalah ∫₀¹ √(1 + e^{2x}) dx ≈ 2,0035 sehingga pembulatan 2,004 memadai untuk laporan teknik. Latihan: sajikan taksiran volume y = x³ pada [0, 2].</p>
+<p>Contoh: busur y = eˣ pada [0, 1] memberi S₄ ≈ 2,0038 dan S₈ ≈ 2,0035 (selisih 0,0003 &lt; 0,0005), sehingga sah ditulis 2,004. Latihan: bulatkan 1,47897 dengan batas galat 0,001 ke dua desimal (hasil = 1,48).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aturan pembulatan secara rinci; aturan itu menjadi bahan pelajaran umum.</p>
 <h4>Keterkaitan</h4>
@@ -2589,7 +2589,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji kebebasan peubah: jika z(x, y) tidak hanya bergantung pada satu peubah irisan, modelkan dengan V = ∬_D f(x, y) dA dan tandai di luar buku ini.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: volume di bawah z = x + y pada persegi [0, 1] × [0, 2] menuntut ∫₀¹ ∫₀² (x + y) dy dx = 3, bukan satu integral V = ∫ A(x) dx dari satu profil f(x). Latihan: hitung volume di bawah z = 2x + 3y pada [0, 1] × [0, 1] dengan integral lipat (hasil = 5/2).</p>
+<p>Contoh: volume di bawah z = x + y pada persegi [0, 1] × [0, 2] menuntut ∫₀¹ ∫₀² (x + y) dy dx = 3, bukan satu integral V = ∫ A(x) dx dari satu profil f(x). Latihan: jelaskan mengapa z = 2x + 3y pada [0, 1] × [0, 1] bukan benda putar (tinggi bergantung bebas pada x dan y sehingga butuh integral lipat dua di Buku 19, bernilai 5/2).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas integral lipat; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
@@ -2649,7 +2649,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pisahkan bagian geometri (dV = A(y) dy) dari faktor fisis (ρg·jarak angkat); soal fisika lengkap dV·ρg(H − y) diteruskan ke Buku 14.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: memompa air (ρg = 9.800 N/m³) dari tangki silinder r = 1 m, tinggi 2 m ke bibir atas memakai W = ∫₀² 9.800·π(1)²(2 − y) dy = 19.600π ≈ 61.575 J, bukan sekadar V = 2π m³. Latihan: tulis integral kerja untuk tangki setinggi 3 m dan r = 1 m (hasil = 44.100π J).</p>
+<p>Contoh: memompa air (ρg = 9.800 N/m³) dari tangki silinder r = 1 m, tinggi 2 m ke bibir atas memakai W = ∫₀² 9.800·π(1)²(2 − y) dy = 19.600π ≈ 61.575 J, bukan sekadar V = 2π m³. Latihan: identifikasi faktor non-geometri pada pemompaan tangki tinggi 3 m, r = 1 m (butuh rapat berat ρg dan jarak angkat (3 − y), sehingga diteruskan ke Buku 14).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kerja dan massa; keduanya menjadi bahan Buku 14.</p>
 <h4>Keterkaitan</h4>
@@ -2866,7 +2866,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pastikan jarak ke sumbu putar ditulis dengan nilai jarak positif (kanan − kiri atau atas − bawah); tanda rotasi tidak masuk ke dalam ∫.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: daerah y = √x pada [0, 4] diputar 360° searah maupun berlawanan arah jarum jam terhadap sumbu x sama-sama memberi V = π∫₀⁴ (√x)² dx = 8π. Latihan: cek volume y = x pada [0, 2] diputar terhadap sumbu x pada kedua arah (keduanya = 8π/3).</p>
+<p>Contoh: daerah y = √x pada [0, 4] diputar 360° searah maupun berlawanan arah jarum jam terhadap sumbu x sama-sama memberi V = π∫₀⁴ (√x)² dx = 8π. Latihan: cek volume y = 2x pada [0, 3] diputar terhadap sumbu x pada kedua arah (keduanya = 36π).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas orientasi permukaan berarah; bentuk itu menjadi bahan Buku 19.</p>
 <h4>Keterkaitan</h4>
@@ -2926,7 +2926,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jalankan uji ganda: periksa batas, gambar irisan representatif, uji dimensi [L]³, dan uji skala k³ agar kesalahan ganda tidak saling menutupi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: menghitung volume V = π∫₀² x² dx (benar = 8π/3) dengan kesalahan ganda V_salah = π∫₀¹ (2x)² dx = 4π/3 atau π∫₀¹ (√8·x)² dx = 8π/3 yang angkanya kebetulan tepat sama meski batas dan fungsinya keliru. Latihan: tunjukkan mengapa memeriksa fungsi integran di x = 2 langsung membongkar kesalahan itu (4 ≠ 0).</p>
+<p>Contoh: volume V = π∫₀³ x² dx = 9π dengan kesalahan ganda V_salah = π∫₀¹ (3√3·x)² dx = 9π memberi angka sama meski batas dan fungsi keliru. Latihan: tunjukkan mengapa cek batas di x = 3 membongkarnya (9 ≠ 0).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemeriksaan otomatis; pola ini dirancang untuk perhitungan tangan.</p>
 <h4>Keterkaitan</h4>
@@ -2963,9 +2963,9 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk setiap pasangan daerah dan sumbu, tentukan arah irisan termudah (dx vs dy), cocokkan ke V = π∫(R² − r²), 2π∫rh, atau ∫A, lalu hitung nilainya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kuadran I: y = x di [0, 1] terhadap sumbu x memakai cakram V = π/3; antara y = x dan y = x² terhadap sumbu x memakai cincin V = 2π/15; yang sama terhadap sumbu y memakai selimut V = π/6; alasnya berpenampang persegi memakai V = 1/30. Latihan: hitung volume antara y = x² dan y = 2 − x pada [0, 1] terhadap sumbu y (selimut, hasil = 5π/6).</p>
+<p>Contoh: pada kuadran I: y = x di [0, 1] terhadap sumbu x memakai cakram V = π/3; antara y = x dan y = x² terhadap sumbu x memakai cincin V = 2π/15; yang sama terhadap sumbu y memakai selimut V = π/6; alasnya berpenampang persegi memakai V = 1/30. Latihan: hitung volume antara y = x² dan y = 4 − x² pada [0, √2] terhadap sumbu y (selimut, hasil = 4π).</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan tidak memuat kunci jawaban terpisah; alasan pemilihan menjadi bagian penilaiannya.</p>
+<p>Tidak memuat kunci jawaban terpisah; alasan pemilihan menjadi bagian penilaiannya.</p>
 <h4>Keterkaitan</h4>
 <p>Memakai Bab 6 Subbab B sebagai latihan terapan pemilihan metode. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.2–6.3. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §2.2–2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -3337,7 +3337,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jalankan berurutan: (1) cek satuan [L]ⁿ, (2) pastikan integran ≥ 0 dan batas dari titik potong benar, (3) bandingkan dengan bangun pembatas sederhana.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: hasil volume V = π∫₀² x dx = 2π langsung gagal di tingkat 1 karena dimensinya [L]², sedangkan rumus benar V = π∫₀² x² dx = 8π/3 ≈ 8,38 memenuhi [L]³, positif, dan berada di bawah tabung pembatas π·2²·2 = 8π ≈ 25,13. Latihan: uji hasil luas permukaan S = 4π·3² = 36π pada bola r = 3 melalui tiga tingkat (dimensi [L]², positif, di bawah 6·6² = 216).</p>
+<p>Contoh: V = π∫₀³ x dx = 9π/2 gagal di tingkat 1 karena berdimensi [L]², sedangkan V = π∫₀³ x² dx = 9π ≈ 28,27 berdimensi [L]³, positif, dan di bawah tabung pembatas 27π ≈ 84,82. Latihan: uji hasil luas permukaan S = 4π·3² = 36π pada bola r = 3 melalui tiga tingkat (dimensi [L]², positif, di bawah 6·6² = 216).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
 <h4>Keterkaitan</h4>
@@ -3367,7 +3367,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung V dan S dari kurva profil yang sama, lalu evaluasi rasio V/S (berdimensi [L]) untuk memeriksa kewajaran proporsi benda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tabung berjari-jari 2 m dan tinggi 5 m memiliki V = 20π m³ dan S_total = 2π(2)(5) + 2π(2²) = 28π m², sehingga rasio V/S = 20π/28π = 5/7 ≈ 0,714 m. Latihan: hitung rasio V/S untuk bola berjari-jari R = 3 m (V = 36π, S = 36π, rasio = 1 m).</p>
+<p>Contoh: tabung r = 3 m, tinggi 4 m memiliki V = 36π m³ dan S_total = 2π(3)(4) + 2π(3²) = 42π m², sehingga V/S = 6/7 ≈ 0,857 m. Latihan: hitung rasio V/S untuk bola berjari-jari R = 3 m (V = 36π, S = 36π, rasio = 1 m).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rasio untuk benda yang tidak sebangun; rasio itu bergantung pada ukurannya.</p>
 <h4>Keterkaitan</h4>
