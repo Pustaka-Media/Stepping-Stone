@@ -172,7 +172,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk N elemen bertipe `int64_t` (8 B): Binary Heap butuh tepat `8N` bita (atau hingga `16N` bita bila kapasitas array dinamis baru digandakan). Red-Black Tree butuh `~48N` hingga `~56N` bita tersebar di heap.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Menyimpan N = 8.000.000 elemen 8-bita: Binary Heap memakan ~64 MB dalam satu blok kontigu (~16 halaman 4 MB / 32.000 halaman 4 KB). Red-Black Tree memakan ~384–448 MB tersebar di ratusan ribu halaman memori, memicu jauh lebih banyak TLB miss. Latihan: Hitung rasio pemakaian RAM antara Binary Heap dan AVL Tree (asumsikan 3 pointer 8 B, `int height` + padding 8 B, header malloc 16 B) untuk 4.000.000 kunci 8-bita.</p>
+<p>Menyimpan N = 8.000.000 elemen 8-bita: Binary Heap memakan ~64 MB dalam satu blok kontigu (~32 halaman huge-page 2 MB / 16.384 halaman 4 KB). Red-Black Tree memakan ~384–448 MB tersebar di ratusan ribu halaman memori, memicu jauh lebih banyak TLB miss. Latihan: Hitung rasio pemakaian RAM antara Binary Heap dan AVL Tree (asumsikan 3 pointer 8 B, `int height` + padding 8 B, header malloc 16 B) untuk 4.000.000 kunci 8-bita.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada perbandingan memori in-place; arena allocator untuk pohon seimbang dibahas di Buku 04 (Bab 15.A).</p>
 <h4>Keterkaitan</h4>
@@ -260,7 +260,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Membangun Min-Heap dengan n kali `insert` berurutan memakan Θ(n) jika input sudah terurut menaik, dan Θ(n log n) jika input terurut menurun.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Min-Heap berisi 1.023 elemen (tinggi 9): menyisipkan `999.999` membandingkan dengan `A[511]` saja (1 perbandingan, O(1)). Menyisipkan `-1` memaksa 10 perbandingan/9 pertukaran naik hingga indeks 0 (Θ(log n)). Latihan: Berikan contoh urutan 7 bilangan yang saat dimasukkan satu per satu ke Min-Heap kosong menghasilkan total tepat 0 pertukaran.</p>
+<p>Pada Min-Heap berisi 1.023 elemen (tinggi 9): menyisipkan `999.999` membandingkan dengan `A[511]` saja (1 perbandingan, O(1)). Menyisipkan `-1` memaksa 10 perbandingan dan 10 pertukaran naik hingga indeks 0 (Θ(log n)). Latihan: Berikan contoh urutan 7 bilangan yang saat dimasukkan satu per satu ke Min-Heap kosong menghasilkan total tepat 0 pertukaran.</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis deterministik kasus terbaik dan terburuk; analisis rata-rata untuk distribusi acak dibahas di Subbab 3.C.</p>
 <h4>Keterkaitan</h4>
@@ -327,7 +327,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada manajemen memori array Heap; struktur chunked/segmented vector di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan array dinamis (Buku 01) dengan operasi `insert` Heap; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6.5 &amp; §17.4; Michael T. Goodrich, Roberto Tamassia, &amp; Michael H. Goldwasser, Data Structures and Algorithms in Java, Ed. 6 (2014), §9.3.</p>
+<p>Menghubungkan array dinamis (Buku 01) dengan operasi `insert` Heap; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6.5 &amp; §16.4; Michael T. Goodrich, Roberto Tamassia, &amp; Michael H. Goldwasser, Data Structures and Algorithms in Java, Ed. 6 (2014), §9.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan realokasi dengan penambahan konstan `cap += C` di dalam loop `insert` jutaan elemen.</p>
 </details>
@@ -630,7 +630,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Menjalankan `sift_up(k)` lalu `sift_down(k)` (hanya salah satu yang benar-benar bergerak) memulihkan heap dalam tepat O(log n) waktu tanpa perlu memeriksa nilai lama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Min-Heap `[2, 5, 20, 10, 12, 30, 25, 14, 15]` (n=9). Hapus indeks `k=2` (`20`): tukar dengan ujung `A[8]` (`15`) → `n=8`, indeks 2 berisi `15`. Induknya `A[0]=2 ≤ 15` (tidak naik), anaknya `30` dan `25` ≥ `15` (tidak turun). Namun bila kita menghapus `k=5` (`30`) dan menaruh `A[8]=15` tidak, misal `A[8]=4`? Sebaliknya jika `A[8]=3` ditaruh di `k=2` (`parent=2` ok) atau `k=3` (`parent=5`), `3 &lt; 5` sehingga ia akan naik via `sift_up(3)`! Latihan: Uji kasus di mana elemen `A[n - 1]` yang dipindah ke `k` harus melakukan `sift_up` pada Min-Heap `[1, 10, 2, 15, 20, 3, 4]` saat menghapus indeks `k = 1` (`10`).</p>
+<p>Min-Heap `[2, 5, 20, 10, 12, 30, 25, 14, 15]` (n=9). Hapus indeks `k=2` (`20`): tukar dengan ujung `A[8]` (`15`) → `n=8`, indeks 2 berisi `15`. Induknya `A[0]=2 ≤ 15` (tidak naik), anaknya `30` dan `25` ≥ `15` (tidak turun). Sebaliknya, pada Min-Heap `[1, 10, 2, 15, 20, 3, 4]` (n=7), menghapus `k=3` (`15`) menaruh ujung `A[6]=4` di indeks 3; karena `4 &lt; parent(3)=10`, ia naik lewat `sift_up(3)` menjadi `[1, 4, 2, 10, 20, 3]`. Latihan: Uji kasus di mana elemen `A[n - 1]` yang dipindah ke `k` harus melakukan `sift_up` pada Min-Heap `[1, 10, 2, 15, 20, 3, 4]` saat menghapus indeks `k = 1` (`10`).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penghapusan langsung berbasis Indexed PQ; teknik lazy deletion (tombstone) dibahas di Subbab 6.E dan Bab 9.D.</p>
 <h4>Keterkaitan</h4>
@@ -983,7 +983,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 9 dengan batas jelas terhadap Buku 04.</p>
 <h4>Keterkaitan</h4>
-<p>Menjembatani Order-Statistic Tree (Buku 04, Bab 9.A) dengan Dual-Heap (Subbab 9.C); rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §14.1; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.4.</p>
+<p>Menjembatani Order-Statistic Tree (Buku 04, Bab 9.A) dengan Dual-Heap (Subbab 9.C); rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §17.1; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Membangun Order-Statistic Red-Black Tree kustom hanya untuk mencari median murni ketika Dual-Heap berbaris 30 kode dapat dibangun di atas Heap standar.</p>
 </details>
@@ -1009,7 +1009,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada motivasi teoretis dan praktis Mergeable Heaps; struktur spesifik dibahas pada Subbab 10.B–10.E.</p>
 <h4>Keterkaitan</h4>
-<p>Membuka topik Mergeable Heaps; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.6; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §19.</p>
+<p>Membuka topik Mergeable Heaps; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.6; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 3 (2009), §19.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menggabungkan dua array Binary Heap hanya dengan menyambung ujung ke ujung tanpa memanggil `buildHeap`, yang langsung merusak Heap-Order Property.</p>
 </details>
@@ -1030,7 +1030,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada Leftist Heap berpointer; varian self-adjusting tanpa `npl` dibahas di Subbab 10.C.</p>
 <h4>Keterkaitan</h4>
-<p>Mengikuti definisi Weiss; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.6.1–§6.6.2; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §19.</p>
+<p>Mengikuti definisi Weiss; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.6.1–§6.6.2; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 3 (2009), §19.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap Leftist Heap harus berbentuk Complete Binary Tree; justru Leftist Heap sangat miring ke kiri agar jalur kanannya logaritmik.</p>
 </details>
@@ -1072,7 +1072,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada struktur pohon binomial dan mekanisme merge biner.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi pendahulu konseptual Fibonacci Heap (Subbab 10.E); rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.8; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §19.</p>
+<p>Menjadi pendahulu konseptual Fibonacci Heap (Subbab 10.E); rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.8 &amp; §11.4; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 3 (2009), §19.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menyimpan Binomial Heap dalam satu array datar seperti Binary Heap; Binomial Heap butuh daftar akar (atau representasi Left-Child Right-Sibling).</p>
 </details>
@@ -1093,7 +1093,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengenalan sekilas sesuai kebutuhan pemahaman batas teoretis; detail bukti rasio emas φ^(k) di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan konteks teoretis untuk Bab 12.C–12.D; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §19; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.8.</p>
+<p>Menjelaskan konteks teoretis untuk Bab 12.C–12.D; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 3 (2009), §19; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.8 &amp; §11.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap `O(1)` amortisasi pada Fibonacci Heap otomatis membuatnya lebih cepat daripada Binary/4-ary Heap pada implementasi nyata.</p>
 </details>
@@ -1114,7 +1114,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 10 dengan kesimpulan rekayasa praktis untuk Heap.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan analisis cache (Subbab 2.D &amp; 8.C) dengan pemilihan struktur di Bab 12 dan 18; rujukan: Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4 &amp; §4.4; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.5 &amp; §6.8.</p>
+<p>Menghubungkan analisis cache (Subbab 2.D &amp; 8.C) dengan pemilihan struktur di Bab 12 dan 18; rujukan: Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4 &amp; §4.4; Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.5, §6.8, &amp; §11.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih Fibonacci Heap untuk proyek produksi hanya karena kompleksitas teoretis `decrease-key` O(1) tanpa mengukur benchmark cache nyata.</p>
 </details>
@@ -1217,7 +1217,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Quickselect mempartisi array di tempat seperti Quicksort tetapi hanya masuk ke satu sisi partisi yang mengandung indeks ke-K. Setelah elemen ke-K ditemukan, seluruh K elemen di sisi kanan sudah ialah Top-K (meski belum terurut satu sama lain).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Perbandingan praktis: untuk `N = 10⁶` dan `K = 100.000`, `N log K ≈ 1,66 × 10⁶` operasi Heap dengan banyak `sift_down`, sedangkan Quickselect hanya melakukan `~2N = 2 × 10⁶` perbandingan sekuensial ramah cache.</p>
+<p>Perbandingan praktis: untuk `N = 10⁶` dan `K = 100.000`, `N log₂ K ≈ 1,66 × 10⁷` operasi Heap dengan banyak `sift_down`, sedangkan Quickselect hanya melakukan `~2N = 2 × 10⁶` perbandingan sekuensial ramah cache.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada `N = 10.000.000` di RAM: jika diminta mencari median tunggal (`K = 5.000.000`), `std::nth_element` (Introselect) selesai dalam ~0,08 detik, sedangkan Heap berukuran `5.000.000` butuh ~1,2 detik dan memori ekstra. Sebaliknya, jika `K = 10` pada stream jaringan, Min-Heap ukuran 10 selesai tanpa menyimpan 10 juta item. Latihan: Pilih metode tercepat untuk: (a) mengambil 500.000 skor teratas dari array 1.000.000 skor di RAM, dan (b) mengambil 20 pesan terbaru dengan skor tertinggi dari stream Kafka.</p>
 <h4>Batas Cakupan</h4>
@@ -1248,7 +1248,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada antrean prioritas Dijkstra; teori graf lengkap, BFS/DFS, dan Bellman-Ford dibahas di Buku 11.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Min-Heap (Bab 4 &amp; 6) pada kasus klasik paling terkenal; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §24.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4.</p>
+<p>Menerapkan Min-Heap (Bab 4 &amp; 6) pada kasus klasik paling terkenal; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §22.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap Priority Queue pada Dijkstra adalah komponen graf yang hanya dipakai sekali, padahal performa antreanlah penentu kecepatan Dijkstra pada peta skala besar.</p>
 </details>
@@ -1269,7 +1269,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada implementasi Priority Queue Dijkstra.</p>
 <h4>Keterkaitan</h4>
-<p>Membandingkan langsung Indexed PQ (Bab 6.A–6.B) dengan Lazy Deletion (Bab 6.E); rujukan: Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §24.3.</p>
+<p>Membandingkan langsung Indexed PQ (Bab 6.A–6.B) dengan Lazy Deletion (Bab 6.E); rujukan: Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §22.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan pendekatan Lazy Deletion tetapi lupa mengecek `if d &gt; dist[u]: continue` setelah `pop`, sehingga simpul yang sama memicu relaksasi ulang berkali-kali (berpotensi melambat ke eksponensial/kuadratik).</p>
 </details>
@@ -1290,7 +1290,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada dampak struktur PQ terhadap kepadatan sisi.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan analisis d-ary Heap (Subbab 8.D); rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.5; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §24.3.</p>
+<p>Mengaplikasikan analisis d-ary Heap (Subbab 8.D); rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.5; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §22.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai Lazy Deletion Binary Heap pada graf hampir lengkap (`E ≈ V²`), sehingga heap membengkak ke jutaan entri duplikat dan memicu OOM atau perlambatan jauh di bawah versi `O(V²)`.</p>
 </details>
@@ -1332,7 +1332,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengenalan ringkas alternatif non-comparison Heap untuk bobot integer pada Dijkstra.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 12 dengan wawasan melampaui comparison heap; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §24.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4.</p>
+<p>Menutup Bab 12 dengan wawasan melampaui comparison heap; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §22.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §4.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan Dial's algorithm pada graf dengan bobot floating-point atau rentang integer `C = 10⁹`, yang memaksa pemindaian miliaran bucket kosong.</p>
 </details>
@@ -1484,7 +1484,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan `key` tetap saat penyisipan, biaya per operasi tetap O(log n) murni dan tidak ada pembaruan massal O(n) yang memblokir scheduler.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan `base_prio` bernilai `10..100` (kecil = penting) dan bonus umur = `enqueue_time / 10` detik (dikurangkan dari kunci). Tugas `Low` (`base=50`) masuk di `t=0` mendapat kunci `50 - 0 = 50`. Pada `t=400`, tugas `High` baru (`base=15`) masuk mendapat kunci `15 - 40 = -25`? Hati-hati tanda! Agar tugas lama lebih kecil kuncinya: `key = base_prio + (enqueue_time / 10)`. Di `t=0`, `Low` punya kunci `50 + 0 = 50`; di `t=400`, `High` baru punya kunci `15 + 40 = 55 &gt; 50`, sehingga `Low` menang! Latihan: Verifikasi rumus `key = base_prio + (enqueue_time / W)` di atas: tunjukkan setelah berapa detik tugas `base_prio = 80` yang masuk di `t = 0` akan mengalahkan aliran terus-menerus tugas `base_prio = 20` untuk `W = 5` detik.</p>
+<p>Misalkan `base_prio` bernilai `10..100` (kecil = penting) dan penalti waktu datang = `enqueue_time / 10` detik. Dengan rumus kompensasi umur `key = base_prio + (enqueue_time / 10)` (makin awal masuk, nilai kunci makin kecil): Di `t=0`, `Low` punya kunci `50 + 0 = 50`; di `t=400`, `High` baru punya kunci `15 + 40 = 55 &gt; 50`, sehingga `Low` menang! Latihan: Verifikasi rumus `key = base_prio + (enqueue_time / W)` di atas: tunjukkan setelah berapa detik tugas `base_prio = 80` yang masuk di `t = 0` akan mengalahkan aliran terus-menerus tugas `base_prio = 20` untuk `W = 5` detik.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada trik kunci statis untuk aging pada Heap.</p>
 <h4>Keterkaitan</h4>
@@ -1837,7 +1837,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada arsitektur konkurensi praktis berbasis sharding.</p>
 <h4>Keterkaitan</h4>
-<p>Menjembatani strategi konkurensi pohon (Buku 04, Bab 17.E) ke Priority Queue; rujukan: Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 7; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4.</p>
+<p>Menjembatani strategi konkurensi pohon (Buku 04, Bab 17.E) ke Priority Queue; rujukan: Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming, Ed. 2 (2020), Bab 15; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan Multi-Queue pada Discrete-Event Simulation deterministik yang mewajibkan `timestamp` paling awal secara mutlak keluar lebih dulu.</p>
 </details>
@@ -1858,7 +1858,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pengenalan sekilas struktur konkuren non-Heap sebagai pembanding batas arsitektural.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan batas konkurensi array Heap terhadap struktur berbasis Skip List/Tree (Buku 04 Bab 17); rujukan: Michael T. Goodrich, Roberto Tamassia, &amp; Michael H. Goldwasser, Data Structures and Algorithms in Java, Ed. 6 (2014), §9.1 &amp; §10.4; Martin Kleppmann, Designing Data-Intensive Applications (2017), Bab 7.</p>
+<p>Menjelaskan batas konkurensi array Heap terhadap struktur berbasis Skip List/Tree (Buku 04 Bab 17); rujukan: Michael T. Goodrich, Roberto Tamassia, &amp; Michael H. Goldwasser, Data Structures and Algorithms in Java, Ed. 6 (2014), §9.1 &amp; §10.4; Maurice Herlihy &amp; Nir Shavit, The Art of Multiprocessor Programming, Ed. 2 (2020), Bab 15.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menulis `BinaryHeap` lock-free sendiri hanya dengan `std::atomic` pada tiap elemen array tanpa sinkronisasi ukuran `n` dan urutan swap.</p>
 </details>
@@ -1904,7 +1904,7 @@
 <h4>Batas Cakupan</h4>
 <p>Merangkum seluruh varian Heap di Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Menyintesis Bab 1–10; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.1–§6.8; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6 &amp; §19.</p>
+<p>Menyintesis Bab 1–10; rujukan: Mark Allen Weiss, Data Structures and Algorithm Analysis in C++, Ed. 4 (2014), §6.1–§6.8 &amp; §11.4; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 3 (2009), §19; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai Dual-Heap untuk operasi `delete_max` dan `delete_min` sekaligus (yang tidak didukung Dual-Heap tanpa Lazy Deletion antar-heap), padahal Min-Max Heap menyelesaikannya.</p>
 </details>
@@ -1988,7 +1988,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Buku 05 secara tuntas sesuai Batas Cakupan (tidak membahas teori pohon seimbang Buku 04 maupun teori graf penuh Buku 11).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Buku 05 dan menghubungkan ke kompresi data serta algoritma graf; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6, §16.3, &amp; §24.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4 &amp; §5.5.</p>
+<p>Menutup Buku 05 dan menghubungkan ke kompresi data serta algoritma graf; rujukan: Thomas H. Cormen dkk., Introduction to Algorithms, Ed. 4 (2022), §6, §15.3, &amp; §22.3; Robert Sedgewick &amp; Kevin Wayne, Algorithms, Ed. 4 (2011), §2.4 &amp; §5.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap Priority Queue hanya berguna untuk antrean tugas OS, padahal ia juga mesin inti algoritma kompresi data, simulasi, dan jalur terpendek.</p>
 </details>
