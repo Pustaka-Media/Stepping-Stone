@@ -1653,7 +1653,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mendeteksi dan mengoreksi mundur hasil mentah s = ∇f · v: (1) uji apakah |s| &gt; ‖∇f‖; (2) hitung faktor skala ‖v‖ = √(v₁² + v₂²); (3) peroleh nilai benar secara langsung via D_u f = s / ‖v‖.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ∇f = (2, 3) (‖∇f‖ = √13 ≈ 3,61) dan arah v = (8, 15), hasil mentah s = 2(8) + 3(15) = 61 jelas melanggar batas 3,61; koreksi mundur dengan ‖v‖ = 17 memberi D_u f = 61/17 ≈ 3,59 ≤ 3,61. Latihan: koreksi hasil mentah 14 pada ∇f = (1, 2) dan arah (4, 3). Kunci: 14/5 = 2,8.</p>
+  <p>Contoh: pada ∇f = (2, 3) (‖∇f‖ = √13 ≈ 3,61) dan arah v = (8, 15), hasil mentah s = 2(8) + 3(15) = 61 jelas melanggar batas 3,61; koreksi mundur dengan ‖v‖ = 17 memberi D_u f = 61/17 ≈ 3,59 ≤ 3,61. Latihan: koreksi hasil mentah 10 pada ∇f = (1, 2) dan arah (4, 3). Kunci: 10/5 = 2,0 (memenuhi 2,0 ≤ √5 ≈ 2,24).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penormalan pada arah ruang; caranya sama dengan satu komponen tambahan.</p>
   <h4>Keterkaitan</h4>
@@ -1895,14 +1895,14 @@
   <ul>
     <li>Gradien ruang sebagai bahan normal</li>
     <li>Turunan berarah dengan arah ruang bersatuan</li>
-    <li>Contoh x² + 2y² + 3z² = 6 di (1, 1, 1) bernormal (2, 4, 6) dan D_i F = 2</li>
+    <li>Contoh x² + 2y² + 4z² = 13 di (1, 2, 1) bernormal (2, 8, 8) dan D_i F = 2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Butir ini menggabungkan gradien ruang dengan turunan berarah tiga komponen. Pemeriksaannya memakai bidang singgung permukaan di titik yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada F(x, y, z) = k di P₀: (1) hitung ∇F(P₀) sebagai vektor normal permukaan; (2) untuk laju F pada arah satuan u, hitung D_u F = ∇F(P₀) · u; (3) periksa bidang singgungnya ∇F(P₀) · (P − P₀) = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan F(x, y, z) = x² + 2y² + 3z² = 6 di (1, 1, 1) memiliki normal ∇F(1, 1, 1) = (2, 4, 6), dan turunan berarah F pada arah (1, 0, 0) bernilai (2, 4, 6) · (1, 0, 0) = 2. Latihan: hitung turunan berarah pada arah (0, 0, 1) di titik yang sama. Kunci: 6.</p>
+  <p>Contoh: permukaan F(x, y, z) = x² + 2y² + 4z² = 13 di (1, 2, 1) memiliki normal ∇F(1, 2, 1) = (2, 8, 8), dan turunan berarah F pada arah (1, 0, 0) bernilai (2, 8, 8) · (1, 0, 0) = 2. Latihan: hitung turunan berarah pada arah (0, 0, 1) di titik yang sama. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sisa linearisasi ruang; sisa itu menjadi bahan Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -2697,7 +2697,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur soal permukaan implisit F(x, y, z) = k di P₀: (1) cek F(P₀) = k; (2) hitung normal n = ∇F(P₀); (3) susun bidang singgung n · (P − P₀) = 0; (4) tulis garis normal P₀ + t n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elipsoida 2x² + y² + 3z² = 9 di (1, 2, 1) memiliki ∇F = (4x, 2y, 6z), sehingga normalnya n = (4, 4, 6) dan bidang singgungnya 4(x − 1) + 4(y − 2) + 6(z − 1) = 0 atau 2x + 2y + 3z = 9. Latihan: susun bidang singgung elipsoida x² + 4y² + z² = 21 di (1, 2, 2). Kunci: x + 8y + 2z = 21.</p>
+  <p>Contoh: elipsoida 2x² + y² + 3z² = 9 di (1, 2, 1) memiliki ∇F = (4x, 2y, 6z), sehingga normalnya n = (4, 4, 6) dan bidang singgungnya 4(x − 1) + 4(y − 2) + 6(z − 1) = 0 atau 2x + 2y + 3z = 9. Latihan: susun bidang singgung elipsoida 3x² + y² + 2z² = 14 di (1, 3, 1). Kunci: 3x + 3y + 2z = 14.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik singular permukaan implisit; titik itu dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -2727,7 +2727,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemeriksa akhir soal berjenjang: (1) cek titik awal berada pada permukaan; (2) cek ‖u‖ = 1 dan |D_u f| ≤ ‖∇f‖; (3) cek titik singgung memenuhi bidang singgung; (4) cek normal tegak lurus bidang singgung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paket soal berisi g(x, y) = x²y di (2, 1) (∇g = (4, 4), bidang singgung z = 4x + 4y − 8 bernilai 4 di (2, 1)) dan 2x² + y² + 3z² = 9 di (1, 2, 1) (normal (4, 4, 6) tegak lurus arah singgung (−1, 1, 0) dengan hasil kali titik 0) lulus pemeriksaan silang. Latihan: periksa apakah bidang singgung x + 8y + 2z = 21 pada elipsoida x² + 4y² + z² = 21 melalui (1, 2, 2) dan normalnya sejajar (1, 8, 2). Kunci: 1 + 8(2) + 2(2) = 21 (memenuhi) dan normal (2, 16, 4) = 2(1, 8, 2) (sejajar).</p>
+  <p>Contoh: paket soal berisi g(x, y) = x²y di (2, 1) (∇g = (4, 4), bidang singgung z = 4x + 4y − 8 bernilai 4 di (2, 1)) dan 2x² + y² + 3z² = 9 di (1, 2, 1) (normal (4, 4, 6) tegak lurus arah singgung (−1, 1, 0) dengan hasil kali titik 0) lulus pemeriksaan silang. Latihan: periksa apakah bidang singgung x + 3y + z = 9 pada elipsoida x² + 3y² + 2z² = 18 melalui (2, 2, 1) dan normalnya sejajar (1, 3, 1). Kunci: 2 + 3(2) + 1 = 9 (memenuhi) dan normal (4, 12, 4) = 4(1, 3, 1) (sejajar).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian otomatis; daftar periksa dipakai sendiri oleh pembaca.</p>
   <h4>Keterkaitan</h4>
@@ -2882,9 +2882,9 @@
     <li>Contoh laporan suhu di (2, 1) memuat nilai 94, ∇T = (−4, −4), arah (0,71; 0,71), dan cek sumbu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan analisis memuat empat bagian: model, perhitungan, tafsir, dan pemeriksaan. Laporan yang lengkap dapat dibaca ulang tanpa membuka catatan perhitungan.</p>
+  <p>Laporan analisis memuat empat bagian utama (model, perhitungan, tafsir, dan pemeriksaan) yang dijabarkan ke dalam lima unsur isi. Laporan yang lengkap dapat dibaca ulang tanpa membuka catatan perhitungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Struktur laporan analisis model 5 unsur: (1) nilai model T(P₀); (2) vektor gradien ∇T(P₀) dan ‖∇T(P₀)‖; (3) arah naik/turun tercepat bersatuan; (4) bidang singgung/linearisasi; (5) verifikasi arah sumbu (1, 0) dan (0, 1).</p>
+  <p>Struktur empat bagian dijabarkan ke dalam 5 unsur isi: (1) bagian model: nilai model T(P₀); (2) bagian perhitungan: vektor gradien ∇T(P₀) dan ‖∇T(P₀)‖ serta (3) bidang singgung/linearisasi; (4) bagian tafsir: arah naik/turun tercepat bersatuan; (5) bagian pemeriksaan: verifikasi arah sumbu (1, 0) dan (0, 1).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: laporan titik (2, 1) pada T(x, y) = 100 − x² − 2y² mencatat T = 94, ∇T = (−4, −4), laju maksimum 4√2 ≈ 5,66, arah pendinginan (0,71; 0,71), bidang singgung z = 106 − 4x − 4y, dan cek D_(1,0)T = −4, D_(0,1)T = −4. Latihan: susun poin nilai, gradien, dan arah pendinginan untuk titik (1, 2). Kunci: T(1, 2) = 91, ∇T(1, 2) = (−2, −8), arah pendinginan tercepat (1/√17, 4/√17) ≈ (0,24; 0,97).</p>
   <h4>Batas Cakupan</h4>
