@@ -572,7 +572,7 @@
 <p><strong>Sumber:</strong> 1) Philip S. Harrington (2007), <em>Star Ware</em>, Ed. 4, Bab 3 &amp; Bab 7. 2) Jean Texereau (1984), <em>How to Make a Telescope</em>, Ed. 2, Bab I (§I-5).</p>
 </details>
 <details>
-<summary><h3>F. Field Flattener, Focal Reducer, dan Manajemen Backfocus Refraktor</h3></summary>
+<summary><h3>F. Kelengkungan Petzval, Field Flattener, dan Manajemen Backfocus Refraktor</h3></summary>
 <p><strong>Catatan:</strong> Koreksi kelengkungan medan Petzval dan pengelolaan ruang gerak fokus (<em>backfocus</em>) pada refraktor cepat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung kelengkungan medan Petzval refraktor, jarak kerja <em>field flattener</em>, dan pergeseran fokus akibat elemen kaca datar.</p>
@@ -588,7 +588,7 @@
 <li>Latihan meniru: Hitung pergeseran fokus Δz akibat filter kaca kuarsa tebal d = 3,0 mm (n = 1,46).</li>
 <li>Latihan mengubah: Mengapa refraktor f/5 memerlukan <em>field flattener</em> jauh lebih mendesak daripada refraktor f/12?</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Jenis diagonal bintang dibahas di Subbab 10.E; pencegahan embun di 8.E; sensor kamera di Buku 11.</p>
+<h4>Batas Cakupan</h4><p><em>Focal reducer</em> dibahas di Subbab 9.E; diagonal bintang di 10.E; pencegahan embun di 8.E; sensor kamera di Buku 11.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 5 sebelum beralih ke reflektor Newton pada Bab 6.</p>
 <p><strong>Sumber:</strong> 1) Harrie Rutten &amp; Martin van Venrooij (1988), <em>Telescope Optics</em>, Bab 13 (§13.2). 2) Philip S. Harrington (2007), <em>Star Ware</em>, Ed. 4, Bab 3.</p>
 </details>
@@ -849,7 +849,7 @@
 <p><strong>Catatan:</strong> SCT memendekkan tabung dengan pelat Schmidt dekat primer; fokus diatur dengan menggeser primer.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Hitung pengaruh pergeseran primer pada panjang fokus efektif; jelaskan koma sisa dan kelengkungan medan.</p>
-<h4>Poin bahasan</h4><p>SCT, berbeda dari kamera Schmidt, memakai primer sferis f/2 dan sekunder cembung sferis/asferis dengan amplifikasi 5×; Fokus internal menggeser primer, mengubah s<sub>1</sub> dan rentang fokus belakang; Pergeseran primer Δd mengubah panjang fokus efektif sekitar Δf<sub>eff</sub> ≈ m²·Δd; SCT standar: obstruksi sentral 32–38%, koma setara Newton f/10, medan sangat melengkung.</p>
+<h4>Poin bahasan</h4><p>SCT, berbeda dari kamera Schmidt, memakai primer sferis f/2 dan sekunder cembung sferis/asferis dengan amplifikasi 5×; Fokus internal menggeser primer, mengubah s<sub>1</sub> dan rentang fokus belakang; Pergeseran primer Δd menggeser posisi fokus belakang sekitar Δs<sub>2</sub> ≈ (m² + 1)·Δd sekaligus mengubah fokus efektif Δf<sub>eff</sub> ≈ (f<sub>1</sub>/s<sub>1</sub>)·m(m − 1)·Δd; SCT standar: obstruksi sentral 32–38%, koma setara Newton f/10, medan sangat melengkung.</p>
 <h4>Definisi &amp; notasi</h4><p>Primer: fokus f<sub>1</sub> (umumnya f/2); sekunder: amplifikasi m (umumnya 5×); Δs<sub>2</sub> ≈ (m² + 1)·Δd.</p>
 <h4>Rumus &amp; prosedur</h4><p>Perubahan panjang fokus efektif saat SCT difokuskan:</p>
 <ul>
@@ -1338,7 +1338,7 @@
 <li>Hitung HA<sub>Pol</sub> = LST − α<sub>Pol</sub>, atau baca aplikasi jam retikel.</li>
 <li>Atur azimut dan elevasi agar Polaris berada pada lingkaran kecil di posisi jam retikel.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4><p>Pada epok 2026, Polaris ~38′ (0,63°) dari NCP. Di Sabang (φ = +5,89° LU), menaruhnya di pusat salib mengabaikan offset 38′ (0,63°), menyebabkan hanyutan deklinasi ~10″ tiap 10 menit. Retikel sesuai HA<sub>Pol</sub> dengan Polaris di lingkaran 38′ menurunkan kesalahan penjajaran di bawah 3′.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada epok 2026, Polaris ~38′ (0,63°) dari NCP. Di Sabang (φ = +5,89° LU), menaruhnya di pusat salib mengabaikan offset 38′ (0,63°), menyebabkan hanyutan deklinasi ~100″ (1,7′) tiap 10 menit. Retikel sesuai HA<sub>Pol</sub> dengan Polaris di lingkaran 38′ menurunkan kesalahan penjajaran di bawah 3′.</p>
 <ul>
 <li>Latihan meniru: Di Kupang (φ = −10,17° LS), ke arah jam berapa pola Octans diarahkan saat θ<sub>SCP</sub> berputar, jika Sigma Octantis berjarak 1,05° dari SCP?</li>
 <li>Latihan mengubah: Mengapa polar scope di Jakarta (φ = −6,2° LS) dan Yogyakarta (φ = −7,8° LS) tak melihat Polaris dan sulit melihat Sigma Octantis?</li>
