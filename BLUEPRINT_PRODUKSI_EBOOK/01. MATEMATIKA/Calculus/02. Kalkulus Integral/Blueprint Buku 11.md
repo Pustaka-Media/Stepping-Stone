@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 11</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Teknik Integrasi” menguraikan 20 bab berikut: Bab 1 Substitusi sebagai Balikan Aturan Rantai; Bab 2 Substitusi untuk Bentuk Berakar dan Berpangkat Pecahan; Bab 3 Integrasi Parsial: Dasar dan Pemilihan u serta dv; Bab 4 Integrasi Parsial Berulang dan Bentuk Siklik; Bab 5 Integral Pangkat Sinus dan Kosinus; Bab 6 Hasil Kali ke Jumlah dan Identitas Trigonometri; Bab 7 Substitusi Tangen Separuh; Bab 8 Penguraian Pecahan Parsial dengan Faktor Linier; Bab 9 Pecahan Parsial: Faktor Berulang dan Kuadrat Tak Tereduksi; Bab 10 Pecahan Parsial: Pembagian Polinomial dan Derajat Pembilang; Bab 11 Substitusi Trigonometri untuk Bentuk a² − x²; Bab 12 Substitusi Trigonometri untuk Bentuk x² ± a²; Bab 13 Rasionalisasi dan Bentuk Akar Kubik; Bab 14 Menggabungkan Teknik dalam Satu Integral; Bab 15 Peta Keputusan Memilih Teknik; Bab 16 Teknik pada Integral Tentu dan Evaluasi Batas; Bab 17 Tabel Integrasi dan Sistem Aljabar Komputer; Bab 18 Perbandingan Efisiensi Teknik pada Contoh yang Sama; Bab 19 Kesalahan Umum Penerapan Teknik Integrasi; Bab 20 Studi Kasus: Menyelesaikan Integral Rumit Bertahap. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 12 Integral Tak Wajar, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 dan Buku 07 pada rumpun 01 memuat prasyarat yang dipakai, yaitu aturan diferensiasi dan invers fungsi trigonometri.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Teknik Integrasi” menguraikan 20 bab berikut: Bab 1 Substitusi sebagai Balikan Aturan Rantai; Bab 2 Substitusi untuk Bentuk Berakar dan Berpangkat Pecahan; Bab 3 Integrasi Parsial: Dasar dan Pemilihan u serta dv; Bab 4 Integrasi Parsial Berulang dan Bentuk Siklik; Bab 5 Integral Pangkat Sinus dan Kosinus; Bab 6 Hasil Kali ke Jumlah dan Identitas Trigonometri; Bab 7 Substitusi Tangen Separuh; Bab 8 Penguraian Pecahan Parsial dengan Faktor Linier; Bab 9 Pecahan Parsial: Faktor Berulang dan Kuadrat Tak Tereduksi; Bab 10 Pecahan Parsial: Pembagian Polinomial dan Derajat Pembilang; Bab 11 Substitusi Trigonometri untuk Bentuk a² − x²; Bab 12 Substitusi Trigonometri untuk Bentuk x² ± a²; Bab 13 Rasionalisasi dan Bentuk Akar Kubik; Bab 14 Strategi Memilih Teknik Integrasi; Bab 15 Integral Tabel dan Pencocokan Bentuk Baku; Bab 16 Melengkapi Kuadrat Sebelum Substitusi; Bab 17 Rumus Reduksi dan Integrasi Bertahap; Bab 18 Perbandingan Efisiensi Teknik pada Contoh yang Sama; Bab 19 Kesalahan Umum Penerapan Teknik Integrasi; Bab 20 Studi Kasus: Menyelesaikan Integral Rumit Bertahap. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 12 Integral Tak Wajar, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 dan Buku 07 pada rumpun 01 memuat prasyarat yang dipakai, yaitu aturan diferensiasi dan invers fungsi trigonometri.</p>
 
 <details>
 <summary><h2>Bab 1: Substitusi sebagai Balikan Aturan Rantai</h2></summary>
@@ -15,7 +15,7 @@
   <summary><h3>A. Mengapa substitusi membalik aturan rantai</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi bekerja karena aturan rantai meninggalkan faktor turunan fungsi dalam pada hasil turunan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengapa substitusi membalik aturan rantai</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -45,7 +45,7 @@
   <summary><h3>B. Langkah baku substitusi dan pengembalian peubah</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi dijalankan dengan urutan tetap agar tidak ada bagian integran yang terlewat.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>langkah baku substitusi dan pengembalian peubah</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -63,7 +63,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∫cos(3x) dx = sin(3x)/3 + C. Latihan: kerjakan ∫e^{5x} dx dengan langkah yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas substitusi ganda; bentuk itu dibahas pada Bab 14.</p>
+  <p>Pembahasan tidak membahas gabungan dua teknik dalam satu soal; bentuk itu dibahas pada Bab 14 Subbab C.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan menjadi pola kerja bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 langkah substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
@@ -75,7 +75,7 @@
   <summary><h3>C. Menyesuaikan faktor konstanta pada substitusi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Faktor konstanta yang kurang dapat dilengkapi karena konstanta tidak bergantung pada peubah integrasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>menyesuaikan faktor konstanta pada substitusi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -105,7 +105,7 @@
   <summary><h3>D. Ketika peubah masih tersisa: menyelesaikan x dalam u</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bila setelah substitusi masih ada peubah asal, peubah itu harus dinyatakan melalui u.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>ketika peubah masih tersisa: menyelesaikan x dalam u</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -121,7 +121,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan u, lalu selesaikan x dalam u bila perlu, kemudian ganti seluruh sisa peubah, misalnya u = x + 1 pada x√(x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫x√(x + 1) dx = 2(x + 1)^{5/2}/5 − 2(x + 1)^{3/2}/3 + C. Latihan: kerjakan ∫x(x − 2)⁴ dx.</p>
+  <p>Contoh: dengan u = x + 2 sehingga x = u − 2 dan dx = du, diperoleh ∫x(x + 2)⁵ dx = ∫(u − 2)u⁵ du = u⁷/7 − 2u⁶/6 + C = (x + 2)⁷/7 − (x + 2)⁶/3 + C. Latihan: kerjakan ∫x(x − 2)⁴ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian yang memerlukan akar bertanda ganda; bentuk itu memerlukan pemecahan selang.</p>
   <h4>Keterkaitan</h4>
@@ -135,7 +135,7 @@
   <summary><h3>E. Kasus batas: substitusi yang tidak memperbaiki bentuk</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi tidak selalu berhasil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: substitusi yang tidak memperbaiki bentuk</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -172,7 +172,7 @@
   <summary><h3>A. Substitusi untuk menghapus akar linear</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Mengganti bentuk akar dengan peubah bantu menghapus akar dari integran.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>substitusi untuk menghapus akar linear</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -188,7 +188,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan u sama dengan akar, lalu selesaikan x dalam u, kemudian ganti seluruh integran, misalnya u = √(x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫√(x + 4) dx = (2/3)(x + 4)^{3/2} + C. Latihan: kerjakan ∫x√(x + 1) dx dengan u = √(x + 1).</p>
+  <p>Contoh: pada ∫x/√(2x + 1) dx, tetapkan u = √(2x + 1) sehingga x = (u² − 1)/2 dan dx = u du, menghasilkan ½∫(u² − 1) du = u³/6 − u/2 + C = (2x + 1)^{3/2}/6 − (2x + 1)^{1/2}/2 + C. Latihan: kerjakan ∫√(x + 4) dx dengan u = √(x + 4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar yang membungkus bentuk kuadrat; bentuk itu memerlukan substitusi trigonometri pada Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -202,7 +202,7 @@
   <summary><h3>B. Bentuk akar berpangkat dan pangkat pecahan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bentuk yang memuat beberapa pangkat pecahan sering disederhanakan dengan substitusi yang menyatukan pangkatnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk akar berpangkat dan pangkat pecahan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -211,14 +211,14 @@
   <ul>
     <li>Penulisan ∛(x²) sebagai x^{2/3}</li>
     <li>Substitusi untuk menyatukan pangkat</li>
-    <li>Contoh ∫x^{1/2}(1 + x^{1/3}) dx</li>
+    <li>Contoh ∫x^{−1/3}(1 + x^{2/3})⁴ dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk yang memuat beberapa pangkat pecahan sering disederhanakan dengan substitusi yang menyatukan pangkatnya. Setelah itu integran menjadi polinomial dalam peubah bantu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan kelipatan pangkat bersama, lalu tetapkan substitusinya, kemudian integrasikan sebagai polinomial, misalnya u = x^{1/6}.</p>
+  <p>Pertama ubah akar menjadi pangkat pecahan, lalu tetapkan u pada pangkat pecahan tunggalnya, kemudian integrasikan, misalnya u = 1 + x^{2/3}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: substitusi u = x^{1/6} mengubah x^{1/2} dan x^{1/3} menjadi pangkat bulat dalam u. Latihan: selesaikan ∫dx/(x^{1/2} + x^{1/3}) dengan substitusi u = x^{1/6}.</p>
+  <p>Contoh: pada ∫x^{−1/3}(1 + x^{2/3})⁴ dx, tetapkan u = 1 + x^{2/3} sehingga du = (2/3)x^{−1/3} dx, menghasilkan (3/2)∫u⁴ du = (3/10)(1 + x^{2/3})⁵ + C. Latihan: kerjakan ∫x^{1/2}(1 + x^{3/2})³ dx dengan substitusi yang sesuai.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat irasional; bentuk itu di luar jangkauan teknik substitusi sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -232,7 +232,7 @@
   <summary><h3>C. Akar di penyebut dan bentuk rasionalisasi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Akar di penyebut dapat dihilangkan dengan mengalikan pembilang dan penyebut dengan bentuk sekawannya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>akar di penyebut dan bentuk rasionalisasi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -248,7 +248,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan dengan sekawan penyebutnya, lalu sederhanakan, kemudian integrasikan, misalnya 1/(√x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫dx/(√x + 1) = 2√x − 2 ln(√x + 1) + C. Latihan: kerjakan ∫dx/(√x + 4).</p>
+  <p>Contoh: dengan mengalikan sekawan √(x + 1) − √x pada ∫dx/(√(x + 1) + √x), diperoleh ∫(√(x + 1) − √x) dx = (2/3)(x + 1)^{3/2} − (2/3)x^{3/2} + C. Latihan: kerjakan ∫dx/(√(x + 2) + √x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekawan yang memuat akar pangkat tiga; bentuk itu dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -262,7 +262,7 @@
   <summary><h3>D. Substitusi dengan bentuk akar yang memuat kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Akar yang memuat bentuk kuadrat tidak dapat dihapus dengan substitusi linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>substitusi dengan bentuk akar yang memuat kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -292,7 +292,7 @@
   <summary><h3>E. Kasus batas: substitusi yang menambah syarat domain</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi yang memuat akar menuntut isi akar tak negatif.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: substitusi yang menambah syarat domain</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -329,7 +329,7 @@
   <summary><h3>A. Rumus integrasi parsial dari aturan hasil kali</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Integrasi parsial berasal dari aturan hasil kali yang diintegrasikan pada kedua ruas.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>rumus integrasi parsial dari aturan hasil kali</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -359,7 +359,7 @@
   <summary><h3>B. Memilih u dengan patokan LIATE</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Patokan LIATE memilih u dari jenis fungsi yang turunannya paling menyederhana.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>memilih u dengan patokan liate</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -389,7 +389,7 @@
   <summary><h3>C. Bentuk yang memerlukan parsial sekali dan berhenti</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian bentuk selesai setelah satu kali integrasi parsial karena integral baru yang muncul sudah termasuk bentuk dasar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk yang memerlukan parsial sekali dan berhenti</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -405,7 +405,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama lakukan satu kali parsial, lalu periksa bentuk integral barunya, kemudian selesaikan bila sudah sederhana, misalnya ln x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫ln x dx = x ln x − x + C. Latihan: kerjakan ∫x e^{2x} dx.</p>
+  <p>Contoh: pada ∫x e^{2x} dx, pilih u = x (du = dx) dan dv = e^{2x} dx (v = ½e^{2x}) sehingga diperoleh (x/2)e^{2x} − ∫½e^{2x} dx = (x/2)e^{2x} − (1/4)e^{2x} + C. Latihan: kerjakan ∫x sin(3x) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk yang memerlukan parsial berulang; bentuk itu dibahas pada Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -419,7 +419,7 @@
   <summary><h3>D. Parsial pada integral dengan batas</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada integral tentu, suku uv ikut dinilai di batas, sedangkan integral sisanya masih memuat batas yang sama.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>parsial pada integral dengan batas</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -435,11 +435,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan u dan dv, lalu nilai uv di batas, kemudian hitung integral sisanya pada batas yang sama, misalnya x e^x pada [0, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ x e^x dx = 1. Latihan: hitung ∫₁^e ln x dx.</p>
+  <p>Contoh: dengan u = x dan dv = e^x dx, ∫₀¹ x e^x dx = [x e^x]₀¹ − ∫₀¹ e^x dx = e − (e − 1) = 1. Latihan: hitung ∫₁^e ln x dx.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemilihan mana yang lebih murah antara parsial dan substitusi pada integral tentu; perbandingan itu dibahas pada Bab 15.</p>
+  <p>Pembahasan tidak membahas pemilihan mana yang lebih murah antara parsial dan substitusi pada integral tentu; perbandingan itu dibahas pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 parsial pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
+  <p>Subbab ini memakai Subbab C dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 parsial pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai batas hanya pada suku uv tanpa menilai integral sisanya, sehingga hasilnya tidak lengkap.</p>
 
@@ -449,7 +449,7 @@
   <summary><h3>E. Kasus batas: pemilihan yang membuat integral berputar</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian pemilihan menghasilkan integral baru yang menyerupai aslinya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: pemilihan yang membuat integral berputar</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -486,7 +486,7 @@
   <summary><h3>A. Parsial berulang pada pangkat polinomial</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Polinomial berpangkat n memerlukan n kali parsial agar pangkatnya habis.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>parsial berulang pada pangkat polinomial</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -516,7 +516,7 @@
   <summary><h3>B. Bentuk siklik dan penyelesaian sebagai persamaan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada bentuk siklik, integrasi parsial mengembalikan integral awal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk siklik dan penyelesaian sebagai persamaan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -546,7 +546,7 @@
   <summary><h3>C. Bentuk siklik dengan koefisien dan pemeriksaan hasil</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Koefisien pada bentuk siklik muncul dari turunan argumen dan harus dipindahkan dengan benar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk siklik dengan koefisien dan pemeriksaan hasil</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -576,7 +576,7 @@
   <summary><h3>D. Parsial pada bentuk logaritma dan invers trigonometri</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Integran yang hanya memuat satu fungsi masih dapat diparsialkan dengan mengambil dv = dx.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>parsial pada bentuk logaritma dan invers trigonometri</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -606,7 +606,7 @@
   <summary><h3>E. Kasus batas: parsial berulang yang tidak pernah berhenti</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian bentuk tidak berhenti setelah beberapa kali parsial karena jenis fungsinya tidak berubah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: parsial berulang yang tidak pernah berhenti</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -626,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian melalui deret; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 batas parsial berulang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 14 dan Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 batas parsial berulang. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang parsial tanpa batas pada bentuk yang tidak tertutup, sehingga pekerjaan tidak pernah selesai.</p>
 
@@ -643,7 +643,7 @@
   <summary><h3>A. Pangkat ganjil: memisahkan satu faktor</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada pangkat ganjil, satu faktor dapat dipisahkan untuk menjadi diferensial substitusi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pangkat ganjil: memisahkan satu faktor</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -673,7 +673,7 @@
   <summary><h3>B. Pangkat genap: memakai identitas sudut ganda</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pangkat genap tidak menyisakan faktor untuk substitusi, sehingga identitas sudut ganda dipakai untuk menurunkan pangkatnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pangkat genap: memakai identitas sudut ganda</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -689,7 +689,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah pangkat dengan identitas, lalu integrasikan, kemudian periksa hasilnya, misalnya sin⁴x menjadi bentuk linear dengan sudut 4x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫cos⁴x dx memuat suku 3x/8 dan suku bersudut 2x serta 4x. Latihan: kerjakan ∫sin⁴x dx dengan identitas sudut ganda.</p>
+  <p>Contoh: dengan cos⁴x = [½(1 + cos 2x)]² = ¼ + ½cos 2x + ⅛(1 + cos 4x), diperoleh ∫cos⁴x dx = (3/8)x + (1/4)sin(2x) + (1/32)sin(4x) + C. Latihan: kerjakan ∫sin⁴x dx dengan identitas sudut ganda.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat genap yang sangat besar; rumus reduksi untuk bentuk itu menjadi bahan Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -703,7 +703,7 @@
   <summary><h3>C. Hasil kali dengan kedua pangkat ganjil</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bila kedua pangkat ganjil, salah satu faktornya dipisahkan dan sisanya diubah dengan identitas.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>hasil kali dengan kedua pangkat ganjil</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -719,7 +719,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa paritas kedua pangkat, lalu pilih faktor yang menyisakan pangkat lebih kecil, kemudian substitusikan, misalnya sin³x cos⁵x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫sin³x cos⁵x dx diselesaikan dengan u = cos x dan sisanya diubah menjadi pangkat dalam cos x. Latihan: kerjakan ∫sin⁵x cos³x dx.</p>
+  <p>Contoh: pada ∫sin³x cos⁵x dx, pecah sin²x = 1 − cos²x dan pilih u = cos x (du = −sin x dx), menghasilkan −∫(1 − u²)u⁵ du = −(cos⁶x)/6 + (cos⁸x)/8 + C. Latihan: kerjakan ∫sin⁵x cos³x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali dengan argumen berbeda; bentuk itu dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -733,7 +733,7 @@
   <summary><h3>D. Hasil kali dengan kedua pangkat genap</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada hasil kali dua pangkat genap, tidak ada faktor yang dapat dipisahkan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>hasil kali dengan kedua pangkat genap</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -763,7 +763,7 @@
   <summary><h3>E. Pangkat ganjil dengan argumen berskala</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Argumen berskala menambahkan faktor pada diferensial.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pangkat ganjil dengan argumen berskala</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -793,7 +793,7 @@
   <summary><h3>F. Kasus batas: pangkat yang memuat argumen berbeda</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bila argumen kedua fungsi berbeda, pemisahan faktor tidak menghasilkan substitusi yang berlaku.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: pangkat yang memuat argumen berbeda</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -809,7 +809,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa argumennya, lalu pilih rumus hasil kali ke jumlah, kemudian integrasikan suku-sukunya, misalnya sin 2x cos 3x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫sin 2x cos 3x dx diubah menjadi dua suku dengan argumen 5x dan x. Latihan: kerjakan ∫cos 2x cos 4x dx.</p>
+  <p>Contoh: memakai sin 2x cos 3x = ½[sin 5x − sin x], diperoleh ∫sin 2x cos 3x dx = −(1/10)cos(5x) + (1/2)cos x + C. Latihan: kerjakan ∫cos 2x cos 4x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menandai jalan keluarnya; rincian rumus dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -830,7 +830,7 @@
   <summary><h3>A. Tiga rumus hasil kali ke jumlah</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Ketiga rumus hasil kali ke jumlah mengubah hasil kali dua fungsi trigonometri menjadi jumlah atau selisih dua fungsi berargumen tunggal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>tiga rumus hasil kali ke jumlah</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -860,7 +860,7 @@
   <summary><h3>B. Mengintegrasikan hasil pengubahan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setelah diubah menjadi jumlah, setiap suku dapat diintegrasikan dengan aturan argumen linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengintegrasikan hasil pengubahan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -890,7 +890,7 @@
   <summary><h3>C. Hasil kali yang memuat pangkat pada faktor</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil kali yang memuat pangkat dapat diselesaikan dalam dua urutan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>hasil kali yang memuat pangkat pada faktor</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -906,7 +906,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan pangkat faktornya, lalu ubah hasil kalinya dengan rumus, kemudian integrasikan, misalnya sin²x cos 3x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin²x cos 3x diubah lebih dahulu menjadi bentuk linear, lalu dipecah dengan rumus hasil kali ke jumlah. Latihan: pilih urutan untuk cos²x sin 4x.</p>
+  <p>Contoh: dengan sin²x = ½(1 − cos 2x), diperoleh ∫sin²x cos 3x dx = ½∫cos 3x dx − ¼∫[cos 5x + cos x] dx = (1/6)sin(3x) − (1/20)sin(5x) − (1/4)sin x + C. Latihan: kerjakan ∫cos²x sin 4x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali tiga faktor berpangkat; bentuk itu diurai bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
@@ -920,7 +920,7 @@
   <summary><h3>D. Identitas sudut ganda dan sudut rangkap</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Identitas sudut ganda menurunkan pangkat, sedangkan rumus hasil kali ke jumlah memisahkan argumen berbeda.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>identitas sudut ganda dan sudut rangkap</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -950,7 +950,7 @@
   <summary><h3>E. Pemeriksaan hasil melalui penurunan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil integrasi trigonometri yang diubah dapat diperiksa dengan menurunkannya kembali.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pemeriksaan hasil melalui penurunan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -980,7 +980,7 @@
   <summary><h3>F. Kasus batas: bentuk yang tidak tertutup walau sudah diubah</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Rumus hasil kali ke jumlah hanya menolong bila argumennya linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: bentuk yang tidak tertutup walau sudah diubah</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1000,7 +1000,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 batas pengubahan identitas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
+  <p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 14 dan Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 batas pengubahan identitas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah bentuk tanpa memeriksa apakah hasilnya tertutup, sehingga pekerjaan berlangsung tanpa akhir.</p>
 
@@ -1017,7 +1017,7 @@
   <summary><h3>A. Gagasan substitusi tangen separuh</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi tangen separuh menyatakan sinus, kosinus, dan diferensial melalui satu peubah rasional.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>gagasan substitusi tangen separuh</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1033,11 +1033,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan t, lalu ganti sinus, kosinus, dan dx, kemudian integrasikan sebagai fungsi rasional, misalnya 1/(1 + sin x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫dx/(1 + sin x) menjadi integral rasional dalam t setelah substitusi. Latihan: ubah cos x menjadi bentuk dalam t.</p>
+  <p>Contoh: dengan t = tan(x/2), ∫dx/(1 + sin x) = ∫[2/(1 + t²)]/[1 + 2t/(1 + t²)] dt = ∫2/(t + 1)² dt = −2/(t + 1) + C = −2/(tan(x/2) + 1) + C. Latihan: ubah cos x menjadi bentuk dalam t.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus penggantian; penurunannya memakai identitas sudut ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 8 sebagai tujuan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 substitusi tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 8 sebagai tujuan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 substitusi tangen separuh. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti hanya sinus tanpa mengganti diferensialnya, sehingga bentuknya bercampur dua peubah.</p>
 
@@ -1047,7 +1047,7 @@
   <summary><h3>B. Menerapkan substitusi pada integran rasional trigonometri</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penerapan substitusi ini menuntut penggantian ketiga bagian integran sekaligus.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>menerapkan substitusi pada integran rasional trigonometri</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1067,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran rasional yang menuntut pecahan parsial rumit; pola penyelesaiannya ada pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 tangen separuh. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengembalikan hasil ke x, sehingga jawaban tidak dalam peubah yang diminta.</p>
 
@@ -1077,7 +1077,7 @@
   <summary><h3>C. Kapan substitusi ini tidak perlu dipakai</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi tangen separuh selalu berhasil pada integran rasional trigonometri, tetapi pekerjaannya panjang.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kapan substitusi ini tidak perlu dipakai</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1097,7 +1097,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak melarang pemakaian substitusi ini; yang dianjurkan adalah memilih cara paling murah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi patokan pemilihan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemilihan cara trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi patokan pemilihan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 pemilihan cara trigonometri. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai tangen separuh pada bentuk sederhana, sehingga pekerjaan menjadi jauh lebih panjang tanpa manfaat.</p>
 
@@ -1107,7 +1107,7 @@
   <summary><h3>D. Bentuk yang memuat selisih kosinus di penyebut</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Selisih kosinus di penyebut menuntut pemeriksaan titik nol sebelum substitusi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk yang memuat selisih kosinus di penyebut</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1127,7 +1127,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk berpenyebut jumlah dan selisih sekaligus; bentuk itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B serta titik nol penyebut dari Buku 10 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 selisih kosinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab B serta titik nol penyebut dari Buku 10 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 selisih kosinus. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan tanpa memeriksa titik nol penyebut, sehingga hasilnya melampaui titik tak terdefinisi.</p>
 
@@ -1137,7 +1137,7 @@
   <summary><h3>E. Penyederhanaan integran rasional hasil substitusi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil substitusi sering berupa integran rasional dengan derajat pembilang dan penyebut sama.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>penyederhanaan integran rasional hasil substitusi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1153,11 +1153,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama sederhanakan bentuk rasionalnya, lalu pilih cara, kemudian integrasikan, misalnya bentuk berderajat sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integran rasional berderajat sama disederhanakan dengan pembagian lebih dahulu. Latihan: sederhanakan bentuk (1 + t²)/(1 − t²).</p>
+  <p>Contoh: pada ∫dx/(2 + cos x), substitusi t = tan(x/2) memberi ∫2/(t² + 3) dt = (2/√3) arctan(tan(x/2)/√3) + C (berlaku pada (−π, π) dan perlu pemecahan bila melintasi x = ±π). Latihan: sederhanakan dan integrasikan bentuk (1 + t²)/(1 − t²) terhadap t.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pecahan parsial secara rinci; rinciannya ada pada Bab 8 sampai Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 penyederhanaan hasil tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 penyederhanaan hasil tangen separuh. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan bentuk rasional tanpa menyederhanakan, sehingga bentuknya tidak termasuk bentuk dasar.</p>
 
@@ -1167,7 +1167,7 @@
   <summary><h3>F. Kasus batas: titik tempat tangen separuh tidak terdefinisi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Tangen separuh tidak terdefinisi di x = π dan kelipatannya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: titik tempat tangen separuh tidak terdefinisi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1187,7 +1187,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan melalui limit; bentuk itu menjadi bahan Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 titik pengecualian tangen separuh. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 titik pengecualian tangen separuh. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan titik pengecualian, sehingga hasilnya dilaporkan berlaku pada selang yang memuat titik itu.</p>
 
@@ -1204,7 +1204,7 @@
   <summary><h3>A. Syarat derajat dan pemeriksaan awal</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penguraian pecahan parsial hanya berlaku bila derajat pembilang lebih kecil daripada derajat penyebut.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>syarat derajat dan pemeriksaan awal</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1234,7 +1234,7 @@
   <summary><h3>B. Bentuk penguraian untuk faktor linear berbeda</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setiap faktor linear berbeda menyumbang satu suku dengan satu konstanta.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk penguraian untuk faktor linear berbeda</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1264,7 +1264,7 @@
   <summary><h3>C. Mengintegrasikan hasil penguraian</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setiap suku berbentuk A/(x − a) menghasilkan A ln|x − a|.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengintegrasikan hasil penguraian</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1294,7 +1294,7 @@
   <summary><h3>D. Pemeriksaan hasil penguraian melalui nilai titik</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penguraian dapat diperiksa dengan menyubstitusi nilai x pada kedua ruas.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pemeriksaan hasil penguraian melalui nilai titik</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1324,7 +1324,7 @@
   <summary><h3>E. Kasus batas: penyebut dengan faktor linear yang tidak tampak</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian penyebut kuadrat masih dapat difaktorkan atas bilangan real.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: penyebut dengan faktor linear yang tidak tampak</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1361,7 +1361,7 @@
   <summary><h3>A. Faktor linear berulang dan bentuk bertingkat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Faktor linear berulang menyumbang satu suku untuk setiap pangkatnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>faktor linear berulang dan bentuk bertingkat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1391,7 +1391,7 @@
   <summary><h3>B. Kuadrat tak tereduksi dan pembilang linear</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Faktor kuadrat yang tidak dapat difaktorkan menyumbang satu suku dengan pembilang linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kuadrat tak tereduksi dan pembilang linear</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1407,7 +1407,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa diskriminan penyebutnya, lalu tuliskan bentuk dengan pembilang linear, kemudian tentukan konstantanya, misalnya (x + 1)(x² + 4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (2x + 1)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4). Latihan: tentukan bentuk penguraian 1/((x − 1)(x² + 1)).</p>
+  <p>Contoh: (2x + 1)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4) memberi A = −1/5, B = 1/5, dan C = 9/5, sehingga hasilnya −(1/5)ln|x + 1| + (1/10)ln(x² + 4) + (9/10)arctan(x/2) + C. Latihan: tentukan konstanta penguraian 1/((x − 1)(x² + 1)).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan suku bertingkat seperti Subbab A.</p>
   <h4>Keterkaitan</h4>
@@ -1421,7 +1421,7 @@
   <summary><h3>C. Mengintegrasikan suku kuadrat melalui kuadrat sempurna</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Suku kuadrat menghasilkan dua bagian: logaritma dari turunan penyebut dan arctangen dari sisa konstanta.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengintegrasikan suku kuadrat melalui kuadrat sempurna</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1437,7 +1437,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pisahkan pembilangnya, lalu integrasikan bagian logaritma, kemudian lengkapi kuadrat untuk bagian arctangen, misalnya (2x + 1)/(x² + 4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫(2x + 1)/(x² + 4) dx = ln(x² + 4) + ½ arctan(x/2) + C. Latihan: integrasikan (x + 3)/(x² + 9).</p>
+  <p>Contoh: pada ∫(2x + 1)/(x² + 2x + 5) dx, tulis x² + 2x + 5 = (x + 1)² + 4 dan pecah pembilang 2x + 1 = (2x + 2) − 1, sehingga diperoleh ln(x² + 2x + 5) − ½ arctan((x + 1)/2) + C. Latihan: integrasikan (x + 3)/(x² + 4x + 8).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan pengulangan cara yang sama.</p>
   <h4>Keterkaitan</h4>
@@ -1451,7 +1451,7 @@
   <summary><h3>D. Penguraian dengan campuran faktor linear dan kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penyebut campuran menuntut bentuk penguraian yang memuat semua jenis faktornya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>penguraian dengan campuran faktor linear dan kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1481,7 +1481,7 @@
   <summary><h3>E. Kasus batas: faktor kuadrat yang ternyata dapat difaktorkan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Faktor kuadrat yang diskriminannya tidak negatif sebenarnya terdiri atas dua faktor linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: faktor kuadrat yang ternyata dapat difaktorkan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1518,7 +1518,7 @@
   <summary><h3>A. Pembagian panjang polinomial sebagai langkah pertama</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pembagian polinomial memisahkan bagian yang dapat diintegrasikan langsung dari bagian yang memerlukan penguraian.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pembagian panjang polinomial sebagai langkah pertama</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1548,7 +1548,7 @@
   <summary><h3>B. Mengintegrasikan bagian polinomial dan sisa</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bagian polinomial hasil pembagian diintegrasikan langsung, sedangkan bagian sisa memerlukan penguraian.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengintegrasikan bagian polinomial dan sisa</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1578,7 +1578,7 @@
   <summary><h3>C. Pemeriksaan derajat pada setiap tahap</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pemeriksaan derajat menangkap banyak kekeliruan pada pecahan parsial.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pemeriksaan derajat pada setiap tahap</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1608,7 +1608,7 @@
   <summary><h3>D. Bentuk yang memerlukan dua kali pembagian</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penyebut berderajat jauh lebih rendah menuntut pembagian berulang.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk yang memerlukan dua kali pembagian</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1635,32 +1635,31 @@
   </details>
 
   <details>
-  <summary><h3>E. Kasus batas: penyebut yang tidak dapat difaktorkan atas bilangan real</h3></summary>
+  <summary><h3>E. Kasus batas: penyebut berderajat tinggi dengan faktor kuadrat berkoefisien irasional</h3></summary>
 
-
-  <p><strong>Catatan:</strong> Sebagian penyebut tidak dapat difaktorkan atas bilangan real sama sekali.</p>
+  <p><strong>Catatan:</strong> Setiap polinomial berderajat ≥ 3 dapat difaktorkan atas bilangan real, namun faktor kuadratnya dapat memuat koefisien irasional.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali penyebut yang tidak dapat difaktorkan, lalu menyatakan bentuk hasil yang tepat.</p>
+  <p>Pembaca mampu membedakan polinomial tak tereduksi atas bilangan rasional dari ketidakmampuan pemfaktoran real, lalu memfaktorkan bentuk kuartik sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyebut kuadrat dengan diskriminan negatif</li>
-    <li>Hasil berupa logaritma dan arctangen</li>
-    <li>Contoh x⁴ + 1</li>
+    <li>Teorema Dasar Aljabar atas bilangan real: faktor linear dan kuadrat tak tereduksi</li>
+    <li>Pemfaktoran kuartik dengan menambah dan mengurangkan suku kuadrat</li>
+    <li>Contoh x⁴ + 1 dan x⁴ + 4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian penyebut tidak dapat difaktorkan atas bilangan real sama sekali. Pada keadaan itu, hasilnya dinyatakan melalui logaritma dan arctangen, atau diakui di luar jangkauan buku ini.</p>
+  <p>Atas ℝ, setiap polinomial berderajat n ≥ 3 terurai menjadi faktor linear (x − r) dan/atau faktor kuadrat tak tereduksi ax² + bx + c (b² − 4ac &lt; 0), walaupun koefisiennya dapat berupa bilangan irasional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa kemampuan pemfaktoran, lalu pilih bentuk hasil, kemudian nyatakan batasnya, misalnya x⁴ + 1.</p>
+  <p>Pertama lengkapi kuadrat pada x⁴ + a⁴ dengan menambah dan mengurangi 2a²x², lalu faktorkan sebagai selisih kuadrat, kemudian uraikan pecahan parsialnya bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x⁴ + 1 tidak dapat difaktorkan atas bilangan real menjadi faktor linear, sehingga penguraiannya di luar cakupan buku ini. Latihan: tentukan kemampuan pemfaktoran x⁴ + 4.</p>
+  <p>Contoh: x⁴ + 1 = (x² + 1)² − (√2 x)² = (x² + √2 x + 1)(x² − √2 x + 1), sehingga tetap terfaktorkan atas ℝ meskipun tidak terfaktorkan atas ℚ. Latihan: faktorkan x⁴ + 4 = (x² + 2)² − (2x)² menjadi dua faktor kuadrat tak tereduksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemfaktoran atas bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
+  <p>Pembahasan tidak menghitung integral lengkap pecahan parsial berkoefisien irasional; pengerjaan panjangnya diserahkan ke sistem aljabar komputer pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menjadi batas jujur keluarga pecahan parsial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 penyebut tak terfaktorkan. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
+  <p>Subbab ini menutup Bab 10 dan meluruskan batas pemfaktoran pecahan parsial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 faktor kuadrat tak tereduksi. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memaksakan penguraian pada penyebut yang tidak dapat difaktorkan, sehingga hasilnya tidak sah.</p>
+  <p>Menyimpulkan polinomial berderajat ≥ 3 seperti x⁴ + 1 tidak dapat difaktorkan atas bilangan real hanya karena tidak memiliki akar real.</p>
 
   </details>
 
@@ -1675,7 +1674,7 @@
   <summary><h3>A. Gagasan substitusi sinus dan penghapusan akar</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi sinus mengubah a² − x² menjadi a² cos²θ sehingga akarnya hilang.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>gagasan substitusi sinus dan penghapusan akar</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1705,7 +1704,7 @@
   <summary><h3>B. Mengintegrasikan hasil substitusi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setelah akar hilang, integran menjadi bentuk trigonometri yang diselesaikan dengan cara Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengintegrasikan hasil substitusi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1735,7 +1734,7 @@
   <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Segitiga bantu menampilkan hubungan antara θ dan x sehingga setiap fungsi trigonometri dapat ditulis ulang dalam x.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengembalikan hasil melalui segitiga bantu</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1765,7 +1764,7 @@
   <summary><h3>D. Bentuk dengan batas pada integral tentu</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada integral tentu, batas dapat diganti ke θ sehingga penilaian dilakukan tanpa pengembalian.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk dengan batas pada integral tentu</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1785,7 +1784,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penafsiran geometri hasilnya; penafsiran itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Bab 10 Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 batas pada substitusi trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
+  <p>Subbab ini memakai Subbab C dan Buku 10 Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 batas pada substitusi trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar batas θ tanpa menghitungnya dari batas x, sehingga hasilnya tidak sesuai selang asli.</p>
 
@@ -1795,7 +1794,7 @@
   <summary><h3>E. Kasus batas: batas θ yang membuat substitusi tidak dapat dibalik</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi sinus hanya dapat dibalik pada selang tempat sinus monoton.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: batas θ yang membuat substitusi tidak dapat dibalik</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1832,7 +1831,7 @@
   <summary><h3>A. Bentuk x² + a² dan substitusi tangen</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi tangen mengubah x² + a² menjadi a² sec²θ sehingga akarnya hilang.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk x² + a² dan substitusi tangen</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1844,15 +1843,15 @@
     <li>Contoh √(x² + 4) dengan x = 2 tan θ</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Substitusi tangen mengubah x² + a² menjadi a² sec²θ sehingga akarnya hilang. Hasil integrasinya berupa keluarga sekan yang diselesaikan dengan Bab 8.</p>
+  <p>Substitusi tangen mengubah x² + a² menjadi a² sec²θ sehingga akarnya hilang. Hasil integrasinya berupa keluarga pangkat sekan yang diselesaikan dengan integrasi parsial pada Bab 4 atau rumus reduksi pada Bab 17.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan x = a tan θ, lalu ganti integran, kemudian sederhanakan akarnya, misalnya √(x² + 4) menjadi 2 sec θ.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan x = 2 tan θ, bentuk √(x² + 4) menjadi 2 sec θ. Latihan: ubah √(x² + 9) dengan substitusi yang sesuai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk pangkat sekan yang lebih tinggi; bentuk itu memerlukan Bab 8 sebagai pendahuluan.</p>
+  <p>Pembahasan tidak membahas penurunan rumus pangkat sekan yang lebih tinggi; bentuk itu menggunakan integrasi parsial pada Bab 4 dan rumus reduksi pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab A dan Bab 8 Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 substitusi tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
+  <p>Subbab ini memakai Bab 11 Subbab A dan terhubung ke Bab 4 serta Bab 17. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3 substitusi tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai substitusi sinus pada bentuk bertanda tambah, sehingga akarnya tidak terhapus.</p>
 
@@ -1862,7 +1861,7 @@
   <summary><h3>B. Bentuk x² − a² dan substitusi sekan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi sekan mengubah x² − a² menjadi a² tan²θ.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk x² − a² dan substitusi sekan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1892,7 +1891,7 @@
   <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Segitiga bantu menampilkan hubungan antara θ dan x untuk kedua substitusi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengembalikan hasil melalui segitiga bantu</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1922,7 +1921,7 @@
   <summary><h3>D. Perbandingan tiga substitusi trigonometri</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Ketiga substitusi trigonometri dipilih berdasarkan tanda dan susunan suku di dalam akar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>perbandingan tiga substitusi trigonometri</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1952,7 +1951,7 @@
   <summary><h3>E. Kasus batas: koefisien pada suku kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Koefisien pada suku kuadrat mengubah panjang sisi dalam substitusi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: koefisien pada suku kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1989,7 +1988,7 @@
   <summary><h3>A. Rasionalisasi bentuk sekawan sederhana</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Rasionalisasi menghilangkan akar dari pembilang atau penyebut dengan memakai bentuk sekawannya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>rasionalisasi bentuk sekawan sederhana</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2019,7 +2018,7 @@
   <summary><h3>B. Substitusi untuk akar pangkat tiga sederhana</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Akar pangkat tiga dihapus dengan menetapkan peubah bantu sama dengan akar itu.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>substitusi untuk akar pangkat tiga sederhana</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2035,7 +2034,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan u sebagai akarnya, lalu selesaikan x = u³, kemudian ganti seluruh integran, misalnya u = ∛x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫dx/(1 + ∛x) menjadi integral rasional dalam u setelah substitusi. Latihan: kerjakan ∫∛(x + 1) dx.</p>
+  <p>Contoh: dengan u = ∛x (x = u³, dx = 3u² du), ∫dx/(1 + ∛x) = ∫3u²/(1 + u) du = (3/2)x^{2/3} − 3∛x + 3 ln|1 + ∛x| + C. Latihan: kerjakan ∫∛(x + 1) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar berpangkat lebih tinggi dari tiga; polanya sama dengan substitusi pangkat.</p>
   <h4>Keterkaitan</h4>
@@ -2049,7 +2048,7 @@
   <summary><h3>C. Bentuk yang memuat dua akar berbeda</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Dua akar dengan pangkat berbeda disatukan melalui peubah bantu berpangkat kelipatan bersama.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk yang memuat dua akar berbeda</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2065,7 +2064,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari kelipatan pangkat bersama, lalu tetapkan substitusinya, kemudian ganti seluruh akar, misalnya u = x^{1/6}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan u = x^{1/6}, akar pangkat dua dan pangkat tiga berubah menjadi pangkat bulat dalam u. Latihan: tentukan substitusi untuk x^{1/2} dan x^{1/4}.</p>
+  <p>Contoh: pada ∫dx/(√x + ∛x), substitusi u = x^{1/6} (dx = 6u⁵ du) memberi 6∫u³/(u + 1) du = 2√x − 3∛x + 6x^{1/6} − 6 ln|x^{1/6} + 1| + C. Latihan: tentukan substitusi dan ubah bentuk ∫dx/(x^{1/2} − x^{1/4}) ke peubah u.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lebih dari dua akar berbeda; kelipatan bersama tetap dapat dipakai.</p>
   <h4>Keterkaitan</h4>
@@ -2079,7 +2078,7 @@
   <summary><h3>D. Pemeriksaan hasil melalui penurunan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil integrasi bentuk berakar dapat diperiksa dengan menurunkannya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pemeriksaan hasil melalui penurunan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2109,7 +2108,7 @@
   <summary><h3>E. Kasus batas: bentuk berakar yang tidak tertutup</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Rasionalisasi dan substitusi pangkat hanya menolong pada akar yang berbentuk pangkat atau linear.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: bentuk berakar yang tidak tertutup</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2129,7 +2128,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral eliptik; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 batas rasionalisasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 14 dan Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 batas rasionalisasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan rasionalisasi pada akar tak linear, sehingga pekerjaan berlangsung tanpa hasil.</p>
 
@@ -2146,7 +2145,7 @@
   <summary><h3>A. Hierarki: sederhanakan, substitusi, parsial, baru khusus</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hierarki pemilihan menyusun teknik dari yang paling murah ke yang paling mahal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>hierarki: sederhanakan, substitusi, parsial, baru khusus</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2176,7 +2175,7 @@
   <summary><h3>B. Mengenali bentuk dasar yang sudah selesai</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran sudah termasuk bentuk dasar dan tidak memerlukan teknik khusus.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>mengenali bentuk dasar yang sudah selesai</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2206,7 +2205,7 @@
   <summary><h3>C. Membedakan integran yang menuntut beberapa teknik</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran menuntut dua teknik berurutan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>membedakan integran yang menuntut beberapa teknik</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2236,7 +2235,7 @@
   <summary><h3>D. Tabel keputusan berdasarkan bentuk integran</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Tabel keputusan memetakan bentuk integran ke teknik yang paling mungkin berhasil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>tabel keputusan berdasarkan bentuk integran</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2266,7 +2265,7 @@
   <summary><h3>E. Kasus batas: integran yang tidak tertutup sama sekali</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran tidak memiliki antiturunan dalam fungsi dasar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: integran yang tidak tertutup sama sekali</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2282,11 +2281,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah bentuknya termasuk yang dikenal tidak tertutup, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya e^{−x²}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: e^{−x²} dan sin x/x tidak tertutup, tetapi tetap dapat dihitung secara numerik. Latihan: tentukan status ∫e^{−x}² dx.</p>
+  <p>Contoh: e^{−x²} dan sin x/x tidak tertutup, tetapi tetap dapat dihitung secara numerik. Latihan: tentukan status ∫e^{−x²} dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 integran tak tertutup. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 integran tak tertutup. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integran yang tidak tertutup sebagai salah hitung, sehingga pekerjaan diulang tanpa hasil.</p>
 
@@ -2303,7 +2302,7 @@
   <summary><h3>A. Membaca tabel integral dengan benar</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setiap entri tabel integral berlaku dengan syarat tertentu.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>membaca tabel integral dengan benar</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2333,7 +2332,7 @@
   <summary><h3>B. Penyesuaian peubah sebelum mencocokkan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian besar integran tidak langsung cocok dengan tabel.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>penyesuaian peubah sebelum mencocokkan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2363,7 +2362,7 @@
   <summary><h3>C. Menggabungkan tabel dengan substitusi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran mencapai bentuk baku hanya setelah substitusi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>menggabungkan tabel dengan substitusi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2393,7 +2392,7 @@
   <summary><h3>D. Memeriksa hasil pencocokan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil pencocokan tabel mudah kehilangan faktor skala.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>memeriksa hasil pencocokan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2423,7 +2422,7 @@
   <summary><h3>E. Kasus batas: entri tabel yang tidak berlaku pada selang tertentu</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian entri tabel hanya berlaku pada selang tertentu, misalnya bentuk berakar dengan argumen positif.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: entri tabel yang tidak berlaku pada selang tertentu</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2460,7 +2459,7 @@
   <summary><h3>A. Melengkapi kuadrat pada penyebut kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Melengkapi kuadrat mengubah penyebut umum menjadi bentuk (x + p)² + q².</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>melengkapi kuadrat pada penyebut kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2490,7 +2489,7 @@
   <summary><h3>B. Integrasi setelah pelengkapan kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setelah kuadrat lengkap, substitusi geser mengubah penyebut menjadi bentuk baku.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>integrasi setelah pelengkapan kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2520,7 +2519,7 @@
   <summary><h3>C. Pembilang linear setelah pelengkapan kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pembilang linear dipecah menjadi kelipatan turunan penyebut ditambah konstanta sisa.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pembilang linear setelah pelengkapan kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2550,7 +2549,7 @@
   <summary><h3>D. Bentuk berakar setelah pelengkapan kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bentuk berakar yang memuat suku linear dapat disusun menjadi bentuk baku √(u² ± a²) atau √(a² − u²).</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>bentuk berakar setelah pelengkapan kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2580,7 +2579,7 @@
   <summary><h3>E. Pelengkapan kuadrat pada integral tentu</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pada integral tentu, batas ikut bergeser bersama substitusi geser.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pelengkapan kuadrat pada integral tentu</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2610,7 +2609,7 @@
   <summary><h3>F. Kasus batas: pelengkapan yang menghasilkan bentuk tak terdefinisi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian pelengkapan kuadrat menghasilkan bentuk (x + p)² tanpa sisa.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: pelengkapan yang menghasilkan bentuk tak terdefinisi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2647,7 +2646,7 @@
   <summary><h3>A. Gagasan rumus reduksi</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Rumus reduksi menyatakan integral berpangkat n melalui integral berpangkat lebih kecil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>gagasan rumus reduksi</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2677,7 +2676,7 @@
   <summary><h3>B. Menerapkan rumus reduksi sampai selesai</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penerapan rumus reduksi menuntut pencatatan konstanta pada setiap tahap.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>menerapkan rumus reduksi sampai selesai</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2693,7 +2692,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama terapkan rumus pada pangkat tertinggi, lalu ulangi, kemudian jumlahkan hasilnya, misalnya sin⁴x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫sin⁴x dx diselesaikan dalam dua tahap reduksi sampai pangkat dua. Latihan: kerjakan ∫cos⁵x dx dengan reduksi.</p>
+  <p>Contoh: menerapkan reduksi dua tahap pada ∫sin⁴x dx memberi −(1/4)sin³x cos x + (3/4)[−(1/2)sin x cos x + x/2] + C = −(1/4)sin³x cos x − (3/8)sin x cos x + (3/8)x + C. Latihan: kerjakan ∫cos⁵x dx dengan reduksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat yang sangat tinggi; pengulangannya sama dan hasilnya menjadi panjang.</p>
   <h4>Keterkaitan</h4>
@@ -2707,7 +2706,7 @@
   <summary><h3>C. Rumus reduksi untuk bentuk rasional</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bentuk rasional berpangkat juga memiliki rumus reduksi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>rumus reduksi untuk bentuk rasional</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2737,7 +2736,7 @@
   <summary><h3>D. Pengulangan tanpa rumus: integrasi parsial bertingkat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Rumus reduksi bukan satu-satunya jalan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pengulangan tanpa rumus: integrasi parsial bertingkat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2757,7 +2756,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemendekan melalui tabel parsial; cara itu hanya alat bantu menghitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 parsial berulang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 parsial berulang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih bagian yang diintegrasikan sebagai bagian yang diturunkan, sehingga pangkatnya tidak pernah habis.</p>
 
@@ -2767,7 +2766,7 @@
   <summary><h3>E. Kasus batas: pengulangan yang tidak berhenti</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Tidak semua pengulangan berakhir dengan habisnya sebuah bagian.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: pengulangan yang tidak berhenti</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2804,7 +2803,7 @@
   <summary><h3>A. Ukuran efisiensi: panjang langkah dan risiko keliru</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Efisiensi teknik ditentukan oleh panjang langkah dan besar risiko keliru pada setiap langkah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>ukuran efisiensi: panjang langkah dan risiko keliru</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2834,7 +2833,7 @@
   <summary><h3>B. Satu integran, dua teknik yang sama-sama sah</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran dapat diselesaikan dengan substitusi maupun parsial.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>satu integran, dua teknik yang sama-sama sah</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2850,7 +2849,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih satu teknik, lalu kerjakan, kemudian ulangi dengan teknik lain dan bandingkan, misalnya x√(x + 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫x√(x + 1) dx dapat diselesaikan dengan substitusi u = x + 1 atau dengan parsial. Latihan: kerjakan ∫x√(x − 1) dx dengan dua cara.</p>
+  <p>Contoh: baik substitusi u = x + 1 maupun integrasi parsial pada ∫x√(x + 1) dx menghasilkan (2/5)(x + 1)^{5/2} − (2/3)(x + 1)^{3/2} + C. Latihan: kerjakan ∫x√(x − 1) dx dengan dua cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membandingkan bentuk hasil yang tampak berbeda; kesamaannya dapat diperiksa melalui penurunan.</p>
   <h4>Keterkaitan</h4>
@@ -2864,7 +2863,7 @@
   <summary><h3>C. Teknik yang tampak berlaku tetapi berbelit</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian teknik berlaku secara teori tetapi menuntut pekerjaan jauh lebih panjang.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>teknik yang tampak berlaku tetapi berbelit</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2894,7 +2893,7 @@
   <summary><h3>D. Kesalahan hitung yang khas pada setiap teknik</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Setiap teknik memiliki kekeliruan khasnya sendiri.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kesalahan hitung yang khas pada setiap teknik</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2924,7 +2923,7 @@
   <summary><h3>E. Perbandingan melalui penurunan hasil</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penurunan hasil memberi pembanding netral antara dua bentuk antiturunan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>perbandingan melalui penurunan hasil</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2954,7 +2953,7 @@
   <summary><h3>F. Kasus batas: integran yang hanya dapat diselesaikan satu cara</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian integran hanya dapat diselesaikan dengan satu teknik dasar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: integran yang hanya dapat diselesaikan satu cara</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2991,7 +2990,7 @@
   <summary><h3>A. Batas substitusi yang tidak diubah</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Batas substitusi harus diubah bersama peubahnya atau dikembalikan lebih dahulu ke peubah asal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>batas substitusi yang tidak diubah</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3021,7 +3020,7 @@
   <summary><h3>B. Tanda yang tertukar pada integrasi parsial</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Integrasi parsial memuat tanda kurang pada suku kedua.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>tanda yang tertukar pada integrasi parsial</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3051,7 +3050,7 @@
   <summary><h3>C. Faktor yang hilang pada substitusi terbalik</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Substitusi menuntut diferensial ikut diganti.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>faktor yang hilang pada substitusi terbalik</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3069,9 +3068,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∫x(x² + 1)³ dx = (x² + 1)⁴/8 + C, dengan faktor ½ dari du = 2x dx. Latihan: kerjakan ∫x²(x³ + 1)⁴ dx.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas substitusi yang memerlukan penyelesaian x dalam u; bentuk itu sudah dibahas pada Bab 13.</p>
+  <p>Pembahasan tidak membahas substitusi yang memerlukan penyelesaian x dalam u; bentuk itu sudah dibahas pada Bab 1 Subbab D dan Bab 2 Subbab A.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab C dan menjadi pemeriksaan faktor. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 faktor pada substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
+  <p>Subbab ini memakai Bab 1 Subbab C dan menjadi pemeriksaan faktor. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 faktor pada substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor ½ dari du, sehingga hasilnya dua kali lipat dari yang seharusnya.</p>
 
@@ -3081,7 +3080,7 @@
   <summary><h3>D. Derajat pembilang yang diabaikan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penguraian pecahan parsial menuntut derajat pembilang lebih kecil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>derajat pembilang yang diabaikan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3097,7 +3096,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x² + 1)/(x − 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (x² + 1)/(x − 1) = x + 1 + 2/(x − 1), bukan penguraian langsung dua suku. Latihan: periksa (x³ + 2)/(x² + 1).</p>
+  <p>Contoh: (x³ + x)/(x² − 1) harus dibagi lebih dahulu menjadi x + 2x/(x² − 1) sehingga integralnya ½x² + ln|x² − 1| + C. Latihan: periksa apakah (x³ + 2)/(x² + 1) perlu dibagi lebih dahulu.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penguraian dengan peubah bantu; cara itu tidak menolong pada derajat yang tidak sesuai.</p>
   <h4>Keterkaitan</h4>
@@ -3111,7 +3110,7 @@
   <summary><h3>E. Akar yang dibuka tanpa memperhatikan tanda</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Akar yang dibuka dari bentuk kuadrat bergantung pada tanda fungsinya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>akar yang dibuka tanpa memperhatikan tanda</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3141,7 +3140,7 @@
   <summary><h3>F. Pencampuran peubah pada satu baris pekerjaan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pencampuran peubah membuat hasil tidak dapat dinilai dan sering menutupi kekeliruan sebelumnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pencampuran peubah pada satu baris pekerjaan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3171,7 +3170,7 @@
   <summary><h3>G. Kasus batas: kekeliruan yang tidak tertangkap penurunan</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Sebagian kekeliruan tidak terlihat pada penurunan antiturunan, misalnya kekeliruan batas atau daerah asal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: kekeliruan yang tidak tertangkap penurunan</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3208,7 +3207,7 @@
   <summary><h3>A. Kasus 1: hasil kali polinomial dan logaritma</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Integran hasil kali polinomial dan logaritma dibaca sebagai tanda parsial, karena logaritma tidak memiliki bentuk dasar yang langsung.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus 1: hasil kali polinomial dan logaritma</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3238,7 +3237,7 @@
   <summary><h3>B. Kasus 2: hasil bagi dengan penyebut berfaktor campuran</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Penyebut campuran menuntut penguraian dengan dua jenis suku.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus 2: hasil bagi dengan penyebut berfaktor campuran</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3254,7 +3253,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan bentuk penguraiannya, lalu tentukan konstantanya, kemudian integrasikan setiap sukunya, misalnya (x + 1)/((x − 1)(x² + 1)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (x + 1)/((x − 1)(x² + 1)) diuraikan menjadi suku linear dan suku kuadrat, lalu diintegrasikan menjadi logaritma dan arctangen. Latihan: kerjakan ∫(x − 1)/((x + 1)(x² + 4)) dx.</p>
+  <p>Contoh: (x + 1)/((x − 1)(x² + 1)) = 1/(x − 1) + (−x + 2)/(x² + 1), sehingga integralnya adalah ln|x − 1| − ½ ln(x² + 1) + 2 arctan x + C. Latihan: kerjakan ∫(x − 1)/((x + 1)(x² + 4)) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian sistem melalui matriks; substitusi titik nol sudah cukup.</p>
   <h4>Keterkaitan</h4>
@@ -3268,7 +3267,7 @@
   <summary><h3>C. Kasus 3: bentuk berakar dengan pelengkapan kuadrat</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Bentuk berakar dengan suku linear disusun menjadi bentuk baku lebih dahulu.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus 3: bentuk berakar dengan pelengkapan kuadrat</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3284,7 +3283,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama lengkapi kuadratnya, lalu pilih substitusi tangen, kemudian kembalikan hasilnya ke x, misalnya x² + 4x + 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x² + 4x + 5 = (x + 2)² + 1 sehingga memakai substitusi u = x + 2 dan tangen. Latihan: susun √(x² − 2x + 2).</p>
+  <p>Contoh: x² + 4x + 5 = (x + 2)² + 1; substitusi x + 2 = tan θ memberi ∫sec³θ dθ = ½((x + 2)√(x² + 4x + 5) + ln|x + 2 + √(x² + 4x + 5)|) + C. Latihan: susun √(x² − 2x + 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil akhir secara rinci; bentuk itu panjang dan pola langkahnya sudah lengkap.</p>
   <h4>Keterkaitan</h4>
@@ -3306,19 +3305,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Urutan teknik pada integral tentu</li>
-    <li>Penggantian batas pada setiap substitusi</li>
-    <li>Contoh ∫₀¹ x e^{−x} dx</li>
+    <li>Penggantian batas pada setiap substitusi dan pelengkapan kuadrat</li>
+    <li>Contoh ∫₀² (x + 3)/(x² + 2x + 2) dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Integral tentu dengan dua teknik menuntut pencatatan batas pada setiap substitusi. Penilaian dilakukan pada tahap terakhir agar tidak ada batas yang tertinggal.</p>
+  <p>Pada integral tentu ∫_a^b f(x) dx yang memadukan dua teknik, setiap substitusi u = g(x) mengubah batas [a, b] menjadi [g(a), g(b)] secara konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pilih teknik pertama, lalu sesuaikan batasnya, kemudian nilai hasilnya, misalnya x e^{−x} pada [0, 1].</p>
+  <p>Pertama pecah pembilang menjadi turunan penyebut dan sisa konstanta, lalu selesaikan suku pertama dengan substitusi dan suku kedua dengan pelengkapan kuadrat, kemudian nilai pada batasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ x e^{−x} dx = 1 − 2/e, yaitu sekitar 0,2642. Latihan: hitung ∫₀¹ x e^{−2x} dx.</p>
+  <p>Contoh: ∫₀² (x + 3)/(x² + 2x + 2) dx dipecah menjadi ½∫₀² (2x + 2)/(x² + 2x + 2) dx + 2∫₀² dx/((x + 1)² + 1) = [½ ln(x² + 2x + 2)]₀² + [2 arctan(x + 1)]₀² = ½ ln 5 + 2 arctan 3 − π/2. Latihan: hitung ∫₀¹ (x + 2)/(x² + 2x + 5) dx.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penilaian melalui antiturunan dalam x; kedua cara sah dan hasilnya sama.</p>
+  <p>Pembahasan tidak membahas penilaian melalui antiturunan tanpa penggantian batas; kedua cara sah dan hasilnya sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab A dan Bab 16 Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus integral tentu dua teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 16 Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 studi kasus integral tentu dua teknik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai hasil pada batas lama setelah peubahnya berganti, sehingga nilainya tidak sesuai selang asli.</p>
 
@@ -3328,7 +3327,7 @@
   <summary><h3>E. Pola pemeriksaan pada setiap kasus</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Keempat kasus diperiksa dengan pola yang sama: turunkan hasilnya, periksa nilai pada satu titik, lalu periksa domainnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>pola pemeriksaan pada setiap kasus</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3358,7 +3357,7 @@
   <summary><h3>F. Kasus batas: kasus yang berakhir tanpa antiturunan dasar</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Tidak setiap integran mencapai antiturunan dalam fungsi dasar, walaupun seluruh teknik sudah dicoba.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggarisbawahi inti pemeriksaan pada topik <em>kasus batas: kasus yang berakhir tanpa antiturunan dasar</em> agar setiap langkah tetap sah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
