@@ -208,7 +208,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun tabel sudut dan jari-jarinya, lalu tempatkan titiknya, kemudian hubungkan dengan halus, misalnya r = 1 + cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva r = 1 + cos θ bernilai 2 di θ = 0, 1 di θ = π/2, dan 0 di θ = π sehingga membentuk kardioid. Latihan: tentukan nilai r pada θ = 0, π/2, π, dan 3π/2 untuk r = 2 + 2 cos θ. Kunci: berturut-turut bernilai 4, 2, 0, dan 2.</p>
+  <p>Contoh: kurva r = 1 + cos θ bernilai 2 di θ = 0, 1 di θ = π/2, dan 0 di θ = π sehingga membentuk kardioid. Latihan: tentukan nilai r pada θ = 0, π/2, 2π/3, dan π untuk r = 1 + 2 cos θ, lalu jelaskan letak titik saat θ = π. Kunci: berturut-turut bernilai 3, 1, 0, dan −1; titik (−1, π) digambar sejauh 1 satuan berlawanan arah sinar θ = π sehingga jatuh di titik Kartesius (1, 0) pada sumbu x positif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggambaran dengan perangkat lunak; lukisan dibuat dari tabel sudut istimewa.</p>
   <h4>Keterkaitan</h4>
@@ -1680,7 +1680,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar potongan melintangnya, lalu baca batas φ, kemudian susun batas ρ dan θ, misalnya irisan bola di dalam kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memakai ρ dari 0 sampai 2 dan φ dari 0 sampai π/4. Latihan: susun batas bola untuk irisan bola berjari-jari 3 di dalam kerucut φ = π/6. Kunci: 0 ≤ ρ ≤ 3, 0 ≤ φ ≤ π/6, dan 0 ≤ θ ≤ 2π.</p>
+  <p>Contoh: irisan bola berjari-jari 4 di dalam kerucut φ = π/6 memakai ρ dari 0 sampai 4 dan φ dari 0 sampai π/6. Latihan: susun batas bola untuk irisan bola berjari-jari 5 di dalam kerucut φ = π/3. Kunci: 0 ≤ ρ ≤ 5, 0 ≤ φ ≤ π/3, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda yang tidak memuat titik asal; bentuk itu memakai batas ρ bawah positif.</p>
   <h4>Keterkaitan</h4>
@@ -2912,14 +2912,14 @@
   <ul>
     <li>Batas bawah dan atas dari nilai integran</li>
     <li>Perbandingan dengan bangun pemuat</li>
-    <li>Contoh volume paraboloid 8π</li>
+    <li>Contoh volume paraboloid 81π/2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil diverifikasi dengan mengalikan ukuran wilayah dengan nilai integran terkecil dan terbesarnya. Hasil di luar selang itu pasti keliru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan batas taksirannya, lalu bandingkan hasilnya, kemudian periksa satuannya, misalnya paraboloid bervolume 8π.</p>
+  <p>Pertama tentukan batas taksirannya, lalu bandingkan hasilnya, kemudian periksa satuannya, misalnya paraboloid bervolume 81π/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: volume 8π untuk paraboloid terletak di antara volume kerucut (16π/3) dan tabung pemuatnya (16π). Latihan: periksa apakah volume 50 masuk akal untuk paraboloid 0 ≤ z ≤ 4 − r². Kunci: di ambang batas atas (16π ≈ 50,27), hampir menyentuh volume tabung pemuatnya padahal paraboloid jauh lebih ramping, sehingga 50 patut dicurigai dan nilai benarnya 8π ≈ 25,13.</p>
+  <p>Contoh: volume 81π/2 untuk paraboloid r² ≤ z ≤ 9 terletak di antara volume kerucut (27π) dan tabung pemuatnya (81π). Latihan: periksa apakah volume 260 masuk akal untuk paraboloid r² ≤ z ≤ 9. Kunci: tidak masuk akal karena melampaui batas atas volume tabung pemuatnya (81π ≈ 254,47 &lt; 260), sedangkan nilai benarnya 81π/2 ≈ 127,23.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
@@ -3012,7 +3012,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan wilayahnya, lalu pilih sistemnya dengan alasan, kemudian tentukan Jacobiannya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 memilih koordinat bola dengan Jacobian ρ² sin φ. Latihan: pertanggungjawabkan pilihan sistem untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola (z ≥ 1). Kunci: bagi menjadi dua bagian: bagian tabung memakai silinder (r dz dr dθ) dan tutup setengah bola memakai bola (ρ² sin φ dρ dφ dθ) atau silinder.</p>
+  <p>Contoh: irisan bola berjari-jari 3 di dalam kerucut φ = π/3 memilih koordinat bola dengan Jacobian ρ² sin φ. Latihan: pertanggungjawabkan pilihan sistem untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola (z ≥ 1). Kunci: bagi menjadi dua bagian: bagian tabung memakai silinder (r dz dr dθ) dan tutup setengah bola memakai bola (ρ² sin φ dρ dφ dθ) atau silinder.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah yang memerlukan dua sistem sekaligus dalam satu integral; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
@@ -3068,7 +3068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun lapis terdalam, lalu lapis tengah, kemudian lapis terluar, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola dan kerucut memakai ρ dari 0 sampai 2, φ dari 0 sampai π/4, dan θ penuh. Latihan: susun batas untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola di atas z = 1 (berpusat di (0, 0, 1)). Kunci: bagian tabung 0 ≤ z ≤ 1, 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π; tutup bola 1 ≤ z ≤ 1 + √(1 − r²), 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π.</p>
+  <p>Contoh: irisan bola ρ ≤ 3 dan kerucut φ = π/3 memakai ρ dari 0 sampai 3, φ dari 0 sampai π/3, dan θ penuh. Latihan: susun batas untuk tabung berjari-jari 1 (0 ≤ z ≤ 1) dengan tutup setengah bola di atas z = 1 (berpusat di (0, 0, 1)). Kunci: bagian tabung 0 ≤ z ≤ 1, 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π; tutup bola 1 ≤ z ≤ 1 + √(1 − r²), 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan urutan yang tidak baku; urutan yang dipakai selalu ρ, φ, θ atau z, r, θ.</p>
   <h4>Keterkaitan</h4>
@@ -3096,7 +3096,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama evaluasi lapis terdalam, lalu lapis berikutnya, kemudian periksa hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral ∫∫∫ ρ dV pada irisan bola ρ ≤ 3 di dalam kerucut φ = π/3 bernilai ∫₀²π∫₀^{π/3}∫₀³ ρ³ sin φ dρ dφ dθ = 2π·(1/2)·(81/4) = 81π/4 ≈ 63,62. Latihan: periksa apakah 81π/4 masuk akal dibanding batas atas 3·V_bola = 108π. Kunci: 81π/4 ≈ 63,62 jauh di bawah 108π ≈ 339,29 (sekitar 18,75% dari batas atas karena φ ≤ π/3 hanya 1/4 bagian atas).</p>
+  <p>Contoh: integral ∫∫∫ ρ dV pada irisan bola ρ ≤ 3 di dalam kerucut φ = π/3 bernilai ∫₀²π∫₀^{π/3}∫₀³ ρ³ sin φ dρ dφ dθ = 2π·(1/2)·(81/4) = 81π/4 ≈ 63,62. Latihan: periksa apakah 81π/4 masuk akal dibanding batas atas 3·V_bola = 108π. Kunci: 81π/4 ≈ 63,62 jauh di bawah 108π ≈ 339,29 (sekitar 18,75% dari batas atas karena kerucut φ ≤ π/3 hanya mencakup 1/4 volume bola penuh dan integran ρ bernilai lebih kecil di dekat pusat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas evaluasi dengan perangkat lunak; seluruh langkah dikerjakan manual.</p>
   <h4>Keterkaitan</h4>
@@ -3124,7 +3124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan wilayahnya, lalu alasannya, kemudian batasnya, dan terakhir hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 4, φ ≤ π/4, batas ρ dan φ, serta hasil ≈ 4,91. Latihan: susun ringkasan hasil volume tabung berjari-jari 1 tinggi 1 dengan tutup setengah bola berjari-jari 1. Kunci: V_total = V_tabung + V_tutup = π + 2π/3 = 5π/3 ≈ 5,236.</p>
+  <p>Contoh: laporan integral ∫∫∫ ρ dV pada irisan bola dan kerucut memuat wilayah x² + y² + z² ≤ 9, φ ≤ π/3, batas ρ dan φ, serta hasil 81π/4 ≈ 63,62. Latihan: susun ringkasan hasil volume tabung berjari-jari 1 tinggi 1 dengan tutup setengah bola berjari-jari 1. Kunci: V_total = V_tabung + V_tutup = π + 2π/3 = 5π/3 ≈ 5,236.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunan laporan dibatasi pada empat bagian itu.</p>
   <h4>Keterkaitan</h4>
@@ -3245,7 +3245,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama evaluasi lapis ρ, lalu lapis φ, kemudian lapis θ, misalnya sabuk pada bola berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sabuk di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 pada z ≥ 0 bervolume 8π/3 ≈ 8,38. Latihan: hitung volume sabuk itu bila kerucutnya φ = π/4. Kunci: 2π·(8/3)·(cos(π/4) − cos(π/2)) = (16π/3)(√2/2) = 8√2π/3 ≈ 11,846.</p>
+  <p>Contoh: sabuk di dalam bola berjari-jari 2 dan di luar kerucut φ = π/3 pada z ≥ 0 bervolume 8π/3 ≈ 8,38. Latihan: hitung volume sabuk itu bila kerucutnya φ = π/4. Kunci: 2π·(8/3)·(cos(π/4) − cos(π/2)) = (16π/3)(√2/2) = 8√2π/3 ≈ 11,848.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil dalam bentuk desimal panjang; hasil dinyatakan dalam bentuk π.</p>
   <h4>Keterkaitan</h4>
