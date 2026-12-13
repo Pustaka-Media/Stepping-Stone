@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 12</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Integral Tak Wajar” menguraikan 20 bab berikut: Bab 1 Pengantar Integral Tak Wajar dan Klasifikasi Kasus; Bab 2 Integral dengan Batas Tak Hingga di Satu dan Dua Arah; Bab 3 Singularitas di Ujung Selang dan Penulisan Limit; Bab 4 Uji Pangkat p dan Perilaku di Ujung; Bab 5 Uji Perbandingan Langsung; Bab 6 Uji Perbandingan Limit; Bab 7 Urutan Pertumbuhan Eksponensial, Pangkat, dan Logaritma; Bab 8 Singularitas di Tengah Selang dan Pemecahan Selang; Bab 9 Konvergensi Mutlak dan Bersyarat; Bab 10 Sifat Linearitas dan Penaksiran Nilai; Bab 11 Substitusi dan Parsial pada Integral Tak Wajar; Bab 12 Integral Tak Wajar yang Bernilai Berhingga meski Integrannya Meledak; Bab 13 Uji Kekonvergenan untuk Integran Tak Bertanda; Bab 14 Rangkuman Uji dan Urutan Pemeriksaan; Bab 15 Tafsiran Geometri dan Fisis Integral Tak Wajar; Bab 16 Integral Tak Wajar dalam Model Peluruhan dan Sebaran; Bab 17 Hubungan Integral Tak Wajar dengan Deret; Bab 18 Kesalahan Umum Menilai Integral Tak Wajar; Bab 19 Tinjauan Terpadu Kekonvergenan; Bab 20 Studi Kasus: Menganalisis Integral Tak Wajar Bertahap. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 pada rumpun 01 memuat limit dan kekontinuan yang menjadi prasyaratnya.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Integral Tak Wajar” menguraikan 20 bab berikut: Bab 1 Pengantar Integral Tak Wajar dan Klasifikasi Kasus; Bab 2 Integral dengan Batas Tak Hingga di Satu dan Dua Arah; Bab 3 Singularitas di Ujung Selang dan Penulisan Limit; Bab 4 Uji Pangkat p dan Perilaku di Ujung; Bab 5 Uji Perbandingan Langsung; Bab 6 Uji Perbandingan Limit; Bab 7 Urutan Pertumbuhan Eksponensial, Pangkat, dan Logaritma; Bab 8 Singularitas di Tengah Selang dan Pemecahan Selang; Bab 9 Konvergensi Mutlak dan Bersyarat; Bab 10 Sifat Linearitas dan Penaksiran Nilai; Bab 11 Substitusi dan Parsial pada Integral Tak Wajar; Bab 12 Integral Tak Wajar yang Bernilai Berhingga meski Integrannya Meledak; Bab 13 Uji Kekonvergenan untuk Integran Berubah Tanda; Bab 14 Rangkuman Uji dan Urutan Pemeriksaan; Bab 15 Tafsiran Geometri dan Fisis Integral Tak Wajar; Bab 16 Integral Tak Wajar dalam Model Peluruhan dan Sebaran; Bab 17 Hubungan Integral Tak Wajar dengan Deret; Bab 18 Kesalahan Umum Menilai Integral Tak Wajar; Bab 19 Tinjauan Terpadu Kekonvergenan; Bab 20 Studi Kasus: Menganalisis Integral Tak Wajar Bertahap. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 pada rumpun 01 memuat limit dan kekontinuan yang menjadi prasyaratnya.</p>
 
 <details>
 <summary><h2>Bab 1: Pengantar Integral Tak Wajar dan Klasifikasi Kasus</h2></summary>
@@ -181,7 +181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali batas cakupannya, lalu pilih alat yang tersedia, kemudian lanjutkan ke bab berikutnya, misalnya uji perbandingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji perbandingan pada Bab 5 cukup untuk keperluan buku ini, sedangkan bukti formalnya ada pada Buku 39. Latihan: sebutkan dua topik yang tidak dibahas di buku ini.</p>
+  <p>Contoh: buku ini menetapkan status ∫₁^∞ dx/(x² + 1) konvergen melalui uji perbandingan 0 ≤ 1/(x² + 1) ≤ 1/x² (dengan ∫₁^∞ dx/x² = 1), sedangkan uji deret ∑_{n=1}^∞ 1/(n² + 1) menjadi bagian Buku 30 dan bukti formal ε–N menjadi bagian Buku 39. Latihan: sebutkan dua topik yang tidak dibahas di buku ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kaitan formal antara integral tak wajar dan deret; kaitan itu menjadi bahan Buku 30.</p>
   <h4>Keterkaitan</h4>
@@ -1067,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan urutan itu secara formal; pembuktiannya memakai aturan L'Hôpital berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 04 Bab 9 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 urutan pertumbuhan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
+  <p>Subbab ini memakai Buku 04 Bab 9 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 aturan L’Hôpital dan §7.8 urutan pertumbuhan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan berdasarkan nilai pada x kecil, padahal urutan yang dimaksud berlaku di tak berhingga.</p>
 
@@ -1331,7 +1331,7 @@
   <p>Pembaca mampu memecah integral dengan lebih dari satu titik kejanggalan, lalu menilai setiap bagian secara terpisah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh 1/(x² − 1) pada [0, 2]</li>
+    <li>Contoh 1/(x² − 1) pada [−2, 2]</li>
     <li>Pemecahan berurutan di setiap titik</li>
     <li>Kesimpulan divergen bila satu bagian divergen</li>
   </ul>
@@ -1340,7 +1340,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari semua titik kejanggalannya, lalu pecah di setiap titik, kemudian nilai semua bagiannya, misalnya 1/(x² − 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada [0, 3], 1/(x² − 1) meledak di x = 1; pemecahan di x = 1 memberi bagian [1, 3] dengan lim_{a→1⁺} [½ ln|(x − 1)/(x + 1)|]ₐ³ = ∞ sehingga divergen. Latihan: identifikasi seluruh titik pecah untuk ∫₋₃³ dx/(x² − 4).</p>
+  <p>Contoh: pada [−2, 2], 1/(x² − 1) meledak di dua titik dalam x = −1 dan x = 1; pemecahan di x = −1 dan x = 1 menghasilkan empat bagian, dengan lim_{a→1⁺} [½ ln|(x − 1)/(x + 1)|]ₐ² = ∞ sehingga divergen. Latihan: identifikasi seluruh titik pecah untuk ∫₋₃³ dx/(x² − 4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik kejanggalan yang berimpit dengan batas integral; bentuk itu sudah dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
@@ -1981,7 +1981,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 13: Uji Kekonvergenan untuk Integran Tak Bertanda</h2></summary>
+<summary><h2>Bab 13: Uji Kekonvergenan untuk Integran Berubah Tanda</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini menggarap integran yang nilainya berubah tanda. Nilai mutlak menjadi jembatan, dan bila jembatan itu gagal, sifat ayunan tanda yang dipakai.</p>
 
@@ -1998,14 +1998,14 @@
   <ul>
     <li>Perbandingan menuntut integran tak negatif</li>
     <li>Nilai mutlak sebagai jalan keluar pertama</li>
-    <li>Contoh sin x/x²</li>
+    <li>Contoh (sin x)/(x² + √x)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Uji perbandingan dan uji pangkat dibangun untuk integran tak negatif. Pada integran bertanda, keduanya tidak dapat dipakai langsung dan memerlukan nilai mutlak sebagai perantara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa tandanya, lalu ambil nilai mutlak bila perlu, kemudian terapkan uji yang sesuai, misalnya sin x/x².</p>
+  <p>Pertama periksa tandanya, lalu ambil nilai mutlak bila perlu, kemudian terapkan uji yang sesuai, misalnya (sin x)/(x² + √x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin x/x² berubah tanda, tetapi |sin x/x²| dapat dibandingkan dengan 1/x². Latihan: periksa tanda cos x/√x.</p>
+  <p>Contoh: pada [π, ∞), f(x) = (sin x)/(x² + √x) bernilai positif pada (π, 2π) dan negatif pada (2π, 3π) sehingga uji banding langsung gagal; dengan nilai mutlak diperoleh 0 ≤ |sin x|/(x² + √x) ≤ 1/x² dan ∫₁^∞ dx/x² = 1. Latihan: periksa selang tanda positif dan negatif dari (cos x)/√x pada [0, ∞).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji yang langsung dirancang untuk integran bertanda; uji itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2028,14 +2028,14 @@
   <ul>
     <li>Pembanding nilai mutlak yang konvergen</li>
     <li>Kesimpulan konvergensi mutlak</li>
-    <li>Contoh sin x/x²</li>
+    <li>Contoh (e^{−x} cos x)/√x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bila nilai mutlak integrannya lebih kecil daripada pembanding yang konvergen, integralnya konvergen mutlak. Kesimpulan itu lebih kuat daripada konvergensi biasa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama ambil nilai mutlaknya, lalu bandingkan dengan pembanding, kemudian simpulkan kemutlakannya, misalnya sin x/x².</p>
+  <p>Pertama ambil nilai mutlaknya, lalu bandingkan dengan pembanding, kemudian simpulkan kemutlakannya, misalnya (e^{−x} cos x)/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₁^∞ (sin x)/(x² + 1) dx konvergen mutlak karena |sin x|/(x² + 1) ≤ 1/x² dan ∫₁^∞ dx/x² = 1 konvergen. Latihan: uji kekonvergenan mutlak ∫₁^∞ (cos 3x)/x³ dx.</p>
+  <p>Contoh: ∫₀^∞ (e^{−x} cos x)/√x dx konvergen mutlak karena |e^{−x} cos x|/√x ≤ 1/√x pada (0, 1] (∫₀¹ dx/√x = 2) dan ≤ e^{−x} pada [1, ∞) (∫₁^∞ e^{−x} dx = 1/e), dengan batas atas total ≤ 2 + 1/e ≈ 2,3679. Latihan: uji kekonvergenan mutlak ∫₁^∞ (cos 3x)/(x³ + x) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus pembanding yang hanya memberi konvergensi bersyarat.</p>
   <h4>Keterkaitan</h4>
@@ -2056,16 +2056,16 @@
   <p>Pembaca mampu menunjukkan kekonvergenan yang hanya bersumber pada ayunan tanda, lalu menyebut syaratnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh sin x/x</li>
+    <li>Contoh (cos x)/√x</li>
     <li>Amplitudo yang mengecil menuju nol</li>
     <li>Kesimpulan konvergensi bersyarat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika nilai mutlaknya divergen, kekonvergenan masih mungkin terjadi karena ayunan tanda. Syaratnya adalah amplitudo yang mengecil menuju nol secara teratur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tunjukkan nilai mutlaknya divergen, lalu periksa pengecilan amplitudonya, kemudian simpulkan, misalnya sin x/x.</p>
+  <p>Pertama tunjukkan nilai mutlaknya divergen, lalu periksa pengecilan amplitudonya, kemudian simpulkan, misalnya (cos x)/√x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ∫₁^∞ sin x/x dx, parsial memberi cos 1 − ∫₁^∞ cos x/x² dx (konvergen), sedangkan ∫₁^∞ |sin x/x| dx = ∞, sehingga konvergen bersyarat. Latihan: uji jenis konvergensi ∫₁^∞ sin x/√x dx.</p>
+  <p>Contoh: pada ∫₁^∞ (cos x)/√x dx, nilai mutlak ∫₁^∞ |cos x|/√x dx divergen, tetapi integrasi parsial (u = 1/√x, dv = cos x dx) memberi −sin 1 + ½∫₁^∞ (sin x)/x^{3/2} dx yang konvergen bersyarat (≈ −0,5557). Latihan: uji jenis konvergensi ∫₀^∞ sin(x²) dx melalui substitusi u = x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti formal melalui uji Dirichlet; bukti itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2439,7 +2439,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa satuan integrannya, lalu periksa satuan diferensialnya, kemudian kalikan dan sesuaikan, misalnya laju per jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 4 satuan per jam yang diintegralkan terhadap waktu dalam hari, misalnya 4e^{−0,25t} dengan t dalam jam, memerlukan konversi 24 sebelum hasilnya dibaca per hari. Latihan: periksa satuan hasil untuk laju 3 liter per menit terhadap waktu dalam jam.</p>
+  <p>Contoh: jika laju aliran 4e^{−t/4} bersatuan liter/jam tetapi peubah integrasi t dinyatakan dalam hari (t_jam = 24t_hari), laju harus dikonversi lebih dahulu menjadi (4 × 24)e^{−6t} = 96e^{−6t} liter/hari agar menghasilkan total ∫₀^∞ 96e^{−6t} dt = 16 liter. Latihan: konversikan laju 3 liter/menit terhadap t dalam jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan secara rinci; konversi itu menjadi bahan pelajaran fisika.</p>
   <h4>Keterkaitan</h4>
@@ -2570,7 +2570,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ragam dan momen lain; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Buku 11 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 nilai harapan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
+  <p>Subbab ini memakai Subbab C dan Buku 11 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7 nilai harapan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 dan §8.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung nilai harapan tanpa memeriksa kekonvergenan integralnya lebih dahulu.</p>
 
@@ -2637,7 +2637,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti uji integral; bukti itu menjadi bahan Buku 30 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi jembatan ke Buku 30. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 uji integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
+  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi jembatan ke Buku 30. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 dan §11.3 uji integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan nilai jumlah deret dari nilai integral, padahal uji integral hanya memberi status.</p>
 
@@ -2665,9 +2665,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk ∑1/n², sisa galat R_N setelah N suku memenuhi ∫_{N+1}^∞ dx/x² ≤ R_N ≤ ∫_N^∞ dx/x², yakni 1/(N + 1) ≤ R_N ≤ 1/N. Latihan: tentukan batas galat R_N untuk deret ∑1/n³.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas percepatan konvergensi; bentuk itu di luar cakupan buku ini.</p>
+  <p>Pembahasan berfokus pada integral ekor ∫_N^∞ f(x) dx sebagai penaksir selisih diskret–kontinu; uji deret lanjutan dan analisis konvergensi deret sepenuhnya dibahas di Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 10 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 batas galat deret. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 10 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7 batas galat deret. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.8 dan §11.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaksir galat dengan satu batas saja, sehingga arah galatnya tidak diketahui.</p>
 
@@ -2695,7 +2695,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk ∑1/n², jumlah 10 suku pertama S₁₀ ≈ 1,5498 ditambah batas integral 1/11 ≤ R₁₀ ≤ 1/10 memberi taksiran 1,6407 ≤ S ≤ 1,6498 (nilai eksak π²/6 ≈ 1,6449). Latihan: taksir batas jumlah ∑1/n² memakai S₅.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas rumus Euler-Maclaurin; bentuk itu di luar cakupan buku ini.</p>
+  <p>Pembahasan membatasi diri pada koreksi integral ekor bagi jumlah parsial; teori deret tak hingga beserta uji lanjutannya sepenuhnya menjadi bahan Buku 30.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan B dan menjadi penerapan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §6.5 pendekatan jumlah deret. Pembanding: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.7.</p>
   <h4>Kesalahan umum</h4>
@@ -3007,7 +3007,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca jenis kejanggalannya, lalu baca tandanya, kemudian pilih alatnya, misalnya 1/(x² + 1) dan sin x/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/x² pada [1, ∞) dibaca sebagai pangkat p, sedangkan sin x/x dibaca sebagai integran bertanda. Latihan: baca bentuk untuk e^{−x}/√x.</p>
+  <p>Contoh: ∫₁^∞ dx/x² langsung dibaca sebagai uji-p jenis I dengan p = 2 &gt; 1 (konvergen ke 1), sedangkan ∫₁^∞ (sin x)/x dx dibaca sebagai integran berubah tanda yang memerlukan parsial (u = 1/x, dv = sin x dx). Latihan: baca bentuk dan teknik awal untuk ∫₀^∞ e^{−x}/√x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembacaan bentuk melalui grafik; cara itu menjadi bahan Buku 13 Bab 8.</p>
   <h4>Keterkaitan</h4>
