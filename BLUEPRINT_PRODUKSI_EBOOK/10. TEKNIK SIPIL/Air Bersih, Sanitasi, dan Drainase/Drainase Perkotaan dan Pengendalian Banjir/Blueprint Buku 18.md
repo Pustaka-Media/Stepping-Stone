@@ -198,7 +198,7 @@
   <p>Hitung debit limpasan sub-DAS menggunakan Q = (1 ÷ n) × W × (d − d<sub>p</sub>)<sup>5/3</sup> × S<sup>1/2</sup> untuk d &gt; d<sub>p</sub>, serta Q = 0 jika d &le; d<sub>p</sub>; integrasikan perubahan kedalaman Δd = (i − Q ÷ A) × Δt per langkah waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sub-DAS kedap air seluas A = 20.000 m² memiliki W = 200 m, n = 0,015, S = 0,01, d<sub>p</sub> = 0,002 m, dan kedalaman sesaat d = 0,008 m; maka d − d<sub>p</sub> = 0,006 m dan Q = (1 ÷ 0,015) × 200 × (0,006)<sup>5/3</sup> × (0,01)<sup>1/2</sup> = 66,667 × 200 × 0,0001995 × 0,1 = 0,266 m³/s. Latihan: hitung Q jika d meningkat menjadi 0,010 m.</p>
+  <p>Sub-DAS kedap air seluas A = 20.000 m² memiliki W = 200 m, n = 0,015, S = 0,01, d<sub>p</sub> = 0,002 m, dan kedalaman sesaat d = 0,008 m; maka d − d<sub>p</sub> = 0,006 m dan Q = (1 ÷ 0,015) × 200 × (0,006)<sup>5/3</sup> × (0,01)<sup>1/2</sup> = 66,667 × 200 × 0,0001981 × 0,1 = 0,264 m³/s. Latihan: hitung Q jika d meningkat menjadi 0,010 m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model tampungan non-linear menganggap hujan dan genangan seragam di seluruh sub-DAS dan tidak membahas antarmuka input sub-DAS SWMM dasar (Buku 22).</p>
@@ -1135,7 +1135,7 @@
   <p>Subbab ini berfokus pada kopling 1D-2D di InfoWorks ICM dan tidak membahas fitur 1D ponding sederhana di EPA SWMM yang sudah dibahas pada Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Akurasi kopling turut dipengaruhi oleh representasi tapak bangunan di sekitar manhole yang dibahas pada Subbab D; Sumber: Autodesk / Innovyze (2023).</p>
+  <p>Akurasi kopling turut dipengaruhi oleh representasi tapak bangunan di sekitar manhole yang dibahas pada Subbab D; Sumber: Autodesk / Innovyze (2023), <em>InfoWorks ICM Technical Reference</em>, 2D &amp; 1D-2D Simulation Engine.</p>
 
   </details>
 
@@ -1199,7 +1199,7 @@
   <p>Subbab ini membahas kontrol waktu numerik 2D di InfoWorks ICM dan tidak membahas instalasi perangkat keras driver GPU.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Stabilitas numerik 2D pada subbab ini menjamin keandalan peta genangan yang dianalisis pada Subbab F; Sumber: Autodesk / Innovyze (2023).</p>
+  <p>Stabilitas numerik 2D pada subbab ini menjamin keandalan peta genangan yang dianalisis pada Subbab F; Sumber: Autodesk / Innovyze (2023), <em>InfoWorks ICM Technical Reference</em>, 2D &amp; 1D-2D Simulation Engine.</p>
 
   </details>
 
@@ -1231,7 +1231,7 @@
   <p>Subbab ini hanya membahas ekstraksi zona genangan dari model 1D-2D dan tidak membahas matriks bahaya h×v secara rinci yang dibahas pada Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Peta genangan kritis ini sangat dipengaruhi oleh kondisi batas hilir di muara dan laut yang dibahas pada Bab 8; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>.</p>
+  <p>Peta genangan kritis ini sangat dipengaruhi oleh kondisi batas hilir di muara dan laut yang dibahas pada Bab 8; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I.</p>
 
   </details>
 
@@ -1392,7 +1392,7 @@
   <p>Jalankan simulasi pendahuluan selama 12–24 jam (minimal 1 siklus pasang surut penuh) tanpa hujan dan simpan sebagai hotstart file (.hsf di SWMM atau Initial State di ICM); muat file tersebut sebagai kondisi awal skenario banjir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk saluran primer sepanjang L = 6.000 m dengan kecepatan aliran dasar rata-rata v = 0,50 m/s, waktu tempuh dasar adalah 6.000 ÷ 0,50 = 12.000 s = 3,33 jam. Agar melewati 1 siklus pasang surut semidiurnal (12,42 jam) dan stabil, dipilih T<sub>warm</sub> = 24 jam (≥ 2 × 12,42 jam). Latihan: hitung waktu tempuh dasar untuk saluran 4.500 m dengan v = 0,60 m/s.</p>
+  <p>Untuk saluran primer sepanjang L = 6.000 m dengan kecepatan aliran dasar rata-rata v = 0,50 m/s, waktu tempuh dasar adalah 6.000 ÷ 0,50 = 12.000 s = 3,33 jam. Agar melewati 1 siklus pasang surut semidiurnal (12,42 jam) dan stabil, dipilih T<sub>warm</sub> = 25 jam (≥ 2 × 12,42 jam = 24,84 jam). Latihan: hitung waktu tempuh dasar untuk saluran 4.500 m dengan v = 0,60 m/s.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas inisialisasi kondisi awal hidraulik dan tidak membahas inisialisasi kelembaban tanah jangka panjang multi-tahun.</p>
@@ -1489,13 +1489,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Lebar karakteristik subcatchment W (m) didefinisikan sebagai W = A / L<sub>0</sub>, dengan A adalah luas subcatchment (m²) dan L<sub>0</sub> adalah panjang lintasan aliran permukaan rata-rata terjauh (m).</p>
+  <p>Pada delineasi jaringan rapat GIS, lebar karakteristik berbasis panjang saluran pemisah didefinisikan sebagai W = 2 × L<sub>saluran</sub> untuk tangkapan dua sisi simetris, dengan L<sub>saluran</sub> (m) adalah panjang segmen kolektor dan A<sub>i</sub> (m²) adalah luas poligon Thiessen per inlet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kawasan perkotaan berjaringan rapat, batasi L<sub>0</sub> umumnya antara 30–150 m sesuai jarak antar-jalan atau panjang kapling; hitung W = A / L<sub>0</sub> atau W = 2 × L<sub>saluran</sub> bila saluran membelah subcatchment secara simetris.</p>
+  <p>Bangun poligon Thiessen di sekitar node inlet/manhole lalu potong dengan batas blok jalan dan saluran; hitung luas tiap subcatchment A<sub>i</sub> secara spasial serta taksir lebar ekivalen W = 2 × L<sub>saluran</sub> (atau W = L<sub>saluran</sub> jika hanya satu sisi jalan) dengan merujuk pada penurunan dasar di Bab 2B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu subcatchment blok permukiman seluas A = 2,4 ha (24.000 m²) memiliki panjang lintasan aliran permukaan rata-rata dari atap menuju got jalan L<sub>0</sub> = 80 m. Lebar karakteristik awalnya adalah W = 24.000 ÷ 80 = 300 m. Latihan: hitung W jika A = 1,8 ha dan L<sub>0</sub> = 60 m.</p>
+  <p>Sebuah blok permukiman seluas 3,6 ha dipotong dengan poligon Thiessen terhadap dua inlet M1 dan M2 sehingga menghasilkan porsi luas 55% (1,98 ha) untuk M1 dan 45% (1,62 ha) untuk M2; pada koridor M1 yang dialiri saluran sepanjang L<sub>saluran</sub> = 180 m secara simetris dua sisi, taksiran lebar karakteristiknya adalah W = 2 × 180 = 360 m. Latihan: hitung luas subcatchment M1 dan M2 serta nilai W jika blok 4,0 ha terbagi 60%:40% dengan L<sub>saluran</sub> M1 sepanjang 150 m dua sisi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas penurunan geometri subcatchment dari GIS dan tidak membahas kalibrasi lanjutan nilai W yang dibahas di Bab 10.</p>
@@ -1764,7 +1764,7 @@
   <p>Subbab ini membahas tata cara pelaporan kalibrasi pada proyek konsultan drainase dan tidak membahas administrasi kontrak pengadaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Parameter terkalibrasi selanjutnya diuji pada kejadian hujan independen untuk validasi pada Bab 11; Sumber: Kementerian PUPR (2014).</p>
+  <p>Parameter terkalibrasi selanjutnya diuji pada kejadian hujan independen untuk validasi pada Bab 11; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -1931,7 +1931,7 @@
   <p>Subbab ini membahas uji keandalan model baseline dan tidak membahas perancangan skenario intervensi yang dimulai pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Model baseline yang sudah tervalidasi dan stabil menjadi titik tolak perancangan skenario struktural pada Bab 12; Sumber: Autodesk / Innovyze (2023).</p>
+  <p>Model baseline yang sudah tervalidasi dan stabil menjadi titik tolak perancangan skenario struktural pada Bab 12; Sumber: Autodesk / Innovyze (2023), <em>InfoWorks ICM Technical Reference</em>, 2D &amp; 1D-2D Simulation Engine.</p>
 
   </details>
 
@@ -2048,9 +2048,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemodelan kurva Head–Discharge pompa (Type 3/Head-Flow) dalam SWMM dan ICM</li>
-    <li>Penetapan elevasi Start-Up dan Shut-Off yang berjenjang antar-pompa (pompa 1, 2, 3)</li>
-    <li>Koordinasi aturan buka-tutup pintu air terhadap beda tinggi muka air dalam dan luar polder</li>
+    <li>Penentuan kapasitas total stasiun pompa polder (sizing) terhadap defisit volume tampungan kolam</li>
+    <li>Pengaturan operasi bertingkat multi-pompa (lead-lag) merujuk pada pemodelan kurva pompa di Bab 6C</li>
+    <li>Koordinasi aturan buka-tutup pintu air pasut terhadap beda tinggi muka air dalam dan luar polder</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2098,7 +2098,7 @@
   <p>Subbab ini membahas evaluasi efektivitas hidraulik antar-skenario struktural dan tidak membahas analisis kelayakan ekonomi finansial (NPV/IRR) secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Selain intervensi struktural, masterplan modern juga menguji skenario non-struktural dan LID yang dibahas pada Bab 13; Sumber: Kementerian PUPR (2014); Butler et al. (2018).</p>
+  <p>Selain intervensi struktural, masterplan modern juga menguji skenario non-struktural dan LID yang dibahas pada Bab 13; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I–II; Butler, D. et al. (2018), <em>Urban Drainage</em> (4th ed.), Ch. 10.</p>
 
   </details>
 
@@ -2400,7 +2400,7 @@
   <p>Subbab ini membahas kartografi dan visualisasi output model dan tidak membahas pengembangan dashboard web interaktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Seluruh peta risiko dan indikator kerugian dirangkum menjadi urutan prioritas proyek dalam masterplan pada Subbab E dan Bab 15; Sumber: Autodesk / Innovyze (2023).</p>
+  <p>Seluruh peta risiko dan indikator kerugian dirangkum menjadi urutan prioritas proyek dalam masterplan pada Subbab E dan Bab 15; Sumber: Autodesk / Innovyze (2023), <em>InfoWorks ICM Technical Reference</em>, 2D &amp; 1D-2D Simulation Engine.</p>
 
   </details>
 
@@ -2432,7 +2432,7 @@
   <p>Subbab ini membahas penentuan prioritas teknis berbasis model dan tidak membahas mekanisme penganggaran APBD/APBN.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Peringkat prioritas ini menjadi kerangka utama penyusunan dokumen Masterplan Drainase pada Bab 15; Sumber: Kementerian PUPR (2014).</p>
+  <p>Peringkat prioritas ini menjadi kerangka utama penyusunan dokumen Masterplan Drainase pada Bab 15; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -2503,7 +2503,7 @@
   <p>Subbab ini membahas arsitektur model masterplan skala kota dan tidak membahas desain detail saluran tersier perumahan (DED).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Model masterplan terpadu menjadi dasar penghitungan kebutuhan prasarana per tahap pada Subbab C; Sumber: Kementerian PUPR (2014).</p>
+  <p>Model masterplan terpadu menjadi dasar penghitungan kebutuhan prasarana per tahap pada Subbab C; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -2535,7 +2535,7 @@
   <p>Subbab ini membahas simulasi tahapan fisik proyek masterplan dan tidak membahas penyusunan jadwal pengadaan lelang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rencana bertahap yang telah teruji hidraulik ini perlu diharmoniskan dengan proyeksi anggaran dan dokumen DED pada Subbab D dan E; Sumber: Kementerian PUPR (2014).</p>
+  <p>Rencana bertahap yang telah teruji hidraulik ini perlu diharmoniskan dengan proyeksi anggaran dan dokumen DED pada Subbab D dan E; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -2599,7 +2599,7 @@
   <p>Subbab ini membahas standar dokumentasi serahan teknis pemodelan dan tidak membahas dokumen penagihan termin proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Untuk mempercepat simulasi banyak skenario masterplan dan menghasilkan tabel/grafik otomatis, otomasi dengan skrip dibahas pada Bab 16; Sumber: Kementerian PUPR (2014).</p>
+  <p>Untuk mempercepat simulasi banyak skenario masterplan dan menghasilkan tabel/grafik otomatis, otomasi dengan skrip dibahas pada Bab 16; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -2869,7 +2869,7 @@
   <p>Subbab ini membahas cross-check hasil model dinamis terhadap rumus statis dan tidak mengulang penurunan rumus Metode Rasional/HSPW yang telah dibahas di Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Hasil sanity check yang konsisten memperkuat kredibilitas model saat ditelaah bersama oleh tim penilai pada Subbab D; Sumber: Buku 17; Chow et al. (1988).</p>
+  <p>Hasil sanity check yang konsisten memperkuat kredibilitas model saat ditelaah bersama oleh tim penilai pada Subbab D; Sumber: BSN (2016), <em>SNI 2415:2016 Tata Cara Perhitungan Debit Banjir Rencana</em>; Chow, V. T., Maidment, D. R., &amp; Mays, L. W. (1988), <em>Applied Hydrology</em>, Ch. 15.</p>
 
   </details>
 
@@ -2901,7 +2901,7 @@
   <p>Subbab ini membahas prosedur teknis peer review model drainase dan tidak membahas aspek hukum kontrak jasa konsultansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembelajaran dari audit QA/QC menjadi bekal penting dalam mempertahankan kualitas pemodelan pada proyek terintegrasi dan keberlanjutan operasi pada Subbab E; Sumber: Kementerian PUPR (2014).</p>
+  <p>Pembelajaran dari audit QA/QC menjadi bekal penting dalam mempertahankan kualitas pemodelan pada proyek terintegrasi dan keberlanjutan operasi pada Subbab E; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
@@ -3036,7 +3036,7 @@
   <p>Subbab ini membahas evaluasi hidraulik alternatif skenario studi kasus dan tidak membahas rincian RAB harga satuan konstruksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Berdasarkan hasil komparasi skenario, dampak pengurangan risiko dan prioritas tahapan disusun pada Subbab D; Sumber: Kementerian PUPR (2014).</p>
+  <p>Berdasarkan hasil komparasi skenario, dampak pengurangan risiko dan prioritas tahapan disusun pada Subbab D; Sumber: Kementerian PUPR (2014), <em>Permen PU No. 12/PRT/M/2014</em>, Lampiran I &amp; II.</p>
 
   </details>
 
