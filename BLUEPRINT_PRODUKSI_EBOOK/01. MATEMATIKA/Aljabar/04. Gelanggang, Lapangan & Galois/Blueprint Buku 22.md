@@ -661,7 +661,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk β = α⁵ ∈ 𝔽₁₆ (orbit {α⁵, α¹⁰}), m_β(x) = (x − α⁵)(x − α¹⁰) = x² + (α⁵ + α¹⁰)x + α¹⁵. Di 𝔽₂[x]/(x⁴+x+1): α⁵ = α²+α dan α¹⁰ = α²+α+1, sehingga α⁵ + α¹⁰ = 1 dan α¹⁵ = 1 ⇒ m_β(x) = x² + x + 1. Latihan: Susun m_γ(x) untuk γ = α³ ∈ 𝔽₁₆ dari orbit {α³, α⁶, α¹², α⁹}.</p>
   <h4>Batas Cakupan</h4><p>Belum membuktikan koefisiennya benar-benar di 𝔽_q (dibuktikan pada Bab 10C).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 10A dan menyiapkan bukti keanggotaan koefisien di Bab 10C. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.2; Artin, Algebra Ed. 2 (2011), Bab 15 §15.7.</p>
-  <h4>Kesalahan umum</h4><p>Mengulang akar yang sama saat d lebih dari 1 dan n bukan kelipatan—atau menulis produk hingga n − 1 alih-alih d − 1 (yang menghasilkan pangkat berulang dari polinomial minimal).</p>
+  <h4>Kesalahan umum</h4><p>Mengulang akar yang sama dengan menulis hasil kali hingga pangkat q^{n−1} alih-alih q^{d−1} saat d kurang dari n (yang menghasilkan (m_α(x))^{n/d}, bukan polinomial minimal berderajat d).</p>
   </details>
   <details>
   <summary><h3>C. Koefisien polinomial orbit berada di medan dasar</h3></summary>
@@ -714,10 +714,10 @@
   <h4>Poin bahasan</h4><p>• Orde hasil kali dua elemen berorde koprima; • faktorisasi prima orde komponen; • konstruksi elemen berorde sama dengan eksponen grup abelian berhingga.</p>
   <h4>Definisi &amp; notasi</h4><p>Eksponen exp(G) dari grup berhingga G adalah bilangan bulat positif terkecil e sehingga g^e = 1 untuk setiap g ∈ G. Pada grup abelian berhingga, exp(G) sama dengan kpk seluruh orde elemennya.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jika ord(a) = m dan ord(b) = n dengan fpb(m, n) = 1, maka ord(ab) = mn karena (ab)^k = 1 memaksa a^k = b^(−k) ∈ ⟨a⟩ ∩ ⟨b⟩ = {1}. (2) Untuk sembarang dua elemen, pisahkan faktor prima kpk(m, n) pada masing-masing pangkat sehingga diperoleh dua elemen berorde koprima yang hasil kalinya berorde kpk(m, n). (3) Induksi atas semua elemen G menghasilkan x ∈ G berorde exp(G).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam grup multiplikatif 𝔽₇* berorde 6, kelas 2 berorde 3 dan kelas 6 = −1 berorde 2; karena fpb(3, 2) = 1, hasil kalinya 2 ⋅ 6 ≡ 5 (mod 7) tepat berorde 6. Latihan: Jika G = C₆ × C₄, tentukan eksponen G dan tunjukkan satu elemen yang mencapai orde tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam grup multiplikatif 𝔽₇^× berorde 6, kelas 2 berorde 3 dan kelas 6 = −1 berorde 2; karena fpb(3, 2) = 1, hasil kalinya 2 ⋅ 6 ≡ 5 (mod 7) tepat berorde 6. Latihan: Jika G = C₆ × C₄, tentukan eksponen G dan tunjukkan satu elemen yang mencapai orde tersebut.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk grup abelian berhingga; grup tak-abelian dapat memiliki eksponen yang tidak dicapai oleh satu elemen pun (misalnya S₃).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori grup dasar dari Buku 11 dengan pembatasan jumlah akar di Bab 11B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 9 §9.5; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap ab selalu berorde kpk(ord(a), ord(b)) tanpa syarat koprima; misalnya dalam 𝔽₇*, 2 berorde 3 dan 4 berorde 3, tetapi 2 ⋅ 4 ≡ 1 berorde 1.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ab selalu berorde kpk(ord(a), ord(b)) tanpa syarat koprima; misalnya dalam 𝔽₇^×, 2 berorde 3 dan 4 berorde 3, tetapi 2 ⋅ 4 ≡ 1 berorde 1.</p>
   </details>
   <details>
   <summary><h3>B. Batas jumlah akar</h3></summary>
@@ -736,40 +736,40 @@
   <summary><h3>C. Kesamaan orde</h3></summary>
   <p><strong>Catatan:</strong> Pembatasan jumlah akar memaksa eksponen subgrup multiplikatif berhingga sama persis dengan kardinalitasnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan teorema fundamental bahwa setiap subgrup berhingga G ⊆ F* adalah grup siklik.</p>
+  <h4>Tujuan</h4><p>Membuktikan teorema fundamental bahwa setiap subgrup berhingga G ⊆ F^× adalah grup siklik.</p>
   <h4>Poin bahasan</h4><p>• Ketidaksamaan exp(G) ≤ |G| dari Teorema Lagrange; • ketidaksamaan |G| ≤ exp(G) dari batas akar X^e − 1; • penyimpulan kesiklisitasan G.</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan F sembarang lapangan dan G ≤ F* adalah subgrup berhingga dari grup multiplikatif F* dengan orde m = |G| dan eksponen e = exp(G).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan F sembarang lapangan dan G ≤ F^× adalah subgrup berhingga dari grup multiplikatif F^× dengan orde m = |G| dan eksponen e = exp(G).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Dari Bab 11A, karena G abelian berhingga, terdapat x ∈ G dengan ord(x) = e. (2) Orde elemen membagi orde grup sehingga e | m, yang berarti e ≤ m. (3) Sebaliknya, setiap g ∈ G memenuhi g^e = 1 sehingga seluruh m elemen G adalah akar polinomial X^e − 1 ∈ F[X]. (4) Dari Bab 11B, X^e − 1 memiliki paling banyak e akar, sehingga m ≤ e. (5) Jadi e = m dan G = ⟨x⟩ siklik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk lapangan hingga 𝔽_q, subgrup G = 𝔽_q* berorde q − 1 pasti siklik; misalnya 𝔽₉* siklik berorde 8, bukan C₂ × C₄ ataupun C₂³. Latihan: Buktikan bahwa setiap subgrup hingga dari ℂ* juga siklik dengan argumen yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk sebarang lapangan F (berhingga maupun tak-hingga) asalkan subgrup G ≤ F* berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk lapangan hingga 𝔽_q, subgrup G = 𝔽_q^× berorde q − 1 pasti siklik; misalnya 𝔽₉^× siklik berorde 8, bukan C₂ × C₄ ataupun C₂³. Latihan: Buktikan bahwa setiap subgrup hingga dari ℂ* juga siklik dengan argumen yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk sebarang lapangan F (berhingga maupun tak-hingga) asalkan subgrup G ≤ F^× berhingga.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan hasil Bab 11A dan 11B untuk melahirkan elemen primitif multiplikatif di Bab 11D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 9 §9.5 Teorema 9; Fraleigh, First Course in Abstract Algebra Ed. 7 (2003), §33.</p>
   <h4>Kesalahan umum</h4><p>Mengira bukti kesiklisitasan grup multiplikatif membutuhkan konstruksi eksplisit pembangkitnya terlebih dahulu.</p>
   </details>
   <details>
   <summary><h3>D. Elemen primitif multiplikatif</h3></summary>
-  <p><strong>Catatan:</strong> Pembangkit grup siklik 𝔽_q* disebut elemen primitif dan memiliki orde multiplikatif tepat q − 1.</p>
+  <p><strong>Catatan:</strong> Pembangkit grup siklik 𝔽_q^× disebut elemen primitif dan memiliki orde multiplikatif tepat q − 1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan elemen primitif lapangan hingga 𝔽_q dan membedakan makna istilah primitif dalam konteks lapangan versus teori Galois.</p>
-  <h4>Poin bahasan</h4><p>• Definisi pembangkit grup siklik 𝔽_q*; • ekuivalensi ord(α) = q − 1 dan ⟨α⟩ = 𝔽_q*; • kehati-hatian membedakan elemen primitif lapangan hingga dengan pembangkit perluasan medan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Elemen α ∈ 𝔽_q* disebut elemen primitif dari 𝔽_q jika α membangkitkan seluruh grup siklik 𝔽_q*, yakni ⟨α⟩ = 𝔽_q* atau ord(α) = q − 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap elemen tak-nol β ∈ 𝔽_q* dapat ditulis secara tunggal sebagai β = α^k untuk suatu 0 ≤ k ≤ q − 2 apabila α elemen primitif. (2) Sifat ini memungkinkan logaritma diskret berbasis α terhadap seluruh elemen tak-nol. (3) Karena 𝔽_q* siklik berorde q − 1, pembangkit α selalu ada.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam 𝔽₅*, elemen 2 memiliki pangkat 2¹ = 2, 2² = 4, 2³ = 3, 2⁴ = 1 sehingga ord(2) = 4 = 5 − 1; maka 2 adalah elemen primitif 𝔽₅. Sebaliknya, 4 berorde 2 sehingga bukan elemen primitif. Latihan: Tunjukkan bahwa kelas x dalam 𝔽₂[x]/(x³ + x + 1) adalah elemen primitif 𝔽₈.</p>
+  <h4>Poin bahasan</h4><p>• Definisi pembangkit grup siklik 𝔽_q^×; • ekuivalensi ord(α) = q − 1 dan ⟨α⟩ = 𝔽_q^×; • kehati-hatian membedakan elemen primitif lapangan hingga dengan pembangkit perluasan medan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Elemen α ∈ 𝔽_q^× disebut elemen primitif dari 𝔽_q jika α membangkitkan seluruh grup siklik 𝔽_q^×, yakni ⟨α⟩ = 𝔽_q^× atau ord(α) = q − 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap elemen tak-nol β ∈ 𝔽_q^× dapat ditulis secara tunggal sebagai β = α^k untuk suatu 0 ≤ k ≤ q − 2 apabila α elemen primitif. (2) Sifat ini memungkinkan logaritma diskret berbasis α terhadap seluruh elemen tak-nol. (3) Karena 𝔽_q^× siklik berorde q − 1, pembangkit α selalu ada.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam 𝔽₅^×, elemen 2 memiliki pangkat 2¹ = 2, 2² = 4, 2³ = 3, 2⁴ = 1 sehingga ord(2) = 4 = 5 − 1; maka 2 adalah elemen primitif 𝔽₅. Sebaliknya, 4 berorde 2 sehingga bukan elemen primitif. Latihan: Tunjukkan bahwa kelas x dalam 𝔽₂[x]/(x³ + x + 1) adalah elemen primitif 𝔽₈.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada definisi dan eksistensi pembangkit multiplikatif; algoritma pencarian efisien diuji pada Bab 12.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 11C dan mempersiapkan strategi pengujian orde penuh di Bab 12A. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.2; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan elemen primitif (pembangkit grup multiplikatif 𝔽_q*) dengan elemen pembangkit medan F_p(α) = 𝔽_q yang belum tentu berorde q − 1.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan elemen primitif (pembangkit grup multiplikatif 𝔽_q^×) dengan elemen pembangkit medan F_p(α) = 𝔽_q yang belum tentu berorde q − 1.</p>
   </details>
   <details>
   <summary><h3>E. Kasus singleton</h3></summary>
   <p><strong>Catatan:</strong> Pada lapangan prima terkecil 𝔽₂, grup multiplikatifnya hanya berisi satu elemen yaitu identitas itu sendiri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menangani kasus batas 𝔽₂* yang berorde 1 sebagai grup trivial sehingga konvensi pembangkit dan eksponen tetap konsisten.</p>
-  <h4>Poin bahasan</h4><p>• Struktur grup multiplikatif 𝔽₂* = {1}; • orde elemen satuan sebagai pembangkit tunggal; • konsistensi fungsi totien Euler φ(1) = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk q = 2, lapangan 𝔽₂ = {0, 1} memiliki grup multiplikatif 𝔽₂* = {1} berorde 2 − 1 = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Satu-satunya elemen di 𝔽₂* adalah 1 yang memenuhi 1¹ = 1, sehingga ord(1) = 1 = q − 1. (2) Dengan demikian ⟨1⟩ = 𝔽₂* dan 1 merupakan satu-satunya elemen primitif di 𝔽₂. (3) Jumlah elemen primitif φ(1) = 1 tetap cocok dengan rumus umum φ(q − 1).</p>
+  <h4>Tujuan</h4><p>Menangani kasus batas 𝔽₂^× yang berorde 1 sebagai grup trivial sehingga konvensi pembangkit dan eksponen tetap konsisten.</p>
+  <h4>Poin bahasan</h4><p>• Struktur grup multiplikatif 𝔽₂^× = {1}; • orde elemen satuan sebagai pembangkit tunggal; • konsistensi fungsi totien Euler φ(1) = 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk q = 2, lapangan 𝔽₂ = {0, 1} memiliki grup multiplikatif 𝔽₂^× = {1} berorde 2 − 1 = 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Satu-satunya elemen di 𝔽₂^× adalah 1 yang memenuhi 1¹ = 1, sehingga ord(1) = 1 = q − 1. (2) Dengan demikian ⟨1⟩ = 𝔽₂^× dan 1 merupakan satu-satunya elemen primitif di 𝔽₂. (3) Jumlah elemen primitif φ(1) = 1 tetap cocok dengan rumus umum φ(q − 1).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 𝔽₂, polinomial linear X − 1 = X + 1 berakar 1 dan menjadi polinomial primitif berderajat 1 atas 𝔽₂. Latihan: Periksa apakah q = 2 memenuhi teorema eksistensi grup siklik pada Bab 11C.</p>
   <h4>Batas Cakupan</h4><p>Khusus kasus degenerasi q = 2 sebelum membahas lapangan dengan q ≥ 3 pada bab-bab pencarian pembangkit.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 dengan memverifikasi kasus batas sebelum melangkah ke pengujian orde pada Bab 12. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.2.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap 1 tidak pernah boleh disebut elemen primitif, padahal khusus di 𝔽₂ elemen 1 membangkitkan seluruh 𝔽₂*.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap 1 tidak pernah boleh disebut elemen primitif, padahal khusus di 𝔽₂ elemen 1 membangkitkan seluruh 𝔽₂^×.</p>
   </details>
 </details>
 <details>
@@ -779,14 +779,14 @@
   <summary><h3>A. Kriteria orde penuh</h3></summary>
   <p><strong>Catatan:</strong> Suatu elemen tak-nol memiliki orde q − 1 jika dan hanya jika pangkatnya bagi setiap pembagi prima p_i dari q − 1 bukan 1.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan kriteria efisien untuk menguji keprimitifan α ∈ 𝔽_q* tanpa menghitung seluruh q − 1 buah pangkatnya.</p>
+  <h4>Tujuan</h4><p>Menurunkan kriteria efisien untuk menguji keprimitifan α ∈ 𝔽_q^× tanpa menghitung seluruh q − 1 buah pangkatnya.</p>
   <h4>Poin bahasan</h4><p>• Faktorisasi prima n = q − 1 = ∏ p_i^{e_i}; • sifat ord(α) membagi q − 1; • uji cukup pada pangkat (q − 1)/p_i ≠ 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan n = q − 1 memiliki pembagi prima berbeda p₁, p₂, …, p_r. Elemen α ∈ 𝔽_q* berorde n jika dan hanya jika α^(n / p_i) ≠ 1 untuk setiap i = 1, …, r.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan n = q − 1 memiliki pembagi prima berbeda p₁, p₂, …, p_r. Elemen α ∈ 𝔽_q^× berorde n jika dan hanya jika α^(n / p_i) ≠ 1 untuk setiap i = 1, …, r.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jika ord(α) = n, maka tidak ada bilangan positif k kurang dari n dengan α^k = 1, khususnya α^(n/p_i) ≠ 1. (2) Sebaliknya, misalkan ord(α) = d. Karena d | n, andaikan d kurang dari n; maka n/d ≥ 2 memiliki suatu pembagi prima p_i, sehingga d membagi n/p_i. Akibatnya α^(n/p_i) = (α^d)^((n/p_i)/d) = 1, kontradiksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menguji α di 𝔽₁₆* (n = 15 = 3 ⋅ 5), cukup memeriksa α⁵ ≠ 1 dan α³ ≠ 1. Jika keduanya bukan 1, otomatis ord(α) = 15. Latihan: Tuliskan daftar pangkat yang perlu diuji untuk menentukan apakah suatu elemen di 𝔽₃₁* (n = 30) bersifat primitif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menguji α di 𝔽₁₆^× (n = 15 = 3 ⋅ 5), cukup memeriksa α⁵ ≠ 1 dan α³ ≠ 1. Jika keduanya bukan 1, otomatis ord(α) = 15. Latihan: Tuliskan daftar pangkat yang perlu diuji untuk menentukan apakah suatu elemen di 𝔽₃₁^× (n = 30) bersifat primitif.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada kriteria pengujian bila faktorisasi prima q − 1 diketahui; algoritma pemfaktoran bilangan bulat besar tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar prosedur perhitungan cepat pada Bab 12B dan penentuan polinomial primitif di Bab 13. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.2; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
-  <h4>Kesalahan umum</h4><p>Menguji hanya α^(p_i) ≠ 1 bukannya α^((q−1)/p_i) ≠ 1; misalnya di 𝔽₁₃*, α = 5 memenuhi 5² = 12 ≠ 1 dan 5³ = 8 ≠ 1, tetapi 5⁴ = 1 sehingga ord(5) = 4 bukan 12.</p>
+  <h4>Kesalahan umum</h4><p>Menguji hanya α^(p_i) ≠ 1 bukannya α^((q−1)/p_i) ≠ 1; misalnya di 𝔽₁₃^×, α = 5 memenuhi 5² = 12 ≠ 1 dan 5³ = 8 ≠ 1, tetapi 5⁴ = 1 sehingga ord(5) = 4 bukan 12.</p>
   </details>
   <details>
   <summary><h3>B. Menghitung pangkat</h3></summary>
@@ -795,8 +795,8 @@
   <h4>Tujuan</h4><p>Menerapkan algoritma pemangkatan kuadrat berulang bersama kriteria orde penuh untuk menemukan elemen primitif secara konkret.</p>
   <h4>Poin bahasan</h4><p>• Metode square-and-multiply dalam representasi biner eksponen; • pemilihan calon elemen sederhana seperti X atau X + 1; • verifikasi orde di lapangan hingga kecil.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk menghitung α^k di 𝔽_q = 𝔽_p[X]/(f(X)), tulis k = ∑ b_j 2^j dalam biner lalu kalikan kuadrat berulang α^(2^j) mod f(X) hanya untuk bit b_j = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih calon α ∈ 𝔽_q* yang tidak terletak di submedan sejati. (2) Faktorkan q − 1 menjadi prima-prima p_i. (3) Untuk setiap p_i, hitung α^((q−1)/p_i) dengan pemangkatan kuadrat berulang. (4) Jika seluruh hasilnya ≠ 1, α terjamin primitif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₉ = 𝔽₃[i]/(i² + 1), n = 8 = 2³ hanya memiliki satu pembagi prima 2, sehingga cukup menguji α⁴ ≠ 1. Untuk α = i: i⁴ = (i²)² = (−1)² = 1 (gagal, ord(i) = 4). Untuk α = 1 + i: (1 + i)² = 2i, maka (1 + i)⁴ = (2i)² = 4i² = −1 ≡ 2 ≠ 1, sehingga 1 + i adalah elemen primitif 𝔽₉. Latihan: Ulangi pengujian ini untuk α = 2 + i di 𝔽₉.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih calon α ∈ 𝔽_q^× yang tidak terletak di submedan sejati. (2) Faktorkan q − 1 menjadi prima-prima p_i. (3) Untuk setiap p_i, hitung α^((q−1)/p_i) dengan pemangkatan kuadrat berulang. (4) Jika seluruh hasilnya ≠ 1, α terjamin primitif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₁₆ = 𝔽₂[x]/(x⁴ + x + 1), n = 15 = 3 ⋅ 5 memiliki dua pembagi prima sehingga cukup menguji α³ ≠ 1 dan α⁵ ≠ 1. Untuk calon α = x + 1: hitung kuadrat berulang α² = x² + 1, α³ = α² ⋅ α = x³ + x² + x + 1 ≠ 1, α⁴ = (α²)² = x⁴ + 1 = x, dan α⁵ = α⁴ ⋅ α = x(x + 1) = x² + x ≠ 1. Karena keduanya bukan 1, α = x + 1 adalah elemen primitif 𝔽₁₆. Latihan: Uji apakah β = x² + x + 1 bersifat primitif di 𝔽₁₆ dengan metode yang sama.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada komputasi aljabar tangan atau skala kecil untuk pemahaman mekanisme lapangan hingga.</p>
   <h4>Keterkaitan</h4><p>Mengimplementasikan kriteria Bab 12A sebelum menghitung banyaknya elemen primitif di Bab 12C. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.2.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus orde elemen di grup aditif bukannya grup multiplikatif, atau lupa mereduksi hasil perkalian modulo f(X) pada setiap langkah.</p>
@@ -810,7 +810,7 @@
   <h4>Definisi &amp; notasi</h4><p>Jika α pembangkit grup siklik berorde n = q − 1, maka α^k membangkitkan grup tersebut jika dan hanya jika fpb(k, n) = 1. Banyaknya elemen primitif di 𝔽_q adalah φ(q − 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Karena ord(α^k) = n / fpb(k, n), maka ord(α^k) = n setara dengan fpb(k, n) = 1. (2) Banyaknya bilangan bulat 1 ≤ k ≤ n yang koprima terhadap n menurut definisi adalah φ(n). (3) Jika n = ∏ p_i^{e_i}, maka φ(n) = n ∏ (1 − 1/p_i).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jumlah elemen primitif pada 𝔽₄ adalah φ(3) = 2; pada 𝔽₈ adalah φ(7) = 6; pada 𝔽₉ adalah φ(8) = 4; pada 𝔽₁₆ adalah φ(15) = φ(3)φ(5) = 2 ⋅ 4 = 8. Latihan: Hitung banyaknya elemen primitif di 𝔽₂₇ dan 𝔽₃₂.</p>
-  <h4>Batas Cakupan</h4><p>Menghitung pembangkit dalam 𝔽_q*; penghitungan polinomial primitif (membagi dengan derajat n) dibahas pada Bab 13C.</p>
+  <h4>Batas Cakupan</h4><p>Menghitung pembangkit dalam 𝔽_q^×; penghitungan polinomial primitif (membagi dengan derajat n) dibahas pada Bab 13C.</p>
   <h4>Keterkaitan</h4><p>Memakai struktur siklik Bab 11C untuk mendasari hitungan polinomial primitif pada Bab 13C. Sumber: Fraleigh, First Course in Abstract Algebra Ed. 7 (2003), §33; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 9 §9.5.</p>
   <h4>Kesalahan umum</h4><p>Mengira jumlah elemen primitif di 𝔽_q adalah φ(q) bukannya φ(q − 1).</p>
   </details>
@@ -818,7 +818,7 @@
   <summary><h3>D. Primitif memberi pembangkit medan</h3></summary>
   <p><strong>Catatan:</strong> Setiap elemen primitif multiplikatif sekaligus membangkitkan seluruh lapangan hingga sebagai perluasan sederhana atas medan primanya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa jika α ∈ 𝔽_q* adalah elemen primitif, maka 𝔽_p(α) = 𝔽_q sehingga derajat polinomial minimalnya tepat n.</p>
+  <h4>Tujuan</h4><p>Membuktikan bahwa jika α ∈ 𝔽_q^× adalah elemen primitif, maka 𝔽_p(α) = 𝔽_q sehingga derajat polinomial minimalnya tepat n.</p>
   <h4>Poin bahasan</h4><p>• Inklusi 𝔽_p(α) ⊆ 𝔽_q; • setiap elemen tak-nol merupakan pangkat α sehingga termuat di 𝔽_p(α); • derajat polinomial minimal elemen primitif.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk 𝔽_q dengan q = p^n dan α elemen primitif (ord(α) = q − 1), perluasan medan sederhana 𝔽_p(α) sama dengan seluruh 𝔽_q, dan deg(irr(α, 𝔽_p)) = n.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Setiap elemen di 𝔽_q adalah 0 atau α^k untuk suatu 0 ≤ k ≤ q − 2. (2) Karena α ∈ 𝔽_p(α) dan 𝔽_p(α) tertutup terhadap perkalian serta memuat 0, seluruh 𝔽_q termuat dalam 𝔽_p(α). (3) Sebaliknya α ∈ 𝔽_q memaksa 𝔽_p(α) ⊆ 𝔽_q, jadi 𝔽_p(α) = 𝔽_q. (4) Akibatnya [𝔽_p(α) : 𝔽_p] = n.</p>
@@ -832,10 +832,10 @@
   <p><strong>Catatan:</strong> Elemen yang membangkitkan seluruh lapangan secara aljabar belum tentu membangkitkan grup multiplikatifnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan melalui contoh tandingan bahwa 𝔽_p(β) = 𝔽_q tidak menjamin β adalah elemen primitif multiplikatif.</p>
-  <h4>Poin bahasan</h4><p>• Perbedaan pembangkit medan 𝔽_p(β) = 𝔽_q dengan pembangkit grup ⟨β⟩ = 𝔽_q*; • contoh eksplisit pada 𝔽₉ dan 𝔽₁₆; • batas maksimum orde di submedan sejati.</p>
+  <h4>Poin bahasan</h4><p>• Perbedaan pembangkit medan 𝔽_p(β) = 𝔽_q dengan pembangkit grup ⟨β⟩ = 𝔽_q^×; • contoh eksplisit pada 𝔽₉ dan 𝔽₁₆; • batas maksimum orde di submedan sejati.</p>
   <h4>Definisi &amp; notasi</h4><p>Suatu elemen β ∈ 𝔽_q disebut pembangkit medan atas 𝔽_p bila 𝔽_p(β) = 𝔽_q, yang ekuivalen dengan β tidak berada di submedan sejati mana pun dari 𝔽_q.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ambil q = p^n dengan submedan sejati terbesar memiliki orde ≤ p^(n/r) untuk pembagi prima terkecil r | n. (2) Banyaknya elemen pembangkit medan bisa jauh lebih besar daripada φ(q − 1). (3) Jika β ∉ submedan sejati tetapi ord(β) membagi (q − 1) secara sejati tanpa membagi p^d − 1 (d | n, d kurang dari n), maka 𝔽_p(β) = 𝔽_q namun β bukan elemen primitif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₉ = 𝔽₃[i]/(i² + 1), elemen i memenuhi 𝔽₃(i) = 𝔽₉ karena i ∉ 𝔽₃, tetapi i⁴ = 1 sehingga ord(i) = 4 kurang dari 8 (bukan elemen primitif). Di 𝔽₁₆, akar polinomial tak-tereduksi X⁴ + X³ + X² + X + 1 membangkitkan seluruh 𝔽₁₆ atas 𝔽₂ namun berorde 5, bukan 15. Latihan: Cari satu elemen di 𝔽₁₆* berorde 3 dan jelaskan mengapa ia bukan pembangkit medan 𝔽₁₆.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₁₆, akar α dari polinomial tak-tereduksi X⁴ + X³ + X² + X + 1 atas 𝔽₂ membangkitkan seluruh 𝔽₁₆ (𝔽₂(α) = 𝔽₁₆), tetapi α⁵ = 1 sehingga ord(α) = 5 kurang dari 15 (bukan elemen primitif). Demikian pula di 𝔽₆₄ = 𝔽₂[x]/(x⁶ + x + 1), elemen β = x³ berorde 21 (bukan 63) dan γ = x⁷ = x² + x berorde 9 (tidak membagi 3 maupun 7, sehingga β, γ ∉ 𝔽₄, 𝔽₈) sama-sama membangkitkan 𝔽₆₄ atas 𝔽₂ tanpa bersifat primitif. Latihan: Cari satu elemen di 𝔽₁₆^× berorde 3 dan jelaskan mengapa ia bukan pembangkit medan 𝔽₁₆.</p>
   <h4>Batas Cakupan</h4><p>Menjelaskan ketidakekuivalenan dua konsep pembangkit; klasifikasi penuh submedan dibahas pada Bab 16–17.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 agar tidak keliru menganggap setiap akar polinomial tak-tereduksi berderajat n pasti berorde q − 1. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.3; Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 3 §3.1.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap polinomial tak-tereduksi berderajat n atas 𝔽_p otomatis merupakan polinomial primitif.</p>
@@ -862,9 +862,9 @@
   <p><strong>Catatan:</strong> Untuk setiap prime power q dan derajat n ≥ 1, selalu terdapat sedikitnya satu polinomial primitif berderajat n atas 𝔽_q.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan polinomial primitif dan membuktikan keberadaannya untuk setiap pasangan (q, n).</p>
-  <h4>Poin bahasan</h4><p>• Definisi polinomial primitif sebagai polinomial minimal elemen primitif; • sifat tak-tereduksi monik berderajat n; • bukti eksistensi dari pembangkit 𝔽_{q^n}*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Polinomial monik f(X) ∈ 𝔽_q[X] berderajat n ≥ 1 disebut polinomial primitif atas 𝔽_q jika f(X) merupakan polinomial minimal atas 𝔽_q dari suatu elemen primitif α ∈ 𝔽_{q^n}* (yakni ord(α) = q^n − 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Menurut Bab 11C, grup multiplikatif 𝔽_{q^n}* siklik berorde q^n − 1 sehingga memiliki pembangkit α. (2) Karena 𝔽_q(α) = 𝔽_{q^n} (Bab 12D), polinomial minimal f(X) = irr(α, 𝔽_q) berderajat [𝔽_{q^n} : 𝔽_q] = n, monik, dan tak-tereduksi. (3) Jadi f(X) adalah polinomial primitif berderajat n atas 𝔽_q.</p>
+  <h4>Poin bahasan</h4><p>• Definisi polinomial primitif sebagai polinomial minimal elemen primitif; • sifat tak-tereduksi monik berderajat n; • bukti eksistensi dari pembangkit 𝔽_{q^n}^×.</p>
+  <h4>Definisi &amp; notasi</h4><p>Polinomial monik f(X) ∈ 𝔽_q[X] berderajat n ≥ 1 disebut polinomial primitif atas 𝔽_q jika f(X) merupakan polinomial minimal atas 𝔽_q dari suatu elemen primitif α ∈ 𝔽_{q^n}^× (yakni ord(α) = q^n − 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Menurut Bab 11C, grup multiplikatif 𝔽_{q^n}^× siklik berorde q^n − 1 sehingga memiliki pembangkit α. (2) Karena 𝔽_q(α) = 𝔽_{q^n} (Bab 12D), polinomial minimal f(X) = irr(α, 𝔽_q) berderajat [𝔽_{q^n} : 𝔽_q] = n, monik, dan tak-tereduksi. (3) Jadi f(X) adalah polinomial primitif berderajat n atas 𝔽_q.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Atas 𝔽₂, untuk n = 2 terdapat X² + X + 1 (akar berorde 3); untuk n = 3 terdapat X³ + X + 1 (akar berorde 7); atas 𝔽₃ untuk n = 2 terdapat X² + X + 2 (akar berorde 8). Latihan: Buktikan bahwa jika f(X) primitif berderajat n ≥ 2 atas 𝔽_q, maka suku konstantanya f(0) tidak pernah 0.</p>
   <h4>Batas Cakupan</h4><p>Definisi di sini adalah definisi lapangan hingga (berakar primitif multiplikatif), bukan definisi polinomial ber-FPB koefisien 1 pada ℤ[X] (Lema Gauss).</p>
   <h4>Keterkaitan</h4><p>Memakai hasil Bab 12D dan 13A sebagai dasar penghitungan jumlahnya di Bab 13C. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 3 §3.1 Teorema 3.16.</p>
@@ -877,7 +877,7 @@
   <h4>Tujuan</h4><p>Menghitung jumlah tepat polinomial primitif berderajat n atas 𝔽_q menggunakan partisi elemen primitif ke dalam kelas konjugat.</p>
   <h4>Poin bahasan</h4><p>• Jumlah total elemen primitif φ(q^n − 1); • ukuran setiap orbit konjugat adalah n; • pembagian langsung φ(q^n − 1) / n.</p>
   <h4>Definisi &amp; notasi</h4><p>Banyaknya polinomial primitif monik berderajat n dalam 𝔽_q[X] diberikan oleh rumus N_prim(q, n) = φ(q^n − 1) / n.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap elemen primitif α ∈ 𝔽_{q^n}* memiliki tepat satu polinomial minimal f(X) atas 𝔽_q yang berderajat n dan bersifat primitif. (2) Sebaliknya, setiap polinomial primitif berderajat n atas 𝔽_q memiliki n akar berbeda di 𝔽_{q^n}, dan menurut Bab 13A seluruh n akar tersebut merupakan elemen primitif. (3) Karena tidak ada dua polinomial minimal berbeda yang berbagi akar, himpunan φ(q^n − 1) elemen primitif terpartisi menjadi kelompok-kelompok berukuran n.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap elemen primitif α ∈ 𝔽_{q^n}^× memiliki tepat satu polinomial minimal f(X) atas 𝔽_q yang berderajat n dan bersifat primitif. (2) Sebaliknya, setiap polinomial primitif berderajat n atas 𝔽_q memiliki n akar berbeda di 𝔽_{q^n}, dan menurut Bab 13A seluruh n akar tersebut merupakan elemen primitif. (3) Karena tidak ada dua polinomial minimal berbeda yang berbagi akar, himpunan φ(q^n − 1) elemen primitif terpartisi menjadi kelompok-kelompok berukuran n.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 𝔽₂[X] berderajat n = 4, N_prim(2, 4) = φ(15) / 4 = 8 / 4 = 2, yaitu X⁴ + X + 1 dan X⁴ + X³ + 1. Untuk 𝔽₃[X] berderajat n = 2, N_prim(3, 2) = φ(8) / 2 = 4 / 2 = 2, yaitu X² + X + 2 dan X² + 2X + 2. Latihan: Hitung N_prim(2, 5) dan N_prim(2, 6).</p>
   <h4>Batas Cakupan</h4><p>Menghitung polinomial primitif monik; rumus jumlah semua polinomial tak-tereduksi dibahas pada Bab 20.</p>
   <h4>Keterkaitan</h4><p>Melengkapi hitungan pembangkit Bab 12C dan menjadi acuan pencarian dua model F₁₆ di Bab 14. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 3 §3.1; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
@@ -890,7 +890,7 @@
   <h4>Tujuan</h4><p>Membuktikan bahwa jika f(X) polinomial primitif berderajat n atas 𝔽_q, maka bentuk timbal balik yang dinormalkan monik f*(X) = f(0)⁻¹ X^n f(1/X) juga primitif.</p>
   <h4>Poin bahasan</h4><p>• Definisi polinomial timbal balik (reciprocal polynomial); • korespondensi akar α dengan α⁻¹; • kesamaan orde ord(α⁻¹) = ord(α) serta normalisasi monik.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk f(X) = ∑_{k=0}^n c_k X^k ∈ 𝔽_q[X] dengan c_0 ≠ 0 dan c_n = 1, polinomial timbal balik moniknya adalah f*(X) = c_0⁻¹ X^n f(1/X) = ∑_{k=0}^n (c_{n−k}/c_0) X^k.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Jika α akar f(X) di 𝔽_{q^n}*, maka α ≠ 0 dan f*(α⁻¹) = c_0⁻¹ α^(−n) f(α) = 0, sehingga α⁻¹ akar f*(X). (2) Dalam setiap grup, ord(α⁻¹) = ord(α) = q^n − 1. (3) Karena deg(f*) = n dan α⁻¹ ∈ 𝔽_{q^n}* berorde penuh, f*(X) juga tak-tereduksi dan primitif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jika α akar f(X) di 𝔽_{q^n}^×, maka α ≠ 0 dan f*(α⁻¹) = c_0⁻¹ α^(−n) f(α) = 0, sehingga α⁻¹ akar f*(X). (2) Dalam setiap grup, ord(α⁻¹) = ord(α) = q^n − 1. (3) Karena deg(f*) = n dan α⁻¹ ∈ 𝔽_{q^n}^× berorde penuh, f*(X) juga tak-tereduksi dan primitif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₂[X], polinomial timbal balik dari X⁴ + X + 1 adalah X⁴(X^(−4) + X^(−1) + 1) = X⁴ + X³ + 1, keduanya primitif. Di 𝔽₃[X], polinomial timbal balik monik dari X² + X + 2 adalah 2⁻¹(2X² + X + 1) = X² + 2X + 2 (karena 2⁻¹ ≡ 2 mod 3). Latihan: Tentukan polinomial timbal balik dari X³ + X + 1 ∈ 𝔽₂[X] dan periksa keprimitifannya.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk f(0) ≠ 0; kasus polinomial swa-timbal-balik (self-reciprocal) seperti X² + X + 1 menghasilkan polinomial yang sama.</p>
   <h4>Keterkaitan</h4><p>Menjadi kunci langsung untuk menghubungkan kedua model F₁₆ pada Bab 14E. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 3 §3.1.</p>
@@ -1097,7 +1097,7 @@
   <h4>Tujuan</h4><p>Membuktikan keunikan submedan berorde p^d di dalam 𝔽_{p^n} dan merangkum Teorema Klasifikasi Submedan Lapangan Hingga.</p>
   <h4>Poin bahasan</h4><p>• Setiap submedan K berorde p^d wajib memenuhi x^{p^d} = x; • inklusi K ⊆ L_d dan kesamaan ukuran |K| = |L_d| = p^d; • korespondensi 1-1 antara submedan 𝔽_{p^n} dan pembagi positif n.</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap submedan K ⊆ 𝔽_{p^n} berorde p^d harus bertepatan dengan L_d = {α ∈ 𝔽_{p^n} | α^{p^d} = α}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Misalkan K sembarang submedan dari 𝔽_{p^n} dengan |K| = p^d. (2) Menurut Bab 2 dan 11C, setiap elemen tak-nol di K* berorde membagi p^d − 1 sehingga memenuhi α^{p^d − 1} = 1, dan bersama 0 diperoleh α^{p^d} = α untuk semua α ∈ K. (3) Ini berarti K ⊆ L_d. (4) Karena |K| = p^d = |L_d| berhingga, haruslah K = L_d.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Misalkan K sembarang submedan dari 𝔽_{p^n} dengan |K| = p^d. (2) Menurut Bab 2 dan 11C, setiap elemen tak-nol di K^× berorde membagi p^d − 1 sehingga memenuhi α^{p^d − 1} = 1, dan bersama 0 diperoleh α^{p^d} = α untuk semua α ∈ K. (3) Ini berarti K ⊆ L_d. (4) Karena |K| = p^d = |L_d| berhingga, haruslah K = L_d.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam 𝔽₁₆, pembagi dari 4 hanya {1, 2, 4}, sehingga 𝔽₁₆ memiliki tepat 3 submedan: 𝔽₂, satu salinan tunggal 𝔽₄, dan 𝔽₁₆ sendiri. Tidak ada dua submedan berorde 4 yang berbeda di dalam 𝔽₁₆. Latihan: Berapa banyak submedan berbeda yang dimiliki oleh 𝔽_{2^{12}}?</p>
   <h4>Batas Cakupan</h4><p>Khusus ketunggalan submedan di dalam satu 𝔽_{p^n} tetap; struktur kekisi lengkapnya dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menuntaskan Teorema Submedan Lapangan Hingga untuk mendasari kekisi keterbagian pada Bab 17. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.3; Artin, Algebra Ed. 2 (2011), Bab 15 §15.7.</p>
@@ -1257,7 +1257,7 @@
 </details>
 <details>
 <summary><h2>Bab 19: Norm sebagai hasil kali konjugat</h2></summary>
-  <p><strong>Catatan:</strong> Pemetaan norm mengalikan seluruh konjugat Frobenius suatu elemen, membentuk homomorfisme grup multiplikatif yang surjektif dari 𝔽_{q^n}* ke 𝔽_q*.</p>
+  <p><strong>Catatan:</strong> Pemetaan norm mengalikan seluruh konjugat Frobenius suatu elemen, membentuk homomorfisme grup multiplikatif yang surjektif dari 𝔽_{q^n}^× ke 𝔽_q^×.</p>
   <details>
   <summary><h3>A. Nilai norm di medan dasar</h3></summary>
   <p><strong>Catatan:</strong> Hasil kali semua konjugat Frobenius menyederhanakan pangkat menjadi (q^n − 1)/(q − 1) yang nilainya selalu jatuh ke 𝔽_q.</p>
@@ -1273,42 +1273,42 @@
   </details>
   <details>
   <summary><h3>B. Sifat multiplikatif</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan norm mempertahankan perkalian dan memetakan elemen tak-nol ke 𝔽_q* sebagai homomorfisme grup.</p>
+  <p><strong>Catatan:</strong> Pemetaan norm mempertahankan perkalian dan memetakan elemen tak-nol ke 𝔽_q^× sebagai homomorfisme grup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan sifat multiplikatif N(αβ) = N(α)N(β), sifat N(α) = 0 ⇔ α = 0, serta invariansi terhadap konjugat Frobenius.</p>
   <h4>Poin bahasan</h4><p>• Homomorfisme N(αβ) = N(α)N(β); • N(α) = 0 jika dan hanya jika α = 0; • N(α^q) = N(α) dan transitivitas menara norm.</p>
-  <h4>Definisi &amp; notasi</h4><p>Restriksi norm pada grup multiplikatif N : 𝔽_{q^n}* → 𝔽_q* adalah homomorfisme grup yang memenuhi N(αβ) = N(α)N(β) dan N(α⁻¹) = N(α)⁻¹.</p>
+  <h4>Definisi &amp; notasi</h4><p>Restriksi norm pada grup multiplikatif N : 𝔽_{q^n}^× → 𝔽_q^× adalah homomorfisme grup yang memenuhi N(αβ) = N(α)N(β) dan N(α⁻¹) = N(α)⁻¹.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Dari eksponen tunggal M = (q^n − 1)/(q − 1), jelas (αβ)^M = α^M β^M = N(α)N(β). (2) Karena 𝔽_{q^n} adalah lapangan, produk α^{q^i} bernilai 0 jika dan hanya jika salah satu faktor α^{q^i} = 0, yang berarti α = 0. (3) Pergeseran faktor oleh pangkat q memberi N(α^q) = N(α).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 𝔽₉ = 𝔽₃[i]/(i² + 1), N(1 + i) = 2 dan N(2 + i) = 2² + 1² = 2. Hasil kali (1 + i)(2 + i) = 1 + 3i = 1, dan N(1) = 1 ≡ 2 ⋅ 2 (mod 3), membuktikan sifat multiplikatif. Latihan: Buktikan sifat transitivitas N_{E/F}(α) = N_{K/F}(N_{E/K}(α)) untuk menara F ⊆ K ⊆ E.</p>
   <h4>Batas Cakupan</h4><p>Membuktikan struktur homomorfisme; penentuan citra penuh (surjektivitas) dan kernel dikaji pada Bab 19C.</p>
   <h4>Keterkaitan</h4><p>Memakai definisi Bab 19A untuk menyiapkan analisis kernel dan surjektivitas pada Bab 19C. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.3 Teorema 2.28.</p>
-  <h4>Kesalahan umum</h4><p>Mengira norm bersifat linear (N(α + β) = N(α) + N(β)), padahal di 𝔽₉ tampak N(1 + i) = 2 ≠ N(1) + N(i) = 1 + 1 = 2 (kebetulan sama di sini, tetapi N(1 + 2i) = 2 ≠ N(1) + N(2i) = 1 + 1 = 2 atau N(1 + 1) = 1 ≠ 1 + 1 = 2).</p>
+  <h4>Kesalahan umum</h4><p>Mengira norm bersifat aditif (N(α + β) = N(α) + N(β)), padahal di 𝔽₉ = 𝔽₃[i] tampak N(1 + 1) = N(2) = 2² ≡ 1 (mod 3), sedangkan N(1) + N(1) = 1 + 1 = 2 ≠ 1.</p>
   </details>
   <details>
   <summary><h3>C. Norm surjektif atas elemen tak-nol</h3></summary>
-  <p><strong>Catatan:</strong> Orde elemen primitif turun tepat sebesar faktor pembagi sehingga norm memetakan 𝔽_{q^n}* secara surjektif ke 𝔽_q* dengan kernel berukuran (q^n − 1)/(q − 1).</p>
+  <p><strong>Catatan:</strong> Orde elemen primitif turun tepat sebesar faktor pembagi sehingga norm memetakan 𝔽_{q^n}^× secara surjektif ke 𝔽_q^× dengan kernel berukuran (q^n − 1)/(q − 1).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan surjektivitas N : 𝔽_{q^n}* → 𝔽_q*, menentukan kardinalitas kernelnya, dan menunjukkan hubungannya dengan elemen primitif.</p>
-  <h4>Poin bahasan</h4><p>• Peta pembangkit α dari 𝔽_{q^n}* memiliki orde q − 1 di 𝔽_q*; • ukuran kernel |ker(N)| = (q^n − 1)/(q − 1); • syarat N(α) menjadi elemen primitif 𝔽_q*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Homomorfisme grup N : 𝔽_{q^n}* → 𝔽_q* bersifat surjektif, dan untuk setiap c ∈ 𝔽_q* terdapat tepat (q^n − 1)/(q − 1) buah elemen α ∈ 𝔽_{q^n}* dengan N(α) = c.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil elemen primitif α ∈ 𝔽_{q^n}* (ord(α) = q^n − 1). (2) Maka N(α) = α^{(q^n − 1)/(q − 1)} memiliki orde (q^n − 1) / fpb(q^n − 1, (q^n − 1)/(q − 1)) = q − 1. (3) Jadi N(α) adalah pembangkit seluruh 𝔽_q*, yang membuktikan bahwa N surjektif pada 𝔽_q*. (4) Dengan Teorema Isomorfisme Pertama untuk grup, |ker(N)| = |𝔽_{q^n}*| / |𝔽_q*| = (q^n − 1)/(q − 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 𝔽₉*/𝔽₃*, norm N(x) = x⁴ memetakan pembangkit 1 + i (orde 8) ke (1 + i)⁴ = 2 (orde 2, pembangkit 𝔽₃*). Terdapat 8/2 = 4 elemen ber-norm 1 (yaitu {1, 2, i, 2i}) dan 4 elemen ber-norm 2 (yaitu {1 + i, 1 + 2i, 2 + i, 2 + 2i}). Latihan: Hitung ukuran setiap serat norm pada 𝔽₁₆*/𝔽₄*.</p>
+  <h4>Tujuan</h4><p>Membuktikan surjektivitas N : 𝔽_{q^n}^× → 𝔽_q^×, menentukan kardinalitas kernelnya, dan menunjukkan hubungannya dengan elemen primitif.</p>
+  <h4>Poin bahasan</h4><p>• Peta pembangkit α dari 𝔽_{q^n}^× memiliki orde q − 1 di 𝔽_q^×; • ukuran kernel |ker(N)| = (q^n − 1)/(q − 1); • syarat N(α) menjadi elemen primitif 𝔽_q^×.</p>
+  <h4>Definisi &amp; notasi</h4><p>Homomorfisme grup N : 𝔽_{q^n}^× → 𝔽_q^× bersifat surjektif, dan untuk setiap c ∈ 𝔽_q^× terdapat tepat (q^n − 1)/(q − 1) buah elemen α ∈ 𝔽_{q^n}^× dengan N(α) = c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil elemen primitif α ∈ 𝔽_{q^n}^× (ord(α) = q^n − 1). (2) Maka N(α) = α^{(q^n − 1)/(q − 1)} memiliki orde (q^n − 1) / fpb(q^n − 1, (q^n − 1)/(q − 1)) = q − 1. (3) Jadi N(α) adalah pembangkit seluruh 𝔽_q^×, yang membuktikan bahwa N surjektif pada 𝔽_q^×. (4) Dengan Teorema Isomorfisme Pertama untuk grup, |ker(N)| = |𝔽_{q^n}^×| / |𝔽_q^×| = (q^n − 1)/(q − 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 𝔽₉^×/𝔽₃^×, norm N(x) = x⁴ memetakan pembangkit 1 + i (orde 8) ke (1 + i)⁴ = 2 (orde 2, pembangkit 𝔽₃^×). Terdapat 8/2 = 4 elemen ber-norm 1 (yaitu {1, 2, i, 2i}) dan 4 elemen ber-norm 2 (yaitu {1 + i, 1 + 2i, 2 + i, 2 + 2i}). Latihan: Hitung ukuran setiap serat norm pada 𝔽₁₆^×/𝔽₄^×.</p>
   <h4>Batas Cakupan</h4><p>Menentukan surjektivitas dan ukuran serat pada grup multiplikatif berhingga; bentuk elemen kernel dibahas pada Bab 19D.</p>
   <h4>Keterkaitan</h4><p>Menggunakan eksistensi elemen primitif Bab 11D dan mendasari relasi invers Hilbert 90 multiplikatif di Bab 19D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.3; Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.3.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa setiap elemen yang norm-nya primitif di 𝔽_q* pasti merupakan elemen primitif di 𝔽_{q^n}* (kebalikan ini gagal bila fpb tidak memenuhi).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa setiap elemen yang norm-nya primitif di 𝔽_q^× pasti merupakan elemen primitif di 𝔽_{q^n}^× (kebalikan ini gagal bila fpb tidak memenuhi).</p>
   </details>
   <details>
   <summary><h3>D. Relasi invers</h3></summary>
   <p><strong>Catatan:</strong> Setiap elemen dengan norm sama dengan 1 dapat ditulis sebagai hasil bagi konjugat Frobenius β^{q−1} = β^q / β.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan versi multiplikatif Teorema Hilbert 90 pada lapangan hingga untuk mengkarakterisasi kernel pemetaan norm.</p>
-  <h4>Poin bahasan</h4><p>• Pemetaan φ(β) = β^q / β = β^{q−1} pada 𝔽_{q^n}*; • penentuan ker(φ) = 𝔽_q* berukuran q − 1; • pembuktian ker(N) = Im(φ).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada grup multiplikatif 𝔽_{q^n}*, elemen α memenuhi N_{𝔽_{q^n}/𝔽_q}(α) = 1 jika dan hanya jika terdapat β ∈ 𝔽_{q^n}* sehingga α = β^{q−1} = β^q ⋅ β⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Definisikan homomorfisme φ : 𝔽_{q^n}* → 𝔽_{q^n}* oleh φ(β) = β^q / β = β^{q−1}. (2) Jelas φ(β) = 1 ⇔ β^q = β ⇔ β ∈ 𝔽_q*, sehingga |ker(φ)| = q − 1 dan |Im(φ)| = (q^n − 1)/(q − 1). (3) Karena N(β^q / β) = N(β)^q / N(β) = 1, maka Im(φ) ⊆ ker(N). (4) Kesamaan kardinalitas dari Bab 19C memaksa ker(N) = Im(φ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₉*/𝔽₃*, elemen ber-norm 1 adalah {1, 2, i, 2i}. Dengan β = 1 + i, diperoleh φ(1 + i) = (1 + i)² = 2i (ber-norm 1); dengan β = i, φ(i) = i² = 2; dengan β = 1 + 2i, φ(1 + 2i) = i. Latihan: Tunjukkan semua elemen ber-norm 1 di 𝔽₁₆*/𝔽₄* sebagai pangkat kubik β³ = β⁴ / β.</p>
+  <h4>Poin bahasan</h4><p>• Pemetaan φ(β) = β^q / β = β^{q−1} pada 𝔽_{q^n}^×; • penentuan ker(φ) = 𝔽_q^× berukuran q − 1; • pembuktian ker(N) = Im(φ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada grup multiplikatif 𝔽_{q^n}^×, elemen α memenuhi N_{𝔽_{q^n}/𝔽_q}(α) = 1 jika dan hanya jika terdapat β ∈ 𝔽_{q^n}^× sehingga α = β^{q−1} = β^q ⋅ β⁻¹.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Definisikan homomorfisme φ : 𝔽_{q^n}^× → 𝔽_{q^n}^× oleh φ(β) = β^q / β = β^{q−1}. (2) Jelas φ(β) = 1 ⇔ β^q = β ⇔ β ∈ 𝔽_q^×, sehingga |ker(φ)| = q − 1 dan |Im(φ)| = (q^n − 1)/(q − 1). (3) Karena N(β^q / β) = N(β)^q / N(β) = 1, maka Im(φ) ⊆ ker(N). (4) Kesamaan kardinalitas dari Bab 19C memaksa ker(N) = Im(φ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di 𝔽₉^×/𝔽₃^×, elemen ber-norm 1 adalah {1, 2, i, 2i}. Dengan β = 1 + i, diperoleh φ(1 + i) = (1 + i)² = 2i (ber-norm 1); dengan β = i, φ(i) = i² = 2; dengan β = 1 + 2i, φ(1 + 2i) = i. Latihan: Tunjukkan semua elemen ber-norm 1 di 𝔽₁₆^×/𝔽₄^× sebagai pangkat kubik β³ = β⁴ / β.</p>
   <h4>Batas Cakupan</h4><p>Khusus karakterisasi ker(N) melalui Hilbert 90 multiplikatif di lapangan hingga.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan versi aditif pada Bab 18D dan menjadi dasar perbandingan struktural di Bab 19E. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.3 Teorema 2.25; Lang, Algebra Ed. 3 (2002), Bab VI §6.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap β pada representasi α = β^{q−1} bersifat tunggal; nyatanya ada q − 1 pilihan β (yaitu kelipatan skalar cβ dengan c ∈ 𝔽_q*).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap β pada representasi α = β^{q−1} bersifat tunggal; nyatanya ada q − 1 pilihan β (yaitu kelipatan skalar cβ dengan c ∈ 𝔽_q^×).</p>
   </details>
   <details>
   <summary><h3>E. Trace versus norm</h3></summary>
@@ -1316,8 +1316,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan secara sistematis peran, rumus, ukuran serat, polinomial minimal, dan Hilbert 90 antara trace dan norm.</p>
   <h4>Poin bahasan</h4><p>• Perbandingan jumlah konjugat versus hasil kali konjugat; • peran sebagai koefisien X^{n−1} dan suku konstan pada polinomial karakteristik; • keseragaman serat aditif versus multiplikatif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk perluasan 𝔽_{q^n}/𝔽_q, tabel perbandingan mendasar memetakan struktur aditif (Tr : 𝔽_{q^n} → 𝔽_q) melawan struktur multiplikatif (N : 𝔽_{q^n}* → 𝔽_q*).</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Operasi dan rumus: Tr(α) = ∑ α^{q^i} (homomorfisme aditif 𝔽_q-linear), N(α) = ∏ α^{q^i} (homomorfisme multiplikatif). (2) Ukuran serat: |Tr⁻¹(c)| = q^{n−1} untuk semua c ∈ 𝔽_q; |N⁻¹(c)| = (q^n − 1)/(q − 1) untuk c ∈ 𝔽_q*, dan |N⁻¹(0)| = 1. (3) Polinomial karakteristik α: f_char(X) = X^n − Tr(α)X^{n−1} + … + (−1)^n N(α). (4) Teorema Hilbert 90: ker(Tr) = {β^q − β} vs ker(N) = {β^q / β}.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk perluasan 𝔽_{q^n}/𝔽_q, tabel perbandingan mendasar memetakan struktur aditif (Tr : 𝔽_{q^n} → 𝔽_q) melawan struktur multiplikatif (N : 𝔽_{q^n}^× → 𝔽_q^×).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Operasi dan rumus: Tr(α) = ∑ α^{q^i} (homomorfisme aditif 𝔽_q-linear), N(α) = ∏ α^{q^i} (homomorfisme multiplikatif). (2) Ukuran serat: |Tr⁻¹(c)| = q^{n−1} untuk semua c ∈ 𝔽_q; |N⁻¹(c)| = (q^n − 1)/(q − 1) untuk c ∈ 𝔽_q^×, dan |N⁻¹(0)| = 1. (3) Polinomial karakteristik α: f_char(X) = X^n − Tr(α)X^{n−1} + … + (−1)^n N(α). (4) Teorema Hilbert 90: ker(Tr) = {β^q − β} vs ker(N) = {β^q / β}.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 𝔽₉/𝔽₃, α = 1 + i memiliki Tr(α) = 2 dan N(α) = 2, tepat mengisi koefisien polinomial minimalnya X² − Tr(α)X + N(α) = X² − 2X + 2 = X² + X + 2 mod 3. Latihan: Tentukan polinomial minimal dari α ∈ 𝔽₈/𝔽₂ jika diketahui Tr(α) = 1 dan α tidak di 𝔽₂ (gunakan N(α) = 1).</p>
   <h4>Batas Cakupan</h4><p>Ringkasan komparatif kedua fungsional dasar lapangan hingga sebelum masuk ke faktorisasi penuh X^{q^n} − X.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 19 dengan menyatukan konsep Bab 18 dan 19 menuju struktur faktorisasi Bab 20. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2 §2.3.</p>
@@ -1386,7 +1386,7 @@
   <h4>Tujuan</h4><p>Membandingkan secara kuantitatif himpunan polinomial primitif terhadap himpunan semua polinomial tak-tereduksi monik berderajat n atas 𝔽_q.</p>
   <h4>Poin bahasan</h4><p>• Inklusi ketat N_prim(q, n) ≤ I_q(n); • kasus kesamaan hanya saat q^n − 1 prima atau kondisi khusus tertentu; • pemisahan orde dalam derajat yang sama.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap q dan n ≥ 1, berlaku hubungan himpunan {Polinomial Primitif berderajat n atas 𝔽_q} ⊆ {Polinomial Tak-tereduksi Monik berderajat n atas 𝔽_q}, dengan N_prim(q, n) = φ(q^n − 1)/n ≤ I_q(n).</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap polinomial primitif berderajat n adalah polinomial minimal suatu elemen α ∈ 𝔽_{q^n}* sehingga otomatis monik dan tak-tereduksi berderajat n. (2) Sebaliknya, akar f ∈ I_q(n) berorde membagi q^n − 1 (tidak membagi q^d − 1 untuk d kurang dari n). (3) Jika q^n − 1 memiliki pembagi sejati d_ord yang tidak membagi q^d − 1, muncul polinomial tak-tereduksi non-primitif berderajat n.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap polinomial primitif berderajat n adalah polinomial minimal suatu elemen α ∈ 𝔽_{q^n}^× sehingga otomatis monik dan tak-tereduksi berderajat n. (2) Sebaliknya, akar f ∈ I_q(n) berorde membagi q^n − 1 (tidak membagi q^d − 1 untuk d kurang dari n). (3) Jika q^n − 1 memiliki pembagi sejati d_ord yang tidak membagi q^d − 1, muncul polinomial tak-tereduksi non-primitif berderajat n.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Atas 𝔽₂ berderajat 4, I₂(4) = 3 sedangkan N_prim(2, 4) = 2: dua polinomial primitif (X⁴ + X + 1, X⁴ + X³ + 1) berorde 15, dan satu polinomial tak-tereduksi non-primitif (X⁴ + X³ + X² + X + 1) berorde 5. Atas 𝔽₂ berderajat 3, I₂(3) = (8 − 2)/3 = 2 dan N_prim(2, 3) = φ(7)/3 = 2 sehingga untuk n = 3 semua polinomial tak-tereduksi kebetulan primitif karena 7 prima. Latihan: Bandingkan I₂(6) = 9 dengan N_prim(2, 6).</p>
   <h4>Batas Cakupan</h4><p>Penjelasan hubungan inklusi dan contoh pemisah; tabel lengkap kasus kecil dirangkum di Bab 21.</p>
   <h4>Keterkaitan</h4><p>Menutup teori utama Bab 20 dan mengintegrasikan rumus Bab 13C serta Bab 20D menuju dossier akhir di Bab 21. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 3 §3.1–3.2.</p>
@@ -1402,9 +1402,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan dossier ringkas dan terverifikasi penuh untuk lapangan hingga terkecil non-prima 𝔽₄.</p>
   <h4>Poin bahasan</h4><p>• Modulus tunggal primitif u² + u + 1; • tabel penjumlahan dan perkalian lengkap {0, 1, u, u + 1}; • 2 elemen primitif, submedan 𝔽₂, trace, dan norm.</p>
-  <h4>Definisi &amp; notasi</h4><p>Model kanonik: 𝔽₄ = 𝔽₂[u]/(u² + u + 1) dengan char = 2, |𝔽₄| = 4, |𝔽₄*| = 3, dan u² = u + 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model kanonik: 𝔽₄ = 𝔽₂[u]/(u² + u + 1) dengan char = 2, |𝔽₄| = 4, |𝔽₄^×| = 3, dan u² = u + 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Elemen: {0, 1, u, u² = u + 1}. (2) Orde multiplikatif: ord(1) = 1, ord(u) = 3, ord(u + 1) = 3. (3) Invers aditif: setiap elemen adalah lawannya sendiri (−x = x). (4) Invers multiplikatif: 1⁻¹ = 1, u⁻¹ = u + 1, (u + 1)⁻¹ = u. (5) Frobenius σ(x) = x²: menukar u ↔ u + 1 dan mengikat {0, 1}. (6) Trace &amp; Norm atas 𝔽₂: Tr(0) = Tr(1) = 0, Tr(u) = Tr(u + 1) = 1; N(0) = 0, N(1) = N(u) = N(u + 1) = 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Cek identitas (u + 1)² = u² + 1 = (u + 1) + 1 = u dan N(u) = u ⋅ u² = u³ = 1. Latihan: Gunakan dossier ini untuk menyelesaikan sistem linear u x + y = 1 dan x + (u + 1) y = u di 𝔽₄.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cek identitas (u + 1)² = u² + 1 = (u + 1) + 1 = u dan N(u) = u ⋅ u² = u³ = 1. Latihan: Gunakan dossier ini untuk menentukan akar-akar persamaan kuadrat X² + uX + (u + 1) = 0 di 𝔽₄ dan periksa nilai trace serta norm setiap akarnya.</p>
   <h4>Batas Cakupan</h4><p>Referensi cepat terpadu untuk 𝔽₄; bebas dari detail konstruksi dasar yang sudah dibuktikan di Bab 7.</p>
   <h4>Keterkaitan</h4><p>Menyusun ulang hasil Bab 7, 13, 15, 18, dan 19 ke dalam satu lembar kerja untuk 𝔽₄. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
   <h4>Kesalahan umum</h4><p>Keliru menghitung u + u = 2u ≠ 0 pada karakteristik 2 atau menganggap 𝔽₄ memiliki submedan sejati selain 𝔽₂.</p>
@@ -1415,7 +1415,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan dossier lengkap untuk lapangan hingga berkarakteristik ganjil 𝔽₉ atas 𝔽₃ beserta pangkat pembangkit multiplikatifnya.</p>
   <h4>Poin bahasan</h4><p>• Modulus i² + 1 (non-primitif, orde 4) versus modulus primitif X² + X + 2; • tabel pangkat α = 1 + i berorde 8; • Frobenius σ(x) = x³ dan tabel trace-norm.</p>
-  <h4>Definisi &amp; notasi</h4><p>Model standar: 𝔽₉ = 𝔽₃[i]/(i² + 1) dengan char = 3, |𝔽₉| = 9, |𝔽₉*| = 8, dan i² = 2 ≡ −1 (mod 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Model standar: 𝔽₉ = 𝔽₃[i]/(i² + 1) dengan char = 3, |𝔽₉| = 9, |𝔽₉^×| = 8, dan i² = 2 ≡ −1 (mod 3).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Elemen primitif α = 1 + i berorde 8 dengan pangkat: α⁰ = 1, α¹ = 1 + i, α² = 2i, α³ = 1 + 2i, α⁴ = 2, α⁵ = 2 + 2i, α⁶ = i, α⁷ = 2 + i, α⁸ = 1. (2) Elemen primitif lain: 1 + 2i, 2 + i, 2 + 2i (total φ(8) = 4). (3) Polinomial primitif atas 𝔽₃: X² + X + 2 (akar 1 + i, 1 + 2i) dan X² + 2X + 2 (akar 2 + i, 2 + 2i). (4) Frobenius σ(a + bi) = a + 2bi. (5) Trace &amp; Norm: Tr(a + bi) = 2a mod 3; N(a + bi) = a² + b² mod 3.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menghitung (1 + 2i)⁻¹ di 𝔽₉ dapat langsung memakai tabel pangkat α³ ⋅ α⁵ = α⁸ = 1, sehingga (1 + 2i)⁻¹ = 2 + 2i. Atau memakai norm: (1 − 2i)/N(1 + 2i) = (1 + i)/2 = 2(1 + i) = 2 + 2i. Latihan: Verifikasi polinomial minimal dari 2 + i dengan menghitung Tr(2 + i) dan N(2 + i).</p>
   <h4>Batas Cakupan</h4><p>Referensi siap pakai untuk 𝔽₉; perbedaan antara modulus i² + 1 dan modulus primitif ditegaskan jelas.</p>
@@ -1427,13 +1427,13 @@
   <p><strong>Catatan:</strong> Rekapitulasi dua model primitif 𝔽₁₆, klasifikasi ke-15 elemen tak-nol menurut ordinya, dan isomorfisme kanoniknya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan dossier operasional 𝔽₁₆ yang memuat polinomial kuartik tak-tereduksi, distribusi orde elemen, dan pemetaan antar model.</p>
-  <h4>Poin bahasan</h4><p>• Tiga polinomial tak-tereduksi derajat 4 atas 𝔽₂: dua primitif (orde 15) dan satu non-primitif (orde 5); • distribusi orde pada 𝔽₁₆* (orde 1, 3, 5, 15); • isomorfisme eksplisit x ↦ y³ + y².</p>
+  <h4>Poin bahasan</h4><p>• Tiga polinomial tak-tereduksi derajat 4 atas 𝔽₂: dua primitif (orde 15) dan satu non-primitif (orde 5); • distribusi orde pada 𝔽₁₆^× (orde 1, 3, 5, 15); • isomorfisme eksplisit x ↦ y³ + y².</p>
   <h4>Definisi &amp; notasi</h4><p>Dua model primitif: K₁ = 𝔽₂[x]/(x⁴ + x + 1) dan K₂ = 𝔽₂[y]/(y⁴ + y³ + 1), keduanya berkarakteristik 2 dan berorde 16.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Faktorisasi 𝔽₁₆* berorde 15: 1 elemen berorde 1 ({1}); φ(3) = 2 elemen berorde 3 ({x⁵, x¹⁰}); φ(5) = 4 elemen berorde 5 ({x³, x⁶, x⁹, x¹²}); φ(15) = 8 elemen berorde 15 ({x, x², x⁴, x⁷, x⁸, x¹¹, x¹³, x¹⁴}). (2) Ketiga polinomial tak-tereduksi monik derajat 4 di 𝔽₂[X]: X⁴ + X + 1 (primitif), X⁴ + X³ + 1 (primitif), dan X⁴ + X³ + X² + X + 1 (orde 5). (3) Submedan 𝔽₄ di K₁ adalah {0, 1, x⁵, x¹⁰}. (4) Isomorfisme K₁ → K₂ diberikan oleh x ↦ y⁻¹ = y³ + y².</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Faktorisasi 𝔽₁₆^× berorde 15: 1 elemen berorde 1 ({1}); φ(3) = 2 elemen berorde 3 ({x⁵, x¹⁰}); φ(5) = 4 elemen berorde 5 ({x³, x⁶, x⁹, x¹²}); φ(15) = 8 elemen berorde 15 ({x, x², x⁴, x⁷, x⁸, x¹¹, x¹³, x¹⁴}). (2) Ketiga polinomial tak-tereduksi monik derajat 4 di 𝔽₂[X]: X⁴ + X + 1 (primitif), X⁴ + X³ + 1 (primitif), dan X⁴ + X³ + X² + X + 1 (orde 5). (3) Submedan 𝔽₄ di K₁ adalah {0, 1, x⁵, x¹⁰}. (4) Isomorfisme K₁ → K₂ diberikan oleh x ↦ y⁻¹ = y³ + y².</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Akar dari X⁴ + X³ + X² + X + 1 di K₁ tepat terdiri dari 4 elemen berorde 5 yaitu {x³, x⁶, x⁹, x¹²}. Latihan: Gunakan distribusi orde di atas untuk menentukan elemen mana di K₁ yang menjadi akar X⁴ + X³ + 1 (jawab: invers-invers dari {x, x², x⁴, x⁸}, yaitu {x¹⁴, x¹³, x¹¹, x⁷}).</p>
   <h4>Batas Cakupan</h4><p>Referensi lengkap untuk 𝔽₁₆; tabel pangkat lengkap 15 elemen telah dirinci pada Bab 14B dan 14D.</p>
   <h4>Keterkaitan</h4><p>Menyatukan hasil Bab 14, 16E, dan 20E untuk kasus 𝔽₁₆. Sumber: Lidl &amp; Niederreiter, Introduction to Finite Fields (1994), Bab 2–3; Judson, Abstract Algebra (2024), Bab 22 §22.1.</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua elemen 𝔽₁₆* berorde 15 atau menyangka X⁴ + X³ + X² + X + 1 tereduksi karena memiliki 5 suku.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua elemen 𝔽₁₆^× berorde 15 atau menyangka X⁴ + X³ + X² + X + 1 tereduksi karena memiliki 5 suku.</p>
   </details>
   <details>
   <summary><h3>D. Dossier submedan</h3></summary>
