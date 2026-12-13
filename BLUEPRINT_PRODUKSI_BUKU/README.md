@@ -1,4 +1,4 @@
-<h1>PANDUAN PENULISAN NASKAH </h1>
+<h1>PANDUAN MENULIS NASKAH</h1>
    
 <details>
 <summary><h2>1. IDENTITAS</h2></summary>
