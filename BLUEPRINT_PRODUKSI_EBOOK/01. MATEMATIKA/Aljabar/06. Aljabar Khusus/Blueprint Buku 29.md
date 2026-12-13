@@ -183,7 +183,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Untuk φ, ψ ∈ V* dan a, b ∈ k, hitung ev(aφ + bψ, v) = aφ(v) + bψ(v). Langkah 2: Untuk v, w ∈ V, hitung ev(φ, av + bw) = aφ(v) + bφ(w). Langkah 3: Kedua kesamaan menunjukkan bahwa evaluasi linear pada masing-masing slot, sehingga ev bilinear.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di ℚ², φ = 2ε₁ − ε₂ dan v = 3e₁ + 5e₂. Maka ev(φ, v) = 2·3 − 5 = 1 dan ev(3φ, v) = 3. Latihan: Ambil ψ = ε₁ + ε₂ dan w = e₁ − e₂. Hitung ev(φ + ψ, v + w) serta ev(φ, v) + ev(φ, w) + ev(ψ, v) + ev(ψ, w). (Kunci: Kedua nilai 6.)</p>
+<p>Contoh: Di ℚ², φ = 2ε₁ − ε₂ dan v = 3e₁ + 5e₂. Maka ev(φ, v) = 2·3 − 5 = 1 dan ev(3φ, v) = 3. Latihan: Ambil ψ = ε₁ + ε₂ dan w = e₁ − e₂. Hitung ev(φ + ψ, v + w) serta ev(φ, v) + ev(φ, w) + ev(ψ, v) + ev(ψ, w). (Kunci: Kedua nilai 12.)</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh memakai V = ℚ². Secara umum, V adalah ruang vektor atas medan k dan V* = Homₖ(V, k); tidak diperlukan hasil kali dalam.</p>
 <h4>Keterkaitan</h4>
@@ -660,7 +660,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Karena w ≠ 0, pilih fungsional ψ dengan ψ(w) = 1. Terapkan kontraksi id<sub>V</sub> ⊗ ψ pada persamaan v ⊗ w = v′ ⊗ w′ untuk memperoleh v = ψ(w′)v′. Langkah 2: Tetapkan a = ψ(w′); karena v ≠ 0, a ≠ 0 dan v′ = a⁻¹v. Langkah 3: Pilih fungsional φ dengan φ(v) = 1, lalu terapkan φ ⊗ id<sub>W</sub>; diperoleh w = φ(v′)w′ = a⁻¹w′ setelah menggunakan v′ = a⁻¹v, sehingga w′ = aw. Dengan menamai skalar kebalikannya, hubungan ini setara dengan v′ = av dan w′ = a⁻¹w.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di ℚ² ⊗ ℚ², (3e₁) ⊗ (2f₁) = 6(e₁ ⊗ f₁) = e₁ ⊗ (6f₁). Kedua representasi memiliki faktor pertama yang berbeda dengan faktor 3, dan faktor kedua yang berbeda dengan faktor 3⁻¹. Latihan: Tulis (2e₁) ⊗ (3f₁) sebagai e₁ ⊗ wf untuk suatu w. (Kunci: w = 6f₁.)</p>
+<p>Contoh: Di ℚ² ⊗ ℚ², (3e₁) ⊗ (2f₁) = 6(e₁ ⊗ f₁) = e₁ ⊗ (6f₁). Kedua representasi memiliki faktor pertama yang berbeda dengan faktor 3, dan faktor kedua yang berbeda dengan faktor 3⁻¹. Latihan: Tulis (2e₁) ⊗ (3f₁) sebagai e₁ ⊗ w untuk suatu w. (Kunci: w = 6f₁.)</p>
 <h4>Batas Cakupan</h4>
 <p>Semua faktor pada representasi tensor murni tak nol harus tak nol. Untuk tensor nol, kesimpulan tentang penskalaan tidak berlaku.</p>
 <h4>Keterkaitan</h4>
@@ -809,7 +809,7 @@
   <p>Asumsikan V, V′, dan W berdimensi hingga atas medan yang sama. Kesimpulan kernel tidak bergantung pada urutan leksikografis basis pasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B29-06D; Pemakai: B29-07; Sumber: David S. Dummit &amp; Richard M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4); Steven Roman, Advanced Linear Algebra, Ed. 3 (2008), Bab 14 (Defining Linear Transformations on a Tensor Product dan The Tensor Product of Linear Transformations).</p>
+  <p>Alat: B29-06D; Pemakai: B29-07D; Sumber: David S. Dummit &amp; Richard M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4); Steven Roman, Advanced Linear Algebra, Ed. 3 (2008), Bab 14 (Defining Linear Transformations on a Tensor Product dan The Tensor Product of Linear Transformations).</p>
 
 </details>
 </details>
@@ -890,7 +890,7 @@
   <p>Untuk medan k dan ruang vektor V atas k, peta μ:k⊗V→V didefinisikan oleh μ(a⊗v)=av. Peta ν:V→k⊗V didefinisikan oleh ν(v)=1⊗v. Kedua peta saling invers.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah 1: Gunakan peta bilinear (a,v)↦av untuk mendefinisikan μ. Langkah 2: Definisikan ν(v)=1⊗v. Langkah 3: Periksa μν(v)=v dan νμ(a⊗v)=1⊗av=a⊗v; persamaan terakhir berlaku karena relasi penyeimbangan 1⊗av=a⊗av.</p>
+  <p>Langkah 1: Gunakan peta bilinear (a,v)↦av untuk mendefinisikan μ. Langkah 2: Definisikan ν(v)=1⊗v. Langkah 3: Periksa μν(v)=v dan νμ(a⊗v)=1⊗av=a⊗v; persamaan terakhir berlaku karena relasi penyeimbangan 1⊗av = a(1⊗v) = a⊗v.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: μ(3⊗7e₁)=21e₁. Latihan: Hitung μ(5⊗e₁), lalu terapkan ν pada hasilnya. (Kunci: μ(5⊗e₁)=5e₁ dan ν(5e₁)=1⊗5e₁=5⊗e₁.)</p>
@@ -1143,7 +1143,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tuliskan hubungan koordinat xlama = Pxbaru dan ylama = Pybaru. Langkah 2: Substitusikan ke bentuk: xlamaᵀBylama = xbaruᵀPᵀBPybaru. Langkah 3: Baca matriks bentuk baru sebagai Bbaru = PᵀBP dan periksa entri-entri hasilnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk B = I₂ dan P = [[1, 1], [0, 1]], diperoleh PᵀBP = [[1, 1], [1, 2]]. Entri kanan bawah bernilai 2 karena kolom kedua P ialah (1, 1)ᵀ dan hasil kali terhadap I₂ ialah 1² + 1². Latihan: Hitung PᵀBP untuk B = [[1, 2], [0, 3]] dan P = [[1, 1], [0, 1]]. (Kunci: [[1, 3], [3, 6]].)</p>
+<p>Contoh: Untuk B = I₂ dan P = [[1, 1], [0, 1]], diperoleh PᵀBP = [[1, 1], [1, 2]]. Entri kanan bawah bernilai 2 karena kolom kedua P ialah (1, 1)ᵀ dan hasil kali terhadap I₂ ialah 1² + 1². Latihan: Hitung PᵀBP untuk B = [[1, 2], [0, 3]] dan P = [[1, 1], [0, 1]]. (Kunci: [[1, 3], [1, 6]].)</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus berlaku untuk perubahan basis pada ruang yang sama dan koordinat kolom. Perubahan basis bentuk bilinear bukan aturan perubahan matriks operator linear.</p>
 <h4>Keterkaitan</h4>
@@ -1637,7 +1637,7 @@
   <p>Langkah 1: Tulis vₖ = ∑ⱼ cₖⱼeⱼ untuk setiap argumen, lalu kembangkan a(v₁, …, vᵣ) = ∑ⱼ₁,…,ⱼᵣ c₁ⱼ₁…cᵣⱼᵣa(eⱼ₁, …, eⱼᵣ). Langkah 2: Hapus suku berindeks berulang; urutkan indeks yang tersisa dengan pertukaran bersebelahan dan sertakan faktor tanda untuk setiap pertukaran. Langkah 3: Tetapkan A(eᵢ₁ ∧ … ∧ eᵢᵣ) = a(eᵢ₁, …, eᵢᵣ) untuk i₁ &lt; … &lt; iᵣ dan perluas secara linear. Dengan demikian, a(v₁, …, vᵣ) = A(v₁ ∧ … ∧ vᵣ); nilai basis yang ditetapkan menentukan A secara tunggal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misalkan a bergantian dan a(e₁, e₂) = 2, a(e₁, e₃) = −1, serta a(e₂, e₃) = 4. Dengan multilinearitas, a(e₁ + e₂, e₃) = a(e₁, e₃) + a(e₂, e₃) = −1 + 4 = 3. Latihan: Dengan nilai yang sama, hitung a(e₂ + e₃, e₁ − e₂). (Kunci: −2.)</p>
+  <p>Contoh: Misalkan a bergantian dan a(e₁, e₂) = 2, a(e₁, e₃) = −1, serta a(e₂, e₃) = 4. Dengan multilinearitas, a(e₁ + e₂, e₃) = a(e₁, e₃) + a(e₂, e₃) = −1 + 4 = 3. Latihan: Dengan nilai yang sama, hitung a(e₂ + e₃, e₁ − e₂). (Kunci: 3.)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konstruksi dijelaskan untuk ruang berdimensi hingga dengan basis tetap. Nilai pada indeks meningkat menentukan peta secara tunggal; identitas diagonal nol dan aturan tanda tetap berlaku pada karakteristik apa pun.</p>
@@ -1727,7 +1727,7 @@
   <p>Langkah 1: Perluas f menjadi homomorfisme T(f): T(V) → A. Langkah 2: Untuk setiap v ∈ V, T(f)(v²) = f(v)² = 0, sehingga I ⊆ ker T(f). Langkah 3: Bentuk homomorfisme Λ(V) → A yang diinduksi oleh T(f); keunikannya mengikuti fakta bahwa Λ(V) dibangkitkan oleh kelas-kelas v ∈ V dan unsur satuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Determinan pada ℚ², yaitu a((x₁, x₂), (y₁, y₂)) = x₁y₂ − x₂y₁, bernilai nol jika kedua masukannya sama. Untuk e₁ = (1, 0) dan e₂ = (0, 1), diperoleh a(e₁, e₂) = 1. Latihan: Hitung a(e₂, e₁). (Kunci: −1.)</p>
+  <p>Contoh: Ambil A = M₂(ℚ) dan peta linear f: ℚ² → M₂(ℚ) dengan f(x, y) = [[0, x + 2y], [0, 0]]. Karena f(x, y)² = 0 untuk semua (x, y) ∈ ℚ², sifat universal memberi homomorfisme aljabar F: Λ(ℚ²) → M₂(ℚ) dengan F(1) = I₂, F(e₁) = [[0, 1], [0, 0]], F(e₂) = [[0, 2], [0, 0]], dan F(e₁ ∧ e₂) = F(e₁)F(e₂) = 0. Latihan: Untuk g: ℚ → ℚ[X]/(X²) dengan g(c) = cX̄, periksa g(c)² = 0 lalu tentukan citra G(2 + 3e₁) di Λ(ℚ) → ℚ[X]/(X²). (Kunci: g(c)² = c²X̄² = 0, dan G(2 + 3e₁) = 2 + 3X̄.)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan mencakup pemetaan linear ke aljabar bersatuan A yang memenuhi f(v)² = 0 untuk setiap v ∈ V. Syarat tersebut menjamin ideal I masuk ke dalam kernel; tidak digunakan generalisasi ke syarat lain tanpa bukti.</p>
@@ -1905,7 +1905,7 @@
 
 <details>
 <summary><h3>A. Pangkat tertinggi berdimensi satu</h3></summary>
-<p><strong>Catatan:</strong> B29-15A tidak boleh digeneralisasi tanpa bukti tambahan: V berdimensi n berhingga; determinan adalah tindakan pada ΛⁿV, dan klaim tentang pangkat berlaku untuk peta linear atas medan.</p>
+<p><strong>Catatan:</strong> B29-15A berfokus pada dimensi satu garis eksterior tertinggi ΛⁿV untuk ruang V berdimensi n berhingga atas medan, tanpa memakai gagasan orientasi geometris.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengidentifikasi komponen berpangkat tertinggi sebagai ruang berdimensi satu dan menjelaskan pergantian pembangkitnya.</p>
@@ -1925,7 +1925,7 @@
 
 <details>
 <summary><h3>B. Determinan sebagai koefisien</h3></summary>
-<p><strong>Catatan:</strong> B29-15B tidak boleh digeneralisasi tanpa bukti tambahan: V berdimensi n berhingga; determinan adalah tindakan pada ΛⁿV, dan klaim tentang pangkat berlaku untuk peta linear atas medan.</p>
+<p><strong>Catatan:</strong> B29-15B menafsirkan determinan endomorfisme sebagai skalar tindakan pada ΛⁿV melalui pengembangan baji citra vektor basis berindeks terurut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memperoleh rumus determinan bertanda melalui pengembangan baji dan memeriksa konvensi kolom matriks.</p>
@@ -1945,7 +1945,7 @@
 
 <details>
 <summary><h3>C. Kemultiplikatifan tindakan pada pangkat tertinggi</h3></summary>
-<p><strong>Catatan:</strong> B29-15C tidak boleh digeneralisasi tanpa bukti tambahan: V berdimensi n berhingga; determinan adalah tindakan pada ΛⁿV, dan klaim tentang pangkat berlaku untuk peta linear atas medan.</p>
+<p><strong>Catatan:</strong> B29-15C menurunkan kemultiplikatifan determinan dari sifat fungtorialitas Λⁿ(f∘g) = Λⁿf∘Λⁿg untuk sebarang endomorfisme tanpa syarat keterbalikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menurunkan determinan komposisi dari sifat fungtorialitas pangkat eksterior tanpa mengasumsikan matriks kedua peta dapat dibalik.</p>
@@ -1965,7 +1965,7 @@
 
 <details>
 <summary><h3>D. Peringkat melalui pangkat eksterior</h3></summary>
-<p><strong>Catatan:</strong> B29-15D tidak boleh digeneralisasi tanpa bukti tambahan: V berdimensi n berhingga; determinan adalah tindakan pada ΛⁿV, dan klaim tentang pangkat berlaku untuk peta linear atas medan.</p>
+<p><strong>Catatan:</strong> B29-15D mengaitkan peringkat peta linear antara ruang berdimensi hingga dengan batas derajat r saat Λʳf masih tak nol atau mulai lenyap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghubungkan peringkat transformasi dengan pangkat eksterior citranya dan membuktikan kriteria lenyap untuk derajat yang melebihi peringkat.</p>
@@ -2010,7 +2010,7 @@
 
   <details>
   <summary><h3>A. Pasangan eksterior dual</h3></summary>
-  <p><strong>Catatan:</strong> B29-16A tidak boleh digeneralisasi tanpa bukti tambahan: kontraksi memakai kovektor linear dan konvensi urutan slot tetap; identifikasi dual eksterior menggunakan asumsi berdimensi hingga.</p>
+  <p><strong>Catatan:</strong> B29-16A mendefinisikan pasangan eksterior dual ⟨Λʳ(V*), ΛʳV⟩ melalui determinan matriks evaluasi dengan urutan faktor tetap.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2027,7 +2027,7 @@
   <p>Langkah 1: Bentuk matriks M dengan entri Mᵢⱼ = φᵢ(vⱼ), lalu hitung det M sebagai nilai pasangan. Langkah 2: Gunakan sifat bergantian determinan: pertukaran dua vektor atau dua kovektor mengubah tanda, sedangkan pengulangan dua faktor membuat nilai nol; karena itu pasangan terdefinisi pada aljabar eksterior. Langkah 3: Untuk basis terurut eᵢ dan basis dual εᵢ, hitung ⟨εᵢ₁ ∧ … ∧ εᵢᵣ, eⱼ₁ ∧ … ∧ eⱼᵣ⟩ = δᵢ₁ⱼ₁ ⋯ δᵢᵣⱼᵣ jika kedua indeks meningkat; pasangan basis yang bersesuaian bernilai 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada V = ℚ³, ⟨ε₁ ∧ ε₃, e₁ ∧ e₃⟩ = det[[1,0],[0,1]] = 1. Jika urutan vektor ditukar, ⟨ε₁ ∧ ε₃, e₃ ∧ e₁⟩ = det[[0,1],[1,0]] = −1. Latihan: Hitung ⟨(ε₁ + ε₂) ∧ ε₃, e₂ ∧ (e₁ + e₃)⟩. (Kunci: 0, sebab kedua baris matriks evaluasinya sama.)</p>
+  <p>Contoh: Pada V = ℚ³, ⟨ε₁ ∧ ε₃, e₁ ∧ e₃⟩ = det[[1,0],[0,1]] = 1. Jika urutan vektor ditukar, ⟨ε₁ ∧ ε₃, e₃ ∧ e₁⟩ = det[[0,1],[1,0]] = −1. Latihan: Hitung ⟨(ε₁ + ε₂) ∧ ε₃, e₂ ∧ (e₁ + e₃)⟩. (Kunci: 1, dari determinan matriks [[1, 1], [0, 1]].)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh memakai V = ℚ³ dan r = 2. Pasangan ditentukan oleh evaluasi dual, bukan oleh pilihan hasil kali dalam.</p>
@@ -2038,7 +2038,7 @@
 
   <details>
   <summary><h3>B. Kontraksi terdefinisi dengan baik</h3></summary>
-  <p><strong>Catatan:</strong> B29-16B tidak boleh digeneralisasi tanpa bukti tambahan: kontraksi memakai kovektor linear dan konvensi urutan slot tetap; identifikasi dual eksterior menggunakan asumsi berdimensi hingga.</p>
+  <p><strong>Catatan:</strong> B29-16B memverifikasi bahwa rumus kontraksi iφ pada unsur sederhana kompatibel dengan relasi bergantian sehingga terdefinisi baik pada ΛʳV.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2055,7 +2055,7 @@
   <p>Langkah 1: Pada unsur sederhana v₁ ∧ … ∧ vᵣ, jumlahkan suku penghapusan slot j dengan koefisien (−1)ʲ⁻¹φ(vⱼ). Langkah 2: Periksa bahwa jika dua faktor berulang, suku-suku yang tersisa saling meniadakan menurut sifat bergantian. Langkah 3: Karena rumus menghormati relasi tersebut, rumus mendefinisikan peta pada aljabar eksterior dan menurunkan derajat sebanyak satu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: iε₂(e₁ ∧ e₂ ∧ e₃) = −e₁ ∧ e₃, sebab hanya evaluasi pada faktor kedua yang tidak nol dan tandanya (−1)²⁻¹ = −1. Latihan: Hitung i_(ε₁ + ε₃)(e₁ ∧ e₂ ∧ e₃). (Kunci: e₂ ∧ e₃ − e₁ ∧ e₂, berderajat 2.)</p>
+  <p>Contoh: iε₂(e₁ ∧ e₂ ∧ e₃) = −e₁ ∧ e₃, sebab hanya evaluasi pada faktor kedua yang tidak nol dan tandanya (−1)²⁻¹ = −1. Latihan: Hitung i_(ε₁ + ε₃)(e₁ ∧ e₂ ∧ e₃). (Kunci: e₂ ∧ e₃ + e₁ ∧ e₂, berderajat 2.)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus kontraksi berlaku untuk r ≥ 1; pada derajat nol hasilnya didefinisikan nol, bukan unsur berderajat negatif.</p>
@@ -2066,7 +2066,7 @@
 
   <details>
   <summary><h3>C. Aturan Leibniz berderajat untuk kontraksi</h3></summary>
-  <p><strong>Catatan:</strong> B29-16C tidak boleh digeneralisasi tanpa bukti tambahan: kontraksi memakai kovektor linear dan konvensi urutan slot tetap; identifikasi dual eksterior menggunakan asumsi berdimensi hingga.</p>
+  <p><strong>Catatan:</strong> B29-16C menurunkan aturan Leibniz berderajat untuk kontraksi iφ(a ∧ b) dengan tanda (−1)ᵖ bergantung pada derajat faktor homogen a.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2094,7 +2094,7 @@
 
   <details>
   <summary><h3>D. Dua kontraksi</h3></summary>
-  <p><strong>Catatan:</strong> B29-16D tidak boleh digeneralisasi tanpa bukti tambahan: kontraksi memakai kovektor linear dan konvensi urutan slot tetap; identifikasi dual eksterior menggunakan asumsi berdimensi hingga.</p>
+  <p><strong>Catatan:</strong> B29-16D membuktikan antikomutasi dua kontraksi dan identitas kuadrat nol iφ² = 0 secara langsung tanpa membagi dengan 2.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2122,7 +2122,7 @@
 
   <details>
   <summary><h3>E. Minor matriks dual</h3></summary>
-  <p><strong>Catatan:</strong> B29-16E tidak boleh digeneralisasi tanpa bukti tambahan: kontraksi memakai kovektor linear dan konvensi urutan slot tetap; identifikasi dual eksterior menggunakan asumsi berdimensi hingga.</p>
+  <p><strong>Catatan:</strong> B29-16E menghubungkan matriks peta eksterior ΛʳA dan peta dualnya dengan minor berukuran r×r pada urutan indeks meningkat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2325,13 +2325,13 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu menolak representasi satu tensor murni dengan menggunakan peringkat kontraksi dan memberikan representasi yang sesuai.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengontraksi t = e₁ ⊗ f₁ + e₂ ⊗ f₂; • menghitung peringkat matriks koefisien; • membedakan tensor murni dari jumlah tensor murni.</p>
+<p>• Mengontraksi t = e₁⊗f₁ + 2e₁⊗f₂ + 3e₂⊗f₁ + 4e₂⊗f₂; • menghitung peringkat matriks koefisien [[1,2],[3,4]]; • membedakan tensor murni dari jumlah tensor murni.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk t ∈ V ⊗ W, kontraksi menghasilkan peta V* → W. Jika t = v ⊗ w, peta tersebut mengirim φ ke φ(v)w dan peringkatnya paling tinggi satu. Karena itu, kontraksi berpangkat lebih dari satu membuktikan bahwa t bukan tensor murni.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis t = e₁ ⊗ f₁ + e₂ ⊗ f₂ dan hitung matriks koefisiennya, yaitu I₂. Langkah 2: Kontraksi terhadap basis dual memberikan peta V* → W yang matriksnya I₂. Langkah 3: Karena det(I₂) = 1 dan peringkatnya 2, t bukan tensor murni; bentuk yang diberikan sudah merupakan jumlah dua tensor murni.</p>
+<p>Langkah 1: Tulis t = e₁⊗(f₁ + 2f₂) + e₂⊗(3f₁ + 4f₂) dengan matriks koefisien M = [[1,2],[3,4]]. Langkah 2: Kontraksi terhadap basis dual memberikan peta V* → W yang matriksnya M. Langkah 3: Karena det(M) = 1·4 − 2·3 = −2 ≠ 0 dan peringkatnya 2, t bukan tensor murni melainkan jumlah minimal dua tensor murni.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Matriks koefisien t adalah [[1,0],[0,1]], sehingga determinannya 1 dan peringkatnya 2. Maka t tidak dapat ditulis sebagai satu tensor murni. Latihan: Tentukan peringkat tensor dengan matriks koefisien [[1,2],[2,4]]. (Kunci: 1)</p>
+<p>Contoh: Pada ℚ² ⊗ ℚ², matriks koefisien t adalah M = [[1,2],[3,4]] dengan det(M) = −2 ≠ 0, sehingga peringkatnya 2 dan t bukan tensor murni. Latihan: Tentukan peringkat tensor dengan matriks koefisien [[2,6],[1,3]]. (Kunci: 1, sebab baris pertama adalah 2 kali baris kedua.)</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh menggunakan basis e₁, e₂ dan f₁, f₂. Kriteria ini diterapkan pada tensor ruang vektor berdimensi hingga; generalisasi ke gelanggang tidak diasumsikan.</p>
 <h4>Keterkaitan</h4>
@@ -2369,9 +2369,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika V berdimensi dua dengan basis e₁, e₂ dan A: V → V linear, peta induksi Λ²A mengirim v ∧ w ke A(v) ∧ A(w). Karena Λ²V dibentang oleh e₁ ∧ e₂, tindakan tersebut dikalikan satu skalar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk A dengan kolom (2,1)ᵀ dan (1,1)ᵀ, tulis A(e₁) = 2e₁ + e₂ dan A(e₂) = e₁ + e₂. Langkah 2: Hitung (2e₁ + e₂) ∧ (e₁ + e₂) = 2e₁ ∧ e₂ + e₂ ∧ e₁ = e₁ ∧ e₂. Langkah 3: Koefisiennya 1, sama dengan 2·1 − 1·1 = 1; kecocokan ini memverifikasi rumus determinan pada contoh tersebut.</p>
+<p>Langkah 1: Untuk pembalikan basis S(e₁) = e₂ dan S(e₂) = e₁, hitung Λ²S(e₁ ∧ e₂) = e₂ ∧ e₁ = −(e₁ ∧ e₂). Langkah 2: Bandingkan dengan peta non-linear Q(x₁, x₂) = (x₁², x₂²) yang gagal menginduksi Λ²Q karena tidak menjaga relasi bilinearitas. Langkah 3: Simpulkan bahwa hanya peta linear yang menginduksi tindakan skalar Λ²A pada garis satu dimensi Λ²V, sekaligus peka terhadap pembalikan urutan basis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk matriks [[2,1],[1,1]], citra e₁ ∧ e₂ adalah e₁ ∧ e₂. Latihan: Jika kolom matriks B adalah (1,3)ᵀ dan (2,5)ᵀ, hitung koefisien hasil kali baji citra basis. (Kunci: 1·5 − 3·2 = −1)</p>
+<p>Contoh: Pembalikan basis S([[0,1],[1,0]]) membalik orientasi dengan faktor −1 pada Λ²V, sedangkan P(x, y) = (2x, 3y) menskalakan e₁ ∧ e₂ menjadi 6(e₁ ∧ e₂). Latihan: Jika T memetakan e₁ ↦ e₁ + e₂ dan e₂ ↦ 2e₁ + 2e₂, berapakah Λ²T(e₁ ∧ e₂) dan mengapa? (Kunci: 0, sebab citra kedua vektor basis bergantung linear.)</p>
 <h4>Batas Cakupan</h4>
 <p>Perhitungan dibatasi pada ruang berdimensi dua. Kesamaan umum antara tindakan pada Λ²V dan determinan mengikuti perhitungan yang sama untuk entri matriks umum, tetapi pembuktian umum tidak diperluas di sini.</p>
 <h4>Keterkaitan</h4>
@@ -2395,6 +2395,6 @@
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak membahas Tor, geometri, topologi, atau struktur tambahan pada ruang. Hasil tentang ruang vektor tidak boleh dipindahkan ke modul atas gelanggang tanpa pembuktian dan hipotesis yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B29-18A, B29-18B, B29-18C, B29-18D; Pemakai: bab tentang modul dan aljabar linear; Sumber: David S. Dummit &amp; Richard M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4) dan Bab 11 (§11.3–§11.5); Steven Roman, Advanced Linear Algebra, Ed. 3 (2008), Bab 14 (Tensor Products).</p>
+<p>Alat: B29-18A, B29-18B, B29-18C, B29-18D; Pemakai: Tidak ada (subbab penutup buku); Sumber: David S. Dummit &amp; Richard M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.4) dan Bab 11 (§11.3–§11.5); Steven Roman, Advanced Linear Algebra, Ed. 3 (2008), Bab 14 (Tensor Products).</p>
 </details>
 </details>
