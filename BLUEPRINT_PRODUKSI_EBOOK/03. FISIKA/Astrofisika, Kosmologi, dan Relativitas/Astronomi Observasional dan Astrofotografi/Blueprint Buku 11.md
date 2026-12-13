@@ -79,7 +79,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami pemindahan muatan tanpa mencampur paket piksel bersebelahan.</p>
 <h4>Poin bahasan</h4><p>Fase clock mengatur urutan sumur potensial. Register paralel menggeser baris ke register serial, yang mengirim paket ke penguat. Jumlah fase dan gelombang mengikuti desain sensor.</p>
-<h4>Definisi &amp; notasi</h4><p>φ<sub>i</sub>: fase clock ke-i; V<sub>H</sub>/V<sub>L</sub>: tegangan tinggi/rendah; t<sub>φ</sub>: durasi fase; Q: muatan paket dalam elektron (e⁻). Sumur potensial menahan elektron saat integrasi atau transfer.</p>
+<h4>Definisi &amp; notasi</h4><p>φ<sub>i</sub>: fase clock ke-i; V<sub>H</sub>/V<sub>L</sub>: tegangan tinggi/rendah; t<sub>φ</sub>: durasi fase; N: jumlah langkah transfer; t<sub>s</sub>: durasi satu langkah transfer (mis. t<sub>s</sub> = 3t<sub>φ</sub> pada 3-fase); Q: muatan paket (e⁻).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Clock 3-fase mengaktifkan φ<sub>1</sub>, φ<sub>2</sub>, φ<sub>3</sub> bergiliran; sumur lebih dalam mengambil paket sebelum fase sebelumnya dilemahkan. 2) Clock 2-fase memakai gerbang atau implantasi asimetris untuk mengarahkan transfer; clock 4-fase mengurutkan empat kelompok gerbang sesuai desain. 3) Untuk N langkah, waktu ideal t = N·t<sub>s</sub>. Waktu dan tepi clock nyata harus sesuai spesifikasi sensor.</p>
 <h4>Contoh &amp; latihan</h4><p>1.000 langkah serial pada 10 μs per langkah memerlukan 1.000 × 10 μs = 10.000 μs = 10 ms, belum termasuk keluaran dan jeda clock. Latihan meniru: Hitung waktu untuk 2.048 langkah serial dengan t<sub>s</sub> = 8 μs. Latihan mengubah: Jelaskan mengapa perubahan urutan fase dapat menghambat transfer meski semua gerbang menerima clock.</p>
 <h4>Batas Cakupan</h4><p>Mencakup mekanisme clock dan urutan transfer, bukan rancangan penggerak tegangan atau kendali kamera.</p>
@@ -292,7 +292,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk Q<sub>FW</sub> = 40.000 e⁻/piksel dan g = 2,0 e⁻/ADU, S<sub>FW</sub> ≈ 40.000/2,0 = 20.000 ADU. Karena maksimum ADC 65.535 ADU, sumur piksel lebih dahulu mencapai batas. Angka ini perkiraan, bukan pengganti kalibrasi. Latihan meniru: Hitung S<sub>FW</sub> untuk Q<sub>FW</sub> = 30.000 e⁻/piksel dan g = 1,5 e⁻/ADU. Latihan mengubah: Mengapa ADC 16 bit tak menjamin tiap piksel menyimpan 65.535 e⁻?</p>
 <h4>Batas Cakupan</h4><p>Mencakup kapasitas muatan dan konversi dasar, bukan rancangan sumur semikonduktor atau fabrikasi sensor.</p>
 <h4>Keterkaitan</h4><p>FWC menjadi acuan linearitas (Subbab B), batas aman (Subbab C), dan kompromi ABG (Subbab E).</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.7, dan Bab 4, §4.2.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.7.</p>
 </details>
 <details>
 <summary><h3>B. Kurva Linearitas Respons Sensor (ADU vs Waktu Eksposur)</h3></summary>
@@ -305,7 +305,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk B = 500 ADU, pada t = 2, 4, 6 s terukur 2.500, 4.500, 6.500 ADU. S = 2.000, 4.000, 6.000 ADU; k = 1.000 ADU/s dan semua titik linear. Pada 8 s, S = 7.800 ADU memberi residu terhadap 8.000 ADU sebesar −200 ADU atau −2,5%. Latihan meniru: Hitung k jika S = 1.800 ADU pada 3 s dan S = 3.000 ADU pada 5 s. Latihan mengubah: Jelaskan bagaimana perubahan intensitas sumber dapat menyerupai non-linearitas sensor.</p>
 <h4>Batas Cakupan</h4><p>Uji ini terbatas pada linearitas respons piksel terhadap eksposur, bukan kalibrasi spektral atau pengukuran keluaran optika.</p>
 <h4>Keterkaitan</h4><p>Kurva menjadi acuan koreksi pada Subbab C dan membantu mengenali pendekatan ke FWC pada Subbab A.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.2.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.3; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.2.</p>
 </details>
 <details>
 <summary><h3>C. Non-Linearitas Mendekati Saturasi dan Koreksi Polinomial</h3></summary>
@@ -318,7 +318,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk y = x + 1,0 × 10⁻⁵x² (x dan y dalam ADU), saat x = 10.000 ADU, y = 10.000 + 1.000 = 11.000 ADU. Koreksi invers untuk y = 11.000 ADU menghasilkan x = 10.000 ADU. Berlaku hanya jika koefisien diuji pada rentang relevan. Latihan meniru: Untuk y = x + 2,0 × 10⁻⁶x², hitung y saat x = 5.000 ADU. Latihan mengubah: Jika toleransi fotometri 1%, jelaskan mengapa kurva kalibrasi perlu diperiksa sebelum menetapkan batas sinyal.</p>
 <h4>Batas Cakupan</h4><p>Koreksi berbasis pengukuran; tidak menghilangkan saturasi atau merekonstruksi muatan hilang.</p>
 <h4>Keterkaitan</h4><p>Subbab B memilih rentang koreksi; Subbab D membahas efek spasial muatan tinggi.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.2.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §§3.3–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.2.</p>
 </details>
 <details>
 <summary><h3>D. Efek Brighter-Fatter pada Piksel Silikon Beresolusi Tinggi</h3></summary>
@@ -331,7 +331,7 @@
 <h4>Contoh &amp; latihan</h4><p>FWHM naik dari 2,00 menjadi 2,06 piksel saat sinyal total naik dari 10.000 menjadi 30.000 e⁻; pengukuran pembanding konsisten. Perubahan relatif: (2,06 − 2,00)/2,00 × 100 = 3,0%. Ini menunjukkan pelebaran, tetapi penyebabnya belum terbukti tanpa kendali pengukuran. Latihan meniru: Hitung kenaikan relatif FWHM dari 1,80 menjadi 1,89 piksel. Latihan mengubah: Sebutkan dua perubahan pengukuran yang dapat meniru pelebaran PSF selain brighter-fatter.</p>
 <h4>Batas Cakupan</h4><p>Membahas pengaruh muatan pada distribusi piksel, bukan optika atau pemrosesan citra lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi kajian non-linearitas Subbab C: bentuk citra berubah sebelum respons mencapai saturasi.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.7, dan Bab 4, §4.2.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.2.</p>
 </details>
 <details>
 <summary><h3>E. Kompromi Anti-Blooming Gate terhadap FWC dan Linearitas Fotometri</h3></summary>
@@ -344,7 +344,7 @@
 <h4>Contoh &amp; latihan</h4><p>Uji hipotetis: sensor tanpa ABG memiliki Q<sub>FW</sub> = 60.000 e⁻/piksel, sedangkan sensor ber-ABG 30.000 e⁻/piksel. Pada gain 2 e⁻/ADU, batas idealnya 30.000 dan 15.000 ADU. Jika deviasi 1% mulai pada 80% FWC sensor ber-ABG, batasnya 0,80 × 30.000 = 24.000 e⁻, atau sekitar 12.000 ADU; angka ini khusus uji tersebut. Latihan meniru: Hitung batas 75% FWC untuk Q<sub>FW</sub> = 40.000 e⁻/piksel dan ubah ke ADU jika g = 2 e⁻/ADU. Latihan mengubah: Mengapa pengurangan blooming tak otomatis melinearkan respons dekat saturasi?</p>
 <h4>Batas Cakupan</h4><p>Membahas dampak ABG pada kapasitas dan respons, bukan pemilihan perangkat astrofotografi.</p>
 <h4>Keterkaitan</h4><p>ABG memengaruhi FWC (Subbab A), linearitas (Subbab C), serta kalibrasi (Subbab B).</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2–3.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.7, dan Bab 4, §4.2.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.2; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.7.</p>
 </details>
 </details>
 <details>
@@ -361,7 +361,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk FWC = 30.000 e− dan ADC 16-bit, M = 65.535 dan g<sub>ideal</sub> = 30.000/65.535 ≈ 0,458 e−/ADU. Muatan 30.000 e− menghasilkan sekitar 65.535 ADU, tepat pada batas kode; pada g = 0,50 e−/ADU, hasilnya 60.000 ADU dan rentang penuh ADC tidak terpakai sebelum FWC. Latihan meniru: Hitung g<sub>ideal</sub> untuk FWC 20.000 e− dan ADC 14-bit. Latihan mengubah: Jelaskan dampak bit depth ADC lebih rendah terhadap gain pencocokan jika FWC tetap.</p>
 <h4>Batas Cakupan</h4><p>Bagian ini membahas pemetaan muatan-ke-kode sensor, bukan optika, pengaturan kamera astrofotografi, atau pemrosesan citra lanjut.</p>
 <h4>Keterkaitan</h4><p>Gain pencocokan mendasari penilaian derau kuantisasi pada subbab B dan rentang dinamis pada subbab C.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1 dan §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3 dan §2.2.6.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3.</p>
 </details>
 <details>
 <summary><h3>B. Resolusi ADC (12-bit, 14-bit, 16-bit) dan Derau Kuantisasi</h3></summary>
@@ -374,7 +374,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk g = 0,8 e−/ADU dan σ<sub>read</sub> = 2,0 e−, σ<sub>q</sub> = 0,8/√12 ≈ 0,231 e−. Syarat terpenuhi: 0,8 ≤ 2 × 2,0 = 4,0 e−. Derau kuantisasi lebih kecil daripada derau baca, tetapi sinyal tetap perlu diperiksa terhadap FWC. Latihan meniru: Hitung σ<sub>q</sub> untuk g = 1,2 e−/ADU dan periksa syarat jika σ<sub>read</sub> = 0,5 e−. Latihan mengubah: Mengapa menaikkan bit depth saja tak menjamin derau kuantisasi dalam elektron mengecil jika gain berubah?</p>
 <h4>Batas Cakupan</h4><p>Membahas kuantisasi ADC dan derau baca, bukan pemrosesan atau pemulihan informasi terklip.</p>
 <h4>Keterkaitan</h4><p>Nilai g dibahas di subbab A; subbab D membahas pengaruh gain pada resolusi efektif.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1 dan §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3 dan §2.2.6.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.6.</p>
 </details>
 <details>
 <summary><h3>C. Dynamic Range (DR) dalam Rasio, Desibel (dB), dan Stop Fotografi</h3></summary>
@@ -387,7 +387,7 @@
 <h4>Contoh &amp; latihan</h4><p>FWC = 30.000 e−, σ<sub>read</sub> = 2,0 e−: DR = 30.000/2 = 15.000:1; 20·log<sub>10</sub>(15.000) ≈ 83,52 dB; log<sub>2</sub>(15.000) ≈ 13,87 stop. ADC 16-bit punya 65.536 kode ideal, tetapi bukan berarti DR sensor 16 stop. Latihan meniru: Hitung DR rasio dan stop untuk FWC 24.000 e− serta σ<sub>read</sub> 3 e−. Latihan mengubah: Jika bit depth bertambah, tetapi FWC dan σ<sub>read</sub> tetap, apakah DR fisik sensor otomatis bertambah? Jelaskan.</p>
 <h4>Batas Cakupan</h4><p>DR dibatasi pada FWC dan derau baca; tidak mencakup kurva tonal, rentang tampilan, atau pengolahan citra.</p>
 <h4>Keterkaitan</h4><p>Subbab A dan B membahas batas digitalisasi; D membahas kompromi FWC dan derau baca saat memilih gain.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1 dan §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3 dan §2.2.6.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.6.</p>
 </details>
 <details>
 <summary><h3>D. Pemilihan Gain (Unity Gain, High-Gain, Low-Gain) pada Kamera CMOS</h3></summary>
@@ -400,7 +400,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dua mode kamera 12-bit memiliki FWC efektif 20.000 e−. High-gain: g = 0,5 e−/ADU dan σ<sub>read</sub> = 1,2 e−; batas ADC 4.095 × 0,5 = 2.047,5 e−, sehingga ADC membatasi rentang sebelum FWC. Low-gain: g = 5 e−/ADU dan σ<sub>read</sub> = 3 e−; batas ADC 20.475 e−, sehingga FWC 20.000 e− membatasi. High-gain cocok untuk sinyal lemah; low-gain untuk muatan lebih besar. Latihan meniru: Untuk ADC 14-bit, hitung Q<sub>max</sub> jika g = 1 e−/ADU dan FWC = 12.000 e−. Latihan mengubah: Mode mana lebih sesuai untuk piksel terang jika high-gain mengklip lebih dahulu?</p>
 <h4>Batas Cakupan</h4><p>Membahas gain sensor CMOS, bukan rig astrofotografi, optika, atau strategi pencitraan.</p>
 <h4>Keterkaitan</h4><p>Terkait subbab A (pencocokan), B (derau kuantisasi), dan C (dynamic range).</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1 dan §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3 dan §2.2.6, serta Bab 7, §7.2.3.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3.</p>
 </details>
 <details>
 <summary><h3>E. Pengaturan Offset (Pedestal) untuk Mencegah Negative Clipping</h3></summary>
@@ -413,7 +413,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika σ<sub>read</sub> = 2 e− dan g = 0,5 e−/ADU, derau baca = 4 ADU. P = 20 ADU memberi margin 5σ (20/4 = 5); rata-rata pembacaan gelap 20 ADU, bukan nol. Pada ADC 12-bit, ruang di atas pedestal = 4.095 − 20 = 4.075 ADU. Uji juga batas atas. Latihan meniru: Hitung pedestal minimum untuk margin 4σ jika σ<sub>read</sub> = 1,5 e− dan g = 0,5 e−/ADU. Latihan mengubah: Jelaskan mengapa pedestal mencegah clipping bawah, tetapi meningkatkan risiko clipping atas.</p>
 <h4>Batas Cakupan</h4><p>Mencakup offset dasar dan clipping keluaran sensor, bukan pengurangan bias, kalibrasi citra lanjutan, atau pemrosesan pascapengambilan.</p>
 <h4>Keterkaitan</h4><p>Offset mengurangi kode tersedia untuk pencocokan gain (subbab A) dan pemilihan batas sinyal (subbab D).</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1 dan §3.8; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.3 dan §2.2.6, serta Bab 7, §7.2.3.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.1; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §7.2.3.</p>
 </details>
 </details>
 <details>
@@ -430,7 +430,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk N = 10.000 e⁻: σ<sub>shot</sub> = √10.000 = 100 e⁻ RMS, SNR ideal = 10.000/100 = 100, fluktuasi relatif = 1%, dan varians Poisson = 10.000 e⁻². Latihan meniru: Piksel mengumpulkan 2.500 e⁻. Hitung σ<sub>shot</sub> dan SNR ideal. Latihan mengubah: Jika elektron foto menjadi empat kali, bagaimana perubahan simpangan baku absolut dan fluktuasi relatif? Apakah SNR ideal naik empat kali?</p>
 <h4>Batas Cakupan</h4><p>Mencakup statistik muatan dan batas SNR ideal CCD/CMOS, bukan optika atau pemrosesan.</p>
 <h4>Keterkaitan</h4><p>Menjadi acuan membandingkan derau tembakan dan derau baca pada fotometri digital.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.3, §6.5, §6.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5, dan Bab 4, §4.3.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.3; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.3.</p>
 </details>
 <details>
 <summary><h3>B. Sumber Derau Baca: White Noise, Flicker (1/f), dan Telegraph Noise (RTS)</h3></summary>
@@ -443,7 +443,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan C_conv=5 μV/e⁻ dan derau 15 μV RMS pada bandwidth baca sama, derau ekuivalen 15/5=3 e⁻ RMS. Pisahkan komponen dengan analisis spektrum atau pengukuran tambahan. Latihan meniru: Gain 4 μV/e⁻ dan derau 20 μV RMS; hitung σ_Q dalam e⁻ RMS. Latihan mengubah: Mengapa waktu baca lebih lama mengubah kontribusi flicker dan peluang mengamati loncatan RTS, tetapi tidak otomatis menghilangkan derau white?</p>
 <h4>Batas Cakupan</h4><p>Membahas derau penguat CCD/CMOS dan pengukuran dasar tanpa optika, spektroskopi, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Derau penguat melengkapi derau foton, memengaruhi anggaran derau, kalibrasi, dan ketidakpastian fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.3, §6.5, §6.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5, dan Bab 4, §4.3.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.5; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5.</p>
 </details>
 <details>
 <summary><h3>C. Prinsip Correlated Double Sampling (CDS) untuk Meredam kTC Reset Noise</h3></summary>
@@ -456,7 +456,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada T = 300 K dan C = 10 fF, σV = √(1,38×10⁻²³ × 300 / 10⁻¹⁴) ≈ 0,643 mV, atau sekitar 40 elektron RMS. Jika VR = 1,2000 V dan VS = 1,1808 V, ΔV = 19,2 mV; Q = 1,92×10⁻¹⁶ C, setara kira-kira 1.200 elektron. Ini sinyal terukur, bukan sisa derau reset ideal. Latihan meniru: Untuk C = 20 fF dan ΔV = 8,0 mV, hitung Q dan n. Latihan mengubah: Mengapa derau reset yang berubah antara sampel tidak terhapus sempurna oleh CDS?</p>
 <h4>Batas Cakupan</h4><p>Membahas pembacaan CCD/CMOS dan kalibrasi dasar, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>CDS menghubungkan model derau baca detektor dengan pengukuran sinyal untuk fotometri digital.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §§6.3, 6.5, 6.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5, dan Bab 4, §4.3.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5.</p>
 </details>
 <details>
 <summary><h3>D. Skipper CCD dan Pembacaan Berulang Sub-Elektron</h3></summary>
@@ -469,7 +469,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika σᵣ = 3,0 e⁻ dan N = 9 pembacaan independen, σ̄ᵣ = 3,0/√9 = 1,0 e⁻. Untuk N = 16, hasil model 0,75 e⁻, yakni sub-elektron; derau foton tetap ada. Latihan meniru: Kamera memiliki σᵣ = 4,0 e⁻. Berapa N minimum agar model ideal memprediksi σ̄ᵣ ≤ 0,5 e⁻? Latihan mengubah: Mengapa korelasi atau drift antarpembacaan dapat menggagalkan penurunan derau sebesar 1/√N?</p>
 <h4>Batas Cakupan</h4><p>Membahas fisika pembacaan CCD dan kalibrasi dasar, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi bahasan derau baca dan correlated double sampling, serta membantu menafsirkan batas deteksi fotometri digital pada sinyal lemah.</p>
-<p><strong>Sumber:</strong> James R. Janesick, Scientific Charge-Coupled Devices (2001), Bab 6, §§6.3, 6.5, 6.7; Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 3, §3.5, dan Bab 4, §4.3.</p>
+<p><strong>Sumber:</strong> James R. Janesick, Scientific Charge-Coupled Devices (2001), Bab 6, §6.7; Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 3, §3.5.</p>
 </details>
 <details>
 <summary><h3>E. Rezim Sky-Background Limited dan Syarat Eksposur Optimal</h3></summary>
@@ -482,7 +482,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan &sigma;<sub>read</sub> = 5 e<sup>−</sup> RMS/piksel dan b<sub>sky</sub> = 2,5 e<sup>−</sup> s<sup>−1</sup> piksel<sup>−1</sup>, ambang langit 10(5)<sup>2</sup> = 250 e<sup>−</sup>/piksel dan t<sub>min</sub> = 250/2,5 = 100 s. Pada 100 s, varians sky 250 (e<sup>−</sup>)<sup>2</sup>, sepuluh kali varians baca 25 (e<sup>−</sup>)<sup>2</sup>. Latihan meniru: Untuk &sigma;<sub>read</sub> = 4 e<sup>−</sup> RMS dan b<sub>sky</sub> = 1,6 e<sup>−</sup> s<sup>−1</sup> piksel<sup>−1</sup>, hitung t<sub>min</sub>. Latihan mengubah: Bagaimana t<sub>min</sub> berubah jika laju latar langit menjadi dua kali lipat, dengan derau baca tetap?</p>
 <h4>Batas Cakupan</h4><p>Mencakup statistik derau detektor, kalibrasi, fotometri digital; mengecualikan optika dan pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Menggabungkan varians foton dan baca untuk menentukan eksposur sebelum fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.3, §6.5, §6.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.5, dan Bab 4, §4.3.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 6, §6.3; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.3.</p>
 </details>
 </details>
 <details>
@@ -499,7 +499,7 @@
 <h4>Contoh &amp; latihan</h4><p>Arus 4 e⁻/piksel/s pada 0 °C, dengan penggandaan tiap 6 °C, diperkirakan menjadi 16 e⁻/piksel/s pada 12 °C: 2^(12/6) = 4. Hasil empiris dapat menyimpang. Latihan meniru: Arus 3 e⁻/piksel/s pada 5 °C, mengganda tiap 5 °C. Perkirakan pada 15 °C. Latihan mengubah: Mengapa aturan penggandaan tidak sama untuk semua sensor dan suhu?</p>
 <h4>Batas Cakupan</h4><p>Cakupan: fisika sensor, arus gelap, kalibrasi; bukan optika, spektroskopi, stacking, atau pemrosesan.</p>
 <h4>Keterkaitan</h4><p>Membantu memilih suhu operasi serta memahami sinyal gelap dalam kalibrasi dan fotometri.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>B. Teknologi Multi-Pinned Phase (MPP) untuk Menekan Arus Gelap Permukaan</h3></summary>
@@ -512,7 +512,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: pada suhu dan kondisi baca sama, laju turun dari 0,20 menjadi 0,01 e⁻ piksel⁻¹ s⁻¹. Penurunan relatif (0,20 − 0,01)/0,20 = 0,95, atau 95%; nilai ini bukan universal. Latihan meniru: laju turun dari 0,30 menjadi 0,06 e⁻ piksel⁻¹ s⁻¹. Hitung penurunan relatif. Latihan mengubah: mengapa MPP tak menjamin hilangnya arus gelap bulk atau cacat piksel?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika CCD/CMOS dan pengukuran arus gelap.</p>
 <h4>Keterkaitan</h4><p>MPP menekan arus gelap permukaan; pendinginan menekan pembangkitan termal.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>C. Pendingin Termoelektrik (TEC/Peltier) Satu-Tahap dan Dua-Tahap</h3></summary>
@@ -525,7 +525,7 @@
 <h4>Contoh &amp; latihan</h4><p>Ambien 20 °C, target −20 °C: pendinginan = 20 − (−20) = 40 °C, dalam sasaran 35–45 °C. Hasil bergantung pada kurva modul dan pembuangan panas; PID menjaga target, bukan menjamin kapasitas TEC. Latihan meniru: ambien 25 °C, target sensor −15 °C; hitung pendinginan terhadap ambien. Latihan mengubah: jelaskan mengapa dua-tahap tidak otomatis lebih baik daripada satu-tahap untuk kamera berbeban panas kecil.</p>
 <h4>Batas Cakupan</h4><p>Mencakup pendinginan sensor CCD/CMOS, kestabilan suhu, dan arus gelap; mengecualikan optika.</p>
 <h4>Keterkaitan</h4><p>Suhu stabil mendukung pengukuran arus gelap dan kalibrasi dasar sebelum fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4.</p>
 </details>
 <details>
 <summary><h3>D. Pendinginan Kriogenik (Nitrogen Cair &amp; Stirling) untuk Observatorium</h3></summary>
@@ -538,20 +538,20 @@
 <h4>Contoh &amp; latihan</h4><p>Pada 160 K, misalkan i<sub>d</sub> = 0,8 e−/piksel/jam. Untuk paparan 600 s = 1/6 jam, D = 0,8 × 1/6 ≈ 0,13 e−/piksel. Laju di bawah 1 e−/piksel/jam tidak menjamin hasil serupa pada semua sensor. Latihan meniru: Jika i<sub>d</sub> = 0,6 e−/piksel/jam, hitung D untuk paparan 900 s. Latihan mengubah: Mengapa suhu reservoir nitrogen cair tidak otomatis menjadi suhu sensor? Sebutkan satu risiko operasional pendingin Stirling.</p>
 <h4>Batas Cakupan</h4><p>Mencakup sensor, arus gelap, kendali suhu, dan kalibrasi; tidak mencakup optika atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Pendinginan mengurangi sinyal termal dan mendukung kalibrasi citra serta fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4.</p>
 </details>
 <details>
 <summary><h3>E. Hot Pixels, Warm Pixels, dan Pengendalian Embun pada Jendela Sensor</h3></summary>
-<p><strong>Catatan:</strong> Arus gelap menambah sinyal tanpa cahaya; embun mengurangi transmisi, diatasi kendali termal.</p>
+<p><strong>Catatan:</strong> Pendinginan menekan populasi hot/warm pixels, sementara kendali embun menjaga transmisi jendela optik sensor.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencegah embun dan memetakan piksel berarus gelap tinggi melalui bingkai gelap.</p>
-<h4>Poin bahasan</h4><p>Pemanas menjaga jendela sedikit di atas titik embun tanpa memanaskan sensor berlebihan. Purge argon kering mengurangi uap air. Peta menandai piksel hangat dan panas, yang memiliki sinyal gelap tinggi, untuk koreksi.</p>
-<h4>Definisi &amp; notasi</h4><p>I<sub>d</sub> ialah laju arus gelap per piksel (e⁻/s); t waktu paparan (s); D = I<sub>d</sub>t muatan gelap terkumpul (e⁻). Piksel hangat atau panas menyimpang tinggi dari populasi pada suhu operasi; batas ditentukan dari data kamera, bukan nilai universal.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Ambil bingkai gelap tanpa cahaya dengan suhu, waktu paparan, penguatan, dan konfigurasi baca sama; bagi sinyal terkalibrasi tiap piksel dengan t. 2) Gunakan acuan populasi, misalnya median dan sebaran; tandai piksel yang konsisten jauh di atasnya, lalu simpan koordinat dalam peta piksel buruk. 3) Atur pemanas sedikit di atas titik embun dan pantau suhu. Purge argon kering melalui jalur rancangan kamera dengan tekanan dan aliran terkendali.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada paparan 300 s, piksel biasa (0,2 e⁻/s) mengumpulkan 60 e⁻, sedangkan piksel panas (5 e⁻/s) mengumpulkan 1.500 e⁻; kelebihannya 1.440 e⁻ sebelum koreksi bingkai gelap. Latihan meniru: Piksel berlaju gelap 1,5 e⁻/s. Berapa muatan setelah paparan 240 s? Latihan mengubah: Mengapa menaikkan daya pemanas tanpa memantau suhu dapat merugikan kestabilan pengukuran?</p>
-<h4>Batas Cakupan</h4><p>Mencakup sensor CCD/CMOS, kendali embun, dan pemetaan; bukan optika atau pemrosesan lanjut.</p>
-<h4>Keterkaitan</h4><p>Peta piksel melengkapi kalibrasi arus gelap; kendali embun menjaga mutu sinyal fotometri.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<h4>Tujuan</h4><p>Mengendalikan kondensasi jendela optik dan memahami pengaruh suhu terhadap populasi piksel hangat dan panas.</p>
+<h4>Poin bahasan</h4><p>Penurunan suhu menekan laju pembangkitan termal piksel hangat dan panas. Namun, jendela ruang sensor yang lebih dingin dari titik embun udara sekitar akan berembun. Pemanas jendela dan pengisian gas kering (argon/nitrogen) mencegah kondensasi tanpa memanaskan chip berlebihan.</p>
+<h4>Definisi &amp; notasi</h4><p>T<sub>d</sub>: titik embun udara sekitar (°C); T<sub>j</sub>: suhu jendela optik (°C); RH: kelembapan relatif (%); ΔT<sub>m</sub> = T<sub>j</sub> − T<sub>d</sub>: margin antiembun (°C). Piksel hangat/panas memiliki energi aktivasi cacat lebih rendah dari piksel normal.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung titik embun sekitar T<sub>d</sub> ≈ T<sub>amb</sub> − (100 − RH)/5 untuk perkiraan cepat (RH &gt; 50% memakai rumus Magnus). 2) Atur daya pemanas jendela agar T<sub>j</sub> ≥ T<sub>d</sub> + 3 °C tanpa menaikkan beban termal TEC. 3) Lakukan purge argon kering pada ruang kedap sensor sebelum pendinginan dan pantau penurunan laju piksel panas terhadap suhu.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada suhu ruang T<sub>amb</sub> = 20 °C dan RH = 70%, perkiraan T<sub>d</sub> ≈ 20 − (100 − 70)/5 = 14 °C, sehingga pemanas harus menjaga jendela di atas 17 °C. Jika suhu chip turun 14 °C, arus gelap piksel panas ikut turun drastis (sekitar faktor 4–8). Latihan meniru: Hitung perkiraan T<sub>d</sub> dan batas minimum T<sub>j</sub> bila T<sub>amb</sub> = 24 °C dan RH = 65%. Latihan mengubah: Mengapa pemanas jendela yang terlalu panas dapat menaikkan populasi piksel hangat pada sensor?</p>
+<h4>Batas Cakupan</h4><p>Mencakup kendali kondensasi jendela dan efek suhu pada hot/warm pixels; prosedur pemetaan masker piksel cacat dibahas di Bab 16A.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pendinginan TEC dan kriogenik sebelum pembuatan peta piksel cacat pada Bab 16.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4.</p>
 </details>
 </details>
 <details>
@@ -568,7 +568,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk g = 2 e⁻/DN, σᵣ = 4 e⁻, f = 0,01, dan S = 1.000 DN, σ² ≈ (4/2)² + 1.000/2 + (0,01 × 1.000)² = 4 + 500 + 100 = 604 DN², sehingga σ ≈ 24,6 DN. Shot-noise dominan, dengan kontribusi FPN nyata. Latihan meniru: Dengan g = 1,5 e⁻/DN, σᵣ = 3 e⁻, f = 0,02, dan S = 500 DN, hitung σ. Latihan mengubah: Jika kemiringan plot σ terhadap S berubah dari 1/2 menjadi 1 pada sinyal tinggi, komponen apa yang mulai dominan?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika derau CCD/CMOS dan kalibrasi dasar, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>PTC mendasari pengukuran gain dan derau detektor sebelum fotometri digital.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.1; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
 </details>
 <details>
 <summary><h3>B. Penentuan Gain Sistem g dari Sepasang Frame Datar (Metode Janesick)</h3></summary>
@@ -581,7 +581,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika S_1 = 12.000 ADU, S_2 = 12.000 ADU, σ_diff² = 8.000 ADU², maka g = (12.000 + 12.000) / 8.000 = 3 elektron/ADU. Cek: ragam derau foton selisih = 2S/g = 24.000/3 = 8.000 ADU². Latihan meniru: Untuk S_1 = 9.000 ADU, S_2 = 9.200 ADU, dan σ_diff² = 6.067 ADU², hitung g dalam elektron/ADU. Latihan mengubah: Mengapa ragam satu frame, bukan ragam selisih dua frame, dapat memasukkan pola tetap ke estimasi gain?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika detektor CCD/CMOS, kalibrasi dasar, dan fotometri digital; tidak mencakup optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Gain menghubungkan sinyal digital dengan jumlah elektron dan mendasari interpretasi derau serta kurva transfer foton.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, 2001, Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 3, §3.8.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, 2001, Bab 2, §2.2.3; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 3, §3.8.</p>
 </details>
 <details>
 <summary><h3>C. Mengukur Read Noise, Full Well, dan Dynamic Range dari Grafik PTC</h3></summary>
@@ -590,8 +590,8 @@
 <h4>Tujuan</h4><p>Menaksir read noise, full well, dynamic range, linearitas, dan saturasi.</p>
 <h4>Poin bahasan</h4><p>Titik potong sinyal rendah menaksir noise baca; kemiringan shot-noise menentukan gain; kurva jatuh menandai saturasi dan taksiran full well. Dynamic range membandingkan sinyal maksimum dengan noise minimum.</p>
 <h4>Definisi &amp; notasi</h4><p>μ: sinyal rata-rata (ADU atau e⁻); V: varians antarpiksel (ADU² atau e⁻²); g: gain (e⁻/ADU); σᵣ: read noise (e⁻ RMS); QFW: kapasitas full well (e⁻); DR: rasio sinyal maksimum terhadap noise baca. Pada grafik log-log, shot-noise ideal berslope satu bila sumbu memakai μ dan V.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Gunakan pasangan flat terkoreksi bias pada beberapa paparan. Hitung μ dan varians selisih citra dibagi dua untuk memperoleh noise acak tanpa pola tetap. 2) Di wilayah linear, V dalam ADU² dan μ dalam ADU memberi m=ΔV/Δμ=1/g. Ekstrapolasi ke sinyal nol: V₀ memberi σᵣ= g√V₀ e⁻; jika PTC dalam e⁻, σᵣ=√V₀. 3) Awal penyimpangan dan penurunan menaksir QFW dari sinyal maksimum sebelum jatuh (e⁻). Hitung DR=QFW/σᵣ; laporkan log₂(DR) stop atau 20 log₁₀(DR) dB, metode, dan kondisi sensor.</p>
-<h4>Contoh &amp; latihan</h4><p>Misal m=2 ADU dan V₀=4 ADU²: g=0,5 e⁻/ADU, σᵣ=0,5×√4=1 e⁻ RMS. Jika kurva jatuh pada μ=60.000 ADU, QFW≈30.000 e⁻; DR≈30.000:1 atau 14,9 stop. Taksiran bergantung pada kriteria saturasi. Latihan meniru: Jika m=4 ADU, V₀=9 ADU², dan μ jatuh pada 20.000 ADU, hitung g, σᵣ, QFW, dan DR. Latihan mengubah: Jelaskan mengapa titik jatuh PTC belum tentu sama dengan batas digital maksimum ADC.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Gunakan pasangan flat terkoreksi bias pada beberapa paparan. Hitung μ dan varians selisih citra dibagi dua untuk memperoleh noise acak tanpa pola tetap. 2) Di wilayah linear, V dalam ADU² dan μ dalam ADU memberi kemiringan m=ΔV/Δμ=1/g bersatuan ADU/e⁻. Ekstrapolasi ke sinyal nol: V₀ memberi σᵣ= g√V₀ e⁻; jika PTC dalam e⁻, σᵣ=√V₀. 3) Awal penyimpangan dan penurunan menaksir QFW dari sinyal maksimum sebelum jatuh (e⁻). Hitung DR=QFW/σᵣ; laporkan log₂(DR) stop atau 20 log₁₀(DR) dB, metode, dan kondisi sensor.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal m=2 ADU/e⁻ dan V₀=4 ADU²: g=0,5 e⁻/ADU, σᵣ=0,5×√4=1 e⁻ RMS. Jika kurva jatuh pada μ=60.000 ADU, QFW≈30.000 e⁻; DR≈30.000:1 atau 14,9 stop. Taksiran bergantung pada kriteria saturasi. Latihan meniru: Jika m=4 ADU/e⁻, V₀=9 ADU², dan μ jatuh pada 20.000 ADU, hitung g, σᵣ, QFW, dan DR. Latihan mengubah: Jelaskan mengapa titik jatuh PTC belum tentu sama dengan batas digital maksimum ADC.</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika CCD/CMOS, kalibrasi, dan fotometri digital; tidak membahas optika, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi kalibrasi bias dan flat untuk menilai batas sinyal fotometri digital.</p>
 <p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
@@ -607,7 +607,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada suhu tetap, citra gelap 100 s dan 400 s berbeda 60 ADU/piksel setelah koreksi bias. Dengan g=2 e−/ADU, I<sub>d</sub>=2×60/(400−100)=0,40 e−/piksel/s. Satuan: elektron per piksel per sekon. Latihan meniru: Selisih sinyal 45 ADU pada 50 s dan 200 s, dengan g=1,5 e−/ADU; hitung I<sub>d</sub>. Latihan mengubah: Mengapa suhu sensor harus stabil dan citra terlindung dari cahaya saat mengukur dark current?</p>
 <h4>Batas Cakupan</h4><p>Terbatas pada fisika CCD/CMOS dan kalibrasi dasar, tanpa optika atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi kurva transfer foton, mengkarakterisasi derau termal, menilai dampaknya pada fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.5; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.6.</p>
 </details>
 <details>
 <summary><h3>E. Pengujian Linearitas Respons Sensor dan Rasio Penyimpangan Maksimum</h3></summary>
@@ -620,7 +620,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika FWC=20.000 e⁻, rentang uji 1.000–19.000 e⁻. Untuk ŷ=2x DN dan x=10.000 e⁻, respons 20.020 DN memberi deviasi 100×20/20.000=0,10%. Jika titik lain lebih kecil, Dmaks=0,10%. Latihan meniru: Pada ŷ=1,8x DN dan x=8.000 e⁻, respons 14.500 DN; hitung deviasinya. Latihan mengubah: Jelaskan pengaruh rentang fit pada Dmaks dan alasan titik di luar 5%–95% FWC tidak dipakai.</p>
 <h4>Batas Cakupan</h4><p>Mencakup respons dan kalibrasi dasar CCD/CMOS; mengecualikan optika, spektroskopi, stacking, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi kurva transfer foton, membatasi linearitas konversi sinyal menjadi fluks fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, SPIE Press, 2001, Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, 2006, Bab 3, §3.8.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, SPIE Press, 2001, Bab 2, §2.2.6; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, 2006, Bab 3, §3.3.</p>
 </details>
 <details>
 <summary><h3>F. Pengukuran Photo-Response Non-Uniformity (PRNU) dan Bias Structure</h3></summary>
@@ -633,7 +633,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan S=20.000 e⁻, σ<sub>r</sub>=3 e⁻, dan simpangan spasial 1,20%, v<sub>ukur</sub>=0,000144. Koreksi: v<sub>acak</sub>=(20.000+9)/(2×20.000²)=0,00002501; PRNU=100√(0,00011899)=1,09% (pembulatan). Latihan meniru: S=10.000 e⁻, σ<sub>r</sub>=4 e⁻, simpangan spasial rerata dua flat 0,90%. Hitung PRNU. Latihan mengubah: Mengapa pola peta bias gelap tidak boleh langsung dianggap PRNU?</p>
 <h4>Batas Cakupan</h4><p>Fisika dan kalibrasi dasar CCD/CMOS; tanpa optika, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi kurva transfer foton melalui karakterisasi respons piksel dan derau baca.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 2, §2.2.4; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 3, §3.8.</p>
 </details>
 </details>
 <details>
@@ -650,7 +650,7 @@
 <h4>Contoh &amp; latihan</h4><p>Median overscan 1002 ADU dan piksel citra 1018 ADU menghasilkan 1018−1002=16 ADU. Dengan bias residual 3 ADU, hasilnya 16−3=13 ADU; ini pengurangan offset, bukan konversi elektron. Latihan meniru: piksel 1240 ADU, median overscan 1015 ADU, bias residual 7 ADU. Hitung nilai terkoreksi. Latihan mengubah: mengapa satu median global dapat meninggalkan garis baris jika offset berubah sepanjang citra?</p>
 <h4>Batas Cakupan</h4><p>Mencakup koreksi bias CCD/CMOS, bukan optika, spektroskopi, stacking, atau pemrosesan lanjutan.</p>
 <h4>Keterkaitan</h4><p>Master bias memisahkan offset elektronik dari sinyal gelap serta variasi respons piksel.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1–4.2; Richard Berry dan James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 6–7.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Richard Berry dan James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 6.</p>
 </details>
 <details>
 <summary><h3>B. Frame Dark dan Penskalaan Waktu (Dark Scaling) pada CCD vs CMOS</h3></summary>
@@ -663,7 +663,7 @@
 <h4>Contoh &amp; latihan</h4><p>CCD stabil memiliki laju dark 0,04 e⁻/piksel/s dan bias 100 ADU (anggap konversi 1 e⁻/ADU). Pada 300 s, D=100+0,04×300=112 ADU; komponen gelap 12 ADU. Pada 600 s, model memprediksi 100+24=124 ADU. Mengalikan seluruh nilai 112 dengan dua keliru karena bias ikut diskalakan. Latihan meniru: Jika B=80 ADU, d=0,03 ADU/s, dan t=200 s, hitung dark bersih serta prediksi untuk 500 s. Latihan mengubah: Jelaskan mengapa glow dekat penguat baca yang tumbuh tidak linear meninggalkan residual saat diskalakan dengan satu faktor.</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika sensor serta kalibrasi bias-dark dasar, tanpa pemrosesan lanjutan.</p>
 <h4>Keterkaitan</h4><p>Dark melengkapi bias dan flat-field untuk kalibrasi fotometri digital, bukan uji linearitas.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1–4.2; Richard Berry &amp; James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 6–7.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Richard Berry &amp; James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 6.</p>
 </details>
 <details>
 <summary><h3>C. Frame Flat-Field untuk Koreksi PRNU dan Vinyet Optik</h3></summary>
@@ -676,7 +676,7 @@
 <h4>Contoh &amp; latihan</h4><p>Detektor ber-FWC 20.000 e⁻/piksel: flat 10.000 e⁻ = 50% FWC. Jika median flat 10.000 e⁻ dan satu piksel 8.000 e⁻, f<sub>i</sub> = 0,8. Sinyal sains terkoreksi bias-dark 1.200 e⁻ menjadi 1.200/0,8 = 1.500 e⁻. Ini koreksi respons relatif, bukan penambahan foton terukur. Latihan meniru: Median flat 12.000 e⁻; piksel mencatat 9.600 e⁻ dan sinyal sains 720 e⁻. Hitung f<sub>i</sub> dan C<sub>i</sub>. Latihan mengubah: Mengapa flat jenuh atau di luar rentang linear menghasilkan koreksi keliru?</p>
 <h4>Batas Cakupan</h4><p>Mencakup kalibrasi CCD/CMOS dan fotometri digital; mengecualikan optika, rig, spektroskopi, stacking.</p>
 <h4>Keterkaitan</h4><p>Melengkapi koreksi bias-dark sebelum fotometri; tidak menggantikan pemeriksaan linearitas dan kualitas data.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §§4.1–4.2; Richard Berry &amp; James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 6–7.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.2; Richard Berry &amp; James Burnell, <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2 (2005), Bab 7.</p>
 </details>
 <details>
 <summary><h3>D. Persamaan Kalibrasi Piksel Tunggal dan Propagasi Derau Kalibrasi</h3></summary>
@@ -689,7 +689,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk I_raw = 1200 ADU, B = 100 ADU, D = 20 ADU, dan F_norm = 1,08, diperoleh S = 1080 ADU dan I_cal = 1080/1,08 = 1000 ADU. Dengan σ_raw = 10 ADU, σ_B = 2 ADU, σ_D = 3 ADU, serta σ_F = 0,01, varians hasil = 113/1,08² + 1080²(0,01²)/1,08⁴ ≈ 182,6 ADU², sehingga σ_cal ≈ 13,5 ADU. Latihan meniru: Hitung I_cal untuk I_raw = 950 ADU, B = 80 ADU, D = 10 ADU, dan F_norm = 0,95. Latihan mengubah: Jelaskan pengaruh jumlah frame independen pada kontribusi derau bias terhadap varians hasil.</p>
 <h4>Batas Cakupan</h4><p>Kalibrasi dasar CCD/CMOS dan fotometri digital; mengecualikan optika, spektroskopi, stacking, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Memanfaatkan master bias, dark, flat sebelumnya; mendasari penilaian ketidakpastian fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4, §4.1–4.2; Richard Berry &amp; James Burnell (2005), <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2, Bab 6–7.</p>
+<p><strong>Sumber:</strong> Steve B. Howell (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4, §4.2; Richard Berry &amp; James Burnell (2005), <em>The Handbook of Astronomical Image Processing</em>, edisi ke-2, Bab 7.</p>
 </details>
 <details>
 <summary><h3>E. Flat-Field Langit Senja (Twilight), Kubah (Dome), dan Superflat</h3></summary>
@@ -719,7 +719,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh ilustratif, 1024 × 1024 piksel tanpa overhead: 50 kHz memberi waktu baca ≈ 1.048.576/50.000 = 20,97 s; 1 MHz ≈ 1,05 s. Jika RN terukur masing-masing 3 dan 8 e<sup>−</sup>, untuk sinyal 100 e<sup>−</sup>, SNR ideal berubah dari 100/√109 = 9,58 menjadi 100/√164 = 7,81. RN ini contoh hasil karakterisasi, bukan hukum umum. Latihan meniru: hitung waktu baca ideal 2048 × 2048 piksel pada 400 kHz. Latihan mengubah: jelaskan kapan mode MHz dipilih meski RN meningkat, dengan mempertimbangkan waktu dan sinyal.</p>
 <h4>Batas Cakupan</h4><p>Membahas pembacaan CCD/CMOS dan kalibrasi bias; mengecualikan optika, spektroskopi, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Dasar memilih laju baca sebelum membahas frame rate, ROI, dan mode cepat.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4–7.5, dan Bab 8; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.14–1.1.15.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.14.</p>
 </details>
 <details>
 <summary><h3>B. Region of Interest (ROI / Subarray) dan Peningkatan Frame Rate</h3></summary>
@@ -732,7 +732,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada 1,00 × 10<sup>6</sup> piksel s<sup>−1</sup>, tanpa overhead dan dengan paparan sangat singkat, ROI 256 × 256 (65.536 piksel) memberi t<sub>read</sub> ≈ 0,0655 s dan f ≈ 15,3 frame s<sup>−1</sup>. ROI 64 × 64 (4.096 piksel) memberi t<sub>read</sub> ≈ 0,00410 s dan batas ideal ≈ 244 frame s<sup>−1</sup>; kamera nyata bisa lebih lambat akibat batas clock, transfer, atau overhead. Latihan meniru: R<sub>pix</sub> = 2,00 × 10<sup>6</sup> piksel s<sup>−1</sup>, ROI 128 × 128. Hitung t<sub>read</sub> ideal dan frame rate untuk t<sub>exp</sub> = 0,010 s tanpa overhead. Latihan mengubah: Jika ROI dipersempit, bagaimana memastikan sumber dan latar fotometri tetap tercakup?</p>
 <h4>Batas Cakupan</h4><p>Mencakup baca CCD/CMOS dan fotometri dasar; mengecualikan optika, spektroskopi, stacking, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>ROI mengaitkan waktu baca, frame rate, area ukur, dan kalibrasi detektor.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4–7.5, dan Bab 8; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.14–1.1.15.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.15.</p>
 </details>
 <details>
 <summary><h3>C. Antarmuka Transfer Data (USB3, CameraLink, CoaXPress) dan Buffer DDR</h3></summary>
@@ -745,7 +745,7 @@
 <h4>Contoh &amp; latihan</h4><p>Sensor 2048 × 2048 piksel, 12 bit/piksel, 30 fps: D = 50.331.648 bit/frame; R = 1.509.949.440 bit/s = 188,74 MB/s (tanpa overhead). Buffer 512 MiB menampung sekitar 2,84 s saat keluaran berhenti. Hindari drop dengan jalur yang mengimbangi laju rata-rata dan buffer untuk jeda singkat. Penyimpanan 16 bit/piksel menaikkan laju menjadi sekitar 251,66 MB/s. Latihan meniru: Hitung laju mentah kamera 1920 × 1080, 10 bit/piksel, 25 fps dalam MB/s. Latihan mengubah: Jelaskan dampak ROI setengah lebar dan setengah tinggi pada laju data jika fps tetap.</p>
 <h4>Batas Cakupan</h4><p>Mencakup pembacaan sensor, transfer, buffer, kalibrasi, dan fotometri; mengecualikan optika, spektroskopi, stacking, serta pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan piksel dan frame rate dengan keutuhan citra, kalibrasi, dan fotometri.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4–7.5, dan Bab 8; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.14–1.1.15.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.5; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.15.</p>
 </details>
 <details>
 <summary><h3>D. Electron-Multiplying CCD (EMCCD) dan Faktor Derau Berlebih (Excess Noise)</h3></summary>
@@ -758,7 +758,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk N = 100 e−, σ_R = 20 e−, M = 100, diperoleh σ_R,ef = 0,2 e− dan F² ≈ 2. SNR ≈ 100/√(200 + 0,04) ≈ 7,07. Batas Poisson ideal tanpa derau perkalian ialah 100/√100 = 10. Gain mengatasi derau baca, bukan penalti penguatan acak. Latihan meniru: N = 400 e−, σ_R = 30 e−, M = 150. Hitung σ_R,ef dan SNR dengan F² = 2. Latihan mengubah: Mengapa kenaikan M tidak terus meningkatkan SNR saat derau baca efektif jauh di bawah derau perkalian?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika pembacaan CCD dan derau, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi bahasan frame rate dan mode baca cepat dengan kompromi kecepatan, derau baca, dan derau penguatan.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7 §§7.4–7.5 dan Bab 8; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1 §§1.1.14–1.1.15.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.5; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.14.</p>
 </details>
 <details>
 <summary><h3>E. sCMOS Berkecepatan Tinggi untuk Okultasi Bintang dan Lucky Imaging</h3></summary>
@@ -771,7 +771,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada t = 0,020 s (50 Hz), apertur satu piksel menerima S = 25 e⁻, B = 0, dan Rₙ = 1,2 e⁻. V = 25 + 1,2² = 26,44 e⁻² dan S/√V ≈ 4,86 per bingkai. Ini anggaran derau, bukan jaminan kinerja kamera. Latihan meniru: Hitung V dan rasio sinyal terhadap derau untuk S = 16 e⁻, B = 2 e⁻, nₚ = 4, dan Rₙ = 1,5 e⁻. Latihan mengubah: Jelaskan pertukaran ROI lebih kecil, laju baca, dan peluang merekam bintang pembanding.</p>
 <h4>Batas Cakupan</h4><p>Mencakup detektor CCD/CMOS, kalibrasi, dan fotometri; mengecualikan optika, spektroskopi, serta pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Laju baca dan ROI meneruskan mode cepat, mendukung pencatatan deret fotometri konsisten.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7 §§7.4–7.5 dan Bab 8; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1 §§1.1.14–1.1.15.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 8, §8.3; C. R. Kitchin, <em>Astrophysical Techniques</em>, edisi ke-7 (2020), Bab 1, §1.1.15.</p>
 </details>
 </details>
 <details>
@@ -788,7 +788,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk d = 9 μm dan f = 1500 mm, s = 206,265 × 9/1500 = 1,23759 arcsec/piksel, atau sekitar 1,24 arcsec/piksel. Satu piksel mencakup sekitar 1,24 detik busur. Latihan meniru: Hitung skala untuk piksel 6,5 μm dan panjang fokus 1000 mm dalam arcsec/piksel. Latihan mengubah: Tanpa menghitung, jelaskan perubahan skala arcsec/piksel jika ukuran piksel tetap dan panjang fokus menjadi dua kali semula.</p>
 <h4>Batas Cakupan</h4><p>Membahas perhitungan skala pada detektor CCD/CMOS, bukan rancangan optika teleskop, pengambilan citra, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Skala piksel menghubungkan koordinat piksel hasil kalibrasi dan fotometri digital dengan sudut langit.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.1.</p>
 </details>
 <details>
 <summary><h3>B. Teorema Nyquist dan Pencuplikan Kritis PSF (2–3 Piksel per FWHM)</h3></summary>
@@ -801,7 +801,7 @@
 <h4>Contoh &amp; latihan</h4><p>FWHM bintang 1,0 detik busur dan skala 0,4 detik busur/piksel memberi q = 1,0/0,4 = 2,5 piksel per FWHM, sesuai sasaran. Skala 0,25 memberi q = 4; pencuplikan rapat tidak otomatis meningkatkan SNR. Latihan meniru: FWHM = 1,8 detik busur dan s = 0,6 detik busur/piksel; hitung q dan nilai kesesuaiannya. Latihan mengubah: Mengapa memperkecil s mengurangi risiko aliasing, tetapi tidak selalu memperbaiki SNR fotometri?</p>
 <h4>Batas Cakupan</h4><p>Membahas pencuplikan, respons piksel, derau, dan fotometri digital CCD/CMOS.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan karakteristik piksel dan derau detektor dengan pengukuran fluks bintang.</p>
-<p><strong>Sumber:</strong> Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4, §4.4; Janesick, James R. (2001), <em>Scientific Charge-Coupled Devices</em>, Bab 4, §4.4.</p>
+<p><strong>Sumber:</strong> Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4, §4.4; Janesick, James R. (2001), <em>Scientific Charge-Coupled Devices</em>, Bab 4, §4.3.</p>
 </details>
 <details>
 <summary><h3>C. Dampak Undersampling dan Oversampling terhadap Sentroid dan Fotometri</h3></summary>
@@ -814,7 +814,7 @@
 <h4>Contoh &amp; latihan</h4><p>FWHM citra 2,4 detik busur dan p = 1,0 detik busur/piksel memberi FWHM_pix = 2,4. Untuk apertur 25 piksel dan σ_R = 5 elektron/piksel, derau baca total = √25 × 5 = 25 elektron, belum termasuk derau foton dan latar. Latihan meniru: Hitung FWHM dalam piksel untuk FWHM citra 3,0 detik busur pada p = 1,5 detik busur/piksel. Latihan mengubah: Mengapa piksel lebih kecil memperbaiki representasi profil, tetapi menaikkan derau baca bila apertur fisik mencakup area sama?</p>
 <h4>Batas Cakupan</h4><p>Mencakup sampling, sentroid, fotometri CCD/CMOS; mengecualikan optika, spektroskopi, dan pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Mengaitkan skala piksel dan PSF dengan ketidakpastian sentroid serta fluks fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, Scientific Charge-Coupled Devices (2001), Bab 4, §4.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, Scientific Charge-Coupled Devices (2001), Bab 4, §4.3.</p>
 </details>
 <details>
 <summary><h3>D. Difusi Muatan (Charge Diffusion) dan MTF Intrinsik Piksel</h3></summary>
@@ -824,7 +824,7 @@
 <h4>Poin bahasan</h4><p>Fotoelektron terbentuk pada kedalaman berbeda, lalu berdifusi ke daerah pengumpulan. Sebarannya didekati PSF Gaussian; integrasi pada bukaan piksel persegi menghasilkan respons sinc. Keduanya menurunkan MTF sebelum pencuplikan.</p>
 <h4>Definisi &amp; notasi</h4><p>PSF adalah respons terhadap sumber titik; MTF ialah besar transformasi Fourier PSF, dinormalisasi pada frekuensi nol. p: pitch piksel (µm); f: frekuensi spasial (siklus/µm); σ: lebar baku difusi Gaussian (µm). Piksel persegi dengan fill factor penuh memiliki MTF bukaan satu dimensi berbentuk sinc.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Difusi isotropik dimodelkan sebagai PSF Gaussian, dengan MTF exp(−2π²σ²f²). σ bergantung pada bahan, kedalaman serapan, dan medan listrik. 2) Untuk lebar piksel p, MTF bukaan satu dimensi ialah |sin(πfp)/(πfp)|; pada f=0 nilainya 1. 3) Dengan respons linear dan efek terpisah, MTF intrinsik prapencuplikan adalah hasil kali MTF difusi dan bukaan. Evaluasi hingga Nyquist, fN=1/(2p); ini bukan MTF sistem optik.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk p=6 µm dan σ=2 µm pada Nyquist, fN=1/12 siklus/µm. MTF piksel=2/π≈0,637; MTF difusi=exp(−π²/18)≈0,577; hasil kali≈0,367. Jadi, kontras sinusoidal tersisa sekitar 36,7% dari frekuensi nol. Latihan meniru: Hitung MTF gabungan pada Nyquist untuk p=8 µm dan σ=1,5 µm. Latihan mengubah: Jelaskan perubahan MTF Nyquist bila σ membesar dan p tetap.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk p=6 µm dan σ=2 µm pada Nyquist, fN=1/12 siklus/µm. MTF piksel=2/π≈0,637; MTF difusi=exp(−π²/18)≈0,578; hasil kali≈0,368. Jadi, kontras sinusoidal tersisa sekitar 36,8% dari frekuensi nol. Latihan meniru: Hitung MTF gabungan pada Nyquist untuk p=8 µm dan σ=1,5 µm. Latihan mengubah: Jelaskan perubahan MTF Nyquist bila σ membesar dan p tetap.</p>
 <h4>Batas Cakupan</h4><p>Membahas difusi muatan dan respons piksel CCD/CMOS, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi konsep pitch, pencuplikan, dan PSF dengan menjelaskan batas resolusi detektor sebelum analisis fotometri digital.</p>
 <p><strong>Sumber:</strong> Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, Scientific Charge-Coupled Devices (2001), Bab 4, §4.4.</p>
@@ -840,7 +840,7 @@
 <h4>Contoh &amp; latihan</h4><p>Nebula: I=10 e⁻ s⁻¹ detik busur⁻², t=100 s; latar dan derau baca diabaikan. Pada α=0,5 detik busur/piksel, S=10·100·0,25=250 e⁻ dan SNR=√250≈15,8. Pada α=1,0, S=1.000 e⁻ dan SNR=√1.000≈31,6: sinyal empat kali, SNR dua kali. Ini SNR per piksel, bukan jaminan SNR total lebih baik. Latihan meniru: Hitung sinyal dan SNR sumber luas untuk I=6 e⁻ s⁻¹ detik busur⁻², t=50 s, α=0,8 detik busur/piksel; abaikan derau lain. Latihan mengubah: Jika ukuran piksel dilipatgandakan, jelaskan perubahan fluks nebula per piksel dan ketergantungan sinyal bintang per piksel pada PSF.</p>
 <h4>Batas Cakupan</h4><p>Mencakup CCD/CMOS, kalibrasi dasar, dan fotometri digital; mengabaikan optik lanjutan.</p>
 <h4>Keterkaitan</h4><p>Mengaitkan skala piksel, PSF, derau, dan fotometri per piksel.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.4; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.3; James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 4, §4.4.</p>
 </details>
 </details>
 <details>
@@ -857,7 +857,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika m = 1.000 e⁻/s dan b = 20 e⁻ setelah koreksi bias, pada t_set = 0,10 s sinyal 120 e⁻ memberi t_eff = 120/1.000 = 0,12 s dan δt = 0,02 s. Model memprediksi 220 e⁻ pada 0,20 s jika respons linear dan laju foton stabil. Latihan meniru: Fit memberi m = 800 e⁻/s dan b = 16 e⁻; hitung δt dan t_eff pada setelan 0,05 s. Latihan mengubah: Jelaskan mengapa dua baris dapat menerima paparan pada waktu berbeda meski durasinya sama, serta akibatnya bagi objek yang berubah cepat.</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika sensor, shutter mekanis, kalibrasi dasar, dan fotometri digital.</p>
 <h4>Keterkaitan</h4><p>Koreksi membandingkan fluks antarcitra dan memisahkan efek shutter dari respons detektor.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2, 2008, Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2, 2008, Bab 7, §7.4.</p>
 </details>
 <details>
 <summary><h3>B. Shutter Elektronik (Global vs Rolling) dan Distorsi Gerakan Cepat</h3></summary>
@@ -870,7 +870,7 @@
 <h4>Contoh &amp; latihan</h4><p>Sensor rolling 1080 baris dengan t<sub>l</sub>=20 μs memiliki Δt<sub>r</sub>=1079×20 μs=21,58 ms. Pada laju citra 500 piksel/s, pergeseran baris pertama–terakhir Δx=500×0,02158=10,79 piksel. Ini skew antarbaris, bukan blur satu baris. Latihan meniru: Untuk 720 baris, t<sub>l</sub>=15 μs dan v=200 piksel/s, hitung Δt<sub>r</sub> serta Δx. Latihan mengubah: Jelaskan perubahan bentuk garis miring pada target bergerak jika rolling diganti global dengan t<sub>e</sub> tetap.</p>
 <h4>Batas Cakupan</h4><p>Mencakup pembacaan dan integrasi CCD/CMOS serta dampaknya pada pengukuran citra.</p>
 <h4>Keterkaitan</h4><p>Integrasi dan pembacaan mendasari kalibrasi, fotometri digital, serta pencatatan sumber dinamis.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2, 2008, Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2, 2008, Bab 8, §8.2.</p>
 </details>
 <details>
 <summary><h3>C. Efek Frame-Transfer Smear pada Full-Frame CCD Tanpa Shutter</h3></summary>
@@ -883,7 +883,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada 1.024 baris dan 10 μs/baris, t<sub>ft</sub> = 10,24 ms. Untuk paparan 1,00 s, f<sub>s</sub> ≈ 0,01024 atau 1,024%. Sumber 5.000 e⁻/s menambah kira-kira 51,2 e⁻. Ini pendekatan, bukan prediksi distribusi tiap piksel. Latihan meniru: Hitung t<sub>ft</sub> dan f<sub>s</sub> untuk 2.048 baris, 8 μs/baris, dan paparan 0,50 s. Latihan mengubah: Jelaskan perubahan jejak jika waktu transfer dipangkas setengah, sementara paparan dan sumber tetap.</p>
 <h4>Batas Cakupan</h4><p>Membahas fisika CCD dan dampak citra dasar, tanpa optika atau pemrosesan lanjutan.</p>
 <h4>Keterkaitan</h4><p>Melengkapi pembahasan shutter elektronik dan sinkronisasi, terutama penerimaan cahaya selama transfer.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 2, §2.3; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>D. Sinkronisasi Waktu GPS/PPS untuk Okultasi Bintang dan Transit Eksoplanet</h3></summary>
@@ -896,7 +896,7 @@
 <h4>Contoh &amp; latihan</h4><p>PPS 12:00:00.000 UTC, pemicu 0,250 s kemudian, jeda kamera 0,002 s, T = 10,000 s: t<sub>mid</sub> = 12:00:05.252 UTC. Ketidakpastian gabungan 0,0008 s menghasilkan 12:00:05.252 ± 0,001 s setelah pembulatan milidetik. Angka ilustrasi, bukan spesifikasi GPS/kamera. Latihan meniru: δ = 0,003 s, T = 4,000 s, pemicu 0,600 s setelah PPS. Hitung t<sub>mid</sub>. Latihan mengubah: Mengapa cap waktu satu baris tidak mewakili semua baris rolling shutter?</p>
 <h4>Batas Cakupan</h4><p>Mencakup waktu paparan CCD/CMOS, bukan optika, rig astrofotografi, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Kalibrasi waktu melengkapi fotometri digital; waktu tengah menempatkan intensitas pada kurva cahaya.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.4.</p>
 </details>
 <details>
 <summary><h3>E. Waktu Mati (Dead Time) dan Siklus Tugas (Duty Cycle) Pengamatan Deret Waktu</h3></summary>
@@ -909,7 +909,7 @@
 <h4>Contoh &amp; latihan</h4><p>Eksposur 10 s dan readout 2 s memberi t<sub>cyc</sub> = 12 s, D = 10/12 = 0,833 atau 83,3%, dan f<sub>mati</sub> = 2/12 = 16,7%. Dalam 60 siklus, integrasi 600 s dari rentang 720 s; readout memakai 120 s. Latihan meniru: Eksposur 8 s dan readout 2 s; hitung waktu siklus, duty cycle, dan fraksi waktu mati. Latihan mengubah: Jika readout dipercepat sementara eksposur tetap, jelaskan perubahan duty cycle dan rentang waktu untuk jumlah bingkai sama.</p>
 <h4>Batas Cakupan</h4><p>Membahas eksposur, readout, dan efisiensi siklus CCD/CMOS; mengecualikan optika teleskop, rig astrofotografi, spektroskopi, stacking, serta pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan shutter, sinkronisasi waktu, pengaturan detektor, dan efisiensi pencatatan fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §§7.3–7.4.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1; Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 7, §7.3.</p>
 </details>
 </details>
 <details>
@@ -986,16 +986,16 @@
 <p><strong>Catatan:</strong> Bab 15 membahas detektor inframerah-dekat dan hibrida (hgcdte &amp; insb).</p>
 <details>
 <summary><h3>A. Batas Silikon (&gt; 1,1 μm) dan Celah Pita Paduan HgCdTe serta InSb</h3></summary>
-<p><strong>Catatan:</strong> Silikon membatasi deteksi sekitar 1,1 μm; komposisi Hg(1−x)Cdx mengatur panjang gelombang potong.</p>
+<p><strong>Catatan:</strong> Silikon membatasi deteksi sekitar 1,1 μm; komposisi Hg<sub>1−x</sub>Cd<sub>x</sub>Te mengatur panjang gelombang potong.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan hubungan fraksi Cd, celah pita, dan panjang gelombang potong HgCdTe pada 1,7–5 μm, serta membandingkannya dengan InSb.</p>
 <h4>Poin bahasan</h4><p>Celah pita silikon sekitar 1,12 eV membatasi respons. Pada HgCdTe, kenaikan x umumnya memperlebar celah pita dan memperpendek panjang gelombang potong; suhu operasi turut memengaruhi celah pita, sehingga x ditetapkan bersama suhu. InSb bercelah pita sempit dan potong dekat 5,5 μm pada suhu kriogenik, tanpa penyetelan melalui x.</p>
-<h4>Definisi &amp; notasi</h4><p>Hg(1−x)Cdx ialah paduan dengan fraksi mol Cd x, 0≤x≤1; Eg celah pita (eV), T suhu (K), dan λc panjang gelombang potong (μm). Ambang potong menandai energi foton pembentuk pasangan elektron–lubang, bukan respons seragam.</p>
+<h4>Definisi &amp; notasi</h4><p>Hg<sub>1−x</sub>Cd<sub>x</sub>Te ialah paduan dengan fraksi mol Cd x, 0≤x≤1; Eg celah pita (eV), T suhu (K), dan λc panjang gelombang potong (μm). Ambang potong menandai energi foton pembentuk pasangan elektron–lubang, bukan respons seragam.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Perkiraan: λc(μm) ≈ 1,24/Eg(eV), dari energi foton pada batas celah pita. 2) Model empiris HgCdTe: Eg ≈ −0,302 + 1,93x − 0,81x² + 0,832x³ + 0,000543T(1−2x), dengan T dalam K dan Eg dalam eV. 3) Tetapkan T operasi, tentukan Eg sasaran dari λc, cari x yang memenuhi model, lalu verifikasi dengan data bahan dan rancangan detektor.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada T=77 K dan x=0,30, model memberi Eg≈0,243 eV, sehingga λc≈1,24/0,243≈5,1 μm. Ini perkiraan, bukan spesifikasi pasti; suhu dan variasi bahan dapat menggeser hasil. Latihan meniru: Pada 77 K, hitung Eg dan λc untuk x=0,40 menggunakan model di atas. Latihan mengubah: Mengapa perubahan suhu operasi dapat mengubah fraksi Cd untuk sasaran λc yang sama?</p>
 <h4>Batas Cakupan</h4><p>Membahas bahan dan respons detektor, bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Pemilihan bahan dan batas spektral mendasari karakterisasi, kalibrasi dasar, dan fotometri digital detektor inframerah.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.1–9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.1; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>B. Arsitektur Hibrida ROIC dan Ikatan Indium Bump</h3></summary>
@@ -1008,7 +1008,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk 10.000 elektron dan C<sub>int</sub> = 20 fF, Q = 10.000 × 1,602 × 10⁻¹⁹ C = 1,602 × 10⁻¹⁵ C, sehingga |ΔV| = Q/C<sub>int</sub> = 0,0801 V, atau sekitar 80 mV (model ideal). Latihan meniru: Hitung |ΔV| untuk 5.000 elektron pada C<sub>int</sub> = 10 fF. Latihan mengubah: Jelaskan akibat satu bump terbuka pada pembacaan piksel terkait dan bedakan dari perubahan respons seluruh larik.</p>
 <h4>Batas Cakupan</h4><p>Mencakup detektor, sambungan hibrida, pembacaan CMOS, dan kalibrasi; mengecualikan optika serta pemrosesan.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan konversi foton ke muatan dengan pembacaan CMOS untuk kalibrasi fotometri digital.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.1–9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.2; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>C. Pembacaan Non-Destruktif: Sample-Up-The-Ramp (SUTR) dan Fowler Sampling</h3></summary>
@@ -1021,7 +1021,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan σ<sub>r</sub>=15 e⁻ rms dan N=4, σ<sub>F</sub>=15√(2/4)=10,6 e⁻ rms, dibanding 21,2 e⁻ untuk dua pembacaan tunggal. Asumsi: sampel independen; derau foton tak tercakup. Latihan meniru: σ<sub>r</sub>=12 e⁻, N=9; hitung σ<sub>F</sub> (e⁻ rms). Latihan mengubah: Mengapa korelasi derau antarsampel mengurangi keuntungan menambah sampel Fowler?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika pembacaan detektor, kalibrasi gain dasar, dan estimasi muatan; bukan optika teleskop, rig astrofotografi, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi bahasan derau baca dan kalibrasi CMOS/CCD dengan strategi akuisisi inframerah.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §§9.1–9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.3; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>D. Efek Persistence (Memori Citra) dan Kalibrasi Non-Linearitas Detektor IR</h3></summary>
@@ -1034,7 +1034,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika x dinormalisasi terhadap 10.000 elektron dan x = q + 0,02q², dengan q = Q/10.000, maka Q = 10.000 elektron memberi x = 1,02. Inversi memberi q = 1, sehingga muatan terkoreksi tetap 10.000 elektron. Latihan meniru: Dengan x = q + 0,01q² dan q = 2, hitung x serta Q jika satu unit q setara 8.000 elektron. Latihan mengubah: Mengapa koreksi polinomial tidak menghapus persistence dari paparan sebelumnya? Usulkan pengukuran untuk memetakannya.</p>
 <h4>Batas Cakupan</h4><p>Fisika piksel, kalibrasi dasar, dampak fotometri; tanpa optika teleskop atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi koreksi offset dan respons piksel sebelum hitungan digital digunakan untuk fotometri.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.1–9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.4; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
 </details>
 <details>
 <summary><h3>E. Pendinginan Kriogenik Ekstrem dan Perisai Termal Latar Instrumen</h3></summary>
@@ -1047,7 +1047,7 @@
 <h4>Contoh &amp; latihan</h4><p>Hukum Wien: λ<sub>maks</sub> ≈ 2898 μm·K/T. Badan kamera 300 K berpuncak sekitar 9,66 μm; perisai 77 K sekitar 37,6 μm. Pendinginan menggeser puncak menjauhi inframerah-dekat, tetapi radiansi pada panjang gelombang pengamatan tetap perlu dihitung dengan hukum Planck. Latihan meniru: hitung λ<sub>maks</sub> perisai 100 K menggunakan konstanta Wien tersebut. Latihan mengubah: jelaskan mengapa celah yang memberi detektor pandangan langsung ke badan 300 K dapat menaikkan latar meski perisai dingin.</p>
 <h4>Batas Cakupan</h4><p>Mencakup pendinginan, emisi kamera, perisai, dan kalibrasi; mengecualikan optika, spektroskopi, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Mendukung kalibrasi gelap dan fotometri digital akurat pada detektor inframerah-dekat.</p>
-<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §§9.1–9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
+<p><strong>Sumber:</strong> Ian S. McLean, <em>Electronic Imaging in Astronomy</em>, edisi ke-2 (2008), Bab 9, §9.5; Pierre Léna dkk., <em>Observational Astrophysics</em>, edisi ke-3 (2012), Bab 7, §7.3.</p>
 </details>
 </details>
 <details>
@@ -1064,7 +1064,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan gain 2 e<sup>−</sup>/ADU, waktu gelap 10 s, dan selisih 41 ADU, lajunya 2×41/10=8,2 e<sup>−</sup>/s. Median sehat 0,2 e<sup>−</sup>/s; jika ambang &gt;5 e<sup>−</sup>/s, tandai piksel panas. Latihan meniru: Gain 1,5 e<sup>−</sup>/ADU, selisih 30 ADU, paparan 15 s. Hitung laju gelap dan uji terhadap ambang 2 e<sup>−</sup>/s. Latihan mengubah: Mengapa ambang respons medan rata perlu disesuaikan saat noise dan distribusi respons sensor berubah?</p>
 <h4>Batas Cakupan</h4><p>Mencakup detektor CCD/CMOS, kalibrasi dasar, dan masker untuk fotometri digital.</p>
 <h4>Keterkaitan</h4><p>Masker melengkapi koreksi bias, arus gelap, dan medan rata sebelum fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §§7.1.5, 7.1.7, 7.1.9, dan Bab 8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §§4.1–4.2.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §7.1.5; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1.</p>
 </details>
 <details>
 <summary><h3>B. Jejak Sinar Kosmik dan Peluruhan Radioaktif Jendela Optik</h3></summary>
@@ -1077,7 +1077,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh ideal: deposisi 100 keV seluruhnya membentuk pasangan: N<sub>e</sub> = 100.000/3,6 ≈ 27.800 elektron. Dengan gain 2 elektron/ADU, sinyal sekitar 13.900 ADU, sebelum batas sumur penuh, konversi, dan pembagian muatan. Ini estimasi, bukan amplitudo universal sinar kosmik. Latihan meniru: untuk deposisi 50 keV, hitung pasangan elektron–lubang dengan w = 3,6 eV. Latihan mengubah: jelaskan mengapa piksel terang pada satu frame saja belum membuktikan sumber langit.</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika sensor dan kalibrasi dasar; mengecualikan optika, spektroskopi, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Hubungkan kejadian sporadis dengan piksel panas, noise baca, dan fluks digital.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, SPIE Press, 2001, Bab 7 (§7.1.5, §7.1.7, §7.1.9) dan Bab 8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, 2006, Bab 4 (§4.1–4.2).</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em>, SPIE Press, 2001, Bab 8, §8.1; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, 2006, Bab 4, §4.2.</p>
 </details>
 <details>
 <summary><h3>C. Residual Bulk Image (RBI) dan Efek Memori pada CCD Deep-Depletion</h3></summary>
@@ -1090,7 +1090,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika Q₀=10.000 e⁻, τ=20 s, t_d=10 s, dan T=10 s, Q_RBI=10.000[exp(−0,5)−exp(−1)]=≈2.387 e⁻. Ini prediksi model, bukan nilai baku; kalibrasi perlu suhu dan riwayat iluminasi sama. Latihan meniru: Untuk Q₀=8.000 e⁻, τ=12 s, t_d=6 s, dan T=6 s, hitung Q_RBI. Latihan mengubah: Jelaskan dampak jeda lebih panjang pada RBI terukur dan perlunya frame gelap dasar.</p>
 <h4>Batas Cakupan</h4><p>Mencakup fisika sensor, uji, kalibrasi, dan dampak RBI; bukan pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Melengkapi cacat piksel dan arus gelap: pencahayaan meninggalkan sinyal sisa bergantung waktu.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §§7.1.5, 7.1.7, 7.1.9, dan Bab 8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §§4.1–4.2.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §7.1.7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.1.</p>
 </details>
 <details>
 <summary><h3>D. Crosstalk Antar-Kanal pada Sensor Multi-Port dan Multi-Amplifier</h3></summary>
@@ -1103,7 +1103,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: S<sub>j</sub> = 40.000 e⁻ dan k<sub>ij</sub> = 0,002 menghasilkan 80 e⁻ semu. Pada G<sub>i</sub> = 2 e⁻/ADU, artefaknya 40 ADU. Koefisien ini asumsi, bukan spesifikasi sensor. Latihan meniru: Untuk S<sub>j</sub> = 25.000 e⁻, k<sub>ij</sub> = 0,0015, dan G<sub>i</sub> = 1,5 e⁻/ADU, hitung sinyal hantu dalam e⁻ dan ADU. Latihan mengubah: Mengapa koefisien terukur pada satu tingkat sinyal atau konfigurasi belum tentu berlaku bagi kanal dan konfigurasi lain?</p>
 <h4>Batas Cakupan</h4><p>Mencakup kalibrasi fotometri digital; mengecualikan optika teleskop, spektroskopi, stacking, dan pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Crosstalk mengubah fluks terukur; bedakan dari bias dan respons kanal.</p>
-<p><strong>Sumber:</strong> Janesick, James R. (2001), <em>Scientific Charge-Coupled Devices</em>, SPIE Press, Bab 7 §§7.1.5, 7.1.7, 7.1.9 dan Bab 8; Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, Bab 4 §§4.1–4.2.</p>
+<p><strong>Sumber:</strong> Janesick, James R. (2001), <em>Scientific Charge-Coupled Devices</em>, SPIE Press, Bab 7, §7.1.9; Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Cambridge University Press, Bab 4, §4.2.</p>
 </details>
 <details>
 <summary><h3>E. Vinyet Mekanis Rumah Shutter, Jendela Kamera, dan Roda Filter</h3></summary>
@@ -1116,7 +1116,7 @@
 <h4>Contoh &amp; latihan</h4><p>Sensor 13,2 × 8,8 mm berjarak 10 mm dari bidang pembatas pada f/4. r<sub>c</sub>=√(6,6²+4,4²)=7,93 mm; D<sub>bebas</sub> ≥ 2(7,93)+10/4=18,36 mm. Pilih bukaan nominal sekurangnya 18,4 mm sebelum margin toleransi. Ini pendekatan geometri paraaksial. Latihan meniru: Sensor 22 × 15 mm, z=8 mm, f/5. Hitung diameter minimum bukaan lingkaran. Latihan mengubah: Jika jendela tak dapat diperbesar, jelaskan dampak memperpendek z pada risiko pemotongan sudut.</p>
 <h4>Batas Cakupan</h4><p>Mencakup ukuran bukaan dekat sensor; bukan rancangan optika, instrumen, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Pemotongan berkas meredupkan tepi; bedakan dari respons piksel pada kalibrasi dan fotometri.</p>
-<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §§7.1.5, 7.1.7, 7.1.9, dan Bab 8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §§4.1–4.2.</p>
+<p><strong>Sumber:</strong> James R. Janesick, <em>Scientific Charge-Coupled Devices</em> (2001), Bab 7, §7.1.5; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.2.</p>
 </details>
 </details>
 <details>
@@ -1133,7 +1133,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk N<sub>*</sub> = 10.000 e<sup>−</sup>, n<sub>pix</sub> = 25, N<sub>sky</sub> = 100 e<sup>−</sup>/piksel, i<sub>dark</sub>t = 2 e<sup>−</sup>/piksel, dan R = 5 e<sup>−</sup>/piksel: varians = 10.000 + 25(100 + 2 + 25) = 13.175 e<sup>−</sup><sup>2</sup>; σ ≈ 114,8 e<sup>−</sup>; SNR ≈ 87,1. Latihan meniru: Hitung SNR untuk 6.000 e<sup>−</sup>, 16 piksel, langit 80 e<sup>−</sup>/piksel, gelap 1 e<sup>−</sup>/piksel, dan R = 4 e<sup>−</sup>/piksel. Latihan mengubah: Jelaskan dampak memperbesar apertur hingga lebih banyak piksel langit dan derau baca terhitung.</p>
 <h4>Batas Cakupan</h4><p>Mencakup derau CCD/CMOS dan fotometri digital; mengecualikan optika, spektroskopi, stacking.</p>
 <h4>Keterkaitan</h4><p>Dasar menilai ketidakpastian fluks serta membandingkan apertur dalam fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4 §4.3 dan Bab 5 §§5.1–5.2; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, edisi ke-2 (2006), Bab 3 dan Bab 5.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.3; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, edisi ke-2 (2006), Bab 3.</p>
 </details>
 <details>
 <summary><h3>B. Fotometri Apertur Melingkar: Jejari Apertur Target dan Anulus Langit</h3></summary>
@@ -1146,7 +1146,7 @@
 <h4>Contoh &amp; latihan</h4><p>FWHM = 3,0 piksel memberi jejari awal 1,5 FWHM = 4,5 piksel. Untuk Gaussian ideal, σ = 3/2,355 ≈ 1,27 piksel; fraksi fluks ≈ 1 − exp[−4,5²/(2 × 1,27²)] ≈ 99,8%. Latar, piksel cacat, dan galat pusat belum diperhitungkan; uji SNR dari data. Latihan meniru: FWHM 2,8 piksel. Hitung jejari awal pada 1,5 FWHM dan luas apertur πrₐ² dalam piksel persegi. Latihan mengubah: Saat bintang makin redup dan latar meningkat, mengapa jejari lebih kecil dapat menaikkan SNR meski sebagian fluks terlewat?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fotometri apertur digital; tidak membahas optika, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Fluks apertur mendukung perhitungan SNR serta anggaran kesalahan pada bab ini.</p>
-<p><strong>Sumber:</strong> Howell, Steve B. (2006), Handbook of CCD Astronomy, edisi ke-2, Bab 4 §4.3 dan Bab 5 §§5.1–5.2; Warner, Brian D. (2006), A Practical Guide to Lightcurve Photometry and Analysis, edisi ke-2, Bab 3 dan Bab 5.</p>
+<p><strong>Sumber:</strong> Howell, Steve B. (2006), Handbook of CCD Astronomy, edisi ke-2, Bab 5, §5.1; Warner, Brian D. (2006), A Practical Guide to Lightcurve Photometry and Analysis, edisi ke-2, Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Konversi SNR ke Ketidakpastian Magnitudo (σ_m ≈ 1,0857 / SNR)</h3></summary>
@@ -1159,7 +1159,7 @@
 <h4>Contoh &amp; latihan</h4><p>F = 10.000 elektron dan σ_F = 100 elektron memberi SNR = 100. σ_m = 1,0857/100 = 0,010857 mag = 10,857 mmag (≈ 10,86 mmag). Ini ketidakpastian baku; pembulatan mengikuti ketelitian data. Latihan meniru: Fluks bersih 25.000 elektron, ketidakpastian 125 elektron. Hitung SNR dan σ_m dalam mag serta mmag. Latihan mengubah: Mengapa pengurangan derau latar yang menaikkan SNR memperkecil σ_m, tetapi tidak menghapus galat sistematis kalibrasi?</p>
 <h4>Batas Cakupan</h4><p>Mencakup konversi SNR dan ketidakpastian fotometri CCD/CMOS serta kalibrasi dasar; bukan optika teleskop, rig astrofotografi, spektroskopi, stacking, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Memakai SNR dari persamaan SNR dan anggaran kesalahan detektor untuk menilai presisi fotometri digital.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4 §4.3 dan Bab 5 §§5.1–5.2; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, edisi ke-2 (2006), Bab 3 dan Bab 5.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4, §4.3; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, edisi ke-2 (2006), Bab 3.</p>
 </details>
 <details>
 <summary><h3>D. Batas Kesalahan Sintilasi Atmosfer pada Bintang Terang</h3></summary>
@@ -1172,7 +1172,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: D = 20 cm, X = 1,2, h = 2000 m, t = 10 s menghasilkan σ<sub>scint</sub> ≈ 0,00293 (0,293%) atau σ<sub>m,scint</sub> ≈ 0,00318 mag. Pada σ<sub>inst</sub> = 0,0010, sintilasi dominan. Latihan meniru: Hitung σ<sub>scint</sub> untuk D = 30 cm, X = 1,5, h = 1000 m, t = 20 s; bandingkan dengan σ<sub>inst</sub> = 0,001. Latihan mengubah: Jelaskan dampak kenaikan X atau penggandaan t jika parameter lain tetap.</p>
 <h4>Batas Cakupan</h4><p>Estimasi sintilasi dan fotometri CCD/CMOS; bukan rancangan teleskop, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Gabungkan persamaan SNR dan anggaran kesalahan untuk menilai presisi fotometri bintang terang.</p>
-<p><strong>Sumber:</strong> Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4 §4.3 dan Bab 5 §§5.1–5.2; Warner, Brian D. (2006), <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, Bab 3 dan 5.</p>
+<p><strong>Sumber:</strong> Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 4, §4.3; Warner, Brian D. (2006), <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, Bab 3.</p>
 </details>
 <details>
 <summary><h3>E. Strategi Waktu Eksposur dan Batas Linearitas agar Tidak Jenuh</h3></summary>
@@ -1185,7 +1185,7 @@
 <h4>Contoh &amp; latihan</h4><p>Misalkan FWC = 50.000 e⁻/piksel, f = 0,70, r_p = 8.000 e⁻/s/piksel, dan r_l = 2.000 e⁻/s/piksel. Maka t_exp,maks = 0,70 × 50.000 / 10.000 = 3,5 s. Pada 3,5 s, piksel puncak mengumpulkan 35.000 e⁻, tepat 70% FWC; pilih waktu sedikit lebih pendek untuk margin. Latihan meniru: FWC 40.000 e⁻/piksel, f = 0,70, r_p = 5.000 dan r_l = 1.000 e⁻/s/piksel. Hitung t_exp,maks. Latihan mengubah: Jika respons mulai menyimpang dari linearitas pada 60% FWC, ambang mana yang dipakai dan mengapa?</p>
 <h4>Batas Cakupan</h4><p>Mencakup CCD/CMOS dan fotometri digital; mengecualikan optika, spektroskopi, stacking, pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan anggaran sinyal dan derau dengan eksposur, SNR, serta kalibrasi dasar.</p>
-<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 4 §4.3 dan Bab 5 §§5.1–5.2; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 3 dan Bab 5.</p>
+<p><strong>Sumber:</strong> Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 5, §5.2; Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1202,7 +1202,7 @@
 <h4>Contoh &amp; latihan</h4><p>Fluks target 8.000 ADU dan pembanding 10.000 ADU memberi rasio 0,8 dan Δm = −2,5·log<sub>10</sub>(0,8) = +0,2423 mag; target lebih redup. Jika awan meneruskan 70% cahaya, fluks menjadi 5.600 dan 7.000 ADU; rasio 0,8 dan Δm tetap. Latihan meniru: F<sub>target</sub> = 6.000 ADU, F<sub>comp</sub> = 9.000 ADU; hitung Δm dan tentukan yang lebih redup. Latihan mengubah: Mengapa pembanding yang berubah intrinsik atau terkena awan berbeda merusak pembatalan transparansi?</p>
 <h4>Batas Cakupan</h4><p>Mencakup fotometri CCD/CMOS dasar; tidak membahas optika, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Kurva diferensial mendukung pembahasan kalibrasi nol-titik dan membedakan magnitudo relatif.</p>
-<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 6–8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 5, §5.1–5.3.</p>
+<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 6; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 5, §5.2.</p>
 </details>
 <details>
 <summary><h3>B. Koreksi Ekstingsi Atmosfer Orde Pertama dan Transformasi Warna Standar</h3></summary>
@@ -1215,7 +1215,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada V, m_inst−m_ref berubah dari 0,12 mag pada X=1,00 menjadi 0,30 mag pada X=1,75. k′=(0,30−0,12)/(1,75−1,00)=0,24 mag per massa udara; beda terkoreksi ke X=0 ialah 0,12−0,24(1,00)=−0,12 mag. Nilai ini bukan universal. Latihan meniru: beda magnitudo 0,08 menjadi 0,26 mag saat X berubah 1,10 menjadi 1,85; hitung k′. Latihan mengubah: jelaskan dampak rentang warna standar sempit pada T_BV dan transformasi objek lebih merah.</p>
 <h4>Batas Cakupan</h4><p>Mencakup kalibrasi dasar fotometri CCD/CMOS; bukan optika, spektroskopi, atau pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>k′ dan T_BV melengkapi koreksi citra serta titik nol untuk magnitudo standar.</p>
-<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, 2006, Bab 6–8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 5, §§5.1–5.3.</p>
+<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, 2006, Bab 7; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2, 2006, Bab 5, §5.3.</p>
 </details>
 <details>
 <summary><h3>C. Anggaran Kalibrasi untuk Fotometri Presisi Milimagnitudo</h3></summary>
@@ -1228,7 +1228,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk residual flat, nonlinieritas, dan sentroid independen 0,06%, 0,05%, dan 0,04%, r_total = √(0,06² + 0,05² + 0,04²)% = 0,0877%; galat magnitudo ≈ 1086 × 0,000877 = 0,95 mmag. Ketiganya memenuhi sasaran 1 mmag sebelum galat lain dihitung. Latihan meniru: Hitung r_total dan galat mmag untuk komponen independen 0,05%, 0,04%, dan 0,03%. Latihan mengubah: Mengapa flat halus belum menjamin koreksi sentroid subpiksel jika respons antar piksel berbeda?</p>
 <h4>Batas Cakupan</h4><p>Detektor CCD/CMOS, kalibrasi dasar, fotometri; mengecualikan optika, spektroskopi, stacking, pemrosesan lanjutan.</p>
 <h4>Keterkaitan</h4><p>Mengaitkan kalibrasi piksel, fotometri diferensial, dan penetapan nol-titik bab.</p>
-<p><strong>Sumber:</strong> Brian D. Warner, A Practical Guide to Lightcurve Photometry and Analysis (2006), Bab 6–8; Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 5, §5.1–5.3.</p>
+<p><strong>Sumber:</strong> Brian D. Warner, A Practical Guide to Lightcurve Photometry and Analysis (2006), Bab 7; Steve B. Howell, Handbook of CCD Astronomy, edisi ke-2 (2006), Bab 5, §5.1.</p>
 </details>
 <details>
 <summary><h3>D. Pemilihan Detektor Optimal Berdasarkan Misi (Eksoplanet, Okultasi, Survei)</h3></summary>
@@ -1241,7 +1241,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Transit menghasilkan 100.000 e⁻ pada aperture; FWC tiap piksel 60.000 e⁻. Jika terbagi rata pada 4 piksel, tiap piksel menerima 25.000 e⁻ dan tidak jenuh. Dengan R = 5 e⁻ per piksel serta latar dan arus gelap diabaikan, σ = √(100.000 + 4 × 25) ≈ 316 e⁻; galat relatif ≈ 0,316%. Ini batas ideal, bukan jaminan presisi akhir. Latihan meniru: Hitung galat relatif untuk sinyal 40.000 e⁻ pada 4 piksel dan R = 6 e⁻; abaikan latar dan arus gelap. Latihan mengubah: Jelaskan kompromi menaikkan frame rate untuk okultasi jika tiap pembacaan menambah read noise.</p>
 <h4>Batas Cakupan</h4><p>Mencakup detektor dan fotometri digital; mengecualikan optika, spektroskopi, serta pemrosesan lanjut.</p>
 <h4>Keterkaitan</h4><p>Mengaitkan pemilihan detektor dengan fotometri diferensial dan kalibrasi nol-titik sesuai misi.</p>
-<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 6–8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 5, §5.1–5.3.</p>
+<p><strong>Sumber:</strong> Brian D. Warner, <em>A Practical Guide to Lightcurve Photometry and Analysis</em> (2006), Bab 8; Steve B. Howell, <em>Handbook of CCD Astronomy</em>, edisi ke-2 (2006), Bab 5, §5.2.</p>
 </details>
 <details>
 <summary><h3>E. Menyusun Lembar Spesifikasi dan Rencana Pengujian Kamera Detektor</h3></summary>
@@ -1254,6 +1254,6 @@
 <h4>Contoh &amp; latihan</h4><p>Target mensyaratkan R ≤ 2,0 e⁻ RMS dan d ≤ 0,005 e⁻/piksel/s pada −20 °C. Uji laboratorium memberi g = 0,80 e⁻/ADU dan σ<sub>Δbias</sub> = 2,1 ADU, sehingga R = (0,80 × 2,1)/√2 ≈ 1,19 e⁻ (LULUS), tetapi d terukur 0,012 e⁻/piksel/s pada −20 °C (GAGAL; perlu pendinginan lebih dalam atau penolakan unit). Latihan meniru: Hitung R terukur bila g = 0,65 e⁻/ADU dan σ<sub>Δbias</sub> = 3,0 ADU, lalu uji terhadap batas 1,5 e⁻. Latihan mengubah: Mengapa uji penerimaan memakai simpangan baku selisih dua frame bias alih-alih satu frame tunggal?</p>
 <h4>Batas Cakupan</h4><p>Mencakup pengujian dan kalibrasi kamera detektor; mengecualikan optika, astrofotografi, spektroskopi, dan stacking.</p>
 <h4>Keterkaitan</h4><p>Menggabungkan pengukuran gain, derau, dan linearitas dari bab sebelumnya untuk validasi kamera sebelum survei.</p>
-<p><strong>Sumber:</strong> Warner, Brian D. (2006), <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, Bab 6–8; Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 5, §§5.1–5.3.</p>
+<p><strong>Sumber:</strong> Warner, Brian D. (2006), <em>A Practical Guide to Lightcurve Photometry and Analysis</em>, Bab 8; Howell, Steve B. (2006), <em>Handbook of CCD Astronomy</em>, edisi ke-2, Bab 5, §5.3.</p>
 </details>
 </details>
