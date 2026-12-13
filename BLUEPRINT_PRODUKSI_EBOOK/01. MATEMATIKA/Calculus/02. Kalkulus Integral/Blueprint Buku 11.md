@@ -733,7 +733,7 @@
   <summary><h3>D. Hasil kali dengan kedua pangkat genap</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Hasil kali sin²ˣ cos²ˣ paling ringkas ditangani dengan menggabungkannya menjadi (¼) sin²(2x) sebelum memakai identitas sudut ganda.</p>
+  <p><strong>Catatan:</strong> Hasil kali sin²x cos²x paling ringkas ditangani dengan menggabungkannya menjadi (¼) sin²(2x) sebelum memakai identitas sudut ganda.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -929,14 +929,14 @@
   <ul>
     <li>Perbedaan kegunaan kedua keluarga identitas</li>
     <li>Bentuk yang memerlukan keduanya sekaligus</li>
-    <li>Contoh sin²x cos²x dan sin 2x cos 3x</li>
+    <li>Contoh cos²(2x) sin²(2x) dan cos(3x) cos(5x)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Identitas sudut ganda menurunkan pangkat, sedangkan rumus hasil kali ke jumlah memisahkan argumen berbeda. Sebagian bentuk memerlukan keduanya secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa apakah masalahnya pangkat atau argumen, lalu pilih identitasnya, kemudian terapkan berurutan, misalnya sin²x cos²x.</p>
+  <p>Pertama periksa apakah masalahnya pangkat atau argumen, lalu pilih identitasnya, kemudian terapkan berurutan, misalnya cos²(2x) sin²(2x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫sin²x cos²x dx = ¼∫sin²(2x) dx = (1/8)∫(1 − cos 4x) dx = x/8 − sin(4x)/32 + C, sedangkan ∫sin 2x cos 3x dx = ½∫(sin 5x − sin x) dx = −cos(5x)/10 + cos(x)/2 + C. Latihan: hitung ∫sin²(2x) cos x dx.</p>
+  <p>Contoh: ∫cos²(2x) sin²(2x) dx = ¼∫sin²(4x) dx = (1/8)∫(1 − cos 8x) dx = x/8 − sin(8x)/64 + C, sedangkan ∫cos(3x) cos(5x) dx = ½∫(cos 8x + cos 2x) dx = sin(8x)/16 + sin(2x)/4 + C. Latihan: hitung ∫sin²(2x) cos x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas identitas jumlah ke hasil kali; arah itu jarang dipakai pada integrasi.</p>
   <h4>Keterkaitan</h4>
@@ -1996,15 +1996,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perkalian dengan sekawan pembilang atau penyebut</li>
-    <li>Penghapusan akar kuadrat</li>
-    <li>Contoh ∫dx/(1 + √x)</li>
+    <li>Penghapusan selisih dua bentuk akar di penyebut</li>
+    <li>Contoh ∫dx/(√(2x + 3) − √(2x − 1))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasionalisasi menghilangkan akar dari pembilang atau penyebut dengan memakai bentuk sekawannya. Setelah itu integran menjadi bentuk rasional atau pangkat yang mudah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan bagian yang memuat akar, lalu kalikan dengan sekawannya, kemudian sederhanakan, misalnya 1/(1 + √x).</p>
+  <p>Pertama tentukan bagian yang memuat akar, lalu kalikan pembilang dan penyebut dengan sekawannya, kemudian sederhanakan penyebutnya, misalnya 1/(√(2x + 3) − √(2x − 1)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫dx/(1 + √x) = 2√x − 2 ln(1 + √x) + C. Latihan: kerjakan ∫dx/(√x − 1).</p>
+  <p>Contoh: dengan mengalikan pembilang dan penyebut oleh sekawan (√(2x + 3) + √(2x − 1)), diperoleh ∫dx/(√(2x + 3) − √(2x − 1)) = ¼∫(√(2x + 3) + √(2x − 1)) dx = (1/12)[(2x + 3)^(3/2) + (2x − 1)^(3/2)] + C (berlaku untuk x ≥ ½). Latihan: kerjakan ∫dx/(√(x + 2) + √x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekawan yang melibatkan akar pangkat tiga; bentuk itu dibahas pada Subbab C.</p>
   <h4>Keterkaitan</h4>
@@ -2438,7 +2438,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa selang berlakunya, lalu sesuaikan hasilnya, kemudian catat batasnya, misalnya x² − 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫dx/√(x² − 4) = ln|x + √(x² − 4)| + C berlaku untuk |x| lebih dari 2. Latihan: tentukan selang berlakunya.</p>
+  <p>Contoh: ∫dx/√(x² − 4) = ln|x + √(x² − 4)| + C berlaku pada masing-masing dari dua selang terpisah (−∞, −2) dan (2, ∞) dengan konstanta C independen per selang (integral tentu tidak boleh melintasi [−2, 2]). Latihan: tentukan selang berlakunya ∫dx/√(9 − x²).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyesuaian melalui bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2766,29 +2766,29 @@
   <summary><h3>E. Kasus batas: pengulangan yang tidak berhenti</h3></summary>
 
 
-  <p><strong>Catatan:</strong> Pengulangan tanpa henti terjadi bila indeks tidak berkurang ke kasus dasar atau tanda antara suku siklik saling meniadakan.</p>
+  <p><strong>Catatan:</strong> Rumus reduksi gagal berhenti di hasil elementer jika pembaginya nol pada indeks batas (n = 1) atau langkah terakhir menyisakan integral tak elementer.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali pengulangan yang tidak berhenti, lalu memilih jalan penyelesaian yang berhingga.</p>
+  <p>Pembaca mampu mengenali batas berlakunya rumus reduksi, lalu memilih jalan penyelesaian yang berhingga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Parsial pada eˣ sin x sebagai bentuk siklik</li>
-    <li>Bedanya dengan pengulangan tak berhingga</li>
-    <li>Pilihan: bentuk siklik atau rumus reduksi</li>
+    <li>Pembagian nol pada indeks batas rumus reduksi</li>
+    <li>Penghentian reduksi di integral tak elementer</li>
+    <li>Contoh ∫secⁿ x dx pada n = 1 dan ∫x² e^(x²) dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak semua pengulangan berakhir dengan habisnya sebuah bagian. Pada bentuk siklik, pengulangan berhenti karena integran aslinya muncul kembali, bukan karena pangkatnya habis.</p>
+  <p>Rumus reduksi menurunkan indeks n langkah demi langkah menuju kasus dasar. Proses berhenti atau gagal bila penyebut (n − 1) bernilai nol atau bila kasus dasarnya tidak memiliki antiturunan elementer.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa apakah bagian yang diturunkan akan habis, lalu kenali bentuk siklik, kemudian selesaikan secara aljabar, misalnya eˣ sin x.</p>
+  <p>Pertama periksa syarat penyebut rumus reduksi (seperti n ≠ 1), lalu cek apakah kasus dasar hasil reduksi dapat diintegralkan secara elementer, kemudian tangani kasus batasnya secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada I = ∫eˣ sin x dx, dua kali parsial memberi I = −eˣ cos x + eˣ sin x − I, sehingga 2I = eˣ(sin x − cos x) dan I = ½eˣ(sin x − cos x) + C. Latihan: selesaikan ∫x² eˣ dx.</p>
+  <p>Contoh: rumus reduksi ∫secⁿ x dx = (sec^(n−2) x tan x)/(n − 1) + ((n − 2)/(n − 1))∫sec^(n−2) x dx tidak berlaku pada n = 1 karena pembagian nol, sehingga ∫sec x dx = ln|sec x + tan x| + C harus diselesaikan terpisah; sementara reduksi ∫x² e^(x²) dx = ½x e^(x²) − ½∫e^(x²) dx berhenti di integral tak elementer ∫e^(x²) dx. Latihan: periksa perilaku rumus reduksi ∫tanⁿ x dx saat n = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret tak berhingga; bentuk itu menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 bentuk siklik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.1 rumus reduksi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengulang parsial tanpa batas pada bentuk siklik, sehingga pekerjaan tidak pernah mencapai hasil.</p>
+  <p>Memaksakan rumus reduksi pada indeks batas n = 1 atau memperlakukan sisa tak elementer seolah-olah bisa direduksi lagi.</p>
 
   </details>
 
@@ -2811,15 +2811,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jumlah langkah sebagai ukuran kasar</li>
-    <li>Risiko keliru pada setiap teknik</li>
-    <li>Contoh ∫x cos x dx dengan dua cara</li>
+    <li>Risiko keliru aljabar pada ekspansi versus substitusi</li>
+    <li>Contoh ∫x(2x + 1)⁴ dx dengan dua cara</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Efisiensi teknik ditentukan oleh panjang langkah dan besar risiko keliru pada setiap langkah. Teknik dengan langkah lebih sedikit biasanya juga memiliki peluang keliru yang lebih kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung langkah setiap cara, lalu periksa titik rawan keliru, kemudian pilih yang paling ringkas, misalnya x cos x.</p>
+  <p>Pertama hitung langkah setiap cara, lalu periksa titik rawan keliru, kemudian pilih yang paling ringkas, misalnya x(2x + 1)⁴.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫x cos x dx = x sin x + cos x + C tuntas dalam satu langkah parsial (u = x, dv = cos x dx), sedangkan substitusi u = cos x menyisakan x = arccos u yang tidak menyederhanakan integral. Latihan: hitung ∫x sin x dx.</p>
+  <p>Contoh: pada ∫x(2x + 1)⁴ dx, penjabaran binomial menghasilkan lima suku berkoefisien besar yang rawan salah hitung, sedangkan substitusi u = 2x + 1, x = (u − 1)/2, dx = ½ du langsung memberi ¼∫(u⁵ − u⁴) du = (2x + 1)⁶/24 − (2x + 1)⁵/20 + C. Latihan: bandingkan efisiensi substitusi u = x + 1 dan pecahan parsial untuk ∫x/(x + 1)² dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengukur efisiensi melalui waktu komputasi; ukuran yang dipakai adalah langkah dan risiko.</p>
   <h4>Keterkaitan</h4>
@@ -3054,25 +3054,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa kelengkapan faktor pada substitusi, lalu memastikan diferensialnya ikut terganti.</p>
+  <p>Pembaca mampu memeriksa kelengkapan faktor diferensial dx = g′(θ) dθ pada substitusi terbalik agar integran tidak kehilangan faktor pengali.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Diferensial yang tidak ikut diganti</li>
-    <li>Faktor konstanta yang hilang</li>
-    <li>Contoh ∫x(x² + 1)³ dx</li>
+    <li>Diferensial dx = g′(θ) dθ yang terlupa pada substitusi terbalik</li>
+    <li>Dampak hilangnya faktor skala pada substitusi trigonometri dan aljabar</li>
+    <li>Contoh ∫dx/√(9 − x²) dan ∫x/√(x + 1) dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Substitusi menuntut diferensial ikut diganti. Bila diferensialnya tertinggal, faktor konstanta yang seharusnya muncul akan hilang.</p>
+  <p>Substitusi terbalik x = g(θ) menuntut seluruh dx ikut diganti oleh g′(θ) dθ. Mengganti dx langsung menjadi dθ tanpa faktor turunan g′(θ) mengubah nilai integral sepenuhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tuliskan du, lalu bandingkan dengan sisa integran, kemudian sesuaikan konstantanya, misalnya x(x² + 1)³.</p>
+  <p>Pertama tuliskan x = g(θ) sekaligus turunannya dx = g′(θ) dθ, lalu substitusikan keduanya ke integran sebelum menyederhanakan bentuk akar, misalnya pada ∫dx/√(9 − x²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫x(x² + 1)³ dx = (x² + 1)⁴/8 + C, dengan faktor ½ dari du = 2x dx. Latihan: kerjakan ∫x²(x³ + 1)⁴ dx.</p>
+  <p>Contoh: pada ∫dx/√(9 − x²) dengan x = 3 sin θ, jika dx = 3 cos θ dθ tertinggal maka muncul bentuk keliru ∫dθ/(3 cos θ), sedangkan dengan dx lengkap diperoleh ∫(3 cos θ dθ)/(3 cos θ) = ∫dθ = arcsin(x/3) + C; pada ∫x/√(x + 1) dx dengan x = u² − 1, faktor dx = 2u du memberi 2∫(u² − 1) du = (2/3)(x + 1)^(3/2) − 2(x + 1)^(1/2) + C. Latihan: periksa faktor dx pada ∫dx/√(4 − x²) dengan x = 2 sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas substitusi yang memerlukan penyelesaian x dalam u; bentuk itu sudah dibahas pada Bab 1 Subbab D dan Bab 2 Subbab A.</p>
+  <p>Pembahasan tidak membahas substitusi langsung u = g(x) tanpa pembalikan peubah; bentuk itu sudah dibahas pada Bab 1 Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab C dan menjadi pemeriksaan faktor. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 faktor pada substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
+  <p>Subbab ini memakai Bab 7 Subbab B serta Bab 2 Subbab A dan menjadi pemeriksaan faktor diferensial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.3 faktor pada substitusi terbalik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan faktor ½ dari du, sehingga hasilnya dua kali lipat dari yang seharusnya.</p>
+  <p>Menulis dx = dθ atau dx = du tanpa mengalikan g′(θ) atau 2u, sehingga faktor skala hilang dan antiturunannya salah.</p>
 
   </details>
 
@@ -3364,16 +3364,16 @@
   <p>Pembaca mampu mengenali kasus yang berakhir tanpa antiturunan dasar, lalu menyatakan hasil akhir yang jujur beserta jalan pendekatannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh ∫sin(x²) dx dan ∫dx/ln x</li>
+    <li>Contoh ∫(eˣ − 1)/x dx dan ∫dx/ln x</li>
     <li>Pernyataan batas dan jalan pendekatan</li>
     <li>Penutupan rangkaian teknik integrasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak setiap integran mencapai antiturunan dalam fungsi dasar, walaupun seluruh teknik sudah dicoba. Menyatakan batas itu secara jujur adalah bagian dari penguasaan teknik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pastikan seluruh tingkat hierarki sudah dicoba, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya sin(x²).</p>
+  <p>Pertama pastikan seluruh tingkat hierarki sudah dicoba, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya (eˣ − 1)/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫sin(x²) dx dan ∫dx/ln x tidak tertutup dalam fungsi dasar, tetapi integral tentunya dapat dihampiri secara numerik (misalnya ∫₀¹ sin(x²) dx ≈ 0,3103 dan ∫₂³ dx/ln x ≈ 1,1184). Latihan: tentukan status ∫cos(x²) dx dan hampiri nilainya pada [0, 1].</p>
+  <p>Contoh: ∫(eˣ − 1)/x dx dan ∫dx/ln x tidak tertutup dalam fungsi dasar, tetapi integral tentunya dapat dihampiri secara numerik (misalnya ∫₀¹ (eˣ − 1)/x dx ≈ 1,3179 dan ∫₂³ dx/ln x ≈ 1,1184). Latihan: tentukan status ∫cos(eˣ) dx dan hampiri nilainya pada [0, 1].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi khusus secara rinci; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
