@@ -37,7 +37,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung jumlah m + n di M lalu terapkan aksi skalar r(m + n). 2) Hitung rm dan rn secara terpisah lalu jumlahkan di M. 3) Bandingkan kedua hasil untuk sebarang pasangan (m, n) ∈ M × M, bukan hanya contoh numerik tunggal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℤ/6ℤ sebagai ℤ-modul, ambil r = 4, m = [2], n = [5]. Ruas kiri: 4([2] + [5]) = 4[1] = [4]. Ruas kanan: 4[2] + 4[5] = [8] + [20] = [2] + [2] = [4] (cocok). Sebaliknya, aksi r ⋆ (x, y) = (rx, y + r) pada ℝ² gagal karena 2 ⋆ ((1, 0) + (0, 1)) = (2, 3) ≠ (2, 2) + (0, 3) = (2, 5). Latihan: Uji distribusi kiri untuk aksi r ⋆ m = r²m pada ℤ-modul ℤ (gagal karena 2(1 + 1) = 8 ≠ 4 + 4 = 8? Uji dengan r = 2, m = 1, n = 2: 2²(3) = 12, sedangkan 4(1) + 4(2) = 12; distribusi ini lolos, tetapi distribusi penjumlahan skalar Bab 1C gagal).</p>
+<p>Contoh: Pada M = ℤ/6ℤ sebagai ℤ-modul, ambil r = 4, m = [2], n = [5]. Ruas kiri: 4([2] + [5]) = 4[1] = [4]. Ruas kanan: 4[2] + 4[5] = [8] + [20] = [2] + [2] = [4] (cocok). Sebaliknya, aksi r ⋆ (x, y) = (rx, y + r) pada ℝ² gagal karena 2 ⋆ ((1, 0) + (0, 1)) = (2, 3) ≠ (2, 2) + (0, 3) = (2, 5). Latihan: Uji distribusi kiri untuk aksi r ⋆ m = r²m pada ℤ-modul ℤ (distribusi kiri ini tetap lolos karena r²(m + n) = r²m + r²n, misalnya untuk r = 2, m = 1, n = 2 diperoleh 2²(1 + 2) = 12 = 4(1) + 4(2); tetapi aksi ini gagal pada distribusi penjumlahan skalar di Bab 1C).</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk aksioma pertama R-modul; tiga aksioma lainnya diperiksa terpisah di Bab 1C–1E.</p>
 <h4>Keterkaitan</h4>
@@ -79,7 +79,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung hasil kali skalar t = rs di dalam R, lalu terapkan tm. 2) Terapkan s pada m guna mendapat n = sm ∈ M, lalu terapkan r pada n. 3) Buktikan kedua ekspresi identik untuk sebarang r, s ∈ R dan m ∈ M.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℂ dan M = ℂ dengan aksi r ⋆ m = r̄ · m (konjugat skalar dikali m), uji r = i, s = i, m = 1: (i · i) ⋆ 1 = (-1) ⋆ 1 = -1, sedangkan i ⋆ (i ⋆ 1) = i ⋆ (-i) = (-i)(-i) = -1; namun coba r = i, s = 1 + i, m = 1? Tetap sama karena (rs)̄ = r̄s̄! Sebaliknya, jika aksi didefinisikan r ⋆ m = r · m̄ (konjugat pada m): (i · i) ⋆ 1 = -1, tetapi i ⋆ (i ⋆ 1) = i ⋆ i = i · (-i) = +1 ≠ -1 (gagal!). Latihan: Buktikan bahwa pada R = M₂(ℝ) (jika diperluas ke tak-komutatif) atau R = ℝ[x] dengan f(x) ⋆ v = f(T)(v), asosiatif campuran berlaku karena (fg)(T) = f(T) ∘ g(T).</p>
+<p>Contoh: Pada R = ℂ dan M = ℂ dengan aksi r ⋆ m = r̄ · m (konjugat skalar dikali m), aksi ini selalu memenuhi asosiatif campuran karena (rs)̄ = r̄s̄, misalnya untuk r = i, s = 1 + i, m = 1 diperoleh (i(1 + i)) ⋆ 1 = (-1 + i)̄ · 1 = -1 - i = ī · ((1 + i)̄ · 1) = (-i)(1 - i). Sebaliknya, jika aksi didefinisikan r ⋆ m = r · m̄ (konjugat pada m), maka (i · i) ⋆ 1 = (-1) · 1 = -1, sedangkan i ⋆ (i ⋆ 1) = i ⋆ i = i · (-i) = +1 ≠ -1 (gagal). Latihan: Buktikan bahwa pada R = M₂(ℝ) (jika diperluas ke tak-komutatif) atau R = ℝ[x] dengan f(x) ⋆ v = f(T)(v), asosiatif campuran berlaku karena (fg)(T) = f(T) ∘ g(T).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kompatibilitas multiplikatif; komposisi operator polinomial dibahas lengkap di Bab 18A.</p>
 <h4>Keterkaitan</h4>
@@ -343,7 +343,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Karena setiap N_i ≤ M, maka 0_M ∈ N_i untuk semua i ∈ I, sehingga 0_M ∈ ⋂ N_i. 2) Ambil m, n ∈ ⋂ N_i dan r ∈ R; untuk setiap i ∈ I, m, n ∈ N_i berakibat rm + n ∈ N_i. 3) Simpulkan rm + n ∈ ⋂ N_i.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di M = ℤ, ambil N₁ = 4ℤ dan N₂ = 6ℤ. Irisannya adalah 4ℤ ∩ 6ℤ = kpk(4, 6)ℤ = 12ℤ, yang kembali merupakan ℤ-submodul. Untuk keluarga tak-berhingga di M = ℝ[x], ambil N_k = x^k ℝ[x] untuk k ≥ 1; irisannya ⋂_{k ≥ 1} x^k ℝ[x] = {0} karena setiap polinomial tak-nol berderajat berhingga. Latihan: Tentukan irisan N₁ = {(x, y) ∈ ℤ² : 2 | x} dan N₂ = {(x, y) ∈ ℤ² : x ≡ y (mod 3)} serta verifikasi hasilnya submodul (jawaban: {(6k, 2m) : ...} lebih tepatnya {(x, y) ∈ ℤ² : x genap dan x ≡ y (mod 3)}, dibangkitkan oleh (6, 0) dan (2, 2)).</p>
+<p>Contoh: Di M = ℤ, ambil N₁ = 4ℤ dan N₂ = 6ℤ. Irisannya adalah 4ℤ ∩ 6ℤ = kpk(4, 6)ℤ = 12ℤ, yang kembali merupakan ℤ-submodul. Untuk keluarga tak-berhingga di M = ℝ[x], ambil N_k = x^k ℝ[x] untuk k ≥ 1; irisannya ⋂_{k ≥ 1} x^k ℝ[x] = {0} karena setiap polinomial tak-nol berderajat berhingga. Latihan: Tentukan irisan N₁ = {(x, y) ∈ ℤ² : 2 | x} dan N₂ = {(x, y) ∈ ℤ² : x ≡ y (mod 3)} serta verifikasi hasilnya submodul (jawaban: {(x, y) ∈ ℤ² : x genap dan x ≡ y (mod 3)}, dibangkitkan oleh (2, 2) dan (0, 3), sebab setiap anggota berbentuk (2a, 2a + 3b) = a(2, 2) + b(0, 3)).</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk keluarga indeks berhingga maupun tak-berhingga selama I ≠ ∅.</p>
 <h4>Keterkaitan</h4>
@@ -712,7 +712,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Misalkan [m₁] = [m₁'] dan [m₂] = [m₂'], sehingga m₁ - m₁' ∈ N dan m₂ - m₂' ∈ N. 2) Untuk penjumlahan: (m₁ + m₂) - (m₁' + m₂') = (m₁ - m₁') + (m₂ - m₂') ∈ N karena N subgrup aditif. 3) Untuk aksi skalar: rm - rm' = r(m - m') ∈ N karena N tertutup terhadap perkalian r ∈ R.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M = ℚ sebagai ℤ-modul dan N = ℤ ≤ ℚ, ambil wakil [1/3] dan [7/3] (karena 7/3 - 1/3 = 2 ∈ ℤ). Untuk skalar r = 4 ∈ ℤ, 4 · (1/3) = 4/3 dan 4 · (7/3) = 28/3, selisihnya 24/3 = 8 ∈ ℤ, sehingga [4/3] = [28/3] di ℚ/ℤ. Sebaliknya, bila N hanya subgrup ℤ di dalam ℚ-modul ℚ, aksi skalar r = 1/2 gagal bebas wakil: 1/2 · (1/3) = 1/6 tetapi 1/2 · (7/3) = 7/6 dan selisihnya 1? Cek 1/2 · 1 = 1/2 vs 1/2 · 2 = 1, selisih 1/2 ∉ ℤ! Latihan: Buktikan mengapa N = ℤ × {0} pada ℝ² membuat aksi skalar ℝ pada koset gagal terdefinisi baik (ambil wakil (0,0) dan (1,0) serta r = 1/2).</p>
+<p>Contoh: Pada M = ℚ sebagai ℤ-modul dan N = ℤ ≤ ℚ, ambil wakil [1/3] dan [7/3] (karena 7/3 - 1/3 = 2 ∈ ℤ). Untuk skalar r = 4 ∈ ℤ, 4 · (1/3) = 4/3 dan 4 · (7/3) = 28/3, selisihnya 24/3 = 8 ∈ ℤ, sehingga [4/3] = [28/3] di ℚ/ℤ. Sebaliknya, bila N hanya subgrup ℤ di dalam ℚ-modul ℚ, aksi skalar r = 1/2 gagal bebas wakil: ambil dua wakil [1] dan [2] dalam ℚ/ℤ (karena 2 - 1 = 1 ∈ ℤ), lalu terapkan r = 1/2 sehingga 1/2 · 1 = 1/2 dan 1/2 · 2 = 1 yang berselisih 1/2 ∉ ℤ. Latihan: Buktikan mengapa N = ℤ × {0} pada ℝ² membuat aksi skalar ℝ pada koset gagal terdefinisi baik (ambil wakil (0,0) dan (1,0) serta r = 1/2).</p>
 <h4>Batas Cakupan</h4>
 <p>Menjelaskan secara tepat mengapa pembagi harus submodul, bukan sekadar subgrup aditif.</p>
 <h4>Keterkaitan</h4>
@@ -1211,7 +1211,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tinjau peta R-linear surjektif φ_a : R → Ra, r ↦ ra. 2) Kernelnya adalah ker(φ_a) = {r ∈ R : ra = 0} = Ann_R(a). 3) Jika a bukan pembagi nol, ker(φ_a) = {0}, sehingga φ_a isomorfisme dan {a} adalah basis dari Ra. 4) Jika a pembagi nol tak-nol (ab = 0 dengan b ≠ 0), maka b · a = 0 menunjukkan {a} bergantung linear, dan |Ra| &lt; |R| bila R berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada R = ℤ, ideal 5ℤ memiliki pembangkit a = 5 bukan pembagi nol. Maka φ : ℤ → 5ℤ, k ↦ 5k adalah isomorfisme ℤ-modul dan {5} adalah basis 5ℤ. Sebaliknya, pada R = ℤ/6ℤ, ideal I = 2R = {[0], [2], [4]} dibangkitkan oleh a = [2]. Karena [3] · [2] = [0] dengan [3] ≠ [0], {a} tidak bebas linear atas ℤ/6ℤ! Bahkan I berorde 3, sedangkan setiap modul bebas (ℤ/6ℤ)^n berorde 6^n (1, 6, 36, …), sehingga I tidak mungkin bebas atas ℤ/6ℤ untuk basis apa pun. Latihan: Pada gelanggang ℤ/12ℤ, tentukan semua a ∈ ℤ/12ℤ sehingga ideal Ra menjadi (ℤ/12ℤ)-modul bebas (jawaban: hanya a ∈ {1, 5, 7, 11} yang menghasilkan Ra = R, serta a = 0 tidak karena R ≠ {0} dan basis kosong menghasilkan {0} bukan basis {0}!).</p>
+<p>Contoh: Pada R = ℤ, ideal 5ℤ memiliki pembangkit a = 5 bukan pembagi nol. Maka φ : ℤ → 5ℤ, k ↦ 5k adalah isomorfisme ℤ-modul dan {5} adalah basis 5ℤ. Sebaliknya, pada R = ℤ/6ℤ, ideal I = 2R = {[0], [2], [4]} dibangkitkan oleh a = [2]. Karena [3] · [2] = [0] dengan [3] ≠ [0], {a} tidak bebas linear atas ℤ/6ℤ! Bahkan I berorde 3, sedangkan setiap modul bebas (ℤ/6ℤ)^n berorde 6^n (1, 6, 36, …), sehingga I tidak mungkin bebas atas ℤ/6ℤ untuk basis apa pun. Latihan: Pada gelanggang ℤ/12ℤ, tentukan semua a ∈ ℤ/12ℤ sehingga ideal Ra menjadi (ℤ/12ℤ)-modul bebas (jawaban: untuk peringkat 1 dengan basis {a}, hanya unit a ∈ {1, 5, 7, 11} yang bukan pembagi nol dan menghasilkan Ra = R; sedangkan untuk a = 0, ideal Ra = {0} tetap modul bebas berperingkat 0 dengan basis ∅, bukan basis {0}, sementara pembagi nol tak-nol lainnya menghasilkan ideal tak-bebas).</p>
 <h4>Batas Cakupan</h4>
 <p>Ideal tak-utama pada daerah integral (seperti (2, 1 + √-5) di ℤ[√-5]) dapat bersifat bebas torsi namun tidak bebas (dibahas di Bab 14C).</p>
 <h4>Keterkaitan</h4>
