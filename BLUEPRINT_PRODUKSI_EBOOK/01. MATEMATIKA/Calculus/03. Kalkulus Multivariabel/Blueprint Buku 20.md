@@ -11,7 +11,7 @@
 
 <p><strong>Batas bab:</strong> Tanpa grafik kurva kutub dan tanpa luas daerah; keduanya dibahas pada Bab 2.</p>
 
-<p><strong>Catatan:</strong> Bab ini membangun hubungan x, y, r, dan t serta konversi persamaan dasar antara kedua sistem.</p>
+<p><strong>Catatan:</strong> Bab ini membangun hubungan x, y, r, dan θ serta konversi persamaan dasar antara kedua sistem.</p>
 
   <details>
   <summary><h3>A. Hubungan x, y, r, dan θ</h3></summary>
@@ -87,7 +87,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti x dan y dengan bentuk kutubnya, lalu sederhanakan memakai r² = x² + y², kemudian kenali bentuknya, misalnya x² + y² = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x² + y² = 4 menjadi r = 2, sedangkan y = x menjadi θ = π/4 (atau θ = 5π/4 dengan r ≥ 0). Latihan: ubah x² + y² = 9 dan y = −x ke bentuk kutub. Kunci: x² + y² = 9 menjadi r = 3, sedangkan y = −x menjadi θ = 3π/4 (atau θ = −π/4).</p>
+  <p>Contoh: x² + y² = 4 menjadi r = 2, sedangkan y = x menjadi θ = π/4 (untuk r ∈ ℝ, atau gabungan sinar θ = π/4 dan θ = 5π/4 bila r ≥ 0). Latihan: ubah x² + y² = 9 dan y = −x ke bentuk kutub. Kunci: x² + y² = 9 menjadi r = 3, sedangkan y = −x menjadi θ = 3π/4 (untuk r ∈ ℝ, atau gabungan sinar θ = 3π/4 dan θ = 7π/4 bila r ≥ 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lingkaran yang pusatnya bukan di kutub; bentuk itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
@@ -674,7 +674,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama lengkapi kuadratnya, lalu tentukan fokus dan garis arahnya, kemudian tuliskan bentuk kutubnya, misalnya x²/9 + y²/4 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elips x²/9 + y²/4 = 1 memiliki a = 3, b = 2, c = √5, dan e = √5/3 ≈ 0,745. Latihan: tentukan eksentrisitas x²/25 + y²/16 = 1. Kunci: a = 5, b = 4, c = √(25 − 16) = 3, sehingga e = c/a = 3/5 = 0,6.</p>
+  <p>Contoh: elips x²/9 + y²/4 = 1 memiliki a = 3, b = 2, e = √5/3, dan ed = b²/a = 4/3; dengan fokus digeser ke kutub, persamaan kutubnya r = 4/(3 + √5 cos θ). Latihan: ubah elips x²/25 + y²/16 = 1 ke bentuk kutub dengan fokus di kutub. Kunci: a = 5, b = 4, c = 3, e = 3/5, ed = 16/5, sehingga r = 16/(5 + 3 cos θ).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pergeseran fokus ke kutub secara rinci; langkahnya hanya disebutkan.</p>
   <h4>Keterkaitan</h4>
@@ -690,15 +690,15 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menangani penyebut yang menuju nol, lalu menjelaskan artinya bagi cabang hiperbola.</p>
+  <p>Pembaca mampu menangani penyebut yang menuju nol pada eksentrisitas satu, lalu menjelaskan artinya bagi cabang parabola terbuka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyebut nol pada sudut tertentu</li>
-    <li>Cabang hiperbola yang menjauh tak hingga</li>
+    <li>Penyebut nol pada tepat satu sudut (e = 1, parabola)</li>
+    <li>Perbandingan dengan dua sudut penyebut nol pada hiperbola (e > 1)</li>
     <li>Contoh r = 2/(1 − cos θ) pada θ = 0</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada hiperbola, penyebut dapat bernilai nol pada sudut tertentu sehingga jari-jarinya menuju tak hingga. Keadaan itu menandakan cabang hiperbola yang menjauh tanpa batas ke arah sudut tersebut.</p>
+  <p>Pada parabola (e = 1), penyebut 1 ± cos θ bernilai nol pada tepat satu arah sudut sehingga cabangnya terbuka menjauh tak hingga ke arah tersebut; berbeda dengan hiperbola (e > 1) yang memiliki dua sudut asimtot.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari sudut yang membuat penyebutnya nol, lalu periksa tanda jari-jarinya di sekitarnya, kemudian gambarkan cabangnya, misalnya r = 2/(1 − cos θ) pada θ = 0.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1276,7 +1276,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B Bab 7 dan unsur volume Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.8; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan faktor sin φ, sehingga volume bola berjari-jari 1 menjadi 2π² yang salah.</p>
+  <p>Menghilangkan faktor sin φ, sehingga integral volume bola satuan menjadi 2π²/3 ≈ 6,58 (terlalu besar dibanding 4π/3).</p>
 
   </details>
 
@@ -1781,7 +1781,7 @@
 
 <p><strong>Batas bab:</strong> Tanpa penurunan Jacobian; asal faktor pengali dibahas pada Bab 12.</p>
 
-<p><strong>Catatan:</strong> Bab ini membandingkan kelebihan tiap sistem terhadap bentuk integrand dan simetri wilayahnya. Bab ini menyusun kriteria pemilihan sistem koordinat berdasarkan simetri soal sebelum perhitungan dimulai. Bab ini merangkum empat sistem koordinat dalam satu tabel konversi dan penggunaan. Tinjauan perbandingan sistem koordinat dipadatkan menjadi ringkasan singkat di sini, bukan bab dengan capaian sama.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan kelebihan tiap sistem terhadap bentuk integrand dan simetri wilayahnya. Bab ini menyusun kriteria pemilihan sistem koordinat berdasarkan simetri soal sebelum perhitungan dimulai. Bab ini merangkum empat sistem koordinat dalam satu tabel konversi dan penggunaan.</p>
 
   <details>
   <summary><h3>A. Kartesius: kapan tetap dipakai</h3></summary>
@@ -1857,7 +1857,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetri putarnya, lalu periksa bentuk permukaan atasnya, kemudian pilih silinder, misalnya paraboloid z = r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paraboloid z = r² dengan sumbu z paling ringkas dihitung dalam koordinat silinder. Latihan: pilih sistem untuk kerucut z = 2r pada 0 ≤ z ≤ 4. Kunci: koordinat silinder dengan 2r ≤ z ≤ 4, 0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π (atau bola jika berpusat asal).</p>
+  <p>Contoh: paraboloid z = r² dengan sumbu z paling ringkas dihitung dalam koordinat silinder. Latihan: pilih sistem untuk kerucut z = 2r pada 0 ≤ z ≤ 4. Kunci: koordinat silinder dengan 2r ≤ z ≤ 4, 0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π karena batas atas z = 4 berupa bidang datar mendatar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda yang sumbunya bukan sumbu z; bentuk itu memerlukan pergeseran koordinat.</p>
   <h4>Keterkaitan</h4>
@@ -2006,7 +2006,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu sederhanakan memakai identitas Pythagoras, kemudian periksa dengan luas juring, misalnya cakram satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram satuan berluas π hanya benar bila unsur luasnya r dr dθ, bukan dr dθ. Latihan: hitung ulang luas cakram berjari-jari 2 dengan faktor r. Kunci: ∫₀²π∫₀² r dr dθ = 2π·[r²/2]₀² = 4π.</p>
+  <p>Contoh: peta elips x = 2r cos θ, y = 3r sin θ memiliki determinan Jacobian det [[2 cos θ, −2r sin θ], [3 sin θ, 3r cos θ]] = 6r, sehingga luas x²/4 + y²/9 ≤ 1 adalah ∫₀²π∫₀¹ 6r dr dθ = 6π. Latihan: hitung determinan Jacobian peta kutub baku x = r cos θ, y = r sin θ. Kunci: det [[cos θ, −r sin θ], [sin θ, r cos θ]] = r(cos² θ + sin² θ) = r.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koordinat kutub yang pusatnya bergeser; bentuknya memakai penggantian peubah umum.</p>
   <h4>Keterkaitan</h4>
@@ -2034,7 +2034,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa bahwa z tidak muncul, misalnya tabung berjari-jari 1 dan tinggi 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 bervolume π hanya benar dengan faktor r pada unsur volumenya. Latihan: hitung Jacobian peta silinder x = 2r cos θ, y = 2r sin θ, z = z. Kunci: determinan matriks turunannya menghasilkan |J| = 4r.</p>
+  <p>Contoh: determinan matriks turunan 3×3 untuk x = r cos θ, y = r sin θ, z = z bernilai r(cos² θ + sin² θ)·1 = r. Latihan: hitung Jacobian peta silinder berskala x = 2r cos θ, y = 2r sin θ, z = 3z. Kunci: det = 4r·3 = 12r.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koordinat silinder yang sumbunya bergeser; bentuknya memakai penggantian peubah umum.</p>
   <h4>Keterkaitan</h4>
@@ -2062,13 +2062,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun matriks turunannya, lalu hitung determinannya, kemudian periksa hasilnya dengan volume bola, misalnya bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola satuan bervolume 4π/3 hanya benar bila unsur volumenya ρ² sin φ dρ dφ dθ. Latihan: periksa volume bola berjari-jari 2 dengan faktor ρ² sin φ. Kunci: ∫₀²π∫₀^π∫₀² ρ² sin φ dρ dφ dθ = 2π·2·(8/3) = 32π/3.</p>
+  <p>Contoh: determinan 3×3 peta bola x = ρ sin φ cos θ, y = ρ sin φ sin θ, z = ρ cos φ adalah ρ² sin φ, yang di titik (ρ, φ, θ) = (2, π/6, 0) bernilai 2² sin(π/6) = 2. Latihan: hitung nilai faktor Jacobian bola pada titik (3, π/3, π/4). Kunci: ρ² sin φ = 3² sin(π/3) = 9√3/2 ≈ 7,794.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan determinan baris demi baris; hasilnya diperiksa lewat volume bola.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan unsur volume Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.9; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan sin φ, sehingga volume bola menjadi 2π² yang salah.</p>
+  <p>Menghilangkan sin φ, sehingga volume bola satuan menjadi 2π²/3 yang salah.</p>
 
   </details>
 
@@ -2118,13 +2118,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa ketergantungan faktornya, lalu letakkan di dalam integral, kemudian evaluasi bersamanya, misalnya cakram berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas cakram berjari-jari 2 bernilai 4π, bukan 2π, karena r harus diintegralkan bersama batasnya. Latihan: hitung ∫₀²π∫₀³ r dr dθ dengan benar versus kekeliruan mengeluarkan r sebagai konstanta 3. Kunci: benar: 2π·(9/2) = 9π; keliru jika r dikeluarkan sebagai 3: 3·2π·3 = 18π (dua kali lipat).</p>
+  <p>Contoh: luas cakram berjari-jari 2 bernilai ∫₀²π∫₀² r dr dθ = 4π, bukan 8π (kekeliruan mengeluarkan r = 2 sebagai konstanta pada ∫₀²π∫₀² 2 dr dθ). Latihan: hitung ∫₀²π∫₀³ r dr dθ dengan benar versus kekeliruan mengeluarkan r sebagai konstanta 3. Kunci: benar: 2π·(9/2) = 9π; keliru jika r dikeluarkan sebagai 3: 3·2π·3 = 18π (dua kali lipat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor yang hanya bergantung sudut; bentuknya tetap di dalam integral.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B sampai E dan menutup rangkaian faktor Jacobian. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus Multivariable*, GVSU (2018), §11.9; Pembanding: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengeluarkan faktor r sebagai konstanta, sehingga luas cakramnya menjadi setengah nilai sebenarnya.</p>
+  <p>Mengeluarkan faktor r sebagai konstanta batas R, sehingga luas cakramnya menjadi dua kali lipat nilai sebenarnya.</p>
 
   </details>
 
@@ -2183,7 +2183,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas z dan r, lalu integralkan, kemudian periksa dengan metode cakram, misalnya benda antara z = r² dan z = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = 4 bervolume 8π, sama dengan hasil metode cakram. Latihan: hitung volume benda antara z = r² dan z = 9 dengan kedua cara. Kunci: cara silinder 2π∫₀³ r(9 − r²) dr = 81π/2; cara cakram π∫₀⁹ z dz = 81π/2.</p>
+  <p>Contoh: benda antara z = 2r² dan z = 8 (0 ≤ r ≤ 2) bervolume 2π∫₀² r(8 − 2r²) dr = 16π, sama dengan metode cakram π∫₀⁸ (z/2) dz = 16π. Latihan: hitung volume benda antara z = 1 + r² dan z = 5 dengan kedua cara. Kunci: cara silinder 2π∫₀² r(4 − r²) dr = 8π; cara cakram π∫₁⁵ (z − 1) dz = 8π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda putar terhadap sumbu mendatar; bentuknya memerlukan pergeseran sumbu.</p>
   <h4>Keterkaitan</h4>
@@ -2323,16 +2323,16 @@
   <p>Pembaca mampu mengenali kelalaian faktor Jacobian, lalu memperbaikinya lewat pemeriksaan nilai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gejala hasil terlalu kecil</li>
+    <li>Gejala hasil menyimpang dari rumus bangun baku</li>
     <li>Pemeriksaan dengan rumus bangun yang sudah dikenal</li>
-    <li>Contoh cakram satuan bernilai 1 bukan π</li>
+    <li>Contoh cakram berjari-jari 1/2 bernilai π bukan π/4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kelalaian faktor Jacobian membuat hasilnya terlalu kecil dan tidak sesuai rumus bangun yang dikenal. Gejalanya langsung terlihat bila wilayahnya berupa cakram atau bola.</p>
+  <p>Kelalaian faktor Jacobian membuat hasil integral menyimpang dari rumus bangun yang dikenal dan menyalahi dimensi luas atau volume. Gejalanya langsung terlihat bila wilayahnya berupa cakram atau bola.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa unsur luas atau volumenya, lalu bandingkan hasilnya dengan rumus bangun, kemudian tambahkan faktornya, misalnya cakram satuan.</p>
+  <p>Pertama periksa unsur luas atau volumenya, lalu bandingkan hasilnya dengan rumus bangun, kemudian tambahkan faktornya, misalnya cakram berjari-jari 1/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram satuan memberi 2π tanpa faktor r (bila integral dr dθ), sedangkan nilai yang benar π. Latihan: perbaiki hasil keliru 2π² jika lupa sin φ pada integral volume bola satuan. Kunci: dengan faktor ρ² sin φ yang lengkap, ∫₀²π∫₀^π∫₀¹ ρ² sin φ dρ dφ dθ = 4π/3.</p>
+  <p>Contoh: pada cakram berjari-jari 1/2 (luas π/4), integral ∫₀²π∫₀^{1/2} dr dθ tanpa faktor r memberi π (empat kali nilai sebenarnya). Latihan: perbaiki hasil keliru 2π²/3 jika lupa sin φ pada integral volume bola satuan. Kunci: dengan faktor ρ² sin φ yang lengkap, ∫₀²π∫₀^π∫₀¹ ρ² sin φ dρ dφ dθ = 4π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas faktor yang hanya berlaku pada sebagian wilayah; faktor selalu dikalikan pada seluruh integral.</p>
   <h4>Keterkaitan</h4>
@@ -2558,12 +2558,12 @@
   <ul>
     <li>Batas r yang bergantung sudut</li>
     <li>Integran radial dan sudut</li>
-    <li>Contoh integran r² cos θ pada setengah cakram</li>
+    <li>Contoh integran r² sin θ pada setengah cakram</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan integral lipat menuntut penulisan batas dan konversi integran sekaligus. Urutan baku dr dθ dipakai bila batas r bergantung sudut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama ubah integrannya, lalu susun batasnya, kemudian evaluasi berurutan, misalnya r² cos θ pada setengah cakram.</p>
+  <p>Pertama ubah integrannya, lalu susun batasnya, kemudian evaluasi berurutan, misalnya r² sin θ pada setengah cakram.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integran r² sin θ pada setengah cakram y ≥ 0 berjari-jari 1 bernilai ∫₀^π∫₀¹ (r² sin θ) r dr dθ = (2)(1/4) = 1/2. Latihan: hitung integran r³ pada setengah cakram yang sama. Kunci: ∫₀^π∫₀¹ r³·r dr dθ = π·(1/5) = π/5.</p>
   <h4>Batas Cakupan</h4>
@@ -2714,7 +2714,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun batas z-nya, lalu susun batas r, kemudian periksa hasilnya, misalnya benda antara z = r² dan z = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda antara z = r² dan z = 9 memiliki volume 81π/2. Latihan: hitung volume benda antara z = r² dan z = 4. Kunci: ∫₀²π∫₀²∫_{r²}⁴ r dz dr dθ = 2π∫₀² (4r − r³) dr = 2π(8 − 4) = 8π.</p>
+  <p>Contoh: benda antara z = 3r² dan z = 12 (0 ≤ r ≤ 2) memiliki volume 2π∫₀² r(12 − 3r²) dr = 24π. Latihan: hitung volume benda antara z = r² dan z = 16. Kunci: perpotongan r² = 16 memberi r = 4, sehingga ∫₀²π∫₀⁴∫_{r²}^{16} r dz dr dθ = 2π∫₀⁴ (16r − r³) dr = 2π(128 − 64) = 128π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alas yang bukan cakram; bentuk itu memakai batas r yang bergantung sudut.</p>
   <h4>Keterkaitan</h4>
@@ -2798,7 +2798,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bentuk wilayahnya, lalu pilih sistemnya, kemudian tuliskan alasannya, misalnya tiga soal dengan sistem berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung memilih silinder, bola memilih bola, dan balok tetap kartesius. Latihan: pilih sistem koordinat untuk kerucut terpancung (1 ≤ r ≤ 3, 0 ≤ z ≤ 4) dan tuliskan batasnya. Kunci: koordinat silinder dengan 0 ≤ θ ≤ 2π, 0 ≤ z ≤ 4, dan 0 ≤ r ≤ 3 − z/2 (atau batas z tergantung r).</p>
+  <p>Contoh: tabung memilih silinder, bola memilih bola, dan balok tetap kartesius. Latihan: pilih sistem koordinat untuk kerucut terpancung pejal dengan jari-jari alas 3 di z = 0 dan jari-jari atas 1 di z = 4 (permukaan samping r = 3 − z/2) dan tuliskan batasnya. Kunci: koordinat silinder dengan 0 ≤ θ ≤ 2π, 0 ≤ z ≤ 4, dan 0 ≤ r ≤ 3 − z/2 (atau batas z tergantung r).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang sama kuat pada dua sistem; pilihan jatuh pada batas yang lebih sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -3096,7 +3096,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama evaluasi lapis terdalam, lalu lapis berikutnya, kemudian periksa hasilnya, misalnya irisan bola dan kerucut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: irisan bola berjari-jari 2 di dalam kerucut φ = π/4 bervolume 2π(8/3 − 4√2/3) ≈ 4,91. Latihan: periksa hasil itu terhadap volume bola penuh 32π/3 ≈ 33,51. Kunci: 4,91/33,51 ≈ 14,6% dari volume bola penuh (masuk akal karena φ ≤ π/4 mencakup sebagian kecil belahan atas).</p>
+  <p>Contoh: integral ∫∫∫ ρ dV pada irisan bola ρ ≤ 3 di dalam kerucut φ = π/3 bernilai ∫₀²π∫₀^{π/3}∫₀³ ρ³ sin φ dρ dφ dθ = 2π·(1/2)·(81/4) = 81π/4 ≈ 63,62. Latihan: periksa apakah 81π/4 masuk akal dibanding batas atas 3·V_bola = 108π. Kunci: 81π/4 ≈ 63,62 jauh di bawah 108π ≈ 339,29 (sekitar 18,75% dari batas atas karena φ ≤ π/3 hanya 1/4 bagian atas).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas evaluasi dengan perangkat lunak; seluruh langkah dikerjakan manual.</p>
   <h4>Keterkaitan</h4>
@@ -3182,14 +3182,14 @@
   <ul>
     <li>Perbandingan batas pada silinder dan bola</li>
     <li>Jumlah batas bergantung pada tiap sistem</li>
-    <li>Contoh batas z dari √3 r sampai √(4 − r²)</li>
+    <li>Contoh batas z dari 0 hingga min(r / √3, √(4 − r²))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada koordinat silinder, wilayah kasus memakai batas z yang bergantung r sehingga batasnya berbentuk akar. Pada koordinat bola, batasnya menjadi tetap sehingga perhitungannya lebih ringkas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sederhana, misalnya batas z dari √3 r sampai √(4 − r²).</p>
+  <p>Pertama susun batas pada kedua sistem, lalu hitung batas bergantungnya, kemudian pilih yang lebih sederhana, misalnya batas z pada irisan bola ρ = 2 di luar kerucut φ = π/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada silinder batas z berjalan dari 0 hingga min(√3 r, √(4 − r²)) dengan dua bagian r, sedangkan pada bola cukup φ dari π/3 sampai π/2 dan 0 ≤ ρ ≤ 2. Latihan: susun batas bola untuk kerucut φ = π/4 pada belahan atas z ≥ 0 di dalam bola ρ = 2. Kunci: 0 ≤ ρ ≤ 2, π/4 ≤ φ ≤ π/2, dan 0 ≤ θ ≤ 2π.</p>
+  <p>Contoh: pada silinder kerucut φ = π/3 memenuhi z = r / √3 sehingga batas z berjalan dari 0 hingga min(r / √3, √(4 − r²)) dengan dua bagian r, sedangkan pada bola cukup π/3 ≤ φ ≤ π/2 dan 0 ≤ ρ ≤ 2. Latihan: susun batas bola untuk kerucut φ = π/4 pada belahan atas z ≥ 0 di dalam bola ρ = 2. Kunci: 0 ≤ ρ ≤ 2, π/4 ≤ φ ≤ π/2, dan 0 ≤ θ ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan waktu hitung; pilihan didasarkan pada bentuk batasnya.</p>
   <h4>Keterkaitan</h4>
@@ -3238,7 +3238,7 @@
   <ul>
     <li>Evaluasi tiga lapis berurutan</li>
     <li>Pemeriksaan dengan volume bola</li>
-    <li>Contoh volume sabuk 8π</li>
+    <li>Contoh volume sabuk 8π/3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Integral kasus dievaluasi dari lapis terdalam ke terluar. Hasilnya diperiksa terhadap volume bola penuh dan volume kerucut di dalamnya.</p>
@@ -3301,7 +3301,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bagian-bagiannya, lalu pilih sistem tiap bagian, kemudian jumlahkan hasilnya, misalnya tabung dengan tutup bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 1 dan tinggi 1 dengan tutup setengah bola dihitung dalam silinder lalu bola, hasilnya 5π/3. Latihan: hitung volume tabung berjari-jari 2 dan tinggi 2 dengan tutup setengah bola berjari-jari 2. Kunci: V_tabung = π(2²)(2) = 8π dan V_setengah_bola = (2/3)π(2³) = 16π/3, sehingga V_total = 40π/3 ≈ 41,89.</p>
+  <p>Contoh: kerucut berjari-jari alas 2 dan tinggi 3 (V = 4π lewat silinder) bertutup setengah bola berjari-jari 2 (V = 16π/3 lewat bola) bervolume total 28π/3 ≈ 29,32. Latihan: hitung volume tabung berjari-jari 3 dan tinggi 2 dengan tutup setengah bola berjari-jari 3. Kunci: V_tabung = π(3²)(2) = 18π dan V_tutup = (2/3)π(3³) = 18π, sehingga V_total = 36π ≈ 113,10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lebih dari dua bagian; bentuk yang lebih rumit dipecah berulang.</p>
   <h4>Keterkaitan</h4>
