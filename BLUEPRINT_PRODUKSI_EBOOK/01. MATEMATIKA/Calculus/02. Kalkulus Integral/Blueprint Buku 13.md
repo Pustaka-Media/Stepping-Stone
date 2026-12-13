@@ -282,7 +282,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kurva yang tidak dapat ditulis sebagai x fungsi y; bentuk itu memerlukan pemecahan.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab B untuk pemutaran terhadap sumbu y. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.2 Using Definite Integrals to Find Volume. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.1 Areas and Volumes.</p>
+<p>Memakai Subbab B untuk pemutaran terhadap sumbu y. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.2 Using Definite Integrals to Find Volume. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.2 Applications to Geometry.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai rumus dx padahal pemutarannya terhadap sumbu y, sehingga peubahnya tidak sesuai.</p>
 
@@ -368,7 +368,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan V = π∫ₐᵇ R(x)² dx meskipun R(a) = 0 atau R(b) = 0, asalkan daerah tidak terbelah dua sisi di dalam (a, b); periksa R(x) ≥ 0 pada seluruh [a, b].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: daerah antara y = x dan sumbu x pada [0, 2] yang diputar terhadap sumbu x menyentuh sumbu di x = 0 dan menghasilkan cakram pejal bervolume V = π∫₀² x² dx = 8π/3. Latihan: hitung volume daerah antara y = 2x dan sumbu x pada [0, 1] terhadap sumbu x (hasil = 4π/3).</p>
+<p>Contoh: daerah antara y = 1 − x² dan sumbu x pada [0, 1] menyentuh sumbu putar di x = 1 dan menghasilkan cakram pejal bervolume V = π∫₀¹ (1 − x²)² dx = 8π/15. Latihan: hitung volume daerah antara y = x² dan sumbu x pada [0, 2] terhadap sumbu x (hasil = 32π/5).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas daerah dengan sisi yang hanya menyinggung sumbu di satu titik; bentuk itu tetap pejal.</p>
 <h4>Keterkaitan</h4>
@@ -469,7 +469,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas garis putar yang memotong daerah; dibahas di Bab 4 Subbab F dan Bab 20 Subbab F.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab B untuk cincin pada garis tegak. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.2 Using Definite Integrals to Find Volume. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.1 Areas and Volumes.</p>
+<p>Memakai Subbab B untuk cincin pada garis tegak. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.2 Using Definite Integrals to Find Volume. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.2 Applications to Geometry.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengukur jari-jari dari sumbu y walaupun garis putarnya x = −1.</p>
 
@@ -525,7 +525,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Substitusikan r(x) = 0 ke V = π∫ₐᵇ (R(x)² − r(x)²) dx sehingga langsung mereduksi menjadi rumus cakram V = π∫ₐᵇ R(x)² dx.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada [0, 1] terhadap sumbu x, daerah antara y = x dan sumbu x memakai cakram V = π∫₀¹ x² dx = π/3, sedangkan daerah antara y = x dan y = x² memakai cincin V = π∫₀¹ (x² − x⁴) dx = 2π/15. Latihan: hitung volume daerah antara y = x² dan y = 1 pada [−1, 1] terhadap sumbu x (cincin, hasil = 8π/5).</p>
+<p>Contoh: pada [0, 1] terhadap sumbu x, daerah di bawah y = √x memakai cakram V = π∫₀¹ x dx = π/2, sedangkan daerah antara y = √x dan y = x memakai cincin V = π∫₀¹ (x − x²) dx = π/6. Latihan: hitung volume daerah antara y = x² dan y = 1 pada [−1, 1] terhadap sumbu x (cincin, hasil = 8π/5).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemilihan melalui metode selimut; perbandingan itu dibahas pada Bab 4.</p>
 <h4>Keterkaitan</h4>
@@ -555,7 +555,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa apakah r(x) ≥ 0 dan R(x) ≥ r(x) tetap konsisten di seluruh [a, b]; jika r = 0 hanya di titik batas, gunakan langsung V = π∫ₐᵇ (R(x)² − r(x)²) dx.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: daerah antara y = x dan y = x² pada [0, 1] diputar terhadap sumbu x memiliki r(0) = R(0) = 0 di x = 0, namun volumenya tetap V = π∫₀¹ (x² − x⁴) dx = 2π/15. Latihan: hitung volume antara y = 2x dan y = 2x² pada [0, 1] (hasil = 8π/15).</p>
+<p>Contoh: daerah antara y = √x dan y = x² pada [0, 1] diputar terhadap sumbu x memiliki r(0) = R(0) = 0 di x = 0, namun volumenya tetap V = π∫₀¹ (x − x⁴) dx = 3π/10. Latihan: hitung volume antara y = 2 − x² dan y = x² pada [0, 1] terhadap sumbu x (hasil = 8π/3).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bentuk yang meruncing pada seluruh selang; bentuk itu menjadi kasus cakram.</p>
 <h4>Keterkaitan</h4>
@@ -899,7 +899,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Identifikasi variabel irisan dari gambar atau pertidaksamaan, hitung lebar alas w = batas_atas − batas_bawah, susun A(w), lalu integralkan V = ∫ A dw_var.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: alas 0 ≤ x ≤ 1 dan x² ≤ y ≤ x memiliki lebar w(x) = x − x²; dengan penampang persegi, V = ∫₀¹ (x − x²)² dx = 1/30. Latihan: hitung volume alas 0 ≤ y ≤ 1 dan y² ≤ x ≤ y berpenampang persegi tegak lurus sumbu y (hasil = 1/30).</p>
+<p>Contoh: alas 0 ≤ x ≤ 2 dan x²/2 ≤ y ≤ x memiliki lebar w(x) = x − x²/2; dengan penampang persegi, V = ∫₀² (x − x²/2)² dx = 4/15. Latihan: hitung volume alas 0 ≤ y ≤ 2 dan y²/2 ≤ x ≤ y berpenampang persegi tegak lurus sumbu y (hasil = 4/15).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas alas dengan batas yang berubah bentuk; bentuk itu dipecah lebih dahulu.</p>
 <h4>Keterkaitan</h4>
@@ -1464,7 +1464,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan batas melalui analisis simetri; cara itu menjadi pilihan yang lebih singkat.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.2.</p>
+<p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai batas 0 sampai 2π pada kurva yang menutup lebih awal, sehingga panjangnya terhitung dua kali.</p>
 
@@ -1520,14 +1520,14 @@
 <ul>
 <li>S = 2π∫y√(1 + (y′)²) dx</li>
 <li>Peran jari-jari terhadap sumbu putar</li>
-<li>Contoh y = x pada [0, 1]</li>
+<li>Contoh y = √x pada [0, 2]</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Luas permukaan dihitung dari integral keliling pita dikali unsur panjang busur. Jari-jarinya diukur terhadap sumbu putar, bukan terhadap titik asal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus: S = 2π∫ₐᵇ f(x)√(1 + [f′(x)]²) dx. Hitung f′(x), sederhanakan f(x)√(1 + [f′(x)]²), lalu integralkan pada [a, b].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: luas permukaan y = x pada [0, 1] terhadap sumbu x adalah 2π∫₀¹ x√2 dx = π√2. Latihan: hitung luas permukaan y = 2x pada [0, 1].</p>
+<p>Contoh: kurva y = √x pada [0, 2] diputar terhadap sumbu x memberi y√(1 + 1/(4x)) = ½√(4x + 1), sehingga S = 2π∫₀² ½√(4x + 1) dx = 13π/3 ≈ 13,6136. Latihan: hitung luas permukaan untuk y = √x pada [0, 6] terhadap sumbu x (hasil = 62π/3 ≈ 64,9262).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemutaran terhadap garis mendatar lain; bentuk itu memerlukan penyesuaian jari-jari.</p>
 <h4>Keterkaitan</h4>
@@ -1718,7 +1718,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas daerah yang dibatasi dua kurva polar; dibahas di Subbab C.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab A dan Bab 8 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.2.</p>
+<p>Memakai Subbab A dan Bab 8 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan faktor setengah, sehingga luasnya menjadi dua kali lipat.</p>
 
@@ -1778,7 +1778,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rumus luas melalui integral garis; bentuk itu di luar buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab A dan B dan menjadi pemeriksaan tanda. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.2 Calculus of Parametric Curves. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4.</p>
+<p>Memakai Subbab A dan B dan menjadi pemeriksaan tanda. Sumber: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.2 Calculus of Parametric Curves. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan orientasi penelusuran, sehingga luas yang dilaporkan bertanda negatif.</p>
 
@@ -1808,7 +1808,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemecahan lebih dari dua bagian; polanya sama dan diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.2.</p>
+<p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 16. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 2</em> (2016), §7.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu rumus untuk batas bercampur, sehingga sebagian daerah tidak terhitung.</p>
 
@@ -2552,7 +2552,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa titik ujung [a, b] tempat f′(x) → ∞ (misalnya √x di x = 0); balik peubah ke y = g(x) agar integran terbatas, baru terapkan Mₙ atau Sₙ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: panjang busur y = √x pada [0, 1] memiliki y′ = 1/(2√x) → ∞ di x = 0 sehingga aturan trapesium gagal di x = 0; membalik menjadi x = y² pada [0, 1] memberi integran mulus √(1 + 4y²) dengan S₄ ≈ 1,4789. Latihan: tentukan peubah yang mulus untuk busur y = x^{1/3} pada [0, 1] (gunakan x = y³ pada [0, 1], hasil ≈ 1,5479).</p>
+<p>Contoh: panjang busur y = √x pada [0, 1] memiliki y′ = 1/(2√x) → ∞ di x = 0 sehingga aturan trapesium gagal di x = 0; membalik menjadi x = y² pada [0, 1] memberi integran mulus √(1 + 4y²) dengan S₄ ≈ 1,4790 (mendekati nilai eksak ≈ 1,4789). Latihan: tentukan peubah yang mulus untuk busur y = x^{1/3} pada [0, 1] (gunakan x = y³ pada [0, 1], hasil ≈ 1,5479).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas metode adaptif; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
 <h4>Keterkaitan</h4>
@@ -2653,7 +2653,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kerja dan massa; keduanya menjadi bahan Buku 14.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab A dan Buku 14 untuk besaran fisis. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.3–6.4 Density, Mass, Center of Mass, and Work. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.2 Applications to Geometry.</p>
+<p>Memakai Subbab A dan Buku 14 untuk besaran fisis. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §6.3–6.4 Density, Mass, Center of Mass, and Work. Pembanding: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.4–8.5 Density and Applications to Physics.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyelesaikan persoalan kerja dengan rumus volume, sehingga besarannya tidak sesuai.</p>
 
@@ -3554,7 +3554,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Susun L = ∫ₐᵇ √(1 + [f′(x)]²) dx dari profil lengkung y = f(x), lalu taksir dengan aturan Simpson Sₙ atau titik tengah Mₙ bila integrannya tak elementer.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: lengkung y = 4 − x² pada [−2, 2] memiliki panjang sekitar 9,293 satuan. Latihan: hitung panjang lengkung y = 9 − x² pada [−3, 3].</p>
+<p>Contoh: lengkung y = 4 − x² pada [−2, 2] memiliki panjang sekitar 9,2936 satuan. Latihan: hitung panjang lengkung y = 9 − x² pada [−3, 3].</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas beban dan kekuatan bahan; bentuk itu menjadi bahan teknik sipil.</p>
 <h4>Keterkaitan</h4>
