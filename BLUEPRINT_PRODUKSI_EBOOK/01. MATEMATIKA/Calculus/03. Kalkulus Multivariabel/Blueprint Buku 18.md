@@ -676,7 +676,7 @@
   <ul>
     <li>Penampang pada dua arah utama</li>
     <li>Bentuk potongan yang berbeda-beda</li>
-    <li>Contoh f(x, y) = (y − x²)² di titik asal</li>
+    <li>Contoh f(x, y) = x² y² di titik asal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penampang potong melalui titik kritis memperlihatkan bentuk permukaan pada arah yang dipotong. Bila dua arah memberi bentuk berbeda, titik itu bukan ekstrem.</p>
@@ -732,7 +732,7 @@
   <ul>
     <li>Nilai yang sama di seluruh arah</li>
     <li>Titik kritis yang tidak tergolong ekstrem tegas</li>
-    <li>Contoh f(x, y) = x² y² di titik asal</li>
+    <li>Contoh f(x, y) = (y − x²)² di titik asal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian permukaan datar di sekitar titik kritis sehingga titik itu tidak tergolong lembah, puncak, maupun pelana secara tegas. Kesimpulannya harus dinyatakan sebagai kasus datar.</p>
@@ -1074,7 +1074,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Metode Pengali Lagrange untuk mengoptimalkan f(x, y) dengan kendala g(x, y) = c: (1) syarat perlu adalah ∇f(x, y) = λ ∇g(x, y) dengan ∇g(x, y) ≠ (0, 0); (2) tuliskan komponennya f_x = λ g_x dan f_y = λ g_y; (3) gabungkan dengan persamaan kendala g(x, y) = c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: meminimalkan f(x, y) = x² + y² dengan kendala x + y = 4 memberi 2x = λ, 2y = λ, dan x + y = 4, sehingga x = y = 2 dan λ = 4. Latihan: susun persamaan Lagrange dan cari kandidat untuk f(x, y) = x² + y² dengan kendala 2x + y = 5. Kunci: sistem 2x = 2λ, 2y = λ, 2x + y = 5 memberi x = λ, y = λ/2, sehingga 2λ + λ/2 = 5 → λ = 2, kandidat (2, 1) dengan nilai 5.</p>
+  <p>Contoh: meminimalkan f(x, y) = x² + 4y² dengan kendala 2x + 8y = 20 memberi 2x = 2λ (x = λ), 8y = 8λ (y = λ), dan 2λ + 8λ = 20, sehingga λ = 2 serta kandidat (2, 2) dengan nilai 20. Latihan: susun persamaan Lagrange dan cari kandidat untuk f(x, y) = x² + y² dengan kendala 2x + y = 5. Kunci: sistem 2x = 2λ, 2y = λ, 2x + y = 5 memberi x = λ, y = λ/2, sehingga 2λ + λ/2 = 5 → λ = 2, kandidat (2, 1) dengan nilai 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat independensi gradien kendala; syarat itu dinyatakan pada Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -1372,7 +1372,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Secara geometris, ekstrem pada kendala g(x, y) = c terjadi ketika kurva tingkat f(x, y) = k bersinggungan dengan kurva kendala: (1) garis singgung kedua kurva berimpit di titik optimum; (2) karena gradien tegak lurus kurva tingkat, vektor ∇f dan ∇g harus sejajar; (3) sejajar berarti ∇f = λ ∇g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + y² dengan kendala x + y = 4 memiliki kurva tingkat lingkaran x² + y² = 8 yang menyinggung garis x + y = 4 tepat di (2, 2). Latihan: tentukan nilai k agar kurva tingkat f(x, y) = x² + y² menyinggung garis 3x + 4y = 25 dan sebutkan titik singgungnya. Kunci: jarak titik asal ke 3x + 4y = 25 adalah 25/5 = 5, sehingga lingkaran menyinggung pada k = 25 di titik (3, 4) di mana ∇f = (6, 8) = 2(3, 4) = 2∇g.</p>
+  <p>Contoh: f(x, y) = x² + 2y² pada kendala x + y = 6 memberi 2x = λ dan 4y = λ (x = 2y), sehingga elips tingkat x² + 2y² = 24 menyinggung garis x + y = 6 di (4, 2) dengan ∇f(4, 2) = (8, 4) = 4(1, 1) = 4∇g(4, 2). Latihan: tentukan nilai k agar kurva tingkat f(x, y) = x² + y² menyinggung garis 3x + 4y = 25 dan sebutkan titik singgungnya. Kunci: jarak titik asal ke 3x + 4y = 25 adalah 25/5 = 5, sehingga lingkaran menyinggung pada k = 25 di titik (3, 4) di mana ∇f = (6, 8) = 2(3, 4) = 2∇g.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas singgungan pada kendala lengkung yang rumit; kendala dibatasi pada garis dan lingkaran.</p>
   <h4>Keterkaitan</h4>
@@ -1393,14 +1393,14 @@
   <ul>
     <li>Pengali sebagai perbandingan komponen gradien</li>
     <li>Pemeriksaan pada kedua komponen</li>
-    <li>Contoh f(x, y) = x² + y² dengan x + y = 4</li>
+    <li>Contoh f(x, y) = 2x² + 3y² dengan 4x + 6y = 20</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai pengali sama dengan perbandingan komponen gradien fungsi sasaran terhadap komponen gradien kendala, dan perbandingan itu harus sama pada semua komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengali λ adalah faktor skala yang menyamakan ∇f dengan ∇g di titik singgung: (1) hitung vektor ∇f(x₀, y₀) dan ∇g(x₀, y₀); (2) bagi setiap komponen ∇f oleh komponen seletak ∇g (jika ≠ 0); (3) kesamaan rasio pada semua komponen memastikan kesejajaran dengan nilai λ tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di (2, 2) untuk f(x, y) = x² + 4y² dan kendala 2x + 8y = 20, ∇f(2, 2) = (4, 16) dan ∇g(2, 2) = (2, 8), sehingga λ = 4/2 = 16/8 = 2 pada kedua komponen. Latihan: tentukan nilai λ dari perbandingan gradien di titik (3, 4) untuk f(x, y) = x² + y² dan g(x, y) = 3x + 4y. Kunci: ∇f(3, 4) = (6, 8) dan ∇g(3, 4) = (3, 4), sehingga rasio kedua komponen 6/3 = 8/4 = 2 memberi λ = 2.</p>
+  <p>Contoh: di (2, 2) untuk f(x, y) = 2x² + 3y² dan kendala 4x + 6y = 20, ∇f(2, 2) = (8, 12) dan ∇g(2, 2) = (4, 6), sehingga λ = 8/4 = 12/6 = 2 pada kedua komponen. Latihan: tentukan nilai λ dari perbandingan gradien di titik (3, 4) untuk f(x, y) = x² + y² dan g(x, y) = 3x + 4y. Kunci: ∇f(3, 4) = (6, 8) dan ∇g(3, 4) = (3, 4), sehingga rasio kedua komponen 6/3 = 8/4 = 2 memberi λ = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembagian komponen yang bernilai nol; kasus itu diperiksa dengan komponen lain.</p>
   <h4>Keterkaitan</h4>
@@ -1421,7 +1421,7 @@
   <ul>
     <li>Kendala sebagai lingkaran berjari-jari tetap</li>
     <li>Kandidat di titik terjauh dan terdekat dari pusat</li>
-    <li>Contoh f(x, y) = 2x + 3y pada elips 2x² + 3y² = 15</li>
+    <li>Contoh f(x, y) = x + y pada lingkaran x² + y² = 2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kendala lingkaran, kandidat Lagrange terletak di titik terjauh atau terdekat dari pusat menurut arah fungsi sasaran. Kedua titik itu berseberangan pada diameter.</p>
@@ -1449,14 +1449,14 @@
   <ul>
     <li>Kurva tingkat yang memotong kendala</li>
     <li>Kurva tingkat yang bersinggungan sebagai kandidat</li>
-    <li>Contoh f(x, y) = x² + y² dengan x + y = 4</li>
+    <li>Contoh f(x, y) = xy pada elips x² + 4y² = 8</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva tingkat yang memotong kendala masih dapat dinaikkan atau diturunkan nilainya, sedangkan yang bersinggungan sudah tidak. Karena itu singgungan menandai kandidat optimum.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Peta kurva tingkat memverifikasi secara visual apakah kandidat Lagrange merupakan maksimum, minimum, atau titik pelana kendala: (1) gambar kurva kendala g = c; (2) gambar kurva tingkat f = k di bawah, tepat pada, dan di atas nilai kandidat; (3) jika kendala hanya menyentuh kurva f = k* dari satu sisi, kandidat itu ekstrem sejati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada f(x, y) = x² + y² dengan x + y = 4, lingkaran berjari-jari kurang dari 2√2 tidak memotong garis, lingkaran berjari-jari 2√2 (k = 8) menyinggung di (2, 2), dan lingkaran lebih besar memotong di dua titik, membuktikan 8 adalah minimum global. Latihan: gunakan argumen kurva tingkat untuk memastikan apakah nilai 2 pada f(x, y) = x + y dengan x² + y² = 2 merupakan maksimum atau minimum. Kunci: garis x + y = k dengan k &gt; 2 tidak memotong lingkaran x² + y² = 2, garis k = 2 menyinggung di (1, 1), dan garis −2 &lt; k &lt; 2 memotong di dua titik; maka f(1, 1) = 2 adalah maksimum global.</p>
+  <p>Contoh: pada f(x, y) = xy dengan kendala x² + 4y² = 8, hiperbola xy = k dengan |k| &gt; 2 tidak memotong elips, |k| &lt; 2 memotong di empat titik, dan k = 2 menyinggung di (2, 1) serta (−2, −1) sehingga 2 adalah maksimum global dan −2 minimum global di (2, −1) serta (−2, 1). Latihan: gunakan argumen kurva tingkat untuk memastikan sifat ekstrem f(x, y) = 4x − 3y pada lingkaran x² + y² = 100. Kunci: jarak garis 4x − 3y = k dari asal adalah |k|/5; untuk |k| &gt; 50 garis tidak memotong lingkaran berjari-jari 10, untuk k = 50 menyinggung di (8, −6) sebagai maksimum global 50, untuk k = −50 menyinggung di (−8, 6) sebagai minimum global −50, dan untuk −50 &lt; k &lt; 50 memotong di dua titik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gambar berskala; pembacaan dibantu perhitungan singgungan.</p>
   <h4>Keterkaitan</h4>
@@ -2604,14 +2604,14 @@
   <ul>
     <li>Penyelesaian substitusi dan Lagrange pada masalah yang sama</li>
     <li>Pemeriksaan kesamaan hasil</li>
-    <li>Contoh f(x, y) = x² + y² dengan x + y = 4</li>
+    <li>Contoh f(x, y) = 2x² + y² pada kendala x + y = 3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian masalah dapat diselesaikan dengan substitusi maupun Lagrange, dan kedua cara memberi kandidat yang sama. Perbandingan itu dipakai sebagai pemeriksa hasil, bukan sebagai keharusan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Banyak masalah dengan satu kendala linear dapat diselesaikan dengan substitusi maupun Lagrange dan wajib memberi titik optimum sama: (1) selesaikan lewat substitusi y = φ(x); (2) selesaikan ulang lewat ∇f = λ ∇g; (3) gunakan kesamaan hasil sebagai verifikasi silang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + 2y² pada kendala x + y = 6 memberi (4, 2) lewat substitusi h(x) = x² + 2(6 − x)² (h'(x) = 6x − 24 = 0) maupun Lagrange (2x = λ, 4y = λ → x = 2y). Latihan: bandingkan cara substitusi dan Lagrange untuk memaksimumkan f(x, y) = xy pada kendala x + y = 14. Kunci: substitusi h(x) = x(14 − x) memberi h'(x) = 14 − 2x = 0 → (7, 7); Lagrange y = λ, x = λ memberi x = y → (7, 7); keduanya menghasilkan maksimum sama yaitu 49.</p>
+  <p>Contoh: f(x, y) = 2x² + y² pada kendala x + y = 3 memberi (1, 2) bernilai 6 lewat substitusi h(x) = 2x² + (3 − x)² (h'(x) = 6x − 6 = 0) maupun Lagrange (4x = λ, 2y = λ → y = 2x). Latihan: bandingkan cara substitusi dan Lagrange untuk memaksimumkan f(x, y) = xy pada kendala x + y = 14. Kunci: substitusi h(x) = x(14 − x) memberi h'(x) = 14 − 2x = 0 → (7, 7); Lagrange y = λ, x = λ memberi x = y → (7, 7); keduanya menghasilkan maksimum sama yaitu 49.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas masalah yang hanya dapat diselesaikan satu cara; contoh dibatasi pada masalah sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -2874,7 +2874,7 @@
   <ul>
     <li>Kendala yang mengurangi kebebasan gerak</li>
     <li>Pengali sebagai penyeimbang gradien</li>
-    <li>Contoh f(x, y) = x + y dengan x² + y² = 2</li>
+    <li>Contoh f(x, y) = 2x + 3y pada elips 2x² + 3y² = 15</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kendala mengurangi arah gerak yang tersedia, sehingga syarat optimum berubah dari gradien nol menjadi gradien yang sejajar dengan gradien kendala.</p>
