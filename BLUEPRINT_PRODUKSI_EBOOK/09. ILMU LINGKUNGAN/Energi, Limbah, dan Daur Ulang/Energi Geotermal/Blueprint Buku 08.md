@@ -1,2077 +1,2679 @@
 <h1>Sistem Geotermal: Dry Steam, Flash, dan Binary Cycle</h1>
+
 <h2>Daftar Bab Buku 08</h2>
-<p><strong>Batas Cakupan:</strong> Termodinamika konversi energi geotermal, sistem <em>dry steam</em>, <em>single-flash</em>, <em>double-flash</em>, <em>triple-flash</em>, siklus biner (ORC dan Kalina), fluida kerja, sistem hibrida, pemanfaatan langsung (diagram Lindal dan GHP), pengendalian kerak serta korosi, dan studi kasus PLTP Indonesia. TIDAK membahas potensi umum (Buku 07), eksplorasi (Buku 09), konstruksi turbin-generator serta kelistrikan PLN/IPP (Buku 10), maupun regulasi UU 21/2014 dan AMDAL (Buku 11).</p>
+
+<p><strong>Batas Cakupan:</strong> Termodinamika konversi energi geotermal, sistem <em>dry steam</em>, <em>single-flash</em>, <em>double-flash</em>, <em>triple-flash</em>, siklus biner (ORC dan Kalina), pemilihan fluida kerja, sistem hibrida (<em>flash-binary</em>, geotermal-surya, CHP), pemanfaatan langsung (diagram Lindal dan pompa kalor geotermal), pengendalian kerak serta korosi, dan studi kasus sistem konversi PLTP Indonesia. TIDAK membahas potensi sumber daya secara umum (Buku 07), eksplorasi geologi-geokimia-geofisika (Buku 09), konstruksi mekanikal-elektrikal turbin-generator serta sistem kelistrikan PLN/IPP (Buku 10), maupun regulasi UU 21/2014 dan AMDAL (Buku 11).</p>
+
 <details>
 <summary><h2>Bab 1: Kerangka Termodinamika Sistem Konversi Energi Geotermal</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada landasan termodinamika fluida geotermal, peta efisiensi energi dan eksergi, serta klasifikasi sistem konversi berdasarkan suhu dan entalpi reservoir, tanpa mengulas metode eksplorasi geologi maupun detail desain mekanikal turbin.</p>
-<details>
-<summary><h3>A. Hukum Pertama dan Kedua Termodinamika pada Fluida Geotermal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penerapan neraca energi massa terbuka dan produksi entropi pada aliran fluida panas bumi dari kepala sumur hingga penolakan panas ke lingkungan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun neraca energi dan laju produksi entropi untuk sistem aliran tunak fluida geotermal guna menentukan batas kerja teoretis maksimum.</p>
-<h4>Poin bahasan</h4>
-<p>Penerapan Hukum Pertama untuk volume atur aliran tunak (energi kinetik dan potensial diabaikan atas perubahan entalpi); Hukum Kedua dan ketidaksamaan Clausius pada ekspansi turbin nyata.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ = laju alir massa fluida geotermal (kg/s); h = entalpi spesifik (kJ/kg).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tuliskan persamaan energi aliran tunak per satuan massa: q − w = Δh = h_keluar − h_masuk. 2) Untuk proses adiabatik pada turbin (q = 0), hitung kerja spesifik aktual: w_t = h₁ − h₂. 3) Hitung laju pembangkitan entropi dari neraca entropi: σ̇ = ṁ(s₂ − s₁) − Σ(Q̇_k / T_k) ≥ 0. 4) Tentukan kerja reversibel maksimum atas lingkungan T₀: w_rev = (h₁ − h₀) − T₀(s₁ − s₀).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Uap geotermal masuk turbin pada h₁ = 2.790 kJ/kg dan s₁ = 6,42 kJ/kg·K, keluar ke kondensor pada h₂ = 2.250 kJ/kg dan s₂ = 6,75 kJ/kg·K dengan laju massa ṁ = 40 kg/s pada T₀ = 298,15 K (h₀ = 104,9 kJ/kg, s₀ = 0,367 kJ/kg·K). Latihan: hitung kerja reversibel maksimum w_rev dari keadaan masuk yang sama dan bandingkan dengan w_t.</p>
-<h4>Batas Cakupan</h4>
-<p>Analisis dibatasi pada aliran tunak satu dimensi dengan fluida air murni atau uap bersih; efek campuran gas tak terkondensasi dibahas pada Bab 3 dan analisis komponen rinci dibahas pada Bab 15.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi fondasi bagi pembacaan diagram T-s dan h-s pada Subbab 1.B serta evaluasi efisiensi pemanfaatan pada Subbab 1.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan efisiensi siklus geotermal dengan efisiensi Carnot suhu tunggal padahal sumber panas bumi mengalami penurunan suhu kontinu selama pelepasan kalor.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4 & Lampiran A; Y. A. Çengel & M. A. Boles, Thermodynamics, Ed. 9, McGraw-Hill (2019), Bab 5 & 7.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada landasan termodinamika fluida geotermal, peta efisiensi energi dan eksergi, serta klasifikasi sistem konversi berdasarkan suhu dan entalpi reservoir, tanpa membahas metode eksplorasi geologi maupun detail desain mekanikal turbin.</p>
+
+  <details>
+  <summary><h3>A. Hukum Pertama dan Kedua Termodinamika pada Fluida Geotermal</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas neraca energi dan entropi fluida panas bumi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun neraca aliran tunak dan menentukan kerja maksimum.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hukum I: perubahan entalpi; Hukum II: produksi entropi; T₀ memengaruhi kerja maksimum; bedakan kerja bersih dan rugi panas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ = laju massa; h, s = entalpi, entropi; q, w = kalor, kerja spesifik; T₀ = suhu acuan; σ̇ = produksi entropi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>q − w = Δh; turbin adiabatik: w_t = h₁ − h₂; σ̇ = ṁ(s₂ − s₁) − Σ(Q̇_k/T_k) ≥ 0; w_rev = (h₁ − h₀) − T₀(s₁ − s₀).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uap geotermal masuk turbin pada h₁ = 2.790 kJ/kg dan s₁ = 6,42 kJ/kg·K, keluar ke kondensor pada h₂ = 2.250 kJ/kg dan s₂ = 6,75 kJ/kg·K dengan laju massa ṁ = 40 kg/s pada T₀ = 298,15 K (h₀ = 104,9 kJ/kg, s₀ = 0,367 kJ/kg·K). Kerja turbin w_t = 2.790 − 2.250 = 540 kJ/kg; daya turbin Ẇ_t = 40 × 540 = 21.600 kW = 21,6 MW. Laju pembangkitan entropi σ̇ = 40 × (6,75 − 6,42) = 13,2 kW/K. Latihan: hitung kerja reversibel maksimum w_rev dari keadaan masuk yang sama dan bandingkan dengan w_t.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aliran tunak air/uap bersih; NCG di Bab 3, komponen di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar diagram T-s/h-s dan efisiensi Subbab 1.B dan 1.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Efisiensi geotermal bukan efisiensi Carnot bersuhu tunggal.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4; Çengel & Boles, Thermodynamics (2019), Bab 5, 7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Diagram T-s dan h-s Air-Uap serta Kualitas Uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membaca diagram T-s dan h-s untuk proses air-uap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan fase, kualitas uap, dan keadaan ekspansi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kubah: x=0 cair jenuh, x=1 uap jenuh; titik kritis 373,95 °C, 22,06 MPa; throttling isentalpik; turbin isentropik pada diagram Mollier.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>x = fraksi massa uap; h_f, s_f = cair jenuh; h_g, s_g = uap jenuh; h_fg=h_g−h_f; s_fg=s_g−s_f.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x=(h−h_f)/h_fg; s=s_f+xs_fg; ekspansi ideal: s₂s=s₁, x₂s=(s₁−s_f2)/s_fg2, h₂s=h_f2+x₂s h_fg2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fluida dua fasa berada pada tekanan 0,5 MPa (T_sat = 151,86 °C; h_f = 640,2 kJ/kg; h_fg = 2.108,5 kJ/kg; s_f = 1,8607 kJ/kg·K; s_fg = 4,9606 kJ/kg·K) dengan entalpi terukur h = 1.272,75 kJ/kg. Kualitas uap x = (1.272,75 − 640,2) / 2.108,5 = 632,55 / 2.108,5 = 0,300 (30% uap). Entropi campuran s = 1,8607 + 0,300 × 4,9606 = 3,3489 kJ/kg·K. Latihan: jika campuran tersebut mengalami ekspansi isentropik ke tekanan 0,1 MPa (s_f = 1,3026; s_fg = 6,0568), tentukan kualitas x₂s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Air murni IAPWS-95; brine hipersalin di Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 1.A dan mendukung hitungan separator Bab 2 dan 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan gunakan gas ideal untuk uap jenuh dekat kubah basah.</p>
+
+  <p><strong>Sumber:</strong> Moran et al., Fundamentals of Engineering Thermodynamics (2018), Bab 3; IAPWS-IF97.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Konsep Eksergi dan Kerja Tersedia Maksimum Fluida Geotermal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengukur potensi kerja fluida geotermal dengan eksergi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung eksergi spesifik dan lajunya di kepala sumur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Eksergi fisik terhadap keadaan mati; energi termal berbeda dari kerja tersedia; eksergi air/uap bergantung suhu; brine injeksi membawa eksergi terbuang.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>e = eksergi spesifik; Ė=ṁe; T₀, P₀ = keadaan mati; h₀, s₀ = properti air pada keadaan mati.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambil T₀=298,15 K, P₀=101,325 kPa, h₀=104,9 kJ/kg, s₀=0,367 kJ/kg·K; e=(h−h₀)−T₀(s−s₀); Ė=ṁe.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cairan jenuh dari sumur geotermal bersuhu 240 °C (h = 1.037,3 kJ/kg; s = 2,7015 kJ/kg·K) mengalir dengan laju ṁ = 60 kg/s. Dengan T₀ = 298,15 K, h₀ = 104,9 kJ/kg, dan s₀ = 0,367 kJ/kg·K: e = (1.037,3 − 104,9) − 298,15 × (2,7015 − 0,367) = 932,4 − 696,03 = 236,37 kJ/kg. Laju eksergi masuk Ė_masuk = 60 × 236,37 = 14.182,2 kW (14,18 MW_ex). Latihan: hitung penurunan eksergi spesifik bila suhu fluida hanya 150 °C (h_f = 632,2 kJ/kg; s_f = 1,8418 kJ/kg·K).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Eksergi fisik saja; kimiawi tidak dihitung, analisis komponen di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Hukum II Subbab 1.A dengan efisiensi Subbab 1.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>T₀ harus konsisten agar efisiensi eksergi tidak melebihi 100%.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4; Dincer & Rosen, Exergy (2021), Bab 2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Efisiensi Termal vs Efisiensi Pemanfaatan Eksergi (η_u)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan efisiensi termal dan pemanfaatan eksergi PLTP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung dan membandingkan efisiensi sistem geotermal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Efisiensi bruto dan bersih; PLTP 10–20%, PLTU batu bara 35–42%; η_u mengukur pemanfaatan eksergi; hitung beban pompa dan kipas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>η_th, η_u = efisiensi termal, pemanfaatan; Ẇ_net = daya bersih; Q̇_masuk = kalor masuk; Ė_geo = eksergi geofluida.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ẇ_net=Ẇ_turbin−ΣẆ_pompa−Ẇ_kipas; η_th=Ẇ_net/[ṁ_geo(h_masuk−h_injeksi)]; η_u=Ẇ_net/Ė_geo=Ẇ_net/(ṁ_geo e_masuk).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah PLTP menerima laju eksergi kepala sumur Ė_geo = 14.182,2 kW (dari contoh Subbab 1.C) dan melepas panas dari ṁ = 60 kg/s brine dengan penurunan entalpi (h_masuk − h_injeksi) = 1.037,3 − 503,7 = 533,6 kJ/kg, sehingga Q̇_masuk = 60 × 533,6 = 32.016 kW. Jika daya bersih terukur Ẇ_net = 5.400 kW, maka η_th = 5.400 / 32.016 = 16,87%, sedangkan η_u = 5.400 / 14.182,2 = 38,08%. Latihan: hitung ulang η_u jika beban parasitik menara pendingin naik sebesar 450 kW.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas wellhead-to-busbar; rugi sumur dan transmisi dikecualikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membandingkan dry steam Bab 3, flash Bab 4–5, dan biner Bab 7–9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan bandingkan sumber 130 °C dan 280 °C hanya lewat η_th.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4; Kanoglu et al., Fundamentals and Applications of Renewable Energy (2020), Bab 6.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Pemilihan Teknologi Konversi Berdasarkan Suhu dan Entalpi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengelompokkan teknologi konversi menurut kondisi fluida.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih teknologi berdasarkan suhu, entalpi, dan fase sumber.</p>
+  <h4>Poin bahasan</h4>
+  <p>Langsung &lt;150 °C; ORC/Kalina 90–180 °C; single-flash 180–260 °C; multi-flash &gt;230 °C; dry steam sekitar 240 °C; NCG dan silika memengaruhi pilihan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_res = suhu reservoir; h_res = entalpi reservoir; fase dominan = uap atau cair; NCG = gas tak terkondensasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur T_res, h_res, dan fase; x≈1: dry steam; cair &lt;180 °C: biner; cair ≥180 °C: kaji flash, silika, dan NCG (&gt;3–5% berat).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua lapangan geotermal memiliki data: Lapangan X bersuhu 155 °C (dominasi cair, h = 654 kJ/kg, NCG rendah), sedangkan Lapangan Y bersuhu 265 °C (dominasi cair, h = 1.160 kJ/kg, silika moderat). Lapangan X masuk zona siklus biner ORC karena suhu &lt; 180 °C menghasilkan fraksi flash terlalu kecil (&lt;10%), sedangkan Lapangan Y layak untuk sistem double-flash guna mengekstrak daya ekstra ~20% dari brine sisa. Latihan: tentukan pilihan awal untuk Lapangan Z yang memproduksi uap jenuh kering pada 235 °C dengan NCG 1,2%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyaringan termodinamika saja; finansial/regulasi di luar buku ini (lihat Buku 11).</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta prinsip Bab 1 menuju aliran dua fase Bab 2 dan sistem Bab 3–14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Single-flash pada 140 °C menghasilkan sedikit uap dan umumnya tidak ekonomis.</p>
+
+  <p><strong>Sumber:</strong> Gupta & Roy, Geothermal Energy (2007), Bab 6; DiPippo, Geothermal Power Plants (2016), Bab 1, 5–8.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan Metrik Kinerja Siklus: Konsumsi Uap Spesifik dan Efisiensi Pemanfaatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum SSC, WSC, efisiensi termal, dan eksergi PLTP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan kinerja dry steam, flash, dan biner.</p>
+  <h4>Poin bahasan</h4>
+  <p>SSC = uap per kWh; WSC = fluida per kWh; SSC dry steam 6,8–7,5, single-flash 7,5–9,0, double-flash 6,0–7,2 kg/kWh; konsumsi terkait efisiensi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SSC=3.600ṁ_uap/Ẇ_net; WSC=3.600ṁ_total/Ẇ_net (kg/kWh).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>SSC=3.600/w_net,uap; single-flash: WSC=SSC/x_sep.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah unit single-flash menghasilkan Ẇ_net = 50.000 kW dari ṁ_total = 450 kg/s fluida dua fasa dengan kualitas separator x_sep = 0,25 (ṁ_uap = 112,5 kg/s). Maka SSC = 3.600 × 112,5 / 50.000 = 8,10 kg uap/kWh, sedangkan WSC = 3.600 × 450 / 50.000 = 32,40 kg fluida/kWh. Latihan: jika sistem ditingkatkan ke double-flash sehingga daya naik menjadi 60.000 kW pada ṁ_total tetap 450 kg/s, hitung WSC baru dan persen penghematan fluida sumur per kWh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metrik siklus permukaan; biaya sumur di Buku 09, tarif PLN di Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Subbab 1.D untuk teknologi Bab 2–8 dan 16–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan samakan SSC turbin dengan WSC sumur tanpa memperhitungkan x_sep.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4–6; Zarrouk & Moon, Efficiency of Geothermal Power Plants (2014).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Diagram T-s dan h-s Air-Uap serta Kualitas Uap</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa cara membaca kurva saturasi air-uap pada diagram temperatur-entropi dan entalpi-entropi untuk melacak proses throttling dan ekspansi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan fase fluida, fraksi kekeringan uap, serta keadaan keluar ekspansi isentropik dan aktual memakai tabel uap serta diagram T-s dan h-s.</p>
-<h4>Poin bahasan</h4>
-<p>Batas cairan jenuh (x = 0) dan uap jenuh (x = 1) hingga titik kritis air (373,95 °C, 22,06 MPa); garis isobar, isotermal, dan entalpi konstan di kubah basah.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>x = kualitas uap atau fraksi massa uap dalam campuran dua fasa (tanpa dimensi, 0 ≤ x ≤ 1); h_f, s_f = entalpi dan entropi cairan jenuh.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tentukan tekanan atau suhu saturasi fluida. 2) Hitung kualitas uap dari entalpi campuran: x = (h − h_f) / h_fg.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Fluida dua fasa berada pada tekanan 0,5 MPa (T_sat = 151,86 °C; h_f = 640,2 kJ/kg; h_fg = 2.108,5 kJ/kg; s_f = 1,8607 kJ/kg·K; s_fg = 4,9606 kJ/kg·K) dengan entalpi terukur h = 1.272,75 kJ/kg. Latihan: jika campuran itu mengalami ekspansi isentropik ke tekanan 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Penggunaan properti air murni IAPWS-95 tanpa koreksi garam terlarut; koreksi brine hipersalin dibahas pada Bab 11.</p>
-<h4>Keterkaitan</h4>
-<p>Melanjutkan konsep entalpi dari Subbab 1.A dan menjadi alat hitung utama untuk kualitas uap separator di Bab 2 serta Bab 4.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan persamaan gas ideal untuk uap jenuh di dekat kubah basah yang menyebabkan galat entalpi dan volume spesifik sangat besar.</p>
-<p><strong>Sumber:</strong> M. J. Moran et al., Fundamentals of Engineering Thermodynamics, Ed. 9, Wiley (2018), Bab 3; IAPWS Industrial Formulation 1997 for the Thermodynamic Properties of Water and Steam (IAPWS-IF97).</p>
-</details>
-<details>
-<summary><h3>C. Konsep Eksergi dan Kerja Tersedia Maksimum Fluida Geotermal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa ukuran mutu energi termal geotermal melalui eksergi aliran spesifik untuk membedakan potensi pembangkitan listrik antara fluida suhu rendah dan tinggi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung eksergi spesifik dan laju aliran eksergi fluida geotermal pada kondisi kepala sumur sebagai tolok ukur potensi konversi listrik.</p>
-<h4>Poin bahasan</h4>
-<p>Pengertian eksergi fisik aliran tunak atas keadaan mati (dead state) T₀ dan P₀; perbedaan energi termal total dengan fraksi energi yang dapat dikonversi menjadi kerja.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>e = eksergi aliran spesifik (kJ/kg); Ė = ṁ · e = laju eksergi (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan kondisi keadaan mati lingkungan, lazimnya T₀ = 298,15 K dan P₀ = 101,325 kPa (h₀ = 104,9 kJ/kg, s₀ = 0,367 kJ/kg·K). 2) Hitung eksergi spesifik aliran: e = (h − h₀) − T₀(s − s₀). 3) Hitung laju eksergi total masuk sistem konversi: Ė_masuk = ṁ · e.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Cairan jenuh dari sumur geotermal bersuhu 240 °C (h = 1.037,3 kJ/kg; s = 2,7015 kJ/kg·K) mengalir dengan laju ṁ = 60 kg/s. Latihan: hitung penurunan eksergi spesifik bila suhu fluida hanya 150 °C (h_f = 632.</p>
-<h4>Batas Cakupan</h4>
-<p>Hanya memperhitungkan eksergi fisik tanpa eksergi kimiawi gas terlarut atau reaksi mineral; analisis eksergi per komponen disajikan di Bab 15.</p>
-<h4>Keterkaitan</h4>
-<p>Menjembatani Hukum Kedua pada Subbab 1.A dengan definisi efisiensi pemanfaatan pada Subbab 1.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih T₀ yang tidak konsisten antara kondisi penolakan panas kondensor dan perhitungan keadaan mati hingga menghasilkan efisiensi eksergi di atas 100%.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4; Ibrahim Dincer & Marc A. Rosen, Exergy: Energy, Environment and Sustainable Development, Edisi ke-3, Elsevier (2021), Bab 2.</p>
-</details>
-<details>
-<summary><h3>D. Efisiensi Termal vs Efisiensi Pemanfaatan Eksergi (η_u)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa perbedaan mendasar antara efisiensi termal Hukum Pertama dan efisiensi pemanfaatan Hukum Kedua sebagai metrik pembanding antar jenis PLTP.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung dan membandingkan efisiensi termal serta efisiensi pemanfaatan eksergi dari sistem pembangkit geotermal suhu berbeda secara adil.</p>
-<h4>Poin bahasan</h4>
-<p>Definisi efisiensi termal bruto dan bersih pada PLTP; mengapa efisiensi termal PLTP (10–20%) tampak lebih rendah dibanding PLTU batu bara (35–42%) namun tetap layak termodinamis.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>η_th = efisiensi termal (tanpa dimensi atau %); η_u = efisiensi pemanfaatan atau Hukum Kedua (%).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung daya bersih: Ẇ_net = Ẇ_turbin − Σ Ẇ_pompa − Ẇ_kipas. 2) Hitung efisiensi termal: η_th = Ẇ_net / [ṁ_geo · (h_masuk − h_injeksi)].</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah PLTP menerima laju eksergi kepala sumur Ė_geo = 14.182,2 kW (dari contoh Subbab 1.C) dan melepas panas dari ṁ = 60 kg/s brine dengan penurunan entalpi (h_masuk − h_injeksi) = 1.037,3 − 503,7 = 533,6 kJ/kg, hingga Q̇_masuk = 60 × 533,6 = 32.016 kW. Latihan: hitung ulang η_u jika beban parasitik menara pendingin naik 450 kW.</p>
-<h4>Batas Cakupan</h4>
-<p>Evaluasi terbatas pada batas sistem pembangkit permukaan (wellhead-to-busbar); tidak mencakup rugi panas dalam sumur bor maupun rugi transmisi jaringan listrik.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan metrik kinerja yang akan dipakai guna membandingkan siklus dry steam (Bab 3), flash (Bab 4–5), dan binary (Bab 7–9).</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai efisiensi termal guna membandingkan kelayakan dua sumber geotermal bersuhu 130 °C dan 280 °C tanpa memperhitungkan batas Carnot atau eksergi.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4; Mehmet Kanoglu, Yunus A. Çengel, & John M. Cimbala, Fundamentals and Applications of Renewable Energy, McGraw-Hill (2020), Bab 6.</p>
-</details>
-<details>
-<summary><h3>E. Peta Pemilihan Teknologi Konversi Berdasarkan Suhu dan Entalpi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa klasifikasi sistem konversi energi geotermal dari pemanfaatan langsung hingga siklus flash bertingkat berdasarkan kondisi termodinamika fluida.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan jenis teknologi konversi yang paling sesuai untuk suatu sumber daya geotermal berdasarkan suhu, entalpi, dan dominasi fasa fluida.</p>
-<h4>Poin bahasan</h4>
-<p>Rentang suhu aplikasi: pemanfaatan langsung (&lt;150 °C), siklus biner ORC/Kalina (90–180 °C), single-flash (180–260 °C), double/triple-flash (&gt;230 °C), dan dry steam pada reservoir dominasi uap (~240 °C jenuh/superheated); peran kandungan gas NCG dan potensi kerak silika dalam memodifikasi pilihan awal.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>h_res = entalpi fluida reservoir (kJ/kg); T_res = suhu reservoir (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Identifikasi suhu T_res dan entalpi h_res fluida produksi. 2) Periksa fasa dominan: jika x ≈ 1 pada kepala sumur, pilih dry steam; jika dominasi cair dan T_res &lt; 180 °C, pilih binary cycle. 3) Untuk T_res ≥ 180 °C dominasi cair, evaluasi single-flash vs double-flash dengan memperhitungkan batas saturasi silika dan fraksi NCG (&gt;3–5% berat sering mengarahkan ke binary atau back-pressure).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dua lapangan geotermal memiliki data: Lapangan X bersuhu 155 °C (dominasi cair, h = 654 kJ/kg, NCG rendah), sementara Lapangan Y bersuhu 265 °C (dominasi cair, h = 1.160 kJ/kg, silika moderat). Latihan: tentukan pilihan awal untuk Lapangan Z yang memproduksi uap jenuh kering pada 235 °C dengan NCG 1.</p>
-<h4>Batas Cakupan</h4>
-<p>Pemetaan ini merupakan penyaringan termodinamika awal; studi kelayakan finansial dan aspek regulasi di luar cakupan di buku ini (lihat Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi peta jalan yang menghubungkan prinsip dasar Bab 1 ke pembahasan aliran dua fasa di Bab 2 serta tiap sistem spesifik pada Bab 3 hingga Bab 14.</p>
-<h4>Kesalahan umum</h4>
-<p>Memaksakan siklus single-flash pada reservoir suhu 140 °C yang berujung pada fraksi uap sangat kecil dan biaya per MWe tidak ekonomis.</p>
-<p><strong>Sumber:</strong> H. K. Gupta & S. Roy, Geothermal Energy, Elsevier (2007), Bab 6; R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 1 & 5–8.</p>
-</details>
-<details>
-<summary><h3>F. Metrik Pembanding Kinerja Antar Sistem Konversi Geotermal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa metrik standar industri guna membandingkan kinerja pembangkit dry steam, flash, dan binary.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung serta membandingkan Specific Steam Consumption (SSC), Specific Geofluid Consumption (SGC), dan faktor kapasitas PLTP.</p>
-<h4>Poin bahasan</h4>
-<p>Definisi SSC (kg uap/kWh), SGC (kg geofluida/kWh), dan faktor kapasitas (CF); rentang wajar tiap siklus (dry steam ~6,8–7,5.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>SSC = massa uap per kWh bersih; SGC = massa fluida sumur per kWh bersih.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) SSC = (3.600 × ṁ_uap) / Ẇ_net. 2) SGC = (3.600 × ṁ_total) / Ẇ_net. 3) Pada sistem flash: SGC = SSC / x_sep.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP single-flash Ẇ_net = 30.000 kW memakai ṁ_uap = 62 kg/s dari ṁ_total = 248 kg/s (x_sep = 0,25). SSC = (3.600 × 62) / 30.000 = 7,44 kg/kWh; SGC = 7,44 / 0,25 = 29,76 kg/kWh. Latihan: hitung energi tahunan (GWh) bila CF = 92%.</p>
-<h4>Batas Cakupan</h4>
-<p>Terbatas pada kinerja konversi energi; biaya per MWh dibahas pada Bab 15.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup Bab 1 dan menjadi metrik seragam bagi Bab 3–11 serta studi kasus Bab 16–17.</p>
-<h4>Kesalahan umum</h4>
-<p>Membandingkan SGC biner 130 °C langsung dengan SSC dry steam tanpa koreksi entalpi sumber.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4 & 11; IEA Geothermal, Technology Overview (2023).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 2: Dinamika Aliran Dua Fasa dari Kepala Sumur ke Pemisah</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan di sistem pengumpulan fluida permukaan (gathering system) dari kepala sumur hingga unit pemisah uap-brine, tidak mencakup aliran dalam sumur bor maupun teknik pemboran.</p>
-<details>
-<summary><h3>A. Karakteristik Aliran Dua Fasa dalam Pipa Alir Permukaan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pola aliran campuran uap dan air bertekanan di pipa pengumpul serta faktor yang memicu getaran dan erosi mekanis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengidentifikasi rezim aliran dua fasa pada pipa pengumpul geotermal dan menghitung kecepatan superfisial tiap fasa.</p>
-<h4>Poin bahasan</h4>
-<p>Pola aliran horizontal dan miring: stratified, wavy, slug, plug, dan annular flow; bahaya slug flow atas integritas mekanis pipa dan fluktuasi beban separator.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>j_f = kecepatan superfisial cairan (m/s); j_g = kecepatan superfisial uap (m/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung luas penampang pipa: A = π · D² / 4. 2) Hitung kecepatan superfisial uap: j_g = (ṁ · x) / (ρ_g · A).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pipa pengumpul berdiameter dalam D = 0,40 m (A = 0,1257 m²) mengalirkan campuran dua fasa dengan ṁ = 75 kg/s, kualitas x = 0,25, ρ_g = 3,65 kg/m³, dan ρ_f = 898 kg/m³. Kecepatan superfisial uap j_g = (75 × 0,25) / (3,65 × 0,1257) = 18,75 / 0,4588 = 40,87 m/s. Latihan: hitung diameter pipa baru jika j_g ingin diturunkan menjadi sekitar 28 m/s.</p>
-<h4>Batas Cakupan</h4>
-<p>Analisis dibatasi pada pipa permukaan tunak satu dimensi; transien palu air (water hammer) saat penutupan katup mendadak di luar cakupan.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi prasyarat bagi perhitungan kehilangan tekanan pipa dua fasa pada Subbab 2.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mendesain pipa berdasarkan kecepatan rata-rata homogen saja tanpa memeriksa batas transisi slug flow pada kondisi beban parsial.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.2); M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 7.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada sistem pengumpulan fluida permukaan (gathering system) dari kepala sumur hingga unit pemisah uap-brine, tidak mencakup aliran di dalam sumur bor maupun teknik pemboran.</p>
+
+  <details>
+  <summary><h3>A. Karakteristik Aliran Dua Fasa dalam Pipa Alir Permukaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas rezim aliran dua fasa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Kenali rezim dan hitung kecepatan superfisial.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rezim: stratified, wavy, slug, plug, annular; slug memicu getaran dan beban separator; kecepatan uap desain 20–40 m/s.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>j_f, j_g = kecepatan superfisial cairan dan uap; A = luas pipa; ρ_f, ρ_g = densitas; x = fraksi massa uap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A = πD²/4; j_g = ṁx/(ρ_gA); j_f = ṁ(1−x)/(ρ_fA); cek peta Mandhane atau Baker.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pipa pengumpul berdiameter dalam D = 0,40 m (A = 0,1257 m²) mengalirkan campuran dua fasa dengan ṁ = 75 kg/s, kualitas x = 0,25, ρ_g = 3,65 kg/m³, dan ρ_f = 898 kg/m³. Kecepatan superfisial uap j_g = (75 × 0,25) / (3,65 × 0,1257) = 18,75 / 0,4588 = 40,87 m/s. Kecepatan superfisial cairan j_f = (75 × 0,75) / (898 × 0,1257) = 56,25 / 112,88 = 0,498 m/s. Latihan: hitung diameter pipa baru jika j_g ingin diturunkan menjadi sekitar 28 m/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aliran tunak 1D; palu air tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat rugi tekanan pada 2.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kecepatan rata-rata saja tak cukup untuk mencegah slug.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penurunan Tekanan Pipa dan Koreksi Kualitas Uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas rugi tekanan pipa dua fasa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Perkirakan rugi tekanan dan perubahan kualitas uap.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rugi terdiri dari gesekan, elevasi, percepatan; gunakan model homogen atau Lockhart-Martinelli/Friedel; kehilangan kalor dapat mengondensasikan uap.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔP_total = rugi tekanan; φ_f² = pengali dua fasa; f_f = faktor Darcy cairan; L = panjang; g = 9,81 m/s².</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(dP/dL)_f = f_f[ṁ(1−x)]²/(2Dρ_fA²); tentukan X_tt dan φ_f²; (dP/dL)_tp = φ_f²(dP/dL)_f; tambahkan ρ_tp gΔz.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Suatu pipa horizontal sepanjang L = 600 m memiliki gradien gesekan fasa cair murni (dP/dL)_f = 0,045 kPa/m. Jika dari korelasi Lockhart-Martinelli diperoleh pengali dua fasa rata-rata φ_f² = 12,0, maka penurunan tekanan gesekan dua fasa adalah ΔP_f = 12,0 × 0,045 × 600 = 324 kPa (3,24 bar). Jika tekanan kepala sumur adalah 1,10 MPa, tekanan masuk separator turun menjadi 0,776 MPa. Latihan: hitung perubahan ΔP_f jika diameter pipa diperbesar sehingga (dP/dL)_f turun menjadi 0,018 kPa/m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>CFD elbow dan tegangan termal tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan tekanan masuk untuk 2.C dan 2.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan elevasi pada medan bergunung meremehkan rugi tekanan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Wallis, One-Dimensional Two-Phase Flow (1969), Bab 2–3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kurva Kemampuan Sumur dan Pemilihan Tekanan Kepala Sumur</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas kurva deliverabilitas dan tekanan kepala sumur.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan WHP yang memaksimalkan laju uap.</p>
+  <h4>Poin bahasan</h4>
+  <p>Laju massa umumnya turun saat WHP mendekati MDP; WHP memengaruhi kualitas uap; sumur dapat berbagi header.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>WHP = tekanan kepala sumur; MDP = tekanan buang maksimum; ṁ_uap = xṁ_total.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kurva ṁ_total(WHP); tentukan x; hitung ṁ_uap = xṁ_total; pilih WHP untuk maksimum uap atau daya bersih.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sumur memiliki data uji produksi: pada WHP = 6 bar abs, ṁ_total = 82 kg/s dengan kualitas pemisah x = 0,24; pada WHP = 9 bar abs, ṁ_total = 68 kg/s dengan x = 0,21; pada WHP = 12 bar abs, ṁ_total = 45 kg/s dengan x = 0,18. Laju uap masing-masing: pada 6 bar = 82 × 0,24 = 19,68 kg/s; pada 9 bar = 68 × 0,21 = 14,28 kg/s; pada 12 bar = 45 × 0,18 = 8,10 kg/s. Operasi pada 6 bar menghasilkan uap tertinggi asalkan tekanan tersebut cukup untuk mengalirkan fluida ke separator dan melewati ambang silika. Latihan: bandingkan daya potensial jika entalpi spesifik uap pada 6 bar dan 9 bar masing-masing 2.756 kJ/kg dan 2.774 kJ/kg.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Simulasi wellbore tidak dibahas; deliverabilitas menjadi masukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait pencekikan 2.D dan separator 2.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Header tanpa pencekik dapat memicu aliran balik.</p>
+
+  <p><strong>Sumber:</strong> Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 7; DiPippo, Geothermal Power Plants (2016), Bab 5 dan 7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Proses Pencekikan (Throttling) Isentalpik pada Katup Kontrol</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pencekikan isentalpik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung keadaan hilir dan fraksi uap hasil flashing.</p>
+  <h4>Poin bahasan</h4>
+  <p>Katup bekerja pada h konstan; cairan dapat flashing; throttling uap jenuh dapat menghasilkan superheat ringan; proses menghancurkan eksergi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>h₁ = h₂; P₁, P₂ = tekanan masuk dan keluar; Δe = T₀(s₂−s₁).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada P₂, ambil h_f, h_g, s_f, s_fg; jika h_f&lt;h₂&lt;h_g, x₂=(h₂−h_f)/h_fg; s₂=s_f+x₂s_fg.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cairan jenuh bertekanan P₁ = 2,5 MPa (T_sat = 223,99 °C; h₁ = h_f1 = 962,1 kJ/kg; s₁ = 2,5547 kJ/kg·K) dicekik hingga P₂ = 0,6 MPa (T_sat = 158,85 °C; h_f2 = 670,6 kJ/kg; h_fg2 = 2.086,3 kJ/kg; s_f2 = 1,9312 kJ/kg·K; s_fg2 = 4,8288 kJ/kg·K). Karena h₂ = 962,1 kJ/kg, fraksi uap terbentuk x₂ = (962,1 − 670,6) / 2.086,3 = 291,5 / 2.086,3 = 0,1397 (13,97%). Entropi s₂ = 1,9312 + 0,1397 × 4,8288 = 2,6058 kJ/kg·K. Pada T₀ = 298,15 K, eksergi hilang Δe = 298,15 × (2,6058 − 2,5547) = 15,24 kJ/kg. Latihan: hitung x₂ jika tekanan hilir diturunkan lagi ke 0,3 MPa (h_f = 561,5; h_fg = 2.163,8).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Abaikan kalor katup dan efek Joule-Thomson pada uap superheated.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar separator 2.E dan siklus flash Bab 4–5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Throttling bukan proses isentropik atau bersuhu konstan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Çengel & Boles, Thermodynamics (2019), Bab 5.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prinsip Kerja Cyclone Separator dan Scrubber Uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas separator siklon dan scrubber uap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan pemisahan dan hitung laju keluaran.</p>
+  <h4>Poin bahasan</h4>
+  <p>Masukan tangensial membentuk pusaran; uap keluar atas dan brine bawah; efisiensi tetesan &gt;99,9%; scrubber mencegah carry-over dan erosi turbin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>η_sep = efisiensi; ṁ_uap=xṁ_total; ṁ_brine=(1−x)ṁ_total; TDS_uap = padatan terlarut dalam uap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_total=ṁ_uap+ṁ_brine; pada P_sep, ṁ_uap=x_sepṁ_total; ṁ_brine=(1−x_sep)ṁ_total; kecepatan siklon 25–45 m/s.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Separator menerima ṁ_total = 120 kg/s campuran dua fasa dengan kualitas x_sep = 0,22 pada P_sep = 0,6 MPa. Laju alir uap bersih ke scrubber dan turbin adalah ṁ_uap = 0,22 × 120 = 26,4 kg/s, sedangkan laju alir brine yang menuju tangki injeksi atau flash tahap kedua adalah ṁ_brine = (1 − 0,22) × 120 = 93,6 kg/s. Jika carry-over kelembapan dibatasi 0,05% dari ṁ_uap, massa air terbawa ke turbin maksimal 0,0132 kg/s. Latihan: hitung ulang ṁ_uap jika x_sep meningkat menjadi 0,28 akibat penurunan tekanan pemisah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain bejana ASME dan penyangga tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2; memasok turbin Bab 3–5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kecepatan berlebih dapat membawa brine ke turbin.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Kruger & Otte, Geothermal Energy (1973), Bab 7.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Penurunan Tekanan Pipa dan Koreksi Kualitas Uap</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa perhitungan rugi tekanan akibat gesekan serta perubahan elevasi pada jalur pipa dua fasa antara sumur dan separator.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memperkirakan penurunan tekanan total pada pipa alir dua fasa memakai korelasi pengali dua fasa dan mengevaluasi perubahan fraksi uap.</p>
-<h4>Poin bahasan</h4>
-<p>Komponen penurunan tekanan: gesekan (friction), gravitasi/elevasi (elevation), dan percepatan (acceleration); pendekatan model homogen vs model aliran terpisah (Lockhart-Martinelli / Friedel).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ΔP_total = penurunan tekanan total (kPa); φ_f² = pengali gesekan dua fasa Lockhart-Martinelli.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung gradien gesekan seolah cairan mengalir sendiri: (dP/dL)_f = f_f · [ṁ(1 − x)]² / (2 · D · ρ_f · A²). 2) Tentukan parameter Lockhart-Martinelli X_tt dan pengali φ_f². 3) Hitung gradien gesekan dua fasa: (dP/dL)_tp = φ_f² · (dP/dL)_f. 4) Jumlahkan dengan komponen elevasi ρ_tp · g · Δz dan evaluasi perubahan kualitas uap pada tekanan keluar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Suatu pipa horizontal sepanjang L = 600 m memiliki gradien gesekan fasa cair murni (dP/dL)_f = 0,045 kPa/m. Latihan: hitung perubahan ΔP_f jika diameter pipa diperbesar hingga (dP/dL)_f turun menjadi 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi CFD tiga dimensi pada belokan pipa (elbow) maupun analisis tegangan termal ekspansi pipa (expansion loop).</p>
-<h4>Keterkaitan</h4>
-<p>Menentukan tekanan masuk aktual sebelum proses optimasi tekanan kepala sumur di Subbab 2.C dan pemisahan di Subbab 2.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan komponen elevasi pada medan vulkanik pegunungan di Indonesia yang sering memiliki beda tinggi puluhan meter antara pad sumur dan gedung turbin.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.2); Graham B. Wallis, One-Dimensional Two-Phase Flow, McGraw-Hill (1969), Bab 2 & 3.</p>
-</details>
-<details>
-<summary><h3>C. Kurva Kemampuan Sumur dan Pemilihan Tekanan Kepala Sumur</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hubungan antara tekanan kepala sumur dan laju alir massa total guna menentukan titik operasi optimum sistem pengumpulan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membaca kurva deliverabilitas sumur (wellhead deliverability curve) dan menentukan titik kerja tekanan kepala sumur yang memaksimalkan laju alir uap.</p>
-<h4>Poin bahasan</h4>
-<p>Bentuk khas kurva laju alir massa vs tekanan kepala sumur (WHP); fenomena penurunan laju alir saat WHP dinaikkan mendekati tekanan penutupan maksimum (MDP).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>WHP = Wellhead Pressure atau tekanan kepala sumur (bar abs atau MPa); MDP = Maximum Discharging Pressure (bar abs).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Plot atau nyatakan kurva empiris sumur ṁ_total(WHP). 2) Untuk setiap kandidat WHP, tentukan kualitas uap x pada kondisi pemisah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah sumur memiliki data uji produksi: pada WHP = 6 bar abs, ṁ_total = 82 kg/s dengan kualitas pemisah x = 0,24; pada WHP = 9 bar abs, ṁ_total = 68 kg/s dengan x = 0,21; pada WHP = 12 bar abs, ṁ_total = 45 kg/s dengan x = 0,18. Latihan: bandingkan daya potensial jika entalpi spesifik uap pada 6 bar dan 9 bar tiap 2.756 kJ/kg dan 2.774 kJ/kg.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan aliran multifasa dalam lubang sumur (wellbore simulator); data deliverabilitas diperlakukan sebagai masukan terukur.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan kinerja sumur dengan proses pencekikan katup (Subbab 2.D) dan perancangan separator (Subbab 2.E).</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan tekanan kepala sumur antara sumur bertekanan tinggi dan sumur bertekanan rendah tanpa katup pencekik hingga memicu aliran balik (backflow) di pipa header.</p>
-<p><strong>Sumber:</strong> M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 7; R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 & 7 (§7.5).</p>
-</details>
-<details>
-<summary><h3>D. Proses Pencekikan (Throttling) Isentalpik pada Katup Kontrol</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa termodinamika penurunan tekanan melalui katup pencekik atau pelat orifis tanpa pertukaran kerja dan kalor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung keadaan termodinamika fluida geotermal setelah melewati katup pencekik isentalpik dan menentukan fraksi uap yang terbentuk.</p>
-<h4>Poin bahasan</h4>
-<p>Asumsi proses isentalpik (h_masuk = h_keluar) pada katup pencekik; mekanisme penguapan spontan (flashing) ketika cairan bertekanan melintasi katup.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>h₁ = entalpi fluida sebelum katup (kJ/kg); h₂ = entalpi fluida setelah katup (kJ/kg), dengan h₂ = h₁.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan h₂ = h₁. 2) Pada tekanan hilir P₂, baca nilai h_f2 dan h_g2 (serta s_f2, s_g2) dari tabel uap.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Cairan jenuh bertekanan P₁ = 2,5 MPa (T_sat = 223,99 °C; h₁ = h_f1 = 962,1 kJ/kg; s₁ = 2,5547 kJ/kg·K) dicekik hingga P₂ = 0,6 MPa (T_sat = 158,85 °C; h_f2 = 670,6 kJ/kg; h_fg2 = 2.086,3 kJ/kg; s_f2 = 1,9312 kJ/kg·K; s_fg2 = 4,8288 kJ/kg·K). Latihan: hitung x₂ jika tekanan hilir diturunkan lagi ke 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan perpindahan panas dari badan katup ke udara sekitar dan efek Joule-Thomson untuk uap sangat superheated.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan proses inti yang menjadi dasar operasi separator di Subbab 2.E dan seluruh siklus flash di Bab 4 serta Bab 5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap suhu fluida konstan selama throttling atau mengira proses flashing mengikuti entropi konstan (isentropik) alih-alih entalpi konstan.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.4); Y. A. Çengel & M. A. Boles, Thermodynamics, Ed. 9, McGraw-Hill (2019), Bab 5.</p>
-</details>
-<details>
-<summary><h3>E. Prinsip Kerja Cyclone Separator dan Scrubber Uap</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mekanisme pemisahan sentrifugal antara uap dan brine di separator serta pemurnian tetesan cairan di steam scrubber.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan prinsip pemisahan siklon dua fasa dan menghitung kebutuhan laju alir serta kualitas keluaran separator dan scrubber.</p>
-<h4>Poin bahasan</h4>
-<p>Geometri cyclone separator (masukan tangensial, pusaran sentrifugal, pipa keluaran uap atas, saluran brine bawah); efisiensi pemisahan fasa (&gt;99,9% bebas air).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>η_sep = efisiensi pemisahan tetesan cair; ṁ_uap = x · ṁ_total = laju alir uap keluar atas (kg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Terapkan neraca massa total: ṁ_total = ṁ_uap + ṁ_brine. 2) Terapkan pemisahan ideal pada tekanan separator P_sep: ṁ_uap = x_sep · ṁ_total dan ṁ_brine = (1 − x_sep) · ṁ_total. 3) Periksa kecepatan masuk tangensial agar berada di rentang desain siklon (25–45 m/s) guna menghindari re-entrainment tetesan air.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Separator menerima ṁ_total = 120 kg/s campuran dua fasa dengan kualitas x_sep = 0,22 pada P_sep = 0,6 MPa. Latihan: hitung ulang ṁ_uap jika x_sep meningkat menjadi 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Dimensi mekanis tebal dinding bejana tekan ASME dan desain penyangga struktural di luar cakupan; hanya berfokus pada proses pemisahan termodinamika dan alir.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan gathering system Bab 2 dan mengantarkan aliran uap murni ke turbin dry steam (Bab 3) serta turbin flash (Bab 4–5).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengoperasikan separator melebihi batas kecepatan tangensial desain hingga tetesan brine terangkat kembali ke pipa uap dan merusak sudu turbin.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.2 & §5.3); Paul Kruger & Carel Otte, Geothermal Energy: Resources, Production, Stimulation, Stanford University Press (1973), Bab 7.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 3: Sistem Dry Steam pada Reservoir Dominasi Uap</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan di siklus konversi langsung uap kering (dry steam), mekanika ekspansi turbin uap basah, dan penanganan gas NCG dalam kondensor, tanpa mengulas konstruksi mekanikal rotor turbin secara rinci (Buku 10).</p>
-<details>
-<summary><h3>A. Karakteristik Fluida Reservoir Dominasi Uap</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sifat termodinamika fluida dari reservoir vapor-dominated yang sangat langka namun paling efisien secara konversi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan kondisi uap jenuh kering dan superheated ringan pada reservoir dominasi uap serta mengimplikasikannya di siklus pembangkit.</p>
-<h4>Poin bahasan</h4>
-<p>Kelangkaan reservoir dominasi uap secara global (Larderello Italia, The Geysers AS, Kamojang dan Darajat Indonesia); profil tekanan dan suhu khas ~235–245 °C dengan entalpi ~2.780–2.810 kJ/kg.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_sh = derajat superheat = T_uap − T_sat(P) (K atau °C); h_1 = entalpi uap masuk kepala sumur (kJ/kg).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan suhu kepala sumur T_wh dengan T_sat(P_wh). 2) Jika T_wh &gt; T_sat(P_wh), hitung derajat superheat ΔT_sh = T_wh − T_sat(P_wh).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sumur uap kering beroperasi pada P_wh = 1,2 MPa (T_sat = 187,99 °C; h_g = 2.784,8 kJ/kg) dengan suhu uap terukur T_wh = 200 °C. Derajat superheat adalah ΔT_sh = 200 − 187,99 = 12,01 °C. Latihan: cek apakah proses throttling ringan ke 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas genesis geologi pembentukan tudung uap (steam cap) yang merupakan cakupan Buku 07 dan Buku 09.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar kondisi masuk bagi siklus konversi langsung dry steam pada Subbab 3.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengasumsikan uap kering dari kepala sumur selalu bebas dari partikel halus atau kondensat pipa hingga melewatkan pemasangan demister/separator pengaman.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 7 (§7.1–7.2); M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 9.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada siklus konversi langsung uap kering (dry steam), mekanika ekspansi turbin uap basah, dan penanganan gas NCG di dalam kondensor, tanpa membahas konstruksi mekanikal rotor turbin secara rinci (Buku 10).</p>
+
+  <details>
+  <summary><h3>A. Karakteristik Fluida Reservoir Dominasi Uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Reservoir uap dominan langka dan efisien.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bedakan uap jenuh kering dan superheated serta kaitkan dengan siklus pembangkit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh: Larderello, The Geysers, Kamojang, Darajat; Kondisi khas 235–245 °C, 2.780–2.810 kJ/kg; Penurunan tekanan dapat menghasilkan uap superheated; Hampir tanpa brine, sistem pengumpulan lebih sederhana.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_sh = T_uap − T_sat(P); h₁ = entalpi kepala sumur; P_res = tekanan reservoir; air kepala sumur ≈ 0%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan T_wh dengan T_sat(P_wh); jika lebih tinggi, ΔT_sh = T_wh − T_sat(P_wh), lalu cari h₁ pada tabel superheated.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sumur uap kering beroperasi pada P_wh = 1,2 MPa (T_sat = 187,99 °C; h_g = 2.784,8 kJ/kg) dengan suhu uap terukur T_wh = 200 °C. Derajat superheat adalah ΔT_sh = 200 − 187,99 = 12,01 °C. Dari interpolasi tabel uap superheated pada 1,2 MPa dan 200 °C, diperoleh h₁ ≈ 2.816 kJ/kg dan s₁ ≈ 6,59 kJ/kg·K. Latihan: cek apakah proses throttling ringan ke 0,8 MPa (T_sat = 170,43 °C) meningkatkan derajat superheat pada entalpi konstan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Genesis steam cap dirujuk ke Buku 07 dan 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar siklus dry steam pada Subbab 3.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Uap kering tetap dapat mengandung partikel atau kondensat pipa; demister tetap diperlukan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 7; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Konfigurasi dan Termodinamika Siklus Dry Steam Kondensasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Siklus dry steam memakai turbin kondensasi bertekanan rendah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung daya turbin, efisiensi termal, dan konsumsi uap spesifik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Komponen utama: sumur, penghilang partikel/air, turbin, kondensor, pompa, menara pendingin, sumur injeksi; P_cond umumnya 0,08–0,12 bar abs; Vakum meningkatkan entalpi jatuh; Dibandingkan dengan turbin back-pressure.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SSC = ṁ_uap/Ẇ_t; Ẇ_t = ṁ_uap(h₁ − h₂); P_cond dalam kPa abs; η_t = efisiensi isentropik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada P_cond, cari h₂s dengan s₂s = s₁; h₂ = h₁ − η_t(h₁ − h₂s); Ẇ_t = ṁ_uap(h₁ − h₂); SSC = 3.600ṁ_uap/Ẇ_t kg/kWh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PLTP dry steam menerima ṁ_uap = 105 kg/s uap pada P₁ = 0,8 MPa (h₁ = 2.769,1 kJ/kg; s₁ = 6,6628 kJ/kg·K) dan berekspansi ke kondensor pada P_cond = 10 kPa (h_f2 = 191,8 kJ/kg; h_fg2 = 2.392,8 kJ/kg; s_f2 = 0,6493 kJ/kg·K; s_fg2 = 7,5009 kJ/kg·K). Kualitas isentropik x₂s = (6,6628 − 0,6493) / 7,5009 = 0,8017, sehingga h₂s = 191,8 + 0,8017 × 2.392,8 = 2.110,1 kJ/kg. Dengan efisiensi turbin η_t = 0,80: h₂ = 2.769,1 − 0,80 × (2.769,1 − 2.110,1) = 2.241,9 kJ/kg. Daya turbin Ẇ_t = 105 × (2.769,1 − 2.241,9) = 55.356 kW (55,36 MW). SSC = (3.600 × 105) / 55.356 = 6,83 kg/kWh. Latihan: hitung Ẇ_t jika tekanan kondensor naik menjadi 15 kPa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Efisiensi generator dan rugi transformator dirujuk ke Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan koreksi ekspansi basah Baumann pada Subbab 3.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tekanan keluar turbin kondensasi bukan tekanan atmosfer, melainkan tekanan vakum kondensor.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 7; Moran et al., Fundamentals of Engineering Thermodynamics (2018), Bab 8.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Aturan Baumann dan Penurunan Efisiensi akibat Uap Basah</h3></summary>
+
+  <p><strong>Catatan:</strong> Tetesan air saat ekspansi menurunkan efisiensi dan dapat mengikis sudu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Koreksi efisiensi turbin dua fasa dengan aturan Baumann.</p>
+  <h4>Poin bahasan</h4>
+  <p>Di bawah garis saturasi, tetesan menambah rugi aerodinamis; Baumann memakai kualitas rata-rata; Kualitas keluar umumnya dijaga x₂ ≥ 0,85–0,88 untuk membatasi erosi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>η_td = efisiensi kering (~0,85); η_tw = efisiensi terkoreksi; x₁, x₂ = kualitas masuk dan keluar; α = faktor Baumann, umumnya 1,0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk α = 1: η_tw = η_td(x₁ + x₂)/2; gunakan h₂ = h₁ − η_tw(h₁ − h₂s) dan x₂ = (h₂ − h_f2)/h_fg2; iterasi hingga konvergen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan kasus Subbab 3.B dengan h₁ = 2.769,1 kJ/kg (x₁ = 1,0), h₂s = 2.110,1 kJ/kg, h_f2 = 191,8 kJ/kg, h_fg2 = 2.392,8 kJ/kg, dan η_td = 0,85. Misalkan tebakan awal η_tw = 0,78, maka h₂ = 2.769,1 − 0,78 × 659,0 = 2.255,1 kJ/kg, menghasilkan x₂ = (2.255,1 − 191,8) / 2.392,8 = 0,8623. Koreksi Baumann memberi η_tw_baru = 0,85 × (1,0 + 0,8623) / 2 = 0,7915. Setelah iterasi kedua: h₂ = 2.769,1 − 0,7915 × 659,0 = 2.247,5 kJ/kg; x₂ = 0,8591; η_tw = 0,7901 (konvergen). Kualitas keluar x₂ = 0,859 memenuhi batas aman &gt; 0,85. Latihan: uji ulang perhitungan jika η_td = 0,82.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Drainase antar-tingkat dan pelapisan sudu dirujuk ke Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengoreksi kerja turbin 3.B dan berlaku pula untuk turbin single-flash Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Efisiensi kering tetap saat ekspansi basah dapat melebihkan daya 5–8%.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5 dan 7; Jonsson, Geothermal Power Conversion Systems (2004).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dampak Gas Tak Terkondensasi (NCG) dan Sistem Ekstraksi Gas</h3></summary>
+
+  <p><strong>Catatan:</strong> NCG menaikkan tekanan kondensor dan kebutuhan energi ekstraksi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung NCG dan tekanan kondensor serta pilih sistem ekstraksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>NCG didominasi CO₂ (85–95%), disertai H₂S, N₂, CH₄, H₂; Hukum Dalton menentukan tekanan total; Lapisan gas menghambat perpindahan kalor; Bandingkan SJE, LRVP, dan sistem hibrida menurut kadar NCG.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>f_NCG = fraksi massa NCG; ṁ_NCG = f_NCGṁ_uap; P_total = P_uap(T_cond) + P_NCG.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_NCG = f_NCGṁ_uap; SJE dua tingkat memakai uap penggerak sekitar 2–4% per 1% NCG; Ẇ_LRVP = (ṁ_NCG R_NCG T_c/η_komp) ln(P_atm/P_cond).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Turbin menerima ṁ_uap = 90 kg/s dengan kandungan NCG sebesar f_NCG = 2,0% massa (90% CO₂, berat molekul rata-rata M ≈ 42 kg/kmol, sehingga R_NCG = 8,314 / 42 = 0,198 kJ/kg·K). Laju massa gas ṁ_NCG = 0,02 × 90 = 1,80 kg/s. Jika gas didinginkan ke 35 °C (308,15 K) dan diekstrak dari kondensor P_cond = 12 kPa ke tekanan atmosfer 101,3 kPa dengan efisiensi LRVP η_komp = 0,65: Ẇ_LRVP = (1,80 × 0,198 × 308,15 / 0,65) × ln(101,3 / 12) = 168,97 × 2,133 = 360,4 kW. Latihan: bandingkan daya parasitik tersebut dengan pemakaian steam jet ejector yang menyedot 4% uap turbin (3,6 kg/s) jika entalpi jatuh turbin adalah 520 kJ/kg.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengendalian kimiawi emisi H₂S dirujuk ke Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Tekanan balik aktual membatasi optimasi tekanan masuk pada Subbab 3.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>SJE pada NCG &gt;4% dapat menghabiskan &gt;15% uap produksi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 7; Sanyal, Geothermal Power Plant Design Considerations (2004).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Optimasi Tekanan Masuk Turbin pada Lapangan Dry Steam</h3></summary>
+
+  <p><strong>Catatan:</strong> Tekanan masuk optimum menyeimbangkan laju alir dan entalpi jatuh.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan P_in yang memaksimalkan daya bruto dan bersih sumur.</p>
+  <h4>Poin bahasan</h4>
+  <p>P_in lebih tinggi dapat menurunkan laju massa; Gunakan kurva deliverabilitas eliptis atau polinomial; Maksimalkan Ẇ = ṁΔh; Drawdown dapat menggeser tekanan optimum.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_in = tekanan masuk turbin; ṁ_max = laju maksimum; P_shut = tekanan penutupan; Δh_t = h₁ − h₂.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ(P) = ṁ_max√[1 − (P/P_shut)²]; pada tiap P_in, hitung Δh_t dengan P_cond tetap, lalu pilih P_in yang memaksimalkan Ẇ = ṁ(P_in)Δh_t(P_in).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sumur uap kering memiliki ṁ_max = 35 kg/s dan P_shut = 2,5 MPa dengan entalpi masuk konstan h₁ ≈ 2.790 kJ/kg ke kondensor 10 kPa. Pada P_in = 0,6 MPa: ṁ = 35 × √(1 − 0,24²) = 33,98 kg/s, Δh_t ≈ 495 kJ/kg, sehingga Ẇ = 16,82 MW. Pada P_in = 1,0 MPa: ṁ = 35 × √(1 − 0,40²) = 32,08 kg/s, Δh_t ≈ 545 kJ/kg, sehingga Ẇ = 17,48 MW. Pada P_in = 1,4 MPa: ṁ = 35 × √(1 − 0,56²) = 29,00 kg/s, Δh_t ≈ 578 kJ/kg, sehingga Ẇ = 16,76 MW. Titik optimum berada di sekitar P_in = 1,0 MPa. Latihan: ulangi evaluasi untuk P_in = 1,1 MPa (Δh_t ≈ 554 kJ/kg).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Optimasi satu waktu; make-up wells termasuk manajemen reservoir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan mengantar optimasi tekanan pemisah Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>P_in awal terlalu tinggi dapat memperparah penurunan produksi saat tekanan reservoir turun 20–30% dalam 10 tahun.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 7; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 9.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Konfigurasi dan Termodinamika Siklus Dry Steam Kondensasi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa alur proses konversi langsung uap geotermal melalui turbin kondensasi bertekanan rendah beserta neraca massa dan dayanya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung daya keluaran turbin, efisiensi termal, dan konsumsi uap spesifik (SSC) di siklus dry steam kondensasi.</p>
-<h4>Poin bahasan</h4>
-<p>Komponen siklus langsung: sumur produksi, particulate/moisture remover, turbin uap kondensasi, kondensor kontak langsung (direct-contact) atau permukaan (surface), pompa kondensat, menara pendingin, dan sumur injeksi kondensat; keunggulan tekanan kondensor vakum (0,08–0,12 bar abs) atas kenaikan entalpi jatuh.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>SSC = Specific Steam Consumption = ṁ_uap / Ẇ_t (kg/kWh atau kg/s per MW); P_cond = tekanan kondensor (kPa abs).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tentukan keadaan masuk turbin (h₁, s₁). 2) Tentukan keadaan isentropik keluar pada P_cond: s₂s = s₁, cari x₂s dan h₂s.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP dry steam menerima ṁ_uap = 105 kg/s uap pada P₁ = 0,8 MPa (h₁ = 2.769,1 kJ/kg; s₁ = 6,6628 kJ/kg·K) dan berekspansi ke kondensor pada P_cond = 10 kPa (h_f2 = 191,8 kJ/kg; h_fg2 = 2.392,8 kJ/kg; s_f2 = 0,6493 kJ/kg·K; s_fg2 = 7,5009 kJ/kg·K). Latihan: hitung Ẇ_t jika tekanan kondensor naik menjadi 15 kPa.</p>
-<h4>Batas Cakupan</h4>
-<p>Efisiensi generator listrik dan rugi transformator di luar cakupan (cakupan Buku 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi acuan kinerja dasar sebelum memasukkan koreksi ekspansi uap basah Baumann pada Subbab 3.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai tekanan atmosfer (101,3 kPa) sebagai tekanan keluar turbin kondensasi hingga daya terhitung jauh lebih kecil dari operasi nyata.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 7 (§7.3–7.4); M. J. Moran et al., Fundamentals of Engineering Thermodynamics, Ed. 9, Wiley (2018), Bab 8.</p>
-</details>
-<details>
-<summary><h3>C. Aturan Baumann dan Penurunan Efisiensi akibat Uap Basah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa efek kondensasi tetesan air selama ekspansi uap dalam turbin atas efisiensi mekanis dan ketahanan erosi sudu.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menerapkan aturan Baumann untuk mengoreksi efisiensi isentropik turbin uap yang beroperasi di daerah dua fasa.</p>
-<h4>Poin bahasan</h4>
-<p>Pembentukan tetesan air mikroskopis saat uap melintasi garis saturasi (x &lt; 1).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>η_td = efisiensi isentropik turbin bagian kering (umumnya ~0,85); η_tw = efisiensi isentropik turbin terkoreksi basah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Nyatakan persamaan aturan Baumann: η_tw = η_td · [x₁ + x₂] / 2 (untuk α = 1). 2) Karena x₂ bergantung pada h₂ = h₁ − η_tw(h₁ − h₂s), lakukan iterasi atau substitusikan hubungan x₂ = (h₂ − h_f2) / h_fg2 secara aljabar. 3) Selesaikan persamaan linear untuk h₂ hingga konvergen dan periksa apakah x₂ ≥ 0,85.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Melanjutkan kasus Subbab 3.B dengan h₁ = 2.769,1 kJ/kg (x₁ = 1,0), h₂s = 2.110,1 kJ/kg, h_f2 = 191,8 kJ/kg, h_fg2 = 2.392,8 kJ/kg, dan η_td = 0,85. Latihan: uji ulang perhitungan jika η_td = 0,82.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas desain mekanis alur drainase kelembapan antar-tingkat maupun pelapisan stellite pada sudu turbin (cakupan Buku 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menyempurnakan perhitungan kerja turbin pada Subbab 3.B dan berlaku pula untuk turbin single-flash di Bab 4.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai efisiensi kering tetap 85% di seluruh rentang ekspansi basah hingga melebih-lebihkan daya keluaran turbin 5–8%.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.4) & Bab 7; Valdimar K. Jonsson, Geothermal Power Conversion Systems, UNU-GTP Lecture Notes (2004).</p>
-</details>
-<details>
-<summary><h3>D. Dampak Gas Tak Terkondensasi (NCG) dan Sistem Ekstraksi Gas</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pengaruh fraksi gas tak terkondensasi (terutama CO₂ dan H₂S) atas tekanan parsial kondensor dan konsumsi energi ekstraktor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung massa gas tak terkondensasi, menentukan kenaikan tekanan total kondensor, serta memilih jenis sistem ekstraksi gas yang hemat energi.</p>
-<h4>Poin bahasan</h4>
-<p>Komposisi NCG pada uap geotermal (CO₂ 85–95%, H₂S, N₂, CH₄, H₂); Hukum Dalton tentang tekanan parsial dalam kondensor vakum.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>f_NCG = fraksi massa NCG atas uap masuk turbin (%); ṁ_NCG = f_NCG · ṁ_uap (kg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung laju alir massa NCG: ṁ_NCG = f_NCG · ṁ_uap. 2) Untuk SJE dua tingkat, perhitungkan konsumsi uap penggerak (motive steam) sekitar 2–4% dari uap utama per 1% NCG. 3) Untuk pompa vakum mekanis LRVP, hitung daya kompresi isotermal atau politropik: Ẇ_LRVP = (ṁ_NCG · R_NCG · T_c / η_komp) · ln(P_atm / P_cond).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Turbin menerima ṁ_uap = 90 kg/s dengan kandungan NCG f_NCG = 2,0% massa (90% CO₂, berat molekul rata-rata M ≈ 42 kg/kmol, hingga R_NCG = 8,314 / 42 = 0,198 kJ/kg·K). Laju massa gas ṁ_NCG = 0,02 × 90 = 1,80 kg/s. Latihan: bandingkan daya parasitik itu dengan pemakaian steam jet ejector yang menyedot 4% uap turbin (3.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas sistem pengendalian emisi H₂S kimiawi lanjutan (seperti proses Stretford atau LO-CAT) dari sisi regulasi lingkungan (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menentukan tekanan balik kondensor aktual yang membatasi optimasi tekanan masuk di Subbab 3.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih steam jet ejector untuk lapangan dengan kadar NCG tinggi (&gt;4%) hingga lebih dari 15% uap produksi habis hanya untuk menggerakkan ejektor.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 7 (§7.4 & §7.6); Subir K. Sanyal, Geothermal Power Plant Design Considerations, GRC Trans. (2004).</p>
-</details>
-<details>
-<summary><h3>E. Optimasi Tekanan Masuk Turbin pada Lapangan Dry Steam</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa kompromi termodinamika antara penurunan laju alir sumur dan kenaikan entalpi jatuh turbin saat menentukan tekanan masuk optimum.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan tekanan masuk turbin (P_in) yang menghasilkan daya listrik bruto dan bersih maksimum untuk suatu sumur dry steam.</p>
-<h4>Poin bahasan</h4>
-<p>Pengaruh kenaikan tekanan masuk atas penurunan entalpi keluar turbin vs penurunan laju alir massa dari kurva sumur; pemodelan elips atau polinomial sederhana kurva deliverabilitas uap kering.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_in = tekanan masuk turbin (MPa); ṁ_max = laju alir maksimum saat tekanan mendekati nol.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Gunakan kurva deliverabilitas sumur uap kering berbentuk eliptis: ṁ(P) = ṁ_max · √[1 − (P / P_shut)²]. 2) Untuk tiap kandidat P_in, hitung kerja spesifik turbin Δh_t(P_in) pada P_cond tetap. 3) Hitung daya total Ẇ(P_in) = ṁ(P_in) · Δh_t(P_in) dan identifikasi P_in yang memaksimalkan Ẇ.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah sumur uap kering memiliki ṁ_max = 35 kg/s dan P_shut = 2,5 MPa dengan entalpi masuk konstan h₁ ≈ 2.790 kJ/kg ke kondensor 10 kPa. Pada P_in = 0,6 MPa: ṁ = 35 × √(1 − 0,24²) = 33,98 kg/s, Δh_t ≈ 495 kJ/kg, hingga Ẇ = 16,82 MW. Latihan: ulangi evaluasi untuk P_in = 1.</p>
-<h4>Batas Cakupan</h4>
-<p>Optimasi hanya mencakup satu titik waktu; strategi penjadwalan sumur susulan (make-up wells) jangka panjang dibahas dalam manajemen reservoir.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan siklus dry steam Bab 3 dan menjadi analog bagi metode optimasi tekanan pemisah di sistem single-flash di Bab 4.</p>
-<h4>Kesalahan umum</h4>
-<p>Menetapkan tekanan masuk turbin terlalu tinggi pada awal proyek hingga laju produksi menurun drastis ketika tekanan reservoir turun 20–30% dalam 10 tahun operasi.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 7 (§7.5); M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 9.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 4: Sistem Single-Flash Steam dan Optimasi Tekanan Pemisah</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada termodinamika siklus single-flash pada reservoir dominasi cair, perhitungan daya bersih, dan perumusan suhu pemisah optimum, tanpa mengulas tahap flash kedua (Bab 5).</p>
-<details>
-<summary><h3>A. Konfigurasi Dasar Sistem Single-Flash untuk Reservoir Dominasi Air</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa urutan proses dan titik-titik keadaan (state points 1 hingga 8) pada pembangkit single-flash standar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan diagram alir dan diagram T-s sistem single-flash dari reservoir hingga sumur injeksi beserta fungsi tiap komponennya.</p>
-<h4>Poin bahasan</h4>
-<p>Penomoran standar keadaan termodinamika: keadaan 1 (cairan jenuh reservoir), 2 (kepala sumur setelah flashing alami dalam sumur), 3 (masuk pemisah), 4 (uap jenuh keluar pemisah), 5 (brine sisa pemisah ke injeksi), 6 (keluar turbin), 7 (kondensat kondensor), dan 8 (air pendingin); perbedaan proses flashing di sumur vs katup kepala sumur.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>State 1 = kondisi reservoir (cairan terkompresi/jenuh pada T_res); State 4 = uap jenuh pada P_sep (x₄ = 1).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan kondisi reservoir (h₁ = h_f(T_res)). 2) Asumsikan aliran adiabatik-isentalpik dari reservoir ke separator: h₃ = h₂ = h₁.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Reservoir dominasi air berada pada suhu T₁ = 250 °C (cairan jenuh, h₁ = 1.085,7 kJ/kg). Latihan: hitung fraksi brine yang harus diinjeksikan jika laju alir total sumur adalah 150 kg/s.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemanfaatan panas dari brine sisa State 5 untuk pembangkitan tambahan (dibahas di Bab 5 dan Bab 10).</p>
-<h4>Keterkaitan</h4>
-<p>Mengaplikasikan konsep throttling dan separator dari Bab 2 ke dalam satu siklus pembangkit utuh yang akan dianalisis lebih lanjut di Subbab 4.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira seluruh laju alir massa sumur (100%) masuk ke turbin uap, padahal di sistem single-flash hanya ~15–25% massa yang menjadi uap penggerak turbin.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.1 & §5.3); H. K. Gupta & S. Roy, Geothermal Energy, Elsevier (2007), Bab 6.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada termodinamika siklus single-flash pada reservoir dominasi cair, perhitungan daya bersih, dan perumusan suhu pemisah optimum, tanpa membahas tahap flash kedua (Bab 5).</p>
+
+  <details>
+  <summary><h3>A. Konfigurasi Dasar Sistem Single-Flash untuk Reservoir Dominasi Air</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan proses dan keadaan 1–8.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali aliran dan komponen sistem single-flash.</p>
+  <h4>Poin bahasan</h4>
+  <p>1: cairan reservoir; 2–3: aliran ke separator; 4: uap jenuh; 5: brine; 6: keluaran turbin; 7: kondensat; 8: air pendingin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>x₄ = 1: uap jenuh; x₅ = 0: brine jenuh; h₆: entalpi keluaran turbin.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>h₁ = h_f(T_res); throttling: h₂ = h₃ = h₁; separator pada P_sep menghasilkan h₄ = h_g dan h₅ = h_f.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Reservoir dominasi air berada pada suhu T₁ = 250 °C (cairan jenuh, h₁ = 1.085,7 kJ/kg). Setelah naik melalui sumur dan pipa pengumpul ke separator pada P_sep = 0,6 MPa (T_sep = 158,85 °C), entalpi total tetap h₃ ≈ 1.085,7 kJ/kg dengan h₅ = h_f = 670,6 kJ/kg dan h₄ = h_g = 2.756,8 kJ/kg. Maka fraksi uap di separator adalah x₃ = (1.085,7 − 670,6) / (2.756,8 − 670,6) = 415,1 / 2.086,2 = 0,1990 (19,9%). Sisanya 80,1% menjadi brine yang langsung diinjeksikan kembali. Latihan: hitung fraksi brine yang harus diinjeksikan jika laju alir total sumur adalah 150 kg/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemanfaatan panas brine dibahas di Bab 5 dan Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan throttling dan separator Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya sekitar 15–25% massa sumur menjadi uap penggerak turbin.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Gupta & Roy, Geothermal Energy (2007), Bab 6.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Termodinamika Proses Flashing dan Neraca Massa-Energi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung kerja spesifik geofluida single-flash.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung daya bruto, parasitik, dan konsumsi geofluida.</p>
+  <h4>Poin bahasan</h4>
+  <p>w_uap = h₄ − h₆; w_geo = x₃w_uap; hitung rugi tekanan dan beban pompa; Ẇ_net ialah daya bruto dikurangi parasitik.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ẇ_t = ṁ_total·w_geo; SGC = 3.600/w_geo (kg/kWh).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x₃ = (h₁ − h₅)/(h₄ − h₅); tentukan h₆ dengan aturan Baumann; w_geo = x₃(h₄ − h₆); Ẇ_net ≈ Ẇ_t(1 − 0,06–0,10).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan Subbab 4.A (T₁ = 250 °C, x₃ = 0,1990 pada P_sep = 0,6 MPa, h₄ = 2.756,8 kJ/kg, s₄ = 6,7600 kJ/kg·K). Uap diekspansi ke kondensor 10 kPa (h_f = 191,8; h_fg = 2.392,8; s_f = 0,6493; s_fg = 7,5009). Kualitas isentropik x₆s = (6,7600 − 0,6493) / 7,5009 = 0,8147; h₆s = 191,8 + 0,8147 × 2.392,8 = 2.141,2 kJ/kg. Dengan koreksi Baumann (η_td = 0,85), diperoleh η_tw ≈ 0,795 dan h₆ = 2.756,8 − 0,795 × (2.756,8 − 2.141,2) = 2.267,4 kJ/kg. Kerja per kg uap = 489,4 kJ/kg; kerja per kg geofluida w_geo = 0,1990 × 489,4 = 97,39 kJ/kg. Untuk ṁ_total = 200 kg/s, Ẇ_t = 19,48 MW dan SGC = 3.600 / 97,39 = 36,96 kg/kWh. Latihan: hitung Ẇ_net bila beban parasitik 8%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tekanan separator–turbin konstan; rugi pipa dapat dimasukkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Model ini dipakai untuk optimasi pada Subbab 4.C–4.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>SGC memakai massa total geofluida, sedangkan SSC memakai massa uap.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Çengel & Boles, Thermodynamics (2019), Bab 10.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Optimasi Numerik Tekanan dan Suhu Pemisah Tunggal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencari tekanan separator yang memaksimalkan w_geo.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengoptimalkan P_sep untuk daya per kilogram geofluida.</p>
+  <h4>Poin bahasan</h4>
+  <p>P_sep rendah menaikkan x₃ tetapi menurunkan kerja turbin; P_sep tinggi memberi efek sebaliknya; kurva w_geo berpuncak; kondisi reservoir dan kondensor menggeser optimum.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_sep,opt: tekanan optimum; T_sep,opt: suhu saturasi terkait; w_geo,max: kerja spesifik maksimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan T_res dan P_cond; variasikan T_sep tiap 10 °C; hitung x₃, η_tw, dan w_geo = x₃(h₄ − h₆); pilih nilai maksimum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk reservoir T₁ = 250 °C (h₁ = 1.085,7 kJ/kg) dan kondensor T_cond = 45,8 °C (10 kPa), evaluasi tiga titik T_sep: pada T_sep = 120 °C (0,1985 MPa), x₃ = 0,264 dan Δh_t ≈ 405 kJ/kg memberi w_geo ≈ 106,9 kJ/kg; pada T_sep = 150 °C (0,476 MPa), x₃ = 0,214 dan Δh_t ≈ 473 kJ/kg memberi w_geo ≈ 101,2 kJ/kg; pada T_sep = 180 °C (1,002 MPa), x₃ = 0,161 dan Δh_t ≈ 532 kJ/kg memberi w_geo ≈ 85,6 kJ/kg. Terlihat puncak daya terjadi di sekitar T_sep ≈ 140–148 °C bergantung pada pembatasan silika dan laju alir sumur. Latihan: evaluasi titik T_sep = 135 °C untuk memastikan kurva puncak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi laju alir sumur konstan; deliverabilitas sumur dapat menggeser optimum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil numerik dibandingkan dengan pendekatan analitik di 4.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Periksa risiko pengendapan silika amorf pada saluran brine.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Kanoglu, Geothermics 31 (2002).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Formulasi Pendekatan Suhu Pemisah Optimum (T_sep ≈ T_rata-rata)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas estimasi suhu separator optimum.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan T_sep,opt ≈ (T_res + T_cond)/2 dan menilai akurasinya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Asumsi: siklus segitiga, cairan berpanas jenis konstan, ekspansi ideal; bandingkan rata-rata aritmetika dan geometrik; entalpi penguapan serta efisiensi turbin menyebabkan penyimpangan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_res: suhu reservoir; T_cond: suhu kondensasi; T_sep,est: estimasi suhu separator.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>T_sep,est = (T_res + T_cond)/2 dalam °C; bandingkan dengan T_sep,geom = √(T_res,K·T_cond,K); tentukan P_sep dari suhu saturasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk reservoir T_res = 250 °C (523,15 K) dan kondensor T_cond = 45,8 °C (318,95 K): pendekatan aritmetika memberi T_sep,est = (250 + 45,8) / 2 = 147,9 °C (P_sat ≈ 4,50 bar abs). Pendekatan geometrik memberi T_sep,geom = √(523,15 × 318,95) = 408,48 K = 135,3 °C (P_sat ≈ 3,16 bar abs). Nilai optimasi termodinamika eksak biasanya berada di antara kedua angka ini (~142 °C). Latihan: hitung T_sep,est dan T_sep,geom untuk reservoir 280 °C dengan kondensor 40 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk cairan jenuh tanpa entalpi berlebih dari tudung uap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyederhanakan optimasi 4.C; aturan sepertiga dibahas di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menghitung rata-rata geometrik memakai suhu Celsius.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Valdimarsson, Geothermal Power Plant Cycles (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Manajemen Brine Sisa dan Sistem Injeksi Balik</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas brine separator dan aliran injeksi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung laju injeksi dan kebutuhan tekanan pompa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Brine mencakup ~75–85% massa sumur; menara basah menguapkan ~70–80% uap; injeksi menjaga tekanan reservoir; desain mencegah silika menyumbat sumur.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_inj: laju injeksi; ṁ_evap: penguapan menara; f_inj = ṁ_inj/ṁ_total.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_brine = (1 − x₃)ṁ_total; ṁ_blowdown = ṁ_uap − ṁ_evap (~20–30% ṁ_uap); ṁ_inj = ṁ_brine + ṁ_blowdown.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari contoh Subbab 4.B (ṁ_total = 200 kg/s, x₃ = 0,1990), diperoleh ṁ_uap = 39,8 kg/s dan ṁ_brine = 160,2 kg/s. Jika menara pendingin basah menguapkan 75% dari massa uap (ṁ_evap = 0,75 × 39,8 = 29,85 kg/s), sisa kondensat blowdown sebesar 9,95 kg/s dicampur dengan brine untuk diinjeksikan kembali: ṁ_inj = 160,2 + 9,95 = 170,15 kg/s (fraksi pengembalian 85,1%). Latihan: hitung fraksi pengembalian jika pembangkit menggunakan air-cooled condenser (ṁ_evap = 0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aliran bawah tanah dan perizinan lingkungan tidak dibahas (Buku 11).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dan mengantar flash kedua pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pencampuran kondensat 40 °C dan brine bersilika dapat memicu polimerisasi silika.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; Gupta & Roy, Geothermal Energy (2007), Bab 6–7.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Termodinamika Proses Flashing dan Neraca Massa-Energi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penurunan persamaan kerja spesifik total per kilogram geofluida dari kepala sumur di sistem single-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung daya turbin bruto, daya parasitik pompa dan menara pendingin, serta konsumsi geofluida spesifik (specific geofluid consumption).</p>
-<h4>Poin bahasan</h4>
-<p>Hubungan kerja spesifik per kg uap (w_uap = h₄ − h₆) vs kerja spesifik per kg geofluida total (w_geo = x₃ · w_uap); dampak rugi tekanan antara separator dan katup masuk turbin.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>w_geo = kerja spesifik per kg geofluida total (kJ/kg); ṁ_total = laju alir massa sumur total (kg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung fraksi uap separator: x₃ = (h₁ − h₅) / (h₄ − h₅). 2) Hitung entalpi keluar turbin h₆ dengan aturan Baumann pada P_cond.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Melanjutkan Subbab 4.A (T₁ = 250 °C, x₃ = 0,1990 pada P_sep = 0,6 MPa, h₄ = 2.756,8 kJ/kg, s₄ = 6,7600 kJ/kg·K). Uap diekspansi ke kondensor 10 kPa (h_f = 191,8; h_fg = 2.392,8; s_f = 0,6493; s_fg = 7,5009). Latihan: hitung Ẇ_net bila beban parasitik 8%.</p>
-<h4>Batas Cakupan</h4>
-<p>Menganggap tekanan antara separator dan turbin konstan; kehilangan tekanan pipa uap bersih dapat dimasukkan dengan mengganti h₄ pada kondisi masuk turbin.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi model matematika langsung yang digunakan untuk mencari titik optimum suhu separator pada Subbab 4.C dan 4.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Mencampuradukkan Specific Steam Consumption (SSC, per kg uap) dengan Specific Geofluid Consumption (SGC, per kg total fluida sumur).</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.4); Y. A. Çengel & M. A. Boles, Thermodynamics, Ed. 9, McGraw-Hill (2019), Bab 10.</p>
-</details>
-<details>
-<summary><h3>C. Optimasi Numerik Tekanan dan Suhu Pemisah Tunggal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengapa ada satu tekanan pemisah optimum yang memaksimalkan kerja spesifik geofluida w_geo di siklus single-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu melakukan optimasi parametrik atas tekanan pemisah P_sep untuk memaksimalkan daya listrik per kilogram geofluida.</p>
-<h4>Poin bahasan</h4>
-<p>Trade-off termodinamika: menurunkan P_sep memperbesar fraksi uap x₃ tetapi memperkecil penurunan entalpi turbin (h₄ − h₆), sementara menaikkan P_sep melakukan kebalikannya; kurva berbentuk parabola terbalik w_geo atas P_sep atau T_sep.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_sep,opt = tekanan pemisah optimum (MPa atau bar abs); T_sep,opt = suhu saturasi pada P_sep,opt (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan T_res dan P_cond. 2) Variasikan T_sep dalam interval 10 °C antara T_cond dan T_res.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk reservoir T₁ = 250 °C (h₁ = 1.085,7 kJ/kg) dan kondensor T_cond = 45,8 °C (10 kPa), evaluasi tiga titik T_sep: pada T_sep = 120 °C (0,1985 MPa), x₃ = 0,264 dan Δh_t ≈ 405 kJ/kg memberi w_geo ≈ 106,9 kJ/kg; pada T_sep = 150 °C (0,476 MPa), x₃ = 0,214 dan Δh_t ≈ 473 kJ/kg memberi w_geo ≈ 101,2 kJ/kg; pada T_sep = 180 °C (1,002 MPa), x₃ = 0,161 dan Δh_t ≈ 532 kJ/kg memberi w_geo ≈ 85,6 kJ/kg. Latihan: evaluasi titik T_sep = 135 °C untuk memastikan kurva puncak.</p>
-<h4>Batas Cakupan</h4>
-<p>Optimasi pada subbab ini mengasumsikan laju alir massa sumur konstan atas perubahan P_sep; penggabungan dengan kurva deliverabilitas sumur memodifikasi titik optimum sedikit lebih rendah.</p>
-<h4>Keterkaitan</h4>
-<p>Menyediakan hasil numerik yang akan dibandingkan dengan rumus pendekatan analitik cepat pada Subbab 4.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih T_sep optimum hanya dari puncak daya tanpa memeriksa apakah suhu itu menyebabkan pengendapan silika amorf di saluran brine.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.5); Mehmet Kanoglu, Exergy Analysis of a Dual-Level Binary Geothermal Power Plant, Geothermics Vol. 31 (2002).</p>
-</details>
-<details>
-<summary><h3>D. Formulasi Pendekatan Suhu Pemisah Optimum (T_sep ≈ T_rata-rata)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa aturan praktis termodinamika yang memperkirakan suhu pemisah optimum sebagai nilai tengah antara suhu reservoir dan suhu kondensor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menurunkan dan memakai rumus pendekatan T_sep,opt ≈ (T_res + T_cond) / 2 serta memahami batas akurasinya.</p>
-<h4>Poin bahasan</h4>
-<p>Penurunan aproksimasi siklus segitiga dengan asumsi panas jenis cairan konstan dan ekspansi ideal; rumus rata-rata aritmetika T_sep,opt ≈ (T_res + T_cond) / 2.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_res = suhu fluida reservoir (°C atau K); T_cond = suhu kondensasi (°C atau K).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung pendekatan aritmetika: T_sep,est = (T_res + T_cond) / 2 (dalam °C). 2) Bandingkan dengan pendekatan geometrik dalam Kelvin: T_sep,geom (K) = √(T_res,K · T_cond,K). 3) Konversikan T_sep,est ke tekanan saturasi P_sep,est sebagai titik awal desain sebelum simulasi uap rinci.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk reservoir T_res = 250 °C (523,15 K) dan kondensor T_cond = 45,8 °C (318,95 K): pendekatan aritmetika memberi T_sep,est = (250 + 45,8) / 2 = 147,9 °C (P_sat ≈ 4,50 bar abs). Latihan: hitung T_sep.</p>
-<h4>Batas Cakupan</h4>
-<p>Berlaku untuk fluida reservoir yang masuk sebagai cairan jenuh tanpa entalpi berlebih (excess enthalpy) dari tudung uap.</p>
-<h4>Keterkaitan</h4>
-<p>Menyederhanakan optimasi Subbab 4.C dan akan diperluas menjadi aturan sepertiga untuk double-flash pada Bab 5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan suhu dalam derajat Celsius saat menghitung rata-rata geometrik √(T_res · T_cond), yang secara fisik keliru.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.6); P. Valdimarsson, Geothermal Power Plant Cycles and Main Components, UNU-GTP & Geothermal Training Programme (2011).</p>
-</details>
-<details>
-<summary><h3>E. Manajemen Brine Sisa dan Sistem Injeksi Balik</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penanganan aliran brine berjumlah besar (~75–85% massa sumur) yang keluar dari separator di sistem single-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung laju alir brine dan kondensat menuju sumur injeksi serta mengevaluasi kebutuhan tekanan pemompaan injeksi.</p>
-<h4>Poin bahasan</h4>
-<p>Perbandingan volume dan massa brine sisa dengan kondensat uap; hilangnya sebagian massa air ke atmosfer melalui penguapan menara pendingin basah (~70–80% dari aliran uap).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_inj = laju alir massa total yang diinjeksikan kembali (kg/s); ṁ_evap = laju penguapan di menara pendingin (kg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung laju brine keluar separator: ṁ_brine = (1 − x₃) · ṁ_total. 2) Hitung sisa kondensat berlebih setelah penguapan menara pendingin: ṁ_blowdown = ṁ_uap − ṁ_evap (lazimnya ~20–30% dari ṁ_uap). 3) Hitung total injeksi balik: ṁ_inj = ṁ_brine + ṁ_blowdown.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dari contoh Subbab 4.B (ṁ_total = 200 kg/s, x₃ = 0,1990), diperoleh ṁ_uap = 39,8 kg/s dan ṁ_brine = 160,2 kg/s. Latihan: hitung fraksi pengembalian jika pembangkit memakai air-cooled condenser (ṁ_evap = 0).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan aliran fluida bawah tanah di sekitar sumur injeksi maupun aspek perizinan lingkungan (Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup siklus single-flash Bab 4 dan membuka pertanyaan pemanfaatan energi termal tersisa dalam ṁ_brine melalui tahap flash kedua pada Bab 5.</p>
-<h4>Kesalahan umum</h4>
-<p>Mencampur langsung kondensat bersuhu rendah (40 °C) dengan brine bersilika jenuh tanpa evaluasi suhu pencampuran yang dapat memicu polimerisasi silika di pipa injeksi.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.7); H. K. Gupta & S. Roy, Geothermal Energy, Elsevier (2007), Bab 6 & 7.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 5: Sistem Double-Flash dan Triple-Flash Steam</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada peningkatan daya melalui pemisahan uap bertingkat (double-flash dan triple-flash) serta perbandingan teknis-ekonomisnya atas single-flash.</p>
-<details>
-<summary><h3>A. Prinsip Kerja Sistem Double-Flash Steam</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mekanisme ekstraksi uap kedua dari brine sisa separator tekanan tinggi dengan menurunkan tekanan pada flasher tekanan rendah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menguraikan alur proses sistem double-flash serta alasan termodinamika mengapa sistem ini meningkatkan daya bersih 15–25% dibanding single-flash.</p>
-<h4>Poin bahasan</h4>
-<p>Pemanfaatan brine jenuh State 5 dari separator tekanan tinggi (HP) dengan mencekiknya ke flasher tekanan rendah (LP); pembentukan uap LP (State 7) dengan suhu dan entalpi lebih rendah.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_HP = tekanan pemisah tekanan tinggi (MPa); P_LP = tekanan flasher tekanan rendah (MPa).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung fraksi uap HP: x_HP = (h₁ − h_f,HP) / h_fg,HP. 2) Brine masuk flasher LP memiliki massa relatif (1 − x_HP) dan entalpi h_f,HP.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Fluida reservoir 260 °C (h₁ = 1.134,8 kJ/kg) dipisah pada HP P_HP = 0,8 MPa (T = 170,43 °C; h_f,HP = 721,1 kJ/kg; h_fg,HP = 2.048,0 kJ/kg) dan brine-nya di-flash lagi pada LP P_LP = 0,18 MPa (T = 116,93 °C; h_f,LP = 490,7 kJ/kg; h_fg,LP = 2.210,8 kJ/kg). Latihan: hitung laju massa uap HP dan LP jika sumur mengalirkan 150 kg/s.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemulihan panas brine memakai fluida kerja organik (flash-binary hybrid dibahas di Bab 10).</p>
-<h4>Keterkaitan</h4>
-<p>Melanjutkan langsung dari aliran brine sisa Subbab 4.E dan menjadi dasar perhitungan konfigurasi turbin pada Subbab 5.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengalikan x_LP dengan massa total geofluida ṁ_total alih-alih massa brine sisa (1 − x_HP) · ṁ_total hingga melebih-lebihkan laju uap tahap kedua.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.1–6.3); C. R. Chamorro et al., World Geothermal Power Production Status: Energy, Environmental and Economic Study of High Enthalpy Technologies, Energy Vol. 42 (2012).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada peningkatan daya melalui pemisahan uap bertingkat (double-flash dan triple-flash) serta perbandingan teknis-ekonomisnya terhadap single-flash.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Kerja Sistem Double-Flash Steam</h3></summary>
+
+  <p><strong>Catatan:</strong> Brine sisa HP di-flash ulang pada tekanan LP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan alur double-flash dan kenaikan daya bersih 15–25%.</p>
+  <h4>Poin bahasan</h4>
+  <p>Brine jenuh HP dicekik ke flasher LP; uap LP menambah daya; brine lebih dingin sebelum injeksi; tekanan injeksi rendah dapat menambah beban pompa.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_HP, P_LP = tekanan pemisah (MPa); x_HP, x_LP = fraksi uap tiap tahap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x_HP=(h₁−h_f,HP)/h_fg,HP; x_LP=(h_f,HP−h_f,LP)/h_fg,LP; y_LP=(1−x_HP)x_LP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fluida reservoir 260 °C (h₁ = 1.134,8 kJ/kg) dipisah pada HP P_HP = 0,8 MPa (T = 170,43 °C; h_f,HP = 721,1 kJ/kg; h_fg,HP = 2.048,0 kJ/kg) dan brine-nya di-flash lagi pada LP P_LP = 0,18 MPa (T = 116,93 °C; h_f,LP = 490,7 kJ/kg; h_fg,LP = 2.210,8 kJ/kg). Fraksi uap HP: x_HP = (1.134,8 − 721,1) / 2.048,0 = 0,2020. Fraksi uap LP terhadap brine: x_LP = (721,1 − 490,7) / 2.210,8 = 0,1042. Massa uap LP per kg geofluida total: y_LP = (1 − 0,2020) × 0,1042 = 0,0832 (8,32%). Latihan: hitung laju massa uap HP dan LP jika sumur mengalirkan 150 kg/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemulihan panas organik tak dibahas; flash-binary hybrid di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Lanjutan Subbab 4.E dan dasar turbin Subbab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan x_LP dengan laju total, bukan brine sisa, melebihkan uap LP.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Chamorro et al. (2012).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Konfigurasi Turbin Dual-Admission vs Dua Turbin Terpisah</h3></summary>
+
+  <p><strong>Catatan:</strong> Dibahas dua konfigurasi ekspansi uap HP dan LP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan turbin dual-admission dan dua turbin terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uap HP masuk tahap awal; uap LP masuk saat tekanan mencapai P_LP; pencampuran adiabatik menggabungkan uap HP basah dan LP jenuh; dua turbin memberi fleksibilitas, tetapi menambah biaya modal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>h_HP,out, h_LP, h_mix = entalpi uap HP keluar, uap LP, dan campuran (kJ/kg).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>h_HP,out=h_g,HP−η_HP(h_g,HP−h_s,LP); h_mix=(x_HP·h_HP,out+y_LP·h_LP)/(x_HP+y_LP); w_LP=(x_HP+y_LP)(h_mix−h_cond).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan Subbab 5.A (x_HP = 0,2020 pada 0,8 MPa dengan h_g,HP = 2.769,1 kJ/kg; y_LP = 0,0832 pada 0,18 MPa dengan h_LP = 2.701,5 kJ/kg). Misalkan setelah berekspansi dari 0,8 MPa ke 0,18 MPa, uap HP keluar pada h_HP,out = 2.525,0 kJ/kg (kerja tahap HP: w_HP = 0,2020 × (2.769,1 − 2.525,0) = 49,31 kJ/kg). Entalpi campuran masuk seksi LP adalah h_mix = (0,2020 × 2.525,0 + 0,0832 × 2.701,5) / (0,2020 + 0,0832) = 734,81 / 0,2852 = 2.576,5 kJ/kg. Latihan: jika seksi LP mengekspansi campuran ke kondensor dengan h_cond = 2.210,0 kJ/kg, hitung kerja tahap LP dan kerja total per kg geofluida.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Katup dan sudu pencampur tak dibahas; lihat Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kerja total dipakai untuk optimasi tekanan di Subbab 5.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kualitas uap mengubah sifat campuran masuk seksi LP.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Kruger & Otte, Geothermal Energy (1973), Bab 7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Optimasi Tekanan Pemisah Pertama dan Kedua</h3></summary>
+
+  <p><strong>Catatan:</strong> Optimasi pasangan suhu pemisah HP dan LP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan suhu optimum dengan aturan sepertiga dan evaluasi parametrik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Optimasi mencakup T_HP dan T_LP; ΔT=(T_res−T_cond)/3; estimasi T_HP≈T_cond+2ΔT dan T_LP≈T_cond+ΔT; kevakuman atau silika dapat menggeser T_LP.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_HP,opt, T_LP,opt = suhu pemisah optimum; ΔT=(T_res−T_cond)/3 (°C).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>T_HP,est=(2T_res+T_cond)/3; T_LP,est=(T_res+2T_cond)/3; evaluasi numerik w_total di sekitar pasangan estimasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk reservoir T_res = 260 °C dan suhu kondensor T_cond = 45,8 °C: ΔT = (260 − 45,8) / 3 = 71,4 °C. Maka estimasi awal T_HP,est = 260 − 71,4 = 188,6 °C (P_sat ≈ 1,22 MPa) dan T_LP,est = 45,8 + 71,4 = 117,2 °C (P_sat ≈ 0,18 MPa). Perhatikan bahwa T_LP,est = 117,2 °C sangat dekat dengan titik 0,18 MPa (116,93 °C) yang dipakai pada Subbab 5.A. Latihan: hitung T_HP,est dan T_LP,est untuk reservoir 290 °C dan kondensor 40 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Biaya pipa LP dekat tekanan atmosfer tak dimasukkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas aturan Subbab 4.D dan mendasari Subbab 5.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>P_LP&lt;101,3 kPa pada flasher terbuka berisiko menyedot udara dan menambah beban ekstraktor gas.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Valdimarsson, Geothermal Power Plant Cycles (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan Kinerja dan Ekonomi Teknis Single-Flash vs Double-Flash</h3></summary>
+
+  <p><strong>Catatan:</strong> Dibandingkan daya, biaya, kompleksitas, dan risiko kerak.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Nilai kelayakan teknis-ekonomis double-flash dibanding single-flash.</p>
+  <h4>Poin bahasan</h4>
+  <p>Double-flash menaikkan daya spesifik 15–25%; perlu flasher LP, pipa besar, turbin dual-admission, kondensor dan menara pendingin lebih besar; brine lebih dingin memengaruhi risiko silika.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔẆ%=[(Ẇ_double−Ẇ_single)/Ẇ_single]×100%; LCOE=$/MWh; rasio beban pendingin=ΔQ̇_rej/Q̇_rej,single.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung w_single dan w_double optimum; ΔẆ% dari selisih daya; ΔQ̇_rej=(ṁ_uap,double−ṁ_uap,single)h_fg,cond.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk reservoir 260 °C (ṁ_total = 150 kg/s, kondensor 10 kPa), optimasi single-flash pada T_sep = 153 °C memberi w_single ≈ 114,5 kJ/kg (Ẇ_single = 17,18 MW), sedangkan double-flash pada 188 °C / 117 °C memberi w_double ≈ 139,8 kJ/kg (Ẇ_double = 20,97 MW). Kenaikan daya adalah ΔẆ_% = [(20,97 − 17,18) / 17,18] × 100% = +22,1%, sehingga menghemat ~2–3 sumur produksi baru untuk target daya 20 MW. Latihan: hitung tambahan laju kalor yang harus dibuang menara pendingin jika laju uap total ke kondensor naik 9,5 kg/s (h_fg,cond = 2.393 kJ/kg).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada termodinamika dan ukuran komponen, bukan pembiayaan atau tarif PPA.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantar triple-flash di 5.E dan masalah kerak di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan biaya tambahan menara pendingin dan pompa injeksi melebihkan keuntungan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Chamorro et al., Energy 42 (2012).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konsep Sistem Triple-Flash untuk Reservoir Entalpi Sangat Tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Triple-flash memakai tiga tingkat pemisahan untuk lapangan sangat panas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan kelayakan triple-flash dan fraksi uap tiap tahap.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cocok untuk reservoir &gt;280–320 °C atau brine hipersalin; tahap HP, IP, LP; tambahan daya di atas double-flash sekitar 4–8%; dapat dipadukan dengan crystallizer-clarifier.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_HP, P_IP, P_LP = tekanan tahap; x_HP, x_IP, x_LP = fraksi uap tiap tahap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ΔT=(T_res−T_cond)/4; y_HP=x_HP; y_IP=(1−x_HP)x_IP; y_LP=(1−x_HP)(1−x_IP)x_LP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Reservoir bersuhu T_res = 310 °C (h₁ = 1.401,5 kJ/kg) dengan T_cond = 45 °C memiliki interval ΔT = (310 − 45) / 4 = 66,25 °C, sehingga estimasi suhu tahap adalah T_HP ≈ 243,8 °C (3,57 MPa), T_IP ≈ 177,5 °C (0,95 MPa), dan T_LP ≈ 111,3 °C (0,15 MPa). Jika x_HP = 0,192, x_IP = 0,150, dan x_LP = 0,126, maka y_HP = 19,2%, y_IP = (1 − 0,192) × 0,150 = 12,12%, dan y_LP = 0,808 × 0,850 × 0,126 = 8,65%. Total fraksi uap mencapai 39,97%. Latihan: hitung sisa massa brine yang keluar menuju sumur injeksi per 100 kg/s fluida masuk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Triple-flash dengan bottoming binary tak dibahas; lihat Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus flash Bab 5 dan mengantar pengendalian kerak di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pada reservoir &lt;240 °C, tambahan daya &lt;4% dapat tak menutup biaya modal.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 9.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Konfigurasi Turbin Dual-Admission vs Dua Turbin Terpisah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua cara memasukkan uap tekanan tinggi dan uap tekanan rendah ke dalam unit ekspansi pada PLTP double-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan neraca entalpi pencampuran uap pada turbin dual-admission dengan ekspansi pada dua turbin terpisah.</p>
-<h4>Poin bahasan</h4>
-<p>Arsitektur turbin tunggal dual-admission (uap HP masuk di tingkat awal, uap LP diinjeksikan di tingkat menengah setelah tekanan ekspansi HP turun menyamai P_LP); pencampuran adiabatik aliran uap basah HP dan uap jenuh LP di ruang pencampuran.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>h_HP,out = entalpi uap HP setelah ekspansi ke tekanan P_LP (kJ/kg); h_LP = entalpi uap jenuh LP (kJ/kg).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung entalpi uap HP setelah berekspansi dari P_HP ke P_LP: h_HP,out = h_g,HP − η_HP(h_g,HP − h_s,LP). 2) Hitung entalpi campuran adiabatik pada turbin dual-admission: h_mix = (x_HP · h_HP,out + y_LP · h_LP) / (x_HP + y_LP). 3) Hitung kerja tahap LP: w_LP = (x_HP + y_LP) · (h_mix − h_cond).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Melanjutkan Subbab 5.A (x_HP = 0,2020 pada 0,8 MPa dengan h_g,HP = 2.769,1 kJ/kg; y_LP = 0,0832 pada 0,18 MPa dengan h_LP = 2.701,5 kJ/kg). Latihan: jika seksi LP mengekspansi campuran ke kondensor dengan h_cond = 2.210.</p>
-<h4>Batas Cakupan</h4>
-<p>Detail desain mekanis katup kontrol masuk dan sudu pencampur di luar cakupan (cakupan Buku 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menyediakan formulasi kerja total yang digunakan untuk optimasi dua variabel tekanan pemisah di Subbab 5.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan perbedaan kelembapan (kualitas uap) saat uap HP basah bertemu uap LP jenuh yang dapat mengubah sifat masuk seksi tekanan rendah.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.3–6.4); Paul Kruger & Carel Otte, Geothermal Energy, Stanford University Press (1973), Bab 7.</p>
-</details>
-<details>
-<summary><h3>C. Optimasi Tekanan Pemisah Pertama dan Kedua</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa metode penentuan pasangan suhu dan tekanan pemisah (T_HP, T_LP) yang memaksimalkan keluaran daya spesifik sistem double-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan pasangan suhu pemisah optimum di siklus double-flash memakai aturan sepertiga dan evaluasi parametrik.</p>
-<h4>Poin bahasan</h4>
-<p>Peluang optimasi dua dimensi (T_HP dan T_LP); aturan pendekatan pembagian interval suhu menjadi tiga bagian sama besar antara T_res dan T_cond: ΔT = (T_res − T_cond) / 3.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_HP,opt = suhu pemisah tahap pertama optimum (°C); T_LP,opt = suhu flasher tahap kedua optimum (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung interval suhu: ΔT = (T_res − T_cond) / 3. 2) Estimasi suhu pemisah pertama: T_HP,est = T_res − ΔT = (2·T_res + T_cond) / 3.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk reservoir T_res = 260 °C dan suhu kondensor T_cond = 45,8 °C: ΔT = (260 − 45,8) / 3 = 71,4 °C. Maka estimasi awal T_HP,est = 260 − 71,4 = 188,6 °C (P_sat ≈ 1,22 MPa) dan T_LP,est = 45,8 + 71,4 = 117,2 °C (P_sat ≈ 0,18 MPa). Latihan: hitung T_HP.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak memasukkan kendala biaya pipa uap LP yang diameternya membesar tajam jika P_LP dipilih terlalu dekat dengan tekanan atmosfer.</p>
-<h4>Keterkaitan</h4>
-<p>Memperluas aturan tengah single-flash dari Subbab 4.D ke dalam dua tahap pemisahan dan menjadi dasar perbandingan efisiensi di Subbab 5.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menurunkan P_LP hingga kondisi sub-atmosfer (&lt;101,3 kPa) pada flasher terbuka yang berisiko menyedot udara luar dan memicu korosi oksigen serta beban ekstraktor gas.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.4–6.5); P. Valdimarsson, Geothermal Power Plant Cycles and Main Components, UNU-GTP (2011).</p>
-</details>
-<details>
-<summary><h3>D. Perbandingan Kinerja dan Ekonomi Teknis Single-Flash vs Double-Flash</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pertambahan daya bersih atas kompleksitas peralatan, biaya investasi, dan risiko kerak antara siklus single-flash dan double-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi kapan tambahan daya dari sistem double-flash secara teknis dan ekonomis layak dibanding single-flash.</p>
-<h4>Poin bahasan</h4>
-<p>Peningkatan daya spesifik 15–25% dari satu laju alir sumur yang sama (memungkinkan jumlah sumur produksi lebih sedikit); kebutuhan tambahan bejana flasher LP, pipa uap berdiameter besar, turbin dual-admission, dan kondensor lebih besar.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ΔẆ_% = [(Ẇ_double − Ẇ_single) / Ẇ_single] × 100%; LCOE = Levelized Cost of Electricity ($/MWh).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung daya optimum single-flash w_single pada T_sep,opt. 2) Hitung daya optimum double-flash w_double pada (T_HP,opt, T_LP,opt).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk reservoir 260 °C (ṁ_total = 150 kg/s, kondensor 10 kPa), optimasi single-flash pada T_sep = 153 °C memberi w_single ≈ 114,5 kJ/kg (Ẇ_single = 17,18 MW), sementara double-flash pada 188 °C / 117 °C memberi w_double ≈ 139,8 kJ/kg (Ẇ_double = 20,97 MW). Latihan: hitung tambahan laju kalor yang harus dibuang menara pendingin jika laju uap total ke kondensor naik 9.</p>
-<h4>Batas Cakupan</h4>
-<p>Perbandingan berfokus pada parameter termodinamika dan implikasi ukuran komponen; analisis pembiayaan proyek dan tarif PPA di luar cakupan.</p>
-<h4>Keterkaitan</h4>
-<p>Memberikan kerangka keputusan sebelum membahas siklus triple-flash untuk fluida suhu ekstrem di Subbab 5.E dan masalah kerak di Bab 6.</p>
-<h4>Kesalahan umum</h4>
-<p>Menghitung keuntungan double-flash hanya dari daya turbin tanpa memasukkan kenaikan biaya menara pendingin dan pompa injeksi.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.5–6.8); C. R. Chamorro et al., Energy Vol. 42 (2012), 10–18.</p>
-</details>
-<details>
-<summary><h3>E. Konsep Sistem Triple-Flash untuk Reservoir Entalpi Sangat Tinggi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa perancangan siklus tiga tingkat pemisahan (triple-flash) yang diterapkan pada lapangan bersuhu di atas 280–300 °C.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan kondisi sumber daya yang membenarkan penggunaan triple-flash serta menghitung fraksi uap pada ketiga tahapnya.</p>
-<h4>Poin bahasan</h4>
-<p>Penerapan terbatas pada reservoir sangat panas (&gt;280–320 °C) atau brine hipersalin seperti Salton Sea (AS) dan Nga Awa Purua / Kawerau (Selandia Baru); pembagian tekanan HP, IP (Intermediate Pressure), dan LP.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_HP, P_IP, P_LP = tekanan pemisah tinggi, menengah, dan rendah (MPa); x_HP, x_IP, x_LP = fraksi uap relatif pada tiap tahap.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Estimasi suhu tiga tahap dengan pembagian empat interval: ΔT = (T_res − T_cond) / 4. 2) Hitung fraksi uap bertahap: y_HP = x_HP; y_IP = (1 − x_HP) · x_IP; y_LP = (1 − x_HP)(1 − x_IP) · x_LP. 3) Evaluasi apakah tambahan daya sebanding dengan biaya bejana dan perpipaan IP.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Reservoir bersuhu T_res = 310 °C (h₁ = 1.401,5 kJ/kg) dengan T_cond = 45 °C memiliki interval ΔT = (310 − 45) / 4 = 66,25 °C, hingga estimasi suhu tahap adalah T_HP ≈ 243,8 °C (3,57 MPa), T_IP ≈ 177,5 °C (0,95 MPa), dan T_LP ≈ 111,3 °C (0,15 MPa). Latihan: hitung sisa massa brine yang keluar menuju sumur injeksi per 100 kg/s fluida masuk.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas sistem triple-flash yang dikombinasikan dengan unit bottoming binary (dibahas pada Bab 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan siklus flash bertingkat Bab 5 dan membuka urgensi pengendalian kerak silika akibat penurunan suhu brine yang tajam di Bab 6.</p>
-<h4>Kesalahan umum</h4>
-<p>Menerapkan konfigurasi triple-flash pada reservoir suhu sedang (&lt;240 °C) di mana tambahan daya &lt;4% tidak mampu menutup biaya modal turbin dan separator IP.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.1 & §6.4); M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 9.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 6: Pengendalian Kerak Silika, Kalsit, dan Korosi pada Sistem Flash</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada kimia fluida permukaan yang membatasi suhu operasi sistem flash dan cara pencegahannya pada peralatan konversi, bukan kimia eksplorasi reservoir (Buku 09).</p>
-<details>
-<summary><h3>A. Kelarutan Silika Amorf dan Indeks Saturasi Silika (SSI)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hubungan antara konsentrasi silika terlarut dalam reservoir kuarsa dan ambang pengendapan silika amorf di permukaan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung konsentrasi silika setelah proses flashing serta menentukan Indeks Saturasi Silika (SSI) pada suhu brine sisa.</p>
-<h4>Poin bahasan</h4>
-<p>Kesetimbangan kuarsa di reservoir vs pengendapan silika amorf di pipa permukaan; korelasi kelarutan kuarsa dan silika amorf Fournier & Rowe sebagai fungsi suhu.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>C_SiO2,res = konsentrasi silika awal di reservoir (mg/kg atau ppm); C_SiO2,brine = konsentrasi silika di brine pasca-flash (ppm).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung konsentrasi silika reservoir dari korelasi kuarsa atau data uji sumur. 2) Hitung konsentrasi silika brine setelah pemisahan fraksi uap x: C_SiO2,brine = C_SiO2,res / (1 − x). 3) Hitung kelarutan silika amorf pada suhu brine T (dalam K): log₁₀ S_am = −731 / T + 4,52 (korelasi Fournier & Rowe). 4) Hitung SSI = C_SiO2,brine / S_am(T).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine reservoir pada 260 °C mengandung C_SiO2,res = 520 ppm. Setelah proses flashing menghasilkan fraksi uap x = 0,20 pada T_sep = 160 °C (433,15 K), konsentrasi silika di brine naik menjadi C_SiO2,brine = 520 / (1 − 0,20) = 650 ppm. Latihan: hitung SSI jika brine didinginkan lagi ke 120 °C (393.</p>
-<h4>Batas Cakupan</h4>
-<p>Korelasi Fournier & Rowe berlaku untuk brine salinitas rendah-menengah dan pH mendekati netral; brine sangat asam atau hipersalin membutuhkan koreksi aktivitas ion.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi kendala termodinamika langsung yang membatasi suhu flash terendah pada Bab 4 dan Bab 5 serta mendasari metode pH-modification di Subbab 6.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai konsentrasi silika reservoir awal tanpa membagi dengan (1 − x) hingga meremehkan risiko penyumbatan pipa brine hingga 25%.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.6) & Bab 6 (§6.6); R. O. Fournier & J. J. Rowe, The Solubility of Amorphous Silica in Water at High Temperatures and High Pressures, American Mineralogist Vol. 62 (1977).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada kimia fluida permukaan yang membatasi suhu operasi sistem flash dan cara pencegahannya pada peralatan konversi, bukan kimia eksplorasi reservoir (Buku 09).</p>
+
+  <details>
+  <summary><h3>A. Kelarutan Silika Amorf dan Indeks Saturasi Silika (SSI)</h3></summary>
+
+  <p><strong>Catatan:</strong> Silika reservoir dapat mengendap setelah flashing.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung silika brine dan SSI pada suhu brine.</p>
+  <h4>Poin bahasan</h4>
+  <p>Flash menaikkan konsentrasi silika; kelarutan amorf bergantung suhu; SSI ≤ 1,0 membatasi pengendapan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>C_brine = silika pasca-flash; S_am(T) = kelarutan amorf; SSI = C_brine/S_am.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>C_brine = C_res/(1−x); log₁₀S_am = −731/T + 4,52 (T dalam K); SSI = C_brine/S_am(T).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine reservoir pada 260 °C mengandung C_SiO2,res = 520 ppm. Setelah proses flashing menghasilkan fraksi uap x = 0,20 pada T_sep = 160 °C (433,15 K), konsentrasi silika di brine naik menjadi C_SiO2,brine = 520 / (1 − 0,20) = 650 ppm. Kelarutan silika amorf pada 433,15 K adalah log₁₀ S_am = −731 / 433,15 + 4,52 = 2,8324, sehingga S_am = 10^(2,8324) = 679,8 ppm. Nilai SSI = 650 / 679,8 = 0,956 (&lt; 1,0, aman). Latihan: hitung SSI jika brine didinginkan lagi ke 120 °C (393,15 K) pada flash tahap kedua dengan total uap x_tot = 0,28.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk brine salinitas rendah-menengah dan pH mendekati netral.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membatasi suhu flash Bab 4–5 dan mendasari Subbab 6.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor 1−x meremehkan konsentrasi silika brine.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5–6; Fournier & Rowe (1977).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pembatasan Suhu Flash Minimum Akibat Kendala Silika</h3></summary>
+
+  <p><strong>Catatan:</strong> Batas SSI memengaruhi tekanan separator optimum.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan suhu separator minimum akibat kendala silika.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tekanan rendah menaikkan fraksi uap; brine harus tetap di atas batas silika; brine dapat dimanfaatkan lewat binary cycle Bab 10.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_min,SiO2 = suhu minimum aman; ΔT = T_min,SiO2−T_sep,opt.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari T_sep,opt (Subbab 4.C); selesaikan C_res/[1−x(T)] = S_am(T); operasi pada T ≥ T_min,SiO2 atau lakukan modifikasi pH.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada suatu lapangan bersuhu reservoir 280 °C (h₁ = 1.236,8 kJ/kg) dengan silika awal 650 ppm, optimasi termodinamika murni menyarankan T_sep,opt = 160 °C (x = 0,275; C_brine = 897 ppm). Namun pada 160 °C, S_am = 680 ppm sehingga SSI = 1,32 (berisiko kerak berat). Dengan menaikkan T_sep ke 185 °C (458,15 K; x = 0,227), C_brine turun ke 650 / 0,773 = 841 ppm dan S_am = 10^(−731/458,15 + 4,52) = 840 ppm (SSI ≈ 1,00). Suhu pemisah wajib dinaikkan 25 °C demi keandalan pipa. Latihan: estimasikan persentase penurunan uap produksi akibat kenaikan T_sep dari 160 °C ke 185 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memilih suhu operasi; modifikasi pH ada di Subbab 6.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Subbab 6.A dengan separator Bab 4–5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Optimasi tanpa batas SSI berisiko menyumbat pipa injeksi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6; Arnórsson (2000), Bab 13.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Presipitasi Kalsit (CaCO₃) Akibat Pelepasan CO₂ Saat Flashing</h3></summary>
+
+  <p><strong>Catatan:</strong> Pelepasan CO₂ saat flashing memicu kerak kalsit.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan kesetimbangan karbonat dan pengendalian kerak kalsit.</p>
+  <h4>Poin bahasan</h4>
+  <p>CaCO₃ memiliki kelarutan terbalik; CO₂ lepas, pH naik 1–2 unit dan kalsit mengendap; injeksikan inhibitor sebelum titik flash.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SI_calcite = log₁₀(IAP/K_sp); IAP = [Ca²⁺][CO₃²⁻]; K_sp = hasil kali kelarutan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ca²⁺ + 2HCO₃⁻ ↔ CaCO₃(s) + CO₂(g) + H₂O; pelepasan CO₂ mendorong reaksi ke kanan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fluida sumur bersuhu 220 °C memiliki kalsium 180 ppm, bikarbonat 450 ppm, dan pH awal di reservoir 5,8. Saat mengalami flashing di katup kepala sumur dan separator pada 160 °C, 90% gas CO₂ berpindah ke fase uap sehingga pH brine melonjak menjadi 7,4 dan SI_calcite naik dari −0,3 menjadi +1,4. Tanpa inhibitor fosfonat (dosis 2–5 ppm), pipa hilir katup akan menyempit. Latihan: jelaskan mengapa menaikkan suhu brine justru menurunkan kelarutan CaCO₃, berlawanan dengan silika.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembersihan mekanis sumur tidak dibahas rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kendali silika pada Subbab 6.A–6.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Inhibitor setelah katup throttling terlambat mencegah kristalisasi.</p>
+
+  <p><strong>Sumber:</strong> Arnórsson (2000), Bab 13; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 10.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Inhibisi Kimiawi dan Modifikasi pH Brine</h3></summary>
+
+  <p><strong>Catatan:</strong> Modifikasi kimia mengendalikan silika tanpa menurunkan suhu flash.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan pengasaman, pengenceran, dan inhibitor polimer.</p>
+  <h4>Poin bahasan</h4>
+  <p>Polimerisasi minimum pada pH 4,5–5,5; H₂SO₄ atau HCl menurunkan pH; pH &lt;4,5 meningkatkan korosi; aging pond atau dispersan dapat membantu.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>t_induksi = waktu tunda polimerisasi; pH_target lazimnya 5,0–5,5.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>t_tinggal = V_pipa/Q_brine; jika t_induksi &lt; t_tinggal, atur dosis asam agar pH sekitar 5,2 dan t_induksi &gt; t_tinggal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jalur pipa brine sepanjang 1.200 m berdiameter 0,35 m (volume V = 115,45 m³) mengalirkan 0,10 m³/s brine pada 125 °C dengan SSI = 1,25. Waktu tinggal pipa adalah t_tinggal = 115,45 / 0,10 = 1.154,5 detik (~19,2 menit). Pada pH alami 7,5, t_induksi hanya 6 menit sehingga kerak terbentuk di pipa; namun setelah modifikasi pH ke 5,2 dengan injeksi H₂SO₄, t_induksi melampaui 90 menit sehingga brine selamat mencapai sumur injeksi. Latihan: hitung laju massa H₂SO₄ (kg/jam) jika dosis yang dibutuhkan adalah 25 ppm pada laju brine 95 kg/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain penyimpanan asam dan K3 bahan berbahaya tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengatasi batas suhu 6.B dan menuntut material tahan korosi pada 6.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>pH &lt;4,0 dapat menekan silika, tetapi mempercepat korosi baja karbon.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 6 dan 9; Gallup (1996).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Korosi H₂S, Klorida, dan Pemilihan Material Sistem Konversi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fluida geotermal dapat mengorosi komponen sistem konversi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Kenali risiko korosi dan pilih material komponen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cl⁻ dan pH rendah memicu pitting; H₂S memicu SSC; oksigen mempercepat korosi; pilihan material mencakup baja karbon, 316L, duplex, dan titanium.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>CR = laju korosi; PREN = %Cr + 3,3(%Mo) + 16(%N); SSC mengikuti NACE MR0175/ISO 15156.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi pH, Cl⁻, H₂S, dan suhu; hitung PREN; untuk baja karbon/paduan rendah di H₂S, kekerasan ≤22 HRC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine geotermal bersuhu 150 °C mengandung 4.500 ppm Cl⁻ dan pH 5,0 dengan jejak H₂S digunakan pada penukar kalor pelat. Baja tahan karat SS 304 (18% Cr, 0% Mo, PREN = 18) rentan terhadap pitting di atas 60 °C pada kadar klorida tersebut. Peningkatan ke SS 316L (17% Cr, 2,2% Mo, 0,05% N) memberi PREN = 17 + 3,3(2,2) + 16(0,05) = 25,06, sementara baja duplex 2205 (22% Cr, 3,2% Mo, 0,16% N) memberi PREN = 22 + 10,56 + 2,56 = 35,12 yang jauh lebih aman. Latihan: hitung PREN untuk paduan super-austenitik 254 SMO (20% Cr, 6,1% Mo, 0,20% N).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metalurgi sudu turbin dirujuk ke Buku 10; inspeksi NDT tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kendala kimia Bab 6 dan mendukung pemilihan material Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>SS 304 pada brine kaya klorida di atas 60 °C berisiko retak korosi tegangan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 10; Macdonald (1980).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Pembatasan Suhu Flash Minimum Akibat Kendala Silika</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa cara mengintegrasikan batas SSI ≤ 1 ke dalam optimasi tekanan pemisah agar pembangkit tidak mengalami penyumbatan kerak.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan suhu pemisah minimum yang diizinkan oleh kimia silika dan membandingkannya dengan suhu optimum termodinamika murni.</p>
-<h4>Poin bahasan</h4>
-<p>Konflik antara keinginan menurunkan P_sep untuk menaikkan fraksi uap dan kewajiban menjaga suhu brine di atas suhu saturasi silika amorf; grafik perpotongan kurva daya w_geo(T_sep) dengan garis batas T_silika.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_min,SiO2 = suhu minimum brine agar SSI ≤ 1,0 (°C); ΔT_penalti = T_min,SiO2 − T_sep,opt (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tentukan T_sep,opt termodinamika tanpa kendala (Subbab 4.C). 2) Tentukan T_min,SiO2 dengan menyelesaikan C_SiO2,res / [1 − x(T)] = S_am(T).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada suatu lapangan bersuhu reservoir 280 °C (h₁ = 1.236,8 kJ/kg) dengan silika awal 650 ppm, optimasi termodinamika murni menyarankan T_sep,opt = 160 °C (x = 0,275; C_brine = 897 ppm). Latihan: estimasikan persentase penurunan uap produksi akibat kenaikan T_sep dari 160 °C ke 185 °C.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan kendala silika diatasi murni lewat pemilihan suhu; penggunaan bahan kimia pH-modification dibahas pada Subbab 6.D.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teori kelarutan Subbab 6.A dengan keputusan desain separator pada Bab 4 dan Bab 5.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih tekanan separator hanya berdasar perangkat lunak optimasi termodinamika tanpa memasukkan batas SSI hingga pipa injeksi tersumbat dalam hitungan bulan.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.6); Stefán Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000), Bab 13.</p>
-</details>
-<details>
-<summary><h3>C. Presipitasi Kalsit (CaCO₃) Akibat Pelepasan CO₂ Saat Flashing</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mekanisme terbentuknya kerak kalsium karbonat ketika tekanan turun dan gas karbon dioksida terlepas dari fase cair.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan reaksi kesetimbangan karbonat selama flashing dan membedakan strategi pengendalian kerak kalsit dari kerak silika.</p>
-<h4>Poin bahasan</h4>
-<p>Perilaku kelarutan terbalik (retrograde solubility) CaCO₃ atas suhu; pergeseran reaksi Ca²⁺ + 2HCO₃⁻ ↔ CaCO₃(s) + CO₂(g) + H₂O ke kanan saat CO₂ lepas ke fase uap selama flashing.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>SI_calcite = log₁₀(IAP / K_sp) = indeks saturasi kalsit; IAP = produk aktivitas ion [Ca²⁺][CO₃²⁻].</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi tekanan titik gelembung (flash point / bubble point) CO₂ dalam aliran fluida. 2) Di atas titik flash (fase cair tunggal), kenaikan pH belum terjadi hingga CaCO₃ masih terlarut. 3) Begitu flashing dimulai, pelepasan CO₂ menaikkan pH brine 1–2 unit dan mendorong SI_calcite &gt; 0; injeksi inhibitor wajib ditempatkan sebelum titik flash.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Fluida sumur bersuhu 220 °C memiliki kalsium 180 ppm, bikarbonat 450 ppm, dan pH awal di reservoir 5,8. Latihan: jelaskan mengapa menaikkan suhu brine justru menurunkan kelarutan CaCO₃.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas teknologi pembersihan mekanis (reaming/acidizing) dalam sumur produksi secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Melengkapi spektrum masalah kerak di sistem flash setelah kerak silika di Subbab 6.A–6.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyuntikkan inhibitor kerak kalsit di bagian hilir katup throttling setelah pH sudah melonjak dan kristal CaCO₃ sudah terbentuk.</p>
-<p><strong>Sumber:</strong> Stefán Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000), Bab 13; M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 10.</p>
-</details>
-<details>
-<summary><h3>D. Strategi Inhibisi Kimiawi dan Modifikasi pH Brine</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa teknik rekayasa kimia untuk memperlambat laju polimerisasi silika atau mencegah pertumbuhan kerak tanpa mengorbankan suhu flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan metode modifikasi pH (acidification), pengenceran, dan penambahan inhibitor polimer untuk mengendalikan kerak silika.</p>
-<h4>Poin bahasan</h4>
-<p>Mekanisme kinetika polimerisasi silika yang sangat sensitif atas pH (laju minimum pada pH 4,5–5,5); metode pH-modification dengan menyuntikkan asam sulfat (H₂SO₄) atau asam klorida (HCl) dosis terukur.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>t_induksi = waktu tunda sebelum polimerisasi silika amorf dimulai (menit atau jam); pH_target = rentang pH operasi untuk memperlambat kinetika (lazimnya 5,0–5,5).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung waktu tinggal (residence time) brine dari separator hingga formasi sumur injeksi: t_tinggal = V_pipa / Q_brine. 2) Ukur atau estimasi t_induksi polimerisasi pada pH alami brine (misalnya pH 7,2). 3) Jika t_induksi &lt; t_tinggal, hitung kebutuhan dosis H₂SO₄ untuk menurunkan pH brine menjadi ~5,2 agar t_induksi meningkat beberapa kali lipat melebihi t_tinggal.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Jalur pipa brine sepanjang 1.200 m berdiameter 0,35 m (volume V = 115,45 m³) mengalirkan 0,10 m³/s brine pada 125 °C dengan SSI = 1,25. Waktu tinggal pipa adalah t_tinggal = 115,45 / 0,10 = 1.154,5 detik (~19,2 menit). Latihan: hitung laju massa H₂SO₄ (kg/jam) jika dosis yang diperlukan adalah 25 ppm pada laju brine 95 kg/s.</p>
-<h4>Batas Cakupan</h4>
-<p>Evaluasi terbatas pada aspek proses kimia-termodinamika di sistem konversi; desain tangki penyimpanan asam dan K3 bahan berbahaya berada di luar cakupan.</p>
-<h4>Keterkaitan</h4>
-<p>Menawarkan solusi rekayasa atas batasan suhu minimum Subbab 6.B dan menuntut pemilihan material tahan korosi yang dibahas di Subbab 6.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Menurunkan pH brine ke bawah 4,0 secara tidak terkontrol yang memang menghentikan kerak silika tetapi memicu korosi cepat pada pipa baja karbon.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 6 (§6.6) & Bab 9 (§9.8); D. L. Gallup, Brine pH Modification Scale Control Technology, GRC Trans. (1996).</p>
-</details>
-<details>
-<summary><h3>E. Korosi H₂S, Klorida, dan Pemilihan Material Sistem Konversi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mekanisme korosi fluida geotermal pada pipa, separator, dan penukar kalor serta kriteria pemilihan paduan logamnya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengidentifikasi risiko korosi akibat H₂S, CO₂, klorida, dan oksigen terlarut serta memilih material yang sesuai untuk komponen sistem konversi.</p>
-<h4>Poin bahasan</h4>
-<p>Korosi seragam dan pitting akibat ion klorida (Cl⁻) dan pH rendah; retak korosi tegangan sulfida (Sulfide Stress Cracking / SSC) pada baja berkekuatan tinggi di lingkungan H₂S.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>CR = Corrosion Rate (mm/tahun atau mpy); PREN = Pitting Resistance Equivalent Number = %Cr + 3,3(%Mo) + 16(%N).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi komposisi kimia fluida: pH, [Cl⁻], tekanan parsial H₂S, dan suhu operasi. 2) Untuk komponen baja tahan karat yang terpapar klorida, hitung indeks ketahanan pitting: PREN = %Cr + 3,3(%Mo) + 16(%N). 3) Pastikan material memenuhi batas kekerasan maksimal (≤ 22 HRC untuk baja karbon/paduan rendah di lingkungan H₂S) guna mencegah SSC.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine geotermal bersuhu 150 °C mengandung 4.500 ppm Cl⁻ dan pH 5,0 dengan jejak H₂S digunakan pada penukar kalor pelat. Baja tahan karat SS 304 (18% Cr, 0% Mo, PREN = 18) rentan atas pitting di atas 60 °C pada kadar klorida tersebut. Latihan: hitung PREN untuk paduan super-austenitik 254 SMO (20% Cr.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas metalurgi sudu turbin uap secara rinci (cakupan Buku 10) maupun metode inspeksi NDT berkala.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan kendala kimia di sistem flash Bab 6 dan mempersiapkan pemilihan material penukar kalor siklus biner pada Bab 7.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan baja tahan karat standar SS 304 untuk penukar kalor brine berklorida tinggi di atas 60 °C yang menyebabkan kegagalan retak korosi tegangan dalam beberapa bulan.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 & 8; S. N. Lvov & D. D. Macdonald, Corrosion in Geothermal Systems, dalam Comprehensive Nuclear/Geothermal Materials, Elsevier (2012).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 7: Prinsip Dasar Siklus Biner dan Organic Rankine Cycle (ORC)</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada arsitektur siklus biner tertutup (ORC), neraca kalor penukar panas primer, titik jepit (pinch point), serta penggunaan recuperator, tanpa mengulas kimia pemilihan fluida kerja secara rinci (Bab 8).</p>
-<details>
-<summary><h3>A. Kebutuhan Siklus Biner untuk Sumber Daya Suhu Rendah-Sedang</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengapa sumber daya geotermal 90–180 °C tidak ekonomis dengan siklus flash dan memerlukan loop tertutup fluida organik.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan alasan termodinamika pemilihan siklus biner ORC pada reservoir suhu rendah-sedang serta keunggulan lingkungan loop tertutupnya.</p>
-<h4>Poin bahasan</h4>
-<p>Rendahnya fraksi uap (&lt;10%) jika brine 130–160 °C di-flash ke tekanan atmosfer; risiko kebocoran udara pada kondensor sub-atmosfer.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_geo,in = suhu brine masuk penukar kalor primer (°C); T_geo,out = suhu brine keluar menuju injeksi (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung laju kalor yang dilepas brine: Q̇_in = ṁ_brine · c_p,brine · (T_geo,in − T_geo,out). 2) Bandingkan daya potensial jika di-flash ke 1 bar (h_fg ≈ 2.257 kJ/kg) dengan daya ORC pada efisiensi termal η_ORC = 10–14%: Ẇ_ORC = η_ORC · Q̇_in.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sumur memproduksi ṁ_brine = 80 kg/s air bertekanan pada T_geo,in = 145 °C (c_p ≈ 4,29 kJ/kg·K). Jika didinginkan hingga T_geo,out = 75 °C di penukar kalor ORC, kalor terserap adalah Q̇_in = 80 × 4,29 × (145 − 75) = 24.024 kW. Latihan: hitung Ẇ_ORC jika T_geo.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan brine dijaga di atas tekanan saturasi memakai pompa sumur (downhole pump) agar tidak terjadi flashing sebelum penukar kalor.</p>
-<h4>Keterkaitan</h4>
-<p>Menjembatani peta teknologi Subbab 1.E dengan komponen siklus Rankine organik pada Subbab 7.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengizinkan brine mengalami flashing dalam jalur pipa sebelum masuk evaporator ORC hingga terbentuk dua fasa yang menurunkan koefisien perpindahan panas dan memicu kerak.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.1–8.2); Sylvain Quoilin et al., Techno-economic Survey of Organic Rankine Cycle (ORC) Systems, Renew. Sustain. Energy Rev. Vol. 22 (2013).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada arsitektur siklus biner tertutup (ORC), neraca kalor penukar panas primer, titik jepit (pinch point), serta penggunaan recuperator, tanpa membahas kimia pemilihan fluida kerja secara rinci (Bab 8).</p>
+
+  <details>
+  <summary><h3>A. Kebutuhan Siklus Biner untuk Sumber Daya Suhu Rendah-Sedang</h3></summary>
+
+  <p><strong>Catatan:</strong> ORC cocok untuk sumber geotermal 90–180 °C.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan dasar pemilihan ORC untuk reservoir bersuhu rendah-sedang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Flash brine 130–160 °C pada 1 bar menghasilkan uap &lt;10%; kondensor sub-atmosfer berisiko bocor udara; ORC memakai loop organik tertutup bertekanan positif; brine tak kontak turbin dan NCG tak teremisi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_geo,in/out: suhu brine masuk/keluar penukar kalor (°C); loop primer: brine; loop sekunder: fluida organik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Q̇_in = ṁ_brine c_p,brine(T_geo,in − T_geo,out); Ẇ_ORC = η_ORC Q̇_in, dengan η_ORC = 10–14%; h_fg air pada 1 bar ≈ 2.257 kJ/kg.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sumur memproduksi ṁ_brine = 80 kg/s air bertekanan pada T_geo,in = 145 °C (c_p ≈ 4,29 kJ/kg·K). Jika didinginkan hingga T_geo,out = 75 °C di penukar kalor ORC, kalor terserap adalah Q̇_in = 80 × 4,29 × (145 − 75) = 24.024 kW. Dengan efisiensi termal bersih ORC η_ORC = 11,5%, daya bersih mencapai Ẇ_ORC = 0,115 × 24.024 = 2.762,8 kW (2,76 MW). Sebaliknya, single-flash ke 1 bar hanya memberi fraksi uap ~8,5% dengan kondisi operasi tidak stabil. Latihan: hitung Ẇ_ORC jika T_geo,out diturunkan menjadi 65 °C dengan efisiensi sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Brine dijaga di atas tekanan saturasi oleh pompa sumur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan peta teknologi Subbab 1.E dan siklus ORC Subbab 7.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Brine yang flashing sebelum evaporator menurunkan perpindahan panas dan memicu kerak.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Quoilin et al., Techno-economic Survey of ORC Systems (2013).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Konfigurasi Dasar ORC: Preheater, Evaporator, Turbin, dan Kondensor</h3></summary>
+
+  <p><strong>Catatan:</strong> ORC dasar terdiri atas empat komponen dan empat keadaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Susun neraca ORC untuk menentukan laju alir dan daya bersih.</p>
+  <h4>Poin bahasan</h4>
+  <p>1–2: pompa; 2–3: preheater dan evaporator; 3–4: ekspansi adiabatik; 4–1: kondensasi; daya pompa dapat 10–20% daya turbin, dibanding &lt;2% pada siklus uap-air.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_wf: laju massa; h₁–h₄: entalpi; Ẇ_t=ṁ_wf(h₃−h₄); Ẇ_p=ṁ_wf(h₂−h₁); BWR=Ẇ_p/Ẇ_t.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>w_p=v₁(P_evap−P_cond)/η_p; h₂=h₁+w_p; ṁ_wf=Q̇_in/(h₃−h₂); h₄=h₃−η_t(h₃−h₄s); Ẇ_net=ṁ_wf[(h₃−h₄)−(h₂−h₁)].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Siklus ORC menggunakan isopentana menerima Q̇_in = 24.024 kW dari brine. Pada kondisi kondensor 35 °C (P₁ = 128 kPa), h₁ = 285 kJ/kg; setelah dipompa ke tekanan evaporator P₂ = 950 kPa (T_evap ≈ 112 °C), h₂ = 287,2 kJ/kg. Uap jenuh masuk turbin pada h₃ = 487,2 kJ/kg, lalu berekspansi ke P₁ menghasilkan h₄ = 434,2 kJ/kg. Laju massa isopentana: ṁ_wf = 24.024 / (487,2 − 287,2) = 120,12 kg/s. Daya turbin Ẇ_t = 120,12 × (487,2 − 434,2) = 6.366,4 kW; daya pompa Ẇ_p = 120,12 × (287,2 − 285) = 264,3 kW (BWR = 4,15%). Daya bersih siklus = 6.102,1 kW sebelum beban kipas pendingin. Latihan: hitung efisiensi termal siklus ORC tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Abaikan rugi tekanan; turbin aksial/radial dibahas di Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar bagi siklus superkritik 7.C dan berekuperator 7.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan abaikan kerja pompa; BWR ORC dapat mencapai 15–20%.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Colonna et al., Organic Rankine Cycle Power Systems (2015).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Siklus Subkritik vs Siklus Superkritik pada Diagram T-s</h3></summary>
+
+  <p><strong>Catatan:</strong> Bandingkan pemanasan subkritik dan superkritik di penukar kalor.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan pengaruh ORC superkritik pada beda suhu penukar kalor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pendidihan subkritik membentuk plateau isotermal; di atas P_crit, pemanasan halus dapat lebih mengikuti pendinginan brine; ini meningkatkan efisiensi eksergi; tekanan tinggi menambah ketebalan pipa dan daya pompa.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_crit,T_crit: titik kritis; P_r=P_max/P_crit; ΔT_lm: beda suhu rata-rata logaritmik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan P_operasi dengan P_crit; untuk P_max&gt;P_crit, diskretkan Q(T) karena c_p berubah dekat pseudokritis; hitung kerja pompa dengan ∫v dP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fluida kerja R245fa memiliki T_crit = 154,01 °C dan P_crit = 3,651 MPa. Untuk brine masuk pada 175 °C, siklus subkritik pada 2,0 MPa (T_sat = 121,8 °C) meninggalkan celah suhu besar antara brine dan fase uap. Jika dinaikkan ke mode superkritik pada 4,2 MPa (P_r = 1,15) hingga suhu masuk turbin 160 °C, kurva suhu fluida kerja menanjak kontinu tanpa plateau isotermal sehingga daya bersih per kg brine dapat naik 10–15% meskipun daya pompa meningkat. Latihan: identifikasi apakah isopentana (P_crit = 3,378 MPa, T_crit = 187,2 °C) cocok untuk mode superkritik pada sumber brine 160 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Properti dapat diambil dari REFPROP atau CoolProp; persamaan Helmholtz di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan siklus 7.B dengan analisis pinch point 7.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Asumsi v₁ tetap pada w_p=v₁ΔP dapat keliru pada tekanan superkritik tinggi.</p>
+
+  <p><strong>Sumber:</strong> Saleh et al., Working Fluids for Low-Temperature ORCs, Energy 32 (2007); Heberle & Brüggemann, Applied Thermal Engineering 30 (2010).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Analisis Titik Jepit (Pinch Point) pada Penukar Kalor Primer</h3></summary>
+
+  <p><strong>Catatan:</strong> Pinch point membatasi suhu penguapan dan laju alir ORC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tentukan pinch point untuk menetapkan batas desain penukar kalor.</p>
+  <h4>Poin bahasan</h4>
+  <p>ΔT_pp lazim 5–10 °C; pada ORC subkritik pinch biasanya di awal penguapan; suhu brine di bawah T_evap+ΔT_pp menyebabkan temperature cross; ΔT_pp memengaruhi luas UA dan biaya penukar kalor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔT_pp: beda suhu minimum; T_bp: suhu brine di pinch; T_evap: suhu penguapan; T_sat,f: suhu cairan jenuh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan ΔT_pp; T_bp=T_evap+ΔT_pp; ṁ_brine c_p(T_geo,in−T_bp)=ṁ_wf(h_g,wf−h_f,wf); T_geo,out=T_bp−ṁ_wf(h_f,wf−h₂)/(ṁ_brine c_p).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine ṁ_brine = 50 kg/s (c_p = 4,25 kJ/kg·K) masuk pada T_geo,in = 150 °C untuk menguapkan isobutana pada T_evap = 100 °C (h_f,wf = 463 kJ/kg, h_g,wf = 673 kJ/kg, dan h₂ = 285 kJ/kg). Dengan ΔT_pp = 8 °C, suhu brine di titik jepit adalah T_bp = 100 + 8 = 108 °C. Dari neraca evaporator: ṁ_wf = [50 × 4,25 × (150 − 108)] / (673 − 463) = 8.925 / 210 = 42,5 kg/s. Kemudian di preheater, suhu brine keluar adalah T_geo,out = 108 − [42,5 × (463 − 285)] / (50 × 4,25) = 108 − 7.565 / 212,5 = 108 − 35,6 = 72,4 °C. Latihan: periksa apakah ΔT pada ujung masuk (150 °C vs 100 °C) dan ujung keluar (72,4 °C vs ~36 °C) melampaui 8 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>c_p brine dan fluida organik dianggap konstan per segmen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memengaruhi recuperator 7.E dan pemilihan fluida Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Neraca kalor total saja tak mendeteksi temperature cross di dalam penukar kalor.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Quoilin et al., Renewable and Sustainable Energy Reviews 22 (2013).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peran Recuperator Internal terhadap Efisiensi Termal ORC</h3></summary>
+
+  <p><strong>Catatan:</strong> Recuperator memulihkan panas uap turbin pada fluida kering.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung dampak recuperator pada efisiensi ORC dan suhu injeksi brine.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uap panas lanjut keluar turbin memanaskan cairan bertekanan tinggi setelah pompa; beban kondensor berkurang; recuperator meningkatkan efisiensi termal; pada aliran brine tetap, T_geo,out dapat naik.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ε_rec: efektivitas (0,75–0,85); T₂,T₄: suhu keluar pompa/turbin; T₂′: masuk preheater; T₄′: masuk kondensor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>h₂′=h₂+ε_rec[h₄−h(T₂,P_cond)]; h₄′=h₄−(h₂′−h₂); η_th,rec=w_net/(h₃−h₂′).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada contoh Subbab 7.B (h₂ = 287,2 kJ/kg pada 36 °C; h₃ = 487,2 kJ/kg; h₄ = 434,2 kJ/kg pada 72 °C; w_net = 50,8 kJ/kg), tanpa recuperator η_th = 50,8 / (487,2 − 287,2) = 25,4% (terhadap kalor masuk siklus). Jika dipasang recuperator yang memindahkan Δh_rec = 45 kJ/kg dari uap keluar turbin ke cairan keluar pompa, maka h_2' = 287,2 + 45 = 332,2 kJ/kg dan h_4' = 434,2 − 45 = 389,2 kJ/kg. Efisiensi termal siklus melonjak menjadi η_th,rec = 50,8 / (487,2 − 332,2) = 32,8%, sekaligus memangkas beban kondensor sebesar 45 kJ/kg. Latihan: evaluasi dampak kenaikan h_2' terhadap suhu keluar brine T_geo,out pada laju alir brine konstan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rugi tekanan sisi uap recuperator tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup dasar ORC Bab 7 dan terkait kurva saturasi fluida Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Periksa batas suhu injeksi: T_geo,out lebih tinggi dapat mengurangi panas yang diekstrak.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Invernizzi, Closed Power Cycles (2013), Bab 4.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Konfigurasi Dasar ORC: Preheater, Evaporator, Turbin, dan Kondensor</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa fungsi empat komponen utama siklus Rankine organik serta neraca energi pada setiap titik keadaan fluida kerja.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun neraca massa dan energi lengkap untuk siklus ORC dasar (keadaan 1 hingga 4) guna menentukan laju alir fluida kerja dan daya bersih.</p>
-<h4>Poin bahasan</h4>
-<p>Proses 1-2: pemompaan fluida kerja cair jenuh dari tekanan kondensor ke tekanan evaporator; proses 2-3: pemanasan lanjut (preheating) dan penguapan (evaporation) di penukar kalor primer.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_wf = laju alir massa fluida kerja organik (kg/s); h_1..h_4 = entalpi spesifik fluida kerja pada titik siklus (kJ/kg).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kerja pompa spesifik: w_p = v₁(P_evap − P_cond) / η_p, lalu h₂ = h₁ + w_p. 2) Hitung laju massa fluida kerja dari neraca kalor evaporator-preheater: ṁ_wf = Q̇_in / (h₃ − h₂). 3) Hitung entalpi keluar turbin: h₄ = h₃ − η_t(h₃ − h₄s). 4) Hitung daya bersih siklus: Ẇ_net,siklus = ṁ_wf[(h₃ − h₄) − (h₂ − h₁)].</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Siklus ORC memakai isopentana menerima Q̇_in = 24.024 kW dari brine. Pada kondisi kondensor 35 °C (P₁ = 128 kPa), h₁ = 285 kJ/kg; setelah dipompa ke tekanan evaporator P₂ = 950 kPa (T_evap ≈ 112 °C), h₂ = 287,2 kJ/kg. Latihan: hitung efisiensi termal siklus ORC tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan kehilangan tekanan dalam pipa dan penukar kalor serta tidak membahas tipe mekanis turbin aksial vs radial-inflow (cakupan Buku 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi model perhitungan dasar yang akan dikembangkan menjadi siklus superkritik (Subbab 7.C) dan siklus berekuperator (Subbab 7.E).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan kerja pompa fluida kerja di siklus ORC tekanan tinggi (seperti R134a atau propana), di mana BWR dapat mencapai 15–20%.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.2 & §8.5); Piero Colonna et al., Organic Rankine Cycle Power Systems: From the Concept to Current Technology, Applications, and an Outlook to the Future, ASME J. Eng. Gas Turbines Power (2015).</p>
-</details>
-<details>
-<summary><h3>C. Siklus Subkritik vs Siklus Superkritik pada Diagram T-s</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa perbedaan profil perpindahan kalor antara pendidihan isotermal subkritik dan pemanasan fasa tunggal bertekanan di atas titik kritis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan keunggulan termodinamika siklus ORC superkritik dalam meminimalkan perbedaan suhu rata-rata di penukar kalor primer.</p>
-<h4>Poin bahasan</h4>
-<p>Kendala pendidihan isotermal (flat boiling plateau) di siklus subkritik yang membatasi suhu brine keluar; profil kurva pemanasan halus di atas tekanan kritis P_crit yang mengikuti garis pendinginan brine lebih rapat.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_crit, T_crit = tekanan dan suhu kritis fluida kerja; P_r = P_max / P_crit = rasio tekanan tereduksi (P_r &gt.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan P_operasi dengan P_crit fluida kerja. 2) Untuk siklus superkritik (P_max &gt; P_crit), integrasikan atau diskritisasikan profil entalpi-suhu Q(T) sepanjang penukar kalor karena c_p fluida kerja bervariasi tajam di dekat titik pseudokritis. 3) Hitung kerja pompa dengan integrasi ∫v dP karena asumsi cairan tak termampatkan mulai menyimpang.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Fluida kerja R245fa memiliki T_crit = 154,01 °C dan P_crit = 3,651 MPa. Untuk brine masuk pada 175 °C, siklus subkritik pada 2,0 MPa (T_sat = 121,8 °C) meninggalkan celah suhu besar antara brine dan fase uap. Latihan: identifikasi apakah isopentana (P_crit = 3.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan persamaan keadaan multiparameter Helmholtz secara numerik; data properti dapat diambil dari NIST REFPROP atau CoolProp.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan arsitektur dasar Subbab 7.B dengan analisis titik jepit penukar kalor pada Subbab 7.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai rumus pendekatan pompa v₁·ΔP dengan v₁ tetap di siklus superkritik bertekanan sangat tinggi yang menghasilkan kesalahan perhitungan kerja pompa.</p>
-<p><strong>Sumber:</strong> Bahaa Saleh et al., Working Fluids for Low-Temperature Organic Rankine Cycles, Energy Vol. 32 (2007), 1210–1221; F. Heberle & D. Brüggemann, Exergy Based Fluid Selection for a Geothermal Organic Rankine Cycle, Appl. Therm. Eng. Vol. 30 (2010).</p>
-</details>
-<details>
-<summary><h3>D. Analisis Titik Jepit (Pinch Point) pada Penukar Kalor Primer</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa posisi perbedaan suhu minimum antara aliran brine panas dan fluida kerja organik dalam preheater-evaporator.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan letak titik jepit (pinch point) dan menggunakannya untuk membatasi suhu penguapan maksimum serta laju alir fluida kerja.</p>
-<h4>Poin bahasan</h4>
-<p>Definisi ΔT_pp (pinch-point temperature difference) lazimnya 5–10 °C; lokasi khas titik jepit di siklus subkritik di awal zona penguapan (keadaan cairan jenuh fluida kerja).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ΔT_pp = selisih suhu minimum antara brine dan fluida kerja (K atau °C); T_bp = suhu brine pada titik jepit (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan ΔT_pp minimum (misalnya 5 °C). 2) Pada titik cairan jenuh fluida kerja (h_f,wf), suhu brine wajib memenuhi T_bp = T_evap + ΔT_pp.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine ṁ_brine = 50 kg/s (c_p = 4,25 kJ/kg·K) masuk pada T_geo,in = 150 °C untuk menguapkan isobutana pada T_evap = 100 °C (h_f,wf = 463 kJ/kg, h_g,wf = 673 kJ/kg, dan h₂ = 285 kJ/kg). Latihan: periksa apakah ΔT pada ujung masuk (150 °C vs 100 °C) dan ujung keluar (72.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan kapasitas panas spesifik brine dan cairan organik konstan dalam tiap segmen diskret.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi batasan desain termal yang langsung memengaruhi efektivitas recuperator pada Subbab 7.E dan pemilihan fluida di Bab 8.</p>
-<h4>Kesalahan umum</h4>
-<p>Menghitung neraca kalor total dari T_geo,in hingga T_geo,out tanpa mengecek titik jepit internal hingga kurva suhu brine dan fluida kerja saling berpotongan di tengah penukar kalor.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.2 & §8.5); Sylvain Quoilin et al., Renew. Sustain. Energy Rev. Vol. 22 (2013), 168–186.</p>
-</details>
-<details>
-<summary><h3>E. Peran Recuperator Internal terhadap Efisiensi Termal ORC</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pemasangan penukar kalor regeneratif internal untuk memulihkan panas sisa uap superheated keluar turbin pada fluida kering.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung peningkatan efisiensi termal ORC akibat penambahan recuperator dan menganalisis dampaknya pada suhu injeksi brine.</p>
-<h4>Poin bahasan</h4>
-<p>Fenomena fluida kerja kering (dry fluid) yang keluar dari turbin masih dalam fase uap panas lanjut (superheated); pemanfaatan uap keluar turbin (titik 4) untuk memanaskan awal cairan bertekanan tinggi keluar pompa (titik 2) sebelum masuk preheater.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ε_rec = efektivitas recuperator (lazimnya 0,75–0,85); T_4 = suhu keluar turbin (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung entalpi ideal pertukaran panas maksimum pada recuperator atau gunakan efektivitas suhu/entalpi: h_2' = h_2 + ε_rec(h_4 − h(T_2, P_cond)). 2) Dari neraca energi recuperator adiabatik: h_4' = h_4 − (h_2' − h_2). 3) Hitung efisiensi termal baru: η_th,rec = w_net / (h₃ − h_2').</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada contoh Subbab 7.B (h₂ = 287,2 kJ/kg pada 36 °C; h₃ = 487,2 kJ/kg; h₄ = 434,2 kJ/kg pada 72 °C; w_net = 50,8 kJ/kg), tanpa recuperator η_th = 50,8 / (487,2 − 287,2) = 25,4% (terhadap kalor masuk siklus). Latihan: evaluasi dampak kenaikan h_2' atas suhu keluar brine T_geo.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas penurunan tekanan sisi uap bertekanan rendah dalam recuperator yang sedikit mengurangi rasio ekspansi turbin.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup dasar termodinamika ORC Bab 7 dan menjelaskan mengapa sifat kurva saturasi fluida kering di Bab 8 sangat menentukan perlunya recuperator.</p>
-<h4>Kesalahan umum</h4>
-<p>Memasang recuperator tanpa mengecek batas suhu brine injeksi, padahal pada sumber panas yang tidak dibatasi silika, menaikkan T_geo,out justru mengurangi total panas yang diekstrak dari sumur.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.4); Costante M. Invernizzi, Closed Power Cycles: Thermodynamic Fundamentals and Applications, Springer (2013), Bab 4.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 8: Pemilihan Fluida Kerja (Working Fluid) pada Siklus Biner</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada klasifikasi termodinamika fluida kerja organik, sifat fisik fluida kandidat, kriteria lingkungan-keselamatan, dan campuran zeotropik, bukan fluida amonia-air siklus Kalina (Bab 9).</p>
-<details>
-<summary><h3>A. Klasifikasi Wet, Isentropic, dan Dry Fluids dari Kemiringan Kurva Saturasi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hubungan antara kemiringan garis uap jenuh pada diagram T-s (dT/ds) dan perilaku ekspansi dalam turbin ORC.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengklasifikasikan fluida kerja ke dalam tipe wet, isentropic, atau dry serta menentukan kebutuhan superheating atau recuperator bagi tiap tipe.</p>
-<h4>Poin bahasan</h4>
-<p>Makna tanda turunan (dT/ds)_sat pada kurva uap jenuh: negatif (wet fluid seperti air dan amonia), mendekati tak hingga/vertikal (isentropic fluid seperti R11 dan R134a mendekati zona tertentu), dan positif (dry fluid seperti isopentana, n-pentana, siloksan); implikasi atas erosi tetesan cair di sudu turbin.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ξ = (ds/dT)_sat pada kurva uap jenuh (kJ/kg·K²); wet fluid jika ξ &lt; 0.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi tanda (ds/dT) sepanjang kurva uap jenuh pada rentang suhu operasi T_cond hingga T_evap. 2) Untuk wet fluid (ξ &lt; 0), pastikan kondisi masuk turbin cukup superheated agar titik keluar turbin tetap memiliki kualitas x₄ ≥ 0,90. 3) Untuk dry fluid (ξ &gt; 0), ekspansi dari uap jenuh kering otomatis berakhir di daerah superheated hingga aman dari erosi tetesan dan ideal dipasangkan dengan recuperator.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Bandingkan dua fluida saat berekspansi isentropik dari uap jenuh T_evap = 120 °C ke T_cond = 40 °C: untuk air (wet fluid, s_g(120 °C) = 7,13 kJ/kg·K; s_g(40 °C) = 8,26 kJ/kg·K), karena s_g(120) &lt; s_g(40), titik keluar jatuh dalam kubah basah (x ≈ 0,85). Latihan: tentukan tipe fluida jika diketahui s_g(110 °C) = 1.</p>
-<h4>Batas Cakupan</h4>
-<p>Beberapa fluida dapat berganti perilaku antara rentang suhu rendah dan dekat titik kritis; evaluasi harus dilakukan pada rentang suhu kerja aktual.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan dasar fisik mengapa fluida kering mendominasi aplikasi ORC geotermal dibandingkan fluida basah setelah pembahasan recuperator di Subbab 7.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Melakukan superheating berlebihan pada dry fluid dengan harapan menaikkan efisiensi, padahal justru memperbesar beban kondensor dan memperkecil efisiensi eksergi.</p>
-<p><strong>Sumber:</strong> Piero Colonna et al., ASME J. Eng. Gas Turbines Power Vol. 137 (2015); Costante M. Invernizzi, Closed Power Cycles, Springer (2013), Bab 3.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada klasifikasi termodinamika fluida kerja organik, sifat fisik fluida kandidat, kriteria lingkungan-keselamatan, dan campuran zeotropik, bukan fluida amonia-air siklus Kalina (Bab 9).</p>
+
+  <details>
+  <summary><h3>A. Klasifikasi Wet, Isentropic, dan Dry Fluids dari Kemiringan Kurva Saturasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Kemiringan kurva jenuh menentukan perilaku ekspansi turbin ORC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Klasifikasikan fluida dan tentukan kebutuhan superheating atau recuperator.</p>
+  <h4>Poin bahasan</h4>
+  <p>ξ&lt;0: wet, misalnya air dan amonia; ξ≈0: isentropic, misalnya R134a; ξ&gt;0: dry, misalnya pentana dan siloksan; wet fluid berisiko erosi tetesan turbin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ξ=(ds/dT)_sat; wet: ξ&lt;0, isentropic: ξ≈0, dry: ξ&gt;0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi ξ pada T_cond–T_evap. Untuk wet fluid, superheat hingga x₄≥0,90; dry fluid berekspansi ke daerah superheated dan cocok memakai recuperator.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan dua fluida saat berekspansi isentropik dari uap jenuh T_evap = 120 °C ke T_cond = 40 °C: untuk air (wet fluid, s_g(120 °C) = 7,13 kJ/kg·K; s_g(40 °C) = 8,26 kJ/kg·K), karena s_g(120) &lt; s_g(40), titik keluar jatuh di dalam kubah basah (x ≈ 0,85). Sebaliknya, untuk isopentana (dry fluid, s_g(120 °C) ≈ 1,92 kJ/kg·K; s_g(40 °C) ≈ 1,75 kJ/kg·K), karena s_g(120) &gt; s_g(40), titik keluar berada jauh di kanan kurva uap jenuh sebagai uap superheated (~70 °C). Latihan: tentukan tipe fluida jika diketahui s_g(110 °C) = 1,78 kJ/kg·K dan s_g(35 °C) = 1,79 kJ/kg·K.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perilaku fluida dapat berubah terhadap suhu; nilai pada rentang operasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar pemilihan fluida kering setelah recuperator Subbab 7.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Superheating berlebih pada dry fluid menambah beban kondensor, bukan efisiensi.</p>
+
+  <p><strong>Sumber:</strong> Colonna et al., ASME J. Eng. Gas Turbines Power 137 (2015); Invernizzi, Closed Power Cycles (2013), Bab 3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Sifat Termofisika dan Titik Kritis Fluida Kerja Geotermal Populer</h3></summary>
+
+  <p><strong>Catatan:</strong> Data termofisika membantu menyaring fluida ORC komersial.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan parameter kritis dan tekanan kondensasi kandidat fluida.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hidrokarbon: propana (96,7 °C; 4,25 MPa), isobutana (134,7; 3,63), n-butana (152,0; 3,80), isopentana (187,2; 3,38), n-pentana (196,6; 3,37); refrigeran: R134a (101,1; 4,06), R245fa (154,0; 3,65), R1233zd(E) (166,5; 3,62); angka berurutan T_crit (°C) dan P_crit (MPa).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_crit (°C), P_crit (MPa), M (kg/kmol), T_nbp (°C), rasio volume ekspansi=v_out/v_in.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada T_cond≈35–40 °C, tekanan kondensasi &gt;0,1 MPa atau rancang vakum. Subkritik: T_crit≈0,85–1,05 T_brine,in (K); superkritik: T_crit sedikit di bawah T_geo,in.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sumber brine bersuhu T_geo,in = 140 °C (413,15 K) akan dirancang dengan siklus subkritik dan kondensor pada 35 °C. Jika memilih n-pentana (T_nbp = 36,1 °C), tekanan kondensor pada 35 °C berada di bawah 1 atm (~98 kPa) sehingga rawan kebocoran udara. Jika memilih isopentana (T_nbp = 27,8 °C, T_crit = 187,2 °C), tekanan kondensor pada 35 °C adalah ~128 kPa (tekanan positif aman) dan rasio T_crit / T_geo,in (Kelvin) = 460,35 / 413,15 = 1,11. Alternatif untuk tekanan lebih kompak adalah isobutana (T_nbp = −11,7 °C, T_cond 35 °C ≈ 463 kPa). Latihan: bandingkan rasio tekanan ekspansi (P_evap/P_cond) antara isobutana dan R245fa pada rentang suhu kerja 35–110 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Stabilitas di atas 250 °C tak dibahas; brine biner umumnya di bawah 200 °C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung penyaringan lingkungan-keselamatan 8.C dan pencocokan suhu 8.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Heksana (T_nbp=68,7 °C) memerlukan vakum dalam pada kondensor 35 °C.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, edisi 4 (2016), Bab 8; Saleh et al., Energy 32 (2007), 1210–1221.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kriteria Lingkungan (ODP, GWP) dan Keselamatan ASHRAE</h3></summary>
+
+  <p><strong>Catatan:</strong> Seleksi fluida mempertimbangkan lingkungan dan keselamatan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Saring fluida menurut ODP, GWP, stabilitas termal, dan ASHRAE 34.</p>
+  <h4>Poin bahasan</h4>
+  <p>Montreal menghapus fluida ODP&gt;0, termasuk R11 dan R12; Kigali membatasi HFC ber-GWP tinggi seperti R245fa (≈858–1030) dan R134a (≈1430); alternatif: R1233zd(E) (GWP≈1, A1) dan hidrokarbon (GWP≈3–5, A3); kelas mencakup A1, A2L, A3, B1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ODP relatif R11=1; GWP₁₀₀ relatif CO₂=1; ASHRAE: A/B menunjukkan toksisitas rendah/tinggi, angka 1/2L/2/3 menunjukkan tingkat keterbakaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajibkan ODP=0 dan nilai GWP serta kebocoran 1–3% inventori/tahun. Fluida A3 memerlukan zona tahan ledak, detektor gas, dan pemadam otomatis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah PLTP biner berkapasitas 10 MW menyimpan inventori fluida kerja sebesar 45.000 kg dengan laju kebocoran tahunan 1,5% (675 kg/tahun). Jika memakai R245fa (GWP = 858, kelas B1), emisi setara karbon tahunannya adalah 675 × 858 / 1.000 = 579,15 ton CO₂-eq/tahun. Jika diganti dengan R1233zd(E) (GWP = 1, kelas A1) atau isopentana (GWP ≈ 5, kelas A3), emisi kebocoran fluida turun ke 0,68–3,38 ton CO₂-eq/tahun. Latihan: hitung pengurangan ton CO₂-eq selama 25 tahun operasi jika beralih dari R245fa ke R1233zd(E).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail hukum sertifikasi kebakaran fasilitas industri tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyaring kandidat 8.B sebelum optimasi penukar kalor 8.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih R245fa tanpa memperhitungkan phase-down HFC dapat menaikkan biaya pengisian ulang.</p>
+
+  <p><strong>Sumber:</strong> ASHRAE Standard 34 (2022); Calm & Hourahan, Physical, Safety, and Environmental Data for Current and Alternative Refrigerants (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pencocokan Profil Suhu Brine terhadap Kurva Pemanasan Fluida Kerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Pencocokan profil suhu mengurangi kehancuran eksergi penukar kalor.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pilih fluida dan tekanan penguapan dengan kehancuran eksergi minimum.</p>
+  <h4>Poin bahasan</h4>
+  <p>Brine mendingin linear, sedangkan fluida murni subkritik berpatah pada titik gelembung; optimasi cocokkan kurva Q-T; pertimbangkan faktor Jakob dan luas penukar kalor ekonomis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ja=c_p,l(T_evap−T_cond)/h_fg; İ_HX=kehancuran eksergi (kW); ΔT_rata=beda suhu rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi Q-T menjadi preheater dan evaporator. İ_HX=T₀[ṁ_wf(s₃−s₂)−ṁ_brine(s_geo,in−s_geo,out)]; variasikan fluida dan P_evap untuk meminimalkan İ_HX/Q̇_in dengan ΔT_pp≥5 °C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada brine masuk 160 °C dan keluar 75 °C (Q̇_in = 18.000 kW), fluida A memiliki entalpi penguapan sangat besar pada 110 °C sehingga ΔT_rata = 28 °C dan produksi entropi penukar kalor ΔṠ_HX = 3,45 kW/K. Fluida B dengan bilangan Jakob lebih tinggi dan suhu penguapan lebih cocok menghasilkan ΔT_rata = 18 °C dan ΔṠ_HX = 2,20 kW/K. Pada T₀ = 298,15 K, kehancuran eksergi penukar kalor turun dari 1.028,6 kW menjadi 655,9 kW (menghemat 372,7 kW potensi eksergi). Latihan: jelaskan mengapa fluida bertekanan kritis sedikit di bawah suhu brine mampu menekan İ_HX lebih jauh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis 1-D tak mencakup variasi koefisien konveksi h_conv.</p>
+  <h4>Keterkaitan</h4>
+  <p>Keterbatasan fluida murni memotivasi campuran zeotropik pada 8.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>P_evap terlalu tinggi dapat menaikkan T_geo,out dan menurunkan daya listrik.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, edisi 4 (2016), Bab 8; Quoilin et al., Energy 36 (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penggunaan Campuran Zeotropik untuk Mengurangi Ireversibilitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Campuran zeotropik menghasilkan luncuran suhu saat penguapan dan kondensasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan glide dan hitung dampaknya pada titik jepit penukar kalor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Azeotrop menguap pada suhu konstan; zeotrop, misalnya isobutana/isopentana, mengalami glide antara bubble dan dew; glide dapat mencocokkan suhu brine dan pendingin; kebocoran mengubah komposisi dan perpindahan massa menurunkan koefisien panas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔT_glide=T_dew−T_bubble pada tekanan tetap; komposisi dapat dinyatakan sebagai fraksi massa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung T_bubble dan T_dew pada P_evap dan P_cond. ΔT_glide,evap=T_dew−T_bubble; cocokkan ΔT_glide,cond dengan ΔT_cool.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Air pendingin di kondensor naik suhunya dari 25 °C menjadi 35 °C (ΔT_cool = 10 °C). Jika dipakai fluida murni isobutana yang mengembun isotermal pada 40 °C, ΔT ujung masuk hanya 5 °C sedangkan ujung keluar 15 °C. Dengan memakai campuran zeotropik 65% isobutana / 35% isopentana pada tekanan kondensor tertentu yang memiliki T_dew = 45 °C dan T_bubble = 35 °C (ΔT_glide = 10 °C), seluruh panjang kondensor mempertahankan ΔT konstan 10 °C sehingga mengurangi tekanan kondensor efektif dan menaikkan daya turbin 6–9%. Latihan: identifikasi kendala perpindahan panas utama yang terjadi ketika komponen lebih volatil menguap lebih dulu di dalam evaporator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Difusi perpindahan massa campuran multikomponen pada penukar pelat tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup fluida organik Bab 8 dan mengantar siklus Kalina amonia-air Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Glide kondensasi jauh melebihi ΔT_cool dapat memperbesar kondensor.</p>
+
+  <p><strong>Sumber:</strong> Heberle, Preißinger & Brüggemann, Renewable Energy 37 (2012); DiPippo, Geothermal Power Plants (2016), Bab 8.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Sifat Termofisika dan Titik Kritis Fluida Kerja Geotermal Populer</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa data termofisika fluida kerja komersial utama (alkana rantai pendek dan hidrofluorokarbon/HFO) yang digunakan di PLTP biner.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan suhu kritis, tekanan kritis, berat molekul, dan tekanan kondensasi dari kandidat fluida kerja ORC.</p>
-<h4>Poin bahasan</h4>
-<p>Parameter kritis hidrokarbon: propana (T_crit = 96,7 °C, P_crit = 4,25 MPa), isobutana (T_crit = 134,7 °C, P_crit = 3,63 MPa), n-butana (T_crit = 152,0 °C, P_crit = 3,80 MPa), isopentana (T_crit = 187,2 °C, P_crit = 3,38 MPa), n-pentana (T_crit = 196,6 °C, P_crit = 3,37 MPa); parameter refrigeran sintetis: R134a (101,1 °C, 4,06 MPa), R245fa (154,0 °C, 3,65 MPa), R1233zd(E) (166,5 °C, 3,62 MPa).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_crit = suhu kritis (°C); P_crit = tekanan kritis (MPa).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa bahwa tekanan kondensasi pada T_cond (~35–40 °C) masih sedikit di atas tekanan atmosfer (&gt;0,1 MPa) agar udara tidak bocor masuk sistem (atau rancang bejana vakum bila memakai pentana). 2) Pilih fluida dengan T_crit di sekitar 0,85–1,05 kali suhu brine masuk (dalam skala Kelvin) untuk siklus subkritik optimum, atau T_crit sedikit di bawah T_geo,in untuk siklus superkritik.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah sumber brine bersuhu T_geo,in = 140 °C (413,15 K) akan dirancang dengan siklus subkritik dan kondensor pada 35 °C. Jika memilih n-pentana (T_nbp = 36,1 °C), tekanan kondensor pada 35 °C berada di bawah 1 atm (~98 kPa) hingga rawan kebocoran udara. Latihan: bandingkan rasio tekanan ekspansi (P_evap/P_cond) antara isobutana dan R245fa pada rentang suhu kerja 35–110 °C.</p>
-<h4>Batas Cakupan</h4>
-<p>Sifat stabilitas termal di atas 250 °C (untuk siloksan atau toluena) tidak menjadi fokus karena suhu brine geotermal biner umumnya di bawah 200 °C.</p>
-<h4>Keterkaitan</h4>
-<p>Menyediakan data numerik bagi penyaringan aspek lingkungan-keselamatan pada Subbab 8.C dan pencocokan profil suhu di Subbab 8.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih fluida dengan titik didih normal terlalu tinggi (misalnya heksana, T_nbp = 68,7 °C) untuk kondensor 35 °C hingga kondensor harus beroperasi di kevakuman dalam dan volume uap keluar turbin membengkak.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.3); Bahaa Saleh et al., Energy Vol. 32 (2007), 1210–1221.</p>
-</details>
-<details>
-<summary><h3>C. Kriteria Lingkungan (ODP, GWP) dan Keselamatan ASHRAE</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa batasan regulasi lingkungan global serta klasifikasi toksisitas dan kemudahan terbakar fluida kerja ORC.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyaring fluida kerja berdasarkan nilai ODP, GWP, batas stabilitas termal, serta kode keselamatan ASHRAE Standard 34.</p>
-<h4>Poin bahasan</h4>
-<p>Penghapusan fluida perusak ozon (ODP &gt; 0, seperti R11, R12, R114, R123) oleh Protokol Montreal.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ODP = Ozone Depletion Potential (relatif atas R11 = 1); GWP₁₀₀ = Global Warming Potential horizon 100 tahun (relatif atas CO₂ = 1).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Terapkan filter keras: ODP = 0. 2) Evaluasi GWP atas regulasi lokal dan target jejak karbon pembangkit (hitung dampak kebocoran tahunan 1–3% massa inventori fluida). 3) Jika memilih fluida kelas A3 (isopentana, n-pentana, isobutana), wajibkan desain zona tahan ledak (ATEX/NEC Class I Div 1/2), detektor gas hidrokarbon, dan sistem pemadam api otomatis.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah PLTP biner berkapasitas 10 MW menyimpan inventori fluida kerja 45.000 kg dengan laju kebocoran tahunan 1,5% (675 kg/tahun). Jika memakai R245fa (GWP = 858, kelas B1), emisi setara karbon tahunannya adalah 675 × 858 / 1.000 = 579,15 ton CO₂-eq/tahun. Latihan: hitung pengurangan ton CO₂-eq selama 25 tahun operasi jika beralih dari R245fa ke R1233zd(E).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas prosedur sertifikasi keselamatan kebakaran fasilitas industri secara detail hukum.</p>
-<h4>Keterkaitan</h4>
-<p>Menyaring daftar fluida kandidat dari Subbab 8.B sebelum dilakukan optimasi profil suhu penukar kalor di Subbab 8.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih R245fa untuk proyek baru jangka panjang tanpa mempertimbangkan jadwal phase-down HFC di pasar internasional yang dapat melambungkan harga pengisian ulang fluida.</p>
-<p><strong>Sumber:</strong> ASHRAE Standard 34, Designation and Safety Classification of Refrigerants (2022); J. M. Calm & G. C. Hourahan, Physical, Safety, and Environmental Data for Current and Alternative Refrigerants, Refrigeration Science and Technology (2011).</p>
-</details>
-<details>
-<summary><h3>D. Pencocokan Profil Suhu Brine terhadap Kurva Pemanasan Fluida Kerja</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa teknik meminimalkan kehilangan eksergi pada penukar kalor dengan menyelaraskan kapasitas panas dan suhu penguapan fluida kerja.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menganalisis profil suhu Q-T penukar kalor primer guna memilih fluida dan tekanan penguapan yang menghasilkan kehancuran eksergi terkecil.</p>
-<h4>Poin bahasan</h4>
-<p>Perbedaan kurva pendinginan brine (garis lurus miring) dengan kurva pemanasan fluida murni subkritik (patah di titik gelembung); cara mengecilkan rata-rata beda suhu logaritmik tanpa membuat luas penukar kalor membengkak tak ekonomis.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Ja = bilangan Jakob = c_p,l · (T_evap − T_cond) / h_fg; İ_HX = kehancuran eksergi pada penukar kalor primer (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bagi penukar kalor menjadi zona preheater dan evaporator pada diagram Q-T. 2) Hitung laju kehancuran eksergi total penukar kalor: İ_HX = T₀ · [ṁ_wf(s₃ − s₂) − ṁ_brine(s_geo,in − s_geo,out)]. 3) Variasikan fluida kerja dan P_evap untuk mencari titik minimum rasio İ_HX / Q̇_in sambil menjaga ΔT_pp ≥ 5 °C.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada brine masuk 160 °C dan keluar 75 °C (Q̇_in = 18.000 kW), fluida A memiliki entalpi penguapan sangat besar pada 110 °C hingga ΔT_rata = 28 °C dan produksi entropi penukar kalor ΔṠ_HX = 3,45 kW/K. Latihan: jelaskan mengapa fluida bertekanan kritis sedikit di bawah suhu brine mampu menekan İ_HX lebih jauh.</p>
-<h4>Batas Cakupan</h4>
-<p>Analisis berfokus pada pencocokan termodinamika 1-D tanpa memperhitungkan variasi koefisien perpindahan panas konvektif h_conv tiap fluida.</p>
-<h4>Keterkaitan</h4>
-<p>Menunjukkan keterbatasan fluida murni pada diagram Q-T dan membuka motivasi penggunaan campuran zeotropik pada Subbab 8.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih tekanan penguapan setinggi mungkin tanpa melihat efeknya atas penyempitan suhu keluar brine (T_geo,out naik), yang justru mengurangi total daya listrik yang dihasilkan.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.3–8.5); Sylvain Quoilin et al., Energy Vol. 36 (2011), Thermodynamic and Economic Optimization of ORC.</p>
-</details>
-<details>
-<summary><h3>E. Penggunaan Campuran Zeotropik untuk Mengurangi Ireversibilitas</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pemanfaatan campuran dua fluida organik dengan titik didih berbeda agar terjadi peluncuran suhu (temperature glide) saat menguap dan mengembun.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan mekanisme luncuran suhu (temperature glide) pada campuran zeotropik dan menghitung dampaknya pada titik jepit evaporator dan kondensor.</p>
-<h4>Poin bahasan</h4>
-<p>Perbedaan campuran azeotropik (menguap pada suhu konstan) dan campuran zeotropik seperti isobutana/isopentana atau pentana/heksana; luncuran suhu (temperature glide) pada tekanan konstan antara titik gelembung (bubble point) dan titik embun (dew point).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ΔT_glide = T_dew − T_bubble pada tekanan tetap (K atau °C); fraksi massa campuran = w₁ / w₂ (misalnya 70% isobutana / 30% isopentana).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tentukan T_bubble dan T_dew campuran pada P_evap dan P_cond. 2) Hitung luncuran suhu ΔT_glide,evap = T_dew,evap − T_bubble,evap.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Air pendingin di kondensor naik suhunya dari 25 °C menjadi 35 °C (ΔT_cool = 10 °C). Jika dipakai fluida murni isobutana yang mengembun isotermal pada 40 °C, ΔT ujung masuk hanya 5 °C sementara ujung keluar 15 °C. Latihan: identifikasi kendala perpindahan panas utama yang terjadi ketika komponen lebih volatil menguap lebih dulu dalam evaporator.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi perpindahan massa difusi antar fasa pada penukar kalor pelat untuk campuran multi-komponen.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan fluida kerja organik Bab 8 dan mengantarkan secara alamiah ke campuran biner anorganik amonia-air di siklus Kalina di Bab 9.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih campuran zeotropik dengan ΔT_glide jauh melebihi kenaikan suhu media pendingin hingga suhu bubble point jatuh terlalu rendah dan memperbesar ukuran kondensor.</p>
-<p><strong>Sumber:</strong> F. Heberle, M. Preißinger, & D. Brüggemann, Zeotropic Mixtures as Working Fluids in Organic Rankine Cycles for Low-Enthalpy Geothermal Resources, Renewable Energy Vol. 37 (2012); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 8 (§8.4).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 9: Siklus Kalina dan Siklus Biner Lanjutan</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada arsitektur siklus Kalina berbasis amonia-air, siklus ORC dua tingkat tekanan (dual-pressure), dan perbandingan kinerjanya atas ORC standar.</p>
-<details>
-<summary><h3>A. Prinsip Campuran Amonia-Air dan Pendidihan Non-Isotermal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sifat termodinamika larutan amonia-air (NH₃-H₂O) yang menjadi dasar siklus Kalina.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan keunggulan termodinamika pasangan amonia-air dalam menyesuaikan profil suhu brine dan memisahkan uap kaya amonia.</p>
-<h4>Poin bahasan</h4>
-<p>Sifat kelarutan sempurna NH₃ dalam H₂O dan berat molekul keduanya yang hampir mirip (17,03 vs 18,02 kg/kmol) hingga memungkinkan pemakaian turbin uap konvensional; pendidihan non-isotermal dengan rentang luncuran suhu lebar.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>X_NH3 = fraksi massa amonia dalam campuran NH₃-H₂O (kg NH₃ / kg campuran); komposisi dasar (basic solution) vs komposisi kerja (working solution).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Terapkan neraca massa total dan neraca massa komponen amonia pada setiap pencampur atau pemisah: ṁ_1 + ṁ_2 = ṁ_3 dan ṁ_1·X_1 + ṁ_2·X_2 = ṁ_3·X_3. 2) Gunakan diagram entalpi-komposisi (h-X) atau korelasi termodinamika NH₃-H₂O guna menentukan entalpi fasa cair jenuh dan uap jenuh pada (P, T, X).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Aliran larutan dasar ṁ_1 = 20 kg/s dengan fraksi amonia X_1 = 0,45 dicampur dengan aliran uap kaya amonia ṁ_2 = 30 kg/s berkadar X_2 = 0,95. Latihan: hitung laju aliran massa lemah (weak solution) yang harus dikembalikan jika separator memisahkan aliran 50 kg/s (X = 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas diagram fase NH₃-H₂O pada tekanan di atas 10 MPa maupun aplikasi di siklus pendinginan absorpsi.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar fluida campuran yang digunakan dalam konfigurasi siklus Kalina KCS-11 dan KCS-34 pada Subbab 9.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan pipa penukar kalor berbahan kuningan atau tembaga (Cu) di sistem amonia-air yang menyebabkan korosi cepat dan keruntuhan tabung penukar panas.</p>
-<p><strong>Sumber:</strong> Alexander I. Kalina, Combined Cycle System with Novel Bottoming Cycle, ASME J. Eng. Gas Turbines Power Vol. 106 (1984); R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.4).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada arsitektur siklus Kalina berbasis amonia-air, siklus ORC dua tingkat tekanan (dual-pressure), dan perbandingan kinerjanya terhadap ORC standar.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Campuran Amonia-Air dan Pendidihan Non-Isotermal</h3></summary>
+
+  <p><strong>Catatan:</strong> Dasar termodinamika campuran amonia-air.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan manfaat campuran NH₃-H₂O bagi siklus Kalina.</p>
+  <h4>Poin bahasan</h4>
+  <p>NH₃ larut sempurna dalam H₂O; massa molekulnya hampir sama (17,03 dan 18,02 kg/kmol); campuran mendidih dengan luncuran suhu lebar; NH₃ mengkorosi tembaga.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>X_NH3 ialah fraksi massa NH₃; komposisi dasar berbeda dari komposisi kerja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Neraca: ṁ₁+ṁ₂=ṁ₃ dan ṁ₁X₁+ṁ₂X₂=ṁ₃X₃; tentukan h dari diagram h-X atau korelasi NH₃-H₂O.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Aliran larutan dasar ṁ_1 = 20 kg/s dengan fraksi amonia X_1 = 0,45 dicampur dengan aliran uap kaya amonia ṁ_2 = 30 kg/s berkadar X_2 = 0,95. Laju alir total keluar pencampur adalah ṁ_3 = 20 + 30 = 50 kg/s, dan fraksi massa amonia campurannya adalah X_3 = (20 × 0,45 + 30 × 0,95) / 50 = (9,0 + 28,5) / 50 = 0,75 (75% NH₃). Karena kadar amonia tinggi, suhu pengembunan campuran ini turun jauh di bawah titik didih air murni. Latihan: hitung laju aliran massa lemah (weak solution) yang harus dikembalikan jika separator memisahkan aliran 50 kg/s (X = 0,75) menjadi uap X_v = 0,92 dan cairan X_l = 0,40.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas tekanan &gt;10 MPa atau pendinginan absorpsi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar fluida campuran KCS-11 dan KCS-34 pada 9.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pipa tembaga atau kuningan mempercepat korosi oleh amonia.</p>
+
+  <p><strong>Sumber:</strong> Kalina, Combined Cycle System (1984); DiPippo, Geothermal Power Plants (2016), Bab 8.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Varian Siklus Kalina Geotermal: KCS-11 dan KCS-34</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas konfigurasi Kalina untuk panas geotermal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bedakan KCS-11 dan KCS-34 serta fungsi komponennya.</p>
+  <h4>Poin bahasan</h4>
+  <p>KCS-11 cocok untuk 120–200 °C, memakai separator sebelum turbin; KCS-34 untuk &lt;120 °C, memakai HTR dan LTR; contoh: Husavik 2 MW dan Unterhaching 3,36 MW.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>KCS-11/34 ialah konfigurasi Kalina; HTR/LTR ialah recuperator suhu tinggi/rendah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada KCS-34, uap kaya NH₃ (X_v≈0,90–0,95) masuk turbin; cairan lemah (X_l≈0,40–0,50) memanaskan aliran masuk di HTR.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada sebuah unit KCS-34 bersumber air 121 °C (ṁ_geo = 90 kg/s, seperti pola operasi Husavik), campuran dasar X = 0,82 dipanaskan hingga kondisi dua fasa lalu dipisah di separator menghasilkan 72% fraksi uap kaya amonia (X_v = 0,93) ke turbin dan 28% cairan lemah (X_l = 0,537) ke HTR. Cairan lemah menurunkan suhunya di HTR sebelum dicampur ulang dengan keluaran turbin di tekanan kondensor sehingga komposisi kembali ke X = 0,82 dan dapat mengembun tuntas pada suhu air pendingin 5–10 °C. Latihan: verifikasi neraca massa amonia: 0,72 × 0,93 + 0,28 × 0,537.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas KCS-1/6 untuk gas buang &gt;500 °C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan 9.A dan menjadi dasar analisis komponen pada 9.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kondensor tropis tetap bertekanan tinggi; NH₃ murni pada 35 °C sekitar 1,35 MPa.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Mlcak, Husavik Plant (2002).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Peran Separator, Recuperator, dan Absorber pada Siklus Kalina</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji komponen khas siklus Kalina.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Telusuri energi dan komposisi pada komponen utama Kalina.</p>
+  <h4>Poin bahasan</h4>
+  <p>Separator mengirim uap kaya NH₃ ke turbin; HTR memulihkan panas cairan lemah; LTR menyerap panas keluaran turbin; absorber mencampur aliran dan membuang kalor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_v/ṁ_l ialah laju massa uap/cairan separator; Q̇_HTR, Q̇_LTR, Q̇_cond ialah laju kalor komponen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>HTR: ṁ_l(h_l,in−h_l,out)=ṁ_total(h_evap,in−h_LTR,out); campuran: ṁ_vh_turb,out+ṁ_lh_l,out=ṁ_totalh_mix.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam siklus KCS-34 dengan ṁ_total = 30 kg/s, separator menghasilkan ṁ_v = 21 kg/s ke turbin (keluar pada h_turb,out = 1.480 kJ/kg) dan ṁ_l = 9 kg/s cairan lemah (masuk HTR pada 480 kJ/kg dan keluar pada 310 kJ/kg). Kalor yang dipindahkan di HTR adalah Q̇_HTR = 9 × (480 − 310) = 1.530 kW, yang menaikkan entalpi aliran total masuk evaporator sebesar 1.530 / 30 = 51 kJ/kg. Saat uap turbin dan cairan lemah dicampur sebelum LTR, entalpi campurannya h_mix = (21 × 1.480 + 9 × 310) / 30 = (31.080 + 2.790) / 30 = 1.129 kJ/kg. Latihan: jika di LTR entalpi campuran turun ke 950 kJ/kg dan keluar kondensor pada 180 kJ/kg, hitung Q̇_cond.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas segel turbin atau scrubber kebocoran amonia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merinci 9.B dan dibandingkan dengan ORC dua tekanan pada 9.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pelarutan amonia-air melepas kalor besar yang wajib dibuang absorber-kondensor.</p>
+
+  <p><strong>Sumber:</strong> Arslan, Simav Kalina Cycle (2010); DiPippo, Geothermal Power Plants (2016), Bab 8.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Siklus ORC Dua Tingkat Tekanan (Dual-Pressure ORC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas ORC dua tekanan tanpa campuran amonia-air.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Rancang dual-pressure ORC dan nilai kinerja ekserginya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tekanan P_HP dan P_LP mendekati profil pendinginan brine; sistem memakai dua pompa dan penukar kalor; kehancuran eksergi penukar kalor turun 20–30%; Ormat menerapkannya secara komersial.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_HP/P_LP ialah tekanan tinggi/rendah; ṁ_wf ialah laju massa fluida kerja tiap tingkat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Brine melewati tingkat HP lalu LP; hitung laju massa dari neraca kalor tiap tingkat. Ẇ_net=Ẇ_t,HP+Ẇ_t,LP−Ẇ_p,HP−Ẇ_p,LP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine ṁ_brine = 100 kg/s (c_p = 4,30 kJ/kg·K) masuk pada 175 °C dan keluar pada 75 °C (Q̇_total = 43.000 kW). Pada sistem dual-pressure ORC, zona HP (175 °C ke 125 °C) menyerap Q̇_HP = 100 × 4,30 × 50 = 21.500 kW pada efisiensi siklus HP η_HP = 14,5%, menghasilkan Ẇ_HP = 3.117,5 kW. Zona LP (125 °C ke 75 °C) menyerap Q̇_LP = 21.500 kW pada η_LP = 9,5%, menghasilkan Ẇ_LP = 2.042,5 kW. Total daya siklus = 5.160 kW (efisiensi rata-rata 12,0%), lebih tinggi dibanding single-pressure ORC yang hanya mengekstrak ~4.550 kW pada kondisi sama. Latihan: hitung persen kenaikan daya dual-pressure ORC terhadap single-pressure ORC pada contoh tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Diasumsikan fluida organik kedua tingkat sama; cascade dibahas konseptual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pesaing Kalina untuk siklus biner, dibandingkan pada 9.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>T_mid terlalu dekat T_geo,in membuat loop HP kurang layak secara ekonomi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Velez et al., ORC Review (2012).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan Kinerja, Kompleksitas, dan Biaya Modal ORC vs Kalina</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan ORC dan Kalina untuk geotermal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan efisiensi, biaya, tekanan, dan keandalan kedua siklus.</p>
+  <h4>Poin bahasan</h4>
+  <p>Keunggulan Kalina 15–25% atas ORC dasar menjadi 0–5% dibanding ORC canggih; tekanan &gt;3 MPa menambah ketebalan penukar kalor; toksisitas dan kendali komposisi menyulitkan; ORC menguasai &gt;95% kapasitas biner global.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>η_II ialah efisiensi hukum kedua; CAPEX ialah biaya modal; O&M ialah operasi dan pemeliharaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Samakan T_geo,in, T_geo,out, T_cool, dan ΔT_pp; bandingkan ΔẆ_net, UA, serta biaya alat tambahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi perbandingan pada sumber brine 150 °C dengan suhu pendingin udara 25 °C (iklim tropis Indonesia) menunjukkan: ORC single-pressure memberi efisiensi eksergi η_u = 34%, dual-pressure ORC memberi η_u = 41%, dan Kalina KCS-11 memberi η_u = 42%. Namun, KCS-11 membutuhkan tekanan maksimum 3,2 MPa dan total luas penukar kalor UA 22% lebih besar dibanding dual-pressure ORC (tekanan maks 1,4 MPa). Akibatnya, biaya investasi spesifik dual-pressure ORC lebih rendah ~12% dengan keandalan operasi lebih teruji. Latihan: sebutkan dua kondisi lingkungan di mana siklus Kalina lebih unggul daripada ORC (misalnya suhu air pendingin sangat dingin &lt; 5 °C di wilayah sub-arktik).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum lisensi paten Kalina.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus biner Bab 9 dan mengantar integrasi flash-biner Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Suhu pendingin berbeda membuat perbandingan efisiensi bias.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Second Law Assessment (2004); Ogriseck, Kalina CHP Integration (2009).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Varian Siklus Kalina Geotermal: KCS-11 dan KCS-34</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua konfigurasi siklus Kalina yang paling banyak diterapkan pada PLTP geotermal suhu rendah hingga sedang.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan alur kerja siklus Kalina KCS-11 (suhu sedang) dan KCS-34 (suhu rendah, seperti di Husavik Islandia) beserta peranan tiap alatnya.</p>
-<h4>Poin bahasan</h4>
-<p>Kalina Cycle System 11 (KCS-11) untuk sumber 120–200 °C dengan separator di hulu turbin dan dua tahap pemulihan panas; Kalina Cycle System 34 (KCS-34) untuk sumber &lt;120 °C memakai dua recuperator suhu tinggi (HTR) dan suhu rendah (LTR) serta separator setelah ekspansi parsial atau sebelum turbin.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>KCS-11 = Kalina Cycle System 11; KCS-34 = Kalina Cycle System 34.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Pada KCS-34, pisahkan campuran dua fasa setelah evaporator di separator: uap kaya amonia (X_v ≈ 0,90–0,95) masuk turbin, sementara cairan lemah (X_l ≈ 0,40–0,50) melepas panas di HTR ke aliran masuk evaporator. 2) Campurkan kembali cairan lemah dari HTR dengan uap keluar turbin sebelum masuk LTR dan kondensor-absorber.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada sebuah unit KCS-34 bersumber air 121 °C (ṁ_geo = 90 kg/s, seperti pola operasi Husavik), campuran dasar X = 0,82 dipanaskan hingga kondisi dua fasa lalu dipisah di separator menghasilkan 72% fraksi uap kaya amonia (X_v = 0,93) ke turbin dan 28% cairan lemah (X_l = 0,537) ke HTR. Latihan: verifikasi neraca massa amonia: 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas varian KCS-1 atau KCS-6 yang dirancang untuk gas buang turbin gas bersuhu &gt;500 °C.</p>
-<h4>Keterkaitan</h4>
-<p>Mengimplementasikan prinsip campuran Subbab 9.A dan menuntut analisis peran komponen separator-absorber di Subbab 9.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira siklus Kalina KCS-34 tidak membutuhkan kondensor bertekanan cukup tinggi padahal amonia murni di suhu kondensor tropis (35 °C) memiliki tekanan uap jenuh sekitar 1,35 MPa.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.4); H. A. Mlcak, Design and Start-Up of the 2 MW Kalina Cycle Orkuveita Husavikur Geothermal Power Plant in Iceland, GRC Transactions Vol. 26 (2002).</p>
-</details>
-<details>
-<summary><h3>C. Peran Separator, Recuperator, dan Absorber pada Siklus Kalina</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa fungsi termodinamika komponen tambahan di siklus Kalina yang tidak dijumpai di siklus ORC sederhana.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menelusuri aliran energi dan komposisi pada separator, HTR, LTR, dan absorber dalam siklus Kalina.</p>
-<h4>Poin bahasan</h4>
-<p>Fungsi separator mengarahkan uap berentalpi dan berkadar amonia tinggi ke turbin agar rasio ekspansi tinggi dan bebas kelembapan air di sudu akhir; peran HTR memanfaatkan panas sensibel cairan lemah untuk preheating.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_v, ṁ_l = laju massa uap kaya dan cairan lemah keluar separator (kg/s); Q̇_HTR, Q̇_LTR = laju perpindahan kalor recuperator suhu tinggi dan rendah (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Neraca energi HTR: ṁ_l(h_l,in − h_l,out) = ṁ_total(h_evap,in − h_LTR,out). 2) Neraca pencampuran sebelum LTR: ṁ_v·h_turb,out + ṁ_l·h_l,out = ṁ_total·h_mix.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dalam siklus KCS-34 dengan ṁ_total = 30 kg/s, separator menghasilkan ṁ_v = 21 kg/s ke turbin (keluar pada h_turb,out = 1.480 kJ/kg) dan ṁ_l = 9 kg/s cairan lemah (masuk HTR pada 480 kJ/kg dan keluar pada 310 kJ/kg). Latihan: jika di LTR entalpi campuran turun ke 950 kJ/kg dan keluar kondensor pada 180 kJ/kg.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas mekanika penyegelan poros turbin amonia maupun sistem penangkap kebocoran gas amonia (scrubber air).</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan rincian komponen KCS-11/KCS-34 (Subbab 9.B) sebagai pembanding langsung atas kompleksitas siklus ORC dua tekanan pada Subbab 9.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Melupakan bahwa proses pencampuran uap amonia dan air di absorber melepaskan panas pelarutan yang cukup besar hingga wajib didinginkan secara efektif di kondensor.</p>
-<p><strong>Sumber:</strong> O. Arslan, Exergoeconomic Evaluation of Electricity Generation by the Medium Temperature Geothermal Resources Using a Kalina Cycle: Simav Case Study, Int. J. Thermal Sciences Vol. 49 (2010); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 8.</p>
-</details>
-<details>
-<summary><h3>D. Siklus ORC Dua Tingkat Tekanan (Dual-Pressure ORC)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa alternatif peningkatan kinerja ORC tanpa memakai amonia-air dengan membagi penguapan fluida organik menjadi dua tekanan berbeda.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu merancang alur termodinamika siklus dual-pressure ORC dan menghitung peningkatan efisiensi ekserginya dibanding single-pressure ORC.</p>
-<h4>Poin bahasan</h4>
-<p>Konsep dua level tekanan penguapan (P_HP dan P_LP) untuk mendekati profil pendinginan brine secara bertingkat; konfigurasi dua pompa, dua preheater-evaporator, serta dua turbin (atau turbin dual-admission).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_HP, P_LP = tekanan penguapan tingkat tinggi dan rendah (MPa); ṁ_wf,HP, ṁ_wf,LP = laju massa fluida kerja pada tiap loop (kg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Alirkan seluruh brine terlebih dahulu ke evaporator-preheater HP (suhu brine turun dari T_geo,in ke T_mid). 2) Alirkan brine bersuhu T_mid ke evaporator-preheater LP hingga suhu injeksi T_geo,out. 3) Hitung laju alir ṁ_wf,HP dari neraca kalor zona HP dan ṁ_wf,LP dari neraca zona LP. 4) Jumlahkan daya bersih kedua tingkat: Ẇ_net = Ẇ_t,HP + Ẇ_t,LP − Ẇ_p,HP − Ẇ_p,LP.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine ṁ_brine = 100 kg/s (c_p = 4,30 kJ/kg·K) masuk pada 175 °C dan keluar pada 75 °C (Q̇_total = 43.000 kW). Latihan: hitung persen kenaikan daya dual-pressure ORC atas single-pressure ORC pada contoh tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan kedua tingkat memakai fluida kerja organik yang sama; konfigurasi dua fluida berbeda (cascade ORC) dibahas secara konseptual sebagai pengembangan.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi pesaing utama siklus Kalina dalam memaksimalkan efisiensi siklus biner dan langsung dibandingkan pada Subbab 9.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih suhu antara T_mid terlalu dekat dengan T_geo,in hingga fraksi kalor di loop HP terlalu kecil dan tidak sebanding dengan biaya turbin serta pompa HP.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.4); F. Velez et al., A Technical, Economical and Market Review of Organic Rankine Cycles for the Conversion of Low-Grade Heat for Power Generation, Renew. Sustain. Energy Rev. Vol. 16 (2012).</p>
-</details>
-<details>
-<summary><h3>E. Perbandingan Kinerja, Kompleksitas, dan Biaya Modal ORC vs Kalina</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa evaluasi menyeluruh antara siklus ORC (single/dual-pressure) dan siklus Kalina dalam konteks aplikasi pembangkit geotermal komersial.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan keunggulan dan kelemahan siklus Kalina dibanding dual-pressure ORC dari sisi efisiensi, tekanan operasi, biaya, dan keandalan.</p>
-<h4>Poin bahasan</h4>
-<p>Klaim awal keunggulan efisiensi Kalina (+15–25% atas ORC dasar) menyusut menjadi hanya 0–5% ketika dibandingkan secara adil dengan dual-pressure atau supercritical ORC pada suhu kondensor tropis; tekanan kerja amonia-air yang lebih tinggi (&gt;3 MPa) menaikkan ketebalan dinding penukar kalor.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>η_II = efisiensi hukum kedua; CAPEX = Capital Expenditure ($/kW terpasang).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan dua siklus pada kondisi batas identik: T_geo,in, T_geo,out minimum (kendala silika), suhu air/udara pendingin T_cool, dan ΔT_pp penukar kalor sama. 2) Hitung selisih daya bersih ΔẆ_net dan rasio luas total penukar kalor UA_Kalina / UA_ORC. 3) Evaluasi apakah tambahan daya mampu menutupi biaya tambahan peralatan distilasi dan pompa tekanan tinggi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Studi perbandingan pada sumber brine 150 °C dengan suhu pendingin udara 25 °C (iklim tropis Indonesia) menunjukkan: ORC single-pressure memberi efisiensi eksergi η_u = 34%, dual-pressure ORC memberi η_u = 41%, dan Kalina KCS-11 memberi η_u = 42%. Latihan: sebutkan dua kondisi lingkungan di mana siklus Kalina lebih unggul daripada ORC (misalnya suhu air pendingin sangat dingin &lt; 5 °C di wilayah sub-arktik).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas aspek negosiasi lisensi paten teknologi Kalina secara hukum komersial.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan siklus biner murni Bab 9 dan membuka integrasi antara siklus flash dan siklus biner pada Bab 10.</p>
-<h4>Kesalahan umum</h4>
-<p>Membandingkan efisiensi siklus Kalina yang dihitung pada suhu pendingin 5 °C dengan data ORC pada suhu pendingin 30 °C hingga menarik kesimpulan keunggulan yang bias.</p>
-<p><strong>Sumber:</strong> Ronald DiPippo, Second Law Assessment of Binary Plants Generating Power from Low-Temperature Geothermal Fluids, Geothermics Vol. 33 (2004); S. Ogriseck, Integration of Kalina Cycle in a Combined Heat and Power Plant, Appl. Therm. Eng. Vol. 29 (2009).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 10: Sistem Hibrida Flash-Binary dan Integrasi Energi</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada kombinasi siklus flash dengan siklus biner (integrated flash-binary & bottoming ORC), hibridisasi geotermal-surya, serta kogenerasi CHP.</p>
-<details>
-<summary><h3>A. Konfigurasi Integrated Flash-Binary dengan Bottoming ORC pada Brine</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penggabungan pembangkit flash konvensional dengan unit siklus biner ORC yang memanfaatkan panas sensibel brine sisa separator.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun neraca energi dan menghitung tambahan daya dari unit bottoming ORC yang dipasang pada aliran brine keluar separator flash.</p>
-<h4>Poin bahasan</h4>
-<p>Pemanfaatan panas sensibel brine State 5 (misalnya 155–180 °C) tanpa menurunkan tekanannya ke flasher kedua hingga risiko flashing silika dan kehilangan tekanan injeksi dapat ditekan; isolasi brine dalam penukar kalor tertutup ORC.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Ẇ_flash = daya unit turbin uap flash (kW); Ẇ_bottom = daya unit bottoming ORC (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung daya turbin uap flash Ẇ_flash seperti pada Bab 4. 2) Hitung laju kalor tersedia dari brine keluar separator: Q̇_brine = ṁ_brine · c_p · (T_brine,in − T_brine,inj), dengan menjaga T_brine,inj ≥ T_min,SiO2 atau memakai modifikasi pH. 3) Hitung daya unit bottoming ORC: Ẇ_bottom = η_ORC · Q̇_brine. 4) Total daya hibrida: Ẇ_total = Ẇ_flash + Ẇ_bottom.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP single-flash memproduksi uap untuk turbin Ẇ_flash = 25.000 kW dan membuang brine ṁ_brine = 180 kg/s pada T_brine,in = 165 °C (c_p = 4,34 kJ/kg·K). Latihan: hitung total daya jika unit bottoming dibatasi hanya boleh mendinginkan brine sampai 120 °C akibat kendala silika.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas tata letak perpipaan retrofit di lahan pembangkit maupun dampak tekanan balik pada pompa injeksi secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan aliran brine sisa Bab 4 dengan teknologi ORC Bab 7–8 dan menjadi bagian dari sistem kombinasi penuh pada Subbab 10.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mendinginkan brine di bottoming ORC terlalu jauh di bawah batas kelarutan silika amorf hingga tabung evaporator ORC tersumbat kerak kaca silika yang sangat sulit dibersihkan.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.3–9.4); M. Yari, Exergetic Analysis of Various Types of Geothermal Power Plants, Renewable Energy Vol. 35 (2010).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada kombinasi siklus flash dengan siklus biner (integrated flash-binary & bottoming ORC), hibridisasi geotermal-surya, serta kogenerasi CHP.</p>
+
+  <details>
+  <summary><h3>A. Konfigurasi Integrated Flash-Binary dengan Bottoming ORC pada Brine</h3></summary>
+
+  <p><strong>Catatan:</strong> Brine sisa flash memasok panas ke ORC bottoming.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung daya tambahan ORC dari brine separator.</p>
+  <h4>Poin bahasan</h4>
+  <p>Brine State 5 (155–180 °C) dimanfaatkan tanpa flasher kedua; mengurangi risiko silika dan kehilangan tekanan injeksi; daya total dapat naik 15–25%; cocok untuk retrofit single-flash.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ẇ_flash: daya flash; Ẇ_bottom: daya ORC; T_brine,in: suhu keluar separator; T_brine,inj: suhu menuju injeksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ẇ_flash dari Bab 4; Q̇_brine = ṁ_brine c_p (T_brine,in − T_brine,inj), dengan T_brine,inj ≥ T_min,SiO2; Ẇ_bottom = η_ORC Q̇_brine; Ẇ_total = Ẇ_flash + Ẇ_bottom.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PLTP single-flash memproduksi uap untuk turbin sebesar Ẇ_flash = 25.000 kW dan membuang brine ṁ_brine = 180 kg/s pada T_brine,in = 165 °C (c_p = 4,34 kJ/kg·K). Jika dipasang unit bottoming ORC yang mendinginkan brine hingga T_brine,inj = 105 °C (dalam batas aman silika setelah pengaturan pH), kalor yang diekstrak adalah Q̇_brine = 180 × 4,34 × (165 − 105) = 46.872 kW. Dengan efisiensi bersih ORC η_ORC = 12,5%, unit bottoming menambah daya Ẇ_bottom = 0,125 × 46.872 = 5.859 kW (5,86 MW), menaikkan total daya pembangkit menjadi 30,86 MW (+23,4%). Latihan: hitung total daya jika unit bottoming dibatasi hanya boleh mendinginkan brine sampai 120 °C akibat kendala silika.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci tata letak retrofit dan tekanan balik pompa injeksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan brine Bab 4, ORC Bab 7–8, dan Subbab 10.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pendinginan di bawah batas silika dapat mengerakkan tabung evaporator ORC.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Yari (2010).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemanfaatan Uap Tekanan Rendah dan Brine Secara Simultan</h3></summary>
+
+  <p><strong>Catatan:</strong> GCCU memanfaatkan panas brine dan uap buang turbin.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Petakan GCCU dengan uap buang back-pressure menuju ORC.</p>
+  <h4>Poin bahasan</h4>
+  <p>Turbin back-pressure keluar pada 1,1–1,5 bar; uap buang memasok ORC tingkat 1; brine memasok ORC tingkat 2 atau preheater; ACC mengurangi kebutuhan air pendingin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_bp: tekanan keluar turbin; T_bp: suhu kondensasi; OEC: unit ORC modular.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ẇ_st = ṁ_uap(h_sep − h_bp); Q̇_vap = ṁ_uap(h_bp − h_f,bp); Q̇_br = ṁ_brine c_p(T_sep − T_inj); jumlahkan daya turbin dan ORC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Separator menghasilkan ṁ_uap = 45 kg/s uap jenuh pada 0,8 MPa (h_sep = 2.769,1 kJ/kg) dan ṁ_brine = 135 kg/s pada 170,4 °C. Uap berekspansi di turbin back-pressure hingga 0,15 MPa (T_sat = 111,4 °C; h_f = 467,1 kJ/kg; h_bp = 2.495 kJ/kg), menghasilkan Ẇ_st = 45 × (2.769,1 − 2.495) = 12.334,5 kW. Di vaporizer OEC, uap mengembun menjadi kondensat 111,4 °C dengan melepas Q̇_vap = 45 × (2.495 − 467,1) = 91.255,5 kW ke fluida organik pada efisiensi ORC 14,0%, memberi Ẇ_OEC,uap = 12.775,8 kW. Ditambah unit brine yang menyerap 28.000 kW pada η = 11%, total daya mencapai ~28,19 MW. Latihan: hitung total daya yang hilang jika uap buang 0,15 MPa dibuang langsung ke udara tanpa OEC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci penyamaan tekanan dan venting NCG kontinu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar Sarulla pada Subbab 10.C dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>NCG tanpa venting menurunkan perpindahan panas kondensasi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Bronicki (2000).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemodelan Neraca Energi Blok GCCU 110 MW</h3></summary>
+
+  <p><strong>Catatan:</strong> GCCU diterapkan pada pembangkit besar seperti Sarulla.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Modelkan pembagian beban dan neraca energi blok 110 MW.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga unit masing-masing 110 MW menghasilkan total 330 MW; tiap unit menggabungkan turbin back-pressure dan beberapa OEC; uap dan brine panas dimanfaatkan; operasi modular mendukung pemeliharaan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kapasitas: 3 × 110 MW; tiap unit terdiri atas satu turbin back-pressure dan beberapa OEC.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Per blok: turbin uap ~55–65 MW dan OEC ~45–55 MW; η_u,GCCU = (Ẇ_st + ΣẆ_OEC)/Ė_geo,total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pemodelan blok GCCU berkapasitas 110 MW bersih, turbin uap back-pressure menghasilkan 60 MW dan memasok uap buangnya ke modul OEC level-1 (32 MW), sementara brine separator menggerakkan modul OEC brine (18 MW), sehingga total daya blok = 60 + 32 + 18 = 110 MW. Jika satu modul OEC 16 MW dimatikan untuk pemeliharaan, daya blok turun menjadi 94 MW. Latihan: hitung persen kontribusi gabungan modul OEC terhadap total daya blok 110 MW.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model neraca GCCU generik; Sarulla khusus dibahas di Bab 17.B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Subbab 10.B dan mengantar kajian Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>GCCU bukan binary murni karena mencakup turbin uap back-pressure.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9 dan 22; Ormat/Sarulla (2017).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hibridisasi Geotermal-Surya (Geothermal-Solar Hybrid)</h3></summary>
+
+  <p><strong>Catatan:</strong> CSP dipadukan dengan sistem geotermal untuk menambah panas dan daya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung daya tambahan dari pemanasan surya.</p>
+  <h4>Poin bahasan</h4>
+  <p>ACC kurang efisien saat cuaca panas; surya dapat memanaskan brine atau fluida ORC; efisiensi termal hibrida sekitar 20–25%; perhitungkan lahan kolektor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q̇_solar: kalor surya; DNI: radiasi langsung; A_col: luas kolektor; η_col: efisiensi kolektor; η_solar-to-elec: ΔẆ_net/Q̇_solar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Q̇_solar = η_col DNI A_col; naikkan suhu masuk turbin T_3 menjadi T_3,hyb; ΔẆ_net = Ẇ_hyb − Ẇ_geo_saja; η_inc = ΔẆ_net/Q̇_solar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah PLTP ORC 5 MW mengalami penurunan daya menjadi 4,3 MW pada siang hari terik (suhu udara 35 °C). Kolektor surya parabolik seluas A_col = 12.000 m² pada DNI = 800 W/m² dengan efisiensi kolektor η_col = 0,65 menyumbang kalor Q̇_solar = 0,65 × 0,800 × 12.000 = 6.240 kW_th ke dalam loop ORC untuk menaikkan suhu penguapan dan superheat. Jika daya listrik naik kembali ke 5,45 MW (ΔẆ_net = 1.150 kW), efisiensi konversi kalor surya menjadi listrik adalah η_inc = 1.150 / 6.240 = 18,4%. Latihan: hitung luas kolektor tambahan yang dibutuhkan jika target kenaikan daya pada siang hari adalah 1.500 kW.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas PLTS untuk memasok listrik parasitik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menangani penurunan kinerja ACC yang dibahas di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pemanasan brine sebelum separator tanpa pemeriksaan dapat memicu penguapan dini.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; McTigue et al. (2018).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Integrasi Kogenerasi Panas dan Listrik (Combined Heat and Power / CHP)</h3></summary>
+
+  <p><strong>Catatan:</strong> CHP geotermal menghasilkan listrik dan panas proses.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Rancang CHP seri atau paralel dan hitung EUF.</p>
+  <h4>Poin bahasan</h4>
+  <p>Skema seri memakai brine setelah ORC atau flash; skema paralel mengalirkan sebagian fluida langsung ke penukar kalor; panas langsung berefisiensi sekitar 70–90%, listrik 12–18%; evaluasi EUF dan eksergi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>EUF = (Ẇ_net + Q̇_heat)/Q̇_geo,masuk; η_ex,CHP = (Ẇ_net + Ė_heat)/Ė_geo,masuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Q̇_heat = ṁ_brine c_p(T_out,ORC − T_out,heat); EUF = (Ẇ_net + Q̇_heat)/[ṁ_brine c_p(T_geo,in − T_ref)]; Ė_heat = Q̇_heat[1 − T₀/T_lm,heat].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Aliran brine 60 kg/s (c_p = 4,25 kJ/kg·K) masuk pada 150 °C ke unit ORC yang mengekstrak panas hingga 85 °C (Q̇_ORC = 60 × 4,25 × 65 = 16.575 kW) dan menghasilkan listrik Ẇ_net = 2.000 kW. Brine keluar ORC bersuhu 85 °C lalu dialirkan ke pabrik pengeringan kopi/teh hingga suhu turun ke 45 °C (Q̇_heat = 60 × 4,25 × 40 = 10.200 kW). Dengan suhu acuan T_ref = 25 °C (Q̇_geo,masuk = 60 × 4,25 × 125 = 31.875 kW), EUF mencapai (2.000 + 10.200) / 31.875 = 38,3% (atau 45,6% jika dihitung terhadap panas yang benar-benar dilepas 26.775 kW, dan efisiensi termal proses gabungan terhadap kalor masuk ORC+heat mencapai 12.200 / 26.775 = 45,6%). Latihan: hitung eksergi panas berguna Ė_heat jika suhu rata-rata pemanasan T_lm,heat = 338 K dan T₀ = 298,15 K.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Distribusi pemanas kota jarak jauh dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup integrasi Bab 10 dan mengantar pemanfaatan langsung Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>EUF saja menyamakan nilai listrik dengan panas suhu rendah tanpa mengukur eksergi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 9; Barbier (2002).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Pemanfaatan Uap Tekanan Rendah dan Brine Secara Simultan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa arsitektur Geothermal Combined Cycle Unit (GCCU) di mana unit biner menyerap panas baik dari brine maupun uap buang turbin uap.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan skema Geothermal Combined Cycle Unit (GCCU) di mana turbin uap back-pressure langsung mengumpankan uap buangnya ke evaporator ORC.</p>
-<h4>Poin bahasan</h4>
-<p>Konsep GCCU (seperti teknologi Ormat): uap dari separator masuk ke turbin uap back-pressure (tekanan keluar sedikit di atas atmosfer, ~1,1–1,5 bar), lalu uap buangnya masuk ke vaporizer unit ORC tingkat 1 untuk menguapkan fluida organik sementara brine separator menguapkan fluida organik di unit ORC tingkat 2 atau preheater; eliminasi kondensor vakum air-uap dan pengurangan konsumsi air pendingin jika memakai ACC.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P_bp = tekanan keluar turbin uap back-pressure (kPa); T_bp = suhu kondensasi uap dalam vaporizer ORC (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung daya turbin uap back-pressure: Ẇ_st = ṁ_uap · (h_sep − h_bp). 2) Hitung kalor laten kondensasi uap buang pada vaporizer OEC: Q̇_vap = ṁ_uap · (h_bp − h_f,bp). 3) Hitung kalor sensibel brine pada preheater/vaporizer brine: Q̇_br = ṁ_brine · c_p · (T_sep − T_inj). 4) Jumlahkan daya kedua unit ORC dan turbin uap.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Separator menghasilkan ṁ_uap = 45 kg/s uap jenuh pada 0,8 MPa (h_sep = 2.769,1 kJ/kg) dan ṁ_brine = 135 kg/s pada 170,4 °C. Latihan: hitung total daya yang hilang jika uap buang 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas kontrol penyamaan tekanan ketika laju alir NCG tinggi terakumulasi di sisi uap vaporizer ORC (memerlukan venting NCG kontinu).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar teoretis langsung bagi studi kasus PLTP Sarulla pada Subbab 10.C dan Bab 17.</p>
-<h4>Kesalahan umum</h4>
-<p>Membiarkan NCG dari uap buang menumpuk dalam vaporizer ORC tanpa saluran venting hingga menurunkan koefisien perpindahan panas kondensasi secara drastis.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.3–9.4); L. Bronicki, Innovative Geothermal Power Plants: Fifteen Years of Experience, Proc. WGC (2000).</p>
-</details>
-<details>
-<summary><h3>C. Studi Konsep Siklus Kombinasi (Pola PLTP Sarulla)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penerapan nyata konsep GCCU pada proyek pembangkit panas bumi kombinasi berkapasitas ratusan megawatt seperti di Sarulla, Sumatera Utara.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menganalisis keunggulan integrasi antara steam turbine dan bottoming/condensing ORC pada skala proyek 3 × 110 MW di Indonesia.</p>
-<h4>Poin bahasan</h4>
-<p>Arsitektur setiap unit 110 MW (total 330 MW) yang menggabungkan turbin uap back-pressure dengan unit-unit OEC (Organic Energy Converter); pemanfaatan sekaligus uap bertekanan tinggi dan brine panas secara efisien tanpa membuang brine bersuhu tinggi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Unit GCCU 110 MW = 1 turbin uap back-pressure + beberapa modul OEC kondensasi uap dan brine; kapasitas total lapangan = 330 MW (3 unit × 110 MW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi pembagian beban antara turbin uap back-pressure (~55–65 MW per blok) dan modul-modul OEC (~45–55 MW per blok). 2) Hitung efisiensi pemanfaatan keseluruhan: η_u,GCCU = (Ẇ_st + Σ Ẇ_OEC) / Ė_geo,total.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada satu blok GCCU berkapasitas 110 MW bersih (pola Sarulla), turbin uap back-pressure menghasilkan sekitar 60 MW dengan mengumpankan uap buangnya ke dua atau lebih modul OEC yang menghasilkan ~32 MW, sementara brine panas menggerakkan modul OEC brine menghasilkan ~18 MW (total blok = 60 + 32 + 18 = 110 MW). Latihan: hitung persen kontribusi daya OEC atas total kapasitas blok 110 MW tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Angka pemecahan per modul merupakan ilustrasi konseptual desain GCCU berdasarkan literatur terbuka; rincian kontrak PPA dan konstruksi PLN dibahas di Buku 10/11.</p>
-<h4>Keterkaitan</h4>
-<p>Mengaplikasikan formulasi Subbab 10.B pada skala industri dan akan dikaji lebih mendalam konteks lapangannya di Bab 17.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengklasifikasikan PLTP tipe GCCU sepenuhnya sebagai pembangkit binary murni tanpa mengakui keberadaan turbin uap back-pressure di sisi hulu.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 & 22; Ormat Technologies / Sarulla Operations Ltd., Geothermal Combined Cycle Unit Technical Overview, GRC Transactions (2017).</p>
-</details>
-<details>
-<summary><h3>D. Hibridisasi Geotermal-Surya (Geothermal-Solar Hybrid)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penggabungan kolektor surya termal (CSP) dengan siklus geotermal biner atau flash untuk meningkatkan suhu dan daya saat siang hari.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung peningkatan keluaran daya ketika energi surya dipakai untuk memanaskan lanjut (superheating) fluida kerja atau menaikkan entalpi brine.</p>
-<h4>Poin bahasan</h4>
-<p>Komplementaritas alami: efisiensi PLTP geotermal berpendingin udara (ACC) turun pada siang hari saat suhu lingkungan memuncak, tepat ketika radiasi surya mencapai maksimum; dua skema integrasi: pemanasan lanjut brine sebelum flash/evaporator vs pemanasan lanjut uap fluida kerja ORC.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Q̇_solar = laju kalor dari kolektor surya (kW); DNI = Direct Normal Irradiance (W/m²).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kalor surya terserap: Q̇_solar = η_col · DNI · A_col. 2) Tambahkan Q̇_solar ke loop fluida kerja atau brine untuk menaikkan suhu masuk turbin dari T_3 ke T_3,hyb. 3) Hitung kenaikan daya ΔẆ_net = Ẇ_hyb − Ẇ_geo_saja dan efisiensi inkremental surya η_inc = ΔẆ_net / Q̇_solar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah PLTP ORC 5 MW mengalami penurunan daya menjadi 4,3 MW pada siang hari terik (suhu udara 35 °C). Latihan: hitung luas kolektor tambahan yang diperlukan jika target kenaikan daya pada siang hari adalah 1.500 kW.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas integrasi dengan PLTS fotovoltaik yang hanya menyuplai daya listrik parasitik pompa/kipas tanpa pertukaran termal.</p>
-<h4>Keterkaitan</h4>
-<p>Menawarkan solusi hibrida atas masalah penurunan kinerja ACC pada cuaca panas (dibahas lebih rinci di Bab 14).</p>
-<h4>Kesalahan umum</h4>
-<p>Memasukkan panas surya bersuhu sangat tinggi ke brine sebelum separator tanpa memeriksa apakah hal itu malah memicu penguapan dini di penukar kalor surya.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.9); Kevin K. McTigue et al., Hybrid Geothermal-Solar Power Plants, Renewable Energy Vol. 119 (2018).</p>
-</details>
-<details>
-<summary><h3>E. Integrasi Kogenerasi Panas dan Listrik (Combined Heat and Power / CHP)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa skema pembangkitan listrik bersama penyediaan panas proses atau pemanasan distrik dari satu aliran fluida geotermal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu merancang konfigurasi CHP geotermal (seri vs paralel) dan menghitung faktor pemanfaatan energi total (EUF).</p>
-<h4>Poin bahasan</h4>
-<p>Skema seri (brine keluar dari pembangkit listrik ORC atau separator flash dialirkan ke penukar kalor pemanasan distrik/industri) vs skema paralel (sebagian fluida sumur langsung ke penukar kalor termal); mengapa pemanfaatan panas langsung memiliki efisiensi energi jauh lebih tinggi (~70–90%) daripada konversi listrik (~12–18%).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Ẇ_net = daya listrik bersih (kW); Q̇_heat = laju kalor berguna untuk proses/pemanas (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung daya listrik bersih Ẇ_net dan laju kalor berguna Q̇_heat = ṁ_brine · c_p · (T_out,ORC − T_out,heat). 2) Hitung EUF = (Ẇ_net + Q̇_heat) / [ṁ_brine · c_p · (T_geo,in − T_ref)]. 3) Hitung eksergi panas berguna Ė_heat = Q̇_heat · [1 − T₀ / T_lm,heat] dan evaluasi η_ex,CHP.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Aliran brine 60 kg/s (c_p = 4,25 kJ/kg·K) masuk pada 150 °C ke unit ORC yang mengekstrak panas hingga 85 °C (Q̇_ORC = 60 × 4,25 × 65 = 16.575 kW) dan menghasilkan listrik Ẇ_net = 2.000 kW. Latihan: hitung eksergi panas berguna Ė_heat jika suhu rata-rata pemanasan T_lm.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas perpipaan distribusi jarak jauh pemanas kota (dibahas di Bab 12).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan integrasi sistem tenaga Bab 10 dan menjembatani ke teknologi pemanfaatan langsung non-listrik di Bab 12.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjumlahkan daya listrik (eksergi murni) dengan panas suhu rendah (eksergi rendah) melalui EUF saja tanpa menyertakan evaluasi efisiensi eksergi hingga mengaburkan nilai ekonomi listrik.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.7); E. Barbier, Geothermal Energy Technology and Current Status: An Overview, Renew. Sustain. Energy Rev. Vol. 6 (2002).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 11: Sistem Total-Flow, Brine Hipersalin, dan EGS Permukaan</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada teknologi konversi khusus di permukaan untuk aliran dua fasa langsung, brine berkadar garam ekstrem, dan sistem EGS/sCO₂, tidak membahas rekahan hidraulik bawah permukaan (Buku 09).</p>
-<details>
-<summary><h3>A. Konsep Total-Flow dengan Ekspander Dua Fasa</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa ide mengekspansikan seluruh campuran uap dan brine langsung melalui satu mesin ekspander tanpa pemisah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan potensi kerja teoretis siklus total-flow dengan siklus flash konvensional serta menjelaskan kendala efisiensi mekanis ekspander dua fasa.</p>
-<h4>Poin bahasan</h4>
-<p>Hilangnya kerugian pembuangan brine panas pada single-flash karena seluruh fluida (uap + cair) berekspansi dari tekanan kepala sumur ke tekanan kondensor; jenis mesin ekspander dua fasa: helical screw expander, Pelton-type impulse two-phase turbine, dan biphase rotary separator turbine.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>w_total,is = (h₁ − h₂s) = kerja isentropik total seluruh campuran dua fasa (kJ/kg); η_tf = efisiensi ekspander total-flow.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung entalpi dan entropi campuran masuk ekspander (h₁, s₁). 2) Pada tekanan kondensor P_cond, hitung x₂s = (s₁ − s_f2) / s_fg2 dan h₂s = h_f2 + x₂s · h_fg2.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Cairan jenuh reservoir bersuhu 220 °C (h₁ = 943,6 kJ/kg; s₁ = 2,5178 kJ/kg·K) masuk ke ekspander total-flow dan berekspansi ke kondensor 15 kPa (T_sat = 53,97 °C; h_f2 = 225,9 kJ/kg; h_fg2 = 2.373,1 kJ/kg; s_f2 = 0,7549; s_fg2 = 7,2536). Latihan: hitung pada efisiensi η_tf berapa mesin total-flow menyamai double-flash (w ≈ 98 kJ/kg).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas dinamika fluida komputasional nosel dua fasa berkecepatan supersonik.</p>
-<h4>Keterkaitan</h4>
-<p>Menyajikan alternatif langsung bagi pemisahan siklon Bab 2 dan siklus flash Bab 4–5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan efisiensi turbin uap kering 85% saat memodelkan helical screw atau turbin dua fasa hingga menyimpulkan sistem total-flow selalu mengalahkan double-flash.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.5); A. L. Austin, A. W. Lundberg, L. B. Owen, & G. E. Tullis, The LLL Geothermal Energy Program Status Report (Total Flow Concept), Lawrence Livermore Laboratory (1977).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada teknologi konversi khusus di permukaan untuk aliran dua fasa langsung, brine berkadar garam ekstrem, dan sistem EGS/sCO₂, tidak membahas rekahan hidraulik bawah permukaan (Buku 09).</p>
+
+  <details>
+  <summary><h3>A. Konsep Total-Flow dengan Ekspander Dua Fasa</h3></summary>
+
+  <p><strong>Catatan:</strong> Total-flow mengekspansikan campuran uap-brine tanpa pemisah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan kerja total-flow dan flash serta kendala ekspander dua fasa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Seluruh fluida diekspansikan dari tekanan sumur ke kondensor; ekspander meliputi helical screw dan turbin impuls dua fasa; efisiensi aktual sekitar 50–70%, di bawah turbin uap sekitar 85%.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>w_total,is = h₁ − h₂s; η_tf = efisiensi total-flow; x₂s = kualitas keluar isentropik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada P_cond, x₂s = (s₁ − s_f2)/s_fg2; h₂s = h_f2 + x₂s·h_fg2; w_tf = η_tf(h₁ − h₂s), lalu bandingkan dengan w_single-flash.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cairan jenuh reservoir bersuhu 220 °C (h₁ = 943,6 kJ/kg; s₁ = 2,5178 kJ/kg·K) masuk ke ekspander total-flow dan berekspansi ke kondensor 15 kPa (T_sat = 53,97 °C; h_f2 = 225,9 kJ/kg; h_fg2 = 2.373,1 kJ/kg; s_f2 = 0,7549; s_fg2 = 7,2536). Kualitas isentropik keluar x₂s = (2,5178 − 0,7549) / 7,2536 = 0,2430, sehingga h₂s = 225,9 + 0,2430 × 2.373,1 = 802,6 kJ/kg. Kerja isentropik total = 943,6 − 802,6 = 141,0 kJ/kg. Jika efisiensi ekspander total-flow η_tf = 0,60, maka kerja aktual w_tf = 0,60 × 141,0 = 84,6 kJ/kg, sebanding dengan single-flash yang efisiensi turbinnya 0,80 namun hanya memproses sebagian uap. Latihan: hitung pada efisiensi η_tf berapa mesin total-flow menyamai double-flash (w ≈ 98 kJ/kg).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas CFD nosel dua fasa supersonik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Alternatif pemisahan Bab 2 dan siklus flash Bab 4–5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai efisiensi turbin uap 85% dapat melebihkan kinerja total-flow.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, (2016), Bab 9; Austin et al., The LLL Geothermal Energy Program Status Report, (1977).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Tantangan Konversi Brine Hipersalin (TDS >100.000 ppm)</h3></summary>
+
+  <p><strong>Catatan:</strong> Brine hipersalin mengubah sifat termodinamika dan meningkatkan risiko korosi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung BPE dan dampak salinitas pada entalpi serta siklus flash.</p>
+  <h4>Poin bahasan</h4>
+  <p>Salinitas dapat mencapai 250.000–300.000 ppm; garam menaikkan densitas dan BPE serta menurunkan c_p; kerak silika-besi dan korosi mengancam peralatan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>TDS = padatan terlarut; BPE = T_sat,brine(P) − T_sat,air(P); c_p,brine &lt; c_p,air.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pendekatan NaCl: c_p,brine ≈ c_p,air(1 − 0,85S_sal); suhu brine = T_sat,air(P) + BPE, sehingga fraksi uap berkurang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine hipersalin dengan salinitas 20% berat (200.000 ppm NaCl ekuivalen) mengalami proses flashing di separator pada tekanan 0,5 MPa (T_sat air murni = 151,86 °C). Akibat efek BPE sebesar +4,5 °C, keseimbangan uap-cair terjadi pada suhu brine 156,36 °C, sementara kapasitas panas efektifnya turun ~15% dibanding air murni (c_p ≈ 3,65 kJ/kg·K). Pada suhu masuk 280 °C, entalpi penguapan air murni harus dibagi terhadap energi tersedia brine yang lebih kecil, menurunkan laju produksi uap sekitar 12–16% dibanding sumur air tawar bersuhu sama. Latihan: hitung massa garam padat yang mengalir per detik jika laju alir brine 150 kg/s memiliki TDS 25% berat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ekstraksi litium komersial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan kebutuhan crystallizer-clarifier pada Subbab 11.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tabel air murni tanpa koreksi BPE dan entalpi garam menghasilkan desain brine yang keliru.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, (2016), Bab 9; Michaelides, Thermodynamic Properties of Geothermal Brines, (1981).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Teknologi Crystallizer-Clarifier untuk Pemulihan Uap Tanpa Penyumbatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Crystallizer menumbuhkan kristal silika terkendali sebelum injeksi ulang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan pemisahan padatan melalui reactor-clarifier dan crystallizer.</p>
+  <h4>Poin bahasan</h4>
+  <p>Seed slurry memicu silika menempel pada kristal, bukan pipa; clarifier dan filter press memisahkan filter cake; brine jernih diinjeksi untuk mencegah penyumbatan batuan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seed slurry = kristal silika resirkulasi; TSS = padatan tersuspensi keluaran (&lt;10–20 ppm); filter cake = ampas silika-besi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Δṁ_SiO₂ = ṁ_brine(C_in − S_am(T_out)); kendalikan resirkulasi benih dan TSS sebelum injeksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah unit double-flash crystallizer mengolah ṁ_brine = 200 kg/s yang didinginkan dari kadar silika terlarut C_in = 720 ppm menuju kelarutan jenuh S_am = 400 ppm pada suhu keluar 105 °C. Laju massa silika yang mengendap secara terkendali di dalam crystallizer adalah Δṁ_SiO2 = 200 × (720 − 400) × 10⁻⁶ = 0,064 kg/s = 230,4 kg/jam (atau ~5,5 ton padatan per hari). Tanpa crystallizer, 5,5 ton silika per hari ini akan menyumbat pipa dan sumur injeksi. Latihan: hitung tonase padatan tahunan (faktor kapasitas 90%) yang harus dikelola oleh unit filter press.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengelolaan limbah filter cake berada di luar cakupan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi modifikasi pH Subbab 6.D untuk brine hipersalin Subbab 11.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan resirkulasi benih terlalu dini memicu kerak silika pada dinding.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, (2016), Bab 9; Featherstone et al., Comparison of Crystallizer Reactor Clarifier and pH Mod, (1995).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Adaptasi Siklus Konversi Permukaan untuk Enhanced Geothermal Systems (EGS)</h3></summary>
+
+  <p><strong>Catatan:</strong> EGS memakai pembangkit permukaan yang menyesuaikan penurunan suhu produksi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Sesuaikan siklus permukaan, umumnya ORC, terhadap thermal drawdown EGS.</p>
+  <h4>Poin bahasan</h4>
+  <p>Suhu produksi lazim 150–210 °C; suhu dapat turun 10–30 °C selama 10–20 tahun; ORC menghindari kehilangan air loop tertutup; peralatan harus toleran terhadap kondisi off-design.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔT_draw = penurunan suhu produksi; laju injeksi ≈ produksi; off-design = operasi di luar kondisi nominal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>T_prod,akhir = T_prod,0 − ΔT_draw; hitung daya pada kedua suhu dan sesuaikan sliding pressure atau aliran ORC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Proyek EGS memompa 60 kg/s air bertekanan dengan suhu awal T_prod,0 = 185 °C ke unit ORC (T_inj = 80 °C, c_p = 4,32 kJ/kg·K), menghasilkan Q̇_in,0 = 27.216 kW dan daya bersih ~3,67 MW (η = 13,5%). Setelah 15 tahun, terjadi thermal drawdown sebesar 20 °C sehingga T_prod,akhir = 165 °C. Jika suhu injeksi tetap 80 °C, Q̇_in turun ke 60 × 4,32 × (165 − 80) = 22.032 kW, dan efisiensi siklus turun ke ~11,8%, menurunkan daya bersih menjadi ~2,60 MW (−29,2%). Latihan: tentukan berapa laju alir sirkulasi yang harus dinaikkan jika ingin mempertahankan daya bersih 3,2 MW pada suhu 165 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Stimulasi dan kegempaan EGS dirujuk ke Buku 09 dan 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan EGS permukaan dengan sCO₂ pada Subbab 11.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Flash terbuka dapat membuang sekitar 75% air sirkulasi melalui menara pendingin.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, (2016), Bab 10; Tester et al., The Future of Geothermal Energy, (2006), Bab 7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Siklus CO₂ Superkritik (sCO₂) pada Sistem Panas Bumi Tertutup</h3></summary>
+
+  <p><strong>Catatan:</strong> sCO₂ dapat menjadi fluida siklus Brayton atau pembawa panas bumi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan Brayton sCO₂ dan ORC pada sumber panas bumi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Titik kritis CO₂: 31,1 °C dan 7,38 MPa; densitas tinggi mengurangi ukuran mesin dan kerja kompresor; skema meliputi rekuperasi dan recompression; udara tropis &gt;30 °C menyulitkan pendinginan dekat titik kritis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>sCO₂: P &gt; 7,38 MPa dan T &gt; 31,1 °C; r_p = rasio tekanan; T_comp,in = suhu masuk kompresor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>w_net = (h₃ − h₄) − (h₂ − h₁); P₁ ≥ 7,5 MPa dan P₂ = 15–25 MPa; bandingkan BWR dengan ORC pada suhu sumber sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah siklus Brayton sCO₂ beroperasi antara P₁ = 8,0 MPa (kompresor masuk pada 35 °C, h₁ = 315 kJ/kg) dan P₂ = 20,0 MPa (keluar kompresor h₂ = 345 kJ/kg, masuk turbin setelah pemanas geotermal pada 220 °C dengan h₃ = 625 kJ/kg, keluar turbin pada 135 °C dengan h₄ = 550 kJ/kg). Kerja turbin = 625 − 550 = 75 kJ/kg; kerja kompresor = 345 − 315 = 30 kJ/kg; kerja bersih = 45 kJ/kg (BWR = 40%). Jika dipasangkan dengan rekuperator yang memulihkan 150 kJ/kg dari aliran keluar turbin ke aliran masuk pemanas, kalor masuk eksternal turun dari 280 kJ/kg menjadi 130 kJ/kg, sehingga efisiensi termal naik dari 16,1% menjadi 34,6%. Latihan: jelaskan mengapa kenaikan suhu udara ambien ke 40 °C menaikkan BWR siklus sCO₂ secara tajam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada siklus permukaan, bukan sekuestrasi karbon reservoir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus daya Bab 11 sebelum pemanfaatan termal langsung Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>sCO₂ tidak selalu unggul; di bawah 180 °C dan iklim tropis, ORC dapat lebih efisien.</p>
+
+  <p><strong>Sumber:</strong> Dostál et al., A Supercritical Carbon Dioxide Cycle, (2004), Bab 2–3; Saar et al., CO₂-Plume Geothermal Systems, (2015).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Tantangan Konversi Brine Hipersalin (TDS >100.000 ppm)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa modifikasi termodinamika dan kimia fluida akibat kandungan garam terlarut sangat tinggi seperti pada lapangan Salton Sea.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung efek kenaikan titik didih (boiling point elevation) dan penurunan entalpi spesifik pada brine hipersalin atas desain siklus flash.</p>
-<h4>Poin bahasan</h4>
-<p>Komposisi brine hipersalin (NaCl, KCl, CaCl₂, Fe, Mn, Li, SiO₂ hingga 250.000–300.000 ppm); peningkatan densitas dan penurunan kapasitas panas jenis c_p akibat salinitas tinggi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>TDS = Total Dissolved Solids (ppm atau % berat); BPE = ΔT_bpe = T_sat,brine(P) − T_sat,air(P) (K atau °C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Koreksi massa jenis dan kapasitas panas: c_p,brine ≈ c_p,air · (1 − 0,85 · S_sal) untuk pendekatan awal brine NaCl. 2) Perhitungkan BPE pada setiap flasher: uap yang terbentuk masih mendekati air murni, tetapi suhu brine sisa adalah T_sat,air(P) + BPE hingga mengurangi penurunan suhu efektif dan memperkecil fraksi uap x. 3) Tambahkan faktor keamanan material (titanium atau paduan nikel) pada bagian basah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine hipersalin dengan salinitas 20% berat (200.000 ppm NaCl ekuivalen) mengalami proses flashing di separator pada tekanan 0,5 MPa (T_sat air murni = 151,86 °C). Latihan: hitung massa garam padat yang mengalir per detik jika laju alir brine 150 kg/s memiliki TDS 25% berat.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas proses ekstraksi litium atau mineral berharga dari brine (direct lithium extraction) secara komersial.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan latar belakang mengapa sistem pembersih kerak aktif crystallizer-clarifier diperlukan pada Subbab 11.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai tabel uap air murni (IAPWS-IF97) tanpa koreksi BPE dan entalpi larutan garam saat mendesain pembangkit brine hipersalin.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.8); D. H. Michaelides, Thermodynamic Properties of Geothermal Brines, GRC Trans. Vol. 5 (1981).</p>
-</details>
-<details>
-<summary><h3>C. Teknologi Crystallizer-Clarifier untuk Pemulihan Uap Tanpa Penyumbatan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sistem pemrosesan brine bertingkat yang sengaja menumbuhkan kristal silika secara terkendali dalam bejana khusus.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan alur kerja sistem reactor-clarifier dan crystallizer dalam memisahkan padatan terlarut sebelum brine diinjeksikan kembali.</p>
-<h4>Poin bahasan</h4>
-<p>Prinsip Flash-Crystallizer: menyemprotkan lumpur benih kristal silika (seed crystals) ke dalam bejana flash hingga silika lewat jenuh langsung menempel pada benih kristal yang tersuspensi alih-alih menempel di dinding pipa; pemisahan lumpur padat (filter cake) di tangki clarifier dan filter press.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Seed slurry = lumpur partikel silika resirkulasi untuk memicu nukleasi heterogen; TSS = Total Suspended Solids keluar clarifier (&lt;10–20 ppm).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Terapkan neraca massa padatan: laju pengendapan silika terlarut Δṁ_SiO2 = ṁ_brine · (C_in − S_am(T_out)). 2) Pastikan rasio resirkulasi benih kristal mencukupi untuk menyediakan luas permukaan tumbuhnya silika agar tidak terjadi nukleasi pada dinding logam. 3) Kendalikan kadar TSS keluaran clarifier sebelum melewati pompa injeksi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah unit double-flash crystallizer mengolah ṁ_brine = 200 kg/s yang didinginkan dari kadar silika terlarut C_in = 720 ppm menuju kelarutan jenuh S_am = 400 ppm pada suhu keluar 105 °C. Latihan: hitung tonase padatan tahunan (faktor kapasitas 90%) yang harus dikelola oleh unit filter press.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemanfaatan komersial atau pembuangan limbah padat filter cake sesuai regulasi B3 (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Melengkapi metode modifikasi pH (Subbab 6.D) sebagai solusi rekayasa utama bagi brine hipersalin dari Subbab 11.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Menghentikan resirkulasi benih kristal (sludge blanket) terlalu dini saat operasi beban rendah hingga kejenuhan silika kembali menumpuk di dinding penukar panas.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 9 (§9.8); J. Featherstone, S. Butler, & E. Bonham, Comparison of Crystallizer Reactor Clarifier and pH Mod Process Technologies Used at the Salton Sea Geothermal Field, Proceedings WGC (1995).</p>
-</details>
-<details>
-<summary><h3>D. Adaptasi Siklus Konversi Permukaan untuk Enhanced Geothermal Systems (EGS)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa desain pembangkit permukaan untuk reservoir panas kering buatan (HDR/EGS) dengan karakteristik penurunan suhu produksi bertahap.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyesuaikan desain siklus konversi permukaan (umumnya ORC) untuk menghadapi fenomena thermal drawdown pada proyek EGS.</p>
-<h4>Poin bahasan</h4>
-<p>Profil suhu fluida produksi EGS (lazimnya 150–210 °C, bertekanan tinggi lewat pompa sirkulasi tertutup); fenomena thermal drawdown (penurunan suhu produksi 10–30 °C dalam 10–20 tahun operasi).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Thermal drawdown = penurunan suhu fluida produksi ΔT_draw (°C) sepanjang umur proyek; loop injeksi-produksi tertutup = laju alir injeksi ≈ laju alir produksi (make-up water minimal).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi daya desain awal pada T_prod,0 dan daya akhir umur proyek pada T_prod,akhir = T_prod,0 − ΔT_draw. 2) Hitung kehilangan eksergi tersedia akibat drawdown dan perlunya pengendalian bukaan katup turbin (sliding pressure) atau penyesuaian laju alir fluida kerja ORC.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Proyek EGS memompa 60 kg/s air bertekanan dengan suhu awal T_prod,0 = 185 °C ke unit ORC (T_inj = 80 °C, c_p = 4,32 kJ/kg·K), menghasilkan Q̇_in,0 = 27.216 kW dan daya bersih ~3,67 MW (η = 13,5%). Latihan: tentukan berapa laju alir sirkulasi yang harus dinaikkan jika ingin mempertahankan daya bersih 3.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas stimulasi rekahan hidraulik, pemboran berarah, maupun kegempaan terinduksi pada reservoir EGS (cakupan Buku 09 dan 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teknologi EGS permukaan dengan pengembangan fluida kerja alternatif sCO₂ pada Subbab 11.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Merancang pembangkit flash terbuka pada lapangan EGS yang menyebabkan kehilangan 75% air sirkulasi lewat menara pendingin dan memaksa pasokan air eksternal dalam jumlah besar.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 10; Jefferson W. Tester et al., The Future of Geothermal Energy: Impact of Enhanced Geothermal Systems (EGS) on the United States in the 21st Century, MIT Report (2006), Bab 7.</p>
-</details>
-<details>
-<summary><h3>E. Siklus CO₂ Superkritik (sCO₂) pada Sistem Panas Bumi Tertutup</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa konsep penggunaan karbon dioksida pada kondisi superkritik (baik sebagai fluida kerja siklus Brayton tertutup maupun fluida pembawa panas).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan prinsip kerja siklus Brayton tertutup sCO₂ dengan siklus ORC pada suhu sumber panas bumi sedang hingga tinggi.</p>
-<h4>Poin bahasan</h4>
-<p>Titik kritis CO₂ yang rendah (T_crit = 31,1 °C, P_crit = 7,38 MPa); keuntungan kepadatan tinggi di dekat titik kritis yang menekan ukuran fisik turbin-kompresor dan menurunkan kerja kompresor secara drastis.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>sCO₂ = Supercritical Carbon Dioxide (P &gt; 7,38 MPa, T &gt; 31,1 °C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi beda suhu di titik masuk kompresor atas T_crit CO₂ (31,1 °C). 2) Hitung kerja bersih siklus Brayton sCO₂ rekuperatif: w_net = (h₃ − h₄) − (h₂ − h₁), dengan tekanan rendah P₁ ≥ 7,5 MPa dan tekanan tinggi P₂ = 15–25 MPa. 3) Bandingkan rasio daya balik (BWR) atas ORC pada suhu sumber panas sama.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah siklus Brayton sCO₂ beroperasi antara P₁ = 8,0 MPa (kompresor masuk pada 35 °C, h₁ = 315 kJ/kg) dan P₂ = 20,0 MPa (keluar kompresor h₂ = 345 kJ/kg, masuk turbin setelah pemanas geotermal pada 220 °C dengan h₃ = 625 kJ/kg, keluar turbin pada 135 °C dengan h₄ = 550 kJ/kg). Latihan: jelaskan mengapa kenaikan suhu udara ambien ke 40 °C menaikkan BWR siklus sCO₂ secara tajam.</p>
-<h4>Batas Cakupan</h4>
-<p>Pembahasan difokuskan di siklus termodinamika permukaan; mekanika sekuestrasi karbon di reservoir dalam di luar cakupan.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan siklus daya maju Bab 11 dan melengkapi seluruh spektrum konversi listrik sebelum beralih ke pemanfaatan langsung termal di Bab 12.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengasumsikan sCO₂ selalu lebih efisien daripada ORC di semua rentang suhu, padahal pada sumber &lt;180 °C di iklim tropis, ORC sering mengungguli sCO₂ karena kompresi sCO₂ kehilangan keunggulan densitas cairnya di atas 35 °C.</p>
-<p><strong>Sumber:</strong> Václav Dostál, Michael J. Driscoll, & Pavel Hejzlar, A Supercritical Carbon Dioxide Cycle for Next Generation Nuclear Reactors (bab dasar sCO₂ Brayton), MIT-ANP-TR-100 (2004); Martin O. Saar et al., CO₂-Plume Geothermal (CPG) Systems, Energy Procedia / Stanford Geothermal Workshop (2015).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 12: Pemanfaatan Langsung Panas Bumi dan Diagram Lindal</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada rekayasa konversi termal langsung non-listrik (direct use) pada rentang 20–150 °C beserta integrasi bertingkat (cascade), tanpa mengulas aspek agronomi atau proses produksi komoditas secara terpisah.</p>
-<details>
-<summary><h3>A. Klasifikasi Suhu Pemanfaatan Langsung pada Diagram Lindal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa peta spektrum pemanfaatan panas bumi langsung mulai dari budidaya perikanan hingga proses pengeringan industri.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan kebutuhan suhu proses termal spesifik memakai Diagram Lindal dan memilih fluida sumber panas yang tepat.</p>
-<h4>Poin bahasan</h4>
-<p>Sejarah dan struktur Diagram Lindal (Baldur Lindal, 1973) dari 20 °C hingga &gt;180 °C; zona suhu rendah (20–50 °C: kolam renang/balneologi, budidaya ikan air hangat, pencairan salju, pompa kalor).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_supply = suhu pasok air panas sekunder (°C); T_return = suhu air balik setelah melepas kalor (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Identifikasi suhu proses target T_proc pada Diagram Lindal. 2) Tetapkan beda suhu pendekatan penukar kalor (5–10 °C), hingga T_geo,min ≥ T_proc + 10 °C.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah fasilitas pengeringan hasil perkebunan (kopi dan kakao) membutuhkan udara panas 65 °C dengan kapasitas termal Q̇_th = 1.200 kW_th dan faktor beban LF = 0,55. Latihan: hitung laju alir geofluida jika sumber panas hanya bersuhu 75 °C dan suhu keluar tetap 55 °C.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas teknologi pompa kalor untuk meningkatkan suhu sumber di bawah 30 °C (dibahas khusus di Bab 13).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi peta acuan umum yang mendasari perancangan penukar kalor isolasi (Subbab 12.B) dan seluruh aplikasi spesifik di Subbab 12.C–12.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan fluida geotermal bertekanan dan bersuhu &gt;150 °C langsung untuk kolam pemandian atau pengeringan suhu rendah tanpa penukar kalor isolasi dan pemanfaatan bertingkat.</p>
-<p><strong>Sumber:</strong> John W. Lund & Aniko N. Toth, Direct Utilization of Geothermal Energy 2020 Worldwide Review, Geothermics Vol. 90 (2021); World Bank ESMAP, Direct Utilization of Geothermal Resources (2023).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada rekayasa konversi termal langsung non-listrik (direct use) pada rentang 20–150 °C beserta integrasi bertingkat (cascade), tanpa membahas aspek agronomi atau proses produksi komoditas secara terpisah.</p>
+
+  <details>
+  <summary><h3>A. Klasifikasi Suhu Pemanfaatan Langsung pada Diagram Lindal</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan pemanfaatan langsung panas bumi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Cocokkan suhu proses dengan Diagram Lindal dan fluida sumber.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lindal (1973): 20 hingga &gt;180 °C; 20–50 °C: kolam, ikan, salju, pompa kalor; 50–100 °C: rumah kaca, distrik, pasteurisasi, pengeringan; 100–150 °C: pengalengan, semen, gula, pendinginan absorpsi; efisiensi global &gt;70–85%.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_supply/T_return: suhu pasok/balik; Q̇_th = ṁ·c_p·(T_supply−T_return); LF: faktor beban tahunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>T_geo,min ≥ T_proc + 10 °C; ṁ_geo = Q̇_th/[c_p·(T_geo,in−T_geo,out)]; E_th = Q̇_th·8.760·LF.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah fasilitas pengeringan hasil perkebunan (kopi dan kakao) membutuhkan udara panas 65 °C dengan kapasitas termal Q̇_th = 1.200 kW_th dan faktor beban LF = 0,55. Sumber air panas bumi tersedia pada 90 °C dan dapat didinginkan hingga 55 °C (ΔT = 35 °C; c_p = 4,19 kJ/kg·K). Laju alir geofluida yang dibutuhkan adalah ṁ_geo = 1.200 / (4,19 × 35) = 8,18 kg/s. Konsumsi energi termal tahunan yang digantikan adalah E_th = 1,2 MW_th × 8.760 jam × 0,55 = 5.781,6 MWh_th/tahun (setara penghematan ~615.000 liter solar industri per tahun). Latihan: hitung laju alir geofluida jika sumber panas hanya bersuhu 75 °C dan suhu keluar tetap 55 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pompa kalor sumber &lt;30 °C dibahas di Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan penukar kalor dan aplikasi Subbab 12.C–12.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan alirkan fluida &gt;150 °C langsung ke pengguna suhu rendah.</p>
+
+  <p><strong>Sumber:</strong> Lund & Toth, Direct Utilization of Geothermal Energy (2021); World Bank ESMAP, Direct Utilization (2023).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Desain Penukar Kalor Pelat (PHE) untuk Isolasi Fluida Korosif</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pemisahan fluida geotermal dari sirkuit pengguna.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung luas PHE dengan metode LMTD.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hindari kontak langsung karena kerak, korosi, H₂S, dan gas beracun; PHE titanium/SS 316L: U 3.000–6.000 W/m²·K, mudah dibersihkan, pendekatan 2–4 °C; DHE alternatif sumur dangkal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>U: koefisien perpindahan panas; A_hx: luas pelat; ΔT_lm: beda suhu logaritmik; F ≈ 0,95–1,0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Counter-flow: ΔT₁=T_h,in−T_c,out; ΔT₂=T_h,out−T_c,in; ΔT_lm=(ΔT₁−ΔT₂)/ln(ΔT₁/ΔT₂); A_hx=Q̇/(U·F·ΔT_lm), tambahkan faktor pengotoran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PHE titanium aliran berlawanan mengalirkan air panas bumi dari 85 °C ke 50 °C (sisi panas) untuk memanaskan air bersih sirkuit tertutup dari 40 °C ke 78 °C (sisi dingin) dengan beban kalor Q̇ = 1.500 kW = 1.500.000 W. Selisih ujung: ΔT₁ = 85 − 78 = 7 °C dan ΔT₂ = 50 − 40 = 10 °C. Maka ΔT_lm = (10 − 7) / ln(10 / 7) = 3 / 0,3567 = 8,41 °C. Dengan koefisien U bersih-terkoreksi-fouling = 3.500 W/m²·K dan F = 0,98: luas pelat dibutuhkan adalah A_hx = 1.500.000 / (3.500 × 0,98 × 8,41) = 1.500.000 / 28.846 = 52,0 m². Latihan: hitung ulang luas A_hx jika penumpukan kerak menurunkan U menjadi 2.400 W/m²·K.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain &gt;2,5 MPa atau &gt;180 °C tidak dibahas rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan antarmuka bagi pemanas distrik dan pengeringan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari baja karbon sulit dibersihkan untuk air kaya silika atau kalsit.</p>
+
+  <p><strong>Sumber:</strong> Lund & Lienau, Geothermal Direct-Use Equipment Overview (1997/2009); Incropera et al., Fundamentals of Heat and Mass Transfer (2017), Bab 11.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sistem Pemanasan Distrik (District Heating) dan Neraca Termal</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas distribusi panas bumi untuk kawasan pemukiman dan komersial.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung kapasitas, rugi panas pipa, dan kebutuhan boiler puncak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Komponen: penukar kalor pusat, pipa praisolasi, pompa variabel, penukar kalor pelanggan; contoh: Reykjavik dan Paris Basin; geotermal memasok beban dasar, boiler memenuhi puncak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q̇_peak/base: beban puncak/kapasitas dasar; ΔT_dist: beda suhu jaringan; q_loss: rugi panas per meter.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_dist=Q̇_dist/(c_p·ΔT_dist); Q̇_loss=2·L·U_pipa·(T_rata−T_tanah); ΔT_pipe=Q̇_loss,pasok/(ṁ_dist·c_p).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jaringan pemanas distrik menyuplai Q̇_dist = 4.000 kW pada suhu pasok 80 °C dan balik 50 °C (ΔT_dist = 30 °C, c_p = 4,18 kJ/kg·K), sehingga laju aliran air sirkulasi adalah ṁ_dist = 4.000 / (4,18 × 30) = 31,90 kg/s. Sepanjang jalur pipa utama L = 2.500 m dengan koefisien rugi panas pipa praisolasi 25 W/m (pasok) dan 15 W/m (balik), total rugi panas jaringan adalah Q̇_loss = 2.500 × (25 + 15) = 100.000 W = 100 kW (2,5% dari beban). Penurunan suhu di pipa pasok hanya 62.500 / (31.900 × 4,18) ≈ 0,47 °C. Latihan: hitung efisiensi distribusi jaringan jika beban pelanggan turun ke 25% pada musim panas sementara rugi panas pipa tetap konstan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis kehilangan tekanan pompa pada jaringan bercabang tidak dirinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membahas pemanasan kawasan sebelum aplikasi agroindustri Subbab 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan rancang sumur untuk memenuhi seluruh beban puncak yang jarang terjadi.</p>
+
+  <p><strong>Sumber:</strong> Harrison et al., Geothermal Heating (1990); World Bank ESMAP, Direct Utilization (2023), Bab 2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aplikasi Pengeringan Agroindustri dan Proses di Wilayah Tropis</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pengeringan komoditas dan proses industri tropis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung penguapan air, aliran udara, dan energi pengering.</p>
+  <h4>Poin bahasan</h4>
+  <p>Aplikasi: pengeringan teh, kopi, kopra, cengkeh, kayu, tembakau; pasteurisasi susu dan sterilisasi media jamur; koil air-ke-udara memberi panas stabil tanpa cuaca atau asap; inisiatif di Kamojang, Lahendong, Ulubelu.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_w: laju penguapan; MC_in/out: kadar air basah; ṁ_udara: aliran massa udara; h_fg,w ≈ 2.400 kJ/kg.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_w=M_in·(MC_in−MC_out)/(100−MC_out); Q̇_dryer=ṁ_w·h_fg,w/(3.600·η_dryer), η=40–60%; ṁ_udara=Q̇_dryer/[c_p,udara·(T_kering−T_amb)].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Unit pengering kopi geotermal memproses M_in = 1.000 kg/jam biji kopi basah dari kadar air awal MC_in = 50% menjadi MC_out = 12% pada suhu udara pengering 60 °C (udara lingkungan 25 °C, c_p,udara = 1,005 kJ/kg·K). Massa air yang diuapkan adalah ṁ_w = 1.000 × (50 − 12) / (100 − 12) = 38.000 / 88 = 431,8 kg_air/jam. Dengan efisiensi termal ruang pengering η_dryer = 0,50 dan h_fg,w = 2.400 kJ/kg, kebutuhan daya termal dari penukar kalor geotermal adalah Q̇_dryer = (431,8 × 2.400) / (3.600 × 0,50) = 575,7 kW_th. Laju alir udara panas yang dibutuhkan adalah ṁ_udara = 575,7 / [1,005 × (60 − 25)] = 16,37 kg/s. Latihan: hitung berapa liter bahan bakar solar yang dihemat per hari (20 jam operasi) bila nilai kalor solar 36.000 kJ/liter pada efisiensi boiler 80%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kinetika kelembapan dan kurva pengeringan tiap varietas tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Diagram Lindal dengan pemanfaatan brine di Subbab 12.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan hitung air menguap dengan basis massa total yang berubah.</p>
+
+  <p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization (2023), Bab 2; Lund & Toth, Geothermics (2021).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemanfaatan Bertingkat (Cascade Utilization) dari Pembangkit Listrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas kaskade panas dari suhu tinggi ke rendah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Rancang kaskade yang memaksimalkan manfaat tanpa mengganggu PLTP.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tahap 1 listrik &gt;130 °C; tahap 2 absorpsi/sterilisasi 90–130 °C; tahap 3 pengeringan/pasteurisasi 55–90 °C; tahap 4 rumah kaca/ikan/balneologi 25–55 °C; kendalikan suhu injeksi brine kaya silika; contoh Kawerau.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>N_tahap: jumlah tingkat; T_k: suhu tahap k; η_sistem,kaskade=Σenergi berguna/E_tersedia.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk tiap tahap k=1..N, Q̇_k=ṁ_brine·c_p·(T_k,in−T_k,out); jaga suhu keluar di atas ambang kerak atau gunakan loop tertutup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Brine keluar dari separator PLTP atau unit ORC berkapasitas ṁ_brine = 40 kg/s (c_p = 4,22 kJ/kg·K) bersuhu 125 °C (setelah dipastikan aman secara kimiawi atau dilewatkan ke loop air bersih tertutup). Pada Tahap A (pemanas proses 125 °C ke 90 °C), diekstrak Q̇_A = 40 × 4,22 × 35 = 5.908 kW_th untuk sterilisasi industri. Pada Tahap B (90 °C ke 55 °C), diekstrak Q̇_B = 5.908 kW_th untuk pengeringan produk pertanian. Pada Tahap C (55 °C ke 32 °C), diekstrak Q̇_C = 40 × 4,22 × 23 = 3.882,4 kW_th untuk kolam budidaya perikanan. Total pemanfaatan termal mencapai 15.698,4 kW_th dari satu aliran buangan yang semula langsung diinjeksikan pada 125 °C. Latihan: hitung faktor pemanfaatan energi total jika pembangkit utama menghasilkan 3.500 kW_e dari fluida yang sama (suhu masuk awal 180 °C).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model bisnis pembagian pendapatan operator dan UMKM tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan mengantar suhu &lt;25 °C ke pompa kalor Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan dinginkan brine 125 °C ke 35 °C di lapangan kaya silika tanpa isolasi atau pengolahan.</p>
+
+  <p><strong>Sumber:</strong> Rubio-Maya et al., Cascade Utilization of Low and Medium Enthalpy Geothermal Resources (2015); Lund & Toth, Geothermics (2021).</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Desain Penukar Kalor Pelat (PHE) untuk Isolasi Fluida Korosif</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penggunaan penukar kalor perantara antara sirkuit fluida geotermal korosif/berkerak dan sirkuit air bersih pengguna akhir.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menentukan luas perpindahan panas dan metode Log Mean Temperature Difference (LMTD) pada Plate Heat Exchanger (PHE) aplikasi geotermal.</p>
-<h4>Poin bahasan</h4>
-<p>Mengapa fluida geotermal dilarang mengalir langsung ke radiator bangunan atau koil pengering makanan (risiko kerak, korosi, dan bau H₂S/gas beracun); keunggulan Plate Heat Exchanger (PHE) gasketed titanium atau SS 316L: koefisien U sangat tinggi (3.000–6.000 W/m²·K), mudah dibuka untuk pembersihan kerak mekanis, dan beda suhu pendekatan kecil (2–4 °C).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>U = koefisien perpindahan panas menyeluruh (W/m²·K); A_hx = luas total pelat perpindahan panas (m²).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Susun aliran berlawanan arah (counter-flow): sisi panas T_h,in ke T_h,out; sisi dingin T_c,in ke T_c,out. 2) Hitung selisih suhu ujung: ΔT₁ = T_h,in − T_c,out dan ΔT₂ = T_h,out − T_c,in. 3) Hitung ΔT_lm = (ΔT₁ − ΔT₂) / ln(ΔT₁ / ΔT₂). 4) Hitung luas penukar kalor: A_hx = Q̇ / (U · F · ΔT_lm), lalu tambahkan faktor pengotoran (fouling factor).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PHE titanium aliran berlawanan mengalirkan air panas bumi dari 85 °C ke 50 °C (sisi panas) untuk memanaskan air bersih sirkuit tertutup dari 40 °C ke 78 °C (sisi dingin) dengan beban kalor Q̇ = 1.500 kW = 1.500.000 W. Latihan: hitung ulang luas A_hx jika penumpukan kerak menurunkan U menjadi 2.400 W/m²·K.</p>
-<h4>Batas Cakupan</h4>
-<p>Desain pelat bertekanan sangat tinggi (&gt;2,5 MPa) atau suhu &gt;180 °C yang memerlukan brazed/welded PHE atau shell-and-tube di luar cakupan.</p>
-<h4>Keterkaitan</h4>
-<p>Menyediakan antarmuka termal aman bagi jaringan pemanas distrik (Subbab 12.C) dan pengeringan agroindustri (Subbab 12.D).</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai shell-and-tube baja karbon yang sulit dibersihkan mekanis untuk air geotermal berkadar silika atau kalsit tinggi.</p>
-<p><strong>Sumber:</strong> John W. Lund & Paul J. Lienau, Geothermal Direct-Use Equipment Overview, Geo-Heat Center Quarterly Bulletin (1997/2009); Frank P. Incropera et al., Fundamentals of Heat and Mass Transfer, Edisi ke-8, Wiley (2017), Bab 11.</p>
-</details>
-<details>
-<summary><h3>C. Sistem Pemanasan Distrik (District Heating) dan Neraca Termal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa arsitektur jaringan distribusi air panas terpusat dari sumur geotermal ke kawasan pemukiman atau komersial.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung kapasitas jaringan pemanas distrik, rugi panas pipa praisolasi, dan peran unit pemanas puncak (peaking boiler).</p>
-<h4>Poin bahasan</h4>
-<p>Komponen jaringan: stasiun penukar kalor pusat, jaringan pipa berinsulasi poliuretan (pre-insulated pipes), pompa sirkulasi kecepatan variabel, dan penukar kalor pelanggan; studi kasus sistem pemanas distrik Reykjavik (Islandia) dan Paris Basin.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Q̇_peak = beban termal puncak (kW); Q̇_base = kapasitas pasok geotermal dasar (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kebutuhan aliran jaringan distribusi: ṁ_dist = Q̇_dist / (c_p · ΔT_dist). 2) Hitung rugi panas jaringan pipa distribusi ganda (pasok + balik): Q̇_loss = 2 · L · U_pipa · (T_rata − T_tanah). 3) Tentukan penurunan suhu sepanjang pipa pasok: ΔT_pipe = Q̇_loss,pasok / (ṁ_dist · c_p).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Jaringan pemanas distrik menyuplai Q̇_dist = 4.000 kW pada suhu pasok 80 °C dan balik 50 °C (ΔT_dist = 30 °C, c_p = 4,18 kJ/kg·K), hingga laju aliran air sirkulasi adalah ṁ_dist = 4.000 / (4,18 × 30) = 31,90 kg/s. Latihan: hitung efisiensi distribusi jaringan jika beban pelanggan turun ke 25% pada musim panas sementara rugi panas pipa tetap konstan.</p>
-<h4>Batas Cakupan</h4>
-<p>Analisis hidraulik kehilangan tekanan gesekan pompa di jaringan bercabang di luar cakupan mendetail.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan aplikasi termal perkotaan beriklim dingin/pegunungan sebelum beralih ke aplikasi agroindustri tropis pada Subbab 12.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Merancang kapasitas sumur geotermal untuk 100% beban puncak musim dingin yang hanya terjadi beberapa hari per tahun hingga biaya kapital sumur membengkak.</p>
-<p><strong>Sumber:</strong> R. Harrison, N. D. Mortimer, & O. B. Smárason, Geothermal Heating: A Handbook of Engineering Economics, Pergamon Press (1990); World Bank ESMAP, Direct Utilization of Geothermal Resources (2023), Bab 2.</p>
-</details>
-<details>
-<summary><h3>D. Aplikasi Pengeringan Agroindustri dan Proses di Wilayah Tropis</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pemanfaatan langsung panas bumi yang paling relevan bagi negara beriklim tropis seperti Indonesia, yaitu pengeringan komoditas dan proses industri.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung laju penguapan air komoditas serta kebutuhan udara panas dan energi geotermal pada pengering rak atau rotary dryer.</p>
-<h4>Poin bahasan</h4>
-<p>Kebutuhan panas proses di Indonesia: pengeringan teh, kopi, kopra, cengkeh, kayu, tembakau, serta pasteurisasi susu dan sterilisasi media jamur; konversi air/uap geotermal ke udara panas melalui koil penukar kalor air-ke-udara (fin-tube heat exchanger).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_w = laju penguapan uap air dari produk (kg_air/jam); MC_in, MC_out = kadar air basah awal dan akhir (%).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung massa air yang harus diuapkan dari massa produk basah M_in: ṁ_w = M_in · (MC_in − MC_out) / (100 − MC_out). 2) Hitung kebutuhan kalor total pengering termasuk panas sensibel dan rugi udara keluar dengan efisiensi termal pengering η_dryer (lazimnya 40–60%): Q̇_dryer = (ṁ_w · h_fg,w) / (3.600 · η_dryer). 3) Hitung kebutuhan laju alir udara panas dari T_amb ke T_kering: ṁ_udara = Q̇_dryer / [c_p,udara · (T_kering − T_amb)].</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Unit pengering kopi geotermal memproses M_in = 1.000 kg/jam biji kopi basah dari kadar air awal MC_in = 50% menjadi MC_out = 12% pada suhu udara pengering 60 °C (udara lingkungan 25 °C, c_p,udara = 1,005 kJ/kg·K). Latihan: hitung berapa liter bahan bakar solar yang dihemat per hari (20 jam operasi) bila nilai kalor solar 36.000 kJ/liter pada efisiensi boiler 80%.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas kinetika difusi kelembapan internal biji kopi atau kurva pengeringan spesifik tiap varietas tanaman.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teori Diagram Lindal (Subbab 12.A) dengan skema pemanfaatan energi bertingkat dari brine sisa PLTP pada Subbab 12.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Menghitung massa air yang menguap hanya sebagai M_in × (MC_in − MC_out) / 100, yang secara matematis salah karena basis berat total berubah selama pengeringan.</p>
-<p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization of Geothermal Resources (2023), Bab 2; John W. Lund & Aniko N. Toth, Geothermics Vol. 90 (2021).</p>
-</details>
-<details>
-<summary><h3>E. Pemanfaatan Bertingkat (Cascade Utilization) dari Pembangkit Listrik</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa integrasi berjenjang aliran panas dari proses bersuhu tinggi ke proses bersuhu lebih rendah hingga mendekati suhu lingkungan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu merancang sistem kaskade multi-tahap untuk memaksimalkan nilai tambah termal tanpa mengganggu operasi pembangkit listrik utama.</p>
-<h4>Poin bahasan</h4>
-<p>Urutan kaskade ideal: Tingkat 1 (Pembangkit listrik flash/ORC: &gt;130 °C) -&gt; Tingkat 2 (Pendinginan absorpsi / sterilisasi / industri: 90–130 °C) -&gt.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>N_tahap = jumlah tingkatan pemanfaatan berurutan; T_k = suhu masuk dan keluar tiap tahap k.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan laju alir brine sisa PLTP (ṁ_brine) dan batas suhu awal T_in,1. 2) Untuk setiap tahap k = 1..N, hitung kalor yang diekstrak Q̇_k = ṁ_brine · c_p · (T_k,in − T_k,out). 3) Pastikan T_k,out tetap di atas ambang saturasi kerak atau gunakan loop air bersih tertutup di hulu jika fluida harus didinginkan jauh.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Brine keluar dari separator PLTP atau unit ORC berkapasitas ṁ_brine = 40 kg/s (c_p = 4,22 kJ/kg·K) bersuhu 125 °C (setelah dipastikan aman secara kimiawi atau dilewatkan ke loop air bersih tertutup). Latihan: hitung faktor pemanfaatan energi total jika pembangkit utama menghasilkan 3.500 kW_e dari fluida yang sama (suhu masuk awal 180 °C).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas model bisnis pembagian pendapatan antara operator PLTP dan pelaku UMKM penerima panas buangan.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan pemanfaatan langsung Bab 12 dan menjadi jembatan menuju pemanfaatan suhu sangat rendah (&lt;25 °C) memakai pompa kalor di Bab 13.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengambil panas dari brine PLTP bersuhu 125 °C dan mendinginkannya ke 35 °C langsung sebelum injeksi pada lapangan kaya silika tanpa penukar kalor isolasi atau pengolahan kimia, yang mengakibatkan penyumbatan sumur injeksi.</p>
-<p><strong>Sumber:</strong> Rubio-Maya et al., Cascade Utilization of Low and Medium Enthalpy Geothermal Resources: A Review, Renew. Sustain. Energy Rev. Vol. 52 (2015); John W. Lund & Aniko N. Toth, Geothermics Vol. 90 (2021).</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 13: Pompa Kalor Geotermal (Geothermal Heat Pump / GHP)</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada termodinamika pompa kalor bersumber tanah/air tanah (GHP), perhitungan COP, konfigurasi penukar panas tanah, dan adaptasinya untuk bangunan tropis, bukan tata cara pemboran geoteknik.</p>
-<details>
-<summary><h3>A. Prinsip Termodinamika dan COP Pompa Kalor Pemanasan vs Pendinginan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa bagaimana pompa kalor geotermal memindahkan panas memakai energi listrik jauh lebih kecil daripada kalor yang dipindahkan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung Coefficient of Performance (COP) pompa kalor pada mode pemanasan dan pendinginan serta membedakannya dari efisiensi termal biasa.</p>
-<h4>Poin bahasan</h4>
-<p>Pemanfaatan suhu tanah dangkal (kedalaman 10–150 m) yang stabil sepanjang tahun (~suhu rata-rata tahunan setempat, 10–15 °C di iklim sedang atau 25–28 °C di Indonesia); siklus kompresi uap dengan katup pengubah arah (reversing valve) untuk mode pemanasan musim dingin dan pendinginan musim panas.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>COP_H = Q̇_H / Ẇ_comp = koefisien kinerja pemanasan; COP_C = Q̇_L / Ẇ_comp = koefisien kinerja pendinginan.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Pada mode pemanasan: Q̇_H = Q̇_tanah + Ẇ_comp, hingga COP_H = Q̇_H / Ẇ_comp = 1 + Q̇_tanah / Ẇ_comp. 2) Pada mode pendinginan: panas ruangan Q̇_L diserap lalu dibuang ke tanah Q̇_tanah = Q̇_L + Ẇ_comp, hingga COP_C = Q̇_L / Ẇ_comp. 3) Batas teoretis Carnot: COP_C,max = T_L / (T_H − T_L) dalam Kelvin.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Gedung perkantoran memakai sistem GHP untuk pendinginan ruangan dengan beban Q̇_L = 120 kW_th. Latihan: hitung total laju panas Q̇_tanah yang dibuang ke dalam tanah oleh GHP tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas dinamika kontrol katup ekspansi elektronik maupun pemilihan refrigeran dalam unit pompa kalor.</p>
-<h4>Keterkaitan</h4>
-<p>Melanjutkan konsep konversi termal suhu rendah Bab 12 ke rentang suhu ambien tanah dan menjadi dasar ukuran penukar kalor bawah tanah di Subbab 13.B–13.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Membandingkan efisiensi pompa kalor (COP = 4,0–5,5) seolah melanggar Hukum Pertama Termodinamika (η &gt; 100%), padahal pompa kalor memindahkan kalor lingkungan alih-alih mengonversinya dari kerja murni.</p>
-<p><strong>Sumber:</strong> S. P. Kavanaugh & K. Rafferty, Geothermal Heating and Cooling, ASHRAE (2014), Bab 1 & 2; Yunus A. Çengel & Michael A. Boles, Thermodynamics, Edisi ke-9, McGraw-Hill (2019), Bab 11.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada termodinamika pompa kalor bersumber tanah/air tanah (GHP), perhitungan COP, konfigurasi penukar panas tanah, dan adaptasinya untuk bangunan tropis, bukan tata cara pemboran geoteknik.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Termodinamika dan COP Pompa Kalor Pemanasan vs Pendinginan</h3></summary>
+
+  <p><strong>Catatan:</strong> GHP memindahkan kalor dengan listrik lebih sedikit.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung COP pemanasan dan pendinginan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tanah 10–150 m bersuhu stabil; katup balik mengubah mode; COP pendinginan umumnya melebihi AC udara.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>COP_H=Q̇_H/Ẇ_comp; COP_C=Q̇_L/Ẇ_comp; EER≈3,412 COP_C.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemanasan: Q̇_H=Q̇_tanah+Ẇ_comp; COP_H=1+Q̇_tanah/Ẇ_comp. Pendinginan: COP_C=Q̇_L/Ẇ_comp; Carnot: COP_C,max=T_L/(T_H−T_L), suhu dalam K.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gedung perkantoran menggunakan sistem GHP untuk pendinginan ruangan dengan beban Q̇_L = 120 kW_th. Suhu refrigeran di evaporator ruang adalah 5 °C (278,15 K), dan panas dibuang ke loop tanah bersuhu kondensasi 32 °C (305,15 K) dibandingkan AC konvensional yang membuang panas ke udara terik pada suhu kondensasi 48 °C (321,15 K). Dengan efisiensi aktual 55% dari Carnot: pada GHP, COP_C,max = 278,15 / (305,15 − 278,15) = 10,30 sehingga COP_C,GHP = 0,55 × 10,30 = 5,67 (daya kompresor Ẇ_comp = 120 / 5,67 = 21,16 kW). Pada AC udara biasa, COP_C,max = 278,15 / (321,15 − 278,15) = 6,47 sehingga COP_C,AC = 0,55 × 6,47 = 3,56 (daya kompresor = 33,71 kW). GHP menghemat 12,55 kW listrik (37,2%). Latihan: hitung total laju panas Q̇_tanah yang dibuang ke dalam tanah oleh GHP tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kontrol katup ekspansi atau pemilihan refrigeran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Lanjutan Bab 12; dasar desain penukar tanah Subbab 13.B–13.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>COP 4–5,5 bukan efisiensi di atas 100%; kalor lingkungan ikut dipindahkan.</p>
+
+  <p><strong>Sumber:</strong> Kavanaugh & Rafferty, Geothermal Heating and Cooling (2014), Bab 1–2; Çengel & Boles, Thermodynamics, edisi 9 (2019), Bab 11.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Konfigurasi Ground-Coupled Vertikal (Borehole) vs Horizontal</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas loop tanah tertutup vertikal dan horizontal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan kinerja, lahan, dan biaya kedua konfigurasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>BHE memakai pipa U HDPE 25–40 mm, sedalam 50–150 m; parit horizontal sedalam 1,2–2,0 m; tanah &gt;10 m minim fluktuasi cuaca.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>BHE=penukar kalor lubang bor; R_b=tahanan termal lubang bor; Slinky=pipa spiral dalam parit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan A_lahan dan L_total; jarak parit 1,5–2,0 m; jarak BHE 5–6 m; k_grout≥1,5 W/m·K.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah bangunan membutuhkan panjang lubang bor vertikal total L_BHE = 600 m (misalnya 6 lubang bor masing-masing sedalam 100 m dengan jarak antar lubang 6 m). Jika disusun dalam kisi 2 × 3 lubang, luas tapak lahan yang dibutuhkan hanya sekitar 12 m × 18 m = 216 m² (dan dapat diletakkan di bawah area parkir). Sebaliknya, sistem horizontal Slinky dengan kebutuhan kapasitas termal setara memerlukan panjang parit ~450 m pada jarak antar parit 2 m, sehingga menyita lahan terbuka seluas ~900 m² yang tidak boleh ditutupi bangunan permanen. Latihan: sebutkan dampak termal bila jarak antar lubang bor vertikal dipersempit menjadi hanya 2 m pada beban pendinginan penuh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode bor atau energy piles struktural.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dibandingkan loop terbuka di 13.C; panjang dihitung di 13.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pasir kering atau grout berpori meningkatkan R_b.</p>
+
+  <p><strong>Sumber:</strong> Kavanaugh & Rafferty, Geothermal Heating and Cooling (2014), Bab 3–4; Spitler, HVAC&R Research 11 (2005).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sistem Groundwater Heat Pump (GWHP) dan Surface-Water</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas loop terbuka dengan air tanah atau air permukaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Nilai kelayakan GWHP/SWHP, hidraulik, dan sumur injeksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>GWHP memakai PHE dan mengembalikan air ke akuifer; jarak sumur mencegah thermal breakthrough; SWHP memakai koil terendam atau air danau.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_gw=debit air tanah; ΔT_gw=beda suhu PHE; thermal breakthrough=air buangan mencapai sumur produksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Q̇_tanah=ṁ_gw c_p ΔT_gw; Ẇ_pompa=ρgQ_volH_total/η_p; tempatkan sumur injeksi di hilir aliran air tanah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sistem GWHP membutuhkan pelepasan panas ke akuifer sebesar Q̇_tanah = 141,16 kW (dari contoh Subbab 13.A). Jika suhu air tanah naik sebesar ΔT_gw = 6 °C (misalnya dari 26 °C menjadi 32 °C; c_p = 4,18 kJ/kg·K), maka laju alir air tanah yang harus dipompa adalah ṁ_gw = 141,16 / (4,18 × 6) = 5,63 kg/s (≈ 5,63 L/s). Apabila tinggi angkat pemompaan total (head statis + rugi gesekan pipa + PHE) adalah H = 25 m dengan efisiensi pompa-motor 0,65, daya pompa sumur adalah Ẇ_pompa = (1.000 × 9,81 × 0,00563 × 25) / 0,65 = 2.124 W = 2,12 kW, yang masih jauh lebih kecil daripada penghematan daya kompresor 12,55 kW. Latihan: hitung ulang rasio keuntungan bersih jika muka air tanah berada pada kedalaman 90 m (H = 105 m).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas izin atau regulasi pengambilan air.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi loop tertutup 13.B dan mendasari pemantauan 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang air keluaran, bukan menginjeksikannya kembali, dapat menurunkan muka air tanah.</p>
+
+  <p><strong>Sumber:</strong> Kavanaugh & Rafferty, Geothermal Heating and Cooling (2014), Bab 5–6; Lund et al., IPCC (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perhitungan Panjang Lubang Bor Berdasarkan Konduktivitas Termal Tanah</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas panjang BHE dari TRT dan beban bangunan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung panjang BHE dengan persamaan tahanan termal ASHRAE.</p>
+  <h4>Poin bahasan</h4>
+  <p>TRT mengukur k_s (1,2–3,2 W/m·K) dan T_g; beban meliputi pulsa per jam q_h, bulanan q_m, dan tahunan q_a; analisis 10–25 tahun.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>L_c=panjang BHE; q_a,q_m,q_h=beban panas; R_b,R_ga,R_gm,R_gh=tahanan termal; T_f=suhu fluida; ΔT_p=penalti interferensi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>L_c=[q_aR_ga+q_mR_gm+q_hR_gh+q_hR_b]/[T_f,max−T_g−ΔT_p]. Estimasi awal: 40–70 W/m; cek mode dominan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Suatu gedung memiliki beban buang panas puncak ke tanah q_h = 140.000 W (140 kW), namun beban rata-rata tahunan terus-menerus hanya q_a = 42.000 W dan bulanan q_m = 70.000 W. Data TRT memberi T_g = 26 °C, tahanan borehole R_b = 0,10 m·K/W, serta tahanan tanah berturut-turut R_ga = 0,040, R_gm = 0,050, dan R_gh = 0,065 m·K/W. Batas suhu fluida rata-rata masuk pompa kalor ditetapkan T_f,max = 38 °C dengan penalti interferensi ΔT_p = 1,5 °C. Pembilang = (42.000 × 0,040) + (70.000 × 0,050) + (140.000 × 0,065) + (140.000 × 0,10) = 1.680 + 3.500 + 9.100 + 14.000 = 28.280 W·m·K/W. Penyebut = 38 − 26 − 1,5 = 10,5 K. Panjang lubang bor dibutuhkan adalah L_c = 28.280 / 10,5 = 2.693 m (misalnya 27 lubang bor @ 100 m). Latihan: hitung ulang L_c jika penggunaan grouting grafit menurunkan R_b menjadi 0,06 m·K/W.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas simulasi fungsi-g Eskilson untuk kisi tak beraturan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengukur desain 13.B dan menunjukkan dampak q_a tropis di 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan q_a dan hanya memakai q_h dapat menyebabkan suhu tanah naik tahunan.</p>
+
+  <p><strong>Sumber:</strong> Kavanaugh & Rafferty, Geothermal Heating and Cooling (2014), Bab 4; ASHRAE Handbook—HVAC Applications (2019), Bab Geothermal Energy.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Adaptasi GHP pada Bangunan Komersial Tropis dan Sistem Hibrida</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas ketidakseimbangan panas GHP di iklim tropis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Cegah penumpukan panas tanah dengan sistem hibrida atau pemulihan panas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pendinginan tropis membuang panas ke tanah sepanjang tahun; suhu tanah dapat naik 3–6 °C dalam 5–10 tahun; desuperheater memanaskan air; menara pendingin dapat memangkas BHE 40–60%.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Thermal imbalance=beda kalor buang dan serap tahunan; desuperheater=pemanas air 50–60 °C; hybrid GHP=GHP dengan menara pendingin/dry cooler.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>IR=(Q_buang−Q_serap)/Q_buang; stabilkan dengan IR mendekati nol melalui air panas atau menara pendingin; sesuaikan panjang BHE dengan beban yang dialihkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah hotel bintang empat di Jakarta memiliki beban pendinginan tahunan 2.400 MWh_th dengan panas buang ke kondensor ~2.900 MWh_th (tanpa beban pemanasan ruangan, IR = 100%). Jika seluruhnya dibuang ke lubang bor, panjang BHE membengkak dan tanah terus memanas. Dengan memasang unit desuperheater yang mengambil 20% panas buang (580 MWh_th/tahun) untuk pasokan air panas kamar mandi hotel serta menara pendingin bantu (hybrid GHP) yang bekerja pada malam hari untuk memangkas beban puncak dan membuang 50% panas tahunan (1.450 MWh_th), beban panas netto ke tanah turun menjadi hanya 870 MWh_th/tahun, memangkas jumlah lubang bor hingga lebih dari 60%. Latihan: hitung penghematan biaya pemanas air listrik jika 580 MWh_th air panas dipasok oleh desuperheater GHP.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kelayakan finansial tarif PLN dan biaya bor lokal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan mengantar penolakan panas PLTP Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan terapkan desain iklim seimbang tanpa pembuang panas tambahan di kota tropis.</p>
+
+  <p><strong>Sumber:</strong> Man, Yang & Wang, Applied Energy 87 (2010); Kavanaugh & Rafferty, Geothermal Heating and Cooling (2014), Bab 7.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Konfigurasi Ground-Coupled Vertikal (Borehole) vs Horizontal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa geometri penukar kalor tanah tertutup (closed-loop) baik secara vertikal dalam lubang bor maupun parit horizontal dangkal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan keunggulan termal, kebutuhan lahan, dan biaya instalasi antara konfigurasi loop vertikal dan loop horizontal.</p>
-<h4>Poin bahasan</h4>
-<p>Borehole Heat Exchanger (BHE) vertikal: pipa U tunggal (single U-tube) atau ganda (double U-tube) HDPE berdiameter 25–40 mm di lubang bor sedalam 50–150 m yang diisi grouting bentonit-grafit konduktif; konfigurasi horizontal: parit dangkal 1,2–2,0 m berbentuk lurus atau gulungan Slinky.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>BHE = Borehole Heat Exchanger; R_b = tahanan termal lubang bor (m·K/W).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan luas lahan tersedia A_lahan atas panjang total pipa dibutuhkan L_total. 2) Pada loop horizontal, perhitungkan jarak antar-parit minimal 1,5–2,0 m agar tidak terjadi interferensi termal. 3) Pada BHE vertikal, jaga jarak antar-lubang bor minimal 5–6 m untuk operasi jangka panjang dan gunakan grouting berkonduktivitas tinggi (k_grout ≥ 1,5 W/m·K) untuk menekan R_b.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah bangunan membutuhkan panjang lubang bor vertikal total L_BHE = 600 m (misalnya 6 lubang bor tiap sedalam 100 m dengan jarak antar lubang 6 m). Latihan: sebutkan dampak termal bila jarak antar lubang bor vertikal dipersempit menjadi hanya 2 m pada beban pendinginan penuh.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas metode pemboran putar atau pemasangan pipa pondasi bangunan (energy piles) secara struktural.</p>
-<h4>Keterkaitan</h4>
-<p>Menyajikan geometri tertutup yang dibandingkan dengan sistem terbuka (air tanah/air permukaan) pada Subbab 13.C serta dihitung panjangnya pada Subbab 13.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan pasir kering atau adukan semen biasa berpori sebagai bahan pengisi (grouting) lubang bor hingga tercipta rongga udara yang melambungkan tahanan termal R_b.</p>
-<p><strong>Sumber:</strong> S. P. Kavanaugh & K. Rafferty, Geothermal Heating and Cooling, ASHRAE (2014), Bab 3 & 4; Jeffrey D. Spitler, Ground-Source Heat Pump System Research—Past, Present, and Future, HVAC&R Research Vol. 11 (2005).</p>
-</details>
-<details>
-<summary><h3>C. Sistem Groundwater Heat Pump (GWHP) dan Surface-Water</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sistem pompa kalor loop terbuka yang langsung menukar kalor dengan akuifer air tanah atau badan air permukaan (danau/sungai).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi kelayakan sistem GWHP dan SWHP beserta persyaratan hidraulik, penukar kalor perantara, dan sumur injeksinya.</p>
-<h4>Poin bahasan</h4>
-<p>Mekanisme Groundwater Heat Pump (GWHP): pemompaan air akuifer melalui penukar kalor pelat (PHE) di permukaan lalu pengembalian 100% air melalui sumur injeksi (injection well) agar muka air tanah tidak turun; jarak aman sumur produksi-injeksi untuk menghindari thermal breakthrough.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_gw = laju alir air tanah (L/s atau kg/s); ΔT_gw = selisih suhu air tanah masuk-keluar PHE (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kebutuhan debit air tanah dari beban penukar kalor: Q̇_tanah = ṁ_gw · c_p · ΔT_gw. 2) Periksa daya pompa sumur air tanah Ẇ_pompa = (ρ · g · Q_vol · H_total) / η_p dan pastikan tidak melebihi penghematan daya kompresor. 3) Tempatkan sumur injeksi di hilir aliran alami air tanah (downgradient) dari sumur produksi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sistem GWHP membutuhkan pelepasan panas ke akuifer Q̇_tanah = 141,16 kW (dari contoh Subbab 13.A). Latihan: hitung ulang rasio keuntungan bersih jika muka air tanah berada pada kedalaman 90 m (H = 105 m).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas izin pengambilan air tanah dan regulasi sumber daya air daerah.</p>
-<h4>Keterkaitan</h4>
-<p>Melengkapi alternatif sistem tertutup Subbab 13.B dan menunjukkan pentingnya pemantauan akumulasi panas jangka panjang yang dibahas pada Subbab 13.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Membuang air keluaran sistem terbuka ke saluran drainase kota alih-alih mengembalikannya ke akuifer melalui sumur injeksi hingga memicu penurunan muka air tanah dan amblesan.</p>
-<p><strong>Sumber:</strong> S. P. Kavanaugh & K. Rafferty, Geothermal Heating and Cooling, ASHRAE (2014), Bab 5 & 6; John W. Lund et al., Direct Utilization and Geothermal Heat Pumps, dalam Renewable Energy Sources and Climate Change Mitigation, IPCC (2011).</p>
-</details>
-<details>
-<summary><h3>D. Perhitungan Panjang Lubang Bor Berdasarkan Konduktivitas Termal Tanah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa metode perancangan panjang total lubang bor (BHE) memakai data uji respons termal tanah dan faktor beban bangunan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung panjang total lubang bor vertikal yang diperlukan suatu bangunan memakai persamaan tahanan termal ASHRAE.</p>
-<h4>Poin bahasan</h4>
-<p>Uji Respons Termal (Thermal Response Test / TRT) di lapangan untuk mengukur konduktivitas termal tanah efektif k_s (lazimnya 1,2–3,2 W/m·K) dan suhu tanah tak terganggu T_g; pembagian tiga pulsa beban: beban puncak harian/jam (q_h), beban rata-rata bulanan (q_m), dan ketidakseimbangan beban tahunan (q_a).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>L_c = panjang total lubang bor untuk mode pendinginan (m); q_a, q_m, q_h = laju panas tahunan, bulanan, dan puncak per jam (W).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Terapkan persamaan ASHRAE untuk panjang lubang bor pendinginan: L_c = [q_a·R_ga + q_m·R_gm + q_h·R_gh + q_h·R_b] / [T_f,max − T_g − ΔT_p]. 2) Untuk estimasi awal pradesain cepat, gunakan pendekatan spesifik W/m panjang lubang bor (lazimnya 40–70 W/m tergantung nilai k_s). 3) Pastikan panjang akhir mengakomodasi beban dominan (pemanasan atau pendinginan).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Suatu gedung memiliki beban buang panas puncak ke tanah q_h = 140.000 W (140 kW), namun beban rata-rata tahunan terus-menerus hanya q_a = 42.000 W dan bulanan q_m = 70.000 W. Latihan: hitung ulang L_c jika penggunaan grouting grafit menurunkan R_b menjadi 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi numerik fungsi-g (g-functions) Eskilson untuk konfigurasi kisi lubang bor tak beraturan secara detail.</p>
-<h4>Keterkaitan</h4>
-<p>Mengkuantifikasi ukuran fisik sistem vertikal Subbab 13.B dan menyingkap tantangan ketidakseimbangan panas tahunan q_a di iklim tropis pada Subbab 13.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Memakai beban puncak q_h saja dengan pendekatan statis sederhana tanpa memperhitungkan pulsa jangka panjang q_a, hingga suhu tanah naik terus dari tahun ke tahun di iklim tropis.</p>
-<p><strong>Sumber:</strong> S. P. Kavanaugh & K. Rafferty, Geothermal Heating and Cooling, ASHRAE (2014), Bab 4; ASHRAE Handbook—HVAC Applications, Bab Geothermal Energy (2019).</p>
-</details>
-<details>
-<summary><h3>E. Adaptasi GHP pada Bangunan Komersial Tropis dan Sistem Hibrida</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa tantangan khusus penerapan pompa kalor geotermal di daerah khatulistiwa seperti Indonesia yang didominasi beban pendinginan sepanjang tahun.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengatasi masalah penumpukan panas tanah (ground thermal imbalance) pada bangunan tropis melalui desain sistem hibrida atau pemulihan air panas.</p>
-<h4>Poin bahasan</h4>
-<p>Perbedaan iklim empat musim (panas dibuang saat musim panas, lalu ditarik kembali saat musim dingin hingga neraca tanah seimbang) vs iklim tropis (100% beban pendinginan sepanjang tahun, q_a besar positif ke tanah); risiko kenaikan suhu tanah bertahap 3–6 °C dalam 5–10 tahun yang menurunkan COP.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Thermal imbalance = ketidakseimbangan antara panas yang dibuang ke tanah dan yang diserap dari tanah dalam 1 tahun; desuperheater = penukar kalor kecil di sisi keluar kompresor untuk memanaskan air bersih hingga 50–60 °C.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio ketidakseimbangan tahunan: IR = (Q_buang_tahunan − Q_serap_tahunan) / Q_buang_tahunan. 2) Untuk menstabilkan suhu tanah (IR menuju 0), kurangi panas ke tanah lewat pemanfaatan air panas desuperheater atau buang beban puncak melalui menara pendingin saat suhu bola basah rendah (malam hari). 3) Hitung penghematan panjang BHE di sistem hibrida berdasarkan fraksi beban yang dialihkan ke menara pendingin.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah hotel bintang empat di Jakarta memiliki beban pendinginan tahunan 2.400 MWh_th dengan panas buang ke kondensor ~2.900 MWh_th (tanpa beban pemanasan ruangan, IR = 100%). Latihan: hitung penghematan biaya pemanas air listrik jika 580 MWh_th air panas dipasok oleh desuperheater GHP.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas analisis kelayakan finansial harga tarif listrik komersial PLN atas biaya investasi pemboran lokal.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan pompa kalor Bab 13 dan membawa isu penolakan panas ke pembahasan sistem pendingin PLTP skala besar pada Bab 14.</p>
-<h4>Kesalahan umum</h4>
-<p>Menerapkan aturan desain GHP dari Eropa atau Amerika Utara (iklim seimbang) langsung ke kota tropis seperti Jakarta atau Surabaya tanpa unit pembuang panas tambahan.</p>
-<p><strong>Sumber:</strong> Y. Man, H. Yang, & J. Wang, Study on Hybrid Ground-Coupled Heat Pump System for Air-Conditioning in Hot-Weather Areas like Hong Kong, Applied Energy Vol. 87 (2010); S. P. Kavanaugh & K. Rafferty, Geothermal Heating and Cooling, ASHRAE (2014), Bab 7.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 14: Penolakan Panas (Heat Rejection) dan Sistem Pendingin Siklus</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada termodinamika penolakan panas di kondensor dan menara pendingin PLTP (basah, kering/ACC, dan hibrida), bukan desain struktural menara beton atau kimia pengolahan air anti-lumut secara mendetail.</p>
-<details>
-<summary><h3>A. Menara Pendingin Basah vs Kondensor Berpendingin Udara (ACC)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua teknologi utama penolakan panas PLTP beserta perbandingan efisiensi, kebutuhan air, dan tapak lahannya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan prinsip kerja, rentang suhu pendekatan, dan konsumsinya antara wet cooling tower dan Air-Cooled Condenser (ACC).</p>
-<h4>Poin bahasan</h4>
-<p>Wet cooling tower (mechanical-draft crossflow atau counterflow): membuang panas lewat penguapan sebagian kecil air sirkulasi hingga mampu mendekati suhu bola basah (wet-bulb temperature, T_wb); Air-Cooled Condenser (ACC): membuang panas secara sensibel langsung ke udara memakai kipas besar di bawah bundel pipa bersirip (fin-tube) tanpa konsumsi air.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>T_wb = suhu bola basah udara (°C); T_db = suhu bola kering udara (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Pada sistem basah, tentukan suhu air pendingin keluar menara: T_cw,in = T_wb + Approach, lalu suhu kondensasi T_cond = T_cw,in + ΔT_range + TTD (Terminal Temperature Difference). 2) Pada ACC, tentukan langsung: T_cond = T_db + ITD. 3) Bandingkan tekanan jenuh kondensor P_cond yang dihasilkan keduanya.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Di lokasi dataran tinggi Jawa Barat pada siang hari, kondisi udara ambien memiliki T_db = 26 °C dan kelembapan relatif 70% hingga T_wb ≈ 21,8 °C. Latihan: tentukan T_cond sistem basah jika T_wb naik menjadi 24 °C pada kelembapan tinggi.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas kondensor berpendingin air sungai/laut sekali lewat (once-through cooling) karena sangat jarang di lokasi pegunungan vulkanik PLTP.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan parameter batas suhu rendah kondensor yang mengendalikan seluruh perhitungan daya di Bab 3, 4, 5, 7, dan 9.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih ACC pada PLTP uap (flash/dry steam) di daerah berkadar NCG tinggi tanpa memeriksa ukuran raksasa saluran vakum udara dan risiko korosi internal pipa bersirip.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 & 8; J. S. Maulbetsch & M. N. DiFilippo, Cost and Value of Water Use at Combined-Cycle Power Plants, California Energy Commission / EPRI (2006).</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada termodinamika penolakan panas di kondensor dan menara pendingin PLTP (basah, kering/ACC, dan hibrida), bukan desain struktural menara beton atau kimia pengolahan air anti-lumut secara mendetail.</p>
+
+  <details>
+  <summary><h3>A. Menara Pendingin Basah vs Kondensor Berpendingin Udara (ACC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan menara basah dan ACC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan prinsip, suhu pendekatan, dan kebutuhan air.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menara basah membuang panas lewat penguapan dan mendekati T_wb; ACC membuang panas sensibel ke udara dan dibatasi T_db; menara basah umum pada flash/dry steam; ACC cocok untuk ORC di daerah minim air.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_wb = suhu bola basah; T_db = suhu bola kering; approach basah = 4–7 °C; approach ACC = 12–18 °C; ITD = T_cond − T_db.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Basah: T_cw,in = T_wb + approach; T_cond = T_cw,in + ΔT_range + TTD. ACC: T_cond = T_db + ITD. Bandingkan P_cond.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di lokasi dataran tinggi Jawa Barat pada siang hari, kondisi udara ambien memiliki T_db = 26 °C dan kelembapan relatif 70% sehingga T_wb ≈ 21,8 °C. Pada menara pendingin basah dengan Approach = 5 °C, kenaikan suhu air ΔT_range = 10 °C, dan TTD kondensor = 3 °C: suhu kondensasi adalah T_cond = 21,8 + 5 + 10 + 3 = 39,8 °C (P_sat air ≈ 7,3 kPa). Pada ACC dengan ITD = 15 °C: suhu kondensasi fluida kerja adalah T_cond = 26 + 15 = 41 °C, dan jika T_db siang hari melonjak ke 33 °C, T_cond ACC naik ke 48 °C yang menurunkan daya ORC secara signifikan. Latihan: tentukan T_cond sistem basah jika T_wb naik menjadi 24 °C pada kelembapan tinggi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pendinginan sekali lewat air sungai/laut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Suhu kondensor memengaruhi daya pada Bab 3, 4, 5, 7, dan 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ACC untuk flash/dry steam tanpa menilai NCG, saluran vakum, dan korosi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5 & 8; Maulbetsch & DiFilippo (2006).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Dampak Suhu Bola Basah dan Bola Kering terhadap Tekanan Kondensor</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji dampak suhu ambien pada daya bersih.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung penalti daya saat T_wb atau T_db naik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Suhu pegunungan dapat berubah 16–28 °C harian; P_sat naik eksponensial terhadap T_cond; kenaikan T_cond 10 °C dapat memangkas daya ORC 10–15%; dampaknya lebih besar pada ORC bersuhu rendah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔẆ_ambien = perubahan daya bersih; sensitivitas termal = (dẆ_net/dT_amb) dalam % per °C.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung T_cond dan P_cond pada kondisi dingin/panas; hitung ulang Δh_t; bandingkan perubahan daya bersih flash dan ORC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PLTP ORC isopentana beroperasi dengan suhu penguapan T_evap = 110 °C. Pada malam hari (T_db = 18 °C, ITD = 15 °C), T_cond = 33 °C (P_cond = 120 kPa) sehingga rasio tekanan turbin P_evap/P_cond = 900 / 120 = 7,5 dan kerja bersih siklus w_net = 54 kJ/kg. Pada siang hari terik (T_db = 30 °C), T_cond naik ke 45 °C (P_cond = 178 kPa), memangkas rasio tekanan menjadi 900 / 178 = 5,06 dan kerja bersih turun menjadi w_net = 44,5 kJ/kg (−17,6% daya bersih!). Untuk PLTP flash 240 °C, kenaikan T_cond serupa (12 °C) umumnya hanya memangkas daya ~5–7%. Latihan: hitung rasio tekanan jika T_db turun ke 14 °C di dataran tinggi Dieng pada malam hari.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penyimpanan energi dingin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung kajian hibrida surya Subbab 10.D dan pendinginan Subbab 14.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai suhu tahunan rata-rata tanpa profil TMY jam-jaman untuk mengestimasi produksi tahunan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 8; Moon et al., Geothermics (2014).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Konsumsi Daya Parasitik Kipas dan Pompa Sirkulasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji beban listrik internal sistem pendingin.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung daya kipas dan pompa pendingin.</p>
+  <h4>Poin bahasan</h4>
+  <p>Beban mencakup kipas, pompa air sirkulasi, dan pompa kondensat; daya kipas sebanding dengan laju udara pangkat tiga; VFD mengatur kipas saat beban parsial.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ẇ_fan = daya kipas; Ẇ_cwp = daya pompa; L/G = rasio massa air/udara; ΔP_air = rugi tekanan sisi udara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ACC: ṁ_udara = Q̇_rej/(c_p,udara·ΔT_udara). Kipas: Ẇ_fan = V̇_udara·ΔP_fan/(η_fan·η_motor). Pompa: Ẇ_cwp = ṁ_cw·g·H_cw/(η_pump·η_motor).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah unit ORC 10 MW_bruto membuang kalor Q̇_rej = 72.000 kW melalui ACC dengan kenaikan suhu udara ΔT_udara = 14 °C (c_p,udara = 1,005 kJ/kg·K; ρ_udara = 1,10 kg/m³). Laju alir massa udara adalah ṁ_udara = 72.000 / (1,005 × 14) = 5.117,3 kg/s, atau laju volume V̇_udara = 5.117,3 / 1,10 = 4.652,1 m³/s. Jika rugi tekanan udara melintasi bundel pipa sirip adalah ΔP_fan = 140 Pa dengan efisiensi gabungan kipas-motor η = 0,62, maka daya kipas ACC adalah Ẇ_fan = (4.652,1 × 140) / 0,62 = 1.050.474 W = 1.050,5 kW (10,5% dari daya bruto!). Latihan: menggunakan hukum kubik kipas (Ẇ ∝ V̇³), hitung daya kipas jika kecepatan kipas diturunkan ke 80% pada malam hari.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain sudu atau gearbox.</p>
+  <h4>Keterkaitan</h4>
+  <p>Beban pendingin masuk perhitungan daya bersih Bab 4, 7, dan 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Aliran udara berlebih dapat menaikkan daya kipas pangkat tiga dan menurunkan daya bersih.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5 & 8; CTI STD-201 (2017).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kehilangan Air Penguapan pada Menara Pendingin PLTP</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji neraca air menara basah PLTP uap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung penguapan, drift, blowdown, dan kebutuhan make-up.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kondensat PLTP flash/dry steam dapat menjadi make-up; penguapan tipikal 70–80% aliran uap turbin; CoC mengatur blowdown.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ṁ_evap = penguapan; ṁ_blowdown = pembuangan mineral; ṁ_drift = percikan terbawa udara (&lt;0,005% sirkulasi); CoC = rasio padatan terlarut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_evap ≈ Q̇_rej/h_fg atau 0,00153·ṁ_cw·ΔT_range. ṁ_blowdown = ṁ_evap/(CoC−1). ṁ_makeup = ṁ_evap + ṁ_blowdown + ṁ_drift; bandingkan dengan ṁ_uap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PLTP single-flash memproses ṁ_uap = 40 kg/s ke kondensor, melepaskan panas Q̇_rej = 84.000 kW ke menara pendingin basah. Laju air sirkulasi adalah ṁ_cw = 2.000 kg/s dengan ΔT_range = 10 °C. Laju penguapan: ṁ_evap ≈ 84.000 / 2.420 = 34,71 kg/s (atau 86,8% dari uap turbin). Jika menara dioperasikan pada CoC = 5, maka ṁ_blowdown = 34,71 / (5 − 1) = 8,68 kg/s. Total air make-up yang dibutuhkan adalah 34,71 + 8,68 = 43,39 kg/s. Karena kondensat turbin hanya 40 kg/s, jika CoC terlalu rendah (5), masih ada defisit 3,39 kg/s; jika CoC dinaikkan ke 8 (ṁ_blowdown = 4,96 kg/s), total make-up turun menjadi 39,67 kg/s sehingga sistem swasembada air tanpa air sungai. Latihan: hitung sisa kondensat yang dapat diinjeksikan kembali pada CoC = 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas dosis biosida dan bahan kimia air.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait injeksi balik Subbab 4.E dan penghematan air Subbab 14.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh kondensat dapat diinjeksi, padahal 70–85% dapat menguap di menara.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5; SPX, Cooling Tower Fundamentals (2009).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sistem Pendingin Hibrida Basah-Kering untuk Daerah Minim Air</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kompromi kebutuhan air dan kinerja ACC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan pendinginan hibrida serta menghitung penghematan air dan pemulihan daya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hibrida mencakup menara basah-kering, ACC dengan menara bantu, atau semprotan evaporatif; seksi basah dapat aktif saat T_db &gt;25–30 °C; penghematan air dapat mencapai 70–90% dibanding sistem basah penuh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>fraksi_hibrida = porsi beban panas seksi basah; water_saving = (ṁ_evap,basah − ṁ_evap,hibrida)/ṁ_evap,basah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan T_db ambang saat ACC gagal menjaga T_cond target; operasikan mode kering di bawah ambang; di atasnya, seksi basah menanggung ΔQ̇_bantu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah PLTP ORC 15 MW memiliki beban tolak panas Q̇_rej = 100 MW_th. Jika memakai 100% menara basah sepanjang tahun (8.000 jam), penguapan air adalah ~41 kg/s × 3.600 × 8.000 = 1.180.800 ton air/tahun. Jika memakai sistem hibrida (80% beban tahunan ditolak secara kering oleh ACC, sedangkan sel basah bantu hanya menanggung 40% beban selama 6 jam siang hari atau ~2.190 jam/tahun), maka penguapan tahunan turun menjadi 0,40 × 41 × 3.600 × 2.190 ≈ 129.300 ton/tahun, menghemat 89% air sekaligus menjaga daya listrik siang hari tidak anjlok. Latihan: bandingkan kelayakan sistem deluge/semprot langsung ke sirip ACC menggunakan air sumur mentah vs air kondensat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kendali otomatis perpindahan mode.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 dan memasok data eksergi kondensor untuk Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Air berkadar kesadahan atau klorida tinggi dapat mengerakkan dan mengkorosi sirip aluminium ACC.</p>
+
+  <p><strong>Sumber:</strong> Maulbetsch & DiFilippo, Performance, Cost, and Environmental Effects of Saltwater/Hybrid Cooling Towers (2006); DiPippo (2016), Bab 8.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Dampak Suhu Bola Basah dan Bola Kering terhadap Tekanan Kondensor</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sensitivitas daya listrik bersih PLTP atas fluktuasi suhu udara harian dan musiman.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung penurunan daya listrik bersih PLTP akibat kenaikan suhu lingkungan T_wb atau T_db pada jam beban puncak siang hari.</p>
-<h4>Poin bahasan</h4>
-<p>Variasi suhu harian (diurnal) di Indonesia (misalnya 16 °C malam hari hingga 28 °C siang hari di daerah pegunungan); hubungan eksponensial tekanan uap jenuh P_sat(T_cond) atas suhu kondensasi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ΔẆ_ambien = perubahan daya bersih akibat perubahan suhu udara (°C); sensitivitas termal = (dẆ_net / dT_amb) dalam % per °C.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung suhu dan tekanan kondensor pada dua kondisi ambien (malam/dingin vs siang/panas). 2) Hitung ulang kerja ekspansi turbin Δh_t(P_cond) pada kedua tekanan kondensor tersebut. 3) Evaluasi persentase penurunan daya bersih harian dan bandingkan antara siklus flash dan siklus biner ORC.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP ORC isopentana beroperasi dengan suhu penguapan T_evap = 110 °C. Pada malam hari (T_db = 18 °C, ITD = 15 °C), T_cond = 33 °C (P_cond = 120 kPa) hingga rasio tekanan turbin P_evap/P_cond = 900 / 120 = 7,5 dan kerja bersih siklus w_net = 54 kJ/kg. Latihan: hitung rasio tekanan jika T_db turun ke 14 °C di dataran tinggi Dieng pada malam hari.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas integrasi sistem penyimpanan energi dingin (cold thermal storage) di kondensor.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan fenomena penurunan daya siang hari yang menjadi motivasi sistem hibrida surya (Subbab 10.D) dan pendinginan hibrida (Subbab 14.E).</p>
-<h4>Kesalahan umum</h4>
-<p>Menghitung kapasitas rata-rata tahunan PLTP berpendingin udara hanya memakai suhu tahunan rata-rata tanpa simulasi profil suhu jam-jaman (hourly TMY), yang membuat estimasi produksi energi tahunan (MWh) meleset.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 8 (§8.5); C. G. Moon et al., Impact of Ambient Temperature on the Performance of Air-Cooled Geothermal Binary Power Plants, Geothermics (2014).</p>
-</details>
-<details>
-<summary><h3>C. Konsumsi Daya Parasitik Kipas dan Pompa Sirkulasi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa beban listrik internal yang dihabiskan oleh sistem pendingin untuk membuang panas siklus ke atmosfer.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung daya motor kipas menara pendingin/ACC serta daya pompa air sirkulasi dan mengoptimalkan aliran media pendingin.</p>
-<h4>Poin bahasan</h4>
-<p>Komponen beban parasitik pendinginan: motor kipas aksial menara pendingin atau ACC, pompa sirkulasi air pendingin (cooling water pump) di menara basah, dan pompa kondensat; hukum afinitas kipas (daya kipas sebanding dengan pangkat tiga kecepatan putar atau laju alir udara: Ẇ_fan ∝ Q̇_udara³).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Ẇ_fan = daya listrik kipas pendingin (kW); Ẇ_cwp = daya pompa air sirkulasi (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung laju alir massa udara pendingin dari neraca panas kondensor: ṁ_udara = Q̇_rej / [c_p,udara · ΔT_udara] (pada ACC) atau dari neraca entalpi udara lembap (pada menara basah). 2) Hitung daya kipas: Ẇ_fan = (V̇_udara · ΔP_fan) / (η_fan · η_motor). 3) Hitung daya pompa sirkulasi: Ẇ_cwp = (ṁ_cw · g · H_cw) / (η_pump · η_motor).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah unit ORC 10 MW_bruto membuang kalor Q̇_rej = 72.000 kW melalui ACC dengan kenaikan suhu udara ΔT_udara = 14 °C (c_p,udara = 1,005 kJ/kg·K; ρ_udara = 1,10 kg/m³). Latihan: memakai hukum kubik kipas (Ẇ ∝ V̇³).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemilihan profil sudut sudu kipas FRP atau sistem transmisi gearbox secara mekanikal.</p>
-<h4>Keterkaitan</h4>
-<p>Menyumbang komponen utama dalam perhitungan beban parasitik yang menentukan daya bersih PLTP pada Bab 4, 7, dan 15.</p>
-<h4>Kesalahan umum</h4>
-<p>Menaikkan laju alir udara ACC secara berlebihan untuk mengejar suhu kondensasi serendah mungkin tanpa menyadari daya kipas melonjak pangkat tiga dan malah menurunkan daya bersih total.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 & 8; Cooling Technology Institute (CTI), Cooling Tower Performance Standard STD-201 (2017).</p>
-</details>
-<details>
-<summary><h3>D. Kehilangan Air Penguapan pada Menara Pendingin PLTP</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa neraca massa air pada menara pendingin basah serta cara menara pendingin PLTP uap bersifat mandiri air.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung laju penguapan air, drift loss, dan blowdown menara pendingin basah serta menentukan kecukupan kondensat uap geotermal.</p>
-<h4>Poin bahasan</h4>
-<p>Keunikan PLTP dry steam dan flash: kondensat uap dari kondensor kontak langsung atau permukaan dipakai sebagai air penambah (make-up water) menara pendingin tanpa mengambil air sungai atau danau; laju penguapan tipikal ~70–80% dari aliran uap turbin karena kalor laten penguapan air pada suhu rendah (~2.420 kJ/kg) hampir sama dengan kalor kondensasi uap di kondensor.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>ṁ_evap = laju kehilangan air akibat penguapan (kg/s); ṁ_blowdown = laju pembuangan air untuk menjaga kadar mineral.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Estimasi laju penguapan: ṁ_evap ≈ Q̇_rej / h_fg,air(T_rata) atau pendekatan cepat ṁ_evap ≈ 0,00153 · ṁ_cw · ΔT_range (dengan ΔT dalam °C). 2) Hitung blowdown: ṁ_blowdown = ṁ_evap / (CoC − 1). 3) Hitung total kebutuhan make-up: ṁ_makeup = ṁ_evap + ṁ_blowdown + ṁ_drift. 4) Bandingkan ṁ_makeup dengan aliran kondensat uap turbin ṁ_uap.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP single-flash memproses ṁ_uap = 40 kg/s ke kondensor, melepaskan panas Q̇_rej = 84.000 kW ke menara pendingin basah. Laju air sirkulasi adalah ṁ_cw = 2.000 kg/s dengan ΔT_range = 10 °C. Latihan: hitung sisa kondensat yang dapat diinjeksikan kembali pada CoC = 10.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas rincian dosis biosida pengontrol Legionella dan bahan kimia anti-korosi air sirkulasi.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan neraca injeksi balik pada Subbab 4.E dengan strategi penghematan air di sistem hibrida di Subbab 14.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira PLTP uap membuang 100% kondensatnya ke sumur injeksi pada menara pendingin basah, padahal 70–85% kondensat menguap di menara pendingin.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5 (§5.3 & §5.7); SPX Cooling Technologies, Cooling Tower Fundamentals, Edisi ke-2 (2009).</p>
-</details>
-<details>
-<summary><h3>E. Sistem Pendingin Hibrida Basah-Kering untuk Daerah Minim Air</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa solusi kompromi antara menara basah yang boros air dan ACC yang turun kinerjanya saat cuaca terik.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan cara kerja sistem pendingin hibrida paralel atau seri serta menghitung penghematan air dan pemulihan daya puncak.</p>
-<h4>Poin bahasan</h4>
-<p>Tiga varian pendingin hibrida: (1) menara pendingin basah-kering (wet-dry tower) untuk penghematan air sekaligus penghindaran kabut uap (plume abatement); (2) sistem paralel ACC utama + wet cooling helper kecil yang dinyalakan hanya saat suhu ambien &gt;25–30 °C (jam puncak siang hari).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>fraksi_hibrida = porsi beban panas yang ditolak oleh seksi basah saat puncak suhu ambien (%); water_saving = (ṁ_evap,basah − ṁ_evap,hibrida) / ṁ_evap,basah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan suhu ambien ambang T_db,threshold di mana ACC saja tidak lagi mampu menjaga T_cond target. 2) Pada jam di bawah ambang (malam/pagi), operasikan 100% mode kering (konsumsi air = 0). 3) Pada jam di atas ambang (siang hari), aktifkan sel bantu basah untuk menanggung fraksi beban ΔQ̇_bantu hingga T_cond tetap terkunci pada batas desain.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah PLTP ORC 15 MW memiliki beban tolak panas Q̇_rej = 100 MW_th. Jika memakai 100% menara basah sepanjang tahun (8.000 jam), penguapan air adalah ~41 kg/s × 3.600 × 8.000 = 1.180.800 ton air/tahun. Latihan: bandingkan kelayakan sistem deluge/semprot langsung ke sirip ACC memakai air sumur mentah vs air kondensat.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas optimasi pengendalian katup pengatur otomatis perpindahan mode kering ke basah.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan penolakan panas Bab 14 dan menyediakan data kehancuran eksergi kondensor untuk analisis termoekonomi di Bab 15.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyemprotkan air sumur berkadar kesadahan dan klorida tinggi langsung ke sirip aluminium ACC untuk menurunkan suhu siang hari, yang dalam beberapa minggu menghancurkan sirip akibat kerak kalsium dan korosi.</p>
-<p><strong>Sumber:</strong> J. S. Maulbetsch & M. N. DiFilippo, Performance, Cost, and Environmental Effects of Saltwater/Hybrid Cooling Towers, EPRI / CEC (2006); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 8.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 15: Analisis Eksergi dan Optimasi Termoekonomi Sistem Konversi</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada metodologi analisis hukum kedua per komponen pembangkit, identifikasi lokasi inefisiensi terbesar, dan optimasi multi-objektif biaya-daya, tidak membahas akuntansi pajak atau struktur pembiayaan proyek.</p>
-<details>
-<summary><h3>A. Formulasi Keseimbangan Eksergi Tiap Komponen Siklus</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa persamaan neraca eksergi aliran tunak pada separator, katup pencekik, turbin, penukar kalor, pompa, dan kondensor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun persamaan laju kehancuran eksergi (exergy destruction) dan efisiensi eksergi untuk setiap komponen utama PLTP.</p>
-<h4>Poin bahasan</h4>
-<p>Persamaan umum neraca eksergi volume atur: Σ Ė_in − Σ Ė_out − İ = 0 (dengan İ = T₀ · σ̇ ≥ 0); perbedaan antara eksergi hancur (exergy destruction, İ) akibat ireversibilitas internal dan eksergi hilang (exergy loss, Ė_loss) yang dibuang ke lingkungan (seperti brine injeksi atau panas kondensor).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>İ_k = laju kehancuran eksergi komponen k (kW); Ė_F,k = eksergi bahan bakar (Fuel exergy) komponen k (kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk turbin: İ_t = Ė_in − Ė_out − Ẇ_t dan ε_t = Ẇ_t / (Ė_in − Ė_out). 2) Untuk katup/separator throttling: İ_sep = Ė_3 − Ė_4 − Ė_5 (kerja = 0).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada turbin single-flash dengan ṁ_uap = 39,8 kg/s (dari Subbab 4.B), kondisi masuk memiliki e₄ = 789,2 kJ/kg (Ė₄ = 31.410 kW) dan kondisi keluar memiliki e₆ = 205,4 kJ/kg (Ė₆ = 8.175 kW), sementara daya turbin aktual Ẇ_t = 19.480 kW. Latihan: hitung İ_sep jika fluida masuk separator pada Ė₃ = 48.500 kW dan keluar sebagai uap Ė₄ = 31.410 kW serta brine Ė₅ = 15.800 kW.</p>
-<h4>Batas Cakupan</h4>
-<p>Hanya memperhitungkan eksergi fisik (termal-mekanis) tanpa komponen eksergi kimiawi perubahan komposisi gas atau garam.</p>
-<h4>Keterkaitan</h4>
-<p>Mengembangkan konsep eksergi dasar dari Subbab 1.C menjadi alat diagnostik per komponen yang digunakan untuk memetakan bottleneck pada Subbab 15.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap panas yang dibuang oleh kondensor ke udara atau menara pendingin sebagai eksergi hancur internal saja tanpa memisahkannya dari eksergi loss eksternal, atau sebaliknya.</p>
-<p><strong>Sumber:</strong> A. Bejan, G. Tsatsaronis, & M. Moran, Thermal Design and Optimization, Wiley (1996), Bab 3; Ibrahim Dincer & Marc A. Rosen, Exergy, Edisi ke-3, Elsevier (2021), Bab 2 & 12.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada metodologi analisis hukum kedua per komponen pembangkit, identifikasi lokasi inefisiensi terbesar, dan optimasi multi-objektif biaya-daya, tidak membahas akuntansi pajak atau struktur pembiayaan proyek.</p>
+
+  <details>
+  <summary><h3>A. Formulasi Keseimbangan Eksergi Tiap Komponen Siklus</h3></summary>
+
+  <p><strong>Catatan:</strong> Neraca eksergi komponen PLTP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung kehancuran dan efisiensi eksergi komponen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Neraca tunak: ΣĖ_in−ΣĖ_out−İ=0; İ=T₀σ̇≥0; kehancuran internal berbeda dari eksergi hilang di buangan; petakan aliran dengan diagram Grassmann.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>İ: kehancuran; Ė_F: bahan bakar; Ė_P: produk; ε=Ė_P/Ė_F.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Turbin: İ=Ė_in−Ė_out−Ẇ; ε=Ẇ/(Ė_in−Ė_out). Katup: İ=Ė_3−Ė_4−Ė_5. Penukar kalor: İ=ΔĖ_hot−ΔĖ_cold. Pompa: İ=Ẇ−(Ė_out−Ė_in).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada turbin single-flash dengan ṁ_uap = 39,8 kg/s (dari Subbab 4.B), kondisi masuk memiliki e₄ = 789,2 kJ/kg (Ė₄ = 31.410 kW) dan kondisi keluar memiliki e₆ = 205,4 kJ/kg (Ė₆ = 8.175 kW), sementara daya turbin aktual Ẇ_t = 19.480 kW. Kehancuran eksergi di turbin adalah İ_t = 31.410 − 8.175 − 19.480 = 3.755 kW. Efisiensi eksergetik turbin adalah ε_t = 19.480 / (31.410 − 8.175) = 19.480 / 23.235 = 83,84%. Latihan: hitung İ_sep jika fluida masuk separator pada Ė₃ = 48.500 kW dan keluar sebagai uap Ė₄ = 31.410 kW serta brine Ė₅ = 15.800 kW.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya eksergi fisik; bukan kimiawi akibat perubahan komposisi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dari eksergi dasar 1.C menuju diagnosis bottleneck 15.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan samakan eksergi kondensor yang dibuang dengan kehancuran internal.</p>
+
+  <p><strong>Sumber:</strong> Bejan, Tsatsaronis & Moran, Thermal Design and Optimization (1996), Bab 3; Dincer & Rosen, Exergy (2021), Bab 2, 12.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Identifikasi Sumber Kehancuran Eksergi Terbesar di Tiap Siklus</h3></summary>
+
+  <p><strong>Catatan:</strong> Distribusi eksergi hilang dan hancur pada berbagai PLTP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan sumber kehancuran terbesar dan prioritas perbaikan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Single-flash: brine 25–35%, turbin 12–18%, kondensor 8–12%; double-flash mengurangi brine loss, sehingga turbin dan kondensor dominan; binary ORC didominasi penukar kalor dan brine keluar akibat ΔT; profil menentukan strategi siklus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>y_D,k=İ_k/Ė_geo,masuk: bagian kehancuran eksergi komponen (%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung İ_k dan Ė_loss; cek Ė_geo,masuk=Ẇ_net+Σİ_k+ΣĖ_loss+Ẇ_parasitik; hitung y_D,k=100İ_k/Ė_geo,masuk dan urutkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit eksergi pada PLTP single-flash dengan eksergi kepala sumur Ė_geo = 50.000 kW menghasilkan: Ẇ_net = 17.500 kW (η_u = 35,0%), Ẇ_parasitik = 1.500 kW (3,0%), İ_turbin = 4.200 kW (8,4%), İ_kondensor = 5.100 kW (10,2%), İ_pipa+sep = 2.700 kW (5,4%), dan Ė_loss,brine = 19.000 kW (38,0%). Karena brine buang menyumbang 38% eksergi terbuang, memasang flash kedua atau unit bottoming ORC menjadi langkah paling berdampak dibanding menaikkan efisiensi turbin sebesar 1%. Latihan: hitung ulang sisa Ė_loss,brine jika unit bottoming ORC mengekstrak 4.200 kW daya listrik tambahan dari brine tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup SPECO atau matriks biaya aliran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan efisiensi hukum kedua pada 15.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan abaikan brine 165 °C demi komponen yang hanya menyumbang 2%.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4–8; Yari, Renewable Energy 35 (2010).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Efisiensi Hukum Kedua (η_II) Antar Sistem Dry Steam, Flash, dan Binary</h3></summary>
+
+  <p><strong>Catatan:</strong> Benchmark efisiensi eksergi PLTP komersial.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Nilai kinerja PLTP dengan efisiensi hukum kedua.</p>
+  <h4>Poin bahasan</h4>
+  <p>Benchmark: dry steam 50–70% (puncak ~65%); double-flash 42–55%; single-flash 30–42%; binary ORC 25–45%; Kalina 35–48%; dry steam unggul karena tak membuang brine panas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>η_II=η_u=Ẇ_net/Ė_masuk: efisiensi eksergi pembangkit (%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>e_in=(h_in−h₀)−T₀(s_in−s₀); Ė_masuk=ṁ_total e_in; η_II=Ẇ_net/Ė_masuk.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua pembangkit beroperasi di wilayah sama (T₀ = 298,15 K): Pembangkit A (dry steam, ṁ = 80 kg/s uap 235 °C, e_in = 980 kJ/kg, Ė_in = 78.400 kW) menghasilkan Ẇ_net = 44.000 kW, memberi η_II = 44.000 / 78.400 = 56,1% (masuk rentang wajar dry steam). Pembangkit B (single-flash, ṁ = 250 kg/s air 245 °C, e_in = 247 kJ/kg, Ė_in = 61.750 kW) menghasilkan Ẇ_net = 21.000 kW, memberi η_II = 21.000 / 61.750 = 34,0% (wajar untuk single-flash, dan dapat ditingkatkan ke ~43% bila ditingkatkan ke double-flash). Latihan: evaluasi apakah sebuah PLTP binary bersuhu 140 °C (e_in = 76 kJ/kg, ṁ = 120 kg/s) yang menghasilkan Ẇ_net = 3,2 MW berada pada rentang optimal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bandingkan dengan T₀ setempat, misalnya 5 °C di Islandia dan 25 °C di Indonesia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kinerja termodinamika dan biaya pada 15.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan bandingkan η_II binary suhu rendah langsung dengan dry steam.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 4, 11–22; Tester et al., Sustainable Energy (2012), Bab 11.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Indikator Biaya Spesifik Energi (LCOE) Berbasis Termodinamika</h3></summary>
+
+  <p><strong>Catatan:</strong> Estimasi biaya listrik dari biaya komponen dan produksi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hubungkan desain, biaya sumur, dan LCOE.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sumur menyerap 35–50% biaya lapangan baru; pulau daya meliputi turbin, generator, kondensor, penukar kalor, dan menara pendingin; Z_k=Z_ref(X_k/X_ref)^α, α=0,6–0,8; efisiensi lebih tinggi dapat mengurangi kebutuhan sumur.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>CRF=i(1+i)^n/[(1+i)^n−1]; LCOE=(CRF·CAPEX+O&M)/E_tahunan; CF=0,85–0,95.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>E_tahunan=Ẇ_net(MW)×8.760×CF; hitung CRF, lalu LCOE termasuk sumur dan O&M; uji sensitivitas terhadap ΔẆ_%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Suatu PLTP ORC 10 MW_net memiliki biaya sumur dan pipa $18 juta, biaya pembangkit permukaan $22 juta (CAPEX = $40 juta), O&M tahunan $1,4 juta, i = 8% (0,08), n = 25 tahun, dan CF = 0,90. CRF = [0,08 × (1,08)^25] / [(1,08)^25 − 1] = 0,5479 / 5,8485 = 0,09368. Biaya modal teranualisasi = 0,09368 × $40 juta = $3,747 juta/tahun. Total biaya tahunan = $3,747 + $1,40 = $5,147 juta/tahun. Produksi listrik tahunan E_tahunan = 10 × 8.760 × 0,90 = 78.840 MWh. LCOE = $5.147.000 / 78.840 = $65,28/MWh (6,53 sen USD/kWh). Latihan: hitung LCOE baru jika optimasi siklus dengan penambahan biaya pembangkit $2 juta mampu menaikkan Ẇ_net menjadi 11,5 MW tanpa tambahan sumur.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pajak, insentif, dan feed-in tariff termasuk cakupan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Fungsi biaya ini mendukung optimasi multiobjektif 15.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan mengecilkan ΔT_pp tanpa menghitung kenaikan luas dan biaya penukar kalor.</p>
+
+  <p><strong>Sumber:</strong> Bejan, Tsatsaronis & Moran, Thermal Design and Optimization (1996), Bab 7–8; Quoilin et al., Energy 36 (2011), 113–122.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Optimasi Multi-Objektif antara Daya Bersih dan Luas Perpindahan Panas</h3></summary>
+
+  <p><strong>Catatan:</strong> Front Pareto menyeimbangkan daya dan ukuran penukar kalor.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pilih desain seimbang dari daya bersih dan UA/Ẇ_net.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada ORC dan siklus hibrida, ΔT_pp dan ITD lebih kecil menaikkan Ẇ_net, tetapi UA meningkat asimtotik; A_total/Ẇ_net menyatakan luas spesifik; titik lutut menandai kompromi ekonomis; NSGA-II dapat mencari solusi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>UA_total=Σ(Q̇_HX/ΔT_lm); A_spesifik=A_total/Ẇ_net; front Pareto berisi solusi tak terdominasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Maksimalkan Ẇ_net dan minimalkan A_total terhadap P_evap, T_cond, ΔT_pp; sapu ΔT_pp=2–15 °C; pilih titik lutut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada perancangan unit ORC berkapasitas ~5 MW, pengubahan ΔT_pp evaporator dari 12 °C ke 6 °C menaikkan daya bersih sebesar +420 kW (+8,4%) dengan tambahan luas penukar kalor +650 m² (biaya tambahan ~$260.000, setara $619/kW tambahan — sangat ekonomis). Namun menurunkan ΔT_pp lebih jauh dari 6 °C ke 2 °C hanya menambah daya +180 kW sementara luas penukar kalor melonjak +1.450 m² (biaya tambahan ~$580.000, setara $3.222/kW tambahan). Titik siku Pareto berada di kisaran ΔT_pp = 5–7 °C. Latihan: hitung luas spesifik A_spesifik pada titik ΔT_pp = 6 °C jika luas awal pada 12 °C adalah 1.200 m² untuk daya awal 5.000 kW.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada interpretasi hasil Pareto, bukan rincian kode NSGA-II.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dan menyiapkan evaluasi PLTP Indonesia pada Bab 16–17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan pilih daya maksimum pada ΔT_pp=1 °C bila penukar kalor tak layak.</p>
+
+  <p><strong>Sumber:</strong> Heberle & Brüggemann, Applied Thermal Engineering 30 (2010), 1326–1332; Bejan et al., Thermal Design and Optimization (1996), Bab 9.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Identifikasi Sumber Kehancuran Eksergi Terbesar di Tiap Siklus</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa profil distribusi kehilangan dan kehancuran eksergi pada PLTP dry steam, single-flash, double-flash, dan binary.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan komponen mana yang menyumbang kehancuran eksergi terbesar pada tiap jenis sistem konversi dan merumuskan prioritas perbaikannya.</p>
-<h4>Poin bahasan</h4>
-<p>Pada single-flash: komponen terbesar adalah exergy loss brine injeksi (25–35% eksergi masuk), disusul turbin (12–18%), kondensor (8–12%), dan pipa-separator; pada double-flash: brine loss turun drastis, hingga turbin dan kondensor mendominasi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>y_D,k = İ_k / Ė_geo,masuk = rasio kehancuran eksergi komponen k atas eksergi total sumber daya (%).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung İ_k untuk semua komponen k dan Ė_loss untuk semua aliran buangan. 2) Verifikasi penutupan neraca: Ė_geo,masuk = Ẇ_net + Σ İ_k + Σ Ė_loss + Ẇ_parasitik. 3) Hitung kontribusi persentase y_D,k = (İ_k / Ė_geo,masuk) × 100% dan urutkan dari terbesar ke terkecil.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Audit eksergi pada PLTP single-flash dengan eksergi kepala sumur Ė_geo = 50.000 kW menghasilkan: Ẇ_net = 17.500 kW (η_u = 35,0%), Ẇ_parasitik = 1.500 kW (3,0%), İ_turbin = 4.200 kW (8,4%), İ_kondensor = 5.100 kW (10,2%), İ_pipa+sep = 2.700 kW (5,4%), dan Ė_loss,brine = 19.000 kW (38,0%). Latihan: hitung ulang sisa Ė_loss.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas teknik pembagian biaya eksergi lanjutan (SPECO / exergoeconomic cost balance) hingga tingkat matriks biaya aliran.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan perbandingan efisiensi hukum kedua antar sistem konversi pada Subbab 15.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Berfokus memodifikasi kondensor atau pompa berbiaya mahal yang hanya menyumbang 2% kehancuran eksergi sambil mengabaikan pembuangan brine bersuhu 165 °C.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4–8; M. Yari, Exergetic Analysis of Various Types of Geothermal Power Plants, Renewable Energy Vol. 35 (2010).</p>
-</details>
-<details>
-<summary><h3>C. Efisiensi Hukum Kedua (η_II) Antar Sistem Dry Steam, Flash, dan Binary</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa rentang capaian nyata efisiensi pemanfaatan eksergi pada pembangkit geotermal komersial di dunia.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi tolok ukur efisiensi hukum kedua (η_u atau η_II) untuk menilai apakah desain suatu PLTP sudah optimal atau masih di bawah standar industri.</p>
-<h4>Poin bahasan</h4>
-<p>Rentang benchmark global (berdasarkan kompilasi DiPippo): Dry steam (50–70% dengan nilai puncak ~65% di Larderello/Darajat), Double-flash (42–55%), Single-flash (30–42%), Binary ORC (25–45% tergantung suhu dan tipe pendingin), dan Kalina (35–48% pada suhu air dingin); mengapa dry steam paling efisien (tidak ada brine sisa bersuhu tinggi yang dibuang).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>η_II = η_u = Ẇ_net / Ė_masuk = efisiensi pemanfaatan eksergi total pembangkit (%).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung eksergi spesifik masuk dari fluida reservoir/kepala sumur e_in = (h_in − h₀) − T₀(s_in − s₀). 2) Kalikan dengan ṁ_total untuk mendapat Ė_masuk.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dua pembangkit beroperasi di wilayah sama (T₀ = 298,15 K): Pembangkit A (dry steam, ṁ = 80 kg/s uap 235 °C, e_in = 980 kJ/kg, Ė_in = 78.400 kW) menghasilkan Ẇ_net = 44.000 kW, memberi η_II = 44.000 / 78.400 = 56,1% (masuk rentang wajar dry steam). Latihan: evaluasi apakah sebuah PLTP binary bersuhu 140 °C (e_in = 76 kJ/kg.</p>
-<h4>Batas Cakupan</h4>
-<p>Perbandingan lintas negara wajib menyertakan perbedaan suhu lingkungan mati T₀ (misalnya 5 °C di Islandia vs 25 °C di Indonesia).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan kinerja termodinamika murni dengan faktor biaya investasi pada Subbab 15.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menilai bahwa PLTP binary bersuhu 140 °C dengan η_II = 35% berkinerja buruk hanya karena kalah dari PLTP dry steam (η_II = 60%), padahal 35% sudah sangat baik untuk kelas suhu rendah.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 4 & 11–22; J. W. Tester et al., Sustainable Energy: Choosing Among Options, Edisi ke-2, MIT Press (2012), Bab 11.</p>
-</details>
-<details>
-<summary><h3>D. Indikator Biaya Spesifik Energi (LCOE) Berbasis Termodinamika</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penggabungan fungsi biaya komponen pembangkit dengan laju produksi listrik untuk memperkirakan biaya pokok pembangkitan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun model termoekonomi sederhana yang menghubungkan luas penukar kalor, kapasitas turbin, dan biaya sumur atas LCOE pembangkit.</p>
-<h4>Poin bahasan</h4>
-<p>Komponen biaya modal PLTP: pengeboran sumur (35–50% biaya total pada lapangan baru), sistem pengumpulan uap, pulau daya (power island: turbin, generator, kondensor, penukar kalor, menara pendingin); fungsi skala biaya peralatan Z_k = Z_ref · (X_k / X_ref)^α (eksponen 0,6–0,8).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>CAPEX_total = total biaya investasi ($); CRF = Capital Recovery Factor = [i(1+i)^n] / [(1+i)^n − 1].</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung CRF untuk tingkat diskonto i dan umur ekonomis n tahun. 2) Hitung energi listrik bersih tahunan: E_tahunan = Ẇ_net (MW) × 8.760 × CF.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Suatu PLTP ORC 10 MW_net memiliki biaya sumur dan pipa $18 juta, biaya pembangkit permukaan $22 juta (CAPEX = $40 juta), O&M tahunan $1,4 juta, i = 8% (0,08), n = 25 tahun, dan CF = 0,90. CRF = [0,08 × (1,08)^25] / [(1,08)^25 − 1] = 0,5479 / 5,8485 = 0,09368. Latihan: hitung LCOE baru jika optimasi siklus dengan penambahan biaya pembangkit $2 juta mampu menaikkan Ẇ_net menjadi 11.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pajak penghasilan korporasi, insentif fiskal panas bumi, maupun mekanisme tarif bertingkat (feed-in tariff) regulasi (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menyediakan fungsi tujuan ekonomi yang digunakan dalam optimasi multi-objektif pada Subbab 15.E.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengoptimalkan komponen termodinamika hingga mencapai efisiensi maksimum teoretis (misalnya ΔT_pp = 1 °C) tanpa memperhitungkan lonjakan eksponen luas dan biaya penukar kalor.</p>
-<p><strong>Sumber:</strong> A. Bejan, G. Tsatsaronis, & M. Moran, Thermal Design and Optimization, Wiley (1996), Bab 7 & 8; Sylvain Quoilin et al., Energy Vol. 36 (2011), 113–122.</p>
-</details>
-<details>
-<summary><h3>E. Optimasi Multi-Objektif antara Daya Bersih dan Luas Perpindahan Panas</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa pencarian front Pareto yang menyeimbangkan keluaran daya listrik bersih maksimum dengan ukuran fisik penukar kalor minimum.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan kurva Pareto antara daya bersih (atau η_II) dan rasio UA/Ẇ_net untuk memilih titik desain teknik yang seimbang.</p>
-<h4>Poin bahasan</h4>
-<p>Konflik dua tujuan di siklus ORC dan hibrida: mengecilkan ΔT_pp dan ITD menaikkan Ẇ_net tetapi melambungkan nilai UA_total (m²·K atau W/K) secara asimtotik; metrik ukuran fisik spesifik: rasio luas penukar kalor per kilowatt bersih (A_total / Ẇ_net dalam m²/kW).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>UA_total = Σ (Q̇_HX / ΔT_lm) = konduktansi termal total semua penukar kalor (kW/K); A_spesifik = A_total / Ẇ_net (m²/kW).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Definisikan dua fungsi objektif: maksimalkan f₁ = Ẇ_net(P_evap, T_cond, ΔT_pp) dan minimalkan f₂ = A_total(P_evap, T_cond, ΔT_pp). 2) Sapu nilai ΔT_pp dari 2 °C hingga 15 °C dan catat pasangan (Ẇ_net, A_total). 3) Pilih titik di sekitar siku kurva di mana laju pertambahan biaya penukar kalor mulai melampaui pendapatan listrik tambahan.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada perancangan unit ORC berkapasitas ~5 MW, pengubahan ΔT_pp evaporator dari 12 °C ke 6 °C menaikkan daya bersih +420 kW (+8,4%) dengan tambahan luas penukar kalor +650 m² (biaya tambahan ~$260.000, setara $619/kW tambahan — sangat ekonomis). Latihan: hitung luas spesifik A_spesifik pada titik ΔT_pp = 6 °C jika luas awal pada 12 °C adalah 1.200 m² untuk daya awal 5.000 kW.</p>
-<h4>Batas Cakupan</h4>
-<p>Pembahasan fokus pada interpretasi rekayasa termoekonomi hasil Pareto, bukan pengkodean algoritma NSGA-II secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup kerangka analitis Bab 15 dan menjadi bekal untuk mengevaluasi desain nyata PLTP Indonesia pada Bab 16 dan Bab 17.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih titik ujung front Pareto dengan daya maksimum absolut pada ΔT_pp = 1 °C yang membuat ukuran evaporator dan kondensor tidak layak secara komersial.</p>
-<p><strong>Sumber:</strong> F. Heberle & D. Brüggemann, Appl. Therm. Eng. Vol. 30 (2010), 1326–1332; A. Bejan, G. Tsatsaronis, & M. Moran, Thermal Design and Optimization, Wiley (1996), Bab 9.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 16: Studi Kasus Sistem Dry Steam dan Single-Flash di Indonesia</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada karakteristik termodinamika sistem konversi (dry steam & single-flash), parameter operasi fluida, dan tantangan teknis lapangan pada PLTP eksisting di Indonesia, bukan aspek sejarah korporasi atau perizinan (Buku 10 & 11).</p>
-<details>
-<summary><h3>A. Analisis Sistem Dry Steam pada PLTP Kamojang (235 MW) dan Darajat (270 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua lapangan dominasi uap kelas dunia di Jawa Barat yang menjadi tulang punggung pengembangan panas bumi Indonesia.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan konfigurasi unit, tekanan masuk turbin, dan konsumsi uap spesifik pada PLTP Kamojang dan PLTP Darajat.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Kamojang (PGE, total 235 MW: Unit 1 30 MW beroperasi 1983, Unit 2–3 tiap 55 MW, Unit 4 60 MW, dan Unit 5 35 MW dengan sebagian unit berkinerja dry steam / flash terintegrasi); PLTP Darajat (Star Energy Geothermal, total 270 MW: Unit 1 55 MW, Unit 2 95 MW, Unit 3 120 MW).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Unit monoblok = 1 unit turbin-generator mandiri; SSC Kamojang/Darajat ≈ 6,8–7,5 kg uap/kWh.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kebutuhan aliran uap total untuk kapasitas tertentu memakai SSC lapangan: ṁ_uap (kg/s) = (Ẇ_MW × 1.000 × SSC) / 3.600. 2) Evaluasi rasio efisiensi pemanfaatan η_u atas eksergi uap jenuh ~235 °C (e ≈ 980 kJ/kg).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Unit 3 PLTP Darajat berkapasitas 120 MW beroperasi dengan uap kering pada tekanan masuk turbin ~8–10 bar abs dan konsumsi uap spesifik SSC ≈ 6,9 kg/kWh. Laju alir massa uap yang diperlukan ke turbin adalah ṁ_uap = (120.000 × 6,9) / 3.600 = 230 kg/s. Latihan: hitung total kebutuhan laju alir uap untuk keseluruhan kapasitas 270 MW di Darajat dengan asumsi SSC rata-rata 7.</p>
-<h4>Batas Cakupan</h4>
-<p>Data kapasitas unit mengikuti catatan resmi Kementerian ESDM dan operator; variasi musiman beban atau pemeliharaan terjadwal tidak dirinci.</p>
-<h4>Keterkaitan</h4>
-<p>Menerapkan seluruh teori siklus dry steam Bab 3 pada lapangan nyata Indonesia dan menjadi pembanding atas lapangan single-flash di Subbab 16.B–16.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggeneralisasi bahwa seluruh lapangan panas bumi di Indonesia bertipe dry steam seperti Kamojang dan Darajat, padahal mayoritas lapangan Indonesia bertipe dominasi air (liquid-dominated).</p>
-<p><strong>Sumber:</strong> Ditjen EBTKE ESDM, Potensi dan Pemanfaatan Panas Bumi Indonesia (2018/2024); R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 22.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada karakteristik termodinamika sistem konversi (dry steam & single-flash), parameter operasi fluida, dan tantangan teknis lapangan pada PLTP eksisting di Indonesia, bukan aspek sejarah korporasi atau perizinan (Buku 10 & 11).</p>
+
+  <details>
+  <summary><h3>A. Analisis Sistem Dry Steam pada PLTP Kamojang (235 MW) dan Darajat (270 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji lapangan dry steam Kamojang dan Darajat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan kapasitas, tekanan turbin, dan konsumsi uap kedua PLTP.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kamojang 235 MW: 30, 55, 55, 60, 35 MW; Darajat 270 MW: 55, 95, 120 MW; uap 235–245 °C, kepala sumur 10–15 bar abs, NCG &lt;1–1,5% berat; keandalan &gt;90%, tanpa kerak brine silika.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SSC 6,8–7,5 kg/kWh; tekanan turbin 6–10 bar abs.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_uap (kg/s) = Ẇ (MW) × 1.000 × SSC / 3.600; uap jenuh 235 °C memiliki eksergi e ≈ 980 kJ/kg.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Unit 3 PLTP Darajat berkapasitas 120 MW beroperasi dengan uap kering pada tekanan masuk turbin ~8–10 bar abs dan konsumsi uap spesifik SSC ≈ 6,9 kg/kWh. Laju alir massa uap yang dibutuhkan ke turbin adalah ṁ_uap = (120.000 × 6,9) / 3.600 = 230 kg/s. Dengan eksergi spesifik uap masuk sekitar 980 kJ/kg, eksergi masuk mencapai Ė_in = 230 × 980 = 225.400 kW, menghasilkan efisiensi pemanfaatan η_u = 120.000 / 225.400 = 53,2%. Latihan: hitung total kebutuhan laju alir uap untuk keseluruhan kapasitas 270 MW di Darajat dengan asumsi SSC rata-rata 7,0 kg/kWh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kapasitas merujuk KESDM/operator; variasi musiman tak dirinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan siklus Bab 3 dan dibandingkan dengan Subbab 16.B–16.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan anggap mayoritas lapangan Indonesia bertipe dry steam.</p>
+
+  <p><strong>Sumber:</strong> Ditjen EBTKE KESDM, Potensi dan Pemanfaatan Panas Bumi Indonesia (2024); DiPippo, Geothermal Power Plants (2016), Bab 22.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Sistem Single-Flash Suhu Tinggi: PLTP Salak (377 MW) dan Wayang Windu (227 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji lapangan single-flash Salak dan Wayang Windu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Uraikan pengumpulan fluida, tekanan separator, dan reinjeksi brine.</p>
+  <h4>Poin bahasan</h4>
+  <p>Salak 377 MW: 3 × 60 dan 3 × 65,5 MW; reservoir 240–300 °C, separator terpusat atau per klaster; Wayang Windu 227 MW: 117 dan 110 MW, zona transisi dua fasa/tudung uap; brine diinjeksi di tepi reservoir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Entalpi Wayang Windu 1.800–2.400 kJ/kg; unit 110–117 MW memakai turbin single-cylinder/double-flow.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kualitas uap Salak x_sep ≈ 20–28%, Wayang Windu 45–80%; ṁ_brine = ṁ_uap · (1 − x_sep) / x_sep.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada sebuah blok 65,5 MW single-flash di lapangan berkarakteristik Salak dengan tekanan separator 0,65 MPa (h_g = 2.759,6 kJ/kg; h_f = 684,1 kJ/kg) dan SSC turbin ~7,4 kg/kWh, laju alir uap dibutuhkan adalah ṁ_uap = (65.500 × 7,4) / 3.600 = 134,6 kg/s. Jika kualitas uap rata-rata di separator adalah x_sep = 0,26, maka laju massa total fluida dua fasa dari sumur mencapai 134,6 / 0,26 = 517,7 kg/s, dengan aliran brine sisa ke sumur injeksi sebesar 517,7 − 134,6 = 383,1 kg/s. Latihan: hitung ulang ṁ_brine jika lapangan memiliki zona entalpi lebih tinggi dengan x_sep = 0,55 (seperti beberapa sumur Wayang Windu).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perubahan entalpi sumur akibat rekahan lokal tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan single-flash Bab 4 dan melengkapi Subbab 16.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Wayang Windu bukan dry steam murni karena brine dipisahkan.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 22; Sanyal et al., Reservoir Management of the Awibengkok and Wayang Windu Fields (2015).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Operasi Single-Flash di Sumatera dan Sulawesi: PLTP Ulubelu (220 MW) dan Lahendong (120,5 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji Ulubelu dan Lahendong di luar Jawa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Analisis klaster unit dan pemisahan sistem sesuai kimia fluida.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ulubelu 220 MW: 4 × 55 MW, single-flash, 260–280 °C; Lahendong 120,5 MW: 6 × 20 MW single-flash dan ORC 0,5 MW; klaster Lahendong berbeda pH, sehingga perlu pemisahan pengumpulan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Modul 20/55 MW menstandarkan desain, konstruksi, dan suku cadang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan ṁ_uap separator klaster pada tekanan header seragam; evaluasi daya ORC dari brine sisa Ulubelu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada PLTP Ulubelu (4 × 55 MW = 220 MW), misalkan tiap unit 55 MW membutuhkan uap ~115 kg/s pada tekanan masuk turbin ~0,6 MPa dengan fraksi uap rata-rata separator x_sep = 0,24. Maka total laju alir dua fasa per unit adalah 115 / 0,24 = 479,2 kg/s, menghasilkan brine sisa sekitar 364,2 kg/s pada suhu ~160 °C per unit (atau ~1.457 kg/s untuk seluruh 4 unit). Jika brine 1.457 kg/s tersebut didinginkan 35 °C di unit bottoming binary dengan efisiensi 11,5% (c_p = 4,32 kJ/kg·K), potensi daya tambahan tanpa pemboran baru mencapai 1.457 × 4,32 × 35 × 0,115 ≈ 25,3 MW. Latihan: hitung kebutuhan laju uap total untuk 6 unit × 20 MW di Lahendong jika SSC rata-rata adalah 8,0 kg/kWh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ekspansi dan transmisi listrik termasuk cakupan Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan single-flash lintas wilayah dan pengantar bottoming binary Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan campur brine asam dan netral tanpa uji kompatibilitas kimia.</p>
+
+  <p><strong>Sumber:</strong> PGE, Laporan Keberlanjutan Ulubelu & Lahendong (2024); Ditjen EBTKE KESDM, Sebaran PLTP Indonesia (2024).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dampak NCG Tinggi dan Pengendalian Silika pada PLTP Dieng (60 MW) dan Patuha (55 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji NCG dan silika di Dieng serta Patuha.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Evaluasi ekstraksi gas dan pengelolaan silika pada kedua PLTP.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dieng: Unit 1 60 MW single-flash dan Small Scale 10 MW; suhu &gt;300 °C meningkatkan risiko kerak silika-sulfida; Patuha: Unit 1 55 MW, NCG 2–3% berat atau lebih; perlu ekstraktor SJE-LRVP dan suhu separator di atas ambang saturasi silika amorf.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SJE-LRVP memakai Steam Jet Ejector lalu Liquid-Ring Vacuum Pump.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_NCG = f_NCG · ṁ_uap; bandingkan daya ekuivalen uap SJE dengan listrik LRVP; periksa SSI brine sesuai Subbab 6.A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah unit 55 MW menyerap ṁ_uap = 115 kg/s dengan kadar NCG rata-rata 2,5% berat, sehingga sistem vakum harus mengeluarkan ṁ_NCG = 0,025 × 115 = 2,875 kg/s gas dari tekanan kondensor 10 kPa. Jika seluruh tugas dilakukan oleh SJE yang menyedot 2,8 kg uap penggerak per kg NCG, maka konsumsi uapnya adalah 8,05 kg/s (~7% dari seluruh uap pembangkit, setara kehilangan ~3,85 MW listrik). Penggunaan sistem hibrida SJE + LRVP memangkas konsumsi uap ejektor hingga separuhnya dengan kompensasi daya motor LRVP ~0,55 MW, menghasilkan penghematan daya bersih ~1,37 MW. Latihan: hitung SSI di Dieng jika suhu reservoir 310 °C memberi C_SiO2,res = 710 ppm dan separator beroperasi pada 180 °C (x = 0,30; 453,15 K).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembiayaan dan lahan ekspansi tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan prinsip NCG Subbab 3.D dan silika Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tekanan separator terlalu rendah di Dieng dapat memicu kerak silika masif.</p>
+
+  <p><strong>Sumber:</strong> Geo Dipa Energi, Laporan Tahunan Dieng & Patuha (2023); Putro et al., Silica Scaling Mitigation Strategy in Dieng (2023).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pelajaran Rekayasa dari Penurunan Tekanan Reservoir pada Lapangan Matang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji adaptasi PLTP saat tekanan lapangan menurun.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Rumuskan modifikasi permukaan untuk lapangan matang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Setelah 15–30 tahun, Kamojang atau Salak dapat mengalami pressure drawdown; tekanan turbin di bawah desain menurunkan efisiensi nosel; opsi: sliding pressure dan modifikasi nosel, unit wellhead tekanan rendah atau ORC, serta optimasi reinjeksi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Decline rate lazim 2–4%/tahun tanpa sumur susulan; sliding pressure mengikuti penurunan tekanan sumur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan ṁ/ṁ_desain; hukum Stodola: P_in,baru ≈ P_in,desain · (ṁ_baru/ṁ_desain) · √(T_in,baru/T_in,desain); evaluasi daya dan luas nosel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Turbin 55 MW awalnya dirancang untuk P_in,desain = 0,80 MPa (8 bar) dengan ṁ_desain = 105 kg/s. Setelah 20 tahun, laju alir uap yang tersisa dari sumur-sumur eksisting turun menjadi 84 kg/s (80% dari desain). Dengan area nosel turbin tetap (suhu hampir konstan), berdasarkan hukum Stodola tekanan masuk turbin akan merosot secara alami ke P_in,baru ≈ 0,80 × 0,80 = 0,64 MPa (6,4 bar), menurunkan entalpi jatuh turbin sekitar 4% dan menurunkan daya keluaran menjadi ~42,2 MW. Jika sebagian sumur bertekanan lemah (hanya mampu mengalir pada 0,35 MPa) dipisahkan ke header LP atau unit ORC tersendiri, sumur bertekanan tinggi dapat dipertahankan pada header 0,75 MPa. Latihan: hitung tekanan masuk baru bila aliran turun menjadi 70% dari kondisi desain.</p>
+  <h4>Batas Cakupan</h4>
+  <p>TOUGH2 dan jadwal sumur make-up termasuk Buku 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 sebelum sistem Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan mencekik uap berlebihan dengan governor; gunakan sliding pressure.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 7 dan 11; Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 11.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Sistem Single-Flash Suhu Tinggi: PLTP Salak (377 MW) dan Wayang Windu (227 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua lapangan single-flash terbesar di Jawa Barat yang memproduksi fluida dua fasa berentalpi tinggi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menguraikan desain sistem pengumpulan dua fasa, tekanan separator, dan pengelolaan brine pada PLTP Gunung Salak dan Wayang Windu.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Awibengkok-Salak (Star Energy Geothermal Salak, total 377 MW: 3 × 60 MW dan 3 × 65,5 MW) dengan sistem dominasi cair suhu tinggi (~240–300 °C) dan separator terpusat maupun per klaster; PLTP Wayang Windu (Star Energy Geothermal Wayang Windu, total 227 MW: Unit 1 117 MW dan Unit 2 110 MW — salah satu unit turbin single-flash tunggal terbesar di dunia) pada zona transisi dua fasa/tudung uap berentalpi tinggi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Unit 110–117 MW single-cylinder / double-flow = turbin uap single-flash berkapasitas besar; entalpi fluida produksi Wayang Windu ~1.800–2.400 kJ/kg akibat kontribusi zona dominasi uap atas.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi perbedaan kualitas uap x_sep pada reservoir air murni Salak (~20–28%) dibanding sumur berentalpi tinggi Wayang Windu (45–80%). 2) Hitung laju brine yang harus diinjeksikan kembali: ṁ_brine = ṁ_uap · (1 − x_sep) / x_sep.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada sebuah blok 65,5 MW single-flash di lapangan berkarakteristik Salak dengan tekanan separator 0,65 MPa (h_g = 2.759,6 kJ/kg; h_f = 684,1 kJ/kg) dan SSC turbin ~7,4 kg/kWh, laju alir uap dibutuhkan adalah ṁ_uap = (65.500 × 7,4) / 3.600 = 134,6 kg/s. Latihan: hitung ulang ṁ_brine jika lapangan memiliki zona entalpi lebih tinggi dengan x_sep = 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas perubahan bertahap entalpi sumur individu akibat interaksi rekahan geologi lokal.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan implementasi skala masif siklus single-flash Bab 4 dan melengkapi spektrum PLTP Sumatera serta Sulawesi di Subbab 16.C.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap PLTP Wayang Windu sebagai dry steam murni hanya karena entalpi beberapa sumurnya tinggi, padahal sistem pemrosesannya memakai separator single-flash untuk menangani fraksi brine.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 22; S. K. Sanyal et al., Reservoir Management of the Awibengkok (Salak) and Wayang Windu Geothermal Fields, Proc. WGC (2015).</p>
-</details>
-<details>
-<summary><h3>C. Operasi Single-Flash di Sumatera dan Sulawesi: PLTP Ulubelu (220 MW) dan Lahendong (120,5 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa sistem konversi single-flash di luar Pulau Jawa, termasuk integrasi unit biner skala kecil di Lahendong.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menganalisis struktur klaster unit 55 MW di Ulubelu dan unit 20 MW di Lahendong serta strategi stabilisasi tekanan pemisahannya.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Ulubelu di Lampung (PGE, total 220 MW: 4 × 55 MW Unit 1–4) memakai siklus single-flash pada fluida dominasi cair bersuhu ~260–280 °C; PLTP Lahendong di Sulawesi Utara (PGE, total 120,5 MW: 6 × 20 MW single-flash pada Unit 1–6 plus unit biner ORC 0,5 MW).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Standardisasi modul 20 MW / 55 MW = pendekatan desain berulang (standardized plant) untuk mempercepat konstruksi dan mempermudah ketersediaan suku cadang.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi beban total sumur pada lapangan berklaster: jumlahkan ṁ_uap dari beberapa separator klaster pada tekanan header yang seragam menuju turbin 20 MW atau 55 MW. 2) Hitung potensi daya tambahan bila brine sisa dari 4 unit Ulubelu (total 220 MW) dilewatkan ke unit bottoming ORC.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada PLTP Ulubelu (4 × 55 MW = 220 MW), misalkan tiap unit 55 MW membutuhkan uap ~115 kg/s pada tekanan masuk turbin ~0,6 MPa dengan fraksi uap rata-rata separator x_sep = 0,24. Latihan: hitung kebutuhan laju uap total untuk 6 unit × 20 MW di Lahendong jika SSC rata-rata adalah 8.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas proyeksi ekspansi unit baru maupun jaringan transmisi listrik Sumatera/Sulawesi Utara (cakupan Buku 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menunjukkan keseragaman prinsip single-flash di luar Jawa dan membuka peluang bottoming binary yang dibahas lebih lanjut di Bab 17.</p>
-<h4>Kesalahan umum</h4>
-<p>Mencampurkan langsung brine dari sumur berkadar pH asam dengan sumur netral bikarbonat dalam satu pipa tanpa uji kompatibilitas kimia yang dapat memicu korosi atau pengendapan mendadak.</p>
-<p><strong>Sumber:</strong> PT Pertamina Geothermal Energy Tbk, Laporan Keberlanjutan & Profil Wilayah Kerja Panas Bumi (Ulubelu & Lahendong, 2024/2025); Ditjen EBTKE ESDM, Sebaran PLTP Indonesia.</p>
-</details>
-<details>
-<summary><h3>D. Dampak NCG Tinggi dan Pengendalian Silika pada PLTP Dieng (60 MW) dan Patuha (55 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa dua lapangan bersuhu sangat tinggi di Jawa Tengah dan Jawa Barat yang menghadapi tantangan NCG dan polimerisasi silika.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi dampak kandungan NCG tinggi atas sistem ekstraksi gas serta strategi pengelolaan silika di PLTP Dieng dan Patuha.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Dieng (PT Geo Dipa Energi, Unit 1 60 MW single-flash + Small Scale 10 MW): suhu reservoir sangat tinggi (&gt;300 °C) menyebabkan konsentrasi silika terlarut tinggi dan risiko kerak di pipa brine serta penurunan kapasitas sumur akibat silika-sulfida; PLTP Patuha (PT Geo Dipa Energi, Unit 1 55 MW single-flash): karakteristik fluida dengan kandungan NCG cukup signifikan (~2–3% berat atau lebih pada beberapa sumur) yang menuntut kapasitas sistem ekstraktor gas hibrida (SJE + LRVP) lebih besar.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Hibrida SJE-LRVP = kombinasi Steam Jet Ejector tahap pertama dan Liquid-Ring Vacuum Pump tahap kedua untuk menghemat konsumsi uap penggerak pada NCG menengah-tinggi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung beban massa NCG masuk kondensor: ṁ_NCG = f_NCG · ṁ_uap. 2) Hitung kehilangan daya ekuivalen akibat pemakaian uap penggerak SJE dibanding pemakaian daya listrik LRVP. 3) Periksa SSI pada suhu brine keluaran separator sesuai metode Subbab 6.A.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah unit 55 MW menyerap ṁ_uap = 115 kg/s dengan kadar NCG rata-rata 2,5% berat, hingga sistem vakum harus mengeluarkan ṁ_NCG = 0,025 × 115 = 2,875 kg/s gas dari tekanan kondensor 10 kPa. Latihan: hitung SSI di Dieng jika suhu reservoir 310 °C memberi C_SiO2.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas proyek ekspansi Dieng Unit 2 dan Patuha Unit 2 dari sisi pembiayaan maupun pembebasan lahan.</p>
-<h4>Keterkaitan</h4>
-<p>Mengaplikasikan langsung prinsip NCG (Subbab 3.D) dan kendala kimia silika (Bab 6) pada dua studi kasus PLTP aktif di Indonesia.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih tekanan separator terlalu rendah di lapangan bersuhu &gt;300 °C seperti Dieng untuk mengejar fraksi uap maksimum, yang justru memicu pengendapan silika masif di jalur brine dan sumur injeksi.</p>
-<p><strong>Sumber:</strong> PT Geo Dipa Energi (Persero), Laporan Tahunan dan Kinerja Operasional PLTP Dieng & Patuha (2023/2024); S. P. Putro et al., Silica Scaling Mitigation Strategy in Dieng Geothermal Field, Proceedings Indonesia International Geothermal Convention & Exhibition (IIGCE).</p>
-</details>
-<details>
-<summary><h3>E. Pelajaran Rekayasa dari Penurunan Tekanan Reservoir pada Lapangan Matang</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa adaptasi termodinamika sistem konversi permukaan setelah puluhan tahun beroperasi ketika tekanan kepala sumur menurun.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu merumuskan opsi modifikasi sistem konversi permukaan (derating tekanan, penambahan sumur, atau konversi turbin tekanan rendah) pada lapangan matang.</p>
-<h4>Poin bahasan</h4>
-<p>Fenomena penurunan tekanan reservoir (pressure drawdown) setelah 15–30 tahun operasi pada lapangan matang seperti Kamojang atau Salak; penyusutan tekanan masuk turbin di bawah nilai desain awal hingga efisiensi nosel menurun.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Decline rate = laju penurunan kapasitas produksi uap tahunan (% per tahun, lazimnya 2–4%/tahun tanpa sumur susulan); sliding-pressure operation = penurunan tekanan masuk turbin mengikuti penurunan tekanan sumur.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi rasio laju massa uap saat ini atas laju uap desain (ṁ / ṁ_desain). 2) Gunakan hukum Stodola (ellipse law) untuk memperkirakan tekanan masuk turbin baru saat aliran berkurang: P_in,baru ≈ P_in,desain · (ṁ_baru / ṁ_desain) · √(T_in,baru / T_in,desain) pada area nosel tetap. 3) Hitung penurunan daya dan evaluasi kapan modifikasi area nosel menguntungkan.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Turbin 55 MW awalnya dirancang untuk P_in,desain = 0,80 MPa (8 bar) dengan ṁ_desain = 105 kg/s. Setelah 20 tahun, laju alir uap yang tersisa dari sumur-sumur eksisting turun menjadi 84 kg/s (80% dari desain). Latihan: hitung tekanan masuk baru bila aliran turun menjadi 70% dari kondisi desain.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan numerik reservoir TOUGH2 maupun penjadwalan pengeboran sumur make-up (cakupan Buku 09).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup studi kasus dry steam dan single-flash Bab 16 sebelum beralih ke sistem double-flash, binary, dan hibrida di Indonesia pada Bab 17.</p>
-<h4>Kesalahan umum</h4>
-<p>Membiarkan katup kontrol turbin (governor valve) mencekik uap secara berlebihan pada lapangan yang mulai melemah tekanannya alih-alih menerapkan operasi sliding pressure, hingga membuang eksergi secara percuma.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 7 & 11; M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 11.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 17: Studi Kasus Sistem Double-Flash, Binary, dan Hibrida di Indonesia</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada analisis rekayasa sistem konversi non-single-flash (double-flash, GCCU, binary ORC) pada proyek PLTP modern di Indonesia serta peluang pemanfaatan langsungnya.</p>
-<details>
-<summary><h3>A. Analisis Konfigurasi Double-Flash di PLTP Muara Laboh (85 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa penerapan pertama teknologi double-flash skala utilitas modern di Indonesia pada lapangan Muara Laboh, Sumatera Barat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menguraikan alasan pemilihan sistem double-flash di PLTP Muara Laboh dan keunggulan ekstraksi energinya dibanding skema single-flash.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Muara Laboh Unit 1 (PT Supreme Energy Muara Laboh, 85 MW komersial sejak Desember 2019); kondisi reservoir dominasi air bersuhu menengah-tinggi (~235–260 °C) dengan kadar kimia silika yang memungkinkan tahap flash kedua secara terkendali.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Unit 1 Muara Laboh = 85 MW double-flash dual-admission condensing steam turbine; tahap HP & LP = pemisah tekanan tinggi dan flasher tekanan rendah terintegrasi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter representatif reservoir 245 °C (h₁ = 1.061,4 kJ/kg) dengan T_cond = 45,8 °C. 2) Terapkan aturan sepertiga (Subbab 5.C) untuk memperoleh suhu pemisah HP (~178 °C, ~0,96 MPa) dan LP (~112 °C, ~0,15 MPa). 3) Hitung x_HP dan y_LP serta perbandingan daya atas single-flash pada laju alir sumur yang sama.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Menggunakan parameter representatif fluida 245 °C (h₁ = 1.061,4 kJ/kg) pada pola double-flash dengan P_HP = 0,8 MPa (T = 170,4 °C; h_f = 721,1; h_fg = 2.048,0) dan P_LP = 0,16 MPa (T = 113,3 °C; h_f = 475,3; h_fg = 2.221,5): x_HP = (1.061,4 − 721,1) / 2.048,0 = 0,1662, dan y_LP = (1 − 0,1662) × (721,1 − 475,3) / 2.221,5 = 0,0923. Latihan: periksa kelayakan silika pada 113.</p>
-<h4>Batas Cakupan</h4>
-<p>Parameter termodinamika spesifik yang dipakai merupakan representasi teknik dari tipe lapangan dominasi air double-flash; data operasional internal proprietary tidak diklaim.</p>
-<h4>Keterkaitan</h4>
-<p>Menerapkan langsung teori double-flash Bab 5 pada studi kasus nyata Indonesia dan dibandingkan dengan pendekatan GCCU Sarulla di Subbab 17.B.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira PLTP Muara Laboh memakai siklus biner seperti Sarulla, padahal Muara Laboh Unit 1 memakai turbin uap double-flash murni.</p>
-<p><strong>Sumber:</strong> PT Supreme Energy Muara Laboh, Profil Proyek PLTP Muara Laboh (85 MW Double-Flash); Ditjen EBTKE ESDM, Laporan Kinerja Panas Bumi Indonesia.</p>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada analisis rekayasa sistem konversi non-single-flash (double-flash, GCCU, binary ORC) pada proyek PLTP modern di Indonesia serta peluang pemanfaatan langsungnya.</p>
+
+  <details>
+  <summary><h3>A. Analisis Konfigurasi Double-Flash di PLTP Muara Laboh (85 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji PLTP double-flash Muara Laboh.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan alasan pemilihan double-flash dan keunggulannya atas single-flash.</p>
+  <h4>Poin bahasan</h4>
+  <p>Muara Laboh Unit 1 berkapasitas 85 MW sejak 2019; reservoir dominasi air bersuhu 235–260 °C; pemisahan HP-LP menyuplai turbin dual-admission; ekstraksi lebih besar dapat mengurangi kebutuhan sumur.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>HP dan LP ialah pemisah tekanan tinggi dan flasher tekanan rendah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk 245 °C, h₁ = 1.061,4 kJ/kg dan T_cond = 45,8 °C, aturan sepertiga (5.C) memberi HP ~178 °C (~0,96 MPa) dan LP ~112 °C (~0,15 MPa); hitung x_HP, y_LP, lalu bandingkan daya pada aliran sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menggunakan parameter representatif fluida 245 °C (h₁ = 1.061,4 kJ/kg) pada pola double-flash dengan P_HP = 0,8 MPa (T = 170,4 °C; h_f = 721,1; h_fg = 2.048,0) dan P_LP = 0,16 MPa (T = 113,3 °C; h_f = 475,3; h_fg = 2.221,5): x_HP = (1.061,4 − 721,1) / 2.048,0 = 0,1662, dan y_LP = (1 − 0,1662) × (721,1 − 475,3) / 2.221,5 = 0,0923. Total uap HP+LP = 25,85% dari massa sumur, jauh melampaui single-flash pada 0,5 MPa (x = 20,0%). Untuk mencapai 85 MW, penghematan laju alir sumur mencapai ~18–20%. Latihan: periksa kelayakan silika pada 113,3 °C (386,45 K) bila kadar silika awal reservoir adalah 420 ppm (hitung C_brine akhir dan SSI).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Parameter representatif; data operasi internal tidak diklaim.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 5 dan dibandingkan dengan Sarulla pada 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Muara Laboh Unit 1 memakai turbin uap double-flash, bukan siklus biner.</p>
+
+  <p><strong>Sumber:</strong> Supreme Energy, Profil PLTP Muara Laboh; Ditjen EBTKE, Laporan Kinerja Panas Bumi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Sistem Combined Flash-Binary Skala Besar di PLTP Sarulla (330 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji GCCU PLTP Sarulla.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Analisis GCCU 3 × 110 MW dan pengelolaan NCG serta brine.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sarulla berkapasitas 330 MW melalui SIL-1, NIL-1, NIL-2; GCCU memadukan turbin uap back-pressure dan OEC ORC; sistem memulihkan panas uap dan brine; ACC mengurangi kebutuhan air pendingin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SIL dan NIL ialah area Silangkitang dan Namora-I-Langit; GCCU memadukan turbin uap dan modul OEC.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan efisiensi GCCU dan single-flash pada NCG sedang-tinggi; hitung penghematan air ACC terhadap menara basah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika 1 blok 110 MW dibangun sebagai turbin uap kondensasi single-flash penuh dengan menara pendingin basah, laju penguapan air di menara pendingin mencapai ~170 kg/s (~5,3 juta ton air/tahun per blok), yang mayoritas berasal dari kondensat uap turbin. Pada arsitektur GCCU 110 MW (turbin uap back-pressure + modul OEC berpendingin udara ACC), hampir seluruh kondensat uap yang keluar dari vaporizer OEC pada ~105 °C tetap berada dalam wujud cair tertutup dan dapat 100% diinjeksikan kembali ke reservoir untuk menjaga tekanan lapangan! Latihan: hitung total massa air kondensat yang berhasil dipertahankan untuk injeksi per tahun pada ketiga blok (330 MW) dengan faktor kapasitas 92%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas investor atau masalah sumur individu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam Subbab 10.C dan dibandingkan dengan Sorik Marapi pada 17.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>GCCU tidak selalu lebih murah; keunggulannya besar saat brine melimpah atau NCG moderat-tinggi.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants, (2016), Bab 22; Ormat, Sarulla Technical Case Study, (2018).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pengembangan Siklus Biner Modular di PLTP Sorik Marapi (200 MW)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji PLTP modular ORC Sorik Marapi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Jelaskan cara pembangunan modular ORC mengurangi risiko investasi awal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sorik Marapi mencapai ~200 MW melalui Unit 1–5 pada 2019–2024; modul ORC berkapasitas ~15–25 MW; kapasitas bertahap mengikuti kesiapan sumur; loop tertutup atau injeksi terkendali menghindari emisi NCG bebas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>COD ialah tanggal operasi komersial; modular ORC memasang unit standar paralel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketersediaan saat satu modul gagal = (N − 1) / N × 100%; untuk blok 45 MW pada η_ORC = 13,5%, Q̇_in = 45 / 0,135 MW.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menggerakkan satu blok biner ORC berkapasitas bersih 45 MW pada efisiensi bersih rata-rata 13,5%, laju kalor yang harus dipindahkan dari fluida panas bumi (uap + brine terpisah) ke dalam penukar kalor ORC adalah Q̇_in = 45.000 / 0,135 = 333.333 kW_th (333,3 MW_th). Jika blok tersebut terdiri atas 3 modul OEC identik @ 15 MW, penghentian 1 modul untuk inspeksi berkala hanya mengurangi kapasitas blok menjadi 30 MW (66,7% tetap online) dibandingkan turbin tunggal 45 MW yang turun menjadi 0 MW. Latihan: hitung total kalor yang dilepas ke atmosfer melalui kondensor ACC pada blok 45 MW tersebut (Q̇_rej = Q̇_in − Ẇ_net).</p>
+  <h4>Batas Cakupan</h4>
+  <p>K3 dan ketenagakerjaan berada di luar cakupan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan siklus biner Bab 7–8 dan membuka bahasan bottoming pada 17.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>ORC tidak terbatas pada skala kecil; Sorik Marapi mencapai kapasitas ratusan MW.</p>
+
+  <p><strong>Sumber:</strong> Putriyana et al., Binary Power Plant Potential in Indonesia, (2022); DiPippo, Geothermal Power Plants, (2016), Bab 9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Potensi Unit Bottoming Binary pada Brine Buang PLTP Eksisting di Indonesia</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji bottoming binary tanpa sumur produksi baru.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Saring PLTP single-flash Indonesia yang prospektif untuk ORC bottoming.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prioritaskan brine 150–185 °C di Salak, Ulubelu, Lahendong, Karaha, Lumut Balai, dan Rantau Dedap; Lahendong memiliki percontohan binary 500 kW; batas silika menuntut penukar kalor mudah dibersihkan dan mungkin modifikasi pH.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Potensi bottoming ialah daya bersih dari pendinginan brine hingga T_min,SiO2 tanpa sumur baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan T_min,SiO2 agar SSI ≤ 1,0 (atau ≤ 1,1 dengan perlakuan); ΔT_aman = T_sep − T_min,SiO2; Ẇ_pot = ṁ_brine · c_p · ΔT_aman · η_ORC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah PLTP single-flash 55 MW membuang ṁ_brine = 320 kg/s pada T_sep = 165 °C (c_p = 4,34 kJ/kg·K) dengan kadar silika C_brine = 610 ppm. Berdasarkan kelarutan silika amorf Fournier & Rowe, kadar 610 ppm mencapai kejenuhan (SSI = 1,0) pada suhu T_min,SiO2 ≈ 148 °C (421 K). Tanpa pengolahan kimia, ΔT_aman hanya 165 − 148 = 17 °C, menghasilkan Q̇ = 320 × 4,34 × 17 = 23.609 kW_th dan daya ORC hanya ~2,36 MW (η = 10%). Namun jika modifikasi pH menurunkan batas aman ke 115 °C (ΔT = 50 °C), kalor tersedia melonjak ke 69.440 kW_th dan daya bottoming ORC mencapai ~8,33 MW (η = 12%). Latihan: hitung potensi penambahan daya jika 50% dari ~3.500 kg/s brine panas PLTP single-flash Indonesia dapat didinginkan sebesar 35 °C dengan η_ORC = 11,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perubahan PPA berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Subbab 10.A dan Bab 6 dengan PLTP Indonesia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan asumsikan brine dapat didinginkan hingga 70 °C tanpa memperhitungkan silika.</p>
+
+  <p><strong>Sumber:</strong> Putriyana et al., Binary Power Plant Potential in Indonesia, (2022); DiPippo, Geothermal Power Plants, (2016), Bab 9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peluang Pemanfaatan Langsung dan Cascade di Sektor Agroindustri Nusantara</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pemanfaatan langsung panas bumi untuk agroindustri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Petakan komoditas lokal, kebutuhan suhu, dan skema penukar kalor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jawa Barat cocok untuk teh dan kopi; Dieng untuk kentang dan jamur; Sumatera untuk kopi dan kayu manis; Sulawesi Utara untuk kopra, cengkeh, dan gula aren; sumber &lt;140 °C berpeluang mengeringkan hasil laut atau menggerakkan pendingin absorpsi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Agro-geothermal cluster mengolah hasil tani dekat sumur; solar-equivalent saving ialah BBM atau LPG yang tergantikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengeringan memerlukan 50–90 °C dan sterilisasi atau absorpsi 95–120 °C; gunakan loop air bersih dan PHE (12.B), lalu hitung penghematan bahan bakar tahunan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Koperasi kopi di sekitar WKP Jawa Barat atau Sumatera mengeringkan 500 ton kopi gelondong per musim (memerlukan penguapan ~220 ton air). Dengan pengering konvensional berbahan bakar gas LPG atau solar (efisiensi 55%), dibutuhkan energi masukan sekitar (220.000 × 2.400) / 0,55 = 960 GJ_th (setara ~26.700 liter solar atau ~21 ton LPG). Memanfaatkan panas sisa air hangat dari penukar kalor isolasi PHE pada suhu 75 °C (diambil dari aliran kaskade atau sumur dangkal suhu sedang) menggantikan seluruh konsumsi bahan bakar fosil tersebut dan menghilangkan risiko asap pada cita rasa biji kopi. Latihan: hitung pengurangan emisi CO₂ tahunan dari penghematan 26.700 liter solar tersebut (faktor emisi solar ≈ 2,68 kg CO₂/liter).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perizinan berada di luar cakupan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Diagram Lindal Bab 12 dan mengantar sintesis Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan alirkan uap mentah mengandung H₂S langsung ke pengering pangan.</p>
+
+  <p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization of Geothermal Resources, (2023), Bab 2 dan Lampiran A; Ditjen EBTKE, Pemanfaatan Langsung.</p>
+
+  </details>
+
 </details>
-<details>
-<summary><h3>B. Sistem Combined Flash-Binary Skala Besar di PLTP Sarulla (330 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa implementasi Geothermal Combined Cycle Unit (GCCU) berkapasitas terbesar di Indonesia pada WKP Sibual-buali, Sumatera Utara.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menganalisis struktur 3 × 110 MW GCCU di PLTP Sarulla dan keunggulan manajemen NCG serta brine-nya.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Sarulla (Sarulla Operations Ltd., total 330 MW: Unit SIL-1, NIL-1, NIL-2 tiap 110 MW); alasan pemilihan GCCU (gabungan turbin uap back-pressure + modul OEC ORC): fleksibilitas menghadapi sumber fluida dua fasa dan brine bertekanan serta kadar NCG yang bervariasi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>SIL & NIL = Silangkitang dan Namora-I-Langit (dua area reservoir di WKP Sarulla); GCCU 110 MW = blok integrasi turbin uap + modul OEC kondensasi uap dan brine.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi efisiensi pemanfaatan keseluruhan blok GCCU dibanding single-flash pada fluida sumber bersuhu menengah-tinggi dengan kadar NCG sedang-tinggi. 2) Hitung penghematan air akibat penggunaan ACC pada sisi ORC dibanding menara pendingin basah pada turbin uap kondensasi 110 MW.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Jika 1 blok 110 MW dibangun sebagai turbin uap kondensasi single-flash penuh dengan menara pendingin basah, laju penguapan air di menara pendingin mencapai ~170 kg/s (~5,3 juta ton air/tahun per blok), yang mayoritas berasal dari kondensat uap turbin. Latihan: hitung total massa air kondensat yang berhasil dipertahankan untuk injeksi per tahun pada ketiga blok (330 MW) dengan faktor kapasitas 92%.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas aspek konsorsium investor maupun permasalahan teknis sumur individu di area NIL dan SIL.</p>
-<h4>Keterkaitan</h4>
-<p>Memperdalam studi konsep Subbab 10.C dengan tinjauan neraca air injeksi dan membandingkannya dengan binary modular penuh di Sorik Marapi (Subbab 17.C).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap GCCU selalu lebih murah per kW daripada single-flash pada reservoir berentalpi sangat tinggi dan NCG sangat rendah, padahal keunggulan GCCU paling menonjol saat brine melimpah, NCG moderat-tinggi, atau air injeksi wajib dijaga 100%.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 22; Ormat Technologies, Sarulla 330 MW Geothermal Power Project Technical Case Study (2018).</p>
-</details>
-<details>
-<summary><h3>C. Pengembangan Siklus Biner Modular di PLTP Sorik Marapi (200 MW)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa proyek pembangkit biner ORC skala besar bertahap (modular) di Mandailing Natal, Sumatera Utara.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan keunggulan strategi pembangunan bertahap (modular binary ORC) pada PLTP Sorik Marapi dalam mengurangi risiko investasi awal.</p>
-<h4>Poin bahasan</h4>
-<p>PLTP Sorik Marapi (PT Sorik Marapi Geothermal Power, kapasitas terpasang bertahap mencapai ~200 MW melalui Unit 1–5 sejak 2019–2024); arsitektur unit OEC modular (~15–25 MW per modul ORC atau kombinasi modul yang menyusun kapasitas 33–50 MW per tahap COD).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Modular COD = Commercial Operation Date bertahap per blok daya (45 MW, 45 MW, 50 MW, 33 MW, 27 MW); modular ORC = pemasangan beberapa unit pembangkit pabrikasi standar secara paralel.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Evaluasi pengaruh modularitas atas keandalan pembangkit: jika 1 dari N modul ORC mengalami gangguan, ketersediaan kapasitas lapangan tetap (N − 1) / N × 100%. 2) Hitung kebutuhan laju alir kalor total Q̇_in untuk satu blok 45 MW jika efisiensi bersih ORC rata-rata adalah 13,5%.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk menggerakkan satu blok biner ORC berkapasitas bersih 45 MW pada efisiensi bersih rata-rata 13,5%, laju kalor yang harus dipindahkan dari fluida panas bumi (uap + brine terpisah) ke dalam penukar kalor ORC adalah Q̇_in = 45.000 / 0,135 = 333.333 kW_th (333,3 MW_th). Latihan: hitung total kalor yang dilepas ke atmosfer melalui kondensor ACC pada blok 45 MW itu (Q̇_rej = Q̇_in − Ẇ_net).</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas aspek K3 insiden operasional lapangan atau regulasi ketenagakerjaan (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menunjukkan skala komersial siklus biner Bab 7–8 di Indonesia dan membuka peluang pemasangan unit serupa sebagai bottoming plant di Subbab 17.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira pembangkit biner ORC hanya cocok untuk skala kecil (&lt;5 MW), padahal proyek seperti Sorik Marapi dan Ngatamariki membuktikan kelayakan biner ORC hingga ratusan megawatt.</p>
-<p><strong>Sumber:</strong> Ditjen EBTKE ESDM, Daftar Pembangkit Listrik Tenaga Panas Bumi Indonesia (2024); ResearchGate / Putriyana et al., Binary Power Plant Potential in Indonesia's Future Geothermal Projects (2022/2026).</p>
-</details>
-<details>
-<summary><h3>D. Potensi Unit Bottoming Binary pada Brine Buang PLTP Eksisting di Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa peluang teknis penambahan kapasitas listrik nasional tanpa mengebor sumur produksi baru lewat pemanfaatan brine sisa PLTP single-flash.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menyaring PLTP single-flash eksisting di Indonesia yang paling prospektif untuk dipasangi unit bottoming binary ORC.</p>
-<h4>Poin bahasan</h4>
-<p>Identifikasi lapangan dengan aliran brine sisa besar pada suhu 150–185 °C (misalnya Salak, Ulubelu, Lahendong, Karaha, Lumut Balai, Rantau Dedap); proyek percontohan binary skala kecil 500 kW di Lahendong oleh BPPT/PGE serta unit binary di berbagai lapangan dunia.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Brine bottoming potential = daya bersih tambahan (MW) dari pendinginan brine keluar separator existing hingga batas T_min,SiO2; zero-drilling capacity = tambahan MW tanpa pemboran sumur produksi baru.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Data untuk setiap PLTP single-flash: laju massa brine ṁ_brine, suhu keluar separator T_sep, dan kadar silika C_SiO2,brine. 2) Tentukan batas aman pendinginan T_min,SiO2 agar SSI ≤ 1,0 (atau ≤ 1,1 dengan perlakuan kimia). 3) Hitung ΔT_aman = T_sep − T_min,SiO2. 4) Hitung potensi daya: Ẇ_pot = ṁ_brine · c_p · ΔT_aman · η_ORC.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah PLTP single-flash 55 MW membuang ṁ_brine = 320 kg/s pada T_sep = 165 °C (c_p = 4,34 kJ/kg·K) dengan kadar silika C_brine = 610 ppm. Latihan: hitung potensi penambahan daya jika 50% dari ~3.500 kg/s brine panas PLTP single-flash Indonesia dapat didinginkan 35 °C dengan η_ORC = 11.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas aspek hukum perubahan amandemen kontrak jual beli listrik (PPA) antara IPP dan PLN untuk tambahan kapasitas bottoming.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teori hibrida flash-binary (Subbab 10.A) dan kendala silika (Bab 6) dengan realitas infrastruktur PLTP di Indonesia.</p>
-<h4>Kesalahan umum</h4>
-<p>Menghitung potensi bottoming binary pada seluruh PLTP Indonesia dengan asumsi brine boleh didinginkan sampai 70 °C seperti di Eropa, tanpa mengoreksi batas silika yang tinggi pada reservoir vulkanik Indonesia.</p>
-<p><strong>Sumber:</strong> Putriyana et al., Binary Power Plant Potential in Indonesia's Future Geothermal Projects, Proceedings / Journal of Geothermal Research (2022); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 9.</p>
-</details>
-<details>
-<summary><h3>E. Peluang Pemanfaatan Langsung dan Cascade di Sektor Agroindustri Nusantara</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa prospek integrasi panas bumi non-listrik di sekitar WKP Indonesia untuk mendukung hilirisasi pertanian dan pariwisata.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan komoditas agroindustri lokal di sekitar wilayah panas bumi Indonesia beserta kebutuhan suhu dan skema penukar kalornya.</p>
-<h4>Poin bahasan</h4>
-<p>Posisi strategis banyak WKP Indonesia yang berada di dataran tinggi sentra perkebunan (Kamojang/Wayang Windu/Patuha untuk teh & kopi Jawa Barat; Dieng untuk kentang & jamur.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Agro-geothermal cluster = kawasan terpadu pengeringan/pengolahan hasil tani di dekat pad sumur atau stasiun injeksi; solar-equivalent saving = jumlah liter BBM/gas LPG yang digantikan oleh panas geotermal.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Identifikasi suhu proses komoditas target (50–90 °C untuk pengeringan kopi/teh/kopra; 95–120 °C untuk sterilisasi atau pendingin absorpsi). 2) Gunakan loop air bersih sekunder lewat PHE (Subbab 12.B) untuk memastikan produk pangan tidak terkontaminasi H₂S atau logam berat. 3) Hitung penghematan biaya bahan bakar tahunan petani/koperasi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Koperasi kopi di sekitar WKP Jawa Barat atau Sumatera mengeringkan 500 ton kopi gelondong per musim (memerlukan penguapan ~220 ton air). Latihan: hitung pengurangan emisi CO₂ tahunan dari penghematan 26.700 liter solar itu (faktor emisi solar ≈ 2.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas aspek perizinan pemanfaatan langsung sesuai PP Panas Bumi (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup studi kasus Indonesia Bab 17 dengan menggabungkan prinsip Diagram Lindal (Bab 12) dan mengantarkan ke sintesis keputusan teknologi pada Bab 18.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengalirkan uap geotermal mentah yang masih mengandung H₂S langsung ke ruang pengering bahan pangan tanpa penukar kalor isolasi.</p>
-<p><strong>Sumber:</strong> World Bank ESMAP, Direct Utilization of Geothermal Resources (2023), Bab 2 & Lampiran A; Badan Geologi / Ditjen EBTKE ESDM, Pemanfaatan Langsung Energi Panas Bumi di Indonesia.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 18: Metodologi Pemilihan Teknologi Konversi dan Evaluasi Keberlanjutan</h2></summary>
-<p><strong>Catatan:</strong> Membatasi bahasan pada kerangka pengambilan keputusan pemilihan siklus konversi, jejak karbon/air/lahan siklus hidup, keberlanjutan injeksi balik, dan prospek teknologi masa depan, bukan penyusunan dokumen AMDAL formal (Buku 11).</p>
-<details>
-<summary><h3>A. Matriks Keputusan Pemilihan Siklus Berdasarkan Suhu, NCG, dan Silika</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa alur sistematis (decision tree) untuk memilih arsitektur siklus konversi optimum dari data uji sumur awal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menerapkan matriks keputusan multi-kriteria guna menentukan apakah suatu lapangan baru paling tepat dibangun sebagai dry steam, single-flash, double-flash, ORC, atau GCCU.</p>
-<h4>Poin bahasan</h4>
-<p>Lima parameter input utama dari uji sumur: (1) fasa dominan dan suhu reservoir T_res, (2) entalpi fluida h_res, (3) kadar NCG (% berat uap), (4) konsentrasi silika dan TDS brine, dan (5) ketersediaan air pendingin serta suhu udara ambien; cabang keputusan: uap kering + NCG &lt;3% ke Dry Steam.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Decision matrix = tabel skoring terbobot antar kandidat teknologi; cut-off NCG = batas kadar gas di mana turbin uap kondensasi langsung kehilangan keunggulan ekserginya (~3–5% berat).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Lakukan penyaringan fasa & suhu: T &lt; 175 °C (dominasi cair) langsung mengarah ke ORC/Kalina. 2) Untuk T ≥ 180 °C, hitung SSI pada tekanan flash tahap kedua; jika SSI &gt; 1,1 tanpa modifikasi pH, gugurkan double-flash murni dan bandingkan single-flash vs flash-binary GCCU. 3) Evaluasi penalti daya ekstraktor gas bila NCG &gt; 3% untuk memilih antara turbin kondensasi dengan LRVP atau binary tertutup.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Lapangan uji X memiliki data: dominasi cair T_res = 225 °C (h₁ = 967 kJ/kg), kadar NCG dalam uap mencapai 4,5% berat, silika reservoir 390 ppm, dan lokasi berada di pulau kering dengan suhu udara siang 32 °C. Latihan: tentukan pilihan teknologi terbaik untuk Lapangan Y bersuhu 255 °C.</p>
-<h4>Batas Cakupan</h4>
-<p>Keputusan ini mencakup kelayakan rekayasa proses konversi; kepastian cadangan terbukti (proven reserves) berasal dari studi eksplorasi Buku 09.</p>
-<h4>Keterkaitan</h4>
-<p>Mensintesis seluruh bab teknologi konversi (Bab 3–11 dan 14–17) ke dalam satu kerangka rekayasa terpadu.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih teknologi pembangkit berdasarkan preferensi vendor semata tanpa menyusun matriks kesesuaian kimia fluida dan suhu ambien lokasi.</p>
-<p><strong>Sumber:</strong> R. DiPippo, Geothermal Power Plants, Ed. 4, Elsevier (2016), Bab 5–9; Subir K. Sanyal, Geothermal Power Plant Design Considerations, GRC Transactions (2004).</p>
-</details>
-<details>
-<summary><h3>B. Perbandingan Jejak Karbon Siklus Hidup (Life-Cycle GHG) Antar Sistem</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa emisi gas rumah kaca sepanjang umur pembangkit geotermal (konstruksi, operasi pelepasan NCG alami, dan dekomisioning) dibanding pembangkit fosil.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung intensitas emisi operasional (g CO₂-eq/kWh) dari pelepasan NCG di sistem terbuka vs sistem loop tertutup.</p>
-<h4>Poin bahasan</h4>
-<p>Perbedaan emisi siklus terbuka (dry steam dan flash melepaskan CO₂ terlarut dari reservoir melalui menara pendingin/ejektor, rata-rata global ~122 g CO₂/kWh dengan sebaran luas 15–500 g/kWh tergantung geologi lokal) vs siklus biner tertutup (hampir nol emisi operasional karena gas tetap terlarut dalam brine dan diinjeksikan kembali ke reservoir); perbandingan dengan PLTU batu bara (~820–1.000 g CO₂/kWh) dan PLTG gas (~450–490 g CO₂/kWh).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>EF_op = intensitas emisi gas rumah kaca operasional (g CO₂/kWh); LCA = Life-Cycle Assessment (g CO₂-eq/kWh termasuk konstruksi sumur dan baja).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung emisi operasional dari aliran uap turbin: ṁ_CO2 = ṁ_uap · f_NCG · f_CO2_dalam_NCG. 2) Bagi dengan daya listrik bersih (dalam kW) dan konversi detik ke jam: EF_op (g/kWh) = (ṁ_CO2 [kg/s] × 3.600 × 1.000) / Ẇ_net [kW]. 3) Tambahkan komponen emisi konstruksi/pemboran (~15–35 g CO₂-eq/kWh) untuk memperoleh LCA total.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>PLTP single-flash menghasilkan Ẇ_net = 50.000 kW dengan laju uap ṁ_uap = 105 kg/s (SSC = 7,56 kg/kWh). Kadar NCG uap adalah 1,2% berat, dan 92% dari massa NCG itu berupa CO₂. Latihan: hitung EF_op jika kadar NCG mencapai 4.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas skema perdagangan kredit karbon maupun metode pelaporan inventarisasi GRK nasional (cakupan Buku 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan aspek gas NCG dari Subbab 3.D dan 16.D dengan evaluasi dampak lingkungan berkelanjutan.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengklaim bahwa seluruh PLTP flash memiliki emisi operasional nol mutlak tanpa mengukur kadar CO₂ terlarut alami pada fluida reservoir.</p>
-<p><strong>Sumber:</strong> IPCC Special Report on Renewable Energy Sources and Climate Change Mitigation (SRREN), Bab 4 Geothermal Energy (2011); O. M. Fridriksson et al., Greenhouse Gases from Geothermal Power Production, World Bank ESMAP (2016).</p>
-</details>
-<details>
-<summary><h3>C. Kebutuhan Lahan dan Konsumsi Air Spesifik (m³/MWh) Tiap Teknologi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa jejak sumber daya fisik (luas tapak lahan dan konsumsi air tawar eksternal) dari berbagai sistem konversi geotermal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan konsumsi air spesifik (m³/MWh) dan intensitas penggunaan lahan antar sistem flash, binary ACC, dan pembangkit energi terbarukan lain.</p>
-<h4>Poin bahasan</h4>
-<p>Keunggulan kepadatan daya geotermal: membutuhkan lahan ~1–8 m²/MWh per tahun (jauh lebih ringkas dibanding PLTS surya atau PLTB angin) karena seluruh reservoir berada di bawah tanah dan pad sumur dapat dibangun terpusat (directional drilling); konsumsi air tawar eksternal hampir nol pada PLTP flash dengan menara basah (memakai kondensat sendiri) dan nol mutlak pada binary ORC berpendingin ACC.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>WUE_ext = konsumsi air tawar eksternal spesifik (m³/MWh); WUE_geo = kehilangan massa fluida reservoir lewat penguapan menara pendingin (m³/MWh).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kehilangan penguapan per jam: V̇_evap = (ṁ_evap × 3.600) / ρ_air (m³/jam). 2) Bagi dengan daya bersih (MW) untuk memperoleh WUE_geo (m³/MWh).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dari contoh Subbab 14.D, PLTP single-flash dengan daya bersih ~20 MW menguapkan ṁ_evap = 34,71 kg/s air kondensat di menara pendingin (0 kg/s air sungai eksternal). Latihan: hitung total volume air reservoir yang hilang dalam 1 tahun (CF = 90%) pada kasus single-flash 20 MW tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak menghitung kebutuhan air sementara selama tahap pemboran sumur eksplorasi dan eksploitasi.</p>
-<h4>Keterkaitan</h4>
-<p>Melengkapi indikator keberlanjutan setelah jejak karbon (Subbab 18.B) dan menghubungkannya dengan kebijakan injeksi balik di Subbab 18.D.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan hilangnya uap air di menara pendingin PLTP dengan pengambilan air tawar sungai seperti pada PLTU konvensional.</p>
-<p><strong>Sumber:</strong> C. E. Clark et al., Water Use in the Development and Operation of Geothermal Power Plants, Argonne National Laboratory ANL/EVS/R-10/5 (2011); R. DiPippo, Geothermal Power Plants, Ed. 4 (2016), Bab 5 & 8.</p>
-</details>
-<details>
-<summary><h3>D. Integrasi Desain Siklus dengan Strategi Injeksi Balik Berkelanjutan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa keterkaitan timbal balik antara keputusan desain siklus di permukaan (suhu dan tekanan keluar brine) dan kesehatan jangka panjang reservoir.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi dampak suhu brine injeksi atas pencegahan pendinginan dini (thermal breakthrough) dan pemeliharaan tekanan reservoir.</p>
-<h4>Poin bahasan</h4>
-<p>Dilema termodinamika injeksi: mendinginkan brine serendah mungkin di permukaan (untuk memaksimalkan Ẇ_net ORC/double-flash) menaikkan densitas air injeksi (membantu efek thermosiphon alami ke sumur injeksi) tetapi memperbesar risiko pendinginan batuan di sekitar sumur produksi jika jarak injeksi kurang jauh; menjaga suhu injeksi agar tetap di atas ambang polimerisasi silika untuk melindungi permeabilitas formasi sumur injeksi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>f_mass_return = ṁ_inj / ṁ_prod = fraksi pemulihan massa fluida reservoir (%); T_inj = suhu brine masuk sumur injeksi (°C).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung fraksi pengembalian massa f_mass_return untuk setiap kandidat siklus (umumnya ~70–85% pada flash menara basah vs 100% pada biner ORC/GCCU ACC). 2) Pastikan T_inj memenuhi syarat kimia SSI formasi dan tekanan kepala sumur injeksi P_inj tidak melampaui batas tekanan rekah batuan.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Sebuah reservoir mendistribusikan laju produksi ṁ_prod = 200 kg/s. Latihan: hitung defisit massa reservoir selama 25 tahun (CF = 90%) pada skema double-flash basah tersebut.</p>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi aliran pelacak (tracer test) bawah permukaan maupun penentuan lokasi sumur injeksi secara geologi (cakupan Buku 09).</p>
-<h4>Keterkaitan</h4>
-<p>Menyempurnakan pembahasan manajemen brine (Subbab 4.E) dan neraca air (Subbab 14.D) dalam kerangka keberlanjutan jangka panjang.</p>
-<h4>Kesalahan umum</h4>
-<p>Mendesain siklus pembangkit hanya untuk memaksimalkan MW tahun ke-1 tanpa memodelkan efek defisit massa injeksi atas penurunan tekanan sumur produksi pada tahun ke-10 hingga ke-25.</p>
-<p><strong>Sumber:</strong> M. A. Grant & P. F. Bixley, Geothermal Reservoir Engineering, Ed. 2, Academic Press (2011), Bab 10 & 11; Stefán Arnórsson, Isotopic and Chemical Techniques in Geothermal Exploration, Development and Use, IAEA (2000).</p>
-</details>
-<details>
-<summary><h3>E. Peta Jalan Inovasi Siklus Konversi Geotermal Masa Depan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa arah pengembangan teknologi konversi energi panas bumi generasi baru untuk sumber daya superkritik, brine bermineral, dan fleksibilitas jaringan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu mengidentifikasi tren inovasi konversi geotermal global dan relevansinya atas pengembangan energi panas bumi Indonesia.</p>
-<h4>Poin bahasan</h4>
-<p>Pemanfaatan fluida superkritik/superpanas (&gt;374 °C, &gt;22 MPa, seperti proyek IDDP Islandia) yang menghasilkan daya per sumur 5–10 kali lipat sumur hidrotermal konvensional; sistem Closed-Loop Geothermal (CLGS / advanced geothermal systems) tanpa pengambilan fluida reservoir.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Superhot/Supercritical Geothermal = fluida di atas titik kritis air (373,95 °C, 22,06 MPa); CLGS = Closed-Loop Geothermal System.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Bandingkan daya listrik per sumur konvensional (~5 MW/sumur pada 250 °C) dengan potensi sumur superkritik (h &gt; 3.000 kJ/kg, ~30–50 MW/sumur) memakai neraca entalpi-eksergi Bab 1. 2) Evaluasi skema integrasi pra-pendinginan brine pada unit ORC sebelum masuk unit ekstraksi mineral DLE (yang umumnya membutuhkan suhu 60–90 °C).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada skema ko-produksi biner-mineral, brine bertekanan dari sumur bersuhu 175 °C (100 kg/s) terlebih dahulu masuk ke evaporator ORC untuk didinginkan hingga 85 °C dan menghasilkan ~5,2 MW_e listrik bersih. Latihan: identifikasi tantangan material pipa permukaan yang timbul jika fluida sumur bersuhu 420 °C dan tekanan 25 MPa mengandung gas asam HCl.</p>
-<h4>Batas Cakupan</h4>
-<p>Merupakan tinjauan prospektif berbasis literatur riset terkini; teknologi superhot dan CLGS komersial skala penuh masih dalam tahap demonstrasi.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup keseluruhan Buku 08 dan menghubungkan perspektif masa depan konversi energi geotermal dengan aspek eksplorasi dalam (Buku 09), teknologi turbin lanjut (Buku 10), dan kebijakan transisi energi (Buku 11).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap PLTP hanya mampu beroperasi sebagai pembangkit beban dasar (baseload) kaku tanpa melihat kemampuan modul ORC dan sistem katup bypass modern untuk menyediakan layanan penyeimbang jaringan (ancillary services).</p>
-<p><strong>Sumber:</strong> IEA Geothermal, Annual Report & Future Geothermal Energy Conversion Technologies (2023/2024); Jefferson W. Tester et al., The Future of Geothermal Energy, MIT (2006) & NREL GeoVision Report (2019).</p>
-</details>
+
+<p><strong>Catatan:</strong> Bab ini membatasi bahasan pada kerangka pengambilan keputusan pemilihan siklus konversi, jejak karbon/air/lahan siklus hidup, keberlanjutan injeksi balik, dan prospek teknologi masa depan, bukan penyusunan dokumen AMDAL formal (Buku 11).</p>
+
+  <details>
+  <summary><h3>A. Matriks Keputusan Pemilihan Siklus Berdasarkan Suhu, NCG, dan Silika</h3></summary>
+
+  <p><strong>Catatan:</strong> Memilih arsitektur konversi dari data uji sumur.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Gunakan matriks multi-kriteria untuk memilih teknologi konversi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Input: fasa, T_res, h_res, NCG, silika/TDS, air pendingin, suhu ambien; uap kering, NCG &lt;3%: dry steam; cair 90–175 °C: ORC; cair &gt;180 °C, SSI rendah: double-flash; silika tinggi atau NCG &gt;3–5%: single-flash/GCCU.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks keputusan memberi skor terbobot; cut-off NCG ~3–5% berat uap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>T &lt;175 °C, dominan cair: ORC/Kalina; T ≥180 °C: hitung SSI tahap kedua. Jika SSI &gt;1,1, gugurkan double-flash murni; bandingkan single-flash/GCCU dan penalti ekstraksi NCG.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lapangan uji X memiliki data: dominasi cair T_res = 225 °C (h₁ = 967 kJ/kg), kadar NCG dalam uap mencapai 4,5% berat, silika reservoir 390 ppm, dan lokasi berada di pulau kering dengan suhu udara siang 32 °C. Meski T_res &gt; 180 °C, kadar NCG 4,5% akan membebani turbin flash kondensasi secara berat (&gt;12% daya/uap tersedot ekstraktor gas), sementara air untuk make-up juga terbatas. Matriks keputusan mengarahkan Lapangan X ke siklus Binary ORC berpendingin udara (atau turbin back-pressure + OEC dengan kondensat 100% diinjeksikan dan NCG diinjeksi ulang/dikelola tertutup). Latihan: tentukan pilihan teknologi terbaik untuk Lapangan Y bersuhu 255 °C, dominasi cair, NCG 0,6%, dan silika awal 410 ppm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup rekayasa konversi; cadangan terbukti dirujuk ke Buku 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan teknologi konversi Bab 3–11 dan 14–17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan memilih teknologi tanpa mencocokkan kimia fluida dan suhu ambien.</p>
+
+  <p><strong>Sumber:</strong> DiPippo, Geothermal Power Plants (2016), Bab 5–9; Sanyal (2004).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan Jejak Karbon Siklus Hidup (Life-Cycle GHG) Antar Sistem</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan emisi siklus hidup PLTP dan pembangkit fosil.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Hitung emisi operasional NCG dalam g CO₂-eq/kWh.</p>
+  <h4>Poin bahasan</h4>
+  <p>Flash/dry steam melepas CO₂; rerata global ~122 g CO₂/kWh (15–500); biner tertutup hampir tanpa emisi operasi; pembanding: batu bara ~820–1.000 dan gas ~450–490 g CO₂/kWh; CarbFix menangkap dan menginjeksikan NCG.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>EF_op: emisi operasi (g CO₂/kWh); LCA: emisi siklus hidup; NCG_CO2: fraksi CO₂ dalam NCG.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ṁ_CO₂=ṁ_uap·f_NCG·f_CO₂; EF_op=(ṁ_CO₂ [kg/s]×3.600×1.000)/Ẇ_net [kW]. Tambahkan emisi konstruksi/pemboran ~15–35 g CO₂-eq/kWh untuk LCA.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PLTP single-flash menghasilkan Ẇ_net = 50.000 kW dengan laju uap ṁ_uap = 105 kg/s (SSC = 7,56 kg/kWh). Kadar NCG uap adalah 1,2% berat, dan 92% dari massa NCG tersebut berupa CO₂. Laju pelepasan CO₂ adalah ṁ_CO2 = 105 × 0,012 × 0,92 = 1,1592 kg/s. Intensitas emisi operasionalnya adalah EF_op = (1,1592 × 3.600.000) / 50.000 = 83,46 g CO₂/kWh. Dengan tambahan emisi konstruksi ~25 g/kWh, total LCA-nya adalah ~108,5 g CO₂-eq/kWh (hanya sekitar seperdelapan emisi PLTU batu bara). Jika lapangan tersebut memakai siklus biner loop tertutup penuh (brine + gas diinjeksikan 100%), EF_op turun mendekati 0 g/kWh. Latihan: hitung EF_op jika kadar NCG mencapai 4,0% berat pada SSC yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kredit karbon dan inventarisasi GRK dirujuk ke Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan NCG Subbab 3.D dan 16.D dengan dampak lingkungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>PLTP flash tidak otomatis beremisi nol; ukur CO₂ alami fluida reservoir.</p>
+
+  <p><strong>Sumber:</strong> IPCC, SRREN, Bab 4 (2011); Fridriksson et al., World Bank ESMAP (2016).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kebutuhan Lahan dan Konsumsi Air Spesifik (m³/MWh) Tiap Teknologi</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan penggunaan lahan dan air sistem geotermal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Bandingkan air spesifik dan intensitas lahan berbagai sistem.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lahan geotermal ~1–8 m²/MWh per tahun; flash basah memakai kondensat, hampir tanpa air tawar eksternal; binary ACC memakai air eksternal nol; penguapan siklus basah ~2–3 m³/MWh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>WUE_ext: air tawar (m³/MWh); WUE_geo: fluida reservoir menguap; LUI: lahan (m²/MW).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>V̇_evap=ṁ_evap×3.600/ρ_air; WUE_geo=V̇_evap/Ẇ_net; WUE_ext=max(0,V̇_makeup−V̇_kondensat)/Ẇ_net.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari contoh Subbab 14.D, PLTP single-flash dengan daya bersih ~20 MW menguapkan ṁ_evap = 34,71 kg/s air kondensat di menara pendingin (0 kg/s air sungai eksternal). Kehilangan fluida geotermal melalui penguapan menara adalah V̇_evap = (34,71 × 3,600) / 1.000 = 124,96 m³/jam, sehingga WUE_geo = 124,96 / 20 = 6,25 m³/MWh (sementara konsumsi air tawar eksternal WUE_ext = 0 m³/MWh). Sebaliknya, pada siklus biner ORC 20 MW dengan ACC, baik WUE_ext maupun WUE_geo bernilai 0 m³/MWh karena 100% brine tetap berada dalam loop tertutup menuju sumur injeksi. Latihan: hitung total volume air reservoir yang hilang dalam 1 tahun (CF = 90%) pada kasus single-flash 20 MW tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menghitung air sementara untuk pemboran sumur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi jejak karbon 18.B dan kebijakan injeksi balik 18.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan samakan uap menara pendingin dengan air tawar yang diambil dari sungai.</p>
+
+  <p><strong>Sumber:</strong> Clark et al., Water Use in Geothermal Power Plants (2011); DiPippo (2016), Bab 5, 8.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Integrasi Desain Siklus dengan Strategi Injeksi Balik Berkelanjutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai dampak desain siklus terhadap kesehatan reservoir.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Nilai pengaruh suhu injeksi pada tekanan dan pendinginan dini reservoir.</p>
+  <h4>Poin bahasan</h4>
+  <p>Brine lebih dingin dapat menaikkan daya dan membantu termosifon, tetapi berisiko mendinginkan sumur produksi; jaga suhu injeksi di atas ambang polimerisasi silika; pemulihan massa 100% memperlambat penurunan tekanan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>f_mass_return=ṁ_inj/ṁ_prod; T_inj: suhu injeksi; injectivity index: aliran per kenaikan tekanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung f_mass_return: flash basah ~70–85%, biner ORC/GCCU ACC 100%; pastikan T_inj memenuhi SSI dan P_inj tidak melebihi tekanan rekah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah reservoir mendistribusikan laju produksi ṁ_prod = 200 kg/s. Jika dibangun sebagai double-flash dengan menara pendingin basah (total fraksi uap 28%, di mana 80% uapnya menguap di menara pendingin), laju injeksi kembali hanya 200 × (1 − 0,28 × 0,80) = 155,2 kg/s (f_mass_return = 77,6%; defisit massa reservoir = 44,8 kg/s atau ~1,4 juta ton/tahun). Jika dibangun sebagai binary ORC atau GCCU berpendingin ACC, seluruh 200 kg/s (100%) dikembalikan ke formasi, menjaga dukungan tekanan hidraulik reservoir dan memperpanjang umur produktif lapangan. Latihan: hitung defisit massa reservoir selama 25 tahun (CF = 90%) pada skema double-flash basah tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tracer test dan lokasi sumur injeksi dirujuk ke Buku 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi brine 4.E dan neraca air 14.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan optimalkan daya tahun pertama tanpa memodelkan defisit injeksi hingga tahun ke-10–25.</p>
+
+  <p><strong>Sumber:</strong> Grant & Bixley, Geothermal Reservoir Engineering (2011), Bab 10–11; Arnórsson (2000).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Jalan Inovasi Siklus Konversi Geotermal Masa Depan</h3></summary>
+
+  <p><strong>Catatan:</strong> Meninjau inovasi konversi panas bumi dan fleksibilitas jaringan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Kenali tren teknologi dan relevansinya bagi Indonesia.</p>
+  <h4>Poin bahasan</h4>
+  <p>Fluida superkritik &gt;374 °C dan &gt;22 MPa berpotensi memberi daya 5–10 kali per sumur; inovasi lain: CLGS tertutup, ekstraksi litium/silika dari brine, serta operasi fleksibel dan penyimpanan panas bawah tanah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kritis air: 373,95 °C, 22,06 MPa; CLGS: sistem geotermal loop tertutup; DLE: ekstraksi litium langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan sumur konvensional ~5 MW pada 250 °C dengan potensi superkritik ~30–50 MW, h &gt;3.000 kJ/kg; evaluasi ORC sebelum DLE pada 60–90 °C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada skema ko-produksi biner-mineral, brine bertekanan dari sumur bersuhu 175 °C (100 kg/s) terlebih dahulu masuk ke evaporator ORC untuk didinginkan hingga 85 °C dan menghasilkan ~5,2 MW_e listrik bersih. Suhu keluar ORC 85 °C tersebut tepat berada pada jendela suhu operasi optimum kolom adsorpsi Direct Lithium Extraction (DLE) sebelum brine dikembalikan ke sumur injeksi. Sinergi ini mengubah biaya pemrosesan brine menjadi sumber pendapatan ganda (listrik + mineral baterai) sekaligus menanggung biaya pengendalian kerak. Latihan: identifikasi tantangan material pipa permukaan yang timbul jika fluida sumur bersuhu 420 °C dan tekanan 25 MPa mengandung gas asam HCl.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Superhot dan CLGS komersial skala penuh masih tahap demonstrasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 08; terkait eksplorasi Buku 09, turbin Buku 10, dan kebijakan Buku 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan anggap PLTP hanya cocok sebagai baseload; ORC dan bypass dapat membantu penyeimbangan jaringan.</p>
+
+  <p><strong>Sumber:</strong> IEA Geothermal, Annual Report (2023/2024); Tester et al., MIT (2006); NREL GeoVision (2019).</p>
+
+  </details>
+
 </details>
