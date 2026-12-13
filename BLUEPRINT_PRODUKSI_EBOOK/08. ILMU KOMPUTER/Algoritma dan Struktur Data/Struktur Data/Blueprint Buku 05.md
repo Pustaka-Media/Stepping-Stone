@@ -1478,9 +1478,9 @@
 <h4>Tujuan</h4>
 <p>Mampu merancang skema aging tanpa harus memindai dan meng-update seluruh Heap setiap detik.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Definisi Starvation pada Strict Priority Queue</li><li>Pendekatan naif: memanggil `decrease_key` pada semua tugas di heap setiap tick → O(n log n)</li><li>Trik cerdas `effective_prio = base_prio - birth_time_bonus` (kunci tetap statis saat insert!)</li><li>Menjamin batas waktu tunggu maksimum (bounded waiting)</li></ul>
+<ul><li>Definisi Starvation pada Strict Priority Queue</li><li>Pendekatan naif: memanggil `decrease_key` pada semua tugas di heap setiap tick → O(n log n)</li><li>Trik cerdas `key = base_prio + (enqueue_time / W) (pada Min-Heap, kunci statis saat `insert`)` (kunci tetap statis saat insert!)</li><li>Menjamin batas waktu tunggu maksimum (bounded waiting)</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika kita mengimplementasikan aging dengan menambah skor semua item di heap secara periodik, seluruh heap harus diperbarui (O(n)). Trik yang jauh lebih bersih ialah menyimpan kunci gabungan `key = base_prio - (enqueue_time / K)` sehingga prioritas relatif tugas lama lebih kuat tanpa menyentuh entri yang sudah ada di heap!</p>
+<p>Jika kita mengimplementasikan aging dengan menambah skor semua item di heap secara periodik, seluruh heap harus diperbarui (O(n)). Trik yang jauh lebih bersih ialah menyimpan kunci gabungan `key = base_prio + (enqueue_time / K) (untuk Min-Heap, makin awal waktu datang makin kecil kuncinya)` sehingga prioritas relatif tugas lama lebih kuat tanpa menyentuh entri yang sudah ada di heap!</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan `key` tetap saat penyisipan, biaya per operasi tetap O(log n) murni dan tidak ada pembaruan massal O(n) yang memblokir scheduler.</p>
 <h4>Contoh &amp; latihan</h4>
