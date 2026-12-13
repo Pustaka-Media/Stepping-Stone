@@ -2,2751 +2,567 @@
 <h2>Daftar Bab Buku 28</h2>
 <details>
 <summary><h2>Bab 1: Aksioma semigrup dan contoh tanpa invers</h2></summary>
-  <p><strong>Catatan:</strong> Batas: semigrup dan monoid — operasi satu tanpa invers, kongruen, dan struktur dasarnya. Grup berada di Buku 12–16; automata, bahasa formal, dan implementasinya menjadi milik Matematika Diskrit dan Ilmu Komputer. Mulai dari operasi total dan asosiatif, lalu gunakan contoh bukan grup agar keberadaan identitas tidak terselip sebagai aksioma.</p>
-
-  <details>
-  <summary><h3>A. Operasi total pada satu himpunan</h3></summary>
-  <p><strong>Catatan:</strong> Mengunci domain sebelum menguji aksioma. ID B28-01A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan ketertutupan dari asosiativitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Domain operasi; • Nilai tunggal; • Ketertutupan hasil</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Operasi biner μ:S×S→S, ditulis xy; S≠∅.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan S, periksa setiap hasil tetap di S, baru tulis persamaan (xy)z=x(yz).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengurangan pada N0 tidak tertutup: 1−2∉N0; latihan bandingkan pengurangan pada Z.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ketertutupan bukan asosiativitas, dan tabel parsial bukan operasi total.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: bekal himpunan/fungsi dan induksi elementer; Pemakai: B28-01B, B28-01E; Orientasi: B28-01B; Catatan: Bekal himpunan dan fungsi Buku06; B28-01B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Batas: semigrup dan monoid, struktur dengan satu operasi tanpa syarat invers. Dibahas operasi total, asosiativitas, kongruen, dan konsep dasar terkait. Grup hanya menjadi pembanding, dibahas dalam Buku 12–16; automata, bahasa formal, dan implementasi termasuk Matematika Diskrit dan Ilmu Komputer. Tetapkan himpunan dan operasi, lalu uji ketertutupan dan asosiativitas. Contoh tanpa identitas atau invers menegaskan bahwa sifat grup bukan aksioma semigrup.</p>
+<details>
+<summary><h3>A. Operasi total pada satu himpunan</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan domain dan makna operasi sebelum menguji aksioma semigrup. ID B28-01A; peran fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan ketertutupan, keberadaan nilai operasi, dan asosiativitas; menentukan kapan aturan merupakan operasi biner pada suatu himpunan.</p><h4>Poin bahasan</h4><p>• Domain berupa himpunan tak kosong S; • Setiap pasangan memiliki tepat satu nilai; • Hasil berada di S; • Ketertutupan tidak menjamin asosiativitas.</p><h4>Definisi &amp; notasi</h4><p>Operasi biner pada S ialah fungsi μ:S×S→S, dengan μ(x,y) biasa ditulis xy. Maka xy∈S untuk setiap x,y∈S. Operasi total memberi nilai bagi setiap pasangan dalam S×S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan S dan aturan hasil bagi setiap (x,y)∈S×S. Langkah 2: Pastikan hasil tunggal dan berada di S untuk semua pasangan. Langkah 3: Setelah syarat operasi terpenuhi, uji asosiativitas dengan membandingkan (xy)z dan x(yz) untuk x,y,z∈S.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada ℕ<sub>0</sub>={0,1,2,…}, pengurangan tidak tertutup: 1−2=−1∉ℕ<sub>0</sub>, sehingga bukan operasi biner pada ℕ<sub>0</sub>. Pada ℤ, pengurangan tertutup tetapi tidak asosiatif: (1−2)−3=−4, sedangkan 1−(2−3)=2. Latihan: Apakah pengurangan merupakan operasi biner pada ℤ? (Kunci: Ya, tertutup dan bernilai tunggal; tetapi tidak asosiatif.)</p><h4>Batas Cakupan</h4><p>Ketertutupan memastikan hasil berada dalam himpunan, bukan kesamaan dua pengelompokan. Tabel parsial atau aturan yang tidak memberi hasil untuk sebagian pasangan bukan operasi biner total.</p><h4>Keterkaitan</h4><p>Alat: bekal himpunan, fungsi, dan penalaran elementer; Pemakai: B28-01B dan B28-01E; Orientasi: B28-01B memakai operasi yang telah ditetapkan untuk menguji asosiativitas; Catatan: bekal himpunan dan fungsi dibahas dalam Buku 06; lanjutkan ke B28-01B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>B. Asosiativitas tanpa komutativitas</h3></summary>
-  <p><strong>Catatan:</strong> Contoh dua elemen memisahkan dua hukum. ID B28-01B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memeriksa hukum tiga variabel tanpa menukar urutan faktor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Dua pengelompokan; • Urutan faktor; • Contoh nonkomutatif</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Semigrup ialah operasi total asosiatif; komutatif berarti xy=yx.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk xy=x, hitung (xy)z=x dan x(yz)=x; bedakan ini dari xy=yx.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>S={a,b} left-zero: ab=a≠b=ba; latihan uji operasi xy=y.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Identitas dan invers tidak diasumsikan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01A; Pemakai: B28-01C, B28-01D, B28-02A, B28-02C, B28-03A, B28-04A, B28-04C, B28-05C, B28-06A, B28-07A, B28-07D, B28-08E, B28-12A, B28-14A, B28-14D, B28-16B, B28-17A; Orientasi: B28-01C; Catatan: B28-01A; B28-01C; Buku12 sebagai pembanding aksioma. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Asosiativitas tanpa komutativitas</h3></summary>
+<p><strong>Catatan:</strong> Contoh dua elemen membedakan hukum asosiatif dan komutatif. ID B28-01B; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memeriksa hukum tiga variabel tanpa mengubah urutan faktor dan menjelaskan bahwa asosiativitas tidak mengharuskan komutativitas.</p><h4>Poin bahasan</h4><p>• Dua pengelompokan; • Urutan faktor tetap; • Semigrup nonkomutatif; • Identitas dan invers bukan syarat semigrup.</p><h4>Definisi &amp; notasi</h4><p>Semigrup ialah himpunan tak kosong dengan operasi biner asosiatif: (xy)z=x(yz) untuk semua x,y,z. Operasi komutatif memenuhi xy=yx untuk semua x,y. Asosiativitas mengubah pengelompokan, sedangkan komutativitas menukar urutan faktor.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan operasi dan ambil x,y,z sembarang. Langkah 2: Hitung (xy)z dan x(yz) dengan urutan faktor sama. Langkah 3: Buktikan kesamaan untuk semua triple; uji xy=yx secara terpisah untuk komutativitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={a,b}, tetapkan xy=x. Maka (xy)z=xz=x dan x(yz)=x, jadi operasi asosiatif. Namun ab=a dan ba=b, sehingga ab≠ba. Latihan: Pada S={a,b}, tetapkan xy=y. Apakah operasi asosiatif dan komutatif? (Kunci: Asosiatif, sebab kedua pengelompokan bernilai z; tidak selalu komutatif, sebab ab=b≠a=ba.)</p><h4>Batas Cakupan</h4><p>Semigrup tidak mensyaratkan identitas, invers, atau komutativitas. Pemeriksaan beberapa x,y,z tidak membuktikan hukum universal, kecuali semua triple pada himpunan hingga telah diperiksa.</p><h4>Keterkaitan</h4><p>Alat: B28-01A; Pemakai: B28-01C, B28-01D, B28-02A, B28-02C, B28-03A, B28-04A, B28-04C, B28-05C, B28-06A, B28-07A, B28-07D, B28-08E, B28-12A, B28-14A, B28-14D, B28-16B, B28-17A; Orientasi: B28-01C mencari saksi kegagalan hukum; Catatan: B28-01A; B28-01C; Buku 12 menjadi pembanding aksioma grup. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>C. Tabel perkalian dan sertifikat kegagalan</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan pemeriksaan hingga lengkap dari sampling. ID B28-01C; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memberikan triple yang membantah asosiativitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pembacaan tabel; • Pemeriksaan triple; • Saksi kegagalan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tabel hingga t(i,j) mewakili μ pada himpunan bernomor.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji t(t(i,j),k)=t(i,t(j,k)) untuk seluruh triple; satu ketaksamaan cukup menolak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada Z, x*y=x−y memberi (1*2)*3=−4 sedangkan 1*(2*3)=2; latihan uji tabel left-zero dua elemen.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sampel triple tidak membuktikan hukum untuk himpunan tak hingga.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B; Pemakai: B28-05D, B28-08C, B28-15A; Orientasi: tidak dinyatakan; Catatan: B28-01B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Tabel perkalian dan sertifikat kegagalan</h3></summary>
+<p><strong>Catatan:</strong> Tabel hingga memungkinkan pemeriksaan lengkap; satu triple yang gagal membantah asosiativitas. ID B28-01C; peran uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca tabel operasi, memeriksa asosiativitas pada himpunan hingga, dan menyajikan triple sebagai bukti kegagalan.</p><h4>Poin bahasan</h4><p>• Baris dan kolom sebagai masukan; • Nilai tabel sebagai hasil; • Pemeriksaan seluruh triple; • Satu saksi membantah klaim universal.</p><h4>Definisi &amp; notasi</h4><p>Untuk S={s<sub>1</sub>,…,s<sub>n</sub>}, tabel t(i,j) menyatakan indeks hasil s<sub>i</sub>s<sub>j</sub>. Jika hasilnya s<sub>r</sub>, maka t(i,j)=r. Asosiativitas setara dengan t(t(i,j),k)=t(i,t(j,k)) untuk setiap i,j,k∈{1,…,n}.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan setiap sel memuat tepat satu anggota S, sehingga tabel menyatakan operasi total. Langkah 2: Untuk setiap triple (i,j,k), bandingkan t(t(i,j),k) dengan t(i,t(j,k)). Langkah 3: Jika nilainya berbeda, catat triple sebagai saksi; jika sama untuk semua n<sup>3</sup> triple, operasi asosiatif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada ℤ dengan x*y=x−y, (1*2)*3=(−1)−3=−4, sedangkan 1*(2*3)=1−(−1)=2. Triple (1,2,3) membuktikan kegagalan asosiativitas. Latihan: Pada S={a,b}, tabel didefinisikan oleh xy=x. Apakah tabel asosiatif? (Kunci: Ya. Untuk setiap x,y,z∈S, (xy)z=xz=x dan x(yz)=x.)</p><h4>Batas Cakupan</h4><p>Pemeriksaan semua triple lengkap untuk himpunan hingga dengan tabel terdefinisi penuh. Pada himpunan tak hingga, contoh yang cocok tidak membuktikan persamaan universal; diperlukan pembuktian umum.</p><h4>Keterkaitan</h4><p>Alat: B28-01B; Pemakai: B28-05D, B28-08C, B28-15A; Orientasi: pemeriksaan hingga dan penyajian saksi; Catatan: B28-01B menyediakan hukum yang diuji. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>D. Band idempoten paling sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Hasil ini kelak dibandingkan dengan semilattice. ID B28-01D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mengenali idempoten yang tidak menjadi identitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Hukum x²=x; • Band left-zero; • Tidak ada identitas</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Idempoten e memenuhi e²=e; band ialah semigrup seluruh elemennya idempoten.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada xy=x semua x idempoten; bila e identitas kiri maka ex=e harus x, mustahil untuk dua x berbeda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>S={a,b}: a²=a,b²=b tetapi bukan monoid; latihan ulang untuk right-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Idempoten tidak otomatis identitas global.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B; Pemakai: B28-09E, B28-15C, B28-17A, B28-17B; Orientasi: B28-17A; Catatan: B28-01B; B28-17A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Band idempoten paling sederhana</h3></summary>
+<p><strong>Catatan:</strong> Contoh ini menunjukkan bahwa semua unsur dapat idempoten tanpa identitas. Band kelak dibandingkan dengan semikisi. ID B28-01D; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali unsur idempoten, menjelaskan arti band, dan membedakan idempoten dari identitas bagi seluruh semigrup.</p><h4>Poin bahasan</h4><p>• Persamaan x<sup>2</sup>=x; • Band sebagai semigrup idempoten; • Operasi left-zero; • Ketiadaan identitas pada contoh dengan sedikitnya dua unsur.</p><h4>Definisi &amp; notasi</h4><p>Unsur e dalam semigrup idempoten jika e<sup>2</sup>=e. Band (band) ialah semigrup yang semua unsurnya idempoten. Identitas harus memenuhi ex=xe=x untuk setiap x, syarat lebih kuat daripada e<sup>2</sup>=e.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Verifikasi operasi total dan asosiatif sebelum menyebut struktur band. Langkah 2: Hitung x<sup>2</sup> untuk setiap x dan pastikan hasilnya x. Langkah 3: Uji calon identitas e pada kedua sisi untuk semua unsur; satu kegagalan menggugurkan identitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={a,b} dengan xy=x, berlaku a<sup>2</sup>=a dan b<sup>2</sup>=b; operasinya asosiatif, jadi S band. Identitas kiri e harus memenuhi ex=x, tetapi ex=e, sehingga e=x untuk semua x, mustahil saat a≠b. Latihan: Untuk operasi right-zero xy=y pada S={a,b}, apakah S band dan memiliki identitas? (Kunci: S band karena x<sup>2</sup>=x; tidak memiliki identitas, sebab xe=e harus sama dengan x untuk semua x.)</p><h4>Batas Cakupan</h4><p>Idempoten hanya menyatakan hasil penggandaan unsur dengan dirinya sendiri. Sifat itu tidak menjadikan unsur identitas global, menjamin komutativitas, atau berarti setiap unsur memiliki invers.</p><h4>Keterkaitan</h4><p>Alat: B28-01B untuk asosiativitas; Pemakai: B28-09E, B28-15C, B28-17A, B28-17B; Orientasi: B28-17A membandingkan band dengan struktur lain; Catatan: B28-01B; B28-17A membahas perbandingan lanjutan. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>E. Hierarki semigrup, monoid, dan grup</h3></summary>
-  <p><strong>Catatan:</strong> Batas asli buku dipakai sebagai pagar hierarki. ID B28-01E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menempatkan contoh pada kelas terkuat yang benar.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penambahan aksioma; • Contoh N0; • Monoid satu elemen</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Monoid memiliki identitas dua sisi 1; grup monoid dengan invers dua sisi tiap elemen.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Klasifikasikan dari total/asosiatif, lalu identitas, baru invers; jangan memakai implikasi terbalik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>(N0,+,0) monoid bukan grup karena 1+x=0 tak punya solusi; latihan klasifikasikan ({0},+).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Grup hanya pembanding, klasifikasi grup tidak dibuka.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01A; Pemakai: B28-02A, B28-04B; Orientasi: B28-02A; Catatan: B28-01A; B28-02A; Buku12. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Hierarki semigrup, monoid, dan grup</h3></summary>
+<p><strong>Catatan:</strong> Penambahan syarat membedakan kelas struktur. Grup hanya menjadi pembanding, bukan pokok klasifikasi. ID B28-01E; peran uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengklasifikasikan contoh sebagai semigrup, monoid, atau grup dengan menguji aksioma berurutan dan menunjukkan syarat yang gagal.</p><h4>Poin bahasan</h4><p>• Operasi total dan asosiativitas; • Identitas dua sisi; • Invers dua sisi; • Bilangan asli tak negatif dan struktur satu unsur.</p><h4>Definisi &amp; notasi</h4><p>Semigrup ialah himpunan tak kosong dengan operasi biner asosiatif. Monoid ialah semigrup dengan identitas dua sisi 1, sehingga 1x=x1=x. Grup ialah monoid yang setiap unsurnya memiliki invers dua sisi. Setiap grup adalah monoid dan setiap monoid semigrup, tetapi kebalikannya tidak otomatis berlaku.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan operasi total, tertutup, dan asosiatif untuk menetapkan semigrup. Langkah 2: Cari unsur 1 yang memenuhi 1x=x1=x untuk semua x; jika ada, strukturnya monoid. Langkah 3: Untuk grup, periksa apakah setiap x memiliki y dengan xy=yx=1; satu unsur tanpa invers menggugurkan syarat.</p><h4>Contoh &amp; latihan</h4><p>Contoh: (ℕ<sub>0</sub>,+,0) merupakan monoid karena penjumlahan asosiatif dan 0+x=x+0=x. Bukan grup: unsur 1 tidak memiliki invers dalam ℕ<sub>0</sub>, sebab 1+x=0 tidak mempunyai solusi ℕ<sub>0</sub>. Latihan: Klasifikasikan ({0},+) dengan operasi biasa. (Kunci: Grup satu unsur, sebab 0+0=0; identitasnya 0 dan invers unsur 0 ialah 0. Maka struktur itu juga monoid dan semigrup.)</p><h4>Batas Cakupan</h4><p>Grup hanya memperjelas hierarki aksioma. Pembahasan tidak mengembangkan klasifikasi grup, teori invers umum, atau konsekuensi lanjutan keberadaan invers.</p><h4>Keterkaitan</h4><p>Alat: B28-01A untuk operasi total dan B28-01B untuk asosiativitas; Pemakai: B28-02A dan B28-04B; Orientasi: B28-02A melanjutkan kajian struktur dengan identitas; Catatan: B28-01A; B28-02A; Buku 12 menjadi pembanding untuk grup. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 2: Identitas, nol penyerap, dan penambahan satu</h2></summary>
-  <p><strong>Catatan:</strong> Identitas dua sisi dibedakan dari penyerap dan identitas sepihak; penambahan simbol baru disertai universal property yang domainnya tepat.</p>
-
-  <details>
-  <summary><h3>A. Keunikan identitas dua sisi</h3></summary>
-  <p><strong>Catatan:</strong> Bukti tidak memakai pembatalan. ID B28-02A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan identitas monoid unik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Identitas kiri; • Identitas kanan; • Perbandingan e=f</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>e identitas kiri jika ex=x; f identitas kanan jika xf=x untuk semua x.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika keduanya ada, ef=f dari sisi kiri dan ef=e dari sisi kanan, sehingga e=f dan menjadi identitas dua sisi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam left-zero setiap elemen identitas kanan tetapi tidak ada identitas kiri untuk ukuran lebih dari 1; latihan dual right-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keunikan tidak berlaku untuk identitas sepihak saja.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-01E; Pemakai: B28-02B, B28-02C, B28-03B, B28-04C, B28-05A, B28-06B, B28-07A, B28-09B, B28-14A, B28-14C, B28-18C; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-01E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Identitas dua sisi berbeda dari identitas sepihak dan penyerap. Simbol baru disertai sifat semesta dengan domain tepat. Pembahasan memakai satu operasi asosiatif, tanpa mengandaikan pembatalan atau operasi penjumlahan.</p>
+<details>
+<summary><h3>A. Keunikan identitas dua sisi</h3></summary>
+<p><strong>Catatan:</strong> Bukti tidak memakai pembatalan. ID B28-02A; peran fondasi.</p>
+<p><strong>Brief:</strong> Identitas sepihak dibedakan dari identitas dua sisi; identitas dua sisi pada semigrup, jika ada, hanya satu.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan keunikan identitas dua sisi dan memahami mengapa identitas sepihak tidak selalu unik.</p><h4>Poin bahasan</h4><p>Identitas kiri memenuhi ex=x, identitas kanan memenuhi xf=x untuk setiap x dalam semigrup. Elemen yang memenuhi keduanya adalah identitas dua sisi. Untuk membandingkan dua identitas, cukup gunakan definisi pada hasil kali yang sama.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, e∈S disebut identitas kiri jika ∀x∈S, ex=x. Elemen f∈S disebut identitas kanan jika ∀x∈S, xf=x. Identitas dua sisi memenuhi kedua persamaan untuk setiap x∈S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil identitas kiri e dan identitas kanan f pada S. Langkah 2: Sifat e pada x=f memberi ef=f; sifat f pada x=e memberi ef=e. Langkah 3: Maka e=f, dan elemen itu memenuhi kedua sifat, sehingga menjadi identitas dua sisi. Pembuktian tidak memerlukan pembatalan.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {a,b} dengan operasi xy=x, setiap r∈{a,b} adalah identitas kanan karena xr=x. Tidak ada identitas kiri: untuk e=a, eb=a≠b; untuk e=b, ea=b≠a. Latihan: Pada operasi xy=y di {a,b}, tentukan identitas kiri dan kanan. (Kunci: Setiap elemen adalah identitas kiri karena rx=x; tidak ada identitas kanan, sebab af=f tidak dapat berlaku untuk x=a dan x=b sekaligus.)</p><h4>Batas Cakupan</h4><p>Keunikan berlaku untuk identitas dua sisi. Identitas kiri atau kanan dapat tidak ada atau berjumlah lebih dari satu. Identitas sepihak tidak otomatis menjadi identitas dua sisi.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-01E; Pemakai: B28-02B, B28-02C, B28-03B, B28-04C, B28-05A, B28-06B, B28-07A, B28-09B, B28-14A, B28-14C, B28-18C; Orientasi: fondasi pembahasan monoid; Catatan: B28-01B; B28-01E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>B. Nol penyerap bukan identitas</h3></summary>
-  <p><strong>Catatan:</strong> Nol semigrup adalah sifat perkalian saja. ID B28-02B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan 0S dari elemen netral.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penyerap dua sisi; • Identitas 1; • Kasus 0=1</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nol semigrup z memenuhi zx=xz=z; simbol 0S tidak berarti nol aditif.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bila z,z′ menyerap, zz′=z=z′; jika pada monoid 0=1 maka x=1x=0x=0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>{0,1} dengan perkalian biasa punya dua elemen; latihan buktikan monoid 0=1 hanya satu elemen.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Monoid trivial diizinkan; tidak mengasumsikan operasi penjumlahan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02A; Pemakai: B28-11C, B28-13C; Orientasi: B28-11C; Catatan: B28-02A; B28-11C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Nol penyerap bukan identitas</h3></summary>
+<p><strong>Catatan:</strong> Nol semigrup ditentukan oleh sifat perkalian. ID B28-02B; peran inti.</p>
+<p><strong>Brief:</strong> Nol penyerap dan identitas memiliki aturan berbeda, tetapi dapat hadir bersamaan. Keduanya berimpit hanya pada monoid trivial.</p><h4>Tujuan</h4><p>Pembaca mampu membedakan penyerap dari identitas, membuktikan keunikan nol penyerap, dan mengenali akibat jika nol dan identitas berimpit.</p><h4>Poin bahasan</h4><p>Nol penyerap menjadikan hasil kali apa pun sama dengannya; identitas mempertahankan setiap faktor. Simbol 0 tidak otomatis menyatakan nol aditif. Pada monoid, penyerap dan identitas hanya dapat sama jika monoid memiliki satu elemen.</p><h4>Definisi &amp; notasi</h4><p>Elemen z∈S disebut nol atau penyerap dua sisi jika ∀x∈S, zx=xz=z. Jika S memiliki identitas 1, maka 1x=x1=x. Notasi 0<sub>S</sub> menamai penyerap pada S tanpa mengandaikan penjumlahan.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Uji calon z dengan memeriksa zx=z dan xz=z untuk setiap x∈S. Langkah 2: Jika z dan z′ sama-sama penyerap, sifat keduanya memberi zz′=z dan zz′=z′. Langkah 3: Jika dalam monoid 0=1, maka untuk setiap x, x=1x=0x=0, sehingga semua elemen sama.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {0,1} dengan perkalian biasa, 1 adalah identitas dan 0 penyerap: 0·1=1·0=0; keduanya berbeda. Latihan: Buktikan bahwa monoid dengan 0=1 hanya memiliki satu elemen. (Kunci: Untuk setiap x, x=1x=0x=0; jadi setiap x sama dengan 0.)</p><h4>Batas Cakupan</h4><p>Monoid trivial, yang hanya memiliki satu elemen, diizinkan. Nol di sini berarti penyerap terhadap operasi semigrup, bukan unsur netral penjumlahan.</p><h4>Keterkaitan</h4><p>Alat: B28-02A; Pemakai: B28-11C, B28-13C; Orientasi: membedakan peran elemen khusus dalam perkalian; Catatan: B28-02A; B28-11C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>C. Unitisasi paksa dengan simbol baru</h3></summary>
-  <p><strong>Catatan:</strong> Gabungan terpisah mencegah benturan nama. ID B28-02C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun monoid dari semigrup tanpa merusak operasi lama.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Gabungan terpisah; • Identitas baru; • Uji asosiatif</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>U(S)=S⊔{𝟙baru}; perkalian lama dipertahankan dan 𝟙baru netral.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa triple seluruhnya di S memakai asosiativitas lama; bila mengandung 𝟙baru hapus faktor itu pada kedua sisi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Unitisasi left-zero {a,b} memiliki tiga elemen; latihan tulis tabel dan bedakan a𝟙baru dari 𝟙barua.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Selalu tambah simbol baru, bahkan bila S sudah monoid; identitas lama tidak lagi identitas seluruh U(S).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-02A; Pemakai: B28-02D, B28-02E; Orientasi: B28-02D; Catatan: B28-01B; B28-02A; B28-02D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Unitisasi paksa dengan simbol baru</h3></summary>
+<p><strong>Catatan:</strong> Gabungan terpisah mencegah benturan nama. ID B28-02C; peran inti.</p>
+<p><strong>Brief:</strong> Setiap semigrup dapat diperluas menjadi monoid dengan menambahkan simbol baru sebagai identitas. Simbol tetap ditambahkan meskipun semigrup asal sudah beridentitas.</p><h4>Tujuan</h4><p>Pembaca mampu membangun monoid dari semigrup dengan mempertahankan hasil kali lama dan memeriksa asosiativitas operasi perluasan.</p><h4>Poin bahasan</h4><p>Gabungan terpisah memastikan simbol baru bukan elemen S. Perkalian pada S tetap, sedangkan simbol baru menjadi identitas kiri dan kanan. Asosiativitas diperiksa berdasarkan ada atau tidaknya simbol baru pada tiga faktor.</p><h4>Definisi &amp; notasi</h4><p>Pilih simbol 𝟙<sub>baru</sub>∉S, lalu tetapkan U(S)=S⊔{𝟙<sub>baru</sub>}. Untuk x,y∈S, hasil kali tidak berubah; untuk setiap u∈U(S), tetapkan 𝟙<sub>baru</sub>u=u𝟙<sub>baru</sub>=u.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk gabungan terpisah dengan memilih 𝟙<sub>baru</sub>∉S. Langkah 2: Pertahankan xy untuk x,y∈S dan tetapkan aturan identitas bagi u∈U(S). Langkah 3: Untuk tiga faktor dari S, gunakan asosiativitas lama; jika ada faktor 𝟙<sub>baru</sub>, hapus faktor itu pada kedua pengelompokan. Kedua kasus membuktikan asosiativitas U(S).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk S={a,b} dengan xy=x, U(S)={a,b,𝟙<sub>baru</sub>}. Hasil kali lama aa=a, ab=a, ba=b, bb=b tetap; a𝟙<sub>baru</sub>=𝟙<sub>baru</sub>a=a dan b𝟙<sub>baru</sub>=𝟙<sub>baru</sub>b=b. Latihan: Berapa banyak elemen U(S) jika S memiliki 4 elemen? (Kunci: 5 elemen.)</p><h4>Batas Cakupan</h4><p>Simbol baru selalu ditambahkan, termasuk jika S telah memiliki identitas. Identitas lama tetap di S, tetapi bukan identitas U(S); 𝟙<sub>baru</sub> menjadi identitas bagi seluruh perluasan.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-02A; Pemakai: B28-02D, B28-02E; Orientasi: dasar konstruksi untuk memperluas peta; Catatan: B28-01B; B28-02A; B28-02D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>D. Perluasan peta dari unitisasi</h3></summary>
-  <p><strong>Catatan:</strong> Pernyataan mendahului istilah homomorfisme formal di Bab6. ID B28-02D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan universal property U(S) untuk peta semigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Peta f:S→M; • Nilai pada satu; • Pelestarian produk; • Keunikan perluasan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>M monoid; f hanya diwajibkan f(xy)=f(x)f(y).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan f̃(s)=f(s),f̃(𝟙baru)=1M; cek perkalian kasus lama/baru, dan keunikan karena nilai seluruh elemen dipaksa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peta konstan 0 dari monoid {0,1} ke dirinya diperluas dengan 𝟙baru↦1; latihan cek 1lama↦0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>f tidak harus menjaga identitas lama; kodomain M monoid dan f̃ unital.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02C; Pemakai: B28-06A; Orientasi: B28-06A, B28-06B; Catatan: B28-02C; B28-06A; B28-06B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Perluasan peta dari unitisasi</h3></summary>
+<p><strong>Catatan:</strong> Pernyataan ini mendahului istilah homomorfisma formal di Buku 06. ID B28-02D; peran inti.</p>
+<p><strong>Brief:</strong> Peta yang mempertahankan perkalian dari semigrup ke monoid memiliki perluasan unik ke unitisasi paksa, dengan simbol baru dipetakan ke identitas kodomain.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat semesta U(S) bagi peta yang mempertahankan perkalian, termasuk keberadaan dan keunikan perluasannya.</p><h4>Poin bahasan</h4><p>Domain peta awal adalah S, sedangkan domain perluasan U(S). Kodomain M harus berupa monoid beridentitas 1<sub>M</sub>. Peta awal tidak harus mengirim identitas lama, jika ada, ke 1<sub>M</sub>; hanya simbol baru yang dipaksa bernilai 1<sub>M</sub>.</p><h4>Definisi &amp; notasi</h4><p>Misalkan f:S→M memenuhi f(xy)=f(x)f(y) untuk x,y∈S, dengan M suatu monoid. Perluasan f̃:U(S)→M memenuhi f̃(s)=f(s) untuk s∈S dan f̃(𝟙<sub>baru</sub>)=1<sub>M</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan f̃ pada S sama dengan f dan f̃(𝟙<sub>baru</sub>)=1<sub>M</sub>. Langkah 2: Untuk dua faktor dari S, gunakan f(xy)=f(x)f(y); jika salah satu faktor simbol baru, gunakan sifat identitas 1<sub>M</sub>. Langkah 3: Pemeriksaan kedua jenis pasangan menunjukkan f̃ mempertahankan perkalian. Setiap perluasan yang memenuhi syarat memiliki nilai sama pada S dan simbol baru, sehingga unik.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil S={0,1} dengan perkalian biasa dan M=S. Peta f(x)=0 mempertahankan perkalian karena f(xy)=0=f(x)f(y). Perluasannya mengirim 0↦0, 1↦0, dan 𝟙<sub>baru</sub>↦1. Latihan: Ke mana 1 lama dikirim oleh f̃? (Kunci: Ke 0, karena f̃ memperluas f dan f(1)=0.)</p><h4>Batas Cakupan</h4><p>Peta f hanya harus mempertahankan perkalian, bukan identitas lama. Kodomain M harus memiliki identitas, dan f̃ mengirim identitas baru ke identitas M.</p><h4>Keterkaitan</h4><p>Alat: B28-02C; Pemakai: B28-06A; Orientasi: sifat semesta bagi konstruksi unitisasi; Catatan: B28-02C; B28-06A; B28-06B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>E. Konvensi S¹ untuk kelipatan</h3></summary>
-  <p><strong>Catatan:</strong> Dua konstruksi mirip mempunyai fungsi berbeda. ID B28-02E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memilih konvensi identitas secara konsisten saat membentuk ideal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• S sudah monoid; • S tanpa identitas; • Perbedaan U(S)</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S¹=S jika S sudah beridentitas, selain itu U(S); setiap a∈S juga 1a=a1.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan konvensi sebelum menulis S¹a dan aS¹; bandingkan U(S) yang selalu menambah simbol.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0 aditif, S¹=S dan satu perkalian berarti 0; latihan tulis S¹a untuk left-zero dua elemen.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>S¹ bukan selalu unitisasi paksa dalam universal property B28-02D.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02C; Pemakai: B28-10D, B28-11A, B28-11B, B28-14D, B28-16A; Orientasi: B28-11A, B28-16A; Catatan: B28-02C; B28-11A; B28-16A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Konvensi S¹ untuk kelipatan</h3></summary>
+<p><strong>Catatan:</strong> Dua konstruksi serupa memiliki fungsi berbeda. ID B28-02E; peran uji.</p>
+<p><strong>Brief:</strong> Notasi S¹ memastikan perkalian dengan identitas tersedia saat menulis ideal atau kelipatan. Konvensinya berbeda dari unitisasi paksa, yang selalu menambahkan simbol baru.</p><h4>Tujuan</h4><p>Pembaca mampu menyatakan konvensi identitas secara konsisten, membedakan S¹ dari U(S), dan menghitung kelipatan berdasarkan operasi yang diberikan.</p><h4>Poin bahasan</h4><p>Jika S beridentitas, S¹=S; jika tidak, S¹=U(S). Maka untuk a∈S, a juga dapat ditulis 1a=a1. Notasi S¹ menyederhanakan penulisan himpunan hasil kali.</p><h4>Definisi &amp; notasi</h4><p>Tetapkan S¹=S bila S monoid, dan S¹=U(S) bila S tidak beridentitas. Untuk a∈S, tulis S¹a={xa∣x∈S¹} dan aS¹={ax∣x∈S¹}. Jika S beridentitas, 1 berarti identitas S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan apakah S memiliki identitas dua sisi. Langkah 2: Tetapkan S¹=S jika ya, atau bentuk U(S) dengan identitas baru jika tidak. Langkah 3: Hitung xa atau ax memakai operasi S, dengan 1a=a1=a; jangan ganti S¹ dengan U(S) jika S sudah beridentitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil S={a,b} dengan xy=x. S tidak memiliki identitas dua sisi, sehingga S¹={a,b,𝟙<sub>baru</sub>}. Untuk a, S¹a={aa,ba,𝟙<sub>baru</sub>a}={a,b}. Latihan: Jika S=(ℕ<sub>0</sub>,+) memiliki identitas 0 setelah diperluas menjadi ℕ<sub>0</sub>, apa S¹? (Kunci: S¹=S, sebab 0 adalah identitas penjumlahan.)</p><h4>Batas Cakupan</h4><p>S¹ menambahkan identitas hanya jika diperlukan. Karena itu S¹ tidak selalu sama dengan U(S), yang selalu menambahkan simbol baru, termasuk ketika S telah beridentitas. Perbedaan ini penting untuk menafsirkan notasi kelipatan dan ideal.</p><h4>Keterkaitan</h4><p>Alat: B28-02C; Pemakai: B28-10D, B28-11A, B28-11B, B28-14D, B28-16A; Orientasi: notasi seragam untuk hasil kali dan ideal; Catatan: B28-02C; B28-11A; B28-16A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 3: Pangkat dan subsemigrup monogenik</h2></summary>
-  <p><strong>Catatan:</strong> Pangkat dibangun dari asosiativitas dengan eksponen positif sebelum menambahkan pangkat nol pada monoid.</p>
-
-  <details>
-  <summary><h3>A. Pangkat positif tanpa identitas</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan hukum yang nanti dipakai periodisitas. ID B28-03A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan hukum pangkat semigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Rekursi pangkat; • Penjumlahan eksponen; • Pengelompokan faktor</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>a¹=a,aⁿ⁺¹=aⁿa untuk n≥1.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Induksi pada n membuktikan aᵐaⁿ=aᵐ⁺ⁿ; induksi kedua memberi (aᵐ)ⁿ=aᵐⁿ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam N positif aditif, pangkat perkalian berarti n·a; latihan hitung pangkat a pada left-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Eksponen nol belum didefinisikan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B; Pemakai: B28-03B, B28-03C, B28-03D, B28-03E, B28-03F, B28-07E, B28-12C, B28-15B, B28-15C; Orientasi: B28-03B; Catatan: B28-01B; B28-03B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Pangkat dibangun dari asosiativitas, dengan eksponen positif sebelum pangkat nol diperkenalkan pada monoid. Bab ini membedakan operasi abstrak dari penjumlahan atau perkalian bilangan dan menunjukkan pola pangkat satu elemen.</p>
+<details>
+<summary><h3>A. Pangkat positif tanpa identitas</h3></summary>
+<p><strong>Catatan:</strong> Hukum dasar untuk periodisitas. ID B28-03A; peran fondasi.</p>
+<p><strong>Brief:</strong> Pangkat positif hanya memerlukan operasi asosiatif. Tanpa identitas, definisi dimulai dari a¹ dan tidak mencakup eksponen nol.</p><h4>Tujuan</h4><p>Pembaca mampu mendefinisikan pangkat positif dalam semigrup dan menurunkan hukum penjumlahan eksponen serta hukum pangkat dari asosiativitas.</p><h4>Poin bahasan</h4><p>• Rekursi pangkat positif; • Penjumlahan eksponen; • Pengelompokan faktor; • Perbedaan hukum yang bergantung pada asosiativitas dan komutativitas.</p><h4>Definisi &amp; notasi</h4><p>Untuk a ∈ S, dengan S semigrup, tetapkan a¹=a dan aⁿ⁺¹=aⁿa untuk n≥1. Pangkat adalah hasil kali berulang dengan faktor sama. Definisi ini tidak mengandaikan identitas; pengelompokan sah karena operasi S asosiatif.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan a¹=a dan gunakan rekursi aⁿ⁺¹=aⁿa. Langkah 2: Untuk m tetap, induksikan pada n. Kasus n=1 memberi aᵐa=aᵐ⁺¹; langkah induksi memakai asosiativitas: aᵐaⁿ⁺¹=(aᵐaⁿ)a=aᵐ⁺ⁿ⁺¹. Langkah 3: Induksikan pada n dengan rumus sebelumnya untuk memperoleh (aᵐ)ⁿ=aᵐⁿ.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam semigrup (N≥1,+), tulis operasi sebagai perkalian abstrak. Untuk a=3, a²=6, a³=9, dan a²a³=15=a⁵. Latihan: Pada semigrup left-zero dengan xy=x, hitung a⁴ dan a²a³. (Kunci: a⁴=a dan a²a³=a; keduanya sama dengan a⁵.)</p><h4>Batas Cakupan</h4><p>Eksponen nol belum didefinisikan karena semigrup umum mungkin tidak memiliki identitas. Hukum di atas tidak menyatakan aᵐaⁿ=aⁿaᵐ untuk elemen berbeda.</p><h4>Keterkaitan</h4><p>Alat: B28-01B; Pemakai: B28-03B, B28-03C, B28-03D, B28-03E, B28-03F, B28-07E, B28-12C, B28-15B, B28-15C; Orientasi: B28-03B; Catatan: B28-01B; B28-03B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>B. Pangkat nol dan empty product</h3></summary>
-  <p><strong>Catatan:</strong> Penekanan pada notasi struktur, bukan analisis limit. ID B28-03B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memperluas hukum pangkat pada monoid.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Nilai a⁰; • Produk kosong; • Kasus n=0</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk M monoid, a⁰=1M; empty product bernilai 1M.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa a⁰aⁿ=aⁿ=aⁿa⁰, lalu gabungkan dengan hukum eksponen positif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam (N0,+), 3⁰ bermakna 0 dengan notasi operasi multiplikatif abstrak; latihan tulis notasi aditif 0·3.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai notasi 0⁰ aritmetika tanpa menjelaskan operasi; di monoid pangkat nol selalu identitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02A, B28-03A; Pemakai: B28-03C, B28-04D, B28-12A; Orientasi: tidak dinyatakan; Catatan: B28-02A; B28-03A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Pangkat nol dan empty product</h3></summary>
+<p><strong>Catatan:</strong> Menekankan notasi struktur, bukan analisis limit. ID B28-03B; peran inti.</p>
+<p><strong>Brief:</strong> Pada monoid, identitas melengkapi definisi pangkat sehingga hukum eksponen mencakup eksponen nol. Produk kosong bernilai identitas.</p><h4>Tujuan</h4><p>Pembaca mampu memperluas hukum pangkat ke eksponen nol pada monoid dan menjelaskan nilai identitas untuk produk kosong.</p><h4>Poin bahasan</h4><p>• Nilai a⁰; • Identitas monoid; • Produk kosong; • Pemeriksaan hukum pangkat saat satu atau kedua eksponen nol.</p><h4>Definisi &amp; notasi</h4><p>Untuk monoid M dengan identitas 1<sub>M</sub>, tetapkan a⁰=1<sub>M</sub> bagi setiap a ∈ M. Produk tanpa faktor disebut produk kosong dan bernilai 1<sub>M</sub>. Simbol a⁰ merujuk pada operasi monoid, bukan tafsir aritmetika di luar konteks.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan strukturnya monoid dan catat identitas 1<sub>M</sub>. Langkah 2: Tetapkan a⁰=1<sub>M</sub>; sifat identitas memberi a⁰aⁿ=aⁿ=aⁿa⁰ bagi n≥0. Langkah 3: Untuk m,n≥0, gunakan hukum pangkat positif jika keduanya positif; jika salah satunya nol, sifat identitas memberi aᵐaⁿ=aᵐ⁺ⁿ.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam monoid aditif (N₀,+), identitasnya 0. Dengan notasi pangkat abstrak, 3⁰ berarti identitas 0; secara aditif, penjumlahan tanpa suku juga 0. Latihan: Nyatakan 0·3 sebagai penjumlahan berulang tanpa suku. (Kunci: 0·3=0, identitas aditif.)</p><h4>Batas Cakupan</h4><p>Jangan menafsirkan 0⁰ secara aritmetika tanpa menetapkan operasinya. Dalam monoid, pangkat nol setiap elemen bernilai identitas struktur, yang belum tentu bilangan nol.</p><h4>Keterkaitan</h4><p>Alat: B28-02A, B28-03A; Pemakai: B28-03C, B28-04D, B28-12A; Orientasi: tidak dinyatakan; Catatan: B28-02A; B28-03A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>C. Subsemigrup yang dibangkitkan satu elemen</h3></summary>
-  <p><strong>Catatan:</strong> Perbedaan notasi akan dipertahankan pada presentasi. ID B28-03C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mendeskripsikan ⟨a⟩ melalui pangkat positif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Seluruh pangkat; • Ketertutupan pangkat; • Minimalitas himpunan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>⟨a⟩sg={aⁿ:n≥1}; ⟨a⟩mon={aⁿ:n≥0} dalam monoid.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hukum pangkat memberi ketertutupan; setiap subsemigrup memuat a juga memuat semua aⁿ lewat induksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>a=2 pada N0 aditif: ⟨2⟩sg={2,4,…}, ⟨2⟩mon={0,2,4,…}; latihan bandingkan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Generator semigrup dan monoid berbeda pada produk kosong.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-03A, B28-03B; Pemakai: B28-03D, B28-05A, B28-05C, B28-15D; Orientasi: B28-05C; Catatan: B28-03A; B28-03B; B28-05C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Subsemigrup yang dibangkitkan satu elemen</h3></summary>
+<p><strong>Catatan:</strong> Notasi semigrup dan monoid dibedakan karena semigrup hanya memakai pangkat positif. ID B28-03C; peran inti.</p>
+<p><strong>Brief:</strong> Himpunan pangkat suatu elemen tertutup terhadap operasi dan menjadi struktur terkecil yang memuat generator.</p><h4>Tujuan</h4><p>Pembaca mampu mendeskripsikan subsemigrup yang dibangkitkan satu elemen melalui pangkat serta membuktikan ketertutupan dan minimalitasnya.</p><h4>Poin bahasan</h4><p>• Himpunan seluruh pangkat positif; • Ketertutupan berdasarkan hukum pangkat; • Minimalitas di antara subsemigrup yang memuat generator; • Perbedaan semigrup dan monoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk a dalam semigrup S, ⟨a⟩<sub>sg</sub>={aⁿ:n≥1}. Jika S monoid dan yang dimaksud submonoid, tetapkan ⟨a⟩<sub>mon</sub>={aⁿ:n≥0}. Indeks sg menandai pangkat positif saja, sedangkan mon menyertakan identitas melalui a⁰.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis pangkat yang diizinkan, mulai n=1 untuk subsemigrup atau n=0 untuk submonoid. Langkah 2: Untuk aᵐ dan aⁿ, gunakan aᵐaⁿ=aᵐ⁺ⁿ untuk memeriksa ketertutupan. Langkah 3: Jika T subsemigrup yang memuat a, induksi pada n menunjukkan aⁿ ∈ T. Untuk submonoid, identitas juga berada di T, sehingga himpunan pangkat minimal.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam (N₀,+), ambil a=2. Dengan operasi aditif, ⟨2⟩<sub>sg</sub>={2,4,6,…}, sedangkan ⟨2⟩<sub>mon</sub>={0,2,4,6,…}. Latihan: Tentukan dua anggota pertama yang bukan nol pada ⟨3⟩<sub>sg</sub>. (Kunci: 3 dan 6.)</p><h4>Batas Cakupan</h4><p>Generator semigrup dan monoid berbeda karena submonoid harus memuat identitas. Notasi pangkat tidak menjamin semua pangkat berbeda; pengulangan dapat terjadi.</p><h4>Keterkaitan</h4><p>Alat: B28-03A, B28-03B; Pemakai: B28-03D, B28-05A, B28-05C, B28-15D; Orientasi: B28-05C; Catatan: B28-03A; B28-03B; B28-05C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>D. Evaluasi eksponen sebagai homomorfisme</h3></summary>
-  <p><strong>Catatan:</strong> Model satu generator dipakai ulang tanpa mengulang teori grup siklik. ID B28-03D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menentukan peta kanonik dari N positif dan N0.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Peta n↦aⁿ; • Operasi penjumlahan; • Citra siklik</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>φa:(N≥1,+)→S, atau (N0,+)→M, diberikan oleh aⁿ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan φa(m+n)=φa(m)φa(n); citra sama dengan himpunan pangkat dan nilai 0 tepat 1M.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk e²=e, semua n≥1 dipetakan ke e; latihan cari citra pada {0,1} multiplikatif dengan a=0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ini evaluasi eksponen, bukan klaim semua semigrup siklik adalah grup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-03A, B28-03C; Pemakai: B28-06C, B28-12E; Orientasi: B28-06C; Catatan: B28-03A; B28-03C; B28-06C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Evaluasi eksponen sebagai homomorfisme</h3></summary>
+<p><strong>Catatan:</strong> Model satu generator digunakan tanpa mengulang teori grup siklik. ID B28-03D; peran inti.</p>
+<p><strong>Brief:</strong> Pemetaan eksponen ke pangkat menghubungkan penjumlahan eksponen dengan operasi semigrup. Citranya subsemigrup atau submonoid yang dibangkitkan elemen tersebut.</p><h4>Tujuan</h4><p>Pembaca mampu menentukan pemetaan kanonik dari bilangan bulat positif, atau bilangan taknegatif pada monoid, dan memeriksa sifat homomorfismanya.</p><h4>Poin bahasan</h4><p>• Pemetaan n↦aⁿ; • Penjumlahan eksponen; • Citra sebagai himpunan pangkat; • Perbedaan domain untuk semigrup dan monoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk a ∈ S, tetapkan φ<sub>a</sub>:(N≥1,+)→S dengan φ<sub>a</sub>(n)=aⁿ. Jika M monoid, gunakan φ<sub>a</sub>:(N₀,+)→M dengan rumus sama dan φ<sub>a</sub>(0)=1<sub>M</sub>. Pemetaan ini mempertahankan operasi.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pilih domain yang sesuai: N≥1 untuk semigrup atau N₀ untuk monoid. Langkah 2: Tetapkan φ<sub>a</sub>(n)=aⁿ dan, pada domain N₀, φ<sub>a</sub>(0)=1<sub>M</sub>. Langkah 3: Hitung φ<sub>a</sub>(m+n)=aᵐ⁺ⁿ=aᵐaⁿ=φ<sub>a</sub>(m)φ<sub>a</sub>(n); citranya adalah himpunan pangkat yang bersesuaian.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika e²=e, maka eⁿ=e untuk setiap n≥1, sehingga citra φ<sub>e</sub> pada N≥1 adalah {e}. Latihan: Pada monoid {0,1} dengan perkalian biasa, tentukan citra φ<sub>0</sub> dari N₀. (Kunci: {1,0}, sebab φ<sub>0</sub>(0)=1 dan φ<sub>0</sub>(n)=0 untuk n≥1.)</p><h4>Batas Cakupan</h4><p>Pemetaan ini mengevaluasi eksponen pada satu elemen. Citra siklik tidak berarti semigrup itu grup, dan peta belum tentu injektif.</p><h4>Keterkaitan</h4><p>Alat: B28-03A, B28-03C; Pemakai: B28-06C, B28-12E; Orientasi: B28-06C; Catatan: B28-03A; B28-03C; B28-06C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>E. Relasi pangkat yang merambat</h3></summary>
-  <p><strong>Catatan:</strong> Menyebut batas eksponen mencegah penggunaan a⁰ tersembunyi. ID B28-03E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mempropagasikan satu kesamaan pangkat ke ekor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Kesamaan aⁱ=aʲ; • Perkalian lanjut; • Selisih j−i</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ambil 1≤i kurang dari j dan p=j−i.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk t≥0 buktikan aⁱ⁺ᵗ=aʲ⁺ᵗ, dengan t=0 terpisah jika semigrup tanpa satu; gunakan perkalian aᵗ untuk t≥1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada penjumlahan terpotong min(3,x+y), a=1 memberi a³=a⁴=3; latihan tentukan a⁵.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Relasi eksponen belum tentu minimal; periode minimal baru Bab15.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-03A; Pemakai: B28-13D, B28-15A; Orientasi: B28-15A; Catatan: B28-03A; B28-15A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Relasi pangkat yang merambat</h3></summary>
+<p><strong>Catatan:</strong> Batas eksponen dinyatakan eksplisit agar pembuktian tidak memakai a⁰ secara tersembunyi. ID B28-03E; peran inti.</p>
+<p><strong>Brief:</strong> Kesamaan dua pangkat merambat ke eksponen lebih besar dengan mengalikan kedua sisi oleh pangkat sama. Argumen ini membantu mengamati pengulangan dalam deret pangkat.</p><h4>Tujuan</h4><p>Pembaca mampu mempropagasikan kesamaan pangkat ke seluruh ekor deret tanpa melanggar batas eksponen.</p><h4>Poin bahasan</h4><p>• Kesamaan aⁱ=aʲ; • Perkalian lanjutan oleh pangkat; • Selisih p=j−i; • Perbedaan pembuktian untuk t=0 dan t≥1.</p><h4>Definisi &amp; notasi</h4><p>Ambil eksponen positif i dan j dengan 1≤i&lt;j, serta tetapkan p=j−i. Jika aⁱ=aʲ, p adalah selisih eksponen yang menghubungkan kedua pangkat. Ini tidak menyatakan bahwa p periode minimal.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Catat kesamaan awal aⁱ=aʲ dengan i,j≥1. Langkah 2: Untuk t=0, pertahankan kesamaan tanpa memperkenalkan pangkat nol. Langkah 3: Untuk t≥1, kalikan kedua sisi di kanan dengan aᵗ dan gunakan asosiativitas: aⁱ⁺ᵗ=aⁱaᵗ=aʲaᵗ=aʲ⁺ᵗ; maka kesamaan berlaku untuk setiap t≥0.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {0,1,2,3} dengan operasi x⊕y=min(3,x+y), ambil a=1. Pangkat berarti penjumlahan berulang, sehingga a³=3 dan a⁴=3. Maka a⁵=3 karena a³=a⁴ dan kesamaan merambat. Latihan: Tentukan a⁶ pada struktur ini. (Kunci: a⁶=3.)</p><h4>Batas Cakupan</h4><p>Kesamaan aⁱ=aʲ memberi selisih p yang dapat merambat, tetapi tidak memastikan p terkecil atau struktur memiliki sifat periodik tambahan. Periode minimal dibahas pada Bab 15.</p><h4>Keterkaitan</h4><p>Alat: B28-03A; Pemakai: B28-13D, B28-15A; Orientasi: B28-15A; Catatan: B28-03A; B28-15A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>F. Pangkat produk yang tidak komutatif</h3></summary>
-  <p><strong>Catatan:</strong> Contoh transformasi dijelaskan dengan fungsi eksplisit sebelum teori Bab14. ID B28-03F; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menjelaskan kapan (ab)ⁿ=aⁿbⁿ dapat digunakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Kasus ab=ba; • Induksi komutatif; • Saksi kegagalan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komutasi a,b berarti ab=ba, tanpa mewajibkan seluruh S komutatif.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika ab=ba, pindahkan b melewati a dengan induksi; tanpa syarat ini jangan menukar faktor.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada transformasi {0,1}, a tukar titik dan b konstan 0: (ab)² konstan1 tetapi a²b² konstan0; latihan cek n=2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Komposisi fg=f∘g, diterapkan dari kanan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-03A; Pemakai: B28-14A; Orientasi: B28-14A; Catatan: B28-03A; B28-14A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>F. Pangkat produk yang tidak komutatif</h3></summary>
+<p><strong>Catatan:</strong> Contoh transformasi dinyatakan eksplisit sebelum teori Bab 14. ID B28-03F; peran uji.</p>
+<p><strong>Brief:</strong> Asosiativitas membolehkan perubahan pengelompokan, bukan pertukaran urutan faktor. Rumus pangkat hasil kali memerlukan syarat komutasi.</p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan kapan (ab)ⁿ=aⁿbⁿ berlaku dan menunjukkan kegagalannya dengan faktor yang tidak komutatif.</p><h4>Poin bahasan</h4><p>• Syarat ab=ba; • Pembuktian induktif; • Perbedaan pengelompokan dan pertukaran faktor; • Contoh tandingan menggunakan transformasi.</p><h4>Definisi &amp; notasi</h4><p>Dua elemen a,b ∈ S berkomutasi jika ab=ba. Syarat ini hanya menyangkut pasangan tersebut, bukan seluruh semigrup S. Untuk transformasi, komposisi fg berarti f∘g, sehingga g diterapkan lebih dahulu.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa apakah ab=ba; tanpa kesamaan ini, jangan tukar urutan faktor. Langkah 2: Jika ab=ba, induksikan pada n: (ab)¹=ab, dan (ab)ⁿ⁺¹=(ab)ⁿab=aⁿbⁿab=aⁿ⁺¹bⁿ⁺¹ dengan pertukaran b dan a yang diizinkan. Langkah 3: Jika komutasi tidak berlaku, hitung (ab)²=abab dan bandingkan dengan a²b²=aabb tanpa menyisipkan pertukaran.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada himpunan {0,1}, tetapkan a(x)=1−x dan b(x)=0. Dengan komposisi dari kanan, ab=a∘b adalah fungsi konstan 1, sehingga (ab)² konstan 1. Sebaliknya, a² adalah identitas dan b² konstan 0, maka a²b² konstan 0. Jadi (ab)²≠a²b². Latihan: Tentukan nilai (ab)²(0). (Kunci: 1.)</p><h4>Batas Cakupan</h4><p>Rumus memerlukan komutasi a dan b; asosiativitas saja tidak cukup. Contoh memakai transformasi pada himpunan dua titik dengan komposisi dari kanan.</p><h4>Keterkaitan</h4><p>Alat: B28-03A; Pemakai: B28-14A; Orientasi: B28-14A; Catatan: B28-03A; B28-14A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 4: Pembatalan, invers sepihak, dan unit</h2></summary>
-  <p><strong>Catatan:</strong> Pembatalan dipisahkan dari keberadaan invers; hasil hingga dibuktikan dengan injeksi dan surjeksi, bukan dipindahkan ke kasus tak hingga.</p>
-
-  <details>
-  <summary><h3>A. Pembatalan kiri dan kanan</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga orientasi dua hukum. ID B28-04A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan dua hukum pembatalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Peta translasi kiri; • Peta translasi kanan; • Injektivitas translasi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kiri: ax=ay⇒x=y; kanan: xa=ya⇒x=y untuk setiap a.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terjemahkan masing-masing hukum ke injektivitas Lₐ dan Rₐ; uji kedua sisi terpisah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Left-zero dengan dua elemen gagal pembatalan kiri tetapi memenuhi kanan; latihan dual right-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penamaan mengikuti faktor yang dibatalkan, bukan posisi variabel.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B; Pemakai: B28-04B, B28-04E, B28-07C, B28-07D, B28-12B; Orientasi: B28-04B; Catatan: B28-01B; B28-04B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>B. Monoid cancellative yang bukan grup</h3></summary>
-  <p><strong>Catatan:</strong> Menutup miskonsepsi utama bekal riset. ID B28-04B; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memberikan counterexample tak hingga yang memenuhi pembatalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penambahan N0; • Tidak ada lawan; • Persamaan tanpa solusi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cancellative berarti pembatalan kiri dan kanan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari a+x=a+y pada N0 peroleh x=y lewat aritmetika; persamaan 1+x=0 mustahil karena x≥0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan bandingkan (Z,+) dan (N≥1,+) dari identitas dan invers.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ketiadaan invers tidak membantah pembatalan; finiteness tidak tersedia.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-04A, B28-01E; Pemakai: B28-04E, B28-18C; Orientasi: tidak dinyatakan; Catatan: B28-04A; B28-01E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>C. Invers kiri dan kanan yang bertemu</h3></summary>
-  <p><strong>Catatan:</strong> Contoh fungsi mencegah transfer diam-diam dari grup. ID B28-04C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan keunikan invers dua sisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Persamaan ba=1; • Persamaan ac=1; • Kesamaan b=c</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>b invers kiri a, c invers kanan a dalam monoid.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung b=b(ac)=(ba)c=c; deduksi invers dua sisi tunggal bila ada.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada monoid fungsi N0→N0, shift s(n)=n+1 dan p(n)=max(n−1,0) memberi ps=id tetapi sp≠id; latihan nilai di0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Invers satu sisi sendiri tidak cukup pada monoid tak hingga.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02A, B28-01B; Pemakai: B28-04D, B28-04E; Orientasi: B28-14A; Catatan: B28-02A; B28-01B; B28-14A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>D. Unit membentuk bagian grup dalam monoid</h3></summary>
-  <p><strong>Catatan:</strong> Hukum grup muncul hanya pada subhimpunan terdefinisi. ID B28-04D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi unit dan aturan invers produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Himpunan U(M); • Perkalian unit; • Invers urutan balik</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>U(M)={u:∃v,uv=vu=1}; v ditulis u⁻¹ hanya untuk unit.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1 unit; jika u,v unit maka (uv)⁻¹=v⁻¹u⁻¹ dengan dua pemeriksaan; invers unit juga unit.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Unit (N0,+) hanya0; unit {0,1} multiplikatif hanya1; latihan unit monoid transformasi dua titik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Grup unit pembanding lokal; bukan seluruh monoid dan bukan klasifikasi grup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-04C, B28-03B; Pemakai: B28-07C, B28-14B, B28-15E, B28-18A; Orientasi: tidak dinyatakan; Catatan: B28-04C; B28-03B; Buku12. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>E. Monoid hingga cancellative adalah grup</h3></summary>
-  <p><strong>Catatan:</strong> Semua hipotesis dicatat pada langkah pemakaiannya. ID B28-04E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan invers ada dengan argumen hingga.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Injeksi translasi; • Surjeksi hingga; • Penyatuan invers; • Kontras N0 tak hingga</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>M monoid hingga dan cancellative kiri maupun kanan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lₐ,Rₐ injektif maka surjektif, pilih ax=1 dan ya=1, lalu x=y memakai B28-04C.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada monoid hingga {0,1}, L₀ tidak injektif; latihan tunjuk mengapa bukti gagal di N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim satu sisi cukup dari bukti ini, dan tidak menghapus syarat hingga.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-04A, B28-04C, B28-04B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-04A; B28-04C; B28-04B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
+<p><strong>Catatan:</strong> Pembatalan dibedakan dari keberadaan invers. Pada monoid hingga, hasil tentang pembatalan dibuktikan dengan injektivitas dan surjektivitas translasi; argumen itu tidak otomatis berlaku pada monoid tak hingga.</p>
+<details>
+<summary><h3>A. Pembatalan kiri dan kanan</h3></summary>
+<p><strong>Catatan:</strong> Orientasi kedua hukum harus dijaga: pembatalan kiri menghapus faktor di sebelah kiri, sedangkan pembatalan kanan menghapus faktor di sebelah kanan. ID B28-04A; peran fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membedakan pembatalan kiri dan kanan serta menghubungkan setiap hukum dengan injektivitas peta translasi yang sesuai.</p><h4>Poin bahasan</h4><p>• Translasi kiri L<sub>a</sub>; • Translasi kanan R<sub>a</sub>; • Injektivitas peta; • Pengujian kedua hukum secara terpisah</p><h4>Definisi &amp; notasi</h4><p>Dalam semigrup S, pembatalan kiri berarti ∀a,x,y∈S, ax=ay ⟹ x=y. Pembatalan kanan berarti ∀a,x,y∈S, xa=ya ⟹ x=y. Untuk a tetap, L<sub>a</sub>:x↦ax dan R<sub>a</sub>:x↦xa. Hukum kiri setara dengan injektivitas setiap L<sub>a</sub>; hukum kanan setara dengan injektivitas setiap R<sub>a</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan unsur a dan tulis L<sub>a</sub>(x)=ax serta R<sub>a</sub>(x)=xa. Langkah 2: Untuk pembatalan kiri, andaikan L<sub>a</sub>(x)=L<sub>a</sub>(y), lalu periksa apakah x=y; untuk pembatalan kanan, lakukan pemeriksaan terpisah pada R<sub>a</sub>. Langkah 3: Nyatakan sifat yang berlaku hanya setelah kedua arah yang diminta diuji untuk semua a.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada himpunan {u,v} dengan xy=x, berlaku au=a untuk semua u,v, sehingga au=av tetapi u≠v; pembatalan kiri gagal. Sebaliknya, ua=u dan va=v, sehingga ua=va ⟹ u=v; pembatalan kanan berlaku. Latihan: Untuk operasi xy=y pada {u,v}, tentukan hukum yang berlaku (Kunci: pembatalan kiri berlaku karena au=u dan av=v; pembatalan kanan gagal karena ua=a=va untuk u≠v).</p><h4>Batas Cakupan</h4><p>Nama hukum mengikuti faktor yang dihapus, bukan letak variabel yang tersisa. Contoh ini tidak menyatakan bahwa setiap semigrup memiliki salah satu atau kedua sifat pembatalan.</p><h4>Keterkaitan</h4><p>Alat: B28-01B; Pemakai: B28-04B, B28-04E, B28-07C, B28-07D, B28-12B; Orientasi: B28-04B; Catatan: B28-01B; B28-04B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
 <details>
+<summary><h3>B. Monoid cancellative yang bukan grup</h3></summary>
+<p><strong>Catatan:</strong> Contoh tak hingga ini menolak anggapan bahwa pembatalan selalu menjamin keberadaan invers. ID B28-04B; peran uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memberikan contoh monoid tak hingga yang memenuhi pembatalan kiri dan kanan, tetapi bukan grup karena tidak semua unsurnya memiliki invers.</p><h4>Poin bahasan</h4><p>• Penambahan pada bilangan bulat tak negatif; • Pembatalan melalui pengurangan; • Kegagalan keberadaan lawan; • Persamaan tanpa solusi</p><h4>Definisi &amp; notasi</h4><p>Monoid disebut memenuhi pembatalan kiri dan kanan apabila ax=ay ⟹ x=y dan xa=ya ⟹ x=y untuk semua unsur. Contoh utama ialah (ℕ<sub>0</sub>,+), dengan ℕ<sub>0</sub>={0,1,2,…} dan identitas 0. Dalam notasi aditif, pembatalan dinyatakan a+x=a+y ⟹ x=y serta x+a=y+a ⟹ x=y.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil a,x,y∈ℕ<sub>0</sub> dan andaikan a+x=a+y. Langkah 2: Kurangi kedua ruas dengan a dalam bilangan bulat untuk memperoleh x=y; komutativitas memberi pembatalan pada sisi lainnya. Langkah 3: Uji apakah setiap unsur memiliki lawan aditif di ℕ<sub>0</sub>; persamaan 1+x=0 tidak memiliki solusi karena x≥0.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam (ℕ<sub>0</sub>,+), 3+4=3+4 dan pembatalan memberi 4=4, tetapi 1+x=0 mustahil untuk setiap x∈ℕ<sub>0</sub>; jadi 1 tidak mempunyai invers. Latihan: Bandingkan (ℤ,+) dan (ℕ<sub>0</sub>,+) dalam hal identitas dan invers (Kunci: identitas keduanya 0; setiap bilangan bulat n memiliki invers −n di ℤ, sedangkan di ℕ<sub>0</sub> hanya 0 memiliki invers).</p><h4>Batas Cakupan</h4><p>Ketiadaan invers tidak membantah pembatalan. Kesimpulan bahwa pembatalan menghasilkan invers pada Bab 4 memerlukan syarat hingga; contoh ini tak hingga. Istilah monoid cancellative di sini berarti memenuhi pembatalan pada kedua sisi.</p><h4>Keterkaitan</h4><p>Alat: B28-04A, B28-01E; Pemakai: B28-04E, B28-18C; Orientasi: tidak dinyatakan; Catatan: B28-04A; B28-01E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
+</details>
+<details>
+<summary><h3>C. Invers kiri dan kanan yang bertemu</h3></summary>
+<p><strong>Catatan:</strong> Contoh fungsi menunjukkan bahwa invers satu sisi tidak selalu menjadi invers dua sisi pada monoid tak hingga. ID B28-04C; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa apabila suatu unsur memiliki invers kiri dan invers kanan dalam monoid yang sama, kedua invers itu sama dan invers dua sisinya tunggal.</p><h4>Poin bahasan</h4><p>• Persamaan ba=1; • Persamaan ac=1; • Penggunaan asosiativitas; • Kesamaan invers kiri dan kanan</p><h4>Definisi &amp; notasi</h4><p>Dalam monoid M dengan identitas 1, b disebut invers kiri a jika ba=1, sedangkan c disebut invers kanan a jika ac=1. Unsur a disebut unit apabila memiliki invers dua sisi, yakni suatu u dengan ua=au=1. Keberadaan hanya b atau hanya c belum cukup untuk menyebut a unit.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Catat ba=1 dan ac=1 untuk invers kiri b dan invers kanan c dari a. Langkah 2: Gunakan asosiativitas untuk menghitung b=b·1=b(ac)=(ba)c=1·c=c. Langkah 3: Simpulkan b=c; unsur tersebut memenuhi kedua persamaan dan invers dua sisinya tunggal, sebab setiap invers kiri dan kanan harus sama dengan cara yang sama.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada monoid fungsi ℕ<sub>0</sub>→ℕ<sub>0</sub> dengan komposisi, tetapkan s(n)=n+1 dan p(n)=maks(n−1,0). Maka (p∘s)(n)=n, tetapi (s∘p)(0)=1≠0; jadi p invers kiri s, sedangkan s bukan invers kanan p. Latihan: Hitung (s∘p)(0) dan (p∘s)(0) (Kunci: (s∘p)(0)=1 dan (p∘s)(0)=0).</p><h4>Batas Cakupan</h4><p>Argumen kesamaan menggunakan asosiativitas dan identitas. Contoh menunjukkan bahwa pada monoid tak hingga, invers satu sisi saja tidak menjamin invers dua sisi; jangan memindahkan sifat grup tanpa memeriksa hipotesisnya.</p><h4>Keterkaitan</h4><p>Alat: B28-02A, B28-01B; Pemakai: B28-04D, B28-04E; Orientasi: B28-14A; Catatan: B28-02A; B28-01B; B28-14A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
+</details>
+<details>
+<summary><h3>D. Unit membentuk bagian grup dalam monoid</h3></summary>
+<p><strong>Catatan:</strong> Hukum grup berlaku pada himpunan unit yang terdefinisi di dalam monoid, bukan otomatis pada seluruh monoid. ID B28-04D; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mengenali unit, membuktikan bahwa unit tertutup terhadap perkalian, dan menentukan aturan invers suatu hasil kali.</p><h4>Poin bahasan</h4><p>• Himpunan U(M); • Identitas; • Ketertutupan terhadap perkalian; • Invers dengan urutan faktor terbalik</p><h4>Definisi &amp; notasi</h4><p>Untuk monoid M beridentitas 1, U(M)={u∈M:∃v∈M, uv=vu=1}. Unsur v yang memenuhi persamaan itu ditulis u<sup>−1</sup>. Notasi ini digunakan untuk unit, bukan untuk setiap unsur M. Unit 1 memiliki invers 1, dan invers dari unit u juga unit karena (u<sup>−1</sup>)<sup>−1</sup>=u.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa apakah u memiliki v dengan uv=vu=1; hanya jika ya, nyatakan u∈U(M). Langkah 2: Untuk u,v∈U(M), hitung (uv)(v<sup>−1</sup>u<sup>−1</sup>)=u(vv<sup>−1</sup>)u<sup>−1</sup>=1 dan (v<sup>−1</sup>u<sup>−1</sup>)(uv)=1. Langkah 3: Simpulkan uv∈U(M), (uv)<sup>−1</sup>=v<sup>−1</sup>u<sup>−1</sup>, sehingga U(M) merupakan grup di bawah operasi M.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam (ℕ<sub>0</sub>,+), unit adalah unsur yang memiliki lawan aditif di ℕ<sub>0</sub>; hanya 0, sebab 0+0=0 dan n+x=0 mustahil jika n&gt;0. Dalam {0,1} dengan perkalian biasa, hanya 1 unit karena 1·1=1, sedangkan 0 tidak memiliki invers. Latihan: Tentukan unit monoid transformasi dua titik (Kunci: tepat dua, yaitu identitas dan pertukaran kedua titik).</p><h4>Batas Cakupan</h4><p>Grup unit merupakan bagian grup yang ditentukan oleh operasi dan identitas monoid. Hasil ini tidak menyatakan bahwa seluruh M adalah grup, dan tidak mengklasifikasikan semua grup.</p><h4>Keterkaitan</h4><p>Alat: B28-04C, B28-03B; Pemakai: B28-07C, B28-14B, B28-15E, B28-18A; Orientasi: tidak dinyatakan; Catatan: B28-04C; B28-03B; Buku 12. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
+</details>
+<details>
+<summary><h3>E. Monoid hingga cancellative adalah grup</h3></summary>
+<p><strong>Catatan:</strong> Syarat hingga digunakan tepat saat injektivitas translasi menghasilkan surjektivitas. ID B28-04E; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa monoid hingga dengan pembatalan kiri dan kanan adalah grup, serta menunjukkan mengapa argumen tersebut tidak berlaku begitu saja pada monoid tak hingga.</p><h4>Poin bahasan</h4><p>• Injektivitas translasi kiri dan kanan; • Surjektivitas pada himpunan hingga; • Perolehan invers kiri dan kanan; • Kontras dengan ℕ<sub>0</sub></p><h4>Definisi &amp; notasi</h4><p>Misalkan M monoid hingga dengan identitas 1. Syarat pembatalan kiri dan kanan berarti ax=ay ⟹ x=y serta xa=ya ⟹ x=y untuk semua a,x,y∈M. Grup adalah monoid yang setiap unsurnya memiliki invers dua sisi. Pembuktian di sini memakai kedua hukum pembatalan dan keterhinggaan M.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk setiap a∈M, pembatalan kiri menjadikan L<sub>a</sub>:x↦ax injektif, dan pembatalan kanan menjadikan R<sub>a</sub>:x↦xa injektif. Langkah 2: Karena M hingga, kedua peta injektif dari M ke M juga surjektif; pilih x,y∈M sehingga ax=1 dan ya=1. Langkah 3: Dengan mengambil invers kiri y dan invers kanan x, gunakan y=y(ax)=(ya)x=x; maka ax=xa=1. Karena a sebarang, setiap unsur M unit dan M adalah grup.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada monoid {0,1} dengan perkalian biasa, translasi L<sub>0</sub> mengirim 0↦0 dan 1↦0, sehingga tidak injektif; monoid ini bukan grup karena 0 tidak memiliki invers. Latihan: Mengapa pembuktian injektif lalu surjektif tidak dapat langsung diterapkan pada ℕ<sub>0</sub>? (Kunci: Himpunannya tak hingga; peta injektif ℕ<sub>0</sub>→ℕ<sub>0</sub> tidak harus surjektif, misalnya n↦n+1.)</p><h4>Batas Cakupan</h4><p>Teorema memerlukan monoid hingga serta pembatalan pada kedua sisi. Pembuktian ini tidak menyatakan bahwa pembatalan satu sisi sudah cukup, dan contoh ℕ<sub>0</sub> menunjukkan bahwa syarat hingga tidak boleh dihapus begitu saja.</p><h4>Keterkaitan</h4><p>Alat: B28-04A, B28-04C, B28-04B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-04A; B28-04C; B28-04B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
+</details>
+</details>
+
+
+
+<details>
 <summary><h2>Bab 5: Substruktur dan pembangkitan</h2></summary>
-  <p><strong>Catatan:</strong> Subsemigrup nonkosong dan submonoid yang memuat identitas dibedakan; generasi dijelaskan dengan produk hingga dan universal minimality.</p>
-
-  <details>
-  <summary><h3>A. Subsemigrup dan submonoid</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah perpindahan konvensi substruktur. ID B28-05A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memeriksa substruktur dengan konvensi nonkosong.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Ketertutupan produk; • Identitas warisan; • Satuan internal</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T⊆S subsemigrup jika T≠∅ dan TT⊆T; submonoid M harus memuat 1M.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji ketertutupan lalu syarat identitas ambient, bukan sekadar adanya identitas internal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>{0} pada {0,1} multiplikatif adalah semigrup dan monoid internal, bukan submonoid unital; latihan {1}.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Istilah submonoid selalu unital dalam buku ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-02A, B28-03C; Pemakai: B28-05B, B28-06B, B28-06C, B28-11A; Orientasi: tidak dinyatakan; Catatan: B28-02A; B28-03C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Subsemigrup nonkosong dan tertutup; submonoid juga memuat identitas ambient. Pembangkitan memakai produk hingga untuk menghasilkan struktur terkecil yang memuat pembangkit.</p>
+<details>
+<summary><h3>A. Subsemigrup dan submonoid</h3></summary>
+<p><strong>Catatan:</strong> Menegaskan konvensi substruktur. ID B28-05A; peran fondasi.</p>
+<p><strong>Brief:</strong> Uji ketertutupan dan identitas secara terpisah. Subsemigrup nonkosong dan tertutup terhadap operasi. Submonoid memuat identitas monoid ambient, bukan hanya identitas internal.</p><h4>Tujuan</h4><p>Membedakan subsemigrup dan submonoid, menguji ketertutupan, serta memeriksa identitas ambient.</p><h4>Poin bahasan</h4><p>• Ketertutupan produk; • Syarat tidak kosong; • Identitas ambient dan satuan internal; • Perbedaan submonoid unital dan substruktur semigrup yang merupakan monoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, T⊆S adalah subsemigrup jika T≠∅ dan xy∈T untuk setiap x,y∈T. Jika S monoid beridentitas 1<sub>S</sub>, submonoid M adalah subsemigrup dengan 1<sub>S</sub>∈M. T mungkin memiliki identitas internal e∈T, tetapi bukan submonoid S jika e≠1<sub>S</sub>. Operasinya merupakan pembatasan operasi S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan T⊆S dan T≠∅. Langkah 2: Periksa xy∈T untuk setiap x,y∈T. Langkah 3: Untuk submonoid, periksa 1<sub>S</sub>∈T, bukan sekadar identitas sendiri.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada monoid {0,1} dengan perkalian biasa, T={0} tertutup karena 0·0=0. T subsemigrup dan monoid internal beridentitas 0, tetapi bukan submonoid ambient karena 1∉T. Latihan: Apakah {1} submonoid pada monoid yang sama? (Kunci: Ya. Himpunan itu nonkosong, tertutup karena 1·1=1, dan memuat identitas ambient 1.)</p><h4>Batas Cakupan</h4><p>Submonoid berarti submonoid yang memuat identitas ambient. Monoid internal dengan identitas berbeda disebut subsemigrup, bukan submonoid tanpa keterangan. Operasi himpunan bagian tidak diubah.</p><h4>Keterkaitan</h4><p>Alat: B28-02A, B28-03C; Pemakai: B28-05B, B28-06B, B28-06C, B28-11A; Orientasi: membedakan ketertutupan dan syarat identitas; Catatan: B28-02A; B28-03C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>B. Irisan dengan syarat nonkosong</h3></summary>
-  <p><strong>Catatan:</strong> Pagar nonkosong dipakai pada definisi pembangkitan. ID B28-05B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menentukan kapan irisan tetap substruktur.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Irisan keluarga; • Elemen bersama; • Submonoid ambient</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>∩Tᵢ tertutup produk; nonkosong perlu dicek untuk subsemigrup.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bila x,y dalam semua Tᵢ maka xy juga; untuk submonoid 1M memastikan nonkosong.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>{0}∩{1}=∅ dalam {0,1}; latihan irisan submonoid {1} dan {0,1}.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subsemigrup kosong tidak dipakai sebagai struktur di sini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-05A; Pemakai: B28-05C; Orientasi: tidak dinyatakan; Catatan: B28-05A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Irisan dengan syarat nonkosong</h3></summary>
+<p><strong>Catatan:</strong> Syarat nonkosong membatasi definisi pembangkitan. ID B28-05B; peran inti.</p>
+<p><strong>Brief:</strong> Irisan tertutup karena anggotanya berada di setiap himpunan yang diiriskan. Namun, irisan subsemigrup dapat kosong sehingga bukan subsemigrup menurut konvensi bab ini. Untuk submonoid dalam monoid yang sama, identitas ambient menjamin irisan tidak kosong.</p><h4>Tujuan</h4><p>Membuktikan ketertutupan irisan substruktur dan memeriksa syarat tidak kosong agar hasilnya menjadi subsemigrup.</p><h4>Poin bahasan</h4><p>• Irisan keluarga subsemigrup; • Ketertutupan yang diwariskan; • Irisan kosong; • Peran identitas ambient pada irisan submonoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk keluarga (T<sub>i</sub>)<sub>i∈I</sub> di semigrup S, ⋂<sub>i∈I</sub>T<sub>i</sub> memuat elemen S yang berada di setiap T<sub>i</sub>. Jika x,y berada dalam irisan, keduanya berada di setiap T<sub>i</sub>; ketertutupan tiap T<sub>i</sub> membuat xy juga berada di semua T<sub>i</sub>. Jadi irisan tertutup, tetapi perlu diperiksa apakah nonkosong. Jika semua T<sub>i</sub> submonoid S, semuanya memuat 1<sub>S</sub>, sehingga irisan juga memuatnya.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis kandidat ⋂<sub>i∈I</sub>T<sub>i</sub> dan periksa apakah keluarga memiliki indeks. Langkah 2: Ambil x,y dalam irisan; ketertutupan tiap T<sub>i</sub> memberi xy dalam irisan. Langkah 3: Cari saksi keanggotaan bersama. Pastikan irisan subsemigrup tidak kosong; untuk submonoid, periksa bahwa semua T<sub>i</sub> memuat identitas ambient.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Di S={0,1} dengan perkalian biasa, {0} dan {1} masing-masing subsemigrup, tetapi {0}∩{1}=∅. Irisan tertutup secara kosong, tetapi bukan subsemigrup menurut konvensi nonkosong. Latihan: Tentukan irisan submonoid {1} dan {0,1} pada S. (Kunci: {1}∩{0,1}={1}, submonoid karena memuat identitas 1.)</p><h4>Batas Cakupan</h4><p>Subsemigrup kosong tidak digunakan, meskipun secara vakum tertutup. Pernyataan tentang irisan submonoid mengandaikan semua monoid merupakan submonoid dari monoid ambient yang sama.</p><h4>Keterkaitan</h4><p>Alat: B28-05A; Pemakai: B28-05C; Orientasi: membentuk substruktur minimal melalui irisan; Catatan: B28-05A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>C. Produk hingga sebagai pembangkit</h3></summary>
-  <p><strong>Catatan:</strong> Minimalitas dibuktikan dari deskripsi produk, bukan diasumsikan. ID B28-05C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun struktur terkecil yang memuat A.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Produk nonkosong; • Produk kosong monoid; • Minimalitas hasil</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A≠∅, ⟨A⟩sg semua a₁…aₙ,n≥1; ⟨A⟩mon mengizinkan n=0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Asosiativitas memberi ketertutupan, dan induksi panjang menunjukkan setiap substruktur yang memuat A memuat seluruh produk.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>{2,3} membangkitkan {2,3,4,…} sebagai semigrup aditif dan menambah0 sebagai monoid; latihan tunjuk1 tak muncul.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>⟨∅⟩mon={1}, sedangkan ⟨∅⟩sg tidak didefinisikan dengan konvensi nonkosong.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-03C, B28-05B; Pemakai: B28-05D, B28-05E, B28-12D; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-03C; B28-05B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Produk hingga sebagai pembangkit</h3></summary>
+<p><strong>Catatan:</strong> Minimalitas dibuktikan dari deskripsi produk. ID B28-05C; peran inti.</p>
+<p><strong>Brief:</strong> Himpunan yang dibangkitkan memuat semua produk hingga dari elemen pembangkit. Panjang produk membedakan pembangkitan semigrup dan monoid: produk semigrup berpanjang positif, sedangkan produk kosong dalam monoid bernilai identitas.</p><h4>Tujuan</h4><p>Membentuk subsemigrup atau submonoid yang dibangkitkan suatu himpunan dan membuktikan hasilnya struktur terkecil yang memuat pembangkit.</p><h4>Poin bahasan</h4><p>• Produk berpanjang positif; • Produk kosong dalam monoid; • Ketertutupan melalui asosiativitas; • Minimalitas terhadap substruktur yang memuat pembangkit.</p><h4>Definisi &amp; notasi</h4><p>Untuk A⊆S dengan A≠∅, ⟨A⟩<sub>sg</sub> adalah semua produk a<sub>1</sub>⋯a<sub>n</sub>, dengan n≥1 dan a<sub>j</sub>∈A. Dalam monoid M, ⟨A⟩<sub>mon</sub> memuat produk tersebut; jika A=∅, produk kosong bernilai 1<sub>M</sub>. Secara umum, produk kosong mengizinkan n=0. Produk memakai operasi yang dibahas.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan apakah yang dicari subsemigrup atau submonoid dan apakah produk kosong diizinkan. Langkah 2: Bentuk semua produk hingga dari A sesuai konvensi panjang. Langkah 3: Asosiativitas memberi ketertutupan; induksi pada panjang produk menunjukkan setiap substruktur sejenis yang memuat A juga memuat hasilnya.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada semigrup aditif bilangan bulat positif, A={2,3} membangkitkan {2,3,4,5,…}; 4=2+2 dan 5=2+3, sedangkan setiap produk aditif yang diizinkan bernilai sedikitnya 2. Dalam monoid aditif bilangan bulat nonnegatif, penutupan monoid juga memuat 0. Latihan: Apakah 1 berada dalam subsemigrup aditif yang dibangkitkan oleh {2,3}? (Kunci: Tidak. Setiap jumlah dengan sekurang-kurangnya satu suku 2 atau 3 bernilai ≥2.)</p><h4>Batas Cakupan</h4><p>Dengan konvensi ini, ⟨∅⟩<sub>mon</sub>={1<sub>M</sub>}, sedangkan ⟨∅⟩<sub>sg</sub> tidak didefinisikan sebagai subsemigrup nonkosong yang dibangkitkan oleh produk. Contoh aditif memakai bilangan bulat positif sebagai semigrup dan bilangan bulat nonnegatif sebagai monoid, dengan penjumlahan.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-03C, B28-05B; Pemakai: B28-05D, B28-05E, B28-12D; Orientasi: menerjemahkan pembangkitan menjadi produk hingga dan minimalitas; Catatan: B28-01B; B28-03C; B28-05B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>D. Closure hingga dan bukti berhenti</h3></summary>
-  <p><strong>Catatan:</strong> Bukti terminasi terpisah dari satu hasil program. ID B28-05D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung subsemigrup tabel hingga tanpa klaim untuk kasus tak hingga.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Himpunan awal; • Penambahan produk; • Titik tetap</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C₀=A≠∅, Cₙ₊₁=Cₙ∪CₙCₙ pada S hingga.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cₙ bertambah dalam S hingga sehingga stabil setelah paling banyak ukuran S kenaikan ketat; titik stabil tertutup dan minimal via induksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada min(3,x+y), A={1} memberi {1},{1,2},{1,2,3}; latihan mulai A={2}.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Implementasi hanya aritmetika lokal, bukan perangkat lunak semigrup eksternal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-05C, B28-01C; Pemakai: B28-05E; Orientasi: tidak dinyatakan; Catatan: B28-05C; B28-01C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Closure hingga dan bukti berhenti</h3></summary>
+<p><strong>Catatan:</strong> Bedakan bukti terminasi dari hasil satu program. ID B28-05D; peran inti.</p>
+<p><strong>Brief:</strong> Pada semigrup hingga, penutupan dihitung dengan menambahkan produk elemen yang ditemukan. Proses berhenti karena setiap perubahan ketat menambah elemen dari semesta hingga. Hasil akhirnya subsemigrup terkecil yang memuat himpunan awal.</p><h4>Tujuan</h4><p>Menghitung subsemigrup yang dibangkitkan dalam tabel operasi hingga, membuktikan penutupan berhenti, dan menjelaskan minimalitasnya.</p><h4>Poin bahasan</h4><p>• Himpunan awal tidak kosong; • Penambahan produk; • Rantai himpunan menaik; • Titik tetap tertutup; • Batas klaim pada semesta hingga.</p><h4>Definisi &amp; notasi</h4><p>Untuk A⊆S, A≠∅, dan S hingga, tetapkan C<sub>0</sub>=A serta C<sub>n+1</sub>=C<sub>n</sub>∪(C<sub>n</sub>C<sub>n</sub>), dengan C<sub>n</sub>C<sub>n</sub>={xy:x,y∈C<sub>n</sub>}. Setiap C<sub>n</sub> berada di S dan C<sub>n</sub>⊆C<sub>n+1</sub>. Titik tetap C<sub>n+1</sub>=C<sub>n</sub> berarti semua produk dua elemen tetap di dalam himpunan.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Mulai dari C<sub>0</sub>=A dan baca xy pada tabel operasi untuk setiap x,y∈C<sub>n</sub>. Langkah 2: Tambahkan hasil baru dan ulangi sampai tidak ada elemen baru. Langkah 3: Karena C<sub>n</sub>⊆S dan S hingga, kenaikan ketat hanya terjadi berhingga kali. Saat stabil, buktikan ketertutupan dan gunakan induksi untuk menunjukkan setiap subsemigrup yang memuat A memuat semua C<sub>n</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={0,1,2,3} dengan operasi x⋆y=min(3,x+y), mulai A={1}. C<sub>0</sub>={1}; karena 1⋆1=2, C<sub>1</sub>={1,2}; 1⋆2=2, 2⋆2=3, dan hasil lain tetap di {1,2,3}, sehingga C<sub>2</sub>={1,2,3} stabil. Latihan: Untuk operasi yang sama, mulai dari A={2}. (Kunci: C<sub>0</sub>={2}, C<sub>1</sub>={2,3}, dan C<sub>2</sub>={2,3} karena 2⋆2=3 dan semua produk berikutnya bernilai 3.)</p><h4>Batas Cakupan</h4><p>Jaminan berhenti menggunakan S hingga. Rumus iterasi tidak membuktikan berhentinya proses setelah sejumlah langkah tertentu pada semesta tak hingga. Perhitungan memakai operasi yang diberikan, tanpa perangkat lunak semigrup eksternal.</p><h4>Keterkaitan</h4><p>Alat: B28-05C, B28-01C; Pemakai: B28-05E; Orientasi: memisahkan bukti berhenti dari perhitungan contoh; Catatan: B28-05C; B28-01C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
-  <details>
-  <summary><h3>E. Generator berlebih dan generator perlu</h3></summary>
-  <p><strong>Catatan:</strong> Hasil komputasi dibatasi pada contoh yang dinyatakan. ID B28-05E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mengevaluasi klaim himpunan generator.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penghapusan generator; • Saksi tidak terbangkit; • Ketaktergantian urutan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>A menghasilkan T jika ⟨A⟩=T dalam jenis semigrup/monoid yang sudah dipilih.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji tiap penghapusan pada contoh hingga; gunakan invariant seperti paritas untuk membantah generasi tak hingga.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0, {2,3,4} berlebih karena4=2+2, tetapi {2,3} tidak membangkitkan1; latihan bandingkan {1,2}.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim algoritme basis minimum umum atau keunikan generator.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-05C, B28-05D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-05C; B28-05D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Generator berlebih dan generator perlu</h3></summary>
+<p><strong>Catatan:</strong> Batasi hasil komputasi pada contoh yang dinyatakan. ID B28-05E; peran uji.</p>
+<p><strong>Brief:</strong> Himpunan pembangkit dapat memuat elemen berlebih. Uji dengan menghapus elemen atau mencari elemen sasaran yang tidak mungkin terbentuk. Minimalitas tidak menjamin keunikan himpunan pembangkit.</p><h4>Tujuan</h4><p>Menguji apakah himpunan membangkitkan struktur sasaran, mengenali elemen berlebih, dan memberi saksi elemen yang tidak terbangkitkan.</p><h4>Poin bahasan</h4><p>• Penghapusan satu pembangkit; • Saksi elemen yang tidak terbangkitkan; • Invarian, misalnya paritas; • Pembangkit berlebih dan pembangkit minimal; • Ketaktergantungan hasil pada urutan penulisan produk.</p><h4>Definisi &amp; notasi</h4><p>Himpunan A membangkitkan T jika penutupan yang sesuai sama dengan T: ⟨A⟩<sub>sg</sub>=T atau ⟨A⟩<sub>mon</sub>=T. Nyatakan jenis penutupan, terutama jika produk kosong dapat memasukkan identitas. Elemen a∈A berlebih relatif terhadap A jika penghapusannya tidak mengubah struktur yang dibangkitkan, yakni ⟨A∖{a}⟩=⟨A⟩ untuk jenis pembangkitan yang sama.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan semesta, operasi, himpunan sasaran, dan jenis pembangkitan, semigrup atau monoid. Langkah 2: Untuk setiap calon elemen berlebih a, hitung atau buktikan ⟨A∖{a}⟩=⟨A⟩; jika gagal, catat elemen sasaran yang hilang. Langkah 3: Tolak pembangkitan dengan saksi langsung atau invarian yang dipertahankan semua produk, seperti batas bawah atau paritas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam monoid aditif bilangan bulat nonnegatif, A={2,3,4} berlebih karena 4=2+2, sehingga menghapus 4 tidak mengubah penutupan. Namun 1 tidak terbangkitkan: setiap jumlah suku dari A bernilai 0 jika produk kosong diizinkan, atau sedikitnya 2 jika panjangnya positif. Latihan: Apakah {1,2} membangkitkan monoid aditif bilangan bulat nonnegatif? (Kunci: Ya, sebab 1 sendiri membangkitkan setiap n≥1 melalui penjumlahan berulang, dan produk kosong menghasilkan 0.)</p><h4>Batas Cakupan</h4><p>Uji penghapusan hanya memberi informasi tentang himpunan yang diperiksa, bukan algoritme umum untuk memperoleh himpunan pembangkit terkecil. Himpunan pembangkit minimal tidak harus unik. Invarian membantah pembangkitan hanya jika berlaku pada semua produk yang diizinkan.</p><h4>Keterkaitan</h4><p>Alat: B28-05C, B28-05D; Pemakai: tidak dinyatakan; Orientasi: menguji kecukupan pembangkit melalui penghapusan dan saksi; Catatan: B28-05C; B28-05D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§2).</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 6: Homomorfisme dan kernel sebagai relasi</h2></summary>
-  <p><strong>Catatan:</strong> Peta semigrup hanya menjaga perkalian, peta monoid juga menjaga satu; kernel berupa relasi pasangan, bukan sekadar fiber identitas.</p>
-
-  <details>
-  <summary><h3>A. Peta semigrup yang menjaga produk</h3></summary>
-  <p><strong>Catatan:</strong> Contoh konstan menjaga perbedaan kategori peta. ID B28-06A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menguji syarat homomorfisme semigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Domain dan kodomain; • Persamaan f(xy); • Tidak wajib unital</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f:S→T homomorfisme semigrup bila f(xy)=f(x)f(y).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis operasi sumber/target, evaluasi kedua sisi untuk x,y, lalu tentukan syarat tambahan bila monoid.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peta konstan0 pada {0,1} multiplikatif menjaga produk; latihan peta konstan1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak otomatis menjaga identitas walau sumber dan target monoid.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-02D; Pemakai: B28-06B, B28-06C, B28-06D, B28-06E, B28-08F, B28-11E, B28-17D; Orientasi: B28-06B; Catatan: B28-01B; B28-02D; B28-06B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Peta semigrup menjaga perkalian, sedangkan peta monoid juga menjaga identitas. Kernel homomorfisma adalah relasi pasangan unsur dengan citra sama, bukan sekadar serat identitas. Tanpa invers, seluruh relasi kernel semigrup tidak dapat diperoleh dari satu serat.</p>
+<details>
+<summary><h3>A. Peta semigrup yang menjaga produk</h3></summary>
+<p><strong>Catatan:</strong> Peta konstan membedakan homomorfisma semigrup dan monoid. ID B28-06A; Peran: fondasi.</p>
+<p><strong>Brief:</strong> Bandingkan citra hasil operasi dengan operasi pada citra. Homomorfisma semigrup tidak wajib menjaga identitas.</p><h4>Tujuan</h4><p>Pembaca mampu menguji homomorfisma semigrup melalui pelestarian operasi untuk setiap pasangan unsur.</p><h4>Poin bahasan</h4><p>• Nyatakan operasi domain dan kodomain; • f(xy)=f(x)f(y) untuk semua x,y∈S; • Peta semigrup tidak wajib menjaga identitas, sekalipun kedua struktur monoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S dan T, peta f:S→T disebut homomorfisma jika ∀x,y∈S, f(xy)=f(x)f(y). Operasi kedua sisi dapat berbeda. Peta konstan bernilai c memenuhi syarat tepat jika cc=c.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan operasi S dan T serta aturan f. Langkah 2: Ambil x,y∈S dan hitung f(xy) serta f(x)f(y). Langkah 3: Buktikan keduanya sama untuk semua pasangan atau berikan pasangan yang gagal.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {0,1} dengan perkalian biasa, f(x)=0 memenuhi f(xy)=0=f(x)f(y) untuk semua pasangan. Namun, f(1)=0≠1, sehingga tidak menjaga identitas monoid. Latihan: Apakah g(x)=1 pada {0,1} homomorfisma semigrup? (Kunci: Ya, g(xy)=1=1·1=g(x)g(y) untuk semua x,y.)</p><h4>Batas Cakupan</h4><p>Pelestarian produk tidak menjamin injektivitas, surjektivitas, atau pelestarian identitas. Peta monoid unital memerlukan syarat identitas tambahan.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-02D; Pemakai: B28-06B, B28-06C, B28-06D, B28-06E, B28-08F, B28-11E, B28-17D; Orientasi: B28-06B; Catatan: B28-01B; B28-02D; B28-06B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
-  <details>
-  <summary><h3>B. Peta monoid harus menjaga satu</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari konvensi identitas internal yang tersembunyi. ID B28-06B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan morphism monoid dari peta semigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Syarat f(1)=1; • Identitas citra; • Pembatasan kodomain</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Homomorfisme monoid unital menjaga produk dan identitas ambient.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari f(1)f(x)=f(x)f(1)=f(x), simpulkan f(1) netral pada citra, belum tentu seluruh target tanpa surjeksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peta konstan0 sebelumnya bukan unital ke {0,1} tetapi unital ke monoid internal {0}; latihan peta n↦2n pada N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kodomain harus disebut sebelum memutuskan sifat unital.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A, B28-02A, B28-05A; Pemakai: B28-06C, B28-06D, B28-06F, B28-09B, B28-12C; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-02A; B28-05A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Peta monoid harus menjaga satu</h3></summary>
+<p><strong>Catatan:</strong> Nyatakan kodomain dan identitasnya agar jelas. ID B28-06B; Peran: inti.</p>
+<p><strong>Brief:</strong> Homomorfisma monoid unital menjaga operasi dan identitas. Peta yang hanya menjaga operasi belum tentu unital.</p><h4>Tujuan</h4><p>Pembaca mampu membedakan homomorfisma semigrup dan monoid unital serta menjelaskan peran identitas kodomain.</p><h4>Poin bahasan</h4><p>• Syarat f(1<sub>S</sub>)=1<sub>T</sub>; • Citra identitas netral pada f(S); • Jika peta tidak surjektif, unsur netral citra belum tentu identitas seluruh target.</p><h4>Definisi &amp; notasi</h4><p>Untuk monoid S dan T, homomorfisma monoid unital memenuhi f(xy)=f(x)f(y) dan f(1<sub>S</sub>)=1<sub>T</sub>. Persamaan produk memberi f(1<sub>S</sub>)f(x)=f(x)f(1<sub>S</sub>)=f(x), sehingga f(1<sub>S</sub>) netral pada citra.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis identitas sumber 1<sub>S</sub> dan target 1<sub>T</sub>. Langkah 2: Periksa pelestarian produk dan hitung f(1<sub>S</sub>). Langkah 3: Bandingkan dengan 1<sub>T</sub>; netral pada f(S) belum cukup, kecuali citra mencakup target.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Peta konstan f(x)=0 pada monoid {0,1} dengan perkalian bukan unital ke {0,1}, sebab f(1)=0≠1. Ke monoid satu unsur {0}, peta yang sama unital karena identitasnya 0. Latihan: Untuk f(n)=2n pada (ℕ<sub>0</sub>,+) ke dirinya, apakah f unital? (Kunci: Ya, identitas aditifnya 0 dan f(0)=0.)</p><h4>Batas Cakupan</h4><p>Sifat unital bergantung pada struktur monoid target, bukan hanya rumus fungsi. Identitas citra belum tentu identitas ambient.</p><h4>Keterkaitan</h4><p>Alat: B28-06A, B28-02A, B28-05A; Pemakai: B28-06C, B28-06D, B28-06F, B28-09B, B28-12C; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-02A; B28-05A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
-  <details>
-  <summary><h3>C. Citra dan preimage substruktur</h3></summary>
-  <p><strong>Catatan:</strong> Hipotesis nonkosong dinyatakan per jenis substruktur. ID B28-06C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan ketertutupan citra dan preimage yang tepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Citra nonkosong; • Preimage mungkin kosong; • Kasus submonoid</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f(T) citra, f⁻¹(V)={s:f(s)∈V}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Citra T tertutup karena f(x)f(y)=f(xy); preimage V tertutup tetapi perlu nonkosong, sedangkan preimage submonoid oleh peta unital memuat1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peta konstan0 pada N0 aditif menarik balik subsemigrup N≥1 menjadi kosong; latihan f(n)=2n dan preimage submonoid3N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Preimage kosong bukan subsemigrup; preimage submonoid oleh peta monoid tetap nonkosong.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A, B28-06B, B28-05A, B28-03D; Pemakai: B28-06F, B28-09D, B28-11E; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-06B; B28-05A; B28-03D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Citra dan preimage substruktur</h3></summary>
+<p><strong>Catatan:</strong> Periksa keberadaan unsur pada citra dan preimage sesuai jenis substruktur. ID B28-06C; Peran: inti.</p>
+<p><strong>Brief:</strong> Pelestarian operasi memastikan ketertutupan citra dan preimage yang relevan. Preimage dapat kosong jika tidak ada unsur domain yang dipetakan ke dalamnya.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan ketertutupan citra atau preimage substruktur serta membedakan syarat nonkosong subsemigrup dan submonoid.</p><h4>Poin bahasan</h4><p>• Citra subsemigrup nonkosong tetap tertutup; • Preimage himpunan tertutup dapat kosong; • Preimage submonoid oleh homomorfisma unital memuat identitas sumber.</p><h4>Definisi &amp; notasi</h4><p>Untuk T⊆S, f(T)={f(t):t∈T}. Untuk V⊆U, f<sup>−1</sup>(V)={s∈S:f(s)∈V}; notasi ini tidak menyatakan invers fungsi. Subsemigrup nonkosong dan tertutup; submonoid juga memuat identitas ambien.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan T tidak kosong dan tertutup, lalu tulis a=f(x), b=f(y) untuk a,b∈f(T). Langkah 2: Gunakan ab=f(xy) untuk citra dan f(st)=f(s)f(t) untuk preimage. Langkah 3: Periksa nonkosong dan identitas; preimage submonoid oleh peta unital memuat 1<sub>S</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada (ℕ<sub>0</sub>,+) ambil f(n)=0. Untuk V={1,2,3,…}, f<sup>−1</sup>(V)=∅, bukan subsemigrup. Latihan: Untuk f(n)=2n pada ℕ<sub>0</sub>, tentukan preimage submonoid 3ℕ<sub>0</sub>. (Kunci: 3ℕ<sub>0</sub>, sebab 2n habis dibagi 3 tepat ketika n habis dibagi 3.)</p><h4>Batas Cakupan</h4><p>Himpunan kosong bukan subsemigrup, meski tertutup. Preimage submonoid oleh homomorfisma unital tidak kosong karena memuat identitas sumber.</p><h4>Keterkaitan</h4><p>Alat: B28-06A, B28-06B, B28-05A, B28-03D; Pemakai: B28-06F, B28-09D, B28-11E; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-06B; B28-05A; B28-03D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
-  <details>
-  <summary><h3>D. Komposisi dan peta identitas</h3></summary>
-  <p><strong>Catatan:</strong> Bekal diagram faktorisasi Bab9. ID B28-06D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan tertutupnya kelas homomorfisme terhadap komposisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Urutan g∘f; • Identitas struktur; • Pelestarian satu</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f:S→T,g:T→U dan idS:S→S.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung (g∘f)(xy)=g(f(x)f(y))=g(f(x))g(f(y)); pada monoid cek nilai1 terpisah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0, f(n)=2n,g(n)=3n memberi g∘f(n)=6n; latihan dua peta konstan pada monoid berbeda.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Komposisi memerlukan kodomain/domain yang cocok, bukan hanya rumus.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A, B28-06B; Pemakai: B28-07B, B28-09C, B28-12D; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-06B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Komposisi dan peta identitas</h3></summary>
+<p><strong>Catatan:</strong> Komposisi homomorfisma menjadi bekal diagram dan pemfaktoran pada Bab 09. ID B28-06D; Peran: inti.</p>
+<p><strong>Brief:</strong> Komposisi memerlukan kecocokan domain dan kodomain. Untuk monoid, periksa pelestarian identitas.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan komposisi homomorfisma tetap homomorfisma dan mengenali peta identitas pada struktur yang sama.</p><h4>Poin bahasan</h4><p>• Dalam g∘f, f diterapkan lebih dahulu; • id<sub>S</sub> menjaga operasi; • Komposisi peta monoid unital menjaga identitas.</p><h4>Definisi &amp; notasi</h4><p>Jika f:S→T dan g:T→U, maka (g∘f):S→U dengan (g∘f)(x)=g(f(x)). Peta identitas id<sub>S</sub>:S→S memenuhi id<sub>S</sub>(x)=x. Komposisi terdefinisi jika kodomain f cocok dengan domain g.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan f:S→T dan g:T→U memiliki struktur perantara yang sama. Langkah 2: Hitung (g∘f)(xy)=g(f(xy))=g(f(x)f(y))=g(f(x))g(f(y)). Langkah 3: Untuk peta monoid unital, periksa (g∘f)(1<sub>S</sub>)=g(1<sub>T</sub>)=1<sub>U</sub> dan periksa id<sub>S</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada (ℕ<sub>0</sub>,+), f(n)=2n dan g(n)=3n unital. Maka (g∘f)(n)=6n dan (g∘f)(m+n)=6m+6n. Latihan: Jika f(n)=0 dan g(m)=0 pada (ℕ<sub>0</sub>,+), tentukan g∘f. (Kunci: Peta konstan 0, yang unital.)</p><h4>Batas Cakupan</h4><p>Rumus komposisi tidak cukup tanpa kecocokan struktur perantara. Komposisi homomorfisma semigrup tidak otomatis unital.</p><h4>Keterkaitan</h4><p>Alat: B28-06A, B28-06B; Pemakai: B28-07B, B28-09C, B28-12D; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-06B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
-  <details>
-  <summary><h3>E. Kernel relasi bukan fiber identitas</h3></summary>
-  <p><strong>Catatan:</strong> Ini definisi kernel yang dipakai quotient. ID B28-06E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan kernel relasi adalah ekuivalensi kompatibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pasangan bernilai sama; • Tiga aksioma ekuivalensi; • Kompatibilitas dua faktor</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>kerrel(f)={(x,y):f(x)=f(y)}; fiber satu f⁻¹(1) berbeda objek.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ekuivalensi dari kesamaan; bila f(x)=f(x′),f(y)=f(y′), gunakan pelestarian produk untuk f(xy)=f(x′y′).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peta panjang produk hingga menuju N0 menyamakan ab dan ba; latihan n↦n mod3 pada N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menganggap fiber1 menentukan seluruh kernel sebagaimana pada grup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A; Pemakai: B28-08A, B28-08D, B28-12B; Orientasi: B28-08A, B28-12B; Catatan: B28-06A; B28-08A; B28-12B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Kernel relasi bukan fiber identitas</h3></summary>
+<p><strong>Catatan:</strong> Relasi kernel digunakan dalam pembentukan kuosien. ID B28-06E; Peran: inti.</p>
+<p><strong>Brief:</strong> Homomorfisma mengelompokkan unsur domain dengan citra sama. Relasi ini mencakup semua serat, bukan hanya serat identitas.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan relasi kernel homomorfisma merupakan relasi ekuivalensi yang kompatibel dengan operasi serta membedakannya dari serat identitas.</p><h4>Poin bahasan</h4><p>• Pasangan berelasi jika citranya sama; • Refleksivitas, simetri, dan transitivitas mengikuti kesamaan; • Kompatibilitas berlaku pada kedua faktor produk.</p><h4>Definisi &amp; notasi</h4><p>Untuk homomorfisma f:S→T, ker(f)={(x,y)∈S×S:f(x)=f(y)}. Relasi ini pada pasangan unsur domain. Serat identitas f<sup>−1</sup>({1<sub>T</sub>}) hanya memuat unsur yang dipetakan ke identitas target, jadi berbeda dari relasi kernel.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Verifikasi x ker(f) x melalui f(x)=f(x), lalu periksa simetri dan transitivitas. Langkah 2: Ambil x ker(f) x′ dan y ker(f) y′, sehingga citra masing-masing sama. Langkah 3: f(xy)=f(x)f(y)=f(x′)f(y′)=f(x′y′), jadi xy ker(f) x′y′.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Misalkan f memetakan kata atas {a,b} ke ℕ<sub>0</sub> dengan penjumlahan menurut panjang. Maka f(ab)=2=f(ba), sehingga ab ker(f) ba. Latihan: Pada ℕ<sub>0</sub> dengan penjumlahan, gunakan f(n)=n mod 3. Apakah 1 ker(f) 4 dan 1 ker(f) 2? (Kunci: 1 ker(f) 4 karena sisanya 1; 1 tidak berelasi dengan 2 karena sisanya berbeda.)</p><h4>Batas Cakupan</h4><p>Relasi kernel bukan serat identitas, seperti kadang terjadi pada grup dengan bantuan invers. Definisi ini hanya memerlukan kesamaan citra.</p><h4>Keterkaitan</h4><p>Alat: B28-06A; Pemakai: B28-08A, B28-08D, B28-12B; Orientasi: B28-08A, B28-12B; Catatan: B28-06A; B28-08A; B28-12B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
-  <details>
-  <summary><h3>F. Isomorfisme dan invers peta</h3></summary>
-  <p><strong>Catatan:</strong> Mempersiapkan isomorfisme pertama tanpa circularity. ID B28-06F; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan homomorfisme bijektif memiliki invers struktural.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Injektif dan surjektif; • Preimage dua faktor; • Invers unital</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Isomorfisme ialah homomorfisme bijektif dengan jenis semigrup/monoid dinyatakan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil u=f(x),v=f(y); f⁻¹(uv)=xy=f⁻¹(u)f⁻¹(v); jika unital, preimage1 ialah1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>n↦2n dari N0 ke2N0 aditif isomorfisme, bukan onto N0; latihan tentukan invers pada2N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kodomain menentukan surjektivitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06B, B28-06C; Pemakai: B28-09D, B28-14C; Orientasi: tidak dinyatakan; Catatan: B28-06B; B28-06C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>F. Isomorfisme dan invers peta</h3></summary>
+<p><strong>Catatan:</strong> Bagian ini menyiapkan teorema isomorfisma pertama tanpa mengandaikan hasil yang dibuktikan kemudian. ID B28-06F; Peran: uji.</p>
+<p><strong>Brief:</strong> Homomorfisma bijektif memiliki invers fungsi. Untuk membuktikan invers menjaga operasi, tulis unsur target sebagai citra unsur sumber.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan invers homomorfisma bijektif juga homomorfisma serta membedakan surjektivitas berdasarkan kodomain.</p><h4>Poin bahasan</h4><p>• Injektivitas dan surjektivitas menentukan bijektivitas; • Dua unsur target ditulis sebagai citra unsur sumber; • Invers isomorfisma monoid unital menjaga identitas.</p><h4>Definisi &amp; notasi</h4><p>Isomorfisma semigrup ialah homomorfisma bijektif. Untuk monoid, nyatakan jenis petanya; isomorfisma monoid unital menjaga produk dan identitas. Jika f:S→T bijektif, invers fungsi ditulis f<sup>−1</sup>:T→S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil u,v∈T dan, karena f surjektif, pilih x,y∈S dengan u=f(x), v=f(y). Langkah 2: f<sup>−1</sup>(uv)=f<sup>−1</sup>(f(x)f(y))=f<sup>−1</sup>(f(xy))=xy=f<sup>−1</sup>(u)f<sup>−1</sup>(v). Langkah 3: Jika f unital, f(1<sub>S</sub>)=1<sub>T</sub>, sehingga f<sup>−1</sup>(1<sub>T</sub>)=1<sub>S</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: f:ℕ<sub>0</sub>→2ℕ<sub>0</sub>, f(n)=2n, adalah isomorfisma untuk penjumlahan. Inversnya f<sup>−1</sup>(2n)=n, misalnya f<sup>−1</sup>(8)=4. Dengan kodomain ℕ<sub>0</sub>, peta sama tidak surjektif. Latihan: Tentukan invers f pada 2ℕ<sub>0</sub>. (Kunci: f<sup>−1</sup>(m)=m/2 untuk setiap m∈2ℕ<sub>0</sub>.)</p><h4>Batas Cakupan</h4><p>Bijektivitas dinilai terhadap kodomain. Invers menjadi isomorfisma setelah pelestarian operasi dibuktikan; untuk monoid, syarat identitas juga harus sesuai.</p><h4>Keterkaitan</h4><p>Alat: B28-06B, B28-06C; Pemakai: B28-09D, B28-14C; Orientasi: tidak dinyatakan; Catatan: B28-06B; B28-06C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.4–§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§3).</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 7: Produk langsung dan semigrup lawan</h2></summary>
-  <p><strong>Catatan:</strong> Produk memberi model koordinat independen; operasi lawan menguji orientasi kiri-kanan tanpa menambah teori kategori.</p>
-
-  <details>
-  <summary><h3>A. Perkalian pada produk langsung</h3></summary>
-  <p><strong>Catatan:</strong> Sumber contoh rectangular band Bab17. ID B28-07A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun semigrup koordinat demi koordinat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pasangan terurut; • Asosiativitas koordinat; • Satuan pasangan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S×T dengan (s,t)(u,v)=(su,tv).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa asosiativitas di masing-masing koordinat; jika monoid, identitas (1S,1T).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>N0×N0 aditif: (1,2)+(3,4)=(4,6); latihan produk left-zero dengan right-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kedua faktor nonkosong dan operasi tidak dicampur silang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-02A; Pemakai: B28-07B, B28-07C, B28-13E, B28-16E, B28-17C; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-02A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Produk langsung menyediakan koordinat untuk memeriksa operasi pada setiap faktor. Semigrup lawan membalik urutan perkalian dan mempertukarkan sudut pandang kiri dan kanan. Keduanya membentuk dan membandingkan semigrup tanpa mengandaikan invers. Bab ini membahas definisi, perhitungan, dan sifat dasar, bukan teori kategori atau klasifikasi struktur.</p>
+<details>
+<summary><h3>A. Perkalian pada produk langsung</h3></summary>
+<p><strong>Catatan:</strong> Contoh pita rectangular terdapat pada Bab 17. ID B28-07A; peran fondasi.</p>
+<p><strong>Brief:</strong> Produk langsung menggabungkan dua semigrup dengan mengalikan komponen bersesuaian. Asosiativitas, identitas, dan sifat unsur hasil diperiksa melalui faktor-faktornya.</p><h4>Tujuan</h4><p>Pembaca mampu membentuk produk dua semigrup, memeriksa asosiativitas, dan menentukan kapan produk merupakan monoid beserta identitasnya.</p><h4>Poin bahasan</h4><p>• Pasangan terurut S × T; • Perkalian koordinat; • Asosiativitas dari faktor; • Identitas produk monoid; • Operasi faktor dan produk.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S dan T, produk langsung S × T beroperasi menurut (s,t)(u,v) = (su,tv), dengan s,u ∈ S dan t,v ∈ T. Operasi diterapkan pada koordinat bersesuaian. Jika S dan T monoid beridentitas 1<sub>S</sub> dan 1<sub>T</sub>, identitas produk ialah (1<sub>S</sub>,1<sub>T</sub>).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan S dan T tidak kosong serta operasinya asosiatif. Langkah 2: Kalikan pasangan dengan operasi S pada koordinat pertama dan operasi T pada koordinat kedua. Langkah 3: Bandingkan ((s,t)(u,v))(w,z) dan (s,t)((u,v)(w,z)); asosiativitas faktor menghasilkan nilai sama. Untuk monoid, periksa (1<sub>S</sub>,1<sub>T</sub>)(s,t) = (s,t) = (s,t)(1<sub>S</sub>,1<sub>T</sub>).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada ℕ<sub>0</sub> × ℕ<sub>0</sub> dengan penjumlahan per koordinat, (1,2) + (3,4) = (1 + 3, 2 + 4) = (4,6). Identitasnya (0,0). Latihan: Pada produk left-zero {a,b} dan right-zero {p,q}, hitung (a,p)(b,q). (Kunci: (a,q), sebab hasil faktor pertama a dan faktor kedua q.)</p><h4>Batas Cakupan</h4><p>Kedua faktor tidak kosong dan operasinya tidak dicampur silang. Tidak semua subsemigrup S × T berbentuk produk dua subsemigrup. Himpunan kosong dan produk tak hingga tidak dibahas.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-02A; Pemakai: B28-07B, B28-07C, B28-13E, B28-16E, B28-17C; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-02A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§2–§3).</p>
 </details>
-  <details>
-  <summary><h3>B. Proyeksi dan universal property produk</h3></summary>
-  <p><strong>Catatan:</strong> Keunikan berarti dengan diagram tetap, bukan semua peta ke produk. ID B28-07B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memfaktorkan pasangan peta melalui produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Dua proyeksi; • Peta berpasangan; • Keunikan koordinat</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>πS,πT proyeksi; untuk f:X→S,g:X→T tetapkan h(x)=(f(x),g(x)).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cek h(xy)=h(x)h(y); πS∘h=f dan πT∘h=g memaksa setiap koordinat, jadi unik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>f(n)=2n,g(n)=3n memberi h(n)=(2n,3n); latihan pulihkan h dari kedua proyeksi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Semua peta harus sejenis; pada monoid cek unital.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07A, B28-06D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07A; B28-06D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Proyeksi dan universal property produk</h3></summary>
+<p><strong>Catatan:</strong> Keunikan peta berpasangan berlaku untuk dua peta yang ditentukan, bukan semua peta X ke produk. ID B28-07B; peran inti.</p>
+<p><strong>Brief:</strong> Proyeksi mengambil satu koordinat. Dua peta berdomain sama dapat digabung menjadi peta ke produk yang ditentukan unik oleh kedua proyeksi. Inilah sifat semesta produk untuk semigrup.</p><h4>Tujuan</h4><p>Pembaca mampu membentuk peta ke produk dari dua peta sejenis, memeriksa sifat homomorfisma, dan membuktikan keunikan melalui proyeksi koordinat.</p><h4>Poin bahasan</h4><p>• Proyeksi π<sub>S</sub> dan π<sub>T</sub>; • Peta berpasangan; • Pelestarian operasi; • Komposisi dengan proyeksi; • Keunikan berdasarkan koordinat.</p><h4>Definisi &amp; notasi</h4><p>Proyeksi π<sub>S</sub>: S × T → S dan π<sub>T</sub>: S × T → T memenuhi π<sub>S</sub>(s,t) = s dan π<sub>T</sub>(s,t) = t. Untuk homomorfisma f: X → S dan g: X → T, definisikan h: X → S × T dengan h(x) = (f(x),g(x)). Peta h disebut peta berpasangan dan memakai operasi produk.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan f dan g berdomain X serta mempertahankan operasi. Langkah 2: Bentuk h(x) = (f(x),g(x)); lalu h(xy) = (f(xy),g(xy)) = (f(x)f(y),g(x)g(y)) = h(x)h(y). Langkah 3: Periksa π<sub>S</sub> ∘ h = f dan π<sub>T</sub> ∘ h = g. Jika k memenuhi kedua persamaan, koordinat k(x) menentukan k(x) = h(x). Untuk monoid, periksa pelestarian identitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil X = ℕ<sub>0</sub> dengan penjumlahan, f(n) = 2n dan g(n) = 3n. Maka h(4) = (8,12), dan h(2 + 4) = (12,18) = (4,6) + (8,12). Latihan: Jika π<sub>S</sub>(k(n)) = 2n dan π<sub>T</sub>(k(n)) = 3n, tentukan k(n). (Kunci: k(n) = (2n,3n).)</p><h4>Batas Cakupan</h4><p>Peta harus memiliki domain dan kodomain sesuai serta berada dalam kategori aljabar yang sama, misalnya semigrup. Untuk monoid, syarat identitas diperiksa terpisah. Keunikan ini tidak menyatakan bahwa setiap peta X → S × T berasal dari pasangan peta yang ditentukan sebelumnya.</p><h4>Keterkaitan</h4><p>Alat: B28-07A, B28-06D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07A; B28-06D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§2–§3).</p>
 </details>
-  <details>
-  <summary><h3>C. Diagonal dan preservasi sifat</h3></summary>
-  <p><strong>Catatan:</strong> Tugas sifat berbeda dari universal property. ID B28-07C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menentukan sifat yang diwarisi produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Diagonal Δ; • Pembatalan koordinat; • Idempoten pasangan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δ:S→S×S, Δ(s)=(s,s).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Δ menjaga produk dan injektif; buktikan produk cancellative bila kedua faktor cancellative dan (e,f) idempoten iff e,f idempoten.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Produk dua left-zero tetap left-zero; latihan unit N0×{0,1} dengan operasi per faktor.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyatakan setiap subsemigrup produk adalah produk dua substruktur.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07A, B28-04A, B28-04D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07A; B28-04A; B28-04D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Diagonal dan preservasi sifat</h3></summary>
+<p><strong>Catatan:</strong> Diagonal merupakan contoh peta ke produk. Pemeriksaan sifat produk terpisah dan tidak mengikuti hanya dari sifat semesta. ID B28-07C; peran inti.</p>
+<p><strong>Brief:</strong> Sifat yang ditentukan persamaan dapat diperiksa per koordinat. Diagonal menyalin unsur ke dua koordinat; idempotensi dan pembatalan pada produk mengikuti syarat pada faktor.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan peta diagonal sebagai homomorfisma injektif dan menentukan syarat koordinat untuk idempotensi serta pembatalan.</p><h4>Poin bahasan</h4><p>• Peta diagonal Δ; • Pelestarian operasi dan injektivitas; • Persamaan idempoten per koordinat; • Pembatalan pada produk; • Syarat sifat pada kedua faktor.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, Δ: S → S × S didefinisikan dengan Δ(s) = (s,s) dan memakai perkalian koordinat. Unsur (e,f) ∈ S × T idempoten jika (e,f)<sup>2</sup> = (e,f). Semigrup cancellative memenuhi hukum pembatalan pada sisi tertentu.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Δ(xy) = (xy,xy) = Δ(x)Δ(y), jadi Δ homomorfisma. Langkah 2: Jika Δ(x) = Δ(y), koordinat pertama memberi x = y; jadi Δ injektif. Langkah 3: Karena (e,f)<sup>2</sup> = (e<sup>2</sup>,f<sup>2</sup>), pasangan idempoten tepat ketika e dan f idempoten. Hukum pembatalan diterapkan pada tiap koordinat.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika S = {a,b} left-zero, xy = x, maka (a,b)(b,a) = (a,b); produknya juga left-zero. Pada ℕ<sub>0</sub> × {0,1} dengan penjumlahan biasa dan operasi maksimum pada {0,1}, identitasnya (0,0). Latihan: Tentukan kapan (2,1) idempoten dalam produk ini. (Kunci: Tidak idempoten, sebab (2,1)<sup>2</sup> = (4,1) ≠ (2,1).)</p><h4>Batas Cakupan</h4><p>Kesimpulan pembatalan berlaku jika kedua faktor memiliki hukum pembatalan terkait; faktor tanpa sifat itu dapat menggagalkannya. Tidak semua subsemigrup produk merupakan produk dua substruktur. Diagonal dibahas hanya untuk S × S.</p><h4>Keterkaitan</h4><p>Alat: B28-07A, B28-04A, B28-04D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07A; B28-04A; B28-04D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§2–§3).</p>
 </details>
-  <details>
-  <summary><h3>D. Operasi lawan membalik faktor</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan dualitas daripada sekadar mengganti nama. ID B28-07D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mendefinisikan Sᵒᵖ dan mentransfer hukum kiri-kanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Produk x⋆y=yx; • Asosiativitas lawan; • Dua kali pembalikan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sᵒᵖ memiliki himpunan sama dan perkalian dibalik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(x⋆y)⋆z=z(yx)=(zy)x=x⋆(y⋆z); identitas tetap, dan (Sᵒᵖ)ᵒᵖ=S.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Lawan left-zero ialah right-zero; latihan terjemahkan pembatalan kiri menjadi kanan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Peta identitas S→Sᵒᵖ bukan homomorfisme kecuali S komutatif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-04A; Pemakai: B28-07E, B28-16F; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-04A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Operasi lawan membalik faktor</h3></summary>
+<p><strong>Catatan:</strong> Dualitas dari pembalikan operasi dibuktikan langsung, bukan sekadar mengganti istilah kiri dan kanan. ID B28-07D; peran inti.</p>
+<p><strong>Brief:</strong> Semigrup lawan mempertahankan himpunan, tetapi membalik urutan faktor. Asosiativitas tetap berlaku. Hukum sisi kiri diterjemahkan menjadi hukum bersesuaian di sisi kanan.</p><h4>Tujuan</h4><p>Pembaca mampu mendefinisikan semigrup lawan, membuktikan asosiativitas, dan menerjemahkan pernyataan kiri-kanan tanpa mengubah himpunan dasar.</p><h4>Poin bahasan</h4><p>• Operasi lawan x ⋆ y = yx; • Asosiativitas; • Identitas monoid; • Pertukaran hukum kiri dan kanan; • Pembalikan dua kali.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, S<sup>op</sup> memiliki himpunan S dan operasi ⋆ dengan x ⋆ y = yx, dihitung di S. Jika S monoid, identitasnya tetap 1. Pembalikan sekali lagi mengembalikan operasi semula.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk x,y ∈ S, tukar urutan faktor: x ⋆ y = yx di S. Langkah 2: (x ⋆ y) ⋆ z = z(yx) = (zy)x = x ⋆ (y ⋆ z); kesamaan tengah mengikuti asosiativitas S. Langkah 3: Terjemahkan hukum dengan definisi ⋆; hukum pembatalan kiri di S menjadi hukum pembatalan kanan di S<sup>op</sup>. Pembalikan dua kali memberi (S<sup>op</sup>)<sup>op</sup> = S.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {a,b} dengan perkalian left-zero xy = x, operasi lawannya a ⋆ b = ba = b, sehingga S<sup>op</sup> right-zero. Latihan: Jika S memenuhi ax = ay ⟹ x = y untuk semua a,x,y ∈ S, hukum apa yang berlaku pada S<sup>op</sup>? (Kunci: Hukum pembatalan kanan, sebab x ⋆ a = xa dan y ⋆ a = ya.)</p><h4>Batas Cakupan</h4><p>Peta identitas pada himpunan dasar S dan S<sup>op</sup> umumnya bukan homomorfisma S → S<sup>op</sup>; syaratnya komutativitas. Pembalikan dua kali mengenali himpunan dan operasi secara alami, tanpa membahas konstruksi kategori.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-04A; Pemakai: B28-07E, B28-16F; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-04A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§2–§3).</p>
 </details>
-  <details>
-  <summary><h3>E. Antihomomorfisme sebagai peta ke lawan</h3></summary>
-  <p><strong>Catatan:</strong> Konteks konkret membatasi pembicaraan string. ID B28-07E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membaca pembalikan urutan secara tepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Rumus f(xy)=f(y)f(x); • Kodomain lawan; • Reversal produk</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Antihomomorfisme S→T adalah homomorfisme S→Tᵒᵖ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terjemahkan rumus dengan operasi ⋆; untuk pembalikan produk hingga, balik urutan seluruh faktor lewat induksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembalikan urutan tuple memenuhi rev(uv)=rev(v)rev(u); latihan u=ab,v=baa.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tuple dipakai sebagai objek aljabar, bukan bahasa formal/automata; tanpa algoritme pengenal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07D, B28-03A; Pemakai: B28-12A; Orientasi: B28-12A; Catatan: B28-07D; B28-03A; B28-12A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Antihomomorfisme sebagai peta ke lawan</h3></summary>
+<p><strong>Catatan:</strong> Contoh tuple memperjelas pembalikan urutan dan membatasi bahasan pada operasi aljabar. ID B28-07E; peran uji.</p>
+<p><strong>Brief:</strong> Antihomomorfisma mempertahankan operasi setelah urutan faktor dibalik. Penafsiran sebagai homomorfisma ke semigrup lawan memperjelas syaratnya dan memungkinkan penggunaan sifat homomorfisma biasa.</p><h4>Tujuan</h4><p>Pembaca mampu membedakan homomorfisma dan antihomomorfisma, menuliskan syarat pembalikan, serta menghitung citra produk hingga dengan urutan faktor yang tepat.</p><h4>Poin bahasan</h4><p>• Persamaan f(xy) = f(y)f(x); • Homomorfisma S → T<sup>op</sup>; • Operasi sumber dan kodomain; • Pembalikan produk hingga; • Induksi pada jumlah faktor.</p><h4>Definisi &amp; notasi</h4><p>Antihomomorfisma f: S → T memenuhi f(xy) = f(y)f(x) untuk setiap x,y ∈ S. Pada T<sup>op</sup>, operasi u ⋆ v = vu, sehingga persamaan itu setara dengan f(xy) = f(x) ⋆ f(y). Jadi f homomorfisma S → T<sup>op</sup>. Untuk semigrup, syarat identitas tidak berlaku karena identitas belum tentu ada.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan operasi pada S dan T, lalu tulis f(xy) = f(y)f(x). Langkah 2: Dengan kodomain T<sup>op</sup>, tulis f(xy) = f(x) ⋆ f(y). Langkah 3: Untuk x<sub>1</sub>⋯x<sub>n</sub>, terapkan syarat berulang atau induksi, sehingga f(x<sub>1</sub>⋯x<sub>n</sub>) = f(x<sub>n</sub>)⋯f(x<sub>1</sub>); faktor citra muncul dalam urutan terbalik.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada monoid kata, rev membalik urutan huruf. Untuk u = ab dan v = baa, uv = abbaa sehingga rev(uv) = aabba; sementara rev(v)rev(u) = aab ba = aabba, dengan spasi hanya sebagai pemisah pembacaan. Latihan: Jika u = ab dan v = ba, tentukan rev(uv) dan rev(v)rev(u). (Kunci: Keduanya sama dengan abab.)</p><h4>Batas Cakupan</h4><p>Tuple dan kata hanya menjadi contoh objek dengan operasi penggabungan. Bahasan tidak mencakup bahasa formal, automata, pengenalan kata, atau algoritme. Pembalikan tidak berarti f bijektif atau memiliki invers.</p><h4>Keterkaitan</h4><p>Alat: B28-07D, B28-03A; Pemakai: B28-12A; Orientasi: B28-12A; Catatan: B28-07D; B28-03A; B28-12A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§2–§3).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 8: Kongruensi dua sisi</h2></summary>
-  <p><strong>Catatan:</strong> Ekuivalensi biasa diuji kompatibilitas kiri dan kanan; counterexample partisi serta kernel memberi dua jalur menuju quotient.</p>
-
-  <details>
-  <summary><h3>A. Ekuivalensi dan kompatibilitas dua sisi</h3></summary>
-  <p><strong>Catatan:</strong> Definisi mengikuti kebutuhan quotient dua argumen. ID B28-08A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menyatakan definisi kongruensi semigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Refleksif simetris transitif; • Perkalian kiri; • Perkalian kanan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ kongruensi bila ekuivalensi dan aρb⇒xaρxb serta axρbx untuk semua x.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis lima syarat terpisah dan jelaskan mengapa bentuk relasi diperlukan sebelum membagi ke kelas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Mod3 pada N0 aditif: aρb iff3 membagi a−b; latihan buktikan simetri dan transitivitas.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Selisih dipakai di Z meskipun a,b∈N0; tidak mendefinisikan operasi pengurangan di N0.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06E; Pemakai: B28-08B, B28-08C, B28-10D, B28-11C; Orientasi: B28-08B; Catatan: B28-06E; B28-08B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Relasi ekuivalensi pada semigrup membentuk semigrup kuosien hanya jika perkalian terdefinisi baik pada kelas. Kompatibilitas harus berlaku dari kiri dan kanan, atau serentak pada kedua faktor. Partisi yang gagal dan kernel homomorfisma membantu menjelaskan syarat ini.</p>
+<details>
+<summary><h3>A. Ekuivalensi dan kompatibilitas dua sisi</h3></summary>
+<p><strong>Catatan:</strong> Kongruensi menggabungkan ekuivalensi dan kompatibilitas operasi. Periksa kedua sisi sebelum membentuk kelas kuosien. ID B28-08A; Peran: fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Nyatakan definisi kongruensi semigrup, bedakan ekuivalensi dari kompatibilitas, dan jelaskan syarat agar perkalian kelas tidak bergantung pada wakil.</p><h4>Poin bahasan</h4><p>• Relasi refleksif, simetris, dan transitif; • Kompatibilitas perkalian kiri dan kanan; • Operasi pada kelas ekuivalensi.</p><h4>Definisi &amp; notasi</h4><p>Misalkan S semigrup dan ρ ⊆ S × S. Relasi ρ disebut kongruensi jika merupakan ekuivalensi dan, untuk setiap a,b,x ∈ S, a ρ b ⟹ xa ρ xb serta ax ρ bx. Notasi a ρ b berarti (a,b) ∈ ρ. Kedua syarat memastikan penggantian faktor dengan unsur sekelas tidak mengubah kelas hasil kali.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa refleksivitas, a ρ a untuk setiap a ∈ S. Langkah 2: Periksa simetri dan transitivitas: a ρ b ⟹ b ρ a; a ρ b, b ρ c ⟹ a ρ c. Langkah 3: Untuk setiap x ∈ S, periksa xa ρ xb dan ax ρ bx. Partisi menjadi kelas belum membuktikan kompatibilitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada semigrup aditif ℕ<sub>0</sub>, definisikan a ρ b jika 3 membagi a − b, dengan selisih dihitung di ℤ. Jika a ρ b, maka a − b = 3k untuk suatu k ∈ ℤ. Untuk x ∈ ℕ<sub>0</sub>, (x + a) − (x + b) = a − b, sehingga x + a ρ x + b; komutativitas memberi kompatibilitas kedua sisi. Latihan: Buktikan simetri dan transitivitas relasi ini. (Kunci: a − b = 3k ⟹ b − a = 3(−k); jika a − b = 3k dan b − c = 3m, maka a − c = 3(k + m).)</p><h4>Batas Cakupan</h4><p>Selisih a − b pada contoh dihitung di ℤ, bukan melalui pengurangan di ℕ<sub>0</sub>. Bab ini membahas kongruensi semigrup, bukan teori grup atau pembentukan invers.</p><h4>Keterkaitan</h4><p>Alat: B28-06E; Pemakai: B28-08B, B28-08C, B28-10D, B28-11C; Orientasi: B28-08B; Catatan: B28-06E; B28-08B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>B. Bentuk kompatibilitas serentak</h3></summary>
-  <p><strong>Catatan:</strong> Menyambungkan konvensi GAP dan bentuk serentak mathlib. ID B28-08B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan ekuivalensi dua formulasi kongruensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pasangan aρa′; • Pasangan bρb′; • Langkah abρa′b′</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk serentak: aρa′ dan bρb′⇒abρa′b′.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dua sisi memberi abρa′bρa′b′ via transitivitas; sebaliknya tahan satu faktor dengan refleksivitas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan tulis kedua arah untuk tabel left-zero; bandingkan definisi Con pada sumber formal.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Relasi harus refleksif dan transitif untuk argumen ekuivalensi ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-08A; Pemakai: B28-08D, B28-08E, B28-08F, B28-09A, B28-10A; Orientasi: tidak dinyatakan; Catatan: B28-08A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Bentuk kompatibilitas serentak</h3></summary>
+<p><strong>Catatan:</strong> Bentuk serentak menguji penggantian kedua faktor. Untuk relasi ekuivalensi, ini setara dengan kompatibilitas kiri dan kanan. ID B28-08B; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Buktikan kesetaraan bentuk kompatibilitas dua sisi dan serentak, serta kenali peran refleksivitas, transitivitas, dan kompatibilitas.</p><h4>Poin bahasan</h4><p>• Pasangan a ρ a′ dan b ρ b′; • Kesimpulan ab ρ a′b′; • Penggantian faktor bertahap; • Refleksivitas untuk menahan satu faktor.</p><h4>Definisi &amp; notasi</h4><p>Bentuk serentak menyatakan bahwa a ρ a′ dan b ρ b′ mengakibatkan ab ρ a′b′ untuk setiap a,a′,b,b′ ∈ S. Untuk ekuivalensi ρ pada semigrup, ini setara dengan kompatibilitas kiri dan kanan. Relasi tetap harus ekuivalensi.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Andaikan kompatibilitas kiri dan kanan serta a ρ a′, b ρ b′. Kompatibilitas kanan memberi ab ρ a′b. Langkah 2: Dari b ρ b′ dan kompatibilitas kiri, a′b ρ a′b′; transitivitas memberi ab ρ a′b′. Langkah 3: Sebaliknya, gunakan b ρ b dan bentuk serentak untuk memperoleh ab ρ a′b. Pasangan (a,a′) dan (x,x) memberi ax ρ a′x, sedangkan (x,x) dan (a,a′) memberi xa ρ xa′.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada left-zero S = {p,q}, hasil kali xy = x. Untuk setiap ekuivalensi ρ, a ρ a′ dan b ρ b′ memberi ab = a dan a′b′ = a′, sehingga ab ρ a′b′. Jadi bentuk serentak berlaku. Latihan: Tuliskan dua implikasi kompatibilitas untuk right-zero, dengan xy = y. (Kunci: ax = x dan bx = x, sehingga ax ρ bx; juga xa = a dan xb = b, sehingga xa ρ xb.)</p><h4>Batas Cakupan</h4><p>Kesetaraan formulasi memakai relasi ekuivalensi, khususnya refleksivitas dan transitivitas. Bentuk serentak saja tidak membuktikan refleksivitas, simetri, dan transitivitas.</p><h4>Keterkaitan</h4><p>Alat: B28-08A; Pemakai: B28-08D, B28-08E, B28-08F, B28-09A, B28-10A; Orientasi: tidak dinyatakan; Catatan: B28-08A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>C. Partisi yang gagal menjadi kongruensi</h3></summary>
-  <p><strong>Catatan:</strong> Saksi kegagalan disimpan sebagai regresi utama. ID B28-08C; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membantah quotient dengan saksi dua wakil.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Operasi terpotong; • Blok {1,2}; • Hasil blok berbeda</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>M={0,1,2,3}, x*y=min(3,x+y); blok {0},{1,2},{3}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan asosiativitas dengan min(3,x+y+z), lalu 1ρ2 tetapi 1*1=2 tidak ρ2*1=3.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada M={0,1,2,3}, x*y=min(3,x+y), partisi {0},{1,2},{3}: 1~2 tetapi 1*1=2 dan 1*2=3 berlainan blok, sehingga bukan kongruensi. Latihan: gabungkan {1,2} dan {3} menjadi satu blok; berikan tabel quotient dan periksa kompatibilitas (kunci: kelas E={0}, A={1,2,3}; E identitas, A penyerap; EE=E, EA=AE=AA=A, konsisten untuk semua wakil).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ekuivalensi partisi benar, yang gagal adalah kompatibilitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-08A, B28-01C; Pemakai: B28-09A, B28-10B, B28-18C; Orientasi: tidak dinyatakan; Catatan: B28-08A; B28-01C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Partisi yang gagal menjadi kongruensi</h3></summary>
+<p><strong>Catatan:</strong> Contoh hingga menunjukkan bahwa ekuivalensi tidak menjamin hasil kali kelas terdefinisi baik. Satu pasangan wakil dengan hasil di kelas berbeda menggugurkan kompatibilitas. ID B28-08C; Peran: uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Uji kompatibilitas partisi dengan wakil konkret, tunjukkan kegagalan lewat satu saksi, dan bedakan kegagalan kompatibilitas dari kegagalan ekuivalensi.</p><h4>Poin bahasan</h4><p>• Penjumlahan terbatas; • Partisi dengan blok {1,2}; • Asosiativitas; • Perbedaan kelas hasil kali wakil sekelas; • Perbaikan partisi.</p><h4>Definisi &amp; notasi</h4><p>Ambil M = {0,1,2,3} dengan x * y = min(3,x + y), dan partisi berblok {0}, {1,2}, {3}. Tulis x ~ y jika keduanya berada pada blok sama. Operasi * tertutup dan asosiatif karena (x * y) * z = min(3,x + y + z) = x * (y * z).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan relasi dari partisi merupakan ekuivalensi: setiap unsur berada tepat di satu blok. Langkah 2: Pilih x ~ y dan faktor z; hitung x * z dan y * z, atau z * x dan z * y. Langkah 3: Jika hasilnya berlainan blok, pasangan itu menjadi saksi bahwa partisi bukan kongruensi.</p><h4>Contoh &amp; latihan</h4><p>Contoh: 1 ~ 2, tetapi 1 * 1 = 2 berada di {1,2}, sedangkan 2 * 1 = 3 berada di {3}. Jadi relasi partisi itu bukan kongruensi. Latihan: Gabungkan {1,2} dan {3} menjadi satu blok, lalu tulis tabel hasil kali kelas. (Kunci: Tetapkan E = {0} dan A = {1,2,3}. Karena E identitas dan A penyerap, tabelnya EE = E, EA = A, AE = A, AA = A. Operasi kelas konsisten untuk setiap wakil.)</p><h4>Batas Cakupan</h4><p>Partisi awal gagal dalam kompatibilitas, bukan ekuivalensi. Contoh hingga ini menguji definisi kongruensi; partisi yang lebih kasar tidak otomatis menjadi kongruensi.</p><h4>Keterkaitan</h4><p>Alat: B28-08A, B28-01C; Pemakai: B28-09A, B28-10B, B28-18C; Orientasi: tidak dinyatakan; Catatan: B28-08A; B28-01C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>D. Kernel homomorfisme sebagai kongruensi</h3></summary>
-  <p><strong>Catatan:</strong> Fungsi subbab adalah konstruksi quotient, bukan mendefinisikan ulang kernel. ID B28-08D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memakai kernel relasi untuk menghasilkan quotient sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Equality dalam target; • Pelestarian produk; • Kasus injektif</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>kerrel f seperti B28-06E; Δ={(x,x)}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ulang hanya langkah kompatibilitas yang diperlukan: f(ab)=f(a)f(b); kerrel f=Δ iff f injektif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>φ:N0→Z/3Z aditif memiliki kernel relasi mod3; latihan fiber0={0,3,…} dan pasangan (1,4).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pasangan (1,4) di kernel relasi meskipun1,4 bukan fiber0.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06E, B28-08B; Pemakai: B28-09C, B28-14E; Orientasi: B28-09C; Catatan: B28-06E; B28-08B; B28-09C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Kernel homomorfisme sebagai kongruensi</h3></summary>
+<p><strong>Catatan:</strong> Kernel homomorfisma mengelompokkan unsur sumber dengan citra sama. Pelestarian operasi menjamin kompatibilitas, sehingga kelasnya membentuk semigrup kuosien. ID B28-08D; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Buktikan kernel homomorfisma merupakan kongruensi, kenali kapan relasi itu kesamaan, dan bedakan satu serat dari keseluruhan kernel.</p><h4>Poin bahasan</h4><p>• Kesamaan citra di target; • Pelestarian hasil kali; • Refleksivitas, simetri, dan transitivitas; • Homomorfisma injektif; • Serat dan relasi pada S × S.</p><h4>Definisi &amp; notasi</h4><p>Untuk homomorfisma f:S → T, definisikan ker<sub>rel</sub> f pada S dengan a ker<sub>rel</sub> f b jika dan hanya jika f(a) = f(b). Relasi kesamaan pada S ditulis Δ<sub>S</sub> = {(x,x): x ∈ S}. Kernel berbeda dari satu serat f<sup>−1</sup>({t}), yang hanya memuat unsur bercitra t.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Kesamaan di T memberi refleksivitas, simetri, dan transitivitas kernel. Langkah 2: Jika f(a) = f(b), maka f(xa) = f(x)f(a) = f(x)f(b) = f(xb), dan serupa f(ax) = f(bx); jadi kompatibel dari kedua sisi. Langkah 3: Simpulkan ker<sub>rel</sub> f = Δ<sub>S</sub> tepat ketika f injektif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Definisikan φ:ℕ<sub>0</sub> → ℤ/3ℤ dengan φ(n) = [n]<sub>3</sub>. Maka 1 ker<sub>rel</sub> φ 4 karena [1]<sub>3</sub> = [4]<sub>3</sub>, meskipun 1 dan 4 tidak berada pada serat atas [0]<sub>3</sub>. Latihan: Nyatakan serat atas [0]<sub>3</sub>. (Kunci: φ<sup>−1</sup>({[0]<sub>3</sub>}) = {0,3,6,9,…}.)</p><h4>Batas Cakupan</h4><p>Kernel memuat pasangan unsur bercitra sama, bukan hanya unsur yang dipetakan ke satu nilai tetap. Hasil ini bergantung pada sifat homomorfisma; fungsi sembarang belum tentu menghasilkan kongruensi.</p><h4>Keterkaitan</h4><p>Alat: B28-06E, B28-08B; Pemakai: B28-09C, B28-14E; Orientasi: B28-09C; Catatan: B28-06E; B28-08B; B28-09C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>E. Kongruensi pada left-zero</h3></summary>
-  <p><strong>Catatan:</strong> Menawarkan keluarga positif selain kernel aritmetika. ID B28-08E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan semua ekuivalensi pada left-zero kompatibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Produk memilih kiri; • Ketergantungan satu faktor; • Quotient left-zero</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada L, xy=x untuk semua x,y.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika aρa′,bρb′ maka ab=aρa′=a′b′; jadi setiap ekuivalensi kongruensi; dual untuk right-zero.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk {a,b,c}, blok {a,b},{c} sah; latihan tulis tabel kelas yang tetap left-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pernyataan tidak berlaku untuk semua semigrup seperti counterexample B28-08C.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-08B; Pemakai: B28-09A, B28-10C; Orientasi: B28-09A; Catatan: B28-01B; B28-08B; B28-09A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Kongruensi pada left-zero</h3></summary>
+<p><strong>Catatan:</strong> Pada semigrup left-zero, hasil kali hanya bergantung pada faktor kiri. Karena itu, setiap ekuivalensi kompatibel, sebagai contoh positif selain aritmetika dan kernel. ID B28-08E; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Buktikan setiap ekuivalensi pada semigrup left-zero merupakan kongruensi, jelaskan alasannya, dan bandingkan dengan semigrup umum.</p><h4>Poin bahasan</h4><p>• Hukum xy = x; • Ketergantungan hasil kali pada faktor kiri; • Kompatibilitas serentak; • Operasi left-zero pada kelas; • Bentuk dual pada right-zero.</p><h4>Definisi &amp; notasi</h4><p>Semigrup left-zero L memenuhi xy = x untuk semua x,y ∈ L. Hukum ini asosiatif karena (xy)z = xz = x dan x(yz) = x. Relasi ekuivalensi ρ membagi L menjadi kelas; periksa apakah hasil kali kelas tak bergantung pada wakil.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil ekuivalensi ρ pada L dan a,a′,b,b′ ∈ L dengan a ρ a′ serta b ρ b′. Langkah 2: Hukum left-zero memberi ab = a dan a′b′ = a′. Langkah 3: Dari a ρ a′ diperoleh ab ρ a′b′; bentuk serentak menunjukkan ρ kompatibel dan merupakan kongruensi. Untuk right-zero, argumen dual memakai b ρ b′.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil L = {a,b,c} dengan xy = x dan ekuivalensi berblok A = {a,b} serta C = {c}. Tabel hasil kali kelas: baris A,A bernilai A; A,C bernilai A; C,A bernilai C; C,C bernilai C. Tabel tetap left-zero. Latihan: Pada right-zero dengan blok sama, tentukan A · C. (Kunci: A · C = C, sebab hasil kali memilih kelas faktor kanan.)</p><h4>Batas Cakupan</h4><p>Hasil ini bergantung pada hukum left-zero dan tidak berlaku untuk semua semigrup. Partisi pada semigrup dengan hukum lain harus diuji; B28-08C menunjukkan ekuivalensi saja tidak cukup.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-08B; Pemakai: B28-09A, B28-10C; Orientasi: B28-09A; Catatan: B28-01B; B28-08B; B28-09A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>F. Tarikan balik kongruensi</h3></summary>
-  <p><strong>Catatan:</strong> Persiapan korespondensi kongruensi melalui surjeksi. ID B28-08F; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun kongruensi sumber melalui peta.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Relasi f(a)σf(b); • Ekuivalensi tarikan; • Kompatibilitas sumber</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk homomorfisme f:S→T dan σ kongruensi T, f⁻¹σ={(a,b):f(a)σf(b)}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tiga aksioma ditarik dari σ; kompatibilitas memakai f(ab)=f(a)f(b) dan kompatibilitas σ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>f(n)=2n pada N0, σ mod4 ditarik menjadi mod2; latihan f(n)=3n dengan σ mod3.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Bukan preimage satu kelas; relasi berada pada S×S.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A, B28-08B; Pemakai: B28-10E, B28-18D; Orientasi: B28-10E; Catatan: B28-06A; B28-08B; B28-10E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>F. Tarikan balik kongruensi</h3></summary>
+<p><strong>Catatan:</strong> Kongruensi target dapat ditarik ke sumber melalui homomorfisma. Relasi ini membandingkan citra setiap pasangan unsur sumber, bukan prapeta satu kelas. ID B28-08F; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Bentuk tarikan balik kongruensi melalui homomorfisma, periksa ekuivalensi dan kompatibilitasnya, serta bedakan dari prapeta satu kelas.</p><h4>Poin bahasan</h4><p>• Pasangan f(a) σ f(b); • Sifat ekuivalensi dari σ; • Pelestarian perkalian oleh f; • Kompatibilitas di sumber; • Contoh semigrup aditif.</p><h4>Definisi &amp; notasi</h4><p>Misalkan f:S → T homomorfisma dan σ kongruensi pada T. Definisikan f<sup>−1</sup>σ = {(a,b) ∈ S × S: f(a) σ f(b)}. Ini tarikan balik relasi. Himpunannya berada di S × S, sedangkan f<sup>−1</sup>([t]<sub>σ</sub>) hanya memuat unsur bercitra di kelas [t]<sub>σ</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa refleksivitas, simetri, dan transitivitas f<sup>−1</sup>σ dengan menerapkan sifat σ pada citra di T. Langkah 2: Jika a f<sup>−1</sup>σ b, gunakan f(xa) = f(x)f(a) dan kompatibilitas kiri σ untuk memperoleh f(xa) σ f(xb). Langkah 3: Untuk perkalian kanan, gunakan f(ax) = f(a)f(x); tarikan balik pun merupakan kongruensi.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada ℕ<sub>0</sub> aditif, f(n) = 2n dan σ kesamaan modulo 4 pada ℕ<sub>0</sub>. Maka f(m) σ f(n) tepat ketika 4 membagi 2m − 2n, setara dengan 2 membagi m − n. Jadi tarikan baliknya kongruensi modulo 2. Latihan: Untuk f(n) = 3n dan σ kesamaan modulo 3, tentukan tarikan baliknya. (Kunci: Semua m,n memenuhi 3m σ 3n, sebab 3 membagi 3m − 3n; tarikan baliknya relasi universal ℕ<sub>0</sub> × ℕ<sub>0</sub>.)</p><h4>Batas Cakupan</h4><p>Tarikan balik adalah relasi pada seluruh S × S, bukan prapeta satu kelas. Homomorfisma harus mempertahankan operasi dan σ harus kongruensi pada target agar kompatibilitas terjamin.</p><h4>Keterkaitan</h4><p>Alat: B28-06A, B28-08B; Pemakai: B28-10E, B28-18D; Orientasi: B28-10E; Catatan: B28-06A; B28-08B; B28-10E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 9: Quotient, faktorisasi, dan isomorfisme pertama</h2></summary>
-  <p><strong>Catatan:</strong> Quotient dibangun pada kelas dengan bukti bebas wakil; peta universal dan isomorfisme citra dijelaskan beserta domainnya.</p>
-
-  <details>
-  <summary><h3>A. Perkalian kelas yang bebas wakil</h3></summary>
-  <p><strong>Catatan:</strong> Formula kelas menjadi simpul utama semua quotient. ID B28-09A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun semigrup S/ρ.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Kelas [a]; • Aturan [a][b]=[ab]; • Bukti bebas wakil</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S/ρ himpunan kelas ekuivalensi kongruensi ρ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bila aρa′,bρb′ maka abρa′b′, jadi perkalian terdefinisi; asosiativitas turun dari [(ab)c]=[a(bc)].</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Mod3 pada N0 memberi [1]+[2]=[0]; latihan quotient left-zero tiga elemen dengan dua blok.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mendefinisikan perkalian sebelum memeriksa kompatibilitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-08B, B28-08C, B28-08E; Pemakai: B28-09B, B28-09E, B28-10A, B28-11D, B28-13A, B28-17E; Orientasi: tidak dinyatakan; Catatan: B28-08B; B28-08C; B28-08E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<summary><h2>Bab 9: Kuosien, faktorisasi, dan isomorfisma pertama</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun kuosien dari kelas ekuivalensi dan membahas proyeksi kanonik, peta yang turun melalui kuosien, serta isomorfisma kuosien dengan citra. Operasi pada kelas harus bebas dari pilihan wakil. Domain dan kodomain peta perlu dinyatakan cermat agar sifat semesta dan teorema isomorfisma pertama diterapkan tepat.</p>
+<details>
+<summary><h3>A. Perkalian kelas yang bebas wakil</h3></summary>
+<p><strong>Catatan:</strong> Rumus perkalian kelas menjadi dasar kuosien semigrup. ID B28-09A; Peran: fondasi.</p>
+<p><strong>Brief:</strong> Bagian ini membuktikan konsistensi operasi pada kelas ekuivalensi dan turunnya sifat asosiatif ke kuosien.</p><h4>Tujuan</h4><p>Pembaca mampu membangun semigrup S/ρ dari semigrup S dan kongruensi ρ, serta membuktikan perkalian kelas bebas dari pilihan wakil.</p><h4>Poin bahasan</h4><p>• Kelas [a] = {x ∈ S : x ρ a}; • Himpunan kuosien S/ρ; • Aturan [a][b] = [ab]; • Kompatibilitas ρ dengan operasi; • Sifat asosiatif.</p><h4>Definisi &amp; notasi</h4><p>Kongruensi ρ pada semigrup S ialah relasi ekuivalensi yang kompatibel dengan perkalian: jika a ρ a′ dan b ρ b′, maka ab ρ a′b′. Himpunan kelasnya ditulis S/ρ. Karena a ∈ [a], berlaku [a] = [b] tepat ketika a ρ b.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan kelas [a] dan kongruensi ρ pada S. Langkah 2: Untuk wakil a′ ∈ [a] dan b′ ∈ [b], kompatibilitas memberi ab ρ a′b′, sehingga [ab] = [a′b′]. Langkah 3: Tetapkan [a][b] = [ab]. Asosiativitas mengikuti ([a][b])[c] = [(ab)c] = [a(bc)] = [a]([b][c]).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada N<sub>0</sub> dengan penjumlahan dan kongruensi modulo 3, kelasnya [0], [1], [2]. Perhitungan [1] + [2] = [3] = [0] tetap berlaku jika wakil [1] diganti 4 dan wakil [2] diganti 5, sebab 4 + 5 = 9 ∈ [0]. Latihan: Pada semigrup left-zero L = {a,b,c}, xy = x, bagi L menjadi blok {a,b} dan {c}. Tentukan hasil kali [a][c]. (Kunci: [a][c] = [ac] = [a].)</p><h4>Batas Cakupan</h4><p>Perkalian kelas tidak boleh didefinisikan lewat wakil tanpa membuktikan kebebasannya. Relasi ekuivalensi biasa belum tentu kompatibel dengan operasi, sehingga diperlukan kongruensi. Konstruksi berlaku pula pada semigrup tanpa identitas.</p><h4>Keterkaitan</h4><p>Alat: B28-08B, B28-08C, B28-08E; Pemakai: B28-09B, B28-09E, B28-10A, B28-11D, B28-13A, B28-17E; Orientasi: membentuk struktur baru dari kelas dengan operasi terpelihara; Catatan: B28-08B; B28-08C; B28-08E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>B. Proyeksi quotient dan identitas</h3></summary>
-  <p><strong>Catatan:</strong> Satu quotient dapat memiliki struktur lebih sederhana. ID B28-09B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan monoid dan peta kanonik ke quotient.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Proyeksi q; • Surjektivitas kelas; • Identitas [1]</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>q:S→S/ρ, q(a)=[a]; bila M monoid, [1M] identitas.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>q(ab)=[ab]=[a][b]; setiap kelas punya wakil, jadi q onto; periksa [1][a]=[a]=[a][1].</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam quotient monoid terpotong yang menyatukan {1,2,3}, [0] netral dan kelas lain penyerap; latihan tulis tabel.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Notasi identitas aditif [0] dibedakan dari penyerap kelas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-09A, B28-02A, B28-06B; Pemakai: B28-09C, B28-10E, B28-11D; Orientasi: tidak dinyatakan; Catatan: B28-09A; B28-02A; B28-06B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Proyeksi kuosien dan identitas</h3></summary>
+<p><strong>Catatan:</strong> Proyeksi kanonik mengirim unsur ke kelasnya, dan kuosien monoid tetap memiliki identitas. ID B28-09B; Peran: inti.</p>
+<p><strong>Brief:</strong> Bagian ini menunjukkan bahwa peta dari semigrup ke kuosien ialah homomorfisma surjektif, serta menentukan identitas kuosien monoid.</p><h4>Tujuan</h4><p>Pembaca mampu membangun proyeksi kanonik, membuktikan sifat homomorfismanya, dan mengenali identitas kuosien tanpa menyamakannya dengan unsur penyerap.</p><h4>Poin bahasan</h4><p>• Proyeksi q:S → S/ρ; • Rumus q(a) = [a]; • Homomorfisma dan surjektivitas; • Identitas [1<sub>M</sub>] pada kuosien monoid; • Perbedaan identitas dan unsur penyerap.</p><h4>Definisi &amp; notasi</h4><p>Untuk kongruensi ρ pada semigrup S, proyeksi kanonik q:S → S/ρ diberikan oleh q(a) = [a]. Jika M monoid beridentitas 1<sub>M</sub>, maka [1<sub>M</sub>] ialah identitas M/ρ. Peta q surjektif karena setiap kelas memiliki wakil di S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Definisikan q(a) = [a] untuk setiap a ∈ S. Langkah 2: Periksa q(ab) = [ab] = [a][b] = q(a)q(b), lalu gunakan keberadaan wakil pada setiap kelas untuk membuktikan surjektivitas. Langkah 3: Jika S = M adalah monoid, [1<sub>M</sub>][a] = [a] = [a][1<sub>M</sub>] untuk semua a ∈ M.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil monoid M = {1, a, b}, dengan 1 identitas dan a serta b unsur penyerap, lalu satukan a dan b dalam satu kelas. Kuosien memiliki kelas [1] dan [a], dengan tabel [1][1] = [1], [1][a] = [a], [a][1] = [a], [a][a] = [a]. Jadi [1] identitas dan [a] penyerap. Latihan: Pada monoid {1,e} dengan e<sup>2</sup> = e, apa identitas kuosien oleh relasi kesamaan? (Kunci: [1], sebab [1][e] = [e] = [e][1].)</p><h4>Batas Cakupan</h4><p>Simbol [1] menyatakan kelas identitas sumber, bukan otomatis kelas unsur khusus lain. Pada monoid aditif, identitas dapat ditulis [0]; unsur penyerap dikenali dari aturan perkaliannya. Proyeksi kanonik berlaku pada semigrup maupun monoid.</p><h4>Keterkaitan</h4><p>Alat: B28-09A, B28-02A, B28-06B; Pemakai: B28-09C, B28-10E, B28-11D; Orientasi: peta kanonik mempertahankan operasi dan identitas; Catatan: B28-09A; B28-02A; B28-06B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>C. Peta turun melalui quotient</h3></summary>
-  <p><strong>Catatan:</strong> Ada satu peta dengan diagram tetap, bukan satu homomorfisme sembarang. ID B28-09C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan universal property quotient.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Syarat ρ⊆kerrel f; • Formula f̄([a])=f(a); • Keunikan dari surjeksi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f:S→T homomorfisme dan konstan pada kelas ρ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat memastikan bebas wakil; hitung f̄([a][b]); jika gq=f maka g([a])=f(a) memaksa g=f̄.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>n↦n mod6 tidak turun melalui mod3 sebab0ρ3 tetapi nilainya berbeda; latihan peta mod3 turun melalui mod6.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pada monoid gunakan f unital dan f̄ unital, domain-codomain ditulis eksplisit.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06D, B28-08D, B28-09B; Pemakai: B28-09D, B28-10E, B28-13B; Orientasi: tidak dinyatakan; Catatan: B28-06D; B28-08D; B28-09B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Peta turun melalui kuosien</h3></summary>
+<p><strong>Catatan:</strong> Sifat semesta kuosien memberi peta turun unik jika peta asal konstan pada kelas-kelas ρ. ID B28-09C; Peran: inti.</p>
+<p><strong>Brief:</strong> Peta dapat didefinisikan pada kuosien jika unsur-unsur yang disamakan oleh ρ memiliki citra sama.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat semesta kuosien dengan memeriksa keberadaan, keabsahan, dan keunikan peta turun, termasuk untuk homomorfisma monoid.</p><h4>Poin bahasan</h4><p>• Syarat ρ ⊆ relasi kernel f; • Rumus f̄([a]) = f(a); • Kebebasan dari pilihan wakil; • Persamaan f̄q = f; • Keunikan f̄ dari surjektivitas q.</p><h4>Definisi &amp; notasi</h4><p>Misalkan f:S → T homomorfisma semigrup dan ρ kongruensi pada S. Relasi kernel f menyatakan a (relasi kernel f) b tepat ketika f(a) = f(b). Jika ρ ⊆ relasi kernel f, peta f̄:S/ρ → T ditetapkan melalui f̄([a]) = f(a), dan memenuhi f̄ ∘ q = f.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan domain dan kodomain f, lalu buktikan a ρ b ⟹ f(a) = f(b). Langkah 2: Tetapkan f̄([a]) = f(a). Jika [a] = [b], syarat tersebut memberi f̄([a]) = f̄([b]). Selain itu, f̄([a][b]) = f̄([ab]) = f(a)f(b). Langkah 3: Verifikasi f̄q = f. Jika gq = f, maka q(a) = [a] memberi g([a]) = f(a) = f̄([a]), sehingga g = f̄.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada N<sub>0</sub> dengan penjumlahan, f(n) = n mod 6 tidak turun melalui kongruensi modulo 3 ke Z/6Z. Sebab 0 ρ 3, tetapi f(0) = 0 dan f(3) = 3; nilai f̄([0]) tidak konsisten. Latihan: Apakah peta f(n) = n mod 3 turun melalui kongruensi modulo 6? (Kunci: Ya. Jika n ≡ m (mod 6), maka n ≡ m (mod 3); peta turunannya [n] ↦ n mod 3.)</p><h4>Batas Cakupan</h4><p>Syarat ρ ⊆ relasi kernel f menjamin peta turun terdefinisi; tanpa syarat itu, satu kelas dapat memberi nilai berbeda. Untuk homomorfisma monoid unital, peta turun juga unital karena f̄([1]) = f(1) = 1. Nyatakan domain dan kodomain setiap peta secara eksplisit.</p><h4>Keterkaitan</h4><p>Alat: B28-06D, B28-08D, B28-09B; Pemakai: B28-09D, B28-10E, B28-13B; Orientasi: sifat semesta menentukan peta melalui kuosien secara unik; Catatan: B28-06D; B28-08D; B28-09B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>D. Isomorfisme pertama menuju citra</h3></summary>
-  <p><strong>Catatan:</strong> Citra wajib menjadi kodomain kesimpulan. ID B28-09D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan S/kerrel f≅im f.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Peta kelas ke citra; • Kodomain im f; • Injektivitas tepat kernel; • Surjektivitas definisional</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f̂:S/kerrel f→im f, [a]↦f(a).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Faktor dari universal property; jika nilai sama maka a kerrel f b sehingga kelas sama; setiap elemen citra memiliki preimage.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>n↦2n memberi N0/Δ≅2N0, bukan seluruh N0 sebagai kodomain peta itu; latihan peta mod3.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hasil semigrup atau monoid sesuai jenis f; bukan isomorfisme S langsung dengan target.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-09C, B28-06F, B28-06C; Pemakai: B28-14E, B28-18B, B28-18D; Orientasi: tidak dinyatakan; Catatan: B28-09C; B28-06F; B28-06C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Isomorfisma pertama menuju citra</h3></summary>
+<p><strong>Catatan:</strong> Kodomain kesimpulan ialah citra peta, bukan seluruh sasaran kecuali petanya surjektif. ID B28-09D; Peran: inti.</p>
+<p><strong>Brief:</strong> Isomorfisma dari kelas-kelas relasi kernel ke citra homomorfisma diperoleh dengan sifat semesta kuosien serta pemeriksaan injektivitas dan surjektivitas.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan teorema isomorfisma pertama untuk semigrup atau monoid dengan menetapkan relasi kernel dan memeriksa kedua arah ketercapaian.</p><h4>Poin bahasan</h4><p>• Relasi kernel sebagai kongruensi; • Peta kelas ke citra; • Injektivitas dari kesamaan nilai; • Surjektivitas dari definisi citra; • Kesesuaian untuk monoid.</p><h4>Definisi &amp; notasi</h4><p>Untuk homomorfisma f:S → T, relasi kernel f diberikan oleh a (relasi kernel f) b ⟺ f(a) = f(b). Peta f̂:S/(relasi kernel f) → im f ditetapkan melalui f̂([a]) = f(a). Citra f ialah im f = {f(a) : a ∈ S}, subsemigrup T.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa bahwa relasi kernel f adalah kongruensi. Sifat semesta memastikan f̂([a]) = f(a) terdefinisi dan menghormati operasi. Langkah 2: Jika f̂([a]) = f̂([b]), maka f(a) = f(b), sehingga a (relasi kernel f) b dan [a] = [b]; jadi f̂ injektif. Langkah 3: Untuk setiap y ∈ im f, pilih a ∈ S dengan y = f(a). Maka f̂([a]) = y, sehingga f̂ surjektif dan merupakan isomorfisma.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f:N<sub>0</sub> → N<sub>0</sub>, f(n) = 2n, kesamaan f(m) = f(n) memaksa m = n. Jadi relasi kernel f adalah kesamaan Δ dan teorema memberi N<sub>0</sub>/Δ ≅ 2N<sub>0</sub>, bukan seluruh N<sub>0</sub> sebagai kodomain peta tersebut. Latihan: Untuk r:N<sub>0</sub> → Z/3Z, r(n) = [n], nyatakan kuosien oleh relasi kernel r. (Kunci: N<sub>0</sub>/(relasi kernel r) ≅ Z/3Z, sebab r surjektif dan kelas ditentukan oleh sisa 0, 1, atau 2.)</p><h4>Batas Cakupan</h4><p>Isomorfisma berlaku antara kuosien sumber oleh relasi kernel dan citra di sasaran. Isomorfisma dengan seluruh T hanya berlaku jika f surjektif. Untuk homomorfisma monoid unital, citra memuat identitas T dan isomorfismanya mempertahankan identitas.</p><h4>Keterkaitan</h4><p>Alat: B28-09C, B28-06F, B28-06C; Pemakai: B28-14E, B28-18B, B28-18D; Orientasi: faktorisasi peta sebagai proyeksi kuosien diikuti isomorfisma ke citra; Catatan: B28-09C; B28-06F; B28-06C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>E. Kapan quotient menjadi komutatif</h3></summary>
-  <p><strong>Catatan:</strong> Menjadi motivasi menambahkan relasi, bukan mengasumsikan hukum baru. ID B28-09E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menguji hukum yang muncul setelah identifikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Hukum turun; • Komutasi modulo ρ; • Quotient trivial</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S/ρ komutatif iff abρba untuk semua a,b.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terjemahkan [a][b]=[b][a] menjadi [ab]=[ba]; hukum identitas dan idempotensi diterjemahkan serupa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Left-zero dua elemen tidak komutatif, quotient satu kelas komutatif; latihan syarat idempotensi quotient.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Quotient dapat memperoleh hukum yang tidak dimiliki sumber.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-09A, B28-01D; Pemakai: B28-10C, B28-17E; Orientasi: B28-10C; Catatan: B28-09A; B28-01D; B28-10C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Kapan kuosien menjadi komutatif</h3></summary>
+<p><strong>Catatan:</strong> Identifikasi kelas dapat memberi kuosien hukum baru. Hukum tersebut harus diturunkan dari relasinya, bukan diasumsikan berlaku pada semigrup asal. ID B28-09E; Peran: uji.</p>
+<p><strong>Brief:</strong> Bagian ini menerjemahkan hukum pada kuosien menjadi syarat kesetaraan kelas di sumber, termasuk untuk idempotensi dan hukum identitas.</p><h4>Tujuan</h4><p>Pembaca mampu menentukan kapan kuosien komutatif atau idempoten, serta membedakan hukum baru setelah identifikasi dari hukum semigrup asal.</p><h4>Poin bahasan</h4><p>• Hukum pada kelas; • Syarat ab ρ ba; • Idempotensi kelas; • Kuosien satu kelas; • Perbedaan hukum sumber dan kuosien.</p><h4>Definisi &amp; notasi</h4><p>Kuosien S/ρ komutatif tepat ketika [a][b] = [b][a] untuk semua a,b ∈ S. Karena [a][b] = [ab], ini setara dengan ab ρ ba untuk semua a,b ∈ S. Kuosien idempoten tepat ketika a<sup>2</sup> ρ a untuk setiap a ∈ S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis hukum yang diuji pada kelas, misalnya [a][b] = [b][a]. Langkah 2: Ganti hasil kali kelas dengan kelas hasil kali wakil; komutativitas memberi [ab] = [ba], setara dengan ab ρ ba. Langkah 3: Uji syarat untuk semua unsur sumber. Untuk idempotensi, periksa a<sup>2</sup> ρ a bagi setiap a.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada left-zero semigrup L = {a,b}, berlaku xy = x. Maka ab = a dan ba = b, sehingga L tidak komutatif. Jika kongruensi menyatukan a dan b, kuosien hanya memiliki [a]; akibatnya [a][a] = [a] dan kuosien komutatif serta idempoten. Latihan: Nyatakan syarat agar S/ρ idempoten. (Kunci: a<sup>2</sup> ρ a untuk setiap a ∈ S.)</p><h4>Batas Cakupan</h4><p>Komutativitas kuosien tidak membuktikan sumbernya komutatif; hasil kali berbeda dapat berada dalam kelas yang sama. Kuosien satu kelas selalu komutatif, tetapi hal itu tidak menunjukkan perkalian sumber komutatif.</p><h4>Keterkaitan</h4><p>Alat: B28-09A, B28-01D; Pemakai: B28-10C, B28-17E; Orientasi: hukum kuosien diterjemahkan menjadi syarat relasi pada sumber; Catatan: B28-09A; B28-01D; B28-10C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 10: Irisan dan kongruensi terbangkit</h2></summary>
-  <p><strong>Catatan:</strong> Kongruensi ditata oleh inklusi; konstruksi terkecil memakai irisan atau rantai langkah dua sisi.</p>
-
-  <details>
-  <summary><h3>A. Irisan kongruensi dan dua ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Nonkosong struktur tidak menghalangi relasi diagonal. ID B28-10A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan irisan keluarga kongruensi tetap kongruensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Relasi diagonal; • Relasi universal; • Irisan keluarga</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δ dan ∇=S×S kongruensi; urutan inklusi sebagai himpunan pasangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Semua aksioma diwarisi karena berlaku di setiap anggota; irisan keluarga kosong didefinisikan ∇.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0, mod2∩mod3=mod6; latihan tunjuk Δ⊆ρ⊆∇.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memerlukan S hingga; tidak membahas kisi abstrak umum.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-08B, B28-09A; Pemakai: B28-10B, B28-10C, B28-16C; Orientasi: tidak dinyatakan; Catatan: B28-08B; B28-09A; Buku33 sebagai orientasi. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>B. Kongruensi terkecil memuat pasangan</h3></summary>
-  <p><strong>Catatan:</strong> Argumen minimal tidak mengasumsikan proses komputasi selesai. ID B28-10B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun Cg(R) dengan properti minimal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pasangan yang diwajibkan; • Irisan seluruh kandidat; • Hasil terkecil</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cg(R)=∩{ρ kongruensi:R⊆ρ} untuk R⊆S×S.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keluarga kandidat memuat ∇; irisan kongruensi, memuat R, dan termasuk setiap kandidat; deduksi Cg(ρ)=ρ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0, relasi1~2 memaksa semua bilangan positif sekelas tetapi0 tetap terpisah; latihan beri model dua kelas.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keberadaan tidak sama dengan algoritme putus ekuivalensi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-10A, B28-08C; Pemakai: B28-10C, B28-10D, B28-13A, B28-13B; Orientasi: B28-10D; Catatan: B28-10A; B28-08C; B28-10D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>C. Join bukan sekadar union</h3></summary>
-  <p><strong>Catatan:</strong> Contoh tiga elemen menguji kesalahan union. ID B28-10C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membentuk join lewat kongruensi terbangkit.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Union pasangan; • Penutupan transitif; • Upper bound terkecil</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ∨σ=Cg(ρ∪σ); ρ∧σ=ρ∩σ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Union belum tentu transitif; Cg memberi kongruensi memuat keduanya dan minimal dari definisi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada left-zero {a,b,c}, ρ menyatukan a,b dan σ menyatukan b,c; union tidak memuat a,c tetapi join universal.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim distributivitas lattice kongruensi semua semigrup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-10A, B28-10B, B28-08E, B28-09E; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-10A; B28-10B; B28-08E; B28-09E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>D. Rantai langkah dalam konteks dua sisi</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan dua inklusi menghubungkan definisi abstrak dan derivasi. ID B28-10D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memberikan deskripsi derivasi Cg(R) yang dapat diperiksa.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penggantian xuy↔xvy; • Konteks S¹; • Rantai hingga</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Langkah dasar xuy↔xvy untuk (u,v)∈R dan x,y∈S¹; rantai panjang nol diizinkan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Relasi terhubung rantai refleksif, simetris, transitif dan stabil kiri/kanan; memuat R serta terkandung setiap kongruensi memuat R, jadi sama dengan Cg(R).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0 aditif,0+1+2↔0+2+2 memberi3~4 dari1~2; latihan sertifikat2~5.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Konteks S¹ bukan invers; deskripsi derivasi tidak memberi batas panjang algoritmik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-10B, B28-02E, B28-08A; Pemakai: B28-13C, B28-13F; Orientasi: tidak dinyatakan; Catatan: B28-10B; B28-02E; B28-08A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>E. Korespondensi melalui proyeksi surjektif</h3></summary>
-  <p><strong>Catatan:</strong> Pernyataan memuat data minimal yang menjamin bebas wakil. ID B28-10E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memasangkan kongruensi target dengan kongruensi sumber di atas kernel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Tarikan balik; • Relasi target dari wakil; • Dua invers</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>q:S→T surjektif, κ=kerrel q; ρ⊇κ di S.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Definisikan q(a)σq(b) iff aρb; perubahan wakil aman karena κ⊆ρ, kompatibilitas memakai surjeksi; cek dua konstruksi saling invers.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>N0→Z/6Z: kongruensi mod3 pada sumber memuat mod6 dan turun ke target; latihan quotient dua tahap.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tanpa surjeksi hanya citra terkontrol; jangan menghapus syarat memuat kernel.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-08F, B28-09B, B28-09C; Pemakai: B28-18D; Orientasi: tidak dinyatakan; Catatan: B28-08F; B28-09B; B28-09C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
+<p><strong>Catatan:</strong> Kongruensi pada semigrup diurutkan melalui inklusi pasangan. Irisan memberi batas bawah; kongruensi terkecil yang memuat relasi memberi batas atas terkecil. Konstruksi ini tidak memerlukan invers atau semigrup berhingga.</p>
+<details>
+<summary><h3>A. Irisan kongruensi dan dua ekstrem</h3></summary>
+<p><strong>Catatan:</strong> Bahkan semigrup kosong memiliki relasi diagonal sebagai kongruensi terkecil. ID B28-10A; peran fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membuktikan bahwa irisan keluarga kongruensi pada S tetap kongruensi, serta menjelaskan posisi relasi diagonal dan universal dalam urutan inklusi.</p><h4>Poin bahasan</h4><p>• Relasi diagonal dan universal; • Irisan kongruensi; • Urutan inklusi dan batas bawah; • Keluarga kosong.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, Δ<sub>S</sub> = {(a,a) : a ∈ S} adalah relasi diagonal dan ∇<sub>S</sub> = S × S relasi universal. Keduanya kongruensi: Δ<sub>S</sub> menyatakan kesamaan, sedangkan ∇<sub>S</sub> memuat semua pasangan. Kongruensi diurutkan menurut inklusi di S × S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil keluarga tidak kosong {ρ<sub>i</sub>} kongruensi pada S dan bentuk ρ = ∩<sub>i</sub>ρ<sub>i</sub>. Langkah 2: Pasangan diagonal ada di setiap ρ<sub>i</sub>; sifat simetris dan transitif diwarisi oleh irisan. Langkah 3: Jika a ρ b, maka untuk setiap s ∈ S, sa ρ<sub>i</sub> sb dan as ρ<sub>i</sub> bs, sehingga kedua pasangan berada di ρ. Irisan keluarga kosong ditetapkan sebagai ∇<sub>S</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada semigrup aditif N<sub>0</sub>, kongruensi modulo 2 dan 3 beririsan menjadi kongruensi modulo 6. Bilangan 8 dan 2 berelasi pada keduanya karena 8 − 2 = 6, sehingga 8 ≡ 2 (mod 6). Latihan: Tunjukkan bahwa untuk setiap kongruensi ρ pada S berlaku Δ<sub>S</sub> ⊆ ρ ⊆ ∇<sub>S</sub>. (Kunci: Δ<sub>S</sub> ⊆ ρ karena ρ refleksif; ρ ⊆ ∇<sub>S</sub> karena ∇<sub>S</sub> memuat semua pasangan di S × S.)</p><h4>Batas Cakupan</h4><p>Konstruksi berlaku tanpa syarat S berhingga. Pembahasan terbatas pada urutan kongruensi di satu semigrup, bukan teori kisi abstrak atau distributivitas kisi kongruensi.</p><h4>Keterkaitan</h4><p>Alat: B28-08B, B28-09A; Pemakai: B28-10B, B28-10C, B28-16C; Orientasi: urutan kongruensi melalui inklusi; Catatan: B28-08B; B28-09A; Buku 33 sebagai orientasi. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5, §1.8); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
 <details>
-<summary><h2>Bab 11: Ideal semigrup dan quotient Rees</h2></summary>
-  <p><strong>Catatan:</strong> Ideal memakai penyerapan perkalian, bukan penjumlahan; runtuhkan ideal dua sisi menjadi penyerap lewat kongruensi eksplisit.</p>
-
-  <details>
-  <summary><h3>A. Ideal kiri, kanan, dan dua sisi</h3></summary>
-  <p><strong>Catatan:</strong> Istilah ideal diberi definisi baru sesuai struktur. ID B28-11A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan ideal dari subsemigrup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penyerapan kiri; • Penyerapan kanan; • Nonkosong ideal</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>I≠∅ ideal kiri jika SI⊆I, kanan jika IS⊆I, dua sisi bila keduanya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ideal kiri/kanan otomatis tertutup produk internal; subsemigrup biasa belum tentu menyerap seluruh S.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam N0 aditif, {n≥3} ideal dua sisi, 2N0 submonoid bukan ideal; latihan tambah1 ke0∈2N0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak ada syarat penjumlahan tersendiri di semigrup multiplikatif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-05A, B28-02E; Pemakai: B28-11B, B28-11C, B28-11E, B28-14B; Orientasi: tidak dinyatakan; Catatan: B28-05A; B28-02E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<summary><h3>B. Kongruensi terkecil memuat pasangan</h3></summary>
+<p><strong>Catatan:</strong> Konstruksi minimal melalui irisan tidak mengasumsikan proses komputasi selesai. ID B28-10B; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membangun dan membuktikan minimalitas kongruensi terkecil yang memuat relasi tertentu, serta membedakan keberadaan matematis dari algoritme penentuannya.</p><h4>Poin bahasan</h4><p>• Pasangan yang diwajibkan; • Kongruensi kandidat; • Irisan sebagai hasil terkecil; • Relasi awal yang sudah kongruensi.</p><h4>Definisi &amp; notasi</h4><p>Untuk R ⊆ S × S, definisikan Cg(R) = ∩{ρ : ρ kongruensi pada S dan R ⊆ ρ}. Keluarga tersebut tidak kosong karena memuat ∇<sub>S</sub>. Cg(R) adalah kongruensi terkecil yang memuat semua pasangan R.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk F, keluarga semua kongruensi ρ pada S dengan R ⊆ ρ; ∇<sub>S</sub> ∈ F. Langkah 2: Ambil ρ<sub>0</sub> = ∩F. Menurut B28-10A, ρ<sub>0</sub> kongruensi dan memuat R. Langkah 3: Dari definisi irisan, Cg(R) ⊆ ρ untuk setiap ρ ∈ F. Jika R sendiri kongruensi, Cg(R) = R.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada N<sub>0</sub> dengan penjumlahan, ambil R = {(1,2)}. Kongruensi modulo 1 adalah ∇<sub>N₀</sub> dan memuat R, sedangkan kongruensi modulo 2 tidak. Setiap kongruensi yang memuat 1 ~ 2 juga memuat 1+n ~ 2+n untuk semua n ∈ N<sub>0</sub>; jadi semua bilangan positif saling berelasi. Relasi yang memisahkan 0 dari bilangan positif merupakan kongruensi yang memuat R, sehingga Cg(R) tepat memiliki dua kelas tersebut. Latihan: Jika R = Δ<sub>S</sub>, tentukan Cg(R). (Kunci: Cg(Δ<sub>S</sub>) = Δ<sub>S</sub>, karena Δ<sub>S</sub> sendiri kongruensi.)</p><h4>Batas Cakupan</h4><p>Definisi membuktikan keberadaan dan minimalitas, bukan prosedur berhingga untuk memutuskan apakah dua unsur berelasi dalam Cg(R). Pertanyaan algoritmik memerlukan informasi tentang semigrup, relasi, dan representasinya.</p><h4>Keterkaitan</h4><p>Alat: B28-10A, B28-08C; Pemakai: B28-10C, B28-10D, B28-13A, B28-13B; Orientasi: B28-10D; Catatan: B28-10A; B28-08C; B28-10D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5, §1.8); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>B. Ideal utama dan kelipatan dengan satu</h3></summary>
-  <p><strong>Catatan:</strong> Formula ini menentukan relasi Green Bab16. ID B28-11B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan formula ideal utama yang memuat a.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Ideal kiri S¹a; • Ideal kanan aS¹; • Ideal dua sisi S¹aS¹</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S¹ sesuai B28-02E; generator a∈S.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap himpunan formula menyerap di sisi yang tepat dan memuat a; setiap ideal sejenis memuatnya lewat penyerapan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (N≥1,+), S¹ memakai0 baru sehingga ideal utama a ialah {a,a+1,…}; latihan a=2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sa dapat tidak memuat a bila S tanpa identitas; jangan mengganti S¹a diam-diam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-11A, B28-02E; Pemakai: B28-16A, B28-16C, B28-16D; Orientasi: tidak dinyatakan; Catatan: B28-11A; B28-02E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Join bukan sekadar union</h3></summary>
+<p><strong>Catatan:</strong> Pada semigrup tiga elemen, gabungan dua kongruensi dapat gagal transitif. ID B28-10C; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan gabungan relasi dari join kongruensi, membentuk join melalui kongruensi terbangkit, dan memeriksa sifat batas atas terkecilnya.</p><h4>Poin bahasan</h4><p>• Gabungan pasangan; • Kegagalan transitivitas; • Join sebagai batas atas terkecil; • Meet sebagai irisan.</p><h4>Definisi &amp; notasi</h4><p>Untuk kongruensi ρ dan σ pada S, join ialah ρ ∨ σ = Cg(ρ ∪ σ), sedangkan meet ialah ρ ∧ σ = ρ ∩ σ. Join memuat keduanya dan terkandung dalam setiap kongruensi lain yang memuat keduanya. Gabungan ρ ∪ σ belum tentu kongruensi.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk ρ ∪ σ dan periksa refleksivitas, simetri, transitivitas, serta kompatibilitas dengan operasi. Langkah 2: Jika suatu aksioma gagal, bentuk Cg(ρ ∪ σ), yang menambahkan konsekuensi kongruensi yang diperlukan. Langkah 3: ρ dan σ termuat di Cg(ρ ∪ σ); setiap batas atas lain memuat gabungan itu, maka juga memuat join.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada semigrup left-zero {a,b,c}, operasi xy = x. Relasi ρ berk kelas {a,b}, {c}, dan relasi σ berk kelas {a}, {b,c} adalah kongruensi. Pasangan (a,b) dan (b,c) ada di ρ ∪ σ, tetapi (a,c) tidak, sehingga gabungan itu tidak transitif. Join-nya ∇, karena rantai a ~ b ~ c menyatukan semua unsur. Latihan: Untuk setiap kongruensi ρ, hitung ρ ∨ Δ<sub>S</sub>. (Kunci: ρ ∨ Δ<sub>S</sub> = ρ, sebab ρ memuat Δ<sub>S</sub>.)</p><h4>Batas Cakupan</h4><p>Keberadaan meet dan join tidak berarti kisi kongruensi setiap semigrup distributif. Contoh ini membedakan gabungan relasi dari batas atas terkecil dalam urutan kongruensi.</p><h4>Keterkaitan</h4><p>Alat: B28-10A, B28-10B, B28-08E, B28-09E; Pemakai: tidak dinyatakan; Orientasi: kisi kongruensi melalui meet dan join; Catatan: B28-10A; B28-10B; B28-08E; B28-09E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5, §1.8); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>C. Kongruensi Rees dari ideal</h3></summary>
-  <p><strong>Catatan:</strong> Semua kebutuhan ideal ditunjukkan pada kasus penggantian wakil. ID B28-11C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan relasi runtuh ideal kompatibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Satu blok I; • Singleton luar I; • Penyerapan dua sisi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρI=Δ∪(I×I), I ideal dua sisi nonkosong.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Relasi adalah partisi; jika mengganti faktor dalam I, hasil kiri/kanan tetap di I, sehingga kompatibel; faktor identik tidak berubah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada monoid terpotong {0,1,2,3}, I={2,3} memberi kelas {0},{1},{2,3}; latihan verifikasi 1·1 dan 1·2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ideal satu sisi tidak cukup untuk pembuktian dua sisi ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-11A, B28-08A, B28-02B; Pemakai: B28-11D; Orientasi: tidak dinyatakan; Catatan: B28-11A; B28-08A; B28-02B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Rantai langkah dalam konteks dua sisi</h3></summary>
+<p><strong>Catatan:</strong> Dua inklusi menghubungkan definisi irisan dengan derivasi pasangan yang dapat diperiksa. ID B28-10D; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan keanggotaan dalam Cg(R) melalui rantai langkah elementer dan membuktikan kesetaraan deskripsi rantai dengan kongruensi terbangkit.</p><h4>Poin bahasan</h4><p>• Penggantian u dengan v dalam konteks; • Konteks S<sup>1</sup>; • Rantai hingga dan panjang nol; • Pembuktian dua inklusi.</p><h4>Definisi &amp; notasi</h4><p>Tambahkan identitas formal jika S belum memilikinya dan sebut hasilnya S<sup>1</sup>. Untuk (u,v) ∈ R dan x,y ∈ S<sup>1</sup>, langkah dasar menghubungkan xuy dengan xvy; arah sebaliknya juga diizinkan. Dua unsur berelasi jika dihubungkan rantai hingga langkah dasar. Rantai panjang nol menghubungkan unsur dengan dirinya.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan tiap langkah sebagai xuy ↔ xvy, dengan (u,v) ∈ R dan x,y ∈ S<sup>1</sup>. Langkah 2: Relasi keterhubungan oleh rantai refleksif melalui rantai panjang nol, simetris melalui pembalikan, dan transitif melalui penyambungan. Langkah 3: Mengalikan rantai dari kiri atau kanan membuktikan kompatibilitas. Relasi ini memuat R; setiap kongruensi yang memuat R juga memuat semua langkah dan rantai. Jadi relasi tersebut sama dengan Cg(R).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada N<sub>0</sub> aditif, ambil R = {(1,2)}. Dengan konteks penambahan 2, 1+2 ↔ 2+2, sehingga 3 ~ 4 dalam Cg(R). Secara eksplisit, 1+2 = 3 dan 2+2 = 4. Latihan: Berikan sertifikat rantai untuk 2 ~ 5. (Kunci: 2 = 1+1 ↔ 2+1 = 3, lalu 3 = 1+2 ↔ 2+2 = 4, lalu 4 = 2+2 ↔ 2+3 = 5; tiap langkah memakai pasangan 1 ~ 2 dalam konteks penjumlahan.)</p><h4>Batas Cakupan</h4><p>Identitas formal pada S<sup>1</sup> memungkinkan faktor konteks tidak mengubah unsur; konteks ini bukan invers. Rantai hingga memberi sertifikat keanggotaan, tetapi tidak memberi batas panjang seragam atau algoritme keputusan.</p><h4>Keterkaitan</h4><p>Alat: B28-10B, B28-02E, B28-08A; Pemakai: B28-13C, B28-13F; Orientasi: deskripsi operasional kongruensi terbangkit; Catatan: B28-10B; B28-02E; B28-08A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5, §1.8); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
-  <details>
-  <summary><h3>D. Perkalian dalam quotient Rees</h3></summary>
-  <p><strong>Catatan:</strong> Quotient Rees ialah quotient kongruensi khusus, bukan formula ad hoc. ID B28-11D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung S/I dan penyerap barunya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Kelas nol I; • Elemen luar ideal; • Produk yang masuk I</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S/I=(S\I)⊔{0I} sebagai model kelas S/ρI.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika a,b∉I dan ab∉I pertahankan ab, selain itu hasil0I; semua perkalian dengan0I menyerap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0 terpotong di3 dan I={2,3}, model {0,1,0I} mempunyai1·1=0I; latihan bedakan identitas0 dari0I.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>I=S menghasilkan satu elemen; penyerap0I bisa berbeda dari simbol angka0.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-11C, B28-09A, B28-09B; Pemakai: B28-18A; Orientasi: tidak dinyatakan; Catatan: B28-11C; B28-09A; B28-09B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>E. Preimage ideal dan citra dengan surjeksi</h3></summary>
-  <p><strong>Catatan:</strong> Menyatakan nonkosong dan onto pada langkah berbeda. ID B28-11E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memeriksa hipotesis peta pada ideal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Preimage nonkosong; • Citra ideal; • Syarat surjektif</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f:S→T homomorfisme; I ideal S, J ideal T.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>f⁻¹(J) menyerap bila nonkosong; jika f onto, untuk t=f(s) dan y=f(i) peroleh ty=f(si)∈f(I), juga sisi kanan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Inklusi2N0→N0 tidak membawa ideal seluruh sumber menjadi ideal target; latihan n↦n mod3 menarik balik ideal seluruh target.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Preimage J bisa kosong jika f tidak onto; tidak disebut ideal dengan konvensi nonkosong.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-06A, B28-06C, B28-11A; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-06A; B28-06C; B28-11A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Korespondensi melalui proyeksi surjektif</h3></summary>
+<p><strong>Catatan:</strong> Korespondensi memerlukan syarat agar relasi target tidak bergantung pada pilihan wakil. ID B28-10E; peran inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memasangkan kongruensi pada target proyeksi surjektif dengan kongruensi pada sumber yang memuat kernel, serta menjelaskan peran surjektivitas.</p><h4>Poin bahasan</h4><p>• Tarikan balik kongruensi; • Relasi target melalui wakil; • Syarat memuat kernel; • Dua konstruksi saling invers.</p><h4>Definisi &amp; notasi</h4><p>Misalkan q:S → T homomorfisma surjektif dan κ = ker q = {(a,b) ∈ S × S : q(a) = q(b)}. Tarikan balik kongruensi σ pada T ialah {(a,b) : q(a) σ q(b)} pada S. Korespondensi berlaku antara kongruensi pada T dan kongruensi ρ pada S dengan κ ⊆ ρ.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk kongruensi ρ pada S dengan κ ⊆ ρ, definisikan q(a) σ q(b) ⟺ a ρ b. Langkah 2: Definisi bebas dari wakil: jika q(a) = q(a′) dan q(b) = q(b′), maka a κ a′ dan b κ b′; dari κ ⊆ ρ, a ρ b setara dengan a′ ρ b′. Langkah 3: Surjektivitas menyediakan semua unsur T sebagai citra dan memungkinkan pemeriksaan bahwa σ kongruensi. Tarikan balik σ menghasilkan ρ, dan konstruksi dari kongruensi T mengembalikan σ.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil q:N<sub>0</sub> → Z/6Z, q(n) = [n]<sub>6</sub>. Kernel q adalah kongruensi modulo 6. Kongruensi modulo 3 pada N<sub>0</sub> memuatnya, sebab setiap selisih yang habis dibagi 6 juga habis dibagi 3. Relasi pada Z/6Z mengelompokkan [0]<sub>6</sub>, [3]<sub>6</sub> dalam satu kelas, serta [1]<sub>6</sub>, [4]<sub>6</sub> dan [2]<sub>6</sub>, [5]<sub>6</sub> masing-masing dalam kelas lain. Latihan: Jika q surjektif dan ρ = ker q, kongruensi apa yang diperoleh pada target? (Kunci: Relasi kesamaan; q(a) σ q(b) berlaku tepat ketika q(a) = q(b).)</p><h4>Batas Cakupan</h4><p>Tanpa surjektivitas, konstruksi langsung hanya mengendalikan citra q, bukan seluruh target. Syarat κ ⊆ ρ juga wajib agar definisi melalui wakil tidak bergantung pada pilihan wakil.</p><h4>Keterkaitan</h4><p>Alat: B28-08F, B28-09B, B28-09C; Pemakai: B28-18D; Orientasi: korespondensi kongruensi terhadap proyeksi surjektif; Catatan: B28-08F; B28-09B; B28-09C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.5, §1.8); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4).</p>
 </details>
 </details>
+
+<details>
+<summary><h2>Bab 11: Ideal semigrup dan kuosien Rees</h2></summary>
+<p><strong>Catatan:</strong> Ideal ditentukan oleh penyerapan terhadap perkalian, bukan penjumlahan. Bab ini membahas ideal kiri, kanan, dan dua sisi, serta kongruensi yang meruntuhkan ideal dua sisi menjadi unsur penyerap. Operasi dinyatakan jelas dalam notasi dan contoh.</p>
+<details>
+<summary><h3>A. Ideal kiri, kanan, dan dua sisi</h3></summary>
+<p><strong>Catatan:</strong> Istilah ideal bergantung pada operasi dan sifat penyerapan yang dipilih. ID B28-11A; Peran: fondasi.</p>
+<p><strong>Brief:</strong> Bedakan himpunan yang tertutup terhadap operasi internal dari himpunan yang diserap oleh perkalian dengan setiap unsur semigrup.</p><h4>Tujuan</h4><p>Pembaca mampu membedakan ideal kiri, kanan, dua sisi, dan subsemigrup serta memeriksa penyerapan menurut definisi.</p><h4>Poin bahasan</h4><p>• Penyerapan kiri: SI⊆I. • Penyerapan kanan: IS⊆I. • Ideal dua sisi memenuhi keduanya. • Ideal tidak kosong; subsemigrup belum tentu ideal.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S dan I⊆S, I≠∅, I disebut ideal kiri jika SI⊆I, ideal kanan jika IS⊆I, dan ideal dua sisi jika keduanya berlaku. Produk SI berarti {si : s∈S, i∈I}; IS didefinisikan serupa. Karena S dan I tidak kosong, penyerapan juga menjamin hasil kali unsur I tetap di I, sehingga I tertutup terhadap operasi internal.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan I⊆S dan I≠∅. Langkah 2: Untuk ideal kiri, uji si∈I bagi s∈S dan i∈I; untuk ideal kanan, uji is∈I. Langkah 3: Sebut ideal dua sisi hanya jika kedua uji berlaku untuk semua pasangan. Penutupan internal saja tidak menjamin penyerapan.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam semigrup aditif ℕ<sub>0</sub>, I={n∈ℕ<sub>0</sub>: n≥3} adalah ideal dua sisi karena s+i≥3 untuk setiap s∈ℕ<sub>0</sub> dan i∈I. Himpunan 2ℕ<sub>0</sub> adalah submonoid, tetapi bukan ideal: 1+0=1∉2ℕ<sub>0</sub>. Latihan: Tunjukkan kegagalan penyerapan dengan menambahkan 1 kepada 0∈2ℕ<sub>0</sub>. (Kunci: 1+0=1, dan 1∉2ℕ<sub>0</sub>.)</p><h4>Batas Cakupan</h4><p>Definisi ini tidak menambahkan syarat penjumlahan pada semigrup dengan operasi perkalian. Jika semigrup tidak memiliki identitas, jangan menganggap identitas ada di dalamnya.</p><h4>Keterkaitan</h4><p>Alat: B28-05A, B28-02E; Pemakai: B28-11B, B28-11C, B28-11E, B28-14B; Orientasi: penyerapan sebagai syarat ideal; Catatan: B28-05A; B28-02E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.7); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4) dan Bab III (§1).</p>
+</details>
+<details>
+<summary><h3>B. Ideal utama dan kelipatan dengan satu</h3></summary>
+<p><strong>Catatan:</strong> Ideal utama membandingkan unsur dan menjadi dasar formula relasi Green. ID B28-11B; Peran: inti.</p>
+<p><strong>Brief:</strong> Gunakan semigrup S¹ agar generator a selalu termasuk ideal utama, termasuk saat S tidak memiliki identitas.</p><h4>Tujuan</h4><p>Pembaca mampu membentuk dan memeriksa ideal utama kiri, kanan, dan dua sisi yang memuat a∈S.</p><h4>Poin bahasan</h4><p>• Ideal kiri utama S¹a. • Ideal kanan utama aS¹. • Ideal dua sisi utama S¹aS¹. • Peran identitas yang tersedia atau ditambahkan.</p><h4>Definisi &amp; notasi</h4><p>S¹ berarti S jika S memiliki identitas, atau S dengan identitas baru jika tidak. Untuk a∈S, S¹a={xa:x∈S¹}, aS¹={ax:x∈S¹}, dan S¹aS¹={xay:x,y∈S¹}. Ketiganya adalah ideal kiri, kanan, dan dua sisi terkecil yang memuat a. Pada kasus dua sisi, penyerapan mengikuti penggabungan faktor ke x dan y.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan apakah S memiliki identitas dan bentuk S¹ dengan tepat. Langkah 2: Kalikan a dengan faktor dari S¹ pada sisi yang sesuai. Langkah 3: Periksa penyerapan; setiap ideal sejenis yang memuat a harus memuat semua hasil perkalian tersebut.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil S=(ℕ<sub>≥1</sub>,+) dan tambahkan identitas aditif 0, sehingga S¹=ℕ<sub>0</sub>. Untuk a=2, S¹a={2+k:k∈ℕ<sub>0</sub>}={2,3,4,…}; karena operasi komutatif, ideal kiri, kanan, dan dua sisi utama sama. Latihan: Tentukan S¹a untuk a=5 pada semigrup yang sama. (Kunci: {5,6,7,…}.)</p><h4>Batas Cakupan</h4><p>Jika S tidak memiliki identitas, Sa mungkin tidak memuat a. Karena itu, ideal utama ditulis menggunakan S¹, bukan dengan menganggap identitas berada di S. Unsur a tetap diambil dari S.</p><h4>Keterkaitan</h4><p>Alat: B28-11A, B28-02E; Pemakai: B28-16A, B28-16C, B28-16D; Orientasi: ideal utama sebagai himpunan kelipatan yang menyerap; Catatan: B28-11A; B28-02E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.7); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4) dan Bab III (§1).</p>
+</details>
+<details>
+<summary><h3>C. Kongruensi Rees dari ideal</h3></summary>
+<p><strong>Catatan:</strong> Kompatibilitas relasi diperiksa saat faktor diganti oleh unsur lain dalam kelasnya. ID B28-11C; Peran: inti.</p>
+<p><strong>Brief:</strong> Ideal dua sisi menjadi satu kelas, sedangkan setiap unsur di luar ideal menjadi kelas tunggal.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa relasi yang meruntuhkan ideal dua sisi adalah kongruensi semigrup.</p><h4>Poin bahasan</h4><p>• Satu kelas berisi semua unsur I. • Unsur di luar I membentuk kelas tunggal. • Penyerapan kiri dan kanan menjamin kompatibilitas.</p><h4>Definisi &amp; notasi</h4><p>Untuk ideal dua sisi tak kosong I⊆S, definisikan ρ<sub>I</sub>=Δ<sub>S</sub>∪(I×I), dengan Δ<sub>S</sub>={(s,s):s∈S}. Jadi x ρ<sub>I</sub> y tepat ketika x=y atau x,y∈I. Relasi ini refleksif, simetris, dan transitif: unsur di luar I hanya berelasi dengan dirinya, sementara semua unsur I saling berelasi.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan I tak kosong dan merupakan ideal dua sisi. Langkah 2: Ambil x ρ<sub>I</sub> y dan z∈S; jika x=y, hasil kali bersesuaian tetap sama. Langkah 3: Jika x,y∈I, maka zx,zy,xz,yz∈I, sehingga zx ρ<sub>I</sub> zy dan xz ρ<sub>I</sub> yz. Relasi kompatibel pada kedua sisi.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={0,1,2,3} dengan operasi x·y=min(3,x+y), unsur 0 adalah identitas. I={2,3} ideal dua sisi karena penambahan unsur S kepada 2 atau 3 menghasilkan 2 atau 3. Kelas ρ<sub>I</sub> ialah {0}, {1}, {2,3}; misalnya 1·2=3∈I. Latihan: Verifikasi kompatibilitas untuk pasangan 2 ρ<sub>I</sub> 3 dengan faktor 1 di kiri dan kanan. (Kunci: 1·2=3 dan 1·3=3; 2·1=3 dan 3·1=3, semuanya berada di I.)</p><h4>Batas Cakupan</h4><p>Ideal kiri atau kanan saja tidak menjamin kompatibilitas kedua sisi. Jika I=S, relasi ini memiliki satu kelas. Syarat dua sisi diperlukan untuk argumen umum tersebut.</p><h4>Keterkaitan</h4><p>Alat: B28-11A, B28-08A, B28-02B; Pemakai: B28-11D; Orientasi: kongruensi melalui kelas ideal; Catatan: B28-11A; B28-08A; B28-02B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.7); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4) dan Bab III (§1).</p>
+</details>
+<details>
+<summary><h3>D. Perkalian dalam quotient Rees</h3></summary>
+<p><strong>Catatan:</strong> Kuosien Rees adalah kuosien oleh kongruensi tertentu, bukan aturan perkalian tanpa pembuktian. ID B28-11D; Peran: inti.</p>
+<p><strong>Brief:</strong> Runtuhkan ideal dua sisi menjadi satu unsur penyerap. Hasil kali unsur di luar ideal dipertahankan selama tetap di luar ideal.</p><h4>Tujuan</h4><p>Pembaca mampu membentuk kuosien Rees dan menghitung perkaliannya, serta membedakan identitas semula dari unsur penyerap baru.</p><h4>Poin bahasan</h4><p>• Kelas ideal menjadi nol kuosien. • Unsur di luar ideal tetap terpisah. • Produk yang masuk ideal menjadi unsur penyerap.</p><h4>Definisi &amp; notasi</h4><p>Untuk ideal dua sisi I⊆S, S/I adalah model kuosien S/ρ<sub>I</sub>, yaitu (S\I)∪{0<sub>I</sub>}. Simbol 0<sub>I</sub> mewakili kelas I, bukan otomatis identitas S atau bilangan 0. Untuk a,b∈S\I, hasil kalinya ab jika ab∉I dan 0<sub>I</sub> jika ab∈I. Produk dengan 0<sub>I</sub> selalu 0<sub>I</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan unsur di luar I dan simbol 0<sub>I</sub> untuk kelas I. Langkah 2: Kalikan dua wakil di luar I dalam S; jika hasilnya di I, ganti dengan 0<sub>I</sub>. Langkah 3: Jadikan 0<sub>I</sub> penyerap pada kedua sisi; asosiasi mengikuti perkalian kuosien oleh kongruensi ρ<sub>I</sub>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={0,1,2,3} dengan x·y=min(3,x+y), ambil I={2,3}. Model kuosiennya {0,1,0<sub>I</sub>}. Karena 1·1=2∈I, dalam kuosien 1·1=0<sub>I</sub>; identitas semula 0 tetap memenuhi 0·1=1. Latihan: Hitung 1·0<sub>I</sub> dan jelaskan bedanya dengan 1·0. (Kunci: 1·0<sub>I</sub>=0<sub>I</sub>, sedangkan 1·0=1 karena 0 adalah identitas.)</p><h4>Batas Cakupan</h4><p>Jika I=S, kuosien hanya memiliki satu unsur, yaitu 0<sub>I</sub>. Unsur penyerap baru adalah simbol kelas, bukan otomatis identitas atau unsur bernama 0 di S.</p><h4>Keterkaitan</h4><p>Alat: B28-11C, B28-09A, B28-09B; Pemakai: B28-18A; Orientasi: menghitung operasi kuosien dari kelas kongruensi; Catatan: B28-11C; B28-09A; B28-09B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.7); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4) dan Bab III (§1).</p>
+</details>
+<details>
+<summary><h3>E. Preimage ideal dan citra dengan surjeksi</h3></summary>
+<p><strong>Catatan:</strong> Ketidak-kosongan prapeta dan kesurjektifan untuk citra adalah syarat berbeda. ID B28-11E; Peran: uji.</p>
+<p><strong>Brief:</strong> Periksa hipotesis agar prapeta ideal menjadi ideal atau citra ideal menjadi ideal.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat ideal pada prapeta dan citra homomorfisma serta menjelaskan peran syarat tak kosong dan surjektif.</p><h4>Poin bahasan</h4><p>• Prapeta ideal tertutup oleh penyerapan jika tidak kosong. • Citra ideal menjadi ideal target jika homomorfisma surjektif. • Inklusi tak surjektif tidak menjamin citra ideal menjadi ideal.</p><h4>Definisi &amp; notasi</h4><p>Misalkan f:S→T homomorfisma semigrup, I ideal S, dan J ideal T. Prapeta f<sup>−1</sup>(J)={s∈S:f(s)∈J}. Jika tak kosong, untuk s∈S dan x∈f<sup>−1</sup>(J), f(sx)=f(s)f(x)∈J serta f(xs)=f(x)f(s)∈J; jadi prapeta adalah ideal dua sisi. Untuk citra f(I), surjektivitas memastikan setiap t∈T dapat ditulis t=f(s).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk prapeta, uji ketidak-kosongan, lalu gunakan f(sx)=f(s)f(x) dan f(xs)=f(x)f(s). Langkah 2: Untuk citra, ambil t∈T dan y=f(i)∈f(I), lalu pilih s∈S dengan f(s)=t jika f surjektif. Langkah 3: Simpulkan ty=f(si) dan yt=f(is) berada di f(I), karena I ideal.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Inklusi 2ℕ<sub>0</sub>→ℕ<sub>0</sub> adalah homomorfisma aditif. Seluruh sumber merupakan ideal sumber, tetapi citranya 2ℕ<sub>0</sub> bukan ideal target karena 1+0=1∉2ℕ<sub>0</sub>; peta ini tidak surjektif. Latihan: Untuk peta f:ℕ<sub>0</sub>→ℤ/3ℤ, f(n)=n mod 3, tentukan prapeta ideal seluruh target. (Kunci: f<sup>−1</sup>(ℤ/3ℤ)=ℕ<sub>0</sub>, yang merupakan ideal dua sisi.)</p><h4>Batas Cakupan</h4><p>Prapeta J dapat kosong jika J tidak beririsan dengan citra f; dengan konvensi ideal tak kosong, prapeta kosong bukan ideal. Tanpa surjektivitas, citra ideal tidak harus menyerap semua unsur target.</p><h4>Keterkaitan</h4><p>Alat: B28-06A, B28-06C, B28-11A; Pemakai: tidak dinyatakan; Orientasi: uji hipotesis melalui operasi dan jangkauan peta; Catatan: B28-06A; B28-06C; B28-11A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.7); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§4) dan Bab III (§1).</p>
+</details>
+</details>
+
 <details>
 <summary><h2>Bab 12: Konstruksi bebas melalui produk hingga terurut</h2></summary>
-  <p><strong>Catatan:</strong> Produk hingga diperlakukan sebagai tuple aljabar, dengan evaluasi unik ke sembarang monoid; tidak membuka teori bahasa formal.</p>
-
-  <details>
-  <summary><h3>A. Monoid bebas dari tuple generator</h3></summary>
-  <p><strong>Catatan:</strong> Konstruksi konkret menjadi domain universal property. ID B28-12A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun A* sebagai objek aljabar.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Tuple hingga; • Konkatenasi tuple; • Tuple kosong ε</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>A* semua tuple hingga elemen A termasukε; perkalian konkatenasi, bukan union himpunan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan (uv)w=u(vw) dari urutan entri dan εu=u=uε; definisikan ι(a) tuple panjang1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A={a,b}, (a,b)(b)=(a,b,b); latihan tunjuk (a,b)≠(b,a).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Notasi A* di sini konstruksi monoid, bukan pembahasan bahasa.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-03B, B28-07E; Pemakai: B28-12B, B28-12C, B28-12E, B28-13A; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-03B; B28-07E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>B. Panjang dan pembatalan tuple</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan contoh bebas dengan counterexample cancellative. ID B28-12B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan invariant panjang dan cancellation.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Fungsi panjang; • Penjumlahan panjang; • Penghapusan prefix</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ℓ:A*→N0 dengan ℓ(ε)=0 dan ℓ(uv)=ℓ(u)+ℓ(v).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Equality tuple berarti equality entri berurutan; dari uv=uw hapus ℓ(u) entri awal, dual untuk suffix.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>ab·ba=ab·x memaksa x=ba; latihan tunjuk a tidak unit bila A memuat a karena panjang positif.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cancellation tidak memberi invers; A=∅ menghasilkan monoid satu elemen.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12A, B28-04A, B28-06E; Pemakai: B28-13E; Orientasi: tidak dinyatakan; Catatan: B28-12A; B28-04A; B28-06E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>C. Evaluasi tuple ke monoid</h3></summary>
-  <p><strong>Catatan:</strong> Eksistensi peta universal dibuktikan secara konstruktif. ID B28-12C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun peta dari penetapan generator.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penetapan α:A→M; • Produk nilai berurutan; • Nilai ε</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Eα(a₁…aₙ)=α(a₁)…α(aₙ), Eα(ε)=1M.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Induksi panjang tuple kedua menunjukkan Eα(uv)=Eα(u)Eα(v); base kosong memakai1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>α(a)=1,α(b)=2 pada N0 aditif memberi Eα(abba)=6; latihan target transformasi dua titik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Urutan nilai dipertahankan jika M nonkomutatif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12A, B28-03A, B28-06B; Pemakai: B28-12D; Orientasi: tidak dinyatakan; Catatan: B28-12A; B28-03A; B28-06B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>D. Keunikan evaluasi dan universal property</h3></summary>
-  <p><strong>Catatan:</strong> Diagram dan data yang dipertahankan dinyatakan eksplisit. ID B28-12D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan bijeksi penetapan generator dan homomorfisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Syarat Eα∘ι=α; • Induksi tuple; • Keunikan dengan generator tetap; • Dua komposisi invers</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Restriksi Hommon(A*,M)→Map(A,M), f↦f∘ι.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Homomorfisme mana pun harus mengirimε ke1 dan tuple ke produk nilai generator; jadi Eα unik; kedua komposisi restriksi/evaluasi identitas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>α(a)=u memberi aⁿ↦uⁿ; latihan bandingkan dua peta yang sepakat pada a,b.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Unik relatif α, bukan berarti hanya ada satu homomorfisme menuju M.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12C, B28-06D, B28-05C; Pemakai: B28-12E, B28-13B, B28-18E; Orientasi: tidak dinyatakan; Catatan: B28-12C; B28-06D; B28-05C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
-  <details>
-  <summary><h3>E. Semigrup bebas dan kasus generator kosong</h3></summary>
-  <p><strong>Catatan:</strong> Konvensi lokal dinyatakan saat berbeda dari library formal. ID B28-12E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membangun A+ tanpa memakai produk kosong.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Tuple nonkosong; • Penetapan ke semigrup; • Perbedaan A*</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A≠∅, A+=A*\{ε} dengan konkatenasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ketertutupan karena panjang positif; evaluasi produk nonkosong ke S asosiatif memberi homomorfisme unik dengan induksi panjang≥1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk satu generator a, A+≅(N≥1,+), A*≅(N0,+); latihan jelaskan mengapa A=∅ dikecualikan dari A+.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Semigrup buku ini nonkosong; sumber formal bisa mengizinkan carrier kosong, tidak diadopsi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12A, B28-12D, B28-03D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-12A; B28-12D; B28-03D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
-</details>
+<p><strong>Catatan:</strong> Produk hingga diperlakukan sebagai tuple aljabar, dengan evaluasi unik ke sembarang monoid. Pembahasan berpusat pada struktur dan sifat semesta, bukan teori bahasa formal.</p>
+<details>
+<summary><h3>A. Monoid bebas dari tuple generator</h3></summary>
+<p><strong>Catatan:</strong> Konstruksi konkret menjadi dasar sifat semesta. ID B28-12A; Peran: fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membangun A<sup>*</sup> sebagai monoid konkret dan menjelaskan fungsi tuple kosong sebagai identitas.</p><h4>Poin bahasan</h4><p>• Tuple hingga dengan entri dari A; • Konkatenasi yang mempertahankan urutan; • Tuple kosong ε; • Penyertaan generator ke dalam monoid bebas.</p><h4>Definisi &amp; notasi</h4><p>Untuk himpunan A, A<sup>*</sup> adalah himpunan semua tuple hingga berentri di A, termasuk ε. Operasinya adalah konkatenasi: entri tuple kedua ditempatkan sesudah entri tuple pertama. Operasi ini bukan gabungan himpunan. Peta ι:A→A<sup>*</sup> didefinisikan dengan ι(a)=(a).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk hasil uv dengan menuliskan semua entri u, lalu semua entri v, tanpa mengubah urutan. Langkah 2: Periksa bahwa (uv)w=u(vw), sebab kedua sisi menghasilkan urutan entri yang sama. Langkah 3: Sertakan ε dan periksa εu=u=uε; dengan demikian A<sup>*</sup> adalah monoid.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika A={a,b}, u=(a,b) dan v=(b), maka uv=(a,b,b), sedangkan vu=(b,a,b). Latihan: Untuk A={a,b}, buktikan (a,b)≠(b,a). (Kunci: Entri pertama kedua tuple masing-masing a dan b; karena a≠b, tuple tidak sama.)</p><h4>Batas Cakupan</h4><p>Notasi A<sup>*</sup> di sini menyatakan konstruksi monoid, bukan kumpulan bahasa atau kajian tata bahasa. Jika A kosong, hanya ada ε, sehingga A<sup>*</sup> tetap monoid dengan satu elemen.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-03B, B28-07E; Pemakai: B28-12B, B28-12C, B28-12E, B28-13A; Orientasi: konstruksi konkret; Catatan: B28-01B; B28-03B; B28-07E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§5).</p>
 </details>
 <details>
+<summary><h3>B. Panjang dan pembatalan tuple</h3></summary>
+<p><strong>Catatan:</strong> Panjang memberi ukuran yang menghormati operasi dan menjadi alat membuktikan pembatalan pada tuple. ID B28-12B; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat panjang dan hukum pembatalan pada A<sup>*</sup>, serta membedakan pembatalan dari keberadaan invers.</p><h4>Poin bahasan</h4><p>• Fungsi panjang; • Penjumlahan panjang saat konkatenasi; • Kesamaan tuple sebagai kesamaan entri berurutan; • Penghapusan awalan dan akhiran.</p><h4>Definisi &amp; notasi</h4><p>Fungsi panjang ℓ:A<sup>*</sup>→ℕ<sub>0</sub> memberi jumlah entri suatu tuple. Nilainya ℓ(ε)=0 dan ℓ((a<sub>1</sub>,…,a<sub>n</sub>))=n. Untuk semua u,v∈A<sup>*</sup>, berlaku ℓ(uv)=ℓ(u)+ℓ(v). Kesamaan tuple menuntut panjang dan setiap entri yang bersesuaian sama.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Hitung panjang setiap tuple dan gunakan ℓ(uv)=ℓ(u)+ℓ(v) untuk memeriksa hasil konkatenasi. Langkah 2: Jika uv=uw, bandingkan entri setelah ℓ(u) entri pertama; bagian yang tersisa memberi v=w. Langkah 3: Jika vu=wu, bandingkan entri sebelum ℓ(u) entri terakhir; diperoleh v=w. Jadi A<sup>*</sup> dapat dibatalkan dari kiri dan kanan.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dengan A={a,b}, tetapkan u=(a,b), v=(b,a), dan w=(a,a). Maka uv=(a,b,b,a), sedangkan uw=(a,b,a,a); hasil berbeda, sesuai v≠w. Jika uv=uw, penghapusan dua entri awal memberi v=w. Latihan: Tunjukkan a tidak memiliki invers di A<sup>*</sup> bila A memuat a. (Kunci: ℓ(a)=1; untuk setiap x, ℓ(ax)=1+ℓ(x)≥1, sehingga ax≠ε.)</p><h4>Batas Cakupan</h4><p>Pembatalan tidak menyatakan bahwa setiap elemen mempunyai invers. Untuk A=∅, A<sup>*</sup>={ε}; monoid satu elemen ini hanya memiliki ε sebagai identitas dan inversnya.</p><h4>Keterkaitan</h4><p>Alat: B28-12A, B28-04A, B28-06E; Pemakai: B28-13E; Orientasi: bukti melalui urutan entri; Catatan: B28-12A; B28-04A; B28-06E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§5).</p>
+</details>
+<details>
+<summary><h3>C. Evaluasi tuple ke monoid</h3></summary>
+<p><strong>Catatan:</strong> Peta evaluasi dibangun langsung dari nilai yang ditetapkan pada generator. ID B28-12C; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membangun homomorfisma dari A<sup>*</sup> ke monoid M berdasarkan penetapan nilai pada setiap generator.</p><h4>Poin bahasan</h4><p>• Penetapan α:A→M; • Perkalian nilai dalam urutan tuple; • Nilai tuple kosong; • Pelestarian konkatenasi.</p><h4>Definisi &amp; notasi</h4><p>Misalkan M monoid dengan identitas 1<sub>M</sub> dan α:A→M. Definisikan E<sub>α</sub>:A<sup>*</sup>→M dengan E<sub>α</sub>((a<sub>1</sub>,…,a<sub>n</sub>))=α(a<sub>1</sub>)⋯α(a<sub>n</sub>) dan E<sub>α</sub>(ε)=1<sub>M</sub>. Urutan faktor harus dipertahankan, terutama apabila M tidak komutatif.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil tuple u dan v, lalu tuliskan entri masing-masing secara berurutan. Langkah 2: Evaluasi setiap entri dengan α dan kalikan hasilnya dalam urutan semula; untuk ε, gunakan 1<sub>M</sub>. Langkah 3: Gunakan asosiativitas M untuk memperoleh E<sub>α</sub>(uv)=E<sub>α</sub>(u)E<sub>α</sub>(v); jika salah satu tuple kosong, identitas memastikan rumus tetap berlaku.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil A={a,b}, M=(ℕ<sub>0</sub>,+) dengan identitas 0, α(a)=1 dan α(b)=2. Maka E<sub>α</sub>((a,b,b,a))=1+2+2+1=6, dan E<sub>α</sub>(ε)=0. Latihan: Pada himpunan {1,2}, ambil M sebagai monoid transformasi dengan operasi komposisi f∘g=f setelah g. Jika α(a) menukar 1 dan 2, hitung E<sub>α</sub>((a,a)). (Kunci: α(a)∘α(a) adalah identitas pada kedua titik.)</p><h4>Batas Cakupan</h4><p>Rumus berlaku untuk monoid M, termasuk monoid nonkomutatif. Tidak boleh menukar urutan faktor tanpa alasan; contoh transformasi menunjukkan bahwa komposisi umumnya peka terhadap urutan.</p><h4>Keterkaitan</h4><p>Alat: B28-12A, B28-03A, B28-06B; Pemakai: B28-12D; Orientasi: konstruksi melalui produk berurutan; Catatan: B28-12A; B28-03A; B28-06B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§5).</p>
+</details>
+<details>
+<summary><h3>D. Keunikan evaluasi dan sifat semesta</h3></summary>
+<p><strong>Catatan:</strong> Sifat semesta menghubungkan penetapan nilai generator dengan satu homomorfisma yang tepat. ID B28-12D; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan korespondensi antara peta A→M dan homomorfisma A<sup>*</sup>→M, termasuk keunikan evaluasi yang memperluas peta generator.</p><h4>Poin bahasan</h4><p>• Persamaan E<sub>α</sub>∘ι=α; • Penentuan peta pada setiap tuple; • Keunikan dengan nilai generator tetap; • Saling invers antara evaluasi dan restriksi.</p><h4>Definisi &amp; notasi</h4><p>Untuk monoid M, pertimbangkan peta restriksi Hom<sub>Mon</sub>(A<sup>*</sup>,M)→Map(A,M), f↦f∘ι. Di sini Hom<sub>Mon</sub> memuat homomorfisma monoid yang mempertahankan identitas, sedangkan Map menyatakan semua peta himpunan. Peta evaluasi E<sub>α</sub> memenuhi E<sub>α</sub>(ι(a))=α(a).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk α:A→M, bentuk E<sub>α</sub> seperti pada subbab C dan periksa E<sub>α</sub>∘ι=α. Langkah 2: Jika f:A<sup>*</sup>→M homomorfisma dengan f∘ι=α, gunakan f(ε)=1<sub>M</sub> dan sifat homomorfisma untuk memperoleh f((a<sub>1</sub>,…,a<sub>n</sub>))=α(a<sub>1</sub>)⋯α(a<sub>n</sub>). Langkah 3: Simpulkan f=E<sub>α</sub>; kedua komposisi restriksi dan evaluasi mengembalikan peta semula.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika A={a}, α(a)=u∈M, maka E<sub>α</sub>((a,…,a))=u<sup>n</sup> untuk tuple sepanjang n, sedangkan E<sub>α</sub>(ε)=1<sub>M</sub>. Latihan: Dua homomorfisma f,g:A<sup>*</sup>→M sepakat pada a dan b. Buktikan keduanya sama untuk A={a,b}. (Kunci: Keduanya mengirim ε ke 1<sub>M</sub> dan setiap tuple ke produk nilai entri; karena nilai a dan b sama, semua hasil sama.)</p><h4>Batas Cakupan</h4><p>Keunikan berlaku setelah α ditetapkan; tidak menyatakan bahwa hanya ada satu homomorfisma dari A<sup>*</sup> ke M tanpa penetapan tersebut. Sifat ini merupakan sifat semesta konstruksi bebas.</p><h4>Keterkaitan</h4><p>Alat: B28-12C, B28-06D, B28-05C; Pemakai: B28-12E, B28-13B, B28-18E; Orientasi: korespondensi dan keunikan; Catatan: B28-12C; B28-06D; B28-05C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§5).</p>
+</details>
+<details>
+<summary><h3>E. Semigrup bebas dan kasus generator kosong</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan tuple nonkosong dari monoid yang mengizinkan tuple kosong dan menyatakan konvensi untuk semigrup. ID B28-12E; Peran: uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membangun semigrup tuple nonkosong A<sup>+</sup>, mengevaluasinya ke semigrup, dan menjelaskan batas kasus A kosong.</p><h4>Poin bahasan</h4><p>• Tuple nonkosong; • Konkatenasi dan asosiativitas; • Evaluasi ke semigrup; • Perbedaan antara A<sup>+</sup> dan A<sup>*</sup>.</p><h4>Definisi &amp; notasi</h4><p>Untuk A≠∅, definisikan A<sup>+</sup>=A<sup>*</sup>\{ε}, yakni semua tuple berentri di A dengan panjang sekurang-kurangnya satu. Konkatenasi dua tuple nonkosong tetap nonkosong, sehingga A<sup>+</sup> merupakan semigrup. Berbeda dari A<sup>*</sup>, A<sup>+</sup> tidak memuat identitas ε.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pilih tuple u,v∈A<sup>+</sup>; karena ℓ(u)≥1 dan ℓ(v)≥1, ℓ(uv)=ℓ(u)+ℓ(v)≥2, sehingga uv∈A<sup>+</sup>. Langkah 2: Untuk semigrup S dan peta α:A→S, tetapkan E<sub>α</sub>((a<sub>1</sub>,…,a<sub>n</sub>))=α(a<sub>1</sub>)⋯α(a<sub>n</sub>) bagi n≥1. Langkah 3: Asosiativitas S memberi E<sub>α</sub>(uv)=E<sub>α</sub>(u)E<sub>α</sub>(v), dan induksi panjang membuktikan keunikan perluasan α.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk A={a}, setiap unsur A<sup>+</sup> berbentuk a<sup>n</sup> dengan n≥1; pemetaan a<sup>n</sup>↦n mengidentifikasi konkatenasi dengan penjumlahan bilangan bulat positif. Dengan ε disertakan, A<sup>*</sup> berpadanan dengan (ℕ<sub>0</sub>,+). Latihan: Jelaskan mengapa A=∅ dikecualikan dalam definisi A<sup>+</sup> sebagai semigrup nonkosong. (Kunci: Jika A=∅, tidak ada tuple nonkosong, sehingga A<sup>+</sup>=∅; buku ini mensyaratkan semigrup memiliki himpunan pembawa nonkosong.)</p><h4>Batas Cakupan</h4><p>Semigrup dalam buku ini memiliki himpunan pembawa nonkosong. Sebagian sumber memakai konvensi yang mengizinkan himpunan pembawa kosong; konvensi itu tidak digunakan di sini. A<sup>+</sup> tidak menggantikan A<sup>*</sup> saat identitas diperlukan.</p><h4>Keterkaitan</h4><p>Alat: B28-12A, B28-12D, B28-03D; Pemakai: tidak dinyatakan; Orientasi: perbandingan konstruksi; Catatan: B28-12A; B28-12D; B28-03D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§5).</p>
+</details>
+</details>
+
+
+
+<details>
 <summary><h2>Bab 13: Presentasi monoid dan relasi</h2></summary>
-  <p><strong>Catatan:</strong> Presentasi didefinisikan sebagai quotient monoid bebas oleh kongruensi terbangkit; normal form hanya dibuktikan untuk contoh yang benar-benar ditangani.</p>
-
-  <details>
-  <summary><h3>A. Pasangan relasi pada monoid bebas</h3></summary>
-  <p><strong>Catatan:</strong> Presentasi menyebut jenis monoid agar produk kosong tidak hilang. ID B28-13A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mendefinisikan monoid yang dipresentasikan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Generator A; • Pasangan R; • Quotient A*/Cg(R)</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>⟨A∣R⟩mon:=A*/Cg(R), relasi berupa pasangan tuple.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun A*, tentukan pasangan, ambil kongruensi terkecil, baru quotient; proyeksi mengirim pasangan R ke nilai sama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>⟨a∣a²=a⟩ memiliki relasi idempotensi; latihan tulis pasangan tuple yang dimaksud.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Simbol ∣ memisahkan data, bukan operasi pembagian; generator belum tentu injektif ke quotient.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12A, B28-10B, B28-09A; Pemakai: B28-13B; Orientasi: tidak dinyatakan; Catatan: B28-12A; B28-10B; B28-09A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Presentasi monoid ialah kuosien monoid bebas oleh kongruensi yang dibangkitkan relasi. Monoid bebas memuat kata kosong sebagai identitas, sehingga produk kosong tetap ada. Bentuk normal berlaku hanya jika keberadaan dan keunikannya dibuktikan. Bab ini menghubungkan relasi kata dengan monoid yang dihasilkannya.</p>
+<details>
+<summary><h3>A. Pasangan relasi pada monoid bebas</h3></summary>
+<p><strong>Catatan:</strong> Presentasi harus menyebut jenis struktur agar identitas produk kosong tercakup. ID B28-13A; Peran: fondasi.</p>
+<p><strong>Brief:</strong> Bagian ini memperkenalkan generator, relasi, dan kuosien monoid bebas.</p><h4>Tujuan</h4><p>Pembaca mampu mendefinisikan monoid dari generator dan pasangan relasi serta menjelaskan peran kata kosong.</p><h4>Poin bahasan</h4><p>• Himpunan generator A; • Kata hingga dan kata kosong dalam A<sup>*</sup>; • Pasangan relasi R; • Kongruensi terkecil yang memuat R; • Kuosien A<sup>*</sup>/Cg(R); • Proyeksi kanonik ke kelas ekuivalensi.</p><h4>Definisi &amp; notasi</h4><p>Monoid bebas A<sup>*</sup> berisi kata hingga dari huruf A, dengan penggabungan sebagai operasi dan kata kosong ε sebagai identitas. Untuk R ⊆ A<sup>*</sup> × A<sup>*</sup>, tulis ⟨A∣R⟩<sub>mon</sub> = A<sup>*</sup>/Cg(R), dengan Cg(R) kongruensi monoid terkecil yang memuat R. Pasangan (u,v) menyamakan u dan v, termasuk dalam konteks kata.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan alfabet A dan monoid bebas A<sup>*</sup>, termasuk identitas ε. Langkah 2: Nyatakan relasi sebagai pasangan (u,v) ∈ A<sup>*</sup> × A<sup>*</sup>. Langkah 3: Ambil Cg(R), bentuk kuosien dan proyeksi π:A<sup>*</sup> → ⟨A∣R⟩<sub>mon</sub>; untuk setiap (u,v) ∈ R, π(u)=π(v).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk ⟨a∣a²=a⟩<sub>mon</sub>, A={a} dan R={(a²,a)}. Relasi memberi a<sup>k</sup> ∼ a untuk k ≥ 1 melalui penggantian dalam konteks. Kata ε tetap ada dan tidak langsung disamakan dengan a. Latihan: Tuliskan R untuk presentasi ⟨x∣x³=x⟩<sub>mon</sub>. (Kunci: R={(x³,x)}.)</p><h4>Batas Cakupan</h4><p>Simbol ∣ memisahkan generator dan relasi, bukan menyatakan pembagian. Generator ialah huruf monoid bebas, tetapi kelas gambarnya dalam kuosien belum tentu berbeda. Relasi yang diberikan belum tentu memuat seluruh Cg(R); penutupan terhadap konteks dan operasi merupakan bagian konstruksi.</p><h4>Keterkaitan</h4><p>Alat: B28-12A, B28-10B, B28-09A; Pemakai: B28-13B; Orientasi: membangun struktur dari generator dan relasi; Catatan: B28-12A; B28-10B; B28-09A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
-  <details>
-  <summary><h3>B. Peta dari presentasi melalui solusi relasi</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan dua universal property dengan domain yang cocok. ID B28-13B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan universal property presentasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Penetapan generator; • Pemenuhan R; • Turun melalui Cg(R)</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>α:A→M memenuhi R bila Eα(u)=Eα(v) untuk setiap (u,v)∈R.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>R⊆kerrel Eα mengakibatkan Cg(R)⊆kerrel Eα, jadi Eα turun; uniqueness memakai proyeksi onto dan keunikan evaluasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a²=a, peta ke {0,1} ditentukan oleh idempoten pilihan α(a); latihan apakah α(a)=2 dalam N0 aditif memenuhi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Harus memenuhi semua relasi; tidak cukup satu pasangan representatif bila R lebih besar.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13A, B28-12D, B28-10B, B28-09C; Pemakai: B28-13C, B28-13D, B28-13E, B28-13F, B28-18B; Orientasi: tidak dinyatakan; Catatan: B28-13A; B28-12D; B28-10B; B28-09C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Peta dari presentasi melalui solusi relasi</h3></summary>
+<p><strong>Catatan:</strong> Sifat semesta presentasi menggabungkan evaluasi kata dan pemfaktoran melalui kongruensi. ID B28-13B; Peran: inti.</p>
+<p><strong>Brief:</strong> Bagian ini memberi kriteria agar penetapan generator menghasilkan homomorfisma dari monoid presentasi.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat semesta presentasi dan memakai pemenuhan relasi untuk membangun homomorfisma ke monoid tujuan.</p><h4>Poin bahasan</h4><p>• Penetapan generator ke elemen monoid; • Evaluasi kata; • Pemenuhan semua pasangan relasi; • Pemfaktoran melalui Cg(R); • Keunikan peta.</p><h4>Definisi &amp; notasi</h4><p>Misalkan M monoid dan α:A → M. Evaluasi E<sub>α</sub>:A<sup>*</sup> → M mengirim kata kosong ke identitas 1<sub>M</sub> dan kata a<sub>1</sub>…a<sub>n</sub> ke α(a<sub>1</sub>)…α(a<sub>n</sub>). α memenuhi R jika E<sub>α</sub>(u)=E<sub>α</sub>(v) untuk setiap (u,v) ∈ R. Relasi kernel E<sub>α</sub> memuat pasangan kata dengan nilai evaluasi sama.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tetapkan α dan hitung E<sub>α</sub> pada kedua sisi tiap (u,v) ∈ R. Langkah 2: Jika semuanya sama, R ⊆ relasi kernel E<sub>α</sub>, sehingga Cg(R) ⊆ relasi kernel E<sub>α</sub>. Langkah 3: Definisikan f([w])=E<sub>α</sub>(w); peta ini terdefinisi baik, merupakan homomorfisma, dan unik karena proyeksi kanonik surjektif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk relasi a²=a, peta ke monoid aditif N<sub>0</sub> harus memenuhi 2α(a)=α(a), sehingga α(a)=0. Pilihan α(a)=2 gagal karena 4≠2. Dalam monoid {0,1} dengan perkalian, α(a)=0 memenuhi relasi karena 0²=0. Latihan: Apakah α(a)=1 memenuhi a²=a di {0,1} dengan perkalian biasa? (Kunci: Ya, sebab 1²=1.)</p><h4>Batas Cakupan</h4><p>Semua relasi dalam R wajib diperiksa. Memeriksa satu pasangan tidak cukup jika R memuat pasangan lain. Kesamaan pada sisi relasi menjamin peta dari kuosien, tetapi tidak menjamin injektif atau surjektif; sifat itu perlu dibuktikan tersendiri.</p><h4>Keterkaitan</h4><p>Alat: B28-13A, B28-12D, B28-10B, B28-09C; Pemakai: B28-13C, B28-13D, B28-13E, B28-13F, B28-18B; Orientasi: menguji peta melalui relasi dan sifat semesta; Catatan: B28-13A; B28-12D; B28-10B; B28-09C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
-  <details>
-  <summary><h3>C. Dua normal form untuk a²=a</h3></summary>
-  <p><strong>Catatan:</strong> Bukti kedua arah mencegah klaim normal form tanpa pemisahan. ID B28-13C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan presentasi idempoten satu generator berukuran dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Reduksi pangkat positif; • Pemisahan ε dan a; • Model saksi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ⟨a∣a²=a⟩mon, kandidat kelasε dan a.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Semua aⁿ,n≥1 setara a lewat relasi dalam konteks; model {1,e},e²=e,e≠1 memisahkanε dari a melalui peta evaluasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tabel hasil:1 netral,e menyerap; latihan ulang relasi a²=1 dan bandingkan hasil.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Reduksi hanya membuktikan paling banyak dua kelas; model saksi membuktikan paling sedikit dua.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13B, B28-10D, B28-02B; Pemakai: B28-13D, B28-18B; Orientasi: tidak dinyatakan; Catatan: B28-13B; B28-10D; B28-02B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Dua normal form untuk a²=a</h3></summary>
+<p><strong>Catatan:</strong> Reduksi membatasi jumlah kelas dari atas, sedangkan model saksi memberi batas bawah. Keduanya diperlukan untuk menentukan jumlah kelas. ID B28-13C; Peran: inti.</p>
+<p><strong>Brief:</strong> Bagian ini membuktikan presentasi satu generator dengan relasi idempoten menghasilkan tepat dua elemen.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan ⟨a∣a²=a⟩<sub>mon</sub> memiliki tepat dua kelas dan menjelaskan mengapa kata kosong berbeda dari kelas generator.</p><h4>Poin bahasan</h4><p>• Reduksi pangkat positif; • Bentuk normal ε dan a; • Model dua elemen; • Peta evaluasi untuk memisahkan kelas.</p><h4>Definisi &amp; notasi</h4><p>Dalam monoid bebas {a}<sup>*</sup>, kata-katanya ε,a,a²,… . Kongruensi Cg{(a²,a)} menyamakan pangkat positif, tetapi ε tidak dapat diubah dengan penggantian a² ↔ a dalam konteks kata. Calon bentuk normalnya ε dan a.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk n ≥ 2, gunakan a<sup>n</sup>=a<sup>n−2</sup>a² ∼ a<sup>n−1</sup>, lalu ulangi hingga memperoleh a. Langkah 2: Setiap kata adalah ε atau pangkat positif, sehingga paling banyak ada dua kelas. Langkah 3: Bentuk monoid {1,e} dengan 1 identitas, e²=e, dan e≠1. Evaluasi a ↦ e memisahkan ε dari a, sehingga tepat ada dua kelas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {1,e}, hasil kali 1·1=1, 1·e=e·1=e, dan e·e=e. Maka ε ↦ 1 serta a,a²,a³,… ↦ e; nilainya berbeda. Latihan: Sederhanakan a⁶ dan tentukan kelasnya. (Kunci: a⁶ ∼ a; kelasnya adalah kelas a.)</p><h4>Batas Cakupan</h4><p>Reduksi saja membuktikan paling banyak dua kelas, bukan bahwa keduanya berbeda. Pemisahan memerlukan model yang memenuhi relasi dan memberi nilai berbeda pada ε serta a. Argumen ini khusus untuk presentasi tersebut, bukan aturan bentuk normal semua monoid.</p><h4>Keterkaitan</h4><p>Alat: B28-13B, B28-10D, B28-02B; Pemakai: B28-13D, B28-18B; Orientasi: membuktikan keberadaan dan keunikan bentuk normal; Catatan: B28-13B; B28-10D; B28-02B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
-  <details>
-  <summary><h3>D. Presentasi a³=a dan praperiode</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan identitas global dan identitas siklus ekor. ID B28-13D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan tiga kelas normal pada contoh berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Reduksi n↦n−2; • Eksponen nol; • Model tiga elemen</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Presentasi ⟨a∣a³=a⟩mon; kelasε,a,a².</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kurangi n≥3 dua per langkah; model operasi pada{0,1,2} dengan 0 netral dan positif direduksi ke1 jika ganjil,2 jika genap memisahkan ketiganya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>a⁴=a²,a⁵=a; latihan buat tabel dan buktikan asosiatif via reduksi penjumlahan eksponen.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Relasi ini tidak menyatakan a²=1; model mempunyai a²≠1.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13B, B28-03E, B28-13C; Pemakai: B28-15B; Orientasi: B28-15B; Catatan: B28-13B; B28-03E; B28-13C; B28-15B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Presentasi a³=a dan praperiode</h3></summary>
+<p><strong>Catatan:</strong> Relasi a³=a menghubungkan pangkat positif, tetapi tidak menyatakan a² sebagai identitas. Kata kosong tetap identitas global. ID B28-13D; Peran: inti.</p>
+<p><strong>Brief:</strong> Bagian ini memakai reduksi eksponen dan model tiga elemen untuk membuktikan bentuk normal presentasi siklik.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan ⟨a∣a³=a⟩<sub>mon</sub> memiliki tepat tiga kelas normal dan membedakan identitas monoid dari pengulangan pangkat positif.</p><h4>Poin bahasan</h4><p>• Pengurangan eksponen sebesar dua; • Perlakuan terpisah untuk eksponen nol; • Bentuk normal ε, a, dan a²; • Model tiga elemen untuk memisahkan kelas.</p><h4>Definisi &amp; notasi</h4><p>Monoid presentasi ⟨a∣a³=a⟩<sub>mon</sub> ialah kuosien {a}<sup>*</sup> oleh kongruensi yang dibangkitkan pasangan (a³,a). Kandidat kelasnya ε, a, dan a². Untuk pangkat positif, relasi memberi a<sup>n</sup> ∼ a<sup>n−2</sup> bagi n ≥ 3; eksponen nol tidak termasuk reduksi.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Reduksi setiap a<sup>n</sup> dengan n ≥ 3 memakai a<sup>n</sup>=a<sup>n−3</sup>a³ ∼ a<sup>n−2</sup> hingga eksponen menjadi 1 atau 2. Langkah 2: Pisahkan ε; reduksi menunjukkan paling banyak tiga kelas. Langkah 3: Gunakan monoid {1,x,y}, dengan 1 identitas, x²=y, xy=yx=1, dan y²=x. Pemetaan a ↦ x memenuhi x³=x dan memisahkan 1,x,y.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Relasi memberi a⁴ ∼ a² dan a⁵ ∼ a. Pada model, x³=x, x⁴=x²=y, dan x⁵=x; wakil ε,a,a² memiliki citra berbeda 1,x,y. Latihan: Tentukan bentuk normal a⁸. (Kunci: a⁸ ∼ a², sebab eksponen genap positif direduksi menjadi 2.)</p><h4>Batas Cakupan</h4><p>Relasi a³=a tidak menyatakan a²=1. Dalam model, a² dipetakan ke y, sedangkan identitas ke 1, dan y≠1. Kesimpulan tiga kelas bergantung pada reduksi dan model pemisah; satu sisi argumen tidak cukup.</p><h4>Keterkaitan</h4><p>Alat: B28-13B, B28-03E, B28-13C; Pemakai: B28-15B; Orientasi: B28-15B, pola pangkat dan siklus; Catatan: B28-13B; B28-03E; B28-13C; B28-15B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
-  <details>
-  <summary><h3>E. Dua generator komutatif bebas</h3></summary>
-  <p><strong>Catatan:</strong> Terminasi dan keunikan diberi alasan berbeda. ID B28-13E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan normal form aᵐbⁿ untuk ab=ba.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pertukaran adjacent; • Penurunan jumlah inversi; • Jumlah masing-masing generator; • Model N0²</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Presentasi ⟨a,b∣ab=ba⟩mon, m,n≥0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Geser setiap b yang mendahului a untuk menurunkan jumlah inversi hingga normal form; peta a↦(1,0),b↦(0,1) memisahkan pasangan eksponen.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>abba~aabb dengan eksponen(2,2); latihan abaab dan citranya(3,2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya dua generator dan satu relasi komutasi; bukan theorem normal form semua presentasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13B, B28-12B, B28-07A; Pemakai: B28-13F; Orientasi: tidak dinyatakan; Catatan: B28-13B; B28-12B; B28-07A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Dua generator komutatif bebas</h3></summary>
+<p><strong>Catatan:</strong> Terminasi pertukaran huruf dan keunikan bentuk normal memerlukan alasan berbeda. ID B28-13E; Peran: inti.</p>
+<p><strong>Brief:</strong> Bagian ini menunjukkan bahwa satu relasi komutasi menghasilkan monoid dengan elemen yang ditentukan oleh dua eksponen tak negatif.</p><h4>Tujuan</h4><p>Pembaca mampu membuktikan setiap kelas pada ⟨a,b∣ab=ba⟩<sub>mon</sub> memiliki tepat satu bentuk normal a<sup>m</sup>b<sup>n</sup>, dengan m,n ≥ 0.</p><h4>Poin bahasan</h4><p>• Pertukaran huruf bersebelahan; • Penurunan jumlah inversi; • Pelestarian banyaknya a dan b; • Model N<sub>0</sub>²; • Keberadaan dan keunikan bentuk normal.</p><h4>Definisi &amp; notasi</h4><p>Presentasi ⟨a,b∣ab=ba⟩<sub>mon</sub> memakai A={a,b} dan R={(ab,ba)}. Bentuk a<sup>m</sup>b<sup>n</sup> mencakup m=0 atau n=0, dan ε=a⁰b⁰. Inversi dalam kata ialah pasangan posisi saat b muncul sebelum a.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Jika ada b sebelum a, pilih pasangan bersebelahan ba dan ganti dengan ab; tiap penggantian menurunkan jumlah inversi satu, sehingga proses berhenti. Langkah 2: Hasilnya berbentuk a<sup>m</sup>b<sup>n</sup>, dan pertukaran mempertahankan jumlah tiap huruf. Langkah 3: Petakan a ↦ (1,0), b ↦ (0,1) ke N<sub>0</sub>² dengan penjumlahan. Citra a<sup>m</sup>b<sup>n</sup> ialah (m,n), sehingga bentuk normal dengan eksponen berbeda tidak setara.</p><h4>Contoh &amp; latihan</h4><p>Contoh: abba ∼ aabb, karena abba → abab → aabb; keduanya memiliki dua a dan dua b, sehingga bentuk normalnya a²b². Latihan: Tentukan bentuk normal abaab dan citranya di N<sub>0</sub>². (Kunci: a³b²; citra (3,2).)</p><h4>Batas Cakupan</h4><p>Bukti ini hanya menangani dua generator dan relasi komutasi ab=ba. Pengurangan inversi membuktikan keberadaan bentuk normal, sedangkan model N<sub>0</sub>² membuktikan keunikannya. Metode ini tidak menyatakan setiap presentasi memiliki bentuk normal yang mudah dihitung.</p><h4>Keterkaitan</h4><p>Alat: B28-13B, B28-12B, B28-07A; Pemakai: B28-13F; Orientasi: menghubungkan komutativitas dengan pasangan eksponen; Catatan: B28-13B; B28-12B; B28-07A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
-  <details>
-  <summary><h3>F. Sertifikat kesamaan dan batas metode</h3></summary>
-  <p><strong>Catatan:</strong> Batas komputasi adalah bagian matematis, bukan panduan implementasi bahasa. ID B28-13F; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan derivasi positif dari klaim ketaksamaan tanpa bukti.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Rantai relasi; • Model pemisah; • Ketiadaan algoritme umum</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sertifikat equality ialah rantai penggantian kontekstual; model pemisah homomorfisme dengan nilai berbeda.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk equality tampilkan rantai; untuk inequality cari model yang memenuhi R dan memisahkan kandidat; kegagalan menemukan rantai bukan bukti.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ⟨a,b∣ab=ba⟩, aba~aab tetapi aab≁abb melalui hitungan generator; latihan tulis kedua sertifikat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim setiap presentasi mempunyai prosedur normal form yang berhenti.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13E, B28-10D, B28-13B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-13E; B28-10D; B28-13B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>F. Sertifikat kesamaan dan batas metode</h3></summary>
+<p><strong>Catatan:</strong> Sertifikat kesamaan dan model pemisah adalah jenis bukti berbeda. Batas metode komputasi juga dibahas. ID B28-13F; Peran: uji.</p>
+<p><strong>Brief:</strong> Bagian ini membedakan bukti kesetaraan dua kata dari ketaksamaan serta menegaskan bahwa kegagalan pencarian bukan bukti ketaksamaan.</p><h4>Tujuan</h4><p>Pembaca mampu menyusun rantai penggantian kontekstual sebagai sertifikat kesamaan dan memakai model yang memenuhi relasi untuk membuktikan ketaksamaan.</p><h4>Poin bahasan</h4><p>• Rantai penggantian berdasarkan relasi; • Penggantian dalam konteks; • Model pemisah; • Perbedaan antara tidak menemukan bukti dan membuktikan ketaksamaan; • Batas klaim prosedur umum.</p><h4>Definisi &amp; notasi</h4><p>Sertifikat kesamaan u ∼ v ialah rantai hingga u=w₀,w₁,…,w<sub>k</sub>=v, dengan tiap langkah mengganti satu sisi relasi dengan sisi lainnya dalam konteks kata. Model pemisah ialah monoid M dan homomorfisma dari presentasi ke M yang memberi citra berbeda untuk dua kata. Karena peta mempertahankan kesamaan, citra berbeda membuktikan kata tidak setara.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk membuktikan kesamaan, tulis setiap kata antara dan tunjukkan relasi serta konteks tiap penggantian. Langkah 2: Untuk membuktikan ketaksamaan, cari monoid M dan nilai generator yang memenuhi semua relasi, lalu hitung kedua citra. Langkah 3: Jika rantai atau model tidak ditemukan, simpulkan hanya bahwa upaya belum berhasil, bukan bahwa kesamaan atau ketaksamaan terbukti.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam ⟨a,b∣ab=ba⟩<sub>mon</sub>, sertifikat aba ∼ aab ialah aba → aab, dengan mengganti ba menjadi ab. Sebaliknya, aab dan abb tidak setara: di model N<sub>0</sub>², citranya (2,1) dan (1,2), yang berbeda. Latihan: Tulis sertifikat abba ∼ aabb. (Kunci: abba → abab → aabb, dengan mengganti ba menjadi ab pada setiap langkah.)</p><h4>Batas Cakupan</h4><p>Sertifikat kesamaan berupa rantai hingga yang dapat ditampilkan. Namun, tidak menemukan rantai setelah sejumlah langkah terbatas bukan bukti bahwa rantai tidak ada. Bagian ini tidak menyatakan setiap presentasi memiliki prosedur penentuan kesamaan yang berhenti untuk semua masukan.</p><h4>Keterkaitan</h4><p>Alat: B28-13E, B28-10D, B28-13B; Pemakai: tidak dinyatakan; Orientasi: membedakan bukti kesamaan dari bukti ketaksamaan; Catatan: B28-13E; B28-10D; B28-13B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.6); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§6).</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 14: Monoid transformasi dan representasi reguler</h2></summary>
-  <p><strong>Catatan:</strong> Semua fungsi pada himpunan membentuk monoid; representasi reguler membenamkan monoid dan unitisasi menangani semigrup tanpa identitas.</p>
-
-  <details>
-  <summary><h3>A. Komposisi semua transformasi</h3></summary>
-  <p><strong>Catatan:</strong> Konvensi arah harus dipakai seluruh bab. ID B28-14A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menentukan monoid T(X) dengan urutan komposisi tegas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Semua fungsi X→X; • Komposisi fg=f∘g; • Identitas idX</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T(X) fungsi total dari X ke X, dengan (fg)(x)=f(g(x)).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Asosiativitas dievaluasi di tiap x; idX netral; untuk X hingga berukuran n ada nⁿ transformasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X={0,1}, swap s=(1,0),konstan c₀=(0,0); sc₀=c₁ tetapi c₀s=c₀; latihan daftar empat fungsi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Bukan hanya permutasi; X nonkosong pada contoh, tidak perlu teori aksi grup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01B, B28-02A, B28-03F; Pemakai: B28-14B, B28-14C; Orientasi: tidak dinyatakan; Catatan: B28-01B; B28-02A; B28-03F. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Semua fungsi dari himpunan ke dirinya membentuk monoid di bawah komposisi. Representasi reguler menyajikan monoid sebagai monoid transformasi; unitisasi memberi cara serupa bagi semigrup tanpa identitas.</p>
+<details>
+<summary><h3>A. Komposisi semua transformasi</h3></summary>
+<p><strong>Catatan:</strong> Konvensi komposisi: fg berarti f∘g, jadi g diterapkan lebih dahulu. ID B28-14A; peran fondasi.</p>
+<p><strong>Brief:</strong> Monoid transformasi dan perhitungan komposisi, identitas, serta banyaknya transformasi pada himpunan berhingga.</p><h4>Tujuan</h4><p>Menentukan monoid T(X), menerapkan urutan komposisi, dan memeriksa hasil pada setiap unsur domain.</p><h4>Poin bahasan</h4><p>• T(X) memuat semua fungsi total X→X. • Hasil kali fg berarti f∘g. • Identitasnya id<sub>X</sub>. • Komposisi asosiatif. • Jika X berhingga berukuran n, |T(X)|=n<sup>n</sup>.</p><h4>Definisi &amp; notasi</h4><p>Untuk himpunan X, T(X)={f∣f:X→X}, dengan (fg)(x)=f(g(x)). Fungsi id<sub>X</sub>(x)=x memenuhi id<sub>X</sub>f=fid<sub>X</sub>=f. Setiap f∈T(X) terdefinisi pada seluruh X dan bernilai di X.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Catat nilai setiap fungsi pada semua unsur X. Langkah 2: Untuk menghitung fg, hitung g(x), lalu terapkan f. Langkah 3: Periksa hasil untuk semua x; asosiativitas mengikuti ((fg)h)(x)=f(g(h(x)))=(f(gh))(x). Jika |X|=n, tiap unsur domain memiliki n pilihan nilai, sehingga |T(X)|=n<sup>n</sup>.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil X={0,1}, s(0)=1, s(1)=0, c<sub>0</sub>(x)=0, dan c<sub>1</sub>(x)=1. Maka (sc<sub>0</sub>)(x)=s(0)=1, jadi sc<sub>0</sub>=c<sub>1</sub>; sedangkan (c<sub>0</sub>s)(x)=0, jadi c<sub>0</sub>s=c<sub>0</sub>. Keempat fungsi X→X ialah id<sub>X</sub>, s, c<sub>0</sub>, dan c<sub>1</sub>. Latihan: Berapa banyak fungsi X→X jika X memiliki tiga unsur? (Kunci: 3<sup>3</sup>=27.)</p><h4>Batas Cakupan</h4><p>T(X) memuat fungsi takbijektif, bukan hanya permutasi. Contoh memakai X takkosong; untuk X kosong, hanya ada satu fungsi ∅→∅, yaitu identitas. Aksi grup dan klasifikasi monoid transformasi belum dibahas.</p><h4>Keterkaitan</h4><p>Alat: B28-01B, B28-02A, B28-03F; Pemakai: B28-14B, B28-14C; Orientasi: fondasi komposisi fungsi; Catatan: B28-01B; B28-02A; B28-03F. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1, §3).</p>
 </details>
-  <details>
-  <summary><h3>B. Unit dan konstanta dalam T(X)</h3></summary>
-  <p><strong>Catatan:</strong> Kasus ekstrem ukuran satu dipisahkan. ID B28-14B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mengidentifikasi fungsi invertibel dan ideal konstanta.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Bijektivitas fungsi; • Invers fungsi; • Perkalian konstanta</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>cₓ fungsi konstan x, unit T(X) tepat bijeksi X→X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Invers dua sisi fungsi memaksa injektif/surjektif dan sebaliknya; cₓcᵧ=cₓ, sehingga konstanta left-zero dan ideal dua sisi bila X≠∅.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada dua titik, id dan swap unit, dua konstanta bukan unit; latihan left/right product dengan c₀.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>X satu elemen membuat konstanta juga identitas; jangan menyatakan semua konstanta nonunit tanpa syarat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-14A, B28-04D, B28-11A; Pemakai: B28-18B; Orientasi: tidak dinyatakan; Catatan: B28-14A; B28-04D; B28-11A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Unit dan konstanta dalam T(X)</h3></summary>
+<p><strong>Catatan:</strong> Jika X berukuran satu, konstanta sekaligus identitas. ID B28-14B; peran inti.</p>
+<p><strong>Brief:</strong> Unit monoid transformasi berkaitan dengan bijeksi; komposisi fungsi konstan dihitung dari kiri dan kanan.</p><h4>Tujuan</h4><p>Mengenali unit T(X), membuktikan kaitannya dengan bijektivitas, serta menentukan hasil kali konstanta dan status idealnya.</p><h4>Poin bahasan</h4><p>• Unit T(X) tepat fungsi bijektif X→X. • Inversnya fungsi invers biasa. • Komposisi dengan konstanta dihitung langsung. • Konstanta membentuk ideal dua sisi jika X takkosong.</p><h4>Definisi &amp; notasi</h4><p>Untuk x∈X, definisikan c<sub>x</sub>:X→X oleh c<sub>x</sub>(z)=x. Unsur u∈T(X) disebut unit jika ada v∈T(X) dengan uv=vu=id<sub>X</sub>. Fungsi konstan disebut left-zero karena c<sub>x</sub>f=c<sub>x</sub> untuk setiap f∈T(X), sesuai konvensi hasil kali bab ini.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Uji bijektivitas f; jika ya, bentuk fungsinya f<sup>−1</sup>. Langkah 2: Verifikasi ff<sup>−1</sup>=f<sup>−1</sup>f=id<sub>X</sub>; sebaliknya, fg=gf=id<sub>X</sub> berarti f injektif dan surjektif. Langkah 3: Hitung c<sub>x</sub>c<sub>y</sub>=c<sub>x</sub> dan fc<sub>x</sub>=c<sub>f(x)</sub>; jika X takkosong, hasil kali dengan konstanta tetap konstan.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada X={0,1}, unitnya id<sub>X</sub> dan swap s, sebab s<sup>2</sup>=id<sub>X</sub>. Fungsi c<sub>0</sub> dan c<sub>1</sub> bukan unit. Berlaku c<sub>0</sub>s=c<sub>0</sub>, sedangkan sc<sub>0</sub>=c<sub>1</sub>. Latihan: Jika X={a,b,c} dan f(a)=b, f(b)=c, f(c)=a, tentukan unit dan invers f. (Kunci: f unit; f<sup>−1</sup>(a)=c, f<sup>−1</sup>(b)=a, f<sup>−1</sup>(c)=b.)</p><h4>Batas Cakupan</h4><p>Jika X memiliki tepat satu unsur, satu-satunya fungsi konstan ialah identitas, sehingga menjadi unit. Jika X kosong, tidak ada c<sub>x</sub>. Konstanta bukan unit hanya jika X memiliki sedikitnya dua unsur.</p><h4>Keterkaitan</h4><p>Alat: B28-14A, B28-04D, B28-11A; Pemakai: B28-18B; Orientasi: pengenalan unit dan ideal konstanta; Catatan: B28-14A; B28-04D; B28-11A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1, §3).</p>
 </details>
-  <details>
-  <summary><h3>C. Translasi kiri sebagai representasi reguler</h3></summary>
-  <p><strong>Catatan:</strong> Ini analog lokal Cayley, bukan pengulangan teorema grup. ID B28-14C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan monoid membenam ke T(M).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Peta Lₐ(x)=ax; • Rumus LₐLᵦ=Lₐᵦ; • Pemisahan di1</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ:M→T(M), a↦Lₐ, untuk monoid M.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi (LₐLᵦ)(x)=a(bx)=(ab)x; L₁=id dan bila Lₐ=Lᵦ evaluasi pada1 memberi a=b.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada monoid terpotong min(3,x+y), L₁=(1,2,3,3); latihan hitung L₂ dan L₁².</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Injektivitas memakai1; jangan mengklaim λ:S→T(S) selalu faithful tanpa satu.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-14A, B28-02A, B28-06F; Pemakai: B28-14D; Orientasi: tidak dinyatakan; Catatan: B28-14A; B28-02A; B28-06F. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Translasi kiri sebagai representasi reguler</h3></summary>
+<p><strong>Catatan:</strong> Hasil ini analog lokal teorema Cayley untuk monoid; identitas membuktikan injektivitas. ID B28-14C; peran inti.</p>
+<p><strong>Brief:</strong> Translasi kiri menyajikan setiap unsur monoid sebagai fungsi pada monoid itu. Asosiativitas memastikan perkalian terjaga.</p><h4>Tujuan</h4><p>Membuktikan bahwa setiap monoid membenam ke monoid transformasi pada himpunannya sendiri melalui translasi kiri.</p><h4>Poin bahasan</h4><p>• Translasi kiri L<sub>a</sub>(x)=ax. • Komposisi memenuhi L<sub>a</sub>L<sub>b</sub>=L<sub>ab</sub>. • Identitas dipetakan ke identitas transformasi. • Evaluasi di 1 membuktikan injektivitas.</p><h4>Definisi &amp; notasi</h4><p>Misalkan M monoid beridentitas 1. Untuk a∈M, definisikan L<sub>a</sub>:M→M dengan L<sub>a</sub>(x)=ax. Pemetaan λ:M→T(M), a↦L<sub>a</sub>, disebut representasi reguler kiri. Membenam berarti λ homomorfisma injektif, sehingga komposisi fungsi mewakili perkalian M.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk L<sub>a</sub> dengan menghitung ax untuk setiap x∈M. Langkah 2: (L<sub>a</sub>L<sub>b</sub>)(x)=L<sub>a</sub>(bx)=a(bx)=(ab)x=L<sub>ab</sub>(x), sehingga λ homomorfisma. Langkah 3: L<sub>1</sub>=id<sub>M</sub>; jika L<sub>a</sub>=L<sub>b</sub>, evaluasi di 1 memberi a=L<sub>a</sub>(1)=L<sub>b</sub>(1)=b, maka λ injektif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Ambil M={1,2,3} dengan xy=min(3,x+y). Maka L<sub>1</sub> mengirim 1↦2, 2↦3, 3↦3, yakni (2,3,3) dalam urutan masukan 1,2,3. Selain itu, L<sub>2</sub>=(3,3,3). Latihan: Tentukan L<sub>1</sub><sup>2</sup> pada M tersebut. (Kunci: L<sub>1</sub><sup>2</sup>=L<sub>1·1</sub>=L<sub>2</sub>=(3,3,3).)</p><h4>Batas Cakupan</h4><p>Injektivitas memakai identitas 1 dan evaluasi di 1. Untuk semigrup tanpa identitas, peta s↦L<sub>s</sub> pada T(S) belum tentu injektif; semigrup tidak selalu membenam ke transformasi pada dirinya dengan cara ini.</p><h4>Keterkaitan</h4><p>Alat: B28-14A, B28-02A, B28-06F; Pemakai: B28-14D; Orientasi: representasi melalui aksi perkalian; Catatan: B28-14A; B28-02A; B28-06F. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1, §3).</p>
 </details>
-  <details>
-  <summary><h3>D. Pembenaman semigrup melalui S¹</h3></summary>
-  <p><strong>Catatan:</strong> Counterexample menjelaskan mengapa pembesaran himpunan perlu. ID B28-14D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memperbaiki representasi reguler tanpa identitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Domain S¹; • Peta a↦Lₐ; • Evaluasi di satu tambahan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ:S→T(S¹) dengan Lₐ(x)=ax menggunakan perkalian S¹.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Asosiativitas memastikan homomorfisme; Lₐ(1)=a memisahkan a, sehingga injektif walau S semula tanpa1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Right-zero dua elemen memiliki Lₐ=id pada S untuk semua a, tetapi nilai Lₐ(1)=a membedakannya pada S¹; latihan tulis tiga nilai.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Unitisasi target argument adalah S¹, bukan menambahkan invers ke S.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-14C, B28-02E, B28-01B; Pemakai: B28-14E, B28-18E; Orientasi: tidak dinyatakan; Catatan: B28-14C; B28-02E; B28-01B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Pembenaman semigrup melalui S¹</h3></summary>
+<p><strong>Catatan:</strong> Identitas formal memisahkan translasi kiri. Jika S sudah beridentitas, nyatakan konvensi unitisasi secara terpisah. ID B28-14D; peran inti.</p>
+<p><strong>Brief:</strong> Translasi kiri pada S sendiri dapat gagal injektif. Unitisasi memperbaikinya dengan memperluas domain fungsi.</p><h4>Tujuan</h4><p>Membangun unitisasi S¹ dan membuktikan translasi kiri membenamkan semigrup ke T(S¹).</p><h4>Poin bahasan</h4><p>• S¹ memuat S dan identitas tambahan 1. • Perkalian lama pada S dipertahankan. • a↦L<sub>a</sub> mempertahankan perkalian. • Nilai di 1 membedakan unsur S.</p><h4>Definisi &amp; notasi</h4><p>Jika S tidak memiliki identitas, S¹=S∪{1}, dengan 1∉S dan 1x=x1=x untuk x∈S¹. Perkalian S tetap. Untuk a∈S, definisikan L<sub>a</sub>:S¹→S¹ dengan L<sub>a</sub>(x)=ax, dan λ:S→T(S¹) melalui a↦L<sub>a</sub>. Unsur 1 adalah identitas tambahan, bukan invers unsur S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tambahkan identitas formal untuk membentuk S¹ dan tetapkan perkaliannya. Langkah 2: Definisikan L<sub>a</sub>(x)=ax; asosiativitas memberi (L<sub>a</sub>L<sub>b</sub>)(x)=a(bx)=(ab)x=L<sub>ab</sub>(x). Langkah 3: L<sub>a</sub>(1)=a; karena itu L<sub>a</sub>=L<sub>b</sub> mengakibatkan a=b, sehingga λ homomorfisma injektif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={a,b} dengan xy=y, L<sub>a</sub>(a)=a dan L<sub>a</sub>(b)=b, demikian pula L<sub>b</sub>(a)=a dan L<sub>b</sub>(b)=b. Jadi keduanya id<sub>S</sub> pada S. Namun, pada S¹, L<sub>a</sub>(1)=a dan L<sub>b</sub>(1)=b. Latihan: Tuliskan L<sub>a</sub> pada masukan a,b,1. (Kunci: L<sub>a</sub>(a)=a, L<sub>a</sub>(b)=b, L<sub>a</sub>(1)=a.)</p><h4>Batas Cakupan</h4><p>Jika S sudah beridentitas, biasanya identitas formal tidak diperlukan; gunakan representasi pada S seperti di subbab C. Unitisasi tidak menambahkan invers atau mengubah perkalian S. Hasil ini membenamkan S ke T(S¹), bukan selalu ke T(S).</p><h4>Keterkaitan</h4><p>Alat: B28-14C, B28-02E, B28-01B; Pemakai: B28-14E, B28-18E; Orientasi: perbaikan representasi semigrup tanpa identitas; Catatan: B28-14C; B28-02E; B28-01B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1, §3).</p>
 </details>
-  <details>
-  <summary><h3>E. Kernel dan image contoh transformasi</h3></summary>
-  <p><strong>Catatan:</strong> Menguji seluruh diagram faktorisasi pada kegagalan representasi naif. ID B28-14E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memfaktorkan representasi tidak faithful lewat kernel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Translasi pada right-zero; • Kernel universal; • Citra singleton</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S={a,b} right-zero, xy=y; λ₀:S→T(S), x↦Lₓ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap Lₓ=idS, sehingga kerrel λ₀=∇ dan citra{idS}; isomorfisme pertama memberi S/∇≅{idS}.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan bandingkan λ₀ dengan pembenaman S→T(S¹) dan tunjuk lokasi evaluasi baru.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Contoh peta semigrup, bukan peta monoid dari S yang tidak beridentitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-14D, B28-09D, B28-08D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-14D; B28-09D; B28-08D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Kernel dan image contoh transformasi</h3></summary>
+<p><strong>Catatan:</strong> Contoh ini menguji kegagalan representasi naif: kernel universal, citra singleton, dan pembenaman setelah unitisasi. ID B28-14E; peran uji.</p>
+<p><strong>Brief:</strong> Translasi kiri semigrup tanpa identitas dapat menyamakan unsur berbeda. Kernel dan citra menunjukkan informasi yang hilang, sedangkan unitisasi memulihkan pemisahan.</p><h4>Tujuan</h4><p>Menghitung kernel dan citra representasi translasi serta menjelaskan faktorisasi melalui kuosien pada semigrup dua unsur.</p><h4>Poin bahasan</h4><p>• Semigrup right-zero memenuhi xy=y. • Semua translasi kirinya pada S adalah identitas. • Kernel representasi naif universal. • Citra hanya satu unsur. • Identitas tambahan memisahkan unsur.</p><h4>Definisi &amp; notasi</h4><p>Ambil S={a,b} dengan xy=y untuk semua x,y∈S. Definisikan λ<sub>0</sub>:S→T(S) oleh λ<sub>0</sub>(x)=L<sub>x</sub>, dengan L<sub>x</sub>(y)=xy. Relasi kernel λ<sub>0</sub> ialah {(x,y)∈S×S∣λ<sub>0</sub>(x)=λ<sub>0</sub>(y)}. Relasi universal ∇<sub>S</sub>=S×S menghubungkan semua pasangan unsur S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Hitung L<sub>a</sub>(a)=a dan L<sub>a</sub>(b)=b; lakukan hal sama untuk L<sub>b</sub>. Langkah 2: L<sub>a</sub>=L<sub>b</sub>=id<sub>S</sub>, sehingga ker λ<sub>0</sub>=∇<sub>S</sub> dan im λ<sub>0</sub>={id<sub>S</sub>}. Langkah 3: S/∇<sub>S</sub> hanya memiliki satu kelas; pemetaan terimbas ke citra memberi isomorfisma S/∇<sub>S</sub>≅{id<sub>S</sub>}.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Tabel perkalian S memiliki baris a bernilai a,b dan baris b bernilai a,b, sebab xy selalu y. Karena itu, kedua translasi kiri pada T(S) sama, yaitu fungsi a↦a, b↦b. Pada S¹, L<sub>a</sub>(1)=a dan L<sub>b</sub>(1)=b, sehingga translasi berbeda. Latihan: Berapa kelas dalam S/∇<sub>S</sub>? (Kunci: satu kelas, yaitu {a,b}.)</p><h4>Batas Cakupan</h4><p>λ<sub>0</sub> adalah homomorfisma semigrup dari S, bukan homomorfisma monoid dari S yang tidak beridentitas. Ker λ<sub>0</sub>=∇<sub>S</sub> khusus untuk contoh right-zero ini. Unitisasi mengubah domain transformasi menjadi S¹.</p><h4>Keterkaitan</h4><p>Alat: B28-14D, B28-09D, B28-08D; Pemakai: tidak dinyatakan; Orientasi: pemeriksaan kernel, citra, dan kuosien; Catatan: B28-14D; B28-09D; B28-08D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1, §1.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1, §3).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 15: Semigrup hingga dan ekor pangkat</h2></summary>
-  <p><strong>Catatan:</strong> Pigeonhole menghasilkan pengulangan, lalu indeks dan periode menjelaskan ekor siklik serta keberadaan idempoten.</p>
-
-  <details>
-  <summary><h3>A. Pengulangan pangkat dari finiteness</h3></summary>
-  <p><strong>Catatan:</strong> Keberadaan pengulangan dipisahkan dari normalisasi kanonik. ID B28-15A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan setiap elemen semigrup hingga akhirnya periodik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Banyaknya elemen; • Dua pangkat sama; • Propagasi kesamaan</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk ∣S∣=N, antara a¹,…,aᴺ⁺¹ ada aⁱ=aʲ dengan i kurang dari j.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan pigeonhole pada N+1 nilai; gunakan B28-03E untuk aⁿ⁺ᵖ=aⁿ bagi n≥i,p=j−i.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada min(3,x+y), pangkat1 ialah1,2,3,3,…; latihan pangkat2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pigeonhole memberi satu periode sah, belum periode minimal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-03E, B28-01C; Pemakai: B28-15B; Orientasi: tidak dinyatakan; Catatan: B28-03E; B28-01C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Pada semigrup hingga, prinsip rumah merpati memaksa pangkat suatu elemen berulang. Indeks dan periode menggambarkan bagian awal yang tidak berulang serta ekor siklik; struktur ini juga menjamin adanya idempoten dan grup lokal.</p>
+<details>
+<summary><h3>A. Pengulangan pangkat dari finiteness</h3></summary>
+<p><strong>Catatan:</strong> Keberadaan pengulangan dibedakan dari penentuan indeks dan periode minimal. ID B28-15A; Peran: fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa setiap elemen semigrup hingga mempunyai pangkat yang berulang secara periodik mulai dari suatu titik.</p><h4>Poin bahasan</h4><p>• Himpunan pangkat suatu elemen; • Prinsip rumah merpati; • Perambatan kesamaan pangkat melalui perkalian.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup hingga S dengan |S|=N dan a∈S, pangkat positif aⁿ didefinisikan berulang melalui perkalian. Di antara N+1 elemen a¹,…,aᴺ⁺¹ terdapat indeks i&lt;j dengan aⁱ=aʲ, sebab semuanya anggota S yang hanya memiliki N elemen.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tuliskan a¹ hingga aᴺ⁺¹ dan gunakan prinsip rumah merpati untuk memperoleh aⁱ=aʲ, dengan 1≤i&lt;j. Langkah 2: Tetapkan p=j−i, sehingga p≥1. Langkah 3: Kalikan kedua ruas dengan aᵗ⁻ⁱ untuk setiap t≥i; diperoleh aᵗ=aᵗ⁺ᵖ. Jadi, pengulangan berlanjut pada semua pangkat sejak i.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada S={1,2,3} dengan operasi x⋆y=min(3,x+y), ambil a=1. Pangkat positifnya 1, 2, 3, 3, …; pengulangan 1⋆1⋆1=3 dan 3⋆1=3 memberi ekor konstan. Latihan: Untuk a=2 dalam S yang sama, tentukan a² dan a³. (Kunci: a²=3 dan a³=3.)</p><h4>Batas Cakupan</h4><p>Argumen ini menjamin suatu pengulangan dan suatu periode, tetapi belum memastikan bahwa titik awal atau periode yang diperoleh paling kecil. Penentuan bentuk minimal dibahas pada subbab berikutnya.</p><h4>Keterkaitan</h4><p>Alat: B28-03E, B28-01C; Pemakai: B28-15B; Orientasi: dasar menuju normalisasi; Catatan: perkalian mempertahankan kesamaan pangkat. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab V.</p>
 </details>
-  <details>
-  <summary><h3>B. Indeks dan periode minimal</h3></summary>
-  <p><strong>Catatan:</strong> Normal form ekor akan dipakai untuk idempoten. ID B28-15B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menjelaskan bentuk kanonik semigrup monogenik hingga.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Indeks m; • Periode r; • Pemisahan praperiode; • Kriteria kesamaan pangkat</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>m terkecil dengan aᵐ berulang kemudian; r terkecil positif dengan aᵐ⁺ʳ=aᵐ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Misalkan m≤i kurang dari j kurang dari m+r dan d=j−i. Dari aⁱ=aʲ teruskan dengan t=m+kr−i≥0 untuk k besar; periodisitas r memberi aᵐ=aᵐ⁺ᵈ, bertentangan minimalitas r. Sebelum m tidak ada pengulangan; reduksi n≥m ke m+((n−m) mod r), sehingga kesamaan ekor tepat kesamaan residu.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ⟨a∣a³=a⟩, m=1,r=2 untuk pangkat positif; latihan monoid terpotong a=1 memberi m=3,r=1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>m untuk pangkat positif, tidak memasukkan a⁰; pembuktian minimalitas harus lengkap, bukan hanya daftar.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-15A, B28-13D, B28-03A; Pemakai: B28-15C, B28-15D, B28-15E; Orientasi: tidak dinyatakan; Catatan: B28-15A; B28-13D; B28-03A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Indeks dan periode minimal</h3></summary>
+<p><strong>Catatan:</strong> Bentuk normal ekor memisahkan bagian awal yang tidak berulang dari siklus pangkat yang berulang. ID B28-15B; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menjelaskan indeks dan periode minimal serta menggunakan keduanya untuk menentukan kesamaan pangkat.</p><h4>Poin bahasan</h4><p>• Indeks m; • Periode r; • Bagian awal dan ekor; • Kriteria kesamaan pangkat pada ekor.</p><h4>Definisi &amp; notasi</h4><p>Untuk urutan pangkat a,a²,…, indeks m ialah bilangan positif terkecil sehingga pangkat mulai berulang pada ekor. Periode r ialah bilangan positif terkecil dengan aᵐ⁺ʳ=aᵐ. Ekor terdiri atas kelas pangkat yang berulang setiap r langkah.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Cari pasangan pengulangan lalu pilih titik awal m terkecil dan periode r positif terkecil yang berlaku pada ekor. Langkah 2: Untuk n≥m, kurangi n dengan kelipatan r hingga diperoleh wakil m≤q&lt;m+r; maka aⁿ=aᵐ⁺((n−m) mod r). Langkah 3: Dua pangkat aⁱ dan aʲ dengan i,j≥m sama tepat ketika i dan j kongruen modulo r. Minimalitas m memastikan tidak ada pengulangan yang memajukan awal ekor.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dalam semigrup yang dibangkitkan oleh a dengan relasi a³=a, pangkat positifnya a,a²,a,a²,…, sehingga m=1 dan r=2. Karena 8−1=7 tidak habis dibagi 2, a⁸≠a. Latihan: Untuk pangkat yang didefinisikan aⁿ=min(n,3), tentukan m dan r. (Kunci: m=3 dan r=1.)</p><h4>Batas Cakupan</h4><p>Indeks di sini merujuk pada pangkat positif, bukan a⁰ pada monoid. Rumus residu berlaku setelah n mencapai m; sebelum itu pangkat awal perlu diperiksa tersendiri.</p><h4>Keterkaitan</h4><p>Alat: B28-15A, B28-13D, B28-03A; Pemakai: B28-15C, B28-15D, B28-15E; Orientasi: normalisasi pangkat; Catatan: minimalitas membedakan bagian awal dari ekor. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab V.</p>
 </details>
-  <details>
-  <summary><h3>C. Idempoten dari kelipatan periode</h3></summary>
-  <p><strong>Catatan:</strong> Formula k eksplisit menghindari slogan pangkat cukup besar. ID B28-15C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan adanya pangkat idempoten.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pilih k≥m; • Syarat r membagi k; • Kesamaan a²ᵏ=aᵏ</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ambil k kelipatan r dengan k≥m, e=aᵏ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Karena k,2k dalam ekor dan kongruen modulo r, e²=a²ᵏ=aᵏ=e; ini bukti existence tanpa invers.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Truncated a=1,m=3,r=1 memberi e=3; contoh a³=a memberi e=a²; latihan cek keduanya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>k bukan selalu m atau r saja; harus memenuhi kedua syarat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-15B, B28-03A, B28-01D; Pemakai: B28-15D, B28-16D; Orientasi: tidak dinyatakan; Catatan: B28-15B; B28-03A; B28-01D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Idempoten dari kelipatan periode</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan pangkat yang memenuhi dua syarat sekaligus memberi bukti eksplisit keberadaan idempoten tanpa menggunakan invers. ID B28-15C; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa pangkat yang cukup jauh dan tepat dipilih dari suatu elemen semigrup hingga merupakan idempoten.</p><h4>Poin bahasan</h4><p>• Batas indeks m; • Kelipatan periode r; • Perbandingan a²ᵏ dengan aᵏ; • Bukti tanpa asumsi adanya identitas atau invers.</p><h4>Definisi &amp; notasi</h4><p>Misalkan pangkat a mempunyai indeks m dan periode r. Pilih k≥m yang merupakan kelipatan r, lalu tetapkan e=aᵏ. Idempoten berarti e²=e.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tentukan m dan r dari ekor pangkat a. Langkah 2: Pilih k≥m dengan r membagi k, misalnya kelipatan r terkecil yang tidak kurang dari m. Langkah 3: Karena 2k≥m dan 2k≡k modulo r, kriteria ekor memberi a²ᵏ=aᵏ; akibatnya e²=e. Syarat k≥m menempatkan kedua pangkat di ekor, sedangkan keterbagian memastikan residunya sama.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika a³=a, maka m=1 dan r=2. Pilih k=2; e=a², dan e²=a⁴=a², jadi e idempoten. Untuk pangkat aⁿ=min(n,3), pilih k=3 sehingga e=3 dan 3⋆3=3. Latihan: Pada contoh pertama, hitung a⁶ dan periksa idempotensi a². (Kunci: a⁶=a² dan (a²)²=a⁴=a².)</p><h4>Batas Cakupan</h4><p>Tidak setiap pilihan k memenuhi kesimpulan. Pangkat k harus berada pada ekor dan kongruen dengan 2k modulo r; karena itu k=m atau k=r saja belum tentu cukup.</p><h4>Keterkaitan</h4><p>Alat: B28-15B, B28-03A, B28-01D; Pemakai: B28-15D, B28-16D; Orientasi: konstruksi idempoten; Catatan: syarat indeks dan periode dipakai bersama. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab V.</p>
 </details>
-  <details>
-  <summary><h3>D. Keunikan idempoten dalam pangkat satu elemen</h3></summary>
-  <p><strong>Catatan:</strong> Kasus monoid dengan satu tambahan mencegah klaim uniqueness berlebihan. ID B28-15D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan setiap semigrup monogenik hingga punya satu idempoten.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Larangan sebelum ekor; • Residu nol; • Identitas lokal ekor</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika aᵗ idempoten maka a²ᵗ=aᵗ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Equality t kurang dari 2t memaksa t≥m; kriteria kesamaan ekor memberi r membagi t; semua t demikian memberi kelas residu nol yang sama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada a³=a, hanya a² idempoten di pangkat positif; monoid juga memiliki1 global di luar pangkat positif; latihan jelaskan perbedaan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keunikan untuk ⟨a⟩sg, bukan seluruh S dan bukan selalu ⟨a⟩mon.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-15B, B28-15C, B28-03C; Pemakai: B28-15E, B28-18A; Orientasi: tidak dinyatakan; Catatan: B28-15B; B28-15C; B28-03C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Keunikan idempoten dalam pangkat satu elemen</h3></summary>
+<p><strong>Catatan:</strong> Keunikan berlaku di antara pangkat positif yang dibangkitkan oleh satu elemen, bukan otomatis di seluruh semigrup atau dalam monoid yang juga memuat identitas. ID B28-15D; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa pangkat positif satu elemen pada semigrup hingga mempunyai tepat satu idempoten.</p><h4>Poin bahasan</h4><p>• Idempoten tidak muncul sebelum ekor; • Residu nol modulo r; • Kesamaan semua wakil residu nol; • Perbedaan semigrup dan monoid yang dibangkitkan.</p><h4>Definisi &amp; notasi</h4><p>Semigrup pangkat positif yang dibangkitkan oleh a ialah {aⁿ:n≥1}. Jika aᵗ idempoten, persamaannya adalah a²ᵗ=aᵗ. Gunakan indeks m dan periode r dari pangkat a.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Andaikan aᵗ idempoten, sehingga aᵗ=a²ᵗ. Langkah 2: Kesamaan dua pangkat berbeda memaksa t≥m, sebab sebelum m pangkat tidak berulang; kriteria ekor juga memberi t≡2t modulo r, sehingga r membagi t. Langkah 3: Setiap pangkat dengan eksponen sekurang-kurangnya m yang habis dibagi r mempunyai residu nol, maka semuanya sama dengan aᵏ bagi k≥m dan r|k. Subbab C menjamin pangkat seperti itu idempoten, sehingga idempoten tersebut tunggal.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk relasi a³=a, pangkat positif hanya a dan a². Karena (a²)²=a⁴=a², sedangkan a²≠a, idempoten tunggalnya a². Latihan: Jika aⁿ=min(n,3), tentukan idempoten dalam semigrup pangkat positif. (Kunci: hanya 3, sebab 3⋆3=3, sedangkan 1⋆1=2 dan 2⋆2=3≠2.)</p><h4>Batas Cakupan</h4><p>Kesimpulan berlaku pada {aⁿ:n≥1}. Jika a berada dalam monoid, identitas 1 dapat menjadi unsur tambahan di luar pangkat positif; jika identitas kebetulan juga merupakan pangkat positif, pernyataan keunikan tetap berlaku pada himpunan pangkat itu.</p><h4>Keterkaitan</h4><p>Alat: B28-15B, B28-15C, B28-03C; Pemakai: B28-15E, B28-18A; Orientasi: keunikan dalam struktur satu pembangkit; Catatan: batas klaim ditentukan oleh himpunan pangkat yang diperiksa. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab V.</p>
 </details>
-  <details>
-  <summary><h3>E. Siklus ekor sebagai grup lokal</h3></summary>
-  <p><strong>Catatan:</strong> Grup lokal digunakan hanya sebagai konsekuensi pangkat, bukan teori struktur umum. ID B28-15E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan pangkat pada ekor membentuk grup dengan identitas lokal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Himpunan C ekor; • Residu modulo r; • Invers lokal</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C={aⁿ:n≥m}; e kelas residu0 modulo r.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Produk sesuai penjumlahan residu, setiap residu punya wakil n≥m, invers pilih residu negatif; e netral hanya pada C.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a³=a, C={a,a²} grup orde2 dengan identitas a²≠1 monoid; latihan truncated a=1 memberi singleton{3}.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyatakan setiap elemen S unit pada identitas global.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-15B, B28-15D, B28-04D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-15B; B28-15D; B28-04D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Siklus ekor sebagai grup lokal</h3></summary>
+<p><strong>Catatan:</strong> Siklus pangkat membentuk grup dengan identitas lokal yang merupakan idempoten ekor. Kesimpulan ini berasal langsung dari aritmetika residu modulo periode. ID B28-15E; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa ekor pangkat suatu elemen semigrup hingga membentuk grup dengan identitas yang berlaku pada ekor itu.</p><h4>Poin bahasan</h4><p>• Himpunan pangkat ekor C; • Penjumlahan residu modulo r; • Identitas lokal; • Wakil residu berlawanan sebagai invers.</p><h4>Definisi &amp; notasi</h4><p>Tetapkan C={aⁿ:n≥m}, dengan m indeks dan r periode. Pilih k≥m yang habis dibagi r, lalu tulis e=aᵏ. Unsur e ialah idempoten pada ekor dan berperan sebagai identitas lokalnya.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Wakilkan setiap residu modulo r dengan eksponen n≥m; kriteria ekor memastikan setiap residu menghasilkan satu unsur C. Langkah 2: Perkalian memenuhi aⁱaʲ=aⁱ⁺ʲ, sehingga residunya dijumlahkan modulo r dan hasilnya tetap di C. Langkah 3: Residu nol memberi e sebagai identitas; untuk residu s, pilih residu −s modulo r sebagai invers. Jumlah kedua residu nol, sehingga hasil kali kedua unsur adalah e.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika a³=a, maka m=1, r=2, dan C={a,a²}. Tabel perkaliannya memenuhi a⋅a=a², a⋅a²=a, a²⋅a=a, dan a²⋅a²=a². Jadi C adalah grup berorde 2 dengan identitas lokal a², bukan identitas global 1 jika monoid lebih besar. Latihan: Untuk aⁿ=min(n,3), tentukan C. (Kunci: C={3}, grup trivial dengan identitas 3.)</p><h4>Batas Cakupan</h4><p>Identitas grup ekor adalah e, bukan selalu identitas monoid. Hasil ini tidak menyatakan bahwa semua unsur semigrup merupakan unit, dan tidak mengubah seluruh semigrup menjadi grup.</p><h4>Keterkaitan</h4><p>Alat: B28-15B, B28-15D, B28-04D; Pemakai: kajian grup lokal dan struktur ekor; Orientasi: konsekuensi lokal dari periodisitas; Catatan: operasi pada C ditentukan oleh residu modulo r. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab V.</p>
 </details>
 </details>
+
+
+
 <details>
 <summary><h2>Bab 16: Relasi Green melalui ideal utama</h2></summary>
-  <p><strong>Catatan:</strong> Relasi L,R,J,H mengukur ideal utama yang sama; witness kelipatan dan contoh kecil mengganti klaim klasifikasi struktur yang belum dibuktikan.</p>
-
-  <details>
-  <summary><h3>A. Preorder kelipatan kiri dan kanan</h3></summary>
-  <p><strong>Catatan:</strong> Memberi saksi yang dapat diperiksa sebelum kelas ekuivalensi. ID B28-16A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menurunkan preorder dari inklusi ideal utama.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• S¹a⊆S¹b; • Saksi a=xb; • Refleksif transitif</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>a≤L b iff S¹a⊆S¹b; a≤R b iff aS¹⊆bS¹.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Karena a∈S¹a, inklusi memberi a=xb; sebaliknya semua ya=yxb; refleksif pakai1, transitif kalikan saksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N0 aditif, a≤L b iff a≥b secara urutan angka; latihan a=5,b=2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Orientasi inklusi dinyatakan, jangan menukar dengan urutan angka biasa.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-11B, B28-02E; Pemakai: B28-16B; Orientasi: tidak dinyatakan; Catatan: B28-11B; B28-02E. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Relasi L, R, J, dan H membandingkan ideal utama. Saksi pengali menguji inklusi; contoh berhingga menghitung kelas tanpa klaim klasifikasi yang belum dibuktikan.</p>
+<details>
+<summary><h3>A. Preorder kelipatan kiri dan kanan</h3></summary>
+<p><strong>Catatan:</strong> Saksi mendahului kelas ekuivalensi. ID B28-16A; Peran: fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menurunkan preorder kiri dan kanan dari inklusi ideal utama serta menguji arahnya dengan saksi pengali.</p><h4>Poin bahasan</h4><p>• Inklusi ideal utama kiri dan kanan; • Saksi kelipatan kiri dan kanan; • Refleksivitas dan transitivitas preorder; • Peran adjoin identitas.</p><h4>Definisi &amp; notasi</h4><p>Untuk semigrup S, ambil S<sup>1</sup>=S jika beridentitas, dan adjoin identitas jika tidak. Definisikan a≤<sub>L</sub>b jika S<sup>1</sup>a⊆S<sup>1</sup>b, dan a≤<sub>R</sub>b jika aS<sup>1</sup>⊆bS<sup>1</sup>. L dan R menandai sisi pengali, bukan urutan angka.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis inklusi ideal, misalnya S<sup>1</sup>a⊆S<sup>1</sup>b. Langkah 2: Karena a∈S<sup>1</sup>a, cari x∈S<sup>1</sup> sehingga a=xb; untuk sisi kanan, cari x sehingga a=bx. Langkah 3: Periksa arah balik dengan mengalikan persamaan oleh semua unsur S<sup>1</sup>; identitas memberi refleksivitas dan penggabungan saksi memberi transitivitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada (ℕ<sub>0</sub>,+), ideal kiri utama a ialah {a+n:n∈ℕ<sub>0</sub>}. Maka 5≤<sub>L</sub>2 sebab 5=3+2 dan {5,6,…}⊆{2,3,…}; sebaliknya 2≤<sub>L</sub>5 salah. Latihan: Tentukan apakah 2≤<sub>L</sub>5. (Kunci: Tidak, sebab tidak ada n∈ℕ<sub>0</sub> dengan 2=n+5.)</p><h4>Batas Cakupan</h4><p>≤<sub>L</sub> dan ≤<sub>R</sub> menyatakan inklusi ideal, bukan urutan numerik umum. Pada contoh aditif, arah numerik terbalik karena ideal 5 terkandung dalam ideal 2. Saksi pengali menunjukkan preorder, belum kesamaan kelas.</p><h4>Keterkaitan</h4><p>Alat: B28-11B, B28-02E; Pemakai: B28-16B; Orientasi: inklusi ideal menghasilkan relasi kelipatan; Catatan: B28-11B; B28-02E. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>B. Relasi L dan R serta witness dua arah</h3></summary>
-  <p><strong>Catatan:</strong> Orientasi left-zero diuji eksplisit agar L dan R tidak tertukar. ID B28-16B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan L,R relasi ekuivalensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Equality ideal kiri; • Equality ideal kanan; • Dua saksi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>a L b iff S¹a=S¹b; a R b iff aS¹=bS¹.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Equality himpunan memberi ekuivalensi; L iff a=xb,b=ya untuk x,y∈S¹, dan dual R; tulis kedua inklusi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada left-zero dua elemen, S¹a=S sehingga L universal, tetapi aS¹={a} sehingga R diagonal; latihan right-zero.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan menyatakan L,R kongruensi dua sisi pada semigrup sebarang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-16A, B28-01B; Pemakai: B28-16C, B28-16E, B28-16F; Orientasi: tidak dinyatakan; Catatan: B28-16A; B28-01B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Relasi L dan R serta witness dua arah</h3></summary>
+<p><strong>Catatan:</strong> Contoh left-zero membedakan L dan R. ID B28-16B; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu membuktikan L dan R sebagai relasi ekuivalensi serta menuliskan saksi pengali untuk kedua arah inklusi ideal.</p><h4>Poin bahasan</h4><p>• Kesamaan ideal utama kiri; • Kesamaan ideal utama kanan; • Dua saksi kelipatan; • Contoh pembeda orientasi L dan R.</p><h4>Definisi &amp; notasi</h4><p>Definisikan a L b jika S<sup>1</sup>a=S<sup>1</sup>b, dan a R b jika aS<sup>1</sup>=bS<sup>1</sup>. Kesamaan berarti inklusi dua arah. L mengukur ideal kiri utama, R ideal kanan utama.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk menguji a L b, tulis S<sup>1</sup>a⊆S<sup>1</sup>b dan ambil x∈S<sup>1</sup> dengan a=xb. Langkah 2: Uji inklusi sebaliknya dengan y∈S<sup>1</sup> sehingga b=ya; kedua saksi setara dengan a L b. Langkah 3: Untuk R, tukar posisi pengali: a=bx dan b=ay. Kesamaan himpunan memberi refleksivitas, simetri, dan transitivitas.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada {p,q} dengan operasi left-zero xy=x, S<sup>1</sup>a={p,q}, sehingga p L q. Namun pS<sup>1</sup>={p} dan qS<sup>1</sup>={q}, sehingga p tidak R q. Latihan: Pada right-zero xy=y di {p,q}, tentukan hubungan p dan q. (Kunci: p R q, tetapi p tidak L q.)</p><h4>Batas Cakupan</h4><p>L dan R selalu relasi ekuivalensi, tetapi belum tentu kongruensi pada semigrup sebarang. Kesamaan kelas tidak membolehkan penggantian unsur pada satu sisi hasil kali tanpa bukti tambahan.</p><h4>Keterkaitan</h4><p>Alat: B28-16A, B28-01B; Pemakai: B28-16C, B28-16E, B28-16F; Orientasi: L memakai pengali kiri, R kanan; Catatan: B28-16A; B28-01B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>C. Relasi J dan irisan H</h3></summary>
-  <p><strong>Catatan:</strong> Hanya implikasi yang dibuktikan dipakai selanjutnya. ID B28-16C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mendefinisikan J,H tanpa memakai teorema struktur tambahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Ideal dua sisi; • Irisan L∩R; • Implikasi H ke J</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>a J b iff S¹aS¹=S¹bS¹; H=L∩R.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>J ekuivalensi dari equality ideal; H irisan ekuivalensi; dari L atau R, kalikan ideal di sisi lain untuk memperoleh J.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada left-zero dua elemen, J universal dan H diagonal; latihan right-zero memberi H diagonal juga.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengasumsikan H-class adalah grup tanpa idempoten dan theorem tambahan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-16B, B28-11B, B28-10A; Pemakai: B28-16D, B28-16E, B28-16F; Orientasi: tidak dinyatakan; Catatan: B28-16B; B28-11B; B28-10A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Relasi J dan irisan H</h3></summary>
+<p><strong>Catatan:</strong> Hanya implikasi yang dibuktikan di sini yang digunakan. ID B28-16C; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu mendefinisikan J dan H melalui ideal utama serta membuktikan hubungan dasar relasi Green tanpa teorema struktur tambahan.</p><h4>Poin bahasan</h4><p>• Ideal utama dua sisi; • Irisan relasi L dan R; • Kesamaan relasi sebagai ekuivalensi; • Implikasi H ke J.</p><h4>Definisi &amp; notasi</h4><p>Definisikan a J b jika S<sup>1</sup>aS<sup>1</sup>=S<sup>1</sup>bS<sup>1</sup>. Definisikan H=L∩R, sehingga a H b tepat ketika a L b dan a R b. Ideal dua sisi utama mencakup semua uav dengan u,v∈S<sup>1</sup>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bandingkan ideal S<sup>1</sup>aS<sup>1</sup> dan S<sup>1</sup>bS<sup>1</sup>; kesamaan memberi J. Langkah 2: Kesamaan himpunan menjadikan J relasi ekuivalensi; irisan L dan R memberi H. Langkah 3: Jika a L b, maka a=xb dan b=ya untuk x,y∈S<sup>1</sup>; perkalian di kanan menunjukkan ideal dua sisi saling terkandung, sehingga a J b. Argumen R serupa.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada left-zero {p,q}, setiap ideal dua sisi utama sama dengan {p,q}, jadi p J q. L universal, tetapi R diagonal; maka H=L∩R diagonal dengan kelas {p} dan {q}. Latihan: Pada right-zero yang sama, tentukan H. (Kunci: H diagonal, dengan kelas {p} dan {q}.)</p><h4>Batas Cakupan</h4><p>Definisi H sebagai irisan tidak membuktikan kelas H merupakan grup. Kesimpulan itu memerlukan hipotesis dan teorema tambahan; idempoten saja tidak cukup.</p><h4>Keterkaitan</h4><p>Alat: B28-16B, B28-11B, B28-10A; Pemakai: B28-16D, B28-16E, B28-16F; Orientasi: J memakai ideal dua sisi, H memakai irisan; Catatan: B28-16B; B28-11B; B28-10A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>D. Relasi Green pada monoid terpotong</h3></summary>
-  <p><strong>Catatan:</strong> Contoh komutatif dipilih agar seluruh klaim dapat ditelusuri. ID B28-16D; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung ideal dan kelas Green dari tabel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Ideal utama eksplisit; • Kelas singleton; • Komutasi menyamakan L dan R</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>M={0,1,2,3},x*y=min(3,x+y).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk a, ideal utama kiri/kanan/dua sisi adalah{a,…,3}; semua berbeda, sehingga L=R=J=H=Δ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan hitung empat ideal dan buktikan3 idempoten penyerap tetapi0 identitas.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keberadaan idempoten tidak memaksa kelas Green nontrivial.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-16C, B28-15C, B28-11B; Pemakai: B28-18A; Orientasi: tidak dinyatakan; Catatan: B28-16C; B28-15C; B28-11B. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Relasi Green pada monoid terpotong</h3></summary>
+<p><strong>Catatan:</strong> Contoh komutatif memudahkan perhitungan ideal dan kelas. ID B28-16D; Peran: uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung ideal utama dan kelas Green dari operasi yang diberikan serta memeriksa peran identitas dan unsur penyerap.</p><h4>Poin bahasan</h4><p>• Operasi penjumlahan terpotong; • Ideal utama kiri, kanan, dan dua sisi; • Kelas singleton; • Kesamaan L dan R pada contoh komutatif.</p><h4>Definisi &amp; notasi</h4><p>Ambil M={0,1,2,3} dengan x*y=min(3,x+y). Operasi asosiatif karena pemotongan pada 3 konsisten dengan penjumlahan, dan komutatif. Unsur 0 identitas, sedangkan 3 menyerap: x*3=3*x=3 untuk semua x∈M.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Untuk tiap a∈M, hitung a*M dengan mengevaluasi a*0, a*1, a*2, dan a*3. Langkah 2: Karena operasi komutatif dan 0 identitas, ideal utama kiri, kanan, dan dua sisi yang dibangkitkan a semuanya a*M. Langkah 3: Hasilnya {a,a+1,…,3}; himpunan berbeda untuk setiap a, sehingga kesamaan ideal hanya terjadi jika pembangkitnya sama.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk a=2, nilainya 2*0=2, 2*1=3, 2*2=3, 2*3=3, sehingga ideal utama 2 ialah {2,3}. Keempat ideal ialah M, {1,2,3}, {2,3}, dan {3}; jadi L=R=J=H=Δ. Latihan: Apakah 3 idempoten dan penyerap, dan apakah 0 identitas? (Kunci: Ya; 3*3=3 dan x*3=3, sedangkan 0*x=x*0=x.)</p><h4>Batas Cakupan</h4><p>Unsur idempoten atau penyerap tidak memaksa kelas Green taktrivial. Kesimpulan berlaku untuk operasi dan himpunan ini, bukan klasifikasi semua monoid terhingga.</p><h4>Keterkaitan</h4><p>Alat: B28-16C, B28-15C, B28-11B; Pemakai: B28-18A; Orientasi: perhitungan ideal langsung dari tabel operasi; Catatan: B28-16C; B28-15C; B28-11B. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>E. Relasi Green pada rectangular band</h3></summary>
-  <p><strong>Catatan:</strong> Witness koordinat menjaga istilah baris/kolom tidak ambigu. ID B28-16E; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menghitung L,R,H,J pada produk left-zero dan right-zero.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Produk (i,j)(k,l)=(i,l); • Kolom L; • Baris R</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>B=I×J dengan I,J nonkosong; ideal kiri I×{j}, kanan{i}×J.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan seluruh pengali untuk menghasilkan tepat ideal tersebut; ideal dua sisi B, jadi J universal dan H diagonal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk I=J={0,1},(0,0) L (1,0) tetapi tidak R; latihan daftar empat kelas H.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memanggil theorem klasifikasi semua band; contoh ini eksplisit.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07A, B28-16B, B28-16C; Pemakai: B28-17C; Orientasi: B28-17C; Catatan: B28-07A; B28-16B; B28-16C; B28-17C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Relasi Green pada rectangular band</h3></summary>
+<p><strong>Catatan:</strong> Saksi koordinat memperjelas baris dan kolom. ID B28-16E; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menghitung L, R, H, dan J pada pita persegi panjang melalui operasi koordinat dan ideal utama.</p><h4>Poin bahasan</h4><p>• Operasi (i,j)(k,l)=(i,l); • Ideal kiri ditentukan koordinat kedua; • Ideal kanan ditentukan koordinat pertama; • Kelas H dan J.</p><h4>Definisi &amp; notasi</h4><p>Ambil B=I×J, dengan I dan J tak kosong, dan tetapkan (i,j)(k,l)=(i,l). Operasi ini asosiatif. Struktur ini disebut pita (band) persegi panjang: setiap unsur idempoten, sebab (i,j)(i,j)=(i,j). Bila perlu, B<sup>1</sup> menandai B dengan identitas adjoin.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Kalikan (i,j) dari kiri dengan semua (k,l); hasilnya (k,j), sehingga ideal kiri utamanya I×{j}. Langkah 2: Kalikan dari kanan; hasilnya (i,l), sehingga ideal kanan utamanya {i}×J. Langkah 3: Kedua koordinat bebas dipilih dalam produk dua sisi, jadi ideal dua sisinya B; akibatnya J universal, L mengelompokkan kolom, R baris, dan H diagonal.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk I=J={0,1}, (0,0) L (1,0), sebab ideal kiri keduanya I×{0}; tetapi keduanya tidak R, sebab ideal kanannya {0}×J dan {1}×J berbeda. Latihan: Daftarkan kelas H untuk empat unsur tersebut. (Kunci: {(0,0)}, {(0,1)}, {(1,0)}, dan {(1,1)}.)</p><h4>Batas Cakupan</h4><p>Perhitungan berlaku pada operasi koordinat ini. Contoh tidak mengklasifikasikan semua pita atau menyatakan setiap semigrup pita berbentuk demikian tanpa syarat tambahan.</p><h4>Keterkaitan</h4><p>Alat: B28-07A, B28-16B, B28-16C; Pemakai: B28-17C; Orientasi: B28-17C; Catatan: B28-07A; B28-16B; B28-16C; B28-17C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>F. Transfer kiri-kanan melalui semigrup lawan</h3></summary>
-  <p><strong>Catatan:</strong> Uji dualitas menutup bab tanpa menambah theorem Green yang tidak dibangun. ID B28-16F; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mengecek dualitas L dan R serta membatasi kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Ideal pada Sᵒᵖ; • Pertukaran L dan R; • J dan H tetap</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>L pada Sᵒᵖ sama dengan R pada S, dan sebaliknya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terjemahkan x⋆a=ax sehingga ideal kiri lawan ialah ideal kanan asal; deduksi J,H tidak berubah sebagai relasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan cocokkan left-zero dengan right-zero dan hasil rectangular band setelah membalik koordinat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyimpulkan L=R di S hanya karena keduanya saling dual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07D, B28-16B, B28-16C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07D; B28-16B; B28-16C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>F. Transfer kiri-kanan melalui semigrup lawan</h3></summary>
+<p><strong>Catatan:</strong> Uji dualitas menutup bab tanpa menambah teorema Green yang belum dibuktikan. ID B28-16F; Peran: uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memeriksa pertukaran L dan R pada semigrup lawan serta membatasi kesimpulannya.</p><h4>Poin bahasan</h4><p>• Operasi pada S<sup>op</sup>; • Pertukaran ideal kiri dan kanan; • Hubungan L dan R; • Ketetapan relasi J dan H.</p><h4>Definisi &amp; notasi</h4><p>Semigrup lawan S<sup>op</sup> memiliki himpunan S, tetapi operasi x⋆y didefinisikan sebagai yx di S. Relasi L pada S<sup>op</sup> bertepatan dengan R pada S, dan R pada S<sup>op</sup> dengan L pada S.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tulis operasi lawan secara eksplisit, x⋆a=ax, agar urutan pengali jelas. Langkah 2: Terjemahkan ideal kiri yang dibangkitkan a di S<sup>op</sup> menjadi ideal kanan di S; pertukaran serupa berlaku untuk ideal kanan. Langkah 3: Ideal dua sisi tidak berubah saat urutan pengali dibalik, sehingga J tetap; H=L∩R juga tetap setelah L dan R bertukar.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Jika xy=x pada {p,q}, operasi lawan ialah x⋆y=y, yaitu right-zero. Maka L dan R bertukar peran: L universal pada left-zero dan diagonal pada right-zero. Latihan: Pada pita persegi panjang (i,j)(k,l)=(i,l), apa operasi lawannya? (Kunci: (i,j)⋆(k,l)=(k,j).)</p><h4>Batas Cakupan</h4><p>Pertukaran L dan R dalam semigrup lawan tidak membuktikan L=R pada semigrup asal. Dualitas membandingkan dua operasi pada himpunan sama; kesamaan relasi pada satu operasi perlu alasan tersendiri.</p><h4>Keterkaitan</h4><p>Alat: B28-07D, B28-16B, B28-16C; Pemakai: tidak dinyatakan; Orientasi: pertukaran sisi melalui operasi lawan; Catatan: B28-07D; B28-16B; B28-16C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 2 (§2.1–§2.2); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab II (§1).</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 17: Band, semilattice, dan urutan intrinsik</h2></summary>
-  <p><strong>Catatan:</strong> Band yang komutatif menghasilkan meet dari perkalian; contoh nonkomutatif menunjukkan mengapa komutativitas diperlukan.</p>
-
-  <details>
-  <summary><h3>A. Band komutatif sebagai semilattice</h3></summary>
-  <p><strong>Catatan:</strong> Membatasi overlap dengan buku kisi lewat fokus perkalian. ID B28-17A; peran fondasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membedakan band dari semilattice perkalian.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Semua elemen idempoten; • Komutasi wajib; • Perkalian meet</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Band semigrup dengan x²=x; semilattice perkalian band komutatif.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji tiga hukum asosiatif, idempoten, komutatif secara terpisah; beri model irisan subset.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>P(X) dengan ∩ adalah semilattice; left-zero dua elemen band bukan semilattice; latihan ∪ pada P({1,2}).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim semua band komutatif atau semua semilattice memiliki identitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-01D, B28-01B; Pemakai: B28-17B, B28-17C, B28-17E; Orientasi: tidak dinyatakan; Catatan: B28-01D; B28-01B; Buku33 sebagai pemilik teori urutan lanjut. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<summary><h2>Bab 17: Pita (band), semikisi, dan urutan intrinsik</h2></summary>
+<p><strong>Catatan:</strong> Pita komutatif menghasilkan operasi meet melalui perkalian. Pita nonkomutatif menunjukkan bahwa idempotensi dan asosiativitas saja tidak cukup untuk membentuk semikisi. Bab ini menurunkan urutan dari operasi serta membedakan sifat yang diwarisi homomorfisma dan kuosien.</p>
+<details>
+<summary><h3>A. Pita komutatif sebagai semikisi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perkalian membatasi tumpang tindih dengan teori kisi. ID B28-17A; Peran: fondasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan pita dari semikisi dengan operasi perkalian dan menjelaskan perlunya komutativitas.</p><h4>Poin bahasan</h4><p>• Semua elemen idempoten; • Asosiativitas menjadikan perkalian terdefinisi tanpa ambiguitas; • Komutativitas mengubah pita menjadi semikisi; • Irisan himpunan sebagai model.</p><h4>Definisi &amp; notasi</h4><p>Pita adalah semigrup E yang memenuhi x²=x untuk setiap x∈E. Semikisi perkalian ialah pita komutatif, yaitu xy=yx. Tidak setiap pita merupakan semikisi. Keluarga P(X) dengan operasi irisan memenuhi ketiga hukum tersebut. Semikisi tidak harus memiliki elemen identitas; itu syarat tambahan.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Periksa ketertutupan operasi. Langkah 2: Uji asosiativitas dan idempotensi, (xy)z=x(yz) dan x²=x untuk semua elemen. Langkah 3: Uji xy=yx; jika ketiga hukum berlaku, struktur itu semikisi perkalian, sedangkan tanpa komutativitas hanya pita. Untuk irisan, berlaku (A∩B)∩C=A∩(B∩C), A∩A=A, dan A∩B=B∩A.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada P({1,2}), {1,2}∩{2}={2}; setiap himpunan beririsan dengan dirinya menghasilkan himpunan itu, dan irisan komutatif. Operasi left-zero xy=x pada {a,b} idempoten dan asosiatif, tetapi ab=a sedangkan ba=b, sehingga bukan semikisi. Latihan: Hitung {1}∪{2} dan tentukan apakah gabungan pada P({1,2}) membentuk semikisi. (Kunci: {1,2}; ya, gabungan asosiatif, idempoten, dan komutatif.)</p><h4>Batas Cakupan</h4><p>Subbab ini tidak menyatakan bahwa semua pita komutatif atau setiap semikisi memiliki identitas. Semikisi di sini adalah operasi biner yang memenuhi hukum semigrup, idempotensi, dan komutativitas. Urutan yang dihasilkan dibahas berikutnya.</p><h4>Keterkaitan</h4><p>Alat: B28-01D, B28-01B; Pemakai: B28-17B, B28-17C, B28-17E; Orientasi: menurunkan struktur semikisi dari hukum operasi; Catatan: B28-01D; B28-01B; Buku 33 membahas teori urutan lanjut. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.3) dan Bab 4 (§4.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab III (§2).</p>
 </details>
-  <details>
-  <summary><h3>B. Urutan x≤y iff xy=x</h3></summary>
-  <p><strong>Catatan:</strong> Semua aksioma urutan diturunkan, bukan dipinjam dari Buku33. ID B28-17B; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan urutan parsial dan meet dari perkalian.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Refleksif idempoten; • Antisimetri komutatif; • Transitivitas relasi; • Greatest lower bound</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada semilattice, definisikan x≤y iff xy=x.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Refleksif x²=x; dua arah memberi x=xy=yx=y; transitif xz=(xy)z=x(yz)=xy=x; xy lower bound, dan t≤x,y⇒t(xy)=(tx)y=ty=t.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada P({1,2}) dengan∩, urutan ialah inklusi; latihan dengan∪ menghasilkan inklusi terbalik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Antisimetri memakai komutativitas; contoh left-zero membuat xy=x untuk semua x,y.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-17A, B28-01D; Pemakai: B28-17D, B28-18E; Orientasi: tidak dinyatakan; Catatan: B28-17A; B28-01D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Urutan x≤y jika dan hanya jika xy=x</h3></summary>
+<p><strong>Catatan:</strong> Aksioma urutan diturunkan dari hukum semikisi, bukan dipinjam dari Buku 33. ID B28-17B; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membuktikan bahwa relasi dari perkalian semikisi merupakan urutan parsial dan perkalian memberi batas bawah terbesar.</p><h4>Poin bahasan</h4><p>• Refleksivitas berasal dari idempotensi; • Antisimetri menggunakan komutativitas; • Transitivitas mengikuti asosiativitas; • Hasil kali adalah batas bawah terbesar.</p><h4>Definisi &amp; notasi</h4><p>Pada semikisi E, definisikan x≤y jika dan hanya jika xy=x. Artinya, operasi semikisi pada x dan y menghasilkan x. Untuk irisan himpunan, relasi ini sama dengan inklusi: A∩B=A jika dan hanya jika A⊆B.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Refleksivitas mengikuti xx=x. Langkah 2: Jika x≤y dan y≤x, maka xy=x serta yx=y; karena xy=yx, diperoleh x=y. Langkah 3: Jika x≤y dan y≤z, maka xz=(xy)z=x(yz)=xy=x, sehingga x≤z. Selain itu, xy≤x dan xy≤y. Jika t≤x dan t≤y, maka t(xy)=(tx)y=ty=t, sehingga t≤xy. Jadi xy adalah batas bawah terbesar x dan y.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada P({1,2}) dengan irisan, {1}≤{1,2} sebab {1}∩{1,2}={1}. Batas bawah terbesar {1,2} dan {2} adalah {2}. Latihan: Untuk gabungan pada P({1,2}), tentukan relasi A∪B=A dan batas atas terkecil dua himpunan. (Kunci: A≤B tepat ketika B⊆A, yaitu inklusi terbalik; batas atas terkecil menurut urutan ini adalah A∪B.)</p><h4>Batas Cakupan</h4><p>Antisimetri bergantung pada komutativitas. Pada operasi left-zero, xy=x untuk semua x,y, sehingga setiap pasangan terurut saling berelasi; jika ada dua elemen berbeda, relasi itu bukan urutan parsial. Subbab ini menetapkan urutan dari perkalian semikisi.</p><h4>Keterkaitan</h4><p>Alat: B28-17A, B28-01D; Pemakai: B28-17D, B28-18E; Orientasi: membuktikan aksioma urutan dari hukum perkalian; Catatan: B28-17A; B28-01D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.3) dan Bab 4 (§4.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab III (§2).</p>
 </details>
-  <details>
-  <summary><h3>C. Rectangular band sebagai counterexample terstruktur</h3></summary>
-  <p><strong>Catatan:</strong> Peran subbab adalah hukum band, berbeda dari ideal Green Bab16. ID B28-17C; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan band dapat jauh dari komutatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Asosiativitas koordinat; • Idempotensi pasangan; • Identitas xyx=x</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada I×J, (i,j)(k,l)=(i,l).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kedua pengelompokan triple bernilai(i,n); setiap(i,j)²=(i,j), dan xyx=x; komutasi gagal jika koordinat memberi hasil berbeda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan dua baris dan dua kolom,(0,0)(1,1)=(0,1)≠(1,0); latihan tunjuk tidak ada identitas bila keduanya lebih dari 1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ini satu keluarga contoh, bukan klasifikasi seluruh band.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-07A, B28-16E, B28-17A; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-07A; B28-16E; B28-17A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Pita persegi panjang sebagai contoh tandingan terstruktur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguji hukum pita dan berbeda dari pembahasan ideal Green pada Bab 16. ID B28-17C; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membuktikan pita dapat tidak komutatif melalui operasi koordinat yang asosiatif dan idempoten.</p><h4>Poin bahasan</h4><p>• Perkalian mempertahankan koordinat pertama faktor kiri; • Koordinat kedua berasal dari faktor kanan; • Identitas xyx=x berlaku; • Komutativitas dapat gagal.</p><h4>Definisi &amp; notasi</h4><p>Ambil himpunan tak kosong I dan J. Pada I×J, definisikan (i,j)(k,l)=(i,l). Struktur ini disebut pita persegi panjang. Unsur pertama menentukan baris dan unsur kedua kolom. Operasi tertutup karena hasilnya tetap di I×J.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Hitung ((i,j)(k,l))(m,n)=(i,l)(m,n)=(i,n). Langkah 2: Hitung (i,j)((k,l)(m,n))=(i,j)(k,n)=(i,n), sehingga operasi asosiatif. Langkah 3: Periksa (i,j)²=(i,j) dan, untuk x=(i,j), y=(k,l), hitung xyx=(i,l)(i,j)=(i,j)=x. Uji komutativitas dengan membandingkan (i,l) dan (k,j).</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk I=J={0,1}, (0,0)(1,1)=(0,1), sedangkan (1,1)(0,0)=(1,0); hasilnya berbeda. Latihan: Buktikan pita persegi panjang dengan |I|&gt;1 dan |J|&gt;1 tidak memiliki identitas dua sisi. (Kunci: Jika e=(a,b) identitas, e(i,j)=(a,j) harus sama dengan (i,j) untuk semua i, sehingga a=i untuk semua i, mustahil saat |I|&gt;1.)</p><h4>Batas Cakupan</h4><p>Contoh ini satu keluarga pita, bukan klasifikasi seluruh pita. Syarat |I|&gt;1 meniadakan identitas kiri; |J|&gt;1 meniadakan identitas kanan. Ketiadaan identitas dua sisi dalam latihan mengikuti kedua syarat tersebut.</p><h4>Keterkaitan</h4><p>Alat: B28-07A, B28-16E, B28-17A; Pemakai: B28-17A sebagai pembanding pita dan semikisi; Orientasi: contoh eksplisit untuk menguji komutativitas; Catatan: B28-07A; B28-16E; B28-17A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.3) dan Bab 4 (§4.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab III (§2).</p>
 </details>
-  <details>
-  <summary><h3>D. Homomorfisme semilattice menjaga meet</h3></summary>
-  <p><strong>Catatan:</strong> Counterexample finite menjaga arah implikasi. ID B28-17D; peran inti.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menghubungkan peta perkalian dengan urutan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Pelestarian meet; • Monotonisitas peta; • Monoton belum cukup</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f:E→F homomorfisme semilattice berarti f(xy)=f(x)f(y).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari xy=x peroleh f(x)f(y)=f(x), jadi monoton; untuk converse berikan counterexample monoton yang tidak menjaga meet.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada P({1,2}) ke{0,1} dengan meet min, f(∅)=0 dan f(A)=1 bila A≠∅ monoton tetapi f({1}∩{2})=0≠1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Monoton saja bukan homomorfisme; tidak membahas semua adjungsi poset.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-17B, B28-06A; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-17B; B28-06A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Homomorfisma semikisi menjaga meet</h3></summary>
+<p><strong>Catatan:</strong> Contoh tandingan berhingga membedakan pelestarian operasi dari pelestarian urutan saja. ID B28-17D; Peran: inti.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghubungkan homomorfisma perkalian dengan monotonisitas serta menjelaskan bahwa monotonisitas saja tidak menjamin pelestarian meet.</p><h4>Poin bahasan</h4><p>• Homomorfisma melestarikan hasil kali; • Pelestarian hasil kali mengakibatkan monotonisitas; • Implikasi sebaliknya gagal; • Contoh tandingan dapat dihitung langsung.</p><h4>Definisi &amp; notasi</h4><p>Untuk semikisi E dan F, fungsi f:E→F adalah homomorfisma semikisi jika f(xy)=f(x)f(y) untuk semua x,y∈E. Urutan pada keduanya didefinisikan oleh hasil kali: x≤y jika dan hanya jika xy=x. Fungsi monoton membawa x≤y menjadi f(x)≤f(y).</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Ambil x≤y, sehingga xy=x. Langkah 2: Pelestarian hasil kali memberi f(x)f(y)=f(xy)=f(x), jadi f(x)≤f(y). Langkah 3: Untuk menguji kebalikan, cari fungsi monoton yang gagal memenuhi f(xy)=f(x)f(y); satu pasangan x,y dengan hasil berbeda membuktikannya.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Dari P({1,2}) ke {0,1}, gunakan irisan sebagai meet pada domain dan min pada kodomain. Tetapkan f(∅)=0 serta f(A)=1 untuk A≠∅. Fungsi ini monoton, tetapi f({1}∩{2})=f(∅)=0, sedangkan min(f({1}),f({2}))=min(1,1)=1. Jadi f bukan homomorfisma. Latihan: Apakah fungsi konstan bernilai 0 dari semikisi ke {0,1} dengan meet min merupakan homomorfisma? (Kunci: Ya, sebab kedua sisi selalu 0.)</p><h4>Batas Cakupan</h4><p>Monotonisitas tidak cukup untuk menjadi homomorfisma. Contoh tersebut menunjukkan kegagalan secara eksplisit, bukan bahwa semua fungsi monoton gagal. Subbab ini tidak membahas adjungsi poset atau syarat tambahan yang menjamin pelestarian meet.</p><h4>Keterkaitan</h4><p>Alat: B28-17B, B28-06A; Pemakai: B28-17E untuk memahami peta yang kompatibel dengan operasi; Orientasi: membedakan pelestarian urutan dan operasi; Catatan: B28-17B; B28-06A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.3) dan Bab 4 (§4.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab III (§2).</p>
 </details>
-  <details>
-  <summary><h3>E. Quotient band dan semilattice</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan quotient pada keluarga band, bukan menyalin bukti umum Bab9. ID B28-17E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan hukum idempoten dan komutatif diwarisi quotient.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Identitas polinomial; • Perhitungan kelas; • Contoh quotient</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ρ kongruensi pada band E; quotient tetap band, dan semilattice tetap semilattice.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>[x]²=[x²]=[x]; jika xy=yx maka[x][y]=[y][x]; converse tidak dipaksakan pada sumber.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada P({1,2}), AρB iff status1∈A sama, quotient dua kelas dengan meet; latihan cek kompatibilitas dan tabel.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kongruensi tetap harus kompatibel; arbitrary partisi semilattice tidak otomatis sah.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-09A, B28-09E, B28-17A; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-09A; B28-09E; B28-17A. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Kuosien pita dan semikisi</h3></summary>
+<p><strong>Catatan:</strong> Pembahasan memakai kuosien pada keluarga pita dan tidak menggantikan bukti umum kongruensi. ID B28-17E; Peran: uji.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membuktikan hukum idempoten diwarisi kuosien pita dan komutativitas juga diwarisi jika struktur asal semikisi.</p><h4>Poin bahasan</h4><p>• Kelas kongruensi mewarisi operasi; • Identitas idempoten berlaku pada setiap kelas; • Komutativitas diwarisi; • Partisi sembarang tidak otomatis menghasilkan kuosien.</p><h4>Definisi &amp; notasi</h4><p>Misalkan E pita dan ρ kongruensi pada E. Kongruensi berarti x ρ x′ dan y ρ y′ mengakibatkan xy ρ x′y′. Kuosien E/ρ berisi kelas [x]ρ, dengan perkalian [x]ρ[y]ρ=[xy]ρ. Kompatibilitas memastikan hasil kali kelas tidak bergantung pada wakil. Jika ρ telah ditentukan, tulis [x].</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Pastikan ρ kongruensi agar perkalian kelas terdefinisi dengan baik. Langkah 2: [x]²=[x²]=[x]; setiap kelas idempoten dan kuosien tetap pita. Langkah 3: Jika E komutatif, [x][y]=[xy]=[yx]=[y][x]; kuosiennya juga semikisi. Komutativitas kuosien tidak mengharuskan E komutatif.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Pada P({1,2}), definisikan AρB jika dan hanya jika 1∈A tepat ketika 1∈B. Relasi ini kompatibel dengan irisan. Dua kelasnya ialah himpunan yang memuat 1 dan yang tidak memuat 1. Hasil kali kelas mengikuti irisan: kelas memuat 1 jika kedua faktor memuat 1, sehingga kuosien merupakan semikisi dua elemen. Latihan: Pada kuosien ini, hitung hasil kali kelas yang memuat 1 dengan kelas yang tidak memuat 1. (Kunci: Kelas yang tidak memuat 1.)</p><h4>Batas Cakupan</h4><p>Kesimpulan tentang kuosien bergantung pada kompatibilitas relasi dengan operasi. Partisi sembarang atas semikisi belum tentu kongruensi, sehingga perkalian kelas mungkin tidak terdefinisi dengan baik. Kuosien semikisi tetap semikisi tidak berarti hal sebaliknya berlaku untuk wakil asal.</p><h4>Keterkaitan</h4><p>Alat: B28-09A, B28-09E, B28-17A; Pemakai: B28-17A untuk mengenali hukum yang diwarisi; Orientasi: menerapkan kongruensi pada hukum pita dan semikisi; Catatan: B28-09A; B28-09E; B28-17A. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.3) dan Bab 4 (§4.4); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab III (§2).</p>
 </details>
 </details>
+
 <details>
 <summary><h2>Bab 18: Sintesis struktur satu operasi</h2></summary>
-  <p><strong>Catatan:</strong> Evaluasi akhir meminta sertifikat aksioma, peta, quotient dan batas theorem pada kasus lengkap; tidak membuka automata atau wilayah buku lain.</p>
-
-  <details>
-  <summary><h3>A. Dossier monoid penjumlahan terpotong</h3></summary>
-  <p><strong>Catatan:</strong> Dossier lintas bab menuntut argumen, bukan mengulang tabel saja. ID B28-18A; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menggabungkan struktur, ideal, dan kelas Green pada satu model.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Asosiativitas min; • Unit dan idempoten; • Quotient ideal; • Perbedaan dengan modulo k</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mk={0,…,k},x*y=min(k,x+y), k≥1.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan (x*y)*z=min(k,x+y+z); identitas0, unit hanya0, idempoten0,k; ideal utama a={a,…,k}.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil k=3, I={2,3}; latihan buat quotient Rees dan peta q serta periksa kernel relasinya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Formula untuk k≥1; k=0 terpisah trivial; bukan aritmetika modulo k.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-11D, B28-16D, B28-04D, B28-15D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-11D; B28-16D; B28-04D; B28-15D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<p><strong>Catatan:</strong> Evaluasi akhir meminta sertifikat aksioma, peta, kuosien, dan batas teorema pada kasus lengkap. Bab ini menyatukan perangkat yang dipelajari, tanpa membahas automata atau wilayah buku lain.</p>
+<details>
+<summary><h3>A. Dossier monoid penjumlahan terpotong</h3></summary>
+<p><strong>Catatan:</strong> Dossier lintas bab ini menguji hubungan operasi, ideal, kuosien, dan kelas Green. ID B28-18A; Peran: uji.</p>
+<p><strong>Brief:</strong> Gunakan satu monoid hingga untuk memeriksa beberapa konsep. Dukung kesimpulan dengan perhitungan atau pembuktian singkat.</p><h4>Tujuan</h4><p>Memeriksa asosiativitas, identitas, idempoten, ideal, dan kuosien pada model operasi terpotong.</p><h4>Poin bahasan</h4><p>Bahasan meliputi asosiativitas operasi minimum, identitas dan idempoten, ideal utama, kuosien Rees, serta perbedaan penjumlahan terpotong dan aritmetika modulo k. Hasil operasi tetap dalam himpunan yang sama.</p><h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat k ≥ 1, tetapkan M<sub>k</sub>={0,1,…,k} dengan x*y=min(k,x+y). Operasi * membatasi hasil paling tinggi k. Ideal utama yang dibangkitkan a ∈ M<sub>k</sub> ialah I(a)={a,a+1,…,k}.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Verifikasi x*y ∈ M<sub>k</sub>. Asosiativitas mengikuti min(k,min(k,x+y)+z)=min(k,x+y+z)=min(k,x+min(k,y+z)). Langkah 2: Uji 0*x=x*0=x; x*x=x hanya untuk x=0 atau x=k. Langkah 3: Periksa ketertutupan I(a) terhadap perkalian dengan unsur M<sub>k</sub>, lalu bentuk kuosien Rees dengan menyatukan I(a) menjadi satu unsur nol.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Untuk k=3, 2*2=3 dan 1*2=3; I(2)={2,3}. Kuosien Rees memiliki kelas {0},{1},{2,3}; kelas {2,3} adalah nol. Latihan: Pada M<sub>3</sub>, tentukan 1*1 dan identitasnya (Kunci: 1*1=2; identitasnya 0).</p><h4>Batas Cakupan</h4><p>Rumus berlaku untuk k ≥ 1; kasus k=0 menghasilkan struktur satu unsur. Operasi ini bukan penjumlahan modulo k: pada M<sub>3</sub>, 2*2=3, bukan 1.</p><h4>Keterkaitan</h4><p>Alat: B28-11D, B28-16D, B28-04D, B28-15D; Pemakai: pembaca yang menguji definisi dan kuosien pada contoh hingga; Orientasi: sintesis struktur satu operasi; Catatan: B28-11D; B28-16D; B28-04D; B28-15D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.7) dan Bab 2 (§2.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§6) dan Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>B. Dossier presentasi ke transformasi</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa rangkaian universal property dalam satu diagram. ID B28-18B; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca memverifikasi peta dari presentasi idempoten ke monoid fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Generator sebagai konstanta; • Pemenuhan relasi; • Citra dan kernel</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P=⟨a∣a²=a⟩, X={0,1}, α(a)=c₀.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>c₀²=c₀ memberi peta P→T(X); dua kelas1,a dipetakan id,c₀ yang berbeda, sehingga injektif dan citra{id,c₀}.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan pilihα(a)=id lalu hitung kernel universal; jelaskan perubahan citra.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim peta onto seluruh T(X); peta unital wajib1↦id.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-13B, B28-13C, B28-14B, B28-09D; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-13B; B28-13C; B28-14B; B28-09D. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>B. Dossier presentasi ke transformasi</h3></summary>
+<p><strong>Catatan:</strong> Dossier ini memeriksa sifat semesta melalui peta dari presentasi ke monoid transformasi. ID B28-18B; Peran: uji.</p>
+<p><strong>Brief:</strong> Bedakan presentasi abstrak dari realisasinya. Periksa relasi pada citra generator, lalu tentukan citra, injektivitas, dan kernel peta.</p><h4>Tujuan</h4><p>Memverifikasi bahwa penetapan generator menghasilkan homomorfisma, serta menentukan citra dan relasi kernel pada contoh eksplisit.</p><h4>Poin bahasan</h4><p>Bahasan meliputi generator sebagai transformasi konstan, pemenuhan relasi presentasi, identitas monoid, citra peta, dan perbandingan unsur melalui nilai transformasinya. Peta monoid mempertahankan identitas.</p><h4>Definisi &amp; notasi</h4><p>Ambil P=⟨a ∣ a<sup>2</sup>=a⟩ dan X={0,1}. T(X) ialah monoid semua fungsi X→X dengan komposisi, sedangkan c<sub>0</sub>:X→X memetakan setiap unsur ke 0. Definisikan α(a)=c<sub>0</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Hitung c<sub>0</sub>∘c<sub>0</sub>=c<sub>0</sub>. Hasil ini memenuhi relasi a<sup>2</sup>=a, sehingga penetapan generator memperluas menjadi homomorfisma α. Langkah 2: Identitas P ialah 1, dan relasi menunjukkan unsur P hanya 1 dan a. Langkah 3: Bandingkan α(1)=id<sub>X</sub> dengan α(a)=c<sub>0</sub>. Keduanya berbeda, maka α injektif dan citranya {id<sub>X</sub>,c<sub>0</sub>}.</p><h4>Contoh &amp; latihan</h4><p>Contoh: c<sub>0</sub>(0)=0 dan c<sub>0</sub>(1)=0, sedangkan id<sub>X</sub>(1)=1. Jadi kedua fungsi berbeda dan relasi kernel α hanya memasangkan unsur yang sama. Latihan: Jika α(a)=id<sub>X</sub>, tentukan citra dan relasi kernel (Kunci: citra {id<sub>X</sub>}; relasi kernel P×P).</p><h4>Batas Cakupan</h4><p>Peta α tidak onto T(X), sebab T(X) memiliki empat fungsi pada X. Peta monoid wajib mengirim identitas ke identitas. Citra dan kernel yang dihitung hanya merujuk pada pemetaan ini.</p><h4>Keterkaitan</h4><p>Alat: B28-13B, B28-13C, B28-14B, B28-09D; Pemakai: pembaca yang memeriksa presentasi dan peta ke monoid fungsi; Orientasi: pengujian sifat semesta pada contoh hingga; Catatan: B28-13B; B28-13C; B28-14B; B28-09D. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.7) dan Bab 2 (§2.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§6) dan Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>C. Counterexample untuk penghapusan hipotesis</h3></summary>
-  <p><strong>Catatan:</strong> Audit hipotesis adalah capaian tersendiri, bukan daftar kesalahan generik. ID B28-18C; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menunjukkan syarat mana yang gagal pada tiga klaim terlalu kuat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Cancellative tak hingga; • Identitas sepihak; • Partisi nonkongruensi</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Counterexample membantah implikasi dengan premis benar dan konklusi salah.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk tiap klaim, tulis premis, verifikasi, lalu saksi kegagalan; jangan memakai satu contoh yang premisnya juga gagal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>N0 menolak cancellative⇒grup; left-zero menolak identitas kanan⇒monoid; partisi truncated menolak ekuivalensi⇒kongruensi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyebut ketiganya kesalahan theorem yang telah dibatasi benar.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-04B, B28-02A, B28-08C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-04B; B28-02A; B28-08C. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>C. Counterexample untuk penghapusan hipotesis</h3></summary>
+<p><strong>Catatan:</strong> Audit hipotesis adalah capaian tersendiri. Setiap contoh harus memenuhi premis klaim yang dibantah. ID B28-18C; Peran: uji.</p>
+<p><strong>Brief:</strong> Tiga contoh membedakan cancellativity, identitas sepihak, dan kongruensi. Nyatakan klaim, verifikasi premis, lalu tunjukkan kegagalan kesimpulan.</p><h4>Tujuan</h4><p>Menunjukkan syarat yang hilang pada tiga klaim terlalu kuat melalui contoh yang memenuhi premis, tetapi menggagalkan kesimpulan.</p><h4>Poin bahasan</h4><p>Bahasan mencakup semigrup cancellative tak hingga yang bukan grup, struktur dengan identitas hanya di satu sisi, dan relasi ekuivalensi yang tidak kompatibel dengan operasi. Contoh tandingan harus memenuhi premis.</p><h4>Definisi &amp; notasi</h4><p>Contoh tandingan untuk implikasi P⟹Q memenuhi P tetapi tidak Q. Semigrup cancellative memenuhi ax=b x⟹a=b dan x a=x b⟹a=b. Identitas kiri e memenuhi e x=x, sedangkan identitas kanan juga mensyaratkan x e=x.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Nyatakan premis dan kesimpulan klaim. Langkah 2: Verifikasi premis pada calon contoh, seperti asosiativitas dan cancellativity. Langkah 3: Berikan saksi bahwa kesimpulan gagal, misalnya unsur tanpa invers atau pasangan yang tidak setara setelah dikalikan.</p><h4>Contoh &amp; latihan</h4><p>Contoh: (ℕ<sub>0</sub>,+) cancellative, tetapi bukan grup karena 1 tidak memiliki invers di ℕ<sub>0</sub>. Pada himpunan {a,b} dengan xy=x, operasi asosiatif dan setiap unsur identitas kiri, tetapi tidak ada identitas kanan. Latihan: Pada M<sub>2</sub>, relasi ekuivalensi dengan kelas {0,1} dan {2} bukan kongruensi (Kunci: 0∼1, tetapi 0*1=1 dan 1*1=2 tidak ekuivalen).</p><h4>Batas Cakupan</h4><p>Contoh ini membantah klaim tanpa hipotesis tambahan, bukan teorema dengan syarat tepat. Kegagalan sifat kanan pada contoh left-zero tidak menghapus identitas kiri.</p><h4>Keterkaitan</h4><p>Alat: B28-04B, B28-02A, B28-08C; Pemakai: pembaca yang mengaudit klaim dan hipotesis; Orientasi: pembuktian melalui contoh tandingan; Catatan: B28-04B; B28-02A; B28-08C. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.7) dan Bab 2 (§2.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§6) dan Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>D. Uji diagram quotient dua tahap</h3></summary>
-  <p><strong>Catatan:</strong> Formula eksplisit menguji orientasi containment kongruensi. ID B28-18D; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca membuktikan quotient bertahap pada contoh aritmetika.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Mod6 lalu mod3; • Peta kelas ke kelas; • Kernel target</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>q6:N0→Z/6Z, h:[n]6↦[n]3, ρ3 memuatρ6.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bebas wakil karena6 membagi selisih mengakibatkan3 membagi selisih; h onto, kernel pasangan kelas dengan residu mod3 sama, quotient oleh kernel≅Z/3Z.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Hitung h([5]6)=[2]3; latihan tunjuk peta balik [n]3↦[n]6 tidak bebas wakil memakai0 dan3.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Grup aditif residue dipakai hanya sebagai monoid contoh, bukan mengulang teorema grup.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-10E, B28-09D, B28-08F; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-10E; B28-09D; B28-08F. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>D. Uji diagram kuosien dua tahap</h3></summary>
+<p><strong>Catatan:</strong> Formula eksplisit menguji arah pencakupan kongruensi dan memastikan peta kelas terdefinisi dengan baik. ID B28-18D; Peran: uji.</p>
+<p><strong>Brief:</strong> Mulai dari bilangan bulat tak negatif dengan penjumlahan, ambil kelas residu modulo 6, lalu petakan ke kelas modulo 3. Periksa komposisi, surjektivitas, dan kernel peta tahap kedua.</p><h4>Tujuan</h4><p>Membuktikan bahwa kuosien bertahap menghasilkan kuosien modulo 3 dan menjelaskan syarat peta antarkelas bebas dari pilihan wakil.</p><h4>Poin bahasan</h4><p>Bahasan meliputi peta q<sub>6</sub>, peta antarkuosen h, hubungan kongruensi modulo 6 dan modulo 3, serta kernel h. Karena ρ<sub>6</sub>⊆ρ<sub>3</sub>, kelas modulo 6 seluruhnya berada dalam kelas modulo 3 yang sama.</p><h4>Definisi &amp; notasi</h4><p>Ambil q<sub>6</sub>:ℕ<sub>0</sub>→ℤ/6ℤ, q<sub>6</sub>(n)=[n]<sub>6</sub>, dan h:[n]<sub>6</sub>↦[n]<sub>3</sub>. Relasi ρ<sub>m</sub> pada ℕ<sub>0</sub> berarti n ρ<sub>m</sub> r tepat ketika m membagi n−r. Penjumlahan kelas dilakukan modulo masing-masing bilangan.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Jika [n]<sub>6</sub>=[r]<sub>6</sub>, 6 membagi n−r. Karena 3 membagi 6, 3 juga membagi n−r; jadi h bebas dari pilihan wakil. Langkah 2: h([n]<sub>6</sub>+[r]<sub>6</sub>)=[n+r]<sub>3</sub>, sehingga h homomorfisma dan onto. Langkah 3: [n]<sub>6</sub> ker h [r]<sub>6</sub> tepat ketika [n]<sub>3</sub>=[r]<sub>3</sub>. Kelas-kelasnya membentuk kuosien isomorfik dengan ℤ/3ℤ.</p><h4>Contoh &amp; latihan</h4><p>Contoh: h([5]<sub>6</sub>)=[2]<sub>3</sub>. Sebaliknya, aturan [n]<sub>3</sub>↦[n]<sub>6</sub> tidak bebas wakil: [0]<sub>3</sub>=[3]<sub>3</sub>, tetapi [0]<sub>6</sub>≠[3]<sub>6</sub>. Latihan: Tentukan h([4]<sub>6</sub>) (Kunci: [1]<sub>3</sub>).</p><h4>Batas Cakupan</h4><p>Contoh memakai struktur aditif kelas residu sebagai monoid. Pembahasan berfokus pada peta dan kuosien, bukan pengulangan teorema grup. Peta balik gagal karena kelas modulo 3 dapat memiliki lebih dari satu wakil kelas modulo 6.</p><h4>Keterkaitan</h4><p>Alat: B28-10E, B28-09D, B28-08F; Pemakai: pembaca yang menguji diagram kuosien dan relasi kernel; Orientasi: pemfaktoran peta melalui kelas ekuivalensi; Catatan: B28-10E; B28-09D; B28-08F. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.7) dan Bab 2 (§2.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§6) dan Bab II (§1).</p>
 </details>
-  <details>
-  <summary><h3>E. Peta batas cakupan dan kesiapan lanjut</h3></summary>
-  <p><strong>Catatan:</strong> Penutup mengunci kepemilikan topik, bukan janji theorem lanjutan. ID B28-18E; peran uji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca menentukan materi yang dapat dipakai tanpa mengambil wilayah buku lain.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>• Struktur tanpa invers; • Bekal multilinear berbeda; • Batas automata</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sertifikat kesiapan: definisi struktur, domain peta, kompatibilitas quotient, dan hipotesis hingga.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Klasifikasikan tugas: perkalian tuple milik konstruksi bebas di sini, pengenalan bahasa bukan; komposisi fungsi bukan teori orbit grup; ideal semigrup bukan ideal ring.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan jelaskan mengapa tensor Buku29 memerlukan bilinearitas tambahan, bukan konsekuensi monoid bebas; rujuk judul resmi Buku29 saja.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengajarkan tensor, representasi grup, kisi umum atau implementasi automata; buku ini hanya satu operasi asosiatif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Alat: B28-12D, B28-14D, B28-17B; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B28-12D; B28-14D; B28-17B; Buku29–33 dan cabang Diskrit/Ilmu Komputer sebagai orientasi. Sumber: John M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1.</p>
-
+<details>
+<summary><h3>E. Peta batas cakupan dan kesiapan lanjut</h3></summary>
+<p><strong>Catatan:</strong> Penutup mengunci kepemilikan topik dan menguji kesiapan tanpa menjanjikan teorema lanjutan. ID B28-18E; Peran: uji.</p>
+<p><strong>Brief:</strong> Gunakan sertifikat kesiapan untuk memilah materi yang didukung teori satu operasi dari materi yang memerlukan gagasan tambahan. Rujukan buku lain menandai batas, bukan menggantikan uraian.</p><h4>Tujuan</h4><p>Mengenali materi yang dapat digunakan berdasarkan definisi semigrup dan monoid, serta membedakannya dari topik yang memerlukan teori tambahan.</p><h4>Poin bahasan</h4><p>Bahasan meliputi struktur tanpa invers, konstruksi bebas dan perkalian tuple, perbedaan ideal semigrup dari ideal ring, serta batas pembahasan automata. Kesiapan tidak sama dengan penguasaan topik di luar cakupan.</p><h4>Definisi &amp; notasi</h4><p>Sertifikat kesiapan mencatat definisi struktur, domain dan kodomain peta, kompatibilitas relasi dengan operasi, serta hipotesis yang diperlukan, termasuk apakah struktur hingga. Setiap kesimpulan harus dapat dilacak ke sertifikat itu.</p><h4>Rumus &amp; prosedur</h4><p>Langkah 1: Kenali operasi dan periksa apakah pembahasan hanya memerlukan satu operasi asosiatif serta, bila disebut, identitas. Langkah 2: Audit peta, relasi, dan hipotesis hingga sebelum memakai hasil tentang citra atau kuosien. Langkah 3: Tandai kebutuhan bilinearitas, operasi tambahan, atau pengenalan bahasa sebagai hal di luar teori semigrup dasar.</p><h4>Contoh &amp; latihan</h4><p>Contoh: Perkalian tuple dapat menerangkan operasi pada konstruksi bebas, tetapi tensor memerlukan bilinearitas dan bukan akibat langsung monoid bebas. Latihan: Mengapa ideal semigrup tidak otomatis merupakan ideal ring? (Kunci: ideal ring bergantung pada penjumlahan dan perkalian ring, sedangkan ideal semigrup hanya menggunakan operasi semigrup.)</p><h4>Batas Cakupan</h4><p>Bab ini tidak mengajarkan tensor, representasi grup, teori kisi umum, atau implementasi automata. Fokus buku tetap pada satu operasi asosiatif, dengan identitas bila strukturnya monoid. Rujukan ke bidang lain hanya menetapkan batas materi.</p><h4>Keterkaitan</h4><p>Alat: B28-12D, B28-14D, B28-17B; Pemakai: pembaca yang memetakan hasil belajar dan batas materi; Orientasi: kesiapan menelaah struktur satu operasi tanpa mencampurkannya dengan teori lain; Catatan: B28-12D; B28-14D; B28-17B; Buku 29–33 dan cabang Diskrit/Ilmu Komputer sebagai orientasi. Sumber: J. M. Howie, Fundamentals of Semigroup Theory (1995), Bab 1 (§1.1–§1.7) dan Bab 2 (§2.1); P. A. Grillet, Semigroups: An Introduction to the Structure Theory (1995), Bab I (§1–§6) dan Bab II (§1).</p>
 </details>
 </details>
+
