@@ -1213,12 +1213,12 @@
   <ul>
     <li>Penguraian menuntut derajat pembilang lebih kecil</li>
     <li>Pembagian polinomial bila syarat tidak terpenuhi</li>
-    <li>Contoh (x³ + x)/(x² − 1)</li>
+    <li>Contoh (x² + 1)/(x − 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penguraian pecahan parsial hanya berlaku bila derajat pembilang lebih kecil daripada derajat penyebut. Bila tidak, pembagian polinomial dilakukan lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x³ + x)/(x² − 1).</p>
+  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x² + 1)/(x − 1).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (x² + 1)/(x − 1) dibagi lebih dahulu menjadi x + 1 + 2/(x − 1). Latihan: periksa derajat (x³ + 1)/(x² + 1).</p>
   <h4>Batas Cakupan</h4>
@@ -3089,12 +3089,12 @@
   <ul>
     <li>Penguraian tanpa pembagian lebih dahulu</li>
     <li>Jumlah konstanta yang tidak mencukupi</li>
-    <li>Contoh (x² + 1)/(x − 1)</li>
+    <li>Contoh (x³ + x)/(x² − 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penguraian pecahan parsial menuntut derajat pembilang lebih kecil. Tanpa pemeriksaan itu, penguraian yang ditulis tidak dapat memenuhi pembilang aslinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x² + 1)/(x − 1).</p>
+  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x³ + x)/(x² − 1).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (x³ + x)/(x² − 1) harus dibagi lebih dahulu menjadi x + 2x/(x² − 1) sehingga integralnya ½x² + ln|x² − 1| + C. Latihan: periksa apakah (x³ + 2)/(x² + 1) perlu dibagi lebih dahulu.</p>
   <h4>Batas Cakupan</h4>
