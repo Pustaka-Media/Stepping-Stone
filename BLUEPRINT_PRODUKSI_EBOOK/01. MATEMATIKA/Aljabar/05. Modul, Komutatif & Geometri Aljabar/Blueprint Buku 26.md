@@ -729,7 +729,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Proyeksi M ⊕ N ke M dan N menginduksi pemetaan ke (M ⊗ T) ⊕ (N ⊗ T). Sebaliknya, inklusi kedua suku menginduksi pemetaan balik. Kedua komposisi identitas, seperti terlihat pada tensor murni.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>(ℤ ⊕ ℤ/2ℤ) ⊗ ℤ/3ℤ ≅ ℤ/3ℤ ⊕ 0 ≅ ℤ/3ℤ. Latihan: Hitung (ℤ ⊕ ℤ/2ℤ) ⊗ ℤ/3ℤ. (Kunci: ℤ/3ℤ.)</p>
+<p>(ℤ ⊕ ℤ/2ℤ) ⊗ ℤ/3ℤ ≅ ℤ/3ℤ ⊕ 0 ≅ ℤ/3ℤ. Latihan: Hitung (ℤ/4ℤ ⊕ ℤ/6ℤ) ⊗_ℤ ℤ/2ℤ. (Kunci: ℤ/2ℤ ⊕ ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
 <p>Hasil ini berlaku untuk jumlah langsung berhingga; tidak menyatakan bahwa tensor mempertahankan hasil kali langsung tak berhingga.</p>
 <h4>Keterkaitan</h4>
@@ -1077,7 +1077,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tetapkan konvensi indeks, lalu tuliskan sumber dan target tiap pemetaan. Pada indeks i, hitung d^D_{i+1}∘h_i:C_i→D_i dan h_{i−1}∘d^C_i:C_i→D_i; jumlahkan dan bandingkan dengan α_i−β_i. Di ujung kompleks, diferensial di luar rentang bernilai nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil C₁=ℤ, C₀=ℤ, d₁=id, dan C_i=0 untuk i∉{0,1}. Identitas C terhomotopi ke nol melalui h₀=id_ℤ dan h_i=0 untuk i≠0: d₁h₀=id pada indeks 0 dan h₀d₁=id pada indeks 1. Latihan: Tentukan h₀. (Kunci: h₀=id_ℤ.)</p>
+<p>Ambil C₁=ℤ, C₀=ℤ, d₁=id, dan C_i=0 untuk i∉{0,1}. Identitas C terhomotopi ke nol melalui h₀=id_ℤ dan h_i=0 untuk i≠0: d₁h₀=id pada indeks 0 dan h₀d₁=id pada indeks 1. Latihan: Pada kompleks yang sama dengan α_i = 2·id dan β_i = 0, tentukan h₀ agar α − β = dh + hd. (Kunci: h₀(n) = 2n pada derajat 0 dan h_i = 0 untuk i ≠ 0.)</p>
 <h4>Batas Cakupan</h4>
 <p>Indeks mengikuti konvensi kompleks rantai d_i:C_i→C_{i−1}, sehingga h menaikkan indeks satu. Konvensi kompleks korantai tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -1129,7 +1129,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dari homotopi identitas ke nol, kesamaan pemetaan terinduksi memberi id_{H_i(C)}=0, sehingga H_i(C)=0 untuk semua i. Langsungnya, untuk siklus z, persamaan kontraksi memberi z=d_{i+1}h_i z; jadi z batas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk C₁=ℤ, C₀=ℤ dan d₁=id, ambil h₀=id serta h_i=0 pada indeks lain. Setiap z∈C₀ merupakan citra d₁, sedangkan siklus di C₁ hanya 0; maka H₀(C)=H₁(C)=0. Latihan: Hitung H₁(C). (Kunci: H₁(C)=ker(d₁)/im(d₂)=0.)</p>
+<p>Untuk C₁=ℤ, C₀=ℤ dan d₁=id, ambil h₀=id serta h_i=0 pada indeks lain. Setiap z∈C₀ merupakan citra d₁, sedangkan siklus di C₁ hanya 0; maka H₀(C)=H₁(C)=0. Latihan: Pada kompleks terkontraksi 0 → ℤ →^{(1,0)} ℤ⊕ℤ →^{(0,1)} ℤ → 0 dengan homotopi h₀(a, b) = a dan h₋₁(c) = (0, c), periksa apakah d₁h₀ + h₋₁d₀ = id_{ℤ⊕ℤ}. (Kunci: (d₁h₀ + h₋₁d₀)(a, b) = (a, 0) + (0, b) = (a, b), sehingga terhomotopi ke nol.)</p>
 <h4>Batas Cakupan</h4>
 <p>Dibuktikan bahwa kompleks terkontraksi mengakibatkan asiklik. Kebalikannya, bahwa kompleks asiklik terkontraksi, tidak dinyatakan karena tidak berlaku untuk semua kompleks.</p>
 <h4>Keterkaitan</h4>
@@ -2305,7 +2305,7 @@
 <h4>Poin bahasan</h4>
 <p>Gunakan resolusi bebas F• → M dan terapkan Hom di setiap derajat. Keeksakan per suku menghasilkan barisan eksak pendek kompleks korantai, lalu homomorfisme penghubung dan barisan eksak panjang kohomologi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk 0 → N′ → N → N″ → 0, projektivitas setiap Fᵢ memberi 0 → Homᵣ(F•, N′) → Homᵣ(F•, N) → Homᵣ(F•, N″) → 0. Extⁱᵣ(M, X) adalah kohomologi derajat i dari Homᵣ(F•, X).</p>
+<p>Untuk 0 → N′ → N → N″ → 0, kebebasan setiap Fᵢ (sesuai B26-16B) memberi 0 → Homᵣ(F•, N′) → Homᵣ(F•, N) → Homᵣ(F•, N″) → 0. Extⁱᵣ(M, X) adalah kohomologi derajat i dari Homᵣ(F•, X).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Teorema barisan eksak panjang kohomologi memberi 0 → Homᵣ(M, N′) → Homᵣ(M, N) → Homᵣ(M, N″) → Ext¹ᵣ(M, N′) → Ext¹ᵣ(M, N) → Ext¹ᵣ(M, N″) → …. Gunakan Ext⁰ᵣ(M, X) ≅ Homᵣ(M, X). Pemetaan mengikuti arah barisan target; penghubung menaikkan derajat Ext.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2667,7 +2667,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pada ℤ, ×2 berkernel nol dan hasil baginya ℤ/2ℤ; maka Tor₁(ℤ/2ℤ, ℤ) = 0, sedangkan Ext¹(ℤ/2ℤ, ℤ) ≅ ℤ/2ℤ. Latihan: Hitung Tor₀(ℤ/2ℤ, ℤ), Tor₁(ℤ/2ℤ, ℤ), dan Ext¹(ℤ/2ℤ, ℤ). (Kunci: Tor₀ ≅ ℤ/2ℤ, Tor₁ = 0, dan Ext¹ ≅ ℤ/2ℤ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini tak membuktikan semua modul bebas torsi datar atas setiap gelanggang. Kesimpulan derajat tinggi bergantung pada resolusi proyektif yang ditampilkan.</p>
+<p>Contoh ini tak membuktikan semua modul bebas torsi datar atas setiap gelanggang. Kesimpulan derajat tinggi bergantung pada resolusi bebas yang ditampilkan.</p>
 <h4>Keterkaitan</h4>
 <p>Alat: B26-12B, B26-14A, B26-12D, B26-14C; Pemakai: tidak dinyatakan; Orientasi: tidak dinyatakan; Catatan: B26-12B, B26-14A, B26-12D, B26-14C. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit & R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4>
@@ -2724,7 +2724,7 @@
 <h4>Poin bahasan</h4><p>Lokalisasi mempertahankan keeksakan; saat 2 dibalik, ×2 menjadi isomorfisme dan ℤ/2ℤ menjadi nol.</p>
 <h4>Definisi &amp; notasi</h4><p>S={2ⁿ:n≥0}; lokalisasi mengubah 0→ℤ —×2→ℤ→ℤ/2ℤ→0 menjadi 0→S⁻¹ℤ —×2→S⁻¹ℤ→0→0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan keeksakan lokalisasi; invers ×2 ialah ×1/2, dan S⁻¹(ℤ/2ℤ)=0.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ×2 pada S⁻¹ℤ adalah isomorfisme. Latihan: Lokalisasikan barisan tersebut. (Kunci: 0→S⁻¹ℤ —×2→S⁻¹ℤ→0→0.)</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ×2 pada S⁻¹ℤ adalah isomorfisme. Latihan: Lokalisasikan 0 → ℤ —×3→ ℤ → ℤ/3ℤ → 0 terhadap S = {2ⁿ : n ≥ 0} dan tentukan apakah suku terakhir menjadi nol. (Kunci: 0 → S⁻¹ℤ —×3→ S⁻¹ℤ → ℤ/3ℤ → 0; suku terakhir tetap ℤ/3ℤ karena 3 ∉ S.)</p>
 <h4>Batas Cakupan</h4><p>Bukti dirujuk ke Buku 25; kaitan dengan kedataran hanya orientasi.</p>
 <h4>Keterkaitan</h4><p>Alat: B25-11B/C/E, B26-01D, B26-18C; Pemakai/Orientasi: tidak dinyatakan. Sumber: C. A. Weibel, An Introduction to Homological Algebra (1994), Bab 2 (§2.2) dan Bab 3 (§3.2); D. S. Dummit &amp; R. M. Foote, Abstract Algebra, Ed. 3 (2004), Bab 10 (§10.5) dan Bab 17 (§17.1).</p>
 <h4>Kesalahan umum</h4><p>ℤ/2ℤ menjadi nol, bukan ℤ. Periksa keeksakan di suku tengah.</p>
