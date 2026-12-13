@@ -168,9 +168,9 @@
   <p>Pembaca mampu membedakan batas yang bergantung arah dari batas tak hingga, lalu menyatakan kesimpulan yang tepat untuk keduanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas bergantung arah sebagai batas yang tidak ada</li>
-    <li>Batas tak hingga sebagai nilai yang membesar tanpa batas</li>
-    <li>Contoh (x² + y²)/(x² + y²) dan 1/(x² + y²)</li>
+    <li>Batas yang nilainya bergantung pada arah pendekatan</li>
+    <li>Batas tak hingga ketika fungsi membesar tanpa batas</li>
+    <li>Contoh y²/(x² + y²) dan 1/(x² + y²) di titik asal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas yang nilainya berbeda menurut arah disebut tidak ada, sedangkan batas yang membesar tanpa batas disebut tak hingga. Keduanya bukan bilangan, sehingga tidak dapat dipakai menghitung kekontinuan.</p>
@@ -940,14 +940,14 @@
   <ul>
     <li>Keterbatasan resolusi plot 3D di sekitar titik tunggal</li>
     <li>Pengujian aljabar dua jalur sebagai bukti pasti</li>
-    <li>Contoh 2x²y²/(x⁴ + y⁴) dengan nilai 0 di sumbu dan 1 di y = x</li>
+    <li>Contoh g(x, y) = 2x²y²/(x⁴ + y⁴) dengan nilai 0 di sumbu dan 1 di y = x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Gambar permukaan dapat tampak mulus meskipun fungsinya tidak kontinu di satu titik. Pemeriksaan yang tepat memakai batas pada arah miring, bukan penampakan gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jangan simpulkan kekontinuan dari plot permukaan; uji langsung nilai sepanjang dua kurva menuju titik yang dicurigai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = (x³ − y³)/(x² + y²) ≠ xy/(x² + y²); pada g(x, y) = 2x²y²/(x⁴ + y⁴) nilai di y = 0 ialah 0, sedangkan di y = x ialah 1 meski tampak rapat di layar. Latihan: sebutkan dua jalur uji pada h(x, y) = x²/(x² + y²) di (0, 0). Kunci: y = 0 (nilai 1) dan x = 0 (nilai 0).</p>
+  <p>Contoh: pada g(x, y) = 2x²y²/(x⁴ + y⁴), plot 3D tampak rapat di sekitar (0, 0), padahal sepanjang y = 0 nilainya 0 sedangkan sepanjang y = x nilainya 1. Latihan: sebutkan dua jalur uji pada h(x, y) = xy³/(x² + y⁶) di (0, 0). Kunci: sepanjang y = 0 nilainya 0, sedangkan sepanjang x = y³ nilainya ½.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas keterbatasan resolusi gambar; pembacaan gambar selalu dibantu perhitungan batas.</p>
   <h4>Keterkaitan</h4>
@@ -1083,31 +1083,31 @@
   </details>
 
   <details>
-  <summary><h3>D. Diferensial total untuk fungsi tiga peubah</h3></summary>
+  <summary><h3>D. Taksiran diferensial pada fungsi akar dan rasional dua peubah</h3></summary>
 
-  <p><strong>Catatan:</strong> Memeriksa perluasan diferensial total ke tiga peubah dw = w_x dx + w_y dy + w_z dz.</p>
+  <p><strong>Catatan:</strong> Memeriksa penaksiran perubahan nilai fungsi akar dan rasional dua peubah memakai diferensial total.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun diferensial total fungsi tiga peubah, lalu menaksir perubahannya.</p>
+  <p>Mampu menaksir perubahan nilai fungsi akar dan rasional dua peubah menggunakan diferensial total.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bentuk dw = f_x dx + f_y dy + f_z dz</li>
-    <li>Penaksiran dengan tiga sumbangan perubahan</li>
-    <li>Contoh w = x + 2y + 3z</li>
+    <li>Menghitung turunan parsial fungsi akar √(x² + y²) dan rasional x/(x + y)</li>
+    <li>Menyusun dz = f_x dx + f_y dy pada titik awal yang mudah dihitung</li>
+    <li>Contoh taksiran √(3,06² + 3,92²) di sekitar (3, 4)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Diferensial total fungsi tiga peubah menjumlahkan tiga suku, yaitu sumbangan perubahan x, y, dan z. Bentuknya merupakan perluasan langsung diferensial dua peubah.</p>
+  <p>Untuk z = f(x, y) berbentuk akar atau pecahan, diferensial total dz = f_x(a, b) dx + f_y(a, b) dy menaksir nilai di sekitar titik bulat (a, b).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>dw = (∂w/∂x) dx + (∂w/∂y) dy + (∂w/∂z) dz; jumlahkan kontribusi ketiga perubahan kecil secara linear.</p>
+  <p>Pilih titik bulat (a, b) terdekat, hitung f(a, b), f_x(a, b), dan f_y(a, b), lalu taksir f(a + dx, b + dy) ≈ f(a, b) + f_x(a, b) dx + f_y(a, b) dy.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: w = x + 2y + 3z dari (1, 1, 1) ke (1,1; 1,1; 1,1) memberi dw = 0,1 + 0,2 + 0,3 = 0,6. Latihan: susun dw untuk w = xyz di (1, 2, 3) dengan dx = 0,1, dy = 0, dz = −0,1. Kunci: dw = yz dx + xz dy + xy dz = 6(0,1) + 0 + 2(−0,1) = 0,4.</p>
+  <p>Contoh: untuk z = √(x² + y²) di (3, 4) (z = 5), f_x = 3/5 = 0,6 dan f_y = 4/5 = 0,8; pada (3,06; 3,92) (dx = 0,06, dy = −0,08) diperoleh dz = 0,6(0,06) + 0,8(−0,08) = −0,028, jadi taksiran 4,972. Latihan: taksir z = x/(x + y) di (2,1; 1,9) dari (2, 2). Kunci: z(2,2) = 0,5, f_x = 1/8, f_y = −1/8 → dz = 0,125(0,1) − 0,125(−0,1) = 0,025, taksiran 0,525.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas diferensial fungsi lebih dari tiga peubah; perluasannya hanya disebut sebagai pola yang sama.</p>
+  <p>Terbatas pada fungsi dua peubah; diferensial total fungsi tiga peubah dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan fungsi tiga peubah Bab 12 Buku 15. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan salah satu suku sehingga perubahan satu peubah tidak terhitung.</p>
+  <p>Memilih titik acuan (a, b) yang tidak menghasilkan nilai akar atau pecahan bulat sehingga taksiran justru sulit dihitung.</p>
 
   </details>
 
@@ -1246,9 +1246,9 @@
   <p>Pembaca mampu menghitung galat relatif hasil dari galat relatif masukan, lalu menyatakan hasilnya dalam persen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Galat relatif hasil bagi dan perkalian</li>
-    <li>Pengubahan ke persen</li>
-    <li>Contoh hasil bagi 20 ± 0,9 dibagi 4 ± 0,1</li>
+    <li>Galat relatif hasil bagi sebagai jumlah galat relatif pembilang dan penyebut</li>
+    <li>Galat relatif bentuk pangkat xᵐ sebesar |m| kali galat relatif x</li>
+    <li>Contoh galat relatif z = x/y (2,5% + 2% = 4,5%) dan luas lingkaran πr²</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Galat relatif hasil perkalian atau pembagian adalah jumlah galat relatif masukannya. Perkalian dengan seratus mengubahnya menjadi persen.</p>
@@ -2081,15 +2081,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keterdiferensialan dapat bergantung pada titik yang diperiksa. Sebuah fungsi dapat terdiferensialkan di semua titik kecuali satu titik bermasalah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa titik singular lewat definisi limit o(r); untuk titik reguler dengan penyebut ≠ 0, gunakan kontinuitas turunan parsial.</p>
+  <p>Hitung f_x(0, 0) dan f_y(0, 0) terlebih dulu, lalu uji lim_{(h,k)-&gt;(0,0)} [Δf − f_x(0,0)h − f_y(0,0)k] / √(h² + k²) = 0; untuk titik reguler (a, b) ≠ (0, 0), periksa kontinuitas f_x dan f_y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x³/(x² + y²) (f(0,0)=0) di (0, 0) memberi Δf/r = cos³θ (bergantung arah, gagal diferensial penuh), namun di (1, 1) penyebut 2 ≠ 0 sehingga terdiferensialkan. Latihan: uji keterdiferensialan f di (0, 2). Kunci: di (0, 2) penyebut 4 ≠ 0 dan parsial kontinu, sehingga terdiferensialkan penuh.</p>
+  <p>Contoh: f(x, y) = x³/(x² + y²) (f(0,0)=0) memiliki f_x(0,0) = 1 dan f_y(0,0) = 0, namun [Δf − 1·h − 0·k]/r = cos³θ − cos θ = −cos θ sin²θ yang bergantung θ (gagal di (0, 0)); sebaliknya di (1, 1) penyebut 2 ≠ 0 dan f_x, f_y kontinu sehingga terdiferensialkan. Latihan: uji keterdiferensialan f di (0, 2). Kunci: di (0, 2) penyebut 4 ≠ 0 dan f_x, f_y kontinu, sehingga terdiferensialkan penuh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas himpunan titik gagal yang membentuk kurva; seluruh contoh gagal di satu titik.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B dan D serta menutup rangkaian keterdiferensialan. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuang seluruh fungsi karena gagal di satu titik, padahal turunannya tetap sah di titik lain.</p>
+  <p>Mengira rasio sisa cukup dihitung sebagai Δf/r tanpa mengurangkan suku linear f_x(0,0)h + f_y(0,0)k terlebih dahulu.</p>
 
   </details>
 
@@ -2375,23 +2375,23 @@
   <details>
   <summary><h3>E. Daftar periksa sebelum jawaban dikumpulkan</h3></summary>
 
-  <p><strong>Catatan:</strong> Memeriksa daftar periksa lima butir sebelum mengesahkan jawaban turunan parsial atau diferensial.</p>
+  <p><strong>Catatan:</strong> Memeriksa daftar periksa empat butir untuk mendeteksi dan memperbaiki galat hitung atau notasi jawaban.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjalankan daftar periksa akhir, lalu memutuskan apakah jawaban turunan sudah layak dikumpulkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan arah, lambang, dan tanda</li>
-    <li>Pemeriksaan dengan nilai di satu titik</li>
-    <li>Contoh daftar periksa empat butir</li>
+    <li>Empat butir audit kesalahan: peubah kunci, lambang ∂ vs d, tanda mutlak galat, dan syarat domain</li>
+    <li>Mendeteksi kekeliruan pada jawaban yang sudah jadi</li>
+    <li>Contoh audit koreksi ∂/∂x(x²y) = 2xy² menjadi 2xy</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar periksa akhir memuat empat butir: arah turunan, lambang, tanda, dan satu nilai pembanding di titik uji. Keempatnya menangkap sebagian besar kekeliruan pada bab ini.</p>
+  <p>Sebelum jawaban disahkan, empat sumber kesalahan diperiksa ulang: ketepatan peubah kunci, lambang ∂ vs d, tanda mutlak galat, dan syarat penyebut/domain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa: (1) peubah kunci tepat, (2) notasi ∂ vs d benar, (3) syarat domain/penyebut ≠ 0 aman, (4) tanda +/− galat mutlak benar, (5) uji titik/selisih kecil cocok.</p>
+  <p>Daftar periksa empat butir: (1) pastikan peubah kunci tidak ikut diturunkan, (2) bedakan ∂ (banyak peubah) dari d (satu parameter), (3) pasang nilai mutlak pada tiap suku galat, (4) cek penyebut ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∂/∂x(x²y) = 2xy di (1, 2) memberi 4; uji h = 0,01 memberi (1,01²·2 − 2)/0,01 = 4,02 ≈ 4 (lolos). Latihan: uji ∂/∂y(x³y²) = 2x³y di (1, 2) dengan k = 0,01. Kunci: rumus = 4; uji k = 0,01 memberi (2,01² − 4)/0,01 = 4,01 ≈ 4.</p>
+  <p>Contoh: klaim ∂/∂x(x²y) = 2xy² gagal di butir 1 karena y dikunci seharusnya tetap pangkat 1, sehingga perbaikan yang benar adalah 2xy. Latihan: audit klaim batas galat luas 5 × 8 (galat sisi 0,1 dan 0,2) sebesar |0,8 − 1,0| = 0,2. Kunci: gagal butir 3 (tanda mutlak); seharusnya 8(0,1) + 5(0,2) = 1,8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian jawaban secara formal; daftar periksa dipakai sendiri oleh pembaca.</p>
   <h4>Keterkaitan</h4>
@@ -2458,7 +2458,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika soal meminta taksiran perubahan Δf atau batas galat saat beberapa peubah berubah kecil bersamaan, pilih df = Σ (∂f/∂xᵢ) dxᵢ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menaksir perubahan volume balok V = pℓt saat p, ℓ, t sama-sama menyusut sedikit memakai dV = ℓt dp + pt dℓ + pℓ dt. Latihan: tentukan alat untuk menaksir perubahan luas L = πr²h/r = πrh saat r dan h berubah 0,05. Kunci: diferensial total dL = πh dr + πr dh.</p>
+  <p>Contoh: menaksir perubahan volume balok V = pℓt saat p, ℓ, t sama-sama menyusut sedikit memakai dV = ℓt dp + pt dℓ + pℓ dt. Latihan: tentukan alat untuk menaksir perubahan luas selimut silinder A = 2πrh saat r dan h berubah 0,05. Kunci: diferensial total dA = 2πh dr + 2πr dh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas diferensial orde dua; taksiran dibatasi pada orde satu.</p>
   <h4>Keterkaitan</h4>
@@ -2779,7 +2779,7 @@
   <details>
   <summary><h3>C. Peran turunan kedua dalam menilai jenis titik</h3></summary>
 
-  <p><strong>Catatan:</strong> Memeriksa penggunaan tanda f_xx, f_yy, dan diskriminan D = f_xx f_yy − (f_xy)² sebagai pengantar uji turunan kedua.</p>
+  <p><strong>Catatan:</strong> Memeriksa pengamatan awal tanda f_xx dan f_yy untuk mengenali arah kelengkungan sebelum uji penuh di Buku 18.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2793,11 +2793,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Turunan kedua terhadap satu arah menyatakan kecekungan permukaan pada arah itu. Kombinasi tanda turunan kedua pada dua arah menentukan apakah titik calon berupa lembah, bukit, atau pelana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika f_xx dan f_yy bertanda sama (dan D &gt; 0), titik berupa lembah (+) atau puncak (−); jika berlawanan tanda (D &lt; 0), berupa pelana.</p>
+  <p>Amati tanda f_xx dan f_yy di titik stasioner (a, b): bila keduanya positif titik cenderung lembah, keduanya negatif cenderung puncak, dan berlawanan tanda menandakan pelana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x, y) = x² + y² memiliki f_xx = 2, f_yy = 2, f_xy = 0 (D = 4 &gt; 0, f_xx &gt; 0 → lembah); g(x, y) = x² − y² memiliki f_xx = 2, f_yy = −2 (D = −4 &lt; 0 → pelana). Latihan: nilai jenis (0, 0) pada h(x, y) = −2x² − 3y². Kunci: h_xx = −4, h_yy = −6, D = 24 &gt; 0, h_xx &lt; 0 (puncak).</p>
+  <p>Contoh: f(x, y) = x² + y² memiliki f_xx = 2 &gt; 0 dan f_yy = 2 &gt; 0 (cenderung lembah), sedangkan g(x, y) = x² − y² memiliki f_xx = 2 &gt; 0 dan f_yy = −2 &lt; 0 (pelana). Latihan: amati tanda h_xx dan h_yy di (0, 0) untuk h(x, y) = −2x² − 3y². Kunci: h_xx = −4 &lt; 0 dan h_yy = −6 &lt; 0 (keduanya negatif, cenderung puncak).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk uji lengkap dengan suku campuran; suku itu menjadi bahan Buku 18.</p>
+  <p>Hanya mengamati tanda f_xx dan f_yy; rumus diskriminan uji turunan kedua lengkap beserta suku f_xy dibahas pada Buku 18.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B dan turunan orde dua Bab 5. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3 &amp; §14.7. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3 &amp; §4.7.</p>
   <h4>Kesalahan umum</h4>
@@ -3205,7 +3205,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai tafsir laju Bab 19 dan aturan dasar Bab 3. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §14.3 &amp; §14.4. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 3</em> (2016), §4.3 &amp; §4.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menafsirkan tanda positif pada ∂Q/∂q sebagai kenaikan permintaan barang pertama, padahal itu permintaan barang kedua.</p>
+  <p>Menukar tafsir ∂Q/∂q sebagai pengaruh harga barang pertama atau mengira q adalah kuantitas barang kedua, padahal q adalah harga barang kedua yang memengaruhi permintaan Q barang pertama.</p>
 
   </details>
 
