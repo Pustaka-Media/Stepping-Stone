@@ -628,7 +628,7 @@
 <h4>Keterkaitan</h4>
 <p>Memakai Subbab A dan menjadi rumus utama. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Menggunakan π(R − r)² alih-alih π(R² − r²) pada cincin atau lupa faktor 2π pada selimut.</p>
+<p>Menguadratkan jari-jari selimut seperti pada cakram atau melupakan faktor 2π di depan integral.</p>
 
 </details>
 
@@ -1344,7 +1344,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kurva yang integran parametriknya tidak tertutup; bentuk itu ditaksir secara numerik.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §8.3. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.2.</p>
+<p>Memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., <em>Calculus</em> 7e (2017), §8.2. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> (2021), §10.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai batas x sebagai batas integral, padahal batasnya adalah parameter t.</p>
 
@@ -2522,7 +2522,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung taksiran Tₙ dan T₂ₙ (atau Mₙ dan M₂ₙ), periksa selisih |T₂ₙ − Tₙ| ≈ 3|E₂ₙ| untuk menentukan apakah pembagian selang perlu digandakan lagi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: panjang busur y = x² pada [0, 1] memberi T₄ ≈ 1,4907 dan T₈ ≈ 1,4819 yang mendekati nilai eksak ≈ 1,4789 dengan selisih mengecil cepat. Latihan: cek kestabilan untuk panjang busur y = x³ pada [0, 1] dengan M₄ ≈ 1,5330 dan M₈ ≈ 1,5441 (eksak ≈ 1,5479).</p>
+<p>Contoh: panjang busur y = x² pada [0, 1] memberi T₄ ≈ 1,4883 dan T₈ ≈ 1,4813 yang mendekati nilai eksak ≈ 1,4789 dengan selisih mengecil cepat. Latihan: cek kestabilan untuk panjang busur y = x³ pada [0, 1] dengan M₄ ≈ 1,5330 dan M₈ ≈ 1,5442 (eksak ≈ 1,5479).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas percepatan konvergensi; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
 <h4>Keterkaitan</h4>
@@ -3524,7 +3524,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan jari-jari r(y) pada ketinggian y ∈ [0, H], integralkan V(h) = π∫₀ʰ [r(y)]² dy, dan periksa bahwa V(H) lebih kecil dari tabung pembatas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tangki kerucut terbalik berjari-jari puncak 2 m dan tinggi 4 m (r(y) = y/2) berisi penuh V(4) = π∫₀⁴ (y/2)² dy = 16π/3 ≈ 16,76 m³ dan terisi separuh tinggi (h = 2) sebanyak V(2) = 2π/3 ≈ 2,09 m³. Latihan: hitung isi jika terisi sampai h = 3 m (hasil = 9π/4 ≈ 7,07 m³).</p>
+<p>Contoh: tangki kerucut terpancung berjari-jari r(y) = 1 + y/4 pada y ∈ [0, 4] berisi penuh V(4) = π∫₀⁴ (1 + y/4)² dy = 28π/3 ≈ 29,32 m³ dan terisi separuh tinggi (h = 2) sebanyak V(2) = π∫₀² (1 + y/4)² dy = 19π/6 ≈ 9,95 m³. Latihan: hitung isi jika terisi sampai h = 3 m (hasil = 93π/16 ≈ 18,26 m³).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas bentuk tangki yang tidak dapat dinyatakan fungsi tunggal; bentuk itu dipecah lebih dahulu.</p>
 <h4>Keterkaitan</h4>
@@ -3554,7 +3554,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Susun L = ∫ₐᵇ √(1 + [f′(x)]²) dx dari profil lengkung y = f(x), lalu taksir dengan aturan Simpson Sₙ atau titik tengah Mₙ bila integrannya tak elementer.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: lengkung y = 4 − x² pada [−2, 2] memiliki panjang sekitar 9,294 satuan. Latihan: hitung panjang lengkung y = 9 − x² pada [−3, 3].</p>
+<p>Contoh: lengkung y = 4 − x² pada [−2, 2] memiliki panjang sekitar 9,293 satuan. Latihan: hitung panjang lengkung y = 9 − x² pada [−3, 3].</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas beban dan kekuatan bahan; bentuk itu menjadi bahan teknik sipil.</p>
 <h4>Keterkaitan</h4>
@@ -3614,7 +3614,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gabungkan hasil V, S, dan L setiap kasus dengan uji dimensi, uji pembatas, serta catatan galat numerik apabila memakai Mₙ atau Sₙ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: laporan ringkas kasus wadah cekung (20A) mencantumkan V = 1,57 m³, S = 5,33 m², rasio V/S = 0,295 m, dan status lolos uji dimensi [L]³ dan [L]². Latihan: susun baris ringkasan untuk kasus jembatan (20C) dengan bentang 20 m, tinggi 4 m, dan panjang busur S₄ ≈ 21,98 m.</p>
+<p>Contoh: laporan ringkas kasus wadah cekung (20A) mencantumkan V = 1,57 m³, S = 5,33 m², rasio V/S = 0,295 m, dan status lolos uji dimensi [L]³ dan [L]². Latihan: susun baris ringkasan untuk kasus jembatan (20C) dengan bentang 20 m, tinggi 4 m, dan panjang busur S₄ ≈ 21,96 m.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas format laporan teknik; yang dilatih adalah kelengkapan isinya.</p>
 <h4>Keterkaitan</h4>
@@ -3644,7 +3644,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa tanda jari-jari r(x) terhadap sumbu putar pada seluruh [a, b]; bila r(x) berganti tanda atau tidak simetris, batasi selang atau alihkan ke integral lipat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: profil tangki y = x² − 1 pada [0, 2] memotong sumbu putar y = 0 di x = 1, sehingga sumbu putar atau fungsi profil digeser menjadi y = x² + 1 agar tidak menembus sumbu. Latihan: tutup proyek dengan model yang gagal uji dimensi.</p>
+<p>Contoh: profil tangki y = x² − 1 pada [0, 2] memotong sumbu putar y = 0 di x = 1, sehingga sumbu putar atau fungsi profil digeser menjadi y = x² + 1 agar tidak menembus sumbu. Latihan: periksa mengapa model volume V = π∫₀² (x + 1) dx = 4π gagal uji dimensi ([L]²) lalu perbaiki menjadi cakram V = π∫₀² (x + 1)² dx = 26π/3.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemilihan model terbaik; bentuk itu menjadi bahan cabang Statistika.</p>
 <h4>Keterkaitan</h4>
