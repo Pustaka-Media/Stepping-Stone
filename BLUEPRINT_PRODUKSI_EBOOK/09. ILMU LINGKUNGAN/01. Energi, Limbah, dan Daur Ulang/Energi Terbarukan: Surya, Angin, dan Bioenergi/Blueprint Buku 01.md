@@ -9,7 +9,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan geometri radiasi matahari, perbedaan komponen GHI/DNI/DHI, variasi iklim monsun Indonesia, serta posisi potensi energi surya 3.294 GW dalam RUPTL 2025–2034 sebagai landasan rekayasa PLTS.</p>
   <details>
   <summary><h3>A. Konstanta Surya, Geometri Matahari-Bumi, dan Sudut Datang Radiasi</h3></summary>
-  <p><strong>Brief:</strong> Memetakan posisi matahari terhadap bidang miring panel surya bagi memaksimalkan tangkapan energi tahunan.</p>
+  <p><strong>Brief:</strong> Memetakan posisi matahari terhadap bidang miring panel surya untuk memaksimalkan tangkapan energi tahunan.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung sudut ketinggian matahari, sudut azimut, dan sudut datang radiasi pada permukaan panel miring di wilayah ekuator Indonesia.</p>
   <h4>Poin bahasan</h4>
@@ -89,7 +89,7 @@
   </details>
   <details>
   <summary><h3>E. Batas Cakupan Rekayasa Sel Surya, PLTS Terpusat, dan Pemisahan Seri Buku</h3></summary>
-  <p><strong>Brief:</strong> Menetapkan ruang lingkup teknis Buku 01 agar tidak tumpang tindih memakai buku lain dalam rumpun Energi Terbarukan.</p>
+  <p><strong>Brief:</strong> Menetapkan ruang lingkup teknis Buku 01 agar tidak tumpang tindih dengan buku lain dalam rumpun Energi Terbarukan.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan cakupan fisika sel surya dan rekayasa PLTS pada Buku 01 dari topik PLTS Atap (Buku 05) serta penyimpanan energi (Buku 06).</p>
   <h4>Poin bahasan</h4>
@@ -109,7 +109,7 @@
   </details>
   <details>
   <summary><h3>F. Kendala Integrasi Jaringan Regional: Ketimpangan Beban dan Risiko Curtailment</h3></summary>
-  <p><strong>Brief:</strong> Menganalisis kesesuaian antara zona iradiasi tinggi memakai kesiapan gardu induk serta kapasitas serap sistem PLN.</p>
+  <p><strong>Brief:</strong> Menganalisis kesesuaian antara zona iradiasi tinggi dengan kesiapan gardu induk serta kapasitas serap sistem PLN.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi hambatan transmisi regional akibat jarak antara sumber surya tertinggi dan pusat beban utama di Indonesia.</p>
   <h4>Poin bahasan</h4>
@@ -134,7 +134,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah mekanisme kuantum penyerapan foton, celah pita energi, sambungan p-n silikon, serta batas efisiensi teoretis Shockley-Queisser pada spektrum AM1.5G.</p>
   <details>
   <summary><h3>A. Spektrum Radiasi AM1.5G dan Energi Foton</h3></summary>
-  <p><strong>Brief:</strong> Menghubungkan panjang gelombang cahaya matahari memakai energi kuantum foton yang tersedia bagi eksitasi elektron.</p>
+  <p><strong>Brief:</strong> Menghubungkan panjang gelombang cahaya matahari dengan energi kuantum foton yang tersedia untuk eksitasi elektron.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung energi foton pada panjang gelombang tertentu dan memaknai standar spektrum referensi AM1.5G (1.000 W/m²).</p>
   <h4>Poin bahasan</h4>
@@ -239,7 +239,7 @@
 <p><strong>Catatan:</strong> Bab ini memformalkan perilaku kelistrikan sel surya melalui model rangkaian ekuivalen satu dioda, parameter kinerja utama, pergeseran akibat iradiasi dan suhu, serta efek bayangan parsial.</p>
   <details>
   <summary><h3>A. Rangkaian Ekuivalen Satu Dioda, Resistansi Seri (R_s), dan Paralel (R_sh)</h3></summary>
-  <p><strong>Brief:</strong> Memodelkan sel surya nyata sebagai sumber arus paralel memakai dioda serta resistansi parasit.</p>
+  <p><strong>Brief:</strong> Memodelkan sel surya nyata sebagai sumber arus paralel dengan dioda serta resistansi parasit.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menulis persamaan arus-tegangan model satu dioda dan menganalisis dampak kenaikan R_s serta penurunan R_sh pada kurva I-V.</p>
   <h4>Poin bahasan</h4>
@@ -275,7 +275,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (Wenham et al., 2012) Bab 4 &amp; (IEC 61215, 2021); menjadi acuan perancangan string pada Bab 9A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi daya modul dengan luas sel aktif saja tanpa bingkai, hingga mengklaim efisiensi modul lebih tinggi dari lembar data pabrikan.</p>
+  <p>Membagi daya modul dengan luas sel aktif saja tanpa bingkai, sehingga mengklaim efisiensi modul lebih tinggi dari lembar data pabrikan.</p>
   </details>
   <details>
   <summary><h3>C. Pengaruh Perubahan Iradiasi dan Suhu Sel (NOCT/NMOT) terhadap Daya Keluaran</h3></summary>
@@ -404,7 +404,7 @@
   </details>
   <details>
   <summary><h3>D. Sel Heterojunction (HJT) dan Interdigitated Back Contact (IBC)</h3></summary>
-  <p><strong>Brief:</strong> Membandingkan arsitektur sel efisiensi tertinggi berbasis silikon kristalin bagi aplikasi ruang terbatas dan iklim panas.</p>
+  <p><strong>Brief:</strong> Membandingkan arsitektur sel efisiensi tertinggi berbasis silikon kristalin untuk aplikasi ruang terbatas dan iklim panas.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan struktur simetris HJT (a-Si:H/c-Si) dan struktur tanpa bayangan kontak depan pada IBC/xBC.</p>
   <h4>Poin bahasan</h4>
@@ -434,13 +434,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur desain array bifacial: (1) ukur albedo tapak aktual (jangan asumsikan terlalu tinggi jika rumput tumbuh); (2) pasang struktur penyangga tanpa balok peneduh di tengah sel belakang; (3) naikkan ketinggian minimum tepi bawah modul ≥0,8–1,0 m untuk mengurangi bayangan struktur sendiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTS darat memakai modul TOPCon bifacial (φ_bi = 0,80) di atas hamparan kerikil batu kapur terang (albedo = 0,40) dengan faktor pandang efektif f_view = 0,45 dan rugi struktur 10%. Tambahan perolehan sisi belakang BG = 0,80 × 0,40 × 0,45 × 0,90 = 0,1296 (+12,96%). Sebaliknya, pada PLTS terapung di atas air gelap (albedo 0,08), BG hanya ~2–3%. Latihan: Hitung BG jika albedo rumput = 0,20, φ_bi = 0,85, f_view = 0,40, dan faktor bebas bayangan = 0,85. Kunci: +5,78%.</p>
+  <p>Contoh: PLTS darat dengan modul TOPCon bifacial (φ_bi = 0,80) di atas hamparan kerikil batu kapur terang (albedo = 0,40) dengan faktor pandang efektif f_view = 0,45 dan rugi struktur 10%. Tambahan perolehan sisi belakang BG = 0,80 × 0,40 × 0,45 × 0,90 = 0,1296 (+12,96%). Sebaliknya, pada PLTS terapung di atas air gelap (albedo 0,08), BG hanya ~2–3%. Latihan: Hitung BG jika albedo rumput = 0,20, φ_bi = 0,85, f_view = 0,40, dan faktor bebas bayangan = 0,85. Kunci: +5,78%.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada prinsip optik-elektrik modul bifacial; perancangan inverter dengan rasio DC/AC untuk bifacial dibahas di Bab 8D.</p>
   <h4>Keterkaitan</h4>
   <p>Merujuk (Guerrero-Perez et al., 2021) &amp; (IEC TS 60904-1-2, 2019); terhubung ke Bab 11B dan Bab 15A (albedo air waduk).</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang modul bifacial terlalu rendah (&lt;30 cm dari tanah) atau menempel rapat di atap gelap, hingga tambahan energi sisi belakang nyaris nol.</p>
+  <p>Memasang modul bifacial terlalu rendah (&lt;30 cm dari tanah) atau menempel rapat di atap gelap, sehingga tambahan energi sisi belakang nyaris nol.</p>
   </details>
 </details>
 
@@ -449,7 +449,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas teknologi non-wafer (CdTe, CIGS, a-Si) serta terobosan sel generasi baru (perovskit dan tandem perovskit-silikon) beserta tantangan stabilitas jangka panjangnya.</p>
   <details>
   <summary><h3>A. Sel Surya Silikon Amorf (a-Si) dan Kadmium Telurida (CdTe)</h3></summary>
-  <p><strong>Brief:</strong> Membandingkan teknologi film tipis generasi awal (a-Si) memakai teknologi CdTe yang mendominasi pasar utilitas film tipis.</p>
+  <p><strong>Brief:</strong> Membandingkan teknologi film tipis generasi awal (a-Si) dengan teknologi CdTe yang mendominasi pasar utilitas film tipis.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi karakteristik koefisien suhu, degradasi Staebler-Wronski pada a-Si, dan efisiensi modul CdTe modern.</p>
   <h4>Poin bahasan</h4>
@@ -469,7 +469,7 @@
   </details>
   <details>
   <summary><h3>B. Sel Surya CIGS (Copper Indium Gallium Selenide) dan Integrasi Fleksibel</h3></summary>
-  <p><strong>Brief:</strong> Mengkaji keunggulan sel film tipis CIGS pada substrat kaca maupun foil fleksibel bagi struktur berdaya dukung rendah.</p>
+  <p><strong>Brief:</strong> Mengkaji keunggulan sel film tipis CIGS pada substrat kaca maupun foil fleksibel untuk struktur berdaya dukung rendah.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan struktur pita energi CIGS tergradasi dan mengevaluasi potensi aplikasi modul fleksibel ringan.</p>
   <h4>Poin bahasan</h4>
@@ -529,7 +529,7 @@
   </details>
   <details>
   <summary><h3>E. Matriks Pemilihan Teknologi Sel untuk Iklim Tropis Panas-Lembap Indonesia</h3></summary>
-  <p><strong>Brief:</strong> Menyintesis kriteria teknis pemilihan antara TOPCon, HJT, CdTe, dan teknologi baru bagi kondisi tropis.</p>
+  <p><strong>Brief:</strong> Menyintesis kriteria teknis pemilihan antara TOPCon, HJT, CdTe, dan teknologi baru untuk kondisi tropis.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun matriks keputusan pemilihan teknologi modul berbasis suhu operasi, kelembapan, fraksi spektrum baur, dan biaya per Wp.</p>
   <h4>Poin bahasan</h4>
@@ -539,7 +539,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur seleksi modul proyek: (1) saring modul yang lolos IEC 61215, IEC 61730, dan IEC 61701 (jika pesisir); (2) jalankan simulasi produksi tahunan spesifik (kWh/kWp) untuk 2–3 kandidat teknologi; (3) pilih teknologi dengan LCOE terendah, bukan harga Rp/Wp termurah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada evaluasi PLTS pesisir 5 MWp di Lombok, modul A (PERC 21,5%, Rp4.200/Wp, γ = −0,35%/°C) dibandingkan dengan modul B (n-type TOPCon double-glass 22,8%, Rp4.350/Wp, γ = −0,29%/°C). Modul B hanya 3,6% lebih mahal di harga modul (+1,5% di total CAPEX PLTS), namun menghasilkan +4,2% energi tahunan dan bebas delaminasi backsheet, sehingga LCOE Modul B lebih rendah 2,6%. Latihan: Bandingkan skor terbobot dua kandidat modul dengan bobot di atas. Kunci: Modul B unggul karena LCOE lebih rendah meskipun CAPEX modul +3,6%.</p>
+  <p>Contoh: Pada evaluasi PLTS pesisir 5 MWp di Lombok, modul A (PERC 21,5%, Rp4.200/Wp, γ = −0,35%/°C) dibandingkan dengan modul B (n-type TOPCon double-glass 22,8%, Rp4.350/Wp, γ = −0,29%/°C). Modul B hanya 3,6% lebih mahal di harga modul (+1,5% di total CAPEX PLTS), namun menghasilkan +4,2% energi tahunan dan bebas delaminasi backsheet, sehingga LCOE Modul B lebih rendah 2,6%. Latihan: Hitung skor terbobot (skala 1–10) untuk Modul A (LCOE = 7, termal = 6, korosi = 6, garansi = 8) dan Modul B (LCOE = 9, termal = 8, korosi = 9, garansi = 8) menggunakan bobot 40%, 25%, 20%, dan 15%. Kunci: Modul A = 0,40(7) + 0,25(6) + 0,20(6) + 0,15(8) = 6,70; Modul B = 0,40(9) + 0,25(8) + 0,20(9) + 0,15(8) = 8,60 (Modul B unggul dengan selisih +1,90 poin).</p>
   <h4>Batas Cakupan</h4>
   <p>Menjadi sintesis penutup teknologi sel (Bab 4–5); detail pengujian sertifikasi dan mekanisme degradasi dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -554,7 +554,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas proses perakitan sel menjadi modul tahan cuaca 25–30 tahun, pemilihan material enkapsulan serta kaca, dan kesiapan rantai pasok manufaktur modul di Indonesia.</p>
   <details>
   <summary><h3>A. Pemotongan Half-Cut, Multi-Busbar (MBB), Stringing, dan Laminasi Modul</h3></summary>
-  <p><strong>Brief:</strong> Menguraikan tahapan mekanis dan termal bagi menyatukan puluhan sel rapuh menjadi satu modul kokoh.</p>
+  <p><strong>Brief:</strong> Menguraikan tahapan mekanis dan termal untuk menyatukan puluhan sel rapuh menjadi satu modul kokoh.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan manfaat pemotongan sel half-cut dan teknologi multi-busbar dalam menekan rugi resistif I²R.</p>
   <h4>Poin bahasan</h4>
@@ -604,7 +604,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemilihan sistem enkapsulasi untuk iklim tropis dan PLTS terapung: (1) wajibkan POE atau minimal EPE di sisi sel depan untuk modul TOPCon/HJT guna mencegah korosi dan PID; (2) untuk PLTS terapung atau pesisir (RH &gt; 85%), utamakan desain double-glass (kaca-kaca) atau backsheet fluoropolimer bersertifikat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada PLTS Terapung (T_mod 60 °C, RH 85–95%), mengganti EVA + PET (~0,8%/tahun) ke double-glass + POE (≤0,4%/tahun) dengan degradasi tahun-1 1% menghasilkan sisa daya tahun ke-25 sebesar 99% × (1−0,004)^24 = 89,9% vs 99% × (1−0,008)^24 = 81,7% (selisih +8,2 poin persen). Latihan: Hitung selisih sisa daya tahun ke-20 antara degradasi 0,4%/tahun vs 0,8%/tahun (tahun-1 = 1%). Kunci: 91,7% vs 85,0% (selisih +6,7 poin persen).</p>
+  <p>Contoh: Pada PLTS Terapung (T_mod 60 °C, RH 85–95%), mengganti EVA + PET (~0,8%/tahun) ke double-glass + POE (≤0,4%/tahun) dengan degradasi tahun-1 1% menghasilkan sisa daya tahun ke-25 sebesar 99% × (1−0,004)^24 = 89,9% vs 99% × (1−0,008)^24 = 81,6% (selisih +8,3 poin persen). Latihan: Hitung selisih sisa daya tahun ke-20 antara degradasi 0,4%/tahun vs 0,8%/tahun (tahun-1 = 1%). Kunci: 91,7% vs 85,0% (selisih +6,7 poin persen).</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas komposisi polimer dan kaca pelindung modul; mekanisme kimia degradasi PID dan delaminasi dibahas di Bab 7C–7D.</p>
   <h4>Keterkaitan</h4>
@@ -659,7 +659,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan standar sertifikasi wajib modul fotovoltaik agar mampu bertahan di lingkungan panas-lembap serta membedah mekanisme degradasi jangka panjang.</p>
   <details>
   <summary><h3>A. Standar Kualifikasi Desain dan Ketahanan Lingkungan IEC 61215</h3></summary>
-  <p><strong>Brief:</strong> Menjelaskan rangkaian uji dipercepat laboratorium bagi membuktikan keandalan modul selama 25 tahun.</p>
+  <p><strong>Brief:</strong> Menjelaskan rangkaian uji dipercepat laboratorium untuk membuktikan keandalan modul selama 25 tahun.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengidentifikasi urutan uji kritis dalam IEC 61215 (Siklus Termal, Damp Heat, UV, Beban Mekanis) dan kriteria kelulusannya.</p>
   <h4>Poin bahasan</h4>
@@ -685,11 +685,11 @@
   <h4>Poin bahasan</h4>
   <p>IEC 61730-1 (persyaratan konstruksi: jarak rambat creepage &amp; jarak bebas clearance untuk tegangan sistem 1.000 V vs 1.500 V) dan IEC 61730-2 (pengujian keselamatan: uji impuls tegangan, uji dielektrik hipot, uji kontinuitas grounding, uji ketahanan api Class A/C); Kelas Keselamatan II (isolasi ganda, umum pada modul modern).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tegangan uji hipot DC = 2 × V_sys + 1.000 V (untuk sistem 1.500 Vdc, uji hipot selama 1 menit mencapai 4.000–6.000 Vdc dengan arus bocor &lt; 50 µA).</p>
+  <p>Tegangan uji hipot DC insulasi dasar (Kelas 0 / IEC 61215 MQT 03) = 2 × V_sys + 1.000 V (= 4.000 Vdc pada sistem 1.500 Vdc), sedangkan Kelas Keselamatan II (insulasi ganda/diperkuat, IEC 61730-2 MST 16) mensyaratkan 2.000 V + 4 × V_sys (= 8.000 Vdc pada sistem 1.500 Vdc) selama 1 menit dengan arus bocor &lt; 50 µA.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur verifikasi keselamatan modul: (1) pastikan modul bersertifikat IEC 61730 Kelas II dengan rating tegangan sistem maksimum ≥1.500 Vdc bila dipakai di PLTS utilitas; (2) periksa rating api (Class A untuk double-glass atau Class C untuk backsheet standar) sesuai jenis bangunan/tapak; (3) periksa jalur grounding bingkai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Modul dengan rating sistem 1.000 Vdc tidak boleh dipasang pada string 28 seri (V_oc,max ≈ 1.420 Vdc) karena jarak rambat internal dan ketebalan insulasi backsheet-nya hanya teruji untuk 1.000 Vdc, sehingga berisiko tembus isolasi dan memicu ground fault. Latihan: Hitung tegangan uji hipot minimum untuk modul berating sistem 1.500 Vdc. Kunci: 4.000 Vdc (2 × 1.500 + 1.000 V).</p>
+  <p>Contoh: Modul dengan rating sistem 1.000 Vdc tidak boleh dipasang pada string 28 seri (V_oc,max ≈ 1.420 Vdc) karena jarak rambat internal dan ketebalan insulasi backsheet-nya hanya teruji untuk 1.000 Vdc, sehingga berisiko tembus isolasi dan memicu ground fault. Latihan: Hitung tegangan uji hipot DC minimum menurut IEC 61730-2 MST 16 untuk modul Kelas Keselamatan II berating sistem 1.500 Vdc (bandingkan dengan uji insulasi dasar MQT 03). Kunci: 8.000 Vdc (2.000 + 4 × 1.500 V) untuk Kelas II, lebih tinggi daripada 4.000 Vdc (2 × 1.500 + 1.000 V) pada uji insulasi dasar.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada keselamatan konstruksi internal modul; proteksi eksternal tingkat array/sistem dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -709,7 +709,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pencegahan degradasi listrik: (1) pilih wafer n-type atau Ga-doped untuk mengeliminasi LID boron-oksigen; (2) minta laporan uji LeTID dan IEC TS 62804 (PID-free, ΔP &lt; 5%); (3) pastikan enkapsulan POE/EPE dan gunakan inverter dengan fitur anti-PID malam hari (menaikkan potensial string negatif terhadap bumi saat malam).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada PLTS string 1.500 Vdc menggunakan inverter tanpa trafo (transformerless), modul di ujung negatif string berada pada potensial −750 V terhadap bingkai yang dibumikan. Di udara lembap tropis, ion natrium dari kaca soda-kapur bermigrasi melewati EVA menuju permukaan sel dan menurunkan tahanan shunt R_sh hingga daya string anjlok 25% dalam 2 tahun. Solusinya adalah mengganti modul bersertifikat PID-free (POE) atau memasang kotak pemulih PID malam hari. Latihan: Mengapa modul n-type TOPCon tetap memerlukan uji PID meskipun bebas dari LID boron-oksigen? Kunci: Karena sel n-type tetap rentan migrasi ion Na+ yang merusak lapisan pasivasi SiNx/AlOx.</p>
+  <p>Contoh: Pada PLTS string 1.500 Vdc menggunakan inverter tanpa trafo (transformerless), modul di ujung negatif string berada pada potensial −750 V terhadap bingkai yang dibumikan. Di udara lembap tropis, ion natrium dari kaca soda-kapur bermigrasi melewati EVA menuju permukaan sel dan menurunkan tahanan shunt R_sh sehingga daya string anjlok 25% dalam 2 tahun. Solusinya adalah mengganti modul bersertifikat PID-free (POE) atau memasang kotak pemulih PID malam hari. Latihan: Mengapa modul n-type TOPCon tetap memerlukan uji PID meskipun bebas dari LID boron-oksigen? Kunci: Karena sel n-type tetap rentan migrasi ion Na+ yang merusak lapisan pasivasi SiNx/AlOx.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas degradasi elektro-optik tingkat sel/modul; analisis tren degradasi tahunan skala pembangkit dibahas di Bab 17E.</p>
   <h4>Keterkaitan</h4>
@@ -739,7 +739,7 @@
   </details>
   <details>
   <summary><h3>E. Pengujian Lingkungan Ekstrem: Kabut Garam (IEC 61701), Amonia (IEC 62716), dan Pasir</h3></summary>
-  <p><strong>Brief:</strong> Menentukan sertifikasi tambahan wajib bagi PLTS di kawasan kepulauan pesisir, peternakan/agroindustri, dan tambang berdebu.</p>
+  <p><strong>Brief:</strong> Menentukan sertifikasi tambahan wajib untuk PLTS di kawasan kepulauan pesisir, peternakan/agroindustri, dan tambang berdebu.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih tingkat keparahan uji IEC 61701 (Severity 1–6) untuk proyek PLTS pesisir dan pulau kecil Indonesia.</p>
   <h4>Poin bahasan</h4>
@@ -814,17 +814,17 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi efisiensi inverter: (1) minta kurva efisiensi pada tiga tingkat tegangan DC (V_min, V_nom, V_max); (2) hitung η_CEC untuk wilayah tropis cerah Indonesia (atau η_Euro untuk wilayah sangat berawan); (3) rancang jumlah modul per string agar V_mp array jatuh dekat V_nom inverter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suatu inverter 100 kW memiliki efisiensi pada beban 10%, 20%, 30%, 50%, 75%, dan 100% berturut-turut: 97,2%, 98,1%, 98,5%, 98,8%, 98,7%, dan 98,3%. Efisiensi CEC = 0,04(97,2) + 0,05(98,1) + 0,12(98,5) + 0,21(98,8) + 0,53(98,7) + 0,05(98,3) = 3,888 + 4,905 + 11,820 + 20,748 + 52,311 + 4,915 = 98,59%. Latihan: Hitung efisiensi Eropa (η_Euro) jika η_5% = 95,0% dan data lainnya sama (gunakan η_50% untuk beban tengah). Kunci: 98,42%.</p>
+  <p>Contoh: Suatu inverter 100 kW memiliki efisiensi pada beban 10%, 20%, 30%, 50%, 75%, dan 100% berturut-turut: 97,2%, 98,1%, 98,5%, 98,8%, 98,7%, dan 98,3%. Efisiensi CEC = 0,04(97,2) + 0,05(98,1) + 0,12(98,5) + 0,21(98,8) + 0,53(98,7) + 0,05(98,3) = 3,888 + 4,905 + 11,820 + 20,748 + 52,311 + 4,915 = 98,59%. Latihan: Hitung efisiensi Eropa (η_Euro) jika η_5% = 95,0% dan data lainnya sama (gunakan η_50% untuk beban tengah). Kunci: 98,37% (0,03×95,0 + 0,06×97,2 + 0,13×98,1 + 0,10×98,5 + 0,48×98,8 + 0,20×98,3).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada efisiensi konversi inverter; efisiensi keseluruhan sistem PLTS (Performance Ratio) dibahas di Bab 12B.</p>
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 61683, 1999) &amp; (SANDIA/CEC Inverter Test Protocol, 2004); menjadi dasar penentuan panjang string optimal di Bab 9B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang string dengan tegangan V_mp terlalu dekat batas bawah MPPT hingga efisiensi inverter turun 1–2% dan berisiko drop saat cuaca panas.</p>
+  <p>Merancang string dengan tegangan V_mp terlalu dekat batas bawah MPPT sehingga efisiensi inverter turun 1–2% dan berisiko drop saat cuaca panas.</p>
   </details>
   <details>
   <summary><h3>D. Rasio Pembebanan DC/AC (Inverter Loading Ratio) dan Fenomena Inverter Clipping</h3></summary>
-  <p><strong>Brief:</strong> Mengoptimalkan perbandingan kapasitas panel DC (MWp) terhadap kapasitas keluaran inverter AC (MWac) bagi menurunkan LCOE.</p>
+  <p><strong>Brief:</strong> Mengoptimalkan perbandingan kapasitas panel DC (MWp) terhadap kapasitas keluaran inverter AC (MWac) untuk menurunkan LCOE.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung Inverter Loading Ratio (ILR) dan mengevaluasi trade-off antara tambahan energi bahu kurva dengan rugi clipping di siang hari.</p>
   <h4>Poin bahasan</h4>
@@ -885,7 +885,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 62548, 2016) &amp; (BSN SNI 0225:2020 / PUIL 2020) Bagian 7-712; menjadi langkah pertama perancangan elektrik array.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung N_s,max hanya dengan membagi 1.500 V oleh V_oc,STC pada 25 °C tanpa mengoreksi suhu dingin, hingga string melebihi batas tegangan saat fajar cerah.</p>
+  <p>Menghitung N_s,max hanya dengan membagi 1.500 V oleh V_oc,STC pada 25 °C tanpa mengoreksi suhu dingin, sehingga string melebihi batas tegangan saat fajar cerah.</p>
   </details>
   <details>
   <summary><h3>B. Panjang String Minimum, Jendela Tegangan MPPT, dan Batas Arus Input Inverter</h3></summary>
@@ -905,7 +905,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 62548, 2016) &amp; (Messenger &amp; Abtahi, 2017) Bab 6; terhubung langsung ke ukuran sekring dan kabel string Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang jumlah modul per string terlalu sedikit hingga pada siang terik tegangan string turun di bawah V_MPPT,min dan inverter berhenti mengekspor daya.</p>
+  <p>Memasang jumlah modul per string terlalu sedikit sehingga pada siang terik tegangan string turun di bawah V_MPPT,min dan inverter berhenti mengekspor daya.</p>
   </details>
   <details>
   <summary><h3>C. Topologi Penggabungan String: Combiner Box DC vs. String Inverter Multi-Input</h3></summary>
@@ -919,13 +919,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur desain combiner box DC: (1) tentukan jumlah string per combiner (misal 16–24 string) untuk menyeimbangkan rugi kabel string vs kabel utama DC; (2) tempatkan combiner box di dekat titik berat beban kelompok meja modul; (3) sediakan port komunikasi RS485/Modbus untuk pemantauan arus tiap string.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada blok sub-array 3,2 MWdc dengan central inverter, setiap combiner box menggabungkan 20 string paralel (masing-masing I_sc = 13,95 A). Arus hubung singkat total keluar dari satu combiner box adalah I_sc,total = 20 × 13,95 = 279 A. Sesuai faktor keamanan 1,25 × I_sc, sakelar pemutus DC (DC isolator) di dalam combiner box wajib berating minimal 1,25 × 279 = 348,75 A (pilih standar 400 A / 1.500 Vdc). Latihan: Hitung jumlah combiner box 20-string yang dibutuhkan jika satu string berkapasitas 14,5 kWp. Kunci: 12 combiner box (221 string / 20 = 11,03 → 12 unit).</p>
+  <p>Contoh: Pada blok sub-array 3,2 MWdc dengan central inverter, setiap combiner box menggabungkan 20 string paralel (masing-masing I_sc = 13,95 A). Arus hubung singkat total keluar dari satu combiner box adalah I_sc,total = 20 × 13,95 = 279 A. Sesuai faktor keamanan 1,25 × I_sc, sakelar pemutus DC (DC isolator) di dalam combiner box wajib berating minimal 1,25 × 279 = 348,75 A (pilih standar 400 A / 1.500 Vdc). Latihan: Hitung jumlah combiner box 20-string yang dibutuhkan untuk blok sub-array 3,2 MWdc jika satu string berkapasitas 14,5 kWp. Kunci: 12 combiner box (221 string / 20 = 11,03 → 12 unit).</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas arsitektur pengumpulan DC; spesifikasi detail sekring gPV dan SPD dibahas pada Bab 10B dan 10C.</p>
   <h4>Keterkaitan</h4>
   <p>Merujuk (BSN SNI 0225:2020 / PUIL 2020) Bagian 7-712 &amp; (IEC 62548, 2016); terhubung ke desain pengkabelan Bab 10A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang DC combiner box di tempat terbuka tanpa pelindung naungan matahari, hingga suhu internal melebihi 70 °C dan memicu derating termal sekring serta pemutus DC.</p>
+  <p>Memasang DC combiner box di tempat terbuka tanpa pelindung naungan matahari, sehingga suhu internal melebihi 70 °C dan memicu derating termal sekring serta pemutus DC.</p>
   </details>
   <details>
   <summary><h3>D. Perhitungan Jarak Antar-Baris Bebas Bayangan (Inter-Row Shading) dan GCR</h3></summary>
@@ -984,13 +984,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penentuan ukuran kabel DC string: (1) hitung KHA wajib ≥ 1,25 × I_sc dibagi faktor koreksi suhu &amp; grouping; (2) hitung luas penampang minimum untuk memenuhi %ΔV ≤ 1,5% pada panjang rute pulang-pergi terpanjang; (3) pilih ukuran terbesar di antara syarat KHA dan jatuh tegangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu string (V_mp = 1.040 V, I_mp = 13,4 A, I_sc = 14,0 A) dihubungkan ke inverter berjarak L = 120 m (panjang jalur kabel 1 arah = 120 m, pulang-pergi = 240 m). Jika memakai kabel tembaga 4 mm² (ρ = 0,021 Ω·mm²/m), ΔV = (2 × 120 × 13,4 × 0,021) / 4 = 16,88 V, atau %ΔV = (16,88 / 1.040) × 100% = 1,62% (sedikit di atas target 1,5%). Dengan menaikkan kabel ke 6 mm², ΔV turun menjadi 11,26 V (1,08%) dan rugi daya turun dari 226 W menjadi 151 W per string. Latihan: Hitung jatuh tegangan kabel AC 3-fasa untuk jarak 80 m pada arus 150 A menggunakan tembaga 95 mm². Kunci: 1,38 V (√3 × 80 × 150 × 0,021 / 95).</p>
+  <p>Contoh: Satu string (V_mp = 1.040 V, I_mp = 13,4 A, I_sc = 14,0 A) dihubungkan ke inverter berjarak L = 120 m (panjang jalur kabel 1 arah = 120 m, pulang-pergi = 240 m). Jika memakai kabel tembaga 4 mm² (ρ = 0,021 Ω·mm²/m), ΔV = (2 × 120 × 13,4 × 0,021) / 4 = 16,88 V, atau %ΔV = (16,88 / 1.040) × 100% = 1,62% (sedikit di atas target 1,5%). Dengan menaikkan kabel ke 6 mm², ΔV turun menjadi 11,26 V (1,08%) dan rugi daya turun dari 226 W menjadi 151 W per string. Latihan: Hitung jatuh tegangan kabel AC 3-fasa untuk jarak 80 m pada arus 150 A menggunakan tembaga 95 mm². Kunci: 4,59 V (√3 × 80 × 150 × 0,021 / 95; dengan asumsi faktor daya cos φ = 1 dan reaktansi kabel diabaikan).</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas perancangan penampang dan tipe kabel DC/AC PLTS; metode penarikan kabel dalam parit/tray dibahas di Bab 14.</p>
   <h4>Keterkaitan</h4>
   <p>Merujuk (BSN SNI 0225:2020 / PUIL 2020) Bagian 5-52 &amp; 7-712 serta (EN 50618, 2014); menjadi dasar pengamanan arus lebih Bab 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan kabel NYY atau NYM bangunan biasa untuk perkabelan string di luar ruangan yang terpapar sinar matahari langsung, hingga jaket kabel pecah dalam 2–3 tahun.</p>
+  <p>Menggunakan kabel NYY atau NYM bangunan biasa untuk perkabelan string di luar ruangan yang terpapar sinar matahari langsung, sehingga jaket kabel pecah dalam 2–3 tahun.</p>
   </details>
   <details>
   <summary><h3>B. Proteksi Arus Lebih String (Sekring gPV), Dioda Pemblokir, dan Pemutus DC</h3></summary>
@@ -1010,7 +1010,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 60269-6, 2010) &amp; (BSN SNI 0225:2020 / PUIL 2020) Bagian 7-712; melengkapi desain combiner box Bab 9C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai MCB AC biasa pada rangkaian DC 1.000–1.500 V; MCB AC tidak memiliki ruang pemadam busur api DC yang memadai hingga dapat meledak saat memutus arus gangguan.</p>
+  <p>Memakai MCB AC biasa pada rangkaian DC 1.000–1.500 V; MCB AC tidak memiliki ruang pemadam busur api DC yang memadai sehingga dapat meledak saat memutus arus gangguan.</p>
   </details>
   <details>
   <summary><h3>C. Proteksi Surja Petir (SPD Tipe 1 &amp; 2) Sisi DC/AC dan Perlindungan Petir Eksternal</h3></summary>
@@ -1024,7 +1024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur desain proteksi petir PLTS: (1) lakukan penilaian risiko petir IEC 62305-2; (2) bila tapak memakai tiang penangkal petir eksternal (air terminal), jaga jarak pemisahan s sesuai IEC 62305-3 dan hindari bayangan tiang jatuh ke panel; (3) pasang SPD DC di combiner box dan di masukan inverter (bila jarak kabel &gt; 10 m) serta SPD AC di panel distribusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suatu PLTS 1 MWp di Bogor (hari guruh tinggi) memakai panjang rute kabel DC 85 m dari blok modul ke ruang inverter 1.500 Vdc. Karena jarak &gt; 10 m, dipasang dua set SPD Tipe 1+2 berating U_cpv = 1.500 Vdc (I_n = 20 kA, I_imp = 6,25 kA, U_p ≤ 4,5 kV): satu set di dalam setiap combiner box lapangan dan satu set tepat di terminal masuk DC inverter, terhubung ke bus pembumian dengan kabel PE sependek mungkin (&lt;0,5 m). Latihan: Mengapa kabel penghubung SPD ke terminal pembumian tidak boleh ditekuk tajam atau terlalu panjang? Kunci: Induktansi kabel panjang/tekukan tajam menaikkan tegangan sisa (U_res) ke inverter saat lonjakan petir.</p>
+  <p>Contoh: Suatu PLTS 1 MWp di Bogor (hari guruh tinggi) dengan panjang rute kabel DC 85 m dari blok modul ke ruang inverter 1.500 Vdc. Karena jarak &gt; 10 m, dipasang dua set SPD Tipe 1+2 berating U_cpv = 1.500 Vdc (I_n = 20 kA, I_imp = 6,25 kA, U_p ≤ 4,5 kV): satu set di dalam setiap combiner box lapangan dan satu set tepat di terminal masuk DC inverter, terhubung ke bus pembumian dengan kabel PE sependek mungkin (&lt;0,5 m). Latihan: Mengapa kabel penghubung SPD ke terminal pembumian tidak boleh ditekuk tajam atau terlalu panjang? Kunci: Induktansi kabel panjang/tekukan tajam menaikkan tegangan sisa (U_res) ke inverter saat lonjakan petir.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada proteksi surja dan petir instalasi PLTS sesuai IEC 62305 &amp; PUIL 2020; sistem pembumian dibahas khusus di Bab 10D.</p>
   <h4>Keterkaitan</h4>
@@ -1044,7 +1044,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pelaksanaan pembumian array PLTS: (1) hubungkan setiap bingkai modul ke rel/struktur dengan grounding lug bimetal (hindari kontak langsung tembaga-aluminium yang memicu korosi galvanik!); (2) ikat seluruh meja baja ke grid pembumian tembaga; (3) rutekan kabel string positif dan negatif dalam jalur tray yang sama (bukan terpisah di ujung kiri-kanan baris).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Teknisi mengikat kabel konduktor tembaga telanjang langsung ke bingkai aluminium modul memakai sekrup biasa. Dalam 1 tahun terkena hujan, korosi galvanik antara Cu dan Al melarutkan aluminium di sekitar lubang baut sehingga sambungan grounding terputus (resistansi naik &gt;100 Ω). Menggunakan grounding lug berlapis timah/baja tahan karat (SS304/316) memutus sel galvanik tersebut. Latihan: Jelaskan mengapa perutean kabel pulang-pergi string membentuk loop besar dapat merusak inverter saat terjadi sambaran petir berjarak 200 m. Kunci: Loop besar menangkap fluks magnetik petir (induksi L·dI/dt) sehingga menimbulkan tegangan kejut tinggi di inverter.</p>
+  <p>Contoh: Teknisi mengikat kabel konduktor tembaga telanjang langsung ke bingkai aluminium modul dengan sekrup biasa. Dalam 1 tahun terkena hujan, korosi galvanik antara Cu dan Al melarutkan aluminium di sekitar lubang baut sehingga sambungan grounding terputus (resistansi naik &gt;100 Ω). Menggunakan grounding lug berlapis timah/baja tahan karat (SS304/316) memutus sel galvanik tersebut. Latihan: Jelaskan mengapa perutean kabel pulang-pergi string membentuk loop besar dapat merusak inverter saat terjadi sambaran petir berjarak 200 m. Kunci: Loop besar menangkap fluks magnetik petir (induksi L·dI/dt) sehingga menimbulkan tegangan kejut tinggi di inverter.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada sistem pembumian sisi DC dan array PLTS; sistem pentanahan gardu tegangan menengah dibahas di Bab 14C.</p>
   <h4>Keterkaitan</h4>
@@ -1076,7 +1076,7 @@
 
 <details>
 <summary><h2>Bab 11: Pemodelan Iradiasi, Simulasi Produksi Energi (PVsyst/SAM), dan Ketidakpastian P50/P90</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas alur simulasi produksi energi PLTS menggunakan data TMY, model transposisi iradiasi ke bidang miring, rantai rugi-rugi sistem, hingga analisis probabilistik P50/P90 untuk bankabilitas proyek di Indonesia.</p>
+<p><strong>Catatan:</strong> Bab ini membahas alur simulasi produksi energi PLTS menggunakan data TMY, model transposisi iradiasi ke bidang miring, rantai rugi-rugi sistem, sehingga analisis probabilistik P50/P90 untuk bankabilitas proyek di Indonesia.</p>
   <details>
   <summary><h3>A. Penyusunan Data Iklim TMY, Data Satelit, dan Validasi Pengukuran Tanah</h3></summary>
   <p><strong>Brief:</strong> Menyiapkan basis data meteorologi per jam yang akurat sebagai masukan utama simulasi energi PLTS.</p>
@@ -1115,7 +1115,7 @@
   <h4>Keterkaitan</h4>
   <p>Mengacu (Perez et al., 1990) dan (Duffie &amp; Beckman, 2020); melengkapi analisis geometri matahari pada Bab 1A–1B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan albedo default 0,20 untuk PLTS terapung di atas air waduk yang memiliki albedo efektif 0,06–0,08, hingga memunculkan bias positif pada sisi belakang modul bifasial.</p>
+  <p>Menggunakan albedo default 0,20 untuk PLTS terapung di atas air waduk yang memiliki albedo efektif 0,06–0,08, sehingga memunculkan bias positif pada sisi belakang modul bifasial.</p>
   </details>
   <details>
   <summary><h3>C. Rantai Rugi-Rugi Simulasi: IAM, Soiling, Termal, Mismatch, dan Clipping Inverter</h3></summary>
@@ -1159,7 +1159,7 @@
   </details>
   <details>
   <summary><h3>E. Analisis Ketidakpastian Statistik dan Perhitungan P50, P75, P90, serta P99</h3></summary>
-  <p><strong>Brief:</strong> Mengukur risiko variasi produksi energi tahunan bagi keperluan pembiayaan bank (bankability).</p>
+  <p><strong>Brief:</strong> Mengukur risiko variasi produksi energi tahunan untuk keperluan pembiayaan bank (bankability).</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggabungkan sumber ketidakpastian independen untuk menghasilkan estimasi produksi energi P50, P75, dan P90.</p>
   <h4>Poin bahasan</h4>
@@ -1181,7 +1181,7 @@
 
 <details>
 <summary><h2>Bab 12: Evaluasi Kinerja PLTS Berbasis IEC 61724-1: Yield, Performance Ratio, dan CUF</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan kerangka pemantauan dan evaluasi performa operasional PLTS menggunakan standar IEC 61724-1, mencakup instrumentasi sensor, perhitungan yield dan PR terkoreksi suhu, hingga analisis ketersediaan pembangkit.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kerangka pemantauan dan evaluasi performa operasional PLTS menggunakan standar IEC 61724-1, mencakup instrumentasi sensor, perhitungan yield dan PR terkoreksi suhu, sehingga analisis ketersediaan pembangkit.</p>
   <details>
   <summary><h3>A. Kelas Sistem Pemantauan (Class A, B, C) dan Kalibrasi Sensor IEC 61724-1</h3></summary>
   <p><strong>Brief:</strong> Menentukan spesifikasi sensor iradiasi, suhu, dan daya listrik sesuai tingkat akurasi proyek.</p>
@@ -1194,7 +1194,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan jumlah minimal sensor POA dan GHI berdasarkan kapasitas terpasang (mis. ≥2 piranometer POA untuk &gt;40 MW); tempatkan sensor suhu di bagian belakang sel tengah modul yang representatif menggunakan perekat konduktif termal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTS 40 MWp memakai sistem Class A dengan 2 stasiun cuaca (2 piranometer POA Class A berketidakpastian ±2%, 6 sensor PT1000 berakurasi ±0,5 °C, dan pencatatan Δt = 15 menit = 96 data/hari). Latihan: Berapa jumlah titik data per hari jika interval pencatatan diubah menjadi 5 menit? Kunci: 288 data/hari.</p>
+  <p>Contoh: PLTS 40 MWp dengan sistem Class A dengan 2 stasiun cuaca (2 piranometer POA Class A berketidakpastian ±2%, 6 sensor PT1000 berakurasi ±0,5 °C, dan pencatatan Δt = 15 menit = 96 data/hari). Latihan: Berapa jumlah titik data per hari jika interval pencatatan diubah menjadi 5 menit? Kunci: 288 data/hari.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas standar perangkat keras pemantauan dan akurasi pengukuran IEC 61724-1; pengujian komisioning awal menggunakan alat portabel dibahas pada Bab 16C.</p>
   <h4>Keterkaitan</h4>
@@ -1204,7 +1204,7 @@
   </details>
   <details>
   <summary><h3>B. Reference Yield (Y_r), Array Yield (Y_a), dan Final Yield (Y_f)</h3></summary>
-  <p><strong>Brief:</strong> Mengukur produktivitas energi spesifik per kWp kapasitas terpasang bagi membandingkan PLTS lintas skala.</p>
+  <p><strong>Brief:</strong> Mengukur produktivitas energi spesifik per kWp kapasitas terpasang untuk membandingkan PLTS lintas skala.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung Y_r, Y_a, dan Y_f serta mengidentifikasi capture losses dan system losses.</p>
   <h4>Poin bahasan</h4>
@@ -1220,7 +1220,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 61724-1, 2017) dan (Marion et al., 2005); mendukung evaluasi degradasi tahunan yang diuraikan pada Bab 12E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung Y_f memakai iradiasi GHI horizontal alih-alih POA pada panel miring, hingga mendistorsi nilai L_c secara artifisial.</p>
+  <p>Menghitung Y_f memakai iradiasi GHI horizontal alih-alih POA pada panel miring, sehingga mendistorsi nilai L_c secara artifisial.</p>
   </details>
   <details>
   <summary><h3>C. Performance Ratio (PR), PR Terkoreksi Suhu, dan Weather-Corrected PR</h3></summary>
@@ -1244,7 +1244,7 @@
   </details>
   <details>
   <summary><h3>D. Capacity Utilization Factor (CUF), Energy Performance Index (EPI), dan Availability</h3></summary>
-  <p><strong>Brief:</strong> Mengukur pemanfaatan kapasitas terpasang serta membedakan gangguan internal pembangkit memakai pemadaman jaringan PLN.</p>
+  <p><strong>Brief:</strong> Mengukur pemanfaatan kapasitas terpasang serta membedakan gangguan internal pembangkit dengan pemadaman jaringan PLN.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung CUF, EPI terhadap target simulasi, serta Technical vs Contractual Availability.</p>
   <h4>Poin bahasan</h4>
@@ -1305,7 +1305,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (Kementerian ESDM, 2020) dan (IEC TS 62257-9-2, 2016); melengkapi konsep sizing dasar sistem PV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang PLTS komunal 3T hanya berdasarkan jumlah KK tanpa menyisakan margin pertumbuhan beban produktif sebesar 20–30%, hingga sistem kolaps dalam 2 tahun.</p>
+  <p>Merancang PLTS komunal 3T hanya berdasarkan jumlah KK tanpa menyisakan margin pertumbuhan beban produktif sebesar 20–30%, sehingga sistem kolaps dalam 2 tahun.</p>
   </details>
   <details>
   <summary><h3>B. Topologi DC-Coupled vs AC-Coupled pada PLTS Off-Grid</h3></summary>
@@ -1325,11 +1325,11 @@
   <h4>Keterkaitan</h4>
   <p>Mengacu (SMA Solar Technology, 2022) dan (IEC TS 62257-9-5, 2018); melanjutkan materi inverter grid-forming pada Bab 8B dan 8E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang topologi AC-coupled murni 100% tanpa jalur DC-coupled cadangan, hingga ketika baterai habis total (shut down), inverter string tidak bisa menyala untuk mengisi ulang baterai (deadlock).</p>
+  <p>Memasang topologi AC-coupled murni 100% tanpa jalur DC-coupled cadangan, sehingga ketika baterai habis total (shut down), inverter string tidak bisa menyala untuk mengisi ulang baterai (deadlock).</p>
   </details>
   <details>
   <summary><h3>C. Integrasi Hybrid PLTS–Genset Diesel (Fuel Saver dan Kontrol Spinning Reserve)</h3></summary>
-  <p><strong>Brief:</strong> Mengoptimalkan pengoperasian bersama PLTS memakai genset diesel yang sudah ada di pulau-pulau kecil.</p>
+  <p><strong>Brief:</strong> Mengoptimalkan pengoperasian bersama PLTS dengan genset diesel yang sudah ada di pulau-pulau kecil.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang rasio penetrasi PV pada sistem hybrid diesel serta strategi pencegahan wet stacking.</p>
   <h4>Poin bahasan</h4>
@@ -1359,7 +1359,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa waktu trip MCB pada ujung terjauh JTR tetap memenuhi syarat proteksi meski arus hubung singkat inverter jauh lebih kecil dari transformator PLN (gunakan RCD/RCBO 30 mA untuk proteksi gangguan tanah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Microgrid 50 kWp di Papua Barat memakai smart meter pembatas 450 VA dan kuota 1,5 kWh/hari per KK; saat gangguan fasa-tanah di tiang ujung berjarak 600 m dengan arus gangguan hanya 18 A, MCB 10 A tidak trip seketika sehingga diwajibkan proteksi RCD 30 mA di kotak pembagi. Latihan: Jika arus hubung singkat inverter 1,5 × I_nom (I_nom = 30 A), berapa arus gangguan maksimumnya? Kunci: 45 A.</p>
+  <p>Contoh: Microgrid 50 kWp di Papua Barat dengan smart meter pembatas 450 VA dan kuota 1,5 kWh/hari per KK; saat gangguan fasa-tanah di tiang ujung berjarak 600 m dengan arus gangguan hanya 18 A, MCB 10 A tidak trip seketika sehingga diwajibkan proteksi RCD 30 mA di kotak pembagi. Latihan: Jika arus hubung singkat inverter 1,5 × I_nom (I_nom = 30 A), berapa arus gangguan maksimumnya? Kunci: 45 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas desain proteksi sisi distribusi AC microgrid off-grid; sistem proteksi DC sisi array dan petir pada PLTS dibahas pada Bab 10B–10D.</p>
   <h4>Keterkaitan</h4>
@@ -1385,13 +1385,13 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (Kementerian ESDM, 2021) dan (GIZ Indonesia, 2022); menutup rangkaian desain off-grid pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung tarif iuran desa hanya cukup untuk gaji operator tanpa menyisihkan dana cadangan penggantian komponen, hingga sistem mati total setelah tahun ke-5.</p>
+  <p>Menghitung tarif iuran desa hanya cukup untuk gaji operator tanpa menyisihkan dana cadangan penggantian komponen, sehingga sistem mati total setelah tahun ke-5.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 14: PLTS Skala Utilitas Darat (Ground-Mounted): Sipil, Pelacak Surya, dan Interkoneksi MV/HV</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas rekayasa fisik pembangunan PLTS skala utilitas darat (≥10 MWp), mulai dari geoteknik dan tata letak lahan, sistem mekanis pelacak surya, hingga gardu induk dan kepatuhan kode jaringan (Grid Code) PLN.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas rekayasa fisik pembangunan PLTS skala utilitas darat (≥10 MWp), mulai dari geoteknik dan tata letak lahan, sistem mekanis pelacak surya, sehingga gardu induk dan kepatuhan kode jaringan (Grid Code) PLN.</p>
   <details>
   <summary><h3>A. Studi Geoteknik, Topografi, Drainase, dan Pemilihan Pondasi Tiang Pancang</h3></summary>
   <p><strong>Brief:</strong> Menilai kelayakan lahan darat dan merancang pondasi struktur penyangga agar tahan beban angin dan korosi.</p>
@@ -1424,7 +1424,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi kekakuan torsi tabung torsi (torque tube) dan rasio redaman sistem terhadap kecepatan angin kritis galloping; integrasikan sensor anemometer terdistribusi untuk memicu perintah stow otomatis dalam &lt;90 detik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTS 100 MWp memakai tracker 1P dengan v_stow = 16 m/s (rata-rata 3 detik) yang memicu gerak dari ±55° ke sudut stow +15° dalam 70 detik (kecepatan putar rata-rata 70°/70 s = 1,0°/detik) di bawah batas waktu aman 90 detik. Latihan: Berapa waktu putar dari −60° ke stow +15° pada laju 1,0°/detik? Kunci: 75 detik.</p>
+  <p>Contoh: PLTS 100 MWp dengan tracker 1P dengan v_stow = 16 m/s (rata-rata 3 detik) yang memicu gerak dari ±55° ke sudut stow +15° dalam 70 detik (kecepatan putar rata-rata 70°/70 s = 1,0°/detik) di bawah batas waktu aman 90 detik. Latihan: Berapa waktu putar dari −60° ke stow +15° pada laju 1,0°/detik? Kunci: 75 detik.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas aspek mekanis, struktural, dan proteksi angin pelacak surya; pemodelan energi dan backtracking dibahas pada Bab 11D.</p>
   <h4>Keterkaitan</h4>
@@ -1529,7 +1529,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung total berat mati (modul, pelampung, kabel, inverter terapung, walkway) ditambah beban hidup teknisi dan gaya tekan ke bawah angin; pastikan gaya apung cadangan tetap menyisakan freeboard minimal 10–15 cm saat beban ekstrem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pulau terapung di Waduk Karangkates memakai pelampung HDPE dengan daya apung 150 kg/m² untuk menopang beban modul + struktur 32 kg/m² dan beban angin vertikal 45 kg/m² pada sudut modul 10°, memberikan faktor keamanan daya apung 150 / 77 = 1,95 (cadangan daya apung 94,8% di atas beban kombinasi) dan bebas keretakan akibat tekanan lingkungan (ESCR &gt;3.000 jam). Latihan: Hitung faktor keamanan daya apung jika daya apung pelampung 180 kg/m² dan beban total 90 kg/m². Kunci: 2,0.</p>
+  <p>Contoh: Pulau terapung di Waduk Karangkates dengan pelampung HDPE dengan daya apung 150 kg/m² untuk menopang beban modul + struktur 32 kg/m² dan beban angin vertikal 45 kg/m² pada sudut modul 10°, memberikan faktor keamanan daya apung 150 / 77 = 1,95 (cadangan daya apung 94,8% di atas beban kombinasi) dan bebas keretakan akibat tekanan lingkungan (ESCR &gt;3.000 jam). Latihan: Hitung faktor keamanan daya apung jika daya apung pelampung 180 kg/m² dan beban total 90 kg/m². Kunci: 2,0.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas desain mekanis pelampung dan sambungan antar-ponton; sistem penjangkaran di dasar waduk dibahas pada Bab 15C.</p>
   <h4>Keterkaitan</h4>
@@ -1555,7 +1555,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (DNV-RP-0584, 2021) dan (Ikhennicheu et al., 2021); menjadi elemen paling kritis dalam rekayasa sipil-maritim FPV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang panjang tali tambat yang kaku hanya berdasarkan kondisi muka air rata-rata, hingga tali putus saat banjir puncak atau terlalu kendur hingga pulau terapung bertabrakan saat kemarau.</p>
+  <p>Merancang panjang tali tambat yang kaku hanya berdasarkan kondisi muka air rata-rata, sehingga tali putus saat banjir puncak atau terlalu kendur sehingga pulau terapung bertabrakan saat kemarau.</p>
   </details>
   <details>
   <summary><h3>D. Kelistrikan Lingkungan Lembap, Proteksi Korosi, dan Kabel Dinamis Menuju Darat</h3></summary>
@@ -1601,7 +1601,7 @@
 
 <details>
 <summary><h2>Bab 16: Konstruksi, Inspeksi, dan Komisioning PLTS (SNI IEC 62446-1)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memandu fase konstruksi mekanis-elektrikal, pengendalian mutu di lapangan, pengujian komisioning Category 1 dan 2 berdasarkan SNI IEC 62446-1, hingga penerbitan Sertifikat Laik Operasi (SLO) dan serah terima proyek.</p>
+<p><strong>Catatan:</strong> Bab ini memandu fase konstruksi mekanis-elektrikal, pengendalian mutu di lapangan, pengujian komisioning Category 1 dan 2 berdasarkan SNI IEC 62446-1, sehingga penerbitan Sertifikat Laik Operasi (SLO) dan serah terima proyek.</p>
   <details>
   <summary><h3>A. Manajemen Konstruksi, Penanganan Modul, Torsi Baut, dan Pemasangan Kabel</h3></summary>
   <p><strong>Brief:</strong> Mencegah kerusakan mikro-retak sel dan kegagalan sambungan akibat kesalahan instalasi di lapangan.</p>
@@ -1660,7 +1660,7 @@
   <h4>Keterkaitan</h4>
   <p>Mengacu (SNI IEC 62446-1, 2016) dan (IEC 60891, 2021); melengkapi pemahaman parameter I-V sel dari Bab 3A–3B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengambil gambar termografi inframerah saat iradiasi rendah (&lt;400 W/m²) atau berawan tebal, hingga hotspot sel gagal terdeteksi akibat arus string terlalu kecil.</p>
+  <p>Mengambil gambar termografi inframerah saat iradiasi rendah (&lt;400 W/m²) atau berawan tebal, sehingga hotspot sel gagal terdeteksi akibat arus string terlalu kecil.</p>
   </details>
   <details>
   <summary><h3>D. Uji Kinerja Penerimaan (PAC Test), Punch List, dan Sertifikat Laik Operasi (SLO)</h3></summary>
@@ -1684,7 +1684,7 @@
   </details>
   <details>
   <summary><h3>E. Dokumentasi As-Built, Digital Twin SCADA, dan Pengelolaan Garansi Konstruksi (DLP)</h3></summary>
-  <p><strong>Brief:</strong> Menyerahkan paket data pembangkit yang utuh kepada tim O&amp;M bagi 25 tahun operasi.</p>
+  <p><strong>Brief:</strong> Menyerahkan paket data pembangkit yang utuh kepada tim O&amp;M untuk 25 tahun operasi.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun berkas serah terima teknis lengkap dan mengelola masa tanggung jawab cacat (Defect Liability Period).</p>
   <h4>Poin bahasan</h4>
@@ -1706,10 +1706,10 @@
 
 <details>
 <summary><h2>Bab 17: Operasi, Pemeliharaan (O&amp;M), Pembersihan Soiling, dan Diagnostik Gangguan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas manajemen Operasi dan Pemeliharaan (O&amp;M) PLTS sepanjang 25–30 tahun masa operasi, mulai dari klasifikasi pemeliharaan, optimasi jadwal pembersihan debu (soiling), diagnostik drone termal, hingga keselamatan kerja kelistrikan DC.</p>
+<p><strong>Catatan:</strong> Bab ini membahas manajemen Operasi dan Pemeliharaan (O&amp;M) PLTS sepanjang 25–30 tahun masa operasi, mulai dari klasifikasi pemeliharaan, optimasi jadwal pembersihan debu (soiling), diagnostik drone termal, sehingga keselamatan kerja kelistrikan DC.</p>
   <details>
   <summary><h3>A. Strategi Pemeliharaan Preventif, Korektif, dan Prediktif Berbasis KPI Kontrak</h3></summary>
-  <p><strong>Brief:</strong> Menjaga ketersediaan pembangkit &gt;99% memakai biaya O&amp;M tahunan yang efisien.</p>
+  <p><strong>Brief:</strong> Menjaga ketersediaan pembangkit &gt;99% dengan biaya O&amp;M tahunan yang efisien.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun jadwal pemeliharaan preventif tahunan, SLA pemeliharaan korektif, serta strategi suku cadang kritis.</p>
   <h4>Poin bahasan</h4>
@@ -1725,7 +1725,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (SolarPower Europe, 2021) dan (IEC 62446-2, 2020); melanjutkan metrik ketersediaan dari Bab 12D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tidak menyertakan modul cadangan dari tipe dan dimensi yang sama saat proyek selesai, hingga 10 tahun kemudian sulit mengganti modul rusak karena ukuran sel generasi baru sudah berubah.</p>
+  <p>Tidak menyertakan modul cadangan dari tipe dan dimensi yang sama saat proyek selesai, sehingga 10 tahun kemudian sulit mengganti modul rusak karena ukuran sel generasi baru sudah berubah.</p>
   </details>
   <details>
   <summary><h3>B. Dinamika Soiling Tropis dan Optimasi Ekonomi Jadwal Pembersihan Modul</h3></summary>
@@ -1749,7 +1749,7 @@
   </details>
   <details>
   <summary><h3>C. Inspeksi Drone Termografi Udara (IEC TS 62446-3) dan Klasifikasi Anomali</h3></summary>
-  <p><strong>Brief:</strong> Memindai ribuan modul surya secara cepat bagi menemukan cacat termal tanpa menghentikan operasi PLTS.</p>
+  <p><strong>Brief:</strong> Memindai ribuan modul surya secara cepat untuk menemukan cacat termal tanpa menghentikan operasi PLTS.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merencanakan misi penerbangan drone termal dan mengklasifikasikan tingkat keparahan anomali menurut IEC TS 62446-3.</p>
   <h4>Poin bahasan</h4>
@@ -1785,7 +1785,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IEC 62446-2, 2020) dan (NREL, 2020); mengaplikasikan teori proteksi Bab 10 dalam praktik O&amp;M.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengganti atau menyambung konektor DC yang rusak memakai merek berbeda yang sekilas tampak cocok (cross-mating), menciptakan celah resistansi tinggi pemicu kebakaran DC.</p>
+  <p>Mengganti atau menyambung konektor DC yang rusak dengan merek berbeda yang sekilas tampak cocok (cross-mating), menciptakan celah resistansi tinggi pemicu kebakaran DC.</p>
   </details>
   <details>
   <summary><h3>E. Keselamatan Kerja Listrik DC Tegangan Tinggi, LOTO, dan Tanggap Darurat Kebakaran</h3></summary>
@@ -1811,10 +1811,10 @@
 
 <details>
 <summary><h2>Bab 18: Keekonomian Proyek PLTS, LCOE, TKDN, PPA, dan Pembiayaan Berkelanjutan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan analisis finansial proyek PLTS skala komersial dan utilitas di Indonesia, mencakup perhitungan LCOE, dinamika struktur biaya CAPEX/OPEX, aturan TKDN dan regulasi PPA PLN (Perpres 112/2022), hingga pembiayaan hijau.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan analisis finansial proyek PLTS skala komersial dan utilitas di Indonesia, mencakup perhitungan LCOE, dinamika struktur biaya CAPEX/OPEX, aturan TKDN dan regulasi PPA PLN (Perpres 112/2022), sehingga pembiayaan hijau.</p>
   <details>
   <summary><h3>A. Struktur CAPEX, OPEX, dan Tren Penurunan Biaya Investasi PLTS</h3></summary>
-  <p><strong>Brief:</strong> Membedah komponen biaya modal dan biaya operasional bagi menyusun anggaran proyek yang realistis.</p>
+  <p><strong>Brief:</strong> Membedah komponen biaya modal dan biaya operasional untuk menyusun anggaran proyek yang realistis.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun rincian CAPEX (EPC, lahan, interkoneksi) dan OPEX tahunan PLTS skala utilitas maupun industri.</p>
   <h4>Poin bahasan</h4>
@@ -1834,7 +1834,7 @@
   </details>
   <details>
   <summary><h3>B. Perhitungan Levelized Cost of Electricity (LCOE), NPV, IRR, dan Sensitivitas WACC</h3></summary>
-  <p><strong>Brief:</strong> Menghitung biaya produksi listrik rata-rata seumur hidup pembangkit bagi membandingkan daya saing PLTS terhadap pembangkit fosil.</p>
+  <p><strong>Brief:</strong> Menghitung biaya produksi listrik rata-rata seumur hidup pembangkit untuk membandingkan daya saing PLTS terhadap pembangkit fosil.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung LCOE terdiskonto serta mengevaluasi kelayakan investasi melalui NPV, Equity IRR, dan analisis sensitivitas.</p>
   <h4>Poin bahasan</h4>
@@ -1850,11 +1850,11 @@
   <h4>Keterkaitan</h4>
   <p>Mengacu (Lazard, 2024) dan (IESR, 2024); menggabungkan keluaran energi Bab 11 dengan struktur biaya Bab 18A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung LCOE dengan membagi total biaya tanpa pendiskontoan (undiscounted LCOE), hingga secara artifisial merendahkan biaya listrik PLTS hingga 30–40%.</p>
+  <p>Menghitung LCOE dengan membagi total biaya tanpa pendiskontoan (undiscounted LCOE), sehingga secara artifisial merendahkan biaya listrik PLTS hingga 30–40%.</p>
   </details>
   <details>
   <summary><h3>C. Regulasi PPA di Indonesia (Perpres 112/2022), Skema BOOT, dan Aturan TKDN</h3></summary>
-  <p><strong>Brief:</strong> Memahami kerangka hukum transaksi jual beli tenaga listrik memakai PLN serta kewajiban Tingkat Komponen Dalam Negeri.</p>
+  <p><strong>Brief:</strong> Memahami kerangka hukum transaksi jual beli tenaga listrik dengan PLN serta kewajiban Tingkat Komponen Dalam Negeri.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menganalisis struktur tarif patokan tertinggi Perpres 112/2022, alokasi risiko PPA, dan ketentuan TKDN terkini.</p>
   <h4>Poin bahasan</h4>
@@ -1910,7 +1910,7 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (IFC, 2015) dan (Swiss Re, 2022); melengkapi pilar keekonomian proyek pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengandalkan asuransi properti standar tanpa perluasan jaminan cuaca ekstrem dan gangguan bisnis (Business Interruption), hingga arus kas cicilan utang terhenti jika trafo utama rusak menunggu pabrikasi 6 bulan.</p>
+  <p>Mengandalkan asuransi properti standar tanpa perluasan jaminan cuaca ekstrem dan gangguan bisnis (Business Interruption), sehingga arus kas cicilan utang terhenti jika trafo utama rusak menunggu pabrikasi 6 bulan.</p>
   </details>
 </details>
 
@@ -1979,7 +1979,7 @@
   </details>
   <details>
   <summary><h3>D. Teknologi Daur Ulang Modul PV: Mekanis, Termal, Kimiawi, dan Pemulihan Material Bernilai</h3></summary>
-  <p><strong>Brief:</strong> Memulihkan kaca murni, silikon, perak, dan tembaga dari modul bekas memakai tingkat kemurnian tinggi.</p>
+  <p><strong>Brief:</strong> Memulihkan kaca murni, silikon, perak, dan tembaga dari modul bekas dengan tingkat kemurnian tinggi.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan proses daur ulang tingkat dasar (bulk recycling) dengan daur ulang kemurnian tinggi (high-value recycling).</p>
   <h4>Poin bahasan</h4>
@@ -1995,11 +1995,11 @@
   <h4>Keterkaitan</h4>
   <p>Mengacu (IEA PVPS Task 12, 2022) dan (Chowdhury et al., 2020); menjadi penutup teknis siklus hidup material modul surya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan mesin penghancur (shredder) langsung terhadap seluruh modul utuh beserta kaca dan plastik EVA-nya, hingga mencampur material dan menurunkan drastis nilai ekonomi kaca maupun silikon.</p>
+  <p>Menggunakan mesin penghancur (shredder) langsung terhadap seluruh modul utuh beserta kaca dan plastik EVA-nya, sehingga mencampur material dan menurunkan drastis nilai ekonomi kaca maupun silikon.</p>
   </details>
   <details>
   <summary><h3>E. Regulasi Extended Producer Responsibility (EPR), Repowering, dan Peta Jalan PLTS Indonesia</h3></summary>
-  <p><strong>Brief:</strong> Menyiapkan tata kelola ekonomi sirkular bagi mendukung target transisi energi bersih Indonesia jangka panjang.</p>
+  <p><strong>Brief:</strong> Menyiapkan tata kelola ekonomi sirkular untuk mendukung target transisi energi bersih Indonesia jangka panjang.</p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merumuskan skema EPR bagi produsen/importir modul dan strategi repowering PLTS yang menua.</p>
   <h4>Poin bahasan</h4>
@@ -2015,6 +2015,6 @@
   <h4>Keterkaitan</h4>
   <p>Merujuk (KLHK / PP No. 22/2021), (Kementerian ESDM RUPTL 2025–2034), dan (IRENA, 2024); menyatukan seluruh perjalanan teknis-ekonomi-lingkungan dari Bab 1 hingga Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyusun model keekonomian 25–30 tahun dengan asumsi biaya pembongkaran akhir proyek (decommissioning) sebesar nol, hingga membebani pemilik aset atau pemerintah daerah dengan limbah modul di akhir kontrak PPA.</p>
+  <p>Menyusun model keekonomian 25–30 tahun dengan asumsi biaya pembongkaran akhir proyek (decommissioning) sebesar nol, sehingga membebani pemilik aset atau pemerintah daerah dengan limbah modul di akhir kontrak PPA.</p>
   </details>
 </details>
