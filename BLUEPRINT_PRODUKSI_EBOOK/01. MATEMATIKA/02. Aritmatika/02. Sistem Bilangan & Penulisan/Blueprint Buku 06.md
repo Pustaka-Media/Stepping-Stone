@@ -687,7 +687,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) Isolasi |x| di satu ruas jika ada konstanta lain di luar tanda mutlak; (2) Periksa tanda ruas kanan a; (3) Jika a &gt; 0 tulis dua solusi ±a, jika a = 0 tulis 0, jika a &lt; 0 nyatakan tidak memiliki solusi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selesaikan |x| + 4 = 11 → |x| = 7 → x = 7 atau x = −7. Untuk |x| − 3 = −8 → |x| = −5 → himpunan penyelesaian = ∅ (karena nilai mutlak tak pernah negatif). Latihan: Tentukan himpunan penyelesaian bulat dari |x| = 14, 2|x| = 18, dan |x| + 6 = 2.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas bentuk |x| = a (pusat di 0); bentuk tergeser |x − c| = r dibahas pada 12.B–12.C.</p>
-  <h4>Keterkaitan</h4><p>Mengubah intuisi pasangan mutlak 5.D menjadi prosedur aljabar resmi untuk 12.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
+  <h4>Keterkaitan</h4><p>Mengubah intuisi pasangan mutlak 5.D menjadi prosedur aljabar resmi untuk 12.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Mathis, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>B. Interpretasi Geometris |x − c| = r pada Garis Bilangan</h3></summary>
@@ -709,7 +709,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur aljabar: (1) Pastikan tanda mutlak sudah berdiri sendiri di ruas kiri; (2) Periksa r ≥ 0; (3) Pecah menjadi Kasus 1 (U = r) dan Kasus 2 (U = −r); (4) Selesaikan kedua persamaan linear masing-masing; (5) Saring hasil agar hanya mengambil x ∈ Z jika diminta solusi bulat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selesaikan |2x − 4| = 10. Kasus 1: 2x − 4 = 10 → 2x = 14 → x = 7. Kasus 2: 2x − 4 = −10 → 2x = −6 → x = −3. Himpunan penyelesaian: {−3, 7}. Latihan: Selesaikan |x − 9| = 4 dan |3x + 3| = 12.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada persamaan nilai mutlak dengan solusi bilangan bulat dan satu tanda mutlak; pertidaksamaan atau dua tanda mutlak dibahas pada buku Aljabar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pendekatan geometris 12.B dengan metode aljabar umum sebelum uji substitusi di 12.D. Rujukan: Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pendekatan geometris 12.B dengan metode aljabar umum sebelum uji substitusi di 12.D. Rujukan: Marecek &amp; Mathis, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi Dua Solusi dengan Substitusi Balik</h3></summary>
@@ -720,7 +720,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) Ambil masing-masing solusi (misal x₁ dan x₂); (2) Substitusikan menggunakan tanda kurung seperti pada 11.D; (3) Hitung isi |...| lalu ambil nilai mutlaknya; (4) Pastikan kedua solusi menghasilkan kesamaan yang benar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji solusi {−3, 7} untuk |2x − 4| = 10. Untuk x = −3: |2(−3) − 4| = |−6 − 4| = |−10| = 10 (benar). Untuk x = 7: |2(7) − 4| = |14 − 4| = |10| = 10 (benar). Latihan: Periksa apakah x = −5 dan x = 1 memenuhi |x + 2| − 3 = 0.</p>
   <h4>Batas Cakupan</h4><p>Hanya menguji solusi persamaan nilai mutlak sederhana; persamaan kuadrat atau rasional tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan teknik substitusi 11.D sebagai kontrol mutu sebelum aplikasi di 12.E. Rujukan: Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik substitusi 11.D sebagai kontrol mutu sebelum aplikasi di 12.E. Rujukan: Marecek &amp; Mathis, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>E. Aplikasi Persamaan Nilai Mutlak pada Toleransi dan Batas Jarak</h3></summary>
@@ -1069,7 +1069,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) Isolasi tanda mutlak; (2) Cek apakah ruas kanan positif, nol, atau negatif; (3) Pecah dua kasus (atau gunakan titik pusat c ± r); (4) Uji substitusi kedua jawaban.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui P(−7) dan Q(11). Jarak PQ = |11 − (−7)| = 18 dan titik tengahnya (−7 + 11) ÷ 2 = 2. Cari R yang berjarak 5 satuan dari titik tengah: |R − 2| = 5 → R = 7 atau R = −3. Latihan: Tentukan himpunan penyelesaian bulat dari |2x + 6| − 4 = 10, lalu hitung jarak antara kedua solusi tersebut pada garis bilangan.</p>
   <h4>Batas Cakupan</h4><p>Hanya menguji persamaan berakar bulat dan jarak 1D; pertidaksamaan nilai mutlak dibahas di cabang Aljabar.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 5, Bab 12, dan Bab 13 sebelum ujian soal cerita integratif di 18.D. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 5, Bab 12, dan Bab 13 sebelum ujian soal cerita integratif di 18.D. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Mathis, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>D. Uji Soal Cerita Integratif (Suhu, Elevasi, Skor, dan Keuangan)</h3></summary>
