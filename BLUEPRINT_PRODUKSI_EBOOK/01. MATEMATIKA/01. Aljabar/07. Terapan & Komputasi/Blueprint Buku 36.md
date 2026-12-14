@@ -27,8 +27,8 @@
   <p>Membiarkan koordinat negatif seperti (−12, 18) tanpa reduksi modulo p sebelum membandingkan kesamaan dua titik afin.</p>
 </details>
 <details>
-<summary><h3>B. Uji persamaan affine</h3></summary>
-<p><strong>Catatan:</strong> B36-01B — Uji persamaan affine: Prosedur substitusi langsung koordinat (x, y) ke persamaan y² − (x³ + ax + b) ≡ 0 (mod p) untuk memisahkan titik kurva dari titik luar kurva.</p>
+<summary><h3>B. Uji persamaan afin</h3></summary>
+<p><strong>Catatan:</strong> B36-01B — Uji persamaan afin: Prosedur substitusi langsung koordinat (x, y) ke persamaan y² − (x³ + ax + b) ≡ 0 (mod p) untuk memisahkan titik kurva dari titik luar kurva.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Memverifikasi keanggotaan suatu pasangan (x, y) ∈ 𝔽_p × 𝔽_p pada kurva Weierstrass pendek melalui residu persamaan modulo p.</p>
@@ -48,8 +48,8 @@
   <p>Lupa memeriksa batas rentang 0 ≤ x, y &lt; p sebelum evaluasi modulo sehingga menerima representasi non-kanonik.</p>
 </details>
 <details>
-<summary><h3>C. Titik infinity O</h3></summary>
-<p><strong>Catatan:</strong> B36-01C — Titik infinity O: Makna geometris-aljabar titik di tak hingga O sebagai elemen identitas aditif yang melengkapi himpunan titik afin menjadi E(𝔽_p).</p>
+<summary><h3>C. Titik tak hingga O</h3></summary>
+<p><strong>Catatan:</strong> B36-01C — Titik tak hingga O: Makna geometris-aljabar titik di tak hingga O sebagai elemen identitas aditif yang melengkapi himpunan titik afin menjadi E(𝔽_p).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan perlunya titik tak hingga O melalui koordinat projektif homogen serta membedakannya dari pasangan afin (0, 0).</p>
@@ -88,8 +88,8 @@
   <p>Prasyarat: B36-01A; Lanjutan: B36-02C (peran karakteristik dalam diskriminan). Sumber: Hankerson et al. (2004), Bagian 3.1; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
-<summary><h3>E. Batas short Weierstrass</h3></summary>
-<p><strong>Catatan:</strong> B36-01E — Batas short Weierstrass: Batasan model Weierstrass pendek terhadap kesempurnaan rumus penjumlahan dan hubungannya dengan model Montgomery serta twisted Edwards.</p>
+<summary><h3>E. Batas bentuk Weierstrass pendek</h3></summary>
+<p><strong>Catatan:</strong> B36-01E — Batas bentuk Weierstrass pendek: Batasan model Weierstrass pendek terhadap kesempurnaan rumus penjumlahan dan hubungannya dengan model Montgomery serta twisted Edwards.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengidentifikasi kasus-kasus khusus yang membatasi rumus afin Weierstrass pendek dan memetakannya ke model kurva alternatif modern.</p>
@@ -109,11 +109,11 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Nonsingularitas dan discriminant</h2></summary>
+<summary><h2>Bab 2: Nonsingularitas dan diskriminan</h2></summary>
 <p><strong>Catatan:</strong> Syarat 4a³ + 27b² ≢ 0 (mod p) pada medan karakteristik p &gt; 3 menjamin kurva Weierstrass pendek bebas dari titik singular (cusp maupun node). Batas bab: kriteria diskriminan ini khusus untuk bentuk Weierstrass pendek pada char(𝔽) &gt; 3. Rujukan: Washington (2008), Bagian 2.1; Hankerson et al. (2004), Bagian 3.1.</p>
 <details>
-<summary><h3>A. Nilai discriminant</h3></summary>
-<p><strong>Catatan:</strong> B36-02A — Nilai discriminant: Definisi dan perhitungan aljabar diskriminan kurva kubik Δ = −16(4a³ + 27b²) serta faktor inti Δ_f = 4a³ + 27b² mod p.</p>
+<summary><h3>A. Nilai diskriminan</h3></summary>
+<p><strong>Catatan:</strong> B36-02A — Nilai diskriminan: Definisi dan perhitungan aljabar diskriminan kurva kubik Δ = −16(4a³ + 27b²) serta faktor inti Δ_f = 4a³ + 27b² mod p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung diskriminan kurva Weierstrass pendek atas 𝔽_p dan menghubungkannya dengan akar berulang polinomial kubik f(x) = x³ + ax + b.</p>
@@ -152,8 +152,8 @@
   <p>Prasyarat: B36-02A; Lanjutan: B36-02C (mengapa p = 2 dan p = 3 melanggar kriteria ini). Sumber: Washington (2008), Bagian 2.1.</p>
 </details>
 <details>
-<summary><h3>C. Peran characteristic</h3></summary>
-<p><strong>Catatan:</strong> B36-02C — Peran characteristic: Analisis kegagalan rumus 4a³ + 27b² ≠ 0 pada medan berkarakteristik 2 dan 3 akibat hilangnya suku 4a³ atau 27b².</p>
+<summary><h3>C. Peran karakteristik medan</h3></summary>
+<p><strong>Catatan:</strong> B36-02C — Peran karakteristik medan: Analisis kegagalan rumus 4a³ + 27b² ≠ 0 pada medan berkarakteristik 2 dan 3 akibat hilangnya suku 4a³ atau 27b².</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan secara aljabar mengapa kriteria Δ_f = 4a³ + 27b² runtuh ketika p = 2 atau p = 3.</p>
@@ -164,7 +164,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji char(𝔽) = 2: sistem F = 0, ∂F/∂x = 3x² + a = x² + a = 0, ∂F/∂y = 0 selalu punya solusi x₀ = √a ∈ 𝔽̄₂, sehingga y² = x³ + ax + b selalu singular. 2) Uji char(𝔽) = 3: 27b² ≡ 0 membuat Δ_f bergantung hanya pada a³.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Atas 𝔽₂, kurva y² = x³ + x + 1 mempunyai Δ_f = 4(1) + 27(1) ≡ 1 (mod 2) ≠ 0 secara naif, namun pada (x₀, y₀) = (1, 1) berlaku F(1,1) = 1 − (1+1+1) = 0, ∂F/∂x = 3(1)+1 = 0 (mod 2), dan ∂F/∂y = 2(1) = 0 (mod 2), terbukti singular! Latihan: temukan titik singular pada y² = x³ + x + 1 atas 𝔽₃ jika Δ_f ≡ 1 ≠ 0, lalu bandingkan dengan y² = x³ + 1 atas 𝔽₃. Kunci: y² = x³ + 1 atas 𝔽₃ memiliki a = 0 ⇒ ∂F/∂x = −3x² ≡ 0 (mod 3) selalu nol, sedangkan ∂F/∂y = 2y ≡ 0 (mod 3) menuntut y = 0, sehingga x³ + 1 ≡ 0 (mod 3) memberi titik singular (2, 0).</p>
+  <p>Atas 𝔽₂, kurva y² = x³ + x + 1 mempunyai Δ_f = 4(1) + 27(1) ≡ 1 (mod 2) ≠ 0 secara naif, namun pada (x₀, y₀) = (1, 1) berlaku F(1,1) = 1 − (1+1+1) = 0, ∂F/∂x = 3(1)+1 = 0 (mod 2), dan ∂F/∂y = 2(1) = 0 (mod 2), terbukti singular! Latihan: buktikan bahwa kurva y² = x³ + x + 1 atas 𝔽₃ bersifat nonsingular (tidak memiliki titik singular), lalu tentukan titik singular pada y² = x³ + 1 atas 𝔽₃. Kunci: (1) Untuk y² = x³ + x + 1 atas 𝔽₃ dengan F(x, y) = y² − x³ − x − 1, turunan parsial ∂F/∂x = −(3x² + 1) ≡ −1 ≡ 2 ≠ 0 (mod 3) untuk semua x ∈ 𝔽₃, sehingga tidak ada titik yang memenuhi ∂F/∂x ≡ 0 (mod 3) dan kurva terbukti nonsingular; (2) Untuk y² = x³ + 1 atas 𝔽₃ (a = 0), ∂F/∂x = −3x² ≡ 0 (mod 3) selalu nol dan ∂F/∂y = 2y ≡ 0 (mod 3) menuntut y = 0, sehingga x³ + 1 ≡ 0 (mod 3) memberi titik singular (2, 0).</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus diskriminan lengkap Δ untuk kurva biner y² + xy = x³ + ax² + b (yaitu Δ = b).</p>
 <h4>Keterkaitan</h4>
@@ -192,8 +192,8 @@
   <p>Prasyarat: B36-02B; Lanjutan: B36-02E (batas penerapan rumus diskriminan). Sumber: Washington (2008), Bagian 2.10.</p>
 </details>
 <details>
-<summary><h3>E. Batas formula discriminant</h3></summary>
-<p><strong>Catatan:</strong> B36-02E — Batas formula discriminant: Menegaskan bahwa syarat Δ_f ≢ 0 (mod p) hanya menjamin keabsahan hukum grup secara geometris, bukan kecukupan parameter kriptografi.</p>
+<summary><h3>E. Batas rumus diskriminan</h3></summary>
+<p><strong>Catatan:</strong> B36-02E — Batas rumus diskriminan: Menegaskan bahwa syarat Δ_f ≢ 0 (mod p) hanya menjamin keabsahan hukum grup secara geometris, bukan kecukupan parameter kriptografi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membedakan syarat nonsingularitas sebagai syarat minimum struktur grup dari syarat-syarat keamanan kriptografis tambahan.</p>
@@ -318,8 +318,8 @@
 <summary><h2>Bab 4: Penjumlahan dua titik berbeda</h2></summary>
 <p><strong>Catatan:</strong> Untuk dua titik afin berbeda P = (x₁, y₁) dan Q = (x₂, y₂) dengan x₁ ≠ x₂ pada E/𝔽_p, garis tali busur (chord) menentukan gradien λ = (y₂ − y₁)(x₂ − x₁)⁻¹ mod p dan titik jumlah R = P + Q = (x₃, y₃). Batas bab: penyebut x₂ − x₁ harus tak nol di 𝔽_p; kasus x₁ = x₂ ditangani terpisah oleh invers (Bab 3) atau doubling (Bab 5). Rujukan: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
 <details>
-<summary><h3>A. Slope chord</h3></summary>
-<p><strong>Catatan:</strong> B36-04A — Slope chord: Perhitungan gradien tali busur λ = (y₂ − y₁)(x₂ − x₁)⁻¹ mod p pada medan hingga 𝔽_p.</p>
+<summary><h3>A. Gradien tali busur</h3></summary>
+<p><strong>Catatan:</strong> B36-04A — Gradien tali busur: Perhitungan gradien tali busur λ = (y₂ − y₁)(x₂ − x₁)⁻¹ mod p pada medan hingga 𝔽_p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung gradien tali busur λ antara dua titik afin P = (x₁, y₁) dan Q = (x₂, y₂) dengan x₁ ≠ x₂ dalam aritmetika modulo p.</p>
@@ -355,7 +355,7 @@
 <h4>Batas Cakupan</h4>
   <p>Rumus x₃ = λ² − x₁ − x₂ khusus untuk bentuk Weierstrass pendek (tidak ada suku a₁xy atau a₂x²).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04A; Lanjutan: B36-04C (menghitung koordinat y₃). Sumber: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04A; Lanjutan: B36-04C (menghitung koordinat y₃). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (persamaan gradien tali busur); Washington (2008), Bagian 2.2.</p>
 <h4>Kesalahan umum</h4>
   <p>Lupa mereduksi hasil negatif λ² − x₁ − x₂ ke rentang [0, p−1], misalnya menulis x₃ = −7 pada 𝔽₁₇ alih-alih 10.</p>
 </details>
@@ -376,7 +376,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rumus koordinat projektif (X₃, Y₃, Z₃) yang menunda inversi modular hingga akhir perkalian skalar.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04B; Lanjutan: B36-04D (verifikasi hasil pada kurva). Sumber: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04B; Lanjutan: B36-04D (verifikasi hasil pada kurva). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (rumus koordinat x₃); Washington (2008), Teorema 2.3.</p>
 <h4>Kesalahan umum</h4>
   <p>Memakai urutan λ(x₃ − x₁) + y₁ tanpa pencerminan, yang menghasilkan −(P + Q) alih-alih P + Q.</p>
 </details>
@@ -397,7 +397,7 @@
 <h4>Batas Cakupan</h4>
   <p>Pemeriksaan di kurva hanya mendeteksi kesalahan aljabar yang melempar titik keluar kurva, bukan kesalahan aritmetika yang kebetulan jatuh pada titik lain di kurva.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04C; Lanjutan: B36-04E (penanganan kasus penyebut nol). Sumber: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04C; Lanjutan: B36-04E (penanganan kasus penyebut nol). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (rumus koordinat y₃); Washington (2008), Bagian 2.2.</p>
 </details>
 <details>
 <summary><h3>E. Kasus penyebut nol</h3></summary>
@@ -416,7 +416,7 @@
 <h4>Batas Cakupan</h4>
   <p>Membatasi percabangan pada aritmetika afin; pada implementasi tahan side-channel di produksi digunakan rumus lengkap atau proyeksi konstan waktu.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04D; Lanjutan: B36-05A (rumus gradien garis singgung untuk doubling titik). Sumber: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04D; Lanjutan: B36-05A (rumus gradien garis singgung untuk doubling titik). Sumber: Washington (2008), Bagian 2.2 (verifikasi aljabar titik hasil); Hankerson et al. (2004), Bagian 3.1.2.</p>
 </details>
 </details>
 
@@ -424,8 +424,8 @@
 <summary><h2>Bab 5: Doubling titik</h2></summary>
 <p><strong>Catatan:</strong> Untuk menggandakan titik afin P = (x₁, y₁) dengan y₁ ≢ 0 (mod p), garis singgung pada kurva memberikan gradien λ = (3x₁² + a)(2y₁)⁻¹ mod p dan koordinat 2P = (x₃, y₃). Batas bab: jika 2y₁ ≡ 0 (mod p), garis singgung vertikal menghasilkan 2P = O tanpa pembagian. Rujukan: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
 <details>
-<summary><h3>A. Tangent slope</h3></summary>
-<p><strong>Catatan:</strong> B36-05A — Tangent slope: Derivasi implisit gradien garis singgung λ = (3x₁² + a)(2y₁)⁻¹ mod p di titik P = (x₁, y₁).</p>
+<summary><h3>A. Gradien garis singgung</h3></summary>
+<p><strong>Catatan:</strong> B36-05A — Gradien garis singgung: Derivasi implisit gradien garis singgung λ = (3x₁² + a)(2y₁)⁻¹ mod p di titik P = (x₁, y₁).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menurunkan dan menghitung gradien garis singgung λ untuk penggandaan titik P pada kurva Weierstrass pendek atas 𝔽_p.</p>
@@ -440,7 +440,7 @@
 <h4>Batas Cakupan</h4>
   <p>Rumus 3x₁² + a berasal dari kurva y² = x³ + ax + b; pada kurva dengan koefisien a₁, a₂, a₃ (atau Montgomery), turunan implisitnya berbeda.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04E; Lanjutan: B36-05B (koordinat 2P dari gradien singgung). Sumber: Hankerson et al. (2004), Bagian 3.1; Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04E; Lanjutan: B36-05B (koordinat 2P dari gradien singgung). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (kasus P = −Q dan P = Q); Washington (2008), Bagian 2.2.</p>
 </details>
 <details>
 <summary><h3>B. Koordinat 2P</h3></summary>
@@ -523,7 +523,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 6: Hukum grup dan associativity</h2></summary>
+<summary><h2>Bab 6: Hukum grup dan sifat asosiatif</h2></summary>
 <p><strong>Catatan:</strong> Himpunan titik kurva nonsingular E(𝔽_p) bersama operasi chord-tangent membentuk grup abelian. Sifat asosiatif (P + Q) + R = P + (Q + R) merupakan teorema aljabar-geometri umum (misalnya melalui teorema Cayley-Bacharach atau grup kelas pembagi), bukan sesuatu yang dibuktikan oleh enumerasi contoh hingga. Batas bab: bukti umum asosiatif melampaui aritmetika dasar sehingga dirujuk ke literatur aljabar-geometri. Rujukan: Washington (2008), Bagian 2.4; Silverman (2009), Bab III.</p>
 <details>
 <summary><h3>A. Aksioma grup</h3></summary>
@@ -545,8 +545,8 @@
   <p>Prasyarat: B36-05E; Lanjutan: B36-06B (kedudukan sifat asosiatif sebagai teorema). Sumber: Washington (2008), Bagian 2.4 &amp; 4.2; Hankerson et al. (2004), Bagian 3.1.</p>
 </details>
 <details>
-<summary><h3>B. Associativity sebagai theorem</h3></summary>
-<p><strong>Catatan:</strong> B36-06B — Associativity sebagai theorem: Mengapa sifat asosiatif (P + Q) + R = P + (Q + R) tidak sepele pada kurva kubik dan harus dibuktikan dengan teorema umum.</p>
+<summary><h3>B. Sifat asosiatif sebagai teorema</h3></summary>
+<p><strong>Catatan:</strong> B36-06B — Sifat asosiatif sebagai teorema: Mengapa sifat asosiatif (P + Q) + R = P + (Q + R) tidak sepele pada kurva kubik dan harus dibuktikan dengan teorema umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan mengapa pembuktian langsung asosiatif lewat substitusi aljabar sangat panjang dan bagaimana teorema Cayley-Bacharach atau divisor class group Pic⁰(E) membuktikannya secara elegan.</p>
@@ -564,8 +564,8 @@
   <p>Prasyarat: B36-06A; Lanjutan: B36-06C (ketertutupan pada contoh hingga). Sumber: Washington (2008), Bagian 2.4.</p>
 </details>
 <details>
-<summary><h3>C. Closure pada contoh finite</h3></summary>
-<p><strong>Catatan:</strong> B36-06C — Closure pada contoh finite: Verifikasi sifat ketertutupan operasi penjumlahan pada himpunan hingga 19 titik E(𝔽₁₇) beserta batas ukuran himpunan oleh teorema Hasse.</p>
+<summary><h3>C. Ketertutupan pada contoh hingga</h3></summary>
+<p><strong>Catatan:</strong> B36-06C — Ketertutupan pada contoh hingga: Verifikasi sifat ketertutupan operasi penjumlahan pada himpunan hingga 19 titik E(𝔽₁₇) beserta batas ukuran himpunan oleh teorema Hasse.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Memastikan setiap jumlah sebarang dua anggota E(𝔽_p) tetap berada di E(𝔽_p) dan mengenal batas Hasse untuk #E(𝔽_p).</p>
@@ -602,8 +602,8 @@
   <p>Prasyarat: B36-06C; Lanjutan: B36-06E (batas pembuktian via enumerasi toy). Sumber: Washington (2008), Bagian 2.4 &amp; 4.2; Hankerson et al. (2004), Bagian 3.1.</p>
 </details>
 <details>
-<summary><h3>E. Batas enumerasi toy</h3></summary>
-<p><strong>Catatan:</strong> B36-06E — Batas enumerasi toy: Pembedaan antara verifikasi komputasional pada kurva toy berorde kecil (mis. |E|=19) dan pembuktian matematis umum.</p>
+<summary><h3>E. Batas enumerasi kurva contoh</h3></summary>
+<p><strong>Catatan:</strong> B36-06E — Batas enumerasi kurva contoh: Pembedaan antara verifikasi komputasional pada kurva toy berorde kecil (mis. |E|=19) dan pembuktian matematis umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menegaskan batas validitas pengujian ekshaustif pada kurva kecil dan mengidentifikasi hal-hal yang tidak dapat disimpulkan dari kurva toy.</p>
@@ -623,7 +623,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Scalar multiplication</h2></summary>
+<summary><h2>Bab 7: Perkalian skalar</h2></summary>
 <p><strong>Catatan:</strong> Perkalian skalar kP didefinisikan sebagai penjumlahan berulang titik P sebanyak k kali menggunakan hukum grup, sedangkan algoritma double-and-add menurunkannya dari O(k) menjadi O(log k) operasi kurva. Batas bab: fokus pada definisi aljabar dan algoritma biner dasar; teknik jendela w-NAF, prekomputasi tetap, dan proteksi side-channel waktu konstan diringkas sebagai batas implementasi. Rujukan: Hankerson, Menezes, &amp; Vanstone (2004), Bagian 3.3; Washington (2008), Bagian 2.2.</p>
 <details>
 <summary><h3>A. Penjumlahan berulang</h3></summary>
@@ -645,8 +645,8 @@
   <p>Prasyarat: B36-06E; Lanjutan: B36-07B (perluasan ke skalar negatif). Sumber: Hankerson et al. (2004), Bagian 3.3; Washington (2008), Bagian 2.2.</p>
 </details>
 <details>
-<summary><h3>B. Negatif scalar</h3></summary>
-<p><strong>Catatan:</strong> B36-07B — Negatif scalar: Perluasan definisi perkalian skalar ke k &lt; 0 melalui (−k)P = k(−P) = −(kP) beserta hubungannya dengan reduksi skalar modulo orde n.</p>
+<summary><h3>B. Skalar negatif</h3></summary>
+<p><strong>Catatan:</strong> B36-07B — Skalar negatif: Perluasan definisi perkalian skalar ke k &lt; 0 melalui (−k)P = k(−P) = −(kP) beserta hubungannya dengan reduksi skalar modulo orde n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung kP untuk skalar negatif dan membuktikan kesetaraan (−k)P = −(kP) pada grup kurva elips.</p>
@@ -664,8 +664,8 @@
   <p>Prasyarat: B36-07A dan B36-03B; Lanjutan: B36-07C (algoritma double-and-add). Sumber: Hankerson et al. (2004), Bagian 3.3; Washington (2008), Bagian 2.2.</p>
 </details>
 <details>
-<summary><h3>C. Double-and-add trace</h3></summary>
-<p><strong>Catatan:</strong> B36-07C — Double-and-add trace: Algoritma binary double-and-add (kiri-ke-kanan dan kanan-ke-kiri) untuk menghitung kP dalam O(log₂ k) operasi kurva.</p>
+<summary><h3>C. Jejak langkah double-and-add</h3></summary>
+<p><strong>Catatan:</strong> B36-07C — Jejak langkah double-and-add: Algoritma binary double-and-add (kiri-ke-kanan dan kanan-ke-kiri) untuk menghitung kP dalam O(log₂ k) operasi kurva.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menelusuri jejak langkah-demi-langkah algoritma double-and-add biner dan menghitung jumlah doubling serta penjumlahan yang terjadi.</p>
@@ -727,7 +727,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 8: Order titik dan subgroup</h2></summary>
+<summary><h2>Bab 8: Orde titik dan subgrup</h2></summary>
 <p><strong>Catatan:</strong> Orde sebuah titik P adalah bilangan bulat positif terkecil r sehingga rP = O; kelipatan P membentuk subgrup siklik ⟨P⟩ ⊆ E(𝔽_p) berorde r yang membagi #E(𝔽_p). Batas bab: penentuan orde pada contoh toy menggunakan pencacahan langsung, sedangkan untuk kurva besar parameter (n, h) diambil dari standar domain terverifikasi. Rujukan: Washington (2008), Bagian 2.2 &amp; 4.1; NIST SP 800-56A Rev. 3 (2018).</p>
 <details>
 <summary><h3>A. Pemeriksaan rP=O</h3></summary>
@@ -749,8 +749,8 @@
   <p>Prasyarat: B36-07E; Lanjutan: B36-08B (pembentukan subgrup siklik). Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.1.</p>
 </details>
 <details>
-<summary><h3>B. Kelipatan sebagai subgroup</h3></summary>
-<p><strong>Catatan:</strong> B36-08B — Kelipatan sebagai subgroup: Struktur subgrup siklik ⟨P⟩ = {O, P, 2P, ..., (r−1)P} yang dibangkitkan oleh satu titik P dan pemetaan isomorfismenya dengan (ℤ_r, +).</p>
+<summary><h3>B. Kelipatan sebagai subgrup</h3></summary>
+<p><strong>Catatan:</strong> B36-08B — Kelipatan sebagai subgrup: Struktur subgrup siklik ⟨P⟩ = {O, P, 2P, ..., (r−1)P} yang dibangkitkan oleh satu titik P dan pemetaan isomorfismenya dengan (ℤ_r, +).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membuktikan bahwa himpunan semua kelipatan skalar dari satu titik P membentuk subgrup siklik tertutup berorde ord(P).</p>
@@ -768,8 +768,8 @@
   <p>Prasyarat: B36-08A; Lanjutan: B36-08C (pemilihan dan peran generator subgrup kriptografis). Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.1.</p>
 </details>
 <details>
-<summary><h3>C. Order generator</h3></summary>
-<p><strong>Catatan:</strong> B36-08C — Order generator: Kriteria titik pembangkit (base point) G berorde prima besar n pada parameter domain kurva elips.</p>
+<summary><h3>C. Orde pembangkit</h3></summary>
+<p><strong>Catatan:</strong> B36-08C — Orde pembangkit: Kriteria titik pembangkit (base point) G berorde prima besar n pada parameter domain kurva elips.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan mengapa protokol kriptografi modern memilih subgrup berorde prima n dan sifat-sifat generator G.</p>
@@ -787,8 +787,8 @@
   <p>Prasyarat: B36-08B; Lanjutan: B36-08D (makna dan implikasi kofaktor h = #E(𝔽_p)/n). Sumber: Hankerson et al. (2004), Bagian 4.1.</p>
 </details>
 <details>
-<summary><h3>D. Cofactor sebagai istilah</h3></summary>
-<p><strong>Catatan:</strong> B36-08D — Cofactor sebagai istilah: Definisi kofaktor h = #E(𝔽_p) / n serta implikasinya terhadap keberadaan titik berorde kecil di luar subgrup prima ⟨G⟩.</p>
+<summary><h3>D. Kofaktor sebagai istilah</h3></summary>
+<p><strong>Catatan:</strong> B36-08D — Kofaktor sebagai istilah: Definisi kofaktor h = #E(𝔽_p) / n serta implikasinya terhadap keberadaan titik berorde kecil di luar subgrup prima ⟨G⟩.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung kofaktor h dari orde kurva dan orde subgrup prima serta menjelaskan risiko keamanan saat h &gt; 1.</p>
@@ -806,8 +806,8 @@
   <p>Prasyarat: B36-08C; Lanjutan: B36-08E (batas uji on-curve terhadap subgrup). Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.1.</p>
 </details>
 <details>
-<summary><h3>E. Batas on-curve check</h3></summary>
-<p><strong>Catatan:</strong> B36-08E — Batas on-curve check: Mengapa pemeriksaan persamaan kurva y² ≡ x³ + ax + b (mod p) saja tidak menjamin titik berada pada subgrup prima ⟨G⟩ ketika h &gt; 1.</p>
+<summary><h3>E. Batas uji keanggotaan kurva</h3></summary>
+<p><strong>Catatan:</strong> B36-08E — Batas uji keanggotaan kurva: Mengapa pemeriksaan persamaan kurva y² ≡ x³ + ax + b (mod p) saja tidak menjamin titik berada pada subgrup prima ⟨G⟩ ketika h &gt; 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membedakan uji keanggotaan kurva (on-curve check) dari uji keanggotaan subgrup (nQ = O) pada kurva dengan h &gt; 1.</p>
@@ -830,8 +830,8 @@
 <summary><h2>Bab 9: Elliptic-curve discrete logarithm</h2></summary>
 <p><strong>Catatan:</strong> Masalah Elliptic Curve Discrete Logarithm (ECDLP) meminta skalar k ∈ [0, n−1] dari pasangan (G, Q) dengan Q = kG. Kesulitan komputasional ECDLP pada kurva terpilih menjadi asumsi dasar keamanan skema ECC, bukan konsekuensi otomatis dari sekadar penjumlahan titik. Batas bab: tidak memberi estimasi security bits untuk kurva toy maupun mengeklaim ketahanan terhadap komputer kuantum (algoritma Shor). Rujukan: Hankerson et al. (2004), Bab 4; Washington (2008), Bab 5.</p>
 <details>
-<summary><h3>A. Input generator dan target</h3></summary>
-<p><strong>Catatan:</strong> B36-09A — Input generator dan target: Formulasi formal instans ECDLP: diberikan domain kurva E/𝔽_p, titik dasar G berorde n, dan titik target Q ∈ ⟨G⟩, temukan skalar k.</p>
+<summary><h3>A. Masukan pembangkit dan target</h3></summary>
+<p><strong>Catatan:</strong> B36-09A — Masukan pembangkit dan target: Formulasi formal instans ECDLP: diberikan domain kurva E/𝔽_p, titik dasar G berorde n, dan titik target Q ∈ ⟨G⟩, temukan skalar k.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merumuskan masukan, prasyarat keabsahan instans, dan keluaran masalah logaritma diskrit pada grup kurva elips.</p>
@@ -849,8 +849,8 @@
   <p>Prasyarat: B36-08E; Lanjutan: B36-09B (keunikan solusi k modulo n). Sumber: Hankerson et al. (2004), Bab 4; Washington (2008), Bab 5.</p>
 </details>
 <details>
-<summary><h3>B. Keunikan modulo order</h3></summary>
-<p><strong>Catatan:</strong> B36-09B — Keunikan modulo order: Bukti keunikan solusi k dalam kelas residu ℤ/nℤ akibat sifat k₁G = k₂G ⇔ k₁ ≡ k₂ (mod n).</p>
+<summary><h3>B. Keunikan modulo orde</h3></summary>
+<p><strong>Catatan:</strong> B36-09B — Keunikan modulo orde: Bukti keunikan solusi k dalam kelas residu ℤ/nℤ akibat sifat k₁G = k₂G ⇔ k₁ ≡ k₂ (mod n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membuktikan bahwa solusi ECDLP bersifat tunggal pada rentang [0, n−1] apabila Q ∈ ⟨G⟩ dan ord(G) = n.</p>
@@ -887,8 +887,8 @@
   <p>Prasyarat: B36-09B; Lanjutan: B36-09D (pencarian ekshaustif dan algoritma meet-in-the-middle pada contoh toy). Sumber: Hankerson et al. (2004), Bab 4; Washington (2008), Bab 5.</p>
 </details>
 <details>
-<summary><h3>D. Toy discrete log</h3></summary>
-<p><strong>Catatan:</strong> B36-09D — Toy discrete log: Demonstrasi penyelesaian ECDLP pada kurva toy E/𝔽₁₇ dengan pencarian berurutan maupun metode Baby-Step Giant-Step (BSGS).</p>
+<summary><h3>D. Logaritma diskrit kurva contoh</h3></summary>
+<p><strong>Catatan:</strong> B36-09D — Logaritma diskrit kurva contoh: Demonstrasi penyelesaian ECDLP pada kurva toy E/𝔽₁₇ dengan pencarian berurutan maupun metode Baby-Step Giant-Step (BSGS).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menyelesaikan instans ECDLP pada E/𝔽₁₇ secara langsung menggunakan langkah berurutan dan membandingkannya dengan langkah Baby-Step Giant-Step.</p>
@@ -906,8 +906,8 @@
   <p>Prasyarat: B36-09C; Lanjutan: B36-09E (batas klaim kekerasan ECDLP). Sumber: Washington (2008), Bagian 5.2.</p>
 </details>
 <details>
-<summary><h3>E. Batas klaim hardness</h3></summary>
-<p><strong>Catatan:</strong> B36-09E — Batas klaim hardness: Kondisi agar ECDLP benar-benar sulit secara klasik dan kasus-kasus khusus di mana ECDLP runtuh meski n besar.</p>
+<summary><h3>E. Batas klaim tingkat kesulitan</h3></summary>
+<p><strong>Catatan:</strong> B36-09E — Batas klaim tingkat kesulitan: Kondisi agar ECDLP benar-benar sulit secara klasik dan kasus-kasus khusus di mana ECDLP runtuh meski n besar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengidentifikasi batasan asumsi kekerasan ECDLP: ketergantungan pada ukuran subgrup prima n, kelas kurva lemah, serta ancaman algoritma kuantum Shor.</p>
@@ -989,21 +989,21 @@
   <p>Menggunakan seluruh titik S = (x_S, y_S) atau langsung x_S sebagai kunci enkripsi AES tanpa KDF.</p>
 </details>
 <details>
-<summary><h3>D. Fresh scalar sebagai syarat protokol</h3></summary>
-<p><strong>Catatan:</strong> B36-10D — Fresh scalar sebagai syarat protokol: Peran kesegaran (freshness) dan keacakan skalar epiferal a, b pada setiap sesi untuk mencegah kebocoran rahasia lintas sesi.</p>
+<summary><h3>D. Skalar segar sebagai syarat protokol</h3></summary>
+<p><strong>Catatan:</strong> B36-10D — Skalar segar sebagai syarat protokol: Peran kesegaran (freshness) dan keacakan skalar efemeral a, b pada setiap sesi untuk mencegah kebocoran rahasia lintas sesi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-  <p>Menjelaskan dampak penggunaan ulang skalar yang sama atau sumber acak lemah dalam ECDH serta syarat sesi epiferal yang aman.</p>
+  <p>Menjelaskan dampak penggunaan ulang skalar yang sama atau sumber acak lemah dalam ECDH serta syarat sesi efemeral yang aman.</p>
 <h4>Poin bahasan</h4>
   <p>Penggunaan ulang skalar statis membuat S = abG konstan jika lawan juga statis; kerentanan replay dan hilangnya forward secrecy; syarat entropi minimal untuk CSPRNG.</p>
 <h4>Definisi &amp; notasi</h4>
-  <p>Skalar epiferal (ephemeral scalar) adalah skalar rahasia baru yang dibangkitkan acak untuk satu sesi pertukaran kunci dan dihapus segera setelah kunci sesi diturunkan.</p>
+  <p>Skalar efemeral (ephemeral scalar) adalah skalar rahasia baru yang dibangkitkan acak untuk satu sesi pertukaran kunci dan dihapus segera setelah kunci sesi diturunkan.</p>
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Bangkitkan a_sesi baru ∈_R [1, n−1] untuk setiap sesi ECDHE. 2) Jangan pernah memakai ulang pasangan (a_sesi, A_sesi) di dua sesi berbeda. 3) Hapus a_sesi dan S dari memori setelah KDF selesai.</p>
 <h4>Contoh &amp; latihan</h4>
   <p>Jika pada E/𝔽₁₇ Alice selalu memakai a = 4 (A = (3, 1)) dan Bob selalu memakai b = 15 (B = (3, 16)) pada sepuluh sesi berturut-turut, maka seluruh sepuluh sesi menghasilkan titik rahasia yang identik S = (10, 6). Bila a = 4 bocor di kemudian hari, semua sesi lampau ikut terbongkar. Latihan: sebutkan dua risiko jika generator acak Alice hanya memilih a dari {1, 2, 3}. Kunci: ruang kunci hanya 3 kemungkinan (mudah ditebak brute force) dan probabilitas bentrok sesi sangat tinggi.</p>
 <h4>Batas Cakupan</h4>
-  <p>Skenario ECDH semi-statis (di mana server memiliki kunci statis B terautentikasi sertifikat dan klien mengirim kunci epiferal A) dianalisis perbedaannya di Bab 12.</p>
+  <p>Skenario ECDH semi-statis (di mana server memiliki kunci statis B terautentikasi sertifikat dan klien mengirim kunci efemeral A) dianalisis perbedaannya di Bab 12.</p>
 <h4>Keterkaitan</h4>
   <p>Prasyarat: B36-10C; Lanjutan: B36-10E (batas autentikasi pada ECDH murni). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
@@ -1032,8 +1032,8 @@
 <summary><h2>Bab 11: Shared secret dan KDF</h2></summary>
 <p><strong>Catatan:</strong> Titik bersama S = abG (atau koordinat x_S) hasil ECDH adalah entropi mentah yang tidak terdistribusi seragam sebagai bit acak, sehingga harus diproses melalui Key Derivation Function (KDF) dengan pemisahan konteks sebelum dipakai sebagai kunci simetris. Batas bab: merujuk prinsip rekayasa NIST SP 800-56C / HKDF; implementasi KDF tidak dieksekusi pada contoh toy F₁₇. Rujukan: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
 <details>
-<summary><h3>A. Output exchange</h3></summary>
-<p><strong>Catatan:</strong> B36-11A — Output exchange: Bentuk keluaran matematis pertukaran kunci ECDH (Z = x_S) serta mengapa distribusi bit x_S tidak seragam secara kriptografis.</p>
+<summary><h3>A. Keluaran pertukaran kunci</h3></summary>
+<p><strong>Catatan:</strong> B36-11A — Keluaran pertukaran kunci: Bentuk keluaran matematis pertukaran kunci ECDH (Z = x_S) serta mengapa distribusi bit x_S tidak seragam secara kriptografis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengidentifikasi keluaran mentah pertukaran kunci ECDH (shared point S dan shared secret Z = x_S) beserta ketidakseragaman distribusinya.</p>
@@ -1067,11 +1067,11 @@
 <h4>Batas Cakupan</h4>
   <p>Blueprint ini menjelaskan peran arsitektural KDF tanpa mengimplementasikan primitif SHA-256 atau HMAC secara penuh.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11A; Lanjutan: B36-11C (pengikatan konteks protokol pada parameter info). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11A; Lanjutan: B36-11C (pengikatan konteks protokol pada parameter info). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8 (pembentukan shared secret Z); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
-<summary><h3>C. Context separation</h3></summary>
-<p><strong>Catatan:</strong> B36-11C — Context separation: Pengikatan parameter konteks (label protokol, identitas pihak, transkrip, versi) ke dalam masukan `info` KDF untuk mencegah serangan cross-protocol.</p>
+<summary><h3>C. Pemisahan konteks</h3></summary>
+<p><strong>Catatan:</strong> B36-11C — Pemisahan konteks: Pengikatan parameter konteks (label protokol, identitas pihak, transkrip, versi) ke dalam masukan `info` KDF untuk mencegah serangan cross-protocol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merancang parameter pemisahan konteks (`info`/`OtherInfo`) dalam KDF agar kunci sesi terikat pada protokol, tujuan, dan pasangan identitas tertentu.</p>
@@ -1086,11 +1086,11 @@
 <h4>Batas Cakupan</h4>
   <p>Format serialisasi `FixedInfo` mengikuti standar protokol masing-masing (mis. TLS 1.3 RFC 8446 atau SP 800-56C).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11B; Lanjutan: B36-11D (pemisahan tahap key agreement dan encryption). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11B; Lanjutan: B36-11D (pemisahan tahap kesepakatan kunci dan enkripsi). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 2 (Extract-and-Expand HKDF); NIST SP 800-56C Rev. 2 (2020), Bagian 4.</p>
 </details>
 <details>
-<summary><h3>D. Pemisahan key agreement dan encryption</h3></summary>
-<p><strong>Catatan:</strong> B36-11D — Pemisahan key agreement dan encryption: Prinsip desain modular yang memisahkan lapisan kesepakatan kunci (ECDH + KDF) dari lapisan enkripsi terautentikasi (AEAD).</p>
+<summary><h3>D. Pemisahan kesepakatan kunci dan enkripsi</h3></summary>
+<p><strong>Catatan:</strong> B36-11D — Pemisahan kesepakatan kunci dan enkripsi: Prinsip desain modular yang memisahkan lapisan kesepakatan kunci (ECDH + KDF) dari lapisan enkripsi terautentikasi (AEAD).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Memisahkan tanggung jawab antara kesepakatan kunci kurva elips dan skema enkripsi simetris sehingga tidak terjadi penyalahgunaan titik kurva sebagai ciphertext.</p>
@@ -1105,11 +1105,11 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail internal mode AEAD (GCM/Poly1305) maupun standar penuh HPKE RFC 9180.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11C; Lanjutan: B36-11E (batas panduan rekayasa KDF). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11C; Lanjutan: B36-11E (batas panduan rekayasa KDF). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 3.2 (parameter info); NIST SP 800-56C Rev. 2 (2020), Bagian 4.1 (FixedInfo).</p>
 </details>
 <details>
-<summary><h3>E. Batas panduan engineering</h3></summary>
-<p><strong>Catatan:</strong> B36-11E — Batas panduan engineering: Batasan antara teori aljabar kurva elips dan keputusan rekayasa implementasi KDF di pustaka produksi (seperti OpenSSL atau pyca/cryptography).</p>
+<summary><h3>E. Batas panduan rekayasa</h3></summary>
+<p><strong>Catatan:</strong> B36-11E — Batas panduan rekayasa: Batasan antara teori aljabar kurva elips dan keputusan rekayasa implementasi KDF di pustaka produksi (seperti OpenSSL atau pyca/cryptography).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengidentifikasi elemen-elemen rekayasa KDF yang berada di luar model grup kurva elips dan wajib mengikuti spesifikasi standar aktif.</p>
@@ -1124,16 +1124,16 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak mengulas konfigurasi API spesifik bahasa pemrograman tertentu secara mendalam.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11D; Lanjutan: B36-12A (model ancaman autentikasi ECDH). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11D; Lanjutan: B36-12A (model ancaman autentikasi ECDH). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8.1 (key-confirmation &amp; AEAD); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Autentikasi dan batas ECDH</h2></summary>
-<p><strong>Catatan:</strong> ECDH tanpa autentikasi tidak mengikat titik publik yang diterima ke identitas peer; skema lengkap membutuhkan pengikatan identitas, konfirmasi kunci, dan manajemen kunci epiferal untuk forward secrecy. Batas bab: analisis handshake jaringan TLS lengkap dan PKI/sertifikat X.509 dibahas pada tingkat model kriptografis, bukan spesifikasi paket jaringan. Rujukan: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
+<p><strong>Catatan:</strong> ECDH tanpa autentikasi tidak mengikat titik publik yang diterima ke identitas peer; skema lengkap membutuhkan pengikatan identitas, konfirmasi kunci, dan manajemen kunci efemeral untuk forward secrecy. Batas bab: analisis handshake jaringan TLS lengkap dan PKI/sertifikat X.509 dibahas pada tingkat model kriptografis, bukan spesifikasi paket jaringan. Rujukan: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
 <details>
-<summary><h3>A. Pihak yang memiliki scalar</h3></summary>
-<p><strong>Catatan:</strong> B36-12A — Pihak yang memiliki scalar: Analisis kepemilikan pengetahuan skalar privat: persamaan S = aB hanya membuktikan salah satu pihak tahu a atau b, tanpa jaminan siapa pemilik B.</p>
+<summary><h3>A. Pihak yang memiliki skalar</h3></summary>
+<p><strong>Catatan:</strong> B36-12A — Pihak yang memiliki skalar: Analisis kepemilikan pengetahuan skalar privat: persamaan S = aB hanya membuktikan salah satu pihak tahu a atau b, tanpa jaminan siapa pemilik B.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membedakan pihak yang benar-benar mengetahui skalar rahasia dari pihak yang hanya meneruskan titik publik di jaringan.</p>
@@ -1151,13 +1151,13 @@
   <p>Prasyarat: B36-11E; Lanjutan: B36-12B (pengikatan identitas dengan titik publik). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
 </details>
 <details>
-<summary><h3>B. Binding identitas dan public point</h3></summary>
-<p><strong>Catatan:</strong> B36-12B — Binding identitas dan public point: Mekanisme pengikatan kriptografis antara identitas entitas (ID_A, ID_B) dengan titik publik (A, B) melalui tanda tangan digital atau sertifikat.</p>
+<summary><h3>B. Pengikatan identitas dan titik publik</h3></summary>
+<p><strong>Catatan:</strong> B36-12B — Pengikatan identitas dan titik publik: Mekanisme pengikatan kriptografis antara identitas entitas (ID_A, ID_B) dengan titik publik (A, B) melalui tanda tangan digital atau sertifikat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merancang pengikatan (binding) antara identitas peer dan titik publik ECDH untuk menutup celah penyamaran titik.</p>
 <h4>Poin bahasan</h4>
-  <p>Dua pola binding: (1) kunci statis tersertifikasi CA, (2) kunci epiferal A_eph ditandatangani dengan kunci identitas ECDSA/EdDSA; konfirmasi kunci (key confirmation) via MAC.</p>
+  <p>Dua pola binding: (1) kunci statis tersertifikasi CA, (2) kunci efemeral A_eph ditandatangani dengan kunci identitas ECDSA/EdDSA; konfirmasi kunci (key confirmation) via MAC.</p>
 <h4>Definisi &amp; notasi</h4>
   <p>Identity-to-point binding adalah hubungan terverifikasi (ID_A, A) yang disahkan oleh otoritas tepercaya (PKI) atau kunci autentikasi jangka panjang milik A.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1186,37 +1186,37 @@
 <h4>Batas Cakupan</h4>
   <p>Analisis MITM dibatasi pada level primitif pertukaran kunci; mitigasi tingkat aplikasi (mis. TOFU, Certificate Pinning) dirujuk ke keamanan jaringan.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-12B; Lanjutan: B36-12D (perbandingan kunci epiferal vs statis). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
+  <p>Prasyarat: B36-12B; Lanjutan: B36-12D (perbandingan kunci efemeral vs statis). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
 <h4>Kesalahan umum</h4>
   <p>Menganggap kriptografi kurva elips secara otomatis kebal terhadap penyadapan aktif hanya karena ECDLP sulit.</p>
 </details>
 <details>
-<summary><h3>D. Ephemeral versus static key</h3></summary>
-<p><strong>Catatan:</strong> B36-12D — Ephemeral versus static key: Perbandingan arsitektur pertukaran kunci static-static, ephemeral-static, dan ephemeral-ephemeral (ECDHE) dari sisi keamanan dan kinerja.</p>
+<summary><h3>D. Kunci efemeral versus kunci statis</h3></summary>
+<p><strong>Catatan:</strong> B36-12D — Kunci efemeral versus kunci statis: Perbandingan arsitektur pertukaran kunci static-static, ephemeral-static, dan ephemeral-ephemeral (ECDHE) dari sisi keamanan dan kinerja.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membandingkan sifat keamanan ketiga mode kunci ECDH (SS, ES, EE) sesuai taksonomi NIST SP 800-56A Rev. 3.</p>
 <h4>Poin bahasan</h4>
   <p>Mode C(0e, 2s) static-static (kunci bersama deterministik tetap); mode C(1e, 2s) / C(1e, 1s) ephemeral-static; mode C(2e, 0s) ephemeral-ephemeral (ECDHE + tanda tangan terpisah).</p>
 <h4>Definisi &amp; notasi</h4>
-  <p>Kunci statis dipakai berulang lintas sesi (jangka panjang), sedangkan kunci epiferal dibangkitkan baru untuk satu sesi tunggal dan dimusnahkan setelahnya.</p>
+  <p>Kunci statis dipakai berulang lintas sesi (jangka panjang), sedangkan kunci efemeral dibangkitkan baru untuk satu sesi tunggal dan dimusnahkan setelahnya.</p>
 <h4>Rumus &amp; prosedur</h4>
   <p>1) SS: S = a_stat · b_stat · G (sama di semua sesi; butuh nonce di KDF). 2) ES: S = a_eph · b_stat · G (berubah tiap sesi, namun bocor jika b_stat dicuri). 3) EE (ECDHE): S = a_eph · b_eph · G (kunci sesi tetap aman meski kunci identitas bocor).</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada TLS 1.2 RSA atau ECDH statis, kebocoran kunci privat server memungkinkan dekripsi seluruh rekaman lalu lintas lampau ('harvest now, decrypt later' secara klasik). Sebaliknya, pada TLS 1.3 yang mewajibkan ECDHE (mode C(2e, 0s) dengan a_eph, b_eph baru), kunci identitas server hanya dipakai menandatangani transkrip, bukan membentuk S. Latihan: klasifikasikan mode ECDH yang memakai kunci publik statis penerima terenkripsi satu arah (seperti ECIES pada email/file) ke dalam kategori SP 800-56A. Kunci: termasuk kategori 1e, 1s (satu kunci epiferal pengirim dan satu kunci statis penerima).</p>
+  <p>Pada TLS 1.2 RSA atau ECDH statis, kebocoran kunci privat server memungkinkan dekripsi seluruh rekaman lalu lintas lampau ('harvest now, decrypt later' secara klasik). Sebaliknya, pada TLS 1.3 yang mewajibkan ECDHE (mode C(2e, 0s) dengan a_eph, b_eph baru), kunci identitas server hanya dipakai menandatangani transkrip, bukan membentuk S. Latihan: klasifikasikan mode ECDH yang memakai kunci publik statis penerima terenkripsi satu arah (seperti ECIES pada email/file) ke dalam kategori SP 800-56A. Kunci: termasuk kategori 1e, 1s (satu kunci efemeral pengirim dan satu kunci statis penerima).</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas mode MQV atau HMQV secara mendetail.</p>
 <h4>Keterkaitan</h4>
   <p>Prasyarat: B36-12C; Lanjutan: B36-12E (syarat klaim forward secrecy). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6.</p>
 </details>
 <details>
-<summary><h3>E. Syarat forward-secrecy claim</h3></summary>
-<p><strong>Catatan:</strong> B36-12E — Syarat forward-secrecy claim: Kondisi ketat yang harus dipenuhi agar protokol berhak mengeklaim Perfect Forward Secrecy (PFS): keacakan epiferal, penghapusan memori, dan pemisahan kunci.</p>
+<summary><h3>E. Syarat klaim forward secrecy</h3></summary>
+<p><strong>Catatan:</strong> B36-12E — Syarat klaim forward secrecy: Kondisi ketat yang harus dipenuhi agar protokol berhak mengeklaim Perfect Forward Secrecy (PFS): keacakan efemeral, penghapusan memori, dan pemisahan kunci.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merumuskan syarat-syarat perlu agar skema berbasis ECDH benar-benar memberikan jaminan forward secrecy pasca-kompromi kunci jangka panjang.</p>
 <h4>Poin bahasan</h4>
-  <p>Syarat 1: kedua pihak memakai skalar epiferal sejati (ECDHE); Syarat 2: penghapusan aman (zeroization) a_eph, b_eph, Z, dan kunci sesi setelah sesi berakhir; Syarat 3: tidak memakai session ticket key statis yang membocorkan rahasia sesi.</p>
+  <p>Syarat 1: kedua pihak memakai skalar efemeral sejati (ECDHE); Syarat 2: penghapusan aman (zeroization) a_eph, b_eph, Z, dan kunci sesi setelah sesi berakhir; Syarat 3: tidak memakai session ticket key statis yang membocorkan rahasia sesi.</p>
 <h4>Definisi &amp; notasi</h4>
   <p>Forward secrecy adalah sifat bahwa kompromi seluruh kunci jangka panjang (kunci tanda tangan identitas/sertifikat) di masa depan tidak membuka rahasia sesi masa lalu.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1231,11 +1231,11 @@
 </details>
 
 <details>
-<summary><h2>Bab 13: ECDSA sebagai model signature</h2></summary>
-<p><strong>Catatan:</strong> Model ECDSA bekerja pada subgrup berorde prima n menggunakan kunci privat d ∈ [1, n−1], titik publik Q = dG, perwakilan hash pesan z, nonce epiferal k ∈ [1, n−1], komponen r = x(kG) mod n, dan s = k⁻¹(z + rd) mod n. Batas bab: rumus toy mengasumsikan r ≠ 0 dan s ≠ 0 serta invers modular ada; detail pengodean DER ASN.1 dan pembangkitan nonce RFC 6979 dibahas pada Bab 16. Rujukan: NIST FIPS 186-5 (2023); Hankerson et al. (2004), Bagian 4.4.</p>
+<summary><h2>Bab 13: ECDSA sebagai model tanda tangan</h2></summary>
+<p><strong>Catatan:</strong> Model ECDSA bekerja pada subgrup berorde prima n menggunakan kunci privat d ∈ [1, n−1], titik publik Q = dG, perwakilan hash pesan z, nonce efemeral k ∈ [1, n−1], komponen r = x(kG) mod n, dan s = k⁻¹(z + rd) mod n. Batas bab: rumus toy mengasumsikan r ≠ 0 dan s ≠ 0 serta invers modular ada; detail pengodean DER ASN.1 dan pembangkitan nonce RFC 6979 dibahas pada Bab 16. Rujukan: NIST FIPS 186-5 (2023); Hankerson et al. (2004), Bagian 4.4.</p>
 <details>
-<summary><h3>A. Public point Q</h3></summary>
-<p><strong>Catatan:</strong> B36-13A — Public point Q: Pembentukan pasangan kunci penandatanganan ECDSA (d, Q = dG) dan keharusan d ∈ [1, n−1] dengan Q ≠ O.</p>
+<summary><h3>A. Titik publik Q</h3></summary>
+<p><strong>Catatan:</strong> B36-13A — Titik publik Q: Pembentukan pasangan kunci penandatanganan ECDSA (d, Q = dG) dan keharusan d ∈ [1, n−1] dengan Q ≠ O.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membentuk pasangan kunci ECDSA (d, Q) pada subgrup berorde prima n dan memverifikasi validitas Q terhadap identitas O.</p>
@@ -1253,8 +1253,8 @@
   <p>Prasyarat: B36-12E; Lanjutan: B36-13B (konversi hash pesan menjadi skalar z). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4; Hankerson et al. (2004), Bagian 4.4.</p>
 </details>
 <details>
-<summary><h3>B. Representative z</h3></summary>
-<p><strong>Catatan:</strong> B36-13B — Representative z: Penurunan skalar pesan z dari fungsi hash kriptografis H(m) menurut aturan pemotongan bit teratas di NIST FIPS 186-5.</p>
+<summary><h3>B. Representasi skalar z</h3></summary>
+<p><strong>Catatan:</strong> B36-13B — Representasi skalar z: Penurunan skalar pesan z dari fungsi hash kriptografis H(m) menurut aturan pemotongan bit teratas di NIST FIPS 186-5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengonversi keluaran hash biner H(m) menjadi bilangan bulat representatif z ∈ [0, n−1] sesuai standar ECDSA.</p>
@@ -1265,15 +1265,15 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung e = H(m). 2) Ambil ⌈log₂ n⌉ bit teratas dari e lalu ubah ke integer z. 3) Pada model toy, z diberikan langsung sebagai residu di ℤ_n.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada kurva toy E/𝔽₁₇ (n = 19), contoh penandatanganan memakai z = 15 ∈ [0, 18]. Pada P-256 (⌈log₂ n⌉ = 256) dengan SHA-512 (512 bit), hanya 256 bit paling kiri dari SHA-512(m) yang diambil sebagai z. Latihan: mengapa ECDSA tidak menandatangani pesan mentah m tanpa hash H(m)? Kunci: pesan mentah panjangnya bervariasi dan tanpa fungsi hash tahan-kolisi penyerang dapat memalsukan pesan baru yang mereduksi ke nilai z yang sama.</p>
+  <p>Pada kurva contoh E/𝔽₁₇ (n = 19), contoh penandatanganan memakai z = 15 ∈ [0, 18]. Misalnya, jika keluaran hash biner H(m) diawali bit 01111010₂ (8 bit) dan orde subgrup n = 19 memiliki panjang ⌈log₂ 19⌉ = 5 bit, maka 5 bit paling kiri adalah 01111₂ = 0·16 + 1·8 + 1·4 + 1·2 + 1·1 = 15 ∈ [0, 18], sehingga z = 15. Pada P-256 (⌈log₂ n⌉ = 256) dengan SHA-512 (512 bit), hanya 256 bit paling kiri dari SHA-512(m) yang diambil sebagai z. Latihan: mengapa ECDSA tidak menandatangani pesan mentah m tanpa hash H(m)? Kunci: pesan mentah panjangnya bervariasi dan tanpa fungsi hash tahan-kolisi penyerang dapat memalsukan pesan baru yang mereduksi ke nilai z yang sama.</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian pre-hash HashEdDSA maupun pembatasan panjang pesan maksimum pada SHA-2.</p>
 <h4>Keterkaitan</h4>
   <p>Prasyarat: B36-13A; Lanjutan: B36-13C (pemilihan dan komputasi titik nonce kG). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.</p>
 </details>
 <details>
-<summary><h3>C. Nonce point kG</h3></summary>
-<p><strong>Catatan:</strong> B36-13C — Nonce point kG: Pembangkitan skalar epiferal rahasia k ∈ [1, n−1] dan komputasi titik acak sementara R = kG = (x_R, y_R).</p>
+<summary><h3>C. Titik nonce kG</h3></summary>
+<p><strong>Catatan:</strong> B36-13C — Titik nonce kG: Pembangkitan skalar efemeral rahasia k ∈ [1, n−1] dan komputasi titik acak sementara R = kG = (x_R, y_R).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung titik sementara R = kG untuk satu operasi tanda tangan dan mengekstrak koordinat absisnya.</p>
@@ -1374,8 +1374,8 @@
   <p>Prasyarat: B36-13F; Lanjutan: B36-14B (perhitungan dua skalar u₁ dan u₂). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4; Hankerson et al. (2004), Algoritma 4.30.</p>
 </details>
 <details>
-<summary><h3>B. Dua scalar pada verification</h3></summary>
-<p><strong>Catatan:</strong> B36-14B — Dua scalar pada verification: Penurunan dan perhitungan skalar verifikasi u₁ = zw mod n dan u₂ = rw mod n dari persamaan s = k⁻¹(z + rd).</p>
+<summary><h3>B. Dua skalar pada verifikasi</h3></summary>
+<p><strong>Catatan:</strong> B36-14B — Dua skalar pada verifikasi: Penurunan dan perhitungan skalar verifikasi u₁ = zw mod n dan u₂ = rw mod n dari persamaan s = k⁻¹(z + rd).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menurunkan ekspresi u₁ dan u₂ secara aljabar dan menghitung keduanya dengan benar modulo n.</p>
@@ -1390,7 +1390,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma Shamir's simultaneous multiple point multiplication untuk mempercepat u₁G + u₂Q.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14A; Lanjutan: B36-14C (perhitungan titik verifikasi X = u₁G + u₂Q). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4; Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14A; Lanjutan: B36-14C (perhitungan titik verifikasi X = u₁G + u₂Q). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (langkah w = s⁻¹ mod n); Hankerson et al. (2004), Algoritma 4.30.</p>
 </details>
 <details>
 <summary><h3>C. Titik X hasil verifikasi</h3></summary>
@@ -1409,7 +1409,7 @@
 <h4>Batas Cakupan</h4>
   <p>Mengasumsikan Q sudah divalidasi sebelumnya sebagai titik valid di ⟨G⟩ \ {O}.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14B; Lanjutan: B36-14D (perbandingan koordinat x(X) mod n == r). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4; Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14B; Lanjutan: B36-14D (perbandingan koordinat x(X) mod n == r). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (perhitungan u₁ dan u₂); Hankerson et al. (2004), Algoritma 4.30.</p>
 </details>
 <details>
 <summary><h3>D. Perbandingan modulo n</h3></summary>
@@ -1428,13 +1428,13 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemulihan kunci publik (public key recovery) dari (r, s, z, rec_id) yang dipakai pada beberapa sistem kripto.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14C; Lanjutan: B36-14E (batas uji persamaan semata). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4; Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14C; Lanjutan: B36-14E (batas uji persamaan semata). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (titik verifikasi X dan penolakan X = O); Hankerson et al. (2004), Algoritma 4.30.</p>
 <h4>Kesalahan umum</h4>
   <p>Lupa mereduksi x_X modulo n (langsung membandingkan x_X == r), yang gagal ketika p &gt; n dan x_X ≥ n.</p>
 </details>
 <details>
-<summary><h3>E. Batas equation-only test</h3></summary>
-<p><strong>Catatan:</strong> B36-14E — Batas equation-only test: Celah keamanan serius jika verifikator hanya mengecek v == r tanpa memvalidasi kunci publik Q, rentang (r, s), atau keutuhan parsing DER.</p>
+<summary><h3>E. Batas uji persamaan semata</h3></summary>
+<p><strong>Catatan:</strong> B36-14E — Batas uji persamaan semata: Celah keamanan serius jika verifikator hanya mengecek v == r tanpa memvalidasi kunci publik Q, rentang (r, s), atau keutuhan parsing DER.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan serangan pemalsuan yang muncul apabila implementasi hanya memeriksa persamaan verifikasi tanpa validasi prasyarat lengkap.</p>
@@ -1454,11 +1454,11 @@
 </details>
 
 <details>
-<summary><h2>Bab 15: Nonce reuse dan pemulihan scalar toy</h2></summary>
+<summary><h2>Bab 15: Penggunaan ulang nonce dan pemulihan skalar kurva contoh</h2></summary>
 <p><strong>Catatan:</strong> Jika dua pesan berbeda (z₁ ≠ z₂) ditandatangani dengan kunci privat d yang sama dan nonce k yang sama (sehingga r identik), sistem dua persamaan linear modulo n memungkinkan pemulihan eksak k dan kunci privat d dalam beberapa langkah aljabar. Batas bab: demonstrasi aljabar toy pada E/𝔽₁₇ dengan asumsi invers (s₁ − s₂)⁻¹ mod n dan r⁻¹ mod n ada. Rujukan: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
 <details>
-<summary><h3>A. Dua persamaan signature</h3></summary>
-<p><strong>Catatan:</strong> B36-15A — Dua persamaan signature: Pembentukan sistem dua persamaan kongruensi linear modulo n ketika nonce k yang sama dipakai pada dua hash berbeda z₁ dan z₂.</p>
+<summary><h3>A. Dua persamaan tanda tangan</h3></summary>
+<p><strong>Catatan:</strong> B36-15A — Dua persamaan tanda tangan: Pembentukan sistem dua persamaan kongruensi linear modulo n ketika nonce k yang sama dipakai pada dua hash berbeda z₁ dan z₂.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menuliskan sistem persamaan ECDSA untuk dua tanda tangan (r, s₁) dan (r, s₂) yang berbagi nilai r akibat penggunaan ulang nonce k.</p>
@@ -1476,8 +1476,8 @@
   <p>Prasyarat: B36-14E; Lanjutan: B36-15B (eliminasi variabel d untuk mencari k). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
 </details>
 <details>
-<summary><h3>B. Eliminasi private scalar</h3></summary>
-<p><strong>Catatan:</strong> B36-15B — Eliminasi private scalar: Pengurangan kedua persamaan kongruensi untuk mengeliminasi suku rd sehingga diperoleh persamaan tunggal bagi nonce k.</p>
+<summary><h3>B. Eliminasi skalar privat</h3></summary>
+<p><strong>Catatan:</strong> B36-15B — Eliminasi skalar privat: Pengurangan kedua persamaan kongruensi untuk mengeliminasi suku rd sehingga diperoleh persamaan tunggal bagi nonce k.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengeliminasi kunci privat d dari sistem dua persamaan ECDSA dan menyatakan k secara eksplisit dalam (z₁, z₂, s₁, s₂).</p>
@@ -1492,7 +1492,7 @@
 <h4>Batas Cakupan</h4>
   <p>Jika tanda tangan kedua kebetulan memakai −k (bukan k) sehingga s₂ = (−k)⁻¹(z₂ + rd), maka penjumlahan (s₁ + s₂)k ≡ z₁ − z₂ yang dipakai, bukan pengurangan.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15A; Lanjutan: B36-15C (syarat eksistensi invers modular). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
+  <p>Prasyarat: B36-15A; Lanjutan: B36-15C (syarat eksistensi invers modular). Sumber: Hankerson et al. (2004), Bagian 4.4.1 (eliminasi d dari s₁ dan s₂); Pornin (2013), RFC 6979 Bagian 1.</p>
 </details>
 <details>
 <summary><h3>C. Syarat invers</h3></summary>
@@ -1511,11 +1511,11 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik pemulihan kunci parsial (lattice/LLL) ketika hanya beberapa bit MSB/LSB nonce yang bocor tanpa nonce reuse penuh.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15B; Lanjutan: B36-15D (rekonstruksi kunci privat d setelah k ditemukan). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
+  <p>Prasyarat: B36-15B; Lanjutan: B36-15D (rekonstruksi kunci privat d setelah k ditemukan). Sumber: Hankerson et al. (2004), Bagian 4.4.1 (syarat s₁ − s₂ ≢ 0 mod n); Washington (2008), Bagian 4.3.</p>
 </details>
 <details>
-<summary><h3>D. Rekonstruksi toy</h3></summary>
-<p><strong>Catatan:</strong> B36-15D — Rekonstruksi toy: Substitusi balik nilai k yang telah dipulihkan ke salah satu persamaan tanda tangan untuk mendapatkan kunci privat d = r⁻¹(s₁k − z₁) mod n.</p>
+<summary><h3>D. Rekonstruksi kurva contoh</h3></summary>
+<p><strong>Catatan:</strong> B36-15D — Rekonstruksi kurva contoh: Substitusi balik nilai k yang telah dipulihkan ke salah satu persamaan tanda tangan untuk mendapatkan kunci privat d = r⁻¹(s₁k − z₁) mod n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung kunci privat d dari k yang telah dipulihkan dan memverifikasi bahwa dG tepat sama dengan kunci publik Q.</p>
@@ -1530,7 +1530,7 @@
 <h4>Batas Cakupan</h4>
   <p>Demonstrasi ini memakai nilai toy n = 19, namun rumus aljabar d = r⁻¹(s₁k − z₁) mod n persis sama untuk kurva produksi 256-bit (seperti insiden PlayStation 3 tahun 2010 dan dompet Bitcoin).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15C; Lanjutan: B36-15E (batas generalisasi serangan nonce reuse). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
+  <p>Prasyarat: B36-15C; Lanjutan: B36-15E (batas generalisasi serangan nonce reuse). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.1; Hankerson et al. (2004), Bagian 4.4.1.</p>
 </details>
 <details>
 <summary><h3>E. Batas generalisasi</h3></summary>
@@ -1549,7 +1549,7 @@
 <h4>Batas Cakupan</h4>
   <p>Algoritma reduksi basis kisi LLL/BKZ untuk Hidden Number Problem tidak diturunkan dalam buku ini.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15D; Lanjutan: B36-15F (uji substitusi ulang untuk memeriksa pemulihan nonce). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
+  <p>Prasyarat: B36-15D; Lanjutan: B36-15F (uji substitusi ulang untuk memeriksa pemulihan nonce). Sumber: Pornin (2013), RFC 6979 Bagian 1.1 (risiko kebocoran parsial nonce); Hankerson et al. (2004), Bagian 4.4.</p>
 </details>
 <details>
 <summary><h3>F. Substitusi ulang untuk memeriksa pemulihan nonce</h3></summary>
@@ -1568,16 +1568,16 @@
 <h4>Batas Cakupan</h4>
   <p>Pemeriksaan residu memastikan konsistensi aritmetika pemulihan; tidak menggantikan uji validitas parameter domain.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15E; Lanjutan: B36-16A (mitigasi nonce reuse melalui nonce deterministik RFC 6979). Sumber: Hankerson et al. (2004), Bagian 4.4; Pornin (2013), RFC 6979 Bagian 1.</p>
+  <p>Prasyarat: B36-15E; Lanjutan: B36-16A (mitigasi penggunaan ulang nonce melalui nonce deterministik RFC 6979). Sumber: Pornin (2013), RFC 6979 Bagian 1; NIST FIPS 186-5 (2023), Bagian 6.3.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Nonce deterministic dan pemisahan tujuan key</h2></summary>
+<summary><h2>Bab 16: Nonce deterministik dan pemisahan tujuan kunci</h2></summary>
 <p><strong>Catatan:</strong> Standar modern mencegah bencana nonce reuse dengan membangkitkan k secara deterministik dari kunci privat d dan hash pesan H(m) sesuai RFC 6979 (disahkan di NIST FIPS 186-5), serta mewajibkan pemisahan kunci antara penandatanganan (ECDSA) dan pertukaran kunci (ECDH). Batas bab: memaparkan prinsip kerja dan batas skema sesuai spesifikasi RFC 6979 / FIPS 186-5 tanpa mengimplementasikan primitif HMAC-DRBG penuh di atas contoh toy F₁₇. Rujukan: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748 &amp; Josefsson &amp; Liusvaara (2017), RFC 8032 (khusus pemisahan kunci).</p>
 <details>
-<summary><h3>A. Deterministic input-dependent nonce</h3></summary>
-<p><strong>Catatan:</strong> B36-16A — Deterministic input-dependent nonce: Mekanisme konseptual RFC 6979: menurunkan k secara deterministik dan pseudo-acak dari (d, H(m)) melalui HMAC_DRBG sehingga pesan berbeda selalu mendapat k berbeda.</p>
+<summary><h3>A. Nonce deterministik bergantung masukan</h3></summary>
+<p><strong>Catatan:</strong> B36-16A — Nonce deterministik bergantung masukan: Mekanisme konseptual RFC 6979: menurunkan k secara deterministik dan pseudo-acak dari (d, H(m)) melalui HMAC_DRBG sehingga pesan berbeda selalu mendapat k berbeda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan cara kerja nonce deterministik bergantung-masukan pada RFC 6979 dan keunggulannya dibandingkan bergantung penuh pada CSPRNG saat signing.</p>
@@ -1595,8 +1595,8 @@
   <p>Prasyarat: B36-15F; Lanjutan: B36-16B (contoh tandingan bahaya nonce tetap). Sumber: Pornin (2013), RFC 6979 Bagian 3.2–3.3; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
-<summary><h3>B. Fixed nonce counterexample</h3></summary>
-<p><strong>Catatan:</strong> B36-16B — Fixed nonce counterexample: Contoh tandingan mengapa mengganti RNG dengan konstanta tetap atau fungsi yang tidak bergantung pada pesan justru memicu pemulihan kunci instan.</p>
+<summary><h3>B. Contoh tandingan nonce tetap</h3></summary>
+<p><strong>Catatan:</strong> B36-16B — Contoh tandingan nonce tetap: Contoh tandingan mengapa mengganti RNG dengan konstanta tetap atau fungsi yang tidak bergantung pada pesan justru memicu pemulihan kunci instan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membuktikan melalui contoh tandingan bahwa determinisme tanpa ketergantungan pada pesan (fixed nonce) identik risikonya dengan nonce reuse.</p>
@@ -1614,8 +1614,8 @@
   <p>Prasyarat: B36-16A; Lanjutan: B36-16C (pemisahan tujuan kunci signing dan ECDH). Sumber: Pornin (2013), RFC 6979 Bagian 1 &amp; 3.1; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
-<summary><h3>C. Pemisahan signing dan ECDH key</h3></summary>
-<p><strong>Catatan:</strong> B36-16C — Pemisahan signing dan ECDH key: Prinsip cryptographic key separation: mengapa satu kunci privat d tidak boleh dipakai bersama untuk penandatanganan (ECDSA/EdDSA) dan pertukaran kunci (ECDH).</p>
+<summary><h3>C. Pemisahan kunci tanda tangan dan kunci ECDH</h3></summary>
+<p><strong>Catatan:</strong> B36-16C — Pemisahan kunci tanda tangan dan kunci ECDH: Prinsip cryptographic key separation: mengapa satu kunci privat d tidak boleh dipakai bersama untuk penandatanganan (ECDSA/EdDSA) dan pertukaran kunci (ECDH).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menjelaskan risiko keamanan lintas-protokol apabila pasangan kunci kurva elips yang sama digunakan sekaligus untuk tanda tangan dan key agreement.</p>
@@ -1633,8 +1633,8 @@
   <p>Prasyarat: B36-16B; Lanjutan: B36-16D (cakupan dokumentasi standar nonce dan key usage). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
-<summary><h3>D. Scope dokumentasi</h3></summary>
-<p><strong>Catatan:</strong> B36-16D — Scope dokumentasi: Pemetaan posisi dokumen otoritatif (FIPS 186-5, RFC 6979, SP 800-56A Rev. 3, RFC 7748, RFC 8032) terhadap komponen sistem ECC.</p>
+<summary><h3>D. Cakupan dokumentasi</h3></summary>
+<p><strong>Catatan:</strong> B36-16D — Cakupan dokumentasi: Pemetaan posisi dokumen otoritatif (FIPS 186-5, RFC 6979, SP 800-56A Rev. 3, RFC 7748, RFC 8032) terhadap komponen sistem ECC.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Memetakan standar resmi mana yang mengatur masing-masing primitif kurva elips sehingga rujukan teknis selalu tepat sasaran.</p>
@@ -1673,7 +1673,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 17: Validasi titik dan subgroup</h2></summary>
+<summary><h2>Bab 17: Validasi titik dan subgrup</h2></summary>
 <p><strong>Catatan:</strong> Validasi kunci publik kurva elips mencakup pemeriksaan bukan titik identitas O, pemeriksaan keanggotaan persamaan kurva (on-curve check), pemeriksaan subgrup nQ = O (jika h &gt; 1), serta batas format pengodean bita. Batas bab: merujuk prosedur validasi NIST SP 800-56A Rev. 3 Bagian 5.6.2; aturan parsing ASN.1 lengkap bergantung pada profil standar protokol masing-masing. Rujukan: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2; Hankerson et al. (2004), Bagian 4.3.</p>
 <details>
 <summary><h3>A. Substitusi titik pada kurva</h3></summary>
@@ -1695,8 +1695,8 @@
   <p>Prasyarat: B36-01B dan B36-16E; Lanjutan: B36-17B (pemeriksaan titik identitas). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2; Hankerson et al. (2004), Bagian 4.3.</p>
 </details>
 <details>
-<summary><h3>B. Pemeriksaan identity point</h3></summary>
-<p><strong>Catatan:</strong> B36-17B — Pemeriksaan identity point: Kewajiban menolak titik tak hingga O (dan keluaran shared secret S = O) pada kunci publik yang diterima dari pihak lain.</p>
+<summary><h3>B. Pemeriksaan titik identitas</h3></summary>
+<p><strong>Catatan:</strong> B36-17B — Pemeriksaan titik identitas: Kewajiban menolak titik tak hingga O (dan keluaran shared secret S = O) pada kunci publik yang diterima dari pihak lain.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Memastikan titik identitas O ditolak sebagai kunci publik peer maupun sebagai hasil titik rahasia bersama dalam ECDH.</p>
@@ -1714,8 +1714,8 @@
   <p>Prasyarat: B36-17A dan B36-03E; Lanjutan: B36-17C (uji keanggotaan subgrup). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2; Hankerson et al. (2004), Bagian 4.3.</p>
 </details>
 <details>
-<summary><h3>C. Uji subgroup yang relevan</h3></summary>
-<p><strong>Catatan:</strong> B36-17C — Uji subgroup yang relevan: Pengujian nQ = O (full public key validation) versus cofactor multiplication untuk mencegah kebocoran skalar pada kurva dengan h &gt; 1.</p>
+<summary><h3>C. Uji subgrup yang relevan</h3></summary>
+<p><strong>Catatan:</strong> B36-17C — Uji subgrup yang relevan: Pengujian nQ = O (full public key validation) versus cofactor multiplication untuk mencegah kebocoran skalar pada kurva dengan h &gt; 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menentukan kapan uji subgrup nQ = O wajib dilakukan dan cara mengeksekusinya secara tepat untuk kurva berkofaktor h &gt; 1.</p>
@@ -1733,8 +1733,8 @@
   <p>Prasyarat: B36-17B dan B36-08E; Lanjutan: B36-17D (batas pengodean masukan bita). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2.3.3; Hankerson et al. (2004), Bagian 4.3.</p>
 </details>
 <details>
-<summary><h3>D. Input encoding boundary</h3></summary>
-<p><strong>Catatan:</strong> B36-17D — Input encoding boundary: Validasi format representasi bita kunci publik (uncompressed 0x04||x||y, compressed 0x02/0x03||x) sebelum parsing ke elemen medan 𝔽_p.</p>
+<summary><h3>D. Batas pengodean masukan</h3></summary>
+<p><strong>Catatan:</strong> B36-17D — Batas pengodean masukan: Validasi format representasi bita kunci publik (uncompressed 0x04||x||y, compressed 0x02/0x03||x) sebelum parsing ke elemen medan 𝔽_p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Mengenali kesalahan parsing pengodean titik kurva (panjang byte, prefix salah, nilai x/y ≥ p, dekompresi akar kuadrat gagal) sebagai garis pertahanan pertama.</p>
@@ -1752,8 +1752,8 @@
   <p>Prasyarat: B36-17C; Lanjutan: B36-17E (batas cakupan standar validasi). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2; Hankerson et al. (2004), Bagian 4.3.</p>
 </details>
 <details>
-<summary><h3>E. Batas scope standard</h3></summary>
-<p><strong>Catatan:</strong> B36-17E — Batas scope standard: Perbedaan persyaratan validasi antara NIST SP 800-56A Rev. 3, FIPS 186-5, dan RFC 7748/8032 sesuai konteks protokol.</p>
+<summary><h3>E. Batas cakupan standar</h3></summary>
+<p><strong>Catatan:</strong> B36-17E — Batas cakupan standar: Perbedaan persyaratan validasi antara NIST SP 800-56A Rev. 3, FIPS 186-5, dan RFC 7748/8032 sesuai konteks protokol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Membandingkan cakupan validasi antar-standar resmi sehingga pengembang tidak menerapkan aturan satu standar secara keliru ke kurva/protokol lain.</p>
@@ -1773,11 +1773,11 @@
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter toy dan klaim keamanan</h2></summary>
+<summary><h2>Bab 18: Parameter kurva contoh dan klaim keamanan</h2></summary>
 <p><strong>Catatan:</strong> Kurva toy E/𝔽₁₇ memudahkan verifikasi aritmetika eksak dengan tangan maupun skrip, tetapi orde grup n = 19 membuatnya murni contoh pedagogis tanpa keamanan kriptografis. Batas bab: buku ini tidak memberikan rekomendasi pemilihan kurva produksi kustom ataupun estimasi bit keamanan di luar penegasan batas parameter toy. Rujukan: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
 <details>
-<summary><h3>A. Input kurva toy</h3></summary>
-<p><strong>Catatan:</strong> B36-18A — Input kurva toy: Ringkasan lengkap tuple parameter domain toy (p, a, b, G, n, h) pada E/𝔽₁₇ dan perbedaan skalanya terhadap parameter domain standar.</p>
+<summary><h3>A. Masukan kurva contoh</h3></summary>
+<p><strong>Catatan:</strong> B36-18A — Masukan kurva contoh: Ringkasan lengkap tuple parameter domain toy (p, a, b, G, n, h) pada E/𝔽₁₇ dan perbedaan skalanya terhadap parameter domain standar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menginventarisasi keenam komponen parameter domain (p, a, b, G, n, h) pada kurva toy dan membandingkannya dengan skala parameter nyata.</p>
@@ -1811,11 +1811,11 @@
 <h4>Batas Cakupan</h4>
   <p>Enumerasi O(p) hanya praktis untuk p kecil (mis. p &lt; 10⁶); untuk kurva kriptografis 256-bit (p ≈ 10⁷⁷), enumerasi mustahil dan digantikan algoritma Schoof.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18A; Lanjutan: B36-18C (perbandingan orde toy terhadap kebutuhan keamanan). Sumber: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-18A; Lanjutan: B36-18C (perbandingan orde kurva contoh terhadap kebutuhan keamanan). Sumber: Hankerson et al. (2004), Bagian 4.1 (parameter domain kurva contoh); Washington (2008), Bab 4.</p>
 </details>
 <details>
-<summary><h3>C. Perbandingan order toy</h3></summary>
-<p><strong>Catatan:</strong> B36-18C — Perbandingan order toy: Analisis kuantitatif jurang ukuran orde n = 19 pada kurva toy versus n ≈ 2²⁵⁶ pada kurva produksi menggunakan kompleksitas √n.</p>
+<summary><h3>C. Perbandingan orde kurva contoh</h3></summary>
+<p><strong>Catatan:</strong> B36-18C — Perbandingan orde kurva contoh: Analisis kuantitatif jurang ukuran orde n = 19 pada kurva toy versus n ≈ 2²⁵⁶ pada kurva produksi menggunakan kompleksitas √n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung rasio kompleksitas pencarian logaritma diskrit antara kurva toy dan kurva kriptografis modern.</p>
@@ -1830,11 +1830,11 @@
 <h4>Batas Cakupan</h4>
   <p>Estimasi 0,5·log₂(n) hanya berlaku untuk serangan klasik generik pada kurva non-lemah; tidak berlaku untuk komputer kuantum.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18B; Lanjutan: B36-18D (pelabelan eksplisit non-production). Sumber: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-18B; Lanjutan: B36-18D (pelabelan eksplisit non-produksi). Sumber: NIST FIPS 186-5 (2023), Bagian 6.1 (kurva standar P-256/P-384); Hankerson et al. (2004), Bagian 4.1.</p>
 </details>
 <details>
-<summary><h3>D. Label non-production</h3></summary>
-<p><strong>Catatan:</strong> B36-18D — Label non-production: Aturan dokumentasi dan penandaan wajib agar kurva toy, skalar kecil, dan rutin aritmetika pedagogis tidak pernah lolos ke kode produksi.</p>
+<summary><h3>D. Label non-produksi</h3></summary>
+<p><strong>Catatan:</strong> B36-18D — Label non-produksi: Aturan dokumentasi dan penandaan wajib agar kurva toy, skalar kecil, dan rutin aritmetika pedagogis tidak pernah lolos ke kode produksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merancang konvensi pelabelan non-production dan gerbang pemisah antara kode pembelajaran (toy/teaching) dan modul kriptografi nyata.</p>
@@ -1849,7 +1849,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas kebijakan manajemen kunci organisasi atau audit kepatuhan FIPS 140-3.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18C; Lanjutan: B36-18E (daftar klaim keamanan yang tidak dibuat oleh buku ini). Sumber: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-18C; Lanjutan: B36-18E (daftar klaim keamanan yang tidak dibuat oleh buku ini). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.5 (klasifikasi parameter domain); Washington (2008), Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Daftar klaim keamanan yang tidak dibuat</h3></summary>
@@ -1876,6 +1876,7 @@
 <ul>
   <li>Hankerson, D., Menezes, A. J., &amp; Vanstone, S. (2004). <em>Guide to Elliptic Curve Cryptography</em>. Springer-Verlag New York. ISBN 978-0-387-95273-4.</li>
   <li>Washington, L. C. (2008). <em>Elliptic Curves: Number Theory and Cryptography</em> (2nd ed.). Chapman &amp; Hall/CRC Press. ISBN 978-1-4200-7146-7.</li>
+  <li>Silverman, J. H. (2009). <em>The Arithmetic of Elliptic Curves</em> (2nd ed.). Springer. ISBN 978-0-387-09493-9.</li>
   <li>National Institute of Standards and Technology (NIST). (2023). <em>FIPS 186-5: Digital Signature Standard (DSS)</em>.</li>
   <li>National Institute of Standards and Technology (NIST). (2018). <em>SP 800-56A Rev. 3: Recommendation for Pair-Wise Key-Establishment Schemes Using Discrete Logarithm Cryptography</em>. DOI: 10.6028/NIST.SP.800-56Ar3.</li>
   <li>Pornin, T. (2013). <em>RFC 6979: Deterministic Usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)</em>. IETF.</li>
