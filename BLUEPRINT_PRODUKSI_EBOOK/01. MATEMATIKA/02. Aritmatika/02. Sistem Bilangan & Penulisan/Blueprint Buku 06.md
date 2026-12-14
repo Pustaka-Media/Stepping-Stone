@@ -578,7 +578,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur mencari (q, r) untuk bilangan negatif: (1) Pilih q bulat sehingga b·q ≤ a dan paling dekat dengan a (lebih kecil atau sama dengan a); (2) Hitung sisa r = a − b·q; (3) Pastikan 0 ≤ r &lt; |b|.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bagi −23 oleh 5. Kelipatan 5 tepat di bawah −23 adalah −25 = 5 × (−5), sehingga q = −5 dan r = −23 − (−25) = 2 (memenuhi 0 ≤ 2 &lt; 5). Cek: 5(−5) + 2 = −23. Latihan: Tentukan hasil bagi q dan sisa non-negatif r untuk −19 dibagi 4 dan −31 dibagi −6.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada algoritma pembagian ber-sisa non-negatif di Z; teori keterbagian dan kongruensi modulo dibahas di cabang Teori Bilangan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi konsep pembagian bulat habis pada 10.A dan menyiapkan pembagian berantai di 10.D. Rujukan: Bassarear &amp; Moss, Mathematics for Elementary School Teachers (Cengage, ed. ke-6, 2016), Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konsep pembagian bulat habis pada 10.A dan menyiapkan pembagian berantai di 10.D. Rujukan: Rosen, Elementary Number Theory (Pearson, ed. ke-6, 2011), §1.5; serta Bassarear &amp; Moss, Mathematics for Elementary School Teachers (Cengage, ed. ke-6, 2016), Bab 5.</p>
   </details>
   <details>
   <summary><h3>D. Pembagian Berantai dan Sifat Tidak Komutatif/Tidak Asosiatif</h3></summary>
@@ -687,7 +687,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) Isolasi |x| di satu ruas jika ada konstanta lain di luar tanda mutlak; (2) Periksa tanda ruas kanan a; (3) Jika a &gt; 0 tulis dua solusi ±a, jika a = 0 tulis 0, jika a &lt; 0 nyatakan tidak memiliki solusi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selesaikan |x| + 4 = 11 → |x| = 7 → x = 7 atau x = −7. Untuk |x| − 3 = −8 → |x| = −5 → himpunan penyelesaian = ∅ (karena nilai mutlak tak pernah negatif). Latihan: Tentukan himpunan penyelesaian bulat dari |x| = 14, 2|x| = 18, dan |x| + 6 = 2.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas bentuk |x| = a (pusat di 0); bentuk tergeser |x − c| = r dibahas pada 12.B–12.C.</p>
-  <h4>Keterkaitan</h4><p>Mengubah intuisi pasangan mutlak 5.D menjadi prosedur aljabar resmi untuk 12.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1 &amp; §3.5.</p>
+  <h4>Keterkaitan</h4><p>Mengubah intuisi pasangan mutlak 5.D menjadi prosedur aljabar resmi untuk 12.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>B. Interpretasi Geometris |x − c| = r pada Garis Bilangan</h3></summary>
@@ -709,7 +709,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur aljabar: (1) Pastikan tanda mutlak sudah berdiri sendiri di ruas kiri; (2) Periksa r ≥ 0; (3) Pecah menjadi Kasus 1 (U = r) dan Kasus 2 (U = −r); (4) Selesaikan kedua persamaan linear masing-masing; (5) Saring hasil agar hanya mengambil x ∈ Z jika diminta solusi bulat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selesaikan |2x − 4| = 10. Kasus 1: 2x − 4 = 10 → 2x = 14 → x = 7. Kasus 2: 2x − 4 = −10 → 2x = −6 → x = −3. Himpunan penyelesaian: {−3, 7}. Latihan: Selesaikan |x − 9| = 4 dan |3x + 3| = 12.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada persamaan nilai mutlak dengan solusi bilangan bulat dan satu tanda mutlak; pertidaksamaan atau dua tanda mutlak dibahas pada buku Aljabar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pendekatan geometris 12.B dengan metode aljabar umum sebelum uji substitusi di 12.D. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.5.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pendekatan geometris 12.B dengan metode aljabar umum sebelum uji substitusi di 12.D. Rujukan: Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi Dua Solusi dengan Substitusi Balik</h3></summary>
@@ -720,7 +720,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) Ambil masing-masing solusi (misal x₁ dan x₂); (2) Substitusikan menggunakan tanda kurung seperti pada 11.D; (3) Hitung isi |...| lalu ambil nilai mutlaknya; (4) Pastikan kedua solusi menghasilkan kesamaan yang benar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji solusi {−3, 7} untuk |2x − 4| = 10. Untuk x = −3: |2(−3) − 4| = |−6 − 4| = |−10| = 10 (benar). Untuk x = 7: |2(7) − 4| = |14 − 4| = |10| = 10 (benar). Latihan: Periksa apakah x = −5 dan x = 1 memenuhi |x + 2| − 3 = 0.</p>
   <h4>Batas Cakupan</h4><p>Hanya menguji solusi persamaan nilai mutlak sederhana; persamaan kuadrat atau rasional tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan teknik substitusi 11.D sebagai kontrol mutu sebelum aplikasi di 12.E. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.5.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik substitusi 11.D sebagai kontrol mutu sebelum aplikasi di 12.E. Rujukan: Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>E. Aplikasi Persamaan Nilai Mutlak pada Toleransi dan Batas Jarak</h3></summary>
@@ -758,7 +758,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lintasan: (1) Untuk dua titik berbeda tanda a &lt; 0 &lt; c, jumlahkan jarak dari a ke 0 dan dari 0 ke c; (2) Cocokkan hasilnya dengan |c − a|; (3) Untuk titik antara b sembarang, pastikan d(a, b) + d(b, c) = d(a, c).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Titik A(−12), O(0), dan B(19) berada berurutan pada garis bilangan. Jarak A ke O = 12, jarak O ke B = 19, sehingga jarak A ke B = 12 + 19 = 31 satuan, tepat sama dengan |19 − (−12)| = 31. Latihan: Titik P(−15), Q(−4), dan R(8) terletak pada garis bilangan; buktikan bahwa d(P, R) = d(P, Q) + d(Q, R).</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada titik-titik segaris (1D); ketaksamaan segitiga pada bidang 2D dibahas pada cabang Geometri.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemahaman mengapa jarak lintas nol merupakan penjumlahan dua jarak ke nol sebelum membandingkan dengan selisih bertanda di 13.C. Rujukan: Bassarear &amp; Moss, Mathematics for Elementary School Teachers (Cengage, 2016), Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat pemahaman mengapa jarak lintas nol merupakan penjumlahan dua jarak ke nol sebelum membandingkan dengan selisih bertanda di 13.C. Rujukan: Bassarear &amp; Moss, Mathematics for Elementary School Teachers (Cengage, ed. ke-6, 2016), Bab 5.</p>
   </details>
   <details>
   <summary><h3>C. Membedakan Selisih Bertanda (a − b) dan Jarak Mutlak (|a − b|)</h3></summary>
@@ -772,15 +772,15 @@
   <h4>Keterkaitan</h4><p>Menghindarkan kesalahan tanda pada soal cerita dan menyiapkan pencarian titik berjarak tertentu di 13.D. Rujukan: Kemendikbudristek, Matematika SMP/MTs Kelas VII (2022), Bab 1.</p>
   </details>
   <details>
-  <summary><h3>D. Mencari Titik Kedua Jika Diketahui Satu Titik dan Jaraknya</h3></summary>
+  <summary><h3>D. Membandingkan Jarak terhadap Dua Titik Acuan dan Menyaring Batas</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan dua kandidat koordinat b yang berjarak k satuan dari titik awal a yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Masalah 'bilangan apa yang berjarak k dari a' ekuivalen dengan persamaan |x − a| = k sehingga selalu menghasilkan dua kemungkinan titik: a − k (ke kiri) dan a + k (ke kanan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika d(x, a) = k (k &gt; 0), maka x = a − k atau x = a + k; titik tengah keduanya kembali ke a.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penyelesaian: (1) Identifikasi titik acuan a dan jarak k; (2) Hitung titik kanan a + k dan titik kiri a − k; (3) Periksa jarak masing-masing ke a dengan rumus |x − a|.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik mana saja yang berjarak 13 satuan dari −5? Titik kanan: −5 + 13 = 8; titik kiri: −5 − 13 = −18. Cek: |8 − (−5)| = 13 dan |−18 − (−5)| = 13. Latihan: Tentukan dua bilangan bulat yang berjarak 9 satuan dari titik −12, serta tentukan titik manakah yang lebih dekat ke 0.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas jarak bulat tunggal dari satu titik acuan; perbandingan jarak terhadap dua titik acuan dibahas di 13.E.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 12 (persamaan nilai mutlak) dengan konsep jarak Bab 13 dan menyiapkan 13.E. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1.</p>
+  <h4>Tujuan</h4><p>Menentukan posisi titik pada garis bilangan berdasarkan perbandingan jarak ke dua titik acuan A dan B, menyaring kandidat yang paling dekat ke nol, serta menolak syarat jarak negatif yang mustahil.</p>
+  <h4>Poin bahasan</h4><p>Dalam masalah posisi dan batas aman, suatu titik x sering dibandingkan jaraknya terhadap dua acuan sekaligus—misalnya berjarak sama (d(x, A) = d(x, B)) atau berjarak dua kali lipat ke salah satu titik (d(x, A) = 2 · d(x, B))—dan hanya kandidat yang memenuhi syarat domain (seperti terdekat ke 0 atau berjarak non-negatif) yang dipilih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik tengah dua acuan A dan B adalah x = (A + B) ÷ 2 bila (A + B) genap; perbandingan jarak d(x, A) = m · d(x, B) menuntut jarak d ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penyelesaian: (1) Periksa terlebih dahulu apakah target jarak bernilai ≥ 0 (jika negatif, nyatakan mustahil); (2) Untuk perbandingan jarak terhadap A dan B, uji posisi di antara A dan B serta di luar ruas AB menggunakan |x − A| dan |x − B|; (3) Bila diperoleh beberapa kandidat batas, hitung |x − 0| masing-masing untuk menentukan titik yang paling dekat ke nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik A berada di −8 dan B berada di 4. Cari titik bulat x sehingga d(x, B) = 2 · d(x, A). Kasus di antara A dan B: (4 − x) = 2(x − (−8)) → 4 − x = 2x + 16 → 3x = −12 → x = −4. Cek: d(−4, 4) = 8 dan d(−4, −8) = 4, benar 8 = 2 × 4. Kasus di sebelah kiri A: (4 − x) = 2(−8 − x) → 4 − x = −16 − 2x → x = −20. Cek: d(−20, 4) = 24 dan d(−20, −8) = 12, benar 24 = 2 × 12. Antara −4 dan −20, titik yang paling dekat ke 0 adalah −4. Latihan: (1) Diketahui P(−10) dan Q(8), tentukan titik x sehingga d(x, P) = 2 · d(x, Q) lalu pilih kandidat yang paling dekat ke 0; (2) Jelaskan mengapa tidak ada bilangan bulat x yang memenuhi d(x, −3) = −5.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada perbandingan jarak linier berakar bilangan bulat dengan dua titik acuan 1D; kasus pertidaksamaan nilai mutlak dibahas pada cabang Aljabar.</p>
+  <h4>Keterkaitan</h4><p>Memperluas selisih bertanda 13.C ke analisis komparatif jarak dua acuan sebelum penerapan zona waktu dan elevasi di 13.E. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Kemendikbudristek, Matematika SMP/MTs Kelas VII (2022), Bab 1.</p>
   </details>
   <details>
   <summary><h3>E. Jarak Antar-Kota, Zona Waktu, dan Selisih Elevasi Geografis</h3></summary>
@@ -1020,7 +1020,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur bekerja mundur: (1) Catat urutan perubahan dari awal hingga akhir secara maju; (2) Mulai dari nilai akhir, jalankan operasi dari langkah terakhir menuju langkah pertama dengan membalik tanda (+ menjadi −, − menjadi +, × menjadi ÷); (3) Uji jawaban maju dari awal ke akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah naik 8°C, lalu turun 15°C, dan terakhir naik 4°C, suhu akhir ruangan adalah −9°C. Bekerja mundur: −9 − 4 + 15 − 8 = −6°C. Cek maju: −6 + 8 − 15 + 4 = −9°C (benar). Latihan: Sebuah akun kas mendapat setoran Rp300.000, lalu ditarik Rp450.000, kemudian dibagi 2 sama rata untuk dua pos sehingga tiap pos bersaldo −Rp100.000; berapakah saldo awal akun tersebut?</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada rantai operasi linear yang dapat dibalik tunggal (tidak melibatkan nilai mutlak atau kuadrat).</p>
-  <h4>Keterkaitan</h4><p>Melatih alur berpikir invers yang penting untuk soal-soal penemuan nilai awal sebelum 17.E. Rujukan: Van de Walle et al., Elementary and Middle School Mathematics (Pearson, 2023), Bab 1.</p>
+  <h4>Keterkaitan</h4><p>Melatih alur berpikir invers yang penting untuk soal-soal penemuan nilai awal sebelum 17.E. Rujukan: Van de Walle et al., Elementary and Middle School Mathematics (Pearson, 2023), Bab 3 (Teaching Through Problem Solving); serta Polya, How to Solve It (Princeton, 1945).</p>
   </details>
   <details>
   <summary><h3>E. Menafsirkan Hasil Matematis dan Memeriksa Kewajaran dalam Konteks</h3></summary>
@@ -1069,7 +1069,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) Isolasi tanda mutlak; (2) Cek apakah ruas kanan positif, nol, atau negatif; (3) Pecah dua kasus (atau gunakan titik pusat c ± r); (4) Uji substitusi kedua jawaban.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui P(−7) dan Q(11). Jarak PQ = |11 − (−7)| = 18 dan titik tengahnya (−7 + 11) ÷ 2 = 2. Cari R yang berjarak 5 satuan dari titik tengah: |R − 2| = 5 → R = 7 atau R = −3. Latihan: Tentukan himpunan penyelesaian bulat dari |2x + 6| − 4 = 10, lalu hitung jarak antara kedua solusi tersebut pada garis bilangan.</p>
   <h4>Batas Cakupan</h4><p>Hanya menguji persamaan berakar bulat dan jarak 1D; pertidaksamaan nilai mutlak dibahas di cabang Aljabar.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 5, Bab 12, dan Bab 13 sebelum ujian soal cerita integratif di 18.D. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1 &amp; §3.5.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 5, Bab 12, dan Bab 13 sebelum ujian soal cerita integratif di 18.D. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1; serta Marecek &amp; Anthony-Smith, Intermediate Algebra 2e (OpenStax, 2020), §2.7.</p>
   </details>
   <details>
   <summary><h3>D. Uji Soal Cerita Integratif (Suhu, Elevasi, Skor, dan Keuangan)</h3></summary>
