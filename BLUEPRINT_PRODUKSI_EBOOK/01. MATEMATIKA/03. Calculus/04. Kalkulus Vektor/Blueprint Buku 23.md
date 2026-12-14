@@ -257,7 +257,7 @@
   <ul>
     <li>Hasil berupa fungsi skalar</li>
     <li>Nilai berbeda di titik berbeda</li>
-    <li>Contoh F = ⟨x², −y, 0⟩</li>
+    <li>Contoh F = ⟨x², y², 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Divergensi menghasilkan fungsi skalar yang nilainya dapat berbeda di setiap titik. Karena itu divergensi disebut juga medan skalar turunan dari medan vektor.</p>
@@ -611,14 +611,14 @@
   <ul>
     <li>Komponen yang tidak sebanding jarak</li>
     <li>Uji kesebandingan komponen</li>
-    <li>Contoh F = ⟨x², −y, 0⟩</li>
+    <li>Contoh F = ⟨x³, y³, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian medan tampak memancar tetapi komponennya tidak sebanding jarak, sehingga tidak termasuk radial sejati. Rumus divergensi radial tidak berlaku untuk medan seperti itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa kesebandingan komponennya terhadap jarak, lalu tentukan jenisnya, kemudian hitung divergensinya langsung, misalnya F = ⟨x², y², 0⟩.</p>
+  <p>Pertama periksa kesebandingan komponennya terhadap jarak, lalu tentukan jenisnya, kemudian hitung divergensinya langsung, misalnya F = ⟨x³, y³, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², y², 0⟩ bukan radial sejati karena komponennya kuadrat, dan divergensinya 2x + 2y, bukan 3. Latihan: periksa F = ⟨2x, 2y, 0⟩. Kunci: F = ⟨2x, 2y, 0⟩ sebanding dengan ⟨x, y, 0⟩ pada bidang xy sehingga radial bidang, dengan div F = 4.</p>
+  <p>Contoh: F = ⟨x³, y³, 0⟩ bukan radial sejati karena komponennya berpangkat tiga, dan divergensinya 3x² + 3y², bukan 2 atau 3. Latihan: periksa F = ⟨2x, 2y, 0⟩. Kunci: F = ⟨2x, 2y, 0⟩ sebanding dengan ⟨x, y, 0⟩ pada bidang xy sehingga radial bidang, dengan div F = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang radial hanya pada satu lingkaran; contoh memakai medan menyeluruh.</p>
   <h4>Keterkaitan</h4>
@@ -653,9 +653,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Divergensi bersifat linear sehingga berlaku pada penjumlahan medan dan perkalian dengan konstanta. Sifat itu memungkinkan penghitungan per suku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pecah medan menjadi suku, lalu hitung divergensi tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨x, y⟩ dan G = ⟨x², y², 0⟩.</p>
+  <p>Pertama pecah medan menjadi suku, lalu hitung divergensi tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨x, y, 0⟩ dan G = ⟨x², y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: div(F + G) untuk F = ⟨x, y⟩ dan G = ⟨x², y², 0⟩ adalah 2 + 2x + 2y. Latihan: hitung div(3F − 2G) untuk medan yang sama. Kunci: div(3F − 2G) = 3(2) − 2(2x + 2y) = 6 − 4x − 4y.</p>
+  <p>Contoh: div(F + G) untuk F = ⟨x, y, 0⟩ dan G = ⟨x², y², 0⟩ adalah 2 + 2x + 2y. Latihan: hitung div(3F − 2G) untuk medan yang sama. Kunci: div(3F − 2G) = 3(2) − 2(2x + 2y) = 6 − 4x − 4y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas divergensi hasil kali dua medan vektor; bentuk itu berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
@@ -730,7 +730,7 @@
   <p>Pembaca mampu memakai aturan perkalian pada medan radial terskala, lalu memeriksa hasilnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bentuk g(r) r</li>
+    <li>Bentuk g(r) r⃗ dengan r = |r⃗| &gt; 0 di ℝ³</li>
     <li>Hasil yang memuat g dan turunannya</li>
     <li>Contoh g(r) = r²</li>
   </ul>
@@ -739,7 +739,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu turunkan dengan aturan hasil kali, kemudian sederhanakan hasilnya, misalnya g(r) = r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan r² r berdivergensi 3r² + 2r² = 5r². Latihan: hitung divergensi medan r r dengan cara yang sama. Kunci: div(r r) = r·3 + (r/r)·r = 4r (atau dengan g(r) = r: 3r + r·1 = 4r).</p>
+  <p>Contoh: medan r² r⃗ pada ℝ³ (r &gt; 0) berdivergensi 3r² + 2r² = 5r². Latihan: hitung divergensi medan r r⃗ untuk r &gt; 0 di ℝ³ dengan cara yang sama. Kunci: div(r r⃗) = r·3 + (r⃗/r)·r⃗ = 3r + r = 4r untuk r &gt; 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian umum aturan itu; aturan dipakai langsung pada contoh pangkat bulat.</p>
   <h4>Keterkaitan</h4>
@@ -1030,14 +1030,14 @@
   <ul>
     <li>Curl sebagai besaran lokal</li>
     <li>Ukuran kincir yang mengecil</li>
-    <li>Contoh medan dengan curl berubah</li>
+    <li>Contoh F = ⟨0, x², 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Curl adalah besaran lokal sehingga tafsirnya paling tepat pada kincir yang sangat kecil. Pada kincir besar, medan di sepanjang lengannya sudah berubah sehingga putarannya tidak lagi mewakili satu titik.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama perhatikan perubahan medan pada ukuran kincir, lalu perkecil ukurannya, kemudian bandingkan hasilnya, misalnya medan dengan curl berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada medan ⟨x², 0⟩ kincir besar tidak mewakili satu titik karena curl-nya 0, tetapi medannya berubah terhadap x. Latihan: jelaskan pengaruh ukuran kincir pada medan ⟨y², 0⟩. Kunci: pada ⟨y², 0⟩ curl-nya ⟨0, 0, −2y⟩ berubah menurut y, sehingga kincir harus cukup kecil agar mewakili putaran di satu titik.</p>
+  <p>Contoh: pada medan ⟨0, x², 0⟩, curl-nya ⟨0, 0, 2x⟩ berubah terhadap x sehingga kincir besar merata-ratakan putaran di beberapa posisi dan tidak mewakili satu titik. Latihan: jelaskan pengaruh ukuran kincir pada medan ⟨y², 0, 0⟩. Kunci: pada ⟨y², 0⟩ curl-nya ⟨0, 0, −2y⟩ berubah menurut y, sehingga kincir harus cukup kecil agar mewakili putaran di satu titik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas limit ukuran kincir secara formal; gambarannya dipakai secara kualitatif.</p>
   <h4>Keterkaitan</h4>
@@ -1123,14 +1123,14 @@
   <ul>
     <li>Curl yang bergantung jarak</li>
     <li>Titik dengan curl terbesar</li>
-    <li>Contoh F = ⟨−y², x², 0⟩</li>
+    <li>Contoh F = ⟨−y(x² + y²), x(x² + y²), 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan sirkular berpangkat lebih tinggi memiliki curl yang bergantung posisi. Nilainya dapat membesar atau mengecil menjauhi pusat, sehingga putaran kincir tidak seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada posisi, kemudian tentukan tempat nilainya terbesar, misalnya F = ⟨−y², x², 0⟩.</p>
+  <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada posisi, kemudian tentukan tempat nilainya terbesar, misalnya F = ⟨−y(x² + y²), x(x² + y²), 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y², x², 0⟩ memiliki curl ⟨0, 0, 2x + 2y⟩ yang terbesar pada arah x + y positif. Latihan: tentukan tempat curl terbesar untuk F = ⟨−y³, x³, 0⟩. Kunci: curl F = ⟨0, 0, 3x² + 3y²⟩, yang nilainya membesar seiring bertambahnya jarak r = √(x² + y²) dari pusat.</p>
+  <p>Contoh: F = ⟨−y(x² + y²), x(x² + y²), 0⟩ memiliki curl ⟨0, 0, 4(x² + y²)⟩ yang membesar kuadratik terhadap jarak dari pusat. Latihan: hitung curl F = ⟨−y(x² + y²)², x(x² + y²)², 0⟩ dan tentukan arah pembesarannya. Kunci: curl F = ⟨0, 0, 6(x² + y²)²⟩, nilainya membesar seiring bertambahnya jarak r = √(x² + y²) dari pusat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas optimasi curl pada daerah terbatas; contoh dibatasi pada arah dengan nilai terbesar.</p>
   <h4>Keterkaitan</h4>
@@ -1271,11 +1271,11 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Medan yang hanya memuat satu peubah</li>
-    <li>Curl yang tetap pada satu arah</li>
+    <li>Curl yang komponennya bergantung pada satu peubah tersebut</li>
     <li>Contoh F = ⟨0, x², 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan yang hanya bergantung satu peubah menghasilkan curl dengan satu komponen tetap. Bentuk itu dipakai sebagai pemeriksa cepat sebelum menghitung medan yang lebih rumit.</p>
+  <p>Medan dengan satu komponen tak nol yang hanya bergantung pada satu peubah menghasilkan curl yang komponennya hanya bergantung pada peubah tersebut; arah sumbu putarnya sejajar satu sumbu koordinat, sedangkan nilainya dapat berubah menurut peubah itu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah yang muncul, lalu turunkan komponennya, kemudian tentukan sumbu putarnya, misalnya F = ⟨0, x², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1428,7 +1428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan curl-nya, lalu turunkan setiap komponennya, kemudian kelompokkan pasangan yang berlawanan, misalnya komponen umum P, Q, R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suku R_yx dan R_xy pada komponen ketiga saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz. Kunci: suku P_yz (dari −∂(P_y)/∂z) saling menghapus dengan −P_zy (dari ∂(−P_z)/∂y) pada komponen y dan z.</p>
+  <p>Contoh: suku R_yx dan R_xy pada komponen ketiga saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz. Kunci: suku −P_yz (dari ∂(−P_y)/∂z pada turunan komponen z curl) saling menghapus dengan +P_zy (dari ∂(P_z)/∂y pada turunan komponen y curl).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian dengan notasi indeks; penurunan memakai komponen eksplisit.</p>
   <h4>Keterkaitan</h4>
@@ -1702,7 +1702,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen kutub yang bergantung sudut secara rumit; contoh dibatasi bentuk sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan radial Buku 22 Bab 13 dan koordinat kutub Buku 20 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
+  <p>Subbab ini memakai medan radial Buku 22 Bab 13 dan koordinat kutub Buku 20 Bab 1. Sumber: David J. Griffiths, *Introduction to Electrodynamics* 4e, Pearson (2013), §1.4.2 (*Cylindrical Coordinates*). Pembanding: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap vektor satuan kutub tetap arahnya, sehingga komponennya tidak berubah terhadap sudut.</p>
 
@@ -1730,7 +1730,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus itu dari aturan rantai; rumus dipakai langsung sebagai bentuk jadi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
+  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: David J. Griffiths, *Introduction to Electrodynamics* 4e, Pearson (2013), §1.4.2 (*Cylindrical Coordinates*). Pembanding: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor 1/r, sehingga hasilnya bersatuan salah.</p>
 
@@ -1758,7 +1758,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus melalui basis satuan e_r dan e_θ maupun membahas koordinat bola tiga dimensi; rumus bidang dipakai langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai penguraian kutub Subbab A dan definisi curl Bab 6 sebagai pasangan dari divergensi kutub Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
+  <p>Subbab ini memakai penguraian kutub Subbab A dan definisi curl Bab 6 sebagai pasangan dari divergensi kutub Subbab B. Sumber: David J. Griffiths, *Introduction to Electrodynamics* 4e, Pearson (2013), §1.4.2 (*Cylindrical Coordinates*). Pembanding: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan pengurangan antara suku F_θ dan F_r atau lupa mengalikan F_θ dengan r sebelum menurunkan terhadap r.</p>
 
@@ -1782,11 +1782,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung dengan bentuk kutub, lalu hitung dengan bentuk kartesius, kemudian bandingkan hasilnya, misalnya medan simetri radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F_r = r² memberi divergensi 3r dalam bentuk kutub dan 3√(x² + y²) dalam bentuk kartesius. Latihan: bandingkan kedua bentuk untuk medan F_θ = r. Kunci: dalam kutub curl = (1/r) ∂(r²)/∂r = 2, sama dengan bentuk kartesius ⟨−y, x⟩ yang bercurl 1 − (−1) = 2.</p>
+  <p>Contoh: medan F_r = r² memberi divergensi 3r dalam bentuk kutub dan 3√(x² + y²) dalam bentuk kartesius. Latihan: bandingkan curl kutub dan kartesius untuk medan F_r = 0, F_θ = r² (dalam kartesius ⟨−y r, x r⟩). Kunci: dalam kutub curl_z = (1/r) ∂(r · r²)/∂r = 3r, sama dengan hasil kartesius Q_x − P_y = (r + x²/r) − (−r − y²/r) = 3r = 3√(x² + y²).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang tidak bersimetri radial; bentuk kutubnya menjadi lebih rumit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
+  <p>Subbab ini memakai Subbab B dan C serta Subbab A. Sumber: David J. Griffiths, *Introduction to Electrodynamics* 4e, Pearson (2013), §1.4.2 (*Cylindrical Coordinates*). Pembanding: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan kedua hasil tanpa mengubah satuan peubahnya, sehingga terlihat berbeda.</p>
 
@@ -1814,7 +1814,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai limit di titik asal; titik itu dikecualikan tanpa dihitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B sampai D dan menutup rangkaian bentuk kutub. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
+  <p>Subbab ini memakai Subbab B sampai D dan menutup rangkaian bentuk kutub. Sumber: David J. Griffiths, *Introduction to Electrodynamics* 4e, Pearson (2013), §1.4.2 (*Cylindrical Coordinates*). Pembanding: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan rumus kutub di titik asal, sehingga hasilnya berupa pembagian dengan nol.</p>
 
@@ -1901,7 +1901,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Medan dengan divergensi bergantung posisi memiliki wilayah sumber dan wilayah serapan yang terpisah. Peta sumbernya digambar dengan menandai tanda divergensi pada setiap wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung rumus divergensinya, lalu tentukan tanda pada tiap wilayah, kemudian gambar peta sumbernya, misalnya F = ⟨x², y², 0⟩.</p>
+  <p>Pertama hitung rumus divergensinya, lalu tentukan tanda pada tiap wilayah, kemudian gambar peta sumbernya, misalnya F = ⟨x², −y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: F = ⟨x², −y, 0⟩ berdivergensi 2x − 1 sehingga wilayah sumber berada pada x > 1/2 dan serapan pada x < 1/2. Latihan: gambar peta sumber F = ⟨x², 0, 0⟩. Kunci: div F = 2x, sehingga sumber pada x > 0, serapan pada x < 0, dan netral pada bidang x = 0.</p>
   <h4>Batas Cakupan</h4>
@@ -2017,14 +2017,14 @@
   <ul>
     <li>Vortisitas yang bergantung jarak</li>
     <li>Pusaran kuat di pusat</li>
-    <li>Contoh F = ⟨−y, x, 0⟩/r²</li>
+    <li>Contoh F = ⟨−y, x, 0⟩/r</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian pusaran memiliki vortisitas yang menurun menjauhi pusat sehingga putarannya paling kuat di dekat pusat. Pola itu berbeda dari pusaran berputar tegar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada jarak, kemudian jelaskan pola pusarannya, misalnya F = ⟨−y, x, 0⟩/r².</p>
+  <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada jarak, kemudian jelaskan pola pusarannya, misalnya F = ⟨−y, x, 0⟩/r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan r² = x² + y², medan F = ⟨−y, x, 0⟩/r² memiliki vortisitas (curl) nol di luar sumbu z meskipun medannya berputar. Latihan: periksa vortisitas medan F = ⟨−y, x, 0⟩/r. Kunci: dengan r = √(x² + y²), F_θ = 1 sehingga curl = (1/r) ∂(r·1)/∂r = 1/r (menurun terhadap r untuk r > 0).</p>
+  <p>Contoh: dengan r = √(x² + y²) &gt; 0, medan F = ⟨−y, x, 0⟩/r memiliki komponen sudut F_θ = 1 sehingga curl_z = (1/r) ∂(r·1)/∂r = 1/r yang menurun menjauhi sumbu z. Latihan: bandingkan dengan vortisitas medan F = ⟨−y, x, 0⟩/r² untuk r &gt; 0. Kunci: untuk F = ⟨−y, x, 0⟩/r², F_θ = 1/r sehingga curl_z = (1/r) ∂(r · 1/r)/∂r = 0 di seluruh titik di luar sumbu z.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perilaku vortisitas tepat di pusat; titik itu dikecualikan.</p>
   <h4>Keterkaitan</h4>
@@ -2080,7 +2080,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung vortisitas modelnya, lalu bandingkan dengan data, kemudian putuskan kesesuaiannya, misalnya dua model pusaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model berputar tegar cocok bila vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila vortisitas menurun. Latihan: pilih model untuk data vortisitas 2 pada r = 1 dan 0,5 pada r = 2. Kunci: model kebalikan jarak (vortisitas 2/r atau 1/r) karena vortisitas menurun saat r naik (dari 2 ke 0,5, bukan tetap).</p>
+  <p>Contoh: model berputar tegar cocok bila vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila vortisitas menurun. Latihan: pilih model untuk data vortisitas 2 pada r = 1 dan 0,5 pada r = 2. Kunci: model kebalikan kuadrat jarak (vortisitas 2/r², karena pada r = 1 bernilai 2/1² = 2 dan pada r = 2 bernilai 2/2² = 0,5), bukan model putaran tegar yang vortisitasnya tetap.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan lebih dari dua titik data; contoh dibatasi dua titik.</p>
   <h4>Keterkaitan</h4>
@@ -2257,7 +2257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tiap komponennya, lalu uji identitasnya, kemudian ulangi bagian yang meragukan, misalnya medan ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kesalahan tanda pada dua komponen curl dapat menutupi diri pada divergensinya, tetapi gagal pada pemeriksaan pola. Latihan: periksa hasil curl ⟨0, x y, x z⟩ dengan identitas. Kunci: curl F = ⟨x − y, −y, y⟩ memiliki div = 1 − 1 + 0 = 0; bila tanda komponen kedua keliru menjadi +y, div menjadi 1 + 1 = 2 ≠ 0 sehingga langsung terdeteksi salah.</p>
+  <p>Contoh: kesalahan tanda pada dua komponen curl dapat menutupi diri pada divergensinya, tetapi gagal pada pemeriksaan pola. Latihan: periksa dua kandidat hasil curl berikut dengan identitas div curl = 0: A = ⟨x − y, −y, y⟩ dan B = ⟨x − y, y, y⟩. Kunci: div A = 1 + (−1) + 0 = 0 (lolos uji perlu), sedangkan div B = 1 + 1 + 0 = 2 ≠ 0 sehingga B pasti keliru tanda.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan formal; pemeriksaan memakai identitas dan pola medan.</p>
   <h4>Keterkaitan</h4>
@@ -2492,14 +2492,14 @@
   <ul>
     <li>Tiga komponen hasil</li>
     <li>Pemeriksaan dengan div curl = 0</li>
-    <li>Contoh F = ⟨x z, y z, x y⟩</li>
+    <li>Contoh F = ⟨y z², x z², x y²⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Curl medan ruang diperiksa dengan identitas div curl = 0. Pemeriksaan itu memastikan tidak ada kekeliruan tanda pada komponen hasil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨x z, y z, x y⟩.</p>
+  <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨y z², x z², x y²⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x z, y z, x y⟩ memiliki curl ⟨x − y, x − y, 0⟩ yang berdivergensi 0. Latihan: periksa curl F = ⟨x², y², z²⟩. Kunci: curl ⟨x², y², z²⟩ = ⟨0, 0, 0⟩ dan div(curl F) = 0.</p>
+  <p>Contoh: F = ⟨y z², x z², x y²⟩ memiliki curl ⟨2x(y − z), y(2z − y), 0⟩ yang berdivergensi 2(y − z) + (2z − 2y) + 0 = 0. Latihan: periksa curl F = ⟨x², y², z²⟩. Kunci: curl ⟨x², y², z²⟩ = ⟨0, 0, 0⟩ dan div(curl F) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan singularitas; medan pada latihan selalu halus.</p>
   <h4>Keterkaitan</h4>
@@ -2618,7 +2618,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Medan dengan divergensi dan curl nol sekaligus bersifat tak termampatkan dan irrotasional. Medan seragam memenuhi kedua syarat itu, tetapi ada pula medan tak seragam yang memenuhinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung divergensinya, lalu curl-nya, kemudian periksa keduanya nol, misalnya F = ⟨y, −x, 0⟩.</p>
+  <p>Pertama hitung divergensinya, lalu curl-nya, kemudian periksa keduanya nol, misalnya F = ⟨x, −y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi 0 dan bercurl nol. Latihan: periksa F = ⟨3, −1, 2⟩. Kunci: F = ⟨3, −1, 2⟩ seragam sehingga div F = 0 dan curl F = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
@@ -2704,7 +2704,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kehalusan komponennya, lalu periksa daerah asalnya, kemudian tentukan berlakunya teorema, misalnya medan kebalikan jarak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩/r² halus di luar titik asal tetapi daerahnya berlubang sehingga perlu penanganan khusus. Latihan: periksa syarat medan ⟨1/x, 0, 0⟩. Kunci: komponen 1/x tidak terdefinisi di bidang x = 0, sehingga tidak memenuhi syarat kontinuitas/kehalusan pada daerah yang memotong sumbu yz.</p>
+  <p>Contoh: medan ⟨−y, x, 0⟩/r² halus di luar titik asal tetapi daerahnya berlubang sehingga perlu penanganan khusus. Latihan: periksa syarat medan ⟨1/x, 0, 0⟩. Kunci: komponen 1/x tidak terdefinisi di bidang x = 0, sehingga tidak memenuhi syarat kontinuitas/kehalusan pada daerah yang memotong bidang yz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan lubang dengan lintasan bantu; bentuk itu ada pada Buku 26 Bab 6.</p>
   <h4>Keterkaitan</h4>
