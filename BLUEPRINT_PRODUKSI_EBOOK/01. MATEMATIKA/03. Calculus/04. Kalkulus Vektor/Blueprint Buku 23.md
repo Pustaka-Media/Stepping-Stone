@@ -31,11 +31,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih peubah turunannya, lalu anggap peubah lain tetap, kemudian turunkan seperti biasa, misalnya P = x² y z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: P = x² y z memiliki P_x = 2x y z, P_y = x² z, dan P_z = x² y. Latihan: turunkan Q = x y² terhadap ketiga peubah.</p>
+  <p>Contoh: P = x² y z memiliki P_x = 2x y z, P_y = x² z, dan P_z = x² y. Latihan: turunkan Q = x y² terhadap ketiga peubah. Kunci: ∂Q/∂x = y², ∂Q/∂y = 2x y, dan ∂Q/∂z = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas turunan berarah; turunan yang dipakai hanya parsial terhadap sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan parsial Buku 16 Bab 2 dan komponen medan Buku 22 Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 turunan parsial.</p>
+  <p>Subbab ini memakai turunan parsial Buku 16 Bab 2 dan komponen medan Buku 22 Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan terhadap dua peubah sekaligus, sehingga hasilnya bukan turunan parsial.</p>
 
@@ -59,11 +59,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan terhadap satu peubah, lalu turunkan hasilnya terhadap peubah lain, kemudian bandingkan dengan urutan terbalik, misalnya P = x³ y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: P = x³ y² memberi P_xy = 6x² y dan P_yx = 6x² y sehingga urutannya sama. Latihan: periksa kesamaan itu pada Q = x² y³.</p>
+  <p>Contoh: P = x³ y² memberi P_xy = 6x² y dan P_yx = 6x² y sehingga urutannya sama. Latihan: periksa kesamaan itu pada Q = x² y³. Kunci: Q_xy = ∂(2x y³)/∂y = 6x y² dan Q_yx = ∂(3x² y²)/∂x = 6x y², sehingga Q_xy = Q_yx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang turunan campurannya tidak sama; fungsi pada contoh selalu halus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan turunan orde tinggi Buku 16 Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 turunan parsial orde tinggi.</p>
+  <p>Subbab ini memakai Subbab A dan turunan orde tinggi Buku 16 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap urutan selalu berpengaruh, sehingga hasil yang sama dianggap kekeliruan.</p>
 
@@ -87,11 +87,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan tiap komponen terhadap tiap peubah, lalu susun tabelnya, kemudian baca pola yang muncul, misalnya F = ⟨x y, y z, z x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y, y z, z x⟩ memberi P_x = y, Q_y = z, dan R_z = x sehingga jumlahnya x + y + z. Latihan: susun tabel untuk F = ⟨x², y², z²⟩.</p>
+  <p>Contoh: F = ⟨x y, y z, z x⟩ memberi P_x = y, Q_y = z, dan R_z = x sehingga jumlahnya x + y + z. Latihan: susun tabel untuk F = ⟨x², y², z²⟩. Kunci: P_x = 2x, Q_y = 2y, R_z = 2z, sedangkan seluruh turunan silangnya nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan lebih dari tiga komponen; tabel selalu berukuran tiga kali tiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 2 serta Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Partial Derivatives of Field Components*.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 2 serta Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar baris komponen dengan kolom peubah, sehingga entri tabelnya berselisih posisi.</p>
 
@@ -115,11 +115,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan komponennya, lalu substitusikan titiknya, kemudian tafsirkan tandanya, misalnya P = x y² di (1, 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: P = x y² memberi P_x = y² = 4 dan P_y = 2x y = 4 pada titik (1, 2). Latihan: evaluasi kedua turunan itu pada (2, 1).</p>
+  <p>Contoh: P = x y² memberi P_x = y² = 4 dan P_y = 2x y = 4 pada titik (1, 2). Latihan: evaluasi kedua turunan itu pada (2, 1). Kunci: pada (2, 1), P_x = 1² = 1 dan P_y = 2(2)(1) = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas evaluasi turunan pada kurva; evaluasi di sini hanya pada satu titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan substitusi Buku 15 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 turunan parsial.</p>
+  <p>Subbab ini memakai Subbab A dan substitusi Buku 15 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan titik sebelum menurunkan, sehingga seluruh turunannya menjadi nol.</p>
 
@@ -143,11 +143,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan komponennya, lalu periksa hasilnya nol, kemudian tafsirkan ketetapannya, misalnya P = 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: P = 3 memiliki P_x = P_y = P_z = 0 sehingga komponennya tetap di seluruh ruang meskipun nilainya tidak nol. Latihan: periksa turunan P = 2y terhadap x dan y.</p>
+  <p>Contoh: P = 3 memiliki P_x = P_y = P_z = 0 sehingga komponennya tetap di seluruh ruang meskipun nilainya tidak nol. Latihan: periksa turunan P = 2y terhadap x dan y. Kunci: ∂P/∂x = 0 (tetap terhadap x) dan ∂P/∂y = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas turunan yang lenyap hanya pada satu bidang; contoh memakai ketetapan menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian tinjauan turunan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 turunan parsial orde tinggi.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian tinjauan turunan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan komponen bernilai nol dari turunannya yang nol, padahal komponennya dapat tetap bukan nol.</p>
 
@@ -180,11 +180,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan P terhadap x, lalu Q terhadap y, kemudian R terhadap z, dan jumlahkan ketiganya, misalnya F = ⟨x, y, z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, z⟩ berdivergensi 1 + 1 + 1 = 3. Latihan: hitung divergensi F = ⟨x², y², z²⟩.</p>
+  <p>Contoh: F = ⟨x, y, z⟩ berdivergensi 1 + 1 + 1 = 3. Latihan: hitung divergensi F = ⟨x², y², z²⟩. Kunci: div F = 2x + 2y + 2z.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas definisi divergensi melalui limit fluks; definisi operator dipakai sebagai titik tolak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan komponen Bab 1 dan operator nabla Buku 22 Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 divergensi.</p>
+  <p>Subbab ini memakai turunan komponen Bab 1 dan operator nabla Buku 22 Bab 12. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan komponen medan tanpa menurunkannya, sehingga hasilnya bukan divergensi.</p>
 
@@ -208,11 +208,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan P terhadap x, lalu Q terhadap y, kemudian jumlahkan tanpa suku ketiga, misalnya F = ⟨x², y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², y⟩ berdivergensi 2x + 1. Latihan: hitung divergensi F = ⟨x y, x − y⟩.</p>
+  <p>Contoh: F = ⟨x², y⟩ berdivergensi 2x + 1. Latihan: hitung divergensi F = ⟨x y, x − y⟩. Kunci: div F = ∂(x y)/∂x + ∂(x − y)/∂y = y − 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aliran tiga dimensi yang diproyeksikan; medan bidang dipakai apa adanya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan bidang Buku 22 Bab 11. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 divergensi.</p>
+  <p>Subbab ini memakai Subbab A dan medan bidang Buku 22 Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan turunan komponen ketiga meskipun medannya hanya dua dimensi.</p>
 
@@ -236,11 +236,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan tiap komponen terhadap peubah posisinya, lalu jumlahkan, kemudian periksa pada satu titik, misalnya F = ⟨x y z, y² z, z³⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y z, y² z, z³⟩ berdivergensi y z + 2y z + 3z², yang pada (1, 2, 1) bernilai 2 + 4 + 3 = 9. Latihan: hitung divergensi di titik (0, 1, 2).</p>
+  <p>Contoh: F = ⟨x y z, y² z, z³⟩ berdivergensi y z + 2y z + 3z², yang pada (1, 2, 1) bernilai 2 + 4 + 3 = 9. Latihan: hitung divergensi di titik (0, 1, 2). Kunci: div F = y z + 2y z + 3z²; pada (0, 1, 2) nilainya 1(2) + 2(1)(2) + 3(4) = 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen trigonometri; contoh memakai komponen polinomial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tabel turunan Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Divergence*.</p>
+  <p>Subbab ini memakai Subbab A dan tabel turunan Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan komponen P terhadap y, padahal seharusnya terhadap x.</p>
 
@@ -257,18 +257,18 @@
   <ul>
     <li>Hasil berupa fungsi skalar</li>
     <li>Nilai berbeda di titik berbeda</li>
-    <li>Contoh F = ⟨x², y², 0⟩</li>
+    <li>Contoh F = ⟨x², −y, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Divergensi menghasilkan fungsi skalar yang nilainya dapat berbeda di setiap titik. Karena itu divergensi disebut juga medan skalar turunan dari medan vektor.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung rumus umumnya, lalu evaluasi di dua titik, kemudian bandingkan nilainya, misalnya F = ⟨x², y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², y², 0⟩ berdivergensi 2x + 2y yang bernilai 4 di (1, 1) dan 0 di (1, −1). Latihan: hitung nilainya di (2, 3).</p>
+  <p>Contoh: F = ⟨x², y², 0⟩ berdivergensi 2x + 2y yang bernilai 4 di (1, 1) dan 0 di (1, −1). Latihan: hitung nilainya di (2, 3). Kunci: div F(2, 3) = 2(2) + 2(3) = 10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan divergensi sebagai medan vektor; hasilnya selalu skalar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan komponen skalar Buku 22 Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 divergensi.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan komponen skalar Buku 22 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil divergensi sebagai vektor, sehingga operasi berikutnya salah.</p>
 
@@ -292,11 +292,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa hasilnya nol, kemudian tafsirkan sifat tak termampatkannya, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi 0 + 0 + 0 = 0 sehingga tak termampatkan. Latihan: periksa F = ⟨−y, x, z⟩.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi 0 + 0 + 0 = 0 sehingga tak termampatkan. Latihan: periksa F = ⟨−y, x, z⟩. Kunci: div F = 0 + 0 + 1 = 1 ≠ 0, sehingga bukan medan berdivergensi nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti fisis tak termampatkan; sifat itu hanya dibaca dari nilai divergensinya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian definisi divergensi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 divergensi.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian definisi divergensi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan tak termampatkan hanya karena satu suku turunannya nol.</p>
 
@@ -329,11 +329,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa tandanya, kemudian tunjukkan titik sumbernya pada gambar, misalnya medan radial keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y⟩ berdivergensi 2 di seluruh bidang sehingga setiap titik berperan sebagai sumber. Latihan: hitung divergensi F = ⟨2x, 3y⟩ dan simpulkan sifatnya.</p>
+  <p>Contoh: F = ⟨x, y⟩ berdivergensi 2 di seluruh bidang sehingga setiap titik berperan sebagai sumber. Latihan: hitung divergensi F = ⟨2x, 3y⟩ dan simpulkan sifatnya. Kunci: div F = 2 + 3 = 5 > 0, sehingga setiap titik berperan sebagai sumber.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas laju sumber per satuan volume secara fisis; tafsirannya dibatasi pada tanda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tafsir divergensi.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap panah yang panjang selalu menandakan sumber, padahal arahnya harus saling menjauh.</p>
 
@@ -357,11 +357,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa tandanya negatif, kemudian tunjukkan titik serapannya, misalnya medan radial masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−x, −y⟩ berdivergensi −2 sehingga setiap titik berperan sebagai serapan. Latihan: hitung divergensi F = ⟨−3x, −y⟩.</p>
+  <p>Contoh: F = ⟨−x, −y⟩ berdivergensi −2 sehingga setiap titik berperan sebagai serapan. Latihan: hitung divergensi F = ⟨−3x, −y⟩. Kunci: div F = −3 + (−1) = −4 < 0, sehingga setiap titik berperan sebagai serapan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas serapan pada medan yang hanya mengecil pada satu arah; bentuk itu dijelaskan pada Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 sumber dan serapan.</p>
+  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang tanda negatif, sehingga serapan terbaca sebagai sumber.</p>
 
@@ -385,11 +385,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa hasilnya nol, kemudian periksa nilai medannya di titik itu, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ berdivergensi nol tetapi bernilai ⟨−1, 0⟩ di titik (0, 1) sehingga tidak lenyap. Latihan: periksa divergensi dan nilai medan F = ⟨y, −x⟩.</p>
+  <p>Contoh: F = ⟨−y, x⟩ berdivergensi nol tetapi bernilai ⟨−1, 0⟩ di titik (0, 1) sehingga tidak lenyap. Latihan: periksa divergensi dan nilai medan F = ⟨y, −x⟩. Kunci: div F = 0 + 0 = 0, namun di (0, 1) nilai medannya ⟨1, 0⟩ ≠ ⟨0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan divergensi nol di sebagian titik saja; contoh memakai divergensi nol menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta medan sirkular Buku 22 Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Meaning of Divergence*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta medan sirkular Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan lenyap dari divergensi nol, padahal keduanya tidak berhubungan langsung.</p>
 
@@ -413,11 +413,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama amati kerapatan panahnya, lalu tentukan tandanya, kemudian hitung divergensinya sebagai pemeriksaan, misalnya medan dengan sumber di satu sisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², 0⟩ memiliki divergensi 2x sehingga menjadi sumber pada x positif dan serapan pada x negatif. Latihan: baca tanda divergensi F = ⟨0, y²⟩ pada kedua sisi sumbu x.</p>
+  <p>Contoh: F = ⟨x², 0⟩ memiliki divergensi 2x sehingga menjadi sumber pada x positif dan serapan pada x negatif. Latihan: baca tanda divergensi F = ⟨0, y²⟩ pada kedua sisi sumbu x. Kunci: div F = 2y, sehingga bertanda positif (sumber) untuk y > 0 dan negatif (serapan) untuk y < 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gambar medan berskala logaritma; gambar dibaca dengan skala linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan pembacaan panah Buku 22 Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tafsir divergensi.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan pembacaan panah Buku 22 Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca kerapatan panah dari satu sisi saja, sehingga tanda divergensinya terbalik.</p>
 
@@ -441,11 +441,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung rumus divergensinya, lalu cari tempat nilainya nol, kemudian tentukan tanda pada kedua sisinya, misalnya F = ⟨x² − y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x² − y², 0⟩ berdivergensi 2x sehingga berganti tanda pada garis x = 0. Latihan: cari garis pergantian tanda untuk F = ⟨x y, 0⟩.</p>
+  <p>Contoh: F = ⟨x² − y², 0⟩ berdivergensi 2x sehingga berganti tanda pada garis x = 0. Latihan: cari garis pergantian tanda untuk F = ⟨x y, 0⟩. Kunci: div F = y, sehingga berganti tanda pada sumbu x (garis y = 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas klasifikasi titik netral yang lebih rumit; contoh memakai garis lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian interpretasi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 sumber dan serapan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian interpretasi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap tanda divergensi tetap di seluruh medan karena hanya diuji pada satu titik.</p>
 
@@ -478,11 +478,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa ketetapan komponennya, lalu turunkan, kemudian simpulkan hasilnya nol, misalnya F = ⟨2, −3, 5⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2, −3, 5⟩ berdivergensi 0 + 0 + 0 = 0. Latihan: hitung divergensi F = ⟨−1, 0, 7⟩.</p>
+  <p>Contoh: F = ⟨2, −3, 5⟩ berdivergensi 0 + 0 + 0 = 0. Latihan: hitung divergensi F = ⟨−1, 0, 7⟩. Kunci: div F = 0 + 0 + 0 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang seragam hanya pada satu daerah; contoh memakai medan seragam menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan medan seragam Buku 22 Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 contoh divergensi.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan medan seragam Buku 22 Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan seragam berdivergensi positif karena panahnya panjang, padahal turunannya nol.</p>
 
@@ -506,11 +506,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan setiap komponen terhadap peubah posisinya, lalu jumlahkan, kemudian bandingkan dengan dimensinya, misalnya F = ⟨x, y, z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, z⟩ berdivergensi 3, sedangkan bentuk bidangnya ⟨x, y⟩ berdivergensi 2. Latihan: hitung divergensi F = ⟨2x, 2y, 2z⟩.</p>
+  <p>Contoh: F = ⟨x, y, z⟩ berdivergensi 3, sedangkan bentuk bidangnya ⟨x, y⟩ berdivergensi 2. Latihan: hitung divergensi F = ⟨2x, 2y, 2z⟩. Kunci: div F = 2 + 2 + 2 = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial pada ruang berdimensi lebih dari tiga; dimensi yang dipakai dua dan tiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 divergensi pola medan.</p>
+  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan hanya dua suku, sehingga hasilnya 2 padahal ruangnya tiga dimensi.</p>
 
@@ -534,11 +534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu turunkan dengan aturan hasil bagi, kemudian jumlahkan dan sederhanakan, misalnya medan kebalikan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, z⟩/r³ berdivergensi nol untuk r bukan nol. Latihan: periksa divergensi F = ⟨x, y⟩/r² pada bidang.</p>
+  <p>Contoh: F = ⟨x, y, z⟩/r³ berdivergensi nol untuk r bukan nol. Latihan: periksa divergensi F = ⟨x, y⟩/r² pada bidang. Kunci: pada bidang dengan r² = x² + y², div(⟨x, y⟩/r²) = (y² − x²)/r⁴ + (x² − y²)/r⁴ = 0 untuk r ≠ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai divergensi di titik pusat; titik itu dikecualikan dari daerah asal medan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan aturan hasil bagi Buku 04 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Divergence of Standard Fields*.</p>
+  <p>Subbab ini memakai Subbab B dan aturan hasil bagi Buku 04 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap divergensi medan kebalikan kuadrat positif di mana-mana karena panahnya menjauhi pusat.</p>
 
@@ -562,11 +562,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan komponen pertamanya terhadap x, lalu komponen keduanya terhadap y, kemudian jumlahkan, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ berdivergensi 0 + 0 = 0 meskipun medannya berputar. Latihan: hitung divergensi F = ⟨−2y, 2x⟩.</p>
+  <p>Contoh: F = ⟨−y, x⟩ berdivergensi 0 + 0 = 0 meskipun medannya berputar. Latihan: hitung divergensi F = ⟨−2y, 2x⟩. Kunci: div F = 0 + 0 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan sirkular dengan komponen tambahan searah; bentuk itu diuji pada latihan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan sirkular Buku 22 Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 contoh divergensi.</p>
+  <p>Subbab ini memakai Subbab A dan medan sirkular Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan berputar selalu berdivergensi besar, padahal hasilnya nol.</p>
 
@@ -590,11 +590,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali polanya, lalu tebak divergensinya dari tabel, kemudian hitung untuk memastikan, misalnya tiga pola sekaligus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pola seragam berdivergensi 0, radial berpangkat satu 3, dan sirkular 0. Latihan: tebak divergensi medan ⟨3x, 3y, 3z⟩ sebelum menghitung.</p>
+  <p>Contoh: pola seragam berdivergensi 0, radial berpangkat satu 3, dan sirkular 0. Latihan: tebak divergensi medan ⟨3x, 3y, 3z⟩ sebelum menghitung. Kunci: tebakan pola radial berskala 3 memberi div F = 3 × 3 = 9 (tepat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pola medan gabungan; bentuk itu diperiksa pada bab latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menjadi rujukan Bab 16. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 divergensi pola medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi rujukan Bab 16. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tabel untuk pola yang komponennya berbeda pangkat, sehingga tebakannya tidak berlaku.</p>
 
@@ -611,18 +611,18 @@
   <ul>
     <li>Komponen yang tidak sebanding jarak</li>
     <li>Uji kesebandingan komponen</li>
-    <li>Contoh F = ⟨x², y², 0⟩</li>
+    <li>Contoh F = ⟨x², −y, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian medan tampak memancar tetapi komponennya tidak sebanding jarak, sehingga tidak termasuk radial sejati. Rumus divergensi radial tidak berlaku untuk medan seperti itu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kesebandingan komponennya terhadap jarak, lalu tentukan jenisnya, kemudian hitung divergensinya langsung, misalnya F = ⟨x², y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², y², 0⟩ bukan radial sejati karena komponennya kuadrat, dan divergensinya 2x + 2y, bukan 3. Latihan: periksa F = ⟨2x, 2y, 0⟩.</p>
+  <p>Contoh: F = ⟨x², y², 0⟩ bukan radial sejati karena komponennya kuadrat, dan divergensinya 2x + 2y, bukan 3. Latihan: periksa F = ⟨2x, 2y, 0⟩. Kunci: F = ⟨2x, 2y, 0⟩ sebanding dengan ⟨x, y, 0⟩ pada bidang xy sehingga radial bidang, dengan div F = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang radial hanya pada satu lingkaran; contoh memakai medan menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menutup rangkaian pola medan. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Divergence of Standard Fields*.</p>
+  <p>Subbab ini memakai Subbab B dan menutup rangkaian pola medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hasil divergensi radial 3 pada medan yang komponennya tidak sebanding jarak.</p>
 
@@ -655,11 +655,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah medan menjadi suku, lalu hitung divergensi tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨x, y⟩ dan G = ⟨x², y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: div(F + G) untuk F = ⟨x, y⟩ dan G = ⟨x², y², 0⟩ adalah 2 + 2x + 2y. Latihan: hitung div(3F − 2G) untuk medan yang sama.</p>
+  <p>Contoh: div(F + G) untuk F = ⟨x, y⟩ dan G = ⟨x², y², 0⟩ adalah 2 + 2x + 2y. Latihan: hitung div(3F − 2G) untuk medan yang sama. Kunci: div(3F − 2G) = 3(2) − 2(2x + 2y) = 6 − 4x − 4y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas divergensi hasil kali dua medan vektor; bentuk itu berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan kelinearan turunan Buku 16 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 sifat divergensi.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan kelinearan turunan Buku 16 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan konstanta dari dalam turunan tanpa mengalikannya, sehingga hasilnya tidak linear.</p>
 
@@ -683,11 +683,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensi medannya, lalu hitung gradien fungsinya, kemudian jumlahkan kedua suku itu, misalnya f = x dan F = ⟨x, 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk f = x dan F = ⟨x, 0, 0⟩ diperoleh div(fF) = x·1 + 1·x = 2x. Latihan: hitung aturan itu untuk f = y dan F = ⟨0, y, 0⟩.</p>
+  <p>Contoh: untuk f = x dan F = ⟨x, 0, 0⟩ diperoleh div(fF) = x·1 + 1·x = 2x. Latihan: hitung aturan itu untuk f = y dan F = ⟨0, y, 0⟩. Kunci: div(fF) = y·1 + ⟨0, 1, 0⟩·⟨0, y, 0⟩ = y + y = 2y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aturan untuk hasil kali dua medan vektor; aturan itu hanya disebut pada catatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan gradien Buku 17 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 aturan divergensi.</p>
+  <p>Subbab ini memakai Subbab A dan gradien Buku 17 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan suku kedua, sehingga hasilnya hanya fungsi dikali divergensi medan.</p>
 
@@ -711,11 +711,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan medan tergesernya, lalu turunkan komponennya, kemudian bandingkan dengan medan asalnya, misalnya F = ⟨x − 1, y − 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − 1, y − 2⟩ berdivergensi 2, sama dengan medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨x − 3, y + 4, z⟩.</p>
+  <p>Contoh: F = ⟨x − 1, y − 2⟩ berdivergensi 2, sama dengan medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨x − 3, y + 4, z⟩. Kunci: div F = 1 + 1 + 1 = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penskalaan peubah; bentuk itu diuji pada latihan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan pergeseran grafik Buku 02 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Rules for Divergence*.</p>
+  <p>Subbab ini memakai Subbab A dan pergeseran grafik Buku 02 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira pergeseran menambah konstanta pada divergensi, padahal turunannya hilang.</p>
 
@@ -739,11 +739,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu turunkan dengan aturan hasil kali, kemudian sederhanakan hasilnya, misalnya g(r) = r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan r² r berdivergensi 3r² + 2r² = 5r². Latihan: hitung divergensi medan r r dengan cara yang sama.</p>
+  <p>Contoh: medan r² r berdivergensi 3r² + 2r² = 5r². Latihan: hitung divergensi medan r r dengan cara yang sama. Kunci: div(r r) = r·3 + (r/r)·r = 4r (atau dengan g(r) = r: 3r + r·1 = 4r).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian umum aturan itu; aturan dipakai langsung pada contoh pangkat bulat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab B Bab 4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 sifat divergensi.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab B Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan suku turunan g, sehingga hasilnya hanya tiga kali g.</p>
 
@@ -767,11 +767,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa peubah yang muncul, kemudian gambar lapisan sumbernya, misalnya F = ⟨x², 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², 0, 0⟩ berdivergensi 2x sehingga lapisan sumbernya sejajar bidang yz. Latihan: tentukan lapisan sumber F = ⟨0, y², 0⟩.</p>
+  <p>Contoh: F = ⟨x², 0, 0⟩ berdivergensi 2x sehingga lapisan sumbernya sejajar bidang yz. Latihan: tentukan lapisan sumber F = ⟨0, y², 0⟩. Kunci: div F = 2y, sehingga lapisan sumbernya sejajar bidang xz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan divergensi dua peubah sekaligus; bentuk itu ada pada latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aturan divergensi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 aturan divergensi.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aturan divergensi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap divergensi satu peubah berarti medannya juga hanya satu komponen.</p>
 
@@ -804,11 +804,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun determinan dengan baris i, j, k, lalu baris turunan, kemudian baris komponen medan, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl ⟨−y, x, 0⟩ = ⟨0, 0, 2⟩ karena turunan silangnya menghasilkan 2. Latihan: hitung curl ⟨0, 0, y⟩.</p>
+  <p>Contoh: curl ⟨−y, x, 0⟩ = ⟨0, 0, 2⟩ karena turunan silangnya menghasilkan 2. Latihan: hitung curl ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1 − 0, 0 − 0, 0 − 0⟩ = ⟨1, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas definisi curl melalui sirkulasi kecil; definisi operator dipakai sebagai titik tolak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hasil kali vektor Buku 22 Bab 3 dan turunan komponen Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 curl.</p>
+  <p>Subbab ini memakai hasil kali vektor Buku 22 Bab 3 dan turunan komponen Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan komponen medan dengan operator turunan secara acak, sehingga urutan suku tertukar.</p>
 
@@ -832,11 +832,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan Q terhadap x, lalu turunkan P terhadap y, kemudian kurangkan, misalnya F = ⟨x y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y, 0⟩ memiliki Q_x − P_y = 0 − x = −x sehingga curl-nya ⟨0, 0, −x⟩. Latihan: hitung curl ⟨0, x²⟩.</p>
+  <p>Contoh: F = ⟨x y, 0⟩ memiliki Q_x − P_y = 0 − x = −x sehingga curl-nya ⟨0, 0, −x⟩. Latihan: hitung curl ⟨0, x²⟩. Kunci: Q_x − P_y = 2x − 0 = 2x, sehingga curl F = ⟨0, 0, 2x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan bidang yang diletakkan pada bidang miring; bidang yang dipakai selalu bidang xy.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan bidang Buku 22 Bab 11. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 curl.</p>
+  <p>Subbab ini memakai Subbab A dan medan bidang Buku 22 Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik urutan pengurangan, sehingga tanda putarannya terbalik.</p>
 
@@ -860,11 +860,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung komponen pertama, lalu komponen kedua dan ketiga, kemudian periksa pada satu titik, misalnya F = ⟨x y z, y², z³⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y z, y², z³⟩ memiliki curl ⟨0 − 0, x y − 0, 0 − x z⟩ = ⟨0, x y, −x z⟩. Latihan: hitung curl medan itu pada titik (1, 2, 3).</p>
+  <p>Contoh: F = ⟨x y z, y², z³⟩ memiliki curl ⟨0 − 0, x y − 0, 0 − x z⟩ = ⟨0, x y, −x z⟩. Latihan: hitung curl medan itu pada titik (1, 2, 3). Kunci: pada (1, 2, 3), curl F = ⟨0, 1(2), −1(3)⟩ = ⟨0, 2, −3⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen trigonometri; contoh memakai komponen polinomial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan hasil kali vektor Buku 22 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Curl*.</p>
+  <p>Subbab ini memakai Subbab A dan hasil kali vektor Buku 22 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan pengurangan pada satu komponen, sehingga tandanya berbeda dari komponen lain.</p>
 
@@ -888,11 +888,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa apakah hasilnya nol di seluruh daerah, kemudian namai sifat medannya, misalnya F = ⟨x, y, z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, z⟩ memiliki curl ⟨0, 0, 0⟩ sehingga irrotasional. Latihan: periksa apakah F = ⟨y, 0, 0⟩ irrotasional.</p>
+  <p>Contoh: F = ⟨x, y, z⟩ memiliki curl ⟨0, 0, 0⟩ sehingga irrotasional. Latihan: periksa apakah F = ⟨y, 0, 0⟩ irrotasional. Kunci: curl ⟨y, 0, 0⟩ = ⟨0, 0, −1⟩ ≠ ⟨0, 0, 0⟩, sehingga tidak irrotasional.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hubungan irrotasional dengan konservatif secara rinci; hubungan itu ada pada Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan medan vektor Buku 22 Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 curl.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan medan vektor Buku 22 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan irrotasional dari satu titik saja, padahal pemeriksaannya menyeluruh.</p>
 
@@ -916,11 +916,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa komponen yang bukan nol, kemudian tentukan sumbu putarnya, misalnya F = ⟨0, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨0, x, 0⟩ memiliki curl ⟨0, 0, 1⟩ sehingga sumbu putarnya sejajar sumbu z. Latihan: tentukan sumbu putar F = ⟨0, 0, y⟩.</p>
+  <p>Contoh: F = ⟨0, x, 0⟩ memiliki curl ⟨0, 0, 1⟩ sehingga sumbu putarnya sejajar sumbu z. Latihan: tentukan sumbu putar F = ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1, 0, 0⟩, sehingga sumbu putarnya sejajar sumbu x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sumbu putar miring; contoh memakai medan dengan curl sejajar sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian definisi curl. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 curl.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian definisi curl. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap komponen curl yang nol berarti putarannya tidak ada sama sekali.</p>
 
@@ -953,11 +953,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bayangkan kincir pada satu titik, lalu perhatikan beda kecepatan pada kedua lengannya, kemudian hubungkan dengan curl, misalnya medan geser.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada medan ⟨y, 0⟩ kincir berputar searah jarum jam karena curl-nya ⟨0, 0, −1⟩. Latihan: tentukan arah putar kincir pada medan ⟨0, x⟩.</p>
+  <p>Contoh: pada medan ⟨y, 0⟩ kincir berputar searah jarum jam karena curl-nya ⟨0, 0, −1⟩. Latihan: tentukan arah putar kincir pada medan ⟨0, x⟩. Kunci: curl ⟨0, x⟩ = ⟨0, 0, 1⟩, sehingga kincir berputar berlawanan arah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas momen inersia kincir; gambarannya hanya dipakai sebagai alat bantu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan medan nonseragam Buku 22 Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tafsir curl.</p>
+  <p>Subbab ini memakai curl Bab 6 dan medan nonseragam Buku 22 Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kincir selalu berputar pada medan yang panahnya panjang, padahal beda kecepatan yang menentukan.</p>
 
@@ -981,11 +981,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu tentukan arahnya, kemudian tentukan arah putar dengan aturan tangan kanan, misalnya curl ⟨0, 0, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl ⟨0, 0, 2⟩ memberi putaran berlawanan arah jarum jam pada bidang xy. Latihan: tentukan arah putar untuk curl ⟨0, 0, −3⟩.</p>
+  <p>Contoh: curl ⟨0, 0, 2⟩ memberi putaran berlawanan arah jarum jam pada bidang xy. Latihan: tentukan arah putar untuk curl ⟨0, 0, −3⟩. Kunci: curl ⟨0, 0, −3⟩ memberi putaran searah jarum jam pada bidang xy.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas putaran pada bidang miring; contoh memakai sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan hasil kali vektor Buku 22 Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 putaran lokal.</p>
+  <p>Subbab ini memakai Subbab A dan hasil kali vektor Buku 22 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah putar karena mengabaikan aturan tangan kanan.</p>
 
@@ -1009,11 +1009,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa hasilnya nol, kemudian jelaskan putaran kincirnya, misalnya medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan radial ⟨x, y⟩ memiliki curl nol sehingga kincir tidak berputar meskipun panahnya memancar. Latihan: periksa putaran kincir pada medan ⟨2x, 2y⟩.</p>
+  <p>Contoh: medan radial ⟨x, y⟩ memiliki curl nol sehingga kincir tidak berputar meskipun panahnya memancar. Latihan: periksa putaran kincir pada medan ⟨2x, 2y⟩. Kunci: curl ⟨2x, 2y⟩ = ⟨0, 0, 0⟩, sehingga kincir tidak berputar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan curl nol hanya di satu titik; contoh memakai curl nol menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Meaning of Curl*.</p>
+  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan yang panahnya memancar pasti memutar kincir.</p>
 
@@ -1037,11 +1037,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama perhatikan perubahan medan pada ukuran kincir, lalu perkecil ukurannya, kemudian bandingkan hasilnya, misalnya medan dengan curl berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada medan ⟨x², 0⟩ kincir besar tidak mewakili satu titik karena curl-nya 0, tetapi medannya berubah terhadap x. Latihan: jelaskan pengaruh ukuran kincir pada medan ⟨y², 0⟩.</p>
+  <p>Contoh: pada medan ⟨x², 0⟩ kincir besar tidak mewakili satu titik karena curl-nya 0, tetapi medannya berubah terhadap x. Latihan: jelaskan pengaruh ukuran kincir pada medan ⟨y², 0⟩. Kunci: pada ⟨y², 0⟩ curl-nya ⟨0, 0, −2y⟩ berubah menurut y, sehingga kincir harus cukup kecil agar mewakili putaran di satu titik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas limit ukuran kincir secara formal; gambarannya dipakai secara kualitatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan batas lokal Buku 16 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tafsir curl.</p>
+  <p>Subbab ini memakai Subbab A dan batas lokal Buku 16 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil pada kincir besar berlaku untuk titik pusatnya.</p>
 
@@ -1065,11 +1065,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu cari tempat nilainya nol, kemudian jelaskan putaran di titik itu, misalnya F = ⟨−y², x², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y², x², 0⟩ memiliki curl ⟨0, 0, 2x + 2y⟩ yang lenyap pada garis y = −x. Latihan: cari garis curl nol pada F = ⟨−y², x², 0⟩ setelah komponennya diubah menjadi ⟨−y³, x³, 0⟩.</p>
+  <p>Contoh: F = ⟨−y², x², 0⟩ memiliki curl ⟨0, 0, 2x + 2y⟩ yang lenyap pada garis y = −x. Latihan: cari garis curl nol pada F = ⟨−y², x², 0⟩ setelah komponennya diubah menjadi ⟨−y³, x³, 0⟩. Kunci: curl ⟨−y³, x³, 0⟩ = ⟨0, 0, 3x² + 3y²⟩, yang hanya nol di titik asal (0, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas klasifikasi titik netral; contoh memakai garis lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian tafsir curl. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 putaran lokal.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian tafsir curl. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan irrotasional dari satu titik tempat curl lenyap.</p>
 
@@ -1102,11 +1102,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan kedua komponennya, lalu hitung selisihnya, kemudian tafsirkan hasilnya, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki curl ⟨0, 0, 2⟩ sehingga kincir berputar dengan laju tetap. Latihan: hitung curl F = ⟨−3y, 3x, 0⟩.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki curl ⟨0, 0, 2⟩ sehingga kincir berputar dengan laju tetap. Latihan: hitung curl F = ⟨−3y, 3x, 0⟩. Kunci: curl F = ⟨0, 0, 3 − (−3)⟩ = ⟨0, 0, 6⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan sirkular yang pusatnya bergeser; contoh memakai pusat di titik asal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan medan sirkular Buku 22 Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 curl pola medan.</p>
+  <p>Subbab ini memakai curl Bab 6 dan medan sirkular Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap curl medan sirkular bergantung jarak, padahal pada bentuk ini nilainya tetap.</p>
 
@@ -1130,11 +1130,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada posisi, kemudian tentukan tempat nilainya terbesar, misalnya F = ⟨−y², x², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y², x², 0⟩ memiliki curl ⟨0, 0, 2x + 2y⟩ yang terbesar pada arah x + y positif. Latihan: tentukan tempat curl terbesar untuk F = ⟨−y³, x³, 0⟩.</p>
+  <p>Contoh: F = ⟨−y², x², 0⟩ memiliki curl ⟨0, 0, 2x + 2y⟩ yang terbesar pada arah x + y positif. Latihan: tentukan tempat curl terbesar untuk F = ⟨−y³, x³, 0⟩. Kunci: curl F = ⟨0, 0, 3x² + 3y²⟩, yang nilainya membesar seiring bertambahnya jarak r = √(x² + y²) dari pusat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas optimasi curl pada daerah terbatas; contoh dibatasi pada arah dengan nilai terbesar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 curl medan khas.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap curl terbesar selalu di pusat putaran.</p>
 
@@ -1158,11 +1158,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu hitung curl-nya, kemudian periksa hasilnya nol, misalnya F = ⟨x, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, 0⟩ memiliki curl nol sehingga tidak ada putaran lokal. Latihan: hitung curl F = ⟨2x, 2y, 0⟩.</p>
+  <p>Contoh: F = ⟨x, y, 0⟩ memiliki curl nol sehingga tidak ada putaran lokal. Latihan: hitung curl F = ⟨2x, 2y, 0⟩. Kunci: curl ⟨2x, 2y, 0⟩ = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial yang bercurl bukan nol pada pusatnya; titik pusat dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Curl of Standard Fields*.</p>
+  <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan berpusat bercurl besar karena panahnya memancar kuat.</p>
 
@@ -1186,11 +1186,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl kedua pola, lalu bandingkan nilainya di titik yang sama, kemudian pilih yang lebih besar, misalnya titik (1, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada (1, 1), medan ⟨−y, x, 0⟩ bercurl 2 sedangkan medan ⟨x, y, 0⟩ bercurl 0. Latihan: bandingkan keduanya pada titik (2, 0).</p>
+  <p>Contoh: pada (1, 1), medan ⟨−y, x, 0⟩ bercurl 2 sedangkan medan ⟨x, y, 0⟩ bercurl 0. Latihan: bandingkan keduanya pada titik (2, 0). Kunci: pada (2, 0), medan ⟨−y, x, 0⟩ tetap bercurl ⟨0, 0, 2⟩ sedangkan ⟨x, y, 0⟩ bercurl ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kombinasi kedua pola; bentuk gabungan diperiksa pada latihan Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan C serta Subbab A Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 curl pola medan.</p>
+  <p>Subbab ini memakai Subbab A dan C serta Subbab A Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan besar panah kedua pola, padahal yang menentukan putaran adalah curl-nya.</p>
 
@@ -1214,11 +1214,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pisahkan bagian radial dan sirkularnya, lalu hitung curl dan divergensinya, kemudian tafsirkan masing-masing, misalnya F = ⟨x − y, x + y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − y, x + y, 0⟩ memiliki divergensi 2 dan curl ⟨0, 0, 2⟩ sehingga memancar sekaligus berputar. Latihan: hitung keduanya untuk F = ⟨2x + y, −x + 2y, 0⟩.</p>
+  <p>Contoh: F = ⟨x − y, x + y, 0⟩ memiliki divergensi 2 dan curl ⟨0, 0, 2⟩ sehingga memancar sekaligus berputar. Latihan: hitung keduanya untuk F = ⟨2x + y, −x + 2y, 0⟩. Kunci: div F = 2 + 2 = 4 dan curl F = ⟨0, 0, −1 − 1⟩ = ⟨0, 0, −2⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dekomposisi Helmholtz secara umum; pemisahan di sini dilakukan dengan pengamatan pola.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian curl pola medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 curl medan khas.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian curl pola medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan tidak berputar karena divergensinya bukan nol.</p>
 
@@ -1251,11 +1251,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah medannya, lalu hitung curl tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl F + curl G untuk F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩ adalah ⟨0, 0, 0⟩ + ⟨0, 0, 0⟩ = 0. Latihan: hitung curl(2F − 3G) untuk medan yang sama.</p>
+  <p>Contoh: curl F + curl G untuk F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩ adalah ⟨0, 0, 0⟩ + ⟨0, 0, 0⟩ = 0. Latihan: hitung curl(2F − 3G) untuk medan yang sama. Kunci: curl(2F − 3G) = 2⟨0, 0, 0⟩ − 3⟨0, 0, 0⟩ = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas curl hasil kali dua medan vektor; bentuk itu hanya disebut sebagai aturan tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan kelinearan turunan Buku 16 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 sifat curl.</p>
+  <p>Subbab ini memakai curl Bab 6 dan kelinearan turunan Buku 16 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan penjumlahan pada satu komponen, sehingga tandanya terbalik.</p>
 
@@ -1279,11 +1279,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah yang muncul, lalu turunkan komponennya, kemudian tentukan sumbu putarnya, misalnya F = ⟨0, x², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨0, x², 0⟩ memiliki curl ⟨0, 0, 2x⟩ yang bergantung x saja. Latihan: hitung curl F = ⟨0, 0, y³⟩.</p>
+  <p>Contoh: F = ⟨0, x², 0⟩ memiliki curl ⟨0, 0, 2x⟩ yang bergantung x saja. Latihan: hitung curl F = ⟨0, 0, y³⟩. Kunci: curl ⟨0, 0, y³⟩ = ⟨3y², 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aturan hasil kali pada fungsi peubah tunggal; kasus itu dibahas pada Subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Rules for Curl*.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap curl medan satu peubah selalu tetap, padahal nilainya dapat bergantung peubah itu.</p>
 
@@ -1307,11 +1307,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan medan tergeser atau terskalanya, lalu hitung curl-nya, kemudian bandingkan dengan medan asalnya, misalnya F = ⟨x − 2, y + 1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − 2, y + 1, 0⟩ bercurl nol, sama dengan medan ⟨x, y, 0⟩. Latihan: hitung curl medan ⟨2x, 2y, 0⟩ yang komponennya diskalakan dua.</p>
+  <p>Contoh: F = ⟨x − 2, y + 1, 0⟩ bercurl nol, sama dengan medan ⟨x, y, 0⟩. Latihan: hitung curl medan ⟨2x, 2y, 0⟩ yang komponennya diskalakan dua. Kunci: curl ⟨2x, 2y, 0⟩ = 2⟨0, 0, 0⟩ = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penskalaan peubah bebas; contoh memakai penskalaan nilai komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan pergeseran Buku 22 Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Rules for Curl*.</p>
+  <p>Subbab ini memakai Subbab A dan pergeseran Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap pergeseran menambah konstanta pada curl, padahal turunannya hilang.</p>
 
@@ -1335,11 +1335,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan operator dalamnya, lalu hitung hasilnya, kemudian periksa jenis hasilnya, misalnya f = x² y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl grad f untuk f = x² y adalah ⟨0, 0, 0⟩ karena gradiennya ⟨2x y, x², 0⟩ bercurl nol. Latihan: hitung div curl untuk F = ⟨0, 0, x y⟩.</p>
+  <p>Contoh: curl grad f untuk f = x² y adalah ⟨0, 0, 0⟩ karena gradiennya ⟨2x y, x², 0⟩ bercurl nol. Latihan: hitung div curl untuk F = ⟨0, 0, x y⟩. Kunci: curl F = ⟨x, −y, 0⟩ dan div(curl F) = 1 + (−1) + 0 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti identitas kedua urutan; buktinya ada pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan operator divergensi Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 sifat curl.</p>
+  <p>Subbab ini memakai Subbab A dan operator divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kedua urutan memberi hasil yang sama karena notasinya mirip.</p>
 
@@ -1363,11 +1363,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kehalusan komponennya, lalu cari titik sudutnya, kemudian tentukan daerah berlakunya aturan, misalnya F = ⟨|x|, 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨|x|, 0, 0⟩ tidak memiliki turunan di x = 0 sehingga curl hanya terdefinisi untuk x bukan nol. Latihan: periksa F = ⟨|y|, 0, 0⟩.</p>
+  <p>Contoh: F = ⟨|x|, 0, 0⟩ tidak memiliki turunan di x = 0 sehingga curl hanya terdefinisi untuk x bukan nol. Latihan: periksa F = ⟨|y|, 0, 0⟩. Kunci: P = |y| tidak terdiferensialkan di y = 0, sehingga curl ⟨|y|, 0, 0⟩ hanya terdefinisi untuk y ≠ 0 (bernilai ⟨0, 0, −1⟩ untuk y > 0 dan ⟨0, 0, 1⟩ untuk y < 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas turunan lemah; medan yang dipakai selalu halus kecuali pada contoh batas ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aturan curl. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 aturan curl.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aturan curl. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan aturan curl pada titik sudut, sehingga hasilnya tidak bermakna.</p>
 
@@ -1400,11 +1400,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨y z, x z, x y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y, y z, z x⟩ memiliki curl ⟨−y, −z, −x⟩ yang berdivergensi nol. Latihan: periksa identitas itu pada F = ⟨z², x², y²⟩.</p>
+  <p>Contoh: F = ⟨x y, y z, z x⟩ memiliki curl ⟨−y, −z, −x⟩ yang berdivergensi nol. Latihan: periksa identitas itu pada F = ⟨z², x², y²⟩. Kunci: curl F = ⟨2y, 2z, 2x⟩ dan div(curl F) = 0 + 0 + 0 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen yang hanya sekali terturunkan; syarat C² selalu diandaikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan divergensi Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 identitas operator.</p>
+  <p>Subbab ini memakai curl Bab 6 dan divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap identitas berlaku untuk setiap medan tanpa memeriksa kehalusannya.</p>
 
@@ -1428,11 +1428,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan curl-nya, lalu turunkan setiap komponennya, kemudian kelompokkan pasangan yang berlawanan, misalnya komponen umum P, Q, R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suku R_yx dan R_xy pada komponen ketiga saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz.</p>
+  <p>Contoh: suku R_yx dan R_xy pada komponen ketiga saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz. Kunci: suku P_yz (dari −∂(P_y)/∂z) saling menghapus dengan −P_zy (dari ∂(−P_z)/∂y) pada komponen y dan z.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian dengan notasi indeks; penurunan memakai komponen eksplisit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan turunan campuran Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 identitas div curl.</p>
+  <p>Subbab ini memakai Subbab A dan turunan campuran Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus pasangan suku tanpa memeriksa kesamaan turunan campurannya.</p>
 
@@ -1456,11 +1456,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali medan sebagai hasil curl, lalu periksa divergensinya, kemudian simpulkan sifatnya, misalnya medan sirkular.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan sirkular ⟨−y, x, 0⟩ berdivergensi nol dan sekaligus merupakan curl medan lain. Latihan: periksa apakah medan ⟨x, y, 0⟩ dapat menjadi hasil curl.</p>
+  <p>Contoh: medan sirkular ⟨−y, x, 0⟩ berdivergensi nol dan sekaligus merupakan curl medan lain. Latihan: periksa apakah medan ⟨x, y, 0⟩ dapat menjadi hasil curl. Kunci: tidak dapat, karena div ⟨x, y, 0⟩ = 2 ≠ 0 sedangkan setiap medan hasil curl wajib berdivergensi nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas keberadaan medan asal curl; keberadaannya hanya dipakai pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir divergensi Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: div curl F = 0*.</p>
+  <p>Subbab ini memakai Subbab A dan tafsir divergensi Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap medan tak termampatkan pasti merupakan hasil curl.</p>
 
@@ -1484,11 +1484,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu hitung divergensinya, kemudian periksa hasilnya nol, misalnya medan ruang pada Subbab A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila hasil curl F = ⟨0, x y, x z⟩ memberi divergensi 2x, maka ada kekeliruan tanda karena seharusnya nol. Latihan: periksa hasil curl F = ⟨x z, y z, x y⟩.</p>
+  <p>Contoh: bila hasil hitung curl suatu medan tertulis ⟨0, x y, x z⟩, divergensinya 0 + x + x = 2x ≠ 0 sehingga pasti ada kekeliruan tanda (seharusnya ⟨0, x y, −x z⟩ yang berdivergensi x − x = 0). Latihan: periksa hasil curl F = ⟨x z, y z, x y⟩. Kunci: curl F = ⟨x − y, x − y, 0⟩ dan div(curl F) = 1 + (−1) + 0 = 0 (lulus pemeriksaan).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 identitas operator.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil curl yang divergensinya tidak nol karena langkahnya tampak rapi.</p>
 
@@ -1512,11 +1512,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik singularnya, lalu tentukan daerah berlakunya identitas, kemudian periksa di luar titik itu, misalnya medan kebalikan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y, z⟩/r³ memiliki singularitas di titik asal sehingga identitas hanya berlaku untuk r bukan nol. Latihan: periksa medan ⟨x, y⟩/r² pada bidang.</p>
+  <p>Contoh: medan ⟨x, y, z⟩/r³ memiliki singularitas di titik asal sehingga identitas hanya berlaku untuk r bukan nol. Latihan: periksa medan ⟨x, y⟩/r² pada bidang. Kunci: pada bidang dengan r² = x² + y², medan ⟨x, y, 0⟩/r² bercurl ⟨0, 0, 0⟩ sehingga div(curl) = 0 untuk r ≠ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas distribusi delta pada singularitas; kasus itu hanya dicatat sebagai batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian identitas. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 identitas div curl.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian identitas. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan identitas pada titik singular, sehingga kesimpulannya tidak sah.</p>
 
@@ -1549,11 +1549,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan dua kali terhadap x, lalu terhadap y, kemudian terhadap z bila ada, lalu jumlahkan, misalnya f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² + y² memiliki Laplasian 2 + 2 = 4. Latihan: hitung Laplasian f = x³ + y³.</p>
+  <p>Contoh: f = x² + y² memiliki Laplasian 2 + 2 = 4. Latihan: hitung Laplasian f = x³ + y³. Kunci: ∇²f = 6x + 6y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas Laplasian pada koordinat lengkung; bentuknya dihitung pada koordinat Kartesius.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan parsial Bab 1 dan divergensi Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.7 Laplasian.</p>
+  <p>Subbab ini memakai turunan parsial Bab 1 dan divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan turunan campuran ke dalam jumlah, padahal Laplasian hanya memuat turunan murni.</p>
 
@@ -1577,11 +1577,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung gradiennya, lalu hitung divergensi medan itu, kemudian bandingkan dengan Laplasian langsung, misalnya f = x y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x y memiliki gradien ⟨y, x⟩ yang berdivergensi 0, sama dengan Laplasian langsungnya. Latihan: periksa hubungan itu pada f = x² y².</p>
+  <p>Contoh: f = x y memiliki gradien ⟨y, x⟩ yang berdivergensi 0, sama dengan Laplasian langsungnya. Latihan: periksa hubungan itu pada f = x² y². Kunci: ∇f = ⟨2x y², 2x² y⟩ dan div(∇f) = 2y² + 2x², sama dengan f_xx + f_yy = 2y² + 2x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti umum hubungan itu; pemeriksaan dilakukan pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan gradien Buku 17 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.7 operator Laplace.</p>
+  <p>Subbab ini memakai Subbab A dan gradien Buku 17 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung curl gradien sebagai pengganti divergensi gradien, sehingga hasilnya nol.</p>
 
@@ -1605,11 +1605,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung Laplasiannya, lalu periksa hasilnya nol, kemudian namai fungsinya, misalnya f = x² − y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² − y² memiliki Laplasian 2 − 2 = 0 sehingga harmonik. Latihan: periksa apakah f = x³ − 3x y² harmonik.</p>
+  <p>Contoh: f = x² − y² memiliki Laplasian 2 − 2 = 0 sehingga harmonik. Latihan: periksa apakah f = x³ − 3x y² harmonik. Kunci: f_xx = 6x dan f_yy = −6x sehingga ∇²f = 6x − 6x = 0 (harmonik).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sifat nilai rata-rata fungsi harmonik; sifat itu hanya disebut sebagai catatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan fungsi dua peubah Buku 15 Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: The Laplacian*.</p>
+  <p>Subbab ini memakai Subbab A dan fungsi dua peubah Buku 15 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap fungsi harmonik selalu fungsi konstan, padahal banyak fungsi tak tetap yang harmonik.</p>
 
@@ -1633,11 +1633,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan gabungan operatornya, lalu hitung hasilnya, kemudian periksa jenis dan nilainya, misalnya f = x y z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl grad f untuk f = x y z adalah vektor nol, sedangkan Laplasian fungsi itu bernilai 0 juga karena seluruh sukunya turunan campuran. Latihan: hitung Laplasian f = x² + y² + z².</p>
+  <p>Contoh: curl grad f untuk f = x y z adalah vektor nol, sedangkan Laplasian fungsi itu bernilai 0 juga karena seluruh sukunya turunan campuran. Latihan: hitung Laplasian f = x² + y² + z². Kunci: ∇²f = 2 + 2 + 2 = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas operator orde tiga; pembahasan dibatasi pada orde dua.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan identitas Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.7 Laplasian.</p>
+  <p>Subbab ini memakai Subbab A dan identitas Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar hasil ketiga gabungan operator, sehingga kesimpulannya salah.</p>
 
@@ -1661,11 +1661,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung Laplasiannya, lalu cari tempat nilainya nol, kemudian bandingkan dengan daerah asalnya, misalnya f = x³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x³ memiliki Laplasian 6x yang lenyap pada garis x = 0 saja sehingga tidak harmonik. Latihan: periksa f = x² y.</p>
+  <p>Contoh: f = x³ memiliki Laplasian 6x yang lenyap pada garis x = 0 saja sehingga tidak harmonik. Latihan: periksa f = x² y. Kunci: ∇²f = 2y + 0 = 2y, yang hanya nol pada garis y = 0 sehingga tidak harmonik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas klasifikasi titik nol Laplasian; contoh memakai garis lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian Laplasian. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.7 operator Laplace.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian Laplasian. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 (*Partial Derivatives*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.3 (*Partial Derivatives*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi harmonik dari satu titik tempat Laplasiannya nol.</p>
 
@@ -1698,11 +1698,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan arah radialnya, lalu proyeksikan medan pada arah itu, kemudian proyeksikan pada arah sudut, misalnya medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan radial ⟨x, y⟩ memiliki F_r = r dan F_θ = 0. Latihan: tentukan komponen kutub medan ⟨−y, x⟩.</p>
+  <p>Contoh: medan radial ⟨x, y⟩ memiliki F_r = r dan F_θ = 0. Latihan: tentukan komponen kutub medan ⟨−y, x⟩. Kunci: medan sirkular ⟨−y, x⟩ memiliki F_r = 0 dan F_θ = r.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen kutub yang bergantung sudut secara rumit; contoh dibatasi bentuk sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan radial Buku 22 Bab 13 dan koordinat kutub Buku 20 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 bentuk kutub.</p>
+  <p>Subbab ini memakai medan radial Buku 22 Bab 13 dan koordinat kutub Buku 20 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap vektor satuan kutub tetap arahnya, sehingga komponennya tidak berubah terhadap sudut.</p>
 
@@ -1717,7 +1717,7 @@
   <p>Pembaca mampu memakai bentuk divergensi kutub, lalu memeriksanya pada medan radial.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>div F = (1/r)(r F_r)_r + (1/r) F_θθ</li>
+    <li>div F = (1/r) ∂(r F_r)/∂r + (1/r) ∂F_θ/∂θ</li>
     <li>Pemeriksaan pada medan radial</li>
     <li>Contoh F_r = r</li>
   </ul>
@@ -1726,11 +1726,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponen kutubnya, lalu terapkan rumusnya, kemudian bandingkan dengan hasil kartesius, misalnya F_r = r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F_r = r, F_θ = 0 berdivergensi (1/r)(r²)_r = 2, sama dengan bentuk kartesiusnya. Latihan: hitung divergensi medan F_r = r².</p>
+  <p>Contoh: medan F_r = r, F_θ = 0 berdivergensi (1/r)(r²)_r = 2, sama dengan bentuk kartesiusnya. Latihan: hitung divergensi medan F_r = r². Kunci: div F = (1/r) ∂(r · r²)/∂r = (1/r)(3r²) = 3r.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus itu dari aturan rantai; rumus dipakai langsung sebagai bentuk jadi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 operator pada koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab A dan divergensi Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor 1/r, sehingga hasilnya bersatuan salah.</p>
 
@@ -1742,25 +1742,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memakai bentuk curl kutub, lalu memeriksanya pada medan sirkular.</p>
+  <p>Pembaca mampu menghitung komponen vertikal curl pada koordinat kutub, lalu mengujinya pada medan putar maupun medan yang bergantung sudut.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>curl F = (1/r)(r F_θ)_r − (1/r) F_rθ</li>
-    <li>Pemeriksaan pada medan sirkular</li>
-    <li>Contoh F_θ = r</li>
+    <li>Komponen sumbu z curl: (1/r) ∂(r F_θ)/∂r − (1/r) ∂F_r/∂θ</li>
+    <li>Pengaruh laju sudut F_θ terhadap jari-jari r</li>
+    <li>Contoh F_θ = r serta F_r = sin θ</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk kutub curl pada bidang berupa selisih dua suku yang memuat faktor 1/r. Hasilnya berarah tegak lurus bidang, sama seperti curl kartesius medan bidang.</p>
+  <p>Dalam sistem kutub dua dimensi, putaran lokal diukur oleh komponen tegak lurus bidang dari curl, yaitu selisih antara laju radial hasil kali r F_θ dan laju sudut komponen radial F_r, masing-masing dibagi r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tuliskan komponen kutubnya, lalu terapkan rumusnya, kemudian bandingkan dengan hasil kartesius, misalnya F_θ = r.</p>
+  <p>Langkah pertama kalikan komponen sudut F_θ dengan r lalu turunkan terhadap r; langkah kedua turunkan komponen radial F_r terhadap θ; langkah ketiga kurangkan hasil kedua dari hasil pertama dan bagi seluruhnya dengan r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F_θ = r bercurl (1/r)(r²)_r = 2, sama dengan curl kartesius medan sirkular. Latihan: hitung curl medan F_θ = r².</p>
+  <p>Contoh: medan rotasi tegar F_r = 0, F_θ = r memberi (1/r) ∂(r²)/∂r − 0 = 2 searah sumbu z, cocok dengan curl ⟨−y, x, 0⟩. Latihan: hitung komponen z curl untuk F_r = sin θ, F_θ = 0. Kunci: ∂(r·0)/∂r = 0 dan ∂(sin θ)/∂θ = cos θ, sehingga curl_z = −(cos θ)/r untuk r &gt; 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menurunkan bentuk itu melalui hasil kali vektor pada basis kutub; rumus dipakai langsung.</p>
+  <p>Pembahasan tidak menurunkan rumus melalui basis satuan e_r dan e_θ maupun membahas koordinat bola tiga dimensi; rumus bidang dipakai langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan curl Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Divergence and Curl in Polar Coordinates*.</p>
+  <p>Subbab ini memakai penguraian kutub Subbab A dan definisi curl Bab 6 sebagai pasangan dari divergensi kutub Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar urutan pengurangan kedua suku, sehingga arah putarnya terbalik.</p>
+  <p>Menukar urutan pengurangan antara suku F_θ dan F_r atau lupa mengalikan F_θ dengan r sebelum menurunkan terhadap r.</p>
 
   </details>
 
@@ -1782,11 +1782,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung dengan bentuk kutub, lalu hitung dengan bentuk kartesius, kemudian bandingkan hasilnya, misalnya medan simetri radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F_r = r² memberi divergensi 3r dalam bentuk kutub dan 3√(x² + y²) dalam bentuk kartesius. Latihan: bandingkan kedua bentuk untuk medan F_θ = r.</p>
+  <p>Contoh: medan F_r = r² memberi divergensi 3r dalam bentuk kutub dan 3√(x² + y²) dalam bentuk kartesius. Latihan: bandingkan kedua bentuk untuk medan F_θ = r. Kunci: dalam kutub curl = (1/r) ∂(r²)/∂r = 2, sama dengan bentuk kartesius ⟨−y, x⟩ yang bercurl 1 − (−1) = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang tidak bersimetri radial; bentuk kutubnya menjadi lebih rumit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 bentuk kutub.</p>
+  <p>Subbab ini memakai Subbab B dan C serta Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan kedua hasil tanpa mengubah satuan peubahnya, sehingga terlihat berbeda.</p>
 
@@ -1810,11 +1810,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa faktor 1/r, lalu tentukan daerah berlakunya, kemudian bandingkan dengan bentuk kartesiusnya, misalnya medan F_r = r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rumus kutub medan F_r = r hanya berlaku untuk r > 0, sedangkan bentuk kartesiusnya berlaku di mana-mana. Latihan: periksa medan F_r = 1/r di dekat titik asal.</p>
+  <p>Contoh: rumus kutub medan F_r = r hanya berlaku untuk r > 0, sedangkan bentuk kartesiusnya berlaku di mana-mana. Latihan: periksa medan F_r = 1/r di dekat titik asal. Kunci: F_r = 1/r memiliki singularitas di r = 0 dan divergensinya (1/r) ∂(r · 1/r)/∂r = 0 hanya berlaku untuk r > 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai limit di titik asal; titik itu dikecualikan tanpa dihitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B sampai D dan menutup rangkaian bentuk kutub. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 operator pada koordinat kutub.</p>
+  <p>Subbab ini memakai Subbab B sampai D dan menutup rangkaian bentuk kutub. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.3 (*Polar Coordinates*) & §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §1.3 (*Polar Coordinates*) & §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan rumus kutub di titik asal, sehingga hasilnya berupa pembagian dengan nol.</p>
 
@@ -1847,11 +1847,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensi medannya, lalu cari titik dengan nilai terbesar, kemudian tafsirkan tandanya, misalnya aliran pada pipa bocor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F = ⟨2x, 0⟩ berdivergensi 2 sehingga setiap titik dianggap bocor merata. Latihan: hitung divergensi F = ⟨3x, y⟩.</p>
+  <p>Contoh: medan F = ⟨2x, 0⟩ berdivergensi 2 sehingga setiap titik dianggap bocor merata. Latihan: hitung divergensi F = ⟨3x, y⟩. Kunci: div F = 3 + 1 = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas laju kebocoran per satuan waktu; yang dibaca hanya kerapatan sumbernya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan tafsir sumber Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 penerapan divergensi.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan tafsir sumber Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan divergensi negatif sebagai kebocoran keluar, padahal arahnya masuk.</p>
 
@@ -1875,11 +1875,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa ketergantungannya pada jarak, kemudian bandingkan dua medan, misalnya F = ⟨2x, 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x, 2y⟩ berdivergensi 4 sehingga menyebar dua kali lebih kuat daripada medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨2x, 2y, 2z⟩.</p>
+  <p>Contoh: F = ⟨2x, 2y⟩ berdivergensi 4 sehingga menyebar dua kali lebih kuat daripada medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨2x, 2y, 2z⟩. Kunci: div F = 2 + 2 + 2 = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebaran pada medan yang tidak bersimetri radial; bentuk itu diuji pada latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B Bab 4. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 penerapan divergensi.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab B Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap penyebaran bergantung jarak pada medan radial berpangkat satu, padahal nilainya tetap.</p>
 
@@ -1896,18 +1896,18 @@
   <ul>
     <li>Wilayah dengan divergensi positif</li>
     <li>Peta sumber dan serapan</li>
-    <li>Contoh F = ⟨x², y², 0⟩</li>
+    <li>Contoh F = ⟨x², −y, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan dengan divergensi bergantung posisi memiliki wilayah sumber dan wilayah serapan yang terpisah. Peta sumbernya digambar dengan menandai tanda divergensi pada setiap wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung rumus divergensinya, lalu tentukan tanda pada tiap wilayah, kemudian gambar peta sumbernya, misalnya F = ⟨x², y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x², y², 0⟩ berdivergensi 2x + 2y sehingga wilayah sumber berada pada x + y > 0. Latihan: gambar peta sumber F = ⟨x², 0, 0⟩.</p>
+  <p>Contoh: F = ⟨x², −y, 0⟩ berdivergensi 2x − 1 sehingga wilayah sumber berada pada x > 1/2 dan serapan pada x < 1/2. Latihan: gambar peta sumber F = ⟨x², 0, 0⟩. Kunci: div F = 2x, sehingga sumber pada x > 0, serapan pada x < 0, dan netral pada bidang x = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas peta sumber berskala; peta hanya menunjukkan tanda, bukan besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab E Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Divergence in Practice*.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab E Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menandai seluruh medan sebagai sumber karena diuji pada satu kuadran saja.</p>
 
@@ -1931,11 +1931,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensi modelnya, lalu bandingkan dengan sifat aliran yang diamati, kemudian putuskan kesesuaiannya, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi nol sehingga sesuai untuk aliran tertutup. Latihan: periksa model F = ⟨x, −y, 0⟩.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi nol sehingga sesuai untuk aliran tertutup. Latihan: periksa model F = ⟨x, −y, 0⟩. Kunci: div F = 1 + (−1) + 0 = 0, sehingga cocok untuk model aliran tak termampatkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan model dengan data lapangan; contoh memakai data yang sudah disederhanakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab E Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 penerapan divergensi.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab E Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima model berdivergensi bukan nol untuk aliran yang seharusnya tertutup.</p>
 
@@ -1959,11 +1959,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa kesetimbangan lokalnya, kemudian gunakan pengamatan skala kecil, misalnya F = ⟨x, −y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi nol karena sumber pada arah x diimbangi serapan pada arah y. Latihan: periksa F = ⟨2x, −2y, 0⟩.</p>
+  <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi nol karena sumber pada arah x diimbangi serapan pada arah y. Latihan: periksa F = ⟨2x, −2y, 0⟩. Kunci: div F = 2 + (−2) + 0 = 0 (sumber arah x meniadakan serapan arah y).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan kebocoran berskala sangat kecil; contoh memakai skala medan itu sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aplikasi divergensi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 penerapan divergensi.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aplikasi divergensi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan tidak ada kebocoran hanya karena divergensi totalnya nol.</p>
 
@@ -1996,11 +1996,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl medan kecepatannya, lalu hitung panjangnya, kemudian bandingkan pada dua titik, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki vortisitas tetap 2 di setiap titik. Latihan: hitung vortisitas F = ⟨−2y, 2x, 0⟩.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki vortisitas tetap 2 di setiap titik. Latihan: hitung vortisitas F = ⟨−2y, 2x, 0⟩. Kunci: curl F = ⟨0, 0, 4⟩ sehingga vortisitasnya tetap 4 di setiap titik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan kecepatan tiga dimensi yang rumit; contoh memakai medan bidang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan tafsir putaran Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 penerapan curl.</p>
+  <p>Subbab ini memakai curl Bab 6 dan tafsir putaran Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap vortisitas sama dengan besar kecepatan, padahal satuannya berbeda.</p>
 
@@ -2024,11 +2024,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa ketergantungannya pada jarak, kemudian jelaskan pola pusarannya, misalnya F = ⟨−y, x, 0⟩/r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩/r² memiliki vortisitas nol di luar pusat meskipun medannya berputar. Latihan: periksa vortisitas medan F = ⟨−y, x, 0⟩/r.</p>
+  <p>Contoh: dengan r² = x² + y², medan F = ⟨−y, x, 0⟩/r² memiliki vortisitas (curl) nol di luar sumbu z meskipun medannya berputar. Latihan: periksa vortisitas medan F = ⟨−y, x, 0⟩/r. Kunci: dengan r = √(x² + y²), F_θ = 1 sehingga curl = (1/r) ∂(r·1)/∂r = 1/r (menurun terhadap r untuk r > 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perilaku vortisitas tepat di pusat; titik itu dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 penerapan curl.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan pusaran kuat dari vortisitas nol karena panahnya tampak berputar.</p>
 
@@ -2052,11 +2052,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl medannya, lalu periksa hasilnya nol, kemudian jelaskan gerak partikelnya, misalnya aliran radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran radial ⟨x, y, 0⟩ bersifat irrotasional sehingga partikelnya tidak berputar pada dirinya. Latihan: periksa aliran ⟨2x, 2y, 0⟩.</p>
+  <p>Contoh: aliran radial ⟨x, y, 0⟩ bersifat irrotasional sehingga partikelnya tidak berputar pada dirinya. Latihan: periksa aliran ⟨2x, 2y, 0⟩. Kunci: curl ⟨2x, 2y, 0⟩ = ⟨0, 0, 0⟩, sehingga aliran irrotasional.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potensial kecepatan; pembahasannya ada pada cabang Mekanika Fluida.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan irrotasional Bab 7. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Curl in Practice*.</p>
+  <p>Subbab ini memakai Subbab A dan medan irrotasional Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap lintasan melengkung selalu berarti aliran berotasi.</p>
 
@@ -2080,11 +2080,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung vortisitas modelnya, lalu bandingkan dengan data, kemudian putuskan kesesuaiannya, misalnya dua model pusaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model berputar tegar cocok bila vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila vortisitas menurun. Latihan: pilih model untuk data vortisitas 2 pada r = 1 dan 0,5 pada r = 2.</p>
+  <p>Contoh: model berputar tegar cocok bila vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila vortisitas menurun. Latihan: pilih model untuk data vortisitas 2 pada r = 1 dan 0,5 pada r = 2. Kunci: model kebalikan jarak (vortisitas 2/r atau 1/r) karena vortisitas menurun saat r naik (dari 2 ke 0,5, bukan tetap).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan lebih dari dua titik data; contoh dibatasi dua titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab A Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 penerapan curl.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Subbab A Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih model hanya dari satu titik data, sehingga model lain yang juga cocok terabaikan.</p>
 
@@ -2108,11 +2108,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu periksa nilainya di luar pusat, kemudian gunakan pengamatan lintasan tertutup, misalnya pusaran kebalikan jarak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩/r² bercurl nol di luar pusat namun mengelilingi pusat dengan sirkulasi 2π. Latihan: jelaskan mengapa pengamatan titik tidak menangkapnya.</p>
+  <p>Contoh: dengan r² = x² + y², medan ⟨−y, x, 0⟩/r² bercurl nol di luar sumbu z namun mengelilingi pusat dengan sirkulasi 2π. Latihan: jelaskan mengapa pengamatan titik tidak menangkapnya. Kunci: karena curl bersifat lokal (turunan titik demi titik) yang bernilai nol di setiap titik r > 0, sedangkan sirkulasi mengukur putaran global mengelilingi lubang singularitas di titik asal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menghitung sirkulasi; perhitungannya ada pada Buku 24 Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aplikasi curl. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 penerapan curl.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aplikasi curl. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan tidak ada pusaran hanya karena curl di satu titik nol.</p>
 
@@ -2145,11 +2145,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tandai pasangan komponen dan peubahnya, lalu turunkan, kemudian periksa kesesuaiannya dengan pola medan, misalnya F = ⟨x y, y², z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y, y², z⟩ berdivergensi y + 2y + 1 = 3y + 1, bukan x + 2y + 1. Latihan: perbaiki hasil yang memakai x sebagai turunan komponen pertama.</p>
+  <p>Contoh: F = ⟨x y, y², z⟩ berdivergensi y + 2y + 1 = 3y + 1, bukan x + 2y + 1. Latihan: perbaiki hasil yang memakai x sebagai turunan komponen pertama. Kunci: turunan P = x y terhadap x adalah y (bukan x), sehingga div F = y + 2y + 1 = 3y + 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada bentuk kutub; bentuk itu diperiksa pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan tabel turunan Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 kekeliruan lazim.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan tabel turunan Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan semua komponen terhadap x, sehingga divergensinya menjadi turunan total.</p>
 
@@ -2173,11 +2173,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan urutan pengurangannya, lalu hitung komponennya, kemudian periksa tanda hasilnya terhadap pola medan, misalnya F = ⟨x, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, 0⟩ bercurl nol sehingga kekeliruan tanda tidak terlihat, tetapi F = ⟨0, x, 0⟩ bercurl ⟨0, 0, 1⟩ bukan ⟨0, 0, −1⟩. Latihan: perbaiki curl ⟨y, 0, 0⟩ yang dihitung sebagai ⟨0, 0, 1⟩.</p>
+  <p>Contoh: F = ⟨x, y, 0⟩ bercurl nol sehingga kekeliruan tanda tidak terlihat, tetapi F = ⟨0, x, 0⟩ bercurl ⟨0, 0, 1⟩ bukan ⟨0, 0, −1⟩. Latihan: perbaiki curl ⟨y, 0, 0⟩ yang dihitung sebagai ⟨0, 0, 1⟩. Kunci: Q_x − P_y = 0 − 1 = −1, sehingga curl yang benar adalah ⟨0, 0, −1⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada determinan yang disusun terbalik; bentuk itu hanya disebut sebagai penyebab.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Bab 6 dan Subbab A Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 pemeriksaan hasil operator.</p>
+  <p>Subbab ini memakai curl Bab 6 dan Subbab A Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan pengurangan pada satu komponen, sehingga tandanya tidak seragam.</p>
 
@@ -2201,11 +2201,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan komponennya, lalu jalankan hasil kali titik atau silangnya, kemudian periksa jenis hasilnya, misalnya penulisan yang salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menulis div F = ⟨1, 1, 1⟩·⟨x, y, z⟩ memberi x + y + z, padahal hasil benarnya 3. Latihan: perbaiki penulisan curl F = ∇ × ⟨x, y, z⟩ yang dihitung tanpa turunan.</p>
+  <p>Contoh: menulis div F = ⟨1, 1, 1⟩·⟨x, y, z⟩ memberi x + y + z, padahal hasil benarnya 3. Latihan: perbaiki penulisan curl F = ∇ × ⟨x, y, z⟩ yang dihitung tanpa turunan. Kunci: dengan menurunkan komponen, curl ⟨x, y, z⟩ = ⟨0 − 0, 0 − 0, 0 − 0⟩ = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aljabar operator secara formal; penekanannya pada urutan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan operator nabla Buku 22 Bab 12. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors with div and curl*.</p>
+  <p>Subbab ini memakai Subbab A dan operator nabla Buku 22 Bab 12. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan komponen medan dengan nabla sebelum menurunkan, sehingga hasilnya berupa fungsi posisi.</p>
 
@@ -2229,11 +2229,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa operatornya, lalu tentukan jenis hasilnya, kemudian lengkapi komponen yang hilang, misalnya F = ⟨0, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl F = ⟨0, x, 0⟩ adalah ⟨0, 0, 1⟩, bukan 1. Latihan: lengkapi penulisan curl medan ⟨0, 0, y⟩.</p>
+  <p>Contoh: curl F = ⟨0, x, 0⟩ adalah ⟨0, 0, 1⟩, bukan 1. Latihan: lengkapi penulisan curl medan ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1, 0, 0⟩ (ditulis lengkap sebagai vektor tiga komponen).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi curl pada ruang dua dimensi; bentuk bidang selalu ditulis dengan komponen z.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab D Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 kekeliruan lazim.</p>
+  <p>Subbab ini memakai Subbab A dan B serta Subbab D Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil curl sebagai bilangan, sehingga operasi lanjutannya kehilangan arah.</p>
 
@@ -2257,11 +2257,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tiap komponennya, lalu uji identitasnya, kemudian ulangi bagian yang meragukan, misalnya medan ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kesalahan tanda pada dua komponen curl dapat menutupi diri pada divergensinya, tetapi gagal pada pemeriksaan pola. Latihan: periksa hasil curl ⟨0, x y, x z⟩ dengan identitas.</p>
+  <p>Contoh: kesalahan tanda pada dua komponen curl dapat menutupi diri pada divergensinya, tetapi gagal pada pemeriksaan pola. Latihan: periksa hasil curl ⟨0, x y, x z⟩ dengan identitas. Kunci: curl F = ⟨x − y, −y, y⟩ memiliki div = 1 − 1 + 0 = 0; bila tanda komponen kedua keliru menjadi +y, div menjadi 1 + 1 = 2 ≠ 0 sehingga langsung terdeteksi salah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan formal; pemeriksaan memakai identitas dan pola medan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian kesalahan umum. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 pemeriksaan hasil operator.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian kesalahan umum. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hasil benar karena satu pemeriksaan lolos, padahal komponen lain masih salah.</p>
 
@@ -2294,11 +2294,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan tiap komponen terhadap peubahnya, lalu jumlahkan, kemudian evaluasi pada satu titik, misalnya F = ⟨x² y, y² z, z² x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x² y, y² z, z² x⟩ berdivergensi 2x y + 2y z + 2z x yang bernilai 6 di (1, 1, 1). Latihan: hitung nilainya di (2, 0, 1).</p>
+  <p>Contoh: F = ⟨x² y, y² z, z² x⟩ berdivergensi 2x y + 2y z + 2z x yang bernilai 6 di (1, 1, 1). Latihan: hitung nilainya di (2, 0, 1). Kunci: div F(2, 0, 1) = 2(2)(0) + 2(0)(1) + 2(1)(2) = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen trigonometri; latihan memakai polinomial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai divergensi Bab 2 dan turunan komponen Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 latihan divergensi.</p>
+  <p>Subbab ini memakai divergensi Bab 2 dan turunan komponen Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan turunan tanpa mengevaluasi titiknya, sehingga pemeriksaannya tidak berjalan.</p>
 
@@ -2322,11 +2322,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan daerah asalnya, lalu turunkan komponennya, kemudian sederhanakan hasilnya, misalnya F = ⟨1/x, 1/y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨1/x, 1/y, 0⟩ berdivergensi −1/x² − 1/y² pada daerah x, y bukan nol. Latihan: hitung divergensi F = ⟨1/x², 0, 0⟩.</p>
+  <p>Contoh: F = ⟨1/x, 1/y, 0⟩ berdivergensi −1/x² − 1/y² pada daerah x, y bukan nol. Latihan: hitung divergensi F = ⟨1/x², 0, 0⟩. Kunci: div F = −2/x³ untuk x ≠ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik singular secara mendalam; titik itu hanya dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan aturan pangkat Buku 04 Bab 4. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 latihan.</p>
+  <p>Subbab ini memakai Subbab A dan aturan pangkat Buku 04 Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung divergensi pada titik singular, sehingga hasilnya tidak bermakna.</p>
 
@@ -2350,11 +2350,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali polanya, lalu tebak divergensinya, kemudian hitung untuk memastikan, misalnya tiga medan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan seragam ⟨3, −2, 1⟩ berdivergensi 0, radial ⟨x, y, z⟩ bernilai 3, dan sirkular ⟨−y, x, 0⟩ bernilai 0. Latihan: tebak divergensi medan ⟨4x, 4y, 0⟩.</p>
+  <p>Contoh: medan seragam ⟨3, −2, 1⟩ berdivergensi 0, radial ⟨x, y, z⟩ bernilai 3, dan sirkular ⟨−y, x, 0⟩ bernilai 0. Latihan: tebak divergensi medan ⟨4x, 4y, 0⟩. Kunci: tebakan pola radial bidang berskala 4 memberi div F = 4 × 2 = 8 (tepat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pola gabungan; bentuk itu diperiksa pada Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan D Bab 4. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Divergence*.</p>
+  <p>Subbab ini memakai Subbab B dan D Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hasil pola radial pada medan yang komponennya tidak sebanding jarak.</p>
 
@@ -2378,11 +2378,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama terapkan aturannya, lalu hitung langsung sebagai pembanding, kemudian bandingkan hasilnya, misalnya f = x² dan F = ⟨x, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk f = x² dan F = ⟨x, y, 0⟩ aturan memberi x²·2 + 2x·x = 4x², sama dengan hitungan langsung. Latihan: kerjakan untuk f = y dan F = ⟨0, y, 0⟩.</p>
+  <p>Contoh: untuk f = x² dan F = ⟨x, y, 0⟩ aturan memberi x²·2 + 2x·x = 4x², sama dengan hitungan langsung. Latihan: kerjakan aturan hasil kali untuk f = x y dan F = ⟨y, x, 0⟩. Kunci: div(fF) = (x y)(0) + ⟨y, x, 0⟩·⟨y, x, 0⟩ = x² + y², sama dengan hitungan langsung ∂(x y²)/∂x + ∂(x² y)/∂y = y² + x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aturan untuk hasil kali dua medan; bentuk itu di luar latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 5 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 latihan divergensi.</p>
+  <p>Subbab ini memakai Subbab B Bab 5 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan suku gradien, sehingga hasilnya hanya setengah dari nilai sebenarnya.</p>
 
@@ -2406,11 +2406,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih bentuk komponennya, lalu sesuaikan agar divergensinya sesuai, kemudian periksa hasilnya, misalnya divergensi tetap 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y, z⟩ memiliki divergensi 3 sehingga cocok untuk permintaan itu. Latihan: susun medan berdivergensi tetap 5.</p>
+  <p>Contoh: medan ⟨x, y, z⟩ memiliki divergensi 3 sehingga cocok untuk permintaan itu. Latihan: susun medan berdivergensi tetap 5. Kunci: contoh paling sederhana adalah F = ⟨5x, 0, 0⟩ (atau ⟨2x, 2y, z⟩) yang berdivergensi tetap 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketunggalan medan; banyak medan dapat memiliki divergensi yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan divergensi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 latihan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan divergensi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan dengan divergensi tertentu hanya ada satu, sehingga jawaban lain ditolak.</p>
 
@@ -2443,11 +2443,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan Q terhadap x, lalu P terhadap y, kemudian kurangkan dan tafsirkan tandanya, misalnya F = ⟨x² y, x y², 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x² y, x y², 0⟩ memiliki curl ⟨0, 0, y² − x²⟩. Latihan: hitung curl ⟨x y, x², 0⟩.</p>
+  <p>Contoh: F = ⟨x² y, x y², 0⟩ memiliki curl ⟨0, 0, y² − x²⟩. Latihan: hitung curl ⟨x y, x², 0⟩. Kunci: curl F = ⟨0, 0, 2x − x⟩ = ⟨0, 0, x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan bidang pada bidang miring; bidang yang dipakai selalu bidang xy.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 6 dan Subbab A Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 latihan curl.</p>
+  <p>Subbab ini memakai Subbab B Bab 6 dan Subbab A Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan komponen z pada hasil, padahal curl medan bidang tetap bervektor tiga komponen.</p>
 
@@ -2471,11 +2471,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca koefisien tiap basis, lalu hitung curl-nya, kemudian tuliskan hasilnya dalam basis, misalnya F = y i + z j + x k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = y i + z j + x k memiliki curl −i − j − k. Latihan: hitung curl x i + x y j + z k.</p>
+  <p>Contoh: F = y i + z j + x k memiliki curl −i − j − k. Latihan: hitung curl x i + x y j + z k. Kunci: curl(x i + x y j + z k) = (0 − 0) i + (0 − 0) j + (y − 0) k = y k.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi lain seperti vektor kolom; notasi yang dipakai kurung siku dan basis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan penulisan basis Buku 22 Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 latihan curl.</p>
+  <p>Subbab ini memakai Subbab A dan penulisan basis Buku 22 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar koefisien j dan k saat menuliskan hasil, sehingga komponennya bergeser.</p>
 
@@ -2499,11 +2499,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨x z, y z, x y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x z, y z, x y⟩ memiliki curl ⟨x − y, x − y, 0⟩ yang berdivergensi 0. Latihan: periksa curl F = ⟨x², y², z²⟩.</p>
+  <p>Contoh: F = ⟨x z, y z, x y⟩ memiliki curl ⟨x − y, x − y, 0⟩ yang berdivergensi 0. Latihan: periksa curl F = ⟨x², y², z²⟩. Kunci: curl ⟨x², y², z²⟩ = ⟨0, 0, 0⟩ dan div(curl F) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan singularitas; medan pada latihan selalu halus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 6 dan identitas Bab 10. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Curl*.</p>
+  <p>Subbab ini memakai Subbab C Bab 6 dan identitas Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang gagal identitas karena komponennya tampak sesuai pola.</p>
 
@@ -2527,11 +2527,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl tiap kandidat, lalu bandingkan hasilnya dengan nol, kemudian pilih yang irrotasional, misalnya tiga kandidat medan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di antara ⟨x, y, 0⟩, ⟨−y, x, 0⟩, dan ⟨x, −y, 0⟩ hanya kandidat kedua yang bercurl bukan nol sedangkan dua kandidat lain bercurl nol. Latihan: uji kandidat ⟨2x y, x², 0⟩.</p>
+  <p>Contoh: di antara ⟨x, y, 0⟩, ⟨−y, x, 0⟩, dan ⟨x, −y, 0⟩ hanya kandidat kedua yang bercurl bukan nol sedangkan dua kandidat lain bercurl nol. Latihan: uji kandidat ⟨2x y, x², 0⟩. Kunci: Q_x − P_y = 2x − 2x = 0 sehingga curl ⟨2x y, x², 0⟩ = ⟨0, 0, 0⟩ (irrotasional).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji konservatif pada daerah berlubang; uji di sini hanya curl.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 latihan curl.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab D Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih medan irrotasional dari bentuk komponennya tanpa menghitung curl.</p>
 
@@ -2555,11 +2555,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih bentuk komponennya, lalu sesuaikan selisih turunannya, kemudian periksa hasilnya, misalnya curl tetap ⟨0, 0, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩ memiliki curl ⟨0, 0, 2⟩ sehingga cocok untuk permintaan itu. Latihan: susun medan bercurl tetap ⟨0, 0, −4⟩.</p>
+  <p>Contoh: medan ⟨−y, x, 0⟩ memiliki curl ⟨0, 0, 2⟩ sehingga cocok untuk permintaan itu. Latihan: susun medan bercurl tetap ⟨0, 0, −4⟩. Kunci: contoh sederhana adalah F = ⟨2y, −2x, 0⟩ (atau ⟨0, −4x, 0⟩) yang bercurl ⟨0, 0, −4⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketunggalan medan; banyak medan memiliki curl yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan curl. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 latihan curl.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan curl. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jawaban hanya satu, sehingga medan lain yang juga sah ditolak.</p>
 
@@ -2592,11 +2592,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu curl-nya, kemudian bandingkan tafsir keduanya, misalnya satu medan dengan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − y, x + y, 0⟩ berdivergensi 2 dan bercurl ⟨0, 0, 2⟩. Latihan: hitung keduanya untuk F = ⟨2x, −2y, 0⟩.</p>
+  <p>Contoh: F = ⟨3x − y, x + 3y, 0⟩ berdivergensi 6 dan bercurl ⟨0, 0, 2⟩. Latihan: hitung keduanya untuk F = ⟨2x, −2y, 0⟩. Kunci: div F = 2 + (−2) + 0 = 0 dan curl F = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen tiga dimensi rumit; contoh memakai medan bidang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 dan Bab 6 serta menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tinjauan menuju teorema.</p>
+  <p>Subbab ini memakai Bab 2 dan Bab 6 serta menjadi dasar Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.4–§16.5 & §16.8–§16.9 (*Green's Theorem*, *Curl and Divergence*, *Stokes' Theorem*, *The Divergence Theorem*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.4–§6.5 & §6.7–§6.8 (*Green's Theorem*, *Divergence and Curl*, *Stokes' Theorem*, *The Divergence Theorem*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar tafsir kedua operator, sehingga sumber dan putaran tertukar.</p>
 
@@ -2620,11 +2620,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu curl-nya, kemudian periksa keduanya nol, misalnya F = ⟨y, −x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi 0 dan bercurl nol. Latihan: periksa F = ⟨3, −1, 2⟩.</p>
+  <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi 0 dan bercurl nol. Latihan: periksa F = ⟨3, −1, 2⟩. Kunci: F = ⟨3, −1, 2⟩ seragam sehingga div F = 0 dan curl F = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan harmonik vektor secara umum; contoh dibatasi medan sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab E Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 rangkuman menuju teorema.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab E Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.4–§16.5 & §16.8–§16.9 (*Green's Theorem*, *Curl and Divergence*, *Stokes' Theorem*, *The Divergence Theorem*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.4–§6.5 & §6.7–§6.8 (*Green's Theorem*, *Divergence and Curl*, *Stokes' Theorem*, *The Divergence Theorem*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan seragam satu-satunya yang memenuhi kedua syarat, padahal ada medan lain.</p>
 
@@ -2648,11 +2648,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali jenis integral pada kedua sisinya, lalu cocokkan dengan teoremanya, kemudian tempatkan pada buku yang sesuai, misalnya tiga teorema tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: teorema Green menghubungkan integral garis tertutup dengan integral lipat dua, sedangkan teorema Gauss menghubungkan integral permukaan dengan integral lipat tiga. Latihan: tempatkan teorema Stokes pada pasangan yang tepat.</p>
+  <p>Contoh: teorema Green menghubungkan integral garis tertutup dengan integral lipat dua, sedangkan teorema Gauss menghubungkan integral permukaan dengan integral lipat tiga. Latihan: tempatkan teorema Stokes pada pasangan yang tepat. Kunci: Teorema Stokes menghubungkan integral garis pada kurva batas tertutup dengan integral permukaan dari curl medan vektor.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat sah setiap teorema; syaratnya dijelaskan pada buku masing-masing.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan peta jembatan Buku 22 Bab 19. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Preparing for the Integral Theorems*.</p>
+  <p>Subbab ini memakai Subbab A dan peta jembatan Buku 22 Bab 19. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.4–§16.5 & §16.8–§16.9 (*Green's Theorem*, *Curl and Divergence*, *Stokes' Theorem*, *The Divergence Theorem*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.4–§6.5 & §6.7–§6.8 (*Green's Theorem*, *Divergence and Curl*, *Stokes' Theorem*, *The Divergence Theorem*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan teorema Gauss pada pasangan garis dan permukaan, sehingga pasangannya tertukar.</p>
 
@@ -2676,11 +2676,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan teoremanya, lalu tentukan sisi yang memuat operator, kemudian pilih operatornya, misalnya tiga teorema tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada teorema Gauss sisi volume memuat divergensi, sedangkan pada teorema Stokes sisi permukaan memuat curl. Latihan: tentukan operator pada teorema Green bentuk sirkulasi.</p>
+  <p>Contoh: pada teorema Gauss sisi volume memuat divergensi, sedangkan pada teorema Stokes sisi permukaan memuat curl. Latihan: tentukan operator pada teorema Green bentuk sirkulasi. Kunci: pada Teorema Green bentuk sirkulasi, operator yang muncul di dalam integral lipat dua adalah komponen z curl (Q_x − P_y).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk vektor teorema Green secara rinci; bentuknya ada pada Buku 26.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan Subbab C Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 tinjauan menuju teorema.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan Subbab C Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.4–§16.5 & §16.8–§16.9 (*Green's Theorem*, *Curl and Divergence*, *Stokes' Theorem*, *The Divergence Theorem*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.4–§6.5 & §6.7–§6.8 (*Green's Theorem*, *Divergence and Curl*, *Stokes' Theorem*, *The Divergence Theorem*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai divergensi pada sisi permukaan teorema Stokes, sehingga integrannya salah.</p>
 
@@ -2704,11 +2704,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kehalusan komponennya, lalu periksa daerah asalnya, kemudian tentukan berlakunya teorema, misalnya medan kebalikan jarak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩/r² halus di luar titik asal tetapi daerahnya berlubang sehingga perlu penanganan khusus. Latihan: periksa syarat medan ⟨1/x, 0, 0⟩.</p>
+  <p>Contoh: medan ⟨−y, x, 0⟩/r² halus di luar titik asal tetapi daerahnya berlubang sehingga perlu penanganan khusus. Latihan: periksa syarat medan ⟨1/x, 0, 0⟩. Kunci: komponen 1/x tidak terdefinisi di bidang x = 0, sehingga tidak memenuhi syarat kontinuitas/kehalusan pada daerah yang memotong sumbu yz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan lubang dengan lintasan bantu; bentuk itu ada pada Buku 26 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian persiapan teorema. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 rangkuman menuju teorema.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian persiapan teorema. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.4–§16.5 & §16.8–§16.9 (*Green's Theorem*, *Curl and Divergence*, *Stokes' Theorem*, *The Divergence Theorem*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.4–§6.5 & §6.7–§6.8 (*Green's Theorem*, *Divergence and Curl*, *Stokes' Theorem*, *The Divergence Theorem*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan teorema pada medan bersingularitas tanpa memeriksa syaratnya.</p>
 
@@ -2741,11 +2741,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kelompokkan suku searah posisi, lalu kelompokkan suku silang, kemudian tuliskan model gabungannya, misalnya F = ⟨2x − y, x + 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x − y, x + 2y⟩ memuat bagian pancar ⟨2x, 2y⟩ dan bagian putar ⟨−y, x⟩. Latihan: pisahkan model F = ⟨x − 2y, 2x + y⟩.</p>
+  <p>Contoh: F = ⟨2x − y, x + 2y⟩ memuat bagian pancar ⟨2x, 2y⟩ dan bagian putar ⟨−y, x⟩. Latihan: pisahkan model F = ⟨x − 2y, 2x + y⟩. Kunci: bagian pancar ⟨x, y⟩ dan bagian putar ⟨−2y, 2x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model dengan komponen tak linear; kasus memakai polinomial derajat satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai penjumlahan medan Buku 22 Bab 9 dan pola medan Buku 22 Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 studi kasus.</p>
+  <p>Subbab ini memakai penjumlahan medan Buku 22 Bab 9 dan pola medan Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap suku silang pasti bagian putar, padahal pasangannya harus diperiksa.</p>
 
@@ -2769,11 +2769,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu curl-nya, kemudian bandingkan dengan acuan pola baku, misalnya model gabungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x − y, x + 2y⟩ berdivergensi 4 dan bercurl ⟨0, 0, 2⟩, sesuai acuan pola 2r dan putaran tegar. Latihan: hitung keduanya untuk F = ⟨3x − 2y, 2x + 3y⟩.</p>
+  <p>Contoh: F = ⟨2x − y, x + 2y⟩ berdivergensi 4 dan bercurl ⟨0, 0, 2⟩, sesuai acuan pola 2r dan putaran tegar. Latihan: hitung keduanya untuk F = ⟨3x − 2y, 2x + 3y⟩. Kunci: div F = 3 + 3 = 6 dan curl F = ⟨0, 0, 2 − (−2)⟩ = ⟨0, 0, 4⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model dengan bagian yang saling memengaruhi; kasus memakai bagian yang terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 dan Bab 6 serta Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 studi kasus operator.</p>
+  <p>Subbab ini memakai Bab 2 dan Bab 6 serta Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung divergensi pada bagian putar, sehingga hasilnya selalu nol tanpa alasan.</p>
 
@@ -2797,11 +2797,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama catat nilai acuannya, lalu bandingkan hasil hitung, kemudian tandai selisihnya, misalnya acuan 4 dan 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil divergensi 4 dan curl 2 pada model kasus sesuai acuan pola 2r dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩.</p>
+  <p>Contoh: hasil divergensi 4 dan curl 2 pada model kasus sesuai acuan pola 2r dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩. Kunci: untuk F = ⟨−y, x⟩, div F = 0 dan curl F = ⟨0, 0, 2⟩, cocok dengan acuan putaran tegar tanpa pancaran.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas acuan untuk model tak linear; kasus memakai acuan pola baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan verifikasi Bab 10. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Case Study with div and curl*.</p>
+  <p>Subbab ini memakai Subbab B dan verifikasi Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan acuan yang satuannya berbeda, sehingga selisihnya tidak bermakna.</p>
 
@@ -2825,11 +2825,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca tanda divergensinya, lalu arah curl-nya, kemudian simpulkan sifat alirannya, misalnya aliran berpilin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: divergensi positif 4 dan curl 2 menandakan aliran yang memancar sekaligus berpilin. Latihan: tafsirkan model dengan divergensi 0 dan curl −3.</p>
+  <p>Contoh: divergensi positif 4 dan curl 2 menandakan aliran yang memancar sekaligus berpilin. Latihan: tafsirkan model dengan divergensi 0 dan curl −3. Kunci: divergensi 0 menandakan aliran tak termampatkan (tanpa sumber/serapan bersih) dan curl −3 menandakan putaran lokal searah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dinamika fluida lanjutan; tafsiran dibatasi pada kedua operator itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta tafsir Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 studi kasus.</p>
+  <p>Subbab ini memakai Subbab B dan C serta tafsir Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan aliran hanya dari divergensi, sehingga sifat putarnya terlewat.</p>
 
@@ -2853,11 +2853,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan modelnya, lalu hasil kedua operator, kemudian verifikasinya, dan terakhir tafsirannya, misalnya laporan model gabungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan memuat F = ⟨2x − y, x + 2y⟩, divergensi 4, curl 2, verifikasi acuan, dan tafsiran aliran berpilin. Latihan: susun laporan untuk model F = ⟨3x, 3y⟩.</p>
+  <p>Contoh: laporan memuat F = ⟨2x − y, x + 2y⟩, divergensi 4, curl 2, verifikasi acuan, dan tafsiran aliran berpilin. Latihan: susun laporan untuk model F = ⟨3x, 3y⟩. Kunci: model F = ⟨3x, 3y⟩; div F = 6, curl F = ⟨0, 0, 0⟩; verifikasi: cocok dengan acuan pola radial 3⟨x, y⟩ (3 × 2 = 6); tafsiran: aliran memancar murni keluar merata tanpa putaran lokal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup studi kasus. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 studi kasus operator.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup studi kasus. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil tanpa verifikasi acuan, sehingga kekeliruan tanda tidak terdeteksi.</p>
 
