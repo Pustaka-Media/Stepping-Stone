@@ -6,6 +6,21 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+ALLOWED_DOMAIN_DIRS = {
+    "01. MATEMATIKA",
+    "02. TEKNIK MESIN",
+    "03. FISIKA",
+    "04. KELISTRIKAN",
+    "05. KEDOKTERAN DAN ILMU KESEHATAN",
+    "06. BIOLOGI",
+    "07. KIMIA",
+    "08. ILMU KOMPUTER",
+    "09. ILMU LINGKUNGAN",
+    "10. TEKNIK SIPIL",
+    "11. PENDIDIKAN",
+    "12. PSIKOLOGI",
+}
+
 MODEL_PRIORITY = [
     "gemini-4-hydrogen",
     "gemini-3.8-flash",
@@ -66,7 +81,7 @@ def get_diff_range() -> tuple[str, str]:
 
 
 def is_allowed_target(raw_path: str) -> bool:
-    """Hanya menerima blueprint Markdown di Bidang 11 Pendidikan atau 12 Psikologi."""
+    """Hanya menerima blueprint Markdown pada salah satu dari dua belas folder Bidang 01–12 yang terdaftar."""
     candidate = Path(raw_path)
     if candidate.is_absolute() or candidate.suffix.lower() != ".md":
         return False
@@ -79,7 +94,7 @@ def is_allowed_target(raw_path: str) -> bool:
     return (
         len(parts) >= 3
         and parts[0] == "BLUEPRINT_PRODUKSI_EBOOK"
-        and parts[1] in {"11. PENDIDIKAN", "12. PSIKOLOGI"}
+        and parts[1] in ALLOWED_DOMAIN_DIRS
         and resolved.is_file()
     )
 
@@ -90,8 +105,7 @@ def find_target_files() -> list[str]:
         if not is_allowed_target(manual):
             raise ValueError(
                 "Target manual ditolak. Auditor hanya menerima berkas .md "
-                "di BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/ atau "
-                "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/."
+                "di salah satu folder Bidang 01–12 dalam BLUEPRINT_PRODUKSI_EBOOK/."
             )
         return [Path(manual).as_posix()]
     if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
@@ -195,7 +209,7 @@ def main() -> int:
         return 1
     if not targets:
         print(
-            "ERROR: Tidak ada target Bidang 11/12 yang valid untuk diaudit. "
+            "ERROR: Tidak ada target Bidang 01–12 yang valid untuk diaudit. "
             "Eksekusi ditolak agar kondisi kosong tidak dianggap LULUS.",
             file=sys.stderr,
         )
@@ -304,7 +318,7 @@ Lalu sajikan:
             file=sys.stderr,
         )
         return 1
-    print(f"AUDIT LULUS: {len(targets)} berkas Bidang 11/12 telah diaudit dan seluruh putusan AI LULUS.")
+    print(f"AUDIT LULUS: {len(targets)} berkas Blueprint dari Bidang 01–12 telah diaudit dan seluruh putusan AI LULUS.")
     return 0
 
 
