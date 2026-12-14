@@ -349,7 +349,7 @@
   <p>1) Cari dua suku yang mengandung variabel x dan komplemennya x'. 2) Kalikan sisa literal dari kedua suku itu (misal y dan z menghasilkan yz). 3) Jika yz muncul dalam ekspresi, hapus yz karena xy + x'z + yz = xy + x'z + (x + x')yz = xy(1 + z) + x'z(1 + y) = xy + x'z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Sederhanakan F = A'C' + ABC + AC'. Perhatikan pasangan A'C' dan AC': keduanya berbagi C' dengan A' dan A berkomplemen? Bukan, keduanya membentuk C'(A' + A) = C'. Sekarang uji G = AB + A'C + BC + BCD. Suku BC adalah konsensus dari AB dan A'C, dan BCD terserap oleh BC. Maka G = AB + A'C + BC = AB + A'C (turun dari 9 literal menjadi 4 literal). Latihan: Sederhanakan H = W'X + WY + XY + YZ dengan teorema konsensus dan penyerapan.</p>
+  <p>Contoh terhitung: Sederhanakan F = A'C' + ABC + AC'. Uji fungsi lain G = AB + A'C + BC + BCD. Suku BC adalah konsensus dari AB dan A'C, dan BCD terserap oleh BC. Maka G = AB + A'C + BC = AB + A'C (turun dari 9 literal menjadi 4 literal). Latihan: Sederhanakan H = W'X + WY + XY + YZ dengan teorema konsensus dan penyerapan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas eliminasi suku konsensus untuk minimisasi ukuran ekspresi; pertimbangan keandalan transien untuk mempertahankan suku konsensus dibahas di Bab 16.</p>
@@ -1041,40 +1041,40 @@
   </details>
 
   <details>
-  <summary><h3>B. Implikant, Implikant Prima (PI), dan Implikant Prima Esensial (EPI)</h3></summary>
+  <summary><h3>B. Strategi Pengelompokan Berprioritas Ukuran dan Pemecahan Tumpang-Tindih 4-Variabel</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab ini memformalkan hierarki pengelompokan sel pada K-Map agar proses penarikan suku minimal tidak bersifat coba-coba.</p>
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada teknik praktis mengurai peta 4-variabel yang padat tumpang-tindih dengan memprioritaskan sel berderajat tetangga paling sedikit.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan implikant biasa, implikant prima, dan implikant prima esensial serta menggunakannya sebagai langkah deterministik penyederhanaan.</p>
+  <p>Pembaca mampu mengeksekusi urutan penarikan grup pada K-Map 4-variabel yang memiliki banyak kuartet dan pasangan bertumpuk tanpa menghasilkan suku berlebih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi implikant: setiap grup sah berukuran 2^k yang hanya mencakup nilai 1 dari fungsi F.</li>
-    <li>Definisi implikant prima (Prime Implicant / PI): implikant maksimal yang tidak dapat diperluas ke dalam implikant lain yang lebih besar.</li>
-    <li>Definisi implikant prima esensial (Essential Prime Implicant / EPI): PI yang memuat setidaknya satu minterm yang tidak tercakup oleh PI mana pun lainnya.</li>
-    <li>Rujukan utama: Roth &amp; Kinney (2014), Fundamentals of Logic Design (7th ed.), Bab 5, ISBN 978-1-133-62847-7.</li>
+    <li>Heuristik pencarian dari sel terisolasi (derajat ketetanggaan 0 atau 1) sebelum menarik grup dari sel yang bertetangga banyak.</li>
+    <li>Penghindaran jebakan 'grup tengah yang serakah': mengambil kuartet di tengah peta lebih dulu sering memaksa munculnya pasangan tambahan yang sebenarnya tidak perlu.</li>
+    <li>Pemilihan penutup sisa minimum setelah seluruh EPI 4-variabel diamankan.</li>
+    <li>Rujukan utama: Roth &amp; Kinney (2014), Fundamentals of Logic Design (7th ed.), Unit 5, ISBN 978-1-133-62847-7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan semua implikant prima dilambangkan Π(F); minterm m_i disebut distinguished minterm apabila hanya menjadi anggota tepat satu PI ∈ Π(F).</p>
+  <p>Derajat ketetanggaan sel d(m_i) pada K-Map 4-variabel adalah banyaknya tetangga bernilai 1 yang berjarak Hamming 1 dari m_i (0 &lt;= d(m_i) &lt;= 4).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi seluruh PI pada K-Map (grup terbesar yang tidak termuat di grup lebih besar). 2) Tandai setiap minterm yang hanya dilingkupi oleh satu PI. 3) Pilih semua EPI terlebih dahulu sebagai komponen wajib ekspresi minimal. 4) Tutup sisa minterm dengan jumlah PI sesedikit mungkin.</p>
+  <p>1) Tandai semua sel dengan d(m_i) = 0 (minterm terisolasi) dan d(m_i) = 1 (ujung pasangan/kuartet tunggal), lalu bentuk grup maksimalnya terlebih dahulu. 2) Coret sementara sel-sel yang sudah tertutup. 3) Untuk sel sisa, pilih grup berukuran terbesar (oktet lalu kuartet) yang menutup paling banyak sel belum-tertutup sekaligus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau F(A, B, C, D) = Σm(0, 1, 2, 5, 8, 9, 10). Daftar PI: P_1 = (0,1,8,9) = B'C', P_2 = (0,2,8,10) = B'D', P_3 = (1,5) = A'C'D. Cek minterm unik: m_9 hanya tercakup P_1, m_2 dan m_10 hanya tercakup P_2, sedangkan m_5 hanya tercakup P_3. Ketiganya adalah EPI dan langsung menutup semua minterm: F = B'C' + B'D' + A'C'D. Latihan: Tentukan seluruh PI dan EPI dari F(A, B, C, D) = Σm(0, 2, 3, 5, 7, 8, 9, 11).</p>
+  <p>Contoh terhitung: Tinjau F(A, B, C, D) = Σm(0, 1, 2, 5, 8, 9, 10). Sel m_5(0101) hanya bertetangga dengan m_1(0001), membentuk pasangan A'C'D (wajib). Sel m_2(0010) hanya bergabung ke kuartet sudut (0,2,8,10) = B'D' (wajib). Sel m_9(1001) hanya bergabung ke kuartet (0,1,8,9) = B'C' (wajib). Ketiga grup langsung menutup seluruh peta menjadi F = B'C' + B'D' + A'C'D tanpa perlu menguji kombinasi lain. Latihan: Terapkan prioritas derajat ketetanggaan pada F(A, B, C, D) = Σm(0, 2, 3, 5, 7, 8, 9, 11) dan tunjukkan mengapa mengambil kuartet (5,7,13,15) lebih awal pada fungsi padat dapat memicu suku berlebih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Penentuan PI dan EPI di sini masih dilakukan secara visual pada K-Map 4-variabel, belum memakai tabel penutup algoritmik (dibahas pada Bab 9–10).</p>
+  <p>Pembahasan mengasumsikan konsep dasar PI dan EPI sudah dipahami dari Subbab 5.E dan tidak mengulang definisi formalnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar analisis fungsi siklik pada Subbab 6.C dan jembatan konseptual menuju metode Quine-McCluskey di Bab 9.</p>
+  <p>Menerapkan definisi PI dan EPI dari Subbab 5.E ke skenario peta 4-variabel bertumpuk, serta menjadi prasyarat analisis inti siklik pada Subbab 6.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menambahkan PI redundan (non-esensial) ke dalam persamaan akhir padahal seluruh minterm di dalamnya sudah tertutup oleh gabungan EPI.</p>
+  <p>Langsung melingkari kuartet besar di pusat peta terlebih dahulu sebelum memeriksa sel-sel tepi yang ternyata sudah membentuk kuartet melingkar penutup sel pusat tersebut.</p>
 
   </details>
 
@@ -1290,7 +1290,7 @@
     <li>Penataan empat kuadran: kiri-atas AB = 00, kanan-atas AB = 01, kanan-bawah AB = 11, dan kiri-bawah AB = 10.</li>
     <li>Setiap kuadran bertetangga dengan dua kuadran tetangga horizontal dan vertikalnya (misal AB = 00 bertetangga dengan AB = 01 dan AB = 10, tetapi tidak dengan AB = 11).</li>
     <li>Pembentukan grup berukuran hingga 32 sel apabila pola berulang di keempat kuadran sekaligus.</li>
-    <li>Rujukan utama: Roth &amp; Kinney (2014), Fundamentals of Logic Design (7th ed.), Subbab 5.5.</li>
+    <li>Rujukan utama: Roth &amp; Kinney (2014), Fundamentals of Logic Design (7th ed.), Unit 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1328,7 +1328,7 @@
     <li>Pemisahan variabel menjadi variabel sumbu peta (misal A, B, C, D) dan variabel pengisi sel (misal E).</li>
     <li>Aturan pengisian sel dari pasangan baris tabel kebenaran: 0 jika F = 0 untuk E = 0,1; 1 jika F = 1 untuk E = 0,1; E jika F = E; dan E' jika F = E'.</li>
     <li>Aturan pengelompokan VEM: tahap 1 kelompokkan semua sel bernilai 1 untuk menutup 1; tahap 2 kelompokkan sel berisi E (boleh meminjam sel 1 sebagai don't care) lalu kalikan suku dengan E; tahap 3 lakukan hal serupa untuk E'.</li>
-    <li>Rujukan utama: Fletcher, W. I. (1980), An Engineering Approach to Digital Design, Prentice-Hall, Bab 3; Roth &amp; Kinney (2014), Subbab 6.3.</li>
+    <li>Rujukan utama: Fletcher, W. I. (1980), An Engineering Approach to Digital Design, Prentice-Hall, Bab 3; Roth &amp; Kinney (2014), Unit 6.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1376,7 +1376,7 @@
   <p>1) Hitung ulang bobot biner tiap sel dalam grup untuk memastikan tepat k bit berubah bagi grup berukuran 2^k. 2) Untuk setiap PI dalam solusi sementara, tutup sementara grup tersebut; jika semua angka 1 di dalamnya tertutup grup lain, hapus PI tersebut. 3) Cek pasangan suku berbentuk X·Y dan X'·Z; jika muncul suku Y·Z dalam solusi, evaluasi apakah Y·Z dapat dihilangkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Seorang perancang membaca K-Map 5-variabel dan memperoleh F = A'B'C + ABD + B'CD + A'CE'. Uji konsensus pada suku pertama dan kedua (variabel B tidak berlawanan pada A' dan A; perhatikan A'B'C dan ABD tidak menghasilkan konsensus, namun cek A'B'C + B'CD: tak berlawanan; cek antara A'B'C' + A'CD' + B'C'D': jika ada A'B'C + A'C'D + B'CD tidak, tetapi pada F_uji = A'B + AC + BC: pasangan A'B dan AC memiliki konsensus BC sehingga BC redundan dan F_uji cukup ditulis A'B + AC). Latihan: Audit ekspresi G(A,B,C,D,E) = B'C'D + A'BC' + A'B'D + ABC'E untuk menemukan apakah ada suku redundan.</p>
+  <p>Contoh terhitung: Seorang perancang membaca K-Map 5-variabel (A, B, C, D, E) dan memperoleh ekspresi sementara F = B'CE + BDE + CDE. Setiap suku mewakili kuartet lintas-lapisan (A=0 dan A=1): B'CE mencakup {m_5, m_7, m_21, m_23}, BDE mencakup {m_11, m_15, m_27, m_31}, dan CDE mencakup {m_7, m_15, m_23, m_31}. Dengan menutup sementara suku CDE, terlihat bahwa m_7 dan m_23 sudah tertutup oleh B'CE, sedangkan m_15 dan m_31 sudah tertutup oleh BDE. Secara aljabar, CDE adalah suku konsensus dari B'CE dan BDE sehingga bersifat redundan dan F cukup ditulis F = B'CE + BDE. Latihan: Audit ekspresi 5-variabel G(A,B,C,D,E) = A'B'C + A'BD + A'CD + AB'CE untuk menemukan suku yang redundan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mengulas audit aljabar dan geometris pasca-pemetaan, bukan verifikasi formal berbasis SAT atau BDD (dibahas pada Bab 18).</p>
@@ -1535,7 +1535,7 @@
   <p>1) Evaluasi F_SOP(x) dan F_POS(x) untuk setiap indeks x ∈ DC-set. 2) Bandingkan hasilnya; perbedaan pada x ∈ DC bukan bug desain selama input x benar-benar mustahil terjadi. 3) Jika sistem perlu perilaku deterministik saat keadaan ilegal terjadi (fail-safe), pindahkan x tersebut dari DC-set ke OFF-set atau ON-set.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau F = Σm(1, 3, 7) + Σd(0, 2, 5) untuk 3 variabel (A, B, C). SOP: gabung m_1, m_3 dengan d_0, d_2 membentuk kuartet A' -&gt; F_SOP = A' + BC (karena m_7 digabung m_3 jadi BC). POS: sel 0 adalah m_4, m_6. Gabung m_4, m_6 dengan d_0, d_2 menjadi kuartet C' (0,2,4,6)? Tidak, 000(0), 010(2), 100(4), 110(6) memiliki C=0 -&gt; C'! Sisa 0? Tidak ada (m_5 adalah d). Jadi F' = C' -&gt; F_POS = C? Cek: untuk m_1(001), C=1; m_3(011), C=1; m_7(111), C=1; m_4(100), C=0; m_6(110), C=0. Ya! F_POS = C. Uji pada d_0(000): F_SOP(000) = 1, sedangkan F_POS(000) = 0! Uji pada d_5(101): F_SOP(101) = 0, sedangkan F_POS(101) = 1! Keduanya sama-sama memenuhi spesifikasi di ON dan OFF. Latihan: Bandingkan keluaran F_SOP dan F_POS pada seluruh d_10..d_15 untuk pendeteksi BCD &gt;= 5.</p>
+  <p>Contoh terhitung: Tinjau F = Σm(1, 3, 7) + Σd(0, 2, 5) untuk 3 variabel (A, B, C). SOP: gabung m_1, m_3 dengan d_0, d_2 membentuk kuartet A' -&gt; F_SOP = A' + BC (karena m_7 digabung m_3 jadi BC). POS: sel bernilai 0 adalah m_4(100) dan m_6(110). Pengelompokan nol menggabungkan {m_4, m_6} dengan don't care {d_0(000), d_2(010)} menjadi kuartet C', sehingga F' = C' dan melalui hukum De Morgan diperoleh F_POS = C (memenuhi seluruh ON-set {1,3,7} dan OFF-set {4,6}). Uji pada d_0(000): F_SOP(000) = 1, sedangkan F_POS(000) = 0! Uji pada d_5(101): F_SOP(101) = 0, sedangkan F_POS(101) = 1! Keduanya sama-sama memenuhi spesifikasi di ON dan OFF. Latihan: Bandingkan keluaran F_SOP dan F_POS pada seluruh d_10..d_15 untuk pendeteksi BCD &gt;= 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyisipan logika proteksi kesalahan (error-trapping) pada mesin keadaan berhingga (dibahas di Buku 03).</p>
@@ -1611,7 +1611,7 @@
   <p>1) Periksa nilai realisasi F(x) pada setiap x ∈ DC dari persamaan hasil minimisasi. 2) Evaluasi apakah nilai F(x) = 1 dapat mengaktifkan aktuator atau memicu keadaan berbahaya. 3) Jika berbahaya, pindahkan x tersebut ke OFF-set dan ulangi minimisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dari contoh pendeteksi BCD &gt;= 5 pada Subbab 8.B, F_SOP = A + BC + BD. Apabila terjadi gangguan dan masuk kode ilegal 1010 (desimal 10, A = 1), maka F_SOP(1010) = 1 (mengaktifkan sinyal &gt;= 5). Jika aktuator hanya boleh aktif pada angka 5..9 valid, perilaku pada 1010 berbahaya. Solusi: batasi hanya pada BCD valid dengan memindahkan 10..15 ke OFF-set (sehingga butuh A(B'+C'+D')... yaitu A B' C' + BC + BD -&gt; cek: 8=1000, 9=1001, 10=1010 tidak masuk ke AB'C', sehingga menjadi AB'C' + A'BC + A'BD). Latihan: Periksa keluaran konverter Excess-3 saat menerima input 1111 dan tentukan apakah hasil desimalnya merusak sistem hilir.</p>
+  <p>Contoh terhitung: Dari contoh pendeteksi BCD &gt;= 5 pada Subbab 8.B, F_SOP = A + BC + BD. Apabila terjadi gangguan dan masuk kode ilegal 1010 (desimal 10, A = 1), maka F_SOP(1010) = 1 (mengaktifkan sinyal &gt;= 5). Jika aktuator hanya boleh aktif pada angka 5..9 valid, perilaku pada 1010 berbahaya. Solusi: pindahkan kode ilegal 10..15 ke dalam OFF-set sehingga hanya indeks 5..9 yang bernilai 1. Kelompok {8, 9} menghasilkan AB'C', sedangkan kelompok {5, 6, 7} menghasilkan A'BC + A'BD, sehingga persamaan aman menjadi F_aman = AB'C' + A'BC + A'BD yang menjamin keluaran 0 pada seluruh kode ilegal 10..15. Latihan: Periksa keluaran konverter Excess-3 saat menerima input 1111 dan tentukan apakah hasil desimalnya merusak sistem hilir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik koreksi kesalahan Hamming atau proteksi redundansi modular rangkap tiga (TMR).</p>
@@ -1715,7 +1715,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengeleminasi entri duplikat di setiap kolom hasil penggabungan dan mendaftar seluruh Implikant Prima lengkap beserta ekspresi literalnya.</p>
+  <p>Pembaca mampu mengeliminasi entri duplikat di setiap kolom hasil penggabungan dan mendaftar seluruh Implikant Prima lengkap beserta ekspresi literalnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2164,7 +2164,7 @@
   <p>1) Uji 2^m kemungkinan kombinasi polaritas keluaran (untuk m kecil, misal m &lt;= 4). 2) Untuk setiap kombinasi polaritas, jalankan minimisasi multi-keluaran. 3) Pilih kombinasi yang menghasilkan jumlah baris suku produk unik p paling sedikit, lalu tuliskan tabel program PLA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau PLA 3-masukan 2-keluaran dengan F_1(A,B,C) = Σm(0, 1, 2, 4, 6) dan F_2(A,B,C) = Σm(3, 5, 7). F_1 butuh B' + C' (tidak, cek: 0,2,4,6 -&gt; C', 0,1 -&gt; A'B'; jadi F_1 = C' + A'B', 2 suku). F_2 = AC + BC (2 suku). Total 4 suku. Kini uji membalik F_1 menjadi F_1' = Σm(3, 5, 7)! Terlihat F_1' identik dengan F_2, yaitu AC + BC! Dengan menginverting keluaran F_1 (tanda T/C pada inverter keluaran PLA), seluruh PLA hanya membutuhkan 2 baris suku produk (AC dan BC), menghemat 50% ukuran matriks AND! Latihan: Susun tabel program PLA untuk F_1 = Σm(0,1,3,5) dan F_2 = Σm(2,3,5,6) serta cek apakah membalik F_2 menurunkan jumlah suku.</p>
+  <p>Contoh terhitung: Tinjau PLA 3-masukan 2-keluaran dengan F_1(A,B,C) = Σm(0, 1, 2, 4, 6) dan F_2(A,B,C) = Σm(3, 5, 7). F_1 disederhanakan menjadi C' + A'B' (2 suku) dan F_2 = AC + BC (2 suku). Total 4 suku. Kini uji membalik F_1 menjadi F_1' = Σm(3, 5, 7)! Terlihat F_1' identik dengan F_2, yaitu AC + BC! Dengan menginversi keluaran F_1 (tanda T/C pada inverter keluaran PLA), seluruh PLA hanya membutuhkan 2 baris suku produk (AC dan BC), menghemat 50% ukuran matriks AND! Latihan: Susun tabel program PLA untuk F_1 = Σm(0,1,3,5) dan F_2 = Σm(2,3,5,6) serta cek apakah membalik F_2 menurunkan jumlah suku.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas Programmable Array Logic (PAL) yang bidang OR-nya tetap maupun CPLD berbasis macrocell (dibahas di Buku 07).</p>
@@ -2574,7 +2574,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
   <p>1) Pilih partisi (X_F | X_B). 2) Isi matriks D dengan nilai F(X_F, X_B) ∈ {0, 1}. 3) Hitung banyaknya kolom unik μ. 4) Jika μ &lt;= 2, cukup 1 fungsi g(X_B) (dekomposisi Ashenhurst); secara umum dibutuhkan r = ⌈log_2(μ)⌉ bit keluaran fungsi g.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau fungsi 4-variabel F(A, B, C, D) = A'B'C + A'B'D + ABC'D' + ABC + ABD? Lebih sederhana: uji F = (A ⊕ B) · (C + D). Buat bagan dengan baris X_F = (A, B) dan kolom X_B = (C, D). Kolom CD=00 bernilai (0,0,0,0)^T; kolom CD=01, 10, 11 semuanya bernilai (0,1,1,0)^T! Hanya ada μ = 2 pola kolom berbeda! Artinya fungsi g(C, D) = C + D langsung terpisah dan F = H(g, A, B) = (A ⊕ B) · g. Latihan: Susun bagan dekomposisi untuk F(A, B, C, D) = Σm(0, 3, 5, 6, 9, 10, 12, 15) dengan X_B = (C, D) dan hitung nilai μ-nya.</p>
+  <p>Contoh terhitung: Tinjau fungsi 4-variabel F(A, B, C, D) = (A ⊕ B) · (C + D). Buat bagan dengan baris X_F = (A, B) dan kolom X_B = (C, D). Kolom CD=00 bernilai (0,0,0,0)^T; kolom CD=01, 10, 11 semuanya bernilai (0,1,1,0)^T! Hanya ada μ = 2 pola kolom berbeda! Artinya fungsi g(C, D) = C + D langsung terpisah dan F = H(g, A, B) = (A ⊕ B) · g. Latihan: Susun bagan dekomposisi untuk F(A, B, C, D) = Σm(0, 3, 5, 6, 9, 10, 12, 15) dengan X_B = (C, D) dan hitung nilai μ-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mengulas dekomposisi fungsi terspesifikasi penuh; perluasan kompatibilitas kolom pada fungsi ber-don't-care dibahas di literatur sintesis FPGA.</p>
@@ -2771,7 +2771,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
   <p>1) Amati K-Map apakah terdapat sel 1 yang tersusun diagonal (tidak bertetangga ortogonal). 2) Periksa apakah pola diagonal tersebut konstan di seluruh baris/kolom tertentu (memberikan suku faktor AND P). 3) Identifikasi dua variabel yang berganti nilai berlawanan pada sel diagonal tersebut untuk ditulis sebagai (X ⊕ Y) atau (X ⊕ Y)'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Diberikan F(A, B, C, D) = Σm(4, 6, 9, 11, 13, 15). Periksa K-Map: pada baris A=0, B=1 (AB=01), aktif m_4(0100) dan m_6(0110) -&gt; A'BD'. Pada baris A=1 (AB=10 dan 11), aktif m_9(1001), m_11(1011), m_13(1101), m_15(1111) -&gt; AD! Perhatikan F = A'BD' + AD. Kini misal G(A, B, C, D) = Σm(5, 6, 13, 14): aktif hanya saat B=1, D=0, C=1 (m_6, m_14) dan B=1, D=1, C=0 (m_5, m_13). Maka seluruh sel berada pada blok B=1 dengan (C ⊕ D) = 1! Diperoleh G = B · (C ⊕ D) (cukup 1 AND + 1 XOR alih-alih 2 AND-3-input + 1 OR). Latihan: Sederhanakan H(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) ke dalam bentuk ekspresi XOR-XNOR.</p>
+  <p>Contoh terhitung: 1) Pola papan catur penuh: fungsi paritas ganjil 4-variabel P(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) mengisi 8 sel secara berselang-seling tanpa dua sel pun yang bertetangga ortogonal, sehingga langsung teridentifikasi sebagai A ⊕ B ⊕ C ⊕ D. 2) Pola papan catur parsial: G(A, B, C, D) = Σm(5, 6, 13, 14) hanya aktif pada B=1 dengan C=1, D=0 (m_6, m_14) dan C=0, D=1 (m_5, m_13). Seluruh sel berada pada blok B=1 dengan (C ⊕ D) = 1, sehingga diperoleh G = B · (C ⊕ D) (cukup 1 gerbang AND + 1 XOR alih-alih 2 AND 3-masukan + 1 OR). Latihan: Sederhanakan H(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) ke dalam bentuk ekspresi XOR-XNOR.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Deteksi pola papan catur difokuskan pada K-Map hingga 4 variabel; deteksi paritas pada dimensi tinggi menggunakan transformasi spektral atau Walsh tidak dibahas.</p>
@@ -3203,7 +3203,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
   <p>1) Tentukan subkubus terkecil yang memuat vektor awal u dan vektor akhir v. 2) Periksa seluruh minterm di dalam subkubus tersebut. 3) Jika F(u) = F(v) = c namun ada minimal satu sel w di dalam subkubus dengan F(w) = c', maka fungsi tersebut mutlak memiliki function hazard pada transisi u -&gt; v.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau fungsi AND sederhana F(A, B) = A · B? Tidak, subkubus (00)-&gt;(11) punya F(00)=0, F(11)=1 (berubah). Uji transisi dari (0, 1) ke (1, 0) pada fungsi OR: F(0, 1) = 1 dan F(1, 0) = 1. Subkubus span((0,1), (1,0)) memuat seluruh 4 sel {(0,0), (0,1), (1,0), (1,1)}. Karena di dalamnya terdapat sel (0, 0) dengan F(0, 0) = 0 ≠ 1, maka gerbang OR 2-input sekalipun memiliki static-1 function hazard apabila A naik dan B turun bersamaan namun A terlambat sedikit sehingga keduanya sempat bernilai (0, 0)! Latihan: Periksa apakah fungsi MUX F(S, A, B) = S'A + SB memiliki function hazard ketika S dan A berubah bersamaan dari (0, 1, 1) ke (1, 0, 1).</p>
+  <p>Contoh terhitung: Tinjau transisi multi-bit dari (0, 1) ke (1, 0) pada gerbang OR 2-masukan F(A, B) = A + B, di mana F(0, 1) = 1 dan F(1, 0) = 1. Subkubus span((0,1), (1,0)) memuat seluruh 4 sel {(0,0), (0,1), (1,0), (1,1)}. Karena di dalamnya terdapat sel (0, 0) dengan F(0, 0) = 0 ≠ 1, maka gerbang OR 2-input sekalipun memiliki static-1 function hazard apabila A naik dan B turun bersamaan namun A terlambat sedikit sehingga keduanya sempat bernilai (0, 0)! Latihan: Periksa apakah fungsi MUX F(S, A, B) = S'A + SB memiliki function hazard ketika S dan A berubah bersamaan dari (0, 1, 1) ke (1, 0, 1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Solusi sinkronisasi register dan analisis clock skew dibahas tuntas pada Buku 03 dan Buku 06.</p>
@@ -3652,6 +3652,14 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
 
 <h2>Daftar Pustaka</h2>
 <ul>
+  <li>Green, D. H. (1991). "Families of Reed-Muller Canonical Forms." International Journal of Electronics, Vol. 70, No. 2, pp. 259–280.</li>
+  <li>IEEE Std 91/91a-1991. IEEE Standard Graphic Symbols for Logic Functions. Institute of Electrical and Electronics Engineers.</li>
+  <li>Katz, R. H., &amp; Borriello, G. (2005). Contemporary Logic Design (2nd ed.). Pearson Prentice Hall. ISBN 978-0-201-30857-0.</li>
+  <li>Kuehlmann, A., &amp; Krohm, F. (1997). "Equivalence Checking Using Cuts and Heaps." Proceedings of the 34th Design Automation Conference (DAC), pp. 263–268.</li>
+  <li>McCluskey, E. J., &amp; Schorr, H. (1962). "Essential Multiple-Output Prime Implicants." Proceedings of the Symposium on Mathematical Theory of Automata, Polytechnic Press, pp. 437–457.</li>
+  <li>Rudell, R. (1986). Espresso-IIC: Logic Minimization Program Manual (Berkeley OCTTOOLS). University of California, Berkeley.</li>
+  <li>Rudell, R., &amp; Sangiovanni-Vincentelli, A. (1987). "Multiple-Valued Minimization for PLA Optimization." IEEE Transactions on Computer-Aided Design, Vol. 6, No. 5, pp. 727–750.</li>
+  <li>Unger, S. H. (1969). Asynchronous Sequential Switching Circuits. Wiley-Interscience. ISBN 978-0-471-89632-6.</li>
   <li>Ashenhurst, R. L. (1957). "The Decomposition of Switching Functions." Proceedings of an International Symposium on the Theory of Switching, Harvard University Press, pp. 74–116.</li>
   <li>Bartee, T. C. (1961). "Computer Design of Multiple-Output Logical Networks." IRE Transactions on Electronic Computers, Vol. EC-10, No. 1, pp. 21–30.</li>
   <li>Brayton, R. K., &amp; McMullen, C. T. (1982). "The Decomposition and Factorization of Boolean Expressions." Proceedings of the IEEE International Symposium on Circuits and Systems (ISCAS), pp. 49–54.</li>
