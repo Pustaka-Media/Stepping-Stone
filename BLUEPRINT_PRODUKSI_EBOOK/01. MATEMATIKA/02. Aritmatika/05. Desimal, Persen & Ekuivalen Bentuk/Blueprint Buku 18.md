@@ -2,3303 +2,4119 @@
 
 <h2>Daftar Bab Buku 18</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Desimal dan Nilai Tempatnya" menguraikan rangkaian bab berikut: arti desimal; nilai tempat desimal; membaca dan menulis desimal; desimal pada garis bilangan; membandingkan desimal; penjumlahan desimal; pengurangan desimal; perkalian dengan sepuluh dan seratus — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk yang sama — Buku 19 ("Persen sebagai Perbandingan Seratus"); Buku 20 ("Mengubah Bentuk Pecahan, Desimal, Persen") — membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Desimal dan Nilai Tempatnya" (Bidang 01. Matematika, Cabang 02. Aritmatika, Rumpun 05. Desimal, Persen &amp; Ekuivalen Bentuk) membahas secara tuntas konsep dasar dan operasi bilangan desimal: arti desimal berbasis sepuluh; struktur nilai tempat simetris di sekitar satuan; membaca dan menulis desimal; desimal pada garis bilangan (termasuk zoom-in dan desimal negatif); membandingkan dan mengurutkan desimal; penjumlahan dan pengurangan desimal; perkalian dan pembagian dengan pangkat sepuluh; perkalian dua desimal; pembagian desimal; pembulatan dan taksiran; pengenalan desimal pada uang serta pengukuran metrik; desimal berakhir dan berulang; diagnosis kesalahan lazim (longer-is-larger dan shorter-is-larger); soal cerita multi-langkah; proyek terapan; serta evaluasi komprehensif. Buku-buku tetangga dalam rumpun yang sama — Buku 19 ("Persen sebagai Perbandingan Seratus"), Buku 20 ("Mengubah Bentuk Pecahan, Desimal, Persen"), dan Buku 21 ("Desimal pada Uang dan Pengukuran") — membahas pokoknya masing-masing dan tidak diulang di sini.</p>
 
 <details>
-<summary><h2>Bab 1: Arti desimal</h2></summary>
+<summary><h2>Bab 1: Arti Desimal dan Perluasan Basis Sepuluh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui tanda koma; Persepuluhan; Perseratusan; Contoh pada uang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan bilangan desimal sebagai cara menuliskan pecahan berpenyebut pangkat sepuluh, memaknai pemisah koma desimal, serta memvisualisasikan persepuluhan dan perseratusan menggunakan grid 10 dan grid 100.</p>
 
   <details>
-  <summary><h3>A. Tanda koma</h3></summary>
+
+  <summary><h3>A. Fungsi pemisah koma (titik) desimal dalam sistem basis sepuluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada fungsi pemisah koma (titik) desimal dalam sistem basis sepuluh dalam Bab 1 (Arti Desimal dan Perluasan Basis Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil tanda koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Memahami peran tanda koma (konvensi Indonesia) atau titik (konvensi internasional) sebagai pemisah bagian bilangan bulat dan bagian pecahan berbasis sepuluh.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti arti desimal yang menjadi perhatian di sini ialah tanda koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,5" sampai memperoleh kunci 6 + 5/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Perbedaan letak bagian bulat di kiri koma dan bagian pecahan (&lt; 1) di kanan koma</li>
+
+    <li>Konvensi penulisan Indonesia (koma desimal: 3,75) vs. notasi Inggris/kalkulator (titik: 3.75)</li>
+
+    <li>Makna nol di depan koma pada desimal murni seperti 0,4</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam penulisan desimal Indonesia, koma memisahkan bagian satuan dari persepuluhan, perseratusan, dan seterusnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9,1 berarti 9 satuan ditambah 1 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Bilangan desimal = W,d₁d₂d₃... dengan W bilangan bulat di kiri koma dan dᵢ ∈ {0..9} mewakili dᵢ × 10⁻ⁱ di kanan koma.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada tanda koma dapat dibaca dari contoh: pertama 5,48 = 5 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Temukan tanda koma pada bilangan.<br>2. Baca angka di sebelah kiri koma sebagai satuan utuh.<br>3. Kenali setiap digit di sebelah kanan koma sebagai bagian dari 10, 100, 1.000, dan seterusnya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada 2,35 koma memisahkan bagian bulat 2 dari bagian pecahan 35/100: 2,35 = 2 + 3/10 + 5/100. Latihan: Uraikan 1,4. Kunci: 1 + 4/10. Wujud lain persoalan yang sama dialami Lala di lapangan kampung: uraikan 3,25 menurut nilai tempat. Pengerjaan: 3,25 = 3 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang tanda koma tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Pada 14,37, angka 14 adalah bilangan bulat dan ,37 menyatakan 37 perseratusan (37/100). Latihan: Pisahkan bagian bulat dan bagian pecahan pada 0,85 serta 203,4. Kunci: 0,85 → bulat 0, pecahan 85/100; 203,4 → bulat 203, pecahan 4/10.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada tanda koma; pokok "Persepuluhan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya memperkenalkan makna pemisah koma; pembacaan kata dan bentuk diperluas dibahas di Bab 3.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Persepuluhan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menghubungkan sistem nilai tempat bilangan cacah (Buku 06–07) dengan perluasan ke kanan koma; mengacu OpenStax §5.1. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 2,35 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Mengira koma desimal sebagai pemisah dua bilangan bulat terpisah (misal membaca 14,37 sebagai 'empat belas dan tiga puluh tujuh' tanpa menyebut perseratusan) atau menyamakan koma desimal dengan titik pemisah ribuan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Persepuluhan</h3></summary>
+
+  <summary><h3>B. Persepuluhan (tenths) pada model batang dan grid 10</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada persepuluhan (tenths) pada model batang dan grid 10 dalam Bab 1 (Arti Desimal dan Perluasan Basis Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa persepuluhan dengan tepat, sebagai bagian dari penguasaan arti desimal.</p>
+  <p>Memahami nilai satu persepuluhan (0,1 = 1/10) dan kelipatannya melalui partisi satu utuh menjadi sepuluh bagian sama besar.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti arti desimal yang menjadi perhatian di sini ialah persepuluhan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,3" sampai memperoleh kunci 9 + 3/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Hubungan 1 utuh = 10 persepuluhan (1 = 10 × 0,1)</li>
+
+    <li>Arsiran grid 10 kolom untuk 0,1 hingga 0,9</li>
+
+    <li>Kesetaraan 0,a dengan pecahan a/10</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada persepuluhan: Ilustrasinya, 3,9 berarti 3 satuan ditambah 9 persepuluhan.</p>
+  <p>1 persepuluhan = 1/10 = 0,1; secara umum d₁/10 = 0,d₁ untuk d₁ ∈ {0..9}.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada persepuluhan dapat dibaca dari contoh: pertama 8,86 = 8 + 8/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Bagi satu persegi panjang satuan menjadi 10 jalur vertikal identik.<br>2. Arsir d₁ jalur untuk merepresentasikan d₁ persepuluhan.<br>3. Tulis sebagai 0,d₁.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 0,7 = 7/10. Latihan: Nyatakan 0,3 sebagai pecahan. Kunci: 3/10.</p>
+  <p>Contoh: 7 jalur terarsir dari 10 jalur sama besar bernilai 7/10 = 0,7. Latihan: Jika 1 utuh ditambah 4 jalur persepuluhan diarsir, berapakah nilai desimalnya? Kunci: 1,4.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya persepuluhan. Materi "Perseratusan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada satu angka di belakang koma (persepuluhan); perseratusan dibahas di Subbab 1C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Tanda koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Perseratusan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memanfaatkan model luas pecahan (Buku 14) dengan penyebut khusus 10; dasar Subbab 1C–1D. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>C. Perseratusan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat perseratusan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama arti desimal dibedah dari sisi perseratusan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,5" sampai memperoleh kunci 3 + 5/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Dalam subbab ini pengertian tersebut difokuskan pada perseratusan: Ilustrasinya, 7,1 berarti 7 satuan ditambah 1 persepuluhan. Catatan pembeda subbab ini: 2,1 berarti 2 satuan ditambah 1 persepuluhan; gambaran itu menegaskan sisi perseratusan yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perseratusan mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,82 = 2 + 8/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,82 menurut nilai tempat. Pengerjaan: 2,82 = 2 + 8/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,5. Kunci: 3 + 5/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya perseratusan. Materi "Contoh pada uang" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Persepuluhan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh pada uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh pada uang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh pada uang sebagai bekal menguasai arti desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok arti desimal ditinjau khusus lewat contoh pada uang</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 13500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp13</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Dalam subbab ini pengertian tersebut difokuskan pada contoh pada uang: Ilustrasinya, 5,7 berarti 5 satuan ditambah 7 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh pada uang mengikuti alur pengerjaan contohnya sendiri: mula-mula ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 18000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 13500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp13.500,00 dibaca 13500 rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh pada uang; kelanjutannya pada "Membaca bilangan desimal" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Perseratusan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca bilangan desimal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca bilangan desimal dengan tepat, sebagai bagian dari penguasaan arti desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama arti desimal dibedah dari sisi membaca bilangan desimal</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,4" sampai memperoleh kunci 3 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada membaca bilangan desimal: Ilustrasinya, 6,7 berarti 6 satuan ditambah 7 persepuluhan. Satu gambaran yang hanya dibahas di sini: 9,6 berarti 9 satuan ditambah 6 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata membaca bilangan desimal dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membaca bilangan desimal berjalan runtut: diawali 2,12 = 2 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,12 menurut nilai tempat. Pengerjaan: 2,12 = 2 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,4. Kunci: 3 + 4/10. Angka 5 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di taman dekat rumah, Sinta menjumpai persoalan berikut: uraikan 8,62 menurut nilai tempat. Pengerjaan: 8,62 = 8 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membaca bilangan desimal; pokok "penerapan Tanda koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh pada uang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Tanda koma pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membaca bilangan desimal karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 2,12 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menulis 7 persepuluhan sebagai 0,07 atau 7,1.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Tanda koma pada soal sehari-hari</h3></summary>
+
+  <summary><h3>C. Perseratusan (hundredths) pada grid 10 × 10</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada perseratusan (hundredths) pada grid 10 × 10 dalam Bab 1 (Arti Desimal dan Perluasan Basis Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Tanda koma pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memahami nilai satu perseratusan (0,01 = 1/100) sebagai sepersepuluh dari satu persepuluhan menggunakan papan grid 100 petak.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti arti desimal yang menjadi perhatian di sini ialah penerapan Tanda koma pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,1" sampai memperoleh kunci 8 + 1/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+
+    <li>Hubungan 1 utuh = 100 petak (0,01) dan 1 persepuluhan = 10 petak (0,1 = 0,10)</li>
+
+    <li>Membaca gabungan baris penuh (persepuluhan) dan petak satuan (perseratusan)</li>
+
+    <li>Kesetaraan 0,ab dengan ab/100</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Tanda koma pada soal sehari-hari, pengertian pokok arti desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 9,5 berarti 9 satuan ditambah 5 persepuluhan.</p>
+  <p>1 perseratusan = 1/100 = 0,01; 0,d₁d₂ = d₁/10 + d₂/100 = (10d₁ + d₂)/100.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Tanda koma pada soal sehari-hari dapat dibaca dari contoh: pertama 7,35 = 7 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Gunakan grid 10 × 10 (100 petak).<br>2. Hitung setiap kolom penuh sebagai 0,10 (10 petak) dan petak sisa sebagai 0,01.<br>3. Gabungkan menjadi 0,d₁d₂.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,35 menurut nilai tempat. Pengerjaan: 7,35 = 7 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,1. Kunci: 8 + 1/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 3 kolom penuh (30 petak) + 4 petak satuan = 34/100 = 0,34. Latihan: Berapa nilai desimal dari 8 petak terarsir pada grid 100? Kunci: 8/100 = 0,08 (nol di posisi persepuluhan wajib ditulis).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Tanda koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Nilai tempat desimal".</p>
+  <p>Tidak mencakup konversi persen (0,34 = 34%), yang merupakan fokus utama Buku 19.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca bilangan desimal" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Nilai tempat desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Memperluas Subbab 1B ke tingkat ketelitian kedua; fondasi untuk memahami ekuivalensi 0,3 = 0,30 di Subbab 1E. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Tanda koma pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7,35 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menulis 8 perseratusan sebagai 0,8 karena melupakan angka nol pengisi tempat (placeholder) pada posisi persepuluhan.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Perseribuan (thousandths) sebagai partisi lanjutan basis sepuluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada perseribuan (thousandths) sebagai partisi lanjutan basis sepuluh dalam Bab 1 (Arti Desimal dan Perluasan Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami satu perseribuan (0,001 = 1/1.000) dengan membagi satu petak perseratusan menjadi sepuluh bagian kecil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pola kelipatan sepuluh ke kanan: ÷10 di setiap geseran satu posisi ke kanan</li>
+
+    <li>Hubungan 1 = 10 × 0,1 = 100 × 0,01 = 1.000 × 0,001</li>
+
+    <li>Penerapan pada ketelitian timbangan digital dan alat ukur lab</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>1 perseribuan = 1/1.000 = 0,001 = 10⁻³.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pahami bahwa setiap satu petak 0,01 dibagi menjadi 10 bagian mikro bernilai 0,001.<br>2. Tempatkan digit perseribuan pada posisi ke-3 di kanan koma.<br>3. Isi posisi kosong di antara koma dan digit terakhir dengan nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 25 perseribuan ditulis 0,025 (2 perseratusan + 5 perseribuan). Latihan: Nyatakan 7 perseribuan dan 409 perseribuan dalam bentuk desimal. Kunci: 0,007 dan 0,409.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penulisan perseribuan hanya pengenalan konseptual di Bab 1; analisis nilai tempat mendalam hingga sepersejutaan dibahas di Bab 2.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memenuhi standar CCSSM 5.NBT.A.1–3 tentang pemahaman persepuluhan hingga perseribuan. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,007 lebih besar dari 0,07 karena memiliki lebih banyak digit.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Desimal senilai: arti nol di ujung kanan (0,5 = 0,50 = 0,500)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada desimal senilai: arti nol di ujung kanan (0,5 = 0,50 = 0,500) dalam Bab 1 (Arti Desimal dan Perluasan Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara visual dan pecahan bahwa menambahkan atau menghapus angka nol di paling kanan desimal tidak mengubah nilainya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Bukti pecahan senilai: 5/10 = 50/100 = 500/1.000</li>
+
+    <li>Bukti grid: 5 kolom pada grid 10 = 50 petak pada grid 100</li>
+
+    <li>Perbedaan krusial antara nol di kanan ujung (0,50 = 0,5) dan nol di tengah (0,05 ≠ 0,5)</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sebarang digit d₁..dₖ: 0,d₁...dₖ = 0,d₁...dₖ0 = 0,d₁...dₖ00.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji apakah angka nol berada di sebelah kanan digit bukan nol terakhir.<br>2. Jika ya, nol tersebut hanya memperhalus partisi tanpa menambah bagian terarsir.<br>3. Gunakan prinsip ini untuk menyamakan panjang digit saat membandingkan atau menjumlahkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 0,4 = 0,40 = 0,400 karena 4/10 = 40/100 = 400/1.000; namun 0,4 ≠ 0,04 (4/10 vs 4/100). Latihan: Kelompokkan yang senilai dari {0,30; 0,03; 0,300; 0,3}. Kunci: {0,3; 0,30; 0,300} senilai; 0,03 berbeda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan konvensi angka penting (significant figures) dalam pengukuran fisika/kimia; fokus murni pada nilai matematis eksak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai konsep pecahan senilai (Buku 15) sebagai senjata utama untuk Bab 5, 6, dan 7. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan bilangan bulat ('tambah nol berarti dikali 10') ke kanan koma sehingga mengira 0,50 sepuluh kali lebih besar dari 0,5.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Nilai tempat desimal</h2></summary>
+<summary><h2>Bab 2: Nilai Tempat Desimal dan Struktur Basis Sepuluh</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui persepuluhan; Perseratusan; Perseribuan; Nol di belakang koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah arsitektur nilai tempat simetris di sekitar satuan (bukan di sekitar koma!), pergeseran nilai ×10 dan ÷10 antar-kolom, penulisan dalam tabel nilai tempat, serta pengenalan nol pengisi tempat.</p>
 
   <details>
-  <summary><h3>A. Persepuluhan</h3></summary>
+
+  <summary><h3>A. Peta nilai tempat simetris di sekitar kolom satuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada peta nilai tempat simetris di sekitar kolom satuan dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa persepuluhan dengan tepat, sebagai bagian dari penguasaan nilai tempat desimal.</p>
+  <p>Mengenali bahwa pusat simetri sistem desimal adalah digit satuan (10⁰), bukan tanda koma desimal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama nilai tempat desimal dibedah dari sisi persepuluhan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,2" sampai memperoleh kunci 6 + 2/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Simetri puluhan (10¹) ↔ persepuluhan (10⁻¹), ratusan (10²) ↔ perseratusan (10⁻²), ribuan (10³) ↔ perseribuan (10⁻³)</li>
+
+    <li>Mengapa tidak ada posisi 'persatuan' (oneths) di kanan koma</li>
+
+    <li>Mengidentifikasi nama posisi hingga persepuluhribuan (10⁻⁴)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami persepuluhan, pengertian pokok nilai tempat desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 2,8 berarti 2 satuan ditambah 8 persepuluhan.</p>
+  <p>Nilai posisi ke-k di kiri satuan adalah 10ᵏ; posisi ke-k di kanan satuan adalah 10⁻ᵏ = 1/10ᵏ.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur persepuluhan mengikuti alur pengerjaan contohnya sendiri: mula-mula 5,35 = 5 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Tandai digit satuan tepat di sebelah kiri koma sebagai pusat.<br>2. Hitung ke kiri: puluhan, ratusan, ribuan.<br>3. Hitung ke kanan koma: persepuluhan, perseratusan, perseribuan, persepuluhribuan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 5,35 menurut nilai tempat. Pengerjaan: 5,35 = 5 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,2. Kunci: 6 + 2/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Pada 528,469: 2 = puluhan (20), 8 = satuan (8), 4 = persepuluhan (0,4), 6 = perseratusan (0,06), 9 = perseribuan (0,009). Latihan: Sebutkan nilai tempat dan nilai angka 7 pada 31,0742. Kunci: Perseratusan, nilainya 7/100 = 0,07.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas persepuluhan; kelanjutannya pada "Perseratusan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus hingga posisi 10⁻⁴ (persepuluhribuan) sebagai standar aritmetika; notasi ilmiah pangkat negatif lanjut ada di Buku 26–30.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Perseratusan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengoreksi miskonsepsi simetri koma dari OpenStax §5.1 dan Van de Walle Bab 16. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Perseratusan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil perseratusan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat perseratusan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada perseratusan: Ilustrasinya, 8,3 berarti 8 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 7,4 berarti 7 satuan ditambah 4 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan perseratusan berjalan runtut: diawali 7,85 = 7 + 8/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,85 menurut nilai tempat. Pengerjaan: 7,85 = 7 + 8/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: uraikan 5,72 menurut nilai tempat. Pengerjaan: 5,72 = 5 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang perseratusan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya perseratusan. Materi "Perseribuan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Persepuluhan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Perseribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perseribuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat perseribuan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat perseribuan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,3" sampai memperoleh kunci 6 + 3/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada perseribuan: Ilustrasinya, 6,2 berarti 6 satuan ditambah 2 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada perseribuan dapat dibaca dari contoh: pertama 5,55 = 5 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 5,55 menurut nilai tempat. Pengerjaan: 5,55 = 5 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,3. Kunci: 6 + 3/10. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya perseribuan. Materi "Nol di belakang koma" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Perseratusan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Nol di belakang koma". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab perseribuan adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5,55 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menamai digit pertama di kanan koma sebagai 'persatuan' lalu digit kedua 'persepuluhan', yang menggeser semua nilai tempat sebesar satu pangkat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Nol di belakang koma</h3></summary>
+
+  <summary><h3>B. Hubungan sepuluh kali lipat dan sepersepuluh antar-posisi bersebelahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada hubungan sepuluh kali lipat dan sepersepuluh antar-posisi bersebelahan dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat nol di belakang koma secara berurutan dan tidak melompat langkah.</p>
+  <p>Menerapkan aturan CCSSM 5.NBT.A.1: setiap digit bernilai 10 kali nilai digit yang sama satu langkah di kanannya, dan 1/10 dari nilai satu langkah di kirinya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat nol di belakang koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,7" sampai memperoleh kunci 6 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Pergeseran nilai ×10 saat digit bergeser 1 kolom ke kiri</li>
+
+    <li>Pergeseran nilai ÷10 (×0,1) saat digit bergeser 1 kolom ke kanan</li>
+
+    <li>Membandingkan nilai dua digit yang sama dalam satu bilangan (misal 4 pada 34,42)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nol di belakang koma adalah nol yang ditulis sesudah digit terakhir di kanan koma, seperti pada 0,7 yang ditulis 0,70. Nol itu tidak mengubah nilai, tetapi menyamakan banyak tempat desimal ketika membandingkan atau menjumlahkan.</p>
+  <p>Nilai(posisi k) = 10 × Nilai(posisi k − 1) dan = (1/10) × Nilai(posisi k + 1).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyamakan tempat, tambahkan nol di belakang koma sampai banyak digit kedua bilangan sama, lalu bandingkan atau jumlahkan seperti biasa; untuk menyingkat, nol itu boleh dibuang tanpa mengubah nilai.</p>
+  <p>1. Identifikasi posisi dua digit yang dibandingkan.<br>2. Hitung jumlah langkah pergeseran Δk di antara keduanya.<br>3. Tentukan rasio nilainya sebagai 10^Δk.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: samakan tempat 0,7 dan 0,75. Pengerjaan: 0,7 ditulis 0,70 sehingga tampak 70 perseratus melawan 75 perseratus; 0,75 lebih besar. Latihan: tulis 1,4 dengan dua tempat desimal. Kunci: 1,40.</p>
+  <p>Contoh: Pada 5,55, angka 5 di satuan bernilai 10 kali angka 5 di persepuluhan, dan 100 kali angka 5 di perseratusan. Latihan: Pada 28,24, berapa kali lebih besar nilai digit 2 di kiri dibanding digit 2 di kanan koma? Kunci: Bergeser 2 posisi ke kiri (puluhan vs persepuluhan) → 100 kali lebih besar (20 vs 0,2).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada nol di belakang koma; pokok "Membandingkan dua desimal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya membandingkan posisi berdekatan dan pangkat 10 bulat.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Perseribuan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memenuhi standar CCSSM 5.NBT.A.1 dan menjadi landasan konseptual untuk perkalian/pembagian dengan 10, 100, 1.000 di Bab 8. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>E. Membandingkan dua desimal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua desimal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti nilai tempat desimal yang menjadi perhatian di sini ialah membandingkan dua desimal</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 8,6 dan 8,8 dari yang kecil" sampai memperoleh kunci 8,6 lebih dulu, baru 8,8</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dua desimal: Ilustrasinya, 9,8 berarti 9 satuan ditambah 8 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dua desimal mengikuti alur pengerjaan contohnya sendiri: mula-mula bagian bulat dan persepuluhannya sama; sesudah itu pada perseratusan, 8,8 memuat 0 sedangkan 8,74 memuat 4, jadi 8,8 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 8,8 dan 8,74. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 8,8 memuat 0 sedangkan 8,74 memuat 4, jadi 8,8 lebih besar. Latihan: urutkan 8,6 dan 8,8 dari yang kecil. Kunci: 8,6 lebih dulu, baru 8,8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan dua desimal; sambungan materinya diteruskan pada bab berikutnya, "Membaca dan menulis desimal".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol di belakang koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca dan menulis desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua desimal ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Karena itu hasil pengerjaan 8,8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Menjawab '10 kali lebih besar' untuk jarak puluhan ke persepuluhan karena tidak menghitung kolom satuan di tengahnya.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>C. Menggunakan tabel nilai tempat untuk menyusun bilangan desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menggunakan tabel nilai tempat untuk menyusun bilangan desimal dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menempatkan digit-digit ke dalam kolom tabel nilai tempat terstruktur untuk mencegah kesalahan posisi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Konstruksi tabel kolom: Ribuan | Ratusan | Puluhan | Satuan | , | /10 | /100 | /1000</li>
+
+    <li>Memasukkan bilangan bulat murni ke dalam tabel nilai tempat desimal</li>
+
+    <li>Membaca nilai setiap sel tabel</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kolom dalam tabel nilai tempat menampung tepat satu digit d ∈ {0..9}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buat kolom berlabel nilai tempat dengan pemisah koma di antara satuan dan persepuluhan.<br>2. Tempatkan koma pada garis pemisah.<br>3. Isi digit ke kiri dan kanan sesuai posisi; isi kotak kosong yang diperlukan dengan 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bilangan 40,07 masuk ke kolom Puluhan=4, Satuan=0, /10=0, /100=7. Latihan: Tempatkan 105,3 dan 0,048 ke dalam tabel nilai tempat, lalu sebutkan digit di kolom perseratusan masing-masing. Kunci: 105,3 memiliki 0 di perseratusan (105,30); 0,048 memiliki 4 di perseratusan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tabel dipakai sebagai perancah (scaffold) belajar; nantinya pembaca beralih ke penulisan sejajar langsung.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat bantu visual utama untuk Bab 5 (membandingkan) serta Bab 6–7 (penjumlahan-pengurangan sejajar koma). Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan angka 4 di kolom puluhan saat ingin menulis 40,07 lalu meletakkan 7 langsung di kolom /10 karena melompati nol.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Peran krusial angka nol pengisi tempat (internal placeholder zero)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada peran krusial angka nol pengisi tempat (internal placeholder zero) dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan nol yang mengubah nilai (di antara koma dan digit bukan nol, seperti 0,05) dengan nol ujung kanan yang tidak mengubah nilai (0,50).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Dampak penyisipan atau penghapusan nol di posisi persepuluhan/perseratusan</li>
+
+    <li>Kontras 0,5 vs 0,05 vs 0,005</li>
+
+    <li>Kontras 3,04 vs 3,40 vs 3,4</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menghapus 0 internal pada 0,0d₂ mengalikan nilai bilangan tersebut dengan 10 (0,0d₂ → 0,d₂).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek posisi nol: apakah berada di antara koma dan digit bukan nol, atau di kanan digit bukan nol terakhir.<br>2. Pertahankan selalu nol internal; nol ujung kanan boleh ditambah atau dihapus sesuai kebutuhan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2,06 berarti 2 + 0/10 + 6/100 = 2 6/100, sedangkan 2,60 = 2 + 6/10 = 2 60/100; keduanya sangat berbeda (selisih 0,54). Latihan: Manakah nol yang boleh dihapus tanpa mengubah nilai pada 040,0500? Kunci: Nol paling kiri (040 → 40) dan dua nol paling kanan (,0500 → ,05) boleh dihapus; nol di satuan (40) dan di persepuluhan (,05) wajib dipertahankan → 40,05.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas angka nol signifikan dalam konteks pengukuran sains.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengatasi 'zero rule misconception' yang didokumentasikan oleh Resnick dkk. (1989) dan Stacey &amp; Steinle (1998). Rujukan utama: Resnick dkk., <i>Journal for Research in Mathematics Education</i> 20(1) (1989), hlm. 8–27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret semua angka nol di kanan koma termasuk nol internal (mengira 40,0500 = 40,5).</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Dekomposisi aditif dan bentuk diperluas (expanded form) desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada dekomposisi aditif dan bentuk diperluas (expanded form) desimal dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguraikan bilangan desimal menjadi jumlah dari perkalian setiap digit dengan nilai tempatnya dalam bentuk pecahan maupun desimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Bentuk diperluas desimal: 42,307 = 40 + 2 + 0,3 + 0,007</li>
+
+    <li>Bentuk diperluas dengan pecahan pangkat sepuluh: 4×10 + 2×1 + 3×(1/10) + 7×(1/1000)</li>
+
+    <li>Rekonstruksi bilangan baku dari bentuk diperluas yang suku-sukunya diacak atau ada nol</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>W,d₁d₂...dₙ = W + d₁×10⁻¹ + d₂×10⁻² + ... + dₙ×10⁻ⁿ.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca setiap digit bukan nol beserta nilai tempatnya.<br>2. Tulis penjumlahan nilai masing-masing digit (atau digit × pecahan nilai tempat).<br>3. Untuk merekonstruksi, masukkan setiap suku ke kolom tabel nilai tempat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 7,209 = 7 + 2×(1/10) + 9×(1/1000) = 7 + 0,2 + 0,009. Latihan: Susun kembali menjadi bentuk desimal baku: 5×10 + 3×(1/10) + 8×(1/1000). Kunci: 50 + 0,3 + 0,008 = 50,308 (satuan=0, perseratusan=0).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk eksponen negatif formal (10⁻³) hanya diperkenalkan sebagai notasi ringkas, bukan materi operasi pangkat (Buku 26).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan struktur nilai tempat CCSSM 5.NBT.A.3.a dengan kemampuan membaca/menulis di Bab 3. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan 50 + 0,3 + 0,008 menjadi 5,38 karena melupakan nol di kolom satuan dan perseratusan.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>F. Membandingkan representasi desimal dan notasi ilmiah awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membandingkan representasi desimal dan notasi ilmiah awal dalam Bab 2 (Nilai Tempat Desimal dan Struktur Basis Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali hubungan antara angka pada nilai tempat perseribuan/perseratusan dengan penulisan perkalian pangkat sepuluh.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menyatakan bilangan sangat kecil seperti 0,004 sebagai 4 × 0,001 = 4 × (1/10³)</li>
+
+    <li>Menyatakan bilangan besar ribuan dalam satuan desimal ribuan/jutaan</li>
+
+    <li>Menghindari salah hitung jumlah nol</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>d × 10⁻ᵏ = d / 10ᵏ untuk 1 ≤ k ≤ 4.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung posisi digit bukan nol dari tanda koma.<br>2. Nyatakan sebagai digit × pecahan per-10ᵏ.<br>3. Uji dengan mengonversi kembali ke desimal baku.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 0,007 = 7 × (1/1000); 2,5 juta = 2,5 × 1.000.000 = 2.500.000. Latihan: Nyatakan 0,0009 sebagai perkalian digit dengan pecahan pangkat sepuluh. Kunci: 9 × (1/10.000).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengenalan awal; notasi ilmiah baku (a × 10ⁿ) untuk bilangan sangat besar/kecil dibahas pada Rumpun 07 (Pangkat &amp; Akar).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 2E dengan jembatan konseptual menuju pangkat sepuluh. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung posisi dari paling kiri angka nol (termasuk nol di kiri koma) sehingga salah menentukan pangkat 10.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Membaca dan menulis desimal</h2></summary>
+<summary><h2>Bab 3: Membaca dan Menulis Bilangan Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis dari ucapan; Mengubah dari pecahan; Mengubah ke pecahan; Nol di depan koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca dan menulis desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih konversi dua arah antara bentuk angka desimal baku dan bentuk kata/nama bilangan dalam Bahasa Indonesia baku, termasuk desimal murni, campuran, serta bentuk desimal dari pecahan sederhana.</p>
 
   <details>
-  <summary><h3>A. Menulis dari ucapan</h3></summary>
+
+  <summary><h3>A. Membaca desimal murni (&lt; 1) berdasarkan nilai tempat digit terakhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membaca desimal murni (&lt; 1) berdasarkan nilai tempat digit terakhir dalam Bab 3 (Membaca dan Menulis Bilangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis dari ucapan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
+  <p>Membaca bilangan 0,d₁...dₙ secara baku sebagai pecahan berpenyebut 10, 100, atau 1.000.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi menulis dari ucapan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 5,4" sampai memperoleh kunci 5 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Aturan: baca angka di kanan koma sebagai bilangan bulat, lalu akhiri dengan nama nilai tempat digit paling kanan</li>
+
+    <li>Cara baca dua gaya: formal ('tiga puluh tujuh perseratus') vs. bacaan digit sehari-hari ('nol koma tiga tujuh')</li>
+
+    <li>Pentingnya bacaan formal untuk menjaga makna nilai tempat</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada menulis dari ucapan: Ilustrasinya, 3,8 berarti 3 satuan ditambah 8 persepuluhan.</p>
+  <p>0,d₁d₂...dₙ dibaca '[nilai bilangan d₁d₂...dₙ] per[10ⁿ]'.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis dari ucapan, langkah yang dilatih ialah: 4,68 = 4 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Abaikan '0,' di depan jika membaca secara nilai tempat formal.<br>2. Baca rangkaian digit di kanan koma.<br>3. Tambahkan nama posisi digit terakhir (persepuluh, perseratus, perseribu).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 4,68 menurut nilai tempat. Pengerjaan: 4,68 = 4 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,4. Kunci: 5 + 4/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 0,45 dibaca 'empat puluh lima perseratus' (sehari-hari: 'nol koma empat lima'); 0,009 dibaca 'sembilan perseribu'. Latihan: Tuliskan nama nilai tempat formal untuk 0,08 dan 0,305. Kunci: 'Delapan perseratus' dan 'tiga ratus lima perseribu'.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis dari ucapan; kelanjutannya pada "Mengubah dari pecahan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Penekanan pada konvensi Bahasa Indonesia baku; padanan Inggris ('hundredths', 'thousandths') hanya sebagai catatan istilah.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengubah dari pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan prosedur penamaan OpenStax §5.1 yang diadaptasi ke tata bahasa Indonesia. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Mengubah dari pecahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengubah dari pecahan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok membaca dan menulis desimal ditinjau khusus lewat mengubah dari pecahan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,1" sampai memperoleh kunci 9 + 1/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada mengubah dari pecahan: Ilustrasinya, 9,6 berarti 9 satuan ditambah 6 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 7,8 berarti 7 satuan ditambah 8 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud mengubah dari pecahan secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengubah dari pecahan berjalan runtut: diawali 8,47 = 8 + 4/10 + 7/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 8,47 menurut nilai tempat. Pengerjaan: 8,47 = 8 + 4/10 + 7/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,1. Kunci: 9 + 1/10. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Lala di pasar pagi: uraikan 4,93 menurut nilai tempat. Pengerjaan: 4,93 = 4 + 9/10 + 3/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengubah dari pecahan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengubah dari pecahan; pokok "Mengubah ke pecahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis dari ucapan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengubah ke pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengubah dari pecahan adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 8,47 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Membaca 0,45 sebagai 'nol koma empat puluh lima' — dalam konvensi lisan Indonesia yang benar adalah 'nol koma empat lima' atau 'empat puluh lima perseratus'.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengubah ke pecahan</h3></summary>
+
+  <summary><h3>B. Membaca desimal campuran (&gt; 1) dengan pemisah 'dan' atau 'koma'</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membaca desimal campuran (&gt; 1) dengan pemisah 'dan' atau 'koma' dalam Bab 3 (Membaca dan Menulis Bilangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengubah ke pecahan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
+  <p>Membaca bilangan desimal yang memiliki bagian bulat tak nol di kiri koma secara tepat.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti membaca dan menulis desimal yang menjadi perhatian di sini ialah mengubah ke pecahan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 4,7" sampai memperoleh kunci 4 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Struktur bacaan formal: [Bagian bulat] dan [bagian pecahan] per[10ⁿ]</li>
+
+    <li>Struktur bacaan umum Indonesia: [Bagian bulat] koma [digit demi digit]</li>
+
+    <li>Menangani angka nol di bagian bulat maupun bagian desimal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengubah ke pecahan, pengertian pokok membaca dan menulis desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,6 berarti 8 satuan ditambah 6 persepuluhan.</p>
+  <p>W,d₁...dₙ dibaca '[W] dan [d₁...dₙ] per[10ⁿ]' atau '[W] koma [d₁] [d₂] ... [dₙ]'.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengubah ke pecahan berjalan runtut: diawali 3,23 = 3 + 2/10 + 3/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Baca bilangan bulat di sebelah kiri koma secara utuh.<br>2. Ucapkan 'dan' (untuk formal) atau 'koma' (untuk digit).<br>3. Baca bagian kanan koma sesuai aturan Subbab 3A.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 3,23 menurut nilai tempat. Pengerjaan: 3,23 = 3 + 2/10 + 3/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Latihan: uraikan 4,7. Kunci: 4 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 24,06 dibaca formal 'dua puluh empat dan enam perseratus' (lisan: 'dua puluh empat koma nol enam'). Latihan: Baca 108,015 dalam kedua gaya. Kunci: Formal: 'seratus delapan dan lima belas perseribu'; Lisan: 'seratus delapan koma nol satu lima'.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengubah ke pecahan. Materi "Nol di depan koma" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Fokus hingga tiga angka di belakang koma (perseribuan).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengubah dari pecahan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Nol di depan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Melanjutkan Subbab 3A ke bilangan ≥ 1; menjadi modal untuk menulis desimal dari kata di Subbab 3C. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengubah ke pecahan karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 3,23 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Mengucapkan 'koma' diikuti bacaan puluhan/ratusan (misal membaca 24,06 sebagai 'dua puluh empat koma enam' dengan menghilangkan nol).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Nol di depan koma</h3></summary>
+
+  <summary><h3>C. Menulis angka desimal dari nama bilangan (kata ke angka)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menulis angka desimal dari nama bilangan (kata ke angka) dalam Bab 3 (Membaca dan Menulis Bilangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu nol di depan koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menerjemahkan deskripsi verbal nilai tempat menjadi penulisan angka desimal baku dengan jumlah digit kanan koma yang tepat.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membaca dan menulis desimal ditinjau khusus lewat nol di depan koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,9" sampai memperoleh kunci 10 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengidentifikasi kata kunci posisi terakhir: 'persepuluh' (1 digit), 'perseratus' (2 digit), 'perseribu' (3 digit)</li>
+
+    <li>Mengisi angka dari belakang (kanan) ke depan agar digit terakhir jatuh tepat di posisinya</li>
+
+    <li>Menambahkan nol pengisi tempat di belakang koma bila digit pembilang kurang</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada nol di depan koma: Ilustrasinya, 2,9 berarti 2 satuan ditambah 9 persepuluhan.</p>
+  <p>'M per(10ⁿ)' → tulis M dengan tepat n digit di sebelah kanan koma (isi 0 di kiri M jika perlu).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan nol di depan koma berjalan runtut: diawali 9,62 = 9 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Tentukan bagian bulat (0 jika tidak disebutkan).<br>2. Siapkan n slot kosong di kanan koma sesuai nama penyebut ('persepuluh'=1, 'perseratus'=2, 'perseribu'=3).<br>3. Masukkan angka pembilang rata kanan di slot tersebut, isi slot kosong di kiri dengan 0.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,62 menurut nilai tempat. Pengerjaan: 9,62 = 9 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,9. Kunci: 10 + 9/10. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: 'Lima dan enam puluh tujuh perseribu' → 5 + 3 slot → masukkan 67 di kanan → 5,067. Latihan: Tulis dalam angka desimal: (a) 'tujuh belas perseratus', (b) 'empat belas dan sembilan perseribu'. Kunci: (a) 0,17; (b) 14,009.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas nol di depan koma; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Dibatasi pada penyebut pangkat sepuluh hingga perseribu (atau sepersepuluhribu).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengubah ke pecahan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Kebalikan langsung dari Subbab 3A–3B dan mengikuti langkah 4-tahap OpenStax §5.1. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan lazim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai membaca dan menulis desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,2" sampai memperoleh kunci 9 + 2/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada kesalahan lazim: Ilustrasinya, 3,1 berarti 3 satuan ditambah 1 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kesalahan lazim mengikuti alur pengerjaan contohnya sendiri: mula-mula 8,56 = 8 + 5/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 8,56 menurut nilai tempat. Pengerjaan: 8,56 = 8 + 5/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,2. Kunci: 9 + 2/10. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya kesalahan lazim. Materi "penerapan Menulis dari ucapan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol di depan koma" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Menulis dari ucapan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menulis dari ucapan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menulis dari ucapan pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti membaca dan menulis desimal yang menjadi perhatian di sini ialah penerapan Menulis dari ucapan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Menulis dari ucapan pada soal sehari-hari, pengertian pokok membaca dan menulis desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 7,7 berarti 7 satuan ditambah 7 persepuluhan. Catatan pembeda subbab ini: 4,4 berarti 4 satuan ditambah 4 persepuluhan; gambaran itu menegaskan sisi penerapan Menulis dari ucapan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Menulis dari ucapan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,66 menurut nilai tempat. Pengerjaan: 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji. Di taman dekat rumah, Putri menjumpai persoalan berikut: uraikan 2,57 menurut nilai tempat. Pengerjaan: 2,57 = 2 + 5/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Menulis dari ucapan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menulis dari ucapan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menulis dari ucapan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menulis dari ucapan pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,66 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menulis 'lima dan enam puluh tujuh perseribu' sebagai 5,670 atau 5,67 karena meletakkan 67 mulai dari kiri slot.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menulis dari ucapan</h3></summary>
+
+  <summary><h3>D. Menulis pecahan berpenyebut 10, 100, 1.000 ke desimal dan sebaliknya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menulis pecahan berpenyebut 10, 100, 1.000 ke desimal dan sebaliknya dalam Bab 3 (Membaca dan Menulis Bilangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Menulis dari ucapan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengonversi secara cepat antara pecahan desimal (penyebut 10ⁿ) dan notasi koma desimal tanpa pembagian bersusun.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menulis dari ucapan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,8" sampai memperoleh kunci 10 + 8/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Konversi a/10ⁿ → desimal dengan menghitung jumlah nol pada penyebut</li>
+
+    <li>Konversi desimal → pecahan a/10ⁿ lalu penyederhanaan dengan FPB</li>
+
+    <li>Menangani pecahan campuran ke desimal (w a/100 = w,0a atau w,ab)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menulis dari ucapan: Ilustrasinya, 5,4 berarti 5 satuan ditambah 4 persepuluhan.</p>
+  <p>a/10ⁿ = desimal dengan n angka di belakang koma; sebaliknya 0,d₁...dₙ = (d₁...dₙ)/10ⁿ.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menulis dari ucapan mengikuti alur pengerjaan contohnya sendiri: mula-mula 9,38 = 9 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Pecahan → Desimal: hitung banyaknya nol pada penyebut 10ⁿ (misal n), lalu geser koma ke kiri sebanyak n langkah dari belakang pembilang.<br>2. Desimal → Pecahan: ambil digit di kanan koma sebagai pembilang dan 10ⁿ (n = banyak digit kanan koma) sebagai penyebut, lalu sederhanakan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,38 menurut nilai tempat. Pengerjaan: 9,38 = 9 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,8. Kunci: 10 + 8/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 43/1000 = 0,043; dan 0,65 = 65/100 = 13/20. Latihan: Ubah 7/100 dan 3 25/1000 ke desimal, serta ubah 0,125 ke pecahan paling sederhana. Kunci: 0,07; 3,025; dan 125/1000 = 1/8.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menulis dari ucapan; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada garis bilangan".</p>
+  <p>Konversi umum untuk sebarang pecahan berpenyebut bukan 10ⁿ (seperti 3/7 atau 5/16) adalah topik utama Buku 20; di sini hanya fokus pada penyebut 10ⁿ dan desimal sederhana ke pecahan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Menulis dari ucapan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada garis bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mematuhi batas cakupan terhadap Buku 20 sembari memenuhi OpenStax §5.1. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 3 25/1000 sebagai 3,25 (keliru jumlah nol penyebut) atau lupa menyederhanakan 65/100 menjadi 13/20.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Notasi koma Indonesia vs. titik desimal internasional dan penggunaannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada notasi koma indonesia vs. titik desimal internasional dan penggunaannya dalam Bab 3 (Membaca dan Menulis Bilangan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali perbedaan standar penulisan desimal Indonesia (EYD/BSN) dan sistem internasional/kalkulator agar tidak salah membaca data.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Standar Indonesia: koma (,) sebagai desimal dan titik (.) sebagai pemisah ribuan (contoh: 1.250,75)</li>
+
+    <li>Standar Inggris/AS/Bahasa Pemrograman: titik (.) sebagai desimal dan koma (,) pemisah ribuan (contoh: 1,250.75)</li>
+
+    <li>Cara membaca angka pada kalkulator, spreadsheet, dan label produk impor</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>1.250,75 (Indonesia) ≡ 1,250.75 (Internasional) = seribu dua ratus lima puluh koma tujuh lima.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa konteks sumber data (buku teks Indonesia vs. kalkulator/spreadsheet Inggris).<br>2. Perhatikan posisi pemisah paling kanan yang berjumlah bukan 3 digit atau berlabel mata uang.<br>3. Konsisten menggunakan satu sistem dalam satu dokumen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kalkulator tertulis '12.5', dalam tulisan Bahasa Indonesia ditulis '12,5'; sedangkan '1.250' pada struk Indonesia berarti seribu dua ratus lima puluh. Latihan: Terjemahkan penulisan internasional '3,405.08' ke format baku Indonesia. Kunci: 3.405,08.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pengenalan format untuk mencegah salah baca di era digital; tidak membahas aturan pemformatan kode pemrograman.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjawab kebutuhan nyata literasi numerasi Indonesia (Kurikulum Merdeka) sebelum masuk ke garis bilangan dan operasi. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap '1.250' pada harga Indonesia sebagai satu koma dua lima nol rupiah, atau memasukkan '1,25' dengan tombol pemisah ribuan di kalkulator.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Desimal pada garis bilangan</h2></summary>
+<summary><h2>Bab 4: Desimal pada Garis Bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menempatkan desimal; Jarak antar desimal; Desimal di antara dua bilangan; Membandingkan posisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada garis bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menempatkan bilangan desimal pada garis bilangan untuk menegaskan bahwa desimal adalah bilangan nyata yang mengisi celah antar-bilangan bulat dengan kepadatan tak terbatas (zoom-in persepuluhan → perseratusan → perseribuan).</p>
 
   <details>
-  <summary><h3>A. Menempatkan desimal</h3></summary>
+
+  <summary><h3>A. Menempatkan persepuluhan di antara dua bilangan bulat berurutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menempatkan persepuluhan di antara dua bilangan bulat berurutan dalam Bab 4 (Desimal pada Garis Bilangan).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menempatkan desimal sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Membagi segmen antara dua bilangan bulat berurutan menjadi 10 interval sama besar untuk memplot desimal satu angka di belakang koma.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah menempatkan desimal</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Pembagian segmen [n, n+1] menjadi 10 sub-interval berukuran 0,1</li>
+
+    <li>Menemukan titik tengah 0,5 sebagai patokan</li>
+
+    <li>Mengidentifikasi dua bilangan bulat yang mengapit suatu desimal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian desimal pada garis bilangan, subbab menempatkan desimal bertumpu pada pengertian berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Wujudnya terlihat ketika 0,7 terletak 7 persepuluhan dari titik nol; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
+  <p>Untuk n ≤ x &lt; n + 1, posisi n,d₁ terletak d₁ langkah (masing-masing 0,1) di sebelah kanan n.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menempatkan desimal berjalan runtut: diawali ruas 0 sampai 1 dibagi sepuluh bagian sama besar; diteruskan 0,4 berhenti 4 langkah dari nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Tentukan bilangan bulat n di kiri koma; titik berada di antara n dan n + 1.<br>2. Bagi segmen [n, n+1] menjadi 10 bagian sama panjang.<br>3. Hitung d₁ langkah ke kanan dari n untuk memplot n,d₁.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bagas tengah beraktivitas di warung ibu ketika muncul soal tempatkan 0,5 pada garis bilangan. Ia menulis langkahnya dengan teliti: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,5 berhenti 5 langkah dari nol. Latihan penutup untuknya berbunyi desimal apa yang terletak 6 langkah dari nol pada pembagian yang sama? Kunci: 0,6.</p>
+  <p>Contoh: 2,7 berada 7 langkah (0,7) di kanan 2, atau 3 langkah di kiri 3. Latihan: Di antara dua bilangan bulat manakah 4,3 terletak, dan ke mana ia lebih dekat? Kunci: Di antara 4 dan 5; lebih dekat ke 4 (jarak 0,3 vs 0,7).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menempatkan desimal; pokok "Jarak antar desimal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada satu angka di belakang koma (persepuluhan).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Jarak antar desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan Rekomendasi 2 IES/WWC (Siegler dkk., 2010) tentang garis bilangan sebagai alat representasi sentral. Rujukan utama: Siegler dkk., <i>Developing Effective Fractions Instruction</i> (IES/WWC NCEE 2010-4039, 2010), Rekomendasi 2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Jarak antar desimal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup jarak antar desimal sebagai bekal menguasai desimal pada garis bilangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama desimal pada garis bilangan dibedah dari sisi jarak antar desimal</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami jarak antar desimal, pengertian pokok desimal pada garis bilangan perlu ditegaskan lebih dulu. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Ilustrasinya, 0,4 terletak 4 persepuluhan dari titik nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 0,6 terletak 6 persepuluhan dari titik nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada jarak antar desimal dapat dibaca dari contoh: pertama ruas 0 sampai 1 dibagi sepuluh bagian sama besar; berikutnya 0,7 berhenti 7 langkah dari nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tempatkan 0,7 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,7 berhenti 7 langkah dari nol. Latihan: desimal apa yang terletak 8 langkah dari nol pada pembagian yang sama? Kunci: 0,8. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya jarak antar desimal. Materi "Desimal di antara dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menempatkan desimal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Desimal di antara dua bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat jarak antar desimal ialah menaruh 0,85 lebih dekat ke nol padahal sudah jauh melewati setengah. Karena itu hasil pengerjaan 0,7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Menghitung garis pembatas termasuk titik awal n sehingga meletakkan 2,7 di posisi 2,6.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Desimal di antara dua bilangan</h3></summary>
+
+  <summary><h3>B. Zoom-in garis bilangan: dari persepuluhan ke perseratusan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada zoom-in garis bilangan: dari persepuluhan ke perseratusan dalam Bab 4 (Desimal pada Garis Bilangan).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat desimal di antara dua bilangan secara berurutan dan tidak melompat langkah.</p>
+  <p>Memperbesar segmen antara dua persepuluhan berurutan (misal [2,3; 2,4]) dan membaginya menjadi 10 bagian untuk menemukan perseratusan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah desimal di antara dua bilangan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Konsep pembesaran bertahap (zoom-in) pada garis bilangan</li>
+
+    <li>Membagi segmen [a,b; a,b+0,1] menjadi 10 bagian bernilai 0,01</li>
+
+    <li>Menemukan posisi 0,05 sebagai titik tengah antara 0,0 dan 0,1</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Tekanan subbab ini ada pada desimal di antara dua bilangan: Ilustrasinya, 0,4 terletak 4 persepuluhan dari titik nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 0,3 terletak 3 persepuluhan dari titik nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 0,2 terletak 2 persepuluhan dari titik nol; keadaan tersebut menjadi ciri desimal di antara dua bilangan pada bab ini.</p>
+  <p>Setiap interval berukuran 0,1 dibagi menjadi 10 sub-interval berukuran 0,01.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur desimal di antara dua bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula ruas 0 sampai 1 dibagi sepuluh bagian sama besar; sesudah itu 0,9 berhenti 9 langkah dari nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Cari dua persepuluhan yang mengapit bilangan: d₁/10 dan (d₁+1)/10.<br>2. Perbesar segmen tersebut dan bagi menjadi 10 bagian.<br>3. Hitung d₂ langkah berukuran 0,01 dari batas kiri.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Latihan: desimal apa yang terletak 9 langkah dari nol pada pembagian yang sama? Kunci: 0,9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Eko di halaman sekolah menghadapi keadaan ini: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Keadaan keseharian semacam itu sengaja dipilih agar desimal di antara dua bilangan terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari taman dekat rumah yang melibatkan Putri: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Keadaan tambahan ini memperlihatkan bahwa desimal di antara dua bilangan bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Untuk memplot 1,46, perbesar segmen [1,4; 1,5] (= [1,40; 1,50]), lalu melangkah 6 satuan kecil ke kanan dari 1,40. Latihan: Di antara dua persepuluhan berurutan manakah 3,82 berada, dan ke mana ia lebih dekat? Kunci: Di antara 3,8 dan 3,9; lebih dekat ke 3,8.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada desimal di antara dua bilangan; pokok "Membandingkan posisi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada zoom-in tingkat perseratusan; tingkat perseribuan dibahas pada Subbab 4C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Jarak antar desimal" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan posisi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memperluas Subbab 4A dan membuktikan kepadatan bilangan desimal. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan posisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan posisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah membandingkan posisi</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 2,4 dan 2,8 dari yang kecil" sampai memperoleh kunci 2,4 lebih dulu, baru 2,8</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membandingkan posisi, pengertian pokok desimal pada garis bilangan perlu ditegaskan lebih dulu. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Ilustrasinya, 0,9 terletak 9 persepuluhan dari titik nol.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan posisi mengikuti alur pengerjaan contohnya sendiri: mula-mula bagian bulat dan persepuluhannya sama; sesudah itu pada perseratusan, 2,8 memuat 0 sedangkan 2,76 memuat 6, jadi 2,8 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 2,8 dan 2,76. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 2,8 memuat 0 sedangkan 2,76 memuat 6, jadi 2,8 lebih besar. Latihan: urutkan 2,4 dan 2,8 dari yang kecil. Kunci: 2,4 lebih dulu, baru 2,8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya membandingkan posisi. Materi "Menaksir letak" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Desimal di antara dua bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menaksir letak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membandingkan posisi adalah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,8 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Mengira 1,46 berada di antara 1,4 dan 1,50 jauh di dekat 1,50 padahal 1,46 sedikit di kanan titik tengah 1,45.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menaksir letak</h3></summary>
+
+  <summary><h3>C. Zoom-in ke perseribuan dan sifat kepadatan desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada zoom-in ke perseribuan dan sifat kepadatan desimal dalam Bab 4 (Desimal pada Garis Bilangan).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menaksir letak secara berurutan dan tidak melompat langkah.</p>
+  <p>Memperluas teknik zoom-in ke segmen perseratusan untuk memplot perseribuan serta memahami bahwa selalu ada desimal di antara dua desimal mana pun.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok desimal pada garis bilangan ditinjau khusus lewat menaksir letak</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Membagi segmen berukuran 0,01 menjadi 10 bagian berukuran 0,001</li>
+
+    <li>Menemukan bilangan desimal yang berada di antara dua desimal berdekatan (misal antara 0,4 dan 0,5 atau antara 0,41 dan 0,42)</li>
+
+    <li>Menentukan titik tengah antara dua desimal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Tekanan subbab ini ada pada menaksir letak: Ilustrasinya, 0,3 terletak 3 persepuluhan dari titik nol. Pembeda nyatanya terletak pada keadaan berikut: 0,4 terletak 4 persepuluhan dari titik nol. Keadaan itu dipakai untuk menunjukkan maksud menaksir letak secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 0,5 terletak 5 persepuluhan dari titik nol. Keadaan itu dipakai untuk menunjukkan maksud menaksir letak secara khusus.</p>
+  <p>Di antara dua desimal x &lt; y selalu terdapat tak hingga banyak desimal; salah satunya adalah titik tengah (x + y)/2.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir letak, langkah yang dilatih ialah: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; dilanjutkan 0,7 berhenti 7 langkah dari nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Untuk mencari desimal di antara 0,41 dan 0,42, tulis keduanya sebagai 0,410 dan 0,420.<br>2. Pilih sebarang nilai di antara 410 dan 420, misal 0,411 s.d. 0,419 (titik tengah 0,415).<br>3. Plot pada segmen zoom-in ke-3.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tempatkan 0,7 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,7 berhenti 7 langkah dari nol. Latihan: desimal apa yang terletak 8 langkah dari nol pada pembagian yang sama? Kunci: 0,8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rina di dapur rumah menghadapi keadaan ini: tempatkan 0,8 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,8 berhenti 8 langkah dari nol. Keadaan keseharian semacam itu sengaja dipilih agar menaksir letak terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Dedi di warung ibu: tempatkan 0,4 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,4 berhenti 4 langkah dari nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menaksir letak tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Titik tengah antara 2,3 dan 2,4 adalah 2,35; antara 2,34 dan 2,35 adalah 2,345. Latihan: Sebutkan tiga bilangan desimal yang terletak di antara 0,7 dan 0,71. Kunci: 0,700 dan 0,710 mengapit antara lain 0,702; 0,705; dan 0,708.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menaksir letak; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan desimal".</p>
+  <p>Hanya membuktikan kepadatan secara konstruktif; konsep himpunan bilangan real tak terhitung tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membandingkan posisi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mematahkan keyakinan bilangan bulat bahwa 'tidak ada angka di antara 0,7 dan 0,71' (IES/WWC Rekomendasi 2). Rujukan utama: Siegler dkk., <i>Developing Effective Fractions Instruction</i> (IES/WWC NCEE 2010-4039, 2010), Rekomendasi 2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir letak ialah menaruh 0,85 lebih dekat ke nol padahal sudah jauh melewati setengah. Obatnya, pengerjaan 0,7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Menjawab 'tidak ada bilangan di antara 0,7 dan 0,71' karena melihat 70 dan 71 sebagai bilangan bulat berurutan.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Membaca koordinat desimal pada skala ukur dan mistar metrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membaca koordinat desimal pada skala ukur dan mistar metrik dalam Bab 4 (Desimal pada Garis Bilangan).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membaca titik pada garis bilangan yang memiliki pembagian skala berbeda (per-10, per-5, atau per-2 bagian).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menentukan nilai satu garis skala (step = panjang rentang ÷ jumlah interval)</li>
+
+    <li>Membaca skala dibagi 10 (step 0,1), dibagi 5 (step 0,2), dan dibagi 2 (step 0,5)</li>
+
+    <li>Aplikasi pada mistar sentimeter-milimeter dan termometer</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai_garis = Batas_kiri + (indeks_garis × (Batas_kanan − Batas_kiri) / N_interval).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung banyaknya ruang interval N di antara dua label angka berurutan.<br>2. Bagi selisih kedua label dengan N untuk mengetahui nilai tiap garis.<br>3. Hitung jumlah garis dari label kiri ke titik yang ditunjuk.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika antara 0 dan 1 terdapat 5 interval, tiap garis bernilai 1 ÷ 5 = 0,2; garis ke-3 adalah 0,6. Latihan: Antara 2,0 dan 3,0 terdapat 4 interval sama panjang; berapakah nilai titik pada garis ke-3 setelah 2,0? Kunci: 1 ÷ 4 = 0,25 per garis; garis ke-3 = 2,75.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada skala linear seragam (bukan skala logaritmik).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan garis bilangan abstrak dengan keterampilan membaca instrumen ukur untuk Bab 13. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Selalu mengasumsikan setiap garis kecil pada semua grafik/alat ukur bernilai 0,1 tanpa menghitung jumlah intervalnya terlebih dahulu.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Desimal negatif pada garis bilangan (orientasi dua arah)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada desimal negatif pada garis bilangan (orientasi dua arah) dalam Bab 4 (Desimal pada Garis Bilangan).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menempatkan bilangan desimal negatif di sebelah kiri nol secara simetris dengan desimal positif.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Simetri −x dan +x terhadap titik 0 pada garis bilangan</li>
+
+    <li>Memahami bahwa −0,8 lebih kiri (lebih kecil) daripada −0,2</li>
+
+    <li>Menentukan jarak suatu desimal ke titik 0 (nilai mutlak sederhana)</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika 0 &lt; a &lt; b, maka −b &lt; −a &lt; 0 pada garis bilangan berarah ke kanan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot 0 sebagai titik asal.<br>2. Ukur jarak yang sama ke sebelah kiri 0 untuk −0,1; −0,2; dst.<br>3. Ingat bahwa semakin ke kiri, nilainya semakin kecil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: −1,4 berada 4 langkah (0,4) di sebelah kiri −1 (di antara −2 dan −1). Latihan: Urutkan dari terkecil ke terbesar: −0,3; 0,2; −1,1; −0,85. Kunci: −1,1; −0,85; −0,3; 0,2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengenalan posisi desimal negatif pada garis bilangan; operasi hitung desimal negatif hanya disinggung singkat dan menjadi bagian lanjut aljabar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas garis bilangan bilangan bulat negatif (Buku 06) serta OpenStax §5.1. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira −1,4 berada di antara 0 dan −1, atau mengira −0,3 lebih kecil dari −0,85.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Membandingkan desimal</h2></summary>
+<summary><h2>Bab 5: Membandingkan dan Mengurutkan Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui membandingkan digit per digit; Menambahkan nol di belakang; Mengurutkan lima desimal; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas metode sistematis membandingkan dua atau lebih desimal dengan membandingkan nilai tempat dari kiri ke kanan serta menyamakan jumlah digit kanan koma, termasuk membongkar jebakan panjang digit.</p>
 
   <details>
-  <summary><h3>A. Membandingkan digit per digit</h3></summary>
+
+  <summary><h3>A. Membandingkan nilai tempat dari kiri ke kanan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membandingkan nilai tempat dari kiri ke kanan dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan digit per digit sebagai bekal menguasai membandingkan desimal.</p>
+  <p>Menentukan desimal mana yang lebih besar dengan memeriksa digit demi digit mulai dari nilai tempat tertinggi hingga ditemukan perbedaan pertama.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah membandingkan digit per digit</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 9,4 dan 9,1 dari yang kecil" sampai memperoleh kunci 9,1 lebih dulu, baru 9,4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Bandingkan bagian bulat terlebih dahulu</li>
+
+    <li>Jika bagian bulat sama, bandingkan persepuluhan, lalu perseratusan, lalu perseribuan</li>
+
+    <li>Penggunaan tanda ketidaksamaan &lt;, &gt;, dan =</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan digit per digit: Ilustrasinya, 0,3 sama dengan 0,30 dan keduanya lebih besar dari 0,29.</p>
+  <p>Untuk dua desimal tak negatif A dan B, A &gt; B jika pada posisi nilai tempat paling kiri di mana digitnya berbeda, digit A &gt; digit B.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membandingkan digit per digit, langkah yang dilatih ialah: bagian bulat dan persepuluhannya sama; dilanjutkan pada perseratusan, 9,1 memuat 0 sedangkan 9,06 memuat 6, jadi 9,1 lebih besar; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Sejajarkan tanda koma kedua bilangan.<br>2. Bandingkan mulai dari kolom nilai tempat paling kiri.<br>3. Berhenti pada kolom pertama yang digitnya berbeda; digit lebih besar menentukan bilangan lebih besar.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 9,1 dan 9,06. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 9,1 memuat 0 sedangkan 9,06 memuat 6, jadi 9,1 lebih besar. Latihan: urutkan 9,4 dan 9,1 dari yang kecil. Kunci: 9,1 lebih dulu, baru 9,4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Bandingkan 4,38 dan 4,41: satuan sama (4), pada kolom persepuluhan 3 &lt; 4, maka 4,38 &lt; 4,41. Latihan: Bandingkan 7,095 dan 7,12 dengan tanda &lt; atau &gt;. Kunci: Satuan sama (7), persepuluhan 0 &lt; 1, jadi 7,095 &lt; 7,12.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan digit per digit; pokok "Menambahkan nol di belakang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada desimal tak negatif; desimal negatif sudah dibahas di Subbab 4E.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menambahkan nol di belakang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menerapkan CCSSM 5.NBT.A.3.b dan OpenStax §5.1; dasar langsung bagi Subbab 5B–5E. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membandingkan digit per digit adalah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9,1 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Melihat '095' lebih besar dari '12' dan menyimpulkan 7,095 &gt; 7,12 (miskonsepsi longer-is-larger).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menambahkan nol di belakang</h3></summary>
+
+  <summary><h3>B. Metode menyamakan jumlah angka di belakang koma (padding nol)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada metode menyamakan jumlah angka di belakang koma (padding nol) dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menambahkan nol di belakang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menambahkan nol di ujung kanan agar kedua desimal memiliki jumlah angka desimal yang sama sebelum membandingkan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membandingkan desimal ditinjau khusus lewat menambahkan nol di belakang</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 6,5 dan 6,9 dari yang kecil" sampai memperoleh kunci 6,5 lebih dulu, baru 6,9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengapa padding nol menjaga kesenilaian (Subbab 1E)</li>
+
+    <li>Mengubah 0,4 dan 0,38 menjadi 0,40 dan 0,38 (40 perseratus vs 38 perseratus)</li>
+
+    <li>Keandalan metode ini untuk mencegah kesalahan panjang digit</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Desimal dibandingkan digit per digit dari tempat terbesar; nol di belakang koma tidak mengubah nilai dan boleh ditambahkan untuk menyamakan panjang. Dalam subbab ini pengertian tersebut difokuskan pada menambahkan nol di belakang: Ilustrasinya, 0,9 sama dengan 0,90 dan keduanya lebih besar dari 0,89.</p>
+  <p>Jika A memiliki m digit kanan koma dan B memiliki n digit (m &lt; n), tambahkan (n − m) nol di ujung kanan A.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menambahkan nol di belakang berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 6,9 memuat 0 sedangkan 6,85 memuat 5, jadi 6,9 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Hitung jumlah angka di belakang koma terbanyak (misal n = 3).<br>2. Tambahkan nol di ujung kanan bilangan yang lebih pendek hingga semua memiliki n angka di belakang koma.<br>3. Bandingkan seolah penyebutnya sama (per-10ⁿ).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 6,9 dan 6,85. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 6,9 memuat 0 sedangkan 6,85 memuat 5, jadi 6,9 lebih besar. Latihan: urutkan 6,5 dan 6,9 dari yang kecil. Kunci: 6,5 lebih dulu, baru 6,9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Bandingkan 0,6 dengan 0,589 → tulis 0,600 dan 0,589; karena 600 &gt; 589 (perseribuan), maka 0,6 &gt; 0,589. Latihan: Gunakan metode padding nol untuk membandingkan 2,45 dan 2,4500 serta 0,8 dan 0,799. Kunci: 2,4500 = 2,4500 (sama); 0,800 &gt; 0,799.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menambahkan nol di belakang; kelanjutannya pada "Mengurutkan lima desimal" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Padding nol hanya untuk membandingkan nilai matematis eksak.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membandingkan digit per digit" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan lima desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengikuti prosedur resmi OpenStax §5.1 dan langsung mengamankan siswa dari kesalahan Stacey &amp; Steinle. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menambahkan nol di belakang ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Obatnya, pengerjaan 6,9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Menambahkan nol di antara koma dan digit (mengubah 0,6 menjadi 0,006), bukan di ujung paling kanan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengurutkan lima desimal</h3></summary>
+
+  <summary><h3>C. Mengatasi jebakan panjang digit (longer-is-larger &amp; shorter-is-larger)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengatasi jebakan panjang digit (longer-is-larger &amp; shorter-is-larger) dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengurutkan lima desimal secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengenali dan mematahkan dua pola berpikir keliru dalam membandingkan desimal berdasarkan banyaknya digit.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membandingkan desimal ditinjau khusus lewat mengurutkan lima desimal</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 9,4 dan 9,6 dari yang kecil" sampai memperoleh kunci 9,4 lebih dulu, baru 9,6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Pola longer-is-larger: mengira 0,345 &gt; 0,5 karena 345 &gt; 5 (Resnick dkk., 1989)</li>
+
+    <li>Pola shorter-is-larger: mengira 0,3 &gt; 0,496 karena 'persepuluh lebih besar dari perseribu' (Stacey &amp; Steinle, 1998)</li>
+
+    <li>Pembuktian cepat dengan model grid 100 dan padding nol</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Tekanan subbab ini ada pada mengurutkan lima desimal: Ilustrasinya, 0,8 sama dengan 0,80 dan keduanya lebih besar dari 0,79.</p>
+  <p>Banyaknya digit di kanan koma menunjukkan kehalusan partisi (penyebut 10ⁿ), bukan besar-kecilnya nilai bilangan.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengurutkan lima desimal berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 9,6 memuat 0 sedangkan 9,56 memuat 6, jadi 9,6 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Jangan pernah membandingkan dua desimal hanya dari panjang string digitnya.<br>2. Selalu periksa kolom persepuluhan terlebih dahulu atau lakukan padding nol.<br>3. Uji kebenaran perbandingan dengan membayangkan grid 100.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 9,6 dan 9,56. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 9,6 memuat 0 sedangkan 9,56 memuat 6, jadi 9,6 lebih besar. Latihan: urutkan 9,4 dan 9,6 dari yang kecil. Kunci: 9,4 lebih dulu, baru 9,6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Manakah lebih besar, 0,3 atau 0,496? Padding nol: 0,300 vs 0,496 → 0,496 lebih besar (bantahan terhadap shorter-is-larger). Manakah lebih besar, 0,125 atau 0,3? Padding nol: 0,125 vs 0,300 → 0,3 lebih besar (bantahan terhadap longer-is-larger). Latihan: Jelaskan kesalahan siswa yang menyatakan 0,4 &gt; 0,52 dan 0,27 &gt; 0,4. Kunci: 0,4 &gt; 0,52 adalah keliru shorter-is-larger (0,40 &lt; 0,52); 0,27 &gt; 0,4 adalah keliru longer-is-larger (0,27 &lt; 0,40).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengurutkan lima desimal; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Khusus menganalisis perbandingan dua bilangan desimal; miskonsepsi operasi ada di Bab 15.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menambahkan nol di belakang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengintegrasikan riset empiris pendidikan matematika Stacey &amp; Steinle (1998) dan Resnick dkk. (1989). Rujukan utama: Stacey & Steinle, <i>Australian Mathematics Teacher / MERGA</i> (1998–1999), klasifikasi miskonsepsi desimal.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengurutkan lima desimal karena menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Pada pengerjaan 9,6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Mengajar hanya soal '0,45 vs 0,38' (panjang sama) sehingga miskonsepsi longer/shorter-is-larger tersembunyi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
+
+  <summary><h3>D. Mengurutkan daftar bilangan desimal (naik dan turun)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengurutkan daftar bilangan desimal (naik dan turun) dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai membandingkan desimal.</p>
+  <p>Mengurutkan himpunan 4–6 bilangan desimal dengan panjang digit beragam dari terkecil ke terbesar atau sebaliknya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 6,6 dan 6,1 dari yang kecil" sampai memperoleh kunci 6,1 lebih dulu, baru 6,6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
+
+    <li>Menulis daftar bilangan secara vertikal dengan koma sejajar</li>
+
+    <li>Menyamakan panjang desimal dengan padding nol</li>
+
+    <li>Mengurutkan kelompok demi kelompok dan memeriksa ulang tidak ada angka tertinggal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal dibandingkan digit per digit dari tempat terbesar; nol di belakang koma tidak mengubah nilai dan boleh ditambahkan untuk menyamakan panjang. Tekanan subbab ini ada pada kesalahan lazim: Ilustrasinya, 0,3 sama dengan 0,30 dan keduanya lebih besar dari 0,29.</p>
+  <p>Urutan naik: x₁ ≤ x₂ ≤ ... ≤ xₖ; urutan turun: x₁ ≥ x₂ ≥ ... ≥ xₖ.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kesalahan lazim berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 6,1 memuat 0 sedangkan 6,04 memuat 4, jadi 6,1 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Tulis semua bilangan dalam daftar ke bawah dengan tanda koma lurus vertikal.<br>2. Tambahkan nol di ujung kanan agar panjang desimal seragam.<br>3. Urutkan dari kiri ke kanan, lalu tulis kembali dalam format asli (tanpa nol tambahan).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 6,1 dan 6,04. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 6,1 memuat 0 sedangkan 6,04 memuat 4, jadi 6,1 lebih besar. Latihan: urutkan 6,6 dan 6,1 dari yang kecil. Kunci: 6,1 lebih dulu, baru 6,6. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Urutkan naik: 0,6; 0,06; 0,65; 0,56; 0,605. Padding: 0,600; 0,060; 0,650; 0,560; 0,605 → Urutan: 0,06; 0,56; 0,6; 0,605; 0,65. Latihan: Urutkan dari terbesar ke terkecil: 3,2; 3,025; 3,25; 3,19; 3,205. Kunci: 3,25; 3,205; 3,2; 3,19; 3,025.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya mengurutkan sesama bilangan desimal; pengurutan campuran pecahan-desimal-persen adalah bagian Buku 20.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengurutkan lima desimal" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Aplikasi langsung Subbab 5A–5B pada himpunan data; sering muncul pada skor lomba olahraga dan data pengukuran. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membandingkan desimal dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 9,8 dan 9,9 dari yang kecil" sampai memperoleh kunci 9,8 lebih dulu, baru 9,9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Tekanan memeriksa hasil menjadi jelas lewat keadaan ini: 0,4 sama dengan 0,40 dan keduanya lebih besar dari 0,39. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab membandingkan desimal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama bagian bulat dan persepuluhannya sama; berikutnya pada perseratusan, 9,9 memuat 0 sedangkan 9,82 memuat 2, jadi 9,9 lebih besar; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Putri di lapangan kampung menghadapi soal bandingkan 5,9 dan 5,86. Penyelesaiannya berjalan sebagai berikut: bagian bulat dan persepuluhannya sama; pada perseratusan, 5,9 memuat 0 sedangkan 5,86 memuat 6, jadi 5,9 lebih besar. Soal latihan yang sejajar dengannya ialah urutkan 5,4 dan 5,9 dari yang kecil. Kunci: 5,4 lebih dulu, baru 5,9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Membandingkan digit per digit pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Membandingkan digit per digit pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Membandingkan digit per digit pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membandingkan digit per digit pada soal sehari-hari sebagai bekal menguasai membandingkan desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah penerapan Membandingkan digit per digit pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 9,8 dan 9,9 dari yang kecil" sampai memperoleh kunci 9,8 lebih dulu, baru 9,9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan digit per digit dalam soal sehari-hari dipakai ketika memilih yang lebih murah atau lebih panjang dari dua ukuran berdesimal pada label. Perbandingan dimulai dari tempat terbesar, bukan dari banyaknya digit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sejajarkan dua desimal dari komanya, samakan tempat dengan nol tambahan, bandingkan digit demi digit dari kiri, dan putuskan pada digit pertama yang berbeda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pita A panjangnya 1,35 meter dan pita B 1,4 meter; mana lebih panjang? Pengerjaan: 1,4 ditulis 1,40; perseratusan 40 melawan 35, jadi pita B lebih panjang. Latihan: bandingkan berat 0,85 kg dan 0,9 kg. Kunci: 0,9 kg lebih berat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Membandingkan digit per digit pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan desimal".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Membandingkan digit per digit pada soal sehari-hari karena menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Pada pengerjaan 9,9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Mengembalikan urutan dengan angka padding tambahan yang tidak diminta, atau lupa menyertakan salah satu elemen daftar.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Membandingkan dan menyaring desimal dalam rentang batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membandingkan dan menyaring desimal dalam rentang batas dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan bilangan desimal mana saja yang memenuhi pertidaksamaan batas bawah dan batas atas (toleransi ukuran atau skor).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Memeriksa syarat a &lt; x &lt; b atau a ≤ x ≤ b</li>
+
+    <li>Menentukan nilai maksimum dan minimum dalam daftar</li>
+
+    <li>Aplikasi pada kontrol kualitas panjang/berat standar</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>x berada dalam rentang [a, b] jika a ≤ x dan x ≤ b secara bersamaan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah batas a, b, dan kandidat x ke panjang desimal yang sama.<br>2. Uji apakah x ≥ a.<br>3. Uji apakah x ≤ b.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panjang baut layak pakai harus antara 2,45 cm dan 2,55 cm; dari {2,448; 2,5; 2,549; 2,56}, yang lolos adalah 2,5 (= 2,500) dan 2,549. Latihan: Tentukan bilangan mana yang terletak di antara 0,38 dan 0,41: {0,379; 0,4; 0,409; 0,415}. Kunci: 0,4 dan 0,409.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan pertidaksamaan linear sederhana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dengan penalaran interval sebelum masuk ke operasi hitung Bab 6. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 2,448 masuk rentang 2,45–2,55 karena melihat angka 448 &gt; 45.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>F. Menyisipkan desimal di antara dua bilangan desimal berdekatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menyisipkan desimal di antara dua bilangan desimal berdekatan dalam Bab 5 (Membandingkan dan Mengurutkan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menemukan satu atau lebih bilangan desimal yang berada tepat di antara dua desimal yang selisih digitnya tampak berurutan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Teknik menambahkan satu atau dua digit desimal (padding) untuk membuka celah</li>
+
+    <li>Mencari titik tengah eksak (a + b) ÷ 2 antara dua desimal</li>
+
+    <li>Penerapan pada penetapan batas skor atau ukuran antara</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk a &lt; b, nilai tengah m = (a + b) / 2 selalu memenuhi a &lt; m &lt; b.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tambahkan satu angka nol di ujung kanan kedua bilangan (misal 2,4 → 2,40 dan 2,5 → 2,50).<br>2. Pilih sebarang angka di antara keduanya (misal 2,41 s.d. 2,49).<br>3. Untuk titik tengah eksak, jumlahkan keduanya lalu bagi 2.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di antara 1,23 dan 1,24 terdapat 1,231 s.d. 1,239; titik tengahnya = (1,23 + 1,24) ÷ 2 = 2,47 ÷ 2 = 1,235. Latihan: Temukan titik tengah eksak antara 0,6 dan 0,61. Kunci: (0,60 + 0,61) ÷ 2 = 1,21 ÷ 2 = 0,605.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penyisipan konstruktif; kelanjutan dari Subbab 4C dalam konteks pengurutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat pemahaman kepadatan desimal CCSSM sekaligus melatih operasi pembagian oleh 2. Rujukan utama: Siegler dkk., <i>Developing Effective Fractions Instruction</i> (IES/WWC NCEE 2010-4039, 2010), Rekomendasi 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab 'tidak ada bilangan di antara 1,23 dan 1,24' karena terpaku pada dua digit di kanan koma.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Penjumlahan desimal</h2></summary>
+<summary><h2>Bab 6: Penjumlahan Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Menyimpan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas prosedur penjumlahan desimal yang bertumpu pada prinsip menyamakan nilai tempat (meluruskan koma), penggunaan nol penyeimbang, penyimpanan (carrying) melewati koma, penjumlahan dengan bilangan bulat, serta penjumlahan beruntun.</p>
 
   <details>
-  <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
+
+  <summary><h3>A. Prinsip meluruskan koma desimal (menjumlahkan nilai tempat sejenis)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada prinsip meluruskan koma desimal (menjumlahkan nilai tempat sejenis) dalam Bab 6 (Penjumlahan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyejajarkan tanda koma sebagai bekal menguasai penjumlahan desimal.</p>
+  <p>Memahami bahwa meluruskan koma secara vertikal menjamin persepuluhan dijumlahkan dengan persepuluhan dan perseratusan dengan perseratusan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat menyejajarkan tanda koma</li>
-    <li>Keterampilan menyelesaikan soal "hitung 9,4 + 0,2" sampai memperoleh kunci 9,6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Keterkaitan dengan penjumlahan pecahan berpenyebut sama (0,3 + 0,4 = 3/10 + 4/10)</li>
+
+    <li>Penulisan susun ke bawah dengan posisi koma lurus</li>
+
+    <li>Peletakan koma pada hasil tepat di bawah garis koma soal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Penjumlahan desimal dikerjakan dengan koma lurus sejajar agar tempat yang sama bertemu; kosong diisi nol. Pada subbab ini tekanan diberikan pada menyejajarkan tanda koma: Ilustrasinya, 4,8 dan 3,08 ditulis berjejer dengan koma segaris.</p>
+  <p>a,b + c,d = (a + c) + (b + d)/10 (dengan carry bila b + d ≥ 10).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyejajarkan tanda koma, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 10,02; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tulis kedua bilangan bersusun vertikal dengan koma desimal sejajar lurus.<br>2. Jumlahkan kolom demi kolom dari paling kanan ke kiri.<br>3. Turunkan tanda koma lurus ke baris hasil.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 9,6 + 0,42. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; pengerjaan bersusun dari tempat terkecil memberi 10,02. Latihan: hitung 9,4 + 0,2. Kunci: 9,6. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: 2,34 + 1,52 = 3,86 (4+2=6 di perseratusan; 3+5=8 di persepuluhan; 2+1=3 di satuan). Latihan: Hitung 4,23 + 3,45 dan 0,41 + 0,37. Kunci: 7,68 dan 0,78.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyejajarkan tanda koma; kelanjutannya pada "Menyimpan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada penjumlahan tanpa penyisipan nol dan tanpa carry melintasi koma; kasus carry dan panjang berbeda ada di Subbab 6B–6C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memenuhi CCSSM 5.NBT.B.7 dan OpenStax §5.2; membuka materi operasi hitung desimal. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Menyimpan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyimpan dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti penjumlahan desimal yang menjadi perhatian di sini ialah menyimpan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 8,7 + 0,6" sampai memperoleh kunci 9,3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penjumlahan desimal dikerjakan dengan koma lurus sejajar agar tempat yang sama bertemu; kosong diisi nol. Pada subbab ini tekanan diberikan pada menyimpan: Ilustrasinya, 6,9 dan 5,09 ditulis berjejer dengan koma segaris.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyimpan mengikuti alur pengerjaan contohnya sendiri: mula-mula sejajarkan koma dan lengkapi nol, tulis 8,8 sebagai 8,8; sesudah itu pengerjaan bersusun dari tempat terkecil memberi 9,56; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 8,8 + 0,76. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 8,8 sebagai 8,8; pengerjaan bersusun dari tempat terkecil memberi 9,56. Latihan: hitung 8,7 + 0,6. Kunci: 9,3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyimpan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyejajarkan tanda koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyimpan ialah menyejajarkan bilangan dari kanan seperti bilangan bulat, bukan dari komanya. Karena itu hasil pengerjaan 8,8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Meluruskan angka paling kanan seperti pada penjumlahan bilangan bulat alih-alih meluruskan tanda koma.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh</h3></summary>
+
+  <summary><h3>B. Penjumlahan dengan jumlah angka di belakang koma berbeda (nol penyeimbang)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada penjumlahan dengan jumlah angka di belakang koma berbeda (nol penyeimbang) dalam Bab 6 (Penjumlahan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
+  <p>Menjumlahkan desimal yang panjang digit kanannya tidak sama dengan menambahkan nol di ujung kanan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "hitung 6,3 + 0,8" sampai memperoleh kunci 7,1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengapa 2,5 + 1,34 harus disejajarkan komanya menjadi 2,50 + 1,34</li>
+
+    <li>Mengisi slot kosong di kanan dengan nol agar rapi</li>
+
+    <li>Menjumlahkan dari kolom paling kanan hingga kiri</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, 7,1 dan 6,01 ditulis berjejer dengan koma segaris.</p>
+  <p>Untuk panjang digit berbeda, sejajarkan koma dan isi kolom kosong kanan dengan 0 karena d,x = d,x0.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama sejajarkan koma dan lengkapi nol, tulis 6,2 sebagai 6,2; berikutnya pengerjaan bersusun dari tempat terkecil memberi 6,58; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Tulis bilangan bersusun dengan koma lurus.<br>2. Tambahkan angka nol di ujung kanan bilangan yang lebih pendek agar rata kanan.<br>3. Jumlahkan kolom demi kolom dari kanan ke kiri.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6,2 + 0,38. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 6,2 sebagai 6,2; pengerjaan bersusun dari tempat terkecil memberi 6,58. Latihan: hitung 6,3 + 0,8. Kunci: 7,1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 23,5 + 4,18 → tulis 23,50 + 4,18 = 27,68. Latihan: Hitung 10,2 + 14,631 dan 0,8 + 0,07. Kunci: 10,200 + 14,631 = 24,831 dan 0,80 + 0,07 = 0,87.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya penjumlahan; pengurangan dengan padding nol dibahas di Bab 7.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyimpan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengaplikasikan Subbab 1E dan 5B secara langsung pada penjumlahan OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan 0,8 + 0,07 menjadi 0,15 karena meluruskan angka 8 di bawah angka 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+
+  <summary><h3>C. Penjumlahan desimal dengan penyimpanan (carrying) melewati koma</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada penjumlahan desimal dengan penyimpanan (carrying) melewati koma dalam Bab 6 (Penjumlahan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Menangani kasus ketika jumlah digit pada suatu kolom desimal mencapai 10 atau lebih, termasuk membawa 10 persepuluhan menjadi 1 satuan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 5,5 + 0,7" sampai memperoleh kunci 6,2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Aturan pertukaran basis-10: 10 perseribuan = 1 perseratusan; 10 perseratusan = 1 persepuluhan; 10 persepuluhan = 1 satuan</li>
+
+    <li>Penyimpanan beruntun (cascading carry) seperti 0,99 + 0,01 = 1,00</li>
+
+    <li>Menjaga posisi koma tetap lurus saat terjadi carry ke kiri koma</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 6,4 dan 5,04 ditulis berjejer dengan koma segaris.</p>
+  <p>Jika jumlah di kolom 10⁻ᵏ adalah S ≥ 10, tulis (S mod 10) di kolom 10⁻ᵏ dan bawa 1 ke kolom 10⁻⁽ᵏ⁻¹⁾.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 5,7 sebagai 5,7; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 6,27; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Sejajarkan koma dan tambahkan nol penyeimbang jika perlu.<br>2. Jumlahkan dari kanan; jika hasil ≥ 10, tulis digit satuan dan simpan 1 ke kolom tepat di kirinya.<br>3. Saat carry terjadi di kolom persepuluhan, tambahkan 1 ke kolom satuan di kiri koma.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5,7 + 0,57. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 5,7 sebagai 5,7; pengerjaan bersusun dari tempat terkecil memberi 6,27. Latihan: hitung 5,5 + 0,7. Kunci: 6,2. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 5,75 + 8,46: 5+6=11 (tulis 1, simpan 1); 1+7+4=12 (tulis 2, simpan 1 ke satuan); 1+5+8=14 → 14,21. Latihan: Hitung 3,68 + 2,75 dan 0,95 + 0,08. Kunci: 6,43 dan 1,03.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada dua suku penjumlahan desimal positif.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menguatkan pemahaman kesatuan sistem basis-10 (CCSSM 5.NBT.A.1 &amp; 5.NBT.B.7). Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan 0,7 + 0,6 = 0,13 (menulis dua digit langsung di kanan koma tanpa menyimpan 1 ke kolom satuan).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Soal cerita</h3></summary>
+
+  <summary><h3>D. Menjumlahkan bilangan bulat dengan desimal (n + a,bc)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menjumlahkan bilangan bulat dengan desimal (n + a,bc) dalam Bab 6 (Penjumlahan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
+  <p>Menempatkan koma tersembunyi tepat di sebelah kanan digit satuan bilangan bulat sebelum menjumlahkan dengan desimal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti penjumlahan desimal yang menjadi perhatian di sini ialah soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "hitung 8,8 + 0,7" sampai memperoleh kunci 9,5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+
+    <li>Kesetaraan bilangan bulat 15 = 15,0 = 15,00</li>
+
+    <li>Meluruskan satuan bilangan bulat dengan satuan desimal</li>
+
+    <li>Pencegahan kesalahan memasukkan bilangan bulat ke ujung kanan desimal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Dalam subbab ini pengertian tersebut difokuskan pada soal cerita: Ilustrasinya, 6,9 dan 5,09 ditulis berjejer dengan koma segaris.</p>
+  <p>Untuk bilangan bulat n, representasi desimalnya adalah n,00...0.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk soal cerita, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 8,7 sebagai 8,7; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 9,57; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tulis tanda koma tepat di kanan bilangan bulat n dan tambahkan nol secukupnya.<br>2. Sejajarkan koma dengan suku desimal.<br>3. Jumlahkan seperti biasa.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 8,7 + 0,87. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 8,7 sebagai 8,7; pengerjaan bersusun dari tempat terkecil memberi 9,57. Latihan: hitung 8,8 + 0,7. Kunci: 9,5. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: 12 + 3,45 = 12,00 + 3,45 = 15,45. Latihan: Hitung 25 + 0,68 + 4,2. Kunci: 25,00 + 0,68 + 4,20 = 29,88.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cerita; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan desimal".</p>
+  <p>Penjumlahan dengan bilangan bulat; pengurangan dari bilangan bulat (seperti 20 − 4,65) dibahas pada Bab 7.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menghilangkan kebingungan umum saat menjumlahkan harga bulat dan harga berkoma. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan 12 + 3,45 dengan meluruskan 12 di bawah 45 sehingga menghasilkan 3,57.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Penjumlahan tiga desimal atau lebih dan taksiran cepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada penjumlahan tiga desimal atau lebih dan taksiran cepat dalam Bab 6 (Penjumlahan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjumlahkan daftar beberapa bilangan desimal sekaligus serta memverifikasi hasilnya dengan pembulatan ke bilangan bulat terdekat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menyusun 3–5 bilangan desimal sejajar koma sekaligus</li>
+
+    <li>Memanfaatkan pasangan komplemen menuju 1 (misal 0,75 + 0,25 = 1) saat menjumlahkan</li>
+
+    <li>Uji kewajaran dengan menjumlahkan taksiran bulat</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S = Σ xᵢ; S_taksir = Σ Bulat(xᵢ) untuk verifikasi orde magnitudo.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun semua suku dengan koma lurus dan padding nol.<br>2. Jumlahkan dari kanan ke kiri (atau kelompokkan pasangan yang berjumlah 1,0).<br>3. Cek kesesuaian hasil dengan taksiran pembulatan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1,25 + 3,4 + 2,75 = (1,25 + 2,75) + 3,4 = 4,00 + 3,4 = 7,4. Latihan: Hitung 4,85 + 2,3 + 1,15 + 0,7 dan uji dengan taksiran bulat. Kunci: (4,85 + 1,15) + (2,3 + 0,7) = 6 + 3 = 9; Taksiran ≈ 5 + 2 + 1 + 1 = 9 (cocok!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya penjumlahan bilangan positif; bekal langsung untuk Bab 16–17.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dengan strategi efisiensi dan kontrol kewajaran. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.B.7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah membawa angka simpanan lebih dari 1 saat menjumlahkan 4 baris sekaligus (misal jumlah kolom = 23, lupa membawa 2 dan hanya membawa 1).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Pengurangan desimal</h2></summary>
+<summary><h2>Bab 7: Pengurangan Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Meminjam; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pengurangan desimal melalui pensejajaran koma, penambahan nol pengisi pada bilangan yang dikurangi, peminjaman (borrowing) melewati koma serta melintasi angka nol beruntun, dan verifikasi dengan penjumlahan balik.</p>
 
   <details>
-  <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
+
+  <summary><h3>A. Pengurangan desimal sejajar koma tanpa peminjaman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pengurangan desimal sejajar koma tanpa peminjaman dalam Bab 7 (Pengurangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyejajarkan tanda koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menghitung selisih dua desimal dengan meluruskan koma ketika setiap digit atas ≥ digit bawah.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah menyejajarkan tanda koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 5,7" sampai memperoleh kunci 5 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Aturan posisi koma lurus pada pengurangan susun</li>
+
+    <li>Mengurangkan dari kolom paling kanan ke kiri</li>
+
+    <li>Menjaga nol di depan koma jika hasil &lt; 1 (misal 0,42)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyejajarkan tanda koma: Ilustrasinya, 7,3 berarti 7 satuan ditambah 3 persepuluhan. Satu gambaran yang hanya dibahas di sini: 5,1 berarti 5 satuan ditambah 1 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata menyejajarkan tanda koma dalam bab ini.</p>
+  <p>Jika setiap digit dᵢ(A) ≥ dᵢ(B), maka digit hasil pada posisi i adalah dᵢ(A) − dᵢ(B).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyejajarkan tanda koma dapat dibaca dari contoh: pertama 4,24 = 4 + 2/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Tulis bilangan lebih besar di atas dan bilangan lebih kecil di bawah dengan koma lurus.<br>2. Kurangkan tiap kolom dari kanan ke kiri.<br>3. Turunkan tanda koma lurus.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 4,24 menurut nilai tempat. Pengerjaan: 4,24 = 4 + 2/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,7. Kunci: 5 + 7/10. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di warung ibu menghadapi keadaan ini: uraikan 2,63 menurut nilai tempat. Pengerjaan: 2,63 = 2 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Keadaan keseharian semacam itu sengaja dipilih agar menyejajarkan tanda koma terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: 8,79 − 3,24 = 5,55; dan 0,96 − 0,31 = 0,65. Latihan: Hitung 32,89 − 8,22 dan 5,48 − 5,13. Kunci: 24,67 dan 0,35.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyejajarkan tanda koma. Materi "Meminjam" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada kasus tanpa peminjaman; kasus memerlukan nol penyeimbang dan peminjaman dibahas di Subbab 7B–7D.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Meminjam". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Simetris dengan Subbab 6A; mengikuti OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyejajarkan tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 4,24 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Lupa menuliskan '0,' ketika kolom satuan habis (menulis 5,48 − 5,13 = 35 alih-alih 0,35).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Meminjam</h3></summary>
+
+  <summary><h3>B. Peminjaman (borrowing) melewati koma dan padding nol pada bilangan atas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada peminjaman (borrowing) melewati koma dan padding nol pada bilangan atas dalam Bab 7 (Pengurangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu meminjam sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menyelesaikan pengurangan ketika bilangan atas memiliki lebih sedikit digit di belakang koma dibanding bilangan pengurangnya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pengurangan desimal ditinjau khusus lewat meminjam</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,7" sampai memperoleh kunci 3 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Wajib menulis nol di ujung kanan bilangan atas (misal 7,4 → 7,40) sebelum meminjam</li>
+
+    <li>Mekanisme menukar 1 dari kolom kiri menjadi 10 di kolom kanan</li>
+
+    <li>Pencegahan kebiasaan menurunkan digit bawah mentah-mentah</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada meminjam: Ilustrasinya, 7,8 berarti 7 satuan ditambah 8 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2,8 berarti 2 satuan ditambah 8 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Untuk mengurangkan a,b − c,de dengan b &lt; de: ubah a,b menjadi a,b0 lalu pinjam 1 persepuluhan (= 10 perseratusan).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada meminjam dapat dibaca dari contoh: pertama 2,97 = 2 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Sejajarkan koma.<br>2. Wajib isi slot kosong pada bilangan atas dengan 0 agar rata kanan.<br>3. Lakukan peminjaman ke kolom kiri bila digit atas &lt; digit bawah.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,97 menurut nilai tempat. Pengerjaan: 2,97 = 2 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,7. Kunci: 3 + 7/10. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Rina di perpustakaan kecil menghadapi keadaan ini: uraikan 3,32 menurut nilai tempat. Pengerjaan: 3,32 = 3 + 3/10 + 2/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Keadaan keseharian semacam itu sengaja dipilih agar meminjam terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: 7,4 − 2,18 → tulis 7,40 − 2,18; pinjam dari 4 (jadi 3) ke 0 (jadi 10): 10−8=2, 3−1=2, 7−2=5 → 5,22. Latihan: Hitung 12,5 − 4,37 dan 9,2 − 3,85. Kunci: 8,13 dan 5,35.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas meminjam; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya mencakup satu kali peminjaman atau peminjaman sederhana tanpa nol beruntun; nol beruntun dibahas di Subbab 7D.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyejajarkan tanda koma" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengatasi kesalahan paling umum dalam pengurangan desimal (OpenStax §5.2). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 7,9" sampai memperoleh kunci 7 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, 3,3 berarti 3 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2,3 berarti 2 satuan ditambah 3 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, langkah yang dilatih ialah: 6,38 = 6 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 6,38 menurut nilai tempat. Pengerjaan: 6,38 = 6 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,9. Kunci: 7 + 9/10. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Dedi: uraikan 6,88 menurut nilai tempat. Pengerjaan: 6,88 = 6 + 8/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Meminjam" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengurangan desimal dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,4" sampai memperoleh kunci 6 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok pengurangan desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,6 berarti 8 satuan ditambah 6 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 5,25 = 5 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 5,25 menurut nilai tempat. Pengerjaan: 5,25 = 5 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,4. Kunci: 6 + 4/10. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab memeriksa hasil adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5,25 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menurunkan angka 8 langsung pada 7,4 − 2,18 sehingga menghasilkan 5,38 (mengira kosong = mengurangkan 0 dari 8).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Soal cerita</h3></summary>
+
+  <summary><h3>C. Mengurangi bilangan bulat dengan desimal (n − a,bc)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengurangi bilangan bulat dengan desimal (n − a,bc) dalam Bab 7 (Pengurangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cerita sebagai bekal menguasai pengurangan desimal.</p>
+  <p>Menyelesaikan pengurangan di mana bilangan pertama adalah bilangan bulat murni dan pengurangnya adalah desimal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pengurangan desimal dibedah dari sisi soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+
+    <li>Mengubah n menjadi n,00...0 sesuai jumlah digit desimal pengurang</li>
+
+    <li>Contoh konteks uang kembalian atau sisa bahan dari satuan utuh</li>
+
+    <li>Peminjaman berantai dari satuan melewati koma</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal cerita, pengertian pokok pengurangan desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 4,6 berarti 4 satuan ditambah 6 persepuluhan.</p>
+  <p>n − a,b₁...bₖ = n,00...0 − a,b₁...bₖ.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal cerita berjalan runtut: diawali 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Letakkan koma di kanan bilangan bulat n dan tambahkan nol sebanyak digit desimal pengurang.<br>2. Lakukan pengurangan susun dari kanan ke kiri dengan peminjaman berantai.<br>3. Pastikan tanda koma hasil sejajar.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,96 menurut nilai tempat. Pengerjaan: 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Latihan memakai bilangan lain, antara lain 6 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 20 − 14,37 = 20,00 − 14,37 = 5,63. Latihan: Hitung 10 − 3,45 dan 24 − 19,31. Kunci: 6,55 dan 4,69.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "penerapan Menyejajarkan tanda koma pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada n &gt; pengurang sehingga selisih positif; hasil negatif disinggung di Subbab 7E.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Menyejajarkan tanda koma pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Berkaitan dengan Subbab 6D dan langsung mempersiapkan perhitungan kembalian di Bab 12. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyejajarkan tanda koma pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menyejajarkan tanda koma pada soal sehari-hari sebagai bekal menguasai pengurangan desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah penerapan Menyejajarkan tanda koma pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 5,9" sampai memperoleh kunci 5 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada penerapan Menyejajarkan tanda koma pada soal sehari-hari: Ilustrasinya, 6,4 berarti 6 satuan ditambah 4 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menyejajarkan tanda koma pada soal sehari-hari, langkah yang dilatih ialah: 4,64 = 4 + 6/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 4,64 menurut nilai tempat. Pengerjaan: 4,64 = 4 + 6/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,9. Kunci: 5 + 9/10. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Menyejajarkan tanda koma pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menyejajarkan tanda koma pada soal sehari-hari karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 4,64 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menulis 20 − 14,37 = 6,37 (mengurangkan 20 − 14 = 6 lalu menempelkan ,37 tanpa meminjam dari 20).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma</h3></summary>
+
+  <summary><h3>D. Peminjaman melintasi angka nol beruntun (seperti 10,00 − 2,468)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada peminjaman melintasi angka nol beruntun (seperti 10,00 − 2,468) dalam Bab 7 (Pengurangan Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma sebagai bekal menguasai pengurangan desimal.</p>
+  <p>Melakukan regrouping berantai dengan tepat ketika beberapa kolom berturut-turut di sebelah kiri berisi angka nol.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pengurangan desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Alur meminjam dari digit bukan nol terdekat ke kanan</li>
+
+    <li>Mengubah nol-nol di tengah menjadi 9 dan digit ujung kanan menjadi 10</li>
+
+    <li>Verifikasi bahwa penjumlahan kembali menghasilkan bilangan asal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma: Ilustrasinya, 6,1 berarti 6 satuan ditambah 1 persepuluhan.</p>
+  <p>10,000 = 9 + 0,9 + 0,09 + 0,010 (atau 9,99 + 0,010) saat meminjam untuk posisi perseribuan.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma, langkah yang dilatih ialah: 7,48 = 7 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Cari digit bukan nol terdekat di sebelah kiri.<br>2. Kurangi digit tersebut sebesar 1.<br>3. Ubah setiap nol yang dilewati menjadi 9, dan tambahkan 10 pada kolom paling kanan yang membutuhkan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,48 menurut nilai tempat. Pengerjaan: 7,48 = 7 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 5,003 − 1,468: pinjam dari 5 (jadi 4), nol persepuluhan jadi 9, nol perseratusan jadi 9, 3 menjadi 13 → 13−8=5, 9−6=3, 9−4=5, 4−1=3 → 3,535. Latihan: Hitung 8,00 − 2,735 dan 10,04 − 3,685. Kunci: 5,265 dan 6,355.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan sepuluh dan seratus".</p>
+  <p>Fokus pada ketelitian mekanisme regrouping melewati nol.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Menyejajarkan tanda koma pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan sepuluh dan seratus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menuntaskan kendala teknis tertinggi dalam pengurangan desimal CCSSM 5.NBT.B.7. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.B.7.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 7,48 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Mengubah semua nol menjadi 10 alih-alih 9, atau lupa mengurangi digit awal yang dipinjam.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Operasi campur penjumlahan-pengurangan desimal dan cek invers</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada operasi campur penjumlahan-pengurangan desimal dan cek invers dalam Bab 7 (Pengurangan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan rangkaian operasi `+` dan `−` pada desimal dari kiri ke kanan serta memverifikasi hasil pengurangan lewat penjumlahan balik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pengerjaan kiri-ke-kanan dan penggunaan tanda kurung pada desimal</li>
+
+    <li>Kasus selisih negatif singkat saat pengurang lebih besar (2,51 − 7,4 = −(7,4 − 2,51) = −4,89)</li>
+
+    <li>Pemeriksaan hasil C = A − B dengan menghitung C + B = A</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk A &lt; B: A − B = −(B − A); uji kebenaran selalu memakai C + B = A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika ada tanda kurung, selesaikan di dalam kurung dulu.<br>2. Untuk selisih negatif (A &lt; B), hitung (B − A) secara susun lalu beri tanda minus di depan.<br>3. Verifikasi setiap pengurangan dengan menjumlahkan kembali hasil dan pengurangnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 12,5 − 4,85 + 1,75 = 7,65 + 1,75 = 9,40 = 9,4. Cek: 7,65 + 4,85 = 12,50. Latihan: Hitung (a) 15,2 − (4,65 + 3,8) dan (b) 2,51 − 7,4. Kunci: (a) 15,2 − 8,45 = 6,75; (b) −(7,40 − 2,51) = −4,89.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Operasi dengan desimal negatif lebih lanjut dibahas di aljabar dasar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dengan kebiasaan cek invers (OpenStax §5.2) sebelum beralih ke perkalian di Bab 8. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan bilangan kecil dari besar di bagian koma tanpa membalik pengurangan secara utuh saat A &lt; B.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>F. Menghitung selisih jarak dan perubahan nilai pada data berurutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menghitung selisih jarak dan perubahan nilai pada data berurutan dalam Bab 7 (Pengurangan Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan pengurangan desimal untuk mencari besar perubahan (kenaikan atau penurunan) antara dua pengamatan berurutan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menentukan perubahan = Nilai_akhir − Nilai_awal (positif = naik, negatif = turun)</li>
+
+    <li>Menghitung selisih mutlak antar-pengukuran</li>
+
+    <li>Menginterpretasikan arah perubahan dalam konteks data</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Δx = x_akhir − x_awal; |Δx| menyatakan besar perubahan tanpa tanda.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi nilai awal dan nilai akhir secara kronologis.<br>2. Kurangkan nilai kecil dari nilai besar untuk mendapat besar perubahan.<br>3. Nyatakan apakah terjadi kenaikan atau penurunan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Suhu pagi 24,8 °C naik menjadi 31,25 °C di siang hari; kenaikan = 31,25 − 24,80 = 6,45 °C. Latihan: Massa sampel menyusut dari 12,4 g menjadi 9,75 g setelah dikeringkan; berapa gram penyusutannya? Kunci: 12,40 − 9,75 = 2,65 g.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menghitung perubahan absolut (Δx), belum menghitung persen perubahan (Buku 19).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan keterampilan analisis selisih data untuk Bab 16 dan 17. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menaruh nol penyeimbang pada 12,4 − 9,75.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Perkalian dengan sepuluh dan seratus</h2></summary>
+<summary><h2>Bab 8: Perkalian dan Pembagian dengan Pangkat Sepuluh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menggeser koma; Contoh; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan sepuluh dan seratus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas pola pergeseran koma desimal ketika suatu bilangan dikalikan atau dibagi dengan 10, 100, 1.000, serta dengan 0,1 dan 0,01 — berdasarkan perubahan nilai tempat, bukan sekadar menghafal arah geser.</p>
 
   <details>
-  <summary><h3>A. Menggeser koma</h3></summary>
+
+  <summary><h3>A. Mengalikan desimal dengan 10, 100, dan 1.000</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengalikan desimal dengan 10, 100, dan 1.000 dalam Bab 8 (Perkalian dan Pembagian dengan Pangkat Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menggeser koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memahami mengapa mengalikan dengan 10ⁿ menggeser setiap digit n langkah ke nilai tempat lebih besar (setara koma bergeser n langkah ke kanan).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi menggeser koma</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,62 × 10" sampai memperoleh kunci 6,2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Penjelasan nilai tempat: 0,4 × 10 = 4 persepuluhan × 10 = 4 satuan</li>
+
+    <li>Aturan geser koma ke kanan sebanyak jumlah nol pada 10ⁿ</li>
+
+    <li>Menambahkan nol pengisi di ujung kanan bila digit habis</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada menggeser koma: Ilustrasinya, 8,9 × 10 menjadi 89 karena koma bergeser satu tempat.</p>
+  <p>x × 10ⁿ menggeser koma desimal pada x sebanyak n langkah ke kanan.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menggeser koma, langkah yang dilatih ialah: mengali 100 menggeser koma dua tempat ke kanan, menjadi 320; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Hitung banyaknya nol n pada pengali (10→1, 100→2, 1.000→3).<br>2. Geser tanda koma ke kanan sebanyak n digit.<br>3. Jika digit di kanan habis sebelum n langkah, tambahkan nol di kanan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3,2 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 320. Latihan: hitung 0,62 × 10. Kunci: 6,2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 3,47 × 10 = 34,7; 3,47 × 100 = 347; 3,47 × 1.000 = 3.470. Latihan: Hitung 0,058 × 100 dan 15,4 × 1.000. Kunci: 5,8 dan 15.400.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menggeser koma. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya perkalian dengan pangkat sepuluh positif; perkalian dua desimal umum dibahas di Bab 9.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan CCSSM 5.NBT.A.2 dan OpenStax §5.2 secara langsung. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai perkalian dengan sepuluh dan seratus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,6 × 0,6" sampai memperoleh kunci 0,36</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada contoh: Ilustrasinya, 3,7 × 10 menjadi 37 karena koma bergeser satu tempat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh berjalan runtut: diawali abaikan koma, 62 × 3 = 186; diteruskan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,86; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6,2 × 0,3. Pengerjaan: abaikan koma, 62 × 3 = 186; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,86. Latihan: hitung 0,6 × 0,6. Kunci: 0,36. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menggeser koma", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat contoh ialah meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Karena itu hasil pengerjaan 6,2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Menambahkan angka nol di kanan tanda koma (misal menulis 3,47 × 10 = 3,470) — yang sama sekali tidak mengubah nilai!</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <summary><h3>B. Membagi desimal dengan 10, 100, dan 1.000</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membagi desimal dengan 10, 100, dan 1.000 dalam Bab 8 (Perkalian dan Pembagian dengan Pangkat Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Memahami mengapa membagi dengan 10ⁿ mengecilkan nilai tempat setiap digit sebanyak n langkah (setara koma bergeser n langkah ke kiri).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,59 × 10" sampai memperoleh kunci 5,9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Penjelasan nilai tempat: 3,5 ÷ 10 = 0,35</li>
+
+    <li>Aturan geser koma ke kiri sebanyak n langkah</li>
+
+    <li>Menambahkan nol di depan (kiri) setelah koma bila digit bulat habis</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok perkalian dengan sepuluh dan seratus perlu ditegaskan lebih dulu. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Ilustrasinya, 4,6 × 10 menjadi 46 karena koma bergeser satu tempat. Satu gambaran yang hanya dibahas di sini: 4,4 × 10 menjadi 44 karena koma bergeser satu tempat. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini.</p>
+  <p>x ÷ 10ⁿ menggeser koma desimal pada x sebanyak n langkah ke kiri.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 690; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Hitung banyaknya nol n pada pembagi 10ⁿ.<br>2. Geser koma ke kiri sebanyak n langkah (untuk bilangan bulat, mulai dari kanan digit satuan).<br>3. Tambah nol di antara koma dan digit pertama jika diperlukan, serta tulis '0,' di depan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6,9 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 690. Latihan: hitung 0,59 × 10. Kunci: 5,9. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Putri di lapangan kampung menghadapi keadaan ini: hitung 2,3 × 0,3. Pengerjaan: abaikan koma, 23 × 3 = 69; kedua pengali memuat dua tempat desimal, jadi hasilnya 0,69. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: 45,6 ÷ 10 = 4,56; 45,6 ÷ 100 = 0,456; 45,6 ÷ 1.000 = 0,0456. Latihan: Hitung 7 ÷ 100 dan 12,8 ÷ 1.000. Kunci: 0,07 dan 0,0128.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya pembagian oleh pangkat sepuluh; pembagian oleh bilangan bulat dan desimal umum dibahas di Bab 10.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Kebalikan langsung dari Subbab 8A; penting untuk konversi satuan metrik (Bab 13). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan perkalian dengan sepuluh dan seratus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,33 × 10" sampai memperoleh kunci 3,3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 8,7 × 10 menjadi 87 karena koma bergeser satu tempat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 420; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 4,2 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 420. Latihan: hitung 0,33 × 10. Kunci: 3,3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "Latihan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu latihan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti perkalian dengan sepuluh dan seratus yang menjadi perhatian di sini ialah latihan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,8 × 0,2" sampai memperoleh kunci 0,16</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Pada subbab ini tekanan diberikan pada latihan: Ilustrasinya, 4,8 × 10 menjadi 48 karena koma bergeser satu tempat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur latihan mengikuti alur pengerjaan contohnya sendiri: mula-mula abaikan koma, 84 × 6 = 504; sesudah itu kedua pengali memuat dua tempat desimal, jadi hasilnya 5,04; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 8,4 × 0,6. Pengerjaan: abaikan koma, 84 × 6 = 504; kedua pengali memuat dua tempat desimal, jadi hasilnya 5,04. Latihan: hitung 0,8 × 0,2. Kunci: 0,16. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada latihan; pokok "penerapan Menggeser koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menggeser koma pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat latihan karena meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Pada pengerjaan 8,4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menggeser koma ke arah kanan (terbalik dengan perkalian) atau lupa menyisipkan nol setelah koma pada 45,6 ÷ 1.000.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menggeser koma pada soal sehari-hari</h3></summary>
+
+  <summary><h3>C. Mengalikan dengan 0,1; 0,01; dan 0,001</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengalikan dengan 0,1; 0,01; dan 0,001 dalam Bab 8 (Perkalian dan Pembagian dengan Pangkat Sepuluh).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menggeser koma pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengenali kesetaraan antara mengalikan dengan 0,1 (= 1/10) dan membagi dengan 10.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi penerapan Menggeser koma pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,37 × 10" sampai memperoleh kunci 3,7</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+
+    <li>Kesetaraan x × 0,1 = x ÷ 10 dan x × 0,01 = x ÷ 100</li>
+
+    <li>Alasan mengapa hasil perkalian dengan 0,1 menjadi lebih kecil dari bilangan asal</li>
+
+    <li>Menghubungkan aturan geser kiri dengan jumlah angka desimal pada 0,0...1</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada penerapan Menggeser koma pada soal sehari-hari: Ilustrasinya, 9,4 × 10 menjadi 94 karena koma bergeser satu tempat.</p>
+  <p>x × 10⁻ⁿ = x ÷ 10ⁿ (koma bergeser n langkah ke kiri).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Menggeser koma pada soal sehari-hari dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 590; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Hitung jumlah angka di belakang koma pada faktor 0,0...1 (misal 0,01 punya 2 angka).<br>2. Geser koma pada x ke kiri sebanyak jumlah tersebut.<br>3. Tambahkan nol di depan jika diperlukan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5,9 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 590. Latihan: hitung 0,37 × 10. Kunci: 3,7. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 64,5 × 0,1 = 6,45; dan 64,5 × 0,01 = 0,645. Latihan: Hitung 8,2 × 0,1 dan 350 × 0,001. Kunci: 0,82 dan 0,35.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menggeser koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dua desimal".</p>
+  <p>Dibatasi pada pengali satuan pangkat sepuluh negatif (0,1; 0,01; 0,001); pengali seperti 0,3 dibahas di Bab 9.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Latihan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dua desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menghubungkan Subbab 8B dengan pemahaman perkalian desimal &lt; 1 di Bab 9. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menggeser koma pada soal sehari-hari ialah meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Obatnya, pengerjaan 5,9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Meyakini prinsip bilangan bulat 'perkalian selalu membuat bilangan makin besar' sehingga menggeser koma ke kanan.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Membagi dengan 0,1; 0,01; dan 0,001</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membagi dengan 0,1; 0,01; dan 0,001 dalam Bab 8 (Perkalian dan Pembagian dengan Pangkat Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami mengapa membagi dengan 0,1 (sepersepuluh) menghasilkan bilangan 10 kali lebih besar (koma bergeser ke kanan).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Makna pengukuran: 'berapa banyak 0,1 yang muat di dalam 3?' → ada 30</li>
+
+    <li>Kesetaraan x ÷ 0,1 = x × 10 dan x ÷ 0,01 = x × 100</li>
+
+    <li>Pencegahan kebingungan antara ÷ 10 dan ÷ 0,1</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>x ÷ 10⁻ⁿ = x × 10ⁿ (koma bergeser n langkah ke kanan).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jumlah angka di belakang koma pada pembagi 0,0...1.<br>2. Geser koma pada bilangan yang dibagi ke kanan sebanyak jumlah tersebut.<br>3. Tambah nol di ujung kanan jika diperlukan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 4,2 ÷ 0,1 = 42; dan 0,75 ÷ 0,01 = 75. Latihan: Hitung 6 ÷ 0,1 dan 1,35 ÷ 0,001. Kunci: 60 dan 1.350.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pembagi 0,1; 0,01; 0,001; pembagian desimal umum menggunakan pengalian 10ⁿ ini di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi mekanisme dasar teknik 'membuat pembagi menjadi bilangan bulat' pada pembagian desimal Subbab 10C. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap 6 ÷ 0,1 = 0,6 karena menyamakannya dengan 6 ÷ 10.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Notasi ringkas pangkat sepuluh (10¹, 10², 10³) dan pola konversi metrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada notasi ringkas pangkat sepuluh (10¹, 10², 10³) dan pola konversi metrik dalam Bab 8 (Perkalian dan Pembagian dengan Pangkat Sepuluh).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan eksponen positif pangkat sepuluh dalam penulisan ringkas serta mengaitkannya dengan tangga konversi satuan metrik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Penulisan 10¹ = 10, 10² = 100, 10³ = 1.000</li>
+
+    <li>Pola pergeseran koma pada perkalian/pembagian dengan 10ⁿ</li>
+
+    <li>Pengenalan konversi m ↔ cm (×10² / ÷10²) dan kg ↔ g (×10³ / ÷10³)</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>10ⁿ = 1 diikuti n nol; mengalikan dengan 10ⁿ menggeser koma n langkah ke kanan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca eksponen n pada 10ⁿ.<br>2. Tentukan arah pergeseran: kanan untuk perkalian, kiri untuk pembagian.<br>3. Geser koma sebanyak n langkah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2,45 × 10³ = 2.450; 385 cm ÷ 10² = 3,85 m. Latihan: Hitung 0,042 × 10² dan ubah 1.450 g menjadi kg (÷ 10³). Kunci: 4,2 dan 1,45 kg.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan eksponen positif (CCSSM 5.NBT.A.2); eksponen negatif dan notasi ilmiah penuh ada di jenjang SMP/Aljabar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 sekaligus menyiapkan fondasi untuk pengukuran Bab 13. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan bilangan dengan eksponennya (misal menghitung 2,45 × 10³ sebagai 2,45 × 30).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Perkalian dua desimal</h2></summary>
+<summary><h2>Bab 9: Perkalian Dua Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui mengalikan tanpa koma; Menempatkan koma; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dua desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan perkalian bilangan desimal dengan bilangan bulat maupun sesama desimal — mulai dari model luas grid, aturan penjumlahan banyaknya angka di belakang koma, penempatan nol pengisi saat hasil sangat kecil, hingga taksiran hasil kali.</p>
 
   <details>
-  <summary><h3>A. Mengalikan tanpa koma</h3></summary>
+
+  <summary><h3>A. Perkalian desimal dengan bilangan bulat (n × a,bc)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada perkalian desimal dengan bilangan bulat (n × a,bc) dalam Bab 9 (Perkalian Dua Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengalikan tanpa koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengalikan bilangan desimal dengan bilangan bulat sebagai penjumlahan berulang dan menghitung jumlah angka di belakang koma.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah mengalikan tanpa koma</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,7 × 0,8" sampai memperoleh kunci 0,56</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Model penjumlahan berulang: 3 × 0,4 = 0,4 + 0,4 + 0,4 = 1,2</li>
+
+    <li>Aturan bersusun: kalikan seperti bilangan bulat lalu tempatkan koma sebanyak digit desimal faktornya</li>
+
+    <li>Aplikasi pada perkalian harga satuan oleh jumlah barang bulat</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Dalam subbab ini pengertian tersebut difokuskan pada mengalikan tanpa koma: Ilustrasinya, 4,1 × 10 menjadi 41 karena koma bergeser satu tempat.</p>
+  <p>n × (M / 10ᵏ) = (n × M) / 10ᵏ memiliki tepat k angka di belakang koma (sebelum nol ujung dihapus).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mengalikan tanpa koma dapat dibaca dari contoh: pertama abaikan koma, 74 × 5 = 370; berikutnya kedua pengali memuat dua tempat desimal, jadi hasilnya 3,7; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Abaikan koma sementara dan kalikan bilangan bulat n dengan digit desimalnya.<br>2. Hitung banyaknya angka di belakang koma (k) pada faktor desimal.<br>3. Letakkan koma di hasil sehingga ada k angka di kanan koma.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7,4 × 0,5. Pengerjaan: abaikan koma, 74 × 5 = 370; kedua pengali memuat dua tempat desimal, jadi hasilnya 3,7. Latihan: hitung 0,7 × 0,8. Kunci: 0,56. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 4 × 2,35 → 4 × 235 = 940 → 2 angka desimal → 9,40 = 9,4. Latihan: Hitung 6 × 1,25 dan 8 × 0,045. Kunci: 7,50 = 7,5 dan 0,360 = 0,36.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengalikan tanpa koma; pokok "Menempatkan koma" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya satu faktor yang berbentuk desimal; perkalian dua faktor desimal dibahas di Subbab 9B–9D.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menempatkan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Langkah transisi dari Bab 6 menuju perkalian penuh Bab 9 (OpenStax §5.2). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengalikan tanpa koma karena meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Pada pengerjaan 7,4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Meluruskan koma di tengah perkalian bersusun lalu menurunkan nol terlalu dini atau salah menghitung jumlah digit kanan koma sesudah menghapus nol ujung.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menempatkan koma</h3></summary>
+
+  <summary><h3>B. Model luas grid 10 × 10 untuk perkalian dua desimal (0,a × 0,b)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada model luas grid 10 × 10 untuk perkalian dua desimal (0,a × 0,b) dalam Bab 9 (Perkalian Dua Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menempatkan koma secara berurutan dan tidak melompat langkah.</p>
+  <p>Memahami secara visual mengapa persepuluhan dikali persepuluhan menghasilkan perseratusan (0,1 × 0,1 = 0,01).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah menempatkan koma</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,1" sampai memperoleh kunci 0,05</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Representasi 0,a sebagai kolom dan 0,b sebagai baris pada grid 10 × 10</li>
+
+    <li>Daerah irisan (tumpang-tindih) a × b petak berukuran 0,01</li>
+
+    <li>Mengapa hasil kali dua desimal &lt; 1 lebih kecil daripada kedua faktornya</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada menempatkan koma: Ilustrasinya, 7,8 × 10 menjadi 78 karena koma bergeser satu tempat.</p>
+  <p>(a/10) × (b/10) = (a × b)/100 = 0,01 × (a × b).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menempatkan koma, langkah yang dilatih ialah: abaikan koma, 55 × 3 = 165; dilanjutkan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,65; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Arsir a kolom vertikal (mewakili 0,a) pada grid 100.<br>2. Arsir b baris horizontal (mewakili 0,b) dengan warna berbeda.<br>3. Hitung jumlah petak di daerah irisan sebagai perseratusan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5,5 × 0,3. Pengerjaan: abaikan koma, 55 × 3 = 165; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,65. Latihan: hitung 0,5 × 0,1. Kunci: 0,05. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 0,4 × 0,3 menghasilkan daerah irisan 4 × 3 = 12 petak perseratusan = 0,12. Latihan: Gunakan model grid 10 × 10 untuk menentukan hasil 0,6 × 0,5 dan jelaskan mengapa hasilnya &lt; 0,5. Kunci: 30 petak perseratusan = 0,30 = 0,3; karena kita hanya mengambil sebagian (0,6) dari 0,5.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menempatkan koma. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada faktor satu angka desimal murni (0,1 s.d. 0,9).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengalikan tanpa koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan model luas Van de Walle Bab 16 sebelum masuk ke algoritma simbolik Subbab 9C. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,4 × 0,3 = 1,2 karena tidak memahami bahwa persepuluhan × persepuluhan menghasilkan perseratusan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh</h3></summary>
+
+  <summary><h3>C. Algoritma umum perkalian dua desimal (jumlah digit desimal)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada algoritma umum perkalian dua desimal (jumlah digit desimal) dalam Bab 9 (Perkalian Dua Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Menjalankan prosedur standar perkalian dua bilangan desimal dengan menjumlahkan banyaknya angka di belakang koma dari kedua faktor.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dua desimal dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,3" sampai memperoleh kunci 0,15</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Susun rata kanan (bukan lurus koma!)</li>
+
+    <li>Kalikan seluruh digit seolah bilangan bulat</li>
+
+    <li>Hitung total tempat desimal = k₁ + k₂ dari kanan pada hasil</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok perkalian dua desimal perlu ditegaskan lebih dulu. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Ilustrasinya, 2,6 × 10 menjadi 26 karena koma bergeser satu tempat.</p>
+  <p>Jika faktor pertama punya k₁ digit kanan koma dan faktor kedua punya k₂ digit, hasil kali memiliki (k₁ + k₂) digit kanan koma.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama abaikan koma, 55 × 2 = 110; berikutnya kedua pengali memuat dua tempat desimal, jadi hasilnya 1,1; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Tulis kedua bilangan rata kanan dan kalikan seperti bilangan bulat.<br>2. Hitung k₁ (digit kanan koma faktor 1) dan k₂ (faktor 2).<br>3. Hitung (k₁ + k₂) langkah dari kanan pada hasil kali, lalu taruh koma.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5,5 × 0,2. Pengerjaan: abaikan koma, 55 × 2 = 110; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,1. Latihan: hitung 0,5 × 0,3. Kunci: 0,15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 2,4 × 1,35: 24 × 135 = 3.240; k₁=1, k₂=2 → total 3 tempat desimal → 3,240 = 3,24. Latihan: Hitung 3,2 × 0,45 dan 6,4 × 0,25. Kunci: 32 × 45 = 1.440 (3 tempat) → 1,44; dan 64 × 25 = 1.600 (3 tempat) → 1,6.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Penghitungan jumlah digit desimal dilakukan SEBELUM menghapus nol di ujung kanan hasil (misal pada 1.440 dan 1.600).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menempatkan koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Prosedur inti OpenStax §5.2 dan CCSSM 5.NBT.B.7. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus angka nol di ujung kanan hasil kali (misal 1.440 → 144) sebelum menggeser koma 3 langkah, sehingga salah menulis 0,144.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+
+  <summary><h3>D. Perkalian desimal kecil yang memerlukan nol di depan hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada perkalian desimal kecil yang memerlukan nol di depan hasil dalam Bab 9 (Perkalian Dua Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai perkalian dua desimal.</p>
+  <p>Menangani kasus ketika hasil kali bilangan bulatnya memiliki lebih sedikit digit daripada jumlah tempat desimal (k₁ + k₂).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,4 × 0,5" sampai memperoleh kunci 0,2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Mengisi posisi kosong di sebelah kiri hasil kali dengan nol</li>
+
+    <li>Contoh klasik: 0,2 × 0,3 = 0,06 dan 0,04 × 0,05 = 0,0020 = 0,002</li>
+
+    <li>Verifikasi melalui bentuk pecahan 10ⁿ</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 9,5 × 10 menjadi 95 karena koma bergeser satu tempat.</p>
+  <p>Jika hasil kali bulat P memiliki m &lt; (k₁ + k₂) digit, sisipkan (k₁ + k₂ − m) angka nol di kiri P setelah koma.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula abaikan koma, 46 × 4 = 184; sesudah itu kedua pengali memuat dua tempat desimal, jadi hasilnya 1,84; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Kalikan digit bukan nol seperti biasa.<br>2. Hitung total k₁ + k₂ langkah dari kanan.<br>3. Jika digit habis sebelum hitungan selesai, tambahkan 0 di kiri hingga tepat (k₁ + k₂) digit, lalu tulis '0,'.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 4,6 × 0,4. Pengerjaan: abaikan koma, 46 × 4 = 184; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,84. Latihan: hitung 0,4 × 0,5. Kunci: 0,2. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 0,12 × 0,04: 12 × 4 = 48; butuh 2 + 2 = 4 tempat desimal → 0,0048. Latihan: Hitung 0,3 × 0,07 dan 0,05 × 0,02. Kunci: 3×7=21 (3 tempat) → 0,021; dan 5×2=10 (4 tempat) → 0,0010 = 0,001.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya perkalian dua faktor positif; perkalian tiga faktor atau bertanda negatif dibahas singkat sebagai perluasan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengatasi kelemahan paling umum pada langkah 4 algoritma OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,2 × 0,3 = 0,6 karena langsung menaruh '0,' di depan angka 6 tanpa menghitung 2 tempat desimal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+
+  <summary><h3>E. Menaksir hasil kali desimal untuk memverifikasi letak koma</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menaksir hasil kali desimal untuk memverifikasi letak koma dalam Bab 9 (Perkalian Dua Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
+  <p>Menggunakan pembulatan ke bilangan bulat atau 0,5 terdekat sebelum menghitung untuk memastikan koma tidak meleset satu pangkat.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dua desimal dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,8" sampai memperoleh kunci 0,4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
+
+    <li>Pembulatan faktor &gt; 1 untuk menaksir orde magnitudo</li>
+
+    <li>Sifat faktor &lt; 1: mengalikan dengan 0 &lt; f &lt; 1 selalu mengecilkan nilai</li>
+
+    <li>Mendeteksi kesalahan letak koma (misal 32,4 vs 3,24 vs 0,324)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 8,3 × 10 menjadi 83 karena koma bergeser satu tempat.</p>
+  <p>Taksiran hasil kali A × B ≈ Bulat(A) × Bulat(B) menentukan posisi satuan yang masuk akal.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: abaikan koma, 54 × 2 = 108; dilanjutkan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,08; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Bulatkan setiap faktor ke bilangan bulat terdekat (atau 0,5 untuk bilangan kecil).<br>2. Kalikan taksirannya secara mental.<br>3. Pastikan letak koma pada hasil hitungan eksak menghasilkan nilai yang dekat dengan taksiran.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5,4 × 0,2. Pengerjaan: abaikan koma, 54 × 2 = 108; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,08. Latihan: hitung 0,5 × 0,8. Kunci: 0,4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 4,82 × 3,15 ≈ 5 × 3 = 15. Hitungan digit: 482 × 315 = 151.830; karena taksiran ~15, koma pasti di 15,183 (bukan 1,5183 atau 151,83). Latihan: Tanpa menghitung susun penuh, tentukan letak koma yang benar dari hasil digit 2748 untuk 6,87 × 0,4 (apakah 27,48; 2,748; atau 0,2748?). Kunci: 6,87 × 0,4 ≈ 7 × 0,5 = 3,5 (dan pasti &lt; 6,87), sehingga jawaban benar adalah 2,748.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Pembagian desimal".</p>
+  <p>Hanya dipakai sebagai penguji kewajaran letak koma, bukan pengganti hasil eksak.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan strategi estimasi Van de Walle Bab 16 sebagai perisai anti-galat letak koma. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai hasil kalkulator atau hitungan manual 27,48 tanpa menyadari bahwa mengalikan 6,87 dengan bilangan &lt; 1 tidak mungkin menghasilkan 27,48.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>F. Sifat komutatif, asosiatif, dan pengelompokan pada perkalian desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada sifat komutatif, asosiatif, dan pengelompokan pada perkalian desimal dalam Bab 9 (Perkalian Dua Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan sifat komutatif dan asosiatif perkalian untuk memasangkan faktor-faktor desimal yang menghasilkan bilangan bulat atau kelipatan sepuluh.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pasangan istimewa: 0,2 × 5 = 1; 0,25 × 4 = 1; 0,125 × 8 = 1; 0,5 × 2 = 1</li>
+
+    <li>Pengelompokan ulang pada perkalian tiga faktor desimal</li>
+
+    <li>Pengurangan risiko salah letak koma melalui penyederhanaan dini</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>(a × b) × c = a × (b × c) dan a × b = b × a berlaku untuk semua bilangan desimal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pindai seluruh faktor dalam perkalian beruntun.<br>2. Pasangkan faktor yang hasil kalinya bilangan bulat atau 1 (seperti 0,25 dengan 4 atau 0,5 dengan 2).<br>3. Kalikan sisa faktor dengan bilangan bulat yang mudah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 0,25 × 7,38 × 4 = (0,25 × 4) × 7,38 = 1 × 7,38 = 7,38. Latihan: Hitung secara efisien 0,125 × 3,6 × 8 dan 0,5 × 4,7 × 20. Kunci: (0,125 × 8) × 3,6 = 1 × 3,6 = 3,6; dan (0,5 × 20) × 4,7 = 10 × 4,7 = 47.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk perkalian murni; tidak berlaku jika bercampur pembagian tanpa mengubah urutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan efisiensi hitung Bab 9 sebelum masuk ke pembagian Bab 10. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dari kiri ke kanan secara kaku sehingga harus menghitung perkalian desimal panjang dua kali.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pembagian desimal</h2></summary>
+<summary><h2>Bab 10: Pembagian Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui pembagi bilangan bulat; Pembagi desimal; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pembagian melibatkan desimal secara berjenjang: pembagian desimal oleh bilangan bulat, penambahan nol di akhir yang dibagi hingga habis, pembagian oleh desimal dengan menggeser koma pembagi menjadi bulat, serta pembulatan hasil bagi.</p>
 
   <details>
-  <summary><h3>A. Pembagi bilangan bulat</h3></summary>
+
+  <summary><h3>A. Pembagian desimal oleh bilangan bulat (porogapit sejajar koma)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pembagian desimal oleh bilangan bulat (porogapit sejajar koma) dalam Bab 10 (Pembagian Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pembagi bilangan bulat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Membagi bilangan desimal dengan bilangan bulat positif menggunakan pembagian bersusun sambil menjaga koma hasil bagi tepat di atas koma bilangan yang dibagi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembagian desimal ditinjau khusus lewat pembagi bilangan bulat</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,533 ke perseratusan" sampai memperoleh kunci 0,53, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Menempatkan koma di hasil bagi tepat lurus di atas koma dividend</li>
+
+    <li>Menulis nol di hasil bagi jika digit pertama lebih kecil dari pembagi</li>
+
+    <li>Pengecekan hasil dengan perkalian balik</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil bagi desimal dapat diteruskan sampai sisa nol atau berhenti pada ketelitian yang diminta. Pada subbab ini tekanan diberikan pada pembagi bilangan bulat: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
+  <p>Pada a,bc ÷ n (n bulat &gt; 0), koma pada kuosien berada tepat di atas koma pada a,bc.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pembagi bilangan bulat dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 4,24; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Tulis pembagian bersusun (porogapit).<br>2. Tarik tanda koma lurus ke atas ke baris hasil bagi.<br>3. Bagi seperti bilangan bulat, isi 0 jika digit di bawah belum cukup dibagi.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 4,237 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 4,24. Latihan: bulatkan 0,533 ke perseratusan. Kunci: 0,53, sebab digit ketiganya 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 7,35 ÷ 3: 7÷3=2 sisa 1; koma naik; 13÷3=4 sisa 1; 15÷3=5 → 2,45. Latihan: Hitung 0,48 ÷ 6 dan 4,32 ÷ 24. Kunci: 0,08 dan 0,18.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya pembagi bilangan bulat. Materi "Pembagi desimal" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada kasus yang habis dibagi tanpa menambah nol di kanan; penambahan nol dibahas di Subbab 10B.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Pembagi desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengikuti prosedur dasar OpenStax §5.2 dan CCSSM 5.NBT.B.7. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Pembagi desimal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pembagi desimal secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah pembagi desimal</li>
-    <li>Keterampilan menyelesaikan soal "hitung 3,6 ÷ 0,9" sampai memperoleh kunci 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Pada subbab ini tekanan diberikan pada pembagi desimal: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Catatan pembeda subbab ini: 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma; gambaran itu menegaskan sisi pembagi desimal yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pembagi desimal dapat dibaca dari contoh: pertama geser koma kedua bilangan satu tempat ke kanan menjadi 9 ÷ 9 supaya pembagi bulat; berikutnya hasilnya 1; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 0,9 ÷ 0,9. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 9 ÷ 9 supaya pembagi bulat; hasilnya 1. Latihan: hitung 3,6 ÷ 0,9. Kunci: 4. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Lala menjumpai persoalan berikut: hitung 0,7 ÷ 1. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 7 ÷ 10 supaya pembagi bulat; hasilnya 0,7. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pembagi desimal; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Pembagi bilangan bulat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab pembagi desimal adalah menggeser koma pembagi saja tanpa menggeser yang dibagi. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 0,9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menulis 0,48 ÷ 6 = 0,8 karena lupa menaruh 0 di kolom persepuluhan saat 4 &lt; 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh</h3></summary>
+
+  <summary><h3>B. Menambahkan nol di ujung kanan bilangan yang dibagi agar habis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menambahkan nol di ujung kanan bilangan yang dibagi agar habis dalam Bab 10 (Pembagian Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Melanjutkan pembagian bersusun dengan menyisipkan angka nol di sebelah kanan digit terakhir hingga sisa pembagian menjadi nol.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "hitung 1,8 ÷ 0,3" sampai memperoleh kunci 6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengapa 3,4 = 3,40 = 3,400 memberi ruang untuk membagi sisa</li>
+
+    <li>Pembagian dua bilangan bulat yang menghasilkan desimal (misal 3 ÷ 4 = 0,75)</li>
+
+    <li>Berhenti saat sisa = 0 atau mengenali pembagian tak berakhir</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok pembagian desimal perlu ditegaskan lebih dulu. Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Satu gambaran yang hanya dibahas di sini: 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini.</p>
+  <p>Sisa r pada posisi 10⁻ᵏ ditukar menjadi 10r pada posisi 10⁻⁽ᵏ⁺¹⁾ dengan menurunkan angka 0.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma kedua bilangan satu tempat ke kanan menjadi 1,8 ÷ 3 supaya pembagi bulat; sesudah itu hasilnya 0,6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Bagi sampai digit terakhir yang terlihat.<br>2. Jika masih ada sisa ≠ 0, tambahkan 0 di kanan bilangan yang dibagi (di kanan koma) lalu turunkan.<br>3. Ulangi hingga sisa menjadi 0.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 0,18 ÷ 0,3. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 1,8 ÷ 3 supaya pembagi bulat; hasilnya 0,6. Latihan: hitung 1,8 ÷ 0,3. Kunci: 6. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari lapangan kampung yang melibatkan Dedi: hitung 0,6 ÷ 1. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 6 ÷ 10 supaya pembagi bulat; hasilnya 0,6. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: 9,4 ÷ 4 = 9,40 ÷ 4 = 2,35; dan 5 ÷ 8 = 5,000 ÷ 8 = 0,625. Latihan: Hitung hingga habis: 15,3 ÷ 6 dan 7 ÷ 4. Kunci: 2,55 dan 1,75.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya mencakup pembagian yang berakhir (terminating); pembagian berulang tak terbatas dibahas khusus di Bab 14.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pembagi desimal" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menghubungkan Subbab 1E dengan pembagian panjang OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab contoh adalah menggeser koma pembagi saja tanpa menggeser yang dibagi. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 0,18 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Berhenti dan menulis sisa (misal 15,3 ÷ 6 = 2,5 sisa 3) padahal soal menuntut hasil desimal tuntas.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+
+  <summary><h3>C. Pembagian oleh bilangan desimal (mengubah pembagi menjadi bulat)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pembagian oleh bilangan desimal (mengubah pembagi menjadi bulat) dalam Bab 10 (Pembagian Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai pembagian desimal.</p>
+  <p>Menyelesaikan pembagian di mana pembaginya berbentuk desimal dengan mengalikan pembagi dan yang dibagi oleh pangkat sepuluh yang sama.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembagian desimal ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 2,4 ÷ 0,4" sampai memperoleh kunci 6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Prinsip ekuivalensi: A ÷ B = (A × 10ⁿ) ÷ (B × 10ⁿ)</li>
+
+    <li>Langkah menggeser koma pembagi ke paling kanan dan menggeser koma yang dibagi dengan langkah sama</li>
+
+    <li>Menambahkan nol pada bilangan yang dibagi jika digitnya kurang</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Sisi khas memeriksa hasil tampak ketika 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Untuk p ≠ 0: A ÷ (B/10ⁿ) = (A × 10ⁿ) ÷ B.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma kedua bilangan satu tempat ke kanan menjadi 2 ÷ 4 supaya pembagi bulat; sesudah itu hasilnya 0,5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Hitung jumlah angka di belakang koma pada pembagi (misal n).<br>2. Geser koma pembagi n langkah ke kanan hingga menjadi bilangan bulat.<br>3. Geser koma pada bilangan yang dibagi n langkah ke kanan juga (tambah 0 jika perlu), lalu bagi seperti Subbab 10A–10B.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 0,2 ÷ 0,4. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 2 ÷ 4 supaya pembagi bulat; hasilnya 0,5. Latihan: hitung 2,4 ÷ 0,4. Kunci: 6. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 4,32 ÷ 0,6 → kalikan keduanya dengan 10 → 43,2 ÷ 6 = 7,2. Latihan: Hitung 1,44 ÷ 0,12 dan 6 ÷ 0,15. Kunci: 144 ÷ 12 = 12 dan 600 ÷ 15 = 40.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya pembagian dua desimal positif; pembagian dengan hasil tak habis dibahas di Subbab 10D.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan langsung Subbab 8D dan prosedur pembagian desimal OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembagian desimal dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 1,6 ÷ 0,4" sampai memperoleh kunci 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama geser koma kedua bilangan satu tempat ke kanan menjadi 3,6 ÷ 4 supaya pembagi bulat; berikutnya hasilnya 0,9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 0,36 ÷ 0,4. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 3,6 ÷ 4 supaya pembagi bulat; hasilnya 0,9. Latihan: hitung 1,6 ÷ 0,4. Kunci: 4. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Pembagi bilangan bulat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Pembagi bilangan bulat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis kesimpulan ialah menggeser koma pembagi saja tanpa menggeser yang dibagi. Obatnya, pengerjaan 0,36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Menggeser koma pada pembagi saja tanpa menggeser koma pada bilangan yang dibagi, atau menggeser keduanya dengan jumlah langkah yang berbeda.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Pembagi bilangan bulat pada soal sehari-hari</h3></summary>
+
+  <summary><h3>D. Pembagian yang tidak habis dan pembulatan hasil bagi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pembagian yang tidak habis dan pembulatan hasil bagi dalam Bab 10 (Pembagian Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Pembagi bilangan bulat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menangani pembagian yang tidak berakhir cepat dengan menghitung satu digit lebih banyak dari ketelitian yang diminta lalu membulatkannya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah penerapan Pembagi bilangan bulat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,523 ke perseratusan" sampai memperoleh kunci 0,52, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+
+    <li>Membagi hingga satu posisi di kanan target pembulatan</li>
+
+    <li>Pembulatan ke persepuluhan atau perseratusan terdekat</li>
+
+    <li>Aplikasi pada penentuan harga satuan per item atau rata-rata</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil bagi desimal dapat diteruskan sampai sisa nol atau berhenti pada ketelitian yang diminta. Tekanan subbab ini ada pada penerapan Pembagi bilangan bulat pada soal sehari-hari: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
+  <p>Untuk membulatkan hasil bagi hingga k tempat desimal, hitung porogapit sampai (k + 1) tempat desimal.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Pembagi bilangan bulat pada soal sehari-hari berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 4,33; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Tentukan ketelitian target (misal 2 desimal / perseratusan).<br>2. Lanjutkan pembagian hingga 3 angka di belakang koma.<br>3. Bulatkan digit ke-2 berdasarkan digit ke-3 (≥ 5 naikkan 1; &lt; 5 tetap).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 4,327 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 4,33. Latihan: bulatkan 0,523 ke perseratusan. Kunci: 0,52, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 6,29 ÷ 12 = 0,5241...; dibulatkan ke perseratusan terdekat menjadi 0,52. Latihan: Hitung 10 ÷ 3 dan 8,5 ÷ 7, bulatkan keduanya hingga dua angka di belakang koma. Kunci: 10 ÷ 3 = 3,333... ≈ 3,33; 8,5 ÷ 7 = 1,214... ≈ 1,21.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Pembagi bilangan bulat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Pembulatan di sini fokus pada hasil bagi; aturan umum pembulatan dibahas lengkap di Bab 11.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menyiapkan jembatan menuju konsep desimal berulang (Bab 14) serta kasus harga satuan (OpenStax §5.2). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Pembagi bilangan bulat pada soal sehari-hari ialah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Obatnya, pengerjaan 4,327 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Membulatkan sisa langsung tanpa menghitung satu digit tambahan, atau membuang digit tanpa aturan ≥ 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat</h3></summary>
+
+  <summary><h3>E. Memeriksa kewajaran dan ketepatan pembagian desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada memeriksa kewajaran dan ketepatan pembagian desimal dalam Bab 10 (Pembagian Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Memverifikasi hasil pembagian desimal menggunakan perkalian balik dan aturan besar-kecilnya pembagi (&lt; 1 vs &gt; 1).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 1,053 ke perseratusan" sampai memperoleh kunci 1,05, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Uji invers: jika A ÷ B = Q, maka Q × B = A</li>
+
+    <li>Kewajaran magnitudo: membagi dengan B &gt; 1 mengecilkan A; membagi dengan 0 &lt; B &lt; 1 membesarkan A</li>
+
+    <li>Mendeteksi kesalahan geser koma dalam hitungan detik</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, pengertian pokok pembagian desimal perlu ditegaskan lebih dulu. Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
+  <p>Untuk A &gt; 0: jika B &gt; 1 maka A ÷ B &lt; A; jika 0 &lt; B &lt; 1 maka A ÷ B &gt; A.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, langkah yang dilatih ialah: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; dilanjutkan hasilnya 9,66; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Sebelum membagi, cek apakah pembagi &lt; 1 atau &gt; 1 untuk memprediksi hasil lebih besar atau lebih kecil dari A.<br>2. Setelah memperoleh Q, kalikan Q × B.<br>3. Pastikan hasil kali kembali ke A (atau mendekati A jika Q dibulatkan).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 9,657 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 9,66. Latihan: bulatkan 1,053 ke perseratusan. Kunci: 1,05, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Jika 12 ÷ 0,4 menghasilkan 3, cek kewajaran langsung menolaknya karena pembagi 0,4 &lt; 1 harus menghasilkan &gt; 12; hasil benar = 120 ÷ 4 = 30 (cek: 30 × 0,4 = 12). Latihan: Periksa klaim 0,72 ÷ 0,9 = 0,08 dengan dua uji; jika salah, perbaiki. Kunci: Uji invers 0,08 × 0,9 = 0,072 ≠ 0,72 (dan karena 0,9 &lt; 1, hasil harus &gt; 0,72); hasil benar = 7,2 ÷ 9 = 0,8.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan desimal".</p>
+  <p>Fokus pada verifikasi pembagian desimal; protokol tiga cara pecahan tidak diulang.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Pembagi bilangan bulat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menutup Bab 10 dengan kontrol mutu yang mencegah miskonsepsi pembagian selalu memperkecil bilangan. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil pembagian 0,72 ÷ 0,9 = 0,08 wajar hanya karena 72 ÷ 9 = 8.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Pembulatan desimal</h2></summary>
+<summary><h2>Bab 11: Pembulatan dan Taksiran Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui ke persepuluhan; Ke perseratusan; Pembulatan pada uang; Pengaruh pembulatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas teknik pembulatan bilangan desimal ke bilangan bulat, persepuluhan, dan perseratusan terdekat beserta garis bilangannya, kasus berantai pada angka 9, pembulatan kontekstual, dan taksiran operasi.</p>
 
   <details>
-  <summary><h3>A. Ke persepuluhan</h3></summary>
+
+  <summary><h3>A. Aturan pembulatan desimal (bulat, persepuluhan, perseratusan terdekat)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada aturan pembulatan desimal (bulat, persepuluhan, perseratusan terdekat) dalam Bab 11 (Pembulatan dan Taksiran Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu ke persepuluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Membulatkan desimal ke nilai tempat yang diminta menggunakan garis bilangan titik tengah maupun aturan digit tetangga kanan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembulatan desimal ditinjau khusus lewat ke persepuluhan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,363 ke perseratusan" sampai memperoleh kunci 0,36, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Menandai digit target dan memeriksa digit tepat di kanannya</li>
+
+    <li>Aturan &lt; 5 (bulatkan turun/tetap) vs ≥ 5 (bulatkan naik +1)</li>
+
+    <li>Menghapus seluruh digit di kanan posisi target</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke bilangan bulat terdekat cukup menengok digit persepuluhan. Tekanan subbab ini ada pada ke persepuluhan: Ilustrasinya, 8,27 dibulatkan ke persepuluhan menjadi 8,3. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9,77 dibulatkan ke persepuluhan menjadi 9,8, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Jika digit di posisi (k + 1) bernilai ≥ 5, tambah 1 pada digit posisi k; jika &lt; 5, pertahankan digit posisi k; buang semua digit sesudah k.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada ke persepuluhan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 2,67; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Garis bawahi digit pada posisi pembulatan yang diminta.<br>2. Lingkari satu digit tepat di sebelah kanannya.<br>3. Jika digit terlingkari ≥ 5, naikkan digit bergaris bawah sebesar 1; jika tidak, biarkan tetap, lalu hapus seluruh digit di kanannya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 2,667 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,67. Latihan: bulatkan 0,363 ke perseratusan. Kunci: 0,36, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 18,379 dibulatkan ke: (a) perseratusan → 18,38; (b) persepuluhan → 18,4; (c) satuan bulat → 18. Latihan: Bulatkan 4,8447 ke perseribuan, perseratusan, dan persepuluhan terdekat. Kunci: 4,845; 4,84; dan 4,8.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas ke persepuluhan; kelanjutannya pada "Ke perseratusan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Tidak menggunakan aturan pembulatan berantai dari belakang ke depan (rounding step-by-step dari kanan itu keliru!).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ke perseratusan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menerapkan CCSSM 5.NBT.A.4 dan prosedur 4-langkah OpenStax §5.1. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Ke perseratusan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu ke perseratusan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah ke perseratusan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,643 ke perseratusan" sampai memperoleh kunci 0,64, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembulatan ke bilangan bulat terdekat cukup menengok digit persepuluhan. Pada subbab ini tekanan diberikan pada ke perseratusan: Ilustrasinya, 9,87 dibulatkan ke persepuluhan menjadi 9,9. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 5,67 dibulatkan ke persepuluhan menjadi 5,7; keadaan tersebut menjadi ciri ke perseratusan pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada ke perseratusan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 5,65; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 5,647 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 5,65. Latihan: bulatkan 0,643 ke perseratusan. Kunci: 0,64, sebab digit ketiganya 3. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas ke perseratusan; kelanjutannya pada "Pembulatan pada uang" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Ke persepuluhan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Pembulatan pada uang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pembulatan pada uang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pembulatan pada uang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah pembulatan pada uang</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,333 ke perseratusan" sampai memperoleh kunci 0,33, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Dalam subbab ini pengertian tersebut difokuskan pada pembulatan pada uang: Ilustrasinya, 5,37 dibulatkan ke persepuluhan menjadi 5,4. Sisi khas pembulatan pada uang tampak ketika 5,27 dibulatkan ke persepuluhan menjadi 5,3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pembulatan pada uang berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 2,14; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 2,137 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,14. Latihan: bulatkan 0,333 ke perseratusan. Kunci: 0,33, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pembulatan pada uang; pokok "Pengaruh pembulatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Ke perseratusan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pengaruh pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat pembulatan pada uang karena membulatkan dengan membuang semua digit tanpa menengok digit penentu. Pada pengerjaan 2,137 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Membulatkan bertahap dari ujung kanan (misal 4,8447 → 4,845 → 4,85 untuk perseratusan, yang salah karena harus melihat digit ke-3 yaitu 4 &lt; 5 → 4,84!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pengaruh pembulatan</h3></summary>
+
+  <summary><h3>B. Pembulatan berantai yang melibatkan angka 9</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pembulatan berantai yang melibatkan angka 9 dalam Bab 11 (Pembulatan dan Taksiran Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pengaruh pembulatan dengan tepat, sebagai bagian dari penguasaan pembulatan desimal.</p>
+  <p>Menyelesaikan pembulatan ke atas ketika digit target adalah 9 sehingga memicu efek carry ke kolom sebelah kirinya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah pengaruh pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,843 ke perseratusan" sampai memperoleh kunci 0,84, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mekanisme 9 + 1 = 10 yang membawa 1 ke kolom kiri</li>
+
+    <li>Menjaga nol di posisi target sebagai penanda tingkat ketelitian (misal 3,98 → 4,0)</li>
+
+    <li>Efek beruntun pada 9,995</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Dalam subbab ini pengertian tersebut difokuskan pada pengaruh pembulatan: Ilustrasinya, 2,47 dibulatkan ke persepuluhan menjadi 2,5. Catatan pembeda subbab ini: 7,97 dibulatkan ke persepuluhan menjadi 7,0; gambaran itu menegaskan sisi pengaruh pembulatan yang tidak ditekankan subbab lain.</p>
+  <p>Jika digit target = 9 dan harus naik 1, tulis 0 di posisi target dan tambahkan 1 ke digit di kirinya.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pengaruh pembulatan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 7,15; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Identifikasi bahwa digit target adalah 9 dan digit kanannya ≥ 5.<br>2. Anggap gabungan digit hingga 9 ditambah 1 (misal 3,9 menjadi 4,0; 9,99 menjadi 10,00).<br>3. Pertahankan nol di posisi target bila ketelitian desimal diminta.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 7,147 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 7,15. Latihan: bulatkan 0,843 ke perseratusan. Kunci: 0,84, sebab digit ketiganya 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 6,97 dibulatkan ke persepuluhan terdekat menjadi 7,0 (karena 6,9 + 0,1 = 7,0). Latihan: Bulatkan 19,96 ke persepuluhan terdekat dan 9,995 ke perseratusan terdekat. Kunci: 20,0 dan 10,00.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pengaruh pembulatan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada pembulatan baku (round half up); pembulatan bankir/genap tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pembulatan pada uang" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menangani kasus batas penting yang sering menjebak pada Subbab 11A. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.1.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab pengaruh pembulatan adalah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7,147 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Menulis 6,97 dibulatkan ke persepuluhan sebagai 6,10 atau menghapus angka ,0 padahal soal meminta ketelitian satu desimal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+
+  <summary><h3>C. Pembulatan ke atas dan ke bawah berdasarkan konteks nyata</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada pembulatan ke atas dan ke bawah berdasarkan konteks nyata dalam Bab 11 (Pembulatan dan Taksiran Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Memahami situasi praktis di mana pembulatan tidak mengikuti aturan ≥ 5, melainkan harus selalu ke atas (ceiling) atau selalu ke bawah (floor).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,483 ke perseratusan" sampai memperoleh kunci 0,48, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Pembulatan ke atas (ceiling): menentukan jumlah wadah, paket, atau kendaraan agar muat semua</li>
+
+    <li>Pembulatan ke bawah (floor): menentukan berapa potong utuh yang bisa dibuat atau barang yang terbeli</li>
+
+    <li>Perbandingan antara pembulatan matematis terdekat dan pembulatan kontekstual</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 8,77 dibulatkan ke persepuluhan menjadi 8,8.</p>
+  <p>⌈x⌉ = bilangan bulat terkecil ≥ x; ⌊x⌋ = bilangan bulat terbesar ≤ x.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 3,59; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Hitung hasil pembagian desimalnya.<br>2. Analisis konteks: apakah sisa berarti butuh wadah tambahan (naik) atau tidak cukup untuk satu unit penuh (turun).<br>3. Tetapkan bilangan bulat yang sesuai konteks.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 3,587 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 3,59. Latihan: bulatkan 0,483 ke perseratusan. Kunci: 0,48, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 14,2 liter air dimasukkan ke botol 1 liter → butuh 15 botol (ceiling). Sebaliknya, uang Rp50.000 untuk membeli buku Rp12.000 (50 ÷ 12 = 4,16) hanya cukup membeli 4 buku (floor). Latihan: Kain 15 m dipotong menjadi taplak masing-masing 2,4 m (15 ÷ 2,4 = 6,25); berapa taplak utuh yang dihasilkan? Kunci: 6 taplak (sisa 0,6 m tidak cukup untuk 1 taplak utuh).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada uang".</p>
+  <p>Tidak menggunakan notasi fungsi tangga formal tingkat SMA, cukup penalaran kontekstual.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pengaruh pembulatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memperkaya aplikasi pembulatan CCSSM dan Kurikulum Merdeka. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan 6,25 botol menjadi 6 botol sehingga 0,25 liter air tidak tertampung.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Menaksir hasil operasi desimal dengan angka kompatibel</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menaksir hasil operasi desimal dengan angka kompatibel dalam Bab 11 (Pembulatan dan Taksiran Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkirakan hasil penjumlahan, pengurangan, perkalian, dan pembagian desimal menggunakan pembulatan depan dan bilangan yang mudah dibagi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Taksiran penjumlahan &amp; pengurangan lewat pembulatan bulat terdekat</li>
+
+    <li>Taksiran perkalian &amp; pembagian memakai bilangan kompatibel (misal 23,8 ÷ 5,9 ≈ 24 ÷ 6 = 4)</li>
+
+    <li>Menilai ketepatan klaim jawaban tanpa menghitung penuh</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk pembagian A ÷ B, pilih A' ≈ A dan B' ≈ B sehingga B' membagi habis A' secara mental.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bulatkan pembagi B ke bilangan bulat mudah B'.<br>2. Sesuaikan A ke kelipatan terdekat dari B'.<br>3. Hitung A' ÷ B' secara mental sebagai taksiran.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Taksir 47,2 ÷ 7,8 ≈ 48 ÷ 8 = 6 (hasil eksak ≈ 6,05). Latihan: Taksir 31,4 × 1,92 dan 58,9 ÷ 6,15. Kunci: 31 × 2 = 62 (atau 30 × 2 = 60); dan 60 ÷ 6 = 10.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus estimasi mental cepat sebelum/sesudah operasi desimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 9E ke keempat operasi desimal (CCSSM 5.NBT.B.7). Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan bilangan yang tidak kompatibel saat menaksir pembagian (misal 47 ÷ 8 yang tetap sulit dihitung di kepala).</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Membandingkan akurasi pembulatan ke 1, 2, dan 3 tempat desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membandingkan akurasi pembulatan ke 1, 2, dan 3 tempat desimal dalam Bab 11 (Pembulatan dan Taksiran Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bahwa semakin banyak digit di kanan koma yang dipertahankan, semakin kecil galat pembulatan terhadap nilai sebenarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menghitung selisih |x − x_bulat| sebagai galat pembulatan</li>
+
+    <li>Batas maksimum galat: setengah dari nilai tempat pembulatan (±0,05 untuk persepuluhan; ±0,005 untuk perseratusan)</li>
+
+    <li>Dampak pembulatan terlalu dini pada perhitungan berantai</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat_maks(pembulatan ke 10⁻ᵏ) = 0,5 × 10⁻ᵏ.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bulatkan bilangan x ke posisi yang berbeda (misal satuan, 1 desimal, 2 desimal).<br>2. Hitung selisih masing-masing terhadap nilai asli.<br>3. Bandingkan besarnya galat bila hasil bulatan dikalikan lagi dengan bilangan besar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk 3,14159, bulatan ke 1 desimal (3,1) bergalat 0,04159; ke 2 desimal (3,14) bergalat 0,00159; ke 3 desimal (3,142) bergalat 0,00041. Latihan: Jika suatu bahan berharga 2,445 per unit dan dibeli 1.000 unit, berapa selisih total biaya jika dibulatkan ke 2,4 dibanding nilai eksak? Kunci: Eksak = 2.445; pakai 2,4 = 2.400 → selisih galat = 45.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pengenalan konsep galat pembulatan dasar, bukan analisis perambatan galat kalkulus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 dengan kesadaran presisi sebelum masuk ke aplikasi uang/pengukuran dan soal cerita. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan hasil antara di setiap langkah perhitungan panjang sehingga hasil akhir menyimpang jauh.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Desimal pada uang</h2></summary>
+<summary><h2>Bab 12: Pengenalan Desimal pada Uang dan Transaksi Dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis rupiah; Menjumlah belanja; Menghitung kembalian; Pembulatan pembayaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada uang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan penggunaan notasi desimal pada konteks uang (harga, saldo, transaksi sederhana, dan harga satuan per kemasan) sebagai jembatan konseptual menuju pendalaman khusus rupiah, kembalian, diskon, dan pajak di Buku 21.</p>
 
   <details>
-  <summary><h3>A. Menulis rupiah</h3></summary>
+
+  <summary><h3>A. Desimal dua angka di belakang koma dalam sistem mata uang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada desimal dua angka di belakang koma dalam sistem mata uang dalam Bab 12 (Pengenalan Desimal pada Uang dan Transaksi Dasar).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis rupiah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memahami mengapa harga internasional (seperti dolar/euro) dan satuan jutaan rupiah di Indonesia menggunakan dua angka di belakang koma.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok desimal pada uang ditinjau khusus lewat menulis rupiah</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 12500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp12</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Konvensi dua tempat desimal (perseratusan = sen) dan konvensi singkat '1,5 juta' = 1.500.000</li>
+
+    <li>Membaca harga yang berakhir dengan nol di perseratusan (misal $4,50 = 4,5)</li>
+
+    <li>Mengenali perbedaan titik ribuan pada struk Rp12.500 dengan desimal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis rupiah, pengertian pokok desimal pada uang perlu ditegaskan lebih dulu. Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Ilustrasinya, Rp7.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Satu gambaran yang hanya dibahas di sini: Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Dari gambaran itu pembaca melihat wujud nyata menulis rupiah dalam bab ini.</p>
+  <p>1 satuan uang = 100 sen → 1 sen = 0,01 satuan uang; dalam juta rupiah: 0,1 juta = Rp100.000.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis rupiah, langkah yang dilatih ialah: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp17.000,00 yang titik-ribuannya menandai kelompok tiga digit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Identifikasi mata uang dan satuan utamanya.<br>2. Baca dua digit di kanan koma sebagai perseratusan satuan utama.<br>3. Pada singkatan jutaan rupiah (misal Rp2,75 juta), kalikan 2,75 × 1.000.000.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 17000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp17.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 12500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp12.500,00 dibaca 12500 rupiah. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Bima menjumpai persoalan berikut: tuliskan 19000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp19.000,00 yang titik-ribuannya menandai kelompok tiga digit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: $12,05 berarti 12 dolar 5 sen (bukan 50 sen); Rp3,4 juta berarti Rp3.400.000. Latihan: Nyatakan Rp4.250.000 dalam satuan juta rupiah berbentuk desimal, dan $7 + 8 sen dalam desimal. Kunci: Rp4,25 juta dan $7,08.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis rupiah; pokok "Menjumlah belanja" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya pengenalan notasi desimal pada uang; teknik penulisan rupiah lengkap, kembalian, diskon, dan pajak dibahas tuntas pada Buku 21.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menjaga batas cakupan tegas terhadap Buku 21 sembari memenuhi aplikasi uang OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Menjumlah belanja</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menjumlah belanja secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok desimal pada uang ditinjau khusus lewat menjumlah belanja</li>
-    <li>Keterampilan menyelesaikan soal "hitung 9,8 + 0,7" sampai memperoleh kunci 10,5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Tekanan subbab ini ada pada menjumlah belanja: Ilustrasinya, Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjumlah belanja, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 10,47; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 9,6 + 0,87. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; pengerjaan bersusun dari tempat terkecil memberi 10,47. Latihan: hitung 9,8 + 0,7. Kunci: 10,5. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjumlah belanja; kelanjutannya pada "Menghitung kembalian" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis rupiah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menghitung kembalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menjumlah belanja karena menyejajarkan bilangan dari kanan seperti bilangan bulat, bukan dari komanya. Pada pengerjaan 9,6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menulis 8 sen sebagai $7,8 alih-alih $7,08, atau mengira Rp1,5 juta sama dengan Rp1.050.000.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung kembalian</h3></summary>
+
+  <summary><h3>B. Menghitung total biaya dan sisa anggaran sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menghitung total biaya dan sisa anggaran sederhana dalam Bab 12 (Pengenalan Desimal pada Uang dan Transaksi Dasar).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung kembalian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menerapkan penjumlahan dan pengurangan desimal dua angka pada transaksi belanja sederhana.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama desimal pada uang dibedah dari sisi menghitung kembalian</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 9500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Menjumlahkan 2–3 harga desimal dengan koma sejajar</li>
+
+    <li>Menghitung sisa anggaran dari uang tunai bulat</li>
+
+    <li>Memeriksa apakah anggaran mencukupi</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Dalam subbab ini pengertian tersebut difokuskan pada menghitung kembalian: Ilustrasinya, Rp8.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Satu gambaran yang hanya dibahas di sini: Rp6.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: Rp8.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus.</p>
+  <p>Total_belanja = Σ Harga_i; Sisa_uang = Uang_tunai − Total_belanja.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung kembalian, langkah yang dilatih ialah: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp14.000,00 yang titik-ribuannya menandai kelompok tiga digit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Sejajarkan koma pada semua harga.<br>2. Jumlahkan total belanja.<br>3. Kurangkan total belanja dari uang yang dibawa.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 14000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp14.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 9500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp9.500,00 dibaca 9500 rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: tuliskan 18000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit. Keadaan tambahan ini memperlihatkan bahwa menghitung kembalian bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Saldo $40 dipakai membeli makan siang $9,32 dan buku $16,99; total = $26,31; sisa = $40,00 − $26,31 = $13,69. Latihan: Dari anggaran $25, dibeli barang seharga $8,45 dan $11,80; berapa sisa anggarannya? Kunci: Total = $20,25; Sisa = $4,75.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung kembalian; kelanjutannya pada "Pembulatan pembayaran" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada transaksi penjumlahan dan pengurangan tanpa diskon/pajak (topik Buku 21).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah belanja" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Pembulatan pembayaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengaplikasikan Bab 6 dan Bab 7 pada masalah transaksi OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung kembalian karena memakai koma sebagai pemisah ribuan pada rupiah, tertukar dengan titik. Pada pengerjaan 14.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Melupakan nol desimal pada uang bulat ($40 → $40,00) saat menghitung sisa.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembulatan pembayaran</h3></summary>
+
+  <summary><h3>C. Menghitung harga satuan (unit price) melalui pembagian desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menghitung harga satuan (unit price) melalui pembagian desimal dalam Bab 12 (Pengenalan Desimal pada Uang dan Transaksi Dasar).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pembulatan pembayaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menentukan harga per satu item atau per satu kilogram dengan membagi harga total oleh banyaknya barang.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama desimal pada uang dibedah dari sisi pembulatan pembayaran</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 0,353 ke perseratusan" sampai memperoleh kunci 0,35, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Rumus harga satuan = Harga_total ÷ Jumlah_unit</li>
+
+    <li>Membandingkan dua ukuran kemasan untuk mencari yang lebih hemat</li>
+
+    <li>Pembulatan harga satuan bila pembagian tidak habis</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai sen di bawah satu rupiah ditulis sesudah koma dua tempat, misalnya Rp0,75. Pada subbab ini tekanan diberikan pada pembulatan pembayaran: Ilustrasinya, Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
+  <p>Harga_satuan = Total_bayar / Kuantitas.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembulatan pembayaran mengikuti alur pengerjaan contohnya sendiri: mula-mula digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; sesudah itu hasilnya 2,36; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Pastikan kuantitas kedua produk dibandingkan pada satuan yang sama.<br>2. Bagi harga total dengan kuantitas menggunakan pembagian desimal (Bab 10).<br>3. Bandingkan kedua harga satuan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 2,357 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,36. Latihan: bulatkan 0,353 ke perseratusan. Kunci: 0,35, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Paket 16 botol air berharga $6,72; harga 1 botol = 6,72 ÷ 16 = $0,42. Latihan: Kemasan A isi 4 potong berharga $5,40 dan Kemasan B isi 6 potong berharga $7,80; mana yang lebih murah per potong? Kunci: A = 5,40 ÷ 4 = $1,35; B = 7,80 ÷ 6 = $1,30 → Kemasan B lebih murah.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas pembulatan pembayaran; kelanjutannya pada "Memeriksa struk" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Perbandingan rasio harga kompleks termasuk persen diskon dibahas pada Rumpun 06 dan Buku 21.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung kembalian" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa struk". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Penerapan langsung Subbab 10A dalam konteks konsumen cerdas. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab pembulatan pembayaran adalah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,357 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Memilih kemasan yang harga totalnya lebih kecil tanpa membagi dengan jumlah isinya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa struk</h3></summary>
+
+  <summary><h3>D. Menghitung total harga berdasarkan kuantitas desimal (perkalian)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menghitung total harga berdasarkan kuantitas desimal (perkalian) dalam Bab 12 (Pengenalan Desimal pada Uang dan Transaksi Dasar).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa struk dengan tepat, sebagai bagian dari penguasaan desimal pada uang.</p>
+  <p>Menghitung biaya total untuk barang yang dibeli dalam ukuran desimal (liter, kilogram, atau meter).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti desimal pada uang yang menjadi perhatian di sini ialah memeriksa struk</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 10500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Rumus biaya = Kuantitas_desimal × Harga_per_satuan</li>
+
+    <li>Pembulatan hasil ke dua tempat desimal terdekat jika perlu</li>
+
+    <li>Verifikasi dengan taksiran bulat</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa struk, pengertian pokok desimal pada uang perlu ditegaskan lebih dulu. Nilai sen di bawah satu rupiah ditulis sesudah koma dua tempat, misalnya Rp0,75. Ilustrasinya, Rp7.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
+  <p>Biaya_total = Kuantitas × Harga_satuan.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa struk mengikuti alur pengerjaan contohnya sendiri: mula-mula ribuan dipisahkan titik dan tidak ada sen, tertulis Rp15.000,00 yang titik-ribuannya menandai kelompok tiga digit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Kalikan kuantitas desimal dengan harga satuan seperti pada Subbab 9C.<br>2. Tempatkan koma sesuai jumlah total digit kanan koma.<br>3. Bulatkan ke perseratusan terdekat bila transaksi memerlukan dua desimal.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 15000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp15.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 10500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp10.500,00 dibaca 10500 rupiah. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Membeli 8 liter bensin dengan harga $3,528 per liter: 8 × 3,528 = $28,224 ≈ $28,22. Latihan: Membeli 2,4 kg apel seharga $3,25/kg; berapa total biayanya? Kunci: 24 × 325 = 7.800 (3 tempat desimal) → $7,80.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa struk. Materi "penerapan Menulis rupiah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Tidak mencakup pajak pertambahan nilai atau diskon bertingkat (Buku 21).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pembulatan pembayaran" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Menulis rupiah pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menghubungkan Bab 9 dengan transaksi berat/volume nyata. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menulis rupiah pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menulis rupiah pada soal sehari-hari sebagai bekal menguasai desimal pada uang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama desimal pada uang dibedah dari sisi penerapan Menulis rupiah pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 11500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp11</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis rupiah dalam soal sehari-hari tampak pada struk kasir: harga-harga ditulis dengan titik ribuan dan koma sen. Keterampilan ini membuat pembaca tidak salah membaca harga Rp15.500,00 sebagai lima belas ribu lima ratus rupiah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca harga pada soal, pisahkan kelompok ribuan dengan titik dari kiri, tuliskan koma dan dua digit sen, lalu bacakan nilai uangnya dengan lantang untuk memeriksa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan harga boneka lima belas ribu lima ratus rupiah dari soal cerita. Pengerjaan: kelompok ribuan 15 dan 500 memberi Rp15.500,00. Latihan: tuliskan tujuh ribu dua ratus lima puluh rupiah. Kunci: Rp7.250,00.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menulis rupiah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada pengukuran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa struk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada pengukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menulis rupiah pada soal sehari-hari karena memakai koma sebagai pemisah ribuan pada rupiah, tertukar dengan titik. Pada pengerjaan 16.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menghapus nol pada 7.800 sebelum meletakkan koma tiga langkah dari kanan.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Memeriksa struk belanja sederhana dari kesalahan hitung</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada memeriksa struk belanja sederhana dari kesalahan hitung dalam Bab 12 (Pengenalan Desimal pada Uang dan Transaksi Dasar).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan taksiran desimal dan penjumlahan ulang untuk mengaudit kebenaran catatan transaksi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Mengecek perkalian kuantitas × harga per baris</li>
+
+    <li>Mengecek penjumlahan subtotal dan pengurangan kembalian</li>
+
+    <li>Mendeteksi salah letak koma pada struk atau kalkulator</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit struk valid jika setiap baris memenuhi Kuantitas × Harga = Jumlah, dan Σ Jumlah = Total.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Taksir tiap baris (misal 2,5 × $4 ≈ $10).<br>2. Jumlahkan seluruh baris dari atas ke bawah.<br>3. Verifikasi pengurangan pembayaran tunai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Struk mencatat 3 × $2,45 = $7,35 dan 2 × $1,80 = $3,60, lalu total tertulis $11,95. Cek: 7,35 + 3,60 = $10,95 (keliru $1 di kolom satuan!). Latihan: Periksa klaim struk: 4 × $1,25 = $5,00 dan 1,5 × $3,20 = $4,80, bayar $20, kembalian tertulis $10,20. Kunci: Total = 5,00 + 4,80 = $9,80; kembalian = 20,00 − 9,80 = $10,20 (benar semua!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada struk tanpa komponen pajak/diskon.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dengan keterampilan audit sebelum masuk ke pengukuran metrik Bab 13. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek total penjumlahan tanpa mengecek hasil perkalian tiap baris terlebih dahulu.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Desimal pada pengukuran</h2></summary>
+<summary><h2>Bab 13: Desimal pada Pengukuran Metrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui meter dan sentimeter; Kilogram dan gram; Liter dan mililiter; Mengubah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memanfaatkan sifat basis sepuluh sistem metrik untuk melakukan pembacaan alat ukur desimal, konversi satuan panjang, massa, dan volume melalui pergeseran koma, serta perhitungan keliling/luas sederhana.</p>
 
   <details>
-  <summary><h3>A. Meter dan sentimeter</h3></summary>
+
+  <summary><h3>A. Hubungan sistem metrik dengan nilai tempat desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada hubungan sistem metrik dengan nilai tempat desimal dalam Bab 13 (Desimal pada Pengukuran Metrik).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup meter dan sentimeter sebagai bekal menguasai desimal pada pengukuran.</p>
+  <p>Memahami mengapa sistem metrik (mm, cm, m, km; g, kg; mL, L) selaras sempurna dengan sistem bilangan desimal berbasis sepuluh.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti desimal pada pengukuran yang menjadi perhatian di sini ialah meter dan sentimeter</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 0,49 kilogram dalam gram" sampai memperoleh kunci 490 gram</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Awalan metrik sebagai pangkat sepuluh: kilo (10³), senti (10⁻²), mili (10⁻³)</li>
+
+    <li>1 cm = 0,01 m; 1 mm = 0,1 cm = 0,001 m</li>
+
+    <li>Membaca penggaris cm-mm langsung dalam desimal (misal 4 cm 7 mm = 4,7 cm)</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Tekanan subbab ini ada pada meter dan sentimeter: Ilustrasinya, 1,8 meter adalah 180 sentimeter.</p>
+  <p>1 m = 100 cm = 1.000 mm; 1 kg = 1.000 g; 1 L = 1.000 mL.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk meter dan sentimeter, langkah yang dilatih ialah: satu meter 100 sentimeter, jadi 5,4 × 100 = 540 sentimeter; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Identifikasi hubungan pangkat sepuluh antara dua satuan metrik.<br>2. Gunakan mm sebagai persepuluhan cm (1 mm = 0,1 cm).<br>3. Tulis hasil ukur gabungan langsung dengan tanda koma.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5,4 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 5,4 × 100 = 540 sentimeter. Latihan: nyatakan 0,49 kilogram dalam gram. Kunci: 490 gram. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Panjang pensil 12 cm lebih 4 mm = 12,4 cm = 0,124 m. Latihan: Nyatakan 5 cm 9 mm dalam cm dan dalam meter. Kunci: 5,9 cm dan 0,059 m.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada meter dan sentimeter; pokok "Kilogram dan gram" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya menggunakan sistem metrik (SI); satuan imperial (inci/kaki) tidak menjadi fokus.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Kilogram dan gram". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menghubungkan Bab 2 dan Subbab 8E dengan pengukuran nyata (Kurikulum Merdeka Fase B–C). Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Kilogram dan gram</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil kilogram dan gram tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat kilogram dan gram</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 0,59 kilogram dalam gram" sampai memperoleh kunci 590 gram</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kilogram dan gram, pengertian pokok desimal pada pengukuran perlu ditegaskan lebih dulu. Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Ilustrasinya, 1,4 meter adalah 140 sentimeter.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kilogram dan gram dapat dibaca dari contoh: pertama satu meter 100 sentimeter, jadi 9,8 × 100 = 980 sentimeter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9,8 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 9,8 × 100 = 980 sentimeter. Latihan: nyatakan 0,59 kilogram dalam gram. Kunci: 590 gram. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya kilogram dan gram. Materi "Liter dan mililiter" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Meter dan sentimeter" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Liter dan mililiter". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kilogram dan gram karena menyatakan 1,5 meter sama dengan 15 sentimeter, kurang satu nol. Pada pengerjaan 9,8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menulis 5 cm 9 mm sebagai 5,09 cm karena mengira 1 cm = 100 mm.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Liter dan mililiter</h3></summary>
+
+  <summary><h3>B. Konversi satuan panjang metrik (mm ↔ cm ↔ m ↔ km)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada konversi satuan panjang metrik (mm ↔ cm ↔ m ↔ km) dalam Bab 13 (Desimal pada Pengukuran Metrik).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup liter dan mililiter sebagai bekal menguasai desimal pada pengukuran.</p>
+  <p>Mengonversi satuan panjang ke satuan lebih kecil (kali 10ⁿ, geser koma kanan) atau lebih besar (bagi 10ⁿ, geser koma kiri).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat liter dan mililiter</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 0,63 kilogram dalam gram" sampai memperoleh kunci 630 gram</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Tangga konversi panjang: km — hm — dam — m — dm — cm — mm</li>
+
+    <li>Aturan turun n tangga (× 10ⁿ, koma ke kanan n langkah) dan naik n tangga (÷ 10ⁿ, koma ke kiri n langkah)</li>
+
+    <li>Menyamakan satuan sebelum menjumlahkan atau membandingkan panjang</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Desimal pada pengukuran menyatakan satuan pecahan di antara dua tanda; diubah ke satuan lebih kecil dengan mengali isi satu satuan. Pada subbab ini tekanan diberikan pada liter dan mililiter: Ilustrasinya, 1,7 meter adalah 170 sentimeter.</p>
+  <p>1 km = 1.000 m; 1 m = 100 cm; 1 cm = 10 mm.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada liter dan mililiter dapat dibaca dari contoh: pertama satu meter 100 sentimeter, jadi 6,4 × 100 = 640 sentimeter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Hitung jumlah langkah tangga dari satuan asal ke satuan tujuan.<br>2. Turun = geser koma ke kanan; Naik = geser koma ke kiri.<br>3. Tambah nol pengisi jika digit habis.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6,4 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 6,4 × 100 = 640 sentimeter. Latihan: nyatakan 0,63 kilogram dalam gram. Kunci: 630 gram. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: 2,45 km = 2.450 m; 75 cm = 0,75 m. Latihan: Hitung 1,8 m + 45 cm dalam satuan meter dan sentimeter. Kunci: 1,8 m + 0,45 m = 2,25 m (= 225 cm).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada liter dan mililiter; pokok "Mengubah satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Konversi panjang satu dimensi; konversi luas (m² ↔ cm²) berbeda pangkat (×100 per tangga) dan tidak dicampur di sini.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Kilogram dan gram", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Mengubah satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Penerapan langsung Bab 8 pada pengukuran panjang. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>D. Mengubah satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengubah satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti desimal pada pengukuran yang menjadi perhatian di sini ialah mengubah satuan</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 0,73 kilogram dalam gram" sampai memperoleh kunci 730 gram</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Desimal pada pengukuran menyatakan satuan pecahan di antara dua tanda; diubah ke satuan lebih kecil dengan mengali isi satu satuan. Dalam subbab ini pengertian tersebut difokuskan pada mengubah satuan: Ilustrasinya, 1,3 meter adalah 130 sentimeter.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengubah satuan berjalan runtut: diawali satu meter 100 sentimeter, jadi 2,8 × 100 = 280 sentimeter; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 2,8 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 2,8 × 100 = 280 sentimeter. Latihan: nyatakan 0,73 kilogram dalam gram. Kunci: 730 gram. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengubah satuan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Liter dan mililiter" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengubah satuan karena menyatakan 1,5 meter sama dengan 15 sentimeter, kurang satu nol. Pada pengerjaan 2,8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menggeser koma hanya 1 langkah untuk konversi m ↔ cm (mengira 1 m = 10 cm) atau menjumlahkan 1,8 + 45 = 46,8 tanpa menyamakan satuan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+
+  <summary><h3>C. Konversi dan operasi pada satuan massa (mg, g, kg, ton)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada konversi dan operasi pada satuan massa (mg, g, kg, ton) dalam Bab 13 (Desimal pada Pengukuran Metrik).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengonversi dan mengoperasikan ukuran massa dalam miligram, gram, kilogram, dan ton metrik yang menggunakan kelipatan 1.000.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 0,35 kilogram dalam gram" sampai memperoleh kunci 350 gram</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Faktor lompatan seribu: 1 kg = 1.000 g; 1 g = 1.000 mg; 1 ton = 1.000 kg</li>
+
+    <li>Pergeseran koma 3 langkah untuk setiap lompatan antar-satuan utama</li>
+
+    <li>Membaca timbangan digital dalam kg desimal dan mengonversinya ke gram</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 1,2 meter adalah 120 sentimeter.</p>
+  <p>x kg = (x × 1.000) g; y g = (y ÷ 1.000) kg.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: satu meter 100 sentimeter, jadi 4,1 × 100 = 410 sentimeter; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Periksa arah konversi (kg → g geser kanan 3 langkah; g → kg geser kiri 3 langkah).<br>2. Samakan seluruh massa ke satu satuan sebelum menjumlahkan/mengurangkan.<br>3. Sederhanakan penulisan nol ujung bila tidak diperlukan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 4,1 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 4,1 × 100 = 410 sentimeter. Latihan: nyatakan 0,35 kilogram dalam gram. Kunci: 350 gram. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: 0,35 kg = 350 g; 1.250 g = 1,25 kg. Latihan: Berat paket A adalah 1,45 kg dan paket B adalah 850 g; berapa kg berat total keduanya dan berapa selisih beratnya? Kunci: 850 g = 0,85 kg; Total = 1,45 + 0,85 = 2,3 kg; Selisih = 1,45 − 0,85 = 0,6 kg (= 600 g).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Desimal berulang".</p>
+  <p>Hanya satuan massa metrik standar.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengubah satuan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memperluas Subbab 13B ke faktor konversi 10³ (CCSSM 5.MD.A.1). Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser koma 2 langkah (×100) alih-alih 3 langkah (×1.000) saat mengubah kg ke g (menulis 0,35 kg = 35 g).</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Konversi dan operasi pada kapasitas volume cairan (mL dan L)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada konversi dan operasi pada kapasitas volume cairan (ml dan l) dalam Bab 13 (Desimal pada Pengukuran Metrik).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung, mengonversi, dan membagi kapasitas cairan antara mililiter dan liter menggunakan desimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Hubungan 1 liter = 1.000 mililiter (1 mL = 0,001 L)</li>
+
+    <li>Penjumlahan beberapa takaran cairan dalam L dan mL</li>
+
+    <li>Membagi volume liter ke dalam gelas berukuran mL atau desimal liter</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>x L = (x × 1.000) mL; y mL = (y ÷ 1.000) L.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah seluruh volume ke satuan sama (L atau mL).<br>2. Lakukan operasi penjumlahan, pengurangan, atau pembagian desimal.<br>3. Pastikan hasil menjawab satuan yang diminta soal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Botol 1,5 L dituang ke 6 gelas sama banyak → 1,5 ÷ 6 = 0,25 L per gelas (= 250 mL). Latihan: Campuran berisi 0,75 L air, 450 mL sirup, dan 0,2 L sari buah; berapa liter total campuran? Kunci: 450 mL = 0,45 L; Total = 0,75 + 0,45 + 0,20 = 1,4 L.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya kapasitas volume cair L/mL; volume bangun ruang cm³/m³ tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi trilogi pengukuran panjang-massa-volume dengan teknik Bab 6–10. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 450 mL sebagai 4,5 L atau 0,045 L.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Aplikasi perkalian desimal pada keliling dan luas persegi panjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada aplikasi perkalian desimal pada keliling dan luas persegi panjang dalam Bab 13 (Desimal pada Pengukuran Metrik).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan penjumlahan dan perkalian desimal untuk menghitung keliling serta luas bangun datar sederhana bersisi desimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Keliling persegi panjang: K = 2 × (p + l)</li>
+
+    <li>Luas persegi panjang: L = p × l dengan satuan kuadrat (cm², m²)</li>
+
+    <li>Membedakan makna linear keliling (cm) dan makna dua dimensi luas (cm²)</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sisi p, l &gt; 0: K = 2(p + l) satuan; L = p × l satuan².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan panjang p dan lebar l memiliki satuan yang sama.<br>2. Untuk keliling, jumlahkan p + l lalu kalikan 2.<br>3. Untuk luas, kalikan p × l (hitung jumlah total digit kanan koma sesuai Subbab 9C).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meja berukuran 1,4 m × 0,85 m memiliki keliling = 2 × (1,4 + 0,85) = 2 × 2,25 = 4,5 m, dan luas = 1,4 × 0,85 = 1,19 m². Latihan: Hitung keliling dan luas kartu berukuran 8,5 cm × 5,4 cm. Kunci: K = 2 × (8,5 + 5,4) = 27,8 cm; L = 8,5 × 5,4 = 45,9 cm².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada persegi dan persegi panjang bersisi desimal; geometri lingkaran/segitiga dibahas di bidang Geometri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 6 dan Bab 9 dalam aplikasi pengukuran geometris sederhana. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satuan yang salah (cm untuk luas) atau menjumlahkan sisi pada rumus luas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Desimal berulang</h2></summary>
+<summary><h2>Bab 14: Desimal Berakhir dan Desimal Berulang</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui arti desimal berulang; Contoh; Pembulatan; Membandingkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pembedaan mendasar antara desimal berakhir (terminating) dan desimal berulang (repeating), notasi batang (vinculum), kriteria faktor prima penyebut (2 dan 5), serta pembulatan praktis desimal berulang.</p>
 
   <details>
-  <summary><h3>A. Arti desimal berulang</h3></summary>
+
+  <summary><h3>A. Mengenal desimal berakhir (terminating decimals)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengenal desimal berakhir (terminating decimals) dalam Bab 14 (Desimal Berakhir dan Desimal Berulang).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu arti desimal berulang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memahami bahwa desimal berakhir terjadi ketika pembagian menghasilkan sisa nol setelah sejumlah langkah berhingga.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok desimal berulang ditinjau khusus lewat arti desimal berulang</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Contoh klasik: 1/2 = 0,5; 1/4 = 0,25; 3/8 = 0,375; 2/5 = 0,4</li>
+
+    <li>Pengamatan pada proses porogapit bahwa sisa akhirnya mencapai 0</li>
+
+    <li>Hubungan langsung dengan pecahan penyebut 10ⁿ</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Pada subbab arti desimal berulang, pengertian bab desimal berulang itu dipakai dalam keadaan khusus: 1/3 ditulis 0,333… karena angka 3 terus berulang. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
+  <p>Desimal berakhir memiliki representasi berhingga d₀,d₁d₂...dₖ dengan digit sesudah k semuanya 0.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti desimal berulang, langkah yang dilatih ialah: pembagian 2÷3 tidak pernah bersisa nol; dilanjutkan hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Bagi pembilang dengan penyebut menggunakan porogapit (Subbab 10B).<br>2. Tambahkan nol di kanan koma bila perlu.<br>3. Jika sisa mencapai 0, desimal tersebut adalah desimal berakhir.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala tengah beraktivitas di kelas seusai pelajaran ketika muncul soal tuliskan 2/3 sebagai desimal berulang. Ia menulis langkahnya dengan teliti: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan penutup untuknya berbunyi tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33.</p>
+  <p>Contoh: 7/8 = 7,000 ÷ 8 = 0,875 (berhenti pada langkah ke-3, sisa 0). Latihan: Tunjukkan dengan porogapit bahwa 3/16 dan 7/20 adalah desimal berakhir. Kunci: 3/16 = 0,1875 dan 7/20 = 0,35.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya arti desimal berulang. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Berfokus pada fenomena pembagian desimal berakhir; konversi sistematik semua pecahan ke desimal ada di Buku 20.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memperluas Subbab 10B dan membuka topik OpenStax §5.3 tentang jenis-jenis desimal. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.3.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok desimal berulang ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh desimal berulang memperlihatkan satu pembagian yang digitnya tidak pernah berhenti, misalnya 2÷3 = 0,666… Titik tiga menandakan pola digit itu berlanjut terus, dan nilai yang dipakai dalam hitungan adalah pembulatannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi pembilang oleh penyebut sampai pola berulang tampak tiga atau empat digit, tandai pengulangannya dengan titik tiga atau garis di atas digit, dan tulis pembulatannya bila soal meminta berhenti.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 2/3 sebagai desimal. Pengerjaan: 2÷3 menghasilkan 0,666… dengan 6 berulang; dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 5/9 dibulatkan ke perseratusan. Kunci: 0,56, dari 0,555…</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Pembulatan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Arti desimal berulang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pembulatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pembulatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pembulatan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti desimal berulang yang menjadi perhatian di sini ialah pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 1,073 ke perseratusan" sampai memperoleh kunci 1,07, sebab digit ketiganya 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Desimal berulang mempunyai pola digit yang berulang tanpa henti, misalnya 1/3 = 0,333…; dalam hitungan praktis ia dibulatkan. Pada subbab ini tekanan diberikan pada pembulatan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; sesudah itu hasilnya 9,98; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 9,977 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 9,98. Latihan: bulatkan 1,073 ke perseratusan. Kunci: 1,07, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas pembulatan; kelanjutannya pada "Membandingkan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembulatan ialah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Obatnya, pengerjaan 9,977 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Mengira pecahan dengan penyebut genap besar seperti 1/16 tidak berakhir hanya karena langkah porogapitnya agak panjang (4 langkah).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan</h3></summary>
+
+  <summary><h3>B. Mengenal desimal berulang (repeating decimals) dan notasi batang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengenal desimal berulang (repeating decimals) dan notasi batang dalam Bab 14 (Desimal Berakhir dan Desimal Berulang).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membandingkan secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengidentifikasi pola sisa yang berulang tanpa henti dalam pembagian serta menuliskannya dengan notasi garis atas (bar/vinculum) atau elipsis.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama desimal berulang dibedah dari sisi membandingkan</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 7,3 dan 7,4 dari yang kecil" sampai memperoleh kunci 7,3 lebih dulu, baru 7,4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengamati sisa yang muncul kembali persis sama pada porogapit (misal sisa 1 terus pada 1 ÷ 3)</li>
+
+    <li>Notasi elipsis (0,333...) vs. notasi batang (0,3̄ atau 0,142857̄)</li>
+
+    <li>Membedakan bagian tidak berulang dan bagian blok berulang (periode), misal 1/6 = 0,16̄</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang mempunyai pola digit yang berulang tanpa henti, misalnya 1/3 = 0,333…; dalam hitungan praktis ia dibulatkan. Tekanan subbab ini ada pada membandingkan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang.</p>
+  <p>0,a(b̄) = 0,abbb...; panjang blok berulang disebut periode.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membandingkan berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 7,4 memuat 0 sedangkan 7,37 memuat 7, jadi 7,4 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Lakukan pembagian bersusun dan lingkari setiap nilai sisa.<br>2. Segera setelah sisa yang sama persis muncul kembali, digit hasil mulai dari langkah itu akan berulang selamanya.<br>3. Tulis satu blok berulang dengan garis atas (bar) di atas digit yang berulang saja.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 7,4 dan 7,37. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 7,4 memuat 0 sedangkan 7,37 memuat 7, jadi 7,4 lebih besar. Latihan: urutkan 7,3 dan 7,4 dari yang kecil. Kunci: 7,3 lebih dulu, baru 7,4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 2 ÷ 3 = 0,666... = 0,6̄; sedangkan 5 ÷ 6 = 0,8333... = 0,83̄ (hanya angka 3 yang diberi garis atas!). Latihan: Gunakan porogapit untuk menulis 4/9 dan 5/12 dalam notasi batang berulang. Kunci: 4/9 = 0,4̄ dan 5/12 = 0,416̄ (hanya angka 6 berulang).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak membahas pembuktian deret geometri tak hingga atau konversi aljabar desimal berulang ke pecahan (bagian aljabar/Buku 20).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pembulatan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengikuti OpenStax §5.3 dalam pengenalan notasi standar bilangan rasional berulang. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.3.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Karena itu hasil pengerjaan 7,4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Meletakkan garis batang di atas seluruh digit di kanan koma pada 0,416̄ (menulis 0,416̄ dengan batang di atas 416 padahal yang berulang hanya 6).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+
+  <summary><h3>C. Mengapa muncul desimal berakhir vs. berulang (faktor prima 2 dan 5)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada mengapa muncul desimal berakhir vs. berulang (faktor prima 2 dan 5) dalam Bab 14 (Desimal Berakhir dan Desimal Berulang).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan desimal berulang.</p>
+  <p>Memprediksi apakah suatu pecahan paling sederhana akan menghasilkan desimal berakhir atau berulang hanya dari faktor prima penyebutnya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama desimal berulang dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
+
+    <li>Basis sistem kita adalah 10 = 2 × 5</li>
+
+    <li>Kriteria: pecahan sederhana p/q berakhir jika dan hanya jika faktor prima q hanya 2 dan/atau 5</li>
+
+    <li>Jika q mengandung faktor prima lain (3, 7, 11, 13, ...), hasilnya pasti desimal berulang</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Satu gambaran yang hanya dibahas di sini: 1/3 ditulis 0,333… karena angka 3 terus berulang. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Sisi khas menulis kesimpulan tampak ketika 1/3 ditulis 0,333… karena angka 3 terus berulang. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Untuk FPB(p, q) = 1: p/q berakhir ⇔ q = 2ᵃ · 5ᵇ (a, b ≥ 0).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula pembagian 2÷3 tidak pernah bersisa nol; sesudah itu hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Pastikan pecahan p/q sudah disederhanakan ke bentuk paling sederhana.<br>2. Faktorkan penyebut q ke dalam faktor prima.<br>3. Jika hanya ada faktor 2 dan/atau 5 → berakhir; jika ada faktor prima lain → berulang.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari pasar pagi yang melibatkan Maya: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa menulis kesimpulan bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Nina di kelas seusai pelajaran menghadapi keadaan ini: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: 7/40 berakhir karena 40 = 2³ × 5; sedangkan 5/12 berulang karena 12 = 2² × 3 (ada faktor 3). Latihan: Tanpa membagi, tentukan mana yang berakhir dan mana yang berulang: (a) 9/25, (b) 3/15, (c) 5/14. Kunci: (a) Berakhir (25=5²); (b) Sederhanakan dulu → 3/15 = 1/5 → Berakhir!; (c) Berulang (14 = 2×7, ada faktor 7).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Arti desimal berulang pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya berlaku setelah pecahan disederhanakan (lihat jebakan 3/15 di atas).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membandingkan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti desimal berulang pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Menghubungkan faktorisasi prima (Buku 10–13) dan FPB (Buku 15) dengan struktur sistem desimal. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.3.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Arti desimal berulang pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Arti desimal berulang pada soal sehari-hari sebagai bekal menguasai desimal berulang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok desimal berulang ditinjau khusus lewat penerapan Arti desimal berulang pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Tekanan subbab ini ada pada penerapan Arti desimal berulang pada soal sehari-hari: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Catatan pembeda subbab ini: 1/3 ditulis 0,333… karena angka 3 terus berulang; gambaran itu menegaskan sisi penerapan Arti desimal berulang pada soal sehari-hari yang tidak ditekankan subbab lain. Sisi khas penerapan Arti desimal berulang pada soal sehari-hari tampak ketika 1/3 ditulis 0,333… karena angka 3 terus berulang. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Arti desimal berulang pada soal sehari-hari, langkah yang dilatih ialah: pembagian 1÷3 tidak pernah bersisa nol; dilanjutkan hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Rudi: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa penerapan Arti desimal berulang pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari lapangan kampung yang melibatkan Fajar: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa penerapan Arti desimal berulang pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Arti desimal berulang pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Arti desimal berulang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti desimal berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Arti desimal berulang pada soal sehari-hari karena menulis 0,333… berhenti pada tiga tempat lalu menganggapnya persis sama dengan 1/3. Pada pengerjaan 0,333 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Langsung menyebut 3/15 berulang karena 15 memiliki faktor 3, padahal faktor 3 tersebut habis dicoret dengan pembilang (3/15 = 1/5 = 0,2).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti desimal berulang</h3></summary>
+
+  <summary><h3>D. Membandingkan desimal berulang dan desimal berakhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada membandingkan desimal berulang dan desimal berakhir dalam Bab 14 (Desimal Berakhir dan Desimal Berulang).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Arti desimal berulang sebagai bekal menguasai desimal berulang.</p>
+  <p>Mengurutkan bilangan campuran antara desimal berakhir dan desimal berulang dengan mengekspansi blok berulangnya beberapa digit.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama desimal berulang dibedah dari sisi pemeriksaan hasil pekerjaan tentang Arti desimal berulang</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Menulis ulang notasi batang ke 4–5 digit di kanan koma (misal 0,4̄ = 0,4444...)</li>
+
+    <li>Membandingkan dari kiri ke kanan (Subbab 5A)</li>
+
+    <li>Menyadari perbedaan 0,4 &lt; 0,4̄ &lt; 0,45</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Arti desimal berulang, pengertian pokok desimal berulang perlu ditegaskan lebih dulu. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 1/3 ditulis 0,333… karena angka 3 terus berulang, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: 1/3 ditulis 0,333… karena angka 3 terus berulang. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Arti desimal berulang secara khusus.</p>
+  <p>0,4 = 0,4000... &lt; 0,4̄ = 0,4444... &lt; 0,45 = 0,4500...</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Arti desimal berulang mengikuti alur pengerjaan contohnya sendiri: mula-mula pembagian 2÷3 tidak pernah bersisa nol; sesudah itu hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Ekspansi setiap notasi batang menjadi minimal 4–5 angka di belakang koma.<br>2. Sejajarkan koma dengan desimal berakhir (isi 0 di kanan).<br>3. Bandingkan kolom demi kolom dari kiri ke kanan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di lapangan kampung: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pemeriksaan hasil pekerjaan tentang Arti desimal berulang tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Bima di pasar pagi: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pemeriksaan hasil pekerjaan tentang Arti desimal berulang tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Bandingkan 0,6 dengan 0,6̄: 0,600... &lt; 0,666..., jadi 0,6 &lt; 0,6̄. Latihan: Urutkan dari terkecil ke terbesar: 0,34; 0,3̄; 0,33; 0,3̄4̄ (= 0,3434...). Kunci: 0,33 &lt; 0,3̄ (= 0,333...) &lt; 0,34 (= 0,3400...) &lt; 0,3̄4̄ (= 0,3434...).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Arti desimal berulang; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim desimal".</p>
+  <p>Tidak mencakup kasus batas teoretis 0,9̄ = 1 secara pembuktian limit analisis real.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Arti desimal berulang pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Memperkuat Bab 5 dengan melibatkan bilangan berulang dari OpenStax §5.3. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,3̄ sama persis dengan 0,33 atau mengira 0,34 &lt; 0,3̄ karena melihat '34' lebih kecil dari 'tak terhingga'.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Menggunakan pembulatan praktis untuk desimal berulang dalam hitungan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada menggunakan pembulatan praktis untuk desimal berulang dalam hitungan dalam Bab 14 (Desimal Berakhir dan Desimal Berulang).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung aproksimasi operasi yang melibatkan desimal berulang dengan membulatkannya ke 2 atau 3 angka di belakang koma.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kapan aproksimasi desimal berulang dipakai (misal pengukuran praktis) vs. kapan pecahan eksak wajib dipertahankan</li>
+
+    <li>Membulatkan blok berulang sebelum operasi dan membaca hasilnya dengan tanda '≈'</li>
+
+    <li>Bandingkan galat bila membulatkan 0,3̄ menjadi 0,3 vs 0,33</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk kalkulasi praktis hingga ketelitian 2 desimal, aproksimasi 0,ā hingga 3 desimal lebih aman sebelum dibulatkan di akhir.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ekspansi desimal berulang hingga minimal satu digit lebih banyak dari target ketelitian.<br>2. Lakukan operasi hitung seperti biasa.<br>3. Bulatkan hasil akhir dan gunakan simbol '≈' (mendekati).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2/3 × 10 ≈ 0,667 × 10 = 6,67 (nilai eksak 6,6̄). Jika dibulatkan terlalu awal ke 0,7, hasilnya meleset jadi 7,0. Latihan: Hitung aproksimasi 4,5 + 1/3 hingga perseratusan terdekat menggunakan ekspansi 3 desimal untuk 1/3. Kunci: 4,500 + 0,333 = 4,833 ≈ 4,83.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menegaskan bahwa untuk hasil eksak mutlak, bentuk pecahan atau notasi batang tetap lebih unggul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Subbab 11E dan 14B untuk literasi kalkulator praktis. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tanda '=' alih-alih '≈' setelah membulatkan desimal berulang (misal menulis 1/3 = 0,33).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kesalahan lazim desimal</h2></summary>
+<summary><h2>Bab 15: Diagnosis dan Perbaikan Kesalahan Lazim Desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui salah menyejajarkan koma; Salah meletakkan koma; Lupa menulis nol; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah lima miskonsepsi paling persisten pada bilangan desimal dan operasinya — mulai dari aturan panjang-digit, salah sejajar koma, pengabaian nol internal, salah letak koma pada perkalian/pembagian, hingga salah baca hasil bagi.</p>
 
   <details>
-  <summary><h3>A. Salah menyejajarkan koma</h3></summary>
+
+  <summary><h3>A. Miskonsepsi panjang digit (longer-is-larger dan shorter-is-larger)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada miskonsepsi panjang digit (longer-is-larger dan shorter-is-larger) dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil salah menyejajarkan koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mendiagnosis akar kesalahan saat membandingkan desimal dan menyusun protokol perbaikannya melalui padding nol serta model grid.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok kesalahan lazim desimal ditinjau khusus lewat salah menyejajarkan koma</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,9" sampai memperoleh kunci 9 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Klasifikasi Stacey &amp; Steinle (1998): 5 sub-pola longer-is-larger dan 3 sub-pola shorter-is-larger</li>
+
+    <li>Mengapa siswa keliru menganggap bagian desimal sebagai bilangan bulat kedua</li>
+
+    <li>Protokol perbaikan dua langkah: kolom persepuluhan dulu + padding nol</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada salah menyejajarkan koma: Ilustrasinya, 8,3 berarti 8 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 5,4 berarti 5 satuan ditambah 4 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Nilai desimal ditentukan oleh nilai tempat paling kiri yang berbeda, bukan panjang digit kanan koma.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada salah menyejajarkan koma dapat dibaca dari contoh: pertama 8,12 = 8 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Identifikasi pola kesalahan siswa pada pasangan uji (misal 0,4 vs 0,38 dan 0,25 vs 0,5).<br>2. Gunakan grid 100 untuk memvisualisasikan 0,5 = 50 petak vs 0,25 = 25 petak.<br>3. Biasakan padding nol sebelum membandingkan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 8,12 menurut nilai tempat. Pengerjaan: 8,12 = 8 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,9. Kunci: 9 + 9/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji. Di pasar pagi, Sinta menjumpai persoalan berikut: uraikan 4,73 menurut nilai tempat. Pengerjaan: 4,73 = 4 + 7/10 + 3/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Siswa menjawab 0,125 &gt; 0,3 (longer-is-larger). Perbaikan: sejajarkan 0,125 dan 0,300 → 125 perseribuan &lt; 300 perseribuan. Siswa menjawab 0,3 &gt; 0,496 (shorter-is-larger). Perbaikan: 0,300 &lt; 0,496. Latihan: Diagnosislah jenis kesalahan jika siswa memilih 4,08 &gt; 4,3 dan berikan bukti bantahannya. Kunci: Longer-is-larger ('zero rule' / whole number rule: 08 dianggap &gt; 3 atau dua digit &gt; satu digit); bukti: 4,08 &lt; 4,30 karena persepuluhan 0 &lt; 3.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada salah menyejajarkan koma; pokok "Salah meletakkan koma" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Khusus diagnosis perbandingan nilai desimal.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah meletakkan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Pendalaman diagnostik langsung dari Subbab 5C berdasarkan Stacey &amp; Steinle (1998) serta Resnick dkk. (1989). Rujukan utama: Stacey & Steinle, <i>Australian Mathematics Teacher / MERGA</i> (1998–1999), klasifikasi miskonsepsi desimal.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Salah meletakkan koma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu salah meletakkan koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah salah meletakkan koma</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Salah meletakkan koma adalah kesalahan menulis digit yang benar pada tempat yang keliru sesudah menghitung, misalnya hasil 3,75 tertulis 37,5. Kesalahan ini menggeser nilai sepuluh kali lipat dan terdeteksi lewat taksiran bulat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sesudah menghitung tanpa koma, hitung tempat desimal yang seharusnya, letakkan koma dihitung dari kanan hasil, lalu bandingkan dengan taksiran bilangan bulat terdekat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dito menulis 2,5 × 4 = 100. Pemeriksaan: taksirannya sekitar 3 × 4 = 12, jadi koma jelas tergeser; yang benar 10,0. Latihan: betulkan letak koma pada 0,6 × 5 = 30. Kunci: 3,0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah meletakkan koma; kelanjutannya pada "Lupa menulis nol" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah menyejajarkan koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Lupa menulis nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Lupa menulis nol</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa lupa menulis nol dengan tepat, sebagai bagian dari penguasaan kesalahan lazim desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah lupa menulis nol</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,7" sampai memperoleh kunci 3 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami lupa menulis nol, pengertian pokok kesalahan lazim desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 2,3 berarti 2 satuan ditambah 3 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan lupa menulis nol berjalan runtut: diawali 2,22 = 2 + 2/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,22 menurut nilai tempat. Pengerjaan: 2,22 = 2 + 2/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,7. Kunci: 3 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya lupa menulis nol. Materi "Cara memeriksa" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah meletakkan koma" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup cara memeriksa sebagai bekal menguasai kesalahan lazim desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim desimal dibedah dari sisi cara memeriksa</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,9" sampai memperoleh kunci 6 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cara memeriksa pekerjaan desimal berarti menjalankan pemeriksaan yang sesuai dengan operasi yang dikerjakan: jumlah dicek dengan pengurangan, selisih dengan penjumlahan, dan letak koma ditaksir dengan bilangan bulat terdekat. Satu cara periksa dipakai berulang sampai menjadi kebiasaan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih pemeriksaan berdasarkan operasinya, hitung ulang dengan operasi kebalikan atau cara kasar, lalu bandingkan hasil periksa dengan jawaban awal dan betulkan bila berbeda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa hasil 4,6 + 2,75 = 7,35. Pengerjaan: kurangkan 7,35 − 2,75 = 4,6, cocok dengan bilangan pertama; taksirannya pun antara 7 dan 8. Latihan: periksa 5,2 − 1,85 = 3,35 dengan penjumlahan balik. Kunci: 3,35 + 1,85 = 5,2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "Latihan bertingkat" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lupa menulis nol" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat latihan bertingkat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,9" sampai memperoleh kunci 8 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, 8,1 berarti 8 satuan ditambah 1 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur latihan bertingkat mengikuti alur pengerjaan contohnya sendiri: mula-mula 7,18 = 7 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,18 menurut nilai tempat. Pengerjaan: 7,18 = 7 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,9. Kunci: 8 + 9/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada latihan bertingkat; pokok "penerapan Salah menyejajarkan koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cara memeriksa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Salah menyejajarkan koma pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Salah menyejajarkan koma pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Salah menyejajarkan koma pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim desimal dibedah dari sisi penerapan Salah menyejajarkan koma pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 7,4" sampai memperoleh kunci 7 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada penerapan Salah menyejajarkan koma pada soal sehari-hari: Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan. Satu gambaran yang hanya dibahas di sini: 7,9 berarti 7 satuan ditambah 9 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata penerapan Salah menyejajarkan koma pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Salah menyejajarkan koma pada soal sehari-hari, langkah yang dilatih ialah: 6,35 = 6 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 6,35 menurut nilai tempat. Pengerjaan: 6,35 = 6 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,4. Kunci: 7 + 4/10. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Salah menyejajarkan koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita desimal".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Salah menyejajarkan koma pada soal sehari-hari ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 6,35 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Mengoreksi hanya dengan memberi tahu 'salah' tanpa memperlihatkan bentuk pecahan atau grid 100-nya.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>B. Kesalahan meluruskan rata kanan pada penjumlahan dan pengurangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada kesalahan meluruskan rata kanan pada penjumlahan dan pengurangan dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis kesalahan menyusun operasi `+` atau `−` desimal secara rata kanan alih-alih rata koma, serta kesalahan menurunkan digit tanpa nol penyeimbang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pola galat 1: 3,4 + 1,25 disusun rata kanan menghasilkan 1,59</li>
+
+    <li>Pola galat 2: 8,3 − 2,17 = 6,27 (menurunkan angka 7 tanpa meminjam dari 30)</li>
+
+    <li>Perbaikan wajib: garis bantu koma vertikal + padding nol</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada `+` dan `−`, hanya digit pada nilai tempat yang sama (kolom koma sejajar) yang boleh dioperasikan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar garis vertikal melewati tanda koma sebelum menulis angka.<br>2. Wajibkan penambahan nol penyeimbang di kanan agar kedua bilangan sama panjang.<br>3. Uji hasil dengan taksiran bulat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim 12 + 0,45 = 0,57 salah total karena taksiran harus &gt; 12; perbaikan: 12,00 + 0,45 = 12,45. Latihan: Temukan dua kesalahan pada hitungan 9,4 − 2,18 = 7,38 lalu perbaiki. Kunci: Salah menurunkan 8 tanpa nol penyeimbang (40 − 18) dan tidak mengurangi 4 menjadi 3 saat meminjam; hasil benar = 9,40 − 2,18 = 7,22.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penjumlahan dan pengurangan desimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 6–7 dengan diagnosis kesalahan prosedural OpenStax §5.2. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap nol penyeimbang opsional pada pengurangan padahal tanpanya digit pengurang tidak punya pasangan di atasnya.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>C. Kesalahan perkalian: menurunkan koma lurus dan membuang nol terlalu cepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada kesalahan perkalian: menurunkan koma lurus dan membuang nol terlalu cepat dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperbaiki dua kekeliruan klasik pada perkalian desimal: mengira koma cukup diturunkan lurus seperti penjumlahan, atau menghapus nol ujung sebelum menggeser koma.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Mengapa 0,3 × 0,4 bukan 1,2 dan bukan 0,12×10 = 1,2</li>
+
+    <li>Bukti dengan pecahan: (3/10) × (4/10) = 12/100 = 0,12</li>
+
+    <li>Urutan wajib: hitung (k₁ + k₂) tempat desimal DULU, baru hapus nol ujung kanan</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penempatan koma pada perkalian ditentukan oleh jumlah tempat desimal (k₁ + k₂), bukan pensejajaran koma.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek hasil dengan taksiran orde (Subbab 9E).<br>2. Hitung jumlah tempat desimal di kedua faktor.<br>3. Geser koma dari ujung kanan hasil bulat penuh (termasuk angka nol ujungnya).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 2,5 × 0,4: 25 × 4 = 100. Jika nol dibuang dulu lalu geser 2 langkah jadi salah; yang benar: 100 digeser 2 langkah (1+1) menjadi 1,00 = 1. Latihan: Perbaiki kesalahan berikut: 0,5 × 0,06 = 0,3. Kunci: 5 × 6 = 30, total 1 + 2 = 3 tempat desimal → 0,030 = 0,03 (bukan 0,3!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus operasi perkalian dua desimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengklarifikasi perbedaan aturan koma pada `+`/`−` (Bab 6–7) vs. `×` (Bab 9). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan 'sejajarkan koma dan turunkan' milik penjumlahan ke perkalian (misal 1,2 × 1,3 ditulis 1,56).</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Kesalahan pembagian: salah arah geser koma dan lupa nol penyisip</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada kesalahan pembagian: salah arah geser koma dan lupa nol penyisip dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis kekeliruan saat mengubah pembagi desimal menjadi bulat serta hilangnya angka nol di tengah hasil bagi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Pola galat 1: menggeser koma pembagi dan yang dibagi ke arah berlawanan atau jumlah langkah berbeda</li>
+
+    <li>Pola galat 2: 2,4 ÷ 0,6 dijawab 0,4 (lupa bahwa 2,4 ÷ 0,6 = 24 ÷ 6 = 4)</li>
+
+    <li>Pola galat 3: 1,26 ÷ 6 dijawab 2,1 atau 0,21 vs 1,02 ÷ 2 dijawab 0,51 vs 1,02 ÷ 5 dijawab 0,24 (lupa nol)</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A ÷ B = (A × 10ⁿ) ÷ (B × 10ⁿ) menuntut kedua suku dikali pangkat 10 yang persis sama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis pembagian sebagai pecahan A/B untuk melihat bahwa pembilang dan penyebut harus dikali 10ⁿ yang sama.<br>2. Uji setiap hasil dengan perkalian balik Q × B = A.<br>3. Pastikan digit hasil bagi terisi tepat di atas setiap digit yang diturunkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Siswa menghitung 0,48 ÷ 0,06 = 0,08. Cek invers: 0,08 × 0,06 = 0,0048 ≠ 0,48 (salah!). Perbaikan: kali 100 keduanya → 48 ÷ 6 = 8. Latihan: Temukan kesalahan pada 1,56 ÷ 0,3 = 0,52 dan perbaiki. Kunci: Hanya 1,56 yang diubah atau lupa menggeser koma 1,56 ke 15,6; 15,6 ÷ 3 = 5,2 (cek: 5,2 × 0,3 = 1,56).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus operasi pembagian desimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Subbab 10C dan 10E untuk membongkar kesalahan pembagian desimal. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser koma pada pembagi ke kanan dan koma yang dibagi ke kiri dengan anggapan 'saling mengimbangi'.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Kesalahan mengabaikan nol internal saat menulis, membaca, atau mengurutkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada kesalahan mengabaikan nol internal saat menulis, membaca, atau mengurutkan dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengumpulkan kasus kesalahan akibat penghilangan atau penyisipan angka nol di tengah bagian desimal (0,05 vs 0,5).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Kesalahan membaca '5,04' sebagai '5,4'</li>
+
+    <li>Kesalahan menulis 'tiga dan empat perseribu' sebagai '3,400' atau '3,04'</li>
+
+    <li>Dampak domino jika salah menulis nol pada operasi lanjutan</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap posisi di antara koma dan digit bukan nol terakhir wajib terisi digit tepat (0 jika kosong).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan tabel nilai tempat (Subbab 2C) jika ragu.<br>2. Cocokkan jumlah digit di kanan koma dengan nama penyebut ('perseribu' = wajib 3 digit).<br>3. Baca ulang angka yang ditulis untuk memastikan nilainya tidak berubah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menulis 'tujuh perseratus' sebagai 0,7 salah karena 0,7 = tujuh persepuluh (= 70 perseratus); yang benar 0,07. Latihan: Koreksi tiga penulisan keliru berikut: (a) 'nol koma nol dua' ditulis 0,2; (b) 'empat dan lima belas perseribu' ditulis 4,15; (c) '10,05 = 10,5'. Kunci: (a) 0,02; (b) 4,015; (c) 10,05 ≠ 10,5 (0,05 ≠ 0,50).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada representasi nol internal dalam notasi desimal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dengan rangkuman anti-galat yang menyeluruh. Rujukan utama: Resnick dkk., <i>Journal for Research in Mathematics Education</i> 20(1) (1989), hlm. 8–27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus nol di tengah bilangan saat menyederhanakan tampilan desimal.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>F. Audit cepat miskonsepsi desimal pada soal pilihan ganda</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada audit cepat miskonsepsi desimal pada soal pilihan ganda dalam Bab 15 (Diagnosis dan Perbaikan Kesalahan Lazim Desimal).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendeteksi opsi pengecoh berbasis kesalahan panjang-digit, salah sejajar koma, dan salah geser koma pada soal pilihan ganda.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Memetakan pengecoh ke 4 jenis kesalahan utama (Bab 15A–15D)</li>
+
+    <li>Mengeliminasi opsi mustahil menggunakan taksiran orde magnitudo</li>
+
+    <li>Memilih opsi benar lalu mengonfirmasi dengan hitung eksak</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Opsi valid harus lolos uji orde magnitudo dan uji jumlah tempat desimal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Taksir hasil soal secara mental terlebih dahulu.<br>2. Coret opsi yang meleset satu pangkat (×10 atau ÷10) atau melanggar sifat faktor &lt; 1.<br>3. Hitung eksak untuk memastikan opsi tersisa.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Soal 0,4 × 0,05 dengan opsi: (A) 0,2; (B) 0,02; (C) 0,002; (D) 2,0. Total tempat desimal = 1 + 2 = 3; 4 × 5 = 20 → 0,020 = 0,02 (Opsi B). Opsi (A) lupa nol penyisip, (C) kebanyakan nol, (D) salah pangkat. Latihan: Pada soal 6,4 ÷ 0,8 dengan opsi 0,8; 8; 80; 0,08, jelaskan alasan opsi 0,8 salah dan tentukan opsi benar. Kunci: 0,8 &lt; 6,4 padahal membagi dengan 0,8 (&lt; 1) harus menghasilkan &gt; 6,4; jawaban benar = 64 ÷ 8 = 8.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus strategi eliminasi asesmen tertulis untuk materi Buku 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dengan aplikasi diagnostik praktis menjelang soal cerita dan ujian akhir. Rujukan utama: Stacey & Steinle, <i>Australian Mathematics Teacher / MERGA</i> (1998–1999), klasifikasi miskonsepsi desimal.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memilih 0,8 pada 6,4 ÷ 0,8 karena terbiasa melihat 64 ÷ 8 = 8 dan menaruh koma satu tempat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal cerita desimal</h2></summary>
+<summary><h2>Bab 16: Soal Cerita Desimal Multi-Langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui memilih operasi; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pemecahan masalah berbasis cerita dalam berbagai konteks (olahraga, laboratorium, jarak tempuh, dan konsumsi energi) yang menggabungkan penjumlahan, pengurangan, perkalian, pembagian, dan pembulatan desimal.</p>
 
   <details>
-  <summary><h3>A. Memilih operasi</h3></summary>
+
+  <summary><h3>A. Soal cerita perbandingan skor dan catatan waktu olahraga</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada soal cerita perbandingan skor dan catatan waktu olahraga dalam Bab 16 (Soal Cerita Desimal Multi-Langkah).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memilih operasi dengan tepat, sebagai bagian dari penguasaan soal cerita desimal.</p>
+  <p>Menyelesaikan soal cerita pengurutan dan selisih waktu/skor dalam desimal hingga perseribuan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama soal cerita desimal dibedah dari sisi memilih operasi</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,2" sampai memperoleh kunci 10 + 2/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Aturan olahraga: pada lari/renang waktu terkecil menang; pada lompat/lempar jarak terjauh menang</li>
+
+    <li>Menghitung selisih waktu antara juara 1 dan 2</li>
+
+    <li>Mengurutkan 4–5 catatan desimal secara akurat</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, 4,1 berarti 4 satuan ditambah 1 persepuluhan.</p>
+  <p>Selisih_rekor = |Skor_A − Skor_B| dengan perhatian pada arah terbaik (min untuk waktu, maks untuk jarak).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih operasi, langkah yang dilatih ialah: 9,76 = 9 + 7/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tentukan apakah besaran yang dicari lebih baik yang kecil (waktu) atau besar (jarak/skor).<br>2. Urutkan peserta menggunakan padding nol.<br>3. Kurangkan untuk mencari selisih antar-peringkat.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,76 menurut nilai tempat. Pengerjaan: 9,76 = 9 + 7/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,2. Kunci: 10 + 2/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Waktu lari 100 m (detik): Andi 11,42; Budi 11,09; Ciko 11,4; Dodi 11,25. Juara 1 adalah Budi (11,09 dtk); selisih dengan juara 2 Dodi = 11,25 − 11,09 = 0,16 dtk. Latihan: Lompat jauh (m): Rina 4,85; Sinta 4,9; Tari 4,805. Siapa pemenangnya dan berapa meter keunggulannya atas peringkat 2? Kunci: Sinta (4,900 m) menang; unggul 4,90 − 4,85 = 0,05 m.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memilih operasi; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak mencakup perhitungan kecepatan rata-rata kompleks.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengaplikasikan Bab 5 dan Bab 7 pada konteks nyata kompetitif. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memilih operasi karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 9,76 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Memilih waktu terbesar (11,42 detik) sebagai juara lomba lari.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun langkah</h3></summary>
+
+  <summary><h3>B. Soal cerita campuran penjumlahan dan pengurangan dua tahap</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada soal cerita campuran penjumlahan dan pengurangan dua tahap dalam Bab 16 (Soal Cerita Desimal Multi-Langkah).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyusun langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengurai narasi dua langkah yang melibatkan penambahan dan pengurangan kuantitas desimal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita desimal yang menjadi perhatian di sini ialah menyusun langkah</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,5" sampai memperoleh kunci 9 + 5/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengidentifikasi keadaan awal, penambahan, dan pengurangan</li>
+
+    <li>Menulis hasil antara lengkap dengan satuannya</li>
+
+    <li>Uji kewajaran hasil akhir terhadap keadaan awal</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyusun langkah, pengertian pokok soal cerita desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan.</p>
+  <p>Nilai_akhir = Awal + Masuk − Keluar (atau sesuai kronologi cerita).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun langkah, langkah yang dilatih ialah: 8,63 = 8 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tulis kalimat matematika bertahap sesuai urutan kejadian.<br>2. Hitung tahap 1 dengan koma sejajar dan nol penyeimbang.<br>3. Gunakan hasil tahap 1 untuk tahap 2.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 8,63 menurut nilai tempat. Pengerjaan: 8,63 = 8 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,5. Kunci: 9 + 5/10. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Tangki berisi 18,5 L bensin, dipakai 6,75 L, lalu diisi lagi 12,4 L. Tahap 1: 18,50 − 6,75 = 11,75 L; Tahap 2: 11,75 + 12,40 = 24,15 L. Latihan: Saldo air tandon 45,2 L; dipakai menyiram 14,85 L dan mencuci 9,6 L; berapa liter tersisa? Kunci: Total pakai = 14,85 + 9,60 = 24,45 L; Sisa = 45,20 − 24,45 = 20,75 L.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada masalah aditif dua tahap.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengintegrasikan Bab 6–7 dalam skenario narasi (CCSSM 5.NBT.B.7). Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.B.7.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 8,63 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Lupa menaruh nol penyeimbang pada 45,2 − 24,45 sehingga salah menghitung bagian perseratusannya.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <summary><h3>C. Soal cerita perkalian dan pembagian desimal (rata-rata dan pembagian rata)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada soal cerita perkalian dan pembagian desimal (rata-rata dan pembagian rata) dalam Bab 16 (Soal Cerita Desimal Multi-Langkah).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Menyelesaikan soal cerita yang membutuhkan perkalian desimal dan/atau pembagian desimal untuk mencari nilai rata-rata atau bagian per unit.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama soal cerita desimal dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,5" sampai memperoleh kunci 10 + 5/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Menghitung jumlah total dahulu lalu membagi dengan banyak bagian (rata-rata)</li>
+
+    <li>Menghitung banyak potongan dari panjang total (pembagian pengukuran)</li>
+
+    <li>Pembulatan kontekstual jika sisa muncul</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 9,9 berarti 9 satuan ditambah 9 persepuluhan.</p>
+  <p>Rata_rata = (Σ xᵢ) / N; Banyak_bagian = Total ÷ Ukuran_per_bagian.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 9,15 = 9 + 1/10 + 5/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Identifikasi operasi: apakah menggabungkan sama besar (×) atau membagi sama rata (÷).<br>2. Jika mencari rata-rata, jumlahkan seluruh data desimal dulu lalu bagi dengan N.<br>3. Bulatkan sesuai ketelitian yang diminta.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,15 menurut nilai tempat. Pengerjaan: 9,15 = 9 + 1/10 + 5/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,5. Kunci: 10 + 5/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Empat hari berturut-turut curah hujan adalah 12,4 mm; 8,6 mm; 15,2 mm; dan 9,8 mm. Total = 46,0 mm; rata-rata = 46,0 ÷ 4 = 11,5 mm/hari. Latihan: Tali sepanjang 18,9 m dipotong-potong menjadi bagian sepanjang 1,35 m; berapa potong tali yang diperoleh? Kunci: 18,9 ÷ 1,35 = 1.890 ÷ 135 = 14 potong.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Rata-rata hanya untuk himpunan data kecil (3–6 nilai); statistika lanjut ada di Cabang Statistika.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengaplikasikan Bab 9, 10, dan OpenStax §5.5 (rata-rata desimal). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama soal cerita desimal dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 7,8" sampai memperoleh kunci 7 + 8/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 3,5 berarti 3 satuan ditambah 5 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali 6,87 = 6 + 8/10 + 7/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 6,87 menurut nilai tempat. Pengerjaan: 6,87 = 6 + 8/10 + 7/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,8. Kunci: 7 + 8/10. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "Menyusun soal serupa" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun soal serupa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun soal serupa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita desimal yang menjadi perhatian di sini ialah menyusun soal serupa</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 5,2" sampai memperoleh kunci 5 + 2/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyusun soal serupa, pengertian pokok soal cerita desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 9,2 berarti 9 satuan ditambah 2 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun soal serupa, langkah yang dilatih ialah: 4,18 = 4 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 4,18 menurut nilai tempat. Pengerjaan: 4,18 = 4 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,2. Kunci: 5 + 2/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun soal serupa; sambungan materinya diteruskan pada bab berikutnya, "Proyek daftar belanja".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek daftar belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menyusun soal serupa adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4,18 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Membagi sebelum selesai menjumlahkan seluruh suku pada perhitungan rata-rata.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Soal cerita gabungan empat operasi dengan tanda kurung dan data pengecoh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada soal cerita gabungan empat operasi dengan tanda kurung dan data pengecoh dalam Bab 16 (Soal Cerita Desimal Multi-Langkah).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan masalah realistis yang memadukan pengurangan, perkalian, dan pembagian sekaligus menyaring angka yang tidak relevan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menyaring informasi relevan vs. data pengecoh dalam teks</li>
+
+    <li>Menghitung biaya/ukuran bertingkat menggunakan tanda kurung</li>
+
+    <li>Memverifikasi satuan dan kelogisan jawaban</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prioritas operasi: selesaikan dalam kurung, lalu ×/÷ dari kiri ke kanan, lalu +/− dari kiri ke kanan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Garis bawahi pertanyaan akhir dan identifikasi satuan target.<br>2. Abaikan angka pengecoh yang tidak memengaruhi perhitungan target.<br>3. Susun ekspresi bertanda kurung, hitung bertahap, lalu cek taksiran.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ibu membeli 3 kotak kue (masing-masing 0,75 kg, harga per kotak Rp25.000) dan 1,4 kg buah. Berapa kg total berat belanjaan? Berat = (3 × 0,75) + 1,4 = 2,25 + 1,40 = 3,65 kg (Rp25.000 pengecoh). Latihan: Sebuah mobil menempuh 142,8 km dalam 2,5 jam di hari Senin (dengan 2 kali istirahat), dan 96,4 km dalam 1,5 jam di hari Selasa. Berapa km rata-rata jarak tempuh per jam selama kedua perjalanan tersebut? Kunci: Total jarak = 142,8 + 96,4 = 239,2 km; Total waktu = 2,5 + 1,5 = 4,0 jam; Rata-rata = 239,2 ÷ 4 = 59,8 km/jam (2 kali istirahat pengecoh).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada masalah numerasi harian tanpa aljabar multi-variabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melatih literasi numerasi AKM Kurikulum Merdeka sebelum proyek Bab 17. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil rata-rata dari dua kecepatan terpisah ((142,8÷2,5 + 96,4÷1,5) ÷ 2) yang keliru secara fisis karena waktunya berbeda!</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Merumuskan soal cerita desimal dari ekspresi matematika</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada merumuskan soal cerita desimal dari ekspresi matematika dalam Bab 16 (Soal Cerita Desimal Multi-Langkah).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuat narasi soal cerita kontekstual yang tepat untuk ekspresi desimal tertentu dan memverifikasi penyelesaiannya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menghubungkan operasi (+, −, ×, ÷) dengan situasi nyata yang masuk akal</li>
+
+    <li>Memastikan satuan konsisten sepanjang narasi</li>
+
+    <li>Menyediakan kunci penyelesaian langkah demi langkah</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Problem posing: diberikan ekspresi operasi desimal, buat skenario dengan satuan yang valid.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pahami struktur ekspresi yang diberikan (misal (20 − 3 × 4,25) ÷ 2).<br>2. Pilih konteks (uang belanja, jarak, bahan masakan).<br>3. Tulis pertanyaan yang tepat mengarah ke ekspresi tersebut dan selesaikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk 15,6 − (4 × 2,75), soal: 'Dari tangki 15,6 L air, diisi 4 jerigen masing-masing 2,75 L; berapa L air tersisa?' Jawab: 15,6 − 11,0 = 4,6 L. Latihan: Buatlah soal cerita untuk ekspresi (3,5 + 2,8) ÷ 3 dan hitung hasilnya. Kunci: Contoh: dua pita 3,5 m dan 2,8 m disambung lalu dipotong 3 bagian sama panjang; panjang tiap potongan = 6,3 ÷ 3 = 2,1 m.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada problem posing desimal positif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dengan pemahaman mendalam dua arah antara simbol dan konteks. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat soal pembagian yang tidak cocok konteks (misal membagi orang menjadi 2,1 orang).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Proyek daftar belanja</h2></summary>
+<summary><h2>Bab 17: Proyek Terapan: Daftar Belanja, Pengukuran, dan Data</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyusun daftar; Menghitung total; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek daftar belanja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh konsep desimal Buku 18 dalam serangkaian proyek mini terstruktur: menyusun anggaran daftar belanja, perencanaan ukuran rak metrik, analisis data tabel ukur, dan verifikasi laporan proyek.</p>
 
   <details>
-  <summary><h3>A. Menyusun daftar</h3></summary>
+
+  <summary><h3>A. Proyek daftar belanja dasar: anggaran, kuantitas desimal, dan subtotal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada proyek daftar belanja dasar: anggaran, kuantitas desimal, dan subtotal dalam Bab 17 (Proyek Terapan: Daftar Belanja, Pengukuran, dan Data).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun daftar dengan tepat, sebagai bagian dari penguasaan proyek daftar belanja.</p>
+  <p>Menyusun daftar belanja dengan kuantitas dan harga desimal untuk menjaga total pengeluaran tetap di bawah batas anggaran.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah menyusun daftar</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,3" sampai memperoleh kunci 3 + 3/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Membuat tabel item: Nama, Kuantitas (kg/L/buah), Harga satuan, Subtotal</li>
+
+    <li>Menghitung subtotal tiap baris dengan perkalian desimal</li>
+
+    <li>Menjumlahkan total belanja dan menghitung selisih terhadap batas anggaran</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyusun daftar: Ilustrasinya, 6,9 berarti 6 satuan ditambah 9 persepuluhan.</p>
+  <p>Total = Σ (Kuantitas_i × Harga_satuan_i) ≤ Batas_anggaran.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun daftar mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Daftar minimal 4 barang dengan kuantitas desimal (misal 1,5 kg; 2,4 L) dan harga satuan.<br>2. Hitung setiap subtotal (bulatkan ke 2 desimal jika perlu).<br>3. Jumlahkan seluruh subtotal dan kurangkan dari anggaran awal.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,66 menurut nilai tempat. Pengerjaan: 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,3. Kunci: 3 + 3/10. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Anggaran $30; Item 1: 2,5 kg × $3,20 = $8,00; Item 2: 1,5 L × $4,40 = $6,60; Item 3: 4 × $2,35 = $9,40. Total = $24,00; sisa anggaran = $6,00. Latihan: Dengan anggaran $25, hitung total dan sisa dari: 1,2 kg × $4,50; 3 × $2,75; dan 0,8 kg × $6,25. Kunci: 5,40 + 8,25 + 5,00 = $18,65; Sisa = $6,35.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun daftar; kelanjutannya pada "Menghitung total" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Proyek ini fokus pada tabel dasar nilai tempat &amp; empat operasi desimal; proyek kasir rupiah dengan diskon/pajak ada di Buku 21.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menjaga batas cakupan terhadap Buku 21 sembari menuntaskan proyek Bab 17. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyusun daftar ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 2,66 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Melupakan nol desimal pada subtotal bulat ($8 → $8,00) sehingga kolom koma bergeser saat menjumlahkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung total</h3></summary>
+
+  <summary><h3>B. Proyek pengukuran ruang: menata dan memotong bahan metrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada proyek pengukuran ruang: menata dan memotong bahan metrik dalam Bab 17 (Proyek Terapan: Daftar Belanja, Pengukuran, dan Data).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung total tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Merencanakan penataan rak atau pemotongan bahan (kain/pipa/kayu) dalam satuan meter dan sentimeter desimal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek daftar belanja dibedah dari sisi menghitung total</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,4" sampai memperoleh kunci 3 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Menyamakan satuan cm ke meter desimal sebelum menjumlah</li>
+
+    <li>Menghitung total kebutuhan bahan dan sisa potongan</li>
+
+    <li>Menguji kecukupan bahan utama dengan batas toleransi</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada menghitung total: Ilustrasinya, 2,2 berarti 2 satuan ditambah 2 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 2,9 berarti 2 satuan ditambah 9 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud menghitung total secara khusus.</p>
+  <p>Sisa_bahan = Panjang_induk − Σ Panjang_komponen (dalam meter desimal).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menghitung total dapat dibaca dari contoh: pertama 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Konversi semua ukuran komponen ke meter desimal.<br>2. Jumlahkan panjang kebutuhan dan cek apakah ≤ panjang bahan induk.<br>3. Hitung sisa bahan dan nyatakan dalam meter serta sentimeter.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,96 menurut nilai tempat. Pengerjaan: 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,4. Kunci: 3 + 4/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di lapangan kampung: uraikan 7,17 menurut nilai tempat. Pengerjaan: 7,17 = 7 + 1/10 + 7/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung total tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Papan 2,4 m dipotong untuk rak sepanjang 75 cm, 82,5 cm, dan 65 cm. Dalam meter: 0,75 + 0,825 + 0,65 = 2,225 m; sisa = 2,400 − 2,225 = 0,175 m (= 17,5 cm). Latihan: Dari gulungan pita 5 m, dibutuhkan 3 potong sepanjang 1,25 m dan 1 potong 95 cm; cukupkah pita tersebut dan berapa cm sisanya? Kunci: Pakai = 3×1,25 + 0,95 = 3,75 + 0,95 = 4,70 m; cukup, sisa = 0,30 m = 30 cm.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung total; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada dimensi panjang satu sumbu.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun daftar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Mengaplikasikan Bab 6, 7, 9, dan 13B dalam satu proyek desain. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung total karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 2,96 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Menjumlahkan 75 cm langsung ke 0,825 m tanpa konversi satuan terlebih dahulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
+
+  <summary><h3>C. Proyek analisis data: membaca, mengurutkan, dan merata-rata data ukur</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada proyek analisis data: membaca, mengurutkan, dan merata-rata data ukur dalam Bab 17 (Proyek Terapan: Daftar Belanja, Pengukuran, dan Data).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyajikan hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengolah sekumpulan data hasil pengukuran desimal (misal tinggi kecambah atau massa sampel) dari pengumpulan hingga ringkasan statistik dasar.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek daftar belanja dibedah dari sisi menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 5,1" sampai memperoleh kunci 5 + 1/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Mengurutkan data mentah dengan padding nol</li>
+
+    <li>Menentukan nilai minimum, maksimum, dan rentang (maks − min)</li>
+
+    <li>Menghitung nilai rata-rata dan membulatkannya ke ketelitian yang sesuai</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyajikan hasil: Ilustrasinya, 7,3 berarti 7 satuan ditambah 3 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 2,5 berarti 2 satuan ditambah 5 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud menyajikan hasil secara khusus.</p>
+  <p>Rentang = Nilai_maks − Nilai_min; Rata_rata = (Σ data) / banyak_data.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyajikan hasil berjalan runtut: diawali 4,55 = 4 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Susun data pengukuran dalam urutan naik.<br>2. Hitung rentang (selisih data terbesar dan terkecil).<br>3. Jumlahkan semua data lalu bagi dengan banyaknya pengamatan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 4,55 menurut nilai tempat. Pengerjaan: 4,55 = 4 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,1. Kunci: 5 + 1/10. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Tinggi 5 tanaman (cm): 14,2; 13,85; 15,05; 14,25; 13,65. Urut: 13,65; 13,85; 14,20; 14,25; 15,05. Rentang = 15,05 − 13,65 = 1,40 cm; Total = 71,00 cm; Rata-rata = 71,00 ÷ 5 = 14,2 cm. Latihan: Massa 4 batu (kg): 2,4; 1,95; 2,15; 2,3. Hitung rentang dan rata-ratanya. Kunci: Urut: 1,95; 2,15; 2,30; 2,40 → Rentang = 2,40 − 1,95 = 0,45 kg; Rata-rata = 8,80 ÷ 4 = 2,2 kg.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Memeriksa hitungan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya mencakup rata-rata aritmetika dan rentang sederhana.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung total" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Mengintegrasikan Bab 5, 6, 7, 10, dan 11 ke dalam proyek literasi data. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil selisih data pertama dan terakhir tanpa mengurutkan data terlebih dahulu saat mencari rentang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hitungan</h3></summary>
+
+  <summary><h3>D. Proyek konversi dan pembandingan efisiensi paket perjalanan/energi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada proyek konversi dan pembandingan efisiensi paket perjalanan/energi dalam Bab 17 (Proyek Terapan: Daftar Belanja, Pengukuran, dan Data).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menerapkan pembagian dan perkalian desimal untuk membandingkan efisiensi konsumsi bahan bakar atau kecepatan dua rute.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah memeriksa hitungan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,4" sampai memperoleh kunci 6 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Menghitung konsumsi per satuan (km per liter atau biaya per km)</li>
+
+    <li>Membandingkan dua opsi menggunakan angka desimal hingga perseratusan</li>
+
+    <li>Menyimpulkan pilihan paling hemat berdasarkan angka terukur</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hitungan, pengertian pokok proyek daftar belanja perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 8,7 berarti 8 satuan ditambah 7 persepuluhan.</p>
+  <p>Efisiensi = Jarak_tempuh (km) ÷ Volume_bahan_bakar (L).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hitungan dapat dibaca dari contoh: pertama 5,97 = 5 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Hitung rasio efisiensi masing-masing opsi dengan pembagian desimal (Bab 10).<br>2. Bulatkan ke perseratusan jika perlu.<br>3. Bandingkan nilai desimalnya (Bab 5) untuk memilih yang lebih tinggi.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 5,97 menurut nilai tempat. Pengerjaan: 5,97 = 5 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,4. Kunci: 6 + 4/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Mobil A menempuh 182,4 km dengan 12 L (182,4 ÷ 12 = 15,2 km/L); Mobil B menempuh 148,5 km dengan 9 L (148,5 ÷ 9 = 16,5 km/L) → Mobil B lebih irit. Latihan: Pelari X menempuh 8,4 km dalam 0,75 jam dan Pelari Y menempuh 10,2 km dalam 0,85 jam; siapa yang lebih cepat (km/jam)? Kunci: X = 8,4 ÷ 0,75 = 840 ÷ 75 = 11,2 km/jam; Y = 10,2 ÷ 0,85 = 1.020 ÷ 85 = 12,0 km/jam → Y lebih cepat.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hitungan; kelanjutannya pada "Menilai hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membandingkan dua opsi berbasis pembagian desimal langsung.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyajikan hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menilai hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menggabungkan Subbab 10C dan Bab 16 dalam proyek pengambilan keputusan berbasis angka. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memeriksa hitungan karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 5,97 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-  
-  
+  <p>Salah arah pembagian (membagi liter dengan kilometer lalu memilih angka lebih besar sebagai yang lebih irit).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menilai hasil</h3></summary>
+
+  <summary><h3>E. Verifikasi dan penyajian laporan proyek desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada verifikasi dan penyajian laporan proyek desimal dalam Bab 17 (Proyek Terapan: Daftar Belanja, Pengukuran, dan Data).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menilai hasil dengan tepat, sebagai bagian dari penguasaan proyek daftar belanja.</p>
+  <p>Memastikan seluruh angka, satuan, taksiran, dan pembulatan dalam laporan proyek telah bebas dari kesalahan koma dan salah hitung.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah menilai hasil</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,1" sampai memperoleh kunci 6 + 1/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+
+    <li>Checklist audit proyek: konsistensi koma/titik, satuan di tiap angka, ketelitian pembulatan, dan uji invers</li>
+
+    <li>Menyajikan ringkasan hasil beserta taksiran pembanding</li>
+
+    <li>Refleksi kesalahan yang berhasil dicegah</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada menilai hasil: Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan.</p>
+  <p>Laporan proyek terverifikasi memenuhi: (Satuan Konsisten) ∧ (Taksiran Masuk Akal) ∧ (Uji Invers Cocok).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menilai hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 5,37 = 5 + 3/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Periksa setiap baris hitungan dengan taksiran bulat (Subbab 11D).<br>2. Uji semua pengurangan dan pembagian dengan operasi balik (× dan +).<br>3. Pastikan penulisan desimal baku Indonesia konsisten di seluruh laporan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 5,37 menurut nilai tempat. Pengerjaan: 5,37 = 5 + 3/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,1. Kunci: 6 + 1/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Pada proyek 17B (sisa 0,175 m), cek invers: 2,225 + 0,175 = 2,400 m (cocok); taksiran: 2,4 − (0,8 + 0,8 + 0,7) = 0,1 m (dekat dengan 0,175 m). Latihan: Lakukan uji invers dan taksiran untuk proyek 17A (total $18,65 dari $25, sisa $6,35). Kunci: Invers: 18,65 + 6,35 = $25,00; Taksiran: (1×5) + (3×3) + (1×6) = 20, sisa ≈ 5 (dekat dengan 6,35).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menilai hasil; kelanjutannya pada "penerapan Menyusun daftar pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Laporan berfokus pada keakuratan aritmetika desimal.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hitungan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun daftar pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Menutup Bab 17 sebagai persiapan evaluasi komprehensif Bab 18. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai hasil ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 5,37 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyusun daftar pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menyusun daftar pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah penerapan Menyusun daftar pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada penerapan Menyusun daftar pada soal sehari-hari: Ilustrasinya, 5,1 berarti 5 satuan ditambah 1 persepuluhan. Catatan pembeda subbab ini: 6,7 berarti 6 satuan ditambah 7 persepuluhan; gambaran itu menegaskan sisi penerapan Menyusun daftar pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menyusun daftar pada soal sehari-hari, langkah yang dilatih ialah: 2,92 = 2 + 9/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 2,92 menurut nilai tempat. Pengerjaan: 2,92 = 2 + 9/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Andi di warung ibu: uraikan 5,54 menurut nilai tempat. Pengerjaan: 5,54 = 5 + 5/10 + 4/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Menyusun daftar pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menyusun daftar pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji desimal".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menilai hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menyusun daftar pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,92 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-  
-  
+  <p>Mengabaikan pemeriksaan akhir hanya karena angka sudah terlihat rapi di tabel.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menguji desimal</h2></summary>
+<summary><h2>Bab 18: Evaluasi Komprehensif Desimal dan Nilai Tempat</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan uji kompetensi menyeluruh atas konsep nilai tempat, pembacaan-penulisan, garis bilangan, perbandingan, keempat operasi hitung, pembulatan, desimal berulang, soal cerita, serta jembatan menuju Buku 19 (Persen) dan Buku 20 (Konversi Bentuk).</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+
+  <summary><h3>A. Uji kompetensi nilai tempat, baca-tulis, dan pembandingan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada uji kompetensi nilai tempat, baca-tulis, dan pembandingan dalam Bab 18 (Evaluasi Komprehensif Desimal dan Nilai Tempat).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengukur penguasaan konsep dasar desimal, bentuk diperluas, garis bilangan, dan pengurutan bebas miskonsepsi panjang digit.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 9,8" sampai memperoleh kunci 9 + 8/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
+
+    <li>Identifikasi nilai tempat hingga persepuluhribuan dan hubungan ×10 / ÷10</li>
+
+    <li>Konversi kata ↔ angka baku ↔ bentuk diperluas</li>
+
+    <li>Pengurutan desimal dengan panjang digit bervariasi dan desimal negatif</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal cepat, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,8 berarti 8 satuan ditambah 8 persepuluhan.</p>
+  <p>Kriteria tuntas: bebas dari kesalahan nol pengisi tempat dan miskonsepsi longer/shorter-is-larger.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 8,45 = 8 + 4/10 + 5/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Kerjakan soal tanpa alat bantu tabel nilai tempat terlebih dahulu.<br>2. Gunakan padding nol pada setiap soal pengurutan.<br>3. Periksa kembali penamaan nilai tempat digit terakhir.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 8,45 menurut nilai tempat. Pengerjaan: 8,45 = 8 + 4/10 + 5/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,8. Kunci: 9 + 8/10. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh uji: Tulis 'dua belas dan delapan perseribu' → 12,008; urutkan naik: 0,4; 0,045; 0,405; 0,39 → 0,045; 0,39; 0,4; 0,405. Latihan evaluasi: (1) Berapa kali lebih besar angka 6 pada 62,4 dibanding angka 6 pada 1,06? (2) Urutkan turun: 5,2; 5,025; 5,25; 5,199. Kunci: (1) 60 vs 0,06 → 1.000 kali lebih besar; (2) 5,25; 5,2; 5,199; 5,025.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Menguji kompetensi Bab 1–5.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Evaluasi tahap pertama untuk memastikan fondasi nilai tempat kuat sebelum operasi hitung. Rujukan utama: Common Core State Standards for Mathematics (CCSSM, 2010), Standar 5.NBT.A.1–4.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal campuran sebagai bekal menguasai menguji desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 6,7" sampai memperoleh kunci 6 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal campuran pada ujian desimal menggabungkan dua keterampilan sekaligus dalam satu soal, misalnya menjumlahkan lalu membandingkan hasilnya. Penyelesaiannya menuntut urutan operasi yang benar, bukan satu langkah tunggal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca soal sampai menemukan dua perintah tersembunyi di dalamnya, kerjakan operasi hitungnya lebih dulu dengan koma sejajar, lalu jawab perintah kedua memakai hasil pertama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 2,45 + 1,3, lalu nyatakan apakah hasilnya melebihi 3,5. Pengerjaan: jumlahnya 3,75; dibandingkan dengan 3,5 ternyata lebih besar. Latihan: hitung 4,1 − 0,65 dan bandingkan dengan 3. Kunci: 3,45, lebih besar dari 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat soal cerita secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,2" sampai memperoleh kunci 8 + 2/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada soal cerita: Ilustrasinya, 8,5 berarti 8 satuan ditambah 5 persepuluhan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal cerita berjalan runtut: diawali 7,42 = 7 + 4/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,42 menurut nilai tempat. Pengerjaan: 7,42 = 7 + 4/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,2. Kunci: 8 + 2/10. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa jawaban secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji desimal yang menjadi perhatian di sini ialah memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,4" sampai memperoleh kunci 10 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 6,6 berarti 6 satuan ditambah 6 persepuluhan. Sisi khas memeriksa jawaban tampak ketika 9,6 berarti 9 satuan ditambah 6 persepuluhan. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali 9,83 = 9 + 8/10 + 3/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,83 menurut nilai tempat. Pengerjaan: 9,83 = 9 + 8/10 + 3/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,4. Kunci: 10 + 4/10. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjelaskan strategi sebagai bekal menguasai menguji desimal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji desimal yang menjadi perhatian di sini ialah menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 10,4" sampai memperoleh kunci 10 + 4/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 6,2 berarti 6 satuan ditambah 2 persepuluhan. Catatan pembeda subbab ini: 2,2 berarti 2 satuan ditambah 2 persepuluhan; gambaran itu menegaskan sisi menjelaskan strategi yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menjelaskan strategi dapat dibaca dari contoh: pertama 9,96 = 9 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 9,96 menurut nilai tempat. Pengerjaan: 9,96 = 9 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,4. Kunci: 10 + 4/10. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjelaskan strategi ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 9,96 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-  
-  
+  <p>Menjawab '100 kali' pada perbandingan puluhan vs perseratusan karena melompati kolom satuan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+  <summary><h3>B. Uji kompetensi penjumlahan, pengurangan, dan pergeseran pangkat sepuluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada uji kompetensi penjumlahan, pengurangan, dan pergeseran pangkat sepuluh dalam Bab 18 (Evaluasi Komprehensif Desimal dan Nilai Tempat).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Soal cepat pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengukur ketelitian dalam menjumlahkan, mengurangkan (termasuk meminjam melintasi nol), serta mengalikan/membagi dengan 10ⁿ dan 0,1/0,01.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti menguji desimal yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+
+    <li>Penjumlahan dan pengurangan desimal berbeda panjang dengan padding nol</li>
+
+    <li>Pengurangan bilangan bulat oleh desimal melintasi nol</li>
+
+    <li>Pergeseran koma untuk ×10ⁿ, ÷10ⁿ, ×0,01, ÷0,1</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, 8,5 berarti 8 satuan ditambah 5 persepuluhan.</p>
+  <p>Koma selalu sejajar pada `+` dan `−`; koma bergeser pada operasi pangkat sepuluh.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama 7,72 = 7 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Sejajarkan koma dan tambahkan nol penyeimbang pada semua soal `+` dan `−`.<br>2. Cek arah geser koma pada pangkat sepuluh (membesar vs mengecil).<br>3. Lakukan cek invers penjumlahan untuk soal pengurangan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 7,72 menurut nilai tempat. Pengerjaan: 7,72 = 7 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh uji: 10 − 3,475 = 6,525; 0,045 × 1.000 = 45. Latihan evaluasi: Hitung (1) 14,6 + 3,875, (2) 20,03 − 7,684, (3) 4,2 ÷ 0,01, (4) 38,5 × 0,01. Kunci: (1) 18,475; (2) 12,346; (3) 420; (4) 0,385.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Menguji kompetensi Bab 6–8.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  <p>Evaluasi tahap kedua untuk kelancaran operasi aditif dan pangkat sepuluh. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 7,72 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-  
-  
+  <p>Salah arah menggeser koma pada 4,2 ÷ 0,01 (menjawab 0,042 alih-alih 420).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+
+  <summary><h3>C. Uji kompetensi perkalian, pembagian, pembulatan, dan desimal berulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada uji kompetensi perkalian, pembagian, pembulatan, dan desimal berulang dalam Bab 18 (Evaluasi Komprehensif Desimal dan Nilai Tempat).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengukur ketepatan menempatkan koma pada perkalian dua desimal, menggeser koma pembagi pada pembagian, membulatkan, serta mengenali desimal berulang.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 7,8" sampai memperoleh kunci 7 + 8/10</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+
+    <li>Perkalian dua desimal termasuk kasus nol penyisip di depan</li>
+
+    <li>Pembagian oleh desimal dengan mengubah pembagi menjadi bulat</li>
+
+    <li>Pembulatan dan klasifikasi pecahan berakhir vs berulang</li>
+
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, 3,9 berarti 3 satuan ditambah 9 persepuluhan.</p>
+  <p>Jumlah tempat desimal hasil kali = k₁ + k₂; pembagian mensyaratkan penggeseran koma yang identik pada pembagi dan yang dibagi.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Soal cepat berjalan runtut: diawali 6,68 = 6 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Hitung total tempat desimal sebelum menghapus nol ujung pada perkalian.<br>2. Jadikan pembagi bilangan bulat pada pembagian.<br>3. Faktorkan penyebut pecahan sederhana untuk menguji sifat berakhir/berulang.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 6,68 menurut nilai tempat. Pengerjaan: 6,68 = 6 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,8. Kunci: 7 + 8/10. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh uji: 0,04 × 0,3 = 0,012; 1,35 ÷ 0,15 = 9. Latihan evaluasi: (1) Hitung 2,4 × 0,035, (2) Hitung 7,2 ÷ 0,08, (3) Bulatkan 9,974 ke persepuluhan terdekat, (4) Nyatakan 7/12 sebagai desimal berulang. Kunci: (1) 24×35=840 (4 tempat) → 0,084; (2) 720 ÷ 8 = 90; (3) 10,0; (4) 0,583̄.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Menguji kompetensi Bab 9–11 dan Bab 14.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
-  
-  
-  
+  <p>Evaluasi tahap ketiga untuk operasi multiplikatif dan struktur rasional desimal. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus 0 pada 840 menjadi 84 sebelum menggeser 4 tempat desimal (sehingga keliru menjawab 0,0084 atau 0,84).</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>D. Uji pemecahan masalah soal cerita terpadu, uang dasar, dan metrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada uji pemecahan masalah soal cerita terpadu, uang dasar, dan metrik dalam Bab 18 (Evaluasi Komprehensif Desimal dan Nilai Tempat).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur kemampuan menyelesaikan soal cerita multi-langkah yang memadukan konversi satuan metrik, transaksi sederhana, dan taksiran.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Soal konversi satuan metrik sebelum operasi</li>
+
+    <li>Soal transaksi dua tahap dan harga satuan</li>
+
+    <li>Verifikasi akhir dengan taksiran dan satuan lengkap</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jawaban soal cerita harus memenuhi ketepatan numerik, kesesuaian satuan, dan kelayakan kontekstual.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Samakan satuan (m/cm, kg/g, L/mL) sebelum menghitung.<br>2. Susun langkah operasi berurutan dan jaga koma.<br>3. Uji hasil dengan taksiran kasar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh uji: 2,4 kg + 750 g = 3,15 kg. Latihan evaluasi: Sebuah jerigen berisi 4,5 L minyak dituangkan ke 6 botol kecil masing-masing berisi 450 mL. Berapa liter minyak yang masih tersisa di jerigen? Kunci: Terpakai = 6 × 0,45 L = 2,70 L; Sisa = 4,50 − 2,70 = 1,8 L.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menguji kompetensi Bab 12, 13, 16, dan 17.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Evaluasi terapan sebelum refleksi akhir. Rujukan utama: BSKAP Kemendikbudristek, <i>Capaian Pembelajaran Matematika Kurikulum Merdeka</i> (2024), Fase B–D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan 6 × 450 = 2.700 lalu mengurangkannya langsung dari 4,5 tanpa mengubah 2.700 mL menjadi 2,7 L.</p>
+
+  </details>
+
+  <details>
+
+  <summary><h3>E. Rubrik refleksi diri dan jembatan ke Buku 19, 20, dan 21</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan pembahasan pada rubrik refleksi diri dan jembatan ke buku 19, 20, dan 21 dalam Bab 18 (Evaluasi Komprehensif Desimal dan Nilai Tempat).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi tingkat penguasaan Buku 18 dan memetakan transisi konsep nilai tempat desimal menuju persen (Buku 19), konversi tiga bentuk (Buku 20), serta aplikasi uang lanjut (Buku 21).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Rubrik penguasaan 5 pilar: nilai tempat, perbandingan, operasi `+`/`−`, operasi `×`/`÷`, dan pembulatan/metrik</li>
+
+    <li>Jembatan ke Buku 19: perseratusan (0,35) sebagai 35 per seratus = 35%</li>
+
+    <li>Jembatan ke Buku 20 &amp; 21: konversi penuh pecahan-desimal-persen dan transaksi rupiah kompleks</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat siap lanjut: skor ≥ 80% pada Subbab 18A–18D dan bebas dari 5 miskonsepsi Bab 15.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa seluruh jawaban 18A–18D menggunakan kunci.<br>2. Ulangi subbab yang masih keliru dengan bantuan metode diagnostik Bab 15.<br>3. Pahami hubungan 'perseratusan = persen' sebagai pintu masuk ke Buku 19.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh jembatan: Pada Buku 18, kita melihat 0,25 = 25/100 (25 perseratusan); di Buku 19 nanti, 25/100 itu langsung disebut 25 persen (25%). Latihan refleksi: Tuliskan 3 aturan utama tanda koma untuk (+/−), (×), dan (÷) yang wajib selalu diingat sebelum masuk ke Buku 19–21. Kunci: (1) +/−: sejajarkan koma &amp; padding nol; (2) ×: jumlahkan banyak tempat desimal kedua faktor; (3) ÷: geser koma pembagi dan yang dibagi sama banyak hingga pembagi bulat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengajarkan perhitungan persen, diskon, atau pajak secara penuh karena menjadi domain Buku 19–21.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 18 secara utuh dan menghubungkan estafet langsung ke Buku 19 dalam rumpun 05. Rujukan utama: Van de Walle, Karp, & Bay-Williams, <i>Elementary and Middle School Mathematics</i> (Pearson, 2019), Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membawa aturan 'sejajarkan koma' ke dalam perkalian, atau menganggap 0,5 = 5% (padahal 0,5 = 0,50 = 50%).</p>
 
   </details>
 
