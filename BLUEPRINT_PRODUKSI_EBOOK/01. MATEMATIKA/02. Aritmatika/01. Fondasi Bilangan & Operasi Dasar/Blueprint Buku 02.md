@@ -51,7 +51,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini dibatasi pada bilangan cacah hingga 20 pada garis bilangan berjarak satu; penjumlahan puluhan dibahas pada Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan garis bilangan dari Buku 01 Bab 8 dan menyiapkan transisi ke notasi simbolik pada Subbab C. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 penjumlahan pada garis bilangan; Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 8 model garis bilangan.</p>
+  <p>Menggunakan garis bilangan dari Buku 01 Bab 8 dan menyiapkan transisi ke notasi simbolik pada Subbab C. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 ("The Number Line Redux, and Addition and Subtraction") penjumlahan pada garis bilangan; Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 8 model garis bilangan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung titik awal a sebagai langkah pertama sehingga hasil penjumlahan berkurang satu.</p>
   </details>
@@ -200,7 +200,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas selisih tak negatif dengan bilangan pengurang lebih kecil atau sama; bilangan negatif tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas Subbab A dari pengambilan menuju perbandingan dan menyiapkan Subbab C. Sumber: Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 8 struktur masalah compare; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 selisih pada garis bilangan.</p>
+  <p>Memperluas Subbab A dari pengambilan menuju perbandingan dan menyiapkan Subbab C. Sumber: Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 8 struktur masalah compare; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 ("The Number Line Redux, and Addition and Subtraction") selisih pada garis bilangan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar posisi bilangan menjadi 9 − 14 ketika mencari selisih antara 9 dan 14.</p>
   </details>
@@ -248,7 +248,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas langkah mundur yang berhenti di 0 atau bilangan positif; langkah melewati 0 ke kiri tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pasangan simetris Bab 1 Subbab B dan mendasari pemeriksaan dengan kebalikan pada Subbab E. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 pengurangan pada garis bilangan; Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 sifat nol pada pengurangan.</p>
+  <p>Menjadi pasangan simetris Bab 1 Subbab B dan mendasari pemeriksaan dengan kebalikan pada Subbab E. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §8.1 ("The Number Line Redux, and Addition and Subtraction") pengurangan pada garis bilangan; Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 sifat nol pada pengurangan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung titik awal a sebagai satu langkah mundur sehingga hasil menjadi lebih kecil satu dari seharusnya.</p>
   </details>
@@ -570,7 +570,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas bilangan dua angka dengan nol di satuan tanpa menyimpan; nol di tengah bilangan tiga angka dibahas di Bab 9–10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 dan menyiapkan transisi ke Bab 5 ketika jumlah satuan mencapai sepuluh atau lebih. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.2 sifat identitas penjumlahan; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 peran angka nol.</p>
+  <p>Menutup Bab 4 dan menyiapkan transisi ke Bab 5 ketika jumlah satuan mencapai sepuluh atau lebih. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.2 sifat identitas penjumlahan; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 ("All about Zero") peran angka nol.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 0 ketika menjumlahkan 0 + 7 atau mengabaikan angka 0 pada 30 + 50 sehingga hanya menulis 8 alih-alih 80.</p>
   </details>
@@ -772,7 +772,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya mencakup pengurangan dua angka di mana kedua digit atas ≥ kedua digit bawah; peminjaman dibahas di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab A dan mendasari kerapian penulisan pada Subbab C. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 prosedur pengurangan bersusun; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.6 penguraian nilai tempat.</p>
+  <p>Melanjutkan Subbab A dan mendasari kerapian penulisan pada Subbab C. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 prosedur pengurangan bersusun; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.6 ("Multiplication and the Expanded Form of a Number") penguraian nilai tempat.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangi satu dari kolom puluhan secara keliru padahal tidak terjadi peminjaman di kolom satuan.</p>
   </details>
@@ -820,7 +820,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas nol pada bilangan pengurang (baris bawah); nol pada baris atas yang memerlukan peminjaman dibahas di Bab 7 dan Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi kasus khusus Bab 6 sebelum membahas hasil nol pada Subbab E. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 pengurangan dengan nol; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 sifat nol.</p>
+  <p>Melengkapi kasus khusus Bab 6 sebelum membahas hasil nol pada Subbab E. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 pengurangan dengan nol; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 ("All about Zero") sifat nol.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 6 − 0 bernilai 0 atau 50 − 20 hanya ditulis 3 tanpa angka nol di satuan.</p>
   </details>
@@ -844,7 +844,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas hasil nol tanpa peminjaman; angka 0 di tengah pada bilangan tiga angka dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dan mempersiapkan tantangan peminjaman pada Bab 7. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 sifat a − a = 0; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 penulisan bilangan nol.</p>
+  <p>Menutup Bab 6 dan mempersiapkan tantangan peminjaman pada Bab 7. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 sifat a − a = 0; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 ("All about Zero") penulisan bilangan nol.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus angka 0 di kolom satuan sehingga 74 − 24 ditulis 5 alih-alih 50, atau menulis 05 untuk 48 − 43.</p>
   </details>
@@ -920,7 +920,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas nol di satuan bilangan dua angka; nol di tengah dan ratusan dibahas pada Bab 10 Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengkhususkan Subbab A–B pada kasus satuan nol dan menyiapkan Subbab D. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 meminjam dari puluhan saat satuan nol; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 dekomposisi bilangan berakhiran nol.</p>
+  <p>Mengkhususkan Subbab A–B pada kasus satuan nol dan menyiapkan Subbab D. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.3 meminjam dari puluhan saat satuan nol; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §1.7 ("All about Zero") dekomposisi bilangan berakhiran nol.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 0 − 4 = 4 pada 60 − 24 atau lupa mengurangi puluhan setelah mengubah 0 menjadi 10.</p>
   </details>
@@ -1351,7 +1351,7 @@
   <summary><h3>D. Soal uang tiga angka dan ratusan rupiah</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan pengurangan bersusun tiga angka pada konteks pecahan ratusan rupiah (misal Rp500 dan Rp1.000 atau satuan ratusan).</p>
+  <p>Pembaca mampu menerapkan pengurangan bersusun tiga angka pada konteks pecahan ratusan rupiah (misal Rp500 dan pecahan ratusan di bawah Rp1.000).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menyelaraskan nilai ratusan rupiah dalam susunan bersusun</li>
@@ -1516,7 +1516,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berfokus pada penjumlahan tiga sampai empat suku kecil; daftar bilangan panjang dalam kolom dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Subbab A–B ke strategi hitung cepat dan diuji kebenarannya pada Subbab D. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §2.6 aplikasi hukum komutatif dan asosiatif; Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 11 strategi invented.</p>
+  <p>Menerapkan Subbab A–B ke strategi hitung cepat dan diuji kebenarannya pada Subbab D. Sumber: Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §2.6 ("An Application of the Associative and Commutative Laws of Addition") aplikasi hukum komutatif dan asosiatif; Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 11 strategi invented.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung kaku dari kiri ke kanan saat pasangan pembentuk puluhan jelas terlihat, atau menjumlahkan satu bilangan dua kali saat menukar urutan.</p>
   </details>
@@ -1641,7 +1641,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pengelompokan digit sekolom dan suku pasang; pemeriksaan ulang dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 11 Subbab C ke dalam kolom bersusun Subbab A dan mendasari Subbab D. Sumber: Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 11 pengelompokan sepuluh dalam kolom; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §2.6 aplikasi hukum tambah.</p>
+  <p>Menerapkan Bab 11 Subbab C ke dalam kolom bersusun Subbab A dan mendasari Subbab D. Sumber: Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 11 pengelompokan sepuluh dalam kolom; Hung-Hsi Wu, <em>Understanding Numbers in Elementary School Mathematics</em>, AMS (2011), §2.6 ("An Application of the Associative and Commutative Laws of Addition") aplikasi hukum tambah.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasangkan satu angka dua kali dengan dua pasangan berbeda sehingga jumlah kolom berlebih.</p>
   </details>
@@ -1982,7 +1982,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan angka jawaban kembali ke situasi cerita: jika hasil sisa lebih besar dari jumlah awal atau hasil gabungan lebih kecil dari bagiannya, perbaiki pemilihan operasi atau hitungannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Soal: 'Dari 120 apel, terjual 45 apel. Berapa sisanya?' Siswa menjawab 165 apel. Uji logika: sisa tidak mungkin lebih banyak dari 120! Ternyata salah operasi (menjumlahkan); jawaban benar 120 − 45 = 75 apel (cek: 75 + 45 = 120). Latihan: Periksa jawaban '210 siswa' untuk soal 'Kelas pagi 135 siswa, kelas siang 125 siswa, berapa totalnya?'. Kunci: Salah karena total harus > 135 + 125 ≈ 260; hasil benarnya 260 siswa.</p>
+  <p>Contoh: Soal: 'Dari 120 apel, terjual 45 apel. Berapa sisanya?' Siswa menjawab 165 apel. Uji logika: sisa tidak mungkin lebih banyak dari 120! Ternyata salah operasi (menjumlahkan); jawaban benar 120 − 45 = 75 apel (cek: 75 + 45 = 120). Latihan: Periksa jawaban '210 siswa' untuk soal 'Kelas pagi 135 siswa, kelas siang 125 siswa, berapa totalnya?'. Kunci: Salah karena total dua kelas harus lebih besar dari masing-masing bagiannya (> 135 dan > 125), dan 135 + 125 = 260; hasil benarnya 260 siswa.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup soal cerita satu langkah sebelum meningkat ke soal cerita dua langkah pada Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -2137,7 +2137,7 @@
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 15 dan menjadi dasar langsung bagi transaksi uang di Bab 16. Sumber: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §1.2–1.3 aplikasi sehari-hari; Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2020), Ch. 11 pemecahan masalah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan salah satu transaksi dalam cerita atau salah menempatkan tanda ribuan pada nominal rupiah.</p>
+  <p>Melupakan salah satu transaksi dalam cerita atau salah menyalin hasil antara ke langkah kedua.</p>
   </details>
 </details>
 
