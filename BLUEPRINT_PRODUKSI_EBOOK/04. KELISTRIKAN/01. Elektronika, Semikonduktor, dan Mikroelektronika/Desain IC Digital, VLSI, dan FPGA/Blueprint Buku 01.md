@@ -1694,7 +1694,7 @@
   <p>1) Bandingkan tiap entri di G_k pada Kolom t dengan tiap entri di G_{k+1} pada Kolom t. 2) Jika selisih tepat 1 bit (dengan posisi '-' sama), tulis vektor baru ber-tanda '-' ke Kolom (t + 1) pada kelompok k, lalu beri tanda ✓ pada kedua entri induk. 3) Ulangi untuk kolom berikutnya hingga tidak ada lagi pasangan yang dapat digabung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Melanjutkan Kolom I dari Subbab 9.A: G_0 dengan G_1 menghasilkan (0,1)=000-, (0,2)=00-0, (0,8)=-000. G_1 dengan G_2 menghasilkan (1,5)=0-01, (1,9)=-001, (2,6)=0-10, (2,10)=-010, (8,9)=100-, (8,10)=10-0. G_2 dengan G_3 menghasilkan (5,7)=01-1, (6,7)=011-, (6,14)=-110, (10,14)=1-10. Semua entri Kolom I tercentang. Pada Kolom II, penggabungan lanjutan: (0,1) dan (8,9) menghasilkan (0,1,8,9)=-00-; (0,2) dan (8,10) menghasilkan (0,2,8,10)=-0-0; (2,6) dan (10,14) menghasilkan (2,6,10,14)=--10. Latihan: Lakukan iterasi Kolom II dan III untuk F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14) hingga seluruh penggabungan berhenti.</p>
+  <p>Contoh terhitung: Melanjutkan Kolom I dari Subbab 9.A: G_0 dengan G_1 menghasilkan (0,1)=000-, (0,2)=00-0, (0,8)=-000. G_1 dengan G_2 menghasilkan (1,5)=0-01, (1,9)=-001, (2,6)=0-10, (2,10)=-010, (8,9)=100-, (8,10)=10-0. G_2 dengan G_3 menghasilkan (5,7)=01-1, (6,7)=011-, (6,14)=-110, (10,14)=1-10. Semua entri Kolom I tercentang. Pada Kolom II, penggabungan lanjutan: (0,1) dan (8,9) menghasilkan (0,1,8,9)=-00-; (0,2) dan (8,10) menghasilkan (0,2,8,10)=-0-0; (2,6) dan (10,14) menghasilkan (2,6,10,14)=--10. Latihan: Melanjutkan fungsi latihan Subbab 9.A F(A, B, C, D) = Σm(1, 3, 4, 5, 9, 11, 12, 13, 15) + Σd(2, 6), lakukan iterasi Kolom II dan Kolom III hingga penggabungan berhenti (kunci Kolom III menghasilkan 4 kuartet: -0-1, --01, -10-, dan 1--1, serta 3 pasangan tak tercentang di Kolom II: 001-, 0-10, 01-0).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Belum membahas cara efisien menghapus entri duplikat di dalam kolom yang sama (dibahas pada Subbab 9.C).</p>
@@ -1808,7 +1808,7 @@
   <p>1) Uji dua kubus berkode pasangan bit integer (val_1, mask_1) dan (val_2, mask_2). 2) Syarat penggabungan: mask_1 == mask_2 dan d = (val_1 ^ val_2) memenuhi d != 0 serta (d &amp; (d - 1)) == 0. 3) Kubus baru memiliki mask_baru = mask_1 | d dan val_baru = val_1 &amp; ~d.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Untuk n = 4, nilai maksimum PI suatu fungsi mencapai 6–9 PI, sedangkan pada n = 12 batas atas teoritis melampaui 100.000 PI. Dengan rumus bitwise: uji m_2 (val=0010, mask=0000) dan m_6 (val=0110, mask=0000). Mask sama; d = 0010 ^ 0110 = 0100. Cek d &amp; (d - 1) = 0100 &amp; 0011 = 0000 (valid!). Hasil: mask_baru = 0100, val_baru = 0010 &amp; 1011 = 0010 (yakni 0-10). Latihan: Gunakan operasi bitwise (val, mask) untuk menggabungkan kubus 0-10 dengan 1-10.</p>
+  <p>Contoh terhitung: Untuk n = 4, nilai maksimum PI suatu fungsi mencapai 13 PI (misalnya pada fungsi simetris S_{1,2,4}), sedangkan pada n = 12 batas atas teoritis Chandra–Markowsky melampaui 100.000 PI. Dengan rumus bitwise: uji m_2 (val=0010, mask=0000) dan m_6 (val=0110, mask=0000). Mask sama; d = 0010 ^ 0110 = 0100. Cek d &amp; (d - 1) = 0100 &amp; 0011 = 0000 (valid!). Hasil: mask_baru = 0100, val_baru = 0010 &amp; 1011 = 0010 (yakni 0-10). Latihan: Gunakan operasi bitwise (val, mask) untuk menggabungkan kubus 0-10 dengan 1-10.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembangkitan PI secara implisit memakai Binary Decision Diagram (ZDD/BDD) pada perangkat lunak EDA modern (dibahas di Buku 05).</p>
@@ -2399,8 +2399,8 @@
   <p>1) Tentukan `.i n` dan `.o m`. 2) Tulis setiap kubus ON-set (atau tabel kebenaran) dengan bagian output bernilai `1` pada fungsi yang aktif, `0` pada yang nol, dan `-` untuk don't care. 3) Akhiri dengan `.e`. 4) Pada proses EXPAND Espresso, mengubah `0` menjadi `1` di kolom output berarti membagikan suku produk tersebut ke keluaran tambahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Sistem dari Subbab 11.A (F_1 = Σm(0,1,3,5), F_2 = Σm(2,3,5,6)) ditulis dalam format `.pla` awal:
-.i 3
+  <p>Contoh terhitung: Sistem dari Subbab 11.A (F_1 = Σm(0,1,3,5), F_2 = Σm(2,3,5,6)) ditulis dalam format `.pla` awal:</p>
+  <pre>.i 3
 .o 2
 000 10
 001 10
@@ -2408,14 +2408,14 @@
 011 11
 101 11
 110 01
-.e
-Setelah dijalankan Espresso, keluaran `.pla` terkompresi menjadi 4 baris:
-00- 10
+.e</pre>
+  <p>Setelah dijalankan Espresso, keluaran `.pla` terkompresi menjadi 4 baris:</p>
+  <pre>00- 10
 -10 01
 011 11
 101 11
-.e
-Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 output) termasuk 6 baris don't care menggunakan `----` pada kolom outputnya.</p>
+.e</pre>
+  <p>Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 output) termasuk 6 baris don't care menggunakan `----` pada kolom outputnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan terbatas pada optimasi dua-tingkat `.pla`; alur sintesis multi-tingkat di ABC/SIS dibahas pada Buku 05.</p>
@@ -2771,7 +2771,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
   <p>1) Amati K-Map apakah terdapat sel 1 yang tersusun diagonal (tidak bertetangga ortogonal). 2) Periksa apakah pola diagonal tersebut konstan di seluruh baris/kolom tertentu (memberikan suku faktor AND P). 3) Identifikasi dua variabel yang berganti nilai berlawanan pada sel diagonal tersebut untuk ditulis sebagai (X ⊕ Y) atau (X ⊕ Y)'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: 1) Pola papan catur penuh: fungsi paritas ganjil 4-variabel P(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) mengisi 8 sel secara berselang-seling tanpa dua sel pun yang bertetangga ortogonal, sehingga langsung teridentifikasi sebagai A ⊕ B ⊕ C ⊕ D. 2) Pola papan catur parsial: G(A, B, C, D) = Σm(5, 6, 13, 14) hanya aktif pada B=1 dengan C=1, D=0 (m_6, m_14) dan C=0, D=1 (m_5, m_13). Seluruh sel berada pada blok B=1 dengan (C ⊕ D) = 1, sehingga diperoleh G = B · (C ⊕ D) (cukup 1 gerbang AND + 1 XOR alih-alih 2 AND 3-masukan + 1 OR). Latihan: Sederhanakan H(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) ke dalam bentuk ekspresi XOR-XNOR.</p>
+  <p>Contoh terhitung: 1) Pola papan catur penuh: fungsi paritas ganjil 4-variabel P(A, B, C, D) = Σm(1, 2, 4, 7, 8, 11, 13, 14) mengisi 8 sel secara berselang-seling tanpa dua sel pun yang bertetangga ortogonal, sehingga langsung teridentifikasi sebagai A ⊕ B ⊕ C ⊕ D. 2) Pola papan catur parsial: G(A, B, C, D) = Σm(5, 6, 13, 14) hanya aktif pada B=1 dengan C=1, D=0 (m_6, m_14) dan C=0, D=1 (m_5, m_13). Seluruh sel berada pada blok B=1 dengan (C ⊕ D) = 1, sehingga diperoleh G = B · (C ⊕ D) (cukup 1 gerbang AND + 1 XOR alih-alih 2 AND 3-masukan + 1 OR). Latihan: Sederhanakan fungsi paritas genap H(A, B, C, D) = Σm(0, 3, 5, 6, 9, 10, 12, 15) ke dalam bentuk ekspresi XOR-XNOR (kunci: (A ⊕ B ⊕ C ⊕ D)').</p>
 
   <h4>Batas Cakupan</h4>
   <p>Deteksi pola papan catur difokuskan pada K-Map hingga 4 variabel; deteksi paritas pada dimensi tinggi menggunakan transformasi spektral atau Walsh tidak dibahas.</p>
