@@ -32,7 +32,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan desimal = W,d₁d₂d₃... dengan W bilangan bulat di kiri koma dan dᵢ ∈ {0..9} mewakili dᵢ × 10⁻ⁱ di kanan koma.</p>
+  <p>Untuk desimal tak negatif, bilangan desimal = W,d₁d₂d₃... dengan W bilangan cacah di kiri koma dan dᵢ ∈ {0..9} mewakili dᵢ × 10⁻ⁱ di kanan koma (nilai = W + ∑ dᵢ × 10⁻ⁱ); untuk bilangan negatif, tanda minus berlaku pada keseluruhan nilai: −(W + ∑ dᵢ × 10⁻ⁱ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Temukan tanda koma pada bilangan.<br>2. Baca angka di sebelah kiri koma sebagai satuan utuh.<br>3. Kenali setiap digit di sebelah kanan koma sebagai bagian dari 10, 100, 1.000, dan seterusnya.</p>
@@ -1161,7 +1161,7 @@
   <p>Contoh: Di antara 1,23 dan 1,24 terdapat 1,231 s.d. 1,239; titik tengahnya = (1,23 + 1,24) ÷ 2 = 2,47 ÷ 2 = 1,235. Latihan: Temukan titik tengah eksak antara 0,6 dan 0,61. Kunci: (0,60 + 0,61) ÷ 2 = 1,21 ÷ 2 = 0,605.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada penyisipan konstruktif; kelanjutan dari Subbab 4C dalam konteks pengurutan.</p>
+  <p>Berfokus pada penyisipan konstruktif dengan padding nol dan nilai tengah (a + b) ÷ 2; tidak mengulang penjelasan pembagian segmen 10 bagian (zoom-in) yang telah dibahas pada Subbab 4C.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat pemahaman kepadatan desimal CCSSM sekaligus melatih operasi pembagian oleh 2. Rujukan utama: Siegler dkk., <i>Developing Effective Fractions Instruction</i> (IES/WWC NCEE 2010-4039, 2010), Rekomendasi 2.</p>
@@ -3056,14 +3056,14 @@
 
     <li>Mengamati sisa yang muncul kembali persis sama pada porogapit (misal sisa 1 terus pada 1 ÷ 3)</li>
 
-    <li>Notasi elipsis (0,333...) vs. notasi batang (0,3̄ atau 0,142857̄)</li>
+    <li>Notasi elipsis (0,333... atau 0,142857142857...) vs. notasi batang (0,3̄ atau 0,<span style="text-decoration: overline">142857</span> untuk blok berulang multi-digit)</li>
 
     <li>Membedakan bagian tidak berulang dan bagian blok berulang (periode), misal 1/6 = 0,16̄</li>
 
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>0,a(b̄) = 0,abbb...; panjang blok berulang disebut periode.</p>
+  <p>0,a<span style="text-decoration: overline">b₁...bₖ</span> = 0,a(b₁...bₖ)(b₁...bₖ)... dengan bagian awal tidak berulang a dan blok berulang b₁...bₖ; panjang blok k disebut periode.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Lakukan pembagian bersusun dan lingkari setiap nilai sisa.<br>2. Segera setelah sisa yang sama persis muncul kembali, digit hasil mulai dari langkah itu akan berulang selamanya.<br>3. Tulis satu blok berulang dengan garis atas (bar) di atas digit yang berulang saja.</p>
@@ -3078,7 +3078,7 @@
   <p>Mengikuti OpenStax §5.3 dalam pengenalan notasi standar bilangan rasional berulang. Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Meletakkan garis batang di atas seluruh digit di kanan koma pada 0,416̄ (menulis 0,416̄ dengan batang di atas 416 padahal yang berulang hanya 6).</p>
+  <p>Meletakkan garis batang di atas seluruh digit di kanan koma pada 0,416̄ (menulis 0,<span style="text-decoration: overline">416</span> padahal yang berulang hanya angka 6).</p>
 
   </details>
 
@@ -3244,7 +3244,7 @@
   <p>1. Identifikasi pola kesalahan siswa pada pasangan uji (misal 0,4 vs 0,38 dan 0,25 vs 0,5).<br>2. Gunakan grid 100 untuk memvisualisasikan 0,5 = 50 petak vs 0,25 = 25 petak.<br>3. Biasakan padding nol sebelum membandingkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Siswa menjawab 0,125 &gt; 0,3 (longer-is-larger). Perbaikan: sejajarkan 0,125 dan 0,300 → 125 perseribuan &lt; 300 perseribuan. Siswa menjawab 0,3 &gt; 0,496 (shorter-is-larger). Perbaikan: 0,300 &lt; 0,496. Latihan: Diagnosislah jenis kesalahan jika siswa memilih 4,08 &gt; 4,3 dan berikan bukti bantahannya. Kunci: Longer-is-larger ('zero rule' / whole number rule: 08 dianggap &gt; 3 atau dua digit &gt; satu digit); bukti: 4,08 &lt; 4,30 karena persepuluhan 0 &lt; 3.</p>
+  <p>Contoh: Siswa menjawab 0,247 &gt; 0,6 (longer-is-larger). Perbaikan: sejajarkan 0,247 dan 0,600 → 247 perseribuan &lt; 600 perseribuan (persepuluhan 2 &lt; 6). Siswa menjawab 0,4 &gt; 0,518 (shorter-is-larger). Perbaikan: 0,400 &lt; 0,518 (persepuluhan 4 &lt; 5). Latihan: Diagnosislah jenis kesalahan jika siswa memilih 4,08 &gt; 4,3 dan berikan bukti bantahannya. Kunci: Longer-is-larger ('zero rule' / whole number rule: 08 dianggap &gt; 3 atau dua digit &gt; satu digit); bukti: 4,08 &lt; 4,30 karena persepuluhan 0 &lt; 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Khusus diagnosis perbandingan nilai desimal.</p>
@@ -3593,7 +3593,7 @@
   <p>Rata-rata hanya untuk himpunan data kecil (3–6 nilai); statistika lanjut ada di Cabang Statistika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 9, 10, dan OpenStax §5.5 (rata-rata desimal). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2.</p>
+  <p>Mengaplikasikan Bab 9, 10, dan OpenStax §5.5 (rata-rata desimal). Rujukan utama: Marecek, Anthony-Smith, & Mathis, <i>Prealgebra 2e</i> (OpenStax, 2020), §5.2 &amp; §5.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membagi sebelum selesai menjumlahkan seluruh suku pada perhitungan rata-rata.</p>
