@@ -1,7 +1,9 @@
 import json
 import os
+import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -28,6 +30,8 @@ MODEL_PRIORITY = [
     "gemini-3.5-flash-lite",
     "gemini-3-flash-preview",
     "gemini-3.1-flash-lite",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
 ]
 
@@ -39,8 +43,24 @@ NO_TEMPERATURE_MODELS = {
 }
 
 NO_THINKING_LEVEL_MODELS = {
+    "gemini-2.5-pro",
+    "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
 }
+
+EXCLUDED_MODEL_SUBSTRINGS = (
+    "embedding",
+    "imagen",
+    "veo",
+    "lyria",
+    "aqa",
+    "tts",
+    "audio",
+    "robotics",
+    "computer-use",
+    "deep-research",
+    "gemma",
+)
 
 
 def run_cmd(cmd: list[str]) -> tuple[int, str]:
@@ -49,27 +69,131 @@ def run_cmd(cmd: list[str]) -> tuple[int, str]:
     return proc.returncode, out.strip()
 
 
+def load_secrets_map() -> dict[str, str]:
+    merged: dict[str, str] = {}
+    raw_json = os.environ.get("SECRETS_JSON", "").strip()
+    if raw_json:
+        try:
+            parsed = json.loads(raw_json)
+            if isinstance(parsed, dict):
+                for k, v in parsed.items():
+                    if isinstance(v, str) and v.strip():
+                        merged[k.strip()] = v.strip()
+        except json.JSONDecodeError:
+            pass
+    for k, v in os.environ.items():
+        if v and v.strip():
+            merged[k.strip()] = v.strip()
+    return merged
+
+
 def collect_api_keys() -> list[tuple[str, str]]:
-    keys: list[tuple[str, str]] = []
+    """Kumpulkan GEMINI_API_KEY_01..54 (atau varian angka) dan rotasi otomatis setiap sesi."""
+    secrets_map = load_secrets_map()
+    numbered: dict[int, tuple[str, str]] = {}
+
     for i in range(1, 55):
-        name = f"GEMINI_API_KEY_{i:02d}"
-        val = os.environ.get(name, "").strip()
-        if val:
-            keys.append((name, val))
-    fallback = os.environ.get("GEMINI_API_KEY", "").strip()
-    if fallback:
+        for candidate_name in (f"GEMINI_API_KEY_{i:02d}", f"GEMINI_API_KEY_{i}"):
+            val = secrets_map.get(candidate_name, "").strip()
+            if val:
+                numbered[i] = (f"GEMINI_API_KEY_{i:02d}", val)
+                break
+
+    # Tangkap juga bila ada key bernama GEMINI_API_KEY_XX di luar pola standar
+    for k, val in sorted(secrets_map.items()):
+        m = re.fullmatch(r"GEMINI_API_KEY_0*([1-9][0-9]*)", k, flags=re.IGNORECASE)
+        if m:
+            idx = int(m.group(1))
+            if 1 <= idx <= 54 and idx not in numbered:
+                numbered[idx] = (f"GEMINI_API_KEY_{idx:02d}", val)
+
+    keys: list[tuple[str, str]] = [numbered[idx] for idx in sorted(numbered)]
+
+    fallback = secrets_map.get("GEMINI_API_KEY", "").strip()
+    if fallback and all(v != fallback for _, v in keys):
         keys.append(("GEMINI_API_KEY", fallback))
+
     if not keys:
         return []
-    start = int(os.environ.get("GITHUB_RUN_NUMBER", "0") or 0) % len(keys)
-    return keys[start:] + keys[:start]
+
+    # Rotasi deterministik setiap sesi/run GitHub Actions (+ attempt jika re-run)
+    run_num = int(os.environ.get("GITHUB_RUN_NUMBER", "1") or 1)
+    run_attempt = int(os.environ.get("GITHUB_RUN_ATTEMPT", "1") or 1)
+    offset = ((run_num - 1) + (run_attempt - 1)) % len(keys)
+    return keys[offset:] + keys[:offset]
 
 
-def resolve_models() -> list[str]:
-    choice = (os.environ.get("INPUT_MODEL", "") or "auto").strip().lower()
-    if choice in MODEL_PRIORITY:
-        return [choice]
+def model_capability_score(model_id: str) -> tuple[int, int, int, int]:
+    """Skor kapabilitas model untuk mengurutkan model terbaik yang tersedia dari API."""
+    low = model_id.lower()
+    if low in MODEL_PRIORITY:
+        return (1000 - MODEL_PRIORITY.index(low), 0, 0, 0)
+
+    m = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
+    major = int(m.group(1)) if m else 0
+    minor = int(m.group(2)) if (m and m.group(2)) else 0
+
+    if "ultra" in low or "hydrogen" in low:
+        tier = 50
+    elif "pro" in low:
+        tier = 40
+    elif "flash-lite" in low:
+        tier = 20
+    elif "flash" in low:
+        tier = 30
+    else:
+        tier = 10
+
+    stability = 0 if ("exp" in low or "preview" in low) else 1
+    return (major * 100 + minor * 10, tier, stability, 0)
+
+
+def discover_available_models(keys: list[tuple[str, str]]) -> list[str]:
+    """Cek endpoint /v1beta/models dengan key aktif untuk memilih model terbaik yang tersedia."""
+    for key_name, api_key in keys[:5]:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={api_key}"
+        req = urllib.request.Request(url, method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            raw_models = payload.get("models") or []
+            supported: list[str] = []
+            for item in raw_models:
+                methods = item.get("supportedGenerationMethods") or []
+                if "generateContent" not in methods:
+                    continue
+                full_name = item.get("name", "")
+                mid = full_name.split("/")[-1].strip()
+                low = mid.lower()
+                if not low.startswith("gemini-"):
+                    continue
+                if any(bad in low for bad in EXCLUDED_MODEL_SUBSTRINGS):
+                    continue
+                supported.append(mid)
+
+            if supported:
+                unique_models = sorted(set(supported), key=model_capability_score, reverse=True)
+                # Gabungkan model prioritas utama di depan bila belum muncul di daftar
+                ordered: list[str] = []
+                for m in MODEL_PRIORITY:
+                    if m in unique_models and m not in ordered:
+                        ordered.append(m)
+                for m in unique_models:
+                    if m not in ordered:
+                        ordered.append(m)
+                print(f"Auto-discovery via {key_name} menemukan {len(ordered)} model aktif: {ordered[:8]}")
+                return ordered
+        except Exception as exc:
+            print(f"[INFO] Gagal cek daftar model via {key_name}: {exc}", file=sys.stderr)
+            continue
     return list(MODEL_PRIORITY)
+
+
+def resolve_models(keys: list[tuple[str, str]]) -> list[str]:
+    choice = (os.environ.get("INPUT_MODEL", "") or "auto").strip().lower()
+    if choice and choice != "auto":
+        return [choice]
+    return discover_available_models(keys)
 
 
 def get_diff_range() -> tuple[str, str]:
@@ -133,10 +257,16 @@ def build_generation_config(model_id: str, use_thinking: bool) -> dict:
 
 
 def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> tuple[str, str, str]:
+    """
+    Coba model terbaik terlebih dahulu; jika key aktif terkena limit/403/404/503,
+    otomatis rotasi ke key berikutnya (01..54) sebelum turun ke model cadangan.
+    """
     last_err = ""
     for model_id in models:
         api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
         thinking_modes = (False,) if model_id in NO_THINKING_LEVEL_MODELS else (True, False)
+        model_not_found_count = 0
+
         for key_name, api_key in keys:
             for use_thinking in thinking_modes:
                 gen_cfg = build_generation_config(model_id, use_thinking)
@@ -164,12 +294,24 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
                     last_err = f"{model_id}/{key_name} HTTP {exc.code}: {err_body[:300]}"
                     if exc.code == 400 and use_thinking and "thinking" in err_body.lower():
                         continue
-                    if exc.code in (429, 403, 503):
-                        break
+                    if exc.code == 404:
+                        model_not_found_count += 1
+                    if exc.code in (429, 503):
+                        time.sleep(0.3)
                     break
                 except Exception as exc:
                     last_err = f"{model_id}/{key_name}: {exc}"
                     break
+
+            # Jika 3 key berturut-turut mengembalikan 404 (model belum rilis / tidak tersedia di endpoint),
+            # langsung lanjut ke model terbaik berikutnya tanpa menghabiskan 54 key.
+            if model_not_found_count >= 3:
+                print(
+                    f"[INFO] Model {model_id} tidak tersedia (404 pada 3 key), beralih ke model berikutnya.",
+                    file=sys.stderr,
+                )
+                break
+
         print(f"[PERINGATAN] Semua API key gagal untuk model {model_id}. Terakhir: {last_err}", file=sys.stderr)
     raise RuntimeError(f"Semua model ({', '.join(models)}) dan semua API key gagal. Terakhir: {last_err}")
 
@@ -200,8 +342,8 @@ def main() -> int:
     if not keys:
         print("ERROR: Tidak ada GEMINI_API_KEY_01..54 yang terpasang di Secrets.", file=sys.stderr)
         return 1
-    models = resolve_models()
-    print(f"Urutan rotasi key ({len(keys)} key, mulai dari {keys[0][0]}), prioritas model: {models}")
+    models = resolve_models(keys)
+    print(f"Sesi rotasi key aktif: {len(keys)} key terdeteksi, mulai dari {keys[0][0]}. Prioritas model: {models[:6]}")
     try:
         targets = find_target_files()
     except (OSError, RuntimeError, ValueError) as exc:
