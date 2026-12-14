@@ -1463,12 +1463,12 @@ Kunci: A dan A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Definisikan f̄([a])=f(a).
-2) Jika [a]=[b], maka a kerpair f b, sehingga f(a)=f(b). Jadi, f̄ terdefinisi dengan baik. Kesamaan f̄([a])=f̄([b]) juga mengakibatkan f(a)=f(b), lalu [a]=[b], sehingga f̄ injektif.
+2) Jika [a]=[b], maka a θ_f b, sehingga f(a)=f(b). Jadi, f̄ terdefinisi dengan baik. Kesamaan f̄([a])=f̄([b]) juga mengakibatkan f(a)=f(b), lalu [a]=[b], sehingga f̄ injektif.
 3) Setiap unsur citra f berbentuk f(a), sehingga merupakan nilai f̄([a]); maka f̄ surjektif ke Im f.
 4) Karena f mempertahankan temu dan gabung, f̄ juga mempertahankan kedua operasi tersebut. Dengan demikian, f̄ merupakan isomorfisme dari hasil bagi ke citra.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada C₃, definisikan f(0)=0, f(a)=1, dan f(1)=1 ke C₂. Inti f memiliki kelas {0} dan {a,1}. Peta terinduksi f̄:C₃/ker(f)→C₂, f̄([x])=f(x), terdefinisi dengan baik, injektif pada kelas-kelas berbeda, dan surjektif ke citra. Kedua kelas dipetakan ke 0 dan 1, sehingga f̄ merupakan isomorfisme.
+  <p>Contoh: Pada C₃, definisikan f(0)=0, f(a)=1, dan f(1)=1 ke C₂. Relasi inti-pasangan θ_f dari f memiliki kelas {0} dan {a,1}. Peta terinduksi f̄:C₃/θ_f→C₂, f̄([x])=f(x), terdefinisi dengan baik, injektif pada kelas-kelas berbeda, dan surjektif ke citra. Kedua kelas dipetakan ke 0 dan 1, sehingga f̄ merupakan isomorfisme.
 Latihan: Berapa kelas hasil bagi?
 Kunci: Dua.</p>
 
@@ -1565,7 +1565,7 @@ Kunci: Dua.</p>
   <p>Pembahasan berlaku untuk kisi berhingga tak kosong. Konvensi sup∅=0 dan inf∅=1 digunakan setelah batas 0 dan 1 tersedia; generalisasi ke struktur tak berhingga memerlukan argumen tersendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: tidak ada prasyarat langsung; Pemakai: B33-11B, B33-11C, B33-11D, B33-11E; Keterkaitan: Pada B33-11B (Atom dan coatom), pembaca perlu mendefinisikan unsur minimal di atas 0 dan maksimal di bawah 1; bekal dari B33-11A ialah gabung seluruh unsur menjadi 1, temu menjadi 0. Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 4: Modular, Distributive and Boolean Lattices.</p>
+  <p>Alat: tidak ada prasyarat langsung; Pemakai: B33-11B, B33-11C, B33-11D, B33-11E; Keterkaitan: Pada B33-11B (Atom dan Koatom), pembaca perlu mendefinisikan unsur minimal di atas 0 dan maksimal di bawah 1; bekal dari B33-11A ialah gabung seluruh unsur menjadi 1, temu menjadi 0. Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 4: Modular, Distributive and Boolean Lattices.</p>
 
 </details>
   <details>
@@ -1654,7 +1654,7 @@ Kunci: Dua.</p>
 </details>
   <details>
   <summary><h3>E. Komplemen Relatif pada Interval</h3></summary>
-  <p><strong>Catatan:</strong> Saat memeriksa komplemen relatif, gunakan batas bawah dan batas atas interval yang sedang dibahas. Dalam contoh [0,1], syarat a∧y=0 memaksa y=0, tetapi syarat gabung tetap gagal karena a∨0=a; batas global tidak boleh menggantikan batas interval lain secara otomatis.</p>
+  <p><strong>Catatan:</strong> Saat memeriksa komplemen relatif, gunakan batas bawah dan batas atas interval yang sedang dibahas. Pada contoh interval [2, 12] di D₁₂, batas intervalnya adalah 2 dan 12 (bukan 1 dan 12), sedangkan pada contoh interval [a, 1] di C₄, syarat b∧y=a memaksa y=a, tetapi syarat gabung gagal karena b∨a=b≠1; batas global tidak boleh menggantikan batas interval lain secara otomatis.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2175,7 +2175,7 @@ Kunci: Kedua ruas menghasilkan (1, a), karena x ∨ (1, 0) = (1, a) dan (1, a) �
   <p>Pembahasan dibatasi pada sifat x,y≤a⇒x∨y≤a, ketertutupan ke bawah, dan pembuktian bahwa ↓a adalah ideal. Penerapan pada urutan atau kisi lain memerlukan pemeriksaan definisi, domain, dan syarat keberadaan batas yang bersangkutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: tidak ada prasyarat langsung; Pemakai: B33-15B, B33-15C, B33-15D, B33-15E; Keterkaitan: Pada B33-15B (Himpunan Bawah yang Bukan Ideal), pembaca perlu mengambil himpunan bawah{0, a, b} di M₃; bekal dari B33-15A ialah x, y≤a⇒x∨y≤a. Sumber: George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts; B. A. Davey dan H. A. Priestley (2002), Bab 5: Representation: The Finite Case.</p>
+  <p>Alat: tidak ada prasyarat langsung; Pemakai: B33-15B, B33-15C, B33-15D, B33-15E; Keterkaitan: Pada B33-15B (Himpunan Bawah yang Bukan Ideal), pembaca perlu mengambil himpunan bawah {0, a, b} di M₃; bekal dari B33-15A ialah x, y≤a⇒x∨y≤a. Sumber: George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts; B. A. Davey dan H. A. Priestley (2002), Bab 5: Representation: The Finite Case.</p>
 
 </details>
   <details>
@@ -2203,7 +2203,7 @@ Kunci: Kedua ruas menghasilkan (1, a), karena x ∨ (1, 0) = (1, a) dan (1, a) �
   <p>Pembahasan ini terbatas pada himpunan {0, a, b} di M₃, pemeriksaan bahwa a∨b=1 berada di luar himpunan tersebut, dan penggunaannya sebagai contoh tandingan. Penerapan pada kisi lain memerlukan pemeriksaan ulang terhadap unsur dan operasi yang berlaku di kisi tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B33-15A; Pemakai: B33-15C, B33-15E; Keterkaitan: Pada B33-15C (Ideal yang Dibangun), pembaca perlu mengambil unsur-unsur ≤ gabung berhingga dari pembangun; bekal dari B33-15B ialah mengambil himpunan bawah{0, a, b} di M₃. Sumber: George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts; B. A. Davey dan H. A. Priestley (2002), Bab 5: Representation: The Finite Case.</p>
+  <p>Alat: B33-15A; Pemakai: B33-15C, B33-15E; Keterkaitan: Pada B33-15C (Ideal yang Dibangun), pembaca perlu mengambil unsur-unsur ≤ gabung berhingga dari pembangun; bekal dari B33-15B ialah mengambil himpunan bawah {0, a, b} di M₃. Sumber: George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts; B. A. Davey dan H. A. Priestley (2002), Bab 5: Representation: The Finite Case.</p>
 
 </details>
   <details>
@@ -2660,7 +2660,7 @@ Kunci: Kedua ruas menghasilkan (1, a), karena x ∨ (1, 0) = (1, a) dan (1, a) �
   <p>1. Periksa bahwa S berbatas atas di L; misalnya, 1 merupakan batas atas rasional bagi S. 2. Di dalam ℝ, supremum S adalah 1/√2, yang irasional. 3. Karena 1/√2 tidak termasuk L, S tidak memiliki supremum di L. Selain itu, kerapatan ℚ menunjukkan bahwa setiap batas atas rasional bagi S memiliki batas atas rasional lain yang lebih kecil, sehingga tidak ada batas atas rasional terkecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: L = ℚ ∩ [0, 1] adalah kisi berbatas dengan temu berupa minimum dan gabung berupa maksimum. Ambil S = {q ∈ L : q² &lt; 1/2}. Batas-batas atas rasional bagi S mendekati √(1/2), tetapi nilai tersebut irasional. Jadi, S tidak memiliki supremum di L dan L tidak lengkap. Latihan: Apakah setiap himpunan bagian L memiliki infimum? Kunci: Tidak; misalnya, dapat dibangun himpunan bagian yang tidak memiliki infimum rasional.</p>
+  <p>Contoh: L = ℚ ∩ [0, 1] adalah kisi berbatas dengan temu berupa minimum dan gabung berupa maksimum. Ambil S = {q ∈ L : q² &lt; 1/2}. Batas-batas atas rasional bagi S mendekati √(1/2), tetapi nilai tersebut irasional. Jadi, S tidak memiliki supremum di L dan L tidak lengkap. Latihan: Apakah setiap himpunan bagian L memiliki infimum? Kunci: Tidak; misalnya T = {q ∈ L : q² > 1/2} memiliki batas bawah rasional (seperti 0), tetapi infimum realnya 1/√2 ∉ L sehingga T tidak memiliki infimum di L.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada kisi L = ℚ ∩ [0, 1], himpunan S = {q ∈ L : q² &lt; 1/2}, supremum realnya yang irasional, dan ketiadaan batas atas rasional terkecil. Sifat distributif, modular, berbatas, atau lengkap hanya digunakan apabila dinyatakan sebagai hipotesis.</p>
@@ -2679,10 +2679,10 @@ Kunci: Kedua ruas menghasilkan (1, a), karena x ∨ (1, 0) = (1, a) dan (1, a) �
   <p>Pembaca dapat mendefinisikan inf S sebagai supremum himpunan semua batas bawah S serta membuktikan bahwa definisi tersebut memenuhi sifat batas bawah terbesar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Mendefinisikan inf S = sup Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S}. • Memeriksa bahwa nilai tersebut merupakan batas bawah dan merupakan yang terbesar. • Menangani himpunan kosong dengan memperhatikan keberadaan unsur terbesar.</p>
+  <p>Mendefinisikan inf S = sup Lb(S), dengan Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S}. • Memeriksa bahwa nilai tersebut merupakan batas bawah dan merupakan yang terbesar. • Menangani himpunan kosong dengan memperhatikan keberadaan unsur terbesar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk S ⊆ L, Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S} adalah himpunan semua batas bawah S. Jika setiap himpunan bagian L memiliki supremum, infimum S dapat didefinisikan sebagai sup Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S}.</p>
+  <p>Untuk S ⊆ L, Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S} adalah himpunan semua batas bawah S. Jika setiap himpunan bagian L memiliki supremum, infimum S dapat didefinisikan sebagai inf S = sup Lb(S).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan T = Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S} dan m = sup T. 2. Untuk setiap s ∈ S, s merupakan batas atas T, sehingga m ≤ s. Jadi, m adalah batas bawah S. 3. Setiap batas bawah S termasuk T, sehingga nilainya ≤ m. Dengan demikian, m adalah batas bawah terbesar dan inf S = m. Untuk S = ∅, T = L sehingga sup T adalah unsur terbesar L.</p>
@@ -2691,7 +2691,7 @@ Kunci: Kedua ruas menghasilkan (1, a), karena x ∨ (1, 0) = (1, a) dan (1, a) �
   <p>Contoh: Pada kisi pembagi D₁₂={1,2,3,4,6,12} dengan urutan membagi, ambil S={4,6}. Batas bawah S adalah Lb(S)={1,2}; supremum Lb(S) adalah 2 karena 1 membagi 2. Jadi inf S=sup Lb(S)=2. Latihan: Untuk T={2,3}, tentukan sup Lb(T). Kunci: Lb(T)={1}, sehingga sup Lb(T)=1 dan inf T=1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berfokus pada definisi inf S = sup Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S}, pembuktian bahwa hasilnya merupakan batas bawah terbesar, serta penanganan himpunan kosong. Kesimpulan ini tidak diterapkan pada urutan atau kisi lain tanpa memeriksa definisi, domain, dan keberadaan batas yang diperlukan.</p>
+  <p>Pembahasan berfokus pada definisi inf S = sup Lb(S) dengan Lb(S) = {l ∈ L : l ≤ s untuk semua s ∈ S}, pembuktian bahwa hasilnya merupakan batas bawah terbesar, serta penanganan himpunan kosong. Kesimpulan ini tidak diterapkan pada urutan atau kisi lain tanpa memeriksa definisi, domain, dan keberadaan batas yang diperlukan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B33-18A, B33-18B, B33-18C; Pemakai: tidak ada penerapan lanjutan langsung; Keterkaitan: Urutan pembahasan: setelah B33-18D tentang mendefinisikan inf S = sup(Lb(S)), subbab berikut B33-18E (Kisi Takhingga Tanpa Batas) mengerjakan Z dengan min/maks memiliki semua operasi biner; bandingkan perubahan pertanyaan tanpa menganggap contoh sebelumnya sebagai teorema baru Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 2: Lattices and Complete Lattices.</p>
@@ -2944,7 +2944,7 @@ Kunci: Tidak keduanya, karena c(b) = 1 ≠ b dan tidak ada x ∈ C₄ dengan c(x
   <p>Pembaca mampu menurunkan sifat penutupan gf dan sifat interior fg dari unit dan kounit tanpa mengasumsikan kedua peta saling invers.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Unit memberikan sifat ekstensif bagi gf, sedangkan monotonisitas f dan g membuat gf monoton. • Counit, setelah diterapkan melalui g, memberikan gfgf≤gf. • Unit dan monotonisitas memberikan arah sebaliknya, sehingga gf idempoten; secara dual, fg merupakan operator interior.</p>
+  <p>Unit memberikan sifat ekstensif bagi gf, sedangkan monotonisitas f dan g membuat gf monoton. • Kounit, setelah diterapkan melalui g, memberikan gfgf≤gf. • Unit dan monotonisitas memberikan arah sebaliknya, sehingga gf idempoten; secara dual, fg merupakan operator interior.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Misalkan f:P→Q dan g:Q→P membentuk adjungsi dengan f sebagai adjoint kiri dan g sebagai adjoint kanan. Operator c=gf:P→P bersifat ekstensif, monoton, dan idempoten; artinya x≤c(x) dan c(c(x))=c(x). Operator i=fg:Q→Q bersifat kontraktif, monoton, dan idempoten; artinya i(y)≤y dan i(i(y))=i(y). Sifat-sifat ini tidak mengharuskan f dan g saling invers.</p>
@@ -2972,19 +2972,19 @@ Kunci: Tidak keduanya, karena c(b) = 1 ≠ b dan tidak ada x ∈ C₄ dengan c(x
   <p>Pembaca mampu menghitung operator saturasi citra-prapeta dan mengkarakterisasi himpunan tetapnya sebagai gabungan serat-serat peta.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk peta himpunan u:X→Y, operator yang dikaji ialah c(A)=u⁻¹(u(A)). • Himpunan c(A) merupakan gabungan serat-serat u yang beririsan dengan A. • Himpunan tetap c(A)=A tepat ketika A merupakan gabungan serat-serat u.</p>
+  <p>Untuk peta himpunan u:X→Y, operator yang dikaji ialah c(A)=u⁻¹(u₊(A)) dengan u₊(A)=u(A). • Himpunan c(A) merupakan gabungan serat-serat u yang beririsan dengan A. • Himpunan tetap c(A)=A tepat ketika A merupakan gabungan serat-serat u.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk peta himpunan u:X→Y dan A⊆X, definisikan c(A)=u⁻¹(u(A)). Serat u di atas y∈Y adalah himpunan u⁻¹({y}). Suatu himpunan A⊆X disebut jenuh terhadap u apabila A merupakan gabungan serat-serat u; tepatnya, untuk setiap x∈A, semua unsur yang memiliki citra sama dengan x juga berada di A.</p>
+  <p>Untuk peta himpunan u:X→Y dan A⊆X, definisikan c(A)=u⁻¹(u₊(A)), dengan peta citra langsung u₊(A)=u(A). Serat u di atas y∈Y adalah himpunan u⁻¹({y}). Suatu himpunan A⊆X disebut jenuh terhadap u apabila A merupakan gabungan serat-serat u; tepatnya, untuk setiap x∈A, semua unsur yang memiliki citra sama dengan x juga berada di A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Untuk x∈X, gunakan definisi prapeta untuk memperoleh x∈c(A) jika dan hanya jika u(x)∈u(A). 2. Uraikan syarat u(x)∈u(A): syarat ini berlaku jika dan hanya jika terdapat a∈A dengan u(x)=u(a). Jadi, c(A) terdiri atas semua unsur yang berada dalam serat yang beririsan dengan A. 3. Karena setiap serat yang beririsan dengan A seluruhnya masuk ke c(A), simpulkan bahwa c(A) adalah gabungan serat-serat tersebut. 4. Himpunan A tetap, yaitu c(A)=A, jika dan hanya jika A merupakan gabungan serat-serat u. Pengulangan saturasi tidak mengubah hasil: c(c(A))=c(A).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada X={a,b,c,d}, definisikan u(a)=u(b)=1 dan u(c)=u(d)=2. Operator saturasi c(A)=u⁻¹(u(A)) mempunyai himpunan tetap ∅, {a,b}, {c,d}, dan X; setiap himpunan tetap merupakan gabungan serat u. Latihan: Tentukan c({b,c}). Kunci: X={a,b,c,d}.</p>
+  <p>Contoh: Pada X={a,b,c,d}, definisikan u(a)=u(b)=1 dan u(c)=u(d)=2. Operator saturasi c(A)=u⁻¹(u₊(A)) mempunyai himpunan tetap ∅, {a,b}, {c,d}, dan X; setiap himpunan tetap merupakan gabungan serat u. Latihan: Tentukan c({b,c}). Kunci: X={a,b,c,d}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan terbatas pada peta himpunan u:X→Y, operator c(A)=u⁻¹(u(A)), deskripsi hasilnya melalui serat-serat u, dan karakterisasi himpunan tetap sebagai himpunan jenuh. Sifat lain, seperti distributivitas, modularitas, atau kelengkapan, tidak disimpulkan tanpa pemeriksaan tersendiri.</p>
+  <p>Pembahasan terbatas pada peta himpunan u:X→Y, operator c(A)=u⁻¹(u₊(A)), deskripsi hasilnya melalui serat-serat u, dan karakterisasi himpunan tetap sebagai himpunan jenuh. Sifat lain, seperti distributivitas, modularitas, atau kelengkapan, tidak disimpulkan tanpa pemeriksaan tersendiri.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: B33-19E, B33-20A, B33-20C; Pemakai: tidak ada penerapan lanjutan langsung; Keterkaitan: Urutan pembahasan: setelah B33-20D tentang untuk pemetaan himpunan u: X → Y, menetapkan c(A) = u⁻¹(u₊(A)), subbab berikut B33-20E (Ketunggalan Adjoint) mengerjakan bila g dan g′ keduanya adjoint kanan bagi f, maka x ≤ g(y) ⇔ x ≤ g′(y) untuk semua x; bandingkan perubahan pertanyaan tanpa menganggap contoh sebelumnya sebagai teorema baru Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 7: Galois Connections.</p>
