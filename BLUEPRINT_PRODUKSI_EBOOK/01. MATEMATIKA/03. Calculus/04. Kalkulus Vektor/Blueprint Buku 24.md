@@ -136,7 +136,7 @@
   <ul>
     <li>Hasil kali titik yang lenyap</li>
     <li>Medan yang tidak melakukan kerja</li>
-    <li>Contoh medan ⟨0, 3⟩ pada sumbu x</li>
+    <li>Contoh medan sentral ⟨x, y⟩ pada busur lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan yang tegak lurus lintasan di seluruh titiknya memberi hasil kali titik nol sehingga integralnya nol. Keadaan itu dikenali dari arah medan terhadap arah lintasan.</p>
@@ -201,14 +201,14 @@
   <ul>
     <li>Satuan joule dari newton meter</li>
     <li>Konsistensi satuan komponen gaya</li>
-    <li>Contoh gaya 3 N pada 2 m</li>
+    <li>Contoh gaya F = ⟨3x, 2⟩ N pada r(t) = ⟨2t, t⟩ m</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kerja bersatuan newton meter atau joule bila gaya dalam newton dan perpindahan dalam meter. Satuan hasil yang tidak sesuai menandakan kekeliruan pada komponen atau batas integral.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi satuan menggunakan [W] = [F] · [dr] = N · m = J (joule) dalam SI, dengan memastikan setiap komponen F bersatuan newton dan parameterisasi r(t) menghasilkan dr bersatuan meter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F(x, y) = ⟨3x, 2⟩ dengan koefisien 3 bersatuan N/m dan 2 bersatuan N sepanjang r(t) = ⟨2t, t⟩ m (0 ≤ t ≤ 2) memberi r′(t) = ⟨2, 1⟩ m/s·s = ⟨2, 1⟩ m, sehingga W = ∫_0^2 (3(2t)(2) + 2(1)) dt = ∫_0^2 (12t + 2) dt = [6t² + 2t]_0^2 = 28 J. Latihan: periksa satuan dan nilai W untuk F = ⟨5y, 1⟩ N pada r(t) = ⟨t, 3t⟩ m, 0 ≤ t ≤ 1.</p>
+  <p>Contoh: medan F(x, y) = ⟨3x, 2⟩ dengan koefisien 3 bersatuan N/m dan 2 bersatuan N sepanjang r(t) = ⟨2t, t⟩ m (t dalam detik, 0 ≤ t ≤ 2 s) memberi r′(t) = ⟨2, 1⟩ m/s dan dr = r′(t) dt = ⟨2, 1⟩ dt m, sehingga W = ∫_0^2 (3(2t)(2) + 2(1)) dt = ∫_0^2 (12t + 2) dt = [6t² + 2t]_0^2 = 28 J. Latihan: periksa satuan dan nilai W untuk F = ⟨5y, 1⟩ N pada r(t) = ⟨t, 3t⟩ m, 0 ≤ t ≤ 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi antarsistem satuan; satuan dibiarkan dalam sistem yang dipakai soal.</p>
   <h4>Keterkaitan</h4>
@@ -229,7 +229,7 @@
   <ul>
     <li>Integral satu peubah pada garis lurus</li>
     <li>Luas di bawah grafik gaya</li>
-    <li>Contoh gaya F = ⟨x, 0⟩</li>
+    <li>Contoh gaya F = ⟨x², 3y⟩ pada ruas lurus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada lintasan lurus, kerja gaya berubah menjadi integral satu peubah dan setara dengan luas di bawah grafik gaya terhadap posisi. Pemeriksaan dengan luas itu menangkap kekeliruan batas.</p>
@@ -238,7 +238,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: gaya F(x, y) = ⟨x², 3y⟩ N bekerja sepanjang ruas dari A(0, 1) ke B(2, 5) dengan r(t) = ⟨2t, 1 + 4t⟩, r′(t) = ⟨2, 4⟩, 0 ≤ t ≤ 1. Diperoleh W = ∫_0^1 (4t²·2 + 3(1 + 4t)·4) dt = ∫_0^1 (8t² + 48t + 12) dt = [8t³/3 + 24t² + 12t]_0^1 = 8/3 + 36 = 116/3 ≈ 38,67 J. Latihan: hitung kerja F = ⟨2x + 1, y²⟩ sepanjang ruas dari (0, 0) ke (3, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas gaya yang berubah arah sepanjang lintasan; contoh memakai lintasan lurus.</p>
+  <p>Pembahasan tidak membahas lintasan melengkung atau medan tiga dimensi; contoh hanya mengevaluasi komponen tangensial pada ruas lurus.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan integral tentu Buku 10 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 kerja gaya berubah pada ruas; Marsden dan Tromba, <em>Vector Calculus</em>, ed. 6, W. H. Freeman (2012), §7.2 evaluasi parametrik kerja.</p>
   <h4>Kesalahan umum</h4>
@@ -320,7 +320,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Berdasarkan kelinearan integral garis, kerja resultan oleh dua gaya F_1 dan F_2 adalah W_total = ∫_C (F_1 + F_2) · dr = ∫_C F_1 · dr + ∫_C F_2 · dr.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lintasan r(t) = ⟨t, t⟩, 0 ≤ t ≤ 2, r′(t) = ⟨1, 1⟩, bekerja gaya dorong F_1 = ⟨6, 2⟩ dan gaya hambat F_2 = ⟨−1, −2t⟩. Kerja masing-masing: W_1 = ∫_0^2 (6 + 2) dt = 16 J dan W_2 = ∫_0^2 (−1 − 2t) dt = [−t − t²]_0^2 = −6 J, sehingga W_total = 16 − 6 = 10 J (sama dengan ∫_0^2 ⟨5, 2 − 2t⟩ · ⟨1, 1⟩ dt = ∫_0^2 (7 − 2t) dt = 10 J). Latihan: hitung kerja gabungan F_1 = ⟨4, y⟩ dan F_2 = ⟨−x, 1⟩ pada r(t) = ⟨t, 2t⟩, 0 ≤ t ≤ 1.</p>
+  <p>Contoh: pada lintasan r(t) = ⟨t, t⟩, 0 ≤ t ≤ 2, r′(t) = ⟨1, 1⟩, bekerja gaya dorong F_1(x, y) = ⟨6, 2⟩ dan gaya hambat F_2(x, y) = ⟨−1, −2y⟩ (sepanjang r(t) = ⟨t, t⟩ bernilai ⟨−1, −2t⟩). Kerja masing-masing: W_1 = ∫_0^2 (6 + 2) dt = 16 J dan W_2 = ∫_0^2 (−1 − 2t) dt = [−t − t²]_0^2 = −6 J, sehingga W_total = 16 − 6 = 10 J (sama dengan ∫_0^2 ⟨5, 2 − 2t⟩ · ⟨1, 1⟩ dt = ∫_0^2 (7 − 2t) dt = 10 J). Latihan: hitung kerja gabungan F_1 = ⟨4, y⟩ dan F_2 = ⟨−x, 1⟩ pada r(t) = ⟨t, 2t⟩, 0 ≤ t ≤ 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gaya yang arahnya berubah terhadap waktu; gaya pada contoh tetap arahnya.</p>
   <h4>Keterkaitan</h4>
@@ -583,14 +583,14 @@
   <ul>
     <li>Batas atas hasil kerja</li>
     <li>Sudut yang memperkecil hasil</li>
-    <li>Contoh F = ⟨3, 4⟩ dan perpindahan 5</li>
+    <li>Contoh F = ⟨5, 0⟩ N dan perpindahan 10 m</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kerja tidak pernah melebihi hasil kali panjang medan dengan panjang perpindahan. Batas itu dipakai menolak hasil yang terlalu besar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi geometris kerja medan tetap menggunakan rumus W = ‖F‖ ‖B − A‖ cos θ, dengan θ sudut antara F dan Δr = B − A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gaya F = ⟨3, 4⟩ N (‖F‖ = 5 N) menggeser benda sejauh ‖Δr‖ = 10 m pada sudut θ = 60° (cos 60° = 0,5). Rumus sudut memberi W = 5 · 10 · 0,5 = 25 J. Cek dengan Δr = ⟨10 cos θ, ...⟩: misalnya jika F = ⟨5, 0⟩ N dan Δr = ⟨5, 5√3⟩ m (θ = 60°), ⟨5, 0⟩ · ⟨5, 5√3⟩ = 25 J. Latihan: hitung W jika ‖F‖ = 12 N, ‖Δr‖ = 6 m, dan sudut θ = 120°.</p>
+  <p>Contoh: gaya F = ⟨5, 0⟩ N (‖F‖ = 5 N) menggeser benda sejauh ‖Δr‖ = 10 m pada sudut θ = 60° (cos 60° = 0,5) dengan Δr = ⟨10 cos 60°, 10 sin 60°⟩ = ⟨5, 5√3⟩ m. Rumus sudut memberi W = 5 · 10 · 0,5 = 25 J, sama persis dengan hasil kali titik ⟨5, 0⟩ · ⟨5, 5√3⟩ = 25 J. Latihan: hitung W jika ‖F‖ = 12 N, ‖Δr‖ = 6 m, dan sudut θ = 120°.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas bawah hasil kerja; batas bawah hanya bernilai negatif dari batas atas itu.</p>
   <h4>Keterkaitan</h4>
@@ -704,7 +704,7 @@
   <ul>
     <li>Hasil berbeda pada ujung yang sama</li>
     <li>Tafsir ketergantungan lintasan</li>
-    <li>Contoh F = ⟨−y, x⟩</li>
+    <li>Contoh F = ⟨x + y, x²⟩ dan ⟨y², x⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian medan memberi hasil berbeda pada dua lintasan dengan ujung sama. Perbedaan itu menjadi bukti bahwa hasilnya bergantung lintasan, bukan hanya titik ujungnya.</p>
@@ -760,7 +760,7 @@
   <ul>
     <li>Dua lintasan uji sebagai pembanding</li>
     <li>Dugaan yang perlu diuji lagi</li>
-    <li>Contoh F = ⟨2x, 2y⟩</li>
+    <li>Contoh F = ⟨x + y, x²⟩ pada tiga lintasan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kesamaan hasil pada dua lintasan belum membuktikan bebas lintasan. Dugaan itu masih perlu diuji pada lintasan lain atau melalui syarat turunan silang.</p>
@@ -797,7 +797,7 @@
   <ul>
     <li>Medan pegas ⟨−kx, 0⟩</li>
     <li>Kerja saat meregang dan kembali</li>
-    <li>Contoh k = 2 dari 0 ke 3</li>
+    <li>Contoh k = 80 N/m dari 0,1 m ke 0,4 m</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan pegas satu arah berbentuk ⟨−k x, 0⟩ dengan k tetapan pegas. Kerjanya negatif saat pegas diregangkan dan positif saat pegas kembali ke posisi setimbang.</p>
@@ -825,7 +825,7 @@
   <ul>
     <li>Perjalanan pergi dan kembali</li>
     <li>Hasil nol pada putaran penuh</li>
-    <li>Contoh k = 2 dari 0 ke 3 lalu kembali</li>
+    <li>Contoh k = 50 N/m pergi dan kembali</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kerja pegas pada perjalanan pergi lalu kembali ke titik semula berjumlah nol. Sifat itu berlaku karena medan pegas hanya bergantung posisi.</p>
@@ -853,7 +853,7 @@
   <ul>
     <li>Medan ⟨0, −mg⟩</li>
     <li>Hasil bergantung selisih ketinggian</li>
-    <li>Contoh m = 2, g = 10 dari 0 ke 3</li>
+    <li>Contoh m = 4 kg, g = 9,8 m/s² dari 2 m ke 7 m</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kerja gravitasi dekat permukaan bergantung pada selisih ketinggian, bukan pada lintasan yang ditempuh. Medannya berbentuk ⟨0, −m g⟩ dengan arah ke bawah.</p>
@@ -974,7 +974,7 @@
   <ul>
     <li>Dua lintasan berujung sama</li>
     <li>Hasil yang berbeda</li>
-    <li>Contoh F = ⟨−y, x⟩</li>
+    <li>Contoh F = ⟨x², xy⟩ pada dua lintasan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan nonkonservatif memberi kerja berbeda pada dua lintasan dengan ujung sama. Perbedaan itu dipakai sebagai pemeriksaan sifat medannya.</p>
@@ -1002,14 +1002,14 @@
   <ul>
     <li>Hasil bukan nol pada putaran tertutup</li>
     <li>Tafsir energi yang tidak kembali</li>
-    <li>Contoh F = ⟨−y, x⟩ pada lingkaran</li>
+    <li>Contoh F = ⟨x − y, x + 2y⟩ pada segitiga tertutup</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada medan nonkonservatif, kerja satu putaran tertutup umumnya bukan nol. Hasil itu menunjukkan energi tidak kembali ke nilai semula setelah satu putaran.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada lintasan tertutup C untuk medan nonkonservatif F, sirkulasi ∮_C F · dr ≠ 0 sehingga energi mekanik tidak kekal dalam satu siklus penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung kerja F(x, y) = ⟨x − y, x + 2y⟩ pada segitiga tertutup (0, 0) → (2, 0) → (2, 3) → (0, 0). Sisi 1 (y = 0, 0 ≤ x ≤ 2): ∫_0^2 x dx = 2. Sisi 2 (x = 2, 0 ≤ y ≤ 3): ∫_0^3 (2 + 2y) dy = 6 + 9 = 15. Sisi 3 (r(t) = ⟨2 − 2t, 3 − 3t⟩, 0 ≤ t ≤ 1): ∫_0^1 [(t − 1)(−2) + (8 − 8t)(−3)] dt = ∫_0^1 (−26 + 26t) dt = −13. Total ∮_C F · dr = 2 + 15 − 13 = 4 ≠ 0. Latihan: hitung kerja tertutup F = ⟨y², x⟩ pada persegi [0, 1] × [0, 1] berlawanan jarum jam.</p>
+  <p>Contoh: hitung kerja F(x, y) = ⟨x − y, x + 2y⟩ pada segitiga tertutup (0, 0) → (2, 0) → (2, 3) → (0, 0). Sisi 1 (y = 0, 0 ≤ x ≤ 2): ∫_0^2 x dx = 2. Sisi 2 (x = 2, 0 ≤ y ≤ 3): ∫_0^3 (2 + 2y) dy = 6 + 9 = 15. Sisi 3 (r(t) = ⟨2 − 2t, 3 − 3t⟩, 0 ≤ t ≤ 1): ∫_0^1 [(t − 1)(−2) + (8 − 8t)(−3)] dt = ∫_0^1 (22t − 22) dt = [11t² − 22t]_0^1 = −11. Total ∮_C F · dr = 2 + 15 − 11 = 6 ≠ 0 (konsisten dengan Teorema Green: (1 − (−1)) × ½(2)(3) = 6). Latihan: hitung kerja tertutup F = ⟨y², x⟩ pada persegi [0, 1] × [0, 1] berlawanan jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerja putaran pada medan dengan singularitas di dalamnya; bentuk itu ada pada Buku 26 Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -1477,7 +1477,7 @@
   <ul>
     <li>Pemecahan lintasan di titik singular</li>
     <li>Integral tak wajar yang menyimpang</li>
-    <li>Contoh medan 1/x²</li>
+    <li>Contoh medan ⟨1/x, 0⟩ dan ⟨1/√x, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lintasan yang melewati titik singular harus dipecah di titik itu. Bila integral pada bagian yang mendekati singularitas menyimpang, integral keseluruhannya tidak ada.</p>
@@ -1533,7 +1533,7 @@
   <ul>
     <li>Medan yang tak terdefinisi pada satu garis</li>
     <li>Pemecahan lintasan di garis itu</li>
-    <li>Contoh medan 1/y</li>
+    <li>Contoh medan sepotong yang terputus di x = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan yang tak terdefinisi sepanjang garis membuat lintasan yang memotong garis itu harus dipecah. Bagian lintasan di kedua sisi garis dihitung terpisah.</p>
@@ -1654,7 +1654,7 @@
   <ul>
     <li>Parameter sudut berlawanan jarum jam</li>
     <li>Turunan parameter yang sederhana</li>
-    <li>Contoh lingkaran berjari-jari 2</li>
+    <li>Contoh lingkaran berpusat (1, 2) berjari-jari 3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lingkaran paling mudah diparameterisasi dengan sudut yang bertambah berlawanan jarum jam. Pemilihan itu membuat turunan parameternya sederhana dan arahnya sesuai baku.</p>
@@ -1663,7 +1663,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: evaluasi integral F = ⟨−(y − 2), x − 1⟩ pada lingkaran (x − 1)² + (y − 2)² = 9. Dengan r(t) = ⟨1 + 3 cos t, 2 + 3 sin t⟩ dan r′(t) = ⟨−3 sin t, 3 cos t⟩, integrannya menjadi (−3 sin t)(−3 sin t) + (3 cos t)(3 cos t) = 9, sehingga hasilnya ∫_0^{2π} 9 dt = 18π (tanpa akar sama sekali!). Latihan: parameterisasi lingkaran (x + 2)² + y² = 16 dan hitung ∮_C ⟨y, −(x + 2)⟩ · dr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas parameterisasi lingkaran yang tidak berpusat di asal; bentuk itu dipakai pada latihan.</p>
+  <p>Pembahasan tidak membahas parameterisasi elips terotasi atau kurva tingkat implisit umum; contoh hanya memakai lingkaran berjari-jari tetap.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan Subbab A Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 parameterisasi lingkaran bergeser; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 efisiensi koordinat polar pada kurva.</p>
   <h4>Kesalahan umum</h4>
@@ -1719,7 +1719,7 @@
   <ul>
     <li>Ruas lurus dan busur</li>
     <li>Perbedaan akibat arah medan</li>
-    <li>Contoh F = ⟨−y, x⟩</li>
+    <li>Contoh F = ⟨x + 2y, 3x⟩ pada lurus dan parabola</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Perbedaan hasil antara ruas lurus dan busur berasal dari arah medan sepanjang lintasan. Pada medan nonkonservatif, perbedaan itu tetap ada meski ujungnya sama.</p>
@@ -1810,7 +1810,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Menurut ketaksamaan Cauchy–Schwarz, −‖F‖‖r′‖ ≤ F · r′ ≤ ‖F‖‖r′‖, sehingga untuk lintasan sepanjang L, nilai maksimum integral dicapai saat kurva selalu searah F (T = F/‖F‖).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk medan radial F(x, y) = ⟨x, y⟩ dari (1, 0) ke (3, 0): pada ruas lurus searah medan r(t) = ⟨t, 0⟩ (1 ≤ t ≤ 3), W = ∫_1^3 t dt = 4. Jika menempuh busur setengah lingkaran dari (1, 0) ke (3, 0) dengan r(t) = ⟨2 + cos t, −sin t⟩, ∫_C F · dr tetap 4 karena F radial konservatif! Sebaliknya, untuk F = ⟨1, y⟩ pada (0, 0) → (2, 0), ruas lurus memberi 2 sedangkan lengkung y = sin(πx/2) memberi ∫_0^2 [1 + (π/2)sin(πx/2)cos(πx/2)] dx = 2 + 0 = 2; jika F = ⟨1 + y², 0⟩, ruas lurus memberi 2 sedangkan parabola y = x(2 − x) memberi ∫_0^2 (1 + x²(2 − x)²) dx = 2 + 16/15 = 46/15. Latihan: bandingkan F = ⟨1 + y, 0⟩ pada y = 0 vs y = x(1 − x) dari (0, 0) ke (1, 0).</p>
+  <p>Contoh: untuk medan radial F(x, y) = ⟨x, y⟩ dari (1, 0) ke (3, 0): pada ruas lurus searah medan r(t) = ⟨t, 0⟩ (1 ≤ t ≤ 3), W = ∫_1^3 t dt = 4. Jika menempuh busur setengah lingkaran dari (1, 0) ke (3, 0) dengan r(t) = ⟨2 − cos t, sin t⟩ (0 ≤ t ≤ π), r′(t) = ⟨sin t, cos t⟩, ∫_0^π [(2 − cos t)sin t + sin t cos t] dt = ∫_0^π 2 sin t dt = 4 (tetap 4 karena F radial konservatif). Sebagai pembanding arah tegak lurus, pada lingkaran penuh r(t) = ⟨cos t, sin t⟩ (0 ≤ t ≤ 2π), F(r(t)) · r′(t) = (cos t)(−sin t) + (sin t)(cos t) = 0 sehingga ∫_C F · dr = 0. Sebaliknya, untuk F = ⟨1, y⟩ pada (0, 0) → (2, 0), ruas lurus memberi 2 sedangkan lengkung y = sin(πx/2) memberi ∫_0^2 [1 + (π/2)sin(πx/2)cos(πx/2)] dx = 2 + 0 = 2; jika F = ⟨1 + y², 0⟩, ruas lurus memberi 2 sedangkan parabola y = x(2 − x) memberi ∫_0^2 (1 + x²(2 − x)²) dx = 2 + 16/15 = 46/15. Latihan: bandingkan F = ⟨1 + y, 0⟩ pada y = 0 vs y = x(1 − x) dari (0, 0) ke (1, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lintasan yang tegak lurus hanya di sebagian titik; bentuk itu dipecah per bagian.</p>
   <h4>Keterkaitan</h4>
@@ -2045,7 +2045,7 @@
   <ul>
     <li>Parameterisasi sudut</li>
     <li>Batas busur yang sesuai arah</li>
-    <li>Contoh F = ⟨−y, x⟩ pada seperempat busur</li>
+    <li>Contoh F = ⟨x²y, −xy²⟩ pada seperempat busur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Busur lingkaran dihitung dengan parameter sudut dan batas yang sesuai arahnya. Pemeriksaan arah memastikan tanda hasil sesuai orientasi soal.</p>
@@ -2073,14 +2073,14 @@
   <ul>
     <li>Parameter x dan turunan y</li>
     <li>Batas x yang sesuai</li>
-    <li>Contoh F = ⟨y, x⟩ pada parabola</li>
+    <li>Contoh F = ⟨y, e^{x²}⟩ pada parabola</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva berbentuk grafik fungsi paling mudah diparameterisasi dengan x sebagai parameter. Turunan y terhadap x masuk ke komponen kedua hasil kali titik.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kurva grafik fungsi eksplisit y = g(x) dengan x dari a ke b (a &lt; b), gunakan parameterisasi alami r(x) = ⟨x, g(x)⟩ dan r′(x) = ⟨1, g′(x)⟩ sehingga ∫_C F · dr = ∫_a^b [P(x, g(x)) + Q(x, g(x)) g′(x)] dx.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung ∫_C ⟨y, x e^{x²}⟩ · dr sepanjang y = x² dari x = 0 ke x = 1. Diperoleh r(x) = ⟨x, x²⟩, r′(x) = ⟨1, 2x⟩, sehingga ∫_0^1 (x² + 2x e^{x²}) dx = [x³/3 + e^{x²}]_0^1 = 1/3 + e − 1 = e − 2/3. Latihan: evaluasi ∫_C ⟨3y, x²⟩ · dr sepanjang y = x³ dari (0, 0) ke (2, 8).</p>
+  <p>Contoh: hitung ∫_C ⟨y, e^{x²}⟩ · dr sepanjang y = x² dari x = 0 ke x = 1. Diperoleh r(x) = ⟨x, x²⟩, r′(x) = ⟨1, 2x⟩, sehingga ∫_0^1 (x² + 2x e^{x²}) dx = [x³/3 + e^{x²}]_0^1 = 1/3 + e − 1 = e − 2/3. Latihan: evaluasi ∫_C ⟨3y, x²⟩ · dr sepanjang y = x³ dari (0, 0) ke (2, 8).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang berbalik arah terhadap x; kurva pada latihan selalu fungsi x.</p>
   <h4>Keterkaitan</h4>
@@ -2257,7 +2257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hubungan garis–daerah meringkas perhitungan sirkulasi pada lintasan poligonal majemuk (banyak segmen) menjadi satu integral lipat dua ∬_D (∂Q/∂x − ∂P/∂y) dA atas interior D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menghitung sirkulasi F(x, y) = ⟨2y + x², 5x − y³⟩ pada segitiga dengan titik sudut (0, 0), (4, 0), dan (0, 3) berlawanan jarum jam. Alih-alih memparameterisasi tiga sisi, turunan silang konstan ∂Q/∂x − ∂P/∂y = 5 − 2 = 3 memberi dugaan 3 × Luas(segitiga) = 3 × (½ · 4 · 3) = 18. Hitung langsung sisi miring r(t) = ⟨4 − 4t, 3t⟩ dan dua sisi sumbu mengonfirmasi total 0 + 18 + 0 = 18. Latihan: hitung ∂Q/∂x − ∂P/∂y untuk F = ⟨−3y + e^x, 2x + cos y⟩ dan perkirakan sirkulasinya pada segitiga berluas 5.</p>
+  <p>Contoh: menghitung sirkulasi F(x, y) = ⟨2y, 5x⟩ pada segitiga dengan titik sudut (0, 0), (4, 0), dan (0, 3) berlawanan jarum jam. Alih-alih memparameterisasi tiga sisi, turunan silang konstan ∂Q/∂x − ∂P/∂y = 5 − 2 = 3 memberi dugaan 3 × Luas(segitiga) = 3 × (½ · 4 · 3) = 18. Hitung langsung sisi miring r(t) = ⟨4 − 4t, 3t⟩ dan dua sisi sumbu mengonfirmasi total 0 + 18 + 0 = 18. Latihan: hitung ∂Q/∂x − ∂P/∂y untuk F = ⟨−3y + e^x, 2x + cos y⟩ dan perkirakan sirkulasinya pada segitiga berluas 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas teorema untuk daerah tak sederhana; bentuk itu ada pada Buku 26 Bab 5.</p>
   <h4>Keterkaitan</h4>
@@ -2501,7 +2501,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk medan F(x, y) = ⟨3x, −y + 2x⟩, bacaan kerja pada ruas (0, 0) → (2, 0) memberi ∫_0^2 3x dx = 6 J; bacaan sirkulasi pada lingkaran satuan memberi ∫_0^{2π} (−3 cos t sin t − sin t cos t + 2 cos² t) dt = 2π; dan keduanya dihitung lewat prosedur parametrik tunggal ∫_a^b F(r(t)) · r′(t) dt. Latihan: tentukan bacaan yang tepat dan hitung hasilnya untuk F = ⟨−y, 5x⟩ pada lingkaran berjari-jari 2 vs ruas (0, 0) → (2, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas fluks; fluks dibahas pada Buku 21 Bab 8.</p>
+  <p>Pembahasan tidak membahas fluks; fluks dibahas pada Buku 27–28.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai tafsir kerja Bab 2 dan sirkulasi Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 sintesis kerja, sirkulasi, dan parameterisasi; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 tiga penafsiran integral garis.</p>
   <h4>Kesalahan umum</h4>
@@ -2557,7 +2557,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada ruas C dari (0, 2) ke (3, 2), r′(t) = ⟨3, 0⟩. Medan F_1 = ⟨4, 9⟩ memberi +12 (searah), F_2 = ⟨−2, 9⟩ memberi −6 (berlawanan), dan F_3 = ⟨0, 9⟩ memberi 0 (tegak lurus); jika arah ruas dibalik ke (3, 2) → (0, 2), hasilnya berturut-turut −12, +6, dan 0. Latihan: tentukan tanda ∫_C ⟨−3, 2⟩ · dr pada ruas (1, 1) → (4, 5) dan pada arah sebaliknya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas aturan tanda pada permukaan; aturan itu ada pada Buku 21 Bab 7.</p>
+  <p>Pembahasan tidak membahas aturan tanda pada permukaan; aturan itu ada pada Buku 27.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai orientasi Bab 9 dan tafsir tanda Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 ringkasan orientasi dan tanda; Marsden dan Tromba, <em>Vector Calculus</em>, ed. 6, W. H. Freeman (2012), §7.2 sifat aljabar orientasi.</p>
   <h4>Kesalahan umum</h4>
@@ -2723,9 +2723,9 @@
   <p>Pembaca mampu memakai simetri, lalu menjelaskan pemusnahan sumbangan yang berlawanan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Simetri lintasan tertutup</li>
+    <li>Simetri lintasan terhadap sumbu</li>
     <li>Sumbangan yang saling meniadakan</li>
-    <li>Contoh lingkaran penuh</li>
+    <li>Contoh setengah lingkaran atas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada lintasan bersimetri, bagian yang berhadapan dapat memberi sumbangan berlawanan yang saling meniadakan. Pemeriksaan itu menjelaskan hasil nol tanpa menghitung integralnya.</p>
@@ -2734,7 +2734,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung ∫_C ⟨x³ y, x⁴⟩ · dr pada setengah lingkaran atas r(t) = ⟨2 cos t, 2 sin t⟩, 0 ≤ t ≤ π. Substitusi u = t − π/2 (sehingga −π/2 ≤ u ≤ π/2) atau cek simetri t ↔ π − t: x(π − t) = −x(t), y(π − t) = y(t), x′(π − t) = x′(t), y′(π − t) = −y′(t). Maka P x′ = x³y x′ berganti tanda (ganjil) dan Q y′ = x⁴ y′ juga berganti tanda (ganjil), sehingga integralnya langsung 0! Latihan: periksa simetri untuk ∫_C ⟨x y², y³⟩ · dr pada setengah lingkaran kanan r(t) = ⟨cos t, sin t⟩, −π/2 ≤ t ≤ π/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas simetri pada kurva tak tertutup; contoh memakai lintasan tertutup.</p>
+  <p>Pembahasan hanya memakai kurva busur simetris sederhana (setengah lingkaran) tanpa membuktikan simetri kurva tak beraturan.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B dan lintasan tertutup Bab 5. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 pemanfaatan simetri lintasan; Marsden dan Tromba, <em>Vector Calculus</em>, ed. 6, W. H. Freeman (2012), §7.2 penyederhanaan integran ganjil.</p>
   <h4>Kesalahan umum</h4>
@@ -2799,7 +2799,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (Soal 1) Hitung kerja F = ⟨x, 2y⟩ sepanjang busur r(t) = ⟨cos t, sin t⟩ dari (1, 0) ke (0, 1) — kurva terbuka, dan karena ∂Q/∂x = 0 = ∂P/∂y, bisa langsung lewat (1,0)→(0,0)→(0,1): ∫_1^0 x dx + ∫_0^1 2y dy = −1/2 + 1 = 1/2. (Soal 2) Hitung sirkulasi F = ⟨−y², x²⟩ pada lingkaran satuan — kurva tertutup nonkonservatif, wajib parameterisasi penuh: ∫_0^{2π} (sin³ t + cos³ t) dt = 0. Latihan: klasifikasikan dan selesaikan ∫_C ⟨4y, x⟩ · dr pada ruas (0, 0) → (2, 2) dan pada persegi satuan tertutup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas soal fluks; fluks dibahas pada Buku 21 Bab 8.</p>
+  <p>Pembahasan tidak membahas soal fluks; fluks dibahas pada Buku 27–28.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai tinjauan Bab 17 dan tafsir kerja Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2–§16.3 klasifikasi soal integral garis; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2–§6.3 strategi pemecahan soal.</p>
   <h4>Kesalahan umum</h4>
@@ -2909,7 +2909,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gabungkan tiga tahap: (1) uji awal (konservatif/simetri/kurva tertutup), (2) parameterisasi dan evaluasi tiap bagian, (3) verifikasi hasil dengan batas M · L dan pengecekan satuan/tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung ∫_C ⟨2x + y, x − 3y²⟩ · dr pada setengah lingkaran atas dari (3, 0) ke (−3, 0) dilanjutkan ruas (−3, 0) ke (3, 0). Perhatikan ini lintasan tertutup berlawanan jarum jam! Pisahkan: ⟨2x, −3y²⟩ konservatif → sirkulasi 0; ⟨y, x⟩ juga konservatif (∂Q/∂x = 1 = ∂P/∂y)! Maka total sirkulasi harus 0. Cek manual: pada busur atas ∫_0^π [−2(9 cos t sin t) + …] dan ruas bawah ∫_{−3}^3 2x dx = 0, jumlahnya tepat 0. Latihan: selesaikan dan verifikasi ∫_C ⟨3x² − 2y, 4x + y⟩ · dr pada segitiga (0,0)→(2,0)→(0,2)→(0,0).</p>
+  <p>Contoh: hitung ∫_C ⟨2x + y, x − 3y²⟩ · dr pada setengah lingkaran atas dari (3, 0) ke (−3, 0) dilanjutkan ruas (−3, 0) ke (3, 0). Perhatikan ini lintasan tertutup berlawanan jarum jam! Pisahkan: ⟨2x, −3y²⟩ konservatif → sirkulasi 0; ⟨y, x⟩ juga konservatif (∂Q/∂x = 1 = ∂P/∂y)! Maka total sirkulasi harus 0. Cek manual: pada busur atas r(t) = ⟨3 cos t, 3 sin t⟩ (0 ≤ t ≤ π, r′(t) = ⟨−3 sin t, 3 cos t⟩), ∫_0^π [(6 cos t + 3 sin t)(−3 sin t) + (3 cos t − 27 sin² t)(3 cos t)] dt = ∫_0^π (−9 sin² t + 9 cos² t − 18 sin t cos t − 81 sin² t cos t) dt = 0 dan ruas bawah ∫_{−3}^3 2x dx = 0, jumlahnya tepat 0. Latihan: selesaikan dan verifikasi ∫_C ⟨3x² − 2y, 4x + y⟩ · dr pada segitiga (0,0)→(2,0)→(0,2)→(0,0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
   <h4>Keterkaitan</h4>
@@ -2952,7 +2952,7 @@
 <details>
 <summary><h2>Bab 20: Aplikasi pada Medan Gaya dan Medan Kecepatan Fluida</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa perhitungan fluks permukaan; fluks permukaan ada pada Buku 21 Bab 8 dan Buku 28.</p>
+<p><strong>Batas bab:</strong> Tanpa perhitungan fluks permukaan; fluks permukaan ada pada Buku 27 dan Buku 28.</p>
 
 <p><strong>Catatan:</strong> Bab ini menerapkan integral garis pada dua konteks utama: gaya mekanis dan aliran fluida.</p>
 
@@ -3060,7 +3060,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: partikel bergerak menurut r(t) = ⟨t², 3t⟩ m (0 ≤ t ≤ 2 s) dalam gaya F(x, y) = ⟨2y, x⟩ N. Kecepatannya v(t) = ⟨2t, 3⟩ m/s dan F(r(t)) = ⟨6t, t²⟩ N. Daya sesaat P_daya(t) = 6t(2t) + t²(3) = 15t² watt (pada t = 2 s, P_daya = 60 W). Kerja total W = ∫_0^2 15t² dt = [5t³]_0^2 = 40 J. Latihan: tentukan fungsi daya P_daya(t) dan kerja total pada 0 ≤ t ≤ 3 s untuk F = ⟨x + 1, 2y⟩ N dan r(t) = ⟨2t, t²⟩ m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas daya sesaat melalui turunan; contoh memakai daya rata-rata.</p>
+  <p>Pembahasan tidak membahas daya sesaat pada medan nonkonservatif umum di ruang tiga dimensi; contoh hanya menghitung P_daya(t) = F · r′(t) pada gerak bidang.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan satuan kerja Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 hubungan daya dan kerja; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 integral daya terhadap waktu.</p>
   <h4>Kesalahan umum</h4>
@@ -3079,7 +3079,7 @@
   <ul>
     <li>Sirkulasi nol pada aliran berputar</li>
     <li>Pembedaan dengan aliran lurus</li>
-    <li>Contoh aliran kebalikan jarak</li>
+    <li>Contoh aliran geser v = ⟨3y², 0⟩ pada persegi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Aliran yang tampak berputar dapat memberi sirkulasi nol pada kurva tertentu, misalnya kurva berbentuk angka delapan. Keadaan itu berbeda dari aliran lurus yang sirkulasinya nol pada semua kurva.</p>
@@ -3125,7 +3125,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: lintasan robot pengelas bergerak dari P_0(0, 0) → P_1(3, 0) (ruas lurus C_1), lalu P_1(3, 0) → P_2(0, 3) (busur seperempat lingkaran berpusat asal C_2), lalu P_2(0, 3) → P_0(0, 0) (ruas lurus C_3). Daftar berurut ini memastikan tidak ada segmen yang terlewat atau terbalik arahnya. Latihan: susun tabel simpul dan jenis kurva untuk lintasan tertutup (0, 0) → (4, 0) → (4, 2) → (0, 2) → (0, 0) dengan bagian atas berupa setengah elips.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lintasan dengan segmen lengkung; segmen lengkung diuji pada Subbab C.</p>
+  <p>Pembahasan hanya mengenalkan pencatatan sketsa dua ruas lurus dan satu busur kuadran; perhitungan penuh segmen lengkung diuji pada Subbab D.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai penilaian Bab 3 dan kurva bersegmen Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 dekomposisi lintasan majemuk; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 pembacaan jalur bersegmen.</p>
   <h4>Kesalahan umum</h4>
