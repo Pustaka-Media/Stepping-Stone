@@ -864,7 +864,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Periksa bahwa kerf adalah ideal. Langkah 2: Gunakan f(a)=f(b) jika dan hanya jika f(a△b)=0, sehingga f̄ terdefinisi dengan baik dan injektif. Langkah 3: Karena setiap unsur f(B) berbentuk f(a), f̄ surjektif dan mempertahankan operasi; jadi f̄ adalah isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pemetaan f:P({1,2})→P({2}) dengan f(S)=S∩{2} memiliki kerf=P({1}); citranya P({2}) dan kuosiennya memiliki dua kelas, sesuai dengan |P({2})|=2. Latihan: Nyatakan hubungan f(a)=f(b) dengan kerf. (Kunci: f(a)=f(b) jika dan hanya jika a△b∈kerf.)</p>
+<p>Contoh: Pemetaan f:P({1,2,3})→P({1,2}) dengan f(S)=S∩{1,2} memiliki kerf=P({3})={∅,{3}}; citranya P({1,2}) beranggota 4 dan kuosiennya memiliki 8/2=4 kelas, sesuai dengan |P({1,2})|=4. Latihan: Nyatakan hubungan f(a)=f(b) dengan kerf. (Kunci: f(a)=f(b) jika dan hanya jika a△b∈kerf.)</p>
 <h4>Batas Cakupan</h4>
 <p>f harus merupakan homomorfisme aljabar Boolean. Isomorfisme yang diperoleh menghubungkan kuosien dengan citra, bukan selalu dengan seluruh kodomain.</p>
 <h4>Keterkaitan</h4>
@@ -962,7 +962,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Ambil filter maksimal ↑p dari atom p, lalu bentuk dualnya Iₚ={x′:x∈↑p}. Langkah 2: Dengan hukum komplemen, Iₚ sama dengan {x∈B:p≰x}. Langkah 3: Evaluasi eₚ mempertahankan ∧, ∨, dan komplemen; kernelnya Iₚ dan citranya {0,1}, sehingga kuosien B/Iₚ mempunyai tepat dua unsur dan Iₚ maksimal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada himpunan kuasa {1,2}, ambil p={2}; Iₚ={{∅},{1}} dan evaluasi bernilai 1 tepat pada himpunan yang memuat 2. Latihan: tentukan nilai eₚ({1}) (Kunci: 0).</p>
+<p>Pada himpunan kuasa {1,2}, ambil p={2}; Iₚ={∅,{1}} dan evaluasi bernilai 1 tepat pada himpunan yang memuat 2. Latihan: tentukan nilai eₚ({1}) (Kunci: 0).</p>
 <h4>Batas Cakupan</h4>
 <p>Argumen evaluasi di sini menggunakan atom p dan struktur aljabar Boolean; klasifikasi semua ideal maksimal dinyatakan dalam lingkup aljabar Boolean terhingga. Kuosien yang dimaksud adalah kuosien aljabar Boolean.</p>
 <h4>Keterkaitan</h4>
@@ -1350,9 +1350,9 @@
 <h4>Poin bahasan</h4>
 <p>• Jika u surjektif, setiap titik X memiliki prapeta. • Titik dalam selisih simetris dua himpunan membedakan prapetanya. • Jika u tidak surjektif, singleton titik yang terlewat dan himpunan kosong memiliki prapeta sama.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Injektivitas f berarti f(A)=f(B) mengakibatkan A=B. Surjektivitas u berarti untuk setiap x∈X terdapat y∈Y dengan u(y)=x; selisih simetris A⊕B memuat titik yang berada tepat pada salah satu dari A dan B.</p>
+<p>Injektivitas f berarti f(A)=f(B) mengakibatkan A=B. Surjektivitas u berarti untuk setiap x∈X terdapat y∈Y dengan u(y)=x; selisih simetris A△B memuat titik yang berada tepat pada salah satu dari A dan B.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Andaikan u surjektif dan A≠B, lalu pilih x∈A⊕B. Langkah 2: Pilih y∈Y dengan u(y)=x; titik y berada tepat pada salah satu u⁻¹(A) dan u⁻¹(B), sehingga prapeta berbeda. Langkah 3: Jika u tidak surjektif, pilih x yang tidak dicapai; maka u⁻¹({x})=u⁻¹(∅)=∅, sehingga f tidak injektif.</p>
+<p>Langkah 1: Andaikan u surjektif dan A≠B, lalu pilih x∈A△B. Langkah 2: Pilih y∈Y dengan u(y)=x; titik y berada tepat pada salah satu u⁻¹(A) dan u⁻¹(B), sehingga prapeta berbeda. Langkah 3: Jika u tidak surjektif, pilih x yang tidak dicapai; maka u⁻¹({x})=u⁻¹(∅)=∅, sehingga f tidak injektif.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Fungsi dari Y={a,b} ke X={1,2,3} tidak mungkin surjektif, sebab dua titik hanya dapat mencapai paling banyak dua titik X. Akibatnya, homomorfisme prapetanya tidak injektif. Latihan: Apakah fungsi dari {a,b,c} ke {1,2} dapat surjektif? (Kunci: Dapat, misalnya a↦1, b↦1, c↦2.)</p>
 <h4>Batas Cakupan</h4>
@@ -1369,7 +1369,7 @@
 <h4>Poin bahasan</h4>
 <p>• Jika u injektif, himpunan bagian Y dapat diperoleh sebagai prapeta citra langsungnya. • Jika u tidak injektif, dua titik yang berbagi nilai u selalu muncul bersama dalam setiap prapeta. • Kedua arah membentuk kriteria yang setara.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Surjektivitas f berarti setiap T⊆Y sama dengan u⁻¹(A) untuk suatu A⊆X. Injektivitas u berarti uy=uy′ hanya jika y=y′; citra langsung u(T) adalah {u(y):y∈T} dan tidak perlu mempertahankan operasi Boolean.</p>
+<p>Surjektivitas f berarti setiap T⊆Y sama dengan u⁻¹(A) untuk suatu A⊆X. Injektivitas u berarti u(y)=u(y′) hanya jika y=y′; citra langsung u(T) adalah {u(y):y∈T} dan tidak perlu mempertahankan operasi Boolean.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Andaikan u injektif dan ambil T⊆Y. Langkah 2: Tetapkan A=u(T); injektivitas memastikan u⁻¹(A)=T. Langkah 3: Jika u tidak injektif, pilih y≠y′ dengan u(y)=u(y′); setiap prapeta yang memuat y juga memuat y′, sehingga {y} tidak tercapai dan f tidak surjektif.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1555,9 +1555,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat membuktikan aa′=0 dan a+a′=1, lalu menjelaskan mengapa aR dan a′R saling ortogonal.</p>
 <h4>Poin bahasan</h4><p>Subbab ini membahas komplemen idempoten, hasil kali nol, jumlah yang menghasilkan unit, serta hubungan kedua ideal utama yang bersesuaian.</p>
-<h4>Definisi &amp; notasi</h4><p>Misalkan R gelanggang Boolean unital dan a∈R; definisikan a′=1+a. Idempoten berarti a²=a, sedangkan dua ideal ortogonal bila hasil kali setiap unsur dari ideal pertama dengan unsur dari ideal kedua bernilai nol.</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan R gelanggang Boolean unital (misalnya 𝔽₂×𝔽₂ dengan 𝔽₂={0,1} berpenjumlahan dan perkalian modulo 2) dan a∈R; definisikan a′=1+a. Idempoten berarti a²=a, sedangkan dua ideal ortogonal bila hasil kali setiap unsur dari ideal pertama dengan unsur dari ideal kedua bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan aa′=a(1+a)=a+a²=0 dan a+a′=a+(1+a)=1. Langkah 1: tetapkan a²=a; Langkah 2: kembangkan aa′ dan gunakan karakteristik 2; Langkah 3: simpulkan aR·a′R=0 serta periksa jumlah kedua idempoten.</p>
-<h4>Contoh &amp; latihan</h4><p>Dalam R=F₂×F₂, ambil a=(1,0), sehingga a′=(0,1), aa′=(0,0), dan a+a′=(1,1). Latihan: hitung hasil kali dan jumlah untuk a=(0,1) (Kunci: a′=(1,0), aa′=(0,0), dan a+a′=(1,1)).</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam R=𝔽₂×𝔽₂, ambil a=(1,0), sehingga a′=(0,1), aa′=(0,0), dan a+a′=(1,1). Latihan: hitung hasil kali dan jumlah untuk a=(0,1) (Kunci: a′=(1,0), aa′=(0,0), dan a+a′=(1,1)).</p>
 <h4>Batas Cakupan</h4><p>Argumen mengandaikan gelanggang Boolean unital, perkalian asosiatif, dan setiap unsur idempoten. Gelanggang nol hanya dibahas sebagai kasus degenerat, bukan sebagai contoh utama pemecahan.</p>
 <h4>Keterkaitan</h4><p>Bekal ini digunakan pada subbab B untuk membangun pemetaan hasil kali r↦(ar,a′r). Fokusnya adalah identitas ortogonal; pembuktian bahwa pemetaan tersebut merupakan isomorfisme dilakukan pada subbab berikutnya.</p>
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 6, Bab 9; Davey &amp; Priestley (2002) Bab 4–5.</p>
@@ -1568,8 +1568,8 @@
 <h4>Tujuan</h4><p>Pembaca dapat membuktikan bahwa F(r)=(ar,a′r) merupakan isomorfisme R ke hasil kali aR×a′R, dengan invers G(u,v)=u+v.</p>
 <h4>Poin bahasan</h4><p>Bahasan mencakup kodomain pemetaan, pemeriksaan invers pada kedua arah, serta pelestarian penjumlahan dan perkalian dengan menggunakan aa′=0.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk idempoten a dan a′=1+a, tulis aR={ar:r∈R} dan a′R={a′r:r∈R}. Definisikan F:R→aR×a′R dengan F(r)=(ar,a′r) dan G(u,v)=u+v.</p>
-<h4>Rumus &amp; prosedur</h4><p>GF(r)=ar+a′r=(a+a′)r=r, sedangkan FG(u,v)=(au+a′v,au+a′v) ditafsirkan dalam koordinat ideal sebagai (u,v), sebab au=u dan a′v=v. Langkah 1: periksa F bernilai dalam kedua ideal; Langkah 2: gunakan aa′=0 untuk membuktikan F mempertahankan operasi; Langkah 3: verifikasi GF=id dan FG=id.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada R=F₂×F₂ dengan a=(1,0), F(1,1)=((1,0),(0,1)) dan G((1,0),(0,1))=(1,1). Latihan: hitung F(1,0) dan terapkan G (Kunci: F(1,0)=((1,0),(0,0)); G mengembalikan (1,0)).</p>
+<h4>Rumus &amp; prosedur</h4><p>GF(r)=ar+a′r=(a+a′)r=r, sedangkan FG(u,v)=F(u+v)=(a(u+v),a′(u+v))=(au+av,a′u+a′v)=(u,v), sebab untuk u∈aR dan v∈a′R berlaku au=u, a′u=0, a′v=v, dan av=0. Langkah 1: periksa F bernilai dalam kedua ideal; Langkah 2: gunakan aa′=0 untuk membuktikan F mempertahankan operasi; Langkah 3: verifikasi GF=id dan FG=id.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada R=𝔽₂×𝔽₂ dengan a=(1,0), F(1,1)=((1,0),(0,1)) dan G((1,0),(0,1))=(1,1). Latihan: hitung F(1,0) dan terapkan G (Kunci: F(1,0)=((1,0),(0,0)); G mengembalikan (1,0)).</p>
 <h4>Batas Cakupan</h4><p>Isomorfisme berlaku bagi gelanggang Boolean unital dengan idempoten a dan komplemen a′. Pasangan pada hasil kali adalah unsur aR dan a′R, bukan pasangan sembarang dari R×R.</p>
 <h4>Keterkaitan</h4><p>Subbab A menyediakan identitas aa′=0 dan a+a′=1 yang diperlukan untuk pemeriksaan pemetaan. Hasil subbab ini digunakan pada subbab C untuk mengenali ideal utama sebagai interval di bawah a.</p>
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 6, Bab 9; Davey &amp; Priestley (2002) Bab 4–5.</p>
@@ -1900,86 +1900,86 @@
 <p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
 </details>
 <details><summary><h2>Bab 21: Struktur Boolean dan pensaklaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memisahkan klasifikasi aljabar Boolean terhingga, perilaku kuosien dan homomorfisme, serta model rangkaian dua nilai. Klasifikasi atom dibahas untuk aljabar Boolean terhingga tak trivial; rangkaian diperlakukan sebagai model ideal, tanpa optimasi fisik, bentuk normal, teori model, atau dualitas Stone untuk kasus tak terhingga.</p>
+<p><strong>Catatan:</strong> Bab ini memisahkan klasifikasi aljabar Boolean terhingga, perilaku kuosien dan homomorfisme, serta model rangkaian dua nilai. Klasifikasi atom dibahas untuk aljabar Boolean terhingga tak trivial; rangkaian diperlakukan sebagai model ideal, tanpa optimasi fisik, bentuk normal, teori model, atau dualitas Stone untuk kasus tak terhingga. Daftar pustaka inti: B. A. Davey &amp; H. A. Priestley, <em>Introduction to Lattices and Order</em>, ed. ke-2 (Cambridge Univ. Press, 2002); S. Givant &amp; P. Halmos, <em>Introduction to Boolean Algebras</em> (Springer, 2009); M. M. Mano &amp; M. D. Ciletti, <em>Digital Design</em>, ed. ke-5 (Pearson, 2013).</p>
 
 <details><summary><h3>A. Aljabar Boolean dengan tiga atom</h3></summary>
 <p><strong>Catatan:</strong> Himpunan kuasa dari tiga unsur memberi contoh aljabar Boolean beranggota delapan. Contoh ini membantu memahami atom dan ideal utama, tetapi tidak menggantikan pembuktian klasifikasi umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membangun P({1, 2, 3}), mengenali atom, menghitung komplemen, dan menentukan ideal utama yang dibangkitkan oleh {1, 2}.</p>
+<p>Pembaca dapat membangun P({p, q, r}), mengenali atom, menghitung komplemen, dan menentukan ideal utama yang dibangkitkan oleh {p, q}.</p>
 <h4>Poin bahasan</h4>
-<p>Atomnya adalah {1}, {2}, dan {3}; setiap himpunan merupakan gabungan atom yang terkandung di dalamnya. Komplemen diambil terhadap semesta {1, 2, 3}, sedangkan ideal utama memuat semua bagian dari pembangkitnya.</p>
+<p>Atomnya adalah {p}, {q}, dan {r}; setiap himpunan merupakan gabungan atom yang terkandung di dalamnya. Komplemen diambil terhadap semesta {p, q, r}, sedangkan ideal utama memuat semua bagian dari pembangkitnya.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Tulis B = P({1, 2, 3}), dengan P menyatakan himpunan kuasa. Atom adalah unsur tak nol yang tidak memiliki unsur tak nol lebih kecil; ideal utama ↓x = {y ∈ B : y ⊆ x}.</p>
+<p>Tulis B = P({p, q, r}), dengan P menyatakan himpunan kuasa. Atom adalah unsur tak nol yang tidak memiliki unsur tak nol lebih kecil; ideal utama ↓x = {y ∈ B : y ⊆ x}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Daftarkan tiga atom berupa himpunan tunggal. Langkah 2: Petakan setiap A ∈ B ke atom-atom yang terkandung di dalam A. Langkah 3: Bentuk ↓{1, 2} dari semua bagian {1, 2}, lalu hitung komplemen terhadap semesta.</p>
+<p>Langkah 1: Daftarkan tiga atom berupa himpunan tunggal. Langkah 2: Petakan setiap A ∈ B ke atom-atom yang terkandung di dalam A. Langkah 3: Bentuk ↓{p, q} dari semua bagian {p, q}, lalu hitung komplemen terhadap semesta.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: B memiliki 2³ = 8 unsur; ↓{1, 2} = {∅, {1}, {2}, {1, 2}}, sehingga kardinalitas ideal itu 4 dan {1, 2}′ = {3}. Latihan: tentukan komplemen {1, 3} dan banyak unsur ↓{1}. (Kunci: {2}; 2 unsur.)</p>
+<p>Contoh: B memiliki 2³ = 8 unsur; ↓{p, q} = {∅, {p}, {q}, {p, q}}, sehingga kardinalitas ideal itu 4 dan {p, q}′ = {r}. Latihan: tentukan komplemen {p, r} dan banyak unsur ↓{p}. (Kunci: {q}; 2 unsur.)</p>
 <h4>Batas Cakupan</h4>
 <p>Perhitungan ini berlaku pada contoh terhingga tersebut. Klasifikasi umum dengan atom memerlukan asumsi aljabar Boolean terhingga dan tak trivial; contoh tidak membuktikan hasil itu dengan sendirinya.</p>
 <h4>Keterkaitan</h4>
-<p>Bekal dari subbab ini digunakan untuk memahami kuosien pada subbab B. Notasi himpunan kuasa dan atom juga membantu membaca pemetaan pada subbab C, tanpa menganggap contoh ini sebagai hipotesis tambahan.</p>
-<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–19; Mano &amp; Ciletti (2013) Bab 2–4.</p>
+<p>Bekal dari subbab ini digunakan untuk memahami kuosien pada subbab B. Notasi himpunan kuasa dan atom juga membantu membaca pemetaan pada subbab C.</p>
+<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 5; Givant &amp; Halmos (2009) Bab 14–15 (atom dan klasifikasi aljabar Boolean terhingga).</p>
 </details>
 
-<details><summary><h3>B. Kuosien yang menghapus satu atom</h3></summary>
-<p><strong>Catatan:</strong> Kuosien oleh ideal P({1}) mengidentifikasi himpunan yang berbeda hanya pada unsur 1. Contoh ini memperlihatkan bahwa kelas nol dapat berisi lebih dari satu anggota, sedangkan kuosiennya tetap memiliki empat kelas.</p>
+<details><summary><h3>B. Kuosien yang menghapus dua atom</h3></summary>
+<p><strong>Catatan:</strong> Kuosien P({w, x, y, z})/P({w, x}) mengidentifikasi himpunan yang berbeda hanya pada unsur w atau x. Contoh ini memperlihatkan kelas nol beranggota empat sedangkan kuosiennya memiliki empat kelas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menghitung kelas kuosien P({1, 2, 3})/P({1}) dan menjelaskan pengaruh ideal terhadap unsur 1.</p>
+<p>Pembaca dapat menghitung kelas kuosien P({w, x, y, z})/P({w, x}) dan menjelaskan pengaruh ideal terhadap penghapusan dua atom sekaligus.</p>
 <h4>Poin bahasan</h4>
-<p>Ideal I = P({1}) memuat ∅ dan {1}. Pemetaan ke P({2, 3}) menghapus unsur 1; setiap hasil memiliki dua prapeta, sehingga terdapat empat kelas.</p>
+<p>Ideal I = P({w, x}) memuat 4 anggota. Pemetaan ke P({y, z}) menghapus w dan x; setiap hasil memiliki 4 prapeta, sehingga terdapat 16/4 = 4 kelas.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua unsur A dan C setara modulo I apabila selisih simetrisnya A ⊕ C berada di I. Kuosien B/I terdiri atas kelas-kelas kesetaraan itu, bukan sekadar anggota ideal I.</p>
+<p>Dua unsur A dan C setara modulo I apabila selisih simetrisnya A △ C berada di I. Kuosien B/I terdiri atas kelas-kelas kesetaraan itu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil I = P({1}) ⊆ P({1, 2, 3}). Langkah 2: Petakan A ke A\{1}, yaitu bagian A yang berada di {2, 3}. Langkah 3: Kelompokkan prapeta yang sama; kelas nol adalah {∅, {1}} dan jumlah kelas adalah 2² = 4.</p>
+<p>Langkah 1: Ambil I = P({w, x}) ⊆ P({w, x, y, z}). Langkah 2: Petakan A ke A\{w, x}, yaitu bagian A yang berada di {y, z}. Langkah 3: Kelompokkan prapeta yang sama; kelas nol adalah P({w, x}) dan jumlah kelas adalah 2⁴ / 2² = 4.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Himpunan {2} dan {1, 2} dipetakan ke {2}, jadi berada dalam kelas yang sama; keempat hasilnya ∅, {2}, {3}, dan {2, 3}. Latihan: tuliskan kelas yang memuat {3}. (Kunci: {{3}, {1, 3}}.)</p>
+<p>Contoh: Himpunan {y}, {w, y}, {x, y}, dan {w, x, y} semuanya dipetakan ke {y}, jadi berada dalam satu kelas; keempat kelas hasilnya bersesuaian dengan ∅, {y}, {z}, dan {y, z}. Latihan: tuliskan semua anggota kelas yang memuat {z}. (Kunci: {{z}, {w, z}, {x, z}, {w, x, z}}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Penghapusan unsur 1 menjelaskan contoh khusus ini. Sifat umum kuosien oleh ideal tidak disimpulkan hanya dari perhitungan tersebut.</p>
+<p>Penghapusan w dan x menjelaskan contoh kuosien beranggota 16 ini. Sifat umum kuosien oleh ideal tidak disimpulkan hanya dari satu perhitungan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab A menyediakan aljabar Boolean tempat kuosien dibentuk. Hasilnya juga menjadi bekal untuk membedakan ukuran domain, kelas kuosien, dan citra homomorfisme pada subbab C.</p>
-<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–19; Mano &amp; Ciletti (2013) Bab 2–4.</p>
+<p>Subbab A menyediakan struktur himpunan kuasa; contoh ini memperluas kuosien Bab 9 ke himpunan 4 unsur tanpa mengulang kasus 3 unsur pada 9E.</p>
+<p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 18–19; Davey &amp; Priestley (2002) Bab 6 (ideal dan aljabar kuosien).</p>
 </details>
 
-<details><summary><h3>C. Homomorfisme melalui prapeta</h3></summary>
-<p><strong>Catatan:</strong> Prapeta mempertahankan operasi himpunan kuasa dan membalik arah pemetaan himpunan asal. Contoh pemetaan surjektif dari tiga unsur ke dua unsur menghasilkan homomorfisme injektif, tetapi tidak surjektif.</p>
+<details><summary><h3>C. Homomorfisme prapeta empat ke tiga</h3></summary>
+<p><strong>Catatan:</strong> Prapeta mempertahankan operasi himpunan kuasa dan membalik arah pemetaan. Pemetaan surjektif dari himpunan 4 unsur ke 3 unsur menghasilkan homomorfisme injektif dengan citra beranggota 8 di dalam aljabar beranggota 16.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membentuk homomorfisme prapeta dan menguji apakah pemetaan itu injektif atau surjektif.</p>
+<p>Pembaca dapat membentuk homomorfisme prapeta dari fungsi 4-ke-3 unsur dan menguji keobjektifannya.</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan u:{a, b, c}→{1, 2}, dengan u(a)=u(b)=1 dan u(c)=2. Homomorfisme terkait memetakan X ⊆ {1, 2} ke u⁻¹(X) ⊆ {a, b, c}.</p>
+<p>Gunakan u:{s, t, u₀, v}→{1, 2, 3} dengan u(s)=u(t)=1, u(u₀)=2, dan u(v)=3. Homomorfisme terkait memetakan X ⊆ {1, 2, 3} ke u⁻¹(X) ⊆ {s, t, u₀, v}.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Prapeta u⁻¹(X) adalah {x : u(x) ∈ X}. Pemetaan prapeta mempertahankan gabungan, irisan, dan komplemen; arah homomorfisme berlawanan dengan arah u.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung prapeta {1} = {a, b} dan {2} = {c}. Langkah 2: Bentuk prapeta setiap bagian kodomain dengan menggabungkan serat yang sesuai. Langkah 3: Periksa bahwa hasil berbeda untuk setiap bagian kodomain, lalu bandingkan citra dengan semua bagian domain.</p>
+<p>Langkah 1: Hitung serat u⁻¹({1}) = {s, t}, u⁻¹({2}) = {u₀}, dan u⁻¹({3}) = {v}. Langkah 2: Bentuk prapeta setiap bagian kodomain dengan menggabungkan serat yang sesuai. Langkah 3: Verifikasi bahwa ke-8 himpunan bagian {1, 2, 3} memiliki prapeta berbeda, sedangkan {s} tidak muncul di citra.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: P({1, 2}) memiliki 4 unsur dan citranya ialah ∅, {a, b}, {c}, serta {a, b, c}; homomorfisme injektif karena keempat hasil berbeda, tetapi tidak surjektif karena {a} tidak tercapai. Latihan: tentukan prapeta {2}. (Kunci: {c}.)</p>
+<p>Contoh: P({1, 2, 3}) memiliki 2³ = 8 unsur yang dipetakan secara injektif ke subaljabar beranggota 8 dalam P({s, t, u₀, v}) beranggota 16; f tidak surjektif karena setiap prapeta memuat s dan t bersama-sama sehingga {s} bukan nilai f. Latihan: tentukan prapeta {2, 3}. (Kunci: {u₀, v}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan injektif dan tidak surjektif berlaku untuk pemetaan yang diberikan. Pembahasan ini tidak mengklasifikasikan semua homomorfisme aljabar Boolean.</p>
+<p>Kesimpulan injektif dan tidak surjektif berlaku untuk fungsi u yang diberikan tanpa mengklasifikasikan seluruh homomorfisme tak terhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Contoh ini menghubungkan pemetaan himpunan dengan homomorfisme aljabar Boolean. Perhitungan kuosien pada subbab B memperlihatkan hitungan berbeda, yakni jumlah kelas kesetaraan, bukan jumlah unsur citra prapeta.</p>
-<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–19; Mano &amp; Ciletti (2013) Bab 2–4.</p>
+<p>Memperlihatkan dualitas arah fungsi dan homomorfisme pada himpunan 4-ke-3 unsur, melanjutkan kriteria umum pada Bab 14.</p>
+<p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 11, Bab 15; Davey &amp; Priestley (2002) Bab 5 (homomorfisme himpunan kuasa).</p>
 </details>
 
-<details><summary><h3>D. Sertifikat rangkaian gerbang</h3></summary>
-<p><strong>Catatan:</strong> Tabel kebenaran memeriksa kesetaraan rangkaian gerbang pada model dua nilai. Banyak gerbang pada suatu susunan hanya mencatat biaya susunan itu dan tidak membuktikan bahwa susunan tersebut minimal.</p>
+<details><summary><h3>D. Sintesis rangkaian gerbang majemuk</h3></summary>
+<p><strong>Catatan:</strong> Tabel kebenaran memverifikasi fungsi logika majemuk yang memadukan gerbang NAND dan multiplekser 2-ke-1 tanpa mengklaim minimalitas jumlah gerbang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa rangkaian NAND untuk operasi AND dan OR serta multiplekser dengan kedua masukan data sama.</p>
+<p>Pembaca dapat mengevaluasi rangkaian majemuk F(s, a, b) = M(s, NAND(a, b), a′) dan memverifikasi tabel kebenarannya pada model dua nilai.</p>
 <h4>Poin bahasan</h4>
-<p>Gerbang NAND bernilai 0 hanya saat kedua masukannya 1. Susunan NAND dapat membentuk AND dan OR; multiplekser M(s, a, a) menghasilkan a untuk kedua nilai pemilih s.</p>
+<p>Kombinasi gerbang NAND(a, b) = (a ∧ b)′ dan komplemen a′ sebagai dua masukan data pada multiplekser M(s, d₀, d₁).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Nilai masukan dan keluaran berada dalam {0, 1}. NAND(a, b) = (a ∧ b)′; karena itu AND(a, b) = NAND(NAND(a, b), NAND(a, b)), sedangkan OR(a, b) = NAND(NAND(a, a), NAND(b, b)).</p>
+<p>Nilai masukan dan keluaran berada dalam {0, 1}. M(s, d₀, d₁) = (s′ ∧ d₀) ∨ (s ∧ d₁), sehingga untuk s=0 keluarannya d₀ = NAND(a, b) dan untuk s=1 keluarannya d₁ = a′.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung NAND(a, b) untuk empat pasangan masukan. Langkah 2: Substitusikan hasil ke susunan AND dan OR, lalu cocokkan dengan tabel operasi. Langkah 3: Uji s = 0 dan s = 1 pada M(s, a, a), kemudian laporkan susunan tanpa klaim optimalitas.</p>
+<p>Langkah 1: Hitung d₀ = NAND(a, b) dan d₁ = a′ untuk pasangan (a, b). Langkah 2: Pilih d₀ jika s = 0 atau d₁ jika s = 1. Langkah 3: Verifikasi bahwa pada (a, b) = (1, 1), F(0, 1, 1) = NAND(1, 1) = 0 dan F(1, 1, 1) = 1′ = 0, serta AND(1, 1) = NAND(NAND(1, 1), NAND(1, 1)) = NAND(0, 0) = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: NAND(1, 1)=0, sehingga susunan AND memberi 0; untuk (a, b)=(1, 0), NAND(1, 0)=1 dan susunan OR memberi 1. Selain itu, M(0, 1, 1)=M(1, 1, 1)=1. Latihan: hitung NAND(0, 0). (Kunci: 1.)</p>
+<p>Contoh: Untuk (s, a, b) = (0, 1, 0), diperoleh NAND(1, 0) = 1 sehingga F(0, 1, 0) = 1; untuk (s, a, b) = (1, 0, 1), dipilih a′ = 1 sehingga F(1, 0, 1) = 1. Adapun uji gerbang AND(1, 1) memberi NAND(0, 0) = 1. Latihan: hitung F(0, 1, 1) dan F(1, 0, 0). (Kunci: F(0, 1, 1) = 0; F(1, 0, 0) = 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesetaraan yang diperiksa hanya menyangkut perilaku logis ideal. Pembahasan tidak mencakup optimasi rangkaian fisik, waktu tunda, maupun bukti jumlah gerbang minimum.</p>
+<p>Kesetaraan yang diperiksa hanya menyangkut perilaku logis ideal dua nilai tanpa optimasi rangkaian fisik, waktu tunda, atau bukti jumlah gerbang minimum.</p>
 <h4>Keterkaitan</h4>
-<p>Aljabar Boolean menyediakan operasi yang direalisasikan oleh gerbang. Subbab ini menerapkan operasi tersebut sebagai model pensaklaran dan melengkapi pembahasan struktur, bukan menggantikannya.</p>
-<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–19; Mano &amp; Ciletti (2013) Bab 2–4.</p>
+<p>Memadukan gerbang NAND dari Bab 19 dan multiplekser dari Bab 20 dalam satu rangkaian majemuk terpadu.</p>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 2–4 (gerbang NAND, multiplekser, dan rangkaian kombinatorial).</p>
 </details>
 
 <details><summary><h3>E. Peta cakupan struktur Boolean</h3></summary>
@@ -1998,7 +1998,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak mengembangkan dualitas Stone untuk struktur tak terhingga, teori model, atau bentuk normal logika. Rangkaian dibatasi pada perilaku ideal dua nilai.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab A–D menyediakan contoh himpunan, kuosien, pemetaan, dan penerapan gerbang. Untuk teori kisi umum, gunakan pembahasan kisi tersendiri; jangan memperluas contoh terhingga ini tanpa bukti yang sesuai.</p>
-<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–19; Mano &amp; Ciletti (2013) Bab 2–4.</p>
+<p>Subbab A–D menyediakan contoh himpunan, kuosien, pemetaan, dan penerapan gerbang. Untuk teori kisi umum, rujuk Buku 33; jangan memperluas contoh terhingga ini tanpa bukti yang sesuai.</p>
+<p><strong>Sumber:</strong> Davey &amp; Priestley (2002) Bab 4–5; Givant &amp; Halmos (2009) Bab 1–2 (aksioma kisi distributif berkomplemen).</p>
 </details>
 </details>
