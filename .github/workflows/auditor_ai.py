@@ -60,6 +60,9 @@ EXCLUDED_MODEL_SUBSTRINGS = (
     "computer-use",
     "deep-research",
     "gemma",
+    "-image",
+    "-live",
+    "customtools",
 )
 
 
@@ -99,7 +102,6 @@ def collect_api_keys() -> list[tuple[str, str]]:
                 numbered[i] = (f"GEMINI_API_KEY_{i:02d}", val)
                 break
 
-    # Tangkap juga bila ada key bernama GEMINI_API_KEY_XX di luar pola standar
     for k, val in sorted(secrets_map.items()):
         m = re.fullmatch(r"GEMINI_API_KEY_0*([1-9][0-9]*)", k, flags=re.IGNORECASE)
         if m:
@@ -126,9 +128,6 @@ def collect_api_keys() -> list[tuple[str, str]]:
 def model_capability_score(model_id: str) -> tuple[int, int, int, int]:
     """Skor kapabilitas model untuk mengurutkan model terbaik yang tersedia dari API."""
     low = model_id.lower()
-    if low in MODEL_PRIORITY:
-        return (1000 - MODEL_PRIORITY.index(low), 0, 0, 0)
-
     m = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
     major = int(m.group(1)) if m else 0
     minor = int(m.group(2)) if (m and m.group(2)) else 0
@@ -144,8 +143,9 @@ def model_capability_score(model_id: str) -> tuple[int, int, int, int]:
     else:
         tier = 10
 
-    stability = 0 if ("exp" in low or "preview" in low) else 1
-    return (major * 100 + minor * 10, tier, stability, 0)
+    stability = 0 if ("exp" in low or "preview" in low or "latest" in low) else 1
+    priority_bonus = (len(MODEL_PRIORITY) - MODEL_PRIORITY.index(low)) if low in MODEL_PRIORITY else 0
+    return (major * 100 + minor * 10, tier, stability, priority_bonus)
 
 
 def discover_available_models(keys: list[tuple[str, str]]) -> list[str]:
@@ -172,13 +172,8 @@ def discover_available_models(keys: list[tuple[str, str]]) -> list[str]:
                 supported.append(mid)
 
             if supported:
-                unique_models = sorted(set(supported), key=model_capability_score, reverse=True)
-                # Gabungkan model prioritas utama di depan bila belum muncul di daftar
-                ordered: list[str] = []
+                ordered = sorted(set(supported), key=model_capability_score, reverse=True)
                 for m in MODEL_PRIORITY:
-                    if m in unique_models and m not in ordered:
-                        ordered.append(m)
-                for m in unique_models:
                     if m not in ordered:
                         ordered.append(m)
                 print(f"Auto-discovery via {key_name} menemukan {len(ordered)} model aktif: {ordered[:8]}")
