@@ -7,6 +7,8 @@
 <details>
 <summary><h2>Bab 1: Arti persen</h2></summary>
 
+
+<p><strong>Catatan:</strong> Bab ini membahas arti persen secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details><summary><h3>A. Perbandingan per seratus</h3></summary>
 <p><strong>Catatan:</strong> Persen membandingkan suatu bagian dengan keseluruhan yang dibagi menjadi seratus bagian sama besar.</p>
 <p><strong>Brief:</strong></p>
@@ -15,7 +17,7 @@
 <h4>Definisi &amp; notasi</h4><p>Persen berarti “per seratus”. Notasi $a\%$ menyatakan $\frac{a}{100}$, dengan $a$ sebagai banyak bagian per seratus. Contohnya, $35\%=\frac{35}{100}=\frac{7}{20}=0{,}35$. Pecahan dan desimal itu menyatakan nilai yang sama dengan 35 persen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk mengubah persen menjadi pecahan, tulis angkanya sebagai pembilang dan 100 sebagai penyebut, lalu sederhanakan. Untuk memperoleh desimal, bagi angka persen dengan 100.</p><ol><li>Tulis bilangan persen di atas 100.</li><li>Sederhanakan pecahan bila diminta.</li><li>Periksa kesetaraan dengan mengubah hasil kembali ke persen.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: ubah $65\%$ menjadi pecahan paling sederhana dan desimal. $\frac{65}{100}=\frac{13}{20}$, sedangkan $65\div100=0{,}65$. Latihan: tulis $42\%$ sebagai pecahan paling sederhana dan desimal. Jawaban: $\frac{42}{100}=\frac{21}{50}$ dan $0{,}42$; pemeriksaan, $\frac{21}{50}\times100\%=42\%$.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas makna perbandingan terhadap 100 dan kesetaraan bentuk bilangan. Lambang persen dibahas pada subbab B, sedangkan penghitungan bagian dari suatu jumlah berada di luar cakupan. Perubahan harga dan bunga menjadi pokok lanjutan Buku 18 dan Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas makna perbandingan terhadap 100 dan kesetaraan bentuk bilangan. Lambang persen dibahas pada subbab B, sedangkan penghitungan bagian dari suatu jumlah berada di luar cakupan. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
 <h4>Keterkaitan</h4><p>Pecahan dan pembagian diperlukan untuk menyederhanakan persen. Kesetaraan bentuk di sini digunakan pada subbab B dan C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis $65\%=\frac{65}{10}$. Penyebut harus 100 karena persen berarti per seratus; bentuk yang benar ialah $\frac{65}{100}=\frac{13}{20}$.</p>
 </details>
@@ -28,7 +30,7 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam $18\%$, angka 18 menunjukkan 18 bagian dari setiap 100 bagian sama besar, setara dengan $\frac{18}{100}$ dan $0{,}18$. Tanda % bukan berarti mengalikan dengan 100: persen diubah menjadi desimal dengan membagi 100. Konteks menentukan keseluruhan yang dibandingkan, misalnya 18 jawaban benar dari 100 soal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan kesetaraan $a\%=\frac{a}{100}$. Dari persen ke desimal, geser koma dua tempat ke kiri; dari desimal ke persen, kalikan 100 dan tambahkan tanda %. Pecahan dapat disederhanakan tanpa mengubah nilainya.</p><ol><li>Kenali bilangan sebelum tanda %.</li><li>Untuk bentuk pecahan, tulis bilangan itu di atas 100.</li><li>Untuk desimal, bagi bilangan dengan 100 dan periksa dengan konversi balik.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $8\%=\frac{8}{100}=\frac{2}{25}=0{,}08$. Latihan: ubah $135\%$ menjadi pecahan dan desimal. Jawaban: $\frac{135}{100}=\frac{27}{20}$ dan $1{,}35$. Nilai di atas 100% tetap sah, yaitu jumlah yang melebihi satu keseluruhan.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas fungsi dan penulisan tanda %, bukan penentuan persen dari diagram atau kumpulan, yang dibahas pada subbab D. Persentase dalam diskon, pajak, dan bunga tidak dihitung di sini; penerapan keuangan lebih lanjut berada di luar cakupan Buku 18 dan Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas fungsi dan penulisan tanda %, bukan penentuan persen dari diagram atau kumpulan, yang dibahas pada subbab D. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
 <h4>Keterkaitan</h4><p>Subbab A menjelaskan bahwa persen berarti per seratus; bagian ini memusatkan perhatian pada penulisan dan pembacaannya. Kesetaraan bentuk menjadi bekal untuk subbab C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Mengubah $8\%$ menjadi $8{,}0$ berarti mengalikan, bukan membagi, dengan 100. Yang benar, $8\div100=0{,}08$; sebaliknya, $0{,}08\times100=8\%$.</p>
 </details>
@@ -41,7 +43,7 @@
 <h4>Definisi &amp; notasi</h4><p>Persen membandingkan dengan acuan 100: $a\%=\frac{a}{100}$. Contohnya, $72\%=\frac{72}{100}=\frac{18}{25}=0{,}72$. Tidak setiap situasi harus memiliki tepat 100 benda; 72 persen menggambarkan bagian sebanding dari keseluruhan berapa pun, selama keseluruhannya diketahui.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk mengubah persen menjadi pecahan, gunakan penyebut 100 lalu sederhanakan; untuk desimal, bagi dengan 100. Jika menjelaskan makna, sebutkan keseluruhan yang menjadi acuan.</p><ol><li>Tulis hubungan persen dengan 100.</li><li>Sederhanakan pecahan atau nyatakan hasil pembagian sebagai desimal.</li><li>Cocokkan kedua bentuk dengan mengubahnya kembali ke persen.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: laporan mencatat $28\%$ dari target selesai. Bentuk pecahan dan desimalnya ialah $\frac{28}{100}=\frac{7}{25}$ dan $0{,}28$. Latihan: tulis $84\%$ sebagai pecahan paling sederhana dan desimal. Jawaban: $\frac{84}{100}=\frac{21}{25}$ dan $0{,}84$; $\frac{21}{25}\times100\%=84\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menerapkan kesetaraan bentuk tanpa menghitung banyak objek dalam diagram. Pembacaan bagian dari kumpulan secara visual dibahas pada subbab D. Harga jual, pajak, dan bunga bukan pokok bahasan Bab 1 maupun cakupan Buku 18 dan Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menerapkan kesetaraan bentuk tanpa menghitung banyak objek dalam diagram. Pembacaan bagian dari kumpulan secara visual dibahas pada subbab D. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
 <h4>Keterkaitan</h4><p>Arti per seratus dari subbab A dan penulisan pada subbab B digunakan bersama dalam contoh. Subbab D menerapkan gagasan bagian terhadap keseluruhan pada kumpulan nyata. Rujukan: Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>$72\%$ dapat keliru ditulis sebagai $\frac{72}{10}$. Penyebut yang tepat ialah 100, sehingga nilainya $0{,}72$, bukan $7{,}2$.</p>
 </details>
@@ -54,8 +56,8 @@
 <h4>Definisi &amp; notasi</h4><p>Jika kumpulan memiliki $N$ objek dan $B$ objek termasuk bagian yang diamati, persentasenya $\frac{B}{N}\times100\%$. Pembilang menyatakan banyak objek pada bagian dan penyebut menyatakan seluruh objek. Jika $N=100$, misalnya 37 dari 100 kartu berwarna biru, bagian biru adalah $37\%$. Jika jumlah keseluruhan bukan 100, pembagian tetap diperlukan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $\text{persentase}=\frac{\text{banyak bagian}}{\text{banyak seluruh objek}}\times100\%$. Pastikan bagian menjadi pembilang dan seluruh objek menjadi penyebut; jangan langsung memakai banyak objek sebagai angka persen bila kumpulan bukan berjumlah 100.</p><ol><li>Hitung objek yang memenuhi kondisi soal.</li><li>Tentukan jumlah seluruh objek sebagai penyebut.</li><li>Bagi, kalikan hasil dengan 100%, lalu tulis tanda persen.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 80 bibit di rumah kaca, 18 adalah bibit cabai. Persentasenya $\frac{18}{80}\times100\%=22{,}5\%$. Latihan: dari 60 buku pada rak, 21 bersampul hijau. Berapa persentasenya? Jawaban: $\frac{21}{60}\times100\%=\frac{7}{20}\times100\%=35\%$.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas bagian terhadap seluruh objek, bukan konversi persen ke pecahan tanpa konteks pada subbab A sampai C. Pemeriksaan kewajaran dijelaskan pada subbab E. Soal harga, keuntungan, dan bunga berada di luar cakupan bab ini serta tidak menggantikan cakupan Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Kesetaraan persen dan pecahan pada subbab A hingga C menjadi dasar rumus bagian dibagi keseluruhan. Subbab E melanjutkan materi dengan menguji kewajaran hasil. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas bagian terhadap seluruh objek, bukan konversi persen ke pecahan tanpa konteks pada subbab A sampai C. Pemeriksaan kewajaran dijelaskan pada subbab E. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
+<h4>Keterkaitan</h4><p>Kesetaraan persen dan pecahan pada subbab A hingga C menjadi dasar rumus bagian dibagi keseluruhan. Subbab E melanjutkan materi dengan menguji kewajaran hasil. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Menyebut 18 dari 80 bibit sebagai $18\%$ mengabaikan ukuran keseluruhan. Bagi 18 dengan 80 terlebih dahulu untuk memperoleh $22{,}5\%$.</p>
 </details>
 
@@ -67,12 +69,12 @@
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan hasil membandingkan jawaban dengan hubungan yang seharusnya berlaku. Untuk persen, gunakan kesetaraan $a\%=\frac{a}{100}$ atau desimal $a\div100$. Nilai di bawah 100% berarti kurang dari satu keseluruhan; 100% berarti satu keseluruhan; lebih dari 100% berarti lebih dari satu keseluruhan jika konteksnya memungkinkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan konversi balik setelah memperoleh jawaban. Misalnya, untuk memeriksa desimal dari $\frac{3}{8}$, kalikan hasilnya dengan 8. Saat menghitung bagian kumpulan, bandingkan dengan perkiraan: bagian kurang dari setengah seharusnya kurang dari 50%.</p><ol><li>Periksa operasi dan penyebut yang dipilih.</li><li>Ubah jawaban ke bentuk lain atau kerjakan balik.</li><li>Nilai apakah hasil sesuai dengan ukuran bagian dalam konteks soal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: periksa apakah $37{,}5\%=\frac{3}{8}$. Karena $37{,}5\div100=0{,}375$ dan $\frac{3}{8}=0{,}375$, kesetaraan benar. Latihan: periksa apakah $24\%=\frac{6}{25}$. Jawaban: $\frac{6}{25}=0{,}24$, lalu $0{,}24\times100\%=24\%$; jadi pernyataan benar.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menguji konversi dan perbandingan yang telah dipelajari, bukan mengajarkan kembali perhitungan persen dari kumpulan, yang dibahas pada subbab D. Transaksi, bunga, dan perubahan harga tidak dibahas di sini dan tetap di luar cakupan Buku 18 dan Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menguji konversi dan perbandingan yang telah dipelajari, bukan mengajarkan kembali perhitungan persen dari kumpulan, yang dibahas pada subbab D. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
 <h4>Keterkaitan</h4><p>Subbab A sampai D menyediakan nilai dan prosedur yang dapat diperiksa. Keterampilan mengecek kewajaran menjadi bekal penerapan perbandingan sehari-hari di subbab F. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.2.</p>
 <h4>Kesalahan umum</h4><p>Menganggap $125\%$ mustahil karena persen harus di bawah 100% adalah keliru. Nilai itu setara dengan $1{,}25$ keseluruhan; periksa apakah konteksnya memungkinkan jumlah melebihi satu keseluruhan.</p>
 </details>
 
-<details><summary><h3>F. penerapan Perbandingan per seratus pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Perbandingan per seratus pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Soal sehari-hari mengharuskan pembaca mengenali bagian dan keseluruhan sebelum menyatakan perbandingannya dalam persen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerjemahkan informasi sederhana menjadi perbandingan per seratus, menghitungnya, dan menjelaskan hasil sesuai konteks.</p>
@@ -80,8 +82,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam soal kontekstual, persen membandingkan bagian dengan keseluruhan menggunakan acuan 100. Jika 27 dari 45 peserta memilih rute pendek, perbandingannya $\frac{27}{45}\times100\%=60\%$. Angka 27 tidak otomatis berarti 27%; maknanya bergantung pada keseluruhan, yaitu 45 peserta. Tulis tanda persen agar hasil berbeda dari banyak orang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Modelkan informasi dengan $\frac{\text{bagian}}{\text{keseluruhan}}\times100\%$. Sederhanakan pecahan bila memudahkan hitungan, lalu tafsirkan hasil dalam kalimat yang menyebut bagian dan keseluruhan.</p><ol><li>Tentukan jumlah bagian yang memenuhi syarat dan jumlah seluruhnya.</li><li>Bentuk pecahan bagian terhadap keseluruhan.</li><li>Ubah pecahan menjadi persen dan periksa kewajarannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 160 botol minum untuk kegiatan sekolah, 36 sudah dibagikan. Bagiannya $\frac{36}{160}\times100\%=22{,}5\%$. Latihan: kelompok mengumpulkan 54 kilogram kertas dari target 90 kilogram. Berapa persen target tercapai? Jawaban: $\frac{54}{90}\times100\%=\frac{3}{5}\times100\%=60\%$; artinya 60% dari target telah terkumpul.</p>
-<h4>Batas Cakupan</h4><p>Contoh hanya mengubah perbandingan sehari-hari menjadi persen. Penentuan persen dari gambar atau kumpulan dibahas pada subbab D, sedangkan pemeriksaan terperinci pada subbab E. Diskon, pajak, bunga, dan perubahan harga tidak termasuk; topik tersebut bukan sasaran bab ini dan tidak menggantikan materi Buku 18 maupun Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan makna persen dari A, notasi B, konversi C, rumus bagian dari D, dan pemeriksaan E. Aritmetika sosial yang lebih luas dapat dipelajari setelah dasar ini dikuasai. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Batas Cakupan</h4><p>Contoh hanya mengubah perbandingan sehari-hari menjadi persen. Penentuan persen dari gambar atau kumpulan dibahas pada subbab D, sedangkan pemeriksaan terperinci pada subbab E. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Nilai tempat desimal diserahkan ke Buku 18, sedangkan tabel ekuivalen tiga bentuk ke Buku 20.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan makna persen dari A, notasi B, konversi C, rumus bagian dari D, dan pemeriksaan E. Aritmetika sosial yang lebih luas dapat dipelajari setelah dasar ini dikuasai. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Pada target 90 kilogram dengan 54 kilogram terkumpul, membagi 90 dengan 54 menghasilkan perbandingan terbalik. Bagian harus menjadi pembilang dan target menjadi penyebut: $54\div90\times100\%=60\%$.</p>
 </details>
 </details>
@@ -89,6 +91,8 @@
 <details>
 <summary><h2>Bab 2: Persen pada gambar</h2></summary>
 
+
+<p><strong>Catatan:</strong> Bab ini membahas persen pada gambar secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details><summary><h3>A. Diagram seratus kotak</h3></summary>
 <p><strong>Catatan:</strong> Pada diagram 10 × 10, setiap kotak mewakili satu bagian dari seratus; banyak kotak terarsir langsung menyatakan persen.</p>
 <p><strong>Brief:</strong></p>
@@ -97,8 +101,8 @@
 <h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus: $n\%=\frac{n}{100}$. Pada kisi 100 kotak, $n$ kotak terarsir menyatakan $\frac{n}{100}=n\%$; misalnya, 37 kotak adalah $\frac{37}{100}=37\%$. Seratus persen berarti seluruh kisi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ubah jumlah kotak terarsir menjadi pecahan dari 100, lalu nyatakan sebagai persen.</p><ol><li>Pastikan kisi berisi 100 kotak sama luas.</li><li>Hitung kotak terarsir dan tulis sebagai pembilang dengan penyebut 100.</li><li>Nyatakan pecahan tersebut sebagai persen.</li><li>Periksa batasnya: 0 kotak berarti 0%, sedangkan 100 kotak berarti 100%.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 64 dari 100 petak papan permainan berwarna biru. Bagian biru ialah $\frac{64}{100}=64\%$. Latihan: 28 dari 100 kotak berwarna. Berapa persennya? <strong>Jawaban:</strong> $\frac{28}{100}=28\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas membaca kisi 100 kotak; cara mengarsir persen dibahas pada subbab B. Persen pada kumpulan yang bukan 100 dan aritmetika sosial di luar fokus, termasuk Buku 18 dan Buku 20 sesuai konteksnya.</p>
-<h4>Keterkaitan</h4><p>Pemahaman pecahan dan bagian-keseluruhan menjadi prasyarat; hasil membaca kisi digunakan untuk mengarsir persen pada subbab B. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas membaca kisi 100 kotak; cara mengarsir persen dibahas pada subbab B. Penerapan keuangan, termasuk diskon, pajak, dan bunga tunggal, dibahas di Bab 12-14 buku ini. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dibahas di Buku 20.</p>
+<h4>Keterkaitan</h4><p>Pemahaman pecahan dan bagian-keseluruhan menjadi prasyarat; hasil membaca kisi digunakan untuk mengarsir persen pada subbab B. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Menganggap 64 kotak dari 80 sebagai 64% mengabaikan keseluruhan: nilainya $\frac{64}{80}=80\%$. Aturan satu kotak sama dengan 1% hanya berlaku pada kisi 100 kotak.</p>
 </details>
 
@@ -110,7 +114,7 @@
 <h4>Definisi &amp; notasi</h4><p>Pada kisi 100 kotak, $p\%=\frac{p}{100}$. Jadi, $42\%$ berarti mengarsir 42 kotak dan membiarkan 58 kotak tidak terarsir; keseluruhan yang menjadi acuan harus jelas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jumlah kotak yang diarsir harus sama dengan angka sebelum tanda persen.</p><ol><li>Pastikan seluruh 100 kotak pada kisi sudah dihitung.</li><li>Tentukan kotak sebanyak angka persennya.</li><li>Arsir dengan pola yang mudah dihitung, misalnya per baris atau kelompok sepuluh.</li><li>Hitung ulang: kotak terarsir dan tidak terarsir harus berjumlah 100.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: untuk menampilkan $35\%$ dari 100 petak kebun, arsir 3 baris penuh dan 5 petak berikutnya, total 35. Latihan: gambarkan $68\%$ pada kisi 100 kotak. <strong>Jawaban:</strong> arsir 68 kotak, misalnya 6 baris penuh dan 8 kotak pada baris ketujuh; 32 kotak tidak diarsir.</p>
-<h4>Batas Cakupan</h4><p>Fokusnya membuat arsiran, bukan mengubah desimal atau pecahan umum menjadi persen. Membaca arsiran dibahas pada subbab A dan membandingkan gambar pada subbab C; transaksi dan aritmetika sosial, termasuk Buku 18 dan Buku 20, di luar cakupan.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya membuat arsiran, bukan mengubah desimal atau pecahan umum menjadi persen. Membaca arsiran dibahas pada subbab A dan membandingkan gambar pada subbab C. Penerapan keuangan, termasuk diskon, pajak, dan bunga tunggal, dibahas di Bab 12-14 buku ini; nilai tempat desimal di Buku 18 dan tabel ekuivalen tiga bentuk di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Subbab A menjelaskan bahwa satu kotak pada kisi setara dengan 1%; pemahaman ini digunakan untuk membuat gambar sebelum membandingkannya pada subbab C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Mengarsir 42 kotak dan menyisakan 48 membuat total hanya 90; pastikan 42 kotak terarsir ditambah 58 yang tidak terarsir sama dengan 100.</p>
 </details>
@@ -123,7 +127,7 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk penyebut sama, bandingkan pembilang: jika $a&lt;b$, maka $\frac{a}{100}&lt;\frac{b}{100}$ dan $a\%&lt;b\%$. Misalnya, $46\%&lt;59\%$ karena kedua diagram berisi 100 kotak sama luas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan arsiran hanya setelah memastikan satuan keseluruhannya sama.</p><ol><li>Periksa bahwa kedua kisi mewakili 100 bagian yang setara.</li><li>Hitung kotak terarsir atau baca label persennya.</li><li>Jumlah yang lebih besar menunjukkan persen lebih besar.</li><li>Tulis tanda perbandingan dan dukung dengan hitungan, misalnya $59\%&gt;46\%$ karena $59&gt;46$.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: petak bunga A mengarsir 73 dari 100 kotak dan B mengarsir 68. Maka $73\%&gt;68\%$, dengan selisih 5 poin persentase. Latihan: kisi X mengarsir 41 kotak dan Y mengarsir 56. <strong>Jawaban:</strong> $41\%&lt;56\%$; Y lebih besar 15 poin persentase.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membandingkan arsiran dengan keseluruhan sebanding; memilih gambar untuk nilai tertentu dibahas pada subbab D. Rasio bukan persen dan perubahan nilai keuangan bukan fokus; aritmetika sosial dapat dirujuk ke Buku 18 atau Buku 20 sesuai topik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membandingkan arsiran dengan keseluruhan sebanding; memilih gambar untuk nilai tertentu dibahas pada subbab D. Rasio bukan persen bukan fokus. Penerapan keuangan, termasuk diskon, pajak, dan bunga tunggal, dibahas di Bab 12-14 buku ini; nilai tempat desimal di Buku 18 dan tabel ekuivalen tiga bentuk di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Kemampuan membaca dan membuat arsiran dari subbab A dan B menjadi prasyarat; perbandingan ini membantu memilih gambar pada subbab D. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Membandingkan 45 dari 100 dengan 30 dari 50 seolah-olah persennya sama menghasilkan kesimpulan keliru: nilainya 45% dan 60%, sehingga kisi 50 kotak memiliki arsiran lebih besar.</p>
 </details>
@@ -136,8 +140,8 @@
 <h4>Definisi &amp; notasi</h4><p>Gambar menyatakan $p\%$ jika bagian terarsir bernilai $\frac{p}{100}$ dari keseluruhan. Pada kisi 100 kotak, arsir tepat $p$ kotak; pada kisi lain, hitung rasio kotak terarsir terhadap total. Luas bagian, bukan lokasi atau warna, menentukan nilainya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji setiap gambar dengan membandingkan bagian terarsir dan keseluruhannya.</p><ol><li>Baca nilai persen yang dicari.</li><li>Hitung seluruh kotak dan kotak terarsir pada setiap pilihan.</li><li>Jika totalnya 100, cocokkan jumlah arsiran dengan angka persen; jika tidak, hitung $\frac{\text{kotak terarsir}}{\text{seluruh kotak}}\times100\%$.</li><li>Pilih gambar yang hasilnya sama dengan nilai sasaran.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $32\%$ dari dua kisi 100 kotak, gambar P memiliki 32 kotak terarsir dan Q memiliki 23. P benar karena $\frac{32}{100}=32\%$. Latihan: dari 40 kotak sama besar, 14 diarsir. Apakah gambar menunjukkan $35\%$? <strong>Jawaban:</strong> ya, sebab $\frac{14}{40}=\frac{35}{100}=35\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas memilih gambar yang sesuai; menguraikan alasan pilihan dibahas pada subbab E. Konversi pecahan atau desimal tanpa gambar dan aplikasi transaksi di luar cakupan, termasuk Buku 18 atau Buku 20 kecuali sebagai konteks ilustrasi.</p>
-<h4>Keterkaitan</h4><p>Kemampuan mengarsir pada subbab B dan membandingkan pada subbab C membantu menilai pilihan gambar; selanjutnya pembaca menjelaskan alasannya pada subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas memilih gambar yang sesuai; menguraikan alasan pilihan dibahas pada subbab E. Konversi pecahan atau desimal tanpa gambar bukan fokus. Penerapan keuangan, termasuk diskon, pajak, dan bunga tunggal, dibahas di Bab 12-14 buku ini; nilai tempat desimal di Buku 18 dan tabel ekuivalen tiga bentuk di Buku 20.</p>
+<h4>Keterkaitan</h4><p>Kemampuan mengarsir pada subbab B dan membandingkan pada subbab C membantu menilai pilihan gambar; selanjutnya pembaca menjelaskan alasannya pada subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Memilih arsiran yang tampak lebih luas tanpa menghitung dapat menyesatkan jika ukuran kisi berbeda; hitung rasionya, misalnya $\frac{14}{40}=35\%$, sebelum memilih.</p>
 </details>
 
@@ -149,7 +153,7 @@
 <h4>Definisi &amp; notasi</h4><p>Alasan matematis menyatakan hubungan hitung yang mendukung kesimpulan. Jika 27 dari 100 kotak diarsir, $\frac{27}{100}=27\%$; pada dua kisi 100 kotak, selisih jumlah kotak menyatakan selisih poin persentase, misalnya 62% dan 47% berbeda 15 poin persentase.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun penjelasan dengan bukti numerik yang dapat diperiksa.</p><ol><li>Nyatakan jumlah seluruh kotak dan kotak yang diarsir.</li><li>Tulis bagian terarsir sebagai pecahan dari keseluruhan.</li><li>Ubah pecahan ke persen; pada penyebut 100, pembilang langsung menunjukkan persen.</li><li>Hubungkan hasil hitung dengan kesimpulan.</li><li>Jika membandingkan dua arsiran, nyatakan nilai masing-masing sebelum menghitung selisih.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pada kisi 100 petak, 54 diwarnai. Karena 54 dari 100 adalah $\frac{54}{100}$ dan persen berarti per seratus, bagian itu sama dengan 54%. Latihan: seorang siswa menyatakan 18 kotak dari kisi 60 kotak sama dengan 18%. Benarkah? <strong>Jawaban:</strong> tidak; $\frac{18}{60}=\frac{3}{10}=30\%$, sebab keseluruhannya 60 kotak, bukan 100.</p>
-<h4>Batas Cakupan</h4><p>Fokusnya alasan matematis berdasarkan diagram dan hubungan bagian-keseluruhan. Konversi pecahan umum tanpa diagram merupakan materi lanjutan; harga, diskon, pajak, atau bunga termasuk penerapan lain yang dapat dirujuk ke Buku 18 atau Buku 20 sesuai ruang lingkup.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya alasan matematis berdasarkan diagram dan hubungan bagian-keseluruhan. Konversi pecahan umum tanpa diagram merupakan materi lanjutan. Penerapan keuangan, termasuk diskon, pajak, dan bunga tunggal, dibahas di Bab 12-14 buku ini; nilai tempat desimal di Buku 18 dan tabel ekuivalen tiga bentuk di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Kemampuan membaca, mengarsir, membandingkan, dan memilih gambar mendukung alasan yang dapat diuji; pemahaman persen sebagai per seratus juga membantu konversi pecahan ke persen. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menyebut selisih 62% dan 47% sebagai 15% dari nilai awal mencampuradukkan persen dan poin persentase: selisihnya 15 poin persentase, sedangkan perubahan relatif dari 47% adalah $\frac{15}{47}\times100\%\approx31{,}9\%$.</p>
 </details>
@@ -158,6 +162,8 @@
 <details>
 <summary><h2>Bab 3: Mengubah pecahan ke persen</h2></summary>
 
+
+<p><strong>Catatan:</strong> Bab ini membahas mengubah pecahan ke persen secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details><summary><h3>A. Menyamakan penyebut seratus</h3></summary>
 <p><strong>Catatan:</strong> Jika penyebut merupakan faktor 100, sesuaikan pembilang dengan faktor yang sama.</p>
 <p><strong>Brief:</strong></p>
@@ -173,7 +179,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{7}{20}=\frac{35}{100}=35\%$, karena $20\times5=100$. Latihan: ubah $\frac{13}{25}$ menjadi persen. Jawaban: $25\times4=100$, sehingga $\frac{13}{25}=\frac{52}{100}=52\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas penyebut yang dapat menjadi 100 dengan faktor bulat; $\frac{5}{7}$ dibahas melalui pembagian pada subbab B. Penerapan persen pada harga, pajak, atau perubahan nilai tidak menjadi fokus, dan Buku 18 atau Buku 20 hanya relevan bila membahas penerapan tersebut.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pembilang, penyebut, dan pecahan senilai; subbab B memperluas metode untuk penyebut yang tidak cocok dengan 100. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pembilang, penyebut, dan pecahan senilai; subbab B memperluas metode untuk penyebut yang tidak cocok dengan 100. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: mengubah $\frac{7}{20}$ menjadi $\frac{7}{100}$ dengan mengalikan penyebut saja. Koreksi: kalikan pembilang dan penyebut dengan 5, sehingga diperoleh $\frac{35}{100}$.</p>
 </details>
 
@@ -186,14 +192,14 @@
 <li>Kalikan hasil desimal dengan 100 untuk mengubahnya menjadi persen.</li>
 <li>Bulatkan desimal berulang hanya jika soal meminta ketelitian tertentu.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk $n\ne0$, nilai persen $\frac{m}{n}$ ialah $\frac{m}{n}\times100\%$. Contohnya, $\frac{1}{8}=0,125=12,5\%$; jangan mengalikan lagi setelah hasil akhir diberi tanda persen.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk $n\ne0$, nilai persen $\frac{m}{n}$ ialah $\frac{m}{n}\times100\%$. Contohnya, $\frac{1}{8}=0{,}125=12{,}5\%$; jangan mengalikan lagi setelah hasil akhir diberi tanda persen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan cara ini untuk penyebut seperti 3, 6, 7, 9, atau 11.</p><ol>
 <li>Bagi pembilang dengan penyebut hingga ketelitian yang diperlukan.</li><li>Kalikan hasil desimal dengan 100, atau geser koma dua tempat ke kanan.</li><li>Tulis tanda persen dan bulatkan hanya sesuai instruksi; simpan nilai sebelum pembulatan untuk pemeriksaan.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $5\div12=0,4166\ldots$, maka $\frac{5}{12}=41,666\ldots\%\approx41,67\%$ hingga dua angka desimal. Latihan: ubah $\frac{7}{16}$ menjadi persen. Jawaban: $7\div16=0,4375$ dan $0,4375\times100\%=43,75\%$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $5\div12=0{,}4166\ldots$, maka $\frac{5}{12}=41{,}666\ldots\%\approx41{,}67\%$ hingga dua angka desimal. Latihan: ubah $\frac{7}{16}$ menjadi persen. Jawaban: $7\div16=0{,}4375$ dan $0{,}4375\times100\%=43{,}75\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pembagian pecahan dan pembulatan, bukan transaksi; penyamaan penyebut dibahas pada subbab A dan contoh terpadu pada subbab C. Buku 18 atau Buku 20 hanya relevan jika dipakai terpisah untuk konteks penerapan persen.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah mampu membagi bilangan dan memahami desimal; metode ini melengkapi subbab A dan membantu memilih strategi pada subbab C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, edisi 10 (2021), bab Rasio, Proporsi, dan Persen.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: menulis $0,4166\ldots$ sebagai $0,4166\ldots\%$. Koreksi: kalikan desimal dengan 100, sehingga hasilnya sekitar $41,67\%$.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menulis $0{,}4166\ldots$ sebagai $0{,}4166\ldots\%$. Koreksi: kalikan desimal dengan 100, sehingga hasilnya sekitar $41{,}67\%$.</p>
 </details>
 
 <details><summary><h3>C. Contoh</h3></summary>
@@ -209,10 +215,10 @@
 <h4>Rumus &amp; prosedur</h4><p>Pilih metode berdasarkan penyebut dan bentuk hasil yang diminta.</p><ol>
 <li>Periksa apakah penyebut dapat dikalikan dengan bilangan bulat untuk menjadi 100.</li><li>Jika dapat, kalikan pembilang dan penyebut dengan faktor yang sama.</li><li>Jika tidak, bagi pembilang dengan penyebut, lalu kalikan desimal dengan 100.</li><li>Jika hasil dibulatkan, gunakan tanda pendekatan dan nyatakan ketelitiannya.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{11}{25}=\frac{44}{100}=44\%$, karena $25\times4=100$. Latihan: ubah $\frac{7}{12}$ menjadi persen hingga dua angka desimal. Jawaban: $7\div12=0,5833\ldots$, sehingga $0,5833\ldots\times100\%=58,333\ldots\%\approx58,33\%$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{11}{25}=\frac{44}{100}=44\%$, karena $25\times4=100$. Latihan: ubah $\frac{7}{12}$ menjadi persen hingga dua angka desimal. Jawaban: $7\div12=0{,}5833\ldots$, sehingga $0{,}5833\ldots\times100\%=58{,}333\ldots\%\approx58{,}33\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini mencontohkan pemilihan dan pelaksanaan metode, sedangkan pemeriksaan sistematis dibahas pada subbab D. Penafsiran perubahan harga atau bagian dari keseluruhan berada di luar cakupan; Buku 18 atau Buku 20 dapat dirujuk bila sesuai.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah metode penyebut 100 pada subbab A dan pembagian pada subbab B; contoh ini mempersiapkan pemeriksaan di subbab D dan kesimpulan di subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan $58,33\%$ sebagai nilai tepat dari $\frac{7}{12}$. Koreksi: tulis $\frac{7}{12}\times100\%=58,333\ldots\%\approx58,33\%$ untuk menandai pembulatan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah metode penyebut 100 pada subbab A dan pembagian pada subbab B; contoh ini mempersiapkan pemeriksaan di subbab D dan kesimpulan di subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan $58{,}33\%$ sebagai nilai tepat dari $\frac{7}{12}$. Koreksi: tulis $\frac{7}{12}\times100\%=58{,}333\ldots\%\approx58{,}33\%$ untuk menandai pembulatan.</p>
 </details>
 
 <details><summary><h3>D. Memeriksa hasil</h3></summary>
@@ -227,7 +233,7 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk memeriksa $p\%$, gunakan $p\%=\frac{p}{100}$. Hasil tepat memenuhi $\frac{m}{n}=\frac{p}{100}$, sedangkan hasil pendekatan berlaku dalam batas pembulatan; estimasi menjadi pemeriksaan tambahan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan pemeriksaan balik dan kewajaran hasil.</p><ol>
 <li>Balikkan persen menjadi pecahan berpenyebut 100 dan sederhanakan.</li><li>Bandingkan dengan pecahan awal atau hitung selisih jika hasil dibulatkan.</li><li>Periksa kewajaran: pecahan kurang dari satu harus menghasilkan kurang dari 100%.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $45\%=\frac{45}{100}=\frac{9}{20}$, jadi $\frac{9}{20}=45\%$ tepat. Latihan: ubah $\frac{5}{8}$ menjadi persen dan periksa. Jawaban: $5\div8=0,625$, jadi $62,5\%$; pemeriksaan balik memberi $\frac{62,5}{100}=0,625=\frac{5}{8}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $45\%=\frac{45}{100}=\frac{9}{20}$, jadi $\frac{9}{20}=45\%$ tepat. Latihan: ubah $\frac{5}{8}$ menjadi persen dan periksa. Jawaban: $5\div8=0{,}625$, jadi $62{,}5\%$; pemeriksaan balik memberi $\frac{62{,}5}{100}=0{,}625=\frac{5}{8}$.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya ialah menguji hasil konversi, bukan mengajarkan ulang pembagian atau penyamaan penyebut; penjelasan akhir dibahas pada subbab E. Penilaian diskon, bunga, atau pajak memerlukan informasi tambahan di luar cakupan ini.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai pecahan per seratus; pemeriksaan ini mengembangkan subbab C dan mendukung kesimpulan di subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, edisi 10 (2021), bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: menganggap $45\%=\frac{45}{10}$. Koreksi: persen berarti per seratus, sehingga $45\%=\frac{45}{100}=\frac{9}{20}$.</p>
@@ -242,16 +248,16 @@
 <li>Alasan dapat berupa pecahan senilai berpenyebut 100 atau hasil pembagian.</li>
 <li>Gunakan kata “sekitar” untuk hasil pembulatan.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Kesimpulan merangkum hasil dan dasar perhitungan; gunakan $=$ untuk nilai tepat dan $\approx$ untuk nilai dibulatkan. Contohnya, $\frac{3}{8}=37,5\%$, sedangkan $\frac{2}{9}\approx22,22\%$ hingga dua angka desimal.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan merangkum hasil dan dasar perhitungan; gunakan $=$ untuk nilai tepat dan $\approx$ untuk nilai dibulatkan. Contohnya, $\frac{3}{8}=37{,}5\%$, sedangkan $\frac{2}{9}\approx22{,}22\%$ hingga dua angka desimal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tampilkan hasil dan alasan agar langkah yang digunakan jelas.</p><ol>
 <li>Nyatakan pecahan yang dikonversi.</li><li>Tulis perhitungan utama, termasuk faktor pengali atau pembagian.</li><li>Simpulkan nilai persen dan nyatakan pembulatan jika ada.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $3\div8=0,375$, sehingga $0,375\times100\%=37,5\%$. Kesimpulan: $\frac{3}{8}$ sama dengan $37,5\%$. Latihan: ubah $\frac{5}{6}$ menjadi persen hingga dua angka desimal, lalu simpulkan. Jawaban: $5\div6=0,8333\ldots$, maka $\frac{5}{6}\approx83,33\%$. Kesimpulan: $\frac{5}{6}$ sekitar $83,33\%$ jika dibulatkan hingga dua angka desimal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $3\div8=0{,}375$, sehingga $0{,}375\times100\%=37{,}5\%$. Kesimpulan: $\frac{3}{8}$ sama dengan $37{,}5\%$. Latihan: ubah $\frac{5}{6}$ menjadi persen hingga dua angka desimal, lalu simpulkan. Jawaban: $5\div6=0{,}8333\ldots$, maka $\frac{5}{6}\approx83{,}33\%$. Kesimpulan: $\frac{5}{6}$ sekitar $83{,}33\%$ jika dibulatkan hingga dua angka desimal.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas penyampaian hasil, bukan pemeriksaan pada subbab D atau soal cerita pada subbab F. Penafsiran dampak persentase terhadap harga, keuntungan, atau pajak memerlukan konteks aritmetika sosial, termasuk Buku 18 atau Buku 20 bila relevan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah menyelesaikan konversi dan membedakan nilai tepat dari pendekatan; kesimpulan merangkum pemeriksaan subbab D dan menyiapkan penerapan pada subbab F. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: menulis “$\frac{5}{6}=83,33\%$” sebagai nilai tepat. Koreksi: gunakan $\approx$, sebab $83,33\%$ adalah pembulatan dari $83,333\ldots\%$.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah menyelesaikan konversi dan membedakan nilai tepat dari pendekatan; kesimpulan merangkum pemeriksaan subbab D dan menyiapkan penerapan pada subbab F. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menulis “$\frac{5}{6}=83{,}33\%$” sebagai nilai tepat. Koreksi: gunakan $\approx$, sebab $83{,}33\%$ adalah pembulatan dari $83{,}333\ldots\%$.</p>
 </details>
 
-<details><summary><h3>F. penerapan Menyamakan penyebut seratus pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Menyamakan penyebut seratus pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Kenali bagian dan keseluruhan dalam soal sebelum mengubah pecahan menjadi persen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali bagian dan keseluruhan, membentuk pecahan, lalu mengubahnya menjadi persen dalam situasi sederhana.</p>
@@ -265,11 +271,11 @@
 <li>Tandai jumlah keseluruhan dan bagian yang ditanyakan.</li><li>Bentuk pecahan bagian terhadap keseluruhan.</li><li>Ubah pecahan menjadi persen dan sebutkan kelompok acuannya.</li><li>Periksa kewajaran, terutama apakah bagian tidak melebihi keseluruhan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 bibit, 14 tumbuh. Bagian yang tumbuh ialah $\frac{14}{40}=\frac{35}{100}=35\%$, jadi 35% bibit tumbuh. Latihan: kelas mengumpulkan 18 dari 24 lembar tugas. Berapa persen yang terkumpul? Jawaban: $\frac{18}{24}=\frac{3}{4}=\frac{75}{100}=75\%$; jadi 75% lembar tugas terkumpul.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini mengubah bagian terhadap keseluruhan yang diketahui menjadi persen; diskon, pajak, bunga, atau perubahan harga memerlukan konteks dan operasi tambahan. Rujuk Buku 18 atau Buku 20 hanya jika topik itu dibahas di sana; pemeriksaan hasil mengikuti subbab D.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah membedakan bagian dan keseluruhan serta memahami pecahan senilai; prosedur konversi berasal dari subbab A dan B, sedangkan jawaban kontekstual memakai bekal subbab E. Rujukan: Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, edisi 10 (2021), bab Rasio, Proporsi, dan Persen; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah membedakan bagian dan keseluruhan serta memahami pecahan senilai; prosedur konversi berasal dari subbab A dan B, sedangkan jawaban kontekstual memakai bekal subbab E. Rujukan: Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, edisi 10 (2021), bab Rasio, Proporsi, dan Persen; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: menyatakan 14 bibit dari 40 sebagai $\frac{40}{14}$. Koreksi: bagian menjadi pembilang, sehingga $\frac{14}{40}=35\%$.</p>
 </details>
 
-<details><summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyamakan penyebut seratus</h3></summary>
+<details><summary><h3>G. Pemeriksaan hasil pekerjaan tentang Menyamakan penyebut seratus</h3></summary>
 <p><strong>Catatan:</strong> Periksa ketepatan pecahan, operasi, pembulatan, dan tanda persen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Meninjau konversi dari awal hingga jawaban akhir, menemukan kesalahan, dan memperbaikinya.</p>
@@ -281,9 +287,9 @@
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan menguji setiap hubungan dalam konversi: hasil tepat memenuhi $\frac{m}{n}=\frac{p}{100}$, sedangkan hasil yang dibulatkan ditulis $\frac{m}{n}\approx\frac{p}{100}$. Periksa pula ketelitian dan makna tanda persen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Telusuri urutan hitung, bukan hanya jawaban akhir.</p><ol>
 <li>Cocokkan pembilang dan penyebut dengan informasi soal.</li><li>Ulangi perkalian atau pembagian dengan urutan yang benar.</li><li>Ubah persen kembali menjadi pecahan per seratus untuk menguji hasil.</li><li>Pastikan $=$ atau $\approx$ sesuai ketepatan jawaban.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{9}{25}=\frac{36}{100}=36\%$, jadi hasilnya tepat. Latihan: seorang siswa menulis $\frac{7}{20}=3,5\%$. Temukan dan perbaiki kesalahannya. Jawaban: $\frac{7}{20}=0,35$; dikalikan 100 menghasilkan $35\%$, bukan $3,5\%$. Pemeriksaan balik: $\frac{35}{100}=\frac{7}{20}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{9}{25}=\frac{36}{100}=36\%$, jadi hasilnya tepat. Latihan: seorang siswa menulis $\frac{7}{20}=3{,}5\%$. Temukan dan perbaiki kesalahannya. Jawaban: $\frac{7}{20}=0{,}35$; dikalikan 100 menghasilkan $35\%$, bukan $3{,}5\%$. Pemeriksaan balik: $\frac{35}{100}=\frac{7}{20}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini memeriksa konversi dalam Bab 3; konversi persen menjadi pecahan merupakan materi selanjutnya. Penerapan pada harga dan transaksi tidak diperluas ke Buku 18 atau Buku 20 tanpa rujukan isi yang sesuai.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah menguasai kedua metode konversi dan pemeriksaan balik pada subbab D; daftar pemeriksaan ini menutup rangkaian dan membantu soal baru. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah menguasai kedua metode konversi dan pemeriksaan balik pada subbab D; daftar pemeriksaan ini menutup rangkaian dan membantu soal baru. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: menggeser koma dua tempat ke kiri saat mengubah 0,35 menjadi persen. Koreksi: kalikan dengan 100 dan geser koma dua tempat ke kanan, sehingga hasilnya 35%.</p>
 </details>
 </details>
@@ -307,7 +313,7 @@
 <li>Kesetaraan dapat diperiksa dengan mengubah pecahan kembali menjadi persen.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk mengubah $r\%$ menjadi pecahan, tulis $\frac{r}{100}$, lalu sederhanakan jika ada faktor persekutuan. Contohnya, $72\%=\frac{72}{100}=\frac{18}{25}$ karena FPB(72, 100) = 4, sedangkan $125\%=\frac{125}{100}=\frac{5}{4}$.</p>
+<p>Untuk mengubah $r\%$ menjadi pecahan, tulis $\frac{r}{100}$, lalu sederhanakan jika ada faktor persekutuan. Contohnya, $76\%=\frac{76}{100}=\frac{19}{25}=0{,}76$ karena FPB(76, 100) = 4, sedangkan $125\%=\frac{125}{100}=\frac{5}{4}$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $r\%=\frac{r}{100}$. Jika $d=\operatorname{FPB}(r,100)$, bentuk sederhananya ialah $\frac{r\div d}{100\div d}$.</p>
 <ol>
@@ -319,7 +325,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh:</strong> Nyatakan 84% sebagai pecahan paling sederhana. $84\%=\frac{84}{100}$ dan FPB(84, 100) = 4, maka $\frac{84\div4}{100\div4}=\frac{21}{25}$. Pemeriksaan: $\frac{21}{25}\times100\%=84\%$. <strong>Latihan:</strong> Nyatakan 66% sebagai pecahan paling sederhana. <strong>Jawaban:</strong> $66\%=\frac{66}{100}=\frac{33}{50}$, sebab FPB(66, 100) = 2.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas penyederhanaan, bukan penerapan persen dalam harga, bunga, diskon, atau pajak; penerapan konversi terdapat pada subbab B. Aritmetika sosial lebih luas berada di luar pembahasan dan dapat dipelajari pada Buku 18 atau Buku 20 jika sesuai.</p>
+<p>Subbab ini membahas penyederhanaan, bukan penerapan persen dalam harga, bunga, diskon, atau pajak; penerapan konversi terdapat pada subbab B. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah memahami pembilang, penyebut, pecahan senilai, dan FPB; keterampilan ini digunakan pada subbab B dan C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10 (2021), bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4>
@@ -350,13 +356,13 @@
 <li>Periksa kewajaran: persen di bawah 100 menghasilkan pecahan kurang dari 1, sedangkan persen di atas 100 menghasilkan pecahan lebih dari 1.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Ubah 135% menjadi pecahan paling sederhana. $135\%=\frac{135}{100}$ dan FPB(135, 100) = 5, sehingga $\frac{135\div5}{100\div5}=\frac{27}{20}$. Karena 135% lebih dari 100%, hasil $\frac{27}{20}=1\frac{7}{20}$ masuk akal. <strong>Latihan:</strong> Ubah 28% menjadi pecahan paling sederhana. <strong>Jawaban:</strong> $28\%=\frac{28}{100}=\frac{7}{25}$, sebab kedua suku dibagi 4.</p>
+<p><strong>Contoh:</strong> Ubah 145% menjadi pecahan paling sederhana. $145\%=\frac{145}{100}$ dan FPB(145, 100) = 5, sehingga $\frac{145\div5}{100\div5}=\frac{29}{20}$. Karena 145% lebih dari 100%, hasil $\frac{29}{20}=1\frac{9}{20}$ masuk akal. <strong>Latihan:</strong> Ubah 28% menjadi pecahan paling sederhana. <strong>Jawaban:</strong> $28\%=\frac{28}{100}=\frac{7}{25}$, sebab kedua suku dibagi 4.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini menyajikan konversi langsung, bukan pemeriksaan terperinci pada subbab C atau penulisan kesimpulan pada subbab D. Menghitung bagian dari harga, kenaikan, atau penurunan bukan sasaran konversi dasar dan dapat dibahas dalam aritmetika sosial, termasuk Buku 18 atau Buku 20 jika sesuai.</p>
+<p>Subbab ini menyajikan konversi langsung, bukan pemeriksaan terperinci pada subbab C atau penulisan kesimpulan pada subbab D. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah memahami persen sebagai per seratus dan penyederhanaan pada subbab A; contoh ini menyiapkan pemeriksaan pada subbab C dan kesimpulan pada subbab D. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<p>Prasyaratnya ialah memahami persen sebagai per seratus dan penyederhanaan pada subbab A; contoh ini menyiapkan pemeriksaan pada subbab C dan kesimpulan pada subbab D. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4>
-<p>Pecahan hasil konversi tidak selalu kurang dari 1. Untuk persen di atas 100, misalnya, $135\%=\frac{27}{20}>1$.</p>
+<p>Pecahan hasil konversi tidak selalu kurang dari 1. Untuk persen di atas 100, misalnya, $145\%=\frac{29}{20}>1$.</p>
 </details>
 
 <details>
@@ -385,7 +391,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh:</strong> Periksa apakah $96\%=\frac{24}{25}$. Perkalian silang memberi $96\times25=2400$ dan $100\times24=2400$, jadi nilainya setara. Selain itu, $\frac{24}{25}\times100\%=96\%$ dan FPB(24, 25) = 1, sehingga pecahannya paling sederhana. <strong>Latihan:</strong> Periksa klaim bahwa $42\%=\frac{21}{50}$. <strong>Jawaban:</strong> Benar, sebab $42\times50=2100$ dan $100\times21=2100$. FPB(21, 50) = 1, sehingga bentuknya paling sederhana.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini memeriksa kesetaraan dan kesederhanaan, bukan menghitung persen dari kuantitas atau membandingkan rasio dalam situasi kompleks. Bunga dan transaksi tidak termasuk cakupan; Buku 18 atau Buku 20 relevan jika membahas aplikasi tersebut.</p>
+<p>Subbab ini memeriksa kesetaraan dan kesederhanaan, bukan menghitung persen dari kuantitas atau membandingkan rasio dalam situasi kompleks. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah konversi dan penyederhanaan pada subbab A serta contoh pada subbab B; pemeriksaan mendukung kesimpulan di subbab D dan latihan di subbab E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10 (2021), bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4>
@@ -418,9 +424,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh:</strong> Tulis kesimpulan untuk 156% sebagai pecahan paling sederhana. $156\%=\frac{156}{100}=\frac{39}{25}$, karena kedua suku dibagi 4. Kesimpulannya, 156% sebagai pecahan paling sederhana adalah $\frac{39}{25}$, atau $1\frac{14}{25}$ sebagai bilangan campuran. <strong>Latihan:</strong> Tuliskan kesimpulan untuk 45% sebagai pecahan paling sederhana. <strong>Jawaban:</strong> $45\%=\frac{45}{100}=\frac{9}{20}$, sebab kedua suku dibagi 5. Jadi, 45% sebagai pecahan paling sederhana adalah $\frac{9}{20}$.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini melatih perumusan jawaban konversi, bukan penulisan paragraf panjang atau perhitungan perubahan harga. Pemeriksaan terperinci dibahas pada subbab C, sedangkan penerapan mandiri ada pada subbab E; aplikasi aritmetika sosial di Buku 18 atau Buku 20 tidak diperlukan.</p>
+<p>Subbab ini melatih perumusan jawaban konversi, bukan penulisan paragraf panjang atau perhitungan perubahan harga. Pemeriksaan terperinci dibahas pada subbab C, sedangkan penerapan mandiri ada pada subbab E. Nilai tempat desimal dibahas di Buku 18; tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah mampu mengonversi persen, menyederhanakan pecahan, dan memeriksa kesetaraan pada subbab A sampai C. Pola kesimpulan ini digunakan dalam latihan subbab E dan bab berikutnya. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial; Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
+<p>Prasyaratnya ialah mampu mengonversi persen, menyederhanakan pecahan, dan memeriksa kesetaraan pada subbab A sampai C. Pola kesimpulan ini digunakan dalam latihan subbab E dan bab berikutnya. Rujukan: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional; Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4>
 <p>$\frac{39}{25}$ adalah pecahan tak wajar, bukan bilangan campuran; bentuk campurannya ialah $1\frac{14}{25}$. Keduanya setara, tetapi istilah bentuknya berbeda.</p>
 </details>
@@ -452,85 +458,87 @@
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh:</strong> Ubah 225% menjadi pecahan paling sederhana dan bilangan campuran. $225\%=\frac{225}{100}=\frac{9}{4}=2\frac{1}{4}$ setelah pembilang dan penyebut dibagi 25. Jadi, pecahan paling sederhananya $\frac{9}{4}$ dan bentuk campurannya $2\frac{1}{4}$. <strong>Latihan:</strong> Ubah 92% menjadi pecahan paling sederhana dan periksa hasilnya. <strong>Jawaban:</strong> $92\%=\frac{92}{100}=\frac{23}{25}$, karena kedua suku dibagi 4. Pemeriksaan: $\frac{23}{25}\times100\%=92\%$, dan $\frac{23}{25}<1$, sesuai dengan 92% yang kurang dari 100%.</p>
 <h4>Batas Cakupan</h4>
-<p>Latihan mencakup konversi persen ke pecahan dan pemeriksaan kesetaraan, bukan mencari persen dari bilangan, diskon, pajak, bunga, atau perubahan persentase. Aplikasi aritmetika sosial di Buku 18 atau Buku 20 merupakan materi terpisah dan tidak diperlukan.</p>
+<p>Latihan mencakup konversi persen ke pecahan dan pemeriksaan kesetaraan, bukan mencari persen dari bilangan, diskon, pajak, bunga, atau perubahan persentase. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
-<p>Latihan menggabungkan pecahan senilai, FPB, dan makna persen dari subbab A serta cara kerja subbab B sampai D. Setelah menguasai konversi, pembaca dapat melanjutkan ke hubungan persen dan desimal. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<p>Latihan menggabungkan pecahan senilai, FPB, dan makna persen dari subbab A serta cara kerja subbab B sampai D. Setelah menguasai konversi, pembaca dapat melanjutkan ke hubungan persen dan desimal. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1 dan §6.2; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4>
 <p>Persen berarti “per seratus”, bukan “per sepuluh”. Karena itu, $92\%=\frac{92}{100}=\frac{23}{25}$; $\frac{92}{10}$ bernilai 920%, bukan 92%.</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 5: Persen dan desimal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas persen dan desimal secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details><summary><h3>A. Menggeser koma</h3></summary>
 <p><strong>Catatan:</strong> Persen berarti bagian dari seratus, sehingga konversi persen-desimal menggunakan faktor 100.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah persen menjadi desimal dan sebaliknya dengan memahami pergeseran koma, termasuk pada bilangan berkoma.</p>
 <h4>Poin bahasan</h4><ul><li>Simbol % berarti “per seratus”: $p\%=\frac{p}{100}$.</li><li>Persen ke desimal: bagi 100 atau geser koma dua tempat ke kiri.</li><li>Desimal ke persen: kali 100 atau geser koma dua tempat ke kanan.</li><li>Tambahkan nol di ujung desimal bila perlu, tanpa mengubah nilainya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Persen menyatakan perbandingan terhadap 100, sehingga $37\%=\frac{37}{100}=0,37$ dan $0,624=62,4\%$. Koma pada 8 dapat dianggap berada setelah digit terakhir, yaitu 8,0.</p>
+<h4>Definisi &amp; notasi</h4><p>Persen menyatakan perbandingan terhadap 100, sehingga $37\%=\frac{37}{100}=0{,}37$ dan $0{,}624=62{,}4\%$. Koma pada 8 dapat dianggap berada setelah digit terakhir, yaitu 8,0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $p\%=\frac{p}{100}$ dan $d=100d\%$ untuk desimal $d$; nol tambahan hanya sebagai penyangga.</p><ol><li>Kenali bentuk awal dan bentuk yang diminta.</li><li>Persen ke desimal: bagi 100 atau geser koma dua tempat ke kiri.</li><li>Desimal ke persen: kali 100 atau geser koma dua tempat ke kanan, lalu tulis %.</li><li>Periksa dengan operasi kebalikan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $6,4\%=6,4\div100=0,064$. Latihan: ubah $0,037$ menjadi persen. Jawaban: $0,037\times100=3,7$, jadi $0,037=3,7\%$; pemeriksaan $3,7\div100=0,037$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $6{,}4\%=6{,}4\div100=0{,}064$. Latihan: ubah $0{,}037$ menjadi persen. Jawaban: $0{,}037\times100=3{,}7$, jadi $0{,}037=3{,}7\%$; pemeriksaan $3{,}7\div100=0{,}037$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas konversi, bukan menghitung persentase dari jumlah atau harga setelah diskon, yang diterapkan pada subbab F atau bab lanjutan. Buku 18 dan Buku 20 tidak menjadi sumber prosedur khusus di sini.</p>
 <h4>Keterkaitan</h4><p>Nilai tempat desimal mendukung pergeseran koma; keterampilan ini dipakai pada subbab B dan C serta penghitungan persen dari bilangan. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.1.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: $0,42=0,042\%$. Koreksi: desimal ke persen berarti dikali 100, sehingga $0,42=42\%$.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: $0{,}42=0{,}042\%$. Koreksi: desimal ke persen berarti dikali 100, sehingga $0{,}42=42\%$.</p>
 </details>
 <details><summary><h3>B. Contoh</h3></summary>
 <p><strong>Catatan:</strong> Bilangan persen dan desimal dapat menyatakan nilai sama dengan penulisan berbeda.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih operasi konversi, menunjukkan langkah hitung, dan menafsirkan hasil sesuai konteks.</p>
 <h4>Poin bahasan</h4><ul><li>Konversi mengubah penulisan, bukan nilai.</li><li>Persen di atas 100% menghasilkan desimal di atas 1.</li><li>Persen di bawah 1% menghasilkan desimal di bawah 0,01.</li><li>Konteks membantu menilai kewajaran.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>$125\%=1,25$ karena $125\div100=1,25$; 125% dari target berarti 1,25 kali target, bukan nilai mustahil. Jangan menghilangkan tanda % sebelum memahami konversinya.</p>
+<h4>Definisi &amp; notasi</h4><p>$125\%=1{,}25$ karena $125\div100=1{,}25$; 125% dari target berarti 1,25 kali target, bukan nilai mustahil. Jangan menghilangkan tanda % sebelum memahami konversinya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan bentuk awal, kalikan atau bagi dengan 100, lalu tulis tafsir sesuai konteks.</p><ol><li>Tandai bentuk awal, misalnya 0,86 atau 86%.</li><li>Tentukan arah: desimal ke persen dikali 100, persen ke desimal dibagi 100.</li><li>Hitung dengan menjaga digit penting.</li><li>Uji kewajaran: 86% kurang dari 100% dan desimalnya kurang dari 1.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: kelembapan 0,864 dari skala penuh adalah $0,864\times100=86,4\%$. Latihan: lampu memakai 132% daya acuan; tulis sebagai desimal. Jawaban: $132\div100=1,32$, yaitu 1,32 kali daya acuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kelembapan 0,864 dari skala penuh adalah $0{,}864\times100=86{,}4\%$. Latihan: lampu memakai 132% daya acuan; tulis sebagai desimal. Jawaban: $132\div100=1{,}32$, yaitu 1,32 kali daya acuan.</p>
 <h4>Batas Cakupan</h4><p>Contoh menguatkan konversi, bukan metode pemeriksaan sistematis pada subbab C. Perubahan harga dan untung-rugi tidak dibahas tuntas; Buku 18 atau Buku 20 hanya relevan sebagai konteks penerapan.</p>
 <h4>Keterkaitan</h4><p>Subbab A memberi aturan pergeseran koma, sedangkan subbab ini menafsirkan besaran, termasuk persen di atas 100%, sebelum pemeriksaan pada subbab C. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.1; Van de Walle, Karp, &amp; Bay-Williams, <i>Elementary and Middle School Mathematics</i>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: $132\%=0,132$. Koreksi: $132\%=1,32$; persen di atas 100% menghasilkan desimal di atas 1.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: $132\%=0{,}132$. Koreksi: $132\%=1{,}32$; persen di atas 100% menghasilkan desimal di atas 1.</p>
 </details>
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
 <p><strong>Catatan:</strong> Pemeriksaan dua arah dapat menemukan kesalahan arah geser koma sebelum hasil digunakan.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memeriksa konversi dengan operasi kebalikan dan perkiraan nilai, serta membedakan kesalahan hitung dari kesalahan tanda persen.</p>
 <h4>Poin bahasan</h4><ul><li>Konversi persen-desimal merupakan operasi yang saling membatalkan.</li><li>Perkiraan rentang menemukan hasil tidak masuk akal.</li><li>Periksa pula tanda % dan konteks satuan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jika $p\%=d$, maka $d\times100=p$ dan $p\div100=d$; misalnya $8,5\%=0,085$ karena $0,085\times100=8,5$. Persen positif di bawah 100% setara desimal antara 0 dan 1, sedangkan persen di atas 100% setara desimal di atas 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika $p\%=d$, maka $d\times100=p$ dan $p\div100=d$; misalnya $8{,}5\%=0{,}085$ karena $0{,}085\times100=8{,}5$. Persen positif di bawah 100% setara desimal antara 0 dan 1, sedangkan persen di atas 100% setara desimal di atas 1.</p>
 <h4>Rumus &amp; prosedur</h4><p>Balik operasi konversi, lalu bandingkan hasil dengan rentang yang semestinya; kalkulator hanya alat verifikasi.</p><ol><li>Konversikan bilangan sesuai permintaan.</li><li>Lakukan operasi kebalikan dan pastikan kembali ke bilangan awal.</li><li>Bandingkan hasil dengan batas, seperti 100%=1.</li><li>Periksa tanda persen dan konteks.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $4,08\%=0,408$ salah karena $0,408\times100=40,8$, bukan 4,08; hasil benar $4,08\div100=0,0408$. Latihan: periksa $0,006=0,6\%$. Jawaban: benar, sebab $0,006\times100=0,6$ dan $0,6\div100=0,006$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $4{,}08\%=0{,}408$ salah karena $0{,}408\times100=40{,}8$, bukan 4,08; hasil benar $4{,}08\div100=0{,}0408$. Latihan: periksa $0{,}006=0{,}6\%$. Jawaban: benar, sebab $0{,}006\times100=0{,}6$ dan $0{,}6\div100=0{,}006$.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya validasi kesetaraan bentuk, bukan kesimpulan tertulis atau penyelesaian seluruh soal cerita. Penaksiran keuntungan, pajak, dan bunga berada di luar cakupan; Buku 18/Buku 20 tidak diperlukan untuk konversi dasar.</p>
 <h4>Keterkaitan</h4><p>Subbab A dan B menyediakan konversi yang diperiksa di sini; validasi ini digunakan untuk kesimpulan pada D dan latihan pada E. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.1.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: $0,6=6\%$. Koreksi: faktor konversi selalu 100, sehingga $0,6\times100=60$ dan $0,6=60\%$.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: $0{,}6=6\%$. Koreksi: faktor konversi selalu 100, sehingga $0{,}6\times100=60$ dan $0{,}6=60\%$.</p>
 </details>
 <details><summary><h3>D. Menulis kesimpulan</h3></summary>
 <p><strong>Catatan:</strong> Kesimpulan menyatakan hasil konversi sekaligus hubungan nilainya, bukan sekadar menyalin angka.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merangkum hasil konversi dengan kalimat tepat, langkah ringkas, dan tafsir sesuai informasi soal.</p>
 <h4>Poin bahasan</h4><ul><li>Nyatakan nilai awal dan bentuk setaranya.</li><li>Alasan dapat ditulis sebagai perkalian atau pembagian 100.</li><li>Soal konteks memerlukan penyebutan besaran acuan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kesimpulan matematis merangkum hasil dan maknanya: $0,275=27,5\%$ menyatakan nilai sama, sedangkan “27,5% dari keseluruhan” tepat hanya jika keseluruhan menjadi acuan soal.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan matematis merangkum hasil dan maknanya: $0{,}275=27{,}5\%$ menyatakan nilai sama, sedangkan “27,5% dari keseluruhan” tepat hanya jika keseluruhan menjadi acuan soal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun operasi konversi, kesetaraan, lalu tafsir singkat tanpa menambahkan klaim yang tidak didukung data.</p><ol><li>Tuliskan informasi diketahui dan bentuk yang diminta.</li><li>Hitung dengan mengalikan atau membagi 100.</li><li>Periksa dengan operasi kebalikan.</li><li>Nyatakan kesetaraan dan, jika relevan, acuan persennya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan 0,275 dari kapasitas acuan menghasilkan $0,275\times100=27,5$; kesimpulannya setara dengan 27,5% kapasitas acuan. Latihan: tulis kesimpulan untuk $18,6\%$ dalam desimal. Jawaban: $18,6\div100=0,186$, jadi 18,6% setara dengan 0,186 dari keseluruhan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan 0,275 dari kapasitas acuan menghasilkan $0{,}275\times100=27{,}5$; kesimpulannya setara dengan 27,5% kapasitas acuan. Latihan: tulis kesimpulan untuk $18{,}6\%$ dalam desimal. Jawaban: $18{,}6\div100=0{,}186$, jadi 18,6% setara dengan 0,186 dari keseluruhan.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini melatih kesimpulan setelah konversi, bukan laporan panjang atau kesimpulan statistik; latihan campuran ada di E. Aritmetika sosial lebih luas dapat dirujuk ke Buku 18 atau Buku 20, tetapi tidak diajarkan di sini.</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan pada C mencegah kesimpulan keliru; rumusan jelas berguna untuk latihan dan soal sehari-hari. Rujukan: Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Aritmetika Sosial; Van de Walle, Karp, &amp; Bay-Williams, <i>Elementary and Middle School Mathematics</i>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: menulis “0,275 adalah 27,5” tanpa % atau satuan. Koreksi: $0,275=27,5\%$; 27,5 tanpa % bernilai seratus kali lebih besar.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan pada C mencegah kesimpulan keliru; rumusan jelas berguna untuk latihan dan soal sehari-hari. Rujukan: Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Bilangan Rasional; Van de Walle, Karp, &amp; Bay-Williams, <i>Elementary and Middle School Mathematics</i>, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menulis “0,275 adalah 27,5” tanpa % atau satuan. Koreksi: $0{,}275=27{,}5\%$; 27,5 tanpa % bernilai seratus kali lebih besar.</p>
 </details>
 <details><summary><h3>E. Latihan</h3></summary>
 <p><strong>Catatan:</strong> Latihan menguji konversi dua arah dengan bilangan yang tidak selalu bulat.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyelesaikan konversi secara mandiri, menunjukkan operasi, dan menilai hasil tanpa bergantung pada pola jawaban sebelumnya.</p>
 <h4>Poin bahasan</h4><ul><li>Latihan mencakup desimal kecil, persen di atas 100%, dan nilai berkoma.</li><li>Pertahankan ketelitian angka.</li><li>Pemeriksaan balik membedakan kesalahan hitung dan notasi.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Desimal $d$ menjadi $100d\%$, sedangkan $p\%$ menjadi $p/100$. Dalam penulisan Indonesia, $0,125$ berarti seratus dua puluh lima perseribu, bukan 125.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kerjakan satu butir pada satu waktu dan tuliskan operasi; konversi balik harus menghasilkan bilangan semula.</p><ol><li>Kelompokkan soal: desimal ke persen atau sebaliknya.</li><li>Gunakan faktor 100 sesuai arah perubahan.</li><li>Rapikan nol tanpa mengubah nilai, misalnya $0,5=0,50$.</li><li>Uji dengan operasi kebalikan dan periksa tanda %.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $0,009\times100=0,9$, sehingga $0,009=0,9\%$. Latihan: ubah $247,5\%$ menjadi desimal. Jawaban: $247,5\div100=2,475$, sehingga $247,5\%=2,475$; pemeriksaan $2,475\times100=247,5$.</p>
+<h4>Definisi &amp; notasi</h4><p>Desimal $d$ menjadi $100d\%$, sedangkan $p\%$ menjadi $p/100$. Dalam penulisan Indonesia, $0{,}125$ berarti seratus dua puluh lima perseribu, bukan 125.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan satu butir pada satu waktu dan tuliskan operasi; konversi balik harus menghasilkan bilangan semula.</p><ol><li>Kelompokkan soal: desimal ke persen atau sebaliknya.</li><li>Gunakan faktor 100 sesuai arah perubahan.</li><li>Rapikan nol tanpa mengubah nilai, misalnya $0{,}5=0{,}50$.</li><li>Uji dengan operasi kebalikan dan periksa tanda %.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $0{,}009\times100=0{,}9$, sehingga $0{,}009=0{,}9\%$. Latihan: ubah $247{,}5\%$ menjadi desimal. Jawaban: $247{,}5\div100=2{,}475$, sehingga $247{,}5\%=2{,}475$; pemeriksaan $2{,}475\times100=247{,}5$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menguji konversi dan pemeriksaan dasar, bukan menghitung diskon dari harga atau harga sebelum diskon; penerapan sehari-hari ada di F. Aritmetika sosial yang lebih luas di luar cakupan dan dapat dipelajari melalui Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Latihan memakai aturan A, contoh B, pemeriksaan C, dan penyampaian hasil D sebelum diterapkan pada soal kontekstual. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.1; Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: $0,009=0,09\%$. Koreksi: kalikan 100, yakni geser koma dua tempat ke kanan, sehingga $0,009=0,9\%$.</p>
+<h4>Keterkaitan</h4><p>Latihan memakai aturan A, contoh B, pemeriksaan C, dan penyampaian hasil D sebelum diterapkan pada soal kontekstual. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.1; Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: $0{,}009=0{,}09\%$. Koreksi: kalikan 100, yakni geser koma dua tempat ke kanan, sehingga $0{,}009=0{,}9\%$.</p>
 </details>
-<details><summary><h3>F. penerapan Menggeser koma pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Menggeser koma pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Dalam belanja, konversi persen ke desimal membantu membedakan potongan dari harga yang dibayar.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan konversi persen-desimal untuk menafsirkan diskon, menghitung potongan, dan menjelaskan harga sisa.</p>
 <h4>Poin bahasan</h4><ul><li>Desimal diskon dikalikan dengan harga awal untuk memperoleh potongan.</li><li>Harga setelah diskon memakai persentase sisa, bukan mengurangi angka persen dari harga.</li><li>Periksa potongan dan harga akhir terhadap harga semula.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk harga awal $H$ dan diskon $r\%$, potongan adalah $(r/100)H$ dan persentase dibayar $(100-r)\%$. Diskon 12% berarti potongan 0,12 kali harga dan pembayaran 88% atau 0,88 kali harga.</p>
 <h4>Rumus &amp; prosedur</h4><p>Konversikan diskon ke desimal sebelum mengalikan; desimal diskon menyatakan bagian dipotong, sedangkan desimal sisa menyatakan bagian dibayar.</p><ol><li>Catat harga awal dan diskon persen.</li><li>Ubah diskon menjadi desimal dengan membagi 100.</li><li>Kalikan desimal diskon dengan harga awal untuk memperoleh potongan.</li><li>Kurangi potongan dari harga awal atau kalikan dengan desimal persentase sisa.</li><li>Periksa harga akhir lebih rendah dan kedua bagian berjumlah 100%.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: jaket Rp360.000 didiskon 12,5%. $12,5\%=0,125$; potongan $0,125\times Rp360.000=Rp45.000$. Harga akhir $Rp360.000-Rp45.000=Rp315.000$, setara membayar 87,5% harga awal. Latihan: sepatu Rp275.000 didiskon 8%. Jawaban: $8\%=0,08$; potongan $0,08\times Rp275.000=Rp22.000$; harga akhir Rp253.000.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jaket Rp360.000 didiskon 12,5%. $12{,}5\%=0{,}125$; potongan $0{,}125\times Rp360.000=Rp45.000$. Harga akhir $Rp360.000-Rp45.000=Rp315.000$, setara membayar 87,5% harga awal. Latihan: sepatu Rp275.000 didiskon 8%. Jawaban: $8\%=0{,}08$; potongan $0{,}08\times Rp275.000=Rp22.000$; harga akhir Rp253.000.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada satu diskon langsung tanpa pajak, diskon bertingkat, bunga, atau perubahan harga dari waktu ke waktu. Ini penerapan konversi, bukan pembahasan lengkap aritmetika sosial; Buku 18 dan Buku 20 bukan materi inti.</p>
-<h4>Keterkaitan</h4><p>Konversi dan pemeriksaan A sampai E mendukung penghitungan potongan; materi ini menjembatani penghitungan persen dari bilangan dan aritmetika sosial. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.3; Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Aritmetika Sosial.</p>
+<h4>Keterkaitan</h4><p>Konversi dan pemeriksaan A sampai E mendukung penghitungan potongan; materi ini menjembatani penghitungan persen dari bilangan dan aritmetika sosial. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <i>Prealgebra 2e</i>, OpenStax (2020), §6.3; Susanto dkk., <i>Matematika untuk SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: menganggap diskon 8% berarti membayar 8% harga dan menyebut Rp22.000 sebagai harga akhir. Koreksi: Rp22.000 adalah potongan, sehingga harga dibayar Rp275.000 dikurangi Rp22.000, yaitu Rp253.000.</p>
 </details></details>
 
 <details>
 <summary><h2>Bab 6: Menghitung persen dari bilangan</h2></summary>
-<p>Bab ini membahas cara menentukan suatu persen dari bilangan, mulai dari nilai persen yang mudah dihitung hingga penerapan dan pemeriksaan hasil. Gagasan utamanya ialah menafsirkan persen sebagai bagian per seratus, memilih cara hitung yang sesuai, lalu menilai apakah jawabannya masuk akal.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menentukan suatu persen dari bilangan, mulai dari nilai persen yang mudah dihitung hingga penerapan dan pemeriksaan hasil. Gagasan utamanya ialah menafsirkan persen sebagai bagian per seratus, memilih cara hitung yang sesuai, lalu menilai apakah jawabannya masuk akal.</p>
 
 <details>
 <summary><h3>A. Sepuluh persen</h3></summary>
@@ -543,7 +551,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$10\%\text{ dari }n=(10/100)n=n/10$.</p><ol><li>Tentukan bilangan yang dicari persennya.</li><li>Bagi bilangan itu dengan 10.</li><li>Periksa bahwa hasilnya sepersepuluh dari bilangan awal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $10\%$ dari 240 ialah $240/10=24$. Latihan: hitung $10\%$ dari 370. Jawaban: $370/10=37$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada 10% yang mudah dihitung, bukan strategi umum untuk persen sembarang atau materi aplikasi lanjutan dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pembagian dan pecahan sederhana; cara ini menjadi bekal untuk 25% serta perhitungan persen lain, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1, dan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pembagian dan pecahan sederhana; cara ini menjadi bekal untuk 25% serta perhitungan persen lain, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1, dan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi dengan 100, bukan 10; gunakan $10\%=1/10$ untuk memperoleh nilai yang benar.</p>
 </details>
 
@@ -558,7 +566,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$25\%\text{ dari }n=(25/100)n=n/4$.</p><ol><li>Ubah 25% menjadi pecahan $1/4$.</li><li>Bagi bilangan yang diberikan dengan empat.</li><li>Pastikan hasilnya sama dengan seperempat bilangan asal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $25\%$ dari 132 ialah $132/4=33$. Latihan: hitung $25\%$ dari 196. Jawaban: $196/4=49$.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya hanya hubungan 25% dengan seperempat, bukan pembahasan 50% secara terpisah atau pemecahan persen majemuk dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman persen sebagai per seratus dan pembagian; strategi seperempat memperluas cara 10% dan mendukung perhitungan persen berikutnya, sesuai Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1, serta Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman persen sebagai per seratus dan pembagian; strategi seperempat memperluas cara 10% dan mendukung perhitungan persen berikutnya, sesuai Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1, serta Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi dengan 25; karena $25/100=1/4$, bilangan harus dibagi empat.</p>
 </details>
 
@@ -573,7 +581,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$50\%\text{ dari }n=(50/100)n=n/2$.</p><ol><li>Kenali bilangan yang menjadi keseluruhan.</li><li>Bagilah bilangan tersebut dengan dua.</li><li>Periksa bahwa hasilnya setengah dan lebih kecil dari keseluruhan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $50\%$ dari 86 ialah $86/2=43$. Latihan: hitung $50\%$ dari 154. Jawaban: $154/2=77$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas 50% sebagai setengah, bukan persen lain atau penggabungan diskon dan pajak yang dikembangkan dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembagian dua dan pemahaman 25% sebagai pecahan; makna setengah akan membantu menilai contoh dan hasil hitung, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.2, dan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembagian dua dan pemahaman 25% sebagai pecahan; makna setengah akan membantu menilai contoh dan hasil hitung, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.2, dan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap 50% sama dengan membagi seratus; gunakan $50/100=1/2$, lalu bagi bilangan dengan dua.</p>
 </details>
 
@@ -588,7 +596,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$p\%\text{ dari }n=(p/100)\times n$.</p><ol><li>Tulis persen sebagai pecahan per seratus.</li><li>Kalikan pecahan itu dengan bilangan asal.</li><li>Periksa hasil dengan perkiraan atau perbandingan terhadap keseluruhan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $35\%$ dari 240 ialah $(35/100)\times240=84$. Latihan: hitung $18\%$ dari 350. Jawaban: $(18/100)\times350=63$.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan mencakup penerapan rumus pada persen sederhana, bukan perubahan persen berturut-turut atau aplikasi finansial yang dibahas dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah perkalian pecahan dan makna persen; rumus ini menyatukan strategi subbab sebelumnya dan mempersiapkan pemeriksaan hasil, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.3, dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah perkalian pecahan dan makna persen; rumus ini menyatukan strategi subbab sebelumnya dan mempersiapkan pemeriksaan hasil, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.3, dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengalikan dengan $p$ tanpa membaginya dengan 100; ubah $p\%$ menjadi $p/100$ sebelum mengalikan.</p>
 </details>
 
@@ -601,21 +609,23 @@
 <ul><li>Untuk persen di bawah 100%, hasil harus lebih kecil dari bilangan positif asal.</li><li>Persen yang mendekati 50% semestinya menghasilkan nilai dekat setengah keseluruhan.</li><li>Penghitungan ulang dapat dilakukan dengan rumus atau pecahan setara.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan hasil ialah penilaian apakah nilai yang dihitung cocok dengan hubungan antara $p\%$ dan bilangan $n$. Untuk $0\leq p\leq100$ dan $n>0$, nilai $(p/100)n$ berada antara 0 dan $n$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung $r=(p/100)n$, lalu bandingkan $r$ dengan perkiraan dan batas yang ditentukan oleh $p$.</p><ol><li>Hitung nilai menggunakan rumus persen.</li><li>Perkirakan hasil memakai persen yang mudah, seperti 10%, 25%, atau 50%.</li><li>Pastikan hasil memenuhi batas dan hitung ulang bila berbeda jauh.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $42\%$ dari 250 ialah $105$; hasil ini dekat dengan setengah dari 250, yaitu 125, dan lebih kecil dari 250. Latihan: periksa $16\%$ dari 225. Jawaban: $36$; nilainya sedikit di bawah 10% dari 225, yaitu 22,5? Tidak, 16% semestinya di atas 10%; karena $36>22{,}5$ dan $36<225$, hasilnya wajar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $42\%$ dari 250 ialah $105$; hasil ini dekat dengan setengah dari 250, yaitu 125, dan lebih kecil dari 250. Latihan: periksa $16\%$ dari 225. Jawaban: $36$; Jawaban: $36$; nilai ini lebih besar dari $10\%$ ($22{,}5$) dan kurang dari $225$, sehingga wajar untuk $16\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini memeriksa kewajaran hasil persen dari bilangan, bukan membahas persen tak bulat secara mendalam atau konteks aplikasi Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah rumus pada subbab Contoh; pemeriksaan ini menutup rangkaian dan menjadi kebiasaan untuk materi persen berikutnya, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah rumus pada subbab Contoh; pemeriksaan ini menutup rangkaian dan menjadi kebiasaan untuk materi persen berikutnya, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut 36 kurang dari 10% dari 225; koreksinya, bandingkan dengan 22,5 dan simpulkan bahwa 36 berada di atas 10%, sesuai dengan 16%.</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 7: Persen yang tidak bulat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas persen yang tidak bulat secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details><summary><h3>A. Dua belas koma lima persen</h3></summary>
 <p><strong>Catatan:</strong> Dua belas koma lima persen mudah dihitung karena setara dengan seperdelapan dari suatu jumlah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menghitung 12,5% dari suatu bilangan dan memeriksa kewajaran hasilnya.</p>
 <h4>Poin bahasan</h4><ul><li>Makna 12,5 per 100.</li><li>Kesetaraan dengan 1/8.</li><li>Pemeriksaan melalui perkalian balik.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus, sehingga 12,5% = 12,5/100 = 0,125 = 1/8. Untuk bilangan dasar $n$, bagian yang dicari ialah $0,125n$.</p>
-<h4>Rumus &amp; prosedur</h4><p>$12,5\% \times n = n/8$.</p><ol><li>Ubah persen menjadi 1/8.</li><li>Bagikan bilangan dasar dengan 8.</li><li>Kalikan hasil dengan 8 untuk memeriksa.</li></ol>
+<h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus, sehingga 12,5% = 12,5/100 = 0,125 = 1/8. Untuk bilangan dasar $n$, bagian yang dicari ialah $0{,}125n$.</p>
+<h4>Rumus &amp; prosedur</h4><p>$12{,}5\% \times n = n/8$.</p><ol><li>Ubah persen menjadi 1/8.</li><li>Bagikan bilangan dasar dengan 8.</li><li>Kalikan hasil dengan 8 untuk memeriksa.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 12,5% dari 64 = 64/8 = 8. Latihan: hitung 12,5% dari 104. Jawaban: 104/8 = 13.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas khusus 12,5% sebagai pecahan sederhana, bukan pendekatan persen berulang atau penerapan diskon pada Buku 18 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pecahan dan pembagian; kesetaraan persen-pecahan menjadi bekal subbab B, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
@@ -627,7 +637,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu menghitung 33% dari suatu jumlah dan menjelaskan bahwa hasilnya pendekatan sepertiga.</p>
 <h4>Poin bahasan</h4><ul><li>33% sebagai 33/100.</li><li>Perbandingan dengan 1/3.</li><li>Ketelitian nilai pendekatan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>33% = 33/100 = 0,33, sedangkan 1/3 = 33,333...%. Karena itu 33% hanya mendekati sepertiga, bukan sama persis dengannya.</p>
-<h4>Rumus &amp; prosedur</h4><p>$33\% \times n = 0,33n$; gunakan $n/3$ hanya sebagai taksiran.</p><ol><li>Ubah 33% menjadi 0,33.</li><li>Kalikan dengan jumlah dasar.</li><li>Bandingkan hasil dengan taksiran sepertiga.</li></ol>
+<h4>Rumus &amp; prosedur</h4><p>$33\% \times n = 0{,}33n$; gunakan $n/3$ hanya sebagai taksiran.</p><ol><li>Ubah 33% menjadi 0,33.</li><li>Kalikan dengan jumlah dasar.</li><li>Bandingkan hasil dengan taksiran sepertiga.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 33% dari 150 = 0,33 × 150 = 49,5. Latihan: hitung 33% dari 240. Jawaban: 0,33 × 240 = 79,2.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya nilai 33% dan pendekatannya, bukan pembulatan desimal mendalam atau perbandingan bertingkat pada Buku 18 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>Berbekal konversi persen dari subbab A, pembaca melanjutkan ke contoh hitung dan taksiran; rujukan terkait ialah Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
@@ -654,7 +664,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan balik: $b \div (p/100) \approx n$.</p><ol><li>Hitung bagian dengan faktor desimal.</li><li>Taksir hasil dan cek batasnya.</li><li>Bagikan hasil dengan faktor persen untuk memperoleh dasar.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 6,25% dari 320 = 0,0625 × 320 = 20; pemeriksaan 20 ÷ 0,0625 = 320. Latihan: periksa 4% dari 275 = 11. Jawaban: 11 ÷ 0,04 = 275.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada hasil pencarian bagian, bukan audit transaksi atau strategi pemeriksaan yang menjadi cakupan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Konversi dan contoh dari subbab sebelumnya menjadi prasyarat; pemeriksaan ini diterapkan dalam latihan subbab E, sejalan dengan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Konversi dan contoh dari subbab sebelumnya menjadi prasyarat; pemeriksaan ini diterapkan dalam latihan subbab E, sejalan dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Hasil yang lebih besar daripada dasar positif untuk persen di bawah 100% patut dicurigai; periksa kembali faktor desimal dan perkalian.</p>
 </details>
 <details><summary><h3>E. Latihan</h3></summary>
@@ -666,22 +676,22 @@
 <h4>Rumus &amp; prosedur</h4><p>$b=(p/100)n$.</p><ol><li>Tandai nilai persen dan dasar.</li><li>Ubah persen menjadi desimal dan kalikan.</li><li>Periksa besar hasil dengan taksiran.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 2,5% dari 360 = 0,025 × 360 = 9. Latihan: hitung 7,2% dari 250. Jawaban: 0,072 × 250 = 18.</p>
 <h4>Batas Cakupan</h4><p>Latihan ini hanya mencari bagian dari jumlah yang diketahui, bukan soal campuran berjenjang atau penerapan keuangan pada Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan pada subbab D mendukung latihan mandiri ini; keterampilan berikutnya diterapkan pada masalah sehari-hari, dengan rujukan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan pada subbab D mendukung latihan mandiri ini; keterampilan berikutnya diterapkan pada masalah sehari-hari, dengan rujukan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Mengalikan langsung dengan 7,2 alih-alih 0,072 menghasilkan nilai seratus kali terlalu besar; ubah persen dahulu.</p>
 </details>
-<details><summary><h3>F. penerapan Dua belas koma lima persen pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Dua belas koma lima persen pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Persentase 12,5% dapat digunakan untuk menemukan bagian dalam situasi sederhana yang jumlah dasarnya jelas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu memodelkan situasi sehari-hari dengan 12,5% dan menafsirkan hasilnya sesuai satuan.</p>
 <h4>Poin bahasan</h4><ul><li>Mengenali jumlah dasar.</li><li>Menggunakan kesetaraan 12,5% dan 1/8.</li><li>Menafsirkan nilai bagian dalam konteks.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jumlah dasar $n$ ialah keseluruhan yang dikenai persentase; bagian 12,5%-nya ialah $n/8$. Satuan bagian mengikuti satuan jumlah dasar.</p>
-<h4>Rumus &amp; prosedur</h4><p>$12,5\% \times n = n/8$.</p><ol><li>Tentukan keseluruhan dan satuannya.</li><li>Hitung seperdelapan dari keseluruhan.</li><li>Tulis hasil beserta satuan dan maknanya.</li></ol>
+<h4>Rumus &amp; prosedur</h4><p>$12{,}5\% \times n = n/8$.</p><ol><li>Tentukan keseluruhan dan satuannya.</li><li>Hitung seperdelapan dari keseluruhan.</li><li>Tulis hasil beserta satuan dan maknanya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 12,5% dari tagihan Rp184.000 = 184.000/8 = Rp23.000. Latihan: 12,5% dari 56 liter berapa? Jawaban: 56/8 = 7 liter.</p>
 <h4>Batas Cakupan</h4><p>Contoh hanya memodelkan pencarian bagian sederhana; pajak, diskon bertingkat, dan perencanaan belanja berada di luar cakupan ini serta Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Kesetaraan pecahan dari subbab A dan latihan E menjadi prasyarat; pemeriksaan konteks dilanjutkan pada subbab G, sejalan dengan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Kesetaraan pecahan dari subbab A dan latihan E menjadi prasyarat; pemeriksaan konteks dilanjutkan pada subbab G, sejalan dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Memilih angka pembayaran sebagai dasar padahal yang diminta bagian dari tagihan mengubah makna soal; tandai keseluruhan sebelum menghitung.</p>
 </details>
-<details><summary><h3>G. pemeriksaan hasil pekerjaan tentang Dua belas koma lima persen</h3></summary>
+<details><summary><h3>G. Pemeriksaan hasil pekerjaan tentang Dua belas koma lima persen</h3></summary>
 <p><strong>Catatan:</strong> Pemeriksaan akhir memastikan model, hitungan, satuan, dan kewajaran jawaban 12,5% konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu meninjau seluruh langkah penyelesaian 12,5% dan membetulkan kesalahan yang ditemukan.</p>
@@ -690,13 +700,13 @@
 <h4>Rumus &amp; prosedur</h4><p>$b=n/8$; pemeriksaan: $8b=n$.</p><ol><li>Periksa kembali dasar dan satuan.</li><li>Hitung bagian dengan membagi delapan.</li><li>Kalikan hasil dengan delapan dan bandingkan dengan dasar.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 12,5% dari 336 = 336/8 = 42; cek 42 × 8 = 336. Latihan: uji hasil 12,5% dari 152 = 19. Jawaban: benar, sebab 19 × 8 = 152.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada perhitungan 12,5% dari suatu dasar; pencarian persentase atau dasar yang belum diketahui dibahas di luar bab ini, termasuk Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Penerapan subbab F menyediakan konteks untuk pemeriksaan akhir; bab berikutnya dapat memperluas pencarian bagian, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2, dan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Penerapan subbab F menyediakan konteks untuk pemeriksaan akhir; bab berikutnya dapat memperluas pencarian bagian, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2, dan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menganggap hasil pembagian saja cukup tanpa memeriksa konteks; kalikan kembali dengan delapan dan pastikan satuan serta dasar cocok.</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 8: Mencari bagian</h2></summary>
-<p>Bab ini membahas cara menentukan bagian ketika persentase dan keseluruhan diketahui, lalu menaksir, memeriksa, dan menyampaikan hasilnya dalam konteks soal.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menentukan bagian ketika persentase dan keseluruhan diketahui, lalu menaksir, memeriksa, dan menyampaikan hasilnya dalam konteks soal.</p>
 
 <details><summary><h3>A. Persen diketahui</h3></summary>
 <p><strong>Catatan:</strong> Persen yang diketahui diubah menjadi pecahan per seratus, kemudian dikalikan dengan keseluruhan.</p>
@@ -706,7 +716,7 @@
 <h4>Definisi &amp; notasi</h4><p>Jika p% dari keseluruhan N dicari, bagian B adalah p per seratus dari N. Notasinya: B = (p/100) × N.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan B = (p/100) × N.</p><ol><li>Tentukan p dan N.</li><li>Ubah p% menjadi p/100, lalu kalikan dengan N.</li><li>Periksa hasil dengan taksiran sederhana.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 18% dari 250 = 0,18 × 250 = 45. Latihan: hitung 12% dari 150. Jawaban: 18.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini hanya mencari bagian, bukan mencari persentase atau keseluruhan seperti pada Buku 18 dan Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mencari bagian, sesuai Bab 8 buku ini; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai per seratus; rumus ini dipakai pada contoh dan penerapan berikutnya, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengalikan dengan p, bukan p/100; ubah persen ke pecahan per seratus sebelum menghitung.</p>
 </details>
@@ -719,7 +729,7 @@
 <h4>Definisi &amp; notasi</h4><p>Persentase p% setara dengan p/100 atau desimalnya, sedangkan N menyatakan keseluruhan dan B bagian yang dicari.</p>
 <h4>Rumus &amp; prosedur</h4><p>B = (p/100) × N.</p><ol><li>Tandai p dan N pada soal.</li><li>Hitung p/100 × N.</li><li>Tafsirkan B sesuai konteks.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 27% dari 80 = 0,27 × 80 = 21,6. Latihan: hitung 16% dari 125. Jawaban: 20.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada contoh hitung langsung, bukan pemeriksaan terperinci pada subbab C atau konteks harian pada subbab F, dan tidak membahas cakupan Buku 18 atau Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memberi contoh mencari bagian, sesuai Bab 8 buku ini; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10.</p>
 <h4>Keterkaitan</h4><p>Rumus subbab A menjadi prasyarat; pemeriksaan pada subbab C melanjutkan pekerjaan ini, dengan dukungan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membaca 27% sebagai 27; gunakan 0,27 atau 27/100 agar hasil sebanding dengan keseluruhan.</p>
 </details>
@@ -732,8 +742,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan hasil menguji apakah B sesuai dengan p% dari N. Untuk 0% ≤ p ≤ 100%, berlaku 0 ≤ B ≤ N.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung B = (p/100) × N, lalu bandingkan dengan taksiran p% dari N.</p><ol><li>Perkirakan hasil memakai persen yang mudah.</li><li>Hitung nilai tepat dengan rumus.</li><li>Bandingkan besar dan satuan hasil.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 32% dari 75 = 24; taksiran 30% dari 75 = 22,5, jadi hasilnya wajar. Latihan: apakah 125% dari 40 sama dengan 50? Jawaban: ya, sebab 1,25 × 40 = 50.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini memeriksa hasil mencari bagian, bukan mencari nilai yang belum diketahui seperti pada Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Perhitungan subbab B menjadi bahan pemeriksaan dan kesimpulannya diterapkan pada subbab D; pendekatan ini terkait dengan Van de Walle dkk. (2021).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memeriksa hasil mencari bagian di Bab 8 buku ini; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Perhitungan subbab B menjadi bahan pemeriksaan dan kesimpulannya diterapkan pada subbab D; pendekatan ini terkait dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap bagian selalu lebih kecil dari keseluruhan; untuk persentase di atas 100%, bagian dapat lebih besar.</p>
 </details>
 
@@ -745,8 +755,8 @@
 <h4>Definisi &amp; notasi</h4><p>Kesimpulan adalah pernyataan akhir tentang bagian B dari keseluruhan N pada persentase p%. Simbol B, p, dan N mempertahankan makna yang sama dalam kalimat jawaban.</p>
 <h4>Rumus &amp; prosedur</h4><p>B = (p/100) × N, lalu tulis makna B dalam konteks.</p><ol><li>Hitung bagian menggunakan rumus.</li><li>Periksa angka dan satuan.</li><li>Jawab dengan kalimat lengkap.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 22% dari 150 siswa = 33 siswa; kesimpulan: ada 33 siswa pada kelompok itu. Latihan: 15% dari 200 bibit berapa? Jawaban: 30 bibit.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada penyajian kesimpulan dari bagian yang sudah dihitung, bukan format laporan Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab C menyediakan hasil yang telah diperiksa; subbab E memperluas latihan, selaras dengan Susanto dkk. (2022).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menyajikan kesimpulan dari bagian yang dihitung di Bab 8; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Subbab C menyediakan hasil yang telah diperiksa; subbab E memperluas latihan, selaras dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi angka tanpa menjawab objek yang ditanya; lengkapi jawaban dengan satuan dan konteks.</p>
 </details>
 
@@ -758,12 +768,12 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk p% dari N, bagian tetap B = (p/100) × N meskipun p atau N berupa desimal. Persen dapat pula dinyatakan sebagai pecahan ekuivalen.</p>
 <h4>Rumus &amp; prosedur</h4><p>B = (p/100) × N; pilih bentuk pecahan atau desimal yang mudah dihitung.</p><ol><li>Identifikasi p dan N.</li><li>Pilih bentuk hitung yang setara.</li><li>Hitung dan uji kewajaran hasil.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 37,5% dari 64 = 3/8 × 64 = 24. Latihan: hitung 2,5% dari 240. Jawaban: 6.</p>
-<h4>Batas Cakupan</h4><p>Variasi tetap mencari bagian ketika p dan N diketahui; mencari keseluruhan atau persentase berada di luar subbab ini dan cakupan Buku 18 serta Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mencari bagian, sesuai Bab 8 buku ini; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10.</p>
 <h4>Keterkaitan</h4><p>Kesimpulan dari subbab D menjadi dasar latihan mandiri; soal konteks dilanjutkan pada subbab F, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah 2,5% menjadi 0,25; bagi angka persen dengan 100 sehingga menjadi 0,025.</p>
 </details>
 
-<details><summary><h3>F. penerapan Persen diketahui pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Persen diketahui pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Soal sehari-hari dapat diselesaikan dengan mengenali keseluruhan, persentase, dan bagian yang ditanyakan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan situasi harian menjadi perhitungan bagian dari keseluruhan.</p>
@@ -771,8 +781,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam soal kontekstual, N adalah jumlah keseluruhan dan p% adalah proporsi yang dipilih; bagian yang dicari tetap B = (p/100) × N.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bagian = persentase dalam desimal × keseluruhan.</p><ol><li>Ambil nilai p dan N dari cerita.</li><li>Kalikan N dengan p/100.</li><li>Jawab menggunakan satuan konteks.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 360.000 rupiah, 15% dialokasikan untuk tabungan; 0,15 × 360.000 = 54.000 rupiah. Latihan: 8% dari 250 tanaman berbunga berapa? Jawaban: 20 tanaman.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini hanya mencari bagian dari persentase dan jumlah yang diketahui, bukan mencari keseluruhan pada bab berikutnya atau materi Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Variasi pada subbab E menjadi bekal menerjemahkan soal nyata; penerapan ini sejalan dengan Susanto dkk. (2022) dan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4–§6.5.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mencari bagian, sesuai Bab 8 buku ini; mencari keseluruhan dibahas di Bab 9 dan mencari persen di Bab 10. Diskon, pajak, dan bunga tunggal dibahas di Bab 12-14 buku ini.</p>
+<h4>Keterkaitan</h4><p>Variasi pada subbab E menjadi bekal menerjemahkan soal nyata; penerapan ini sejalan dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio dan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4–§6.5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerapkan persen pada nilai yang bukan keseluruhan; tandai dulu jumlah dasar yang menjadi 100%.</p>
 </details>
 </details>
@@ -780,6 +790,8 @@
 <details>
 <summary><h2>Bab 9: Mencari keseluruhan</h2></summary>
 
+
+<p><strong>Catatan:</strong> Bab ini membahas mencari keseluruhan secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details>
 <summary><h3>A. Bagian diketahui</h3></summary>
 <p><strong>Catatan:</strong> Jika nilai bagian dan persentasenya diketahui, keseluruhan diperoleh dengan membandingkan bagian itu terhadap persentase dalam bentuk desimal.</p>
@@ -794,9 +806,9 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $K=b\div(p/100)$, dengan $p\ne0$.</p><ol>
 <li>Tulis nilai bagian dan persentasenya.</li><li>Ubah persen menjadi desimal.</li><li>Bagi bagian dengan desimal itu, lalu periksa dengan perkalian.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 24 adalah 30% dari suatu bilangan, sehingga $K=24\div0,30=80$. Latihan: 18 adalah 12% dari bilangan berapa? Jawaban: $18\div0,12=150$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 24 adalah 30% dari suatu bilangan, sehingga $K=24\div0{,}30=80$. Latihan: 18 adalah 12% dari bilangan berapa? Jawaban: $18\div0{,}12=150$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada menentukan keseluruhan dari bagian dan persen, bukan mencari persentase atau membahas perbandingan yang lebih luas pada Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Pengetahuan tentang persen sebagai bagian per seratus menjadi prasyarat; contoh dan pemeriksaan pada subbab berikutnya mengembangkan cara yang sama. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5; Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>A menetapkan hubungan bagian-keseluruhan yang menjadi dasar contoh hitung di B; gagasan persen sebagai per seratus sejalan dengan OpenStax (2020, §6.2, §6.5), Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
 <h4>Kesalahan umum</h4><p>Mengalikan bagian dengan desimal persen menghasilkan nilai yang lebih kecil, bukan keseluruhan; koreksinya ialah membagi bagian dengan desimal tersebut.</p>
 </details>
 
@@ -814,9 +826,9 @@
 <h4>Rumus &amp; prosedur</h4><p>Rumusnya $K=b\div(p/100)$; hasil dapat diperiksa dengan $K(p/100)=b$.</p><ol>
 <li>Identifikasi bagian yang nilainya sudah diketahui.</li><li>Nyatakan persen sebagai desimal atau pecahan.</li><li>Hitung nilai utuh dan substitusikan kembali untuk memeriksa.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 35 adalah 25% dari suatu bilangan, maka $K=35\div0,25=140$; pemeriksaan: $0,25(140)=35$. Latihan: 42 adalah 35% dari bilangan berapa? Jawaban: $42\div0,35=120$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 35 adalah 25% dari suatu bilangan, maka $K=35\div0{,}25=140$; pemeriksaan: $0{,}25(140)=35$. Latihan: 42 adalah 35% dari bilangan berapa? Jawaban: $42\div0{,}35=120$.</p>
 <h4>Batas Cakupan</h4><p>Contoh di sini hanya menguatkan pencarian keseluruhan; pembahasan tidak meluas ke soal menentukan bagian atau persen maupun cakupan umum Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan definisi bagian diketahui pada A dan menjadi bahan untuk pemeriksaan sistematis pada C. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5; Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>B menerapkan rumus A lewat contoh numerik, lalu menyediakan jawaban untuk diuji di C. Urutan dari hubungan persen ke perhitungan ini terkait dengan OpenStax (2020, §6.2, §6.5), Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
 <h4>Kesalahan umum</h4><p>Menganggap 25% sama dengan 25, bukan 0,25, membuat hasil meleset; ubah persen menjadi pecahan per seratus sebelum membagi.</p>
 </details>
 
@@ -834,9 +846,9 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa dengan $b_{\text{cek}}=K(p/100)$ dan pastikan $b_{\text{cek}}=b$.</p><ol>
 <li>Hitung keseluruhan menggunakan rumus yang sesuai.</li><li>Kalikan hasil dengan persentase sebagai desimal.</li><li>Bandingkan hasil balik dan perbaiki bila tidak sama.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 56 adalah 40% dari suatu bilangan; $K=56\div0,40=140$, dan $0,40(140)=56$. Latihan: 27 adalah 18% dari bilangan berapa? Jawaban: $K=27\div0,18=150$; pemeriksaan $0,18(150)=27$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 56 adalah 40% dari suatu bilangan; $K=56\div0{,}40=140$, dan $0{,}40(140)=56$. Latihan: 27 adalah 18% dari bilangan berapa? Jawaban: $K=27\div0{,}18=150$; pemeriksaan $0{,}18(150)=27$.</p>
 <h4>Batas Cakupan</h4><p>Bagian ini memeriksa hasil pencarian keseluruhan, bukan mengajarkan seluruh strategi estimasi atau pengukuran dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan memakai rumus dari A dan contoh dari B, lalu mendukung penulisan kesimpulan pada D. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5; Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>C memvalidasi hasil B dengan rumus A melalui operasi kebalikan; pemeriksaan ini mendasari kesimpulan kontekstual di D. Penekanan pada hubungan dan verifikasi sejalan dengan OpenStax (2020, §6.2, §6.5), Van de Walle dkk. (2021), serta Susanto dkk. (2022).</p>
 <h4>Kesalahan umum</h4><p>Menguji jawaban dengan membagi keseluruhan sekali lagi tidak mengembalikan bagian; kalikan keseluruhan dengan desimal persen untuk pemeriksaan balik.</p>
 </details>
 
@@ -854,9 +866,9 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan $K=b\div(p/100)$, lalu nyatakan nilai dan maknanya dalam satu kalimat.</p><ol>
 <li>Hitung keseluruhan dari bagian dan persen.</li><li>Periksa hasil dengan mengalikan kembali.</li><li>Tulis jawaban lengkap yang merespons pertanyaan.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 39 siswa adalah 30% dari peserta kegiatan; $39\div0,30=130$, jadi kegiatan itu diikuti 130 siswa. Latihan: 52 kg merupakan 65% dari suatu muatan; berapa muatan seluruhnya? Jawaban: $52\div0,65=80$ kg.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 39 siswa adalah 30% dari peserta kegiatan; $39\div0{,}30=130$, jadi kegiatan itu diikuti 130 siswa. Latihan: 52 kg merupakan 65% dari suatu muatan; berapa muatan seluruhnya? Jawaban: $52\div0{,}65=80$ kg.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada penyampaian jawaban pencarian keseluruhan, bukan variasi model soal atau penerapan luas yang menjadi cakupan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Kesimpulan bergantung pada perhitungan dan pemeriksaan di subbab sebelumnya, kemudian menyiapkan penerapan dalam variasi soal E. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5; Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>D mengubah hasil yang telah diperiksa di C menjadi jawaban bermakna, lalu menjadi landasan menerapkan metode pada variasi E. Hubungan persen dan konteks ini dapat ditautkan dengan OpenStax (2020, §6.2, §6.5), Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
 <h4>Kesalahan umum</h4><p>Menulis angka saja tidak menjelaskan apa yang ditemukan; sertakan satuan atau objek dan nyatakan bahwa nilai itu adalah keseluruhan.</p>
 </details>
 
@@ -870,13 +882,13 @@
 <li>Mengabaikan rincian cerita yang tidak diperlukan untuk menentukan $b$ dan $p$.</li>
 <li>Memeriksa jawaban serta menyesuaikan satuan dengan konteks.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk bagian $b$ yang setara dengan $p\%$ dari keseluruhan $K$, berlaku $b=(p/100)K$, apa pun bentuk cerita soalnya. Persen harus dikonversi dengan nilai yang sama, misalnya $62,5\%=0,625$.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk bagian $b$ yang setara dengan $p\%$ dari keseluruhan $K$, berlaku $b=(p/100)K$, apa pun bentuk cerita soalnya. Persen harus dikonversi dengan nilai yang sama, misalnya $62{,}5\%=0{,}625$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $K=b\div(p/100)$ dan pertahankan satuan bagian pada hasil keseluruhan.</p><ol>
 <li>Pilih informasi yang menunjukkan bagian dan persentase.</li><li>Konversi persen, lalu hitung nilai utuh.</li><li>Periksa dengan perkalian dan tulis satuan yang sesuai.</li>
 </ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 45 liter adalah 37,5% dari isi tangki; $45\div0,375=120$ liter. Latihan: 63 m merupakan 70% dari panjang seluruh kabel; berapa panjangnya? Jawaban: $63\div0,70=90$ m.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 45 liter adalah 37,5% dari isi tangki; $45\div0{,}375=120$ liter. Latihan: 63 m merupakan 70% dari panjang seluruh kabel; berapa panjangnya? Jawaban: $63\div0{,}70=90$ m.</p>
 <h4>Batas Cakupan</h4><p>Variasi tetap terbatas pada pencarian keseluruhan dari bagian dan persen; mencari persen menjadi materi bab berikutnya, sedangkan cakupan lebih luas Buku 18 dan Buku 20 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggabungkan rumus A, penerapan B, pemeriksaan C, dan kesimpulan D; sesudahnya pembelajaran beralih ke mencari persen. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5; Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>E merangkum alur A hingga D: memilih rumus, menghitung, memeriksa, lalu menyatakan hasil; setelah itu pembelajaran beralih ke mencari persen. Cakupan persen terkait dengan OpenStax (2020, §6.2, §6.5), Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
 <h4>Kesalahan umum</h4><p>Pada konteks cerita, pembaca kadang menganggap bagian sebagai keseluruhan; tentukan besaran yang mewakili 100% sebelum memakai rumus.</p>
 </details>
 
@@ -884,7 +896,7 @@
 
 <details>
 <summary><h2>Bab 10: Mencari persen</h2></summary>
-<p>Bab ini membahas cara menentukan persen suatu bagian terhadap keseluruhan, menyusun perhitungan, memeriksa kewajaran hasil, dan menyatakan kesimpulan. Persen menjawab pertanyaan “berapa bagian dari setiap seratus?”; pemilihan keseluruhan yang tepat menjadi dasar semua langkah.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menentukan persen suatu bagian terhadap keseluruhan, menyusun perhitungan, memeriksa kewajaran hasil, dan menyatakan kesimpulan. Persen menjawab pertanyaan “berapa bagian dari setiap seratus?”; pemilihan keseluruhan yang tepat menjadi dasar semua langkah.</p>
 
 <details>
 <summary><h3>A. Dari dua bilangan</h3></summary>
@@ -895,7 +907,7 @@
 <h4>Definisi &amp; notasi</h4><p>Jika bagian bernilai $a$ dan keseluruhan bernilai $b$ dengan $b\ne0$, persennya ialah $a/b\times100\%$. Urutan bilangan penting karena keseluruhan menjadi penyebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(a/b)\times100\%$.</p><ol><li>Tandai bagian dan keseluruhan.</li><li>Hitung bagian dibagi keseluruhan.</li><li>Kalikan 100 dan tulis tanda persen.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Berapa persen 18 dari 72? $18/72\times100\%=25\%$. Latihan: berapa persen 21 dari 84? Jawaban: $25\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada mencari persen dari dua bilangan, bukan mencari nilai bagian jika persen dan keseluruhan sudah diketahui, yang dibahas dalam Buku 18.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada mencari persen dari dua bilangan, bukan mencari nilai bagian jika persen dan keseluruhan sudah diketahui, yang dibahas dalam Bab 8 buku ini.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pecahan dan pembagian; cara ini menjadi dasar contoh dan pemeriksaan pada subbab berikutnya, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi keseluruhan dengan bagian; gunakan bagian sebagai pembilang dan keseluruhan sebagai penyebut.</p>
 </details>
@@ -909,7 +921,7 @@
 <h4>Definisi &amp; notasi</h4><p>Persen suatu bagian adalah rasio bagian terhadap keseluruhan yang dinyatakan per seratus. Dengan bagian $a$ dan keseluruhan $b$, hasilnya $p=(a/b)\times100\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(\text{bagian}/\text{keseluruhan})\times100\%$.</p><ol><li>Pilih data yang ditanyakan dan total pembanding.</li><li>Bagi bagian dengan keseluruhan.</li><li>Ubah rasio menjadi persen dan tafsirkan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Dari 45 bibit, 15 berbunga. Persennya $15/45\times100\%=33\frac{1}{3}\%$. Latihan: 14 dari 56 kartu bergambar; berapa persennya? Jawaban: $14/56\times100\%=25\%$.</p>
-<h4>Batas Cakupan</h4><p>Fokusnya ialah penerapan rumus dalam contoh singkat, bukan pembahasan perubahan nilai, diskon, atau bunga yang dapat dikembangkan dalam Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya ialah penerapan rumus dalam contoh singkat. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan aplikasi lanjutan berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Berbekal identifikasi bagian dan keseluruhan dari subbab A, pembaca menerapkan rumus sebelum mempelajari pemeriksaan hasil; rujukan konsep: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.2.</p>
 <h4>Kesalahan umum</h4><p>Jangan memakai jumlah yang tidak menjadi keseluruhan pada konteks soal; cocokkan penyebut dengan total yang dimaksud pertanyaan.</p>
 </details>
@@ -924,7 +936,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$a=(p/100)b$ sebagai pemeriksaan balik.</p><ol><li>Hitung persen menggunakan rumus rasio.</li><li>Perkirakan apakah hasil sesuai ukuran bagian.</li><li>Kalikan persen desimal dengan keseluruhan untuk mengecek bagian.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Berapa persen 27 dari 90? $27/90\times100\%=30\%$; pemeriksaan: $0{,}30\times90=27$. Latihan: 32 dari 128; tentukan dan cek persennya. Jawaban: $25\%$; $0{,}25\times128=32$.</p>
 <h4>Batas Cakupan</h4><p>Bagian ini memeriksa hasil mencari persen, bukan membahas pemeriksaan semua operasi aritmetika atau penentuan nilai yang menjadi cakupan Buku 18.</p>
-<h4>Keterkaitan</h4><p>Subbab ini memakai prosedur contoh pada B dan menyiapkan kesimpulan yang jelas pada D; gagasan rasio dan persen juga selaras dengan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai prosedur contoh pada B dan menyiapkan kesimpulan yang jelas pada D; gagasan rasio dan persen juga selaras dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menganggap hasil di atas 100% selalu salah adalah keliru; periksa dahulu apakah bagian memang dapat melebihi keseluruhan dalam konteksnya.</p>
 </details>
 
@@ -938,7 +950,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$p=(a/b)\times100\%$, lalu nyatakan arti $p$ dalam kalimat.</p><ol><li>Pastikan perhitungan telah diperiksa.</li><li>Tentukan ketelitian atau pembulatan yang diperlukan.</li><li>Tulis kalimat yang menjawab pertanyaan langsung.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Sebanyak 21 dari 70 peserta datang naik bus. $21/70\times100\%=30\%$, jadi 30% peserta datang naik bus. Latihan: 18 dari 60 pot tanaman berbunga; tulis kesimpulannya. Jawaban: 30% pot tanaman berbunga.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan hanya menyusun kesimpulan dari hasil mencari persen, bukan menafsirkan data statistik yang lebih luas atau materi perubahan persen pada Buku 20.</p>
-<h4>Keterkaitan</h4><p>Kesimpulan mengikuti pemeriksaan hasil pada C dan menjadi dasar latihan mandiri pada E; pembelajaran persen dalam konteks bilangan didukung Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Kesimpulan mengikuti pemeriksaan hasil pada C dan menjadi dasar latihan mandiri pada E; pembelajaran persen dalam konteks bilangan didukung Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Jangan menulis angka persen tanpa menyebut hal yang dibandingkan; tambahkan nama bagian dan keseluruhannya.</p>
 </details>
 
@@ -951,27 +963,27 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk bagian $a$ dari keseluruhan $b$, persentase ialah $a/b\times100\%$, dengan $b\ne0$. Simbol $a$ dan $b$ harus mewakili besaran yang sejenis dan memiliki hubungan bagian-keseluruhan.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(a/b)\times100\%$.</p><ol><li>Catat bagian dan keseluruhan beserta satuannya.</li><li>Hitung rasio lalu kalikan 100.</li><li>Tulis jawaban dan buktikan dengan hitung balik.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Sebanyak 24 dari 160 buku telah dipinjam: $24/160\times100\%=15\%$. Latihan: 35 dari 140 kelereng berwarna biru; berapa persennya? Jawaban: $35/140\times100\%=25\%$.</p>
-<h4>Batas Cakupan</h4><p>Latihan ini tetap pada mencari persen dari dua bilangan; soal yang meminta nilai suatu persen dari jumlah tertentu berada di luar cakupan dan dibahas dalam Buku 18.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini tetap pada mencari persen dari dua bilangan; soal yang meminta nilai suatu persen dari jumlah tertentu dibahas dalam Bab 8 buku ini.</p>
 <h4>Keterkaitan</h4><p>Latihan memakai rumus A, contoh B, pemeriksaan C, dan cara menyimpulkan D, sebelum penerapan sehari-hari pada F; rujukan pendamping: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.3.</p>
 <h4>Kesalahan umum</h4><p>Jangan mengubah rasio menjadi persen dengan sekadar menambahkan tanda %; kalikan rasio dengan 100 terlebih dahulu.</p>
 </details>
 
 <details>
-<summary><h3>F. penerapan Dari dua bilangan pada soal sehari-hari</h3></summary>
+<summary><h3>F. Penerapan Dari dua bilangan pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Soal sehari-hari menuntut pembaca menentukan dengan cermat besaran yang menjadi bagian dan total pembanding.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat menerjemahkan situasi sederhana menjadi rasio bagian terhadap keseluruhan dan menyampaikan hasil dalam konteksnya.</p>
 <h4>Poin bahasan</h4><ul><li>Pilih informasi yang menjawab pertanyaan.</li><li>Bedakan jumlah bagian dari jumlah total.</li><li>Tafsirkan persen sesuai situasi nyata.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Dalam suatu situasi, $a$ menyatakan banyaknya bagian yang memenuhi ciri tertentu dan $b$ menyatakan keseluruhan pembanding. Persentasenya $p=(a/b)\times100\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(\text{jumlah bagian}/\text{jumlah keseluruhan})\times100\%$.</p><ol><li>Ubah informasi cerita menjadi bagian dan total.</li><li>Hitung rasio lalu kalikan 100.</li><li>Periksa kewajaran dan jawab dalam konteks.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Dari 84 botol yang dikumpulkan, 21 dapat digunakan kembali. Persennya $21/84\times100\%=25\%$. Latihan: dari 96 pengunjung, 36 datang sebelum tengah hari; berapa persennya? Jawaban: $36/96\times100\%=37{,}5\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini memakai soal keseharian untuk mencari persen saja, bukan menghitung potongan harga, pajak, atau kenaikan nilai yang menjadi bahasan terapan lain dalam Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya latihan mandiri pada E; selanjutnya pembaca memeriksa pekerjaan pada G, dengan penguatan konteks matematika dari Van de Walle dkk. (2021) dan Susanto dkk. (2022).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 90 botol yang dikumpulkan, 27 dapat digunakan kembali. Persennya $27/90\times100\%=30\%$. Latihan: dari 96 pengunjung, 36 datang sebelum tengah hari; berapa persennya? Jawaban: $36/96\times100\%=37{,}5\%$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memakai soal keseharian untuk mencari persen saja. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan aplikasi lanjutan berada di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya latihan mandiri pada E; selanjutnya pembaca memeriksa pekerjaan pada G, dengan penguatan konteks matematika dari Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memilih total yang salah; tentukan keseluruhan yang dirujuk pertanyaan sebelum membentuk pecahan.</p>
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Dari dua bilangan</h3></summary>
+<summary><h3>G. Pemeriksaan Hasil Pekerjaan: Mencari Persen dari Dua Bilangan</h3></summary>
 <p><strong>Catatan:</strong> Pemeriksaan akhir memastikan pemilihan data, hitungan, pembulatan, dan kesimpulan membentuk jawaban yang konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat mengaudit penyelesaian soal mencari persen dan memperbaiki kesalahan sebelum menyampaikan jawaban.</p>
@@ -980,7 +992,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$a_{\text{cek}}=(p/100)\times b$; bandingkan dengan bagian semula.</p><ol><li>Tinjau kembali bagian, keseluruhan, dan satuannya.</li><li>Hitung persen dengan rumus rasio.</li><li>Hitung balik dan tulis kesimpulan yang konsisten.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Berapa persen 42 dari 168? $42/168\times100\%=25\%$; cek $0{,}25\times168=42$. Latihan: 39 dari 156; tentukan dan verifikasi hasilnya. Jawaban: $25\%$; $0{,}25\times156=39$.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan terbatas pada hasil mencari persen dari dua bilangan dan tidak menggantikan pembahasan persen lebih dari seratus pada bab berikutnya atau materi Buku 18.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dengan menggunakan penerapan F; materi rasio persen sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, serta Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dengan menggunakan penerapan F; materi rasio persen sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, serta Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Jangan hanya memeriksa pembagian; hitung balik hasil persen dan pastikan kalimat akhir menyebut keseluruhan yang benar.</p>
 </details>
 </details>
@@ -988,6 +1000,8 @@
 <details>
 <summary><h2>Bab 11: Persen lebih dari seratus</h2></summary>
 
+
+<p><strong>Catatan:</strong> Bab ini membahas persen lebih dari seratus secara terstruktur dalam kerangka persen sebagai perbandingan per seratus.</p>
 <details>
 <summary><h3>A. Arti</h3></summary>
 <p><strong>Catatan:</strong> Persen di atas 100% menyatakan banyaknya bagian yang melampaui satu keseluruhan.</p>
@@ -1001,8 +1015,8 @@
 <h4>Definisi &amp; notasi</h4><p>Persentase $p\%$ berarti $p/100$ dari nilai dasar $n$. Jika $p&gt;100$, hasilnya lebih besar daripada $n$; misalnya 125% dari 32 adalah 40, yaitu 8 lebih dari 32.</p>
 <h4>Rumus &amp; prosedur</h4><p>Nilai bagian $b=(p/100)n$; selisih terhadap utuh ialah $b-n$.</p><ol><li>Ubah persen menjadi pecahan berpenyebut 100.</li><li>Kalikan pecahan itu dengan nilai dasar.</li><li>Bandingkan hasil dengan nilai dasar dan nyatakan maknanya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 125% dari 32 = 1,25 × 32 = 40, sehingga 8 lebih dari utuh. Latihan: berapa 108% dari 75? Jawaban: 81, yaitu 6 lebih dari 75.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas makna dan perbandingan dengan satu utuh, bukan penerapan diskon pada Buku 18 atau perubahan bertahap pada Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai per seratus; pemaknaan ini menjadi dasar contoh dan pemeriksaan berikutnya, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas makna dan perbandingan dengan satu utuh. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan pertumbuhan majemuk di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai per seratus; pemaknaan ini menjadi dasar contoh dan pemeriksaan berikutnya, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Menganggap 125% sebagai bagian yang kurang dari utuh perlu dikoreksi: 125/100 lebih besar daripada 1, jadi hasilnya melampaui nilai dasar.</p>
 </details>
 
@@ -1019,8 +1033,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk persentase $p\%$ dan nilai dasar $n$, nilai yang dicari ialah $b=(p/100)n$. Contohnya, 132% dari 25 berarti 1,32 kali 25, bukan 132 ditambah 25.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $b=(p/100)n$; untuk $p&gt;100$, periksa bahwa $b&gt;n$ jika $n$ positif.</p><ol><li>Tentukan nilai dasar dan persentasenya.</li><li>Hitung $p/100$, lalu kalikan dengan nilai dasar.</li><li>Tafsirkan hasil dan bandingkan dengan nilai dasar.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 132% dari 25 = 1,32 × 25 = 33, lebih besar 8 dari 25. Latihan: hitung 116% dari 50. Jawaban: 1,16 × 50 = 58.</p>
-<h4>Batas Cakupan</h4><p>Contoh di sini hanya mencari nilai persentase dari nilai dasar, bukan menentukan harga diskon Buku 18 atau menghitung perubahan berulang Buku 20.</p>
-<h4>Keterkaitan</h4><p>Berangkat dari arti persen sebagai per seratus, contoh ini menyiapkan pembaca memeriksa hasil; rujukan pendamping ialah Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya mencari nilai persentase dari nilai dasar. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan pertumbuhan majemuk di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Berangkat dari arti persen sebagai per seratus, contoh ini menyiapkan pembaca memeriksa hasil; rujukan pendamping ialah Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan mengalikan dengan 132, bukan 1,32, dikoreksi dengan membagi angka persen dengan 100 sebelum mengalikan nilai dasar.</p>
 </details>
 
@@ -1037,8 +1051,8 @@
 <h4>Definisi &amp; notasi</h4><p>Jika $b=(p/100)n$, pemeriksaan balik ialah $b/(p/100)=n$. Untuk $n&gt;0$ dan $p&gt;100$, semestinya $b&gt;n$; syarat ini membantu mendeteksi kesalahan hitung.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa dengan $b/n=p/100$ untuk $n\ne0$, atau pulihkan nilai dasar memakai $n=b/(p/100)$.</p><ol><li>Perkirakan hasil dari pengali dan nilai dasar.</li><li>Bandingkan jawaban dengan nilai dasar.</li><li>Lakukan pembagian balik dan cocokkan dengan nilai awal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 127% dari 40 = 1,27 × 40 = 50,8; 50,8/1,27 = 40. Latihan: periksa 115% dari 60. Jawaban: 69; 69/1,15 = 60 dan 69&gt;60.</p>
-<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada kewajaran dan operasi balik, bukan pembuktian formal atau penerapan diskon Buku 18 dan perubahan berulang Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah mampu menghitung persentase dari nilai dasar; pemeriksaan ini mendukung penulisan kesimpulan, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada kewajaran dan operasi balik. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan pertumbuhan majemuk di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mampu menghitung persentase dari nilai dasar; pemeriksaan ini mendukung penulisan kesimpulan, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Menerima hasil di bawah nilai dasar untuk nilai dasar positif dan persen di atas 100% adalah keliru; bandingkan hasil dengan nilai dasar sebelum menyimpulkan.</p>
 </details>
 
@@ -1055,8 +1069,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk $b=(p/100)n$, selisih terhadap nilai dasar adalah $d=b-n$. Kesimpulan membedakan nilai hasil $b$ dari kelebihan $d$, agar keduanya tidak tertukar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung $b=(p/100)n$, kemudian $d=b-n$; simpulkan dengan menyebut keduanya.</p><ol><li>Hitung nilai persentase dan periksa hasilnya.</li><li>Kurangi hasil dengan nilai dasar untuk memperoleh selisih.</li><li>Tulis kalimat yang menyebut hasil, dasar, dan kelebihannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 138% dari 50 = 69; selisihnya 69 − 50 = 19. Kesimpulan: nilainya 69, atau 19 lebih dari 50. Latihan: simpulkan 112% dari 125. Jawaban: 140, yakni 15 lebih dari 125.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menulis kesimpulan untuk satu perhitungan, bukan menyusun model diskon Buku 18 atau perubahan majemuk Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah menghitung dan memeriksa nilai persentase; kesimpulan yang baik mempersiapkan variasi soal, sejalan dengan Van de Walle dkk. (2021).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menulis kesimpulan untuk satu perhitungan. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan pertumbuhan majemuk di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah menghitung dan memeriksa nilai persentase; kesimpulan yang baik mempersiapkan variasi soal, sejalan dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menyebut selisih sebagai nilai persentase dikoreksi dengan menuliskan hasil $b$ terlebih dahulu, lalu menyatakan kelebihan $d$ secara terpisah.</p>
 </details>
 
@@ -1073,15 +1087,15 @@
 <h4>Definisi &amp; notasi</h4><p>Nilai $p\%$ dari dasar $n$ ialah $b=(p/100)n$; kenaikan terhadap dasar ialah $d=b-n$. Besaran yang ditanyakan menentukan apakah jawaban berupa $b$ atau $d$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $b=(p/100)n$ dan, bila diminta kelebihan, $d=b-n$.</p><ol><li>Tandai persentase, nilai dasar, dan besaran yang ditanyakan.</li><li>Hitung nilai yang sesuai dan periksa kewajarannya.</li><li>Jawab dengan satuan atau tafsir yang cocok dengan konteks.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah wadah berkapasitas 80 liter terisi 145% kapasitasnya, yaitu 1,45 × 80 = 116 liter, kelebihan 36 liter. Latihan: berapa 108% dari 250? Jawaban: 270.</p>
-<h4>Batas Cakupan</h4><p>Variasi dibatasi pada persen dari nilai dasar dan selisihnya; pembahasan diskon ada di Buku 18, sedangkan perubahan berulang ada di Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami arti, menghitung, memeriksa, dan menyimpulkan; variasi ini memperluas latihan, dengan rujukan Susanto dkk. (2022).</p>
+<h4>Batas Cakupan</h4><p>Variasi dibatasi pada persen dari nilai dasar dan selisihnya. Diskon tunggal dibahas di Bab 12 buku ini; diskon bertingkat dan pertumbuhan majemuk di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami arti, menghitung, memeriksa, dan menyimpulkan; variasi ini memperluas latihan, dengan rujukan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menghitung kelebihan saat soal meminta jumlah total dikoreksi dengan mengenali besaran yang ditanyakan: total ialah $b$, sedangkan kelebihan ialah $b-n$.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Diskon</h2></summary>
-<p>Bab ini membahas cara menghitung potongan harga, menentukan harga akhir, memeriksa hasil, dan menerapkannya pada situasi belanja. Fokusnya ialah persen dari harga awal, bukan pajak atau perubahan harga lain.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menghitung potongan harga, menentukan harga akhir, memeriksa hasil, dan menerapkannya pada situasi belanja. Fokusnya ialah persen dari harga awal, bukan pajak atau perubahan harga lain.</p>
 
 <details><summary><h3>A. Potongan harga</h3></summary>
 <p><strong>Catatan:</strong> Diskon adalah bagian dari harga awal yang dikurangi.</p>
@@ -1090,9 +1104,9 @@
 <h4>Poin bahasan</h4><ul><li>Harga awal sebagai basis perhitungan.</li><li>Persentase diskon sebagai bagian per seratus.</li><li>Potongan dinyatakan dalam rupiah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika harga awal $H$ dan diskon $d\%$, potongan $P$ ialah $d/100$ dari $H$. Harga awal adalah harga sebelum pengurangan.</p>
 <h4>Rumus &amp; prosedur</h4><p>$P=(d/100)\times H$.</p><ol><li>Catat $H$ dan $d$.</li><li>Kalikan $H$ dengan $d/100$.</li><li>Tulis potongan dalam rupiah.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: harga Rp184.000 didiskon 25%, maka potongan $0,25\times184.000=$Rp46.000. Latihan: harga Rp236.000 didiskon 15%; Jawaban: Rp35.400.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: harga Rp184.000 didiskon 25%, maka potongan $0{,}25\times184.000=$Rp46.000. Latihan: harga Rp236.000 didiskon 15%; Jawaban: Rp35.400.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menghitung potongan saja; harga akhir dibahas pada B dan pajak bukan cakupan bab ini.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya memahami persen sebagai per seratus; hasilnya dipakai pada B dan sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya memahami persen sebagai per seratus; hasilnya dipakai pada B dan sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai harga sesudah diskon sebagai basis; koreksinya, gunakan selalu harga awal untuk menghitung potongan.</p>
 </details>
 
@@ -1105,7 +1119,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$A=H-(d/100)H=H(1-d/100)$.</p><ol><li>Tentukan potongan dari harga awal.</li><li>Kurangkan potongan dari harga awal.</li><li>Pastikan $A+P=H$.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp168.000 didiskon 30%; potongan Rp50.400, jadi harga akhir Rp117.600. Latihan: Rp275.000 didiskon 12%; Jawaban: Rp242.000.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas harga akhir setelah satu diskon; gabungan diskon atau pajak tidak dihitung di sini maupun dialihkan ke Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya perhitungan potongan pada A; lanjutannya ialah contoh dan pemeriksaan pada C–D, dengan konteks persen didukung Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya perhitungan potongan pada A; lanjutannya ialah contoh dan pemeriksaan pada C–D, dengan konteks persen didukung Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengurangkan angka persen langsung dari rupiah; ubah persen menjadi nilai potongan terlebih dahulu.</p>
 </details>
 
@@ -1118,7 +1132,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$P=(d/100)H$ dan $A=H-P$.</p><ol><li>Tandai harga awal dan persentase.</li><li>Hitung potongan, lalu kurangkan.</li><li>Tulis kesimpulan sesuai pertanyaan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: jaket Rp214.000 didiskon 20%; potongan Rp42.800 dan harga akhir Rp171.200. Latihan: sepatu Rp328.000 didiskon 25%; Jawaban: potongan Rp82.000, harga akhir Rp246.000.</p>
 <h4>Batas Cakupan</h4><p>Contoh terbatas pada diskon tunggal dan harga tercantum; pajak, biaya layanan, serta materi Buku 18 dan Buku 20 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya rumus A–B; keterampilan ini dilanjutkan dengan pemeriksaan pada D, selaras dengan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya rumus A–B; keterampilan ini dilanjutkan dengan pemeriksaan pada D, selaras dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut potongan sebagai harga akhir; periksa apakah jawaban yang diminta adalah pengurangan atau jumlah pembayaran.</p>
 </details>
 
@@ -1131,7 +1145,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa $P=(d/100)H$ dan $A=H-P$.</p><ol><li>Hitung ulang potongan secara terpisah.</li><li>Jumlahkan potongan dengan harga akhir.</li><li>Bandingkan jumlah itu dengan harga awal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp246.000 didiskon 15%; potongan Rp36.900 dan harga akhir Rp209.100; jumlahnya Rp246.000. Latihan: Rp315.000 didiskon 20%, dengan harga akhir Rp252.000; Jawaban: potongan Rp63.000 dan pemeriksaan tepat.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan ini hanya menguji aritmetika diskon; tidak mencakup pembuktian formal atau pemeriksaan pajak pada Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya hasil C; pemeriksaan mendahului kesimpulan E dan penguatan pengecekan didukung Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya hasil C; pemeriksaan mendahului kesimpulan E dan penguatan pengecekan didukung Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerima hasil hanya karena tampak masuk akal; uji dengan $P+A=H$ dan hitung ulang persen dari harga awal.</p>
 </details>
 
@@ -1144,11 +1158,11 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung $P=(d/100)H$, lalu $A=H-P$.</p><ol><li>Kenali nilai yang ditanyakan.</li><li>Periksa hitungan dan satuannya.</li><li>Tulis jawaban sebagai kalimat lengkap.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: koper Rp276.000 didiskon 35%; potongannya Rp96.600, sehingga pembeli membayar Rp179.400. Latihan: jam Rp345.000 didiskon 18%; Jawaban: potongan Rp62.100 dan harga akhir Rp282.900.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini melatih penyajian hasil diskon, bukan menilai kewajaran harga pasar atau menghitung pajak dan materi Buku 18 maupun Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya perhitungan dan pemeriksaan pada A–D; kesimpulan diterapkan dalam situasi F, sejalan dengan Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya perhitungan dan pemeriksaan pada A–D; kesimpulan diterapkan dalam situasi F, sejalan dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis angka tanpa menjelaskan apakah itu potongan atau pembayaran; sebutkan keduanya bila soal meminta hasil lengkap.</p>
 </details>
 
-<details><summary><h3>F. penerapan Potongan harga pada soal sehari-hari</h3></summary>
+<details><summary><h3>F. Penerapan Potongan harga pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Situasi belanja sehari-hari dapat diselesaikan dengan mengenali harga awal dan diskon.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerjemahkan informasi diskon pada konteks belanja menjadi perhitungan dan kesimpulan.</p>
@@ -1157,7 +1171,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$P=(d/100)H$; $A=H-P$.</p><ol><li>Identifikasi harga awal dan persen diskon.</li><li>Hitung potongan dan pembayaran.</li><li>Periksa hasil, lalu jawab sesuai konteks.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: blender Rp425.000 didiskon 16%; potongan Rp68.000, jadi dibayar Rp357.000. Latihan: meja Rp560.000 didiskon 22%; Jawaban: potongan Rp123.200 dan harga akhir Rp436.800.</p>
 <h4>Batas Cakupan</h4><p>Penerapan dibatasi pada diskon tunggal tanpa pajak, diskon berlapis, atau biaya tambahan; bahasan itu bukan cakupan Buku 18 maupun Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya rumus, pemeriksaan, dan kesimpulan A–E; penerapan memperluas latihan, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, serta Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya rumus, pemeriksaan, dan kesimpulan A–E; penerapan memperluas latihan, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.3, serta Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap diskon berlaku pada harga setelah pajak; gunakan harga awal yang dinyatakan dan pisahkan biaya lain jika soal memang mencantumkannya.</p>
 </details>
 </details>
@@ -1176,7 +1190,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$P=(r/100)H$; total setelah pajak belum dihitung pada langkah ini.</p><ol><li>Tentukan harga awal dan tarif pajak.</li><li>Kalikan harga awal dengan tarif dalam bentuk desimal atau pecahan.</li><li>Tulis hasil sebagai jumlah pajak dalam rupiah.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pajak 8% atas barang Rp125.000 ialah $0{,}08\times125.000=\text{Rp10.000}$. Latihan: hitung pajak 6% atas Rp240.000. Jawaban: Rp14.400.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini hanya menghitung pajak; penjumlahan pajak dengan harga dibahas pada subbab B, sedangkan Buku 18 dan Buku 20 berada di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai per seratus; hasilnya digunakan pada total pembayaran, selaras dengan Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen sebagai per seratus; hasilnya digunakan pada total pembayaran, selaras dengan Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap hasil perkalian sebagai total harga; hasil itu hanya pajak, sehingga harga awal harus ditambahkan untuk memperoleh total.</p>
 </details>
 
@@ -1189,8 +1203,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dengan harga awal $H$ dan tarif $r\%$, pajak ialah $P=(r/100)H$ dan total pembayaran ialah $T=H+P$. Karena itu, $T=H(1+r/100)$.</p>
 <h4>Rumus &amp; prosedur</h4><p>$T=H+(r/100)H$.</p><ol><li>Catat harga sebelum pajak dan tarif.</li><li>Hitung pajak berdasarkan harga awal.</li><li>Jumlahkan harga awal dan pajak.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: harga Rp175.000 dengan pajak 12% memiliki pajak Rp21.000, jadi totalnya Rp196.000. Latihan: hitung total harga Rp320.000 dengan pajak 5%. Jawaban: pajak Rp16.000, total Rp336.000.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas total harga setelah pajak, bukan diskon, bunga dalam Buku 18, ataupun penerapan lanjutan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Perhitungan pajak pada subbab A menjadi prasyarat; sesudahnya contoh dan pemeriksaan hasil menerapkan rumus yang sama, sejalan dengan Van de Walle dkk. (2021).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas total harga setelah pajak. Diskon dan bunga tunggal dibahas di Bab 12 dan Bab 14 buku ini; pajak bertingkat berada di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Perhitungan pajak pada subbab A menjadi prasyarat; sesudahnya contoh dan pemeriksaan hasil menerapkan rumus yang sama, sejalan dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengalikan tarif dengan harga yang sudah termasuk pajak; gunakan harga awal sebagai basis, lalu tambahkan pajaknya satu kali.</p>
 </details>
 
@@ -1204,7 +1218,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $P=(r/100)H$, kemudian $T=H+P$ bila soal menanyakan total.</p><ol><li>Tandai nilai harga dan persen pajak.</li><li>Hitung pajak menggunakan harga awal.</li><li>Tambahkan pajak jika diminta total pembayaran.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: barang Rp210.000 dikenai pajak 7%; pajaknya Rp14.700 dan totalnya Rp224.700. Latihan: berapa pajak 9% atas Rp360.000? Jawaban: Rp32.400.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada pajak sederhana atas satu harga; diskon gabungan dan materi Buku 18 atau Buku 20 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Subbab A dan B menjadi prasyarat penerapan; pemeriksaan pada subbab D melanjutkan contoh ini, dengan dukungan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Subbab A dan B menjadi prasyarat penerapan; pemeriksaan pada subbab D melanjutkan contoh ini, dengan dukungan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menjawab jumlah pajak ketika soal menanyakan total; periksa kata tanya lalu tambahkan harga awal bila diperlukan.</p>
 </details>
 
@@ -1218,7 +1232,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$P=(r/100)H$ dan $T-P=H$.</p><ol><li>Hitung ulang pajak dari harga awal.</li><li>Kurangi pajak dari total untuk memeriksa harga awal.</li><li>Nilai apakah besar pajak masuk akal terhadap tarif.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp480.000 dikenai pajak 4%; pajak Rp19.200 dan total Rp499.200. Pemeriksaan: Rp499.200−Rp19.200=Rp480.000. Latihan: pajak 11% atas Rp150.000. Jawaban: Rp16.500; total Rp166.500.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini memeriksa perhitungan pajak sederhana, bukan audit transaksi, aturan perpajakan, atau bahasan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Rumus dari subbab B dan contoh C menjadi bahan pemeriksaan; keterampilan ini menyiapkan kesimpulan pada subbab E, sejalan dengan Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Keterkaitan</h4><p>Rumus dari subbab B dan contoh C menjadi bahan pemeriksaan; keterampilan ini menyiapkan kesimpulan pada subbab E, sejalan dengan Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya memeriksa penjumlahan total; hitung pula pajak dari harga awal agar tarif yang dipakai ikut teruji.</p>
 </details>
 
@@ -1232,7 +1246,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung $P=(r/100)H$; jika ditanya jumlah akhir, gunakan $T=H+P$.</p><ol><li>Tentukan apakah soal meminta pajak atau total.</li><li>Hitung dan periksa nilai yang diminta.</li><li>Tulis jawaban sebagai kalimat dengan satuan rupiah.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: harga Rp225.000 dengan pajak 10% menghasilkan pajak Rp22.500 dan total Rp247.500; kesimpulan: pembeli membayar Rp247.500. Latihan: tulis total untuk Rp410.000 dengan pajak 3%. Jawaban: pajak Rp12.300, jadi total pembayaran Rp422.300.</p>
 <h4>Batas Cakupan</h4><p>Kesimpulan hanya merangkum hitungan pajak dalam bab ini; bunga tunggal, Buku 18, Buku 20, dan ketentuan hukum pajak berada di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Subbab A–D menyediakan rumus, contoh, dan pemeriksaan sebagai prasyarat; kesimpulan menjadi keluaran akhir, didukung Van de Walle dkk. (2021) dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Subbab A–D menyediakan rumus, contoh, dan pemeriksaan sebagai prasyarat; kesimpulan menjadi keluaran akhir, didukung Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis “pajak” ketika angka yang dihitung sebenarnya total; sebutkan dengan jelas apakah nilai itu pajak atau jumlah yang dibayar.</p>
 </details>
 </details>
@@ -1251,7 +1265,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$B=M\times p/100$; jumlah akhir $A=M+B$.</p><ol><li>Tentukan $M$ dan $p$.</li><li>Kalikan modal dengan $p/100$.</li><li>Tambah bunga pada modal bila diminta jumlah akhir.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $M=\text{Rp}1.250.000$, $p=8\%$, maka $B=\text{Rp}100.000$. Latihan: modal Rp1.360.000 berbunga 5%; Jawaban: Rp68.000 setahun.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini hanya menghitung bunga setahun, bukan bunga bulanan, pembandingan produk, atau materi lanjutan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami persen; hasilnya menjadi dasar bunga bulanan. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Konsep persen menjadi prasyarat untuk menghitung bunga pada subbab ini, sedangkan hasil bunga tahunan dipakai di B saat waktu dinyatakan dalam bulan. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan jumlah akhir sebagai dasar bunga adalah keliru; gunakan modal awal.</p>
 </details>
 
@@ -1263,9 +1277,9 @@
 <h4>Poin bahasan</h4><ul><li>Tingkat bunga dinyatakan per tahun.</li><li>Lama waktu dikonversi menjadi bagian tahun.</li><li>Bunga sebanding dengan jumlah bulan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk $t$ bulan, bagian tahun ialah $t/12$. Dengan modal $M$ dan tingkat tahunan $p\%$, bunga dihitung atas modal awal.</p>
 <h4>Rumus &amp; prosedur</h4><p>$B=M\times(p/100)\times(t/12)$.</p><ol><li>Catat modal, tingkat tahunan, dan bulan.</li><li>Ubah bulan menjadi $t/12$ tahun.</li><li>Hitung bunga, lalu periksa satuannya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Rp960.000 pada 10% selama 6 bulan menghasilkan $960.000\times0,10\times6/12=\text{Rp}48.000$. Latihan: Rp1.440.000 pada 5% selama 3 bulan; Jawaban: Rp18.000.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Rp960.000 pada 10% selama 6 bulan menghasilkan $960.000\times0{,}10\times6/12=\text{Rp}48.000$. Latihan: Rp1.440.000 pada 5% selama 3 bulan; Jawaban: Rp18.000.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan dibatasi pada bunga tunggal bulanan, bukan bunga majemuk atau perbandingan pinjaman dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini memakai bunga tahunan dan menyiapkan penyelesaian contoh berjangka; rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>B mengembangkan rumus bunga tahunan pada A dengan mengubah bulan menjadi bagian tahun; cara menyesuaikan besaran sebanding ini juga berguna saat menyelesaikan contoh pada C. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Mengalikan bunga tahunan langsung dengan jumlah bulan tanpa membagi 12; gunakan faktor $t/12$.</p>
 </details>
 
@@ -1279,7 +1293,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$B=M(p/100)t$ dan $A=M+B$.</p><ol><li>Samakan satuan waktu dengan tingkat bunga.</li><li>Substitusikan data ke rumus.</li><li>Tulis jawaban beserta konteks dan satuannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp1.750.000 pada 6% selama 2 tahun memberi $B=\text{Rp}210.000$. Latihan: Rp2.250.000 pada 4% selama 3 tahun; Jawaban: bunga Rp270.000.</p>
 <h4>Batas Cakupan</h4><p>Contoh hanya menggunakan bunga tunggal dan tidak membahas strategi investasi, pajak, atau materi Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya rumus tahunan dan bulanan; kelanjutannya ialah pemeriksaan hasil. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>C menggabungkan perhitungan tahunan dari A dan penyesuaian waktu dari B; langkah terstruktur ini menjadi bahan untuk memeriksa kewajaran hasil pada D. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Jangan melupakan lama waktu; kalikan bunga satu periode dengan jumlah periode yang sesuai.</p>
 </details>
 
@@ -1293,7 +1307,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa dengan $A-M=B$ atau $B/(Mt)=r$.</p><ol><li>Hitung ulang menggunakan rumus.</li><li>Uji hasil melalui selisih atau tingkat bunga.</li><li>Nilai kewajaran dan tulis satuan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp1.680.000 pada 5% selama setahun memberi bunga Rp84.000; cek, Rp1.764.000−Rp1.680.000=Rp84.000. Latihan: bunga Rp72.000 dari modal Rp1.200.000 selama setahun; Jawaban: 6%.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan terbatas pada hasil bunga tunggal, bukan audit keuangan atau materi lanjutan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan contoh sebelumnya dan mendukung penulisan kesimpulan; rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>D memakai hasil contoh C untuk menguji operasi, satuan, dan kewajaran; pemeriksaan ini memastikan angka yang akan dirangkum sebagai kesimpulan di E dapat dipercaya. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Jumlah akhir bukan bunga; kurangi modal untuk memeriksa nilai bunganya.</p>
 </details>
 
@@ -1307,12 +1321,12 @@
 <h4>Rumus &amp; prosedur</h4><p>$B=M(p/100)t$; jika diminta saldo akhir, $A=M+B$.</p><ol><li>Tentukan besaran yang ditanyakan.</li><li>Periksa angka dan satuan.</li><li>Rumuskan jawaban sebagai kalimat lengkap.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp875.000 pada 8% selama setahun menghasilkan Rp70.000; kesimpulan: bunganya Rp70.000. Latihan: Rp2.100.000 pada 3% selama setahun; Jawaban: bunga setahun Rp63.000.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada penyampaian jawaban, bukan penulisan laporan keuangan atau materi Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya hasil hitung yang telah diperiksa; berikutnya rumus diterapkan pada situasi sehari-hari. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>E mengubah hasil yang telah diperiksa di D menjadi pernyataan bermakna, dengan periode dan besaran yang jelas; kemampuan ini mendukung pemodelan situasi sehari-hari di F. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Jawaban tanpa periode dapat membingungkan; nyatakan apakah bunga berlaku per bulan atau per tahun.</p>
 </details>
 
 <details>
-<summary><h3>F. penerapan Bunga per tahun pada soal sehari-hari</h3></summary>
+<summary><h3>F. Penerapan Bunga per tahun pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Soal sehari-hari diterjemahkan menjadi data modal, tingkat tahunan, dan waktu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan bunga tunggal tahunan untuk menyelesaikan persoalan kontekstual sederhana.</p>
@@ -1321,12 +1335,12 @@
 <h4>Rumus &amp; prosedur</h4><p>$B=M(p/100)t$; jumlah setelah bunga tunggal ialah $M+B$.</p><ol><li>Tandai modal, persen, dan lama waktu.</li><li>Hitung bunga, samakan satuan waktu.</li><li>Jelaskan apakah jawaban berupa bunga atau saldo.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: tabungan Rp1.450.000 berbunga 4% setahun menghasilkan Rp58.000 bunga. Latihan: modal Rp2.400.000 pada 7% selama setahun; Jawaban: Rp168.000 bunga.</p>
 <h4>Batas Cakupan</h4><p>Hanya situasi sederhana dengan bunga tunggal; biaya, pajak, dan produk Buku 18 atau Buku 20 berada di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya perhitungan bunga dan kesimpulan; kelanjutannya pemeriksaan pekerjaan. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>F menerapkan rumus A pada konteks nyata dan memakai cara menyusun jawaban dari E; pekerjaan kontekstual ini selanjutnya ditinjau kembali dengan pemeriksaan khusus di G. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menganggap semua angka dalam cerita sebagai modal dapat menghasilkan model keliru; pilih hanya data yang relevan.</p>
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Bunga per tahun</h3></summary>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang Bunga per tahun</h3></summary>
 <p><strong>Catatan:</strong> Pemeriksaan akhir menilai ketepatan langkah dan kesesuaian jawaban dengan soal bunga tahunan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menemukan kekeliruan hitung atau penafsiran sebelum hasil bunga tahunan dilaporkan.</p>
@@ -1335,14 +1349,14 @@
 <h4>Rumus &amp; prosedur</h4><p>$B=M(p/100)$; pemeriksaan: $100B/M=p$.</p><ol><li>Hitung ulang bunga dari modal.</li><li>Pulihkan persen dari bunga dan modal.</li><li>Bandingkan nilai, satuan, dan kesimpulan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: modal Rp1.920.000 pada 5% memberi Rp96.000; cek, $100(96.000)/1.920.000=5$. Latihan: bunga Rp126.000 dari Rp1.800.000; Jawaban: 7% setahun.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya memeriksa bunga tunggal tahunan, bukan kesalahan persen umum atau materi Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menutup penerapan bab dengan menguji hasil; rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax, §6.1–§6.5 (2020); Van de Walle dkk. (2021); Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>G menutup rangkaian dengan hitung balik atas penerapan tahunan F, berbeda dari pemeriksaan umum di D karena persen dipulihkan langsung dari bunga dan modal. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Melakukan hitung balik dengan jumlah akhir sebagai modal akan mengubah persen; gunakan modal awal.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Kesalahan lazim persen</h2></summary>
-<p>Bab ini membahas kekeliruan memilih basis, menggeser koma, membulatkan, dan memeriksa hasil persen. Fokusnya ialah mengenali kesalahan, memperbaikinya, serta menguji jawaban tanpa mencampuradukkan bagian dan keseluruhan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan memilih basis, menggeser koma, membulatkan, dan memeriksa hasil persen. Fokusnya ialah mengenali kesalahan, memperbaikinya, serta menguji jawaban tanpa mencampuradukkan bagian dan keseluruhan.</p>
 
 <details>
 <summary><h3>A. Salah memilih basis</h3></summary>
@@ -1353,7 +1367,7 @@
 <ul><li>Basis adalah nilai yang dianggap 100%.</li><li>Bagian dan keseluruhan harus dikenali dari konteks.</li><li>Periksa apakah hasil persen sesuai dengan basis yang dipilih.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika bagian bernilai a dan keseluruhan b, persentasenya ialah (a/b) × 100%. Simbol b menjadi basis, bukan selalu angka terbesar dalam soal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Persentase bagian = bagian ÷ basis × 100%.</p><ol><li>Tentukan nilai keseluruhan.</li><li>Bagi bagian dengan keseluruhan, lalu kalikan 100%.</li><li>Cocokkan hasil dengan konteks soal.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 18 dari 60 siswa hadir lebih awal, jadi 18 ÷ 60 × 100% = 30%. Latihan: 21 dari 84 buku dipinjam; berapa persen? Jawaban: 21 ÷ 84 × 100% = 25%.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 18 dari 60 siswa hadir lebih awal, jadi 18 ÷ 60 × 100% = 30%. Latihan: 19 dari 95 buku dipinjam; berapa persen? Jawaban: 19 ÷ 95 × 100% = 20%.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pemilihan basis, bukan perubahan nilai setelah kenaikan atau penurunan yang menjadi bahasan Buku 18 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pecahan; pembahasan berlanjut ke posisi koma, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Membagi dengan bagian, bukan keseluruhan, menghasilkan basis keliru; tetapkan dahulu nilai yang mewakili 100%.</p>
@@ -1368,7 +1382,7 @@
 <ul><li>Persen berarti per seratus.</li><li>Pembagian 100 menggeser koma dua tempat ke kiri.</li><li>Nilai desimal dapat diperiksa dengan mengalikannya kembali dengan 100.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk bilangan p, p% = p/100. Notasi 0,36 berarti tiga puluh enam perseratus, bukan 3,6.</p>
 <h4>Rumus &amp; prosedur</h4><p>p% = p ÷ 100 = desimal.</p><ol><li>Hilangkan tanda persen.</li><li>Geser koma dua tempat ke kiri.</li><li>Kalikan desimal dengan 100 untuk memeriksa.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 72% = 72 ÷ 100 = 0,72 = 18/25. Latihan: ubah 64% menjadi desimal dan pecahan sederhana. Jawaban: 0,64 dan 16/25.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 68% = 68 ÷ 100 = 0,68 = 17/25. Latihan: ubah 56% menjadi desimal dan pecahan sederhana. Jawaban: 0,56 dan 14/25.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya hanya konversi nilai persen, bukan pembulatan atau perubahan persentase yang dipelajari dalam Buku 18 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami per seratus; keterampilan ini mendukung pembulatan berikutnya, sesuai Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2.</p>
 <h4>Kesalahan umum</h4><p>Menggeser koma hanya satu tempat membuat nilai sepuluh kali terlalu besar; geser dua tempat dan verifikasi dengan perkalian.</p>
@@ -1415,12 +1429,12 @@
 <h4>Rumus &amp; prosedur</h4><p>Persen bagian = bagian ÷ keseluruhan × 100%.</p><ol><li>Tandai bagian dan keseluruhan.</li><li>Pilih rumus sesuai yang ditanyakan.</li><li>Periksa hasil dengan operasi balik atau perkiraan.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 39 dari 120 peserta hadir daring, jadi 39 ÷ 120 × 100% = 32,5%. Latihan: 42 dari 168 bibit tumbuh; berapa persennya? Jawaban: 42 ÷ 168 × 100% = 25%.</p>
 <h4>Batas Cakupan</h4><p>Latihan mencakup hitungan persen dasar, bukan soal perubahan bertahap atau konteks khusus Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah empat subbab sebelumnya; latihan ini mengantar penerapan dalam konteks harian, didukung Van de Walle dkk. (2021).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah empat subbab sebelumnya; latihan ini mengantar penerapan dalam konteks harian, didukung Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan rumus bagian ÷ keseluruhan saat yang dicari justru bagian menyebabkan salah arah; baca kembali besaran yang ditanyakan.</p>
 </details>
 
 <details>
-<summary><h3>F. penerapan Salah memilih basis pada soal sehari-hari</h3></summary>
+<summary><h3>F. Penerapan Penentuan Basis yang Tepat pada Soal Sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Soal sehari-hari menuntut pembaca mengenali apa yang dianggap keseluruhan sebelum menafsirkan persen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan basis yang tepat dalam situasi sederhana dan menghitung persentase bagian secara benar.</p>
@@ -1430,14 +1444,14 @@
 <h4>Rumus &amp; prosedur</h4><p>Persentase = bagian ÷ keseluruhan × 100%.</p><ol><li>Tentukan keseluruhan dalam cerita.</li><li>Identifikasi bagian yang ditanyakan.</li><li>Hitung, lalu tulis makna hasil beserta satuannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 240.000 rupiah uang belanja, 36.000 rupiah dipakai membeli buah; bagiannya 36.000 ÷ 240.000 × 100% = 15%. Latihan: 54 dari 216 kursi terisi; berapa persen? Jawaban: 25%.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada penentuan basis dan persen bagian, bukan soal cerita lanjutan atau model perubahan Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah latihan bertingkat; keterampilan berlanjut ke soal cerita persen dan sejalan dengan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah latihan bertingkat; keterampilan berlanjut ke soal cerita persen dan sejalan dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan jumlah yang tidak relevan sebagai keseluruhan membuat hasil menyesatkan; pilih basis yang menjawab pertanyaan dalam cerita.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal cerita persen</h2></summary>
-<p>Bab ini melatih penyelesaian soal cerita persen dari pemilihan operasi sampai penyusunan soal baru. Gunakan persen sebagai perbandingan terhadap keseluruhan, tulis langkah yang dapat diperiksa, lalu nyatakan jawaban sesuai konteks.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penyelesaian soal cerita persen dari pemilihan operasi sampai penyusunan soal baru. Gunakan persen sebagai perbandingan terhadap keseluruhan, tulis langkah yang dapat diperiksa, lalu nyatakan jawaban sesuai konteks.</p>
 
 <details><summary><h3>A. Memilih operasi</h3></summary>
 <p><strong>Catatan:</strong> Kenali apakah soal meminta nilai bagian, nilai keseluruhan, atau besar persentase sebelum memilih operasi.</p>
@@ -1450,9 +1464,9 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus, sehingga $p\% = p/100$. Jika keseluruhan $N$ dan persentase $p\%$, bagian yang dicari adalah $B$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk mencari bagian, gunakan $B=(p/100)N$.</p><ol><li>Tentukan $N$ dan $p$ dari cerita.</li><li>Kalikan $N$ dengan $p/100$.</li><li>Cocokkan hasil dan satuannya dengan pertanyaan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 18% dari 250 bibit yang tumbuh berbunga berarti $0{,}18\times250=45$ bibit. Latihan: 12% dari 350 buku rusak; Jawaban: $0{,}12\times350=42$ buku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $18\%$ dari $350 = 63$ bibit yang tumbuh berbunga. Latihan: 12% dari 350 buku rusak; Jawaban: $0{,}12\times350=42$ buku.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada pemilihan operasi; persentase bertingkat, bunga, pajak, dan penerapan lanjutan termasuk cakupan Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami pecahan dan desimal; berikutnya susun langkah penyelesaian, dengan penguatan pada Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Pemahaman pecahan dan desimal menjadi bekal memilih operasi di sini; langkah penyelesaian dibahas sesudahnya. Rujukan penguatan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengalikan dengan 18, bukan 0,18; ubah persen menjadi per seratus sebelum menghitung.</p>
 </details>
 
@@ -1469,7 +1483,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $B=(p/100)N$; urutan kerja menentukan makna tiap bilangan.</p><ol><li>Tulis diketahui dan ditanyakan.</li><li>Susun persamaan, lalu hitung.</li><li>Tulis jawaban beserta satuan dan konteksnya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah tangki berisi 160 liter dan terisi 35%; volume airnya $0{,}35\times160=56$ liter. Latihan: dari 240 peserta, 15% memilih bersepeda; Jawaban: $0{,}15\times240=36$ peserta.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya urutan penyelesaian satu perbandingan persen; model bertahap dan aplikasi yang lebih luas tidak dibahas, karena termasuk Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Gunakan hasil pemilihan operasi dari subbab A; sesudah langkah tersusun, periksa hasil pada subbab C, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Berangkatlah dari pemilihan operasi di subbab A, lalu manfaatkan pemeriksaan hasil di subbab C untuk menilai pekerjaan. Bacaan pendukung: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menulis hasil tanpa menjelaskan bilangan yang menjadi keseluruhan mengaburkan operasi; beri label $N$ sebelum menghitung.</p>
 </details>
 
@@ -1486,7 +1500,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa hasil $B$ melalui kesetaraan $B/N=p/100$, jika $N\ne0$.</p><ol><li>Bandingkan hasil dengan perkiraan kasar.</li><li>Masukkan kembali nilai bagian ke perbandingan.</li><li>Pastikan satuan dan pembulatan sesuai soal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 27% dari 300 kg adalah $81$ kg; pemeriksaan $81/300=0{,}27$ mengonfirmasi hasil. Latihan: 16% dari 425 m; Jawaban: $68$ m, sebab $68/425=0{,}16$.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan di sini mencakup kewajaran dan kesetaraan perhitungan dasar; galat pengukuran serta analisis data lanjutan berada di luar bab ini dan dapat dirujuk ke Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini memakai model dan langkah dari A–B; hasil yang teruji menjadi dasar menulis kesimpulan pada D, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Model pada A dan urutan kerja pada B menjadi dasar pemeriksaan ini. Sesudah hasil dipastikan, gunakan keterampilan berikutnya untuk menulis kesimpulan. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menerima bagian yang lebih besar daripada keseluruhan untuk persentase di bawah 100% menandakan operasi atau hitungan perlu diperiksa kembali.</p>
 </details>
 
@@ -1503,7 +1517,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung dahulu $B=(p/100)N$, lalu ubah nilai $B$ menjadi kalimat jawaban.</p><ol><li>Ambil hasil yang telah diperiksa.</li><li>Tambahkan nama besaran dan satuan.</li><li>Pastikan kalimat menjawab pertanyaan soal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 32% dari 125 kursi terisi adalah $0{,}32\times125=40$; kesimpulan: 40 kursi terisi. Latihan: 22% dari 450 tanaman layu; Jawaban: 99 tanaman layu.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menutup jawaban soal dasar dengan kesimpulan; penafsiran dampak atau keputusan dari data berada di luar cakupan dan dirujuk ke Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Kesimpulan menggunakan hasil pemeriksaan dari C; keterampilan ini diterapkan saat menyusun soal serupa pada E, selaras dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil yang telah diperiksa pada C untuk menyusun jawaban kontekstual. Kemampuan merumuskan kesimpulan ini juga membantu saat membuat soal serupa di E. Bacaan terkait: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Jawaban “40” saja tidak menjelaskan apa yang dihitung; tulis “40 kursi terisi” agar hasil bermakna.</p>
 </details>
 
@@ -1520,14 +1534,14 @@
 <h4>Rumus &amp; prosedur</h4><p>Rancang data agar bagian yang ditanyakan memenuhi $B=(p/100)N$.</p><ol><li>Pilih konteks dan nilai keseluruhan.</li><li>Tentukan persen serta pertanyaan yang sesuai.</li><li>Selesaikan soal buatan untuk menguji konsistensinya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: buat soal tentang 24% dari 275 tiket; penyelesaian uji ialah $0{,}24\times275=66$ tiket. Latihan: susun soal tentang 14% dari 500 gram; Jawaban contoh: “Berapakah 14% dari 500 gram?” Hasilnya 70 gram.</p>
 <h4>Batas Cakupan</h4><p>Soal yang dirancang terbatas pada satu hubungan persen dasar; survei, bunga, pajak, dan pemodelan lebih luas berada di luar bab ini, termasuk cakupan Buku 18 atau Buku 20.</p>
-<h4>Keterkaitan</h4><p>Subbab ini merangkum pemilihan operasi, langkah, pemeriksaan, dan kesimpulan; kelanjutannya ialah penerapan pada masalah baru, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5, Van de Walle dkk. (2021), dan Susanto dkk. (2022).</p>
+<h4>Keterkaitan</h4><p>Penyusunan soal ini menggabungkan pemilihan operasi, langkah penyelesaian, pemeriksaan, dan penulisan kesimpulan dari subbab sebelumnya. Penerapan pada konteks baru menjadi langkah lanjut. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5, Van de Walle dkk. (2021), dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Soal tanpa keseluruhan yang jelas tidak memiliki dasar untuk menghitung persen; nyatakan jumlah total sebelum menanyakan bagiannya.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Proyek survei kelas</h2></summary>
-<p>Bab ini menerapkan persen sebagai perbandingan seratus dalam proyek survei kelas. Alurnya mencakup pengumpulan data, penghitungan persen, penyajian, pemeriksaan, dan penilaian hasil hingga penerapan sehari-hari.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan persen sebagai perbandingan seratus dalam proyek survei kelas. Alurnya mencakup pengumpulan data, penghitungan persen, penyajian, pemeriksaan, dan penilaian hasil hingga penerapan sehari-hari.</p>
 
 <details>
 <summary><h3>A. Mengumpulkan data</h3></summary>
@@ -1537,8 +1551,8 @@
 <h4>Poin bahasan</h4><ul><li>Tentukan pertanyaan yang mudah dijawab dan tidak menggiring responden.</li><li>Catat setiap jawaban satu kali, lalu hitung seluruh responden.</li><li>Periksa kelengkapan catatan sebelum menghitung proporsi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Data adalah catatan jawaban; banyak seluruh responden dilambangkan $n$, sedangkan banyak responden dalam satu kategori dilambangkan $k$. Proporsi kategori dihitung terhadap $n$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Proporsi $=k/n$; persen $=(k/n)\times100\%$.</p><ol><li>Tetapkan pertanyaan dan kategori jawaban.</li><li>Catat jawaban, lalu tentukan $n$ dan $k$.</li><li>Pastikan jumlah kategori sesuai dengan catatan survei.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dari 25 siswa, 10 memilih bersepeda; $n=25$, $k=10$, sehingga proporsinya $10/25=0,4$. Latihan: dari 18 siswa, 6 memilih membaca. Jawaban: $n=18$, $k=6$, proporsi $6/18=1/3$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas pengumpulan dan pencatatan data, bukan penarikan kesimpulan luas seperti dalam Buku 18 atau analisis lanjutan Buku 20.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari 25 siswa, 10 memilih bersepeda; $n=25$, $k=10$, sehingga proporsinya $10/25=0{,}4$. Latihan: dari 18 siswa, 6 memilih membaca. Jawaban: $n=18$, $k=6$, proporsi $6/18=1/3$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pengumpulan dan pencatatan data. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami bagian dan keseluruhan; data yang terkumpul menjadi masukan subbab B, sejalan dengan Marecek dkk. (2020), §6.1.</p>
 <h4>Kesalahan umum</h4><p>Mencatat seorang responden dua kali membuat jumlah kategori berlebih; gunakan satu catatan untuk setiap responden dan cocokkan jumlah akhirnya.</p>
 </details>
@@ -1552,7 +1566,7 @@
 <h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus dan ditulis dengan simbol %. Jika $k$ dari $n$ responden memilih jawaban tertentu, persennya adalah $k/n\times100\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(k/n)\times100\%$, dengan $p$ sebagai persen kategori.</p><ol><li>Temukan banyak kategori $k$ dan jumlah responden $n$.</li><li>Hitung $k\div n$.</li><li>Kalikan hasilnya dengan 100 dan tulis simbol %.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 9 dari 30 siswa memilih apel; $(9/30)\times100\%=30\%$. Latihan: 7 dari 28 siswa memilih pir. Jawaban: $(7/28)\times100\%=25\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menghitung persen kategori dari data yang tersedia; pembahasan tidak mencakup pemodelan lebih lanjut dalam Buku 18 atau Buku 20.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menghitung persen kategori dari data yang tersedia. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah data tercatat pada subbab A; hasil persen dipakai untuk penyajian di subbab C, dengan rujukan Marecek dkk. (2020), §6.2.</p>
 <h4>Kesalahan umum</h4><p>Membagi jumlah kategori dengan 100 mengabaikan ukuran sampel; bagi dengan jumlah seluruh responden, lalu kalikan 100.</p>
 </details>
@@ -1565,9 +1579,9 @@
 <h4>Poin bahasan</h4><ul><li>Susun kategori jawaban dan banyak pemilih dalam tabel.</li><li>Tambahkan persen yang dihitung terhadap jumlah responden.</li><li>Beri judul, label kategori, dan keterangan yang mudah dibaca.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tabel merangkum kategori, frekuensi, dan persen; frekuensi $k$ menyatakan banyak pemilih dalam kategori. Jumlah frekuensi kategori yang saling lepas semestinya sama dengan $n$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Persen kategori $=(k/n)\times100\%$; total kategori lengkap biasanya $100\%$.</p><ol><li>Masukkan setiap kategori dan frekuensinya.</li><li>Hitung persen tiap kategori dengan penyebut yang sama.</li><li>Periksa jumlah frekuensi dan kewajaran jumlah persen.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 siswa, 14 memilih musik; persennya $14/40\times100\%=35\%$. Latihan: dari 32 siswa, 12 memilih olahraga. Jawaban: $12/32\times100\%=37,5\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menyajikan ringkasan survei kelas, bukan memilih jenis grafik kompleks atau membuat inferensi dalam Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah frekuensi dan persen dari subbab B; tabel yang tersusun menjadi bahan pemeriksaan subbab D, selaras dengan Van de Walle dkk. (2021).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 siswa, 14 memilih musik; persennya $14/40\times100\%=35\%$. Latihan: dari 32 siswa, 12 memilih olahraga. Jawaban: $12/32\times100\%=37{,}5\%$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menyajikan ringkasan survei kelas. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah frekuensi dan persen dari subbab B; tabel yang tersusun menjadi bahan pemeriksaan subbab D, selaras dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menampilkan persen tanpa label kategori membingungkan pembaca; cantumkan kategori, frekuensi, dan dasar jumlah responden.</p>
 </details>
 
@@ -1579,9 +1593,9 @@
 <h4>Poin bahasan</h4><ul><li>Jumlahkan frekuensi kategori dan bandingkan dengan jumlah responden.</li><li>Hitung ulang persen memakai nilai $k$ dan $n$ yang tercatat.</li><li>Gunakan perkiraan atau operasi balik untuk mengecek kewajaran.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan berarti menguji apakah perhitungan dan catatan konsisten. Untuk persen $p$, perkiraan frekuensi balik ialah $(p/100)\times n$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Frekuensi balik $=(p/100)\times n$; jumlah persen kategori lengkap kira-kira $100\%$, dengan selisih kecil bila ada pembulatan.</p><ol><li>Cocokkan total frekuensi dengan jumlah responden.</li><li>Hitung ulang satu atau lebih persen kategori.</li><li>Bandingkan hasil dengan frekuensi dan periksa pembulatan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 16 dari 64 siswa setara $25\%$; pemeriksaan balik $0,25\times64=16$. Latihan: apakah 9 dari 36 siswa setara $20\%$? Jawaban: tidak, karena $9/36=25\%$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini memeriksa konsistensi hitungan dasar, bukan menilai ketidakpastian sampel seperti dalam Buku 18 atau metode lanjutan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel dan persen subbab C; hasil yang lolos pemeriksaan diteruskan ke penilaian pada subbab E, merujuk Susanto dkk. (2022).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 16 dari 64 siswa setara $25\%$; pemeriksaan balik $0{,}25\times64=16$. Latihan: apakah 9 dari 36 siswa setara $20\%$? Jawaban: tidak, karena $9/36=25\%$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memeriksa konsistensi hitungan dasar. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel dan persen subbab C; hasil yang lolos pemeriksaan diteruskan ke penilaian pada subbab E, merujuk Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menganggap jumlah persen harus selalu tepat $100\%$ setelah pembulatan dapat menyesatkan; periksa nilai sebelum pembulatan dan jelaskan selisih kecil.</p>
 </details>
 
@@ -1594,22 +1608,22 @@
 <h4>Definisi &amp; notasi</h4><p>Interpretasi adalah penjelasan makna angka dalam konteks pertanyaan. Persen kategori menunjukkan bagian dari responden survei, bukan otomatis mewakili semua orang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selisih persen dua kategori $=|p_1-p_2|$ poin persentase.</p><ol><li>Tentukan kategori yang akan dibandingkan.</li><li>Kurangkan persen kategori untuk mendapat selisih.</li><li>Tulis kesimpulan beserta cakupan respondennya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 42% memilih jus dan 27% memilih susu; selisihnya 15 poin persentase. Latihan: jika 31% memilih kebun dan 19% memilih taman, berapa selisihnya? Jawaban: 12 poin persentase.</p>
-<h4>Batas Cakupan</h4><p>Penilaian terbatas pada deskripsi survei kelas; generalisasi dan analisis populasi berada di luar cakupan bab ini serta Buku 18 dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah data yang sudah diperiksa pada subbab D; interpretasi ini mengantar penerapan pada subbab F, sesuai Van de Walle dkk. (2021).</p>
+<h4>Batas Cakupan</h4><p>Penilaian terbatas pada deskripsi survei kelas. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah data yang sudah diperiksa pada subbab D; interpretasi ini mengantar penerapan pada subbab F, sesuai Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan pilihan terbanyak sebagai pilihan semua siswa melampaui data; sebutkan bahwa kesimpulan hanya berlaku bagi responden survei.</p>
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengumpulkan data pada soal sehari-hari</h3></summary>
+<summary><h3>F. Penerapan Mengumpulkan data pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Prinsip survei dapat digunakan dalam situasi dekat dengan kehidupan, selama pertanyaan dan kelompok yang diamati jelas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan pencatatan dan perhitungan persen pada persoalan sehari-hari tanpa mengabaikan ukuran keseluruhan.</p>
 <h4>Poin bahasan</h4><ul><li>Kenali jumlah keseluruhan dan bagian yang ditanyakan.</li><li>Catat data sederhana secara konsisten dan hindari hitung ganda.</li><li>Nyatakan hasil sebagai persen serta jelaskan konteksnya.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Dalam situasi sehari-hari, keseluruhan $n$ adalah jumlah benda atau orang yang diamati dan bagian $k$ adalah jumlah yang memenuhi kondisi. Persen bagian diperoleh dari $k/n\times100\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bagian dalam persen $=(k/n)\times100\%$; pastikan $k\leq n$.</p><ol><li>Tentukan apa yang dihitung sebagai keseluruhan.</li><li>Catat bagian yang memenuhi kondisi dan hitung $k$ serta $n$.</li><li>Hitung persen, lalu periksa apakah hasilnya masuk akal.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 21 dari 28 buah di keranjang matang; $21/28\times100\%=75\%$. Latihan: 15 dari 24 lampu menyala. Jawaban: $15/24\times100\%=62,5\%$.</p>
-<h4>Batas Cakupan</h4><p>Contoh dibatasi pada penerapan persen dasar untuk data yang diketahui, tanpa ramalan atau analisis lanjutan dalam Buku 18 maupun Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah langkah survei dan pemeriksaan subbab A sampai E; penerapan ini menguatkan penggunaan persen, dengan rujukan Marecek dkk. (2020), §6.1–§6.5.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 21 dari 28 buah di keranjang matang; $21/28\times100\%=75\%$. Latihan: 15 dari 24 lampu menyala. Jawaban: $15/24\times100\%=62{,}5\%$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada penerapan persen dasar untuk data yang diketahui. Inferensi statistik dan diagram lanjutan berada di luar cakupan buku ini dan cabang Aritmetika.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah langkah survei dan pemeriksaan subbab A sampai E; penerapan ini menguatkan penggunaan persen, dengan rujukan Marecek dkk. (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan jumlah bagian sebagai penyebut menghasilkan persen yang salah; tentukan keseluruhan terlebih dahulu dan cek bahwa bagian tidak melebihinya.</p>
 </details>
 </details>
@@ -1617,7 +1631,7 @@
 <details>
 <summary><h2>Bab 18: Menguji persen</h2></summary>
 
-<p>Bab ini merangkum latihan persen melalui soal cepat, soal campuran, soal cerita, pemeriksaan, penjelasan strategi, dan penerapan sehari-hari. Fokusnya adalah mengubah persen, menghitung bagian, serta menilai kewajaran hasil; pembahasan tidak menggantikan materi lanjutan pada Buku 18 atau Buku 20.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum latihan persen melalui soal cepat, soal campuran, soal cerita, pemeriksaan, penjelasan strategi, dan penerapan sehari-hari. Fokusnya adalah mengubah persen, menghitung bagian, serta menilai kewajaran hasil. Pendalaman tabel konversi tiga bentuk dan desimal berulang tersedia di Buku 20.</p>
 
 <details>
 <summary><h3>A. Soal cepat</h3></summary>
@@ -1625,11 +1639,11 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah persen sederhana ke bentuk pecahan atau desimal dengan tepat.</p>
 <h4>Poin bahasan</h4><ul><li>Persen berarti per seratus.</li><li>Pecahan dapat disederhanakan.</li><li>Hasil diperiksa dengan konversi balik.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol $p\%$ berarti $p/100$. Contohnya, $15\%=15/100=0,15=3/20$.</p>
+<h4>Definisi &amp; notasi</h4><p>Simbol $p\%$ berarti $p/100$. Contohnya, $15\%=15/100=0{,}15=3/20$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $p\%=p/100$; untuk desimal, bagi $p$ dengan 100.</p><ol><li>Tulis persen sebagai pecahan berpenyebut 100.</li><li>Sederhanakan pecahan atau ubah ke desimal.</li><li>Konversikan kembali untuk memeriksa.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $32\%=32/100=0,32=8/25$. Latihan: ubah $18\%$ menjadi pecahan sederhana. Jawaban: $18/100=9/50$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini hanya melatih konversi cepat, bukan soal cerita panjang atau strategi pemecahan masalah pada Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya pemahaman pecahan dan desimal; keterampilan ini menjadi bekal soal campuran, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $32\%=32/100=0{,}32=8/25$. Latihan: ubah $18\%$ menjadi pecahan sederhana. Jawaban: $18/100=9/50$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya melatih konversi cepat. Pendalaman tabel konversi tiga bentuk dan desimal berulang tersedia di Buku 20.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya pemahaman pecahan dan desimal; keterampilan ini menjadi bekal soal campuran, sejalan dengan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah $18\%$ menjadi $18/10$; gunakan penyebut 100, lalu sederhanakan.</p>
 </details>
 
@@ -1641,9 +1655,9 @@
 <h4>Poin bahasan</h4><ul><li>Kenali apa yang diketahui dan ditanyakan.</li><li>Samakan bentuk persen, pecahan, atau desimal.</li><li>Periksa satuan dan kewajaran hasil.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Persen adalah rasio terhadap 100, sehingga $p\%=p/100$. Untuk mencari $p\%$ dari $N$, gunakan hasil kali $(p/100)N$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bagian $B=(p/100)N$; ubah persen ke desimal atau pecahan sebelum mengalikan.</p><ol><li>Tentukan nilai dasar $N$ dan persentase $p$.</li><li>Hitung $B$ dengan bentuk yang paling mudah.</li><li>Bandingkan hasil dengan nilai dasar.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $12\%$ dari 250 ialah $0,12(250)=30$. Latihan: hitung $16\%$ dari 375. Jawaban: $0,16(375)=60$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada pemilihan operasi hitung; pemodelan situasi panjang dan topik Buku 20 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya konversi pada soal cepat; selanjutnya cara ini dipakai dalam soal cerita, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $12\%$ dari 250 ialah $0{,}12(250)=30$. Latihan: hitung $16\%$ dari $450$. Jawaban: $0{,}16(450)=72$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada pemilihan operasi hitung; pemodelan situasi panjang tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya konversi pada soal cepat; selanjutnya cara ini dipakai dalam soal cerita, dengan rujukan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Jangan menghitung $16+375$ untuk mencari persen dari suatu bilangan; ubah persen menjadi faktor, lalu kalikan.</p>
 </details>
 
@@ -1655,9 +1669,9 @@
 <h4>Poin bahasan</h4><ul><li>Tandai jumlah keseluruhan sebagai nilai dasar.</li><li>Terjemahkan kata-kata menjadi operasi.</li><li>Nyatakan jawaban dengan satuan konteks.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika $p\%$ dari jumlah $N$ ditanyakan, bagian itu adalah $B=(p/100)N$. Simbol $N$ menunjukkan keseluruhan sebelum diambil bagiannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $B=(p/100)N$ untuk menemukan bagian dari keseluruhan.</p><ol><li>Catat nilai dasar dan persentase.</li><li>Bentuk perkalian bagian dengan nilai dasar.</li><li>Tulis hasil beserta satuannya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dari 240 bibit, $35\%$ ditanam hari ini; jumlahnya $0,35(240)=84$ bibit. Latihan: $22\%$ dari 150 buku dipinjam. Jawaban: $0,22(150)=33$ buku.</p>
-<h4>Batas Cakupan</h4><p>Contoh hanya melibatkan persentase dari keseluruhan; diskon bertingkat dan model kompleks berada di luar cakupan bab ini dan Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya operasi persen pada soal campuran; pemeriksaan jawaban menjadi langkah berikutnya, selaras dengan Van de Walle dkk. (2021).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari 240 bibit, $35\%$ ditanam hari ini; jumlahnya $0{,}35(240)=84$ bibit. Latihan: $26\%$ dari 150 buku dipinjam. Jawaban: $0{,}26(150)=39$ buku.</p>
+<h4>Batas Cakupan</h4><p>Contoh hanya melibatkan persentase dari keseluruhan; diskon bertingkat dan model kompleks berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya operasi persen pada soal campuran; pemeriksaan jawaban menjadi langkah berikutnya, selaras dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Jangan menganggap angka yang ditanyakan sebagai keseluruhan; tandai jumlah awal terlebih dahulu, kemudian hitung bagian darinya.</p>
 </details>
 
@@ -1669,9 +1683,9 @@
 <h4>Poin bahasan</h4><ul><li>Periksa letak desimal.</li><li>Pastikan bagian tidak melampaui keseluruhan bila persen di bawah 100.</li><li>Gunakan cara kedua untuk menguji hasil.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan balik menguji kesetaraan hasil dengan soal asal. Jika $B$ adalah $p\%$ dari $N$, maka $B/N=p/100$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji hasil dengan rasio $B/N$ atau dengan menghitung ulang menggunakan bentuk pecahan.</p><ol><li>Perkirakan ukuran jawaban sebelum menghitung.</li><li>Substitusikan hasil ke hubungan persen.</li><li>Benahi jawaban jika rasio atau ukuran tidak sesuai.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: jika $27\%$ dari 300 diklaim 81, cek $81/300=0,27=27\%$. Latihan: uji apakah 42 adalah $14\%$ dari 300. Jawaban: ya, sebab $42/300=0,14$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas validasi aritmetika, bukan pembuktian formal atau teknik pemeriksaan pada topik Buku 20.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya penyelesaian soal campuran dan cerita; pemeriksaan menjadi dasar untuk menjelaskan strategi, merujuk Susanto dkk. (2022).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $28\%$ dari $350$ diklaim 98, cek $98/350=0{,}28=28\%$. Latihan: uji apakah 42 adalah $14\%$ dari 300. Jawaban: ya, sebab $42/300=0{,}14$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas validasi aritmetika, bukan pembuktian formal.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya penyelesaian soal campuran dan cerita; pemeriksaan menjadi dasar untuk menjelaskan strategi, merujuk Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menerima hasil hanya karena kalkulasi tampak rapi adalah keliru; cocokkan kembali rasio bagian terhadap keseluruhan.</p>
 </details>
 
@@ -1683,14 +1697,14 @@
 <h4>Poin bahasan</h4><ul><li>Nyatakan informasi yang diketahui.</li><li>Jelaskan mengapa rumus sesuai.</li><li>Tautkan hasil dengan pemeriksaan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Strategi adalah urutan keputusan yang menghubungkan data dan pertanyaan. Untuk mencari bagian, notasi yang digunakan ialah $B=(p/100)N$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jelaskan persamaan $B=(p/100)N$ dengan menyebut arti setiap variabel.</p><ol><li>Tafsirkan persen sebagai per seratus.</li><li>Kalikan rasio tersebut dengan nilai dasar.</li><li>Periksa hasil dan terangkan kewajarannya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $18\%$ dari 450 adalah $0,18(450)=81$, sebab 18 bagian per 100 dikalikan 450. Latihan: jelaskan $24\%$ dari 125. Jawaban: $0,24(125)=30$; persen diubah menjadi rasio lalu dikalikan nilai dasar.</p>
-<h4>Batas Cakupan</h4><p>Fokusnya komunikasi strategi hitung persen; pembuktian lanjutan dan strategi umum Buku 20 tidak termasuk.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya hasil yang sudah diperiksa; penjelasan ini membantu penerapan nyata, selaras dengan Van de Walle dkk. (2021) dan Susanto dkk. (2022).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $18\%$ dari 450 adalah $0{,}18(450)=81$, sebab 18 bagian per 100 dikalikan 450. Latihan: jelaskan $24\%$ dari 125. Jawaban: $0{,}24(125)=30$; persen diubah menjadi rasio lalu dikalikan nilai dasar.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya komunikasi strategi hitung persen dan bukan pembuktian lanjutan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya hasil yang sudah diperiksa; penjelasan ini membantu penerapan nyata, selaras dengan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen dan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio.</p>
 <h4>Kesalahan umum</h4><p>Menulis rumus tanpa menerangkan arti $N$ dan $p$ membuat alasan kabur; definisikan keduanya sebelum menghitung.</p>
 </details>
 
 <details>
-<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+<summary><h3>F. Penerapan Soal cepat pada soal sehari-hari</h3></summary>
 <p><strong>Catatan:</strong> Patokan persen yang umum dapat mempercepat perkiraan dalam belanja dan kegiatan rutin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan hubungan persen sederhana untuk memperkirakan bagian dari jumlah sehari-hari.</p>
@@ -1698,22 +1712,22 @@
 <h4>Definisi &amp; notasi</h4><p>Persen cepat memanfaatkan pecahan setara, misalnya $25\%=1/4$. Nilai bagian tetap bergantung pada jumlah dasar yang dihitung.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bagian cepat diperoleh dengan mengalikan pecahan setara dengan jumlah dasar.</p><ol><li>Pilih patokan persen yang cocok.</li><li>Hitung pecahan patokan dari jumlah.</li><li>Sebutkan hasil dan konteksnya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: diskon $20\%$ dari Rp65.000 ialah Rp13.000, karena seperlima dari Rp65.000 sama dengan Rp13.000. Latihan: berapa $5\%$ dari Rp240.000? Jawaban: separuh dari $10\%$ (Rp24.000), yaitu Rp12.000.</p>
-<h4>Batas Cakupan</h4><p>Perkiraan ini untuk persen sederhana dan satu nilai dasar; pajak, diskon bertingkat, serta topik Buku 20 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya konversi dan penjelasan strategi; pemeriksaan hasil pekerjaan menjadi kelanjutan, dengan dukungan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.1–§6.5.</p>
+<h4>Batas Cakupan</h4><p>Perkiraan ini untuk persen sederhana dan satu nilai dasar; pajak serta diskon bertingkat tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya konversi dan penjelasan strategi; pemeriksaan hasil pekerjaan menjadi kelanjutan, dengan dukungan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
 <h4>Kesalahan umum</h4><p>Jangan menyamakan diskon dengan harga akhir; hitung besar diskon dahulu, lalu kurangkan dari harga awal bila yang ditanya harga bayar.</p>
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 <p><strong>Catatan:</strong> Pemeriksaan khusus memastikan jawaban cepat tetap benar dan sesuai dengan pertanyaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memeriksa hasil soal cepat dengan perkiraan dan perhitungan yang setara.</p>
 <h4>Poin bahasan</h4><ul><li>Pastikan basis persen adalah jumlah yang dimaksud.</li><li>Uji letak desimal dan besarnya hasil.</li><li>Bandingkan dengan pecahan setara.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk bagian $B$ dari jumlah $N$, rasio $B/N$ harus sama dengan persen dalam bentuk desimal. Misalnya, $p\%=p/100$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa dengan menghitung ulang $B=(p/100)N$ atau membandingkan $B/N$ dengan $p/100$.</p><ol><li>Baca kembali pertanyaan dan nilai dasar.</li><li>Estimasi hasil menggunakan pecahan setara.</li><li>Hitung rasio balik untuk mengesahkan jawaban.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $15\%$ dari 360 ialah 54; cek $54/360=0,15$. Latihan: apakah 28 adalah $8\%$ dari 350? Jawaban: ya, karena $0,08(350)=28$.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menutup pemeriksaan soal cepat saja; materi baru di luar Bab 18 dan pembahasan Buku 20 berada di luar batasnya.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya patokan persen sehari-hari; kemampuan memeriksa dapat digunakan kembali pada bab selanjutnya, sejalan dengan Susanto dkk. (2022) dan Van de Walle dkk. (2021).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $15\%$ dari 360 ialah 54; cek $54/360=0{,}15$. Latihan: apakah 28 adalah $8\%$ dari 350? Jawaban: ya, karena $0{,}08(350)=28$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup pemeriksaan soal cepat saja; materi baru di luar Bab 18 berada di luar batasnya.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya patokan persen sehari-hari; kemampuan memeriksa dapat digunakan kembali pada bab selanjutnya, sejalan dengan Susanto dkk., *Matematika untuk SMP/MTs Kelas VII*, Kemendikbudristek (2022), Bab Rasio dan Van de Walle, Karp, &amp; Bay-Williams, *Elementary and Middle School Mathematics*, ed. 10, Pearson (2021), Bab Rasio, Proporsi, dan Persen.</p>
 <h4>Kesalahan umum</h4><p>Memeriksa hanya dengan mengulang langkah yang sama dapat mengulang kekeliruan; gunakan rasio balik atau estimasi sebagai cara kedua.</p>
 </details>
 </details>
