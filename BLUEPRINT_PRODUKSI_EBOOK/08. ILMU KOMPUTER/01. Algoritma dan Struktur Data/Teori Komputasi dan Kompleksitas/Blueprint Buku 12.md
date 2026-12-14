@@ -169,7 +169,7 @@
 <p>Menggambar dua panah keluar dari state dengan simbol sama atau lupa menggambar transisi untuk simbol tertentu.</p>
 </details>
 <details>
-<summary><h3>B. Fungsi Transisi Diperluas (δ) dan Pembuktian Induktif</h3></summary>
+<summary><h3>B. Fungsi Transisi Diperluas (δ*) dan Pembuktian Induktif</h3></summary>
 <p><strong>Catatan:</strong> Memperluas transisi dari satu simbol ke string sebarang melalui definisi rekursif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -304,7 +304,7 @@
 <p>Mengira NFA menolak string jika satu cabang mati (δ = ∅) atau berakhir di luar F; cukup ada satu cabang lain mencapai F.</p>
 </details>
 <details>
-<summary><h3>B. Fungsi Transisi Diperluas (δ) pada Himpunan Bagian State</h3></summary>
+<summary><h3>B. Fungsi Transisi Diperluas (δ*) pada Himpunan Bagian State</h3></summary>
 <p><strong>Catatan:</strong> Merumuskan pelacakan state aktif NFA secara matematis dengan operasi gabungan himpunan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -465,7 +465,7 @@
 <p>Lupa menyertakan state asal q dalam ε-closure(q) atau tidak mencatat state yang dikunjungi sehingga terjebak pada siklus-ε.</p>
 </details>
 <details>
-<summary><h3>C. Fungsi Transisi Diperluas (δ) dengan ε-closure dan Bahasa L(E)</h3></summary>
+<summary><h3>C. Fungsi Transisi Diperluas (δ*) dengan ε-closure dan Bahasa L(E)</h3></summary>
 <p><strong>Catatan:</strong> Mendefinisikan eksekusi string pada ε-NFA dengan ε-closure di setiap langkah pembacaan simbol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -846,7 +846,7 @@
 <p>Menyatukan state awal i dan state terima f pada atom ε sehingga melanggar invarian Thompson.</p>
 </details>
 <details>
-<summary><h3>B. Konstruksi Gabungan (R₁ + R₂), Konkatenasi (R₁R₂), dan Kleene Star (R₁)</h3></summary>
+<summary><h3>B. Konstruksi Gabungan (R₁ + R₂), Konkatenasi (R₁R₂), dan Kleene Star (R₁*)</h3></summary>
 <p><strong>Catatan:</strong> Merangkai fragmen sub-ekspresi secara rekursif menjadi ε-NFA utuh.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -863,7 +863,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ubah R menjadi pohon sintaks (Bab 6.B). 2) Bangun N(atom) untuk setiap daun. 3) Terapkan N(R₁ + R₂), N(R₁R₂), atau N(R₁*) sesuai operator simpul induk. 4) State terima akhir adalah f dari simpul akar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Konversi R = (a + b)*a: N(a) (2 state) + N(b) (2 state) → N(a+b) tambah 2 state = 6 state; N((a+b)*) tambah 2 state = 8 state; konkatenasi dengan N(a) (2 state, dilebur 1 state) menghasilkan 8 + 2 − 1 = 9 state dan 10 transisi! Latihan: Hitung jumlah state ε-NFA Thompson untuk R = (a + b)*abb (kunci: 9 + 2 + 2 − 2 = 11 state).</p>
+<p>Konversi R = (a + b)*a: N(a) (2 state) + N(b) (2 state) → N(a+b) tambah 2 state = 6 state; N((a+b)*) tambah 2 state = 8 state; konkatenasi dengan N(a) (2 state, dilebur 1 state) menghasilkan 8 + 2 − 1 = 9 state dan 11 transisi! Latihan: Hitung jumlah state ε-NFA Thompson untuk R = (a + b)*abb (kunci: 9 + 2 + 2 − 2 = 11 state).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya memakai tiga operator dasar; shorthand R^+ dan R? perlu diekspansi atau diberi templat khusus.</p>
 <h4>Keterkaitan</h4>
@@ -915,7 +915,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung jumlah atom a (misal k_a), operator `+` (k_+), `*` (k_*), dan `·` (k_·). 2) Jumlah state eksak: |Q| = 2·k_a + 2·k_+ + 2·k_* − k_·. 3) Karena k_a + k_+ + k_* + k_· = m, maka |Q| ≤ 2m.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk R = (a + b)*abb: terdapat k_a = 4 (a, b, a, b, b → 5 atom!), k_+ = 1, k_* = 1, k_· = 3 (antara * dan a, a dan b, b dan b). Jumlah state eksak: 2(5) + 2(1) + 2(1) − 3 = 10 + 2 + 2 − 3 = 11 state (di bawah batas 2 × 10 = 20). Latihan: Hitung jumlah state eksak Thompson untuk R = (0 + 1)*01(0 + 1) (kunci: 6 atom, 2 `+`, 1 `*`, 3 `·` → 15 state).</p>
+<p>Untuk R = (a + b)*abb: terdapat k_a = 5 (a, b, a, b, b), k_+ = 1, k_* = 1, k_· = 3 (antara * dan a, a dan b, b dan b). Jumlah state eksak: 2(5) + 2(1) + 2(1) − 3 = 10 + 2 + 2 − 3 = 11 state (di bawah batas 2 × 10 = 20). Latihan: Hitung jumlah state eksak Thompson untuk R = (0 + 1)*01(0 + 1) (kunci: 6 atom, 2 `+`, 1 `*`, 3 `·` → 15 state).</p>
 <h4>Batas Cakupan</h4>
 <p>Menghitung ukuran ε-NFA sebelum eliminasi ε atau determinisasi; DFA dapat membesar hingga 2^{|Q|} (Bab 5.E).</p>
 <h4>Keterkaitan</h4>
@@ -965,7 +965,7 @@
 <li>Lemma Arden: Jika A, B ⊆ Σ* dan ε ∉ A, persamaan X = AX + B memiliki solusi tunggal X = A*B (atau X = XA + B → X = BA*).</li>
 <li>Syarat penting ε ∉ A: jika ε ∈ A, solusi tidak tunggal (A*(B + C) untuk sembarang C).</li>
 <li>Gunakan substitusi balik pada sistem persamaan linear setiap state q ∈ Q.</li>
-<li>Rujukan: Arden (1960, Delayed Logic and Finite State Machines, AIEE Proc. 1:1–28); Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 3 §3.2.</li>
+<li>Rujukan: Arden (1961, Delayed Logic and Finite State Machines, Proc. 2nd Annual Symp. Switching Circuit Theory and Logical Design, AIEE, hlm. 133–151); Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 3 §3.2.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Setiap state q_i dalam DFA dinyatakan sebagai persamaan bahasa R_i untuk string yang membawa q_i ke state terima (atau q₀ ke q_i). Dengan syarat ε ∉ A, Lemma Arden menyelesaikan rekursi X = AX + B menjadi X = A*B.</p>
@@ -1007,7 +1007,7 @@
 <p>Lupa menambah q_start dan q_accept saat q₀ memiliki panah masuk atau F memiliki lebih dari satu state, sehingga syarat awal/akhir rusak saat eliminasi.</p>
 </details>
 <details>
-<summary><h3>C. Algoritma Eliminasi State: R_ij' = R_ij + R_ik R_kk R_kj</h3></summary>
+<summary><h3>C. Algoritma Eliminasi State: R_ij' = R_ij + R_ik (R_kk)* R_kj</h3></summary>
 <p><strong>Catatan:</strong> Menetapkan aturan pembaruan label panah saat state perantara q_rip dihapus dari GNFA.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -1126,7 +1126,7 @@
 <li>`nullable(n)` bernilai True jika sub-pohon n menghasilkan string kosong ε.</li>
 <li>`firstpos(n)`: posisi di sub-pohon n yang dapat mencocokkan simbol pertama string dari L(n).</li>
 <li>`lastpos(n)`: posisi di sub-pohon n yang dapat mencocokkan simbol terakhir string dari L(n).</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 3 §3.9.3 (Gambar 3.58); Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 2 §2.4.</li>
+<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 3 §3.9.3 (Gambar 3.58); McNaughton &amp; Yamada (1960, Regular Expressions and State Graphs for Automata, IRE Trans. Electron. Comput. 9(1):39–47).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Secara rekursif: daun ε memiliki nullable=True, firstpos=lastpos=∅; daun berposisi i memiliki nullable=False, firstpos=lastpos={i}. Untuk star c₁*: nullable=True, firstpos=firstpos(c₁), lastpos=lastpos(c₁). Untuk c₁ | c₂: nullable = nullable(c₁) OR nullable(c₂), firstpos = firstpos(c₁) ∪ firstpos(c₂). Untuk c₁ · c₂: nullable = nullable(c₁) AND nullable(c₂); firstpos = firstpos(c₁) ∪ firstpos(c₂) jika nullable(c₁), selain itu firstpos(c₁); aturan lastpos simetris, memakai nullable(c₂).</p>
@@ -1152,7 +1152,7 @@
 <li>Hanya simpul konkatenasi `c₁ · c₂` dan star `c₁*` yang menghasilkan `followpos`.</li>
 <li>Konkatenasi `c₁ · c₂`: untuk setiap i ∈ lastpos(c₁), tambahkan firstpos(c₂) ke followpos(i).</li>
 <li>Star `c₁*`: untuk setiap i ∈ lastpos(c₁*), tambahkan firstpos(c₁*) ke followpos(i).</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 3 §3.9.4–3.9.5 (Algoritma 3.36); Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 3 §3.2.</li>
+<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 3 §3.9.4–3.9.5 (Algoritma 3.36); McNaughton &amp; Yamada (1960, IRE Trans. Electron. Comput. 9(1):39–47).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>`followpos(p)` adalah himpunan posisi yang dapat mengikuti p dalam string yang cocok. State awal DFA ialah `S₀ = firstpos(akar)`. Untuk state S dan simbol a ∈ Σ, state tujuan `U` merupakan gabungan `followpos(p)` bagi posisi p ∈ S berlabel a.</p>
@@ -1211,7 +1211,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Jika pola berisiko ledakan state 2^k, pilih Thompson + simulasi NFA. 2) Untuk pembangkit lexer konvensional (+, ·, *), pilih Pohon Sintaks (`followpos`). 3) Jika spesifikasi memakai irisan/negasi (seperti validasi protokol), pilih Brzozowski.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk R = (a + b)*abb: Thompson membuat 11 state ε-NFA sebelum Subset Construction menghasilkan 4 state DFA; Pohon Sintaks langsung membuat 4 state DFA dengan 6 posisi daun; Brzozowski langsung menghasilkan 4 kelas turunan {(a+b)*abb, (a+b)*abb + bb, (a+b)*abb + b, (a+b)*abb + ε}. Latihan: Bandingkan jumlah state perantara pada R = (0 + 1)*01 antara Thompson (15 state ε-NFA) dan Pohon Sintaks (5 posisi daun).</p>
+<p>Untuk R = (a + b)*abb: Thompson membuat 11 state ε-NFA sebelum Subset Construction menghasilkan 4 state DFA; Pohon Sintaks langsung membuat 4 state DFA dengan 6 posisi daun; Brzozowski langsung menghasilkan 4 kelas turunan {(a+b)*abb, (a+b)*abb + bb, (a+b)*abb + b, (a+b)*abb + ε}. Latihan: Bandingkan jumlah state perantara pada R = (0 + 1)*01 antara Thompson (10 state ε-NFA) dan Pohon Sintaks (5 posisi daun).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas komparasi arsitektural algoritma kompilasi; benchmark perangkat keras spesifik di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -1235,7 +1235,7 @@
 <li>Tupel G = (V, T, S, P): non-terminal V, terminal T, simbol awal S, aturan produksi P.</li>
 <li>Kanan-linear: A → xB atau A → x (A, B ∈ V; x ∈ T*); paling banyak satu non-terminal di ujung kanan.</li>
 <li>Kiri-linear: A → Bx atau A → x; mencampur produksi kiri dan kanan-linear berbahaya!</li>
-<li>Rujukan: Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 3 §3.3 (Definisi 3.3–3.4); Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 5 §5.1.</li>
+<li>Rujukan: Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 3 §3.3 (Definisi 3.3–3.4); Hopcroft &amp; Ullman (1979, Ed. 1, ISBN 978-0201029888) Bab 9 §9.1.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Tata bahasa reguler G = (V, T, S, P) memiliki produksi yang seluruhnya kanan-linear (A → xB | x) atau seluruhnya kiri-linear (A → Bx | x). Campuran keduanya (misal S → aSb atau S → aA dan A → Sb) dapat keluar dari kelas reguler menjadi bebas konteks.</p>
@@ -1346,7 +1346,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pola datar/berhingga ditangani di Buku 12. 2) Derivasi CFG umum, penghapusan rekursi kiri untuk LL(1), atau tabel aksi-goto LR(1) dirujuk ke Buku 13. 3) Jaga batas ini konsisten dalam desain sistem.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk `x1 + 23 * (y - 4)`: Lexer Buku 12 memecahnya menjadi 7 token (`ID(x1)`, `PLUS`, `NUM(23)`, `MUL`, `LPAREN`, `ID(y)`, `MINUS`, `NUM(4)`, `RPAREN` → 9 token!) memakai DFA token; Parser Buku 13 menyusun pohon ekspresi berdasarkan prioritas `*` atas `+`. Latihan: Hitung jumlah token lexer untuk `if (a &lt;= 10) b = a + 1;`.</p>
+<p>Untuk `x1 + 23 * (y - 4)`: Lexer Buku 12 memecahnya menjadi 9 token (`ID(x1)`, `PLUS`, `NUM(23)`, `MUL`, `LPAREN`, `ID(y)`, `MINUS`, `NUM(4)`, `RPAREN`) memakai DFA token; Parser Buku 13 menyusun pohon ekspresi berdasarkan prioritas `*` atas `+`. Latihan: Hitung jumlah token lexer untuk `if (a &lt;= 10) b = a + 1;`.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konstruksi CFG atau parsing LL/LR.</p>
 <h4>Keterkaitan</h4>
@@ -1936,7 +1936,7 @@
 <li>Berbeda dari DFA, mesin ini tidak memiliki himpunan state terima F, tetapi memiliki alfabet keluaran Δ dan fungsi keluaran λ.</li>
 <li>Moore: keluaran bergantung pada state saat ini (λ: Q → Δ); untuk masukan panjang n, keluaran panjangnya n + 1, termasuk keluaran q₀ pada ε.</li>
 <li>Mealy: keluaran bergantung pada state saat ini DAN simbol masukan (λ: Q × Σ → Δ); untuk masukan panjang n, keluaran tepat sepanjang n.</li>
-<li>Rujukan: Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 2 §2.7 (catatan bibliografis) &amp; Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 2 §2.5.</li>
+<li>Rujukan: Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 2 §2.7 (catatan bibliografis) &amp; Hopcroft &amp; Ullman (1979, Introduction to Automata Theory, Languages, and Computation, Ed. 1, ISBN 978-0201029888) Bab 2 §2.7.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Mesin Moore dan Mealy adalah otomata deterministik dengan keluaran (*Finite State Transducers* deterministik sinkron). Moore lebih tahan derau waktu (*glitch-free*) karena keluaran stabil selama siklus state; Mealy bereaksi langsung saat masukan tiba dan biasanya memerlukan lebih sedikit state.</p>
@@ -1962,7 +1962,7 @@
 <li>6-tupel Moore: M_Moore = (Q, Σ, Δ, δ, λ, q₀), dengan δ: Q × Σ → Q dan λ: Q → Δ.</li>
 <li>6-tupel Mealy: M_Mealy = (Q, Σ, Δ, δ, λ, q₀), dengan δ: Q × Σ → Q dan λ: Q × Σ → Δ.</li>
 <li>Untuk w = a₁...a_n, Moore menghasilkan λ(q₀)λ(q₁)...λ(q_n); Mealy menghasilkan λ(q₀, a₁)λ(q₁, a₂)...λ(q_{n-1}, a_n).</li>
-<li>Rujukan: Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 2 §2.5; Kohavi &amp; Jha (2010, Switching and Finite Automata Theory, Ed. 3, ISBN 978-0521857482) Bab 9.</li>
+<li>Rujukan: Hopcroft &amp; Ullman (1979, Introduction to Automata Theory, Languages, and Computation, Ed. 1, ISBN 978-0201029888) Bab 2 §2.7; Kohavi &amp; Jha (2010, Switching and Finite Automata Theory, Ed. 3, ISBN 978-0521857482) Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Keduanya memiliki fungsi transisi deterministik lengkap δ: Q × Σ → Q seperti DFA, tetapi mengganti himpunan terima F dengan (Δ, λ). Moore dan Mealy ekuivalen jika simbol keluaran awal λ(q₀) pada string ε diabaikan.</p>
@@ -1988,7 +1988,7 @@
 <li>Prinsip konversi: pindahkan keluaran state tujuan λ_Moore(δ(q, a)) ke panah transisi (q, a).</li>
 <li>Rumus eksak: Q' = Q, q₀' = q₀, δ' = δ, dan λ_Mealy(q, a) = λ_Moore(δ(q, a)).</li>
 <li>Jumlah state Mealy tidak pernah melebihi jumlah state Moore asalnya.</li>
-<li>Rujukan: Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 2 §2.5; Kohavi &amp; Jha (2010, Ed. 3, ISBN 978-0521857482) Bab 9 §9.3.</li>
+<li>Rujukan: Hopcroft &amp; Ullman (1979, Introduction to Automata Theory, Languages, and Computation, Ed. 1, ISBN 978-0201029888) Bab 2 §2.7; Kohavi &amp; Jha (2010, Ed. 3, ISBN 978-0521857482) Bab 9 §9.3.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Setiap Mesin Moore M = (Q, Σ, Δ, δ, λ, q₀) ekuivalen untuk semua string tak kosong dengan Mesin Mealy M' yang memakai Q dan δ yang sama, serta memberi transisi (q, a) keluaran state tujuan δ(q, a).</p>
@@ -2014,7 +2014,7 @@
 <li>Masalah: state q pada Mealy dapat dimasuki transisi dengan keluaran berbeda, misalnya '0' dan '1'.</li>
 <li>Solusi: duplikasi q menjadi pasangan `(q, y)` untuk setiap keluaran y ∈ Δ yang benar-benar masuk ke q.</li>
 <li>Batas state Moore: |Q_Moore| ≤ |Q_Mealy| × |Δ| (+ 1 jika q₀ memerlukan state awal khusus tanpa keluaran masuk).</li>
-<li>Rujukan: Linz (2016, Ed. 6, ISBN 978-1284077247) Bab 2 §2.5; Kohavi &amp; Jha (2010, Ed. 3, ISBN 978-0521857482) Bab 9 §9.3.</li>
+<li>Rujukan: Hopcroft &amp; Ullman (1979, Introduction to Automata Theory, Languages, and Computation, Ed. 1, ISBN 978-0201029888) Bab 2 §2.7; Kohavi &amp; Jha (2010, Ed. 3, ISBN 978-0521857482) Bab 9 §9.3.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Keluaran Mealy dipindahkan dari panah masuk ke state tujuan. Jika q dimasuki panah dengan k keluaran berbeda, pecah menjadi k salinan `(q, y₁), ..., (q, y_k)`, masing-masing mengeluarkan y_i dan mewarisi transisi keluar q.</p>
@@ -2348,7 +2348,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Buat peta 5 simpul (DFA, NFA, ε-NFA, Regex, Reg-Grammar). 2) Cari konversi terpendek tiap pasangan (misal Regex → DFA via Pohon Sintaks atau Thompson + Subset). 3) Verifikasi bahasa tetap sama pada tiap panah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bahasa 'string biner berakhiran 01' memiliki 5 wujud setara: (1) Regex `(0+1)*01`; (2) ε-NFA Thompson (11 state); (3) NFA murni (3 state); (4) DFA minimal (3 state: q₀, q₁, q₂); (5) Tata bahasa kanan-linear `S → 0S|1S|0A, A → 1B, B → ε`. Semuanya menerima string yang sama! Latihan: Tuliskan 5 representasi bahasa 'jumlah 1 genap' atas {0, 1}.</p>
+<p>Bahasa 'string biner berakhiran 01' memiliki 5 wujud setara: (1) Regex `(0+1)*01`; (2) ε-NFA Thompson (10 state); (3) NFA murni (3 state); (4) DFA minimal (3 state: q₀, q₁, q₂); (5) Tata bahasa kanan-linear `S → 0S|1S|0A, A → 1B, B → ε`. Semuanya menerima string yang sama! Latihan: Tuliskan 5 representasi bahasa 'jumlah 1 genap' atas {0, 1}.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya untuk kelas REG; tidak berlaku pada CFL (DPDA ⊂ NPDA secara sejati, Buku 13).</p>
 <h4>Keterkaitan</h4>
