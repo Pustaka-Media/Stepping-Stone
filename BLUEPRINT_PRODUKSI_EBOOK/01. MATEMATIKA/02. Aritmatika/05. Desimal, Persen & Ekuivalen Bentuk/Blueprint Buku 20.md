@@ -2,1257 +2,3364 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Mengubah Bentuk Pecahan, Desimal, Persen" (Bidang 01. Matematika, Cabang Aritmatika, Rumpun 05. Desimal, Persen &amp; Ekuivalen Bentuk) membahas secara khusus kesetaraan dan konversi dua arah antara pecahan biasa/campuran, bilangan desimal (berhingga dan berulang), serta persen (bulat, berkoma, pecahan campuran, dan &gt;100%), termasuk teorema penentu desimal berhenti ($b = 2^m 5^n$), pengurutan dan pembandingan bentuk campuran, pemilihan representasi optimal pada konteks harga dan pengukuran, diagnosis kesalahan konversi, taksiran patokan, proyek kartu tiga bentuk, dan kelancaran mental. Materi konstruksi nilai tempat desimal dasar menjadi fokus <em>Buku 18: Desimal dan Nilai Tempatnya</em>, sedangkan aplikasi aritmetika sosial lanjutan menjadi fokus <em>Buku 19: Persen sebagai Perbandingan Seratus</em> sehingga tidak diulang di sini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Mengubah Bentuk Pecahan, Desimal, Persen" menguraikan rangkaian 20 bab tentang kesetaraan dan konversi dua arah antarrepresentasi pecahan, desimal (berhenti maupun berulang), dan persen (termasuk persen kurang dari 1% dan lebih dari 100%), pembandingan dan pengurutan bilangan campuran, operasi hitung lintas bentuk, tabel keluarga cepat, taksiran lintas bentuk, serta diagnosis kesalahan konversi. Buku-buku lain dalam kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk, yaitu Buku 18 ("Desimal dan Nilai Tempatnya"), Buku 19 ("Persen sebagai Perbandingan Seratus"), dan Buku 21 ("Desimal pada Uang dan Pengukuran"), membahas pokoknya masing-masing dan tidak diulang di sini.</p>
 
 <details>
-<summary><h2>Bab 1: Tiga Wajah Bilangan Rasional yang Sama</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan gagasan inti ekuivalensi representasi bilangan rasional taknegatif sebagai pecahan biasa, desimal, dan persen tanpa mengulang konstruksi nilai tempat dasar (Buku 18) maupun aplikasi persentase aritmetika sosial (Buku 19).</p>
+<summary><h2>Bab 1: Tiga Wajah Satu Nilai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab pembuka ini memperkenalkan kesetaraan nilai antara pecahan, desimal, dan persen menggunakan tolok ukur utama pada rentang 0 sampai 1 serta garis bilangan.</p>
+
   <details>
-  <summary><h3>A. Model Daerah 100 Petak untuk 1/2, 0,5, dan 50%</h3></summary>
+  <summary><h3>A. Satu nilai dalam pecahan, desimal, dan persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dan merepresentasikan satu nilai yang sama pada kisi 10×10 sebagai pecahan 1/2, desimal 0,5, dan persen 50%.</p>
-  <h4>Poin bahasan</h4><ul><li>Kisi perseratusan (hundreds grid) sebagai jembatan visual tiga bentuk</li><li>Penyetaraan 50/100 = 1/2 dan 0,50 = 0,5</li><li>Invariansi nilai di balik perbedaan simbol penulisan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan rasional $q \in \mathbb{Q}_{\ge 0}$ memiliki tiga representasi ekuivalen: pecahan $\frac{a}{b}$ ($b \neq 0$), desimal berbasis $10^{-k}$, dan persen $p\% = \frac{p}{100}$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Arsir $50$ dari $100$ petak satuan: tulis $\frac{50}{100} = \frac{1}{2}$, nyatakan $5$ persepuluhan sebagai $0{,}5$, dan tulis $50$ perseratus sebagai $50\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberikan kisi $10\times 10$ dengan $25$ petak terarsir: nyatakan dalam tiga bentuk ($\frac{1}{4}$, $0{,}25$, $25\%$). Latihan: arsir $75$ petak dan tentukan bentuk paling sederhana.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada bilangan rasional di $[0, 1]$ berpenyebut faktor $100$; belum membahas pecahan berpenyebut bukan faktor $100$.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi visual untuk seluruh konversi di Bab 2–6 serta pembandingan bentuk di Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $0{,}5$ dan $0{,}50$ bernilai berbeda karena banyaknya angka di belakang koma (Van de Walle et al., 2019).</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bahwa pecahan 1/2, desimal 0,5, dan persen 50% menyatakan kuantitas yang persis sama pada satu garis bilangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan bagian terhadap keseluruhan dalam tiga notasi: 1 dari 2 bagian, 5 persepuluhan, dan 50 perseratusan.</li>
+    <li>Membaca kesetaraan 1/2 = 5/10 = 0,5 = 50/100 = 50% melalui pembagian persegi 10x10.</li>
+    <li>Membedakan perubahan penulisan simbol dari perubahan nilai bilangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan a/b menyatakan pembagian a oleh b, desimal menyatakan nilai tempat berbasis sepuluh, dan persen (%) menyatakan per seratus. Untuk nilai setengah, 1/2 = 0,5 = 50% karena 1 : 2 = 0,5 dan 0,5 x 100% = 50%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah verifikasi tiga bentuk: (1) bagi pembilang dengan penyebut untuk mendapat desimal; (2) kalikan desimal dengan 100 untuk mendapat persen; (3) tulis persen per 100 lalu sederhanakan untuk kembali ke pecahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tunjukkan bahwa 1/2, 0,5, dan 50% bernilai sama. Penyelesaian: 1/2 = (1 x 5)/(2 x 5) = 5/10 = 0,5; lalu 0,5 = 50/100 = 50%. Latihan: Nyatakan 50% sebagai pecahan persepuluhan dan pecahan paling sederhana. Kunci: 5/10 dan 1/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas konsep ekuivalensi pada nilai setengah (1/2) dan struktur tiga notasi; operasi hitung antarbentuk dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi seluruh buku sebelum masuk ke tolok ukur seperempat pada Subbab 1B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 1/2 lebih kecil daripada 50% karena angka 1 dan 2 tampak lebih kecil daripada 50; pencegahannya adalah membandingkan luas arsir pada petak 100.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Garis Bilangan Ganda Tiga Lapis</h3></summary>
+  <summary><h3>B. Tolok ukur seperempat dan tiga perempat</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan pecahan, desimal, dan persen secara simultan pada garis bilangan bertingkat untuk membuktikan kesamaan posisi.</p>
-  <h4>Poin bahasan</h4><ul><li>Korespondensi satu-satu titik pada garis bilangan $[0, 1]$</li><li>Partisi seperempat, seperlima, dan persepuluhan</li><li>Pembacaan interval setara antar-skala</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk setiap titik $P$ pada $[0,1]$, koordinat pecahan $\frac{a}{b}$, desimal $d$, dan persen $p\%$ memenuhi $P(\frac{a}{b}) = P(d) = P(p\%)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gambar tiga garis sejajar sepanjang $10\text{ cm}$: bagi garis atas per $1/4$, garis tengah per $0{,}25$, garis bawah per $25\%$; sejajarkan titik $3/4$, $0{,}75$, dan $75\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Plot $\frac{2}{5}$, $0{,}4$, dan $40\%$ pada garis bilangan tiga lapis. Latihan: tentukan pasangan desimal dan persen untuk titik $\frac{3}{5}$ dan $\frac{4}{5}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mencakup titik rasional berhingga pada segmen $[0, 1]$; bilangan negatif dan $\gt 1$ dibahas pada subbab berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan representasi kisi menjadi representasi kontinu dan mendasari pengurutan di Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Salah menempatkan $0{,}4$ di sebelah kiri $\frac{1}{4}$ karena hanya membandingkan angka $4$ dengan $1/4$ (Ashlock, 2010).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menguasai padanan tiga bentuk untuk nilai 1/4 dan 3/4 secara cepat tanpa pembagian panjang berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan nilai 1/4 = 25/100 = 0,25 = 25% dari pembagian setengah atas 1/2.</li>
+    <li>Penurunan nilai 3/4 = 75/100 = 0,75 = 75% sebagai tiga kali nilai 1/4.</li>
+    <li>Mengenali bentuk setara seperti 6/24 dan 15/20 yang menyederhana ke 1/4 atau 3/4.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seperempat (1/4) adalah setengah dari 1/2, sehingga desimalnya setengah dari 0,50 yaitu 0,25 dan persennya 25%. Tiga perempat (3/4) adalah 3 x 0,25 = 0,75 atau 75%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk pecahan yang menyederhana ke 1/4 atau 3/4: sederhanakan dengan FPB, lalu kalikan pembilang dan penyebut dengan 25 agar penyebut menjadi 100.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 15/20 ke desimal dan persen. Penyelesaian: 15/20 = (15:5)/(20:5) = 3/4 = 75/100 = 0,75 = 75%. Latihan: Ubah 6/24 ke desimal dan persen. Kunci: 0,25 dan 25%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pecahan kelipatan 1/4 (1/4, 2/4, 3/4, 4/4) dan bentuk senilainya; pecahan perdelapan dibahas pada Bab 3 dan Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan tolok ukur 1/2 dari Subbab 1A dan menjadi acuan taksiran pada Bab 18. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 1/4 sebagai 0,4 atau 1,4 karena mengambil angka penyebut secara langsung; pencegahannya adalah mengingat 4 x 25 = 100.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Ekuivalensi untuk Nilai Lebih dari Satu (Bilangan Campuran)</h3></summary>
+  <summary><h3>C. Tolok ukur persepuluh dan kelipatannya</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan pecahan takwajar, bilangan campuran, desimal lebih dari $1$, dan persen di atas $100\%$.</p>
-  <h4>Poin bahasan</h4><ul><li>Dekomposisi bagian bulat dan bagian pecahan</li><li>Konversi $1\frac{1}{4} = \frac{5}{4} = 1{,}25 = 125\%$</li><li>Makna rasio melebihi keutuhan ($\gt 100\%$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $q = k + \frac{r}{b}$ ($k \in \mathbb{Z}_{\ge 1}, 0 \lt  r \lt  b$), maka $q = \frac{kb+r}{b}$, $d = k + \text{des}(\frac{r}{b})$, dan $p\% = (100k + 100\frac{r}{b})\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $1\frac{3}{8}$ menjadi pecahan biasa $\frac{11}{8}$, bagi $11 \div 8 = 1{,}375$, lalu kalikan $100\%$ menjadi $137{,}5\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan $\frac{7}{4}$ dalam desimal ($1{,}75$) dan persen ($175\%$). Latihan: ubah $2{,}4$ menjadi pecahan campuran paling sederhana ($2\frac{2}{5}$) dan persen ($240\%$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada kesetaraan tiga bentuk untuk $q \gt  1$; tidak membahas persen pertumbuhan majemuk.</p>
-  <h4>Keterkaitan</h4><p>Memperluas domain $[0,1]$ dari Subbab A–B sebelum masuk ke algoritma konversi sistematis di Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $1{,}25$ sebagai $1{,}25\%$ atau $12{,}5\%$ karena ragu saat menggeser koma melewati satuan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan berpenyebut 10 menjadi desimal satu angka di belakang koma dan persen kelipatan 10%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan langsung 1/10 = 0,1 = 10% sebagai satuan dasar sepuluhan.</li>
+    <li>Membaca 3/10 = 0,3 = 30%, 7/10 = 0,7 = 70%, dan 9/10 = 0,9 = 90%.</li>
+    <li>Memahami mengapa 0,3 tidak sama dengan 3% melainkan 30%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap pecahan k/10 (dengan k bilangan bulat) menempati nilai tempat persepuluhan sehingga ditulis 0,k dan setara dengan 10k/100 = (10k)%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>k/10 = 0,k = (k x 10)/100 = (10k)%. Sebaliknya, kelipatan 10% dapat ditulis sebagai (n/10) setelah dibagi 10.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 7/10 dalam desimal dan persen. Penyelesaian: 7/10 = 0,7 = 70/100 = 70%. Latihan: Nyatakan 90% dalam bentuk desimal dan pecahan paling sederhana. Kunci: 0,9 dan 9/10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada persepuluh (1/10 hingga 9/10); persepuluh lebih dari 1 dibahas pada Bab 2D dan persen di atas 100% pada Bab 8C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani nilai tempat persepuluhan menuju konversi desimal ke persen di Bab 8. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas IV Kurikulum Merdeka (2022), Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,3 = 3% atau 7/10 = 7% karena lupa bahwa persen berarti per 100, bukan per 10.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Pecahan Sangat Kecil: Perseribuan dan Permil</h3></summary>
+  <summary><h3>D. Tolok ukur perlima yang sering muncul</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali kesetaraan antara pecahan berpenyebut $1000$, desimal tiga angka di belakang koma, dan persen berkoma serta permil ($\permil$).</p>
-  <h4>Poin bahasan</h4><ul><li>Relasi $0{,}001 = \frac{1}{1000} = 0{,}1\% = 1\permil$</li><li>Posisi perseribuan pada konversi presisi</li><li>Perbedaan persen ($/100$) dan permil ($/1000$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Satu perseribu dinyatakan sebagai $\frac{1}{1000} = 10^{-3} = 0{,}001 = 0{,}1\% = 1\permil$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $0{,}075$: tulis $\frac{75}{1000} = \frac{3}{40}$, bagi pembilang-penyebut pecahan per $1000$ dengan $10$ untuk memperoleh $\frac{7{,}5}{100} = 7{,}5\%$ atau $75\permil$ (Marecek et al., 2020, Try It 6.20).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $0{,}0125$ ke pecahan paling sederhana ($\frac{1}{80}$) dan persen ($1{,}25\%$). Latihan: nyatakan $\frac{3}{200}$ sebagai desimal ($0{,}015$) dan persen ($1{,}5\%$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada pecahan desimal hingga $10^{-4}$ dan notasi permil dasar; tidak membahas ppm kimia.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum skala nilai kecil sebelum teknik pembagian bersusun di Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan $0{,}075$ dengan $75\%$ karena mengabaikan angka nol di posisi persepuluhan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali kesetaraan seluruh pecahan perlima (1/5 sampai 4/5) dengan desimal genap persepuluhan dan persen kelipatan 20%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menurunkan 1/5 = 2/10 = 0,2 = 20% sebagai dua kali nilai 1/10.</li>
+    <li>Melengkapi pasangan 2/5 = 0,4 = 40%, 3/5 = 0,6 = 60%, dan 4/5 = 0,8 = 80%.</li>
+    <li>Menemukan pecahan sederhana dari desimal 0,2; 0,4; 0,6; dan 0,8.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan berpenyebut 5 setara dengan pecahan berpenyebut 10 jika pembilang dan penyebut dikalikan 2, sehingga menghasilkan desimal berakhiran genap (0,2; 0,4; 0,6; 0,8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/5 = (2a)/10 = 0,(2a) = (20a)%. Untuk kembali dari 0,8 ke pecahan: 0,8 = 8/10 = (8:2)/(10:2) = 4/5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 3/5 ke bentuk desimal dan persen. Penyelesaian: 3/5 = (3 x 2)/(5 x 2) = 6/10 = 0,6 = 60%. Latihan: Ubahlah 40% ke bentuk desimal dan pecahan paling sederhana. Kunci: 0,4 dan 2/5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pecahan murni berpenyebut 5 (1/5, 2/5, 3/5, 4/5); pecahan perlima tidak murni dibahas di Bab 3A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tolok ukur persepuluh dari Subbab 1C untuk membentuk peta mental pada Bab 15B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 2/5 sebagai 0,25 atau 25% karena menyamakan angka pembilang dan penyebut langsung ke digit desimal.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Invariansi Nilai dan Memilih Bentuk Sesuai Konteks</h3></summary>
+  <summary><h3>E. Memeriksa kesetaraan tiga bentuk pada garis bilangan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa nilai matematis tetap identik saat bentuk berubah serta alasan praktis pemilihan satu representasi.</p>
-  <h4>Poin bahasan</h4><ul><li>Sifat invariansi nilai terhadap perubahan simbol</li><li>Konteks alami pecahan (pembagian tepat), desimal (pengukuran), dan persen (perbandingan)</li><li>Keterbatasan ketepatan pada pembulatan desimal</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dua representasi $R_1$ dan $R_2$ ekuivalen jika dan hanya jika keduanya memetakan ke kelas ekuivalensi bilangan rasional $\frac{a}{b}$ yang sama (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\frac{1}{3}$ (eksak), $0{,}333\ldots$ (desimal berulang), dan $33\frac{1}{3}\%$ (persen campuran) untuk melihat kapan bentuk pecahan mempertahankan ketepatan mutlak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Identifikasi apakah nilai $0{,}6$, $\frac{3}{5}$, dan $60\%$ tepat sama, lalu pilih bentuk terbaik untuk label diskon toko dan takaran resep. Latihan: buktikan $\frac{6}{15} = 0{,}4 = 40\%$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pengantar pemilihan representasi; aturan praktis formal dibahas khusus pada Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 1 dan menjadi pengait konseptual menuju prosedur konversi di Bab 2–6.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bentuk desimal selalu lebih akurat daripada pecahan meskipun mengalami pemotongan digit.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan posisi pecahan, desimal, dan persen secara bersamaan pada satu garis bilangan berinterval 0 sampai 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membagi segmen 0 sampai 1 menjadi 10 atau 20 ruas untuk menempatkan 1/4, 2/5, 0,5, dan 75%.</li>
+    <li>Membuktikan dua atau tiga bentuk berjarak sama dari 0 bila menempati titik koordinat yang sama.</li>
+    <li>Menentukan posisi relatif antartolok ukur (misalnya 2/5 = 0,4 berada di sebelah kiri 1/2 = 0,5).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada garis bilangan satuan [0, 1], dua representasi dikatakan ekuivalen jika jarak titiknya dari 0 identik, misalnya titik 0,6 berimpit tepat dengan 3/5 dan 60%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika interval garis bilangan dibagi N ruas sama panjang, posisi bilangan p dinyatakan pada ruas ke-(p x N), misalnya untuk N = 20, nilai 3/4 berada di ruas ke-(3/4 x 20) = 15.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada garis bilangan 0 sampai 1 dengan 20 ruas, di ruas ke berapa letak 35% dan 0,75? Penyelesaian: 35% = 0,35 x 20 = ruas ke-7; 0,75 x 20 = ruas ke-15. Latihan: Pada garis bilangan 10 ruas, di ruas ke berapa letak 4/5 dan 60%? Kunci: ruas ke-8 dan ruas ke-6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan garis bilangan tertutup [0, 1] dengan label positif; bilangan negatif pada garis bilangan dibahas pada Bab 13F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memvisualisasikan seluruh tolok ukur Subbab 1A-1D dan menjadi dasar pengurutan di Bab 13E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat jarak ruas tidak seragam saat menggambar garis bilangan sehingga 0,5 tampak tidak tepat di tengah antara 0 dan 1.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Memilih bentuk representasi yang tepat untuk konteks soal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kapan sebaiknya memakai pecahan, desimal, atau persen sesuai kebutuhan penyajian dan ketelitian hitung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keunggulan pecahan untuk nilai eksak bagian berulang seperti 1/3 atau 2/7.</li>
+    <li>Keunggulan desimal untuk pengukuran metrik, uang, dan perhitungan kalkulator.</li>
+    <li>Keunggulan persen untuk membandingkan proporsi populasi yang berbeda ukuran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan bentuk adalah keputusan memakai pecahan, desimal, atau persen tanpa mengubah nilai, demi kejelasan makna atau kemudahan perhitungan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan praktis: pilih pecahan jika pembagian menghasilkan desimal berulang; pilih desimal untuk penjumlahan besaran ukur; pilih persen untuk perbandingan laju atau diskon.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Antara 1/3 bagian kue dan 33,3% bagian kue, mana yang eksak untuk membagi 12 potong kue? Penyelesaian: 1/3 x 12 = 4 potong tepat, sedangkan 33,3% x 12 = 3,996 potong. Latihan: Bentuk mana yang paling mudah untuk membandingkan 18/25 dan 14/20 secara cepat? Kunci: Persen (72% vs 70%) atau desimal (0,72 vs 0,70).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membandingkan kecocokan bentuk secara kualitatif dan contoh sederhana; operasi campuran dibahas di Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dengan menghubungkan arti tiga bentuk pada Bab 1A-1E ke aplikasi nyata di Bab 16 dan 17. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan desimal terpotong seperti 0,33 untuk menggantikan 1/3 dalam perkalian bilangan besar sehingga muncul selisih pembulatan.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Pecahan ke Desimal: Pembagian dan Kriteria Penyebut</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas algoritma konversi pecahan biasa dan campuran ke bentuk desimal, termasuk teorema penentu apakah desimal berhenti atau berulang.</p>
+<summary><h2>Bab 2: Pecahan Berpenyebut Pangkat Sepuluh ke Desimal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memfokuskan konversi pecahan dengan penyebut 10, 100, 1000, beserta pecahan campurannya ke bentuk desimal melalui pemetaan nilai tempat.</p>
+
   <details>
-  <summary><h3>A. Menyetarakan Penyebut ke Pangkat Sepuluh (10, 100, 1000)</h3></summary>
+  <summary><h3>A. Pecahan persepuluh menjadi desimal satu angka di belakang koma</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah pecahan berpenyebut faktor pangkat sepuluh menjadi desimal melalui pecahan senilai tanpa pembagian panjang.</p>
-  <h4>Poin bahasan</h4><ul><li>Pecahan senilai $\frac{a}{b} = \frac{ak}{bk}$</li><li>Faktor pengali pangkat $10$: $2\times 5=10$, $4\times 25=100$, $8\times 125=1000$</li><li>Penempatan koma sesuai banyaknya nol penyebut</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $b \mid 10^k$, maka $\frac{a}{b} = \frac{a \cdot (10^k / b)}{10^k}$, sehingga digit desimal diperoleh langsung dengan $k$ angka di belakang koma (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{7}{25}$: kalikan pembilang dan penyebut dengan $4$ sehingga $\frac{28}{100} = 0{,}28$; untuk $\frac{3}{8}$: kalikan dengan $125$ menjadi $\frac{375}{1000} = 0{,}375$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $\frac{9}{20}$ ($0{,}45$) dan $\frac{11}{40}$ ($0{,}275$) dengan menyetarakan penyebut ke $100$ atau $1000$. Latihan: konversikan $\frac{13}{50}$ dan $\frac{5}{16}$ ke desimal.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada pecahan yang penyebutnya hanya memiliki faktor prima $2$ dan/atau $5$.</p>
-  <h4>Keterkaitan</h4><p>Menjadi strategi cepat sebelum memperkenalkan pembagian bersusun umum pada Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan hanya penyebut agar menjadi $100$ tanpa mengalikan pembilang dengan faktor yang sama.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah setiap pecahan biasa berpenyebut 10 menjadi desimal satu angka di belakang koma secara tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemetaan pembilang 1 sampai 9 pada posisi persepuluhan (0,1 sampai 0,9).</li>
+    <li>Menangani pembilang dua digit persepuluh seperti 14/10 = 1,4.</li>
+    <li>Membedakan 4/10 (0,4) dari 40/10 (4,0).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan berpenyebut 10 memiliki satu angka di belakang koma desimal; pembilangnya mengisi tempat persepuluhan dan sisanya (jika lebih dari atau sama dengan 10) mengisi nilai tempat satuan atau lebih tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk n/10: letakkan koma satu langkah dari kanan pada bilangan bulat n. Contoh: 23/10 menjadi 2,3; 7/10 menjadi 0,7.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 17/10 menjadi desimal. Penyelesaian: 17/10 = 10/10 + 7/10 = 1 + 0,7 = 1,7. Latihan: Ubahlah 8/10 dan 25/10 menjadi desimal. Kunci: 0,8 dan 2,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup penyebut 10; penyebut 100 dan 1000 dibahas pada Subbab 2B dan 2C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 1C untuk pembilang lebih dari atau sama dengan 10 dan menyiapkan pola pergeseran koma pada Subbab 2B. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas IV (2022), Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 17/10 sebagai 0,17 karena menganggap semua pecahan di belakang koma dimulai dengan angka nol.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Pembagian Bersusun Pembilang oleh Penyebut</h3></summary>
+  <summary><h3>B. Pecahan perseratus menjadi desimal dua angka dengan nol pengisi</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan algoritma pembagian panjang $a \div b$ untuk mengubah sembarang pecahan menjadi bilangan desimal.</p>
-  <h4>Poin bahasan</h4><ul><li>Interpretasi pecahan $\frac{a}{b}$ sebagai operasi $a \div b$</li><li>Penambahan nol di belakang koma pada sisa pembagian</li><li>Posisi titik koma hasil bagi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pecahan $\frac{a}{b}$ dengan $b \gt  0$, pembagian bersusun menghitung $a = q_0 b + r_0$, lalu secara iteratif $10r_{i-1} = d_i b + r_i$ dengan $0 \le r_i \lt  b$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\frac{7}{8}$: $7{,}000 \div 8$ menghasilkan $0{,}8$ (sisa $6$), $60 \div 8 = 7$ (sisa $4$), $40 \div 8 = 5$ (sisa $0$), sehingga $\frac{7}{8} = 0{,}875$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{5}{16}$ menjadi $0{,}3125$ lewat pembagian bersusun. Latihan: tentukan bentuk desimal dari $\frac{9}{16}$ ($0{,}5625$) dan $\frac{3}{32}$ ($0{,}09375$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pecahan positif yang berhenti dalam $\le 5$ langkah pembagian; kasus berulang dibahas di Subbab D.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi Subbab A ketika faktor pengali ke $10^k$ tidak langsung terlihat.</p>
-  <h4>Kesalahan umum</h4><p>Membagi penyebut dengan pembilang ($b \div a$) alih-alih $a \div b$, misalnya menulis $\frac{1}{4}$ sebagai $4{,}0$ (Ashlock, 2010).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pecahan berpenyebut 100 menjadi desimal dua angka di belakang koma termasuk saat pembilang kurang dari 10.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pecahan berpembilang satu digit seperti 7/100 wajib memakai nol pengisi menjadi 0,07.</li>
+    <li>Pecahan berpembilang dua digit seperti 43/100 langsung menjadi 0,43.</li>
+    <li>Pecahan perseratus dengan pembilang kelipatan 10 seperti 60/100 = 0,60 = 0,6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut 100 = 10^2 mensyaratkan tepat dua tempat desimal (persepuluhan dan perseratusan). Jika pembilang hanya memiliki satu angka, tempat persepuluhan diisi oleh angka 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk n/100: geser koma dua posisi ke kiri dari kanan bilangan n; sisipkan nol di depan jika digit n kurang dari dua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 9/100 dan 34/100 menjadi desimal. Penyelesaian: 9/100 memiliki 0 persepuluhan dan 9 perseratusan sehingga menjadi 0,09; 34/100 menjadi 0,34. Latihan: Ubahlah 5/100 dan 125/100 menjadi desimal. Kunci: 0,05 dan 1,25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pecahan berpenyebut 100; penyederhanaan ke persen dibahas pada Bab 8 dan Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat kebutuhan nol pengisi sebelum masuk ke penyebut 1000 di Subbab 2C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 9/100 sebagai 0,9 karena lupa mengisi posisi persepuluhan dengan angka 0.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Teorema Faktor Prima Penyebut: Desimal Berhenti</h3></summary>
+  <summary><h3>C. Pecahan perseribu menjadi desimal tiga angka</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan apakah suatu pecahan menghasilkan desimal berhenti hanya dengan memfaktorkan penyebutnya setelah disederhanakan.</p>
-  <h4>Poin bahasan</h4><ul><li>Bentuk sederhana $\gcd(a,b)=1$</li><li>Bentuk kanonik penyebut $b = 2^m \cdot 5^n$ ($m, n \ge 0$)</li><li>Jumlah digit desimal berhenti $\max(m, n)$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ekspansi desimal pecahan tereduksi $\frac{a}{b}$ berhenti jika dan hanya jika $b = 2^m 5^n$ untuk suatu bilangan bulat $m, n \ge 0$, dengan panjang desimal tepat $\max(m, n)$ (Burton, 2011; Niven et al., 1991).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa $\frac{21}{120}$: sederhanakan menjadi $\frac{7}{40}$. Karena $40 = 2^3 \cdot 5^1$, desimalnya pasti berhenti dengan $\max(3,1) = 3$ angka di belakang koma ($0{,}175$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji tanpa membagi apakah $\frac{9}{30}$ ($\frac{3}{10}$, berhenti $1$ digit) dan $\frac{7}{28}$ ($\frac{1}{4}$, berhenti $2$ digit) berhenti. Latihan: tentukan banyak digit desimal $\frac{11}{80}$ ($80=2^4\cdot 5^1$, $4$ digit).</p>
-  <h4>Batas Cakupan</h4><p>Hanya membuktikan syarat perlu dan cukup desimal berhenti pada basis $10$; tidak membahas basis lain.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan secara teoretis mengapa Subbab A berhasil dan memprediksi kapan Subbab D menghasilkan pengulangan.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menyederhanakan pecahan sebelum memfaktorkan penyebut, misalnya mengira $\frac{3}{15}$ berulang karena faktor $3$ pada $15$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan berpenyebut 1000 menjadi desimal tiga angka di belakang koma dengan nol pengisi yang sesuai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan jumlah nol pengisi untuk pembilang satu digit (4/1000 = 0,004) dan dua digit (28/1000 = 0,028).</li>
+    <li>Mengubah pembilang tiga digit seperti 519/1000 = 0,519.</li>
+    <li>Mengubah pembilang empat digit seperti 2045/1000 = 2,045.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut 1000 = 10^3 menyatakan perseribuan sehingga membutuhkan tepat tiga angka di belakang koma (persepuluhan, perseratusan, perseribuan).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk n/1000: geser koma tiga posisi ke kiri dari ujung kanan n, sambil menambahkan nol di sebelah kiri bila digit pembilang kurang dari empat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 47/1000 dan 6/1000 menjadi desimal. Penyelesaian: 47/1000 = 0,047 (satu nol pengisi di persepuluhan); 6/1000 = 0,006 (dua nol pengisi). Latihan: Ubahlah 83/1000 dan 1009/1000 menjadi desimal. Kunci: 0,083 dan 1,009.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup penyebut 1000; penyebut pangkat sepuluh yang lebih tinggi tidak dibahas rinci di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar langsung bagi konversi pecahan berpenyebut 8 dan 125 ke perseribu di Bab 3C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 47/1000 sebagai 0,470 (yang bernilai 470/1000) karena menaruh nol pengisi di belakang angka 7, bukan di depan angka 4.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Desimal Berulang Periodik dan Notasi Garis Atas (Vinculum)</h3></summary>
+  <summary><h3>D. Mengubah pecahan campuran berpenyebut 10, 100, dan 1000</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali sisa pembagian berulang pada algoritma pembagian panjang dan menuliskan repetend dengan notasi garis atas.</p>
-  <h4>Poin bahasan</h4><ul><li>Blok berulang (repetend) dan panjang periode $T$</li><li>Prinsip rumah merpati pada sisa $r_i \in \{1, \dots, b-1\}$</li><li>Notasi vinculum seperti $0{,}\overline{3}$ dan $0{,}\overline{142857}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\gcd(b, 10) = 1$ dan $b \gt  1$, maka sisa pembagian hanya memiliki $b-1$ nilai taknol sehingga pasti berulang dengan periode $T \mid \varphi(b)$ (Niven et al., 1991).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi $1 \div 7$: sisa berturut-turut $3, 2, 6, 4, 5, 1$ lalu kembali ke $3$, menghasilkan $0{,}142857142857\ldots = 0{,}\overline{142857}$ dengan periode $6$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung bentuk desimal $\frac{2}{3} = 0{,}\overline{6}$ dan $\frac{5}{11} = 0{,}\overline{45}$. Latihan: tentukan periode desimal $\frac{3}{7}$ ($0{,}\overline{428571}$) dan $\frac{4}{9}$ ($0{,}\overline{4}$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada desimal berulang murni dan campuran sederhana; konversi baliknya dibahas di Bab 3 Subbab E.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kontras langsung terhadap Subbab C dan dasar pembulatan pada Subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan $0{,}\overline{3}$ sebagai $0{,}33$ tanpa tanda garis atas atau elipsis sehingga dianggap sama persis dengan $\frac{33}{100}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan campuran berpenyebut pangkat sepuluh menjadi bilangan desimal dengan mempertahankan bagian bulat di depan koma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisahkan bagian bilangan bulat dan bagian pecahan sebelum menggabungkan desimal.</li>
+    <li>Mengubah 3 7/100 menjadi 3 + 0,07 = 3,07 (bukan 3,7).</li>
+    <li>Mengubah 12 45/1000 menjadi 12 + 0,045 = 12,045.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan campuran A + b/10^k diubah ke desimal dengan meletakkan A di sebelah kiri koma dan representasi k-digit dari b di sebelah kanan koma.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A b/10^k = A + (b / 10^k). Pastikan bagian pecahan tepat memiliki k digit di belakang koma sebelum digabungkan dengan A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 5 8/100 menjadi desimal. Penyelesaian: 8/100 = 0,08, sehingga 5 + 0,08 = 5,08. Latihan: Ubahlah 14 3/1000 menjadi desimal. Kunci: 14,003.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pecahan campuran dengan penyebut 10, 100, atau 1000; pecahan campuran penyebut umum dibahas di Bab 3F dan Bab 4C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan keterampilan Subbab 2A-2C untuk bilangan bernilai lebih dari satu. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan nol pengisi pada bagian pecahan setelah digabung dengan bagian bulat, misalnya menulis 5 8/100 sebagai 5,8.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Desimal Berulang Campuran ($b = 2^m 5^n p$)</h3></summary>
+  <summary><h3>E. Menyeragamkan nol di belakang koma tanpa mengubah nilai</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis pecahan dengan penyebut memiliki faktor prima $2$ atau $5$ sekaligus faktor prima lain sehingga muncul digit takberulang sebelum blok berulang.</p>
-  <h4>Poin bahasan</h4><ul><li>Bagian transien (takberulang) sepanjang $\max(m, n)$</li><li>Bagian berulang periodik setelah transien</li><li>Contoh $\frac{1}{6} = 0{,}1\overline{6}$ dan $\frac{1}{12} = 0{,}08\overline{3}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $\frac{a}{2^m 5^n k}$ tereduksi dengan $\gcd(k,10)=1$ dan $k\gt 1$, ekspansi desimal memiliki $\max(m,n)$ digit awal takberulang diikuti repetend berperiode $\text{ord}_k(10)$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{5}{12}$: karena $12 = 2^2 \cdot 3$, ada $\max(2,0)=2$ digit sebelum repetend; pembagian menghasilkan $0{,}41\overline{6}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $\frac{1}{6}$ ($0{,}1\overline{6}$) dan $\frac{7}{15}$ ($0{,}4\overline{6}$) ke desimal. Latihan: konversikan $\frac{11}{30}$ ($0{,}3\overline{6}$) dan identifikasi panjang transiennya ($1$ digit).</p>
-  <h4>Batas Cakupan</h4><p>Hanya sampai penyebut kecil ($k \le 13$); tidak membahas fungsi Carmichael $\lambda(n)$ secara formal.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi klasifikasi seluruh bilangan rasional menjadi desimal berhenti, berulang murni, dan berulang campuran.</p>
-  <h4>Kesalahan umum</h4><p>Meletakkan garis atas di atas seluruh angka setelah koma, misalnya menulis $\frac{1}{6}$ sebagai $0{,}\overline{16}$ alih-alih $0{,}1\overline{6}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami kesetaraan nol di ujung kanan desimal (trailing zeros) dengan perluasan pecahan senilai persepuluh, perseratus, dan perseribu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membuktikan 0,4 = 0,40 = 0,400 melalui 4/10 = 40/100 = 400/1000.</li>
+    <li>Menggunakan penambahan nol di ujung kanan untuk menyamakan panjang desimal sebelum membandingkan.</li>
+    <li>Membedakan nol di ujung kanan (tidak mengubah nilai) dari nol di antara koma dan angka bukan nol (mengubah nilai).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menambahkan satu atau lebih angka nol di sebelah kanan digit terakhir desimal sama artinya dengan mengalikan pembilang dan penyebut pecahan dengan 10, sehingga nilainya tetap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/10 = (10a)/100 = (100a)/1000, yang setara dengan 0,a = 0,a0 = 0,a00.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Apakah 0,700 sama dengan 7/10? Penyelesaian: 0,700 = 700/1000 = (700:100)/(1000:100) = 7/10 = 0,7, jadi bernilai sama. Latihan: Tuliskan 3/10 dalam bentuk desimal tiga angka di belakang koma dan bandingkan dengan 0,295. Kunci: 0,300 lebih dari 0,295.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas kesetaraan matematis nilai, bukan aturan angka penting (significant figures) dalam pengukuran laboratorium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat bantu langsung saat membandingkan desimal dan pecahan di Bab 12A dan Bab 13. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,40 lebih besar daripada 0,4 karena menganggap 40 lebih besar dari 4 tanpa melihat nilai tempatnya.</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Pembulatan Desimal Hasil Konversi Pecahan</h3></summary>
+  <summary><h3>F. Menguji hasil konversi dengan pembacaan nilai tempat balik</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan pembulatan yang tepat pada desimal panjang atau berulang sesuai kebutuhan presisi konteks.</p>
-  <h4>Poin bahasan</h4><ul><li>Tanda perkiraan $\approx$ versus tanda sama dengan $=$</li><li>Pembulatan ke perseratusan (uang) dan perseribuan (umum)</li><li>Efek pembulatan terhadap ketepatan perhitungan lanjutan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pembulatan ke $k$ tempat desimal melihat digit ke-$(k+1)$: naik $1$ jika digit $\ge 5$, tetap jika $\lt  5$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konversikan $\frac{5}{7} = 0{,}\overline{714285}$: dibulatkan ke perseribuan terdekat menjadi $\approx 0{,}714$ karena digit keempat adalah $2 \lt  5$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bulatkan $\frac{2}{3}$ dan $\frac{5}{9}$ ke dua dan tiga tempat desimal ($0{,}67$; $0{,}667$ dan $0{,}56$; $0{,}556$). Latihan: nyatakan $\frac{4}{7}$ hingga perseribuan terdekat ($0{,}571$).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembulatan angka penting (significant figures) laboratorium fisika.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan siswa menghadapi konversi pecahan ke persen berkoma di Bab 5 serta estimasi di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Tetap memakai tanda $=$ alih-alih $\approx$ setelah membulatkan $\frac{2}{3} = 0{,}67$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi kebenaran setiap konversi pecahan pangkat sepuluh ke desimal dengan membaca ulang nilai tempat dari desimal hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menguraikan kembali setiap digit di belakang koma ke penjumlahan pecahan satuan pangkat sepuluh.</li>
+    <li>Mengecek jumlah digit di belakang koma terhadap banyaknya nol pada penyebut asal.</li>
+    <li>Mengoreksi kesalahan posisi koma sebelum melangkah ke soal berikutnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji balik nilai tempat adalah membaca desimal d1,d2d3 menjadi d1 + d2/10 + d3/100 lalu menyamakannya ke penyebut tunggal untuk mencocokkan pecahan awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika penyebut asal adalah 10^k, maka jumlah angka di belakang koma wajib tepat k (sebelum penyederhanaan nol ujung).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji apakah 63/1000 = 0,63 benar. Penyelesaian: 0,63 hanya memiliki 2 angka di belakang koma sehingga nilainya 63/100, bukan 63/1000; yang benar adalah 0,063. Latihan: Periksa dan perbaiki hasil konversi 4 9/100 = 4,90. Kunci: Salah, 4,90 = 4 90/100; hasil yang benar adalah 4,09.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada verifikasi konversi dua arah untuk penyebut pangkat 10 saja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan kebiasaan verifikasi diri sebelum beralih ke penyebut non-sepuluh di Bab 3. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mencocokkan angka pembilang tanpa menghitung jumlah tempat desimal di belakang koma.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 3: Desimal ke Pecahan: Nilai Tempat, Penyederhanaan, dan Desimal Berulang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan prosedur balik dari desimal ke pecahan biasa dan campuran dalam bentuk paling sederhana, termasuk teknik aljabar untuk desimal berulang.</p>
+<summary><h2>Bab 3: Pecahan Biasa ke Desimal Berhenti melalui Penyebut Setara</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih cara mengubah pecahan berpenyebut bukan 10 (seperti 2, 4, 5, 8, 20, 25, 40, 50, 125) menjadi desimal berhenti tanpa pembagian bersusun, yaitu dengan membentuk pecahan senilai berpenyebut 10, 100, atau 1000.</p>
+
   <details>
-  <summary><h3>A. Mengubah Desimal Berhingga lewat Nilai Tempat Penyebut 10^k</h3></summary>
+  <summary><h3>A. Mengalikan pembilang dan penyebut menuju 10</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menuliskan bilangan desimal berhingga sebagai pecahan berpenyebut $10$, $100$, $1000$, atau $10^k$ sesuai banyaknya angka di belakang koma.</p>
-  <h4>Poin bahasan</h4><ul><li>Penghitungan jumlah digit di kanan koma ($k$)</li><li>Pembentukan pecahan $\frac{\text{angka tanpa koma}}{10^k}$</li><li>Pemisahan bilangan bulat pada desimal $\gt 1$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk desimal berhingga $0{,}d_1 d_2 \dots d_k$, bentuk pecahannya adalah $\frac{d_1 d_2 \dots d_k}{10^k}$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $0{,}43$ ($2$ digit) menjadi $\frac{43}{100}$ dan $0{,}009$ ($3$ digit) menjadi $\frac{9}{1000}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan $0{,}71$ dan $0{,}037$ sebagai pecahan biasa. Latihan: ubah $3{,}17$ menjadi pecahan campuran $3\frac{17}{100}$ dan pecahan takwajar $\frac{317}{100}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya langkah penulisan penyebut $10^k$; penyederhanaan dengan FPB dibahas di Subbab B.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan pemahaman nilai tempat dari Buku 18 untuk membalik proses Bab 2 Subbab A.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan penyebut $10$ untuk $0{,}07$ sehingga keliru menjadi $\frac{7}{10}$ karena hanya menghitung digit taknol.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pecahan berpenyebut 2 dan 5 beserta kelipatannya yang senilai menjadi berpenyebut 10 agar langsung terbaca sebagai desimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan faktor 10 yaitu 2 x 5 = 10 sebagai pengali dasar.</li>
+    <li>Mengubah 1/2 = 5/10 = 0,5 dan 4/5 = 8/10 = 0,8.</li>
+    <li>Mengubah pecahan tidak murni seperti 9/2 = 45/10 = 4,5 dan 13/5 = 26/10 = 2,6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan a/b diubah ke penyebut 10 dengan mencari bilangan pengali k sehingga b x k = 10, lalu menghitung (a x k)/10.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk b = 2 gunakan pengali k = 5; untuk b = 5 gunakan pengali k = 2. Hasilnya langsung ditulis satu angka di belakang koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 7/5 menjadi desimal dengan penyebut setara. Penyelesaian: 7/5 = (7 x 2)/(5 x 2) = 14/10 = 1,4. Latihan: Ubah 11/2 dan 4/5 menjadi desimal. Kunci: 5,5 dan 0,8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk penyebut 2 dan 5 (atau yang menyederhana ke 2 dan 5); penyebut yang butuh target 100 dibahas pada Subbab 3B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan konsep pecahan senilai dengan Bab 2A. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengalikan penyebut dengan 2 atau 5 sementara pembilangnya dibiarkan tetap, misalnya menulis 4/5 = 4/10.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Penyederhanaan Pecahan Hasil Konversi Menggunakan Faktor $2$ dan $5$</h3></summary>
+  <summary><h3>B. Mengalikan menuju penyebut 100 untuk faktor 4, 20, 25, dan 50</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyederhanakan pecahan berpenyebut $10^k$ hingga bentuk paling sederhana dengan membagi FPB atau faktor prima $2$ dan $5$.</p>
-  <h4>Poin bahasan</h4><ul><li>Faktor prima penyebut $10^k = 2^k \cdot 5^k$</li><li>Uji keterbagian $2$ (digit akhir genap) dan $5$ (digit akhir $0$ atau $5$)</li><li>Bentuk tereduksi $\gcd(a,b)=1$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Karena $10^k$ hanya memiliki faktor prima $2$ dan $5$, pecahan $\frac{N}{10^k}$ sudah paling sederhana jika dan hanya jika $N$ ganjil dan tidak berakhir angka $0$ atau $5$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $0{,}825 = \frac{825}{1000}$: bagi pembilang dan penyebut dengan $25$ sehingga diperoleh $\frac{33}{40}$; cek bahwa $33$ ganjil dan tidak habis dibagi $5$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sederhanakan $0{,}64$ ($\frac{16}{25}$) dan $0{,}125$ ($\frac{1}{8}$). Latihan: ubah $0{,}375$ dan $0{,}048$ ke pecahan paling sederhana ($\frac{3}{8}$ dan $\frac{6}{125}$).</p>
-  <h4>Batas Cakupan</h4><p>Khusus menyederhanakan pecahan berpenyebut $10^k$; algoritma Euclid umum sudah dibahas pada Rumpun 03.</p>
-  <h4>Keterkaitan</h4><p>Menjamin setiap jawaban desimal-ke-pecahan memenuhi standar bentuk tereduksi di seluruh bab berikutnya.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti menyederhanakan di tengah jalan, misalnya membiarkan $0{,}24 = \frac{12}{50}$ padahal masih dapat dibagi $2$ menjadi $\frac{6}{25}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pecahan berpenyebut faktor dari 100 menjadi pecahan perseratus sebelum menuliskannya sebagai desimal dua angka.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan pengali menuju 100: (4, 25) dan (20, 5) dan (50, 2).</li>
+    <li>Mengonversi 3/4 = 75/100 = 0,75 dan 9/20 = 45/100 = 0,45.</li>
+    <li>Mengonversi 17/25 = 68/100 = 0,68 dan 31/50 = 62/100 = 0,62.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan 100 dapat difaktorkan menjadi 4 x 25, 5 x 20, dan 2 x 50. Setiap pecahan dengan penyebut tersebut dapat diperluas menjadi perseratus tanpa sisa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/4 = 25a/100; a/25 = 4a/100; a/20 = 5a/100; a/50 = 2a/100. Selanjutnya letakkan dua angka di belakang koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 13/25 menjadi desimal. Penyelesaian: 13/25 = (13 x 4)/(25 x 4) = 52/100 = 0,52. Latihan: Ubahlah 11/20 dan 19/50 menjadi desimal. Kunci: 0,55 dan 0,38.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada penyebut pembagi habis 100 (4, 20, 25, 50); penyebut seperti 8 dan 40 yang butuh 1000 dibahas di Subbab 3C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 3A dan sekaligus menghasilkan bentuk perseratus yang langsung siap untuk persen di Bab 9A. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan 25 dengan 2 untuk mendapat 50 lalu mengira 50 sudah cukup menjadi desimal tanpa mencapai 100.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Desimal Lebih dari Satu ke Pecahan Campuran dan Takwajar</h3></summary>
+  <summary><h3>C. Mengalikan menuju penyebut 1000 untuk faktor 8 dan 125</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi desimal dengan bagian bulat taknol menjadi pecahan campuran dan pecahan biasa takwajar secara konsisten.</p>
-  <h4>Poin bahasan</h4><ul><li>Dekomposisi $m{,}d_1\dots d_k = m + 0{,}d_1\dots d_k$</li><li>Konversi campuran $m\frac{a}{b}$ ke takwajar $\frac{mb+a}{b}$</li><li>Pemeriksaan kewajaran nilai bulat</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $x = m + \frac{N}{10^k}$ dan $\frac{a}{b}$ adalah bentuk tereduksi dari $\frac{N}{10^k}$, maka $x = m\frac{a}{b} = \frac{mb+a}{b}$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $2{,}75$: pisahkan $2$ dan $0{,}75 = \frac{75}{100} = \frac{3}{4}$, menghasilkan $2\frac{3}{4}$ atau $\frac{11}{4}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan $4{,}6$ dan $1{,}025$ dalam bentuk pecahan campuran ($4\frac{3}{5}$, $1\frac{1}{40}$) dan takwajar ($\frac{23}{5}$, $\frac{41}{40}$). Latihan: ubah $3{,}125$ ke kedua bentuk.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada bilangan positif; bilangan desimal negatif tidak menjadi fokus utama buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali Bab 1 Subbab C dengan prosedur formal penyederhanaan Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan $2{,}75$ sebagai $\frac{275}{100}$ lalu lupa menyederhanakan atau salah mengubah $2\frac{3}{4}$ menjadi $\frac{9}{4}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan berpenyebut 8, 40, 125, 200, 250, dan 500 ke desimal tiga angka dengan memperluas penyebut ke 1000.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan kunci 8 x 125 = 1000 dan 40 x 25 = 1000.</li>
+    <li>Menghitung 3/8 = (3 x 125)/1000 = 375/1000 = 0,375.</li>
+    <li>Menghitung 11/40 = (11 x 25)/1000 = 275/1000 = 0,275 dan 7/125 = 56/1000 = 0,056.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena 8 dan 40 tidak habis membagi 100 (100 : 8 = 12,5), penyebut perlu diperluas ke 1000 agar pengalinya bilangan bulat (8 x 125 = 1000, 40 x 25 = 1000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/8 = (125a)/1000; a/125 = (8a)/1000; a/40 = (25a)/1000; a/250 = (4a)/1000. Hasil ditulis tiga angka di belakang koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 7/8 menjadi desimal. Penyelesaian: 7/8 = (7 x 125)/(8 x 125) = 875/1000 = 0,875. Latihan: Ubahlah 9/40 dan 3/125 menjadi desimal. Kunci: 0,225 dan 0,024.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada faktor 1000 yang tidak membagi habis 100; untuk penyebut 16 (target 10.000) digunakan pembagian bersusun di Bab 4B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 3B dan menjadi bekal penting untuk Bab 11B (kelompok perdelapan). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 3/125 = 24/1000 menjadi 0,24 karena lupa menyisipkan nol pengisi pada posisi persepuluhan.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Konversi Cepat Desimal Tiga Angka Khusus ($0{,}125$ hingga $0{,}875$)</h3></summary>
+  <summary><h3>D. Menyederhanakan pecahan terlebih dahulu sebelum memperluas penyebut</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai keluarga kelipatan seperdelapan dan seperempat puluh tanpa pembagian panjang berulang.</p>
-  <h4>Poin bahasan</h4><ul><li>Basis $0{,}125 = \frac{1}{8}$ dan kelipatan ganjilnya ($0{,}375; 0{,}625; 0{,}875$)</li><li>Kelipatan $0{,}025 = \frac{1}{40}$ dan $0{,}05 = \frac{1}{20}$</li><li>Verifikasi perkalian balik</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kelipatan ganjil $\frac{2k-1}{8}$ berkorespondensi langsung dengan $(2k-1) \times 0{,}125$ untuk $k \in \{1,2,3,4\}$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenali $0{,}625 = 5 \times 0{,}125 = \frac{5}{8}$ dan $0{,}075 = 3 \times 0{,}025 = \frac{3}{40}$ tanpa membagi $625$ dan $1000$ bertahap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $0{,}875$ ($\frac{7}{8}$) dan $0{,}175$ ($\frac{7}{40}$) secara langsung. Latihan: tentukan pecahan sederhana dari $0{,}325$ ($\frac{13}{40}$) dan $0{,}45$ ($\frac{9}{20}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya mencakup kelipatan $\frac{1}{8}$, $\frac{1}{20}$, dan $\frac{1}{40}$; hafalan seperenambelas masuk Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Mempercepat konversi pada Bab 10 (harga) dan Bab 11 (pengukuran inci).</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara $0{,}125 = \frac{1}{8}$ dan $0{,}25 = \frac{1}{4}$, misalnya mengira $0{,}375 = \frac{3}{4}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menemukan pecahan berhenti dari penyebut yang tampak bukan faktor 100 dengan menyederhanakannya terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengenali penyebut seperti 12, 15, 24, atau 30 yang dapat menyederhana menjadi faktor 10 atau 100.</li>
+    <li>Menyederhanakan 9/12 menjadi 3/4 menjadi 0,75 dan 12/15 menjadi 4/5 menjadi 0,8.</li>
+    <li>Menyederhanakan 21/24 menjadi 7/8 menjadi 0,875 dan 9/30 menjadi 3/10 menjadi 0,3.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan yang belum sederhana dapat menyembunyikan faktor prima non-2 dan non-5 (misalnya faktor 3 pada 9/12) yang sebenarnya saling habis terbagi dengan pembilang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah wajib: (1) bagi pembilang dan penyebut dengan FPB-nya; (2) periksa penyebut hasil penyederhanaan; (3) perluas ke 10, 100, atau 1000.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 18/24 ke desimal tanpa pembagian panjang. Penyelesaian: FPB(18, 24) = 6, sehingga 18/24 = 3/4 = 75/100 = 0,75. Latihan: Ubah 27/36 dan 14/35 ke desimal. Kunci: 0,75 dan 0,4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pecahan yang setelah disederhanakan menghasilkan penyebut faktor dari 10, 100, atau 1000.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan kriteria faktor prima penyebut pada Subbab 3E yang mensyaratkan pecahan dalam bentuk paling sederhana. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyatakan 9/12 menghasilkan desimal berulang karena melihat faktor 3 pada penyebut 12 tanpa menyederhanakannya terlebih dahulu.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Mengubah Desimal Berulang ke Pecahan dengan Metode Aljabar</h3></summary>
+  <summary><h3>E. Ciri penyebut yang menghasilkan desimal berhenti</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan perkalian pangkat $10$ dan pengurangan persamaan untuk mengubah desimal berulang murni dan campuran menjadi pecahan.</p>
-  <h4>Poin bahasan</h4><ul><li>Pemisalan variabel $x$ untuk desimal berulang</li><li>Pergeseran koma sebesar panjang periode $T$</li><li>Penghilangan ekor takberhingga lewat pengurangan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $x = 0{,}\overline{d_1\dots d_T}$, kalikan $10^T x - x = d_1\dots d_T$, sehingga $x = \frac{d_1\dots d_T}{10^T - 1}$ (Burton, 2011; Wikipedia/Repeating decimal).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Misal $x = 0{,}\overline{36}$: $100x = 36{,}\overline{36}$, kurangkan $99x = 36$, maka $x = \frac{36}{99} = \frac{4}{11}$. Untuk $y = 0{,}1\overline{6}$: $100y - 10y = 16 - 1 = 15$, jadi $y = \frac{15}{90} = \frac{1}{6}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $0{,}\overline{7}$ ($\frac{7}{9}$) dan $0{,}\overline{135}$ ($\frac{5}{37}$) menjadi pecahan sederhana. Latihan: konversikan $0{,}2\overline{7}$ ($\frac{5}{18}$) dan buktikan dengan pembagian balik.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada periode $\le 3$ digit; tidak membahas bukti kekonvergenan deret geometri takhingga kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Menutup siklus konversi dua arah dengan Bab 2 Subbab D–E.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan $0{,}\overline{36}$ hanya dengan $10$ sehingga ekor desimal tidak saling meniadakan saat dikurangkan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memprediksi apakah suatu pecahan menghasilkan desimal berhenti atau berulang hanya dengan memfaktorkan penyebutnya setelah disederhanakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktorisasi prima penyebut pada pecahan paling sederhana.</li>
+    <li>Syarat desimal berhenti: penyebut hanya memuat faktor prima 2 dan/atau 5 (2^m x 5^n).</li>
+    <li>Contoh pembanding: 7/40 (40 = 2^3 x 5, berhenti) vs 7/30 (30 = 2 x 3 x 5, berulang).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suatu pecahan paling sederhana a/b menghasilkan desimal berhenti jika dan hanya jika faktorisasi prima dari b hanya terdiri dari bilangan prima 2 dan 5.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika b = 2^m x 5^n, maka jumlah angka di belakang koma tepat sama dengan maks(m, n). Contoh: 40 = 2^3 x 5^1 memiliki maks(3, 1) = 3 angka desimal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan apakah 11/80 dan 11/75 menghasilkan desimal berhenti. Penyelesaian: 11/80 paling sederhana dengan 80 = 2^4 x 5^1 (hanya faktor 2 dan 5, berhenti 4 desimal = 0,1375); 11/75 dengan 75 = 3 x 5^2 (ada faktor 3, berulang). Latihan: Manakah yang berhenti: 13/50, 9/28, atau 21/35? Kunci: 13/50 (0,26) dan 21/35 = 3/5 (0,6) berhenti; 9/28 berulang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji status berhenti/berulang melalui faktorisasi prima; penentuan digit desimal berulang dibahas di Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan teoretis antara Bab 3 (desimal berhenti) dan Bab 5 (desimal berulang). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji faktor prima sebelum pecahan disederhanakan sehingga 21/35 = (3x7)/(5x7) keliru dianggap berulang karena penyebut awalnya memuat faktor 7.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Mengubah pecahan campuran berpenyebut faktor 10, 100, atau 1000</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan campuran berpenyebut seperti 4, 5, 8, 20, atau 25 menjadi desimal dengan memperluas bagian pecahannya saja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mempertahankan bilangan bulat di depan koma tanpa perlu mengubahnya menjadi pecahan biasa.</li>
+    <li>Mengubah bagian pecahan 2 3/8 menjadi 2 + 375/1000 = 2,375.</li>
+    <li>Memverifikasi hasil dengan mengubah ke pecahan biasa terlebih dahulu (19/8 = 2375/1000 = 2,375).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan campuran A b/c diubah lebih singkat dengan hanya mengonversi bagian pecahan b/c ke pangkat 10, lalu menjumlahkannya dengan bilangan bulat A.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A b/c = A + (b x k)/(c x k), dengan c x k = 10^m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 4 7/20 menjadi desimal. Penyelesaian: 7/20 = (7 x 5)/(20 x 5) = 35/100 = 0,35, maka 4 7/20 = 4,35. Latihan: Ubahlah 3 5/8 dan 6 9/25 menjadi desimal. Kunci: 3,625 dan 6,36.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk pecahan campuran yang bagian pecahannya memiliki penyebut faktor 10, 100, atau 1000.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 2D dan Bab 3B-3C agar perhitungan pecahan campuran menjadi jauh lebih ringkas. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan bilangan bulatnya juga dengan faktor pengali penyebut, misalnya menulis 4 7/20 menjadi 20 35/100.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 4: Persen ke Desimal dan Sebaliknya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas konversi langsung antara persen dan desimal melalui definisi per seratus serta aturan pergeseran tanda koma dua langkah.</p>
+<summary><h2>Bab 4: Pecahan ke Desimal melalui Pembagian Bersusun</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan metode umum yang berlaku untuk semua pecahan, yaitu membagi pembilang dengan penyebut lewat pembagian bersusun, termasuk kasus desimal panjang dan pembulatan.</p>
+
   <details>
-  <summary><h3>A. Persen ke Desimal melalui Penyebut Seratus</h3></summary>
+  <summary><h3>A. Menafsirkan garis pecahan sebagai pembagian pembilang oleh penyebut</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah persen menjadi desimal dengan menuliskan bentuk $\frac{p}{100}$ terlebih dahulu sebelum membaginya.</p>
-  <h4>Poin bahasan</h4><ul><li>Definisi $p\% = \frac{p}{100}$</li><li>Pemecahan persen bulat satuan ($6\%$) dan puluhan ($78\%$)</li><li>Hubungan pembagian $100$ dengan dua tempat desimal</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap persen $p\%$ ekuivalen dengan $\frac{p}{100} = p \times 10^{-2}$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $6\%$: tulis $\frac{6}{100} = 0{,}06$; ubah $78\%$: tulis $\frac{78}{100} = 0{,}78$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $9\%$, $45\%$, dan $80\%$ melalui pecahan perseratus ($0{,}09$; $0{,}45$; $0{,}8$). Latihan: ubah $3\%$ dan $91\%$ ke desimal.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada persen bilangan bulat $1\%$ hingga $99\%$; persen berkoma dan $\gt 100\%$ di Subbab B.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pemahaman konseptual sebelum aturan cepat menggeser koma.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $6\%$ sebagai $0{,}6$ karena mengabaikan satu angka nol pada penyebut $100$ (Ashlock, 2010).</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami arti garis pecahan a/b sebagai operasi pembagian a : b dan menyiapkan tata letak pembagian bersusun yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Posisi pembilang di dalam kurung pembagian dan penyebut di luar sebagai pembagi.</li>
+    <li>Membedakan 3/4 (3 : 4 = 0,75) dari 4/3 (4 : 3 = 1,333...).</li>
+    <li>Menguji hasil pembagian sederhana dengan perkalian balik.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap pecahan a/b (dengan b tidak sama dengan 0) identik dengan hasil bagi pembilang a oleh penyebut b (a : b).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b = a : b. Angka a diletakkan sebagai bilangan yang dibagi (dividen) dan b sebagai pembagi (divisor).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 3/4 dalam bentuk pembagian bersusun. Penyelesaian: 3 dibagi 4 menghasilkan 0 dengan sisa 3; tambahkan koma dan nol menjadi 30 : 4 = 7 sisa 2, lalu 20 : 4 = 5, sehingga 3/4 = 0,75. Latihan: Hitunglah 7/4 dengan pembagian bersusun. Kunci: 1,75.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penyiapan pembagian bersusun yang tepat; kasus penambah nol beruntun dibahas di Subbab 4B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi metode universal setelah metode penyebut setara pada Bab 3. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar posisi pembagi dan yang dibagi saat pembilang lebih kecil daripada penyebut, misalnya menghitung 3/4 sebagai 4 : 3.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Aturan Menggeser Koma Dua Langkah ke Kiri (Termasuk Persen Berkoma & >100%)</h3></summary>
+  <summary><h3>B. Menambah nol di belakang koma saat pembilang lebih kecil</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan pergeseran koma dua posisi ke kiri untuk persen berkoma, persen di bawah $1\%$, dan persen di atas $100\%$.</p>
-  <h4>Poin bahasan</h4><ul><li>Persen tersirat sebagai $p{,}0\%$</li><li>Penambahan nol pengisi di depan untuk persen $\lt 10\%$</li><li>Persen $\gt 100\%$ menghasilkan desimal $\gt 1$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk mengubah $p\%$ ke desimal: hapus simbol $\%$ dan bagi $p$ dengan $100$ dengan menggeser koma desimal $2$ tempat ke kiri.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $12{,}5\%$: geser koma dua langkah ke kiri menjadi $0{,}125$. Untuk $0{,}4\%$: tambah dua nol pengisi menjadi $0{,}004$. Untuk $135\%$: geser dua langkah menjadi $1{,}35$ (Marecek et al., 2020, Table 6.1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $7{,}25\%$, $0{,}8\%$, dan $215\%$ ke desimal ($0{,}0725$; $0{,}008$; $2{,}15$). Latihan: ubah $0{,}05\%$ ($0{,}0005$) dan $140\%$ ($1{,}4$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya konversi bentuk; perhitungan diskon dan pajak dari persen tersebut ada di Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Subbab A ke seluruh rentang persen yang muncul pada suku bunga dan laboratorium.</p>
-  <h4>Kesalahan umum</h4><p>Salah arah menggeser koma ke kanan sehingga $0{,}4\%$ ditulis menjadi $40$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Melaksanakan pembagian bersusun untuk pecahan berpenyebut 16, 32, atau 64 dengan menurunkan angka nol secara berurutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menulis 0, pada hasil bagi saat pembilang lebih kecil daripada penyebut.</li>
+    <li>Menjaga kesejajaran koma desimal pada hasil bagi dan bilangan yang dibagi.</li>
+    <li>Menyelesaikan pembagian berantai seperti 5/16 = 0,3125.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat a kurang dari b, a ditulis sebagai a,0000... sehingga tiap langkah pembagian menurunkan satu angka nol (mengalikan sisa dengan 10) sampai sisa bernilai 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah berulang: sisa_baru = sisa_lama x 10; digit_hasil = sisa_baru // b; sisa_berikut = sisa_baru % b.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 5/16 dengan pembagian bersusun. Penyelesaian: 50 : 16 = 3 (sisa 2); 20 : 16 = 1 (sisa 4); 40 : 16 = 2 (sisa 8); 80 : 16 = 5 (sisa 0), hasil = 0,3125. Latihan: Hitung 9/16 dengan pembagian bersusun. Kunci: 0,5625.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas pembagian bersusun yang berakhir dengan sisa 0; sisa yang berulang dibahas pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengatasi pecahan berhenti yang berpenyebut lebih dari 8 seperti 16 yang tidak praktis diperluas ke 1000 di Bab 3C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan dua angka nol sekaligus tanpa menuliskan 0 pada hasil bagi, misalnya pada 1/16 menulis hasil 0,625 bukannya 0,0625.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Desimal ke Persen melalui Penyetaraan Perseratusan</h3></summary>
+  <summary><h3>C. Pembagian bersusun untuk pecahan lebih dari satu</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah desimal menjadi persen dengan menuliskannya sebagai pecahan berpenyebut $100$ terlebih dahulu.</p>
-  <h4>Poin bahasan</h4><ul><li>Ekspansi desimal dua angka ke $\frac{n}{100}$</li><li>Pembagian pembilang dan penyebut oleh $10$ pada desimal tiga angka ($\frac{75}{1000} = \frac{7{,}5}{100}$)</li><li>Transformasi $\frac{p}{100} \to p\%$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika desimal ditulis sebagai $\frac{N}{10^k}$, kalikan dengan $\frac{100}{10^k}$ atau bagi menjadi $\frac{N \cdot 10^{2-k}}{100} = (N \cdot 10^{2-k})\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $0{,}075$: tulis $\frac{75}{1000}$, bagi pembilang dan penyebut dengan $10$ menjadi $\frac{7{,}5}{100} = 7{,}5\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $0{,}04$ ($4\%$) dan $0{,}325$ ($32{,}5\%$) lewat penyebut $100$. Latihan: konversikan $0{,}6$ ($\frac{60}{100} = 60\%$) dan $0{,}018$ ($1{,}8\%$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pemahaman makna per seratus sebelum jalan pintas Subbab D.</p>
-  <h4>Keterkaitan</h4><p>Membalik prosedur Subbab A secara persis dan menyiapkan dasar bagi Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $0{,}6$ sebagai $6\%$ karena hanya membaca angka $6$ tanpa melengkapi dua tempat desimal menjadi $0{,}60$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan tak murni (pembilang lebih dari penyebut) menjadi desimal bernilai lebih dari 1 melalui pembagian bersusun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan bagian bulat lebih dulu sebelum memasang koma desimal.</li>
+    <li>Mengubah 11/4 = 2,75 dan 29/8 = 3,625.</li>
+    <li>Membandingkan cara langsung (11 : 4) dengan cara pecah campuran (2 + 3/4).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan tak murni a/b dengan a lebih dari b menghasilkan bagian bulat q = a // b di sebelah kiri koma dan bagian desimal dari sisa r/b di sebelah kanan koma.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b = q + (r/b), dengan q hasil bagi bulat dan r sisa pertama (0 kurang dari atau sama dengan r kurang dari b).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 29/8 ke desimal dengan pembagian bersusun. Penyelesaian: 29 : 8 = 3 (sisa 5); lanjut 50 : 8 = 6 (sisa 2); 20 : 8 = 2 (sisa 4); 40 : 8 = 5, sehingga hasil = 3,625. Latihan: Ubah 19/4 dan 27/5 ke desimal. Kunci: 4,75 dan 5,4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pecahan tak murni positif yang menghasilkan desimal berhenti.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3F dengan pembagian bersusun umum pada Subbab 4A-4B. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI Kurikulum Merdeka (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menempatkan koma setelah bagian bulat selesai dibagi sehingga 29/8 tertulis 3625.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Aturan Menggeser Koma Dua Langkah ke Kanan</h3></summary>
+  <summary><h3>D. Menghentikan pembagian pada ketelitian tertentu melalui pembulatan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan perkalian $100\%$ dengan menggeser koma dua langkah ke kanan serta menambahkan simbol persen.</p>
-  <h4>Poin bahasan</h4><ul><li>Perkalian dengan $100\%$ sebagai identitas ($\times 1$)</li><li>Penambahan nol di kanan untuk desimal satu angka</li><li>Pemeliharaan simbol $\%$ sebagai bagian nilai</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk setiap desimal $d$, nilai persennya adalah $(d \times 100)\%$, yakni menggeser tanda koma $2$ tempat ke kanan lalu membubuhkan $\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $0{,}83$: geser koma ke kanan $2$ langkah menjadi $83\%$. Untuk $1{,}05$: geser menjadi $105\%$. Untuk $0{,}9$: tulis $0{,}90$, geser menjadi $90\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $0{,}006$ ($0{,}6\%$), $2{,}4$ ($240\%$), dan $0{,}125$ ($12{,}5\%$). Latihan: ubah $3{,}05$ ($305\%$) dan $0{,}07$ ($7\%$) ke persen.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan persen (percentage point vs relative change).</p>
-  <h4>Keterkaitan</h4><p>Menyediakan operasi cepat dua arah bersama Subbab B untuk Bab 7–10.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menulis simbol $\%$ atau keliru menggeser koma hanya satu langkah sehingga $0{,}5$ menjadi $5\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membulatkan hasil pembagian panjang yang tidak segera berhenti hingga dua atau tiga angka di belakang koma sesuai permintaan ketelitian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung satu angka desimal ekstra di belakang batas ketelitian yang diminta.</li>
+    <li>Menerapkan aturan pembulatan (&gt;= 5 naik, kurang dari 5 tetap) dengan simbol hampir sama (≈).</li>
+    <li>Mengonversi 5/7 menjadi 0,71 (dua desimal) atau 0,714 (tiga desimal).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika pembagian menghasilkan lebih banyak angka desimal daripada yang diperlukan, pembagian dihentikan satu digit setelah posisi target lalu dibulatkan menggunakan simbol ≈.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk ketelitian k angka di belakang koma, hitung hingga digit ke-(k+1): jika digit ke-(k+1) lebih dari atau sama dengan 5 tambah 1 pada digit ke-k; jika kurang dari 5 biarkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 5/7 dalam desimal hingga dua angka di belakang koma. Penyelesaian: 5 : 7 = 0,714...; digit ketiga adalah 4 (&lt; 5), maka 5/7 ≈ 0,71. Latihan: Nyatakan 4/7 hingga dua dan tiga angka di belakang koma. Kunci: 0,57 dan 0,571.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas teknik pemotongan dan pembulatan hasil pembagian; analisis galat pembulatan dibahas pada Bab 18F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan transisi menuju pemahaman pola berulang tak hingga pada Bab 5. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti tepat di digit kedua (0,71) tanpa memeriksa digit ketiga sehingga salah membulatkan pada kasus seperti 2/3 ≈ 0,67 (bukan 0,66).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Pemeriksaan Bolak-Balik dan Estimasi Besaran Persen-Desimal</h3></summary>
+  <summary><h3>E. Memeriksa hasil pembagian dengan perkalian balik terhadap penyebut</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memverifikasi hasil konversi persen-desimal dengan pengecekan arah besaran ($1 = 100\%$) dan uji balik.</p>
-  <h4>Poin bahasan</h4><ul><li>Patokan $1{,}00 = 100\%$ dan $0{,}01 = 1\%$</li><li>Uji invers: $p\% \to d \to p\%$</li><li>Deteksi kesalahan faktor $10$ atau $100$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $d \lt  1$, maka persen harus $\lt  100\%$; jika $d \lt  0{,}01$, maka persen harus $\lt  1\%$; jika $d \gt  1$, maka persen harus $\gt  100\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika siswa mengira $0{,}045 = 45\%$, uji patokan: $45\%$ hampir setengah ($0{,}5$), sedangkan $0{,}045 \lt  0{,}1$, sehingga pasti salah faktor $10$; nilai benar $4{,}5\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Audit klaim berikut: (a) $0{,}003 = 0{,}3\%$ (benar), (b) $1{,}2 = 12\%$ (salah, seharusnya $120\%$). Latihan: periksa konversi $0{,}085 = 85\%$ dan perbaiki.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada validasi diri konversi persen-desimal; kasus campuran dibahas di Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 4 dengan mekanisme kontrol mutu sebelum masuk ke pecahan-persen di Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Tidak memeriksa apakah hasil persen masuk akal dibandingkan patokan $10\% = 0{,}1$ dan $100\% = 1$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji ketepatan desimal hasil pembagian bersusun dengan mengalikannya kembali dengan penyebut awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk desimal berhenti, hasil kali desimal x penyebut harus persis sama dengan pembilang.</li>
+    <li>Untuk desimal pembulatan, hasil kali harus mendekati pembilang dengan selisih sangat kecil.</li>
+    <li>Mengidentifikasi kesalahan digit atau letak koma lewat uji balik.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji perkalian balik memanfaatkan sifat kebalikan pembagian: jika a/b = d, maka d x b = a (eksak untuk desimal berhenti, atau d x b ≈ a untuk hampiran).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung d x b: bila hasilnya = a, konversi eksak benar; bila |d x b - a| jauh dari 0, ada kekeliruan digit atau koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Periksa apakah 7/16 = 0,4375 benar. Penyelesaian: 0,4375 x 16 = 7,0000 = 7, sehingga terbukti benar. Latihan: Periksa apakah 5/8 = 0,65 dengan perkalian balik, lalu perbaiki bila salah. Kunci: 0,65 x 8 = 5,2 tidak sama dengan 5 (salah); hasil benar adalah 0,625.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk verifikasi hasil pembagian bersusun pecahan ke desimal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keterampilan audit mandiri pada Bab 2F dan Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah meletakkan koma saat mengalikan balik sehingga mengira jawaban yang salah sebagai benar.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 5: Pecahan ke Persen: Strategi Penyebut 100 dan Pembagian</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas seluruh jalur pengubahan pecahan biasa dan campuran ke bentuk persen, baik yang menghasilkan persen bulat maupun persen pecahan/berkoma.</p>
+<summary><h2>Bab 5: Desimal Berulang dari Pecahan Biasa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas pecahan yang pembagiannya tidak pernah bersisa nol sehingga menghasilkan angka atau blok angka yang berulang terus-menerus.</p>
+
   <details>
-  <summary><h3>A. Jalur Penyetaraan Penyebut Menjadi 100 (Faktor 2, 4, 5, 10, 20, 25, 50)</h3></summary>
+  <summary><h3>A. Mengenal sisa pembagian yang terus berulang</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah pecahan berpenyebut pembagi $100$ menjadi persen secara langsung melalui pecahan senilai.</p>
-  <h4>Poin bahasan</h4><ul><li>Daftar pembagi bulat $100$: $1, 2, 4, 5, 10, 20, 25, 50, 100$</li><li>Konversi langsung $\frac{a}{b} = \frac{ak}{100} = (ak)\%$</li><li>Penyederhanaan awal sebelum penyetaraan (misal $\frac{6}{15} = \frac{2}{5}$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika pecahan tereduksi $\frac{a}{b}$ memenuhi $b \mid 100$, maka $\frac{a}{b} = \left(\frac{100}{b} \cdot a\right)\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{9}{15}$: sederhanakan menjadi $\frac{3}{5}$, kalikan $\frac{20}{20}$ menjadi $\frac{60}{100} = 60\%$. Untuk $\frac{17}{20}$: kalikan $\frac{5}{5}$ menjadi $\frac{85}{100} = 85\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $\frac{13}{25}$ ($52\%$) dan $\frac{14}{35}$ ($\frac{2}{5} = 40\%$) ke persen. Latihan: tentukan bentuk persen dari $\frac{21}{50}$ ($42\%$) dan $\frac{18}{24}$ ($75\%$).</p>
-  <h4>Batas Cakupan</h4><p>Khusus penyebut yang setelah disederhanakan merupakan pembagi $100$; kasus lain memakai Subbab B atau C.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan penyederhanaan Bab 3 dengan definisi persen Bab 4 tanpa memerlukan desimal perantara.</p>
-  <h4>Kesalahan umum</h4><p>Langsung menyebut $\frac{3}{20} = 3\%$ tanpa mengalikan pembilang dengan $5$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa pembagian seperti 1/3 dan 2/3 tidak pernah berakhir melalui pengamatan sisa pembagian yang berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Melacak sisa pembagian 1 : 3 yang selalu menghasilkan sisa 1 pada setiap langkah.</li>
+    <li>Mengenali titik tiga (...) sebagai tanda pola berulang tak terhingga pada 0,333... dan 0,666....</li>
+    <li>Memahami bahwa sisa pembagian oleh b maksimal hanya memiliki b-1 nilai berbeda (1 sampai b-1).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Desimal berulang terjadi ketika dalam pembagian bersusun muncul sisa yang pernah muncul sebelumnya, sehingga urutan hasil bagi sesudahnya pasti berulang identik selamanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada pembagian 1 : 3, sisa selalu 1 menjadi 10 : 3 = 3 sisa 1 menjadi berulang tanpa akhir: 1/3 = 0,333....</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jelaskan mengapa 2/3 menghasilkan 0,666... pada pembagian bersusun. Penyelesaian: 20 : 3 = 6 sisa 2; langkah berikutnya kembali membagi 20 : 3 = 6 sisa 2 secara berulang. Latihan: Tunjukkan pola sisa berulang untuk 4/9 dan tulis bentuk desimalnya. Kunci: Sisa selalu 4, hasilnya 0,444....</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada mekanisme sisa berulang satu angka; notasi baku garis atas dibahas di Subbab 5B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab teka-teki pecahan yang tidak berhenti di Bab 3E dan Bab 4. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti membagi setelah tiga langkah lalu menulis 1/3 = 0,333 tanpa tanda titik tiga (...) atau garis atas.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Jalur Dua Langkah melalui Bentuk Desimal</h3></summary>
+  <summary><h3>B. Notasi garis atas (vinculum) untuk pola satu angka</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah pecahan ke desimal terlebih dahulu ($a \div b$) lalu menggeser koma dua langkah ke kanan menjadi persen.</p>
-  <h4>Poin bahasan</h4><ul><li>Alur $\frac{a}{b} \xrightarrow{a \div b} d \xrightarrow{\times 100\%} p\%$</li><li>Penanganan pecahan berpenyebut $8$, $16$, $40$</li><li>Konsistensi posisi koma pada persen berkoma</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk sembarang pecahan $\frac{a}{b}$, konversi dapat dilakukan lewat $\frac{a}{b} = d$, kemudian $p\% = (100d)\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{11}{8}$: bagi $11 \div 8 = 1{,}375$, lalu geser koma $2$ langkah ke kanan menjadi $137{,}5\%$ (Marecek et al., 2020, Solution 6.1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{5}{8}$ ($62{,}5\%$) dan $\frac{7}{16}$ ($43{,}75\%$) lewat desimal. Latihan: ubah $\frac{3}{40}$ ($7{,}5\%$) dan $\frac{9}{8}$ ($112{,}5\%$) ke persen.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pecahan dengan desimal berhenti; desimal takberhenti dibahas pada Subbab D dan E.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan keterampilan Bab 2 dan Bab 4 menjadi prosedur universal.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti setelah membagi $3 \div 8 = 0{,}375$ lalu menuliskannya sebagai $0{,}375\%$ tanpa mengalikannya dengan $100$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan desimal berulang satu angka secara ringkas dan tepat menggunakan tanda garis atas di atas angka yang berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan 1/3 = 0,3̅ (dibaca nol koma tiga berulang) dan 2/3 = 0,6̅.</li>
+    <li>Pola keluarga persembilan: 1/9 = 0,1̅, 5/9 = 0,5̅, 7/9 = 0,7̅.</li>
+    <li>Aturan bahwa garis atas hanya diletakkan di atas digit yang benar-benar berulang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis horizontal di atas digit desimal (vinculum atau bar notation, misalnya 0,3̅) menandakan bahwa digit di bawah garis tersebut diulang tak terbatas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk n = 1..8: n/9 = 0,n̅ (misal 4/9 = 0,4̅, 8/9 = 0,8̅).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tuliskan 7/9 dan 1 2/3 dengan notasi garis atas. Penyelesaian: 7/9 = 0,777... = 0,7̅; 1 2/3 = 1,666... = 1,6̅. Latihan: Tuliskan 5/9 dan 2 1/3 dengan notasi garis atas. Kunci: 0,5̅ dan 2,3̅.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pola pengulangan tunggal (panjang periode 1); blok berulang lebih dari satu angka dibahas di Subbab 5C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyederhanakan penulisan hasil Subbab 5A dan menjadi dasar konversi balik di Bab 7A. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan garis atas di atas angka di depan koma (seperti pada bagian bulat) atau menulis 0,33̅ padahal cukup 0,3̅.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Jalur Perkalian Langsung dengan 100%</h3></summary>
+  <summary><h3>C. Desimal berulang dengan pola dua atau lebih angka</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung $\frac{a}{b} \times 100\%$ secara langsung melalui pembagian atau pencoretan faktor bersama.</p>
-  <h4>Poin bahasan</h4><ul><li>Identitas $\frac{a}{b} = \frac{a}{b} \times 100\% = \frac{100a}{b}\%$</li><li>Pencoretan FPB antara $b$ dan $100$ sebelum mengalikan</li><li>Kelebihan metode untuk penyebut kelipatan $4$, $5$, atau $20$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Nilai persen dari $\frac{a}{b}$ tepat sama dengan hasil bagi $\frac{100a}{b}$ disertai simbol $\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{7}{12}$: hitung $\frac{7 \times 100}{12}\% = \frac{700}{12}\% = \frac{175}{3}\% = 58\frac{1}{3}\%$ (atau $\approx 58{,}3\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung $\frac{5}{12} \times 100\%$ ($41\frac{2}{3}\%$) dan $\frac{9}{40} \times 100\%$ ($22{,}5\%$). Latihan: tentukan $\frac{11}{15} \times 100\%$ ($73\frac{1}{3}\%$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada transformasi pecahan ke persen; bukan mencari persen dari suatu kuantitas berdimensi.</p>
-  <h4>Keterkaitan</h4><p>Memberikan alternatif efisien terhadap Subbab B terutama saat hasil eksak berupa persen pecahan campuran.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan pembilang DAN penyebut dengan $100$ sehingga nilai pecahan tidak berubah namun diberi tanda $\%$ secara keliru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menemukan dan menuliskan blok angka berulang dengan panjang periode 2 hingga 6 digit seperti pada penyebut 11 dan 7.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola dua angka pada penyebut 11: 1/11 = 0,09̅ (0,0909...), 3/11 = 0,27̅ (0,2727...).</li>
+    <li>Pola tiga angka pada penyebut 37 atau 27: 1/27 = 0,037̅ (0,037037...).</li>
+    <li>Pola enam angka siklik pada penyebut 7: 1/7 = 0,142857̅.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode pengulangan adalah banyaknya digit dalam satu blok terkecil yang berulang terus. Seluruh digit dalam blok tersebut diberi satu garis atas utuh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk k/11 (1 kurang dari atau sama dengan k kurang dari atau sama dengan 10): pembilang dan penyebut dikali 9 menghasilkan (9k)/99 sehingga polanya 0,(9k)̅, misalnya 4/11 = 36/99 = 0,36̅.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan bentuk desimal berulang dari 5/11 dan 2/7. Penyelesaian: 5/11 = 45/99 = 0,45̅; 2 : 7 menghasilkan sisa 2, 6, 4, 5, 1, 3 lalu kembali ke 2 sehingga 2/7 = 0,285714̅. Latihan: Tuliskan bentuk desimal berulang dari 7/11 dan 1/33. Kunci: 0,63̅ dan 0,03̅.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup desimal berulang murni (semua angka di belakang koma ikut berulang).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 5B dan menyiapkan konversi balik periode dua angka di Bab 7B. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 1/11 = 0,9̅ (lupa angka nol pada persepuluhan) padahal 10 : 11 = 0, baru 100 : 11 = 9 sisa 1, sehingga bloknya 09.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Persen Eksak Berupa Pecahan Campuran ($33\frac{1}{3}\%$ dan $16\frac{2}{3}\%$)</h3></summary>
+  <summary><h3>D. Desimal berulang campuran dengan angka tidak berulang di depan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyatakan pecahan berpenyebut $3, 6, 7, 9, 12$ dalam bentuk persen eksak tanpa pembulatan.</p>
-  <h4>Poin bahasan</h4><ul><li>Keluarga pertigaan: $\frac{1}{3} = 33\frac{1}{3}\%$, $\frac{2}{3} = 66\frac{2}{3}\%$</li><li>Keluarga perenaman: $\frac{1}{6} = 16\frac{2}{3}\%$, $\frac{5}{6} = 83\frac{1}{3}\%$</li><li>Kapan persen pecahan campuran wajib dipakai</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $\frac{a}{b}$ dengan sisa pembagian $100a = q b + r$ ($0 \lt  r \lt  b$), persen eksaknya ialah $q\frac{r}{b}\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{2}{3}$: $200 \div 3 = 66$ sisa $2$, sehingga $\frac{2}{3} = 66\frac{2}{3}\%$. Untuk $\frac{1}{7}$: $100 \div 7 = 14$ sisa $2$, jadi $\frac{1}{7} = 14\frac{2}{7}\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan $\frac{1}{6}$ ($16\frac{2}{3}\%$) dan $\frac{2}{9}$ ($22\frac{2}{9}\%$) dalam persen eksak. Latihan: ubah $\frac{5}{6}$ ($83\frac{1}{3}\%$) dan $\frac{1}{12}$ ($8\frac{1}{3}\%$) tanpa pembulatan.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pecahan dengan hasil persen di antara $0\%$ hingga $100\%$; bukan perbandingan persentase.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan siswa untuk melakukan langkah balik persen campuran ke pecahan pada Bab 6 Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $33\frac{1}{3}\%$ sebagai $33{,}3\%$ sambil tetap memakai tanda sama dengan ($=$) alih-alih perkiraan ($\approx$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali dan menuliskan desimal berulang campuran yang memiliki satu atau lebih digit tetap di belakang koma sebelum pola berulang dimulai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan digit tetap dari digit berulang pada 1/6 = 0,1666... = 0,16̅.</li>
+    <li>Menghitung 5/12 = 0,41666... = 0,416̅ dan 7/15 = 0,4666... = 0,46̅.</li>
+    <li>Menghubungkan munculnya digit tetap dengan adanya faktor 2 atau 5 bersama faktor lain (3, 7, 11) pada penyebut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Desimal berulang campuran adalah desimal yang memiliki digit tak berulang tepat setelah koma, diikuti digit berulang tak hingga, sehingga garis atas hanya diletakkan di atas bagian yang berulang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika penyebut paling sederhana adalah 2^m x 5^n x c (dengan c relatif prima terhadap 10), maka ada maks(m, n) digit tidak berulang di depan sebelum pola berulang muncul.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 5/12 ke desimal dengan garis atas yang benar. Penyelesaian: 50:12 = 4 (sisa 2), 20:12 = 1 (sisa 8), 80:12 = 6 (sisa 8), sisa 8 terus berulang, maka 5/12 = 0,416̅ (garis hanya di atas angka 6). Latihan: Ubah 1/6 dan 11/15 ke desimal dengan notasi garis atas. Kunci: 0,16̅ dan 0,73̅.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menentukan bentuk desimalnya; pengubahan balik dari desimal berulang campuran ke pecahan dibahas pada Bab 7C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi klasifikasi penyebut dari Bab 3E dan Subbab 5C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik garis atas di atas seluruh angka di belakang koma (menulis 0,16̅ sebagai 0,161616...).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Pembulatan Persen dari Pecahan Takberhenti</h3></summary>
+  <summary><h3>E. Membedakan desimal berhenti dan berulang dari faktor prima penyebut</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membulatkan hasil persen dari pecahan berulang ke persepuluhan atau bilangan bulat persen terdekat.</p>
-  <h4>Poin bahasan</h4><ul><li>Aturan OpenStax: bulatkan desimal ke perseribuan ($3$ digit) agar persen bulat ke persepuluhan ($1$ digit)</li><li>Penggunaan simbol $\approx$</li><li>Kesalahan pembulatan bertingkat</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\frac{a}{b} \approx d$ hingga $3$ tempat desimal, maka persennya $\approx (100d)\%$ hingga $1$ tempat desimal (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{5}{7}$: $5 \div 7 = 0{,}714285\ldots \approx 0{,}714$, sehingga persennya $\approx 71{,}4\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{4}{7}$ ($\approx 57{,}1\%$) dan $\frac{5}{9}$ ($\approx 55{,}6\%$) hingga persepuluhan persen terdekat. Latihan: bulatkan $\frac{2}{11}$ ke persepuluhan persen ($18{,}2\%$).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembulatan statistik pelaporan publikasi.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 2 Subbab F pada keluaran persen.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan desimal terlalu awal ke $2$ digit ($\frac{5}{7} \approx 0{,}71$) sehingga kehilangan angka persepuluhan persen ($71\%$ alih-alih $71{,}4\%$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengelompokkan pecahan ke dalam tiga kategori desimal (berhenti, berulang murni, berulang campuran) hanya berdasarkan struktur penyebutnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kategori berhenti: penyebut hanya mengandung faktor 2 dan/atau 5 (contoh 3/40).</li>
+    <li>Kategori berulang murni: penyebut tidak mengandung faktor 2 maupun 5 (contoh 4/9, 5/11, 2/7).</li>
+    <li>Kategori berulang campuran: penyebut mengandung faktor 2 atau 5 sekaligus faktor prima lain (contoh 1/6, 5/12).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah pecahan a/b disederhanakan, jenis desimalnya ditentukan sepenuhnya oleh ada tidaknya faktor {2, 5} dan faktor prima lain lebih dari atau sama dengan 3 (selain 5) pada b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>b = 2^m x 5^n menjadi berhenti; FPB(b, 10) = 1 menjadi berulang murni; b = 2^m x 5^n x c (m+n lebih dari atau sama dengan 1, c lebih dari 1, FPB(c,10)=1) menjadi berulang campuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klasifikasikan 7/15, 7/20, dan 7/11. Penyelesaian: 15 = 3 x 5 (berulang campuran); 20 = 2^2 x 5 (berhenti); 11 = 11 (berulang murni). Latihan: Klasifikasikan 9/24, 5/14, dan 4/33. Kunci: 9/24 = 3/8 (berhenti), 5/14 (berulang campuran), 4/33 (berulang murni).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk semua bilangan rasional (pecahan a/b dengan a, b bulat, b tidak sama dengan 0); bilangan irasional seperti pi di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis aturan Bab 3E dan Subbab 5A-5D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyederhanakan 9/24 menjadi 3/8 terlebih dahulu sehingga keliru menggolongkannya ke berulang campuran karena faktor 3 pada 24.</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Mengubah Bilangan Campuran ke Persen di Atas 100%</h3></summary>
+  <summary><h3>F. Pembulatan desimal berulang untuk keperluan hitung praktis</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi bilangan campuran $k\frac{a}{b}$ ke persen $\gt 100\%$ baik lewat pecahan takwajar maupun penjumlahan $(100k)\% + (\frac{a}{b} \times 100\%)$.</p>
-  <h4>Poin bahasan</h4><ul><li>Dekomposisi $k\frac{a}{b} = k + \frac{a}{b}$</li><li>Konversi bagian bulat $k \to 100k\%$</li><li>Konversi lewat pecahan takwajar $\frac{kb+a}{b}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $k\frac{a}{b}$, berlaku $k\frac{a}{b} = \left(100k + \frac{100a}{b}\right)\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $2\frac{3}{4}$: cara 1: $2 = 200\%$ dan $\frac{3}{4} = 75\%$, jumlahnya $275\%$; cara 2: $\frac{11}{4} \times 100\% = 275\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $1\frac{2}{5}$ ($140\%$) dan $3\frac{1}{8}$ ($312{,}5\%$) ke persen. Latihan: nyatakan $1\frac{1}{3}$ dalam persen eksak ($133\frac{1}{3}\%$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya konversi bilangan campuran positif menjadi persen; tidak membahas pertumbuhan berlipat.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 dengan menyatukan seluruh tipe pecahan sebelum membalik ke Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah $2\frac{3}{4}$ menjadi $2{,}75$ lalu salah menuliskannya sebagai $27{,}5\%$ atau $2{,}75\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah desimal berulang ke bentuk hampiran dua atau tiga angka di belakang koma tanpa salah membulatkan digit yang berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menguraikan notasi garis atas minimal satu digit melampaui batas pembulatan.</li>
+    <li>Membulatkan 0,6̅ menjadi 0,67 (dua desimal) atau 0,667 (tiga desimal).</li>
+    <li>Membulatkan 0,16̅ menjadi 0,17 (dua desimal) dan 0,27̅ menjadi 0,27 (dua desimal, digit ketiga 2).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembulatan desimal berulang adalah menguraikan blok berulang secukupnya lalu menerapkan aturan pembulatan standar dengan menggunakan tanda ≈.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membulatkan ke k tempat desimal, tulis blok berulang hingga digit ke-(k+1), lalu cek apakah digit ke-(k+1) lebih dari atau sama dengan 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bulatkan 0,27̅ dan 0,46̅ hingga dua angka di belakang koma. Penyelesaian: 0,27̅ = 0,2727... memiliki digit ke-3 = 2 (&lt; 5) maka ≈ 0,27; 0,46̅ = 0,4666... memiliki digit ke-3 = 6 (&gt;= 5) maka ≈ 0,47. Latihan: Bulatkan 0,81̅ dan 0,38̅ hingga dua angka di belakang koma. Kunci: 0,82 dan 0,39.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas pembulatan hasil akhir untuk pelaporan; tidak menggantikan pecahan dalam operasi lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 4D dengan Bab 5B-5D serta menyiapkan pembahasan galat pembulatan di Bab 18F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memotong 0,27̅ menjadi 0,27 tanpa memeriksa digit ketiga (untung kebetulan sama), tetapi gagal pada 0,81̅ karena menulis 0,81 padahal digit ketiganya 8 sehingga harus dibulatkan menjadi 0,82.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 6: Persen ke Pecahan: Penyederhanaan, Persen Berkoma, dan Persen Campuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan teknik mengubah berbagai bentuk persen (bulat, berkoma, $\gt 100\%$, dan persen pecahan campuran) menjadi pecahan paling sederhana.</p>
+<summary><h2>Bab 6: Desimal Berhenti ke Pecahan Sederhana</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membalikkan proses konversi dengan mengubah desimal berhenti menjadi pecahan biasa atau pecahan campuran yang telah disederhanakan hingga paling sederhana.</p>
+
   <details>
-  <summary><h3>A. Persen Bulat ke Pecahan Paling Sederhana</h3></summary>
+  <summary><h3>A. Membaca nilai tempat angka terakhir sebagai penyebut awal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah persen bilangan bulat menjadi pecahan $\frac{p}{100}$ lalu menyederhanakannya dengan FPB.</p>
-  <h4>Poin bahasan</h4><ul><li>Langkah $p\% = \frac{p}{100}$</li><li>Faktorisasi $100 = 2^2 \cdot 5^2$</li><li>Penyederhanaan dengan $\gcd(p, 100)$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk persen bulat $p\%$, bagi pembilang dan penyebut $\frac{p}{100}$ dengan $d = \gcd(p, 100)$ untuk memperoleh $\frac{p/d}{100/d}$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $36\%$: tulis $\frac{36}{100}$, karena $\gcd(36, 100) = 4$, bagi keduanya dengan $4$ menghasilkan $\frac{9}{25}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $48\%$ ($\frac{12}{25}$) dan $65\%$ ($\frac{13}{20}$) ke pecahan paling sederhana. Latihan: ubah $15\%$, $64\%$, dan $88\%$ ke bentuk tereduksi.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada persen bilangan bulat $1\% \le p \le 99\%$.</p>
-  <h4>Keterkaitan</h4><p>Merupakan kebalikan langsung dari Bab 5 Subbab A.</p>
-  <h4>Kesalahan umum</h4><p>Menyederhanakan $\frac{36}{100}$ hanya menjadi $\frac{18}{50}$ dan berhenti sebelum mencapai $\frac{9}{25}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan setiap desimal berhenti di antara 0 dan 1 ke dalam bentuk pecahan berpenyebut 10, 100, atau 1000 sesuai posisi digit terakhir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 angka di belakang koma menjadi penyebut 10 (0,7 = 7/10).</li>
+    <li>2 angka di belakang koma menjadi penyebut 100 (0,39 = 39/100).</li>
+    <li>3 angka di belakang koma menjadi penyebut 1000 (0,127 = 127/1000).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyaknya digit di belakang koma pada desimal berhenti menentukan pangkat 10 yang menjadi penyebut awal pecahan, sedangkan seluruh digit di belakang koma menjadi pembilang awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika desimal 0,d1d2...dk memiliki k angka di belakang koma, maka bentuk pecahan awalnya adalah (d1d2...dk) / 10^k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tuliskan pecahan awal dari 0,3 dan 0,71. Penyelesaian: 0,3 memiliki 1 digit desimal sehingga 3/10; 0,71 memiliki 2 digit desimal sehingga 71/100 (keduanya sudah paling sederhana). Latihan: Tuliskan pecahan awal dari 0,9 dan 0,213. Kunci: 9/10 dan 213/1000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pembentukan pecahan awal sebelum tahap penyederhanaan dengan FPB.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kebalikan langsung dari Bab 2A-2C dan menyiapkan penyederhanaan di Subbab 6B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai penyebut 10 untuk desimal dua angka seperti menulis 0,39 = 39/10.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Persen Berkoma ke Pecahan Biasa tanpa Koma di Pembilang</h3></summary>
+  <summary><h3>B. Menyederhanakan pecahan dengan FPB pembilang dan penyebut</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghilangkan tanda koma pada pembilang $\frac{p}{100}$ dengan mengalikan pangkat $10$ sebelum menyederhanakan.</p>
-  <h4>Poin bahasan</h4><ul><li>Pecahan kompleks sementara seperti $\frac{12{,}5}{100}$</li><li>Pengalian $\frac{10^k}{10^k}$ untuk menggeser koma pembilang</li><li>Penyederhanaan pecahan berpenyebut $1000$ atau $10000$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $p$ memiliki $k$ angka di belakang koma, kalikan $\frac{p}{100} \cdot \frac{10^k}{10^k} = \frac{p \cdot 10^k}{100 \cdot 10^k}$, lalu sederhanakan (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $12{,}5\%$: tulis $\frac{12{,}5}{100}$, kalikan $\frac{10}{10}$ menjadi $\frac{125}{1000}$, lalu bagi dengan $125$ menjadi $\frac{1}{8}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $37{,}5\%$ ($\frac{3}{8}$) dan $2{,}5\%$ ($\frac{1}{40}$) ke pecahan biasa. Latihan: konversikan $0{,}5\%$ ($\frac{1}{200}$) dan $6{,}25\%$ ($\frac{1}{16}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya persen desimal berhingga; tidak membahas persen desimal berulang.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan pergeseran koma Bab 4 dengan penyederhanaan Bab 3 Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan koma di dalam pecahan seperti $\frac{12{,}5}{100}$ sebagai jawaban akhir atau salah menulis $\frac{12{,}5}{100} = \frac{125}{100}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyederhanakan pecahan berpenyebut 10, 100, atau 1000 ke bentuk paling sederhana dengan membagi pembilang dan penyebut oleh FPB-nya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan FPB(45, 100) = 5 untuk menyederhanakan 0,45 = 45/100 = 9/20.</li>
+    <li>Menentukan FPB(625, 1000) = 125 untuk menyederhanakan 0,625 = 5/8.</li>
+    <li>Menguji apakah masih ada faktor pembagi bersama (2 atau 5) pada pembilang dan penyebut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan paling sederhana tercapai apabila pembilang dan penyebut memiliki FPB = 1. Karena penyebut awal 10^k hanya memiliki faktor prima 2 dan 5, penyederhanaan cukup menguji keterbagian oleh 2 dan 5.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/10^k = (a : d) / (10^k : d), dengan d = FPB(a, 10^k). Ulangi bagi 2 atau bagi 5 hingga pembilang tidak lagi habis dibagi 2 maupun 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,85 dan 0,375 menjadi pecahan paling sederhana. Penyelesaian: 0,85 = 85/100 = (85:5)/(100:5) = 17/20; 0,375 = 375/1000 = (375:125)/(1000:125) = 3/8. Latihan: Ubahlah 0,64 dan 0,125 ke pecahan paling sederhana. Kunci: 16/25 dan 1/8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk desimal berhenti antara 0 dan 1 tanpa nol di awal setelah koma.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 6A dan menjadi prasyarat untuk Subbab 6C-6E. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti menyederhanakan di tengah jalan, misalnya menulis 0,64 = 32/50 padahal masih bisa dibagi 2 menjadi 16/25.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Persen Berbentuk Pecahan Campuran ke Pecahan Biasa ($33\frac{1}{3}\%$, $16\frac{2}{3}\%$)</h3></summary>
+  <summary><h3>C. Mengonversi desimal berawalan nol setelah koma</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah persen campuran seperti $33\frac{1}{3}\%$ menjadi pecahan biasa dengan mengubah pembilang ke pecahan takwajar lalu membagi $100$.</p>
-  <h4>Poin bahasan</h4><ul><li>Transformasi $m\frac{a}{b}\% = \frac{mb+a}{b} \div 100$</li><li>Perkalian dengan kebalikan $\frac{1}{100}$</li><li>Pencoretan faktor bersama sebelum mengalikan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $m\frac{a}{b}\%$, berlaku $\frac{mb+a}{b} \cdot \frac{1}{100} = \frac{mb+a}{100b}$ sebelum disederhanakan (Marecek et al., 2020, §6.1 Solution).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $33\frac{1}{3}\%$: ubah $33\frac{1}{3} = \frac{100}{3}$, lalu $\frac{100}{3} \cdot \frac{1}{100} = \frac{1}{3}$. Untuk $12\frac{1}{2}\%$: $\frac{25}{2} \cdot \frac{1}{100} = \frac{1}{8}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $66\frac{2}{3}\%$ ($\frac{2}{3}$) dan $16\frac{2}{3}\%$ ($\frac{1}{6}$) ke pecahan biasa. Latihan: ubah $8\frac{1}{3}\%$ ($\frac{1}{12}$) dan $37\frac{1}{2}\%$ ($\frac{3}{8}$).</p>
-  <h4>Batas Cakupan</h4><p>Khusus persen pecahan campuran berpenyebut kecil; tidak membahas aljabar pecahan kompleks umum.</p>
-  <h4>Keterkaitan</h4><p>Membalik tepat Bab 5 Subbab D sehingga siswa menguasai dua arah untuk pecahan berulang.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan $\frac{100}{3}$ dengan $100$ alih-alih membagi $100$, sehingga keliru mendapat $\frac{10000}{3}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah desimal kecil yang memiliki nol di persepuluhan atau perseratusan (seperti 0,08 atau 0,025) ke pecahan paling sederhana dengan cermat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca 0,08 sebagai 8/100 (bukan 8/10) lalu menyederhanakannya menjadi 2/25.</li>
+    <li>Membaca 0,025 sebagai 25/1000 lalu menyederhanakannya menjadi 1/40.</li>
+    <li>Membaca 0,004 sebagai 4/1000 = 1/250.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Angka nol di antara koma desimal dan digit bukan nol pertama tetap dihitung sebagai tempat desimal untuk menentukan pangkat penyebut 10^k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk 0,0b = b/100 dan 0,00b = b/1000 (atau 0,0bc = bc/1000), kemudian bagi pembilang dan penyebut dengan FPB.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,08 dan 0,025 ke pecahan paling sederhana. Penyelesaian: 0,08 = 8/100 = (8:4)/(100:4) = 2/25; 0,025 = 25/1000 = (25:25)/(1000:25) = 1/40. Latihan: Ubahlah 0,06 dan 0,012 ke pecahan paling sederhana. Kunci: 3/50 dan 3/250.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada desimal positif di bawah 0,1 yang berhenti pada perseratusan atau perseribuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan proses Bab 2B-2C dan menyiapkan konversi persen kurang dari 1% di Bab 10F. Sumber: Kemendikbudristek, Matematika SD/MI Kelas V Kurikulum Merdeka (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan angka nol di belakang koma sehingga 0,025 ditulis 25/100 = 1/4 (nilai membengkak 10 kali lipat).</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Persen Lebih dari 100% ke Pecahan Campuran dan Takwajar</h3></summary>
+  <summary><h3>D. Mengonversi desimal lebih dari satu menjadi pecahan campuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah persen $\ge 100\%$ menjadi pecahan takwajar dan bilangan campuran paling sederhana.</p>
-  <h4>Poin bahasan</h4><ul><li>Dekomposisi $p\% = 100k\% + r\%$</li><li>Bentuk $\frac{p}{100}$ sebagai pecahan takwajar</li><li>Konversi ke bilangan campuran $k\frac{a}{b}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $p \gt  100$, maka $p\% = \frac{p}{100} = \lfloor \frac{p}{100} \rfloor + \frac{p \bmod 100}{100}$, lalu sederhanakan bagian pecahannya (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $125\%$: tulis $\frac{125}{100} = \frac{5}{4} = 1\frac{1}{4}$. Untuk $240\%$: $\frac{240}{100} = \frac{12}{5} = 2\frac{2}{5}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah $150\%$ ($1\frac{1}{2}$) dan $175\%$ ($1\frac{3}{4}$) ke pecahan campuran dan takwajar. Latihan: konversikan $320\%$ ($3\frac{1}{5}$) dan $112{,}5\%$ ($1\frac{1}{8}$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada persen positif $\gt 100\%$; persen negatif tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Membalik Bab 5 Subbab F dan melengkapi kemampuan konversi penuh di seluruh rentang nilai.</p>
-  <h4>Kesalahan umum</h4><p>Menyerahkan jawaban sebagai $\frac{150}{100}$ tanpa menyederhanakan atau mengira $150\% = \frac{1}{150}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah desimal bernilai lebih dari 1 menjadi pecahan campuran paling sederhana tanpa memperbesar pembilang terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisahkan bagian bulat di kiri koma sebagai bilangan bulat pecahan campuran.</li>
+    <li>Mengonversi hanya bagian desimal di kanan koma menjadi pecahan sederhana.</li>
+    <li>Menggabungkan keduanya, seperti 3,35 = 3 + 35/100 = 3 7/20.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan desimal A,d1d2...dk dengan A lebih dari atau sama dengan 1 setara dengan pecahan campuran A + (d1d2...dk / 10^k) yang disederhanakan pada bagian pecahannya saja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A,B = A + (B / 10^k) = A (B:d)/(10^k:d), dengan d = FPB(B, 10^k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 3,35 dan 7,04 ke pecahan campuran paling sederhana. Penyelesaian: 3,35 = 3 + 35/100 = 3 7/20; 7,04 = 7 + 4/100 = 7 1/25. Latihan: Ubahlah 4,65 dan 2,125 ke pecahan campuran paling sederhana. Kunci: 4 13/20 dan 2 1/8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada output pecahan campuran; konversi ke pecahan tak murni dibahas di Subbab 6E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 2D dan Bab 3F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan bagian bulat ikut dibagi bersama pecahan atau menulis 7,04 = 7 4/10 = 7 2/5.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Verifikasi Hasil dengan Perkalian Balik ke Persen</h3></summary>
+  <summary><h3>E. Mengubah desimal menjadi pecahan biasa tak murni</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan pecahan hasil konversi dari persen benar dengan mengalikannya kembali dengan $100\%$.</p>
-  <h4>Poin bahasan</h4><ul><li>Uji $\frac{a}{b} \times 100\% = p\%$</li><li>Deteksi kesalahan penyederhanaan atau salah posisi nol</li><li>Pemeriksaan kewajaran nilai terhadap $100\%$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pecahan $\frac{a}{b}$ adalah hasil benar dari $p\%$ jika dan hanya jika $\frac{100a}{b} = p$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Misal $12{,}5\%$ dikonversi menjadi $\frac{1}{8}$. Uji balik: $\frac{1}{8} \times 100\% = \frac{100}{8}\% = 12{,}5\%$ (terbukti cocok).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi apakah $\frac{3}{25} = 12\%$ dan $\frac{7}{40} = 17{,}5\%$. Latihan: temukan mana yang salah di antara $2{,}5\% = \frac{1}{4}$ dan $2{,}5\% = \frac{1}{40}$ lewat uji balik.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada validasi aljabar sederhana untuk Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian konversi tunggal Bab 2–6 sebelum menggabungkan banyak bentuk di Bab 7–8.</p>
-  <h4>Kesalahan umum</h4><p>Hanya memeriksa ulang dengan membaca tulisan sendiri tanpa benar-benar menghitung balik $\frac{a}{b} \times 100\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatakan desimal lebih dari 1 dalam bentuk pecahan biasa tak murni (pembilang lebih dari penyebut) untuk kebutuhan perkalian atau pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cara 1: membaca semua digit sebagai pembilang per 10^k lalu menyederhanakan (2,75 = 275/100 = 11/4).</li>
+    <li>Cara 2: mengubah ke pecahan campuran terlebih dahulu lalu ke pecahan biasa (2 3/4 = 11/4).</li>
+    <li>Memilih Cara 2 untuk memperkecil angka yang harus difaktorkan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan biasa tak murni memiliki pembilang lebih besar dari penyebut. Untuk desimal lebih dari 1, seluruh digit tanpa koma dibagi pangkat 10 jumlah digit desimal menghasilkan pecahan tak murni awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A,B = (A x 10^k + B) / 10^k, lalu disederhanakan; atau A,B = A (b/c) = (A x c + b)/c.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 2,75 dan 1,6 dalam pecahan biasa paling sederhana. Penyelesaian: 2,75 = 2 75/100 = 2 3/4 = 11/4; 1,6 = 16/10 = 8/5. Latihan: Nyatakan 3,4 dan 2,125 sebagai pecahan biasa paling sederhana. Kunci: 17/5 dan 17/8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk desimal berhenti positif lebih dari 1; operasi perkalian/pembagiannya dibahas di Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 6D dengan bentuk pecahan tunggal yang siap dioperasikan di Bab 14E. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 2,75 = 275/1000 karena menghitung semua 3 digit (termasuk angka 2 di depan koma) sebagai angka di belakang koma.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Verifikasi pecahan hasil konversi dengan pembagian balik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan pecahan sederhana hasil konversi benar-benar menghasilkan desimal awal melalui pembagian atau perluasan ke pangkat 10.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memeriksa bahwa pembilang dan penyebut sudah relatif prima (FPB = 1).</li>
+    <li>Membagi balik pembilang oleh penyebut untuk mencocokkan setiap digit desimal awal.</li>
+    <li>Menemukan kesalahan faktor pengali atau nol pengisi sebelum soal ditutup.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi dua arah mewajibkan pecahan hasil konversi p/q memenuhi dua syarat: (1) FPB(p, q) = 1, dan (2) p : q tepat sama dengan desimal awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek FPB(p, q) = 1, lalu uji p : q == desimal awal (atau perluas q ke 10^k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji apakah 0,18 = 9/50 benar. Penyelesaian: FPB(9, 50) = 1 dan 9/50 = 18/100 = 0,18, jadi tepat. Latihan: Periksa apakah 0,045 = 9/20 benar, dan perbaiki jika keliru. Kunci: Salah (9/20 = 0,45); yang benar 45/1000 = 9/200.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk seluruh desimal berhenti positif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 sebelum masuk ke konversi desimal berulang ke pecahan di Bab 7. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecek apakah pecahan sudah paling sederhana sehingga menjawab 0,45 = 15/100 atau 9/200 padahal seharusnya 9/20.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 7: Mengurutkan Bilangan dalam Bentuk Campuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih strategi sistematis mengurutkan sekumpulan bilangan yang bercampur antara pecahan, desimal, dan persen dari terkecil ke terbesar atau sebaliknya.</p>
+<summary><h2>Bab 7: Desimal Berulang ke Pecahan Biasa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengajarkan teknik aljabar sederhana untuk mengubah desimal berulang (murni maupun campuran) kembali ke bentuk pecahan biasa eksak.</p>
+
   <details>
-  <summary><h3>A. Menyamakan Seluruh Bentuk ke Desimal untuk Pengurutan</h3></summary>
+  <summary><h3>A. Mengubah desimal berulang satu angka murni dengan perkalian 10</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi setiap bilangan dalam daftar campuran ke desimal dengan jumlah digit sama agar dapat dibandingkan langsung.</p>
-  <h4>Poin bahasan</h4><ul><li>Penambahan nol pengimbang di ujung kanan desimal</li><li>Perbandingan digit dari kiri ke kanan (nilai tempat)</li><li>Penulisan urutan akhir memakai bentuk asli soal</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk mengurutkan himpunan $\{x_1, \dots, x_n\}$, petakan tiap $x_i \mapsto d_i$ hingga ketelitian seragam $10^{-k}$, urutkan $d_i$, lalu kembalikan ke label asli $x_i$ (Marecek et al., 2020, §5.3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutkan $\frac{3}{4}, 0{,}7, 72\%$: ubah menjadi $0{,}75; 0{,}70; 0{,}72$, urutkan $0{,}70 \lt  0{,}72 \lt  0{,}75$, lalu tulis kembali: $0{,}7 \lt  72\% \lt  \frac{3}{4}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Urutkan dari terkecil: $\{0{,}45; \frac{2}{5}; 42\%\}$ ($\frac{2}{5} \lt  42\% \lt  0{,}45$). Latihan: urutkan dari terbesar: $\{\frac{5}{8}; 65\%; 0{,}6; \frac{3}{5}\}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada bilangan rasional berhingga atau desimal berulang yang mudah dibedakan pada $3$ digit awal.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan keterampilan konversi Bab 2–4 pada tugas komparasi multi-item.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan jawaban akhir dalam bentuk desimal ubahan alih-alih bentuk asli soal, atau mengira $0{,}7 \lt  0{,}65$ karena $7 \lt  65$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi desimal berulang dengan satu digit berulang langsung setelah koma (seperti 0,7̅) ke pecahan berpenyebut 9 atau kelipatannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisalkan x = 0,777... lalu mengalikan kedua ruas dengan 10 menjadi 10x = 7,777....</li>
+    <li>Mengurangkan 10x - x = 9x = 7 sehingga x = 7/9.</li>
+    <li>Menyederhanakan hasil bila pembilang kelipatan 3 (contoh 0,6̅ = 6/9 = 2/3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika satu digit d berulang tepat setelah koma (0,d̅), perkalian dengan 10^1 = 10 menggeser satu periode ke depan koma sehingga bagian desimal tak hingga saling meniadakan saat pengurangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x = 0,d̅ menjadi 10x - x = d menjadi 9x = d menjadi x = d/9 (sederhanakan jika d = 3 atau 6).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,6̅ menjadi pecahan paling sederhana. Penyelesaian: Misal x = 0,666..., maka 10x = 6,666...; 10x - x = 6 menjadi 9x = 6 menjadi x = 6/9 = 2/3. Latihan: Ubahlah 0,4̅ dan 0,3̅ menjadi pecahan paling sederhana. Kunci: 4/9 dan 1/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk desimal berulang murni berperiode 1 digit di antara 0 dan 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 5B dan menjadi langkah dasar sebelum periode dua digit pada Subbab 7B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,7̅ = 7/10 karena menganggapnya desimal berhenti 0,7.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Menyamakan Seluruh Bentuk ke Persen sebagai Alternatif Cepat</h3></summary>
+  <summary><h3>B. Mengubah desimal berulang dua angka murni dengan perkalian 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan persen sebagai bahasa pembanding bersama ketika sebagian besar bilangan mudah diubah ke perseratus.</p>
-  <h4>Poin bahasan</h4><ul><li>Konversi cepat ke persen</li><li>Perbandingan langsung angka persen</li><li>Penanganan persen berkoma seperti $37{,}5\%$ vs $38\%$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Karena $p_1\% \lt  p_2\% \iff p_1 \lt  p_2$, pengurutan persen mengurangi perbandingan pecahan dan desimal menjadi perbandingan bilangan real biasa (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutkan $\{18\%, \frac{1}{5}, 0{,}195\}$: ubah ke persen menjadi $18\%, 20\%, 19{,}5\%$, sehingga urutannya $18\% \lt  0{,}195 \lt  \frac{1}{5}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Urutkan dengan metode persen: $\{\frac{3}{10}; 28\%; 0{,}31; \frac{1}{4}\}$ ($\frac{1}{4} \lt  28\% \lt  \frac{3}{10} \lt  0{,}31$). Latihan: urutkan $\{120\%, 1{,}15, 1\frac{1}{4}\}$.</p>
-  <h4>Batas Cakupan</h4><p>Kurang ideal untuk penyebut seperti $7$ atau $13$ yang memicu persen berulang panjang; gunakan desimal pada kasus tersebut.</p>
-  <h4>Keterkaitan</h4><p>Memberi alternatif lebih ringkas daripada Subbab A pada konteks data survei dan skor.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan angka di belakang koma persen, misalnya mengira $19{,}5\% \gt  20\%$ karena $195 \gt  20$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi desimal berulang berperiode dua digit (seperti 0,36̅) menjadi pecahan berpenyebut 99 lalu menyederhanakannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengalikan dengan 100 karena blok pengulangannya terdiri dari 2 angka.</li>
+    <li>Menghitung 100x - x = 99x untuk menghilangkan ekor berulang.</li>
+    <li>Menyederhanakan pecahan berpenyebut 99 dengan faktor 3, 9, atau 11 (0,36̅ = 36/99 = 4/11).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk desimal berulang murni dengan p digit berulang, faktor pengali yang dipakai adalah 10^p (untuk p = 2 dipakai 100), menghasilkan penyebut 99 sebelum disederhanakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x = 0,ab̅ menjadi 100x = ab,ab̅ menjadi 99x = ab menjadi x = ab/99 (sederhanakan dengan FPB(ab, 99)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,36̅ dan 0,27̅ menjadi pecahan paling sederhana. Penyelesaian: 0,36̅ = 36/99 = (36:9)/(99:9) = 4/11; 0,27̅ = 27/99 = 3/11. Latihan: Ubahlah 0,45̅ dan 0,15̅ menjadi pecahan paling sederhana. Kunci: 5/11 dan 5/33.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada desimal berulang murni berperiode 2 digit (dan pola serupa berperiode 3 digit per 999 secara ringkas).</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 5C dan menyiapkan teknik dua pengali di Subbab 7C. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan 0,36̅ dengan 10 (bukan 100) sehingga ekor desimalnya menjadi 0,6363... dan tidak sejajar dengan 0,3636... saat dikurangkan.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Pengurutan Menggunakan Patokan (Benchmarks) $0$, $1/2$, dan $1$</h3></summary>
+  <summary><h3>C. Mengubah desimal berulang campuran dengan dua persamaan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengelompokkan bilangan ke dalam zona relatif terhadap $0$, $\frac{1}{2} = 0{,}5 = 50\%$, dan $1 = 100\%$ sebelum mengurutkan per zona.</p>
-  <h4>Poin bahasan</h4><ul><li>Partisi zona: $\lt 0{,}5$, $=0{,}5$, antara $0{,}5$ dan $1$, dan $\gt 1$</li><li>Penghematan langkah konversi penuh</li><li>Identifikasi instan nilai ekstrem</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $a \lt  \frac{1}{2}$ dan $b \gt  \frac{1}{2}$, maka $a \lt  b$ terbukti melalui sifat transitif tanpa perlu mengonversi keduanya ke bentuk sama (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\{\frac{3}{7}, 54\%, 1{,}02, 0{,}49\}$: $\frac{3}{7}$ dan $0{,}49$ di bawah $0{,}5$; $54\%$ di $(0{,}5, 1)$; $1{,}02 \gt  1$. Tinggal bandingkan $\frac{3}{7} \approx 0{,}429 \lt  0{,}49$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kelompokkan lalu urutkan $\{0{,}52; \frac{4}{9}; 105\%; \frac{1}{2}\}$ ($\frac{4}{9} \lt  \frac{1}{2} \lt  0{,}52 \lt  105\%$). Latihan: urutkan $\{\frac{5}{11}; 48\%; 0{,}51; 1{,}1\}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai penyaring awal; pasangan dalam satu zona tetap butuh konversi tepat.</p>
-  <h4>Keterkaitan</h4><p>Mengembangkan kepekaan bilangan (number sense) sebelum perbandingan berpasangan di Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Mengira $\frac{4}{9} \gt  \frac{1}{2}$ tanpa mengecek bahwa $4 \times 2 = 8 \lt  9$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi desimal berulang campuran (yang memiliki digit tetap sebelum digit berulang) dengan menggeser koma tepat sebelum dan tepat sesudah satu blok berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan persamaan pertama: geser koma melewati digit tetap (10x untuk 1 digit tetap).</li>
+    <li>Menentukan persamaan kedua: geser koma melewati digit tetap plus satu blok berulang (100x).</li>
+    <li>Mengurangkan keduanya: 100x - 10x = 90x untuk 0,16̅ = (16 - 1)/90 = 15/90 = 1/6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada desimal berulang campuran dengan m digit tetap dan p digit berulang, persamaan 10^(m+p)x dan 10^m x memiliki bagian desimal identik sehingga selisihnya adalah bilangan bulat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk 0,a(b)̅ (1 digit tetap a, 1 digit berulang b): 100x - 10x = 90x = (10a + b) - a, sehingga x = (ab - a)/90.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,416̅ (dua digit tetap 41, satu digit berulang 6) ke pecahan paling sederhana. Penyelesaian: 100x = 41,6̅ dan 1000x = 416,6̅; kurangkan: 900x = 416 - 41 = 375 menjadi x = 375/900 = 5/12. Latihan: Ubahlah 0,16̅ dan 0,23̅ ke pecahan paling sederhana. Kunci: 1/6 dan 7/30.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada desimal berulang campuran dengan 1-2 digit tetap dan 1 digit berulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 5D dan melengkapi pengubahan desimal berulang ke pecahan sebelum Bab 11E. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengurangkan 100x - x pada 0,16̅ sehingga bagian desimalnya tidak habis (16,666... - 0,166... = 16,5) dan memunculkan pembilang berkoma.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Menangani Nilai Sama (Ekuivalen) dalam Daftar Campuran</h3></summary>
+  <summary><h3>D. Mengubah desimal berulang lebih dari satu menjadi pecahan campuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali dan menandai dua atau lebih bentuk berbeda dalam satu daftar yang ternyata bernilai sama persis.</p>
-  <h4>Poin bahasan</h4><ul><li>Deteksi $x_i = x_j$ di dalam urutan</li><li>Penulisan tanda $=$ di antara bentuk setara</li><li>Pencegahan duplikasi posisi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Urutan takmenurun memenuhi $x_{(1)} \le x_{(2)} \le \dots \le x_{(n)}$ dengan kesamaan ($=$) dicatat eksplisit bila representasi berbeda bernilai identik (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada daftar $\{0{,}6; \frac{3}{5}; 62\%, 0{,}58\}$: karena $\frac{3}{5} = 0{,}6$, urutan yang benar adalah $0{,}58 \lt  \frac{3}{5} = 0{,}6 \lt  62\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Urutkan dan tandai nilai setara pada $\{75\%, \frac{6}{8}, 0{,}7, \frac{4}{5}\}$ ($0{,}7 \lt  75\% = \frac{6}{8} \lt  \frac{4}{5}$). Latihan: temukan pasangan setara pada $\{0{,}125; 12\%; \frac{1}{8}; 0{,}15\}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembulatan semu yang membuat dua nilai berbeda tampak sama.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali tema invariansi Bab 1 ke dalam tugas pengurutan.</p>
-  <h4>Kesalahan umum</h4><p>Memaksa satu bentuk lebih kecil dari bentuk lain yang sebenarnya ekuivalen karena kesalahan pembulatan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi desimal berulang bernilai lebih dari 1 ke pecahan campuran dan pecahan tak murni dengan memisahkan bagian bulatnya lebih dulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisahkan bagian bulat sebelum menjalankan metode pengurangan untuk bagian berulangnya.</li>
+    <li>Mengubah 2,45̅ = 2 + 45/99 = 2 5/11 = 27/11.</li>
+    <li>Menguji hasil dengan pembagian balik (27 : 11 = 2,4545...).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk desimal berulang A,d̅ dengan A lebih dari atau sama dengan 1, memisahkan A membuat proses aljabar hanya bekerja pada bagian 0,d̅ yang lebih kecil dan minim kesalahan hitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A,d̅ = A + (0,d̅ sebagai pecahan sederhana). Lalu bentuk tak murninya adalah (A x penyebut + pembilang)/penyebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 2,45̅ menjadi pecahan campuran dan pecahan biasa. Penyelesaian: 0,45̅ = 45/99 = 5/11, sehingga 2,45̅ = 2 5/11 = 27/11. Latihan: Ubahlah 3,6̅ dan 1,18̅ menjadi pecahan campuran paling sederhana. Kunci: 3 2/3 dan 1 2/11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk desimal berulang positif yang bernilai lebih dari 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan strategi pemisahan bagian bulat dari Bab 6D dengan teknik Bab 7A-7C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan angka bulat 2 ke dalam pembilang per 99 (menulis 2,45̅ = 245/99) tanpa mengurangkan 2 dari 245 (yang benar 243/99 = 27/11).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Pengurutan Campuran yang Memuat Desimal Berulang dan Pecahan Takhabis</h3></summary>
+  <summary><h3>E. Membuktikan kesetaraan 0,999... = 1 secara aljabar dasar</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan pecahan berpenyebut $3, 6, 7, 9, 11$ dengan desimal berhingga dan persen berdekatan secara cermat.</p>
-  <h4>Poin bahasan</h4><ul><li>Ekspansi digit demi digit hingga titik pembeda pertama</li><li>Perbandingan $\frac{1}{3} = 0{,}333\ldots$ vs $0{,}33$ vs $33\%$</li><li>Ketidaksetaraan ketat akibat ekor taknol</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dua bilangan $0{,}33$ ($= 33\%$) dan $0{,}333\ldots$ ($= \frac{1}{3}$) berbeda pada tempat perseribuan ($0 \lt  3$), sehingga $33\% = 0{,}33 \lt  \frac{1}{3}$ (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutkan $\{33\%, \frac{1}{3}, 0{,}334\}$: ekspansi $3$ digit adalah $0{,}330 \lt  0{,}333\ldots \lt  0{,}334$, jadi $33\% \lt  \frac{1}{3} \lt  0{,}334$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Urutkan $\{\frac{2}{3}; 66\%; 0{,}67; 0{,}666\}$ ($66\% \lt  0{,}666 \lt  \frac{2}{3} \lt  0{,}67$). Latihan: urutkan $\{\frac{1}{6}; 16\%; 0{,}167\}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada perbandingan dengan pemisahan terlihat pada $\le 4$ angka di belakang koma.</p>
-  <h4>Keterkaitan</h4><p>Menguji ketelitian konsep ketidaksamaan nilai pada desimal berulang sebelum masuk Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $\frac{1}{3} = 0{,}33 = 33\%$ sehingga menaruh tanda sama dengan di antara ketiganya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami alasan matematis mengapa 0,9̅ bernilai tepat sama dengan 1 menggunakan tiga pendekatan konversi yang konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembuktian 1 (aljabar): x = 0,999..., 10x = 9,999..., sehingga 9x = 9 dan x = 1.</li>
+    <li>Pembuktian 2 (kelipatan 1/3): 1/3 = 0,333..., dikali 3 menjadi 3/3 = 0,999... = 1.</li>
+    <li>Pembuktian 3 (kelipatan 1/9): 1/9 = 0,111..., dikali 9 menjadi 9/9 = 0,999... = 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam sistem bilangan riil, tidak ada bilangan di antara 0,999... dan 1; selisih keduanya adalah 0 sehingga 0,9̅ dan 1 adalah dua penulisan untuk bilangan yang sama persis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>x = 0,9̅ menjadi 10x - x = 9 menjadi 9x = 9 menjadi x = 9/9 = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan cara yang sama, tentukan nilai bilangan bulat dari 2,9̅. Penyelesaian: 2,9̅ = 2 + 0,9̅ = 2 + 1 = 3. Latihan: Sederhanakan 0,49̅ menggunakan aturan desimal berulang campuran. Kunci: 90x = 49 - 4 = 45 menjadi x = 45/90 = 1/2 = 0,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada argumen aritmetika dan aljabar dasar; pembuktian limit deret geometri tak hingga berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dengan meluruskan salah satu miskonsepsi paling terkenal tentang desimal berulang. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,999... sedikit lebih kecil dari 1 karena membayangkan angka 9 tersebut berhenti pada posisi tertentu.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Membandingkan Dua Bentuk Berbeda secara Efisien</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berfokus pada keputusan cepat membandingkan tepat dua bilangan dari representasi berbeda ($\lt , =, \gt $) dengan memilih jalur konversi paling hemat.</p>
+<summary><h2>Bab 8: Desimal ke Persen dan Persen ke Desimal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih konversi dua arah antara desimal dan persen melalui perkalian dan pembagian dengan 100 (pergeseran koma dua langkah), termasuk kasus persen lebih dari 100% dan kurang dari 1%.</p>
+
   <details>
-  <summary><h3>A. Memilih Konversi Satu Arah yang Paling Hemat Langkah</h3></summary>
+  <summary><h3>A. Mengalikan desimal dengan 100 atau menggeser koma dua langkah ke kanan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan apakah lebih cepat mengubah bentuk kiri ke kanan atau kanan ke kiri saat hanya dua bilangan dibandingkan.</p>
-  <h4>Poin bahasan</h4><ul><li>Prinsip konversi tunggal (ubah satu, pertahankan yang lain)</li><li>Evaluasi kompleksitas: pecahan $\to$ persen vs desimal $\to$ pecahan</li><li>Penggunaan simbol relasi $\lt , =, \gt $</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk membandingkan $A$ dan $B$ berbeda bentuk, pilih pemetaan $T(A)$ ke bentuk $B$ (atau $T(B)$ ke bentuk $A$) yang tidak melibatkan pembagian panjang (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\frac{3}{5}$ dan $58\%$: cukup ubah $\frac{3}{5} = 60\%$ lalu bandingkan $60\% \gt  58\%$ (hanya $1$ langkah, tanpa menyentuh $58\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan $\frac{7}{20}$ dan $0{,}36$ ($0{,}35 \lt  0{,}36$); bandingkan $0{,}8$ dan $\frac{5}{6}$ ($\frac{4}{5} \lt  \frac{5}{6}$ via kali silang). Latihan: tentukan relasi $\frac{9}{25}$ dan $35\%$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk dua bilangan; pengurutan $3+$ bilangan tetap mengikuti Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Mengoptimalkan keputusan lokal sebelum diformalkan menjadi aturan praktis di Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah kedua bilangan ke bentuk ketiga (misal dua-duanya ke desimal) padahal mengubah salah satunya langsung selesai.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah desimal dua angka di belakang koma (seperti 0,42) menjadi persen dengan mengalikannya 100 dan menambahkan simbol %.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti 0,42 = 42/100 = 42%.</li>
+    <li>Mekanisme menggeser koma desimal dua langkah ke kanan saat mengalikan dengan 100.</li>
+    <li>Menangani desimal tiga angka seperti 0,375 = 37,5%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena persen berarti per seratus (1 = 100%), mengubah desimal ke persen dilakukan dengan mengalikan nilai desimal tersebut dengan 100%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>d = (d x 100)%. Geser koma 2 tempat ke kanan lalu bubuhkan tanda %.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,42 dan 0,125 ke bentuk persen. Penyelesaian: 0,42 x 100% = 42%; 0,125 x 100% = 12,5%. Latihan: Ubahlah 0,68 dan 0,875 menjadi persen. Kunci: 68% dan 87,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada desimal dengan dua atau lebih digit bukan nol di belakang koma pada rentang 0 sampai 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan nilai tempat perseratusan di Bab 2B dengan notasi persen. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser koma hanya satu langkah ke kanan sehingga 0,42 ditulis 4,2%, atau lupa menulis tanda %.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Perkalian Silang sebagai Alat Pembanding Pecahan vs Desimal/Persen</h3></summary>
+  <summary><h3>B. Menambah nol di belakang saat desimal hanya memiliki satu angka</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah desimal atau persen sementara menjadi pecahan berpenyebut $100$ atau $10^k$, lalu membandingkan dengan perkalian silang.</p>
-  <h4>Poin bahasan</h4><ul><li>Syarat penyebut positif ($b, d \gt  0$)</li><li>Uji $a \cdot d$ vs $b \cdot c$ untuk $\frac{a}{b}$ vs $\frac{c}{d}$</li><li>Kegunaan saat pecahan memiliki penyebut prima ($7, 11, 13$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $b, d \gt  0$, berlaku $\frac{a}{b} \lt  \frac{c}{d} \iff ad \lt  bc$ (Marecek et al., 2020, §4.2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\frac{4}{7}$ dan $57\%$: tulis $57\% = \frac{57}{100}$, lalu hitung $4 \times 100 = 400$ dan $7 \times 57 = 399$. Karena $400 \gt  399$, maka $\frac{4}{7} \gt  57\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan $\frac{5}{9}$ dengan $0{,}55$ ($500 \gt  495 \implies \frac{5}{9} \gt  0{,}55$) dan $\frac{3}{11}$ dengan $27\%$ ($300 \gt  297$). Latihan: bandingkan $\frac{6}{13}$ dan $0{,}46$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk bilangan positif dengan penyebut positif.</p>
-  <h4>Keterkaitan</h4><p>Memberi cara eksak tanpa pembulatan ketika membandingkan pecahan berulang dengan desimal berhingga.</p>
-  <h4>Kesalahan umum</h4><p>Menukar hasil perkalian silang antara sisi kiri dan sisi kanan sehingga tanda $\lt $ dan $\gt $ terbalik.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah desimal satu angka di belakang koma (seperti 0,7) menjadi persen puluhan (70%) dengan menambahkan satu nol pengisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan 0,7 = 0,70 sebelum menggeser koma dua langkah ke kanan menjadi 70%.</li>
+    <li>Membedakan 0,7 = 70% dengan 0,07 = 7%.</li>
+    <li>Mengubah 0,1 = 10% dan 0,9 = 90%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Desimal satu digit di belakang koma (persepuluhan) perlu ditulis sebagai perseratusan dengan satu nol di ujung kanan (0,a = 0,a0) sebelum dibaca sebagai persen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>0,a = 0,a0 = a0/100 = (10a)%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,7 dan 0,07 ke bentuk persen. Penyelesaian: 0,7 = 0,70 = 70%; sedangkan 0,07 = 7/100 = 7%. Latihan: Ubahlah 0,4 dan 0,04 ke bentuk persen. Kunci: 40% dan 4%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada desimal 1 dan 2 digit dengan perbandingan kontras antara 0,a dan 0,0a.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan keterampilan trailing zeros dari Bab 2E secara langsung. Sumber: Kemendikbudristek, Matematika SD/MI Kelas V Kurikulum Merdeka (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,7 = 7% karena langsung menyalin angka 7 dan menempelkan tanda %.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Menghitung Selisih Mutlak Dua Bentuk Berbeda</h3></summary>
+  <summary><h3>C. Mengubah desimal lebih dari satu menjadi persen di atas 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan seberapa jauh selisih dua bilangan berbeda bentuk ($|A - B|$) setelah mengetahui mana yang lebih besar.</p>
-  <h4>Poin bahasan</h4><ul><li>Konversi ke bentuk bersama yang eksak</li><li>Selisih dalam bentuk pecahan vs desimal</li><li>Interpretasi selisih dalam poin persen</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Selisih $|A - B|$ dihitung pada satu representasi bersama; jika melibatkan pecahan takhabis (penyebut $3, 7$), gunakan pecahan agar selisih tidak terpotong (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan selisih antara $\frac{2}{3}$ dan $65\%$: ubah $65\% = \frac{13}{20}$, maka $\frac{2}{3} - \frac{13}{20} = \frac{40 - 39}{60} = \frac{1}{60}$ ($\approx 1{,}67\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih antara $0{,}85$ dan $\frac{4}{5}$ ($0{,}05$ atau $\frac{1}{20}$). Latihan: tentukan selisih tepat antara $\frac{3}{4}$ dan $72\%$ dalam desimal ($0{,}03$) dan persen ($3\%$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya selisih absolut $|A-B|$; tidak membahas persentase perubahan relatif.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan selisih harga dan margin pengukuran pada Bab 10 dan Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan angka persen dengan angka desimal secara langsung, misalnya $72 - 0{,}75$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi bilangan desimal lebih dari atau sama dengan 1 (seperti 1,35 atau 2,5) menjadi bentuk persen bernilai lebih dari atau sama dengan 100%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memahami bahwa bilangan bulat 1 setara dengan 100% dan 2 setara dengan 200%.</li>
+    <li>Mengonversi 1,35 = 135% dan 2,5 = 2,50 = 250%.</li>
+    <li>Menafsirkan makna 135% sebagai 1 keseluruhan ditambah 35/100.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan perkalian dengan 100% berlaku sama untuk bilangan lebih dari atau sama dengan 1: setiap satu satuan menyumbang 100% sehingga desimal lebih dari 1 selalu menghasilkan persen lebih dari 100%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A,bc = (A,bc x 100)% = (100A + bc)%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 1,35 dan 3,2 ke bentuk persen. Penyelesaian: 1,35 x 100% = 135%; 3,2 = 3,20 menjadi 320%. Latihan: Ubahlah 1,08 dan 2,4 ke bentuk persen. Kunci: 108% dan 240%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk konversi desimal lebih dari atau sama dengan 1 ke persen; aplikasi pertumbuhan persen dibahas di Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 8A-8B ke bilangan lebih dari 1 dan menyiapkan konversi persen lebih dari 100% ke pecahan di Bab 10E. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 1,08 sebagai 10,8% atau 18% karena salah menggeser koma atau menghilangkan angka nol di tengah.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Perbandingan Dekat di Sekitar Pecahan Tolok Ukur</h3></summary>
+  <summary><h3>D. Mengubah desimal sangat kecil menjadi persen desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memanfaatkan jarak ke patokan $0$, $\frac{1}{2}$, atau $1$ (komplemen terhadap $1$) untuk membandingkan dua bentuk secara mental.</p>
-  <h4>Poin bahasan</h4><ul><li>Komplemen $1 - x$</li><li>Jarak terhadap $0{,}5$ atau $50\%$</li><li>Perbandingan sisa terkecil</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $A, B \lt  1$, berlaku $A \gt  B \iff (1 - A) \lt  (1 - B)$ (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\frac{8}{9}$ dan $89\%$: komplemen $\frac{8}{9}$ terhadap $1$ adalah $\frac{1}{9} \approx 11{,}1\%$, sedangkan komplemen $89\%$ adalah $11\%$. Karena $11\% \lt  11{,}1\%$, maka $89\% \gt  \frac{8}{9}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan $\frac{11}{12}$ dan $91\%$ lewat komplemen ke $1$ ($\frac{1}{12} \approx 8{,}33\% \lt  9\% \implies \frac{11}{12} \gt  91\%$). Latihan: bandingkan $\frac{7}{8}$ dan $87\%$.</p>
-  <h4>Batas Cakupan</h4><p>Efektif bila kedua bilangan dekat dengan $1$ atau $\frac{1}{2}$.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat penalaran komplementer untuk taksiran Bab 15 dan mental math Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Lupa membalik tanda perbandingan saat membandingkan komplemennya (mengira komplemen lebih besar berarti bilangannya lebih besar).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi desimal bernilai kurang dari 0,01 (seperti 0,004 atau 0,0025) menjadi persen bernilai kurang dari 1%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggeser koma dua langkah ke kanan pada 0,004 menghasilkan 0,4% (kurang dari 1%).</li>
+    <li>Menggeser koma pada 0,0025 menghasilkan 0,25%.</li>
+    <li>Membedakan 0,4 (40%), 0,04 (4%), dan 0,004 (0,4%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Desimal di bawah 0,01 memiliki nilai kurang dari 1/100, sehingga setelah dikalikan 100% tetap berbentuk desimal di depan tanda % (antara 0% dan 1%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>0,00a = (0,00a x 100)% = 0,a%; 0,00ab = 0,ab%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,004 dan 0,0075 menjadi persen. Penyelesaian: 0,004 x 100% = 0,4%; 0,0075 x 100% = 0,75%. Latihan: Ubahlah 0,008 dan 0,0015 ke bentuk persen. Kunci: 0,8% dan 0,15%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas persen kecil di antara 0% dan 1%.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi spektrum konversi desimal ke persen di bawah 1% dan menyiapkan Bab 10F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tanda % dan koma desimal tidak boleh muncul bersamaan sehingga 0,004 keliru ditulis 4%.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Verifikasi Hasil Perbandingan dengan Dua Metode Berbeda</h3></summary>
+  <summary><h3>E. Mengubah persen menjadi desimal dengan membagi 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji kebenaran relasi dua bentuk dengan membandingkan hasil metode cepat terhadap metode konversi penuh.</p>
-  <h4>Poin bahasan</h4><ul><li>Triangulasi hasil: metode patokan/kali silang vs metode desimal</li><li>Pencegahan bias visual panjang digit</li><li>Dokumentasi langkah pembuktian</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dua prosedur konversi yang sah pada pasangan $(A, B)$ harus selalu menghasilkan relasi urutan yang konsisten (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji $\frac{5}{8}$ vs $62\%$: (1) metode desimal: $0{,}625 \gt  0{,}62$; (2) metode kali silang: $500 \gt  496$. Keduanya konsisten menyatakan $\frac{5}{8} \gt  62\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan $\frac{7}{12}$ dan $0{,}58$ dengan dua cara berbeda ($\frac{7}{12} = 0{,}58\overline{3} \gt  0{,}58$; $700 \gt  696$). Latihan: buktikan $0{,}44 \lt  \frac{4}{9}$ dengan dua metode.</p>
-  <h4>Batas Cakupan</h4><p>Hanya verifikasi silang antar-metode perbandingan dua bilangan.</p>
-  <h4>Keterkaitan</h4><p>Menutup klaster komparasi Bab 7–8 sebelum memasuki penyusunan tabel di Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $0{,}58\overline{3} = 0{,}58$ karena mengabaikan digit ketiga saat memakai kalkulator yang terpotong.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen bilangan bulat (1% sampai ratusan persen) ke desimal dengan membagi 100 dan menggeser koma dua langkah ke kiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghapus tanda % dan membagi bilangan oleh 100.</li>
+    <li>Menyisipkan nol pengisi untuk persen satu digit: 8% = 8/100 = 0,08.</li>
+    <li>Mengubah persen puluhan dan ratusan: 65% = 0,65 dan 140% = 1,40 = 1,4.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena P% berarti P/100, mengubah persen ke desimal sama dengan membagi P oleh 100 atau menggeser koma desimal dua posisi ke kiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>P% = P / 100. Untuk bilangan bulat satu digit n%: hasilnya 0,0n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 8% dan 145% menjadi desimal. Penyelesaian: 8% = 8 : 100 = 0,08; 145% = 145 : 100 = 1,45. Latihan: Ubahlah 5%, 70%, dan 210% menjadi desimal. Kunci: 0,05; 0,7; dan 2,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada persen bilangan bulat; persen berkoma dibahas pada Subbab 8F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Subbab 8A-8C secara langsung. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 8% sebagai 0,8 karena hanya membagi dengan 10, bukan 100.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Mengubah persen berkoma menjadi desimal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen yang sudah memuat tanda koma (seperti 12,5% atau 0,25%) ke desimal dengan menggeser koma dua langkah lagi ke kiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memulai pergeseran dua langkah ke kiri tepat dari posisi koma yang sudah ada.</li>
+    <li>Mengubah 12,5% = 12,5 : 100 = 0,125 dan 3,4% = 0,034.</li>
+    <li>Mengubah 0,25% = 0,25 : 100 = 0,0025 dengan dua nol pengisi baru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meskipun sebuah persen sudah berbentuk desimal, tanda % tetap mewakili pembagian dengan 100, sehingga koma harus digeser dua langkah tambahan ke kiri saat tanda % dihilangkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a,b% = a,b / 100 (geser koma 2 langkah ke kiri, tambahkan nol di depan bila perlu).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 12,5% dan 0,25% menjadi desimal. Penyelesaian: 12,5% = 0,125; pada 0,25% geser koma 2 langkah ke kiri melewati dua nol menjadi 0,0025. Latihan: Ubahlah 6,25% dan 0,8% menjadi desimal. Kunci: 0,0625 dan 0,008.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas persen desimal; persen berbentuk pecahan campuran seperti 33 1/3% dibahas di Bab 10D dan 11A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dengan kasus persen paling rawan keliru sebelum masuk ke konversi pecahan-persen di Bab 9 dan 10. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,25% sudah berbentuk desimal sehingga langsung menghilangkan tanda % dan menulis 0,25 (salah 100 kali lipat).</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 9: Menyusun Tabel Konversi Standar dan Pola Numerik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih perancangan tabel referensi ekuivalensi pecahan–desimal–persen yang rapi, terstruktur, dan menampakkan pola kelipatan keluarga penyebut.</p>
+<summary><h2>Bab 9: Pecahan ke Persen melalui Penyebut 100 dan Perkalian 100%</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan empat jalur konversi pecahan menjadi persen: memperluas penyebut ke 100, menyederhanakan dulu, mengalikan langsung dengan 100%, atau lewat desimal perantara.</p>
+
   <details>
-  <summary><h3>A. Menentukan Kolom, Urutan Penyebut, dan Format Konsisten Tabel</h3></summary>
+  <summary><h3>A. Memperluas pecahan menjadi berpenyebut 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang struktur tabel konversi empat kolom (Pecahan Sederhana, Desimal, Persen, Catatan Ketepatan) yang konsisten.</p>
-  <h4>Poin bahasan</h4><ul><li>Kolom wajib: Pecahan, Desimal, Persen, Status Eksak/Pembulatan</li><li>Penyeragaman notasi koma desimal dan tanda vinculum</li><li>Pengurutan berdasarkan keluarga penyebut atau nilai naik</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Tabel konversi baku memuat tripel $(f_i, d_i, p_i\%)$ dengan $f_i$ tereduksi dan tanda $\approx$ wajib bagi nilai pembulatan (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun baris untuk keluarga seperempat: $(\frac{1}{4}, 0{,}25, 25\%, \text{eksak})$, $(\frac{2}{4}=\frac{1}{2}, 0{,}5, 50\%, \text{eksak})$, $(\frac{3}{4}, 0{,}75, 75\%, \text{eksak})$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rancang kerangka tabel untuk penyebut $5$ ($\frac{1}{5}$ s.d. $\frac{4}{5}$). Latihan: lengkapi baris penyebut $10$ untuk $\frac{1}{10}, \frac{3}{10}, \frac{7}{10}, \frac{9}{10}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada perancangan struktur tabel; hafalan seperdelapan mendalam dibahas di Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Menjadi wadah sintesis konversi Bab 2–6 yang siap dipakai di Bab 10–11.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan pecahan yang belum disederhanakan seperti $\frac{2}{4}$ sebagai entri utama tanpa merujuk ke $\frac{1}{2}$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pecahan berpenyebut faktor 100 (2, 4, 5, 10, 20, 25, 50) menjadi persen dengan mengalikan pembilang dan penyebut menuju 100.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca pecahan berpenyebut 100 langsung sebagai persen (45/100 = 45%).</li>
+    <li>Mengubah 9/20 = (9 x 5)/(20 x 5) = 45/100 = 45%.</li>
+    <li>Mengubah 14/25 = (14 x 4)/(25 x 4) = 56/100 = 56%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena n% didefinisikan sebagai n/100, setiap pecahan a/b yang dapat ditulis sebagai k/100 otomatis bernilai k%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari faktor pengali m sehingga b x m = 100, lalu hitung (a x m)%. </p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 17/20 dan 21/50 ke bentuk persen. Penyelesaian: 17/20 = (17 x 5)/(20 x 5) = 85/100 = 85%; 21/50 = (21 x 2)/(50 x 2) = 42/100 = 42%. Latihan: Ubahlah 11/25 dan 7/10 ke bentuk persen. Kunci: 44% dan 70%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk penyebut yang merupakan pembagi habis 100.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan teknik penyebut setara dari Bab 3B langsung menuju notasi persen. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menuliskan hasil pengali pada pembilang untuk penyebut 10 tanpa mengubahnya menjadi 100, misal menulis 7/10 = 7%.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Pola Kelipatan pada Penyebut $4, 5, 8,$ dan $20$</h3></summary>
+  <summary><h3>B. Menyederhanakan pecahan sebelum memperluas ke 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengisi tabel secara efisien menggunakan pola penjumlahan berulang dari pecahan satuan $\frac{1}{b}$.</p>
-  <h4>Poin bahasan</h4><ul><li>Pola aditif kelipatan $\frac{k}{b} = k \cdot \frac{1}{b}$</li><li>Selisih konstan $+0{,}20$ (perlima), $+0{,}125$ (perdelapan), $+0{,}05$ (perduapuluh)</li><li>Penyederhanaan entri genap</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\frac{1}{b} = d_1$, maka $\frac{k}{b} = k d_1$ dan persennya $k p_1\%$ (untuk nilai berhingga) (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dari $\frac{1}{8} = 0{,}125 = 12{,}5\%$, bangun $\frac{3}{8} = 0{,}375 = 37{,}5\%$, $\frac{5}{8} = 0{,}625 = 62{,}5\%$, dan $\frac{7}{8} = 0{,}875 = 87{,}5\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bangun baris kelipatan ganjil $\frac{1}{20}$ hingga $\frac{9}{20}$ memakai selisih $+0{,}05$ dan $+5\%$. Latihan: isi baris $\frac{1}{5}$ sampai $\frac{4}{5}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada penyebut $2^m 5^n$ kecil ($b \le 20$).</p>
-  <h4>Keterkaitan</h4><p>Mengurangi beban hitung berulang saat menyusun tabel referensi kelas atau kerja.</p>
-  <h4>Kesalahan umum</h4><p>Salah menjumlahkan digit desimal berulang, misal menulis $0{,}125 + 0{,}125 = 0{,}250$ lalu keliru menambah $0{,}125$ menjadi $0{,}385$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan berpenyebut bukan faktor 100 (seperti 15/60 atau 24/80) ke persen dengan menyederhanakannya terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyederhanakan 15/60 menjadi 1/4 lalu memperluas ke 25/100 = 25%.</li>
+    <li>Menyederhanakan 24/80 menjadi 3/10 lalu memperluas ke 30/100 = 30%.</li>
+    <li>Menghindari pembagian panjang yang tidak perlu berkat penyederhanaan awal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak pecahan dengan penyebut 30, 40, 60, 75, atau 80 menjadi faktor 100 begitu pembilang dan penyebutnya dibagi oleh FPB.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b menjadi sederhanakan dengan FPB(a,b) menjadi p/q menjadi perluas q menuju 100.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 18/75 ke bentuk persen. Penyelesaian: FPB(18, 75) = 3, sehingga 18/75 = 6/25 = (6 x 4)/(25 x 4) = 24/100 = 24%. Latihan: Ubahlah 28/40 dan 27/60 ke bentuk persen. Kunci: 70% dan 45%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pecahan yang setelah disederhanakan memiliki penyebut faktor dari 100.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan strategi penyederhanaan awal pada Bab 3D namun ditujukan ke penyebut 100. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memaksa pembagian bersusun untuk 18 : 75 padahal penyederhanaan ke 6/25 jauh lebih cepat dan bebas salah hitung.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Pola Siklik pada Keluarga Penyebut $7$ dan $9$</h3></summary>
+  <summary><h3>C. Mengalikan pecahan langsung dengan 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali pola pergeseran digit siklik $142857$ pada kelipatan $\frac{1}{7}$ dan pola pengulangan digit tunggal pada $\frac{k}{9}$.</p>
-  <h4>Poin bahasan</h4><ul><li>Bilangan siklik $142857$ pada $\frac{1}{7}$ s.d. $\frac{6}{7}$</li><li>Pola $\frac{k}{9} = 0{,}\overline{k}$ untuk $1 \le k \le 8$</li><li>Representasi persen eksak vs perkiraan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $k \in \{1,\dots,6\}$, $\frac{k}{7}$ merupakan permutasi siklik dari $0{,}\overline{142857}$; untuk $k \in \{1,\dots,8\}$, $\frac{k}{9} = 0{,}\overline{k} = 11k\frac{k}{9}\%$ (Wikipedia/Repeating decimal) (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dari $\frac{1}{7} = 0{,}\overline{142857}$, lihat digit awal $2/7 \approx 0{,}28$ sehingga berawal dari $2$: $0{,}\overline{285714}$; $3/7 = 0{,}\overline{428571}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lengkapi baris $\frac{1}{9}, \frac{2}{9}, \frac{4}{9}, \frac{5}{9}, \frac{7}{9}, \frac{8}{9}$ dalam desimal dan persen eksak. Latihan: tentukan $\frac{5}{7}$ dan $\frac{6}{7}$ lewat rotasi siklik.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pengenalan pola siklik $7$ dan $9$; tidak membahas teorema bilangan siklik penuh untuk prima besar.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan keindahan struktur aritmetika yang mempermudah pengisian tabel tanpa kalkulator.</p>
-  <h4>Kesalahan umum</h4><p>Mengira $\frac{8}{9}$ bernilai $0{,}8$ atau membulatkan $\frac{6}{7}$ menjadi $0{,}857$ lalu menulisnya tanpa tanda perkiraan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah sembarang pecahan menjadi persen dengan menghitung (a/b) x 100% dan menyederhanakan sebelum mengalikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memahami bahwa mengalikan dengan 100% sama dengan mengalikan dengan 1 (karena 100% = 100/100 = 1).</li>
+    <li>Menghitung 3/8 x 100% = 300%/8 = 37,5% (atau mencoret 8 dan 100 dibagi 4 menjadi 3/2 x 25% = 37,5%).</li>
+    <li>Menggunakan metode ini untuk penyebut seperti 8, 12, 16, atau 40.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengalikan pecahan a/b dengan 100% merupakan metode umum yang selalu berlaku karena 100% = 1 sehingga tidak mengubah nilai bilangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b = (a x 100)% / b. Sederhanakan b dengan 100 terlebih dahulu bila memiliki faktor bersama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 5/8 dan 7/40 menjadi persen dengan perkalian 100%. Penyelesaian: 5/8 x 100% = 5/2 x 25% = 125%/2 = 62,5%; 7/40 x 100% = 7/2 x 5% = 35%/2 = 17,5%. Latihan: Ubahlah 3/8 dan 9/40 ke bentuk persen. Kunci: 37,5% dan 22,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pecahan yang menghasilkan persen berhenti (desimal berakhiran .5 atau .25 atau .75); persen berulang dibahas di Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan jalur langsung tanpa harus mencari desimal lebih dulu. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan pembilang dan penyebut sekaligus dengan 100 (menulis 300/800 %) bukannya hanya mengalikan pecahan dengan 100%.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Menggunakan Tabel sebagai Alat Interpolasi dan Dekomposisi</h3></summary>
+  <summary><h3>D. Mengubah pecahan ke persen melalui bentuk desimal perantara</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memecah pecahan kompleks atau desimal campuran menjadi jumlah dua entri yang sudah ada di tabel.</p>
-  <h4>Poin bahasan</h4><ul><li>Dekomposisi aditif (misal $\frac{7}{8} = \frac{1}{2} + \frac{3}{8}$)</li><li>Pencarian dua arah pada tabel (lookup)</li><li>Pemeriksaan hasil operasi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap pecahan komposit dapat didekomposisi sebagai $\frac{a}{b} = \sum c_i f_i$ dengan $f_i$ adalah entri baku pada tabel (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk mencari $\frac{13}{20}$ dari tabel dasar: $\frac{13}{20} = \frac{1}{2} + \frac{3}{20} = 0{,}50 + 0{,}15 = 0{,}65 = 65\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gunakan tabel untuk menentukan bentuk desimal dan persen dari $\frac{11}{8} = 1 + \frac{3}{8}$ dan $\frac{7}{12} = \frac{1}{3} + \frac{1}{4}$. Latihan: hitung $\frac{17}{20}$ dari $\frac{3}{4} + \frac{1}{10}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya penjumlahan/pengurangan entri tabel dasar; tidak membahas perkalian antar-entri.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani tabel statis dengan pemecahan soal cerita di Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan pembilang dengan pembilang dan penyebut dengan penyebut saat menggabungkan dua entri tabel.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan berpenyebut besar atau tidak lazim (seperti 5/16 atau 7/125) ke persen melalui dua tahap: pecahan menjadi desimal menjadi persen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tahap 1: ubah pecahan ke desimal (5/16 = 0,3125).</li>
+    <li>Tahap 2: kalikan desimal dengan 100% (0,3125 = 31,25%).</li>
+    <li>Membandingkan efisiensi jalur ini dengan perkalian 100% langsung untuk penyebut 16 atau 32.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi dua tahap menggunakan desimal sebagai jembatan antara pecahan dan persen: bagi pembilang oleh penyebut, lalu geser koma dua langkah ke kanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b menjadi d = a : b menjadi (d x 100)%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 5/16 ke bentuk persen lewat desimal perantara. Penyelesaian: 5 : 16 = 0,3125, kemudian 0,3125 x 100% = 31,25%. Latihan: Ubahlah 3/16 dan 11/125 ke bentuk persen lewat desimal. Kunci: 18,75% dan 8,8%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Untuk pecahan berpenyebut yang mudah dihitung ke desimal terlebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 4B dan Bab 8A menjadi satu alur kerja utuh. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah 3/16 = 0,1875 lalu lupa mengalikan 100 sehingga menulis 0,1875%.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Audit Konsistensi Baris dan Kolom pada Tabel Konversi</h3></summary>
+  <summary><h3>E. Mengubah pecahan campuran dan pecahan tak murni menjadi persen di atas 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa tabel yang telah diisi dengan uji monotonisitas, uji jumlah komplemen ($f + (1-f) = 1$), dan uji silang.</p>
-  <h4>Poin bahasan</h4><ul><li>Uji komplemen $d + (1-d) = 1{,}00$ dan $p\% + (100-p)\% = 100\%$</li><li>Uji urutan menaik dari atas ke bawah</li><li>Pengecekan kesederhanaan pecahan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pasangan baris simetris $\frac{k}{b}$ dan $\frac{b-k}{b}$ harus memenuhi jumlah desimal $= 1$ dan jumlah persen $= 100\%$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada tabel perdelapan: cek $\frac{3}{8}$ ($0{,}375; 37{,}5\%$) dan $\frac{5}{8}$ ($0{,}625; 62{,}5\%$): $0{,}375 + 0{,}625 = 1{,}000$ dan $37{,}5\% + 62{,}5\% = 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Audit tabel seperlima dan temukan baris yang rusak jika tertulis $\frac{3}{5} = 0{,}65 = 65\%$. Latihan: uji simetri pasangan $\frac{2}{7}$ dan $\frac{5}{7}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada verifikasi internal tabel referensi.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 9 sebelum mengaplikasikan konversi ke konteks harga (Bab 10) dan pengukuran (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Menyalin pola berurutan secara mekanis sehingga satu kesalahan di baris awal merambat ke seluruh baris di bawahnya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi pecahan bernilai lebih dari atau sama dengan 1 (seperti 7/4 atau 2 3/5) menjadi persen bernilai lebih dari atau sama dengan 100%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memecah pecahan campuran: 2 3/5 = 200% + 60% = 260%.</li>
+    <li>Mengalikan pecahan tak murni: 7/4 x 100% = 7 x 25% = 175%.</li>
+    <li>Memverifikasi hasil dengan mengonversi ke desimal terlebih dahulu (7/4 = 1,75 = 175%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap 1 satuan bernilai 100%, sehingga pecahan dengan pembilang lebih dari penyebut selalu menghasilkan persen lebih dari 100%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A b/c = (A x 100)% + (b/c x 100)%; atau (p/q) x 100% untuk pecahan tak murni p/q.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 7/4 dan 2 3/5 menjadi persen. Penyelesaian: 7/4 x 100% = 175%; 2 3/5 = 2 + 60/100 = 200% + 60% = 260%. Latihan: Ubahlah 9/5 dan 1 3/8 menjadi persen. Kunci: 180% dan 137,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus pecahan bernilai lebih dari atau sama dengan 1; persen lebih dari 100% ke pecahan dibahas pada Bab 10E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan menghubungkan Bab 8C dengan Bab 10E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengonversi bagian pecahan dari 2 3/5 dan mengabaikan angka 2, sehingga menjawab 60%.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 10: Konversi Bentuk pada Harga, Diskon, dan Pajak</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pemilihan dan konversi bentuk pecahan–desimal–persen dalam transaksi harga, tanpa mengulang rumus aritmetika sosial dasar Buku 19.</p>
+<summary><h2>Bab 10: Persen ke Pecahan Paling Sederhana</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas konversi segala jenis persen (bilangan bulat, berkoma, pecahan campuran, lebih dari 100%, dan kurang dari 1%) menjadi pecahan paling sederhana.</p>
+
   <details>
-  <summary><h3>A. Mengubah Diskon Persen ke Pengali Desimal dan Pecahan Hemat</h3></summary>
+  <summary><h3>A. Menulis persen bulat sebagai pecahan berpenyebut 100 lalu menyederhanakan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi label diskon persen (misal $25\%$, $15\%$, $33\frac{1}{3}\%$) ke bentuk pecahan atau desimal yang paling mudah dihitung secara mental.</p>
-  <h4>Poin bahasan</h4><ul><li>Diskon $d\%$ sebagai faktor pengurangan $\frac{d}{100}$</li><li>Faktor harga bayar $(100 - d)\% = 1 - \frac{d}{100}$</li><li>Kapan diskon persen lebih mudah diubah menjadi pecahan ($25\% = \frac{1}{4}$, $12{,}5\% = \frac{1}{8}$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Harga bayar setelah diskon $d\%$ pada harga awal $H$ dapat dihitung sebagai $H \cdot (1 - \text{des}(d\%))$ atau $H - H \cdot \text{pec}(d\%)$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diskon $25\%$ pada Rp240.000: ubah $25\% = \frac{1}{4}$ sehingga potongan Rp60.000 (harga bayar $\frac{3}{4} = 0{,}75 \times 240.000 = \text{Rp}180.000$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan diskon $20\%$ dan $12{,}5\%$ ke pecahan sederhana ($\frac{1}{5}$, $\frac{1}{8}$) dan desimal pengali harga bayar ($0{,}8$; $0{,}875$). Latihan: hitung harga bayar Rp160.000 setelah diskon $12{,}5\%$.</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada konversi representasi pengali; pembahasan skema diskon bertingkat ada di Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 6 dan Bab 9 ke konteks ritel nyata.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan harga dengan $0{,}25$ lalu menganggapnya sebagai harga bayar alih-alih besar potongan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah persen bilangan bulat (1% sampai 99%) ke pecahan biasa paling sederhana dengan membagi pembilang dan penyebut oleh FPB-nya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah awal: hapus tanda % dan pasang penyebut 100 (64% = 64/100).</li>
+    <li>Menyederhanakan dengan FPB(64, 100) = 4 menjadi 16/25.</li>
+    <li>Mengenali kasus cepat kelipatan 5, 10, 20, dan 25 (35% = 7/20, 75% = 3/4).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen bilangan bulat P% langsung berbentuk pecahan P/100. Penyederhanaan selesai ketika FPB(P, 100) = 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>P% = P/100 = (P : d)/(100 : d), dengan d = FPB(P, 100). Karena 100 = 2^2 x 5^2, cukup uji keterbagian oleh 2 dan 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 64% dan 35% ke pecahan paling sederhana. Penyelesaian: 64% = 64/100 = (64:4)/(100:4) = 16/25; 35% = 35/100 = (35:5)/(100:5) = 7/20. Latihan: Ubahlah 48% dan 85% ke pecahan paling sederhana. Kunci: 12/25 dan 17/20.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk persen bilangan bulat antara 1% dan 99% yang memiliki FPB lebih dari 1 dengan 100.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 9A dan menggunakan metode FPB dari Bab 6B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti menyederhanakan pada langkah pertama, misalnya menulis 64% = 32/50.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Konversi Pajak Pertambahan Nilai (PPN 11%) ke Pengali Desimal</h3></summary>
+  <summary><h3>B. Mengubah persen yang tidak habis dibagi 4 atau 5</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah tarif pajak persen (seperti PPN $11\%$ atau pajak layanan $10\%$) menjadi faktor pengali desimal $1 + \frac{t}{100}$.</p>
-  <h4>Poin bahasan</h4><ul><li>Tarif pajak $t\% \to 0{,}01t$</li><li>Faktor total bayar $(100 + t)\% = 1 + 0{,}01t$</li><li>Contoh PPN $11\% \to 1{,}11$ dan pajak restoran $10\% \to 1{,}10$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Total tagihan dari harga dasar $H$ dengan pajak $t\%$ memenuhi $T = H \cdot (1 + \frac{t}{100})$, dengan $(100+t)\% \gt  100\%$ (Bab 4 Subbab B) (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk harga Rp150.000 dengan PPN $11\%$: ubah $111\% = 1{,}11$, sehingga total bayar $150.000 \times 1{,}11 = \text{Rp}166.500$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan pengali desimal untuk pajak $5\%$, $10\%$, dan $12\%$ ($1{,}05$; $1{,}10$; $1{,}12$). Latihan: hitung total tagihan Rp200.000 dengan PPN $11\%$ dan pajak layanan $5\%$ ($1{,}16 \times 200.000$ jika aditif pada dasar).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas regulasi perpajakan rinci atau DPP nilai lain.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan persen $\gt 100\%$ dari Bab 1 dan Bab 4 ke dalam faktur pembayaran.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan pengali $1{,}1$ untuk pajak $1\%$ (seharusnya $1{,}01$) karena salah menggeser koma.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi persen yang sudah paling sederhana pada bentuk per 100 atau hanya bisa dibagi 2 saja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengenali pembilang ganjil tidak berakhiran 5 (17%, 33%, 79%) yang langsung berpenyebut 100.</li>
+    <li>Menangani pembilang genap bukan kelipatan 4 seperti 42% = 42/100 = 21/50.</li>
+    <li>Memastikan tidak memaksakan penyederhanaan saat FPB(P, 100) = 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan P relatif prima terhadap 100 jika P tidak habis dibagi 2 (bukan genap) dan tidak habis dibagi 5 (tidak berakhiran 0 atau 5), sehingga P/100 sudah paling sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek P % 2 tidak sama dengan 0 dan P % 5 tidak sama dengan 0 menjadi P/100 langsung final; jika hanya P % 2 == 0 dan P % 4 tidak sama dengan 0 menjadi bagi 2 menjadi (P/2)/50.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 17% dan 42% ke pecahan paling sederhana. Penyelesaian: 17 ganjil dan tidak berakhiran 5, maka 17% = 17/100 (final); 42% = 42/100 = 21/50. Latihan: Ubahlah 29% dan 66% ke pecahan paling sederhana. Kunci: 29/100 dan 33/50.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada persen bilangan bulat di bawah 100%.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 10A agar pembaca tidak ragu saat bertemu bilangan prima atau genap non-kelipatan 4. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membagi 17/100 dengan 3 atau 7 secara keliru hanya karena merasa pecahan per 100 harus selalu disederhanakan.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Membandingkan Promo 'Diskon Pecahan' vs 'Diskon Persen'</h3></summary>
+  <summary><h3>C. Mengubah persen berkoma menjadi pecahan berpenyebut kelipatan 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memutuskan promo mana yang lebih menguntungkan ketika satu toko menulis 'Potongan $1/3$ Harga' dan toko lain menulis 'Diskon $30\%$'.</p>
-  <h4>Poin bahasan</h4><ul><li>Konversi promo pecahan ke persen pembanding</li><li>Promo $1/3$ ($33\frac{1}{3}\%$) vs $30\%$</li><li>Promo 'Beli 3 Gratis 1' ($\frac{1}{4} = 25\%$) vs 'Diskon $20\%$'</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Promo beli $m$ gratis $g$ memiliki tingkat diskon efektif $\frac{g}{m+g}$, yang dapat langsung dikonversi ke persen untuk dibandingkan dengan diskon langsung (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan 'Beli 2 Gratis 1' dengan 'Diskon $30\%$': beli $2$ gratis $1$ berarti potongan $1$ dari $3$ barang $= \frac{1}{3} = 33\frac{1}{3}\% \gt  30\%$, sehingga lebih hemat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan 'Potongan $\frac{1}{4}$' dengan 'Diskon $22\%$' ($25\% \gt  22\%$). Latihan: tentukan diskon efektif 'Beli 4 Gratis 1' ($\frac{1}{5} = 20\%$) dibanding 'Diskon $25\%$'.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan harga per unit barang sama dan konsumen memang membutuhkan seluruh unit paket.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 8 (membandingkan dua bentuk) pada keputusan belanja.</p>
-  <h4>Kesalahan umum</h4><p>Mengira 'Beli 2 Gratis 1' sama dengan diskon $\frac{1}{2} = 50\%$ karena membagi gratis dengan jumlah yang dibeli, bukan total barang.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen berkoma (seperti 37,5% atau 6,25%) ke pecahan sederhana dengan menghilangkan koma di pembilang terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menulis 37,5% = 37,5/100 lalu mengalikan pembilang dan penyebut dengan 10 menjadi 375/1000.</li>
+    <li>Menyederhanakan 375/1000 dengan FPB 125 menjadi 3/8.</li>
+    <li>Mengubah 6,25% = 625/10000 = 1/16.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pecahan tidak boleh menyisakan koma di pembilang pada bentuk akhir. Mengalikan pembilang dan penyebut dengan 10^k (sesuai jumlah digit desimal pada persen) mengubahnya menjadi pecahan bilangan bulat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a,b% = (a,b)/100 = (ab)/1000; a,bc% = (abc)/10000; kemudian sederhanakan dengan FPB.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 37,5% dan 2,5% ke pecahan paling sederhana. Penyelesaian: 37,5% = 37,5/100 = 375/1000 = 3/8; 2,5% = 25/1000 = 1/40. Latihan: Ubahlah 62,5% dan 7,5% ke pecahan paling sederhana. Kunci: 5/8 dan 3/40.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk persen berkoma berhenti; persen berulang dibahas di Bab 11E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 9C-9D dan menggunakan teknik Bab 6B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 37,5% = 375/100 (lupa mengalikan penyebut 100 dengan 10 juga) sehingga nilainya menjadi 10 kali lebih besar.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Konversi Pecahan Mata Uang dan Harga Satuan Desimal</h3></summary>
+  <summary><h3>D. Mengubah persen berbentuk pecahan campuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah pecahan bagian anggaran (misal $\frac{3}{8}$ anggaran) ke bentuk desimal dan nominal rupiah.</p>
-  <h4>Poin bahasan</h4><ul><li>Konversi bagian anggaran ke pengali desimal</li><li>Pembulatan nominal rupiah ke ratusan terdekat</li><li>Perbandingan proporsi pengeluaran</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bagian $\frac{a}{b}$ dari total anggaran $M$ dapat dihitung via pecahan atau desimal $d = \text{des}(\frac{a}{b})$ sesuai keterbagian $M$ oleh $b$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika anggaran Rp800.000 dialokasikan $\frac{3}{8}$ untuk bahan: $\frac{3}{8} = 0{,}375 = 37{,}5\%$, senilai $\text{Rp}300.000$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah alokasi $\frac{7}{20}$ dan $0{,}15$ dari Rp1.000.000 ke persen dan rupiah ($35\%$/Rp350.000; $15\%$/Rp150.000). Latihan: nyatakan Rp125.000 dari Rp500.000 sebagai pecahan, desimal, dan persen.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas konversi valuta asing (kurs).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan konversi tiga bentuk dengan representasi data keuangan sederhana.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan pengali desimal terlalu kasar sebelum dikalikan nominal besar sehingga muncul selisih ribuan rupiah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen yang memuat pecahan biasa atau campuran (seperti 33 1/3% atau 12 1/2%) menjadi pecahan biasa paling sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengartikan P% sebagai P x (1/100) atau P : 100.</li>
+    <li>Mengubah 33 1/3% = (100/3) x (1/100) = 1/3.</li>
+    <li>Mengubah 12 1/2% = (25/2) x (1/100) = 25/200 = 1/8.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat persen berbentuk pecahan campuran A b/c%, ubah dulu menjadi pecahan tak murni (Ac + b)/c, lalu kalikan dengan 1/100 (membagi 100).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(A b/c)% = ((A x c + b) / c) x (1 / 100) = (A x c + b) / (100c), lalu sederhanakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 16 2/3% ke pecahan paling sederhana. Penyelesaian: 16 2/3 = 50/3; kalikan dengan 1/100 menghasilkan (50/3) x (1/100) = 50/300 = 1/6. Latihan: Ubahlah 66 2/3% dan 37 1/2% ke pecahan paling sederhana. Kunci: 2/3 dan 3/8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada prosedur umum persen pecahan campuran; hafalan kelompok pertigaan dan perdelapan dibahas di Bab 11A-11B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar konversi eksak untuk persen berulang di Bab 11A dan 11E. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan 100 bukannya membagi 100 saat menghapus tanda %, atau lupa mengubah pecahan campuran ke pecahan tak murni sebelum membagi 100.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Membalik Harga Akhir ke Persen Diskon atau Persen Kenaikan</h3></summary>
+  <summary><h3>E. Mengubah persen lebih dari 100% menjadi pecahan campuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan tingkat potongan atau kenaikan dalam persen dari perbandingan pecahan harga baru terhadap harga lama.</p>
-  <h4>Poin bahasan</h4><ul><li>Rasio $\frac{\text{selisih}}{\text{harga awal}}$</li><li>Konversi rasio pecahan ke persen</li><li>Pengecekan batas $0\%$ s.d. $100\%$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Persentase selisih harga terhadap harga awal $H_0$ adalah $\frac{|H_1 - H_0|}{H_0} \times 100\%$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Barang Rp200.000 dijual Rp150.000: selisihnya $\frac{50.000}{200.000} = \frac{1}{4} = 0{,}25 = 25\%$ diskon.</p>
-  <h4>Contoh &amp; latihan</h4><p>Harga turun dari Rp80.000 menjadi Rp68.000: tentukan rasio potongan sebagai pecahan ($\frac{3}{20}$), desimal ($0{,}15$), dan persen ($15\%$). Latihan: harga naik dari Rp50.000 ke Rp65.000 ($30\%$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya menentukan persentase perubahan tunggal melalui konversi rasio pecahan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi alur dua arah pada konteks harga sebelum beralih ke konteks fisik di Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Membagi selisih dengan harga akhir ($\frac{50.000}{150.000} = 33\frac{1}{3}\%$) alih-alih harga awal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen lebih dari atau sama dengan 100% (seperti 240% atau 175%) menjadi pecahan campuran dan pecahan biasa paling sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memecah 240% = 200% + 40% = 2 + 40/100 = 2 2/5.</li>
+    <li>Menyederhanakan langsung 175% = 175/100 = 7/4 = 1 3/4.</li>
+    <li>Mengubah persen campuran lebih dari 100% seperti 125% = 1 1/4.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen lebih dari 100% bernilai lebih dari 1. Bagian kelipatan 100% menghasilkan bilangan bulat, sedangkan sisanya menjadi bagian pecahan per 100.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>P% (dengan P lebih dari 100) = (P // 100) + (P % 100)/100, lalu sederhanakan bagian pecahannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 240% dan 135% menjadi pecahan campuran paling sederhana. Penyelesaian: 240% = 2 + 40/100 = 2 2/5; 135% = 1 + 35/100 = 1 7/20. Latihan: Ubahlah 180% dan 325% ke pecahan campuran paling sederhana. Kunci: 1 4/5 dan 3 1/4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus persen lebih dari 100% bilangan bulat atau berkoma sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan Bab 9E dan memperluas Subbab 10A. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 240% sebagai 240/1000 = 6/25 karena menggeser pembagi ke 1000 tanpa alasan.</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Audit Struk Belanja Campuran Pecahan, Desimal, dan Persen</h3></summary>
+  <summary><h3>F. Mengubah persen kurang dari 1% menjadi pecahan sangat kecil</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa kebenaran konversi diskon, pajak, dan pembagian biaya dalam satu struk transaksi gabungan.</p>
-  <h4>Poin bahasan</h4><ul><li>Verifikasi item per baris</li><li>Konsistensi jumlah bagian terhadap $100\%$ ($1{,}00$)</li><li>Identifikasi kesalahan geser koma pada kasir</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah seluruh komponen proporsi (harga bayar + diskon) sebelum pajak harus tepat $1{,}00 = 100\%$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit klaim struk: harga Rp100.000, diskon $15\%$ tertulis potongan Rp1.500. Cek: $15\% = 0{,}15$, seharusnya $0{,}15 \times 100.000 = \text{Rp}15.000$ (salah geser koma $1{,}5\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Audit catatan biaya: bahan $\frac{2}{5}$, tenaga $35\%$, kemasan $0{,}25$: cek apakah total $= 0{,}40 + 0{,}35 + 0{,}25 = 1{,}00$ (valid). Latihan: temukan galat pada proporsi $\frac{1}{4} + 0{,}5 + 30\%$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada validitas konversi proporsi, bukan akuntansi perpajakan formal.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan keterampilan verifikasi praktis.</p>
-  <h4>Kesalahan umum</h4><p>Tidak menjumlahkan seluruh proporsi untuk mengecek apakah totalnya tepat $100\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi persen di bawah 1% (seperti 0,5% atau 0,25%) ke pecahan biasa paling sederhana tanpa kehilangan nol pada penyebut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah 0,5% = 0,5/100 = 5/1000 = 1/200.</li>
+    <li>Mengubah 0,25% = 0,25/100 = 25/10000 = 1/400.</li>
+    <li>Membandingkan 50% (1/2), 5% (1/20), dan 0,5% (1/200).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen kurang dari 1% selalu menghasilkan pecahan yang lebih kecil daripada 1/100, sehingga penyebut paling sederhananya lebih besar daripada 100.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>0,a% = a/1000; 0,ab% = ab/10000; kemudian sederhanakan dengan FPB.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 0,5% dan 0,4% ke pecahan paling sederhana. Penyelesaian: 0,5% = 5/1000 = 1/200; 0,4% = 4/1000 = 1/250. Latihan: Ubahlah 0,2% dan 0,75% ke pecahan paling sederhana. Kunci: 1/500 dan 3/400.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk persen positif bernilai antara 0% dan 1%.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 sekaligus membalikkan Bab 8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,5% = 1/20 (salah 10 kali lebih besar) karena menyamakan 0,5% dengan 5%.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 11: Konversi Bentuk pada Pengukuran Metrik dan Pecahan Inci</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penggunaan pecahan, desimal, dan persen pada pengukuran panjang, massa, volume, serta konversi tabel teknik inci pecahan ke desimal dan milimeter.</p>
+<summary><h2>Bab 11: Persen Tak Bulat dan Pecahan Berulang dalam Konversi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memadukan pecahan berulang dan persen tak bulat untuk keluarga pertigaan, perdelapan, persembilan, serta teknik menjaga ketelitian tanpa pembulatan dini.</p>
+
   <details>
-  <summary><h3>A. Pecahan Meter, Liter, dan Kilogram ke Bentuk Desimal</h3></summary>
+  <summary><h3>A. Kelompok pertigaan dan perenam dalam persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi ukuran berawalan metrik yang dinyatakan dalam pecahan biasa ($\frac{3}{4}\text{ m}$, $\frac{1}{8}\text{ kg}$) menjadi notasi desimal standar.</p>
-  <h4>Poin bahasan</h4><ul><li>Basis desimal sistem SI ($1\text{ m} = 100\text{ cm} = 1000\text{ mm}$)</li><li>Konversi $\frac{3}{4}\text{ m} = 0{,}75\text{ m} = 75\text{ cm}$</li><li>Konversi $\frac{1}{8}\text{ kg} = 0{,}125\text{ kg} = 125\text{ g}$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dalam sistem metrik berbasis $10^k$, pecahan satuan pengukuran $\frac{a}{b}$ unit diubah ke desimal terlebih dahulu agar langsung terbaca pada subsatuan sentimeter/gram/mililiter (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Nyatakan $\frac{3}{5}\text{ liter}$ dalam desimal ($0{,}6\text{ L}$) dan mililiter ($0{,}6 \times 1000 = 600\text{ mL}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{7}{8}\text{ kg}$ ke desimal kilogram ($0{,}875\text{ kg}$) dan gram ($875\text{ g}$). Latihan: ubah $1\frac{1}{4}\text{ m}$ ke desimal meter ($1{,}25\text{ m}$) dan sentimeter ($125\text{ cm}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya mengonversi antar-satuan metrik yang lazim dalam kehidupan sehari-hari.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 2 dan Bab 3 pada besaran berdimensi nyata.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{4}\text{ m}$ sebagai $0{,}25\text{ cm}$ karena lupa menyesuaikan satuan setelah mengonversi pecahan ke desimal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menguasai padanan eksak 1/3, 2/3, 1/6, dan 5/6 dalam bentuk desimal berulang dan persen pecahan campuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menurunkan 1/3 = 0,3̅ = 33 1/3% dan 2/3 = 0,6̅ = 66 2/3%.</li>
+    <li>Menurunkan 1/6 sebagai setengah dari 1/3 yaitu 0,16̅ = 16 2/3%.</li>
+    <li>Menurunkan 5/6 sebagai komplemen 1/6 terhadap 100% yaitu 0,83̅ = 83 1/3%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluarga pertigaan dan perenam tidak dapat dinyatakan sebagai persen bilangan bulat karena penyebutnya mengandung faktor prima 3, sehingga bentuk persen eksaknya memuat pecahan 1/3 atau 2/3.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(a/3) x 100% = (100a/3)%; 1/6 = 1/2 x 33 1/3% = 16 2/3%; 5/6 = 100% - 16 2/3% = 83 1/3%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 5/6 dalam desimal berulang dan persen eksak. Penyelesaian: 5 : 6 = 0,8333... = 0,83̅; dalam persen: 5/6 x 100% = 500%/6 = 250%/3 = 83 1/3%. Latihan: Nyatakan 1/6 dan 2/3 dalam persen eksak. Kunci: 16 2/3% dan 66 2/3%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pecahan paling sederhana berpenyebut 3 dan 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5B-5D dengan Bab 10D untuk membentuk hafalan kunci pada Bab 15C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 1/6 = 16,6% sebagai nilai eksak padahal 16,6% kurang 2/30% dari nilai sebenarnya (16 2/3%).</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Pecahan Inci ($1/16, 1/8, 1/4$) ke Desimal Inci dan Milimeter</h3></summary>
+  <summary><h3>B. Kelompok perdelapan dalam tiga bentuk sekaligus</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dan mengonversi ukuran bengkel atau pertukangan dari pecahan biner inci ($2^{-k}$) ke desimal inci dan milimeter ($1\text{ inci} = 25{,}4\text{ mm}$).</p>
-  <h4>Poin bahasan</h4><ul><li>Pecahan biner $\frac{n}{16}$ dan $\frac{n}{8}$ pada penggaris/kaliper</li><li>Faktor konversi eksak $1\text{ in} = 25{,}4\text{ mm}$ (Perjanjian Yard & Pound 1959)</li><li>Tabel referensi bengkel</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pecahan inci $\frac{a}{b}$, nilai desimal incinya $d = \frac{a}{b}$ dan nilai metriknya $m = d \times 25{,}4\text{ mm}$ (Pi Fabricators / NIST, 1959).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk baut $\frac{3}{8}\text{ inci}$: ubah ke desimal $0{,}375\text{ in}$, lalu kalikan $0{,}375 \times 25{,}4 = 9{,}525\text{ mm}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{1}{4}\text{ in}$ ($0{,}25\text{ in} = 6{,}35\text{ mm}$) dan $\frac{5}{8}\text{ in}$ ($0{,}625\text{ in} = 15{,}875\text{ mm}$). Latihan: hitung nilai desimal dan mm dari $\frac{1}{16}\text{ in}$ ($0{,}0625\text{ in} = 1{,}5875\text{ mm}$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada penyebut $2, 4, 8, 16$; tidak membahas toleransi mesin CNC.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan alasan historis mengapa pecahan dan desimal sama-sama bertahan di dunia teknik.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan angka pembilang pecahan langsung dengan $25{,}4$ tanpa mengubah ke desimal lebih dulu, atau memakai $25\text{ mm}$ sebagai nilai eksak.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi seluruh kelipatan 1/8 (1/8, 3/8, 5/8, 7/8) ke desimal tiga digit dan persen berkoma 0,5.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menurunkan 1/8 = 0,125 = 12,5% sebagai setengah dari 1/4 (0,25 = 25%).</li>
+    <li>Menghitung kelipatan ganjil: 3/8 = 0,375 = 37,5%; 5/8 = 0,625 = 62,5%; 7/8 = 0,875 = 87,5%.</li>
+    <li>Menghubungkan kelipatan genap perdelapan dengan seperempat (2/8 = 1/4, 4/8 = 1/2, 6/8 = 3/4).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluarga perdelapan memiliki ciri khas tiga angka di belakang koma pada desimal (berakhiran 5 di perseribuan) dan satu angka di belakang koma pada persen (berakhiran ,5%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(k/8) = k x 0,125 = (k x 12,5)%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan bentuk desimal dan persen dari 5/8. Penyelesaian: 5/8 = 5 x 0,125 = 0,625 = 62,5%. Latihan: Tentukan bentuk pecahan sederhana dari 37,5% dan 0,875. Kunci: 3/8 dan 7/8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk kelipatan 1/8 pada rentang 0 sampai 1; kelipatan lebih dari 1 seperti 9/8 dapat dipecah menjadi 1 + 1/8 = 112,5%.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam Bab 3C dan Bab 9C untuk keluarga perdelapan yang sangat sering muncul pada soal ujian. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 3/8 = 375% karena lupa bahwa 0,375 hanya dikali 100 (bukan 1000) saat diubah menjadi persen.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Persentase Kapasitas, Kelembapan, dan Kadar pada Alat Ukur</h3></summary>
+  <summary><h3>C. Kelompok persembilan dan persebelas</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan pembacaan persen pada indikator alat ukur (baterai, tangki, kadar) dengan bentuk pecahan dan desimalnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Skala $0\%$ hingga $100\%$ sebagai rasio terhadap kapasitas penuh</li><li>Konversi persen ke volume atau massa aktual</li><li>Pembacaan takaran skala</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika indikator menunjukkan $p\%$ dari kapasitas penuh $K$, maka jumlah terisi adalah $\text{des}(p\%) \times K$ atau $\text{pec}(p\%) \times K$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tangki berkapasitas $60\text{ liter}$ terisi $65\%$: $65\% = 0{,}65 = \frac{13}{20}$, sehingga volumenya $0{,}65 \times 60 = 39\text{ L}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika baterai $4000\text{ mAh}$ tersisa $37{,}5\%$, nyatakan sebagai pecahan ($rac{3}{8}$) dan sisa kapasitas ($1500\text{ mAh}$). Latihan: tangki $80\text{ L}$ berisi $12\text{ L}$ sama dengan berapa persen ($15\%$) dan desimal ($0{,}15$)?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan nonlinier kapasitas baterai kimia.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan konteks persen pengukuran dengan konteks desimal-pecahan di Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $37{,}5\%$ selalu berarti $37{,}5\text{ liter}$ tanpa mengalikannya dengan kapasitas total tangki.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali pola berulang simetris pada penyebut 9 dan 11 ketika diubah menjadi desimal dan persen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola persembilan: k/9 = 0,k̅ = (11k + k/9)% = 11 1/9% x k (misal 2/9 = 22 2/9%).</li>
+    <li>Pola persebelas: k/11 = 0,(9k)̅ = (9k + k/11)% = 9 1/11% x k (misal 3/11 = 27 3/11%).</li>
+    <li>Membedakan 1/9 (11 1/9%) dan 1/11 (9 1/11%) yang saling berpasangan angka 9 dan 11.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena 100 = 9 x 11 + 1, maka 100/9 = 11 sisa 1 (11 1/9%) dan 100/11 = 9 sisa 1 (9 1/11%), menciptakan pola kelipatan simetris bagi k/9 dan k/11.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>k/9 = (11k + k/9)% untuk 1 kurang dari atau sama dengan k kurang dari atau sama dengan 8; k/11 = (9k + k/11)% untuk 1 kurang dari atau sama dengan k kurang dari atau sama dengan 10.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 4/9 dan 5/11 dalam persen eksak. Penyelesaian: 4/9 = 4 x 11 1/9% = 44 4/9% (atau 44,4̅%); 5/11 = 5 x 9 1/11% = 45 5/11% (atau 45,45̅%). Latihan: Nyatakan 7/9 dan 2/11 dalam persen eksak. Kunci: 77 7/9% dan 18 2/11%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pecahan murni berpenyebut 9 dan 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan pola desimal berulang Bab 5B-5C dalam notasi persen. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara nilai 1/9 (11,1̅%) dan 1/11 (9,09̅%) karena keduanya melibatkan angka 9 dan 11.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Konversi Skala Peta dan Rasio Campuran Bahan</h3></summary>
+  <summary><h3>D. Memilih antara bentuk persen pecahan campuran dan persen desimal pembulatan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah proporsi bahan atau skala gambar antara bentuk pecahan, desimal, dan persen.</p>
-  <h4>Poin bahasan</h4><ul><li>Proporsi campuran (misal $\frac{1}{5}$ bagian atau $20\%$)</li><li>Konversi skala desimal ke pecahan sederhana</li><li>Kesetaraan rasio terhadap total campuran</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Komposisi komponen $i$ dengan volume $V_i$ dari total $V_{\text{tot}}$ memiliki fraksi $\frac{V_i}{V_{\text{tot}}}$, fraksi desimal, dan persen massa/volume yang identik nilainya (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Campuran terdiri dari $300\text{ mL}$ air dan $100\text{ mL}$ sirup (total $400\text{ mL}$): kadar sirup $\frac{100}{400} = \frac{1}{4} = 0{,}25 = 25\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Larutan memakai $150\text{ g}$ tepung dan $350\text{ g}$ air: nyatakan kadar tepung sebagai pecahan ($\frac{3}{10}$), desimal ($0{,}3$), dan persen ($30\%$). Latihan: nyatakan $0{,}12$ bagian adonan ke persen ($12\%$) dan pecahan ($\frac{3}{25}$).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas konsentrasi molar atau molal kimia.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan siswa memodelkan proporsi bagian-keseluruhan pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan $100\text{ mL}$ sirup terhadap $300\text{ mL}$ air ($\frac{1}{3}$) alih-alih terhadap total campuran $400\text{ mL}$ ($\frac{1}{4}$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan penulisan persen eksak (66 2/3%) dari persen hampiran (66,7% atau 66,67%) serta menentukan mana yang sesuai kebutuhan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengenali bahwa 66 2/3% adalah nilai eksak sedangkan 66,67% adalah nilai pembulatan dua desimal.</li>
+    <li>Menjaga bentuk pecahan campuran saat persen masih akan dikalikan dengan bilangan lain.</li>
+    <li>Menggunakan persen desimal pembulatan saat menampilkan grafik atau tabel laporan ringkas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen pecahan campuran menyimpan sisa pembagian secara utuh (tanda =), sedangkan persen desimal pembulatan memotong ekor berulang (tanda ≈).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecahan a/b eksak = ((100a)//b) ((100a)%b)/b %. Hampiran dua desimal: bulatkan (100a/b) hingga dua angka di belakang koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nyatakan 5/7 dalam persen eksak dan persen pembulatan satu desimal. Penyelesaian: 500 : 7 = 71 sisa 3 menjadi eksak 71 3/7%; desimal 71,428...% ≈ 71,4%. Latihan: Nyatakan 4/9 dalam persen eksak dan pembulatan dua desimal. Kunci: 44 4/9% dan ≈ 44,44%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pembandingan kedua gaya penulisan persen untuk pecahan berulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan Subbab 1F dan Bab 5F khusus untuk representasi persen. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tanda sama dengan (=) pada hasil pembulatan, misalnya menulis 2/3 = 66,7%.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Memeriksa Satuan dan Kewajaran Hasil Konversi Pengukuran</h3></summary>
+  <summary><h3>E. Mengubah persen berulang ke pecahan dengan membagi 100</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan setiap konversi bentuk pada besaran fisik mempertahankan satuan dan berada dalam rentang fisik yang masuk akal.</p>
-  <h4>Poin bahasan</h4><ul><li>Pelestarian dimensi satuan saat mengubah bentuk bilangan</li><li>Uji batas fisik ($0 \le \text{bagian} \le \text{kapasitas}$)</li><li>Pencegahan pembulatan yang merusak kecocokan alat</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Mengubah bentuk bilangan ($\frac{3}{4} \to 0{,}75 \to 75\%$) tidak mengubah satuan fisiknya; satuan hanya berubah jika dikalikan faktor konversi satuan (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika $\frac{3}{8}\text{ inci}$ diubah ke $0{,}375\text{ inci}$, satuannya tetap inci; baru menjadi $\text{mm}$ setelah dikali $25{,}4\text{ mm/in}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Periksa klaim: $\frac{1}{2}\text{ kg} = 50\%\text{ g}$ (salah satuan, seharusnya $0{,}5\text{ kg}$ atau $500\text{ g}$ atau $50\%$ dari $1\text{ kg}$). Latihan: verifikasi konversi $2{,}5\text{ m} = 250\%\text{ m}$ ($250\text{ cm}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya memeriksa konsistensi satuan pada pengukuran panjang, massa, dan volume dasar.</p>
-  <h4>Keterkaitan</h4><p>Menjadi penutup aplikasi pengukuran sebelum merumuskan aturan pemilihan bentuk di Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Mengganti satuan $\text{m}$ menjadi $\text{cm}$ secara otomatis saat mengubah $\frac{1}{2}\text{ m}$ menjadi $50\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengembalikan persen yang memuat desimal berulang (seperti 16,6̅% atau 33,3̅%) ke pecahan biasa paling sederhana secara eksak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: ubah bagian bilangan berulang menjadi pecahan campuran (16,6̅ = 16 2/3).</li>
+    <li>Langkah 2: kalikan dengan 1/100 untuk menghilangkan tanda %.</li>
+    <li>Alternatif aljabar: bagi 100 dulu menjadi 0,16̅ lalu ubah dengan 90x = 16 - 1 = 15 menjadi 1/6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen berulang dapat dikonversi lewat dua jalur yang identik: (a) ubah desimal berulang ke pecahan campuran lalu bagi 100, atau (b) geser koma dua langkah ke kiri lalu terapkan metode Bab 7.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>P% = P/100. Misal 83,3̅% menjadi 0,83̅ menjadi 90x = 83 - 8 = 75 menjadi x = 75/90 = 5/6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubahlah 27,27̅% ke pecahan paling sederhana. Penyelesaian: 27,27̅% = 0,2727̅; 100x - x = 27 menjadi 99x = 27 menjadi x = 27/99 = 3/11. Latihan: Ubahlah 16,6̅% dan 44,4̅% ke pecahan paling sederhana. Kunci: 1/6 dan 4/9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk persen dengan pola desimal berulang berperiode 1 atau 2 digit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan metode Bab 7C dan Bab 8F untuk menghasilkan pecahan eksak dari persen berulang. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3 &amp; §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan 16,6̅% menjadi 16,6% lalu menghitung 166/1000 = 83/500, sehingga gagal menemukan pecahan sederhana 1/6.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa kehilangan ketelitian akibat pembulatan berantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur selisih yang muncul ketika desimal atau persen hasil pembulatan dipakai dalam konversi atau perkalian lanjutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membandingkan hasil 2/3 x 600 = 400 dengan 66,7% x 600 = 400,2 (selisih +0,2).</li>
+    <li>Membandingkan 1/6 x 1200 = 200 dengan 16,67% x 1200 = 200,04.</li>
+    <li>Menetapkan aturan: lakukan konversi akhir pada tahap terakhir, bukan di tengah perhitungan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat pembulatan berantai terjadi saat nilai hampiran (seperti 0,33 atau 66,7%) dikonversi ulang atau dikalikan kembali, sehingga memperbesar penyimpangan dari nilai eksak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selisih absolut = |Nilai_hampiran - Nilai_eksak|. Gunakan pecahan eksak selama proses hitung dan bulatkan hanya pada hasil final.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung selisih antara (1/3 x 3000) dan (33,3% x 3000). Penyelesaian: Nilai eksak = 1/3 x 3000 = 1000; nilai hampiran = 0,333 x 3000 = 999; selisih = 1. Latihan: Hitung selisih antara (5/6 x 600) dan (83,3% x 600). Kunci: Eksak 500 vs hampiran 499,8 (selisih 0,2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada kesadaran menjaga bentuk eksak selama konversi dan kalkulasi sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 sekaligus menyiapkan evaluasi ketelitian pada Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih 0,1% tidak berarti saat dikalikan dengan bilangan ribuan atau jutaan.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 12: Memilih Representasi Terbaik: Aturan Praktis dan Efisiensi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mensistematisasikan kapan pecahan, desimal, atau persen paling unggul dipakai dalam perhitungan, komunikasi, dan pemecahan masalah.</p>
+<summary><h2>Bab 12: Membandingkan Dua Bilangan Berbeda Bentuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengajarkan strategi membandingkan dua bilangan yang berbeda representasi (pecahan vs desimal, pecahan vs persen, atau bentuk lebih dari 1) menggunakan tanda &lt;, =, atau &gt;.</p>
+
   <details>
-  <summary><h3>A. Kapan Mempertahankan Pecahan Biasa (Kasus Pembagian Takhabis)</h3></summary>
+  <summary><h3>A. Menyamakan ke bentuk desimal untuk membandingkan pecahan dan desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi situasi di mana mengubah pecahan ke desimal justru merugikan karena memicu desimal berulang dan galat pembulatan.</p>
-  <h4>Poin bahasan</h4><ul><li>Penyebut dengan faktor prima selain $2$ dan $5$ ($3, 6, 7, 9, 11, 12$)</li><li>Keunggulan pecahan saat dikalikan kelipatan penyebutnya</li><li>Presisi eksak pada operasi berantai</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pertahankan pecahan $\frac{a}{b}$ bila $b$ memiliki faktor prima $\notin \{2, 5\}$ atau bila pengali berikutnya habis dibagi $b$ (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Menghitung $\frac{2}{3} \times 27$: tetap pakai pecahan menjadi $18$ secara eksak, jauh lebih akurat daripada mengubah ke $0{,}67 \times 27 = 18{,}09$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pilih bentuk terbaik untuk menghitung $\frac{5}{7} \times 42$ (pecahan $\to 30$) dan $\frac{1}{6} \times 48$ (pecahan $\to 8$). Latihan: bandingkan hasil eksak $\frac{1}{3} \times 60$ vs hasil desimal terpotong $0{,}33 \times 60$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada keputusan pra-perhitungan; bukan aturan aljabar abstrak.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali Teorema $2^m 5^n$ dari Bab 2 ke strategi praktis.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah semua pecahan ke desimal $2$ digit secara membabi buta di langkah awal sehingga jawaban akhir meleset.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan sepasang bilangan pecahan dan desimal dengan mengubah pecahannya ke desimal lalu mensejajarkan nilai tempat dari kiri ke kanan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah pecahan menjadi desimal dengan panjang angka di belakang koma yang setara.</li>
+    <li>Membandingkan 5/8 (0,625) dengan 0,61 (0,610) dari persepuluhan hingga perseribuan.</li>
+    <li>Menentukan tanda &lt;, =, atau lebih dari berdasarkan perbedaan angka paling kiri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua bilangan berbeda bentuk dapat dibandingkan secara objektif setelah keduanya ditulis sebagai desimal dengan jumlah digit di belakang koma yang disamakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan p/q dan d: ubah p/q menjadi p:q = d_baru; tambah nol di ujung kanan agar panjang digit sama; bandingkan nilai tempat persepuluhan, perseratusan, dst.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan 5/8 dan 0,61. Penyelesaian: 5/8 = 0,625, sedangkan 0,61 = 0,610. Pada persepuluhan sama (6), pada perseratusan 2 lebih dari 1, sehingga 5/8 lebih dari 0,61. Latihan: Bandingkan 3/4 dengan 0,78 dan 7/20 dengan 0,35. Kunci: 3/4 kurang dari 0,78 (0,75 kurang dari 0,78) dan 7/20 = 0,35.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membandingkan dua bilangan positif (1 pecahan dan 1 desimal).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan Bab 2E (penyeragaman nol) dan Bab 3-4 untuk perbandingan dua bilangan. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 0,61 lebih kecil dari 0,625 hanya karena 61 kurang dari 625 secara kebetulan, lalu keliru pada 0,7 vs 0,625 (mengira 7 kurang dari 625 padahal 0,700 lebih dari 0,625).</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Kapan Menggunakan Desimal (Alat Ukur, Uang, dan Kalkulator)</h3></summary>
+  <summary><h3>B. Menyamakan ke bentuk persen untuk membandingkan pecahan dan persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan keunggulan bentuk desimal untuk penjumlahan berderet, input kalkulator/spreadsheet, dan pembacaan skala kontinu.</p>
-  <h4>Poin bahasan</h4><ul><li>Kemudahan penjumlahan/pengurangan berpenyebut berbeda via desimal berhingga</li><li>Kompatibilitas alat ukur digital dan perangkat lunak</li><li>Pembacaan posisi koma yang seragam</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan desimal ketika seluruh suku berpenyebut faktor $10^k$ atau saat melakukan penjumlahan/pengurutan banyak data pengukuran (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Menjumlahkan $\frac{3}{4} + 0{,}125 + \frac{2}{5}$: ubah semua ke desimal $0{,}75 + 0{,}125 + 0{,}40 = 1{,}275$, lebih cepat daripada mencari KPK $40$ untuk semua suku.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tentukan apakah lebih efisien menjumlahkan $\frac{1}{2} + 0{,}35 + \frac{3}{20}$ dalam desimal ($0{,}50 + 0{,}35 + 0{,}15 = 1{,}00$) atau pecahan. Latihan: hitung $0{,}625 + \frac{3}{4} - 0{,}25$ memakai bentuk desimal.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada operasi aritmetika dengan desimal berhingga.</p>
-  <h4>Keterkaitan</h4><p>Menyeimbangkan Subbab A agar siswa tidak fanatik pada satu bentuk saja.</p>
-  <h4>Kesalahan umum</h4><p>Memaksa konversi ke desimal untuk $\frac{1}{3} + \frac{1}{6}$ padahal $\frac{2}{6} + \frac{1}{6} = \frac{1}{2}$ jauh lebih cepat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan pecahan biasa dan persen secara cepat dengan mengubah pecahan ke persen atau persen ke pecahan sejenis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah pecahan berpenyebut faktor 100 langsung ke persen (7/20 = 35% vs 38%).</li>
+    <li>Mengalikan pecahan lain dengan 100% (5/8 = 62,5% vs 62%).</li>
+    <li>Memilih arah konversi ke persen saat perbandingan melibatkan dua digit desimal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyeragaman ke persen menempatkan kedua bilangan pada penyebut imajiner 100 sehingga perbandingan cukup melihat besar bilangan di depan tanda %.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membandingkan a/b dan P%: hitung (a/b x 100)% lalu bandingkan nilainya dengan P%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Manakah yang lebih besar antara 7/20 dan 38%? Penyelesaian: 7/20 = (7 x 5)/(20 x 5) = 35/100 = 35%. Karena 35% kurang dari 38%, maka 7/20 kurang dari 38%. Latihan: Bandingkan 9/25 dengan 34% dan 3/8 dengan 37%. Kunci: 9/25 lebih dari 34% (36% lebih dari 34%) dan 3/8 lebih dari 37% (37,5% lebih dari 37%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pasangan 1 pecahan dan 1 persen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan keterampilan Bab 9A-9C dalam konteks pengambilan keputusan. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membandingkan pembilang 7 dengan 38 tanpa mengubah 7/20 ke perseratus.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Kapan Menggunakan Persen (Perbandingan Bagian dan Pelaporan)</h3></summary>
+  <summary><h3>C. Menyamakan ke bentuk pecahan untuk membandingkan nilai eksak</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa persen paling komunikatif untuk membandingkan proporsi dari total yang berbeda ukuran.</p>
-  <h4>Poin bahasan</h4><ul><li>Normalisasi penyebut ke basis $100$</li><li>Keterbacaan langsung pada survei, diskon, dan skor</li><li>Perbandingan adil antar-kelompok berbeda ukuran</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk membandingkan rasio $\frac{a_1}{N_1}$ dan $\frac{a_2}{N_2}$ dengan $N_1 \neq N_2$, konversi ke persen menormalkan keduanya ke basis $100$ yang langsung terbaca (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kelas A: $18$ dari $25$ siswa lulus ($72\%$); Kelas B: $27$ dari $40$ siswa lulus ($67{,}5\%$). Persen langsung memperlihatkan Kelas A lebih tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nyatakan hasil uji $17/20$ ($85\%$) vs $41/50$ ($82\%$) dalam persen untuk membandingkan performa. Latihan: tentukan bentuk terbaik untuk melaporkan tingkat kelulusan $36$ dari $45$ peserta ($80\%$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya membandingkan dua rasio bagian-keseluruhan; tidak membahas uji signifikansi statistik.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan konversi Bab 5 dengan konteks pelaporan data sehari-hari.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan pembilang mentah ($27 \gt  18$) tanpa menormalkan penyebut $40$ dan $25$ ke persen atau desimal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih konversi ke pecahan saat membandingkan desimal berhenti atau persen dengan pecahan berulang yang nyaris sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengenali jebakan pembulatan saat membandingkan 0,33 dengan 1/3 atau 66,6% dengan 2/3.</li>
+    <li>Mengubah 0,33 = 33/100 lalu membandingkan 33/100 vs 1/3 melalui perkalian silang (99 kurang dari 100).</li>
+    <li>Memastikan perbedaan tipis (seperti 0,0033...) tidak hilang akibat pembulatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika salah satu bilangan menghasilkan desimal berulang, penyamaan ke bentuk pecahan atau perbandingan silang (ad vs bc) menjaga ketelitian 100% tanpa pembulatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membandingkan a/b dengan c/d (penyebut positif): a/b kurang dari c/d jika dan hanya jika a x d kurang dari b x c.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan 0,33 dan 1/3 secara eksak. Penyelesaian: 0,33 = 33/100; bandingkan 33/100 dan 1/3 dengan perkalian silang: 33 x 3 = 99 kurang dari 100 x 1 = 100, jadi 0,33 kurang dari 1/3. Latihan: Bandingkan 66,7% dengan 2/3 secara eksak. Kunci: 66,7% = 667/1000; 667 x 3 = 2001 lebih dari 2000 = 2 x 1000, jadi 66,7% lebih dari 2/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk kasus dua bilangan yang nilainya sangat berdekatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membalikkan kebiasaan selalu mengubah ke desimal dan terhubung ke Bab 13D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 0,33 = 1/3 atau 66,7% = 2/3 karena terbiasa memakai pembulatan dua angka.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Matriks Keputusan Cepat Konversi Lintas Bentuk</h3></summary>
+  <summary><h3>D. Menggunakan nilai tolok ukur 0,5 dan 1 sebagai penyaring cepat</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun bagan alir atau matriks keputusan 3-pertanyaan untuk memilih representasi dalam hitungan detik.</p>
-  <h4>Poin bahasan</h4><ul><li>Pertanyaan 1: Apakah penyebutnya faktor $2^m 5^n$?</li><li>Pertanyaan 2: Apakah operasinya perkalian/pembagian atau penjumlahan/perbandingan?</li><li>Pertanyaan 3: Siapa audiens hasil akhirnya (teknis, kasir, laporan)?</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Matriks keputusan memetakan ciri soal (penyebut, jenis operasi, konteks) secara deterministik ke pilihan bentuk (Pecahan / Desimal / Persen) (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Soal '$3/7$ dari $140$ liter' $\to$ penyebut $7$ membagi habis $140$, operasi perkalian $\to$ pilih Pecahan ($60\text{ L}$). Soal 'bandingkan $3/8$ vs $0{,}38$' $\to$ pilih Desimal ($0{,}375 \lt  0{,}38$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Terapkan matriks keputusan pada $3$ kasus: (a) $\frac{5}{9} \times 36$, (b) $0{,}45 + \frac{3}{20}$, (c) perbandingan $21/25$ vs $82\%$. Latihan: jelaskan pilihan bentuk untuk $\frac{7}{16} \times 32$.</p>
-  <h4>Batas Cakupan</h4><p>Digunakan sebagai panduan heuristik praktis, bukan aturan kaku tunggal.</p>
-  <h4>Keterkaitan</h4><p>Menyintesis Subbab A–C sebelum masuk ke diagnosis kesalahan di Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Memilih bentuk hanya berdasarkan kebiasaan pribadi tanpa memeriksa apakah penyebut habis membagi bilangan pengali.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan dua bilangan berbeda bentuk tanpa perhitungan penuh apabila keduanya berada di sisi berlawanan terhadap tolok ukur 1/2 (0,5 / 50%) atau 1 (100%).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menguji apakah pembilang kurang dari setengah penyebut (berarti kurang dari 0,5 / kurang dari 50%) atau lebih dari setengah penyebut.</li>
+    <li>Menyimpulkan 4/9 kurang dari 55% seketika karena 4/9 kurang dari 4,5/9 = 50% sedangkan 55% lebih dari 50%.</li>
+    <li>Menyimpulkan 11/10 lebih dari 98% karena 11/10 lebih dari 1 sedangkan 98% kurang dari 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode tolok ukur memanfaatkan sifat transitif ketidaksamaan: jika X kurang dari B dan B kurang dari Y (dengan B = 0,5 atau 1), maka pasti X kurang dari Y tanpa perlu mengonversi keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek hubungan terhadap B in {1/2, 1}: untuk a/b, bandingkan 2a dengan b (terhadap 1/2) dan a dengan b (terhadap 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Manakah yang lebih besar: 4/9 atau 55%? Penyelesaian: Setengah dari 9 adalah 4,5, sehingga 4/9 kurang dari 50%; sementara 55% lebih dari 50%, maka 4/9 kurang dari 55%. Latihan: Bandingkan tanpa konversi panjang: (a) 7/12 vs 0,48; (b) 15/16 vs 102%. Kunci: (a) 7/12 lebih dari 0,5 lebih dari 0,48; (b) 15/16 kurang dari 1 kurang dari 102%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku cepat bila kedua bilangan terpisah oleh tolok ukur 0,5 atau 1 (atau 0,25 / 0,75).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan tolok ukur Bab 1 untuk pengambilan keputusan cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan metode tolok ukur saat kedua bilangan berada di sisi yang sama (misal 5/9 dan 55% sama-sama lebih dari 50%), di mana konversi tetap diperlukan.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Menguji Efisiensi Langkah Antar-Pilihan Bentuk</h3></summary>
+  <summary><h3>E. Membandingkan bilangan lebih dari satu dalam bentuk campuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan jumlah langkah hitung nyata antara memakai bentuk A dan bentuk B pada soal yang sama.</p>
-  <h4>Poin bahasan</h4><ul><li>Penghitungan jumlah operasi aritmetika</li><li>Perbandingan risiko kesalahan pembulatan</li><li>Refleksi efisiensi solusi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dua metode sah dikatakan berbeda efisiensi bila selisih jumlah operasi dan peluang galat pembulatannya signifikan (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $12{,}5\% \times 64$: memakai desimal $0{,}125 \times 64$ butuh perkalian $3$ digit, sedangkan mengubah $12{,}5\% = \frac{1}{8}$ langsung memberi $64 \div 8 = 8$ dalam $1$ langkah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan efisiensi menghitung $25\% \times 360$ via desimal ($0{,}25 \times 360$) vs pecahan ($\frac{1}{4} \times 360$). Latihan: selesaikan $33\frac{1}{3}\% \times 90$ dengan cara paling ringkas ($\frac{1}{3} \times 90 = 30$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya membandingkan efisiensi metode konversi aritmetika.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi jembatan ke analisis kesalahan umum di Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap cara yang lebih panjang selalu lebih teliti padahal justru memperbanyak peluang salah hitung.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan bilangan bernilai lebih dari atau sama dengan 1 yang ditulis sebagai pecahan campuran/tak murni, desimal, atau persen lebih dari 100%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisahkan bagian bilangan bulat terlebih dahulu (1,4 vs 135% vs 7/5 = 1,4).</li>
+    <li>Jika bagian bulat sama, cukup bandingkan bagian pecahannya (0,40 vs 0,35).</li>
+    <li>Menemukan pasangan ekuivalen di antara bilangan lebih dari 1 (misal 7/5 = 1,4 = 140%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk membandingkan bilangan lebih dari 1 berbeda bentuk, ubah semua ke format A + bagian_pecahan atau samakan ke desimal/persen utuh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan bagian bulatnya dulu; jika sama, ubah bagian sisa ke desimal atau persen untuk dibandingkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan 1 3/8 dan 135%. Penyelesaian: 1 3/8 = 100% + 37,5% = 137,5%; karena 137,5% lebih dari 135%, maka 1 3/8 lebih dari 135%. Latihan: Bandingkan 2,25 dengan 9/4 dan 1,6 dengan 158%. Kunci: 2,25 = 9/4 (sama-sama 2,25); 1,6 lebih dari 158% (160% lebih dari 158%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus perbandingan dua bilangan positif bernilai lebih dari atau sama dengan 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan menjadi transisi ke pengurutan deret campuran pada Bab 13. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3 &amp; §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengubah pecahan tak murni 9/4 ke bentuk desimal atau campuran sehingga mengira 9/4 lebih kecil dari 2,25.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 13: Diagnosis dan Perbaikan Kesalahan Lazim Konversi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan pola kesalahan klasik dalam konversi pecahan–desimal–persen berdasarkan literatur diagnosis kesalahan komputasi (Ashlock, 2010) beserta cara memperbaikinya.</p>
+<summary><h2>Bab 13: Mengurutkan Deret Bilangan Campuran Tiga Bentuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih teknik mengurutkan 4 hingga 6 bilangan campuran pecahan, desimal, dan persen secara sistematis dari terkecil ke terbesar maupun sebaliknya, termasuk garis bilangan dan bilangan negatif.</p>
+
   <details>
-  <summary><h3>A. Kesalahan Salah Menggeser Koma ($6\% = 0{,}6$ dan $0{,}4 = 4\%$)</h3></summary>
+  <summary><h3>A. Strategi menyusun tabel konversi sejajar sebelum mengurutkan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendiagnosis kekeliruan nilai tempat saat mengubah persen satuan ke desimal atau desimal satu digit ke persen.</p>
-  <h4>Poin bahasan</h4><ul><li>Pola salah Ashlock: menghapus $\%$ dan menaruh koma di depan digit tunggal</li><li>Kebingungan antara persepuluhan ($0{,}1 = 10\%$) dan perseratusan ($0{,}01 = 1\%$)</li><li>Teknik nol pengisi $06\% \to 0{,}06$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kesalahan faktor $10$ terjadi ketika $p\%$ ($1 \le p \le 9$) dipetakan ke $p \times 10^{-1}$ alih-alih $p \times 10^{-2}$ (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diagnosis: siswa menulis $8\% = 0{,}8$. Perbaikan: tulis dulu $\frac{8}{100}$ dan bandingkan dengan $80\% = \frac{80}{100} = 0{,}8$ agar tampak $8\%$ sepuluh kali lebih kecil ($0{,}08$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Temukan dan perbaiki kesalahan pada: $5\% = 0{,}5$; $0{,}3 = 3\%$; $0{,}07 = 70\%$. Latihan: buat soal diagnosis untuk $2{,}5\%$ vs $25\%$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus kesalahan geser koma faktor $10$; bukan kesalahan penjumlahan desimal.</p>
-  <h4>Keterkaitan</h4><p>Mengatasi miskonsepsi utama dari Bab 4 secara sistematis.</p>
-  <h4>Kesalahan umum</h4><p>Hanya menghafal 'geser 2 langkah' tanpa memahami arti per seratus sehingga tetap bingung menentukan arah kiri atau kanan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan tabel dua kolom (bentuk asli dan bentuk seragam) untuk menghindari tertukarnya nilai saat mengurutkan banyak bilangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mendaftar seluruh bilangan asli pada kolom kiri tanpa mengubah satu angka pun.</li>
+    <li>Menuliskan bentuk desimal berpanjang sama (atau persen) pada kolom kanan.</li>
+    <li>Menandai peringkat 1, 2, 3, ... sebelum menyalin bentuk aslinya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel konversi sejajar adalah alat bantu terstruktur yang memetakan setiap suku asli ke satu format seragam (biasanya desimal tiga angka atau persen) sehingga urutan peringkat mudah diverifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur 3 tahap: (1) Buat kolom Asli dan Kolom Seragam; (2) Urutkan Kolom Seragam; (3) Kembalikan ke penulisan Kolom Asli.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Susun tabel konversi ke desimal dua digit untuk 1/4; 0,3; 22%; 2/5. Penyelesaian: 1/4 menjadi 0,25; 0,3 menjadi 0,30; 22% menjadi 0,22; 2/5 menjadi 0,40. Urutan desimal: 0,22; 0,25; 0,30; 0,40, sehingga urutan asli: 22%; 1/4; 0,3; 2/5. Latihan: Buat tabel konversi persen untuk 3/5; 0,58; 62%; 1/2 lalu urutkan dari terkecil. Kunci: 1/2 (50%); 0,58 (58%); 3/5 (60%); 62%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada penyusunan tabel kerja yang rapi untuk 4-5 suku positif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan perbandingan dua bilangan dari Bab 12 menjadi pengurutan multi-suku. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurutkan langsung di kepala tanpa tabel lalu lupa suku mana yang sudah ditulis atau tertukar antara 0,3 dan 0,25.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Kesalahan Membalik Pembilang dan Penyebut ($1/4 = 4{,}0$ atau $0{,}25 = 4$)</h3></summary>
+  <summary><h3>B. Mengurutkan dari yang terkecil dengan mempertahankan penulisan bentuk asli</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendiagnosis kebiasaan membagi bilangan besar oleh bilangan kecil saat mengonversi pecahan ke desimal.</p>
-  <h4>Poin bahasan</h4><ul><li>Asumsi keliru 'yang besar selalu dibagi yang kecil'</li><li>Pecahan $\frac{a}{b}$ berarti $a \div b$, bukan $b \div a$</li><li>Uji kewajaran hasil $\lt 1$ untuk pecahan murni</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pecahan murni $0 \lt  a \lt  b$, hasil desimalnya wajib memenuhi $0 \lt  d \lt  1$; hasil $\ge 1$ menandakan pembagian terbalik $b \div a$ (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diagnosis: $\frac{2}{5}$ ditulis $2{,}5$ (dari $5 \div 2$). Perbaikan: cek bahwa $2 \lt  5$ berarti nilainya kurang dari $1$ utuh, lalu hitung $2{,}0 \div 5 = 0{,}4$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Identifikasi kesalahan pada $\frac{1}{5} = 5$ dan $\frac{3}{8} = 2{,}67$. Latihan: perbaiki konversi $\frac{4}{5}$ yang keliru ditulis $1{,}25$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk pecahan positif murni; pecahan takwajar memang menghasilkan nilai $\gt 1$.</p>
-  <h4>Keterkaitan</h4><p>Menangani akar kesalahan pembagian dari Bab 2 Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Tidak melakukan cek patokan $\lt 1$ atau $\gt 1$ sebelum menulis jawaban akhir.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun deret bilangan campuran secara naik (ascending) dan menuliskan jawaban akhir menggunakan notasi awal soal secara utuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca instruksi arah urutan ('dari yang terkecil' atau urutan naik) dengan cermat.</li>
+    <li>Memastikan tidak ada suku yang hilang atau berubah format pada baris jawaban final.</li>
+    <li>Menyelesaikan deret 5 suku: 3/8; 0,4; 35%; 1/3; 0,38.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Urutan naik menempatkan bilangan paling kiri pada garis bilangan di urutan pertama (a1 kurang dari atau sama dengan a2 kurang dari atau sama dengan ... kurang dari atau sama dengan an), dan jawaban baku wajib memakai simbol asal tiap suku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah ke desimal tiga angka: 3/8=0,375; 0,4=0,400; 35%=0,350; 1/3=0,333...; 0,38=0,380 menjadi urutkan menjadi kembalikan ke simbol asli.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Urutkan dari yang terkecil: 3/8; 0,4; 35%; 1/3; 0,38. Penyelesaian: 1/3 (0,333...) kurang dari 35% (0,350) kurang dari 3/8 (0,375) kurang dari 0,38 (0,380) kurang dari 0,4 (0,400), jadi urutannya: 1/3; 35%; 3/8; 0,38; 0,4. Latihan: Urutkan dari yang terkecil: 45%; 2/5; 0,42; 1/2; 0,39. Kunci: 0,39; 2/5; 0,42; 45%; 1/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada bilangan positif di antara 0 dan 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan tabel konversi Subbab 13A dengan ketelitian format jawaban akhir. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan jawaban akhir dalam bentuk hasil konversi (misal menulis 0,333; 0,35; 0,375) bukan bentuk aslinya (1/3; 35%; 3/8).</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Kesalahan Mengubah Digit Pecahan Langsung Menjadi Desimal ($3/4 = 3{,}4$)</h3></summary>
+  <summary><h3>C. Mengurutkan dari yang terbesar dengan menyertakan pecahan campuran dan persen lebih dari 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendiagnosis kekeliruan membaca garis pecahan sebagai pemisah desimal ($\frac{a}{b} \to a{,}b$).</p>
-  <h4>Poin bahasan</h4><ul><li>Miskonsepsi bahwa pembilang adalah bagian bulat dan penyebut adalah bagian desimal</li><li>Kontra-contoh: $\frac{1}{2} = 0{,}5 \neq 1{,}2$ dan $\frac{3}{4} = 0{,}75 \neq 3{,}4$</li><li>Penggunaan model visual untuk membantah</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Notasi $\frac{a}{b}$ menyatakan rasio pembagian, bukan penggabungan digit $a$ dan $b$ di kedua sisi tanda koma (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bantah klaim $\frac{3}{4} = 3{,}4$: $3{,}4$ lebih besar dari $3$ utuh, sedangkan $\frac{3}{4}$ kurang dari $1$ utuh; konversi benar lewat $\frac{75}{100} = 0{,}75$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa $\frac{2}{5} \neq 2{,}5$ dan $\frac{1}{4} \neq 1{,}4$ menggunakan garis bilangan $[0, 1]$. Latihan: ubah $\frac{3}{5}$ ($0{,}6$) dan $\frac{7}{10}$ ($0{,}7$) dengan benar.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada kesalahan notasi pecahan-ke-desimal.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemaknaan rasio sejak Bab 1–2.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan $2\frac{1}{4}$ dengan $2{,}14$ karena menempelkan digit pembilang dan penyebut di belakang koma.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun deret bilangan campuran bernilai lebih dari 1 secara turun (descending) dengan memanfaatkan pemisahan bagian bulat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca perintah urutan turun ('dari yang terbesar ke terkecil').</li>
+    <li>Mengelompokkan bilangan berdasarkan nilai bulatnya (kelompok 1,xx vs kelompok 2,xx).</li>
+    <li>Mengurutkan contoh 1 3/4; 170%; 1,78; 9/5; 1,65 dari yang terbesar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Urutan turun menempatkan nilai maksimum di posisi pertama (a1 lebih dari atau sama dengan a2 lebih dari atau sama dengan ... lebih dari atau sama dengan an). Mengelompokkan bagian bulat mempercepat pemilahan sebelum konversi bagian desimal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelompokkan menurut bagian bulat terbesar ke terkecil, lalu konversi tiap kelompok ke desimal atau persen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Urutkan dari yang terbesar: 1 3/4; 170%; 1,78; 9/5; 1,65. Penyelesaian: 9/5 = 1,80; 1,78 = 1,78; 1 3/4 = 1,75; 170% = 1,70; 1,65 = 1,65. Urutan terbesar ke terkecil: 9/5; 1,78; 1 3/4; 170%; 1,65. Latihan: Urutkan dari yang terbesar: 2,3; 225%; 2 1/5; 12/5. Kunci: 12/5 (2,4); 2,3; 225% (2,25); 2 1/5 (2,2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup bilangan positif bernilai lebih dari atau sama dengan 1 (pecahan campuran, tak murni, desimal lebih dari 1, persen lebih dari 100%).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 12E dengan teknik pengurutan Subbab 13A-13B. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terbalik mengurutkan dari terkecil ke terbesar karena tidak memperhatikan kata kunci 'dari yang terbesar'.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Kesalahan Lupa Menyederhanakan atau Salah Membagi Faktor</h3></summary>
+  <summary><h3>D. Mengurutkan bilangan yang sangat berdekatan nilainya</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendiagnosis kesalahan berhenti sebelum bentuk tereduksi atau membagi pembilang dan penyebut dengan bilangan berbeda.</p>
-  <h4>Poin bahasan</h4><ul><li>Pecahan belum tereduksi ($0{,}4 = \frac{4}{10}$)</li><li>Pembagian takseimbang (pembilang dibagi $2$, penyebut dibagi $5$)</li><li>Uji FPB $= 1$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Penyederhanaan $\frac{a}{b}$ hanya sah bila pembilang dan penyebut dibagi oleh pembagi persekutuan yang sama $d \gt  1$ (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diagnosis: $60\% = \frac{60}{100} = \frac{6}{10}$ (belum selesai); atau $\frac{15}{100} = \frac{3}{10}$ (pembilang dibagi $5$, penyebut dibagi $10$ — salah). Jawaban benar: $\frac{3}{20}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Perbaiki hasil berikut: $45\% = \frac{9}{10}$ (salah, seharusnya $\frac{9}{20}$) dan $0{,}25 = \frac{5}{20}$ (belum sederhana, $\frac{1}{4}$). Latihan: sederhanakan $0{,}36$ ($rac{9}{25}$).</p>
-  <h4>Batas Cakupan</h4><p>Khusus kesalahan penyederhanaan pada konversi desimal dan persen ke pecahan.</p>
-  <h4>Keterkaitan</h4><p>Menegakkan standar bentuk tereduksi dari Bab 3 dan Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Mengira pecahan sudah paling sederhana hanya karena pembilangnya ganjil (misal $\frac{15}{25}$ masih bisa dibagi $5$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan dan mengurutkan bilangan yang memiliki selisih kurang dari 0,01 dengan memperpanjang ketelitian hingga tiga atau empat digit desimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung minimal 3-4 angka di belakang koma untuk memisahkan 0,66; 2/3; 66,7%; dan 66,6%.</li>
+    <li>Mengetahui posisi persis 0,6600 kurang dari 0,6660 (66,6%) kurang dari 0,6666... (2/3) kurang dari 0,6670 (66,7%).</li>
+    <li>Menggunakan perbandingan pecahan eksak bila dua suku tampak sama pada 3 desimal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat selisih antarbilangan berada di perseribuan atau persepuluhribuan, pembulatan dua digit akan mengaburkan urutan; dibutuhkan ekspansi desimal hingga digit pembeda ditemukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ekspansi ke 4 digit: 0,66 = 0,6600; 66,6% = 0,6660; 2/3 = 0,6666...; 66,7% = 0,6670.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Urutkan dari terkecil: 0,66; 2/3; 66,7%; 5/8. Penyelesaian: 5/8 = 0,6250; 0,66 = 0,6600; 2/3 = 0,6666...; 66,7% = 0,6670. Urutan: 5/8; 0,66; 2/3; 66,7%. Latihan: Urutkan dari terkecil: 33%; 1/3; 0,334; 0,33. Kunci: 33% = 0,33 (sama, 0,3300); 1/3 (0,3333...); 0,334 (0,3340).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk deret bilangan positif yang sangat rapat di sekitar satu titik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Bab 12C untuk kasus banyak bilangan yang rapat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong 2/3 menjadi 0,67 lalu mengira 2/3 lebih besar dari 66,7% (0,667).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Kesalahan Menempelkan atau Menghilangkan Simbol Persen secara Sembarangan</h3></summary>
+  <summary><h3>E. Menempatkan bilangan campuran tiga bentuk pada satu garis bilangan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendiagnosis kesalahan menulis $0{,}5 = 0{,}5\%$ atau menghilangkan tanda $\%$ saat mengubah $50\% = 50$.</p>
-  <h4>Poin bahasan</h4><ul><li>Persen bukan sekadar label kosmetik, melainkan faktor $\times \frac{1}{100}$</li><li>Perbedaan nilai $0{,}5$ ($50\%$) dengan $0{,}5\%$ ($0{,}005$)</li><li>Pemeriksaan kesetaraan nilai numerik</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Menambah atau menghapus simbol $\%$ mengubah nilai sebesar faktor $100$ kecuali diimbangi dengan pergeseran koma $2$ tempat (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $0{,}25$ ($= 25\%$) dengan $0{,}25\%$ ($= 0{,}0025$): keduanya berbeda $100$ kali lipat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Koreksi kalimat matematika: (a) $\frac{1}{4} = 0{,}25\%$ (salah, $25\%$), (b) $35\% = 35$ (salah, $0{,}35$). Latihan: nyatakan selisih nilai antara $0{,}8$ dan $0{,}8\%$ ($0{,}792$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada ketepatan semantik simbol $\%$.</p>
-  <h4>Keterkaitan</h4><p>Menghilangkan kebiasaan ceroboh pada Bab 4–6 dan penulisan jawaban soal cerita.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap simbol $\%$ seperti satuan biasa yang tinggal ditempel setelah membagi $1 \div 4 = 0{,}25$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan hasil pengurutan deret campuran ke posisi geometris yang proporsional pada garis bilangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan rentang dan skala garis bilangan berdasarkan nilai minimum dan maksimum.</li>
+    <li>Menandai jarak relatif yang wajar (0,25 dan 0,30 berdekatan, sedangkan 0,75 jauh di kanan).</li>
+    <li>Memverifikasi urutan visual dari kiri ke kanan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis bilangan mengonversi peringkat aljabar menjadi jarak spasial: semakin besar nilai bilangan, semakin jauh posisinya di sebelah kanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk skala 0 sampai 1 dengan panjang L cm, titik bernilai x diletakkan pada jarak (x x L) cm dari titik 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada garis bilangan 0 sampai 1 sepanjang 20 cm, di jarak berapa dari 0 letak 15%, 2/5, dan 0,85? Penyelesaian: 15% = 0,15 x 20 = 3 cm; 2/5 = 0,4 x 20 = 8 cm; 0,85 x 20 = 17 cm. Latihan: Pada garis bilangan 0 sampai 2 sepanjang 20 cm (1 satuan = 10 cm), di jarak berapa letak 75% dan 1 1/5? Kunci: 7,5 cm dan 12 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada garis bilangan positif [0, 1] atau [0, 2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 1E untuk bilangan acak campuran di luar tolok ukur dasar. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan jarak antarlabel secara merata tanpa memperhatikan selisih nilai sebenarnya (misal jarak 0,25 ke 0,30 dibuat sama dengan 0,30 ke 0,75).</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Protokol Pemeriksaan Mandiri 4-Langkah untuk Setiap Konversi</h3></summary>
+  <summary><h3>F. Mengurutkan bilangan negatif dalam bentuk pecahan, desimal, dan persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk daftar periksa ringkas empat langkah untuk mencegah seluruh pola kesalahan Subbab A–E sebelum mengunci jawaban.</p>
-  <h4>Poin bahasan</h4><ul><li>Langkah 1: Cek zona besar ($\lt 0{,}5$, $0{,}5$–$1$, $\gt 1$)</li><li>Langkah 2: Cek faktor $100$ dan tanda $\%$</li><li>Langkah 3: Cek bentuk paling sederhana ($\gcd=1$)</li><li>Langkah 4: Uji balik ke bentuk awal</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Protokol 4-langkah menjamin invariansi nilai, kesederhanaan pecahan, dan ketepatan simbol di setiap tahap konversi (Ashlock, 2010).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konversi $0{,}045$ ke pecahan dan persen: (1) $\lt 0{,}1$; (2) $4{,}5\%$; (3) $\frac{45}{1000} = \frac{9}{200}$ ($\gcd(9,200)=1$); (4) cek balik $9 \div 200 = 0{,}045$ (lolos).</p>
-  <h4>Contoh &amp; latihan</h4><p>Terapkan protokol 4-langkah untuk memverifikasi konversi $135\%$ menjadi $1{,}35$ dan $1\frac{7}{20}$. Latihan: audit hasil konversi $\frac{7}{8} = 87{,}5\% = 0{,}875$.</p>
-  <h4>Batas Cakupan</h4><p>Diterapkan sebagai kebiasaan verifikasi akhir di seluruh sisa buku.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan langsung dipakai untuk memecahkan soal cerita di Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan langkah uji balik karena merasa soalnya mudah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengurutkan bilangan negatif berbentuk pecahan, desimal, dan persen dengan memperhatikan bahwa nilai negatif berlawanan arah dengan besar mutlaknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah semua bilangan negatif ke bentuk desimal sementara dengan tetap menjaga tanda minus.</li>
+    <li>Memahami aturan garis bilangan negatif: semakin besar angka di belakang tanda minus, semakin kecil nilainya (-0,45 kurang dari -0,40 kurang dari -0,375).</li>
+    <li>Mengurutkan deret campuran positif dan negatif.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk dua bilangan negatif -a dan -b, jika a lebih dari b maka -a kurang dari -b karena -a berada lebih jauh di sebelah kiri titik 0 pada garis bilangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi nilai mutlak ke desimal menjadi pasang kembali tanda minus menjadi urutkan dari angka mutlak terbesar (paling negatif) ke terkecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Urutkan dari yang terkecil: -0,4; -3/8; -45%. Penyelesaian: -0,4 = -0,400; -3/8 = -0,375; -45% = -0,450. Karena 0,450 lebih dari 0,400 lebih dari 0,375, maka urutan dari terkecil adalah -45%; -0,4; -3/8. Latihan: Urutkan dari yang terkecil: -1/4; -20%; -0,3; 0,1. Kunci: -0,3; -1/4 (-0,25); -20% (-0,20); 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup bilangan negatif dan campuran positif-negatif sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi spektrum pengurutan sebelum masuk ke operasi hitung Bab 14. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurutkan -0,45 sebagai lebih besar daripada -0,375 karena hanya melihat 45 lebih dari 37,5 dan mengabaikan tanda negatif.</p>
+
   </details>
+
+  <details>
+  <summary><h3>G. Memeriksa ulang urutan dengan uji selisih antarsuku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi kebenaran deret terurut dengan mengecek bahwa setiap suku berikutnya lebih besar atau sama dengan suku sebelumnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memeriksa transisi berpasangan (suku ke-1 vs ke-2, ke-2 vs ke-3, dan seterusnya) pada urutan naik.</li>
+    <li>Menghitung selisih positif suku kanan dikurangi suku kiri dalam bentuk desimal atau pecahan.</li>
+    <li>Memastikan jumlah suku hasil sama dengan jumlah suku soal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji selisih berpasangan memastikan deret a1, a2, ..., an benar-benar monoton naik (a(i+1) - ai lebih dari atau sama dengan 0 untuk semua i) atau monoton turun (ai - a(i+1) lebih dari atau sama dengan 0).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada urutan naik, wajib terpenuhi d(i+1) - di lebih dari atau sama dengan 0 untuk setiap pasangan berturutan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Periksa urutan naik 35%; 3/8; 0,4. Penyelesaian: 0,375 - 0,350 = +0,025 (&gt;= 0) dan 0,400 - 0,375 = +0,025 (&gt;= 0), jadi urutan terbukti benar. Latihan: Temukan pasangan yang tertukar pada urutan naik: 1/5; 25%; 0,22; 3/10. Kunci: 25% (0,25) dan 0,22 tertukar (0,22 - 0,25 = -0,03 kurang dari 0); urutan benar: 1/5; 0,22; 25%; 3/10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada teknik verifikasi akhir setelah pengurutan selesai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dengan prosedur kendali mutu yang digunakan juga di Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek suku pertama dan suku terakhir lalu melewatkan dua suku tengah yang tertukar.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal Cerita Lintas Bentuk (Pecahan, Desimal, dan Persen)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih pemodelan soal cerita dunia nyata yang memadukan ketiga bentuk sekaligus dalam satu narasi masalah.</p>
+<summary><h2>Bab 14: Operasi Hitung dengan Menyeragamkan Bentuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih penjumlahan, pengurangan, perkalian, dan pembagian yang melibatkan pecahan, desimal, dan persen sekaligus dengan memilih bentuk seragam paling efisien.</p>
+
   <details>
-  <summary><h3>A. Mengidentifikasi Bentuk Masukan dan Bentuk Keluaran yang Diminta</h3></summary>
+  <summary><h3>A. Menjumlahkan pecahan dan desimal dengan mengubah ke desimal berhenti</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan informasi soal cerita yang hadir dalam bentuk campuran dan menentukan target bentuk jawaban.</p>
-  <h4>Poin bahasan</h4><ul><li>Ekstraksi data berlabel bentuk (misal $\frac{1}{4}$ bagian, $0{,}3$ bagian, $25\%$)</li><li>Penentuan satuan dan bentuk keluaran</li><li>Identifikasi sisa bagian ($1 - \sum \text{bagian}$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika total keutuhan dimodelkan sebagai $1 = 100\%$, maka bagian tersisa $S = 1 - \sum_{i} b_i$ setelah seluruh $b_i$ disamakan bentuknya (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Sebuah wadah berisi $\frac{2}{5}$ air, $35\%$ sirup, dan sisanya susu: ubah ke persen menjadi $40\% + 35\% = 75\%$, sehingga susu $= 100\% - 75\% = 25\% = \frac{1}{4} = 0{,}25$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari anggaran proyek, $0{,}3$ untuk bahan, $\frac{1}{4}$ untuk upah, dan sisanya cadangan: nyatakan cadangan dalam persen ($45\%$), desimal ($0{,}45$), dan pecahan ($\frac{9}{20}$). Latihan: cari sisa kue setelah dimakan $\frac{1}{8}$ dan $37{,}5\%$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada model penjumlahan bagian-keseluruhan linear satu tahap.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 12 dan Bab 13 ke skenario narasi.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan angka mentah tanpa menyamakan bentuk, misal $\frac{2}{5} + 35 = 35{,}4$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan penjumlahan atau pengurangan antara pecahan berhenti dan desimal dengan mengonversi pecahannya ke desimal terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih jalur desimal ketika semua pecahan berpenyebut faktor 2 dan 5 (contoh 3/4 + 0,65).</li>
+    <li>Menyejajarkan tanda koma dan menambahkan nol pengisi sebelum menjumlahkan.</li>
+    <li>Mengubah 3/4 + 0,65 = 0,75 + 0,65 = 1,40 = 1,4.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua bilangan berbeda bentuk tidak dapat langsung dijumlahkan digitnya sebelum disamakan ke satu representasi. Jika pecahannya menghasilkan desimal berhenti, jalur desimal sangat cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b + d = (a : b) + d (berlaku eksak bila b = 2^m x 5^n).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 3/4 + 0,65 dan 5/8 - 0,25. Penyelesaian: 3/4 = 0,75 sehingga 0,75 + 0,65 = 1,40 = 1,4; 5/8 = 0,625 sehingga 0,625 - 0,250 = 0,375. Latihan: Hitung 2/5 + 1,35 dan 7/4 - 0,8. Kunci: 1,75 dan 0,95.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk operasi + dan - yang melibatkan pecahan desimal berhenti.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan Bab 3 untuk menyelesaikan operasi campuran. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjumlahkan pembilang ke digit desimal, misalnya mengira 3/4 + 0,65 = 0,68.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Soal Cerita Dua Tahap: Bagian dari Sisa Berbeda Bentuk</h3></summary>
+  <summary><h3>B. Menjumlahkan pecahan berulang dan desimal dengan mengubah ke pecahan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan masalah berantai di mana persentase atau pecahan kedua dihitung dari sisa tahap pertama, bukan dari total awal.</p>
-  <h4>Poin bahasan</h4><ul><li>Pembedaan 'dari keseluruhan' vs 'dari sisa'</li><li>Konversi bentuk pengali pada tiap tahap</li><li>Pelacakan basis perhitungan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika tahap 1 mengambil proporsi $p_1$ dari total $T$, maka sisa tahap 1 adalah $S_1 = (1-p_1)T$, dan tahap 2 mengambil $p_2 S_1 = p_2(1-p_1)T$ (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tali $20\text{ m}$ dipotong $\frac{1}{4}$ bagian (sisa $15\text{ m}$), lalu $20\%$ dari sisanya dipakai lagi ($0{,}2 \times 15 = 3\text{ m}$), tersisa $12\text{ m}$ ($\frac{3}{5} = 60\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tangki $80\text{ L}$ dipakai $25\%$ ($20\text{ L}$, sisa $60\text{ L}$), lalu $\frac{1}{3}$ dari sisa dipakai lagi ($20\text{ L}$): tentukan sisa akhir dalam liter ($40\text{ L}$), desimal ($0{,}5$), dan persen ($50\%$). Latihan: ulangi jika tahap kedua $0{,}4$ dari sisa.</p>
-  <h4>Batas Cakupan</h4><p>Maksimal dua hingga tiga tahap berantai.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Subbab A menuju konteks logistik, resep, dan jadwal.</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan $25\% + 33\frac{1}{3}\%$ langsung dari $100\%$ meskipun tahap kedua merujuk pada 'dari sisa'.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari galat pembulatan pada penjumlahan pecahan berulang (seperti 1/3 atau 1/6) dan desimal dengan mengubah desimalnya ke pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengidentifikasi keberadaan penyebut 3, 6, 7, 9, atau 11 sebagai sinyal wajib memakai jalur pecahan.</li>
+    <li>Mengubah 0,25 = 1/4 untuk menghitung 1/3 + 0,25 = 1/3 + 1/4 = 7/12.</li>
+    <li>Menghitung 5/6 - 0,5 = 5/6 - 1/2 = 2/6 = 1/3.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika operasi memuat pecahan yang menghasilkan desimal berulang, mengubah desimal berhenti ke pecahan biasa menjaga hasil perhitungan tetap 100% eksak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b + d menjadi ubah d ke pecahan p/q menjadi samakan penyebut KPK(b, q) menjadi jumlahkan pembilang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung nilai eksak dari 1/3 + 0,25. Penyelesaian: Ubah 0,25 = 1/4, lalu 1/3 + 1/4 = 4/12 + 3/12 = 7/12. Latihan: Hitung nilai eksak dari 2/3 + 0,5 dan 5/6 - 0,2. Kunci: 7/6 (atau 1 1/6) dan 19/30.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada penjumlahan dan pengurangan eksak antara pecahan berulang dan desimal berhenti.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan aturan pemilihan bentuk Subbab 1F dan Bab 6 ke dalam operasi aljabar dasar. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan 1/3 menjadi 0,33 lalu menjawab 0,33 + 0,25 = 0,58 (padahal 7/12 = 0,5833...).</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Soal Cerita Perbandingan Perubahan Antar-Waktu</h3></summary>
+  <summary><h3>C. Mengurangkan persen dari pecahan atau desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung dan membandingkan perubahan besaran yang dilaporkan dengan kombinasi persen, desimal, dan pecahan.</p>
-  <h4>Poin bahasan</h4><ul><li>Nilai awal vs nilai baru</li><li>Konversi rasio perubahan ke tiga bentuk</li><li>Interpretasi kenaikan dan penurunan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Perbandingan capaian baru $V_1$ terhadap target $V_0$ dapat dinyatakan sebagai rasio $\frac{V_1}{V_0}$ dalam pecahan, desimal, maupun persen (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Target panen $1{,}6\text{ ton}$, terealisasi $1{,}2\text{ ton}$: capaiannya $\frac{1{,}2}{1{,}6} = \frac{3}{4} = 0{,}75 = 75\%$, kekurangan $25\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kecepatan naik dari $40\text{ km/jam}$ menjadi $50\text{ km/jam}$: nyatakan rasio kenaikan dalam pecahan ($\frac{1}{4}$), desimal ($0{,}25$), dan persen ($25\%$). Latihan: debit turun dari $0{,}8\text{ L/dtk}$ ke $0{,}6\text{ L/dtk}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membandingkan dua titik waktu tanpa deret waktu statistik.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10 Subbab E dengan konteks non-harga.</p>
-  <h4>Kesalahan umum</h4><p>Membalik penyebut menjadi nilai baru alih-alih nilai awal saat menghitung rasio perubahan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan penjumlahan dan pengurangan yang mencampur persen dengan pecahan atau desimal secara akurat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan pengurangan nilai absolut (7/8 - 35% = 0,875 - 0,35 = 0,525) dari diskon persentase.</li>
+    <li>Mengubah persen ke desimal atau pecahan terlebih dahulu sebelum mengurangkan.</li>
+    <li>Mengubah 3/4 + 40% - 0,25 = 0,75 + 0,40 - 0,25 = 0,90 (atau 90% atau 9/10).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam ekspresi aritmetika seperti 7/8 - 35%, tanda % berdiri sebagai bilangan (35% = 0,35 = 7/20), bukan sebagai persentase dari 7/8 kecuali tertulis '35% dari 7/8'.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b - P% = (a : b) - (P / 100), atau dalam pecahan: a/b - P/100.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 7/8 - 35% dalam bentuk desimal dan pecahan. Penyelesaian: 7/8 = 0,875 dan 35% = 0,35, maka 0,875 - 0,350 = 0,525 = 525/1000 = 21/40. Latihan: Hitung 3/5 + 25% - 0,15 dalam bentuk persen dan pecahan sederhana. Kunci: 70% dan 7/10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas operasi hitung bilangan murni (persen sebagai nilai numerik), bukan soal diskon bertingkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 8E dan Bab 10A dalam operasi penjumlahan/pengurangan tiga bentuk. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan 7/8 - 35 langsung menjadi -27,125 karena lupa membagi 35 dengan 100.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Mengonstruksi Model Jawaban Berlapis dengan Verifikasi Silang</h3></summary>
+  <summary><h3>D. Mengalikan pecahan dengan desimal atau persen secara langsung</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menuliskan penyelesaian soal cerita secara terstruktur dari identifikasi, konversi, komputasi, hingga penarikan kesimpulan tiga bentuk.</p>
-  <h4>Poin bahasan</h4><ul><li>Format 4-bagian: Diketahui, Konversi Bentuk, Hitung, Kesimpulan</li><li>Pengecekan jumlah total $= 100\%$</li><li>Kesesuaian satuan pada kalimat simpulan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap jawaban soal cerita wajib memuat uji konsistensi bahwa jumlah seluruh bagian yang terpartisi sama dengan nilai keutuhan awal (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada masalah wadah ($40\%$ air, $35\%$ sirup, $25\%$ susu) bervolume $2\text{ L}$: cek $0{,}8\text{ L} + 0{,}7\text{ L} + 0{,}5\text{ L} = 2{,}0\text{ L}$ (terverifikasi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Susun solusi lengkap untuk pembagian hadiah Rp400.000: juara 1 mendapat $\frac{1}{2}$, juara 2 mendapat $0{,}3$, sisanya juara 3 ($20\%$ = Rp80.000). Latihan: verifikasi jumlah totalnya.</p>
-  <h4>Batas Cakupan</h4><p>Hanya masalah deterministik satu solusi.</p>
-  <h4>Keterkaitan</h4><p>Memantapkan keteraturan penulisan sebelum melakukan estimasi cepat di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Menjawab angka mentah tanpa menuliskan satuan atau bentuk yang diminta soal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung hasil perkalian yang mencampur pecahan, desimal, dan persen dengan memilih pencoretan pecahan atau perkalian desimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jalur desimal untuk faktor mudah: 2/5 x 0,75 = 0,4 x 0,75 = 0,3.</li>
+    <li>Jalur pecahan untuk pencoretan: 2/5 x 75% = 2/5 x 3/4 = 3/10 = 0,3.</li>
+    <li>Menyelesaikan perkalian berantai tiga bentuk: 1/4 x 0,8 x 50% = 1/4 x 4/5 x 1/2 = 1/10.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam perkalian campuran, mengubah semua faktor ke pecahan sederhana sering memungkinkan pencoretan pembilang-penyebut sehingga angka perhitungan tetap kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(a/b) x d x P% = (a/b) x (p/q) x (P/100), lalu sederhanakan silang sebelum mengalikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 3/4 x 0,8 x 25%. Penyelesaian: Ubah ke pecahan: 3/4 x 4/5 x 1/4 = (3 x 4 x 1)/(4 x 5 x 4) = 3/20 = 0,15 = 15%. Latihan: Hitung 2/3 x 0,75 x 40%. Kunci: 2/3 x 3/4 x 2/5 = 1/5 (atau 0,2 atau 20%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk perkalian 2 hingga 3 faktor campuran positif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan efisiensi konversi ke pecahan untuk operasi perkalian, kontras dengan Subbab 14A. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan penyebut secara tidak perlu pada perkalian pecahan, atau lupa menggeser koma saat mengalikan desimal.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Merancang Soal Cerita Sendiri yang Memadukan Tiga Bentuk</h3></summary>
+  <summary><h3>E. Membagi bilangan berbeda bentuk melalui penyamaan ke pecahan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih siswa membuat soal cerita baru yang valid, masuk akal secara data, dan melibatkan pecahan, desimal, serta persen.</p>
-  <h4>Poin bahasan</h4><ul><li>Pemilihan bilangan yang kompatibel (total proporsi $= 1$)</li><li>Konteks autentik (waktu, jarak, anggaran, resep)</li><li>Kunci jawaban terverifikasi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Soal cerita yang valid harus memenuhi $\sum p_i \le 1$ (untuk partisi bagian) dengan seluruh angka realistis sesuai konteksnya (Kemendikdasmen, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buat soal tentang waktu belajar $2\text{ jam}$: $\frac{1}{4}$ untuk membaca ($30\text{ menit}$), $0{,}5$ untuk latihan ($60\text{ menit}$), sisanya $25\%$ untuk mengulang ($30\text{ menit}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Rancang $1$ soal cerita bertema perjalanan $120\text{ km}$ yang memuat $\frac{1}{3}$, $0{,}25$, dan sisa dalam persen ($41\frac{2}{3}\%$). Latihan: tukar soal dan uji kebenaran proporsinya.</p>
-  <h4>Batas Cakupan</h4><p>Hanya merancang soal satu atau dua tahap dengan data bulat atau desimal sederhana.</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan konseptual tingkat penciptaan sebelum masuk Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Membuat soal dengan jumlah proporsi melebihi $100\%$ (misal $\frac{1}{2} + 0{,}4 + 25\% = 115\%$) sehingga tidak mungkin dikerjakan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pembagian campuran (seperti 1,5 : 3/4 atau 60% : 0,12) secara akurat dengan mengubah pembagi dan yang dibagi ke pecahan biasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah desimal dan persen ke pecahan biasa sebelum membalik pembagi.</li>
+    <li>Menghitung 1,5 : 3/4 = 3/2 x 4/3 = 2.</li>
+    <li>Menghitung 60% : 3/5 = 3/5 : 3/5 = 1 dan 0,75 : 25% = 3/4 : 1/4 = 3.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagian melibatkan bilangan berbentuk pecahan paling aman dikerjakan dengan mengubah seluruh suku menjadi pecahan biasa lalu mengalikan dengan kebalikan (resiprokal) pembagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A : (c/d) = (p/q) x (d/c), setelah A dikonversi ke pecahan p/q.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 1,5 : 3/4 dan 40% : 0,8. Penyelesaian: 1,5 = 3/2, maka 3/2 x 4/3 = 2; 40% = 2/5 dan 0,8 = 4/5, maka (2/5) : (4/5) = 2/5 x 5/4 = 1/2 = 0,5. Latihan: Hitung 2,4 : 4/5 dan 75% : 3/8. Kunci: 3 dan 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pembagian bilangan rasional positif dengan hasil bersih atau pecahan sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi empat operasi dasar aritmetika pada bentuk campuran. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik bilangan yang dibagi bukannya membalik pembagi, atau mencoba membagi 1,5 : 3/4 secara langsung tanpa mengubah 3/4.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Menilai kapan hasil akhir sebaiknya ditulis sebagai pecahan, desimal, atau persen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan format penulisan hasil akhir dari operasi hitung campuran sesuai bentuk dominan soal, ketepatan nilai, dan konteks.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengikuti format yang diminta soal jika disebutkan secara eksplisit.</li>
+    <li>Memilih pecahan jika hasil berupa bilangan berulang (seperti 7/12 atau 1/3).</li>
+    <li>Memilih desimal atau persen jika hasil berhenti rapi dan soal bertema harga, ukuran, atau proporsi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meskipun hasil pecahan, desimal, dan persen bernilai ekuivalen, konvensi matematika mengutamakan bentuk eksak paling sederhana atau bentuk yang konsisten dengan satuan konteks.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria keputusan: (1) Ikuti permintaan soal; (2) Jika bebas dan hasilnya berulang menjadi pecahan; (3) Jika bebas dan berhenti menjadi desimal (ukur/uang) atau persen (rasio).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari hasil 1/3 + 0,25 = 7/12, mengapa pecahan lebih disarankan daripada desimal? Penyelesaian: 7/12 = 0,583̅ adalah desimal berulang campuran, sehingga 7/12 adalah satu-satunya penulisan tanpa pembulatan atau garis atas. Latihan: Untuk hasil 0,8 x 25% = 0,2 = 1/5 = 20%, tuliskan tiga bentuk ekuivalennya dan pilih bentuk terbaik untuk konteks peluang sukses. Kunci: 0,2 = 1/5 = 20%; untuk peluang/rasio, 20% atau 1/5 paling komunikatif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 14 dengan pedoman penyajian jawaban operasi hitung campuran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat kembali konsep pemilihan bentuk dari Bab 1F setelah pembaca menguasai keempat operasi. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa mengubah jawaban akhir 7/12 menjadi 0,58 tanpa diminta sehingga kehilangan ketepatan.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Taksiran dan Kewajaran Antar-Bentuk</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas teknik menaksir konversi secara cepat menggunakan pecahan dan persen patokan untuk mengecek kewajaran hasil kalkulator atau hitungan tertulis.</p>
+<summary><h2>Bab 15: Tabel Ekuivalen dan Pola Cepat Tanpa Kalkulator</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun peta rujukan mental untuk keluarga pecahan utama serta mengajarkan teknik penurunan kelipatan dan komplemen tanpa kalkulator.</p>
+
   <details>
-  <summary><h3>A. Menaksir Pecahan Rumit dengan Pecahan Patokan Terdekat</h3></summary>
+  <summary><h3>A. Menyusun peta ekuivalen keluarga setengah, seperempat, dan perdelapan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendekatkan pecahan berpenyebut besar atau prima (misal $\frac{19}{39}$, $\frac{13}{51}$) ke pecahan sederhana terdekat ($\frac{1}{2}, \frac{1}{4}, \frac{1}{3}$).</p>
-  <h4>Poin bahasan</h4><ul><li>Penyesuaian kecil pembilang/penyebut menuju rasio ramah</li><li>Penentuan arah taksiran (taksiran atas vs taksiran bawah)</li><li>Terjemahan cepat ke desimal dan persen</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $a, b$ besar, cari $a', b'$ dekat dengan $(a, b)$ sehingga $\frac{a}{b} \approx \frac{a'}{b'}$ memiliki konversi langsung (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Taksir $\frac{19}{39}$: dekat dengan $\frac{20}{40} = \frac{1}{2} = 0{,}50 = 50\%$. Karena $\frac{19}{39} = 0{,}487\ldots \lt  \frac{19{,}5}{39}$, taksiran $50\%$ adalah taksiran atas yang sangat dekat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Taksir $\frac{13}{51}$ ($\approx \frac{13}{52} = \frac{1}{4} = 25\%$) dan $\frac{29}{90}$ ($\approx \frac{30}{90} = \frac{1}{3} \approx 33\%$). Latihan: taksir $\frac{24}{79}$ dalam persen ($pprox \frac{24}{80} = 30\%$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada taksiran cepat satu tahap; tidak membahas teori aproksimasi Diophantine.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan ide patokan Bab 7 Subbab C ke tingkat estimasi numerik.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah pembilang dan penyebut ke arah berlawanan secara terlalu jauh sehingga galat taksiran menjadi besar.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun tabel mental terpadu untuk penyebut pangkat 2 (2, 4, 8) dengan pola pembagian dua berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membentuk rantai bagi dua: 1 = 100% menjadi 1/2 = 0,5 = 50% menjadi 1/4 = 0,25 = 25% menjadi 1/8 = 0,125 = 12,5%.</li>
+    <li>Melengkapi seluruh kelipatan tak tereduksi perdelapan: 3/8 (0,375; 37,5%), 5/8 (0,625; 62,5%), 7/8 (0,875; 87,5%).</li>
+    <li>Mengenali posisi tiap suku pada tangga kelipatan 12,5%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluarga pangkat 2 (penyebut 2, 4, 8) tersusun seperti tangga biner: setiap turun satu tingkat penyebut (dikali 2), nilai desimal dan persennya dibagi 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1/2^k = 100% / 2^k. Untuk k=1: 50%; k=2: 25%; k=3: 12,5%; k=4: 6,25%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tanpa menghitung panjang, turunkan bentuk desimal dan persen dari 1/16 menggunakan 1/8 = 0,125 = 12,5%. Penyelesaian: 1/16 = setengah dari 1/8 = 0,0625 = 6,25%. Latihan: Lengkapi tiga bentuk untuk 3/4 dan 7/8 secara langsung. Kunci: 3/4 = 0,75 = 75%; 7/8 = 0,875 = 87,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada keluarga penyebut 2, 4, 8, dan pengenalan singkat 1/16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyusun ulang hasil Bab 1B, Bab 3C, dan Bab 11B ke dalam satu peta hafalan. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setengah dari 0,125 adalah 0,625 karena lupa menyisipkan nol setelah koma (0,125 : 2 = 0,0625).</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Estimasi Batas Bawah dan Batas Atas (Mengapit Nilai)</h3></summary>
+  <summary><h3>B. Menyusun peta ekuivalen keluarga perlima dan persepuluh</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan dua nilai patokan yang mengapit suatu pecahan atau desimal untuk memastikan kisaran persennya.</p>
-  <h4>Poin bahasan</h4><ul><li>Interval apit $L \lt  x \lt  U$</li><li>Contoh $\frac{1}{4} \lt  \frac{5}{17} \lt  \frac{1}{3} \implies 25\% \lt  \frac{5}{17} \lt  33{,}3\%$</li><li>Penyempitan interval dengan patokan sepersepuluh</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\frac{a_1}{b_1} \lt  x \lt  \frac{a_2}{b_2}$, maka bentuk desimal dan persen $x$ wajib berada di dalam selang terbuka $(d_1, d_2)$ dan $(p_1\%, p_2\%)$ (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Apit $\frac{5}{17}$: karena $\frac{5}{20} = 25\%$ dan $\frac{5}{15} = 33\frac{1}{3}\%$, maka $\frac{5}{17}$ pasti berada di antara $25\%$ dan $33\frac{1}{3}\%$ (nilai aktual $\approx 29{,}4\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tentukan selang persen untuk $\frac{7}{23}$ (antara $\frac{7}{28}=25\%$ dan $\frac{7}{21}=33\frac{1}{3}\%$). Latihan: apit $\frac{9}{25}$? Eksak $36\%$; apit $\frac{9}{26}$ di bawah $36\%$ dan di atas $\frac{9}{30} = 30\%$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya interval taksiran untuk verifikasi kewajaran.</p>
-  <h4>Keterkaitan</h4><p>Memberi jaring pengaman terhadap kesalahan salah ketik kalkulator.</p>
-  <h4>Kesalahan umum</h4><p>Menukar batas bawah dan batas atas saat memperbesar penyebut (mengira $\frac{5}{20} \gt  \frac{5}{15}$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menguasai seluruh pasangan ekuivalen penyebut 5 dan 10 (dan perdua puluh dasar) sebagai kelipatan 10% dan 20%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memetakan 1/10 = 0,1 = 10% hingga 9/10 = 0,9 = 90%.</li>
+    <li>Memetakan 1/5 = 0,2 = 20% hingga 4/5 = 0,8 = 80%.</li>
+    <li>Menambahkan 1/20 = 0,05 = 5% sebagai setengah dari 1/10 untuk menjangkau kelipatan 5%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluarga persepuluh dan perlima membentuk tangga desimal paling rapi karena setiap 1/10 bertambah 0,1 (10%), setiap 1/5 bertambah 0,2 (20%), dan setiap 1/20 bertambah 0,05 (5%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>k/20 = (5k)% = 0,(05k); k/10 = (10k)% = 0,k; k/5 = (20k)% = 0,(2k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 1/20 = 5%, tentukan langsung tiga bentuk untuk 3/20 dan 7/20. Penyelesaian: 3/20 = 3 x 5% = 15% = 0,15; 7/20 = 7 x 5% = 35% = 0,35. Latihan: Tentukan tiga bentuk untuk 9/20 dan 4/5. Kunci: 9/20 = 0,45 = 45%; 4/5 = 0,8 = 80%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada penyebut 5, 10, dan 20 di antara 0 dan 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 1C-1D dan Bab 9A ke dalam tabel cepat. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara 1/20 (5% = 0,05) dan 1/5 (20% = 0,2) saat membaca soal cepat.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Menilai Kewajaran Keluaran Kalkulator dan Spreadsheet</h3></summary>
+  <summary><h3>C. Menyusun peta ekuivalen keluarga pertiga, perenam, dan persembilan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan taksiran antar-bentuk untuk langsung menolak angka kalkulator yang meleset faktor $10$ atau salah urutan operasi.</p>
-  <h4>Poin bahasan</h4><ul><li>Deteksi salah titik desimal pada kalkulator</li><li>Deteksi kesalahan pembagian terbalik</li><li>Toleransi wajar taksiran $\pm 5$ poin persen</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Hasil eksak $E$ dianggap wajar terhadap taksiran $T$ bila berada dalam selang apit dan selisihnya sesuai besar pembulatan patokan (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kalkulator menampilkan $17 \div 48 = 2{,}823$: langsung tolak karena $17 \lt  48$ harus $\lt 1$ ($pprox \frac{17}{51} = \frac{1}{3} \approx 0{,}33$; user keliru menekan $48 \div 17$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji kewajaran: (a) $\frac{11}{32} \approx 34\%$ (wajar, dekat $\frac{1}{3}$), (b) $\frac{11}{32} \approx 3{,}4\%$ (tidak wajar, salah faktor $10$). Latihan: audit klaim $0{,}065 \approx 65\%$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada audit kewajaran besaran, bukan debugging formula spreadsheet kompleks.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan protokol Bab 13 dengan kecepatan taksiran Subbab A–B.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai angka layar kalkulator secara mutlak meskipun melanggar batas $0$ atau $1$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengingat dan membedakan pola berulang keluarga penyebut 3, 6, dan 9 secara konsisten dalam satu tabel rujukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pertigaan: 1/3 = 0,3̅ = 33 1/3% dan 2/3 = 0,6̅ = 66 2/3%.</li>
+    <li>Perenam: 1/6 = 0,16̅ = 16 2/3% dan 5/6 = 0,83̅ = 83 1/3%.</li>
+    <li>Persembilan: 1/9 = 0,1̅ = 11 1/9%, 2/9 = 0,2̅ = 22 2/9%, 4/9 = 0,4̅ = 44 4/9%, dan seterusnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga keluarga ini ditandai oleh penyebut prima 3 (dan 3^2 = 9). Nilai 1/6 = 1/2 x 1/3 menghubungkan keluarga 3 dengan 6, sementara 1/9 = 1/3 x 1/3 menghubungkan 3 dengan 9.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1/3 = 3 x 1/9 (33 1/3% = 3 x 11 1/9%); 1/6 = 1/2 x 1/3 (16 2/3% = 1/2 x 33 1/3%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan hubungan tiga bentuk antara 2/9, 1/3, dan 5/6. Penyelesaian: 2/9 = 0,2̅ = 22 2/9%; 1/3 = 3/9 = 0,3̅ = 33 1/3%; 5/6 = 0,83̅ = 83 1/3%. Latihan: Tuliskan bentuk desimal berulang dan persen eksak dari 7/9 dan 1/6. Kunci: 7/9 = 0,7̅ = 77 7/9%; 1/6 = 0,16̅ = 16 2/3%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pecahan paling sederhana penyebut 3, 6, dan 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyusun ulang hasil Bab 11A dan 11C menjadi satu tabel rujukan mental. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 5/9 = 55% (lupa pecahan 5/9%-nya) atau mengira 5/6 = 86 2/3% (seharusnya 83 1/3%).</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Taksiran Cepat Nilai Persen pada Diskon dan Survei</h3></summary>
+  <summary><h3>D. Menurunkan kelipatan dari satu pecahan satuan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperkirakan hasil perkalian persen dan pecahan secara lisan dalam situasi belanja atau membaca berita.</p>
-  <h4>Poin bahasan</h4><ul><li>Pembulatan persen ke kelipatan $5\%$ atau $10\%$</li><li>Pembulatan harga ke ribuan atau puluhan ribu ramah</li><li>Kompensasi arah pembulatan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk menaksir $p\% \times H$, bulatkan $p\%$ ke pecahan patokan terdekat ($10\%, 20\%, 25\%, 33\%, 50\%$) dan $H$ ke bilangan yang habis dibagi penyebut patokan (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Taksir $28\%$ dari Rp195.000: bulatkan menjadi $30\% \times \text{Rp}200.000 = 0{,}3 \times 200.000 = \text{Rp}60.000$ (nilai eksak Rp54.600, taksiran atas wajar).</p>
-  <h4>Contoh &amp; latihan</h4><p>Taksir $24\%$ dari Rp158.000 ($pprox \frac{1}{4} \times 160.000 = \text{Rp}40.000$). Latihan: taksir $34\%$ dari Rp297.000 ($pprox \frac{1}{3} \times 300.000 = \text{Rp}100.000$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk estimasi lisan cepat, bukan pencatatan akuntansi.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan Bab 10 dengan keterampilan berpikir cepat.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan $24\%$ dan harga ke atas bersamaan secara besar sehingga taksiran melampaui batas wajar.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung bentuk desimal dan persen suatu pecahan a/b cukup dengan mengalikan nilai pecahan satuan 1/b dengan pembilang a.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memakai 1/25 = 0,04 = 4% untuk menghitung 7/25 = 7 x 4% = 28% = 0,28.</li>
+    <li>Memakai 1/40 = 0,025 = 2,5% untuk menghitung 9/40 = 9 x 2,5% = 22,5% = 0,225.</li>
+    <li>Memakai 1/8 = 0,125 = 12,5% untuk menghitung 5/8 = 5 x 12,5% = 62,5%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap pecahan a/b adalah penjumlahan berulang a kali pecahan satuan 1/b, sehingga desimal dan persennya adalah a kali desimal dan persen dari 1/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b = a x (1/b). Cukup hafalkan nilai 1/b untuk b = 4, 5, 8, 9, 10, 11, 20, 25, 40, 50.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Diketahui 1/40 = 0,025 = 2,5%. Hitung 13/40 dalam desimal dan persen. Penyelesaian: 13 x 0,025 = 0,325 dan 13 x 2,5% = 32,5%. Latihan: Diketahui 1/25 = 4% dan 1/12 = 8 1/3%, tentukan persen dari 14/25 dan 5/12. Kunci: 56% dan 41 2/3%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk semua kelipatan pecahan satuan; jika hasilnya lebih dari 100%, ubah ke pecahan campuran bila perlu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan metode hitung mental yang jauh lebih cepat daripada pembagian bersusun Bab 4. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengalikan pecahan campuran saat menurunkan kelipatan, misalnya pada 5 x 8 1/3% hanya mengalikan 5 x 8 = 40 lalu menulis 40 1/3% (seharusnya 40 + 5/3 = 41 2/3%).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Mengukur Galat Taksiran dalam Persentase Relatif</h3></summary>
+  <summary><h3>E. Menggunakan komplemen terhadap 1 atau 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung seberapa jauh taksiran $T$ menyimpang dari nilai eksak $E$ menggunakan rumus galat relatif.</p>
-  <h4>Poin bahasan</h4><ul><li>Galat mutlak $|T - E|$</li><li>Galat relatif $\frac{|T - E|}{|E|} \times 100\%$</li><li>Penilaian kualitas taksiran (sangat baik jika $\lt 5\%$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Persentase galat taksiran $T$ terhadap nilai eksak $E \neq 0$ didefinisikan sebagai $\varepsilon = \frac{|T - E|}{|E|} \times 100\%$ (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Taksiran $\frac{1}{3} \approx 0{,}33$: galat mutlak $|0{,}33 - \frac{1}{3}| = \frac{1}{300}$, galat relatif $= \frac{1/300}{1/3} \times 100\% = 1\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung galat mutlak dan galat relatif saat menaksir $\frac{3}{7}$ dengan $0{,}43$ ($|0{,}43 - 0{,}42857| \approx 0{,}00143$, galat relatif $\approx 0{,}33\%$). Latihan: hitung galat menaksir $\frac{1}{8}$ dengan $12\%$ ($4\%$ relatif).</p>
-  <h4>Batas Cakupan</h4><p>Hanya galat aritmetika sederhana untuk membandingkan ketajaman taksiran.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 15 dengan ukuran kuantitatif ketepatan estimasi sebelum masuk proyek di Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Membagi galat mutlak dengan nilai taksiran $T$ alih-alih nilai eksak $E$, atau mencampur galat poin persen dengan galat relatif.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menemukan nilai konversi pecahan berpenyebut besar atau berulang mendekati 1 dengan mengurangkan komplemennya dari 1 atau 100%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung 7/8 sebagai 1 - 1/8 = 1,000 - 0,125 = 0,875 (100% - 12,5% = 87,5%).</li>
+    <li>Menghitung 19/20 sebagai 100% - 5% = 95% = 0,95.</li>
+    <li>Menghitung 11/12 sebagai 100% - 8 1/3% = 91 2/3%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komplemen suatu pecahan a/b terhadap 1 adalah (b - a)/b. Mengonversi pecahan yang pembilangnya dekat penyebut menjadi jauh lebih ringan lewat 1 - (b - a)/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b = 1 - (b - a)/b = 100% - ((b - a)/b x 100%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan bentuk desimal dan persen dari 24/25 dan 5/6 lewat komplemen. Penyelesaian: 24/25 = 1 - 1/25 = 1 - 0,04 = 0,96 = 96%; 5/6 = 100% - 16 2/3% = 83 1/3%. Latihan: Tentukan persen dari 39/40 dan 8/9 menggunakan komplemen. Kunci: 97,5% (100% - 2,5%) dan 88 8/9% (100% - 11 1/9%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk pecahan murni (0 kurang dari a/b kurang dari 1) yang dekat ke 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi metode perkalian Subbab 15D dengan pengurangan komplemen yang minim kesalahan hitung. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengurangan 100% - 16 2/3%, menjawab 84 2/3% karena lupa meminjam 1 dari 100 untuk dikurangi 2/3 (99 3/3 - 16 2/3 = 83 1/3).</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Latihan konversi mental cepat dari bentuk acak ke dua bentuk lainnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kelancaran berpindah seketika dari satu bentuk yang diketahui (pecahan, desimal, atau persen) ke dua bentuk lainnya tanpa alat bantu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alur acak 1: diberi persen menjadi sebut desimal dan pecahan (37,5% menjadi 0,375 menjadi 3/8).</li>
+    <li>Alur acak 2: diberi desimal menjadi sebut persen dan pecahan (0,65 menjadi 65% menjadi 13/20).</li>
+    <li>Alur acak 3: diberi pecahan menjadi sebut desimal dan persen (7/20 menjadi 0,35 menjadi 35%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelancaran konversi mental berarti mampu melompat langsung antarsudut segitiga pecahan-desimal-persen memakai peta keluarga dan komplemen dalam hitungan detik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek cepat 3 sudut: (1) Bentuk asal; (2) Bentuk desimal/persen dengan geser koma 2 langkah; (3) Pecahan paling sederhana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah 0,85 dan 17/25 ke dua bentuk lainnya secara mental. Penyelesaian: 0,85 = 85% = 85/100 = 17/20; 17/25 = 68/100 = 68% = 0,68. Latihan: Ubah masing-masing ke dua bentuk lainnya: (a) 62,5%; (b) 0,04; (c) 11/20. Kunci: (a) 0,625 dan 5/8; (b) 4% dan 1/25; (c) 0,55 dan 55%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pecahan, desimal, dan persen yang muncul dalam tabel ekuivalen Bab 15A-15E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 sekaligus menyiapkan simulasi berwaktu di Bab 20D. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terburu-buru mengira 0,65 = 3/5 (padahal 3/5 = 0,60) atau 0,04 = 2/5 (padahal 0,04 = 1/25).</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Proyek Kartu Tiga Bentuk (Ekuivalensi Pecahan–Desimal–Persen)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merancang proyek pembelajaran aktif berbasis kartu pasangan tiga representasi untuk memperkuat kefasihan visual dan kolaboratif.</p>
+<summary><h2>Bab 16: Konversi Bentuk pada Konteks Harga dan Diskon</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan konversi pecahan, desimal, dan persen untuk membaca potongan harga, membandingkan penawaran promosi, serta menyederhanakan perhitungan tarif dan rasio perubahan harga.</p>
+
   <details>
-  <summary><h3>A. Merancang Dek Kartu 18 Tripel Ekuivalen yang Seimbang</h3></summary>
+  <summary><h3>A. Mengubah potongan harga pecahan menjadi persen dan desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan spesifikasi teknis pembuatan $54$ kartu ($18$ tripel: pecahan, desimal, persen) yang mencakup kasus mudah, menengah, dan jebakan.</p>
-  <h4>Poin bahasan</h4><ul><li>Komposisi dek: $6$ tripel dasar, $6$ tripel kelipatan $1/8$ & $1/20$, $6$ tripel berulang/jebakan</li><li>Standar ukuran, kode warna netral (tidak membocorkan pasangan), dan penulisan simbol</li><li>Daftar induk kunci pasangan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dek kartu lengkap terdiri atas himpunan tripel $\{(f_i, d_i, p_i\%)\}_{i=1}^{18}$ dengan setiap nilai $f_i$ unik (tidak ada dua tripel bernilai sama) (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Masukkan pasangan jebakan terkontrol seperti $(\frac{1}{20}, 0{,}05, 5\%)$ bersama $(\frac{1}{2}, 0{,}5, 50\%)$ agar pemain wajib membedakan posisi nol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Susun $6$ tripel untuk kategori menengah (misal $\frac{3}{8}, \frac{5}{8}, \frac{3}{20}, \frac{7}{20}, \frac{1}{16}, \frac{3}{40}$). Latihan: tambahkan $3$ tripel kategori $\gt 100\%$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada desain konten matematis dan aturan dek; bukan desain grafis cetak komersial.</p>
-  <h4>Keterkaitan</h4><p>Mengubah tabel Bab 9 menjadi media aktivitas taktil.</p>
-  <h4>Kesalahan umum</h4><p>Memberi warna latar sama pada ketiga kartu dalam satu tripel sehingga pemain mencocokkan warna, bukan nilai matematikanya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi promo bertuliskan potongan pecahan (seperti 'hemat 1/4 harga' atau 'potongan 2/5') menjadi nilai persen dan faktor pengali desimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah 'potongan 1/4' menjadi diskon 25% dan faktor pengali bayar 0,75.</li>
+    <li>Mengubah 'potongan 2/5' menjadi diskon 40% dan faktor bayar 0,60.</li>
+    <li>Menghitung besar potongan pada harga acuan Rp80.000 atau Rp120.000.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam promosi ritel, potongan harga sebesar pecahan a/b berarti pengurangan sebesar (a/b x 100)% dari harga awal, menyisakan bagian yang dibayar sebesar 1 - a/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Diskon (%) = (a/b) x 100%; Faktor bayar desimal = 1 - (a : b).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah toko memberi potongan 3/8 dari harga Rp160.000. Nyatakan potongan dalam persen dan hitung harga bayarnya. Penyelesaian: 3/8 = 37,5% = 0,375; faktor bayar = 1 - 0,375 = 0,625; harga bayar = 0,625 x Rp160.000 = Rp100.000. Latihan: Jika ada potongan 1/5 dari harga Rp75.000, nyatakan potongan dalam persen serta desimal, dan hitung harga bayarnya. Kunci: 20% = 0,2; harga bayar Rp60.000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada konversi bentuk potongan harga tunggal; pembulatan uang rupiah dan struk belanja dibahas di Buku 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 9A-9C dengan konteks ekonomi sehari-hari. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan harga langsung dengan faktor diskon (0,375) lalu menyangka hasilnya (Rp60.000) adalah harga yang harus dibayar, bukan besar potongannya.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Aturan Permainan Pencocokan Trio dan Duel Cepat</h3></summary>
+  <summary><h3>B. Membandingkan penawaran diskon persen dan potongan pecahan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan mekanika permainan dua mode: pencocokan kelompok kecil (memory/rummy tiga bentuk) dan adu cepat.</p>
-  <h4>Poin bahasan</h4><ul><li>Mode Memory Trio (membalik $3$ kartu dari tumpukan terpisah)</li><li>Mode Rummy Ekuivalen (mengumpulkan set lengkap di tangan)</li><li>Penalti klaim pasangan salah</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Klaim trio $(A, B, C)$ dinyatakan sah bila ketiga kartu merepresentasikan nilai rasional yang sama dan disetujui verifikator (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika pemain mengangkat $\frac{3}{4}$, $0{,}75$, dan $75\%$, ia mendapat $1$ poin trio; jika mengangkat $\frac{1}{8}$, $0{,}125$, dan $125\%$, klaim ditolak karena $125\% \neq 0{,}125$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasikan $3$ giliran permainan untuk $2$ pemain dengan $9$ kartu terbuka. Latihan: rancang aturan penalti jika pemain salah memasangkan $0{,}04$ dengan $40\%$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mekanika permainan edukatif berdurasi $15$–$30$ menit.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan keterampilan pengenalan ekuivalensi secara dinamis.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan dek tanpa kartu pengecoh berangka mirip sehingga permainan selesai hanya lewat tebakan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih penawaran yang lebih menguntungkan ketika satu toko memakai diskon persen dan toko lain memakai potongan pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan kedua penawaran ke bentuk persen atau desimal untuk dibandingkan secara adil.</li>
+    <li>Membandingkan 'diskon 30%' vs 'potongan 1/3' (33 1/3% lebih dari 30%).</li>
+    <li>Membandingkan 'diskon 22%' vs 'potongan 1/5' (22% lebih dari 20%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua skema potongan pada harga awal yang sama dapat dibandingkan langsung hanya dengan menyamakan bentuk rasio potongannya ke persen atau desimal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi pecahan potongan a/b menjadi (a/b x 100)%, lalu bandingkan langsung dengan P%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Toko A menawarkan diskon 30%, sedangkan Toko B menawarkan potongan 1/3 harga untuk barang seharga sama. Mana yang lebih murah? Penyelesaian: 1/3 = 33 1/3% = 33,3̅% lebih dari 30%, sehingga Toko B memberi potongan lebih besar. Latihan: Bandingkan diskon 15% dengan potongan 1/8 harga. Kunci: 15% lebih besar daripada 1/8 (12,5%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membandingkan potongan tunggal pada harga dasar yang sama; diskon bertingkat dibahas di Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan teknik Bab 12B pada pengambilan keputusan belanja. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 'potongan 1/3' lebih kecil karena angka 3 lebih kecil daripada 30.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Penyusunan Lembar Verifikasi Wasit dan Pembuktian Lisan</h3></summary>
+  <summary><h3>C. Mengubah tarif pajak dan komisi desimal ke persen dan pecahan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyediakan rubrik verifikasi cepat dan kewajiban pemain menjelaskan alasan matematis di balik setiap pasangan.</p>
-  <h4>Poin bahasan</h4><ul><li>Kewajiban justifikasi 1-kalimat saat mengunci trio</li><li>Kartu kunci wasit berbasis tabel Bab 9</li><li>Penyelesaian sengketa kartu berulang ($1/3$ vs $0{,}33$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap klaim trio wajib disertai bukti lisan singkat (misal '$\frac{3}{8} = \frac{375}{1000} = 0{,}375 = 37{,}5\%$') (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Saat terjadi sengketa kartu $\frac{1}{3}$ dan $33\%$, wasit membuktikan $\frac{1}{3} = 33\frac{1}{3}\% \neq 33\%$ sehingga bukan pasangan sah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tulis kalimat pembuktian lisan untuk trio $(\frac{7}{20}, 0{,}35, 35\%)$ dan $(\frac{5}{6}, 0{,}8\overline{3}, 83\frac{1}{3}\%)$. Latihan: buat panduan wasit untuk $3$ pasangan jebakan.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada validasi matematis selama aktivitas berlangsung.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan diagnosis kesalahan Bab 13 ke dalam interaksi teman sebaya.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan pemain mencocokkan kartu hanya berdasarkan ingatan posisi tanpa pernah memverifikasi alasannya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi tarif layanan, pajak, atau komisi yang ditulis sebagai pengali desimal (seperti 0,11 atau 0,025) ke bentuk persen dan pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca tarif pajak 0,11 sebagai 11% atau 11/100.</li>
+    <li>Membaca tarif komisi 0,025 sebagai 2,5% atau 1/40.</li>
+    <li>Membaca tarif administrasi 0,005 sebagai 0,5% atau 1/200.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam lembar hitung dan sistem kasir, tarif sering disimpan sebagai faktor desimal (misal 0,11), sedangkan pada label informasi ditulis sebagai persen (11%) atau pecahan bagian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tarif persen = tarif_desimal x 100%; tarif pecahan = sederhanakan(tarif_desimal).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah platform mengenakan biaya layanan 0,025 dari nilai transaksi. Nyatakan dalam persen dan pecahan paling sederhana. Penyelesaian: 0,025 x 100% = 2,5%; dalam pecahan 25/1000 = 1/40. Latihan: Nyatakan tarif 0,12 dan 0,015 dalam persen dan pecahan paling sederhana. Kunci: 12% = 3/25 dan 1,5% = 3/200.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada konversi format tarif, bukan perhitungan pajak penghasilan bertingkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan Bab 8A, 8D, dan 6C dalam konteks pencatatan tarif. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tarif 0,025 sebagai 25% karena salah menggeser koma tiga langkah.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Variasi Permainan Pengurutan dan Rantai Domini</h3></summary>
+  <summary><h3>D. Menentukan rasio kenaikan atau penurunan harga dalam tiga bentuk</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengembangkan dek kartu yang sama menjadi tantangan pengurutan berantai dan kartu domino antar-bentuk.</p>
-  <h4>Poin bahasan</h4><ul><li>Tantangan garis bilangan kelas memakai kartu acak</li><li>Domino sambung-bentuk ($0{,}25 \mid \frac{3}{5}$ disambung $60\% \mid \dots$)</li><li>Penyesuaian tingkat kesulitan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pada domino antar-bentuk, dua ujung kartu boleh disambungkan jika dan hanya jika keduanya ekuivalen meski berbeda representasi (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kartu $[\frac{2}{5} \mid 75\%]$ dapat disambung di kanan oleh $[\frac{3}{4} \mid 0{,}125]$ karena $75\% = \frac{3}{4}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Buat rantai domino sepanjang $5$ kartu dimulai dari $[0{,}5 \mid \frac{1}{4}]$. Latihan: urutkan $6$ kartu acak dari ketiga bentuk pada tali garis bilangan.</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan kembali dek Subbab A tanpa perlu mencetak dek terpisah.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali konsep pengurutan Bab 7 ke dalam permainan proyek.</p>
-  <h4>Kesalahan umum</h4><p>Menyambung kartu berdasar kesamaan bentuk (desimal ke desimal) meskipun nilainya berbeda.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatakan perubahan harga (naik atau turun) sekaligus dalam pecahan bagian, desimal pengali, dan persentase perubahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyatakan kenaikan 1/5 dari harga awal sebagai +20% atau faktor pengali 1,2.</li>
+    <li>Menyatakan penurunan 1/4 dari harga awal sebagai -25% atau faktor pengali 0,75.</li>
+    <li>Membedakan besar perubahan (+0,20) dari rasio harga baru terhadap harga lama (1,20).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan relatif adalah (Harga Baru - Harga Lama) / Harga Lama, yang dapat ditulis sebagai pecahan, desimal, atau persen, sedangkan faktor pengali harga baru adalah 1 + perubahan relatif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rasio perubahan = delta_harga / harga_awal. Faktor pengali = 1 +/- rasio_desimal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Harga barang naik dari Rp50.000 menjadi Rp62.500. Nyatakan kenaikan tersebut dalam pecahan, desimal, dan persen. Penyelesaian: Kenaikan = Rp12.500; rasio = 12.500/50.000 = 1/4 = 0,25 = 25% (faktor pengali 1,25). Latihan: Harga turun dari Rp80.000 menjadi Rp68.000. Nyatakan persentase, desimal, dan pecahan penurunannya. Kunci: 12.000/80.000 = 3/20 = 0,15 = 15%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya satu tahap perubahan harga terhadap harga dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 8C dan Bab 9E dengan analisis perubahan nilai. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi selisih harga oleh harga baru bukannya harga awal, atau tertukar antara 25% kenaikan dan faktor pengali 125%.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Refleksi dan Rubrik Penilaian Proyek Kartu</h3></summary>
+  <summary><h3>E. Memilih bentuk paling efisien untuk menghitung harga bersih secara mental</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai akurasi kartu buatan siswa, kemampuan verifikasi, dan refleksi kesulitan terbesar yang ditemukan.</p>
-  <h4>Poin bahasan</h4><ul><li>Rubrik $3$ aspek: akurasi matematis kartu, kejelasan penulisan, dan kemampuan justifikasi</li><li>Log kesalahan yang sering muncul saat bermain</li><li>Tindak lanjut remedial</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Skor proyek mengutamakan ketiadaan galat matematis pada dek buatan ($0$ galat konversi) di atas aspek dekorasi visual (Van de Walle et al., 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika siswa membuat kartu tripel $(\frac{1}{8}, 0{,}125, 1{,}25\%)$, aspek akurasi diberi catatan perbaikan khusus sebelum dek boleh dimainkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nilai contoh dek mini berisi $4$ tripel dan tandai jika ada ketidakkonsistenan notasi. Latihan: tulis catatan refleksi untuk kesalahan terbanyak pada dek tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Rubrik penilaian proyek non-formal untuk latihan mandiri atau kelas.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 sebelum beralih ke pelatihan kecepatan mental di Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Memberi nilai penuh karena kartu tampak rapi secara visual meskipun terdapat pasangan konversi yang keliru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih representasi (pecahan, desimal, atau persen) yang menghasilkan perhitungan tercepat di luar kepala untuk diskon atau tarif tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah 25% menjadi 1/4 saat harga kelipatan 4 (misal 25% dari Rp120.000 = 120.000 : 4 = Rp30.000).</li>
+    <li>Mengubah 12,5% menjadi 1/8 saat harga kelipatan 8 (misal 12,5% dari Rp240.000 = Rp30.000).</li>
+    <li>Memakai desimal 0,10 (geser satu nol) untuk kelipatan 10% dan 20%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi hitung mental tercapai dengan mengonversi persen atau desimal ke pecahan satuan 1/b ketika bilangan pokok habis dibagi b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>P% x Harga menjadi jika P% = 1/b dan b membagi Harga, hitung Harga : b.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung 37,5% dari Rp160.000 tanpa kalkulator. Penyelesaian: Ubah 37,5% menjadi 3/8, lalu (160.000 : 8) x 3 = 20.000 x 3 = Rp60.000. Latihan: Hitung secara mental: (a) 12,5% dari Rp320.000; (b) 20% dari Rp85.000. Kunci: (a) 1/8 x 320.000 = Rp40.000; (b) 1/5 x 85.000 = Rp17.000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada teknik memilih bentuk sebelum menghitung, bukan membahas mata uang secara luas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dengan penerapan langsung tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa mengalikan 0,375 x 160.000 secara bersusun panjang padahal konversi ke 3/8 langsung menghasilkan pembagian bulat.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Konversi Cepat tanpa Alat Bantu (Mental Math)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penguasaan hafalan strategis dan trik aljabar mental untuk mengubah pecahan penting menjadi desimal dan persen dalam hitungan detik.</p>
+<summary><h2>Bab 17: Konversi Bentuk pada Pengukuran dan Rasio Data</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan konversi tiga bentuk pada perbandingan bagian pengukuran, komposisi campuran, proporsi survei, kapasitas digital, dan grafik lingkaran.</p>
+
   <details>
-  <summary><h3>A. Hafalan Inti Keluarga Seperdelapan dan Seperenambelas</h3></summary>
+  <summary><h3>A. Menyatakan bagian panjang atau massa dalam pecahan, desimal, dan persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai nilai desimal dan persen kelipatan $\frac{1}{8} = 0{,}125$ serta membelahnya menjadi keluarga seperenambelas ($\frac{1}{16} = 0{,}0625$).</p>
-  <h4>Poin bahasan</h4><ul><li>Tabel mental $\frac{1}{8}$ s.d. $\frac{7}{8}$ ($12{,}5\%$ langkah)</li><li>Pembelahan dua ($\div 2$): $\frac{1}{16} = 0{,}0625 = 6{,}25\%$</li><li>Kombinasi $\frac{3}{16} = \frac{1}{8} + \frac{1}{16} = 0{,}1875$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap kelipatan ganjil $\frac{2k+1}{16}$ diperoleh secara mental sebagai $\frac{k}{8} + 0{,}0625$ (atau $+6{,}25\%$) (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\frac{5}{16}$ secara mental: $\frac{4}{16} = \frac{1}{4} = 0{,}25$, tambah $\frac{1}{16} = 0{,}0625$, hasilnya $0{,}3125 = 31{,}25\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tentukan bentuk desimal dan persen dari $\frac{3}{16}$ ($0{,}1875$; $18{,}75\%$) dan $\frac{7}{16}$ ($0{,}4375$; $43{,}75\%$). Latihan: hitung $\frac{9}{16}$ ($0{,}5625$; $56{,}25\%$) tanpa kertas.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada penyebut $8$ dan $16$; kelipatan $32$ tidak diwajibkan hafal.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam hafalan Bab 3 Subbab D ke tingkat refleks mental.</p>
-  <h4>Kesalahan umum</h4><p>Salah menjumlahkan $0{,}25 + 0{,}0625$ karena tidak menyejajarkan nilai tempat menjadi $0{,}2500 + 0{,}0625$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi rasio sebagian ukuran terhadap satu satuan utuh (seperti 3/4 m atau 250 g dari 1 kg) ke dalam tiga bentuk secara konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan satuan terlebih dahulu sebelum membentuk pecahan (250 g / 1000 g = 1/4).</li>
+    <li>Menyatakan 3/4 m = 0,75 m = 75% dari 1 meter.</li>
+    <li>Menyatakan 600 mL dari 1 liter sebagai 3/5 = 0,6 L = 60%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio dua besaran ukur hanya valid jika pembilang dan penyebut memiliki satuan yang sama, baru kemudian dikonversi antara pecahan, desimal, dan persen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rasio = Ukuran_bagian / Ukuran_utuh (dalam satuan sama) menjadi konversi ke desimal dan persen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari pita sepanjang 1 meter (100 cm), dipakai 45 cm. Nyatakan bagian yang terpakai dalam pecahan sederhana, desimal meter, dan persen. Penyelesaian: 45/100 = 9/20 bagian = 0,45 m = 45%. Latihan: Dari 1 kg (1000 g) tepung, tersisa 375 g. Nyatakan sisa tepung dalam pecahan sederhana, desimal kilogram, dan persen. Kunci: 3/8 bagian = 0,375 kg = 37,5%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas konversi rasio bagian-terhadap-utuh, bukan konversi tangga satuan metrik secara umum (dibahas di Buku 21).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 2B-2C dan Bab 15A ke konteks ukuran fisik. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membagi angka berbeda satuan, misalnya menulis 45 cm dari 1 m sebagai 45/1.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Hafalan Keluarga Seperlima, Sepersepuluh, dan Seperduapuluh</h3></summary>
+  <summary><h3>B. Mengubah komposisi campuran atau resep dari persen ke pecahan bagian</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengaitkan kelipatan $\frac{1}{5} = 0{,}2 = 20\%$ dan $\frac{1}{20} = 0{,}05 = 5\%$ untuk konversi seketika.</p>
-  <h4>Poin bahasan</h4><ul><li>Kelipatan $20\%$ untuk perlima</li><li>Kelipatan $5\%$ untuk perduapuluh</li><li>Kelipatan $4\%$ untuk perduapuluhlima ($\frac{1}{25} = 0{,}04$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $b \in \{5, 10, 20, 25, 50\}$, kalikan pembilang dengan nilai satuan persen masing-masing ($20\%, 10\%, 5\%, 4\%, 2\%$) (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\frac{13}{20}$: $13 \times 5\% = 65\% = 0{,}65$. Hitung $\frac{17}{25}$: $17 \times 4\% = 68\% = 0{,}68$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan secara mental: $\frac{7}{20}$ ($35\%$), $\frac{9}{25}$ ($36\%$), dan $\frac{19}{50}$ ($38\%$). Latihan: ubah $0{,}84$ ($rac{21}{25}$) dan $0{,}45$ ($rac{9}{20}$) ke pecahan secara cepat.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pembagi $100$ yang lazim muncul pada tes cepat dan harga.</p>
-  <h4>Keterkaitan</h4><p>Mempercepat konversi Bab 5 Subbab A menjadi eksekusi lisan di bawah $3$ detik.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara pengali $5$ (untuk penyebut $20$) dan pengali $4$ (untuk penyebut $25$).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonversi komposisi bahan yang ditulis dalam persen atau desimal menjadi pecahan bagian paling sederhana agar mudah ditakar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah komposisi 40% air, 35% gula, 25% sirup menjadi 2/5, 7/20, dan 1/4.</li>
+    <li>Menyamakan penyebut pecahan hasil (8/20 + 7/20 + 5/20 = 20/20 = 1) untuk mengecek kelengkapan.</li>
+    <li>Menghitung takaran bahan jika total campuran 800 mL.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komposisi campuran adalah pembagian 100% total menjadi beberapa fraksi yang masing-masing dapat dinyatakan sebagai pecahan sederhana untuk menentukan rasio bagian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap komponen Pi% = Pi/100 disederhanakan; jumlah seluruh komponen wajib = 1 (100%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Minuman terdiri dari 60% susu, 25% teh, dan 15% gula. Nyatakan komposisi ketiganya dalam pecahan paling sederhana dan desimal. Penyelesaian: Susu 60% = 3/5 = 0,60; Teh 25% = 1/4 = 0,25; Gula 15% = 3/20 = 0,15. Cek jumlah: 0,60 + 0,25 + 0,15 = 1,00. Latihan: Campuran cat berisi 0,55 bagian putih, 30% biru, dan sisanya kuning. Nyatakan ketiganya dalam pecahan sederhana. Kunci: Putih 11/20, biru 3/10, kuning 3/20 (15%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada komposisi total 100% tanpa reaksi kimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan Bab 10A dan Bab 8E dalam penyusunan rasio bahan. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung komponen sisa dengan mengurangkan dari 10, bukan dari 1 atau 100%.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Teknik Kompensasi dan Pembelahan untuk Penyebut $12, 15,$ dan $40$</h3></summary>
+  <summary><h3>C. Menyajikan proporsi hasil survei dari pecahan responden ke persen dan desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan dekomposisi faktor untuk menghitung $\frac{k}{12}$, $\frac{k}{15}$, dan $\frac{k}{40}$ secara mental.</p>
-  <h4>Poin bahasan</h4><ul><li>Relasi $\frac{1}{12} = \frac{1}{2} \times \frac{1}{6} = 8\frac{1}{3}\%$</li><li>Relasi $\frac{1}{15} = \frac{1}{3} \times \frac{1}{5} = 6\frac{2}{3}\%$</li><li>Relasi $\frac{1}{40} = \frac{1}{10} \times \frac{1}{4} = 2{,}5\%$ ($0{,}025$)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pecahan satuan $\frac{1}{ab}$ dihitung secara mental dengan membagi representasi $\frac{1}{a}$ oleh $b$ (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{3}{40}$: karena $\frac{1}{40} = 0{,}025 = 2{,}5\%$, maka $\frac{3}{40} = 3 \times 2{,}5\% = 7{,}5\% = 0{,}075$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung secara mental: $\frac{7}{40}$ ($17{,}5\%$; $0{,}175$) dan $\frac{5}{12}$ ($41\frac{2}{3}\%$). Latihan: tentukan $\frac{2}{15}$ ($13\frac{1}{3}\%$) dan $\frac{11}{40}$ ($27{,}5\%$).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada pembilang kecil atau bilangan yang mudah dibagi.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum penyebut non-trivial pada latihan tanpa kalkulator.</p>
-  <h4>Kesalahan umum</h4><p>Membagi $16\frac{2}{3}\%$ dengan $2$ secara keliru menjadi $8\frac{2}{3}\%$ alih-alih $8\frac{1}{3}\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah rasio cacah responden (bagian/total) menjadi desimal dan persen agar data dua survei berbeda ukuran dapat dibandingkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyederhanakan rasio cacah sebelum dikonversi (18 dari 24 siswa menjadi 18/24 = 3/4 = 0,75 = 75%).</li>
+    <li>Membandingkan 18/24 siswa kelas A dengan 21/30 siswa kelas B lewat persen (75% vs 70%).</li>
+    <li>Menangani total responden yang tidak membagi 100 secara bulat melalui pembulatan satu desimal (7/15 ≈ 46,7%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proporsi survei adalah perbandingan frekuensi kategori terhadap ukuran sampel (f/n). Mengonversinya ke persen menormalkan ukuran sampel ke basis 100.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Proporsi = f/n menjadi sederhanakan menjadi desimal (f : n) menjadi persen (f/n x 100%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di kelas A, 18 dari 24 siswa memilih IPA; di kelas B, 21 dari 30 siswa memilih IPA. Nyatakan masing-masing dalam pecahan sederhana, desimal, dan persen, lalu tentukan kelas dengan proporsi lebih tinggi. Penyelesaian: Kelas A = 18/24 = 3/4 = 0,75 = 75%; Kelas B = 21/30 = 7/10 = 0,70 = 70%. Jadi Kelas A lebih tinggi. Latihan: Dari 40 peserta, 14 memilih daring dan sisanya luring. Nyatakan proporsi keduanya dalam desimal dan persen. Kunci: Daring 14/40 = 0,35 = 35%; Luring 26/40 = 0,65 = 65%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada konversi proporsi deskriptif, bukan uji hipotesis statistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 9B dan Bab 12B pada pembacaan data kategorik. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan angka mentah responden (21 lebih dari 18) tanpa membagi dengan jumlah total siswa masing-masing kelas.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Trik Persen Komplementer dan Dekomposisi Pecahan Mendekati 1</h3></summary>
+  <summary><h3>D. Mengonversi tingkat kemajuan proyek dan kapasitas penyimpanan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung konversi pecahan dekat $1$ (misal $\frac{19}{20}$, $\frac{23}{25}$, $\frac{7}{8}$) dengan mengurangkan komplemennya dari $100\%$ atau $1{,}00$.</p>
-  <h4>Poin bahasan</h4><ul><li>Identitas $\frac{b-k}{b} = 1 - \frac{k}{b}$</li><li>Pengurangan mental dari $100\%$</li><li>Pengurangan desimal dari $1{,}000$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika $a$ dekat dengan $b$, hitung $(1 - \text{des}(\frac{b-a}{b}))$ atau $(100 - \text{persen}(\frac{b-a}{b}))\%$ agar perkalian lebih kecil (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{23}{25}$: komplemennya $\frac{2}{25} = 8\%$, sehingga $\frac{23}{25} = 100\% - 8\% = 92\% = 0{,}92$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konversikan $\frac{39}{40}$ ($100\% - 2{,}5\% = 97{,}5\%$) dan $\frac{15}{16}$ ($100\% - 6{,}25\% = 93{,}75\%$). Latihan: hitung $\frac{47}{50}$ ($94\%$) secara mental.</p>
-  <h4>Batas Cakupan</h4><p>Efektif khusus untuk $a \gt  \frac{b}{2}$.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan prinsip komplemen Bab 8 Subbab D ke perhitungan konversi cepat.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengurangkan desimal dari $1{,}0000$, misal menulis $1 - 0{,}0625 = 0{,}9475$ akibat lupa meminjam $1$ pada ribuan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah rasio kapasitas atau progres kerja (seperti 625 MB dari 1000 MB atau 15 dari 20 tugas) ke bentuk pecahan, desimal, dan persen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyederhanakan rasio kapasitas ribuan (625/1000 = 5/8 = 0,625 = 62,5%).</li>
+    <li>Menentukan sisa kapasitas atau sisa pekerjaan dalam tiga bentuk sekaligus (3/8 = 0,375 = 37,5%).</li>
+    <li>Menghitung konversi ketika kapasitas dasar bukan 1000 (misal 300 MB dari 500 MB = 3/5 = 60%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indikator kemajuan dan pemakaian kapasitas menyatakan rasio bagian terpakai terhadap kapasitas maksimum, serta komplemennya terhadap 1 sebagai ruang tersisa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terpakai = pakai / total; Tersisa = 1 - Terpakai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memori berkapasitas 800 MB sudah terisi 500 MB. Nyatakan bagian terisi dan bagian kosong dalam pecahan sederhana, desimal, dan persen. Penyelesaian: Terisi = 500/800 = 5/8 = 0,625 = 62,5%; Kosong = 3/8 = 0,375 = 37,5%. Latihan: Dari 25 modul belajar, 19 modul telah selesai. Nyatakan progres selesai dan belum selesai dalam persen dan desimal. Kunci: Selesai 76% = 0,76; Belum selesai 24% = 0,24.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan satuan kapasitas seragam (MB/MB atau modul/modul); konversi satuan komputer (KB/MB/GB) bukan fokus bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan teknik komplemen Bab 15E dalam pemantauan progres. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis rasio kosong sebagai 300/500 bukannya 300/800 (memakai bagian terisi sebagai penyebut).</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Konversi Cepat Desimal ke Persen dan Pecahan dalam Konteks Lisan</h3></summary>
+  <summary><h3>E. Membaca grafik lingkaran yang mencampur label pecahan, desimal, dan persen</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih respons cepat mengubah bilangan desimal acak ($0{,}375$; $0{,}04$; $1{,}25$) menjadi dua bentuk lainnya secara lisan.</p>
-  <h4>Poin bahasan</h4><ul><li>Asosiasi langsung $0{,}125 \leftrightarrow \frac{1}{8}$</li><li>Pemisahan bagian bulat pada desimal $\gt 1$</li><li>Uji kecepatan $10$ soal berturut-turut</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kefasihan dua arah tercapai bila waktu jeda mental pengenalan tripel inti $\lt  3$ detik per butir tanpa coretan (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diberikan $0{,}625$: langsung sebut $62{,}5\%$ (geser $2$ kanan) dan $\frac{5}{8}$ ($5 \times 0{,}125$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah secara lisan dalam $15$ detik: $0{,}15$ ($15\%, \frac{3}{20}$), $0{,}75$ ($75\%, \frac{3}{4}$), $1{,}4$ ($140\%, 1\frac{2}{5}$). Latihan: ubah $0{,}08$ dan $0{,}875$ ke dua bentuk lain.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk tripel konversi inti; bukan desimal acak $5$ angka.</p>
-  <h4>Keterkaitan</h4><p>Menjadi puncak penguasaan refleks konversi sebelum evaluasi menyeluruh di Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara $0{,}05 = 5\% = \frac{1}{20}$ dan $0{,}5 = 50\% = \frac{1}{2}$ saat menjawab terburu-buru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyeragamkan juring grafik lingkaran yang berlabel campuran dan mencari nilai juring yang belum diketahui.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah semua label juring yang diketahui ke persen (atau desimal) agar dapat dijumlahkan.</li>
+    <li>Mengurangkan jumlah juring yang diketahui dari 100% (atau 1) untuk menemukan juring tersisa.</li>
+    <li>Menyatakan juring tersisa ke ketiga bentuk (pecahan, desimal, persen).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah grafik lingkaran utuh melambangkan 1 keseluruhan atau 100%. Jika juring-juringnya dilabeli dengan notasi berbeda, seluruhnya harus disamakan ke satu bentuk sebelum dijumlahkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Juring_sisa = 100% - jumlah(Juring_diketahui_dalam_persen).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Grafik lingkaran terdiri dari 4 juring: A = 1/4, B = 0,35, C = 15%, dan D belum diketahui. Tentukan nilai D dalam persen, desimal, dan pecahan sederhana. Penyelesaian: A = 25%, B = 35%, C = 15%; jumlah = 75%. Maka D = 100% - 75% = 25% = 0,25 = 1/4. Latihan: Jika juring P = 2/5, Q = 0,18, dan R sisanya, tentukan R dalam persen dan pecahan paling sederhana. Kunci: P = 40%, Q = 18%, maka R = 42% = 21/50.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konversi persen ke sudut derajat 360 atau pembuatan grafik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan penjumlahan bentuk campuran dari Bab 14A-14C dalam membaca visual data. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjumlahkan angka 1/4 + 0,35 + 15 tanpa menyamakan satuannya ke persen atau desimal.</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Latihan Kelancaran Berjenjang dengan Target Akurasi 100%</h3></summary>
+  <summary><h3>F. Memverifikasi jumlah total bagian sama dengan 1 atau 100%</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun paket latihan bertingkat $3$ level (Dasar, Menengah, Kompleks) untuk menjaga keseimbangan kecepatan dan ketepatan.</p>
-  <h4>Poin bahasan</h4><ul><li>Level 1: Penyebut $2, 4, 5, 10$</li><li>Level 2: Penyebut $8, 20, 25, 40, 50$</li><li>Level 3: Penyebut $3, 6, 7, 9, 12, 16$ serta $\gt 100\%$</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan mental tidak boleh mengorbankan akurasi; target kelulusan latihan kelancaran adalah akurasi $\ge 95\%$ sebelum menaikkan kecepatan (Marecek et al., 2020, §6.1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Paket Level 2 ($5$ butir): $\frac{3}{8}$, $0{,}45$, $62{,}5\%$, $\frac{7}{20}$, $1{,}25$ — selesaikan dalam $45$ detik tanpa galat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kerjakan set latihan campuran Level 1–3 ($6$ butir) lalu periksa dengan kunci balik. Latihan: catat butir mana yang melambat agar diulang pada Bab 18.</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada pembiasaan latihan mandiri.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan siswa secara langsung menghadapi asesmen akhir Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Terus melaju ke level cepat meski masih sering salah di pergeseran koma $1\%$ vs $10\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaudit hasil konversi data multi-kategori dengan memastikan jumlah seluruh bagian tepat 1 (atau 100%) dan mendeteksi selisih pembulatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjumlahkan seluruh bagian dalam desimal atau persen untuk mengecek apakah hasilnya = 1,00 atau 100%.</li>
+    <li>Mengenali selisih kecil seperti 99,9% atau 100,1% akibat pembulatan pada data berulang.</li>
+    <li>Memeriksa kembali kategori yang keliru dikonversi bila total jauh dari 100% (misal 82% atau 115%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip partisi utuh mewajibkan jumlah fraksi seluruh kategori saling lepas sama dengan 1 (100%). Penyimpangan besar menandakan kesalahan konversi pada minimal satu kategori.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sigma(fraksi_i) == 1 (eksak) atau 100% +/- toleransi pembulatan kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hasil konversi 3 bagian adalah 1/4 = 25%, 3/8 = 37,5%, dan 3/8 = 32,5%. Periksa kelayakannya. Penyelesaian: 25% + 37,5% + 32,5% = 95% tidak sama dengan 100%; terdeteksi salah konversi pada 3/8 kedua (seharusnya 37,5%). Latihan: Tiga kategori bernilai 1/3, 1/3, dan 1/3 dibulatkan menjadi 33,3%; 33,3%; 33,3%. Mengapa jumlahnya 99,9% dan apakah konversi ini wajar? Kunci: Wajar, karena setiap suku dibulatkan ke bawah sebesar 0,033...% sehingga total kurang 0,1%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk audit konsistensi data partisi satu himpunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dan menghubungkan konsep galat pembulatan ke Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira total 99,9% akibat pembulatan 33,3% x 3 pasti salah hitung, padahal itu efek pembulatan ke bawah yang wajar (berbeda dengan selisih 5% yang merupakan salah konversi).</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 18: Evaluasi Menyeluruh: Menguji Konversi Pecahan, Desimal, dan Persen</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kompetensi buku dalam bentuk asesmen diagnostik, soal campuran bertingkat, pembuktian, dan strategi refleksi akhir.</p>
+<summary><h2>Bab 18: Taksiran dan Pembulatan Lintas Bentuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan menaksir nilai pecahan, desimal, dan persen ke tolok ukur terdekat, menguji kewajaran jawaban dengan batas atas-bawah, serta mengukur galat pembulatan.</p>
+
   <details>
-  <summary><h3>A. Tes Diagnostik Cepat 12 Butir (Tiga Arah Konversi)</h3></summary>
+  <summary><h3>A. Menaksir pecahan ke persen tolok ukur terdekat</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengukur ketuntasan konversi dasar dua arah pada pecahan, desimal, dan persen secara merata.</p>
-  <h4>Poin bahasan</h4><ul><li>$4$ butir pecahan $\leftrightarrow$ desimal</li><li>$4$ butir desimal $\leftrightarrow$ persen</li><li>$4$ butir pecahan $\leftrightarrow$ persen</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Setiap butir menuntut penulisan bentuk paling sederhana untuk pecahan dan tanda $\approx$ bila terjadi pembulatan (Ashlock, 2010; Marecek et al., 2020).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Contoh butir tes: lengkapi tabel kosong untuk baris $\frac{7}{8}$ ($0{,}875; 87{,}5\%$), baris $0{,}04$ ($\frac{1}{25}; 4\%$), dan baris $150\%$ ($1\frac{1}{2}; 1{,}5$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kerjakan $6$ butir diagnostik mencakup $\frac{9}{20}$, $0{,}375$, $64\%$, $1\frac{1}{4}$, $0{,}005$, dan $33\frac{1}{3}\%$. Latihan: identifikasi kategori konversi yang masih salah.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mengukur konversi tunggal tanpa konteks cerita.</p>
-  <h4>Keterkaitan</h4><p>Menjadi saringan awal evaluasi akhir dari materi Bab 1–6.</p>
-  <h4>Kesalahan umum</h4><p>Menyerahkan pecahan belum tereduksi atau lupa mencantumkan simbol $\%$.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkirakan nilai persen suatu pecahan berpenyebut rumit (seperti 19/41 atau 13/51) dengan menggeser pembilang atau penyebut ke rasio tolok ukur yang mudah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menaksir 19/41 ≈ 20/40 = 1/2 = 50%.</li>
+    <li>Menaksir 13/51 ≈ 13/52 = 1/4 = 25% (atau 12,5/50 = 25%).</li>
+    <li>Menaksir 29/40 ≈ 30/40 = 3/4 = 75%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran pecahan ke persen mengganti pembilang dan/atau penyebut dengan bilangan berdekatan yang rasionya merupakan tolok ukur (1/4, 1/3, 1/2, 2/3, 3/4, atau kelipatan 10%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b ≈ a'/b' dengan a'/b' merupakan pecahan tolok ukur menjadi konversi ke persen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Taksir nilai persen dari 19/41 dan 29/40. Penyelesaian: 19/41 ≈ 20/40 = 50% (nilai eksak 46,3%); 29/40 ≈ 30/40 = 75% (nilai eksak 72,5%). Latihan: Taksir nilai persen dari 11/45 dan 31/59. Kunci: 11/45 ≈ 11/44 = 1/4 = 25%; 31/59 ≈ 30/60 = 1/2 = 50%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk penaksiran cepat; bukan pengganti nilai eksak bila ketelitian penuh diminta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan tolok ukur Bab 1 dan Bab 15 untuk penaksiran cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah pembilang dan penyebut ke arah yang saling menjauh secara ekstrem sehingga hasil taksiran meleset lebih dari 15%.</p>
+
   </details>
+
   <details>
-  <summary><h3>B. Evaluasi Perbandingan, Pengurutan, dan Kriteria $2^m 5^n$</h3></summary>
+  <summary><h3>B. Menaksir desimal ke pecahan sederhana terdekat</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji kemampuan mengurutkan daftar campuran serta memprediksi apakah pecahan menghasilkan desimal berhenti atau berulang.</p>
-  <h4>Poin bahasan</h4><ul><li>Prediksi berhenti vs berulang via faktor prima penyebut</li><li>Pengurutan daftar $4$–$5$ bentuk campuran</li><li>Perbandingan dua bentuk dengan kali silang atau patokan</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Penguasaan teori dan prosedur diukur lewat ketepatan prediksi $b = 2^m 5^n$ serta urutan takmenurun yang mempertahankan bentuk asli (Ashlock, 2010; Marecek et al., 2020).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah $\frac{9}{24}$ berhenti (sederhana $\frac{3}{8}$, $8=2^3$, ya berhenti $0{,}375$) dan urutkan $\{0{,}37; \frac{3}{8}; 38\%, \frac{1}{3}\}$ ($\frac{1}{3} \lt  0{,}37 \lt  \frac{3}{8} \lt  38\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji sifat berhenti $\frac{14}{35}$ dan $\frac{7}{30}$, lalu urutkan $\{\frac{5}{8}; 62\%; 0{,}628; \frac{2}{3}\}$. Latihan: buktikan $0{,}666 \lt  \frac{2}{3}$ dengan pembagian dan kali silang.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada bilangan rasional positif.</p>
-  <h4>Keterkaitan</h4><p>Menguji materi Bab 2 Subbab C–E serta Bab 7–8 secara terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Menguji faktor prima $2^m 5^n$ sebelum menyederhanakan pecahan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan pecahan sederhana berpenyebut kecil (&lt;= 10) yang paling mendekati suatu bilangan desimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membandingkan jarak desimal terhadap daftar tolok ukur pecahan (1/5=0,2; 1/4=0,25; 1/3≈0,333; 3/8=0,375; 2/3≈0,667; 3/4=0,75).</li>
+    <li>Menaksir 0,32 ≈ 1/3 (jarak 0,013) lebih dekat daripada 3/10 (jarak 0,020).</li>
+    <li>Menaksir 0,74 ≈ 3/4 (jarak 0,01) dan 0,62 ≈ 5/8 (jarak 0,005).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran desimal ke pecahan memilih pecahan p/q berpenyebut kecil yang meminimalkan selisih |d - p/q|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari p/q dengan q in {2, 3, 4, 5, 6, 8, 10} yang nilai desimalnya memiliki selisih terkecil dengan d.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Taksir 0,32 dan 0,74 ke pecahan berpenyebut kurang dari atau sama dengan 4 terdekat. Penyelesaian: 0,32 dekat dengan 1/3 (0,333...), selisihnya 0,013; 0,74 dekat dengan 3/4 (0,75), selisihnya 0,01. Latihan: Taksir 0,24 dan 0,67 ke pecahan sederhana terdekat. Kunci: 1/4 (0,25) dan 2/3 (0,667).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pecahan penaksir berpenyebut kecil (2, 3, 4, 5, 6, 8, 10).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kebalikan dari Subbab 18A dan memanfaatkan tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu membulatkan ke persepuluhan terdekat (0,32 menjadi 3/10) dan mengabaikan 1/3 yang sebenarnya lebih dekat.</p>
+
   </details>
+
   <details>
-  <summary><h3>C. Evaluasi Soal Cerita Terpadu (Harga, Pengukuran, dan Bagian Sisa)</h3></summary>
+  <summary><h3>C. Menaksir persen ke pecahan satuan untuk perhitungan cepat</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji penerapan konversi pada masalah autentik ritel, pengukuran metrik/inci, dan komposisi dua tahap.</p>
-  <h4>Poin bahasan</h4><ul><li>Soal diskon/pajak dengan pengali desimal atau pecahan</li><li>Soal pengukuran metrik dan konversi inci $\frac{n}{8}\text{ in} \to \text{mm}$</li><li>Soal sisa dua tahap dengan bentuk campuran</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Penilaian mencakup ketepatan konversi, pemilihan bentuk efisien, satuan akhir, dan verifikasi total $= 100\%$ (Ashlock, 2010; Marecek et al., 2020).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Sebuah komponen berukuran $\frac{5}{8}\text{ in}$ ($0{,}625\text{ in} = 15{,}875\text{ mm}$) didiskon $15\%$ dari harga awal Rp80.000 menjadi Rp68.000.</p>
-  <h4>Contoh &amp; latihan</h4><p>Selesaikan: sebuah wadah $40\text{ L}$ diisi $\frac{3}{8}$ cairan A dan $40\%$ cairan B, sisanya cairan C — tentukan volume C dalam liter ($9\text{ L}$), pecahan ($\frac{9}{40}$), desimal ($0{,}225$), dan persen ($22{,}5\%$). Latihan: verifikasi jumlah volume A+B+C $= 40\text{ L}$.</p>
-  <h4>Batas Cakupan</h4><p>Maksimal $2$–$3$ langkah komputasi per soal cerita.</p>
-  <h4>Keterkaitan</h4><p>Menguji kompetensi terapan dari Bab 10, 11, dan 14.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengidentifikasi basis pengali pada tahap kedua atau kehilangan satuan pengukuran.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengganti persen tidak bulat atau rumit dengan pecahan satuan terdekat (1/3, 1/4, 1/5, 1/6, 1/8, 1/10) untuk menaksir hasil perkalian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menaksir 16,5% ≈ 16 2/3% = 1/6 dan 19,8% ≈ 20% = 1/5.</li>
+    <li>Menaksir 12,8% ≈ 12,5% = 1/8 dan 33,1% ≈ 33 1/3% = 1/3.</li>
+    <li>Mengaplikasikan taksiran pada bilangan bulat: 19,8% dari 450 ≈ 1/5 x 450 = 90.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran persen ke pecahan satuan memilih 1/n yang nilai persennya (100/n)% paling dekat dengan persen yang diberikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1/2=50%; 1/3≈33,3%; 1/4=25%; 1/5=20%; 1/6≈16,7%; 1/8=12,5%; 1/10=10%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Taksir nilai 16,5% dari 240 dan 33,1% dari 900. Penyelesaian: 16,5% ≈ 1/6 menjadi 1/6 x 240 = 40 (eksak 39,6); 33,1% ≈ 1/3 menjadi 1/3 x 900 = 300 (eksak 297,9). Latihan: Taksir 24,8% dari 360 dan 12,4% dari 640. Kunci: ≈ 1/4 x 360 = 90; ≈ 1/8 x 640 = 80.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk menaksir persen ke pecahan satuan 1/n.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambungkan Bab 16E dengan strategi taksiran numerik. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih pecahan yang jauh dari persen asal hanya karena penyebutnya membagi bilangan pokok.</p>
+
   </details>
+
   <details>
-  <summary><h3>D. Evaluasi Analisis Kesalahan dan Pembuktian Dua Arah</h3></summary>
+  <summary><h3>D. Menguji kewajaran hasil konversi dengan batas atas dan batas bawah</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji ketajaman siswa mendiagnosis jawaban konversi yang keliru dan membuktikan hasil benar dengan dua cara berbeda.</p>
-  <h4>Poin bahasan</h4><ul><li>Identifikasi jenis kesalahan (geser koma, bagi terbalik, belum sederhana, salah simbol)</li><li>Pembuktian ulang lewat jalur alternatif</li><li>Koreksi tertulis yang jelas</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Siswa dinyatakan tuntas konseptual bila mampu menjelaskan *mengapa* suatu jawaban salah sekaligus memperbaikinya dengan dua jalur sah (Ashlock, 2010; Marecek et al., 2020).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Diberikan klaim salah: '$\frac{3}{12}$ menghasilkan desimal berulang karena $12 = 2^2 \cdot 3$, dan $4\% = 0{,}4$'. Koreksi: $\frac{3}{12} = \frac{1}{4} = 0{,}25$ (berhenti) dan $4\% = \frac{4}{100} = 0{,}04$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diagnosis dan perbaiki: '$0{,}125 = 125\%$' dan '$\frac{2}{5} = 2{,}5$'. Latihan: buktikan $0{,}2\overline{7} = \frac{5}{18}$ dengan metode aljabar dan pembagian balik.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mencakup tipe kesalahan yang dibahas pada Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Menguji kedalaman pemahaman di atas sekadar kemampuan hitung mekanis.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mencoret jawaban salah dan menulis angka benar tanpa menjelaskan letak kesalahan konsepnya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mendeteksi kesalahan fatal hasil konversi (seperti salah letak koma) dengan mengapit pecahan di antara dua tolok ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapit pecahan antara dua kelipatan 1/4 atau 1/10 (misal 3/7 berada di antara 3/8=0,375 dan 3/6=0,5).</li>
+    <li>Memastikan hasil desimal/persen berada di dalam interval batas bawah dan batas atas.</li>
+    <li>Menolak jawaban 5/8 = 6,25% karena 5/8 lebih dari 1/2 (50%) dan kurang dari 1 (100%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji batas apit memverifikasi bahwa nilai konversi X memenuhi L kurang dari X kurang dari U, dengan L batas bawah dan U batas atas yang diketahui pasti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk 0 kurang dari a kurang dari b: jika b1 kurang dari b kurang dari b2, maka a/b2 kurang dari a/b kurang dari a/b1. Atau bandingkan terhadap {0, 0,25, 0,5, 0,75, 1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seseorang mengonversi 5/9 menjadi 0,055 (5,5%). Tunjukkan ketidakwajarannya dengan batas apit. Penyelesaian: Karena 5/10 kurang dari 5/9 kurang dari 5/8, maka nilainya wajib antara 0,50 (50%) dan 0,625 (62,5%); jawaban 0,055 jelas salah koma. Latihan: Tentukan batas bawah dan batas atas (dalam %) untuk 7/12 menggunakan penyebut 14 dan 10, lalu cek apakah 58,3% wajar. Kunci: 7/14 (50%) kurang dari 7/12 kurang dari 7/10 (70%), sehingga 58,3% wajar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menguji kewajaran magnitudo (orde besar), bukan ketelitian digit terakhir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat diagnostik cepat yang dipakai juga pada Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima mentah-mentah angka hasil pembagian tanpa mengecek apakah nilainya lebih besar dari 1/2 atau kurang dari 1/2.</p>
+
   </details>
+
   <details>
-  <summary><h3>E. Evaluasi Estimasi, Pilihan Bentuk, dan Galat Taksiran</h3></summary>
+  <summary><h3>E. Membedakan nilai eksak dan nilai hampiran dengan simbol = dan ≈</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengukur kemampuan menaksir konversi secara cepat, memilih representasi paling efisien, dan menilai kewajaran hasil.</p>
-  <h4>Poin bahasan</h4><ul><li>Penentuan taksiran patokan dan interval apit</li><li>Pemilihan bentuk optimal (pecahan vs desimal vs persen)</li><li>Perhitungan galat relatif sederhana</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kinerja diukur dari kemampuan memilih strategi paling hemat langkah (Bab 12) dan menolak angka takwajar (Bab 15) (Ashlock, 2010; Marecek et al., 2020).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $\frac{11}{35}$: apit di antara $\frac{11}{44} = 25\%$ dan $\frac{11}{33} = 33\frac{1}{3}\%$; taksir $\approx \frac{11}{35} \approx 31{,}4\%$, jauh lebih cepat daripada langsung membagi panjang saat hanya butuh rentang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pilih bentuk terbaik untuk $\frac{4}{9} \times 45$ (pecahan $\to 20$) dan taksir $\frac{19}{61}$ ke persen terdekat ($\approx \frac{20}{60} = 33\%$). Latihan: hitung galat relatif saat menaksir $\frac{1}{6}$ dengan $17\%$ ($2\%$ relatif).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menuntut presisi lebih dari $2$ desimal pada estimasi cepat.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 12 dan Bab 15 dalam satu bagian evaluasi.</p>
-  <h4>Kesalahan umum</h4><p>Tetap menghitung pembagian panjang $4$ digit padahal soal hanya meminta taksiran interval patokan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan tanda sama dengan (=) dan tanda hampir sama (≈) secara disiplin pada penulisan hasil konversi pecahan berhenti dan berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memakai '=' hanya untuk kesetaraan persis (3/8 = 0,375 = 37,5%; 1/3 = 0,3̅ = 33 1/3%).</li>
+    <li>Memakai '≈' setiap kali terjadi pemotongan atau pembulatan (1/3 ≈ 0,33 ≈ 33,3%).</li>
+    <li>Memeriksa konsistensi simbol pada setiap baris langkah penyelesaian.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol '=' menyatakan kesamaan nilai mutlak tanpa sisa, sedangkan simbol '≈' menyatakan pendekatan atau pembulatan sehingga terdapat selisih kecil tak nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan '=' jika selisih kedua ruas = 0; gunakan '≈' jika selisih kedua ruas tidak sama dengan 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Perbaiki penulisan berikut: 2/7 = 0,286 = 28,6%. Penyelesaian: 2/7 = 0,285714̅ tidak sama persis dengan 0,286, sehingga harus ditulis 2/7 ≈ 0,286 = 28,6%. Latihan: Beri tanda '=' atau '≈' yang tepat di antara pasangan ini: (a) 5/8 ... 62,5%; (b) 5/6 ... 83,3%; (c) 0,6̅ ... 2/3. Kunci: (a) =; (b) ≈; (c) =.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketepatan notasi matematika dalam penulisan konversi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan kembali kaidah Bab 4D, 5F, dan 11D secara eksplisit. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 2/3 = 0,67 lalu memakainya seakan-akan 0,67 bernilai eksak sama dengan 2/3.</p>
+
   </details>
+
   <details>
-  <summary><h3>F. Pemetaan Strategi Belajar dan Jembatan ke Rumpun Berikutnya</h3></summary>
+  <summary><h3>F. Mengukur galat pembulatan saat mengubah pecahan berulang ke persen dua desimal</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum profil penguasaan siswa di akhir buku dan mengarahkan transisi menuju perbandingan, rasio, dan aritmetika sosial (Rumpun 06).</p>
-  <h4>Poin bahasan</h4><ul><li>Checklist ketuntasan 3 jalur konversi + desimal berulang</li><li>Rencana penguatan pada topik berulang atau ketelitian koma</li><li>Pratinjau hubungan pecahan-desimal-persen dengan rasio ($a:b$) dan proporsi</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Penguasaan ekuivalensi $\frac{a}{b} = d = p\%$ menjadi prasyarat langsung bagi perbandingan senilai, skala, dan laju pada Rumpun 06.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Contoh peta lanjutan: kemampuan mengubah $0{,}75 = \frac{3}{4} = 75\%$ langsung dipakai untuk membaca rasio $3:4$ dan skala $1:400$ di buku berikutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lengkapi checklist mandiri untuk $5$ kompetensi inti buku ini dan tentukan $2$ topik yang perlu diulang. Latihan: tuliskan satu contoh kaitan antara persen dan rasio bagian-ke-bagian.</p>
-  <h4>Batas Cakupan</h4><p>Bersifat penutup dan pemetaan kurikulum; materi rasio penuh dibahas pada Buku 22–25.</p>
-  <h4>Keterkaitan</h4><p>Menutup Buku 20 secara utuh dan menyiapkan transisi ke Rumpun 06. Perbandingan, Rasio & Aritmetika Sosial.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap topik konversi selesai selamanya tanpa menyadari ia menjadi alat hitung utama pada aljabar dan statistika.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung galat absolut dan memeriksa batas toleransi ketika pecahan berulang dinyatakan sebagai persen dua angka di belakang koma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung nilai eksak persen dalam bentuk pecahan (1/3 = 33 1/3% = 33,333...%).</li>
+    <li>Menghitung selisih terhadap hasil pembulatan (33,33% memiliki galat 1/300% ≈ 0,0033%).</li>
+    <li>Memastikan galat pembulatan ke 2 desimal selalu kurang dari atau sama dengan 0,005%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat pembulatan adalah nilai mutlak selisih antara nilai eksak dan nilai hasil pembulatan. Untuk pembulatan ke k desimal pada persen, galat maksimumnya adalah 0,5 x 10^(-k)%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Galat = |P_eksak - P_bulat|. Untuk 2 desimal pada persen, Galat kurang dari atau sama dengan 0,005%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Berapa galat pembulatan ketika 1/6 = 16 2/3% dibulatkan menjadi 16,67%? Penyelesaian: 16,67 - 16 2/3 = 16 67/100 - 16 2/3 = (201 - 200)/300 = 1/300% ≈ 0,0033% (memenuhi batas kurang dari atau sama dengan 0,005%). Latihan: Hitung galat eksak saat 2/3 = 66 2/3% dibulatkan menjadi 66,7% (1 desimal). Kunci: 66 7/10 - 66 2/3 = 1/30% ≈ 0,033%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas galat absolut pembulatan konversi persen dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 18 dengan landasan kuantitatif bagi Bab 11F dan Bab 17F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira galat pembulatan 1/6 ke 16,67% adalah 0,67% (seharusnya selisih dari 16,666...% yaitu hanya 0,0033%).</p>
+
   </details>
+
 </details>
 
-<h2>Daftar Pustaka</h2>
-<ul>
-  <li>Ashlock, R. B. (2010). <em>Error Patterns in Computation: Using Error Patterns to Help Each Student Learn</em> (10th ed.). Pearson. ISBN 978-0-13-500910-9. <a href="https://www.pearson.com/en-us/subject-catalog/p/error-patterns-in-computation-using-error-patterns-to-help-each-student-learn/P200000000739/9780135009109">Pearson Catalog</a>.</li>
-  <li>Burton, D. M. (2011). <em>Elementary Number Theory</em> (7th ed.). McGraw-Hill. (§2.2–2.4, §4.1).</li>
-  <li>Kemendikdasmen RI. (2024). <em>Capaian Pembelajaran Matematika Kurikulum Merdeka (Fase C &amp; D: Pecahan, Desimal, dan Persen)</em>. Badan Standar, Kurikulum, dan Asesmen Pendidikan. <a href="https://kurikulum.kemendikdasmen.go.id/file/1718851677_manage_file.pdf">Dokumen Resmi Kemendikdasmen</a>.</li>
-  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em> (§5.3 Decimals and Fractions; §6.1 Understand Percent). OpenStax, Rice University. <a href="https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent">OpenStax Prealgebra 2e</a>.</li>
-  <li>National Institute of Standards and Technology (NIST) / International Yard and Pound Agreement (1959). <em>Exact Conversion Factor 1 inch = 25.4 mm</em>. Referensi tabel pecahan-desimal-milimeter: <a href="https://pifabricators.com/blogs/engineering-reference-conversion/fraction-decimal-chart">Fraction to Decimal Chart</a>.</li>
-  <li>Niven, I., Zuckerman, H. S., &amp; Montgomery, H. L. (1991). <em>An Introduction to the Theory of Numbers</em> (5th ed.). John Wiley &amp; Sons. ISBN 978-0-471-62546-9.</li>
-  <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2019). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (10th ed.). Pearson. <a href="https://www.pearsonhighered.com/assets/preface/0/1/3/4/013480208X.pdf">Pearson Preface PDF</a>.</li>
-</ul>
+<details>
+<summary><h2>Bab 19: Diagnosis Kesalahan Lazim Konversi Tiga Bentuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah empat pola kesalahan paling sering terjadi dalam konversi pecahan, desimal, dan persen, serta menetapkan prosedur audit mandiri tiga langkah.</p>
+
+  <details>
+  <summary><h3>A. Kesalahan menggeser koma saat mengubah desimal ke persen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis dan memperbaiki kesalahan klasik seperti menganggap 0,5 = 5% atau 0,04 = 40% akibat tidak menggeser koma tepat dua langkah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memeriksa kasus 0,5 yang sering keliru ditulis 5% (hanya geser 1 langkah, bukan 2).</li>
+    <li>Memeriksa kasus 0,04 yang keliru ditulis 40% atau 0,4%.</li>
+    <li>Mengoreksi dengan menuliskan 0,5 = 0,50 = 50/100 = 50% dan 0,04 = 4/100 = 4%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan geser koma terjadi ketika pembaca langsung menyalin digit bukan nol di belakang koma ke depan tanda % tanpa mempertahankan nilai tempat perseratusannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan perbaikan wajib: sebelum melepas koma menjadi %, pastikan ada tepat dua angka di belakang koma (0,5 menjadi 0,50 menjadi 50%; 0,04 menjadi 4%; 0,004 menjadi 0,4%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Koreksi jawaban salah berikut: (a) 0,6 = 6%; (b) 0,09 = 90%. Penyelesaian: (a) 0,6 = 0,60 = 60/100 = 60%; (b) 0,09 = 9/100 = 9%. Latihan: Temukan dan perbaiki jawaban yang salah di antara: 0,8 = 8%; 0,03 = 3%; 0,25 = 25%; 0,005 = 5%. Kunci: Yang salah 0,8 = 8% (benar 80%) dan 0,005 = 5% (benar 0,5%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kesalahan arah konversi desimal ke persen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti peringatan pada Bab 8A-8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan hafalan visual angka tanpa mengecek apakah 0,5 lebih besar atau lebih kecil daripada 10% (0,1).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kesalahan menyamakan pembilang atau penyebut langsung menjadi desimal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengatasi kebiasaan keliru menulis pecahan a/b langsung sebagai 0,ab atau a,b (misalnya menulis 3/4 = 3,4 atau 0,34).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memahami bahwa garis pecahan adalah operasi pembagian (3 : 4), bukan pemisah koma desimal.</li>
+    <li>Membuktikan kontradiksi: 3,4 lebih dari 1 sedangkan 3/4 kurang dari 1; dan 0,34 kurang dari 1/2 sedangkan 3/4 lebih dari 1/2.</li>
+    <li>Mengoreksi dengan metode penyebut setara (3/4 = 75/100 = 0,75).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan penyalinan digit pecahan ke desimal muncul karena menganggap angka pembilang dan penyebut dapat digabung langsung dengan tanda koma tanpa pembagian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>a/b tidak sama dengan a,b dan a/b tidak sama dengan 0,ab (kecuali kasus kebetulan tertentu yang amat jarang); selalu lakukan a : b atau perluas b ke 10^k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengapa 2/5 tidak mungkin bernilai 0,25 atau 2,5? Penyelesaian: 2/5 kurang dari setengah (0,5) sehingga tidak mungkin 2,5; dan 0,25 = 25/100 = 1/4 tidak sama dengan 2/5. Yang benar 2/5 = 4/10 = 0,4. Latihan: Perbaiki kesalahan berikut: (a) 3/5 = 3,5; (b) 1/4 = 0,14; (c) 7/8 = 0,78. Kunci: (a) 0,6; (b) 0,25; (c) 0,875.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kesalahan konversi pecahan ke desimal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat prinsip dasar Bab 3 dan Bab 4A. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas V (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tanda '/' pada 3/4 berfungsi mirip tanda koma pada 3,4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan menghilangkan koma atau tanda persen tanpa membagi 100</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis kesalahan pada konversi persen berkoma ke desimal/pecahan, seperti menulis 2,5% = 0,25 atau 0,5% = 0,5.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengoreksi 2,5% = 0,25 (salah 10x) menjadi 2,5 : 100 = 0,025 = 1/40.</li>
+    <li>Mengoreksi 0,5% = 0,5 (salah 100x) menjadi 0,5 : 100 = 0,005 = 1/200.</li>
+    <li>Mengoreksi 12,5% = 1,25 (salah 10x) menjadi 0,125 = 1/8.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen yang sudah memiliki koma desimal sering mengecoh karena pembaca merasa 'sudah ada koma' atau hanya menggeser koma satu langkah ke kiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajib hitung dua langkah ke kiri dari posisi koma lama: 2,5% menjadi 02,5% menjadi 0,025.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seorang siswa menulis 4,5% = 0,45 = 9/20. Tunjukkan letak kesalahannya dan perbaiki. Penyelesaian: Siswa hanya membagi dengan 10 (geser 1 langkah), bukan 100. Hasil yang benar adalah 4,5 : 100 = 0,045 = 45/1000 = 9/200. Latihan: Periksa dan perbaiki: (a) 1,2% = 0,12; (b) 0,8% = 0,08. Kunci: (a) benar 0,012; (b) benar 0,008.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kesalahan konversi persen berkoma ke desimal atau pecahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti Bab 8F dan Bab 10C/10F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan nol pengisi di belakang koma setelah membuang tanda % pada persen di bawah 10%.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan menyamakan desimal berulang terpotong dengan nilai eksak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengoreksi kesalahan menganggap 0,33 = 1/3 atau 66,6% = 2/3 pada soal perbandingan maupun pengubahan balik ke pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan 0,33 (= 33/100) dari 0,3̅ (= 1/3) yang berselisih 1/300.</li>
+    <li>Membedakan 0,67 (= 67/100) dari 0,6̅ (= 2/3) yang berselisih 1/300.</li>
+    <li>Mengoreksi pengubahan 1/6 ≠ 16,6% (eksaknya 16 2/3%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemotongan ekor berulang menghasilkan nilai hampiran yang tidak lagi ekuivalen secara eksak dengan pecahan asalnya, sehingga dapat membalikkan hasil perbandingan atau hitungan besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>0,33 = 33/100 kurang dari 33/99 = 1/3; 0,66 = 66/100 kurang dari 2/3 kurang dari 67/100 = 0,67.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Benarkah pernyataan 0,33 x 300 = 1/3 x 300? Penyelesaian: Salah; 0,33 x 300 = 99, sedangkan 1/3 x 300 = 100. Selisih 1 muncul karena 0,33 bukan nilai eksak 1/3. Latihan: Tentukan selisih pecahan antara 0,67 dan 2/3, lalu tentukan mana yang lebih besar. Kunci: 67/100 - 2/3 = 1/300, sehingga 0,67 lebih dari 2/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada perbedaan nilai eksak vs terpotong pada pola berulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum temuan Bab 7A, 11D, 12C, dan 18E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai 0,33 atau 0,67 dari soal pilihan ganda lalu menyimpannya sebagai nilai eksak saat mengubah kembali ke pecahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur audit mandiri tiga langkah untuk mengoreksi hasil konversi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan protokol pemeriksaan diri tiga langkah sebelum mengesahkan jawaban konversi apa pun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1 (Uji Kewajaran/Batas): cek apakah nilai berada di sisi yang benar terhadap 0, 0,5, dan 1.</li>
+    <li>Langkah 2 (Uji Konversi Balik): ubah jawaban kembali ke bentuk asal untuk mengecek kecocokan.</li>
+    <li>Langkah 3 (Uji Bentuk Final): pastikan pecahan sudah paling sederhana (FPB = 1) dan simbol '=' atau '≈' tepat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit mandiri tiga langkah adalah daftar periksa sistematis yang menyaring kesalahan orde besar (Langkah 1), kesalahan hitung (Langkah 2), dan kesalahan format penulisan (Langkah 3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek 1 (Batas 0,5 / 1) menjadi Cek 2 (Balik arah) menjadi Cek 3 (FPB=1 &amp; simbol =/≈).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Terapkan audit 3 langkah pada klaim 7/20 = 3,5%. Penyelesaian: Cek 1: 7/20 mendekati 7/14=50% dan kurang dari 10/20=50%, sedangkan 3,5% sangat kecil (&lt; 5%), gagal di Langkah 1! Konversi ulang: 7/20 = 35/100 = 35% (Cek 2: 35/100 = 7/20; Cek 3: FPB(7,20)=1, simbol '=' tepat). Latihan: Audit klaim '0,12 = 12/10 = 6/5 = 120%' menggunakan 3 langkah. Kunci: Gagal di Cek 1 (0,12 kurang dari 1 sedangkan 120% lebih dari 1); perbaikan: 0,12 = 12/100 = 3/25 = 12%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 19 dengan satu kerangka kerja pemeriksaan untuk seluruh jenis soal konversi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan verifikasi dari Bab 2F, 4E, 6F, 13G, dan 18D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan Cek 1 (kewajaran) sehingga kesalahan koma 10x atau 100x lolos tanpa disadari.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Proyek Kartu Tiga Bentuk dan Evaluasi Terpadu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh materi buku melalui proyek pembuatan kartu memori ekuivalen, garis bilangan terpadu, penyusunan soal multi-bentuk, simulasi cepat, dan evaluasi akhir 15 butir.</p>
+
+  <details>
+  <summary><h3>A. Merancang set kartu memori ekuivalen pecahan, desimal, dan persen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun 12 hingga 15 pasang set kartu belajar (masing-masing 3 kartu: pecahan, desimal, persen) yang mencakup keluarga utama dan kasus jebakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih perwakilan tiap keluarga: 1/2, 1/4, 3/4, 1/5, 3/5, 1/8, 3/8, 7/8, 1/3, 2/3, 1/6, 1/20, 1/25, dan 1 1/4.</li>
+    <li>Menulis setiap kartu dengan format bersih tanpa kunci jawaban di sisi depan.</li>
+    <li>Menyertakan pasangan jebakan (misal 0,5 = 50% dipasangkan di dekat 0,05 = 5%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Set kartu tiga bentuk adalah media permainan pencocokan (triad matching) di mana satu nilai diwakili oleh tiga kartu terpisah: satu pecahan paling sederhana, satu desimal, dan satu persen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Total kartu = 3 x N (misal 12 nilai = 36 kartu). Setiap triad harus diverifikasi memenuhi a/b = d = P%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Susun triad lengkap untuk nilai 3/8 dan nilai jebakan 0,05. Penyelesaian: Triad 1: [3/8], [0,375], [37,5%]; Triad 2: [1/20], [0,05], [5%]. Latihan: Lengkapi 3 triad berikut: (a) [13/20]; (b) [0,04]; (c) [125%]. Kunci: (a) 0,65 &amp; 65%; (b) 1/25 &amp; 4%; (c) 1 1/4 (5/4) &amp; 1,25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya merancang isi matematis set kartu yang valid dan bebas duplikasi nilai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengorganisasi seluruh tabel keluarga Bab 15 menjadi alat latihan aktif. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat dua triad berbeda yang ternyata bernilai sama (misal membuat triad 2/4 dan triad 1/2 dalam satu set) sehingga menimbulkan ambiguitas saat bermain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membangun garis bilangan kelas yang memadukan tiga representasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun proyek garis bilangan berskala dari 0 hingga 1,5 yang memuat minimal 15 titik berlabel campuran pecahan, desimal, dan persen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan skala seragam (misal 1 satuan = 20 cm, sehingga 0,05 = 1 cm) pada rentang [0; 1,5].</li>
+    <li>Menempatkan label secara berselang-seling antara pecahan, desimal, dan persen tanpa tumpang tindih.</li>
+    <li>Menyertakan penanda khusus untuk bilangan berulang seperti 1/3 (0,3̅) dan 2/3 (66 2/3%).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis bilangan tiga representasi adalah peta spasial berskala proporsional yang menunjukkan kepadatan dan urutan bilangan pecahan, desimal, dan persen dalam satu sumbu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Posisi jarak (cm) = nilai_desimal x skala_per_satuan. Untuk skala 20 cm/satuan, titik 5/8 (0,625) berada di 0,625 x 20 = 12,5 cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada garis bilangan [0; 1,5] dengan skala 1 satuan = 20 cm, tentukan posisi cm untuk 1/8; 0,45; 85%; dan 1 1/5. Penyelesaian: 1/8 = 0,125 menjadi 2,5 cm; 0,45 menjadi 9 cm; 85% = 0,85 menjadi 17 cm; 1 1/5 = 1,2 menjadi 24 cm. Latihan: Dengan skala sama (20 cm/satuan), di cm ke berapa letak 3/4; 110%; dan 1,35? Kunci: 15 cm; 22 cm; dan 27 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada perhitungan koordinat skala dan penempatan urutan yang akurat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 1E dan Bab 13E melewati angka 1 hingga 1,5. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jarak 110% sebagai 1,10 cm bukannya mengalikannya dengan skala 20 cm/satuan (seharusnya 22 cm).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyusun soal cerita multi-bentuk dengan tiga tingkat kesulitan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang soal cerita orisinal yang menuntut konversi lintas bentuk beserta kunci langkah penyelesaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tingkat Dasar: membandingkan dua bentuk dalam konteks harian (misal 3/5 vs 55%).</li>
+    <li>Tingkat Menengah: mengurutkan 4-5 bentuk campuran atau operasi penjumlahan/pengurangan campuran.</li>
+    <li>Tingkat Lanjut: menggabungkan persen lebih dari 100%, pecahan berulang, dan uji kewajaran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita multi-bentuk yang baik menyajikan data dalam minimal dua notasi berbeda (misal pecahan dan persen) dengan satu pertanyaan yang hanya bisa dijawab setelah konversi dilakukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Struktur soal: (1) Konteks &amp; data multi-bentuk; (2) Pertanyaan terukur; (3) Kunci dengan langkah konversi + verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh (Tingkat Menengah): Sebuah tangki terisi 3/8 kapasitas, lalu ditambah 25% kapasitas, dan menguap 0,125 bagian. Berapa persen dan pecahan bagian tangki yang masih terisi? Penyelesaian: 3/8 = 37,5%; tambah 25% menjadi 62,5%; kurangi 0,125 = 12,5% menjadi sisa 50% = 1/2 bagian. Latihan: Selesaikan soal Tingkat Dasar ini: Dina membaca 2/5 buku, sedangkan Rian membaca 45% buku yang sama. Siapa yang membaca lebih banyak dan berapa selisihnya dalam desimal? Kunci: Rian lebih banyak; selisih 0,45 - 0,40 = 0,05 bagian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Soal cerita dibatasi pada operasi dan perbandingan lintas bentuk, bukan materi aljabar persamaan kuadrat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 14, 16, dan 17 ke dalam perancangan masalah. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3 &amp; §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat soal cerita yang angkanya memicu hasil negatif tak masuk akal (misal tangki tersisa -10%) karena lupa menguji jumlah bagian sebelum soal dirilis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Simulasi konversi cepat berwaktu tanpa alat bantu hitung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kecepatan dan ketepatan konversi melalui paket simulasi 10 soal acak yang menuntut akurasi 100% dalam waktu singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengombinasikan soal arah pecahanmenjadidesimal, desimalmenjadipersen, persenmenjadipecahan, dan kasus kurang dari 1% serta lebih dari 100%.</li>
+    <li>Menggunakan trik tolok ukur dan komplemen (Bab 15) sebelum memakai pembagian panjang.</li>
+    <li>Mencatat jenis soal yang paling lama dikerjakan untuk latihan ulang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simulasi berwaktu mengukur otomatisasi konversi dengan membatasi waktu per butir sehingga pembaca terdorong memakai pola keluarga bilangan, bukan hitung bersusun lambat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target efisiensi: kurang dari atau sama dengan 15 detik per konversi keluarga tolok ukur; kurang dari atau sama dengan 45 detik per konversi pembagian panjang atau desimal berulang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kerjakan 4 butir mini-simulasi berikut ke bentuk yang diminta: (1) 7/25 menjadi persen; (2) 0,06 menjadi pecahan sederhana; (3) 140% menjadi pecahan campuran; (4) 5/8 menjadi desimal. Penyelesaian: (1) 28%; (2) 3/50; (3) 1 2/5; (4) 0,625. Latihan: Kerjakan 4 butir lanjutan: (1) 0,008 menjadi persen; (2) 62,5% menjadi pecahan sederhana; (3) 9/20 menjadi desimal; (4) 2,75 menjadi pecahan campuran. Kunci: (1) 0,8%; (2) 5/8; (3) 0,45; (4) 2 3/4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada latihan kecepatan tanpa kalkulator untuk seluruh tipe dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan Bab 15F di bawah tekanan waktu sebelum masuk ke evaluasi final. Sejalan dengan Kemendikbudristek, Matematika SD/MI Kelas VI (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tergesa-gesa sehingga melupakan nol pengisi pada 0,008 menjadi 0,8% atau lupa menyederhanakan 6/100 menjadi 3/50.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi komprehensif: mengurutkan, membandingkan, dan mengonversi 15 soal terpadu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur ketuntasan penguasaan seluruh materi Buku 20 melalui evaluasi akhir yang mencakup konversi murni, desimal berulang, pengurutan, operasi campuran, dan aplikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian A (butir 1-5): konversi dua arah pecahan, desimal berhenti/berulang, dan persen (&lt;1% hingga &gt;100%).</li>
+    <li>Bagian B (butir 6-10): membandingkan dan mengurutkan deret campuran (termasuk bilangan negatif dan rapat).</li>
+    <li>Bagian C (butir 11-15): operasi hitung campuran, taksiran, dan koreksi kesalahan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi komprehensif adalah ujian akhir terstruktur yang menilai ketepatan prosedur, penyederhanaan FPB = 1, penggunaan simbol '=' dan '≈', serta konsistensi satuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skor ketuntasan = (jumlah jawaban benar dan tersederhanakan penuh / 15) x 100%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Selesaikan 3 contoh butir evaluasi berikut: (a) Ubah 0,16̅ ke pecahan sederhana; (b) Urutkan dari terkecil: 3/8; 35%; 0,36; (c) Hitung nilai eksak 1/3 + 0,5. Penyelesaian: (a) 15/90 = 1/6; (b) 35%; 0,36; 3/8; (c) 1/3 + 1/2 = 5/6. Latihan: Selesaikan 3 butir evaluasi berikut: (a) Ubah 225% ke pecahan campuran sederhana; (b) Bandingkan 7/12 dan 55%; (c) Hitung 3/4 - 0,35 + 10%. Kunci: (a) 2 1/4; (b) 7/12 lebih dari 55% (58,3̅% lebih dari 55%); (c) 0,5 (atau 1/2 atau 50%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup seluruh cakupan Bab 1 sampai Bab 19 tanpa keluar ke materi Bab 18, 19, atau 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi puncak pengujian seluruh kompetensi Buku 20 sebelum refleksi akhir di Subbab 20F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3 &amp; §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kehilangan poin di evaluasi akhir bukan karena tidak tahu caranya, melainkan lupa menyederhanakan pecahan akhir atau salah menulis urutan asli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Rubrik ketuntasan dan refleksi pemilihan bentuk terbaik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai pencapaian belajar berdasarkan rubrik skor evaluasi serta merumuskan ringkasan pribadi kapan memakai pecahan, desimal, atau persen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menetapkan ambang ketuntasan lebih dari atau sama dengan 85% (minimal 13 dari 15 butir benar tanpa salah konsep koma/pembulatan).</li>
+    <li>Memetakan butir yang salah ke bab rujukan terkait (misal salah desimal berulang menjadi ulangi Bab 7).</li>
+    <li>Menutup buku dengan kesiapan melangkah ke penerapan desimal pada uang dan pengukuran di Buku 21.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rubrik ketuntasan mengaitkan skor evaluasi dengan rekomendasi tindak lanjut spesifik per bab, sekaligus meninjau ulang kemampuan memilih representasi optimal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skor lebih dari atau sama dengan 13/15: tuntas siap lanjut ke Buku 21; Skor 10-12/15: ulangi bab bertema kesalahan; Skor kurang dari 10/15: ulangi Bab 1, 3, 8, dan 15.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seorang pembaca meraih skor 11/15 dengan 4 kesalahan semuanya pada kasus 0,25% dan 0,04 menjadi %. Bab mana yang perlu diulang? Penyelesaian: Rujuk kembali Bab 8D, 8F, 10F, dan 19A-19C tentang nol pengisi dan geser koma. Latihan: Jika sebuah soal meminta menghitung nilai tepat (2/3 x 0,75) lalu menyatakannya dalam persen, urutan bentuk mana yang paling tepat dipakai? Kunci: Ubah 0,75 = 3/4, kalikan 2/3 x 3/4 = 1/2, lalu ubah ke persen = 50%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup seluruh rangkaian Buku 20 tanpa menambah konsep baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengakhiri Buku 20 dengan jembatan logis menuju Buku 21 ('Desimal pada Uang dan Pengukuran') dalam kelompok 05. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap nilai 70% sudah cukup tuntas padahal kesalahan tersisa masih berupa kesalahan fatal pergeseran koma 10x atau 100x.</p>
+
+  </details>
+
+</details>
