@@ -310,7 +310,7 @@
 <h4>Batas Cakupan</h4>
   <p>Detail penuh pengodean ASN.1/SEC 1 dibatasi pada perbedaan representasi O vs titik afin; parsing byte lengkap dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-03D; Lanjutan: B36-04A (penjumlahan dua titik afin berbeda) dan B36-17B (pemeriksaan titik identitas). Sumber: Hankerson et al. (2004), Bagian 2.3.</p>
+  <p>Prasyarat: B36-03D; Lanjutan: B36-04A (penjumlahan dua titik afin berbeda) dan B36-17B (pemeriksaan titik identitas). Sumber: Hankerson et al. (2004), Bagian 3.1 &amp; 4.3.3; SECG SEC 1 v2.0 (2009), Bagian 2.3.3.</p>
 </details>
 </details>
 
@@ -784,7 +784,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pembangkitan parameter domain acak yang dapat diverifikasi (verifiably random curves) di FIPS 186-5.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-08B; Lanjutan: B36-08D (makna dan implikasi kofaktor h = #E(𝔽_p)/n). Sumber: Hankerson et al. (2004), Bagian 4.1.</p>
+  <p>Prasyarat: B36-08B; Lanjutan: B36-08D (makna dan implikasi kofaktor h = #E(𝔽_p)/n). Sumber: Hankerson et al. (2004), Bagian 4.2.</p>
 </details>
 <details>
 <summary><h3>D. Kofaktor sebagai istilah</h3></summary>
@@ -803,7 +803,7 @@
 <h4>Batas Cakupan</h4>
   <p>Protokol ECDH dengan kofaktor (Cofactor ECDH di NIST SP 800-56A Rev. 3) dan clamping RFC 7748 dirujuk lebih lanjut pada Bab 17.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-08C; Lanjutan: B36-08E (batas uji on-curve terhadap subgrup). Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.1.</p>
+  <p>Prasyarat: B36-08C; Lanjutan: B36-08E (batas uji on-curve terhadap subgrup). Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.2.</p>
 </details>
 <details>
 <summary><h3>E. Batas uji keanggotaan kurva</h3></summary>
@@ -822,7 +822,7 @@
 <h4>Batas Cakupan</h4>
   <p>Validasi penuh input titik termasuk serangan invalid-curve dibahas lebih lanjut pada Bab 17.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-08D; Lanjutan: B36-09A (masalah logaritma diskrit kurva elips) dan B36-17C. Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.1.</p>
+  <p>Prasyarat: B36-08D; Lanjutan: B36-09A (masalah logaritma diskrit kurva elips) dan B36-17C. Sumber: Washington (2008), Bagian 2.2 &amp; 4.1; Hankerson et al. (2004), Bagian 4.2–4.3.</p>
 </details>
 </details>
 
@@ -1424,7 +1424,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Ambil x_X dari X = (x_X, y_X). 2) Hitung v ← x_X mod n. 3) Kembalikan TERIMA jika v == r, selain itu TOLAK.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada contoh z = 0, X = (5, 1) memberikan v = 5 mod 19 = 5 == r, sehingga keputusan adalah TERIMA (accept = True). Pada contoh latihan B36-14C, X = (10, 6) memberi v = 10 mod 19 = 10 == r, juga TERIMA. Latihan: bila X = (5, 1) tetap diperoleh tetapi r yang dikirim bernilai 6, apakah hasilnya? Kunci: v = 5 ≠ 6, sehingga TOLAK.</p>
+  <p>Pada contoh z = 0, X = (5, 1) memberikan v = 5 mod 19 = 5 == r, sehingga keputusan adalah TERIMA (status = SAH). Pada contoh latihan B36-14C, X = (10, 6) memberi v = 10 mod 19 = 10 == r, juga TERIMA. Latihan: bila X = (5, 1) tetap diperoleh tetapi r yang dikirim bernilai 6, apakah hasilnya? Kunci: v = 5 ≠ 6, sehingga TOLAK.</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemulihan kunci publik (public key recovery) dari (r, s, z, rec_id) yang dipakai pada beberapa sistem kripto.</p>
 <h4>Keterkaitan</h4>
@@ -1511,7 +1511,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik pemulihan kunci parsial (lattice/LLL) ketika hanya beberapa bit MSB/LSB nonce yang bocor tanpa nonce reuse penuh.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15B; Lanjutan: B36-15D (rekonstruksi kunci privat d setelah k ditemukan). Sumber: Hankerson et al. (2004), Bagian 4.4.1 (syarat s₁ − s₂ ≢ 0 mod n); Washington (2008), Bagian 4.3.</p>
+  <p>Prasyarat: B36-15B; Lanjutan: B36-15D (rekonstruksi kunci privat d setelah k ditemukan). Sumber: Hankerson et al. (2004), Bagian 4.4.1 (syarat s₁ − s₂ ≢ 0 mod n); Washington (2008), Bagian 6.4.</p>
 </details>
 <details>
 <summary><h3>D. Rekonstruksi kurva contoh</h3></summary>
@@ -1774,7 +1774,7 @@
 
 <details>
 <summary><h2>Bab 18: Parameter kurva contoh dan klaim keamanan</h2></summary>
-<p><strong>Catatan:</strong> Kurva toy E/𝔽₁₇ memudahkan verifikasi aritmetika eksak dengan tangan maupun skrip, tetapi orde grup n = 19 membuatnya murni contoh pedagogis tanpa keamanan kriptografis. Batas bab: buku ini tidak memberikan rekomendasi pemilihan kurva produksi kustom ataupun estimasi bit keamanan di luar penegasan batas parameter toy. Rujukan: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
+<p><strong>Catatan:</strong> Kurva toy E/𝔽₁₇ memudahkan verifikasi aritmetika eksak dengan tangan maupun skrip, tetapi orde grup n = 19 membuatnya murni contoh pedagogis tanpa keamanan kriptografis. Batas bab: buku ini tidak memberikan rekomendasi pemilihan kurva produksi kustom ataupun estimasi bit keamanan di luar penegasan batas parameter toy. Rujukan: Hankerson et al. (2004), Bagian 4.2; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
 <details>
 <summary><h3>A. Masukan kurva contoh</h3></summary>
 <p><strong>Catatan:</strong> B36-18A — Masukan kurva contoh: Ringkasan lengkap tuple parameter domain toy (p, a, b, G, n, h) pada E/𝔽₁₇ dan perbedaan skalanya terhadap parameter domain standar.</p>
@@ -1792,7 +1792,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan koefisien numerik lengkap 256-bit milik P-256/secp256k1/Curve25519 di luar perbandingan skala.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-17E; Lanjutan: B36-18B (pencacahan penuh titik kurva toy). Sumber: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-17E; Lanjutan: B36-18B (pencacahan penuh titik kurva contoh). Sumber: Hankerson et al. (2004), Bagian 4.2; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
 <summary><h3>B. Enumerasi titik terbatas</h3></summary>
@@ -1811,7 +1811,7 @@
 <h4>Batas Cakupan</h4>
   <p>Enumerasi O(p) hanya praktis untuk p kecil (mis. p &lt; 10⁶); untuk kurva kriptografis 256-bit (p ≈ 10⁷⁷), enumerasi mustahil dan digantikan algoritma Schoof.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18A; Lanjutan: B36-18C (perbandingan orde kurva contoh terhadap kebutuhan keamanan). Sumber: Hankerson et al. (2004), Bagian 4.1 (parameter domain kurva contoh); Washington (2008), Bab 4.</p>
+  <p>Prasyarat: B36-18A; Lanjutan: B36-18C (perbandingan orde kurva contoh terhadap kebutuhan keamanan). Sumber: Hankerson et al. (2004), Bagian 4.2 (parameter domain kurva contoh); Washington (2008), Bab 4.</p>
 </details>
 <details>
 <summary><h3>C. Perbandingan orde kurva contoh</h3></summary>
@@ -1830,7 +1830,7 @@
 <h4>Batas Cakupan</h4>
   <p>Estimasi 0,5·log₂(n) hanya berlaku untuk serangan klasik generik pada kurva non-lemah; tidak berlaku untuk komputer kuantum.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18B; Lanjutan: B36-18D (pelabelan eksplisit non-produksi). Sumber: NIST FIPS 186-5 (2023), Bagian 6.1 (kurva standar P-256/P-384); Hankerson et al. (2004), Bagian 4.1.</p>
+  <p>Prasyarat: B36-18B; Lanjutan: B36-18D (pelabelan eksplisit non-produksi). Sumber: NIST FIPS 186-5 (2023), Bagian 6.1 (kurva standar P-256/P-384); Hankerson et al. (2004), Bagian 4.2.</p>
 </details>
 <details>
 <summary><h3>D. Label non-produksi</h3></summary>
@@ -1881,6 +1881,7 @@
   <li>National Institute of Standards and Technology (NIST). (2023). <em>SP 800-186: Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters</em>. DOI: 10.6028/NIST.SP.800-186.</li>
   <li>National Institute of Standards and Technology (NIST). (2018). <em>SP 800-56A Rev. 3: Recommendation for Pair-Wise Key-Establishment Schemes Using Discrete Logarithm Cryptography</em>. DOI: 10.6028/NIST.SP.800-56Ar3.</li>
   <li>Pornin, T. (2013). <em>RFC 6979: Deterministic Usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)</em>. IETF.</li>
+  <li>Standards for Efficient Cryptography Group (SECG). (2009). <em>SEC 1: Elliptic Curve Cryptography</em> (Version 2.0).</li>
   <li>Langley, A., Hamburg, M., &amp; Turner, S. (2016). <em>RFC 7748: Elliptic Curves for Security</em>. IRTF CFRG. DOI: 10.17487/RFC7748.</li>
   <li>Josefsson, S., &amp; Liusvaara, I. (2017). <em>RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA)</em>. IRTF CFRG. DOI: 10.17487/RFC8032.</li>
   <li>Krawczyk, H., &amp; Eronen, P. (2010). <em>RFC 5869: HMAC-based Extract-and-Expand Key Derivation Function (HKDF)</em>. IETF. DOI: 10.17487/RFC5869.</li>
