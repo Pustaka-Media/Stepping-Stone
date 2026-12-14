@@ -906,7 +906,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Persamaan Fournier &amp; Truesdell (1973) dengan konsentrasi dalam mol/kg: T = 1647 / [log10(Na/K) + beta·log10(sqrt(Ca)/Na) + 2,24] - 273,15, dengan beta = 4/3 untuk T &lt; 100 °C dan beta = 1/3 untuk T &gt; 100 °C.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur hitung: (1) konversi Na, K, Ca dari mg/L ke mol/kg; (2) hitung terlebih dahulu memakai beta = 4/3; (3) bila hasilnya &gt; 100 °C atau log10(sqrt(Ca)/K) negatif, hitung ulang memakai beta = 1/3; (4) terapkan koreksi Mg bila R = 100·Mg/(Mg+Ca+K) dalam ekuivalen &gt; 5%.</p>
+<p>Prosedur hitung: (1) konversi Na, K, Ca dari mg/L ke mol/kg; (2) hitung terlebih dahulu memakai beta = 4/3; (3) bila hasilnya &gt; 100 °C atau log10(sqrt(Ca)/Na) negatif, hitung ulang memakai beta = 1/3; (4) terapkan koreksi Mg bila R = 100·Mg/(Mg+Ca+K) dalam ekuivalen &gt; 5%.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Sampel air panas memiliki Na = 0,0478 mol/kg, K = 0,00332 mol/kg, dan Ca = 0,0010 mol/kg (sqrt(Ca) = 0,03162). Maka log10(Na/K) = log10(14,40) = 1,158 dan sqrt(Ca)/Na = 0,03162 / 0,0478 = 0,6615 (log10 = -0,1795). Uji beta = 4/3 memberi penyebut 1,158 + (4/3)(-0,1795) + 2,24 = 3,159 -&gt; T = 248,2 °C (&gt; 100 °C, sehingga wajib beralih ke beta = 1/3). Dengan beta = 1/3, penyebut = 1,158 + (1/3)(-0,1795) + 2,24 = 3,338 -&gt; T = 220,2 °C. Latihan: Mengapa hilangnya Ca akibat pengendapan kalsit/travertin di permukaan menaikkan suhu semu Na–K–Ca? (jawaban: menurunnya Ca memperkecil suku log10(sqrt(Ca)/Na) sehingga penyebut mengecil dan T tampak lebih tinggi).</p>
 <h4>Batas Cakupan</h4>
@@ -2306,7 +2306,7 @@
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan jarak horizontal yang jauh antara zona upflow di puncak gunung api dan manifestasi air netral di lembah kaki gunung.</p>
 <p><strong>Catatan:</strong> Kombinasi inversi MT 3D dengan data struktur sesar regional merupakan kunci utama memetakan zona permeabel di bawah batuan vulkanik muda.</p>
-<p><strong>Sumber:</strong> A. Bogie et al., Overview of the Wayang Windu geothermal field, Proceedings Indonesian Geothermal Association (2008); G. Muñoz (2014).</p>
+<p><strong>Sumber:</strong> I. Bogie, Y. I. Kusumah &amp; M. C. Wisnandary, Overview of the Wayang Windu geothermal field, West Java, Indonesia, Geothermics 37(3) (2008), hlm. 347–365; G. Muñoz (2014).</p>
 </details>
 <details>
 <summary><h3>C. Sistem tektonik-vulkanik Zona Sesar Sumatra: integrasi 3G di Ulubelu, Muara Laboh, dan Sarulla</h3></summary>
