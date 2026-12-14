@@ -502,7 +502,7 @@
   <p>Titik V_IL adalah tegangan masukan tertinggi di mana kemiringan VTC mencapai -1 sebelum transisi turun; V_IH adalah tegangan masukan terendah di mana kemiringan VTC kembali mencapai -1 setelah transisi turun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk r = 1 dan V_tn = |V_tp| = V_t: V_IL = (3 V_DD + 2 V_t) / 8 (hampiran kuadratik) dan V_IH = (5 V_DD - 2 V_t) / 8; atau melalui pendekatan linier sepotong: g = - (1 + r) * (V_M - V_tn) / (...) ~ -(I_Dn + I_Dp)... tepatnya g = -(g_mn + g_mp) * (r_on || r_op), sehingga V_IL ~ V_M - V_DD/(2|g|) dan V_IH ~ V_M + V_DD/(2|g|).</p>
+  <p>Untuk r = 1 dan V_tn = |V_tp| = V_t: V_IL = (3 V_DD + 2 V_t) / 8 (hampiran kuadratik) dan V_IH = (5 V_DD - 2 V_t) / 8; atau melalui pendekatan linier sepotong dengan bati tegangan tengah g = -(g_mn + g_mp) * (r_on || r_op), sehingga V_IL ~ V_M - V_DD/(2|g|) dan V_IH ~ V_M + V_DD/(2|g|).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah inverter simetris (V_DD = 1,8 V, V_t = 0,40 V, V_M = 0,90 V) memiliki g_mn + g_mp = 1,2 mS dan r_on || r_op = 12 kOhm. Maka gain transisi g = -1,2e-3 * 12e3 = -14,4. Menggunakan hampiran linier V_IL ~ 0,90 - 1,8/(2*14,4) = 0,838 V dan V_IH ~ 0,90 + 0,0625 = 0,963 V. Latihan: Hitung V_IL dan V_IH menggunakan rumus kuadratik eksak untuk beta_n = beta_p.</p>
@@ -1134,7 +1134,7 @@
   <p>Dengan rasio mobilitas r_mu = mu_n / mu_p = 2 dan lebar unit nMOS = 1, pMOS inverter = 2: Total lebar transistor pada NAND2 (nMOS = 2+2, pMOS = 2+2) adalah 8 unit (C_in = 4/3 C_inv); pada NOR2 (nMOS = 1+1, pMOS = 4+4) total lebar adalah 10 unit (C_in = 5/3 C_inv). Untuk N=4: C_in(NAND4) = 6/3 = 2 C_inv, sedangkan C_in(NOR4) = 9/3 = 3 C_inv.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk gerbang 3-input dengan resistansi pull-up dan pull-down setara inverter (1x nMOS, 2x pMOS), NAND3 memerlukan 3 nMOS berukuran 3x (paralel? bukan, seri -&gt; masing-masing 3x) dan 3 pMOS paralel 2x, sehingga setiap input melihat kapasitansi (3+2) = 5 unit (5/3 kali inverter). NOR3 memerlukan 3 nMOS paralel 1x dan 3 pMOS seri berukuran 3*2 = 6x, sehingga setiap input melihat (1+6) = 7 unit (7/3 kali inverter, 40% lebih berat!). Latihan: Hitung total lebar silikon dan kapasitansi per masukan untuk NAND4 dan NOR4 dengan rasio pMOS/nMOS = 2,5.</p>
+  <p>Contoh: Untuk gerbang 3-input dengan resistansi pull-up dan pull-down setara inverter (1x nMOS, 2x pMOS), NAND3 memerlukan 3 nMOS seri berukuran masing-masing 3x dan 3 pMOS paralel 2x, sehingga setiap input melihat kapasitansi (3+2) = 5 unit (5/3 kali inverter). NOR3 memerlukan 3 nMOS paralel 1x dan 3 pMOS seri berukuran 3*2 = 6x, sehingga setiap input melihat (1+6) = 7 unit (7/3 kali inverter, 40% lebih berat!). Latihan: Hitung total lebar silikon dan kapasitansi per masukan untuk NAND4 dan NOR4 dengan rasio pMOS/nMOS = 2,5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk CMOS planar bulk standar; pada teknologi FinFET ber-mobilitas lubang lebih seimbang (strain engineering), selisih r_mu menyempit namun prinsip perbandingan tetap berlaku.</p>
@@ -1328,10 +1328,10 @@
   <p>Jaringan jembatan (bridge network) adalah topologi transistor di mana terdapat transistor penghubung horizontal (jembatan) antar-cabang paralel sehingga jaringan tidak dapat difaktorkan menjadi bentuk seri-paralel murni.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk fungsi PDN berbasis jembatan F_PDN = A.D + B.E + A.C.E + B.C.D (5 transistor nMOS dengan C sebagai jembatan antara simpul tengah A-D dan B-E), graf dual planarnya menghasilkan jembatan PUN berjumlah 5 pMOS untuk F_PUN = (A'+B').(D'+E').(A'+C'+E').(B'+C'+D') — menghemat 4 transistor dibanding bentuk seri-paralel terfaktor (14 vs 10 transistor!).</p>
+  <p>Untuk fungsi PDN berbasis jembatan F_PDN = A.D + B.E + A.C.E + B.C.D (5 transistor nMOS dengan C sebagai jembatan antara simpul tengah A-D dan B-E), graf dual planarnya menghasilkan jembatan PUN berjumlah 5 pMOS untuk F_PUN = A'.B' + D'.E' + A'.C'.E' + B'.C'.D' (ekuivalen bentuk Product-of-Sums (A'+D').(B'+E').(A'+C'+E').(B'+C'+D')) — menghemat 4 transistor dibanding bentuk seri-paralel terfaktor (14 vs 10 transistor!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan B sejajar, sisi D dan E sejajar, dan C menghubungkan simpul tengah; saat (1,0,1,0,1), pMOS A=0 (aktif), B=1 (mati), C=0 (aktif? tidak, pMOS C menerima C=1 sehingga mati!), maka tidak ada jalur dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
+  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan B sejajar, sisi D dan E sejajar, dan C menghubungkan simpul tengah; saat (1,0,1,0,1), pMOS A=0 (aktif), B=1 (mati), pMOS C menerima masukan C=1 sehingga mati, maka tidak ada jalur dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk graf PDN yang planar; untuk graf non-planar, teknik jembatan tidak memiliki dual planar sederhana dan harus difaktorkan.</p>
@@ -1687,7 +1687,7 @@
   <p>g_inv = 3/3 = 1; g_NAND2 = (2+2)/3 = 4/3; g_NAND3 = (3+2)/3 = 5/3; g_NOR2 = (1+4)/3 = 5/3; g_NOR3 = (1+6)/3 = 7/3. Untuk AOI22 (Y = NOT(A.B + C.D)): PDN tiap nMOS = 2, PUN tiap pMOS = 4, sehingga g tiap pin = (2+4)/3 = 6/3 = 2,0, dan p_AOI22 ~ (2*2 + 2*4)/3 = 4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung g per pin dan p untuk gerbang OAI21 Y = NOT((A+B).C) dengan W_n,inv = 1, W_p,inv = 2 (total C_inv = 3). Di PDN: jalur seri terburuk melewati (A||B) seri C (2 nMOS seri), sehingga semua nMOS berukuran 2. Di PUN: cabang A.B seri (2 pMOS seri -&gt; ukuran 4), cabang C paralel (1 pMOS -&gt; ukuran 2). Maka: g_A = g_B = (2+4)/3 = 2,0; g_C = (2+2)/3 = 4/3 = 1,33. Total lebar difusi di simpul Y adalah nMOS (2+2? tergantung topologi berbagi difusi -&gt; ~2+2=4) + pMOS (4+2=6) -&gt; p_OAI21 ~ 10/3 = 3,3 (atau ~3). Latihan: Turunkan g per pin untuk AOI211 Y = NOT(A.B + C + D).</p>
+  <p>Contoh: Hitung g per pin dan p untuk gerbang OAI21 Y = NOT((A+B).C) dengan W_n,inv = 1, W_p,inv = 2 (total C_inv = 3). Di PDN: jalur seri terburuk melewati (A||B) seri C (2 nMOS seri), sehingga semua nMOS berukuran 2. Di PUN: cabang A.B seri (2 pMOS seri -&gt; ukuran 4), cabang C paralel (1 pMOS -&gt; ukuran 2). Maka: g_A = g_B = (2+4)/3 = 2,0; g_C = (2+2)/3 = 4/3 = 1,33. Dengan menempatkan blok paralel A||B di sisi keluaran Y, total lebar difusi di simpul Y adalah nMOS (2+2 = 4) + pMOS (4+2 = 6) -&gt; p_OAI21 = 10/3 = 3,33. Latihan: Turunkan g per pin untuk AOI211 Y = NOT(A.B + C + D).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai analitis g dan p dapat diekstrak lebih presisi dari simulasi SPICE seperti dijelaskan di Subbab 18.B.</p>
@@ -2081,7 +2081,7 @@
   <p>Batas atas pengisian melalui nMOS dengan V_G = V_DD dan V_B = 0: V_out,max = V_DD - [V_t0 + gamma * (sqrt(2*phi_F + V_out,max) - sqrt(2*phi_F))].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada V_DD = 1,8 V, V_t0 = 0,40 V, gamma = 0,45 V^0,5, dan 2*phi_F = 0,70 V, jika V_G = V_DD = 1,8 V dan masukan = 1,8 V: tebakan awal V_out = 1,40 V memberi V_tn(1,40) = 0,40 + 0,45*(sqrt(2,10) - sqrt(0,70)) = 0,40 + 0,45*(1,449 - 0,837) = 0,675 V -&gt; V_out = 1,8 - 0,675 = 1,125 V (iterasi lanjut konvergen di ~1,18 V!). Jika 1,18 V masuk ke inverter penerima dengan |V_tp| = 0,45 V (ambang mati pMOS = 1,35 V), pMOS tetap menyala dan membocorkan arus statis! Latihan: Hitung konvergensi V_out,max hingga galat &lt; 5 mV untuk kasus di atas.</p>
+  <p>Contoh: Pada V_DD = 1,8 V, V_t0 = 0,40 V, gamma = 0,45 V^0,5, dan 2*phi_F = 0,70 V, jika V_G = V_DD = 1,8 V dan masukan = 1,8 V: tebakan awal V_out = 1,40 V memberi V_tn(1,40) = 0,40 + 0,45*(sqrt(2,10) - sqrt(0,70)) = 0,40 + 0,45*(1,449 - 0,837) = 0,675 V -&gt; V_out = 1,8 - 0,675 = 1,125 V (iterasi lanjut konvergen di ~1,16 V, tepatnya 1,163 V). Jika 1,163 V masuk ke inverter penerima dengan |V_tp| = 0,45 V (ambang mati pMOS = 1,35 V), pMOS tetap menyala dan membocorkan arus statis! Latihan: Hitung konvergensi V_out,max hingga galat &lt; 5 mV untuk kasus di atas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis di sini hanya untuk pass transistor nMOS tunggal; penggunaan pMOS tunggal (lemah di '0') mengikuti prinsip dual yang sama.</p>
@@ -2392,7 +2392,7 @@
   <p>Topologi universal CPL 2-input (keluaran F dan F'): cabang F memakai nMOS1 (drain=A, gate=B) paralel nMOS2 (drain=C_in, gate=B'), di mana untuk AND/NAND C_in = B (atau GND/A), untuk XOR/XNOR cabang F memakai drain=A (gate=B') paralel drain=A' (gate=B).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada CPL XOR/XNOR: rel atas (menghasilkan (A XOR B)') diberi pasangan nMOS drain=A' (gate=B') paralel drain=A (gate=B), dan setelah inverter menjadi A XOR B; rel bawah memakai drain=A (gate=B') paralel drain=A' (gate=B), dan setelah inverter menjadi (A XOR B)'. Saat (A,B)=(1,0): rel atas menyalurkan A=1? Cek: B'=1 memilih drain=A'=0 (0 V kuat!), sedangkan rel bawah memilih drain=A=1 (V_DD - V_tn), lalu keeper pMOS di rel bawah memulihkan ke V_DD penuh, sehingga setelah inverter keluarannya 1 (XOR) dan 0 (XNOR). Latihan: Rancang topologi CPL untuk menghasilkan AND2 dan NAND2 sekaligus dengan 4 nMOS pass + 2 inverter.</p>
+  <p>Contoh: Pada CPL XOR/XNOR: rel atas (menghasilkan (A XOR B)') diberi pasangan nMOS drain=A' (gate=B') paralel drain=A (gate=B), dan setelah inverter menjadi A XOR B; rel bawah memakai drain=A (gate=B') paralel drain=A' (gate=B), dan setelah inverter menjadi (A XOR B)'. Saat (A,B)=(1,0) dengan komplemen (A',B')=(0,1): rel atas dengan B'=1 memilih drain=A'=0 (0 V kuat), sedangkan rel bawah dengan B'=1 memilih drain=A=1 (V_DD - V_tn), lalu keeper pMOS di rel bawah memulihkan ke V_DD penuh, sehingga setelah inverter keluarannya 1 (XOR) dan 0 (XNOR). Latihan: Rancang topologi CPL untuk menghasilkan AND2 dan NAND2 sekaligus dengan 4 nMOS pass + 2 inverter.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas gaya logika bipolar-CMOS (BiCMOS) atau ECL yang sudah ditinggalkan pada SoC digital modern.</p>
@@ -2472,7 +2472,7 @@
   <p>Gerbang logika dinamik menyimpan keadaan logika sementara dalam bentuk muatan pada kapasitansi simpul keluaran selama fasa evaluasi, dengan menggunakan sinyal clock untuk bergantian melakukan prapengisian (precharge) dan evaluasi bersyarat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk gerbang NAND2 dinamik ber-footer (ukuran PDN + footer setara resistansi inverter 1x -&gt; masing-masing nMOS berukuran 3x): C_in = 3 unit? Tepatnya dengan 3 nMOS seri (A, B, footer): g_dyn = 3/3 = 1,0 (bandingkan NAND2 statik g = 4/3 = 1,33). Tanpa footer (footless): g_dyn = 2/3 = 0,67!</p>
+  <p>Untuk gerbang NAND2 dinamik ber-footer (ukuran PDN + footer setara resistansi inverter 1x -&gt; masing-masing nMOS berukuran 3x): kapasitansi masukan per pin menjadi C_in = 3 unit sehingga untuk 3 nMOS seri (A, B, footer) diperoleh g_dyn = 3/3 = 1,0 (bandingkan NAND2 statik g = 4/3 = 1,33). Tanpa footer (footless): g_dyn = 2/3 = 0,67!</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah gerbang NOR4 dinamik (4 nMOS paralel ukuran 2x + 1 footer ukuran 2x + 1 pMOS precharge ukuran 1x): setiap masukan hanya melihat 1 transistor nMOS berukuran 2x, sedangkan inverter acuan 1x (W_n=1, W_p=2) memiliki C_in = 3x. Dengan kekuatan pulldown setara inverter 1x (2 nMOS seri: input + footer masing-masing 2x), logical effort NOR4 dinamik hanya g = 2/3 = 0,67 — dibandingkan g = 9/3 = 3,0 pada NOR4 CMOS statik (4,5 kali lebih ringan!). Latihan: Hitung logical effort dan parasitic delay dari NAND3 dinamik dengan dan tanpa transistor footer.</p>
@@ -2577,7 +2577,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mekanisme charge sharing: selama precharge Z terisi ke V_DD sementara simpul internal C_a di bawah transistor atas berada di 0 V; saat evaluasi jika transistor atas menyala (sementara transistor bawah tetap mati), muatan C_Z terbagi ke C_a.</li>
-    <li>Dua kasus konservasi muatan: kasus C_a kecil (V_Z turun di bawah V_DD - V_tn, sehingga V_f = V_DD * C_Z / (C_Z + C_a)) dan kasus C_a besar (transistor atas masuk cut-off di V_Z - V_tn, sehingga V_f = V_DD - V_tn * (C_a / C_Z)).</li>
+    <li>Dua kasus konservasi muatan: kasus C_a kecil (Delta V_Z &lt; V_tn sehingga V_a mentok cut-off di V_DD - V_tn dan V_Z,akhir = V_DD - (C_a / C_Z) * (V_DD - V_tn)) dan kasus C_a besar (Delta V_Z &gt;= V_tn sehingga V_a tetap di bawah V_DD - V_tn dan kedua simpul setimbang pada V_Z,akhir = V_DD * C_Z / (C_Z + C_a)).</li>
     <li>Tiga solusi pencegahan: menambahkan pMOS keeper lemah, precharge simpul internal (secondary precharge), dan menaikkan rasio C_Z / C_a.</li>
     <li>Rujukan utama: Rabaey, Chandrakasan, &amp; Nikolić (2003), Bab 6 (§6.3.1); Weste &amp; Harris (2011), Bab 9 (§9.2.4).</li>
   </ul>
@@ -2586,10 +2586,10 @@
   <p>Charge sharing (berbagi muatan) adalah redistribusi muatan listrik dari kapasitor keluaran dinamik C_Z ke kapasitansi parasitik simpul internal C_a ketika transistor penghubungnya menyala tanpa adanya jalur ke GND.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika penurunan tegangan Delta V_Z &lt; V_tn: V_Z,akhir = V_DD * C_Z / (C_Z + C_a), sehingga Delta V_Z = V_DD * C_a / (C_Z + C_a). Jika rumus tersebut menghasilkan Delta V_Z &gt; V_tn, transistor penghubung mati sebelum keseimbangan tercapai dan berlaku V_Z,akhir = V_DD - V_tn * (C_a / C_Z) (tunggu: dengan V_a akhir = V_Z - V_tn, Q_awal = C_Z*V_DD = C_Z*V_Z + C_a*(V_Z - V_tn) -&gt; V_Z = (C_Z*V_DD + C_a*V_tn)/(C_Z + C_a)).</p>
+  <p>Karena gerbang nMOS seri atas terhubung ke V_DD dan V_a &lt;= V_Z (sehingga simpul a berperan sebagai Source), nMOS mati saat V_a mencapai V_DD - V_tn. Untuk kasus C_a kecil (ketika Delta V_Z &lt; V_tn, yakni V_DD * C_Z / (C_Z + C_a) &gt; V_DD - V_tn), simpul a berhenti di V_DD - V_tn sehingga Q_awal = C_Z*V_DD = C_Z*V_Z,akhir + C_a*(V_DD - V_tn) memberi V_Z,akhir = V_DD - (C_a / C_Z) * (V_DD - V_tn) dan Delta V_Z = (C_a / C_Z) * (V_DD - V_tn). Untuk kasus C_a besar (ketika Delta V_Z &gt;= V_tn), nMOS tetap ON penuh hingga kedua simpul setimbang pada V_Z,akhir = V_DD * C_Z / (C_Z + C_a).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah gerbang dinamik (V_DD = 1,8 V, V_tn = 0,40 V) memiliki C_Z = 20 fF dan simpul internal tunggal C_a = 10 fF (awalnya 0 V). Jika transistor atas menyala saat evaluasi (bawah tetap mati): dengan rumus pertama V_Z = 1,8 * 20 / (20 + 10) = 1,20 V (Delta V_Z = 0,60 V &gt; 0,40 V, berarti transistor atas terhenti di V_a = V_Z - V_tn!). Memakai persamaan eksak: V_Z = (20*1,8 + 10*0,40) / (20 + 10) = 40 / 30 = 1,333 V (turun 0,467 V dari V_DD!). Jika inverter keluaran memiliki V_M = 1,25 V, margin tersisa sangat tipis atau gagal. Latihan: Hitung V_Z jika terdapat dua simpul internal C_a1 = 8 fF dan C_a2 = 8 fF yang sama-sama kosong.</p>
+  <p>Contoh: Sebuah gerbang dinamik (V_DD = 1,8 V, V_tn = 0,40 V) memiliki C_Z = 20 fF. Kasus 1 (C_a besar = 10 fF, awalnya 0 V): saat nMOS atas menyala (bawah tetap mati), kesetimbangan memberi V_Z,akhir = 1,8 * 20 / (20 + 10) = 1,20 V (Delta V_Z = 0,60 V &gt;= 0,40 V; karena V_GS = 1,8 - 1,20 = 0,60 V &gt; V_tn, nMOS tetap ON hingga setimbang di 1,20 V). Kasus 2 (C_a kecil = 4 fF): nilai kesetimbangan 1,8 * 20 / 24 = 1,50 V &gt; V_DD - V_tn (1,40 V), sehingga nMOS cut-off saat V_a mencapai 1,40 V dan menghasilkan V_Z,akhir = 1,8 - (4/20) * (1,8 - 0,40) = 1,52 V. Latihan: Hitung V_Z,akhir jika C_Z = 20 fF dan terdapat dua simpul internal C_a1 = 8 fF serta C_a2 = 8 fF yang sama-sama kosong dan terhubung saat evaluasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Efek charge sharing juga muncul secara ringan pada gerbang statik namun tidak merusak level logika mantap karena PUN tetap aktif; pada dinamik sifatnya fatal.</p>
@@ -2598,7 +2598,7 @@
   <p>Melengkapi analisis keandalan gerbang Domino Subbab 13.C dan menggunakan prinsip rasio keeper dari Subbab 11.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai rumus V_Z = V_DD * C_Z / (C_Z + C_a) tanpa memeriksa apakah V_DD - V_Z melebihi V_tn; ketika V_a mencapai V_DD - V_tn, nMOS seri berhenti menghantarkan muatan tambahan.</p>
+  <p>Mengasumsikan nMOS seri atas cut-off pada V_Z - V_tn alih-alih V_DD - V_tn, atau menerapkan rumus kesetimbangan V_DD * C_Z / (C_Z + C_a) pada kasus C_a kecil ketika V_a sudah mentok cut-off di V_DD - V_tn.</p>
 
   </details>
 
@@ -2748,7 +2748,7 @@
   <p>Untuk transisi naik (saat V_out masih = V_DD, N3 aktif menarik simpul tengah X mendekati V_DD - V_tn): V_T+ dicapai saat N1 mulai mengalahkan N3 sehingga V_X turun ke V_tn -&gt; V_T+ = (V_DD + sqrt(beta_1/beta_3) * V_tn) / (1 + sqrt(beta_1/beta_3)) (atau varian eksak ketika X = V_T+ - V_tn). Semakin besar beta_3 relatif terhadap beta_1, semakin tinggi V_T+ dan semakin lebar histeresisnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Schmitt trigger 6T dengan V_DD = 1,8 V dan V_tn = |V_tp| = 0,40 V, jika rasio beta_1 / beta_3 = 1,0: saat V_in naik dari 0 V, N3 menjaga V_X = 1,8 - 0,40 = 1,40 V? Tepatnya pada titik trip saat N2 baru mulai konduktif di V_in - V_X = V_tn -&gt; V_X = V_T+ - V_tn, penyetaraan arus saturasi N1 dan N3 memberi V_T+ = (1,8 + 1*0,40) / (1 + 1) = 1,10 V (jauh di atas V_M = 0,90 V!). Secara simetris dengan beta_P1/beta_P3 = 1, diperoleh V_T- = 0,70 V, sehingga lebar histeresis V_H = 1,10 - 0,70 = 0,40 V. Latihan: Tentukan rasio beta_1 / beta_3 agar V_T+ = 1,25 V pada V_DD = 1,8 V, V_tn = 0,40 V.</p>
+  <p>Contoh: Pada Schmitt trigger 6T dengan V_DD = 1,8 V dan V_tn = |V_tp| = 0,40 V, jika rasio beta_1 / beta_3 = 1,0: saat V_in naik menuju titik trip V_T+, N2 mulai konduktif pada V_X = V_T+ - V_tn; penyetaraan arus saturasi N1 dan N3 memberikan V_T+ = (1,8 + 1*0,40) / (1 + 1) = 1,10 V (jauh di atas V_M = 0,90 V!). Secara simetris dengan beta_P1/beta_P3 = 1, diperoleh V_T- = 0,70 V, sehingga lebar histeresis V_H = 1,10 - 0,70 = 0,40 V. Latihan: Tentukan rasio beta_1 / beta_3 agar V_T+ = 1,25 V pada V_DD = 1,8 V, V_tn = 0,40 V.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rangkaian komparator analog diferensial dengan histeresis arus.</p>
@@ -2862,7 +2862,7 @@
   <p>Distorsi duty cycle per tingkat inverter: Delta_DC = |t_pHL - t_pLH|. Jika ketidakseimbangan per tingkat 10 ps dan pohon clock melewati 10 tingkat BUF tak-simetris, distorsi terakumulasi menjadi 100 ps (10% pada clock 1 GHz!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah sel standar BUF_X16 memiliki kapasitansi masukan 4 fF dan keluaran setara 16x inverter standar (C_in,total = 64 fF di tingkat kedua). Dengan rantai dua inverter internal (1x -&gt; 4x -&gt; 16x atau 2x -&gt; 16x): jika dipilih 2-tingkat (1x -&gt; 16x, stage effort = 16), tunda internalnya tinggi; jika dibuat 2-tingkat optimal 4x -&gt; 16x (input 4 fF setara ~1x, tingkat 1 = 1x, tingkat 2 = 4x -&gt; bukan, tingkat 1 = 1x menggerakkan tingkat 2 = 4x yang menggerakkan beban luar setara 16x), stage effort seimbang di f = 4! Latihan: Hitung jumlah finger paralel untuk transistor pMOS selebar total 12 um jika tinggi maksimal 1 finger pada sel standar adalah 1,5 um.</p>
+  <p>Contoh: Sebuah sel standar BUF_X16 memiliki kapasitansi masukan 4 fF dan keluaran setara 16x inverter standar (C_in,total = 64 fF di tingkat kedua). Dengan rantai dua inverter internal (1x -&gt; 4x -&gt; 16x atau 2x -&gt; 16x): jika dipilih 2-tingkat (1x -&gt; 16x, stage effort = 16), tunda internalnya tinggi; jika dibuat 2-tingkat optimal (tingkat 1 berukuran 1x dengan C_in = 4 fF menggerakkan tingkat 2 berukuran 4x yang kemudian menggerakkan beban luar setara 16x), stage effort seimbang di f = 4. Latihan: Hitung jumlah finger paralel untuk transistor pMOS selebar total 12 um jika tinggi maksimal 1 finger pada sel standar adalah 1,5 um.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penempatan fisik repeater di sepanjang jalur global chip dibahas di Buku 08 (Physical Design).</p>
@@ -3301,7 +3301,7 @@
   <p>Aturan tipikal MOSIS SCMOS: L_gate = 2*lambda; lebar aktif minimum = 3*lambda; ukuran kotak kontak = 2*lambda x 2*lambda dengan overlap logam/aktif &gt;= 1*lambda (total tapak kontak = 4*lambda x 4*lambda); pitch minimum dua gerbang poli dengan kontak di antaranya = 2 + 1 + 2 + 1 + 2 = 8*lambda (tanpa kontak = 2 + 3 + 2 = 7*lambda atau 5*lambda).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada proses dengan lambda = 0,09 um (teknologi 180 nm, L_min = 2*lambda = 0,18 um), dua transistor nMOS seri yang dipisahkan oleh kontak logam ke simpul tengah membutuhkan jarak pusat-ke-pusat poli minimal sebesar 2*lambda (setengah poli1+setengah poli2) + 2*lambda (jarak poli-kontak x2) + 2*lambda (lebar kontak) = 6*lambda? Tepatnya: jarak tepi poli ke tepi kontak &gt;= 2*lambda di kiri dan kanan + lebar kontak 2*lambda + lebar poli 2*lambda = 8*lambda = 0,72 um. Jika kedua nMOS berbagi difusi TANPA kontak di tengah, jarak pusat-ke-pusat poli turun menjadi 5*lambda = 0,45 um (hemat 37,5%!). Latihan: Hitung lebar minimum sebuah inverter 1x (W_n = 4*lambda, W_p = 8*lambda) beserta rel V_DD/GND selebar 4*lambda.</p>
+  <p>Contoh: Pada proses dengan lambda = 0,09 um (teknologi 180 nm, L_min = 2*lambda = 0,18 um), dua transistor nMOS seri yang dipisahkan oleh kontak logam ke simpul tengah membutuhkan jarak pusat-ke-pusat poli minimal adalah 2*lambda (lebar poli) + 2*lambda (jarak poli-kontak kiri) + 2*lambda (lebar kontak) + 2*lambda (jarak kontak-poli kanan) = 8*lambda = 0,72 um. Jika kedua nMOS berbagi difusi TANPA kontak di tengah, jarak pusat-ke-pusat poli turun menjadi 5*lambda = 0,45 um (hemat 37,5%!). Latihan: Hitung lebar minimum sebuah inverter 1x (W_n = 4*lambda, W_p = 8*lambda) beserta rel V_DD/GND selebar 4*lambda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan desain nanometer modern menggunakan aturan berbasis mikron/nanometer dengan gridded routing dan DFM kompleks (dibahas di Buku 08); aturan lambda digunakan untuk pemahaman konseptual sel.</p>
@@ -3374,10 +3374,10 @@
   <p>Jalur Euler pada graf gerbang CMOS adalah lintasan yang mengunjungi setiap sisi (transistor) tepat satu kali; jika ditemukan urutan label masukan yang identik baik di graf PDN maupun graf PUN, seluruh gerbang kompleks dapat digambar hanya dalam satu baris difusi p+ dan satu baris difusi n+ kontinu tanpa putus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat eksistensi jalur Euler pada satu graf: jumlah simpul berderajat ganjil harus 0 atau 2. Untuk sel AOI21 Y = NOT(A.B + C): urutan sisi valid bersama di PDN dan PUN adalah [A - B - C] (atau [B - A - C] / [C - A - B]? Periksa: pada PDN, jalur dari simpul tengah AB-&gt;A-&gt;GND-&gt;C-&gt;Y memberi urutan B - A - C! Di PUN: dari simpul Y ke pC ke simpul tengah ke pA/pB paralel... cek urutan C - A - B).</p>
+  <p>Syarat eksistensi jalur Euler pada satu graf: jumlah simpul berderajat ganjil harus 0 atau 2. Untuk sel AOI21 Y = NOT(A.B + C), urutan gerbang valid bersama pada PDN dan PUN adalah [B, A, C] (atau kebalikannya [C, A, B]): pada PDN menelusuri Y --B--&gt; simpul_tengah --A--&gt; GND --C--&gt; Y, dan pada PUN menelusuri simpul_tengah --B--&gt; V_DD --A--&gt; simpul_tengah --C--&gt; Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji gerbang OAI21 Y = NOT((A+B).C): di PDN (simpul: Y, X, GND), sisi Y--X berlabel C, dan dua sisi paralel X--GND berlabel A dan B. Urutan lintasan [A -&gt; B -&gt; C]: mulai di GND lewat A ke X, lewat B kembali ke GND (tidak sampai Y! Harus: mulai di X lewat A ke GND, lewat B ke X, lalu lewat C ke Y -&gt; urutan [A, B, C] valid di PDN!). Cek di PUN (simpul: V_DD, M, Y): V_DD--M (A), M--Y (B), dan V_DD--Y (C). Mulai di M lewat A ke V_DD, lewat C ke Y, lewat B ke M -&gt; urutan [A, C, B] valid di PUN! Agar urutan SAMA di kedua graf: uji [C, A, B] -&gt; di PDN: Y--C--&gt;X--A--&gt;GND--B--&gt;X (VALID!); di PUN: Y--C--&gt;V_DD--A--&gt;M--B--&gt;Y (VALID!). Jadi urutan poli [C, A, B] menghasilkan layout kontinu tanpa putus difusi! Latihan: Carilah urutan jalur Euler bersama untuk gerbang AOI22 Y = NOT(A.B + C.D).</p>
+  <p>Contoh: Pada gerbang OAI21 Y = NOT((A+B).C), graf PDN memiliki simpul (Y, X, GND) dengan sisi Y--X berlabel C serta dua sisi paralel X--GND berlabel A dan B, sedangkan graf PUN memiliki simpul (V_DD, M, Y) dengan sisi V_DD--M berlabel A, M--Y berlabel B, dan V_DD--Y berlabel C. Urutan gerbang bersama [C, A, B] valid pada kedua graf: di PDN menelusuri Y --C--&gt; X --A--&gt; GND --B--&gt; X, dan di PUN menelusuri Y --C--&gt; V_DD --A--&gt; M --B--&gt; Y, sehingga menghasilkan strip poli lurus yang kontinu tanpa pemutusan difusi. Latihan: Carilah urutan jalur Euler bersama untuk gerbang AOI22 Y = NOT(A.B + C.D).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma penempatan sel otomatis tingkat blok; fokus pada penyusunan transistor dalam satu sel standar.</p>
