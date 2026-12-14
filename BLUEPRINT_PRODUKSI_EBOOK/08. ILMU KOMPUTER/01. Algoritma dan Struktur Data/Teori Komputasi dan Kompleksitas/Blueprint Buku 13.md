@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> CFG (grammar, derivasi, parse tree, ambiguitas; parsing: LL, LR, SLR, LALR); aplikasi (compiler parser, DSL). TIDAK membahas otomata (dibahas di Buku 12)</p>
+<p><strong>Batas Cakupan:</strong> CFG (grammar, derivasi, parse tree, ambiguitas; parsing: LL, LR, SLR, LALR); aplikasi (compiler parser, DSL). TIDAK membahas otomata berhingga/DFA/NFA dan ekspresi reguler (dibahas di Buku 12) ataupun Mesin Turing (dibahas di Buku 14)</p>
 
 <details>
 <summary><h2>Bab 1: Fondasi Tata Bahasa Bebas Konteks (CFG)</h2></summary>
@@ -103,7 +103,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Buat akar S. 2) Untuk tiap langkah yang mengganti A dengan X₁...X_k, tambahkan k anak pada simpul daun A yang bersesuaian. 3) Derivasi leftmost unik diperoleh dengan menelusuri preorder dan selalu mengekspansi simpul non-terminal terkiri.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari G: S → (S)S | ε dan string '(())()': akar S memiliki anak '(', S₁, ')', S₂. S₁ menurunkan '(', S₃, ')', S₄ dengan S₃, S₄ → ε; S₂ menurunkan '(', S₅, ')', S₆ dengan S₅, S₆ → ε. Yield daun (ε diabaikan) ialah '(())()'. Latihan: Gambar pohon parse untuk 'a + a * a' pada E → E + T | T, T → T * F | F, F → a (kunci: '+' di akar, '*' di subpohon kanan).</p>
+<p>Dari G: S → (S)S | ε dan string '(())()': akar S memiliki anak '(', S₁, ')', S₂. S₁ menurunkan '(', S₃, ')', S₄ dengan S₃, S₄ → ε; S₂ menurunkan '(', S₅, ')', S₆ dengan S₅, S₆ → ε. Yield daun (ε diabaikan) ialah '(())()'. Latihan: Gambar pohon parse untuk 'a + a * a' pada E → E + T | T, T → T * F | F, F → a (kunci: akar E memiliki anak E, '+', T; E kiri menurunkan T → F → 'a', sedangkan T kanan menurunkan T * F → 'a' * 'a' sehingga '*' berada di subpohon kanan).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pohon parse konkret (CST); penyederhanaannya menjadi pohon sintaks abstrak (AST) dibahas di Bab 2.E.</p>
 <h4>Keterkaitan</h4>
@@ -743,7 +743,7 @@
 <p>Menyatakan syarat Pumping Lemma CFL (p dan dekomposisi uvxyz) serta kaitannya dengan pohon parse CNF.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jika L CFL, ada p ≥ 1 sehingga setiap z ∈ L dengan |z| ≥ p dapat ditulis z = uvxyz, dengan (1) |vxy| ≤ p, (2) |vy| ≥ 1, dan (3) uv^i x y^i z ∈ L untuk setiap i ≥ 0.</li>
+<li>Jika L CFL, ada p ≥ 1 sehingga setiap s ∈ L dengan |s| ≥ p dapat ditulis s = uvxyz, dengan (1) |vxy| ≤ p, (2) |vy| ≥ 1, dan (3) uv^i x y^i z ∈ L untuk setiap i ≥ 0.</li>
 <li>Bukti pohon parse CNF: pilih p = 2^{|V|}; string dengan panjang ≥ p memaksa jalur sepanjang ≥ |V| + 1, sehingga variabel A berulang pada segmen bawah.</li>
 <li>Berbeda dari Pumping Lemma Reguler, pemompaan berlangsung serentak pada dua sisi, v dan y.</li>
 <li>Rujukan: Sipser (2012, Ed. 3, ISBN 978-1133187790) Bab 2 §2.3 (Teorema 2.34); Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 7 §7.2.1 (Teorema 7.18).</li>
@@ -1049,7 +1049,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung FIRST dan FOLLOW semua variabel. 2) Untuk setiap A dengan produksi A → α_1 | ... | α_k, hitung DS(A → α_i) = FIRST(α_i) jika α_i ⇏* ε, atau (FIRST(α_i)\{ε}) ∪ FOLLOW(A) jika α_i ⇒* ε. 3) G LL(1) ↔ seluruh DS untuk A yang sama saling lepas berpasangan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Uji S → iEtSS' | a, S' → eS | ε, E → b (dangling-else): pada S, FIRST(iEtSS') = {i} dan FIRST(a) = {a}, saling lepas. Pada S', FIRST(eS) = {e}, sedangkan FOLLOW(S') = FOLLOW(S) = {e, $}, sebab S' dapat diikuti 'e' dari S → iEtSS' atau $. Irisannya {e} ∩ {e, $} = {e} ≠ ∅, sehingga bukan LL(1). Latihan: Apakah tata bahasa ekspresi E, E', T, T', F pada Subbab B–C LL(1)? (kunci: Ya, seluruh himpunan pengarah saling lepas).</p>
+<p>Uji S → iEtSS' | a, S' → eS | ε, E → b (dangling-else): pada S, FIRST(iEtSS') = {i} dan FIRST(a) = {a}, saling lepas. Pada S', FIRST(eS) = {e}, sedangkan FOLLOW(S') = FOLLOW(S) = {e, $}, sebab S berada tepat sebelum S' pada S → iEtSS' (sehingga FIRST(S')\{ε} = {e} masuk ke FOLLOW(S)), dan S' di ujung produksi mewarisi FOLLOW(S). Irisannya {e} ∩ {e, $} = {e} ≠ ∅, sehingga bukan LL(1). Latihan: Apakah tata bahasa ekspresi E, E', T, T', F pada Subbab B–C LL(1)? (kunci: Ya, seluruh himpunan pengarah saling lepas).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas LL(1) pada CFG; disambiguasi prediktif di parser generator dibahas pada Bab 9.B dan Bab 16.C.</p>
 <h4>Keterkaitan</h4>
@@ -1177,7 +1177,7 @@
 <li>LL(k): keputusan ekspansi A bergantung pada k token lookahead (FIRST_k dan FOLLOW_k).</li>
 <li>Untuk k ≥ 2, Strong LL(k) memakai FOLLOW_k(A) global; LL(k) penuh memperhitungkan konteks stack/derivasi kiri.</li>
 <li>Untuk k = 1, Strong LL(1) = LL(1); untuk k ≥ 2, Strong LL(k) ⊂neq LL(k).</li>
-<li>Rujukan: Rosenkrantz &amp; Stearns (1970, Properties of Deterministic Top-Down Grammars, Inf. Control 17(3):226–256); Sipser (2012, Ed. 3, ISBN 978-1133187790) Bab 2 / Grune &amp; Jacobs (2008, Ed. 2, ISBN 978-0387202488) Bab 8 §8.3.</li>
+<li>Rujukan: Rosenkrantz &amp; Stearns (1970, Properties of Deterministic Top-Down Grammars, Inf. Control 17(3):226–256); Grune &amp; Jacobs (2008, Ed. 2, ISBN 978-0387202488) Bab 8 §8.3; Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.4.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Tata bahasa LL(k) jika dua derivasi leftmost dengan prefiks terminal dan k token lookahead sama memilih produksi yang sama untuk variabel berikutnya. Untuk k = 1, FOLLOW₁(A) global ekuivalen dengan konteks lokal; untuk k ≥ 2, FOLLOW_k(A) global menghasilkan kelas lebih sempit, Strong LL(k).</p>
@@ -2149,7 +2149,7 @@
 <li>Laporan `.output` (`bison -v`) menampilkan state, item, konflik S/R atau R/R, serta token lookahead pemicunya.</li>
 <li>Debug konflik: cari baris `conflict`, periksa state sumber dan aturan yang bertabrakan, lalu telusuri jalur dari State 0.</li>
 <li>Fuzzing berbasis tata bahasa (generator string acak dari produksi CFG dan mutasi token) untuk menemukan hang, panic, atau kebocoran memori.</li>
-<li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 7 (Ambiguity and Conflicts); Zeller et al. (2019–2024, The Fuzzing Book, bab Grammar-Based Fuzzing).</li>
+<li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 7 (Ambiguity and Conflicts); Zeller et al. (2019–2024, The Fuzzing Book, bab Grammar-Based Fuzzing, https://www.fuzzingbook.org/).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Parser yang berhasil dikompilasi tetap perlu diaudit statis lewat `bison -v` dan diuji dinamis. Laporan `.output` menunjukkan state yang bermasalah, aturan bertabrakan, dan lookahead pemicu.</p>
