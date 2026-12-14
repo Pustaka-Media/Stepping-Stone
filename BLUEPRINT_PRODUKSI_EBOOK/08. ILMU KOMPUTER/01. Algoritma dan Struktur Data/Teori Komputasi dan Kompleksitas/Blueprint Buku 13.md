@@ -862,7 +862,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung sel untuk panjang l = 1 hingga l = n. 2) Catat backpointer A → (B@X_{i,k}, C@X_{k+1,j}). 3) Jika S ∈ X_{1,n}, telusuri rekursif dari (1, n, S) untuk mencetak pohon parse biner. 4) Total waktu dihitung dengan n(n−1)/2 × rata-rata n/3 × |P|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan CNF: S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan masukan w = 'baaba' (n = 5): l = 1: X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. l = 2: X₁₂={S,A}, X₂₃={B} (dari B → CC atas X₂₂×X₃₃), X₃₄={S,C} (dari S → AB, C → AB), X₄₅={S,A}. l = 3: X₁₃=∅, X₂₄={B}, X₃₅={B}. l = 4: X₁₄=∅, X₂₅={S,A,C}. l = 5: X₁₅={S,A,C} karena X₁₁×X₂₅ menghasilkan S → BC dan A → BA; karena S ∈ X₁₅, w ∈ L(G). Latihan: Uji w = 'ab' pada S → AB, A → a, B → b (kunci: X₁₁={A}, X₂₂={B}, X₁₂={S}, diterima).</p>
+<p>Dengan CNF: S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan masukan w = 'baaba' (n = 5): l = 1: X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. l = 2: X₁₂={S,A}, X₂₃={B} (dari B → CC atas X₂₂×X₃₃), X₃₄={S,C} (dari S → AB, C → AB), X₄₅={S,A}. l = 3: X₁₃=∅, X₂₄={B}, X₃₅={B}. l = 4: X₁₄=∅, X₂₅={S,A,C}. l = 5: X₁₅={S,A,C} karena X₁₁×X₂₅ menghasilkan S → BC dan A → BA, sedangkan X₁₂×X₃₅ menghasilkan S → AB dan C → AB; karena S ∈ X₁₅, w ∈ L(G). Latihan: Uji w = 'ab' pada S → AB, A → a, B → b (kunci: X₁₁={A}, X₂₂={B}, X₁₂={S}, diterima).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengenalan dan rekonstruksi pohon CNF; pemetaan balik aturan BIN/DEL diperlukan untuk mengembalikan pohon ke tata bahasa asli.</p>
 <h4>Keterkaitan</h4>
@@ -1338,7 +1338,7 @@
 <li>Hierarki LR: LR(0) ⊂neq SLR(1) ⊂neq LALR(1) ⊂neq LR(1).</li>
 <li>LL(1) ⊂neq LR(1); bahkan LL(k) ⊂neq LR(k) untuk k ≥ 1. L(LR(1)) = L(LALR(1)) = DCFL.</li>
 <li>LL(1) tidak selalu termasuk LR(0) atau SLR(1); produksi ε dapat menyebabkan konflik LR(0).</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.7; Sipser (2012, Ed. 3, ISBN 978-1133187790) Bab 2 / Knuth (1965, Inf. Control 8(6):607–639).</li>
+<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.7; Beatty (1982, On the Relationship between the LL(1) and LR(1) Grammars, J. ACM 29(4):1007–1022); Knuth (1965, Inf. Control 8(6):607–639).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Semakin banyak informasi lookahead pada item state DFA viable prefix, semakin luas kelas tata bahasa yang dapat diparse deterministik. Hierarkinya LR(0) ⊂neq SLR(1) ⊂neq LALR(1) ⊂neq LR(1). Setiap tata bahasa LL(1) termasuk LR(1), sedangkan L(LR(1)) sama dengan DCFL dan lebih luas daripada L(LL(1)).</p>
@@ -2173,19 +2173,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Golden-file AST testing, cakupan aturan tata bahasa (grammar rule coverage), dan uji batas rekursi bersarang dalam.</li>
-<li>Diagnostik sintaks presisi: pelacakan baris/kolom (source span) dan saran perbaikan token pada pesan galat.</li>
+<li>Negative testing otomatis berbasis golden error output untuk memverifikasi akurasi pemulihan dan konsistensi pesan galat.</li>
 <li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 3; Parr (2013, The Definitive ANTLR 4 Reference, ISBN 978-1934356999) Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pengujian parser mencakup golden-file AST testing untuk masukan valid, negative testing untuk memastikan pemulihan galat deterministik, serta profiling alokasi node AST dan throughput (MB/s) pada berkas sumber berukuran besar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Bangun korpus uji minimal: setiap produksi tercapai minimal satu kali (grammar rule coverage). 2) Catat span (baris, kolom) pada setiap token lexer. 3) Ukur waktu parsing dan puncak memori heap pada masukan 10–100 MB.</p>
+<p>1) Bangun korpus uji minimal hingga setiap produksi tercapai minimal satu kali (grammar rule coverage = jumlah produksi terpicu / total produksi). 2) Jalankan negative testing dengan membandingkan keluaran galat terhadap berkas golden error. 3) Ukur throughput (ukuran berkas / waktu parsing) dan puncak memori heap pada masukan besar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada parser ekspresi, uji kasus batas seperti 1000 kurung bersarang (((...))) memverifikasi apakah stack LL rekursif mengalami stack overflow dibanding parser LR iteratif. Latihan: Mengapa golden test AST lebih andal daripada sekadar memeriksa exit code 0? (kunci: memastikan presedensi dan asosiatifitas pohon tidak berubah diam-diam).</p>
+<p>Pada parser ekspresi berkapasitas 40 produksi, korpus 25 berkas uji memicu 36 produksi (90% rule coverage), berkas uji 20 MB selesai diparse dalam 0,25 detik (80 MB/s), dan uji batas 1000 kurung bersarang (((...))) memverifikasi apakah stack LL rekursif mengalami stack overflow dibanding parser LR iteratif. Latihan: Mengapa golden test AST lebih andal daripada sekadar memeriksa exit code 0? (kunci: memastikan presedensi dan asosiatifitas pohon tidak berubah diam-diam).</p>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada pengujian dan diagnostik parser; optimasi kode antara (IR) dan backend kompilator di luar cakupan Buku 13.</p>
+<p>Terbatas pada pengujian otomatis dan tolok ukur performa parser; perancangan struktur source span serta pembangkitan saran perbaikan token dibahas di Bab 17.D, sedangkan optimasi IR di luar cakupan Buku 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi tahap verifikasi akhir sebelum parser kompilator (Bab 16) dan parser DSL (Bab 17) dirilis.</p>
+<p>Menjadi tahap verifikasi akhir sebelum parser kompilator (Bab 16) dan parser DSL (Bab 17) dirilis, serta memvalidasi keluaran diagnostik dari Bab 17.D.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya menguji masukan valid tanpa menguji masukan salah sintaks sehingga pesan galat di produksi tidak informatif.</p>
 </details>
@@ -2283,7 +2283,7 @@
 <li>`Span` menyimpan `(file, line_start, col_start, line_end, col_end)` pada setiap token dan simpul AST.</li>
 <li>Pesan galat memuat posisi, token ditemukan (*found*), token yang diharapkan (*expected*), serta cuplikan berkaret (`^^^`).</li>
 <li>Token diharapkan: cabang fungsi/FIRST pada LL(1); kolom tak-error pada `ACTION[top_state, *]` untuk LR.</li>
-<li>Rujukan: Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 3 §3.5.1; Tratt / Jeffery (2003, Generating Syntax Errors with Examples, ACM TOPLAS 25(5):631–640).</li>
+<li>Rujukan: Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 3 §3.5.1; Jeffery (2003, Generating LR Syntax Error Messages from Examples, ACM TOPLAS 25(5):631–640).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Galat generik seperti `'Syntax error'` tidak membantu. Parser LL(1) atau LR(1) mengetahui token valid pada posisi saat ini, sehingga dapat mengumpulkan *expected tokens* dan memakai `Span` untuk menampilkan konteks akurat.</p>
