@@ -672,7 +672,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan empat sistem menunjukkan bahwa sistem posisional Hindu-Arab memadukan dua keunggulan sekaligus: hanya memerlukan 10 simbol (lebih sedikit daripada 27 huruf Ionia) dan menulis bilangan besar dengan ringkas (jauh lebih pendek daripada Mesir dan Romawi).</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks 4 kriteria: (1) Jumlah simbol; (2) Aditif vs Posisional; (3) Simbol nol; (4) Panjang penulisan 999.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: (1) Ambil satu bilangan uji (misal 498 dan 999); (2) Tuliskan dalam keempat sistem atau hitung panjang karakternya; (3) Nilai efisiensi dan kemudahan hitungnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 999: Mesir butuh 27 gambar; Romawi butuh 7 huruf (CMXCIX); Yunani Ionia butuh 3 huruf (&#993;&#991;&theta;&prime;); Hindu-Arab butuh 3 digit (999) dengan hanya 10 simbol total. Latihan: Lengkapi perbandingan jumlah simbol unik yang harus dihafal dan panjang penulisan bilangan 345 untuk Mesir, Romawi, dan Hindu-Arab.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 999: Mesir butuh 27 gambar; Romawi butuh 6 huruf (CMXCIX); Yunani Ionia butuh 3 huruf (&#993;&#991;&theta;&prime;); Hindu-Arab butuh 3 digit (999) dengan hanya 10 simbol total. Latihan: Lengkapi perbandingan jumlah simbol unik yang harus dihafal dan panjang penulisan bilangan 345 untuk Mesir, Romawi, dan Hindu-Arab.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 10 dan seluruh pembahasan sistem peradaban kuno sebelum masuk ke sistem basis komputer.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menjadi transisi dari sistem kuno ke sistem basis dua modern pada Bab 11. Rujukan: Kirk, Contemporary Mathematics (OpenStax, 2023), §4.1–§4.2.</p>
   </details>
