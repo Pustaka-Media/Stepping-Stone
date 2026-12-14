@@ -215,10 +215,10 @@
 
 <details>
 <summary><h3>A. Uji ketertutupan pada basis</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03A; periksa setiap braket pasangan vektor basis, lalu pastikan hasilnya berada dalam rentang yang diuji. Dalam aljabar Borel berukuran 2 dengan [h, e] = e, braket tersebut berada dalam rentang h dan e dengan koefisien e sebesar 1.</p>
+<p><strong>Catatan:</strong> ID B30-03A; periksa setiap braket pasangan vektor basis, lalu pastikan hasilnya berada dalam rentang yang diuji. Dalam aljabar Borel berdimensi dua dengan [h, e] = e, braket tersebut berada dalam rentang h dan e dengan koefisien e sebesar 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menguji apakah rentang suatu basis tertutup terhadap braket dan menentukan koefisien hasil braket pada contoh aljabar Borel berukuran 2.</p>
+<p>Pembaca mampu menguji apakah rentang suatu basis tertutup terhadap braket dan menentukan koefisien hasil braket pada contoh aljabar Borel berdimensi dua.</p>
 <h4>Poin bahasan</h4>
 <p>• Bilinearitas braket; • pemeriksaan pasangan basis; • keanggotaan hasil braket dalam rentang.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1167,7 +1167,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemetaan harus bijektif. Pelestarian pusat sebagai himpunan mengikuti dari sifat automorfisme, bukan dari linearitas saja. Skala pusat harus sama dengan determinan aksi pada kuosien.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: belum ada; Pemakai: B30-12B, B30-12C, B30-12D, B30-12E; Orientasi: Menyiapkan penentuan skala pusat melalui determinan aksi pada kuosien; Catatan: ID B30-12A; perhitungan [2x, y] = 2z menunjukkan kesesuaian skala pusat dengan determinan pada kuosien; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
+<p>Alat: B30-05A, B30-11B, B30-11E; Pemakai: B30-12B, B30-12C, B30-12D, B30-12E; Orientasi: Menyiapkan penentuan skala pusat melalui determinan aksi pada kuosien; Catatan: ID B30-12A; perhitungan [2x, y] = 2z menunjukkan kesesuaian skala pusat dengan determinan pada kuosien; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
 
 </details>
 <details>
@@ -1505,7 +1505,7 @@
 
 <details>
 <summary><h3>B. Representasi kuosien</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15B; Aksi kuosien harus bebas dari pilihan wakil. Untuk H berdimensi 3 dan subrepresentasi ℚz berdimensi 1, dimensi H/ℚz adalah 3 − 1 = 2.</p>
+<p><strong>Catatan:</strong> ID B30-15B; Aksi kuosien harus bebas dari pilihan wakil. Untuk ruang representasi V berdimensi 3 dan subrepresentasi W = ℚe<sub>3</sub> berdimensi 1, dimensi V/W adalah 3 − 1 = 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membentuk aksi pada kuosien dan menghitung dimensinya dengan memastikan subruang yang dibagi invarian.</p>
@@ -1514,9 +1514,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika W ⊆ V merupakan subrepresentasi, peta q: V → V/W mengirim v ke v + W. Aksi kuosien diberikan oleh x·(v + W) = ρ(x)v + W. Invariansi W menjamin definisi ini tidak bergantung pada wakil v.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan ρ(x)W ⊆ W untuk setiap x ∈ L. Langkah 2: Tetapkan x·(v + W) = ρ(x)v + W dan periksa bahwa penggantian v dengan v + w, w ∈ W, tidak mengubah kelas hasil. Langkah 3: Jika dimensi H = 3 dan dimensi ℚz = 1, hitung dimensi H/ℚz = 3 − 1 = 2.</p>
+<p>Langkah 1: Pastikan ρ(x)W ⊆ W untuk setiap x ∈ L. Langkah 2: Tetapkan x·(v + W) = ρ(x)v + W dan periksa bahwa penggantian v dengan v + w, w ∈ W, tidak mengubah kelas hasil. Langkah 3: Jika dimensi V = 3 dan dimensi W = 1, hitung dimensi V/W = 3 − 1 = 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Misalkan H memiliki basis x,y,z dan braket nol. Subruang ℚz invarian, sehingga H/ℚz memiliki basis x + ℚz, y + ℚz dan berdimensi 2. Latihan: Untuk ruang berabstraksi H dengan dimensi 5 dan subrepresentasi W berdimensi 2, tentukan dimensi H/W. (Kunci: 5 − 2 = 3.)</p>
+<p>Contoh: Misalkan L = ℚt beraksi pada V = ℚ<sup>3</sup> (basis e<sub>1</sub>, e<sub>2</sub>, e<sub>3</sub>) melalui ρ(t)(e<sub>1</sub>) = e<sub>2</sub>, ρ(t)(e<sub>2</sub>) = 0, dan ρ(t)(e<sub>3</sub>) = 0. Subruang W = ℚe<sub>3</sub> invarian karena ρ(t)(W) = {0} ⊆ W, sehingga V/W memiliki basis e<sub>1</sub> + W, e<sub>2</sub> + W berdimensi 2 dengan aksi kuosien t·(e<sub>1</sub> + W) = e<sub>2</sub> + W dan t·(e<sub>2</sub> + W) = 0 + W. Latihan: Untuk ruang representasi V dengan dimensi 5 dan subrepresentasi W berdimensi 2, tentukan dimensi V/W. (Kunci: 5 − 2 = 3.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada kuosien ruang vektor oleh subrepresentasi dan aksi Lie yang terinduksi. Tanpa invariansi, rumus aksi kelas kuosien tidak terdefinisi dengan baik.</p>
 <h4>Keterkaitan</h4>
