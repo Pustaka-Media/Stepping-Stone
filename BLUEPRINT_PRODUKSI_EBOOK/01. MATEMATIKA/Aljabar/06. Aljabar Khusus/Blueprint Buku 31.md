@@ -421,7 +421,7 @@
 <p>Contoh: Pada C₂, misalkan s bertindak pada ℂ² melalui diag(1, −1). Ambil v = (4, 5) dan φ(x, y) = 2x + 3y. Sebelum aksi, φ(v) = 8 + 15 = 23. Kovektor hasil aksi adalah ρ*(s)φ = 2x − 3y, sedangkan ρ(s)v = (4, −5). Evaluasinya 2·4 + (−3)(−5) = 23. Jadi pasangan tetap. Jika hanya kovektor yang dikenai aksi, nilainya menjadi 8 − 15 = −7. Latihan: Untuk φ(x, y) = x + 2y dan v = (3, 1), hitung evaluasi sebelum dan sesudah aksi simultan s. (Kunci: Nilai awal 5; kovektor menjadi x − 2y dan vektor menjadi (3, −1), sehingga nilai akhir 5.)</p>
 
 <h4>Batas Cakupan</h4>
-<p>Kovektor adalah fungsional linear, dan pasangan evaluasi yang digunakan bersifat bilinear. Pasangan ini bukan hasil kali dalam Hermitian, yang bersifat sesku linear pada satu masukan.</p>
+<p>Kovektor adalah fungsional linear, dan pasangan evaluasi yang digunakan bersifat bilinear. Pasangan ini bukan hasil kali dalam Hermitian, yang bersifat seskuilinear pada satu masukan.</p>
 
 <h4>Keterkaitan</h4>
 <p>Alat: Aksi kontragradien pada subbab A. Pemakai: Subbab C dan E. Sifat pembatalan aksi menjadi pola dasar untuk memahami invariansi bentuk lain. Jangan menyamakan evaluasi bilinear dengan hasil kali dalam yang akan dirata-ratakan pada subbab C.</p>
@@ -438,7 +438,7 @@
 <p>Perataan atas semua unsur grup; penggantian indeks; invariansi terhadap aksi; kepositifan definit; peran faktor 1/|G|.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan ⟨·, ·⟩₀ adalah hasil kali dalam positif definit pada V. Untuk G terhingga, tetapkan ⟨v, w⟩<sub>G</sub> = (1/|G|)∑<sub>g∈G</sub>⟨ρ(g)v, ρ(g)w⟩₀. Konvensi tentang masukan yang sesku linear mengikuti konvensi hasil kali dalam awal.</p>
+<p>Misalkan ⟨·, ·⟩₀ adalah hasil kali dalam positif definit pada V. Untuk G terhingga, tetapkan ⟨v, w⟩<sub>G</sub> = (1/|G|)∑<sub>g∈G</sub>⟨ρ(g)v, ρ(g)w⟩₀. Konvensi tentang masukan yang seskuilinear mengikuti konvensi hasil kali dalam awal.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Jumlahkan ⟨ρ(g)v, ρ(g)w⟩₀ untuk seluruh g ∈ G dan kalikan dengan 1/|G|. Langkah 2: Untuk h ∈ G, ganti indeks jumlah dengan k = gh; karena perkalian kanan oleh h mengacak unsur G, jumlahnya tidak berubah ketika v dan w diganti oleh ρ(h)v dan ρ(h)w. Langkah 3: Jika v ≠ 0, setiap ρ(g)v ≠ 0 karena ρ(g) dapat dibalik; setiap suku ⟨ρ(g)v, ρ(g)v⟩₀ positif, sehingga jumlahnya positif.</p>
@@ -618,7 +618,7 @@
 <details>
 <summary><h2>Bab 6: Perataan Proyeksi Maschke</h2></summary>
 <p><strong>Catatan:</strong> Proyeksi biasa dibuat ekuivarian dengan perataan atas seluruh grup. Definisi Bab: k medan dengan |G| dapat dibalik; W invarian, P:V→W retraksi linear; P̄ = (1/|G|)Σρ(g)Pρ(g⁻¹). Batas Bab: Syarat karakteristik k tidak membagi |G| bersifat wajib.</p>
-<p>Misalkan ρ: G → GL(V) representasi, W subrepresentasi, dan P: V → W retraction linear. Definisikan P̄ = (1/|G|)Σ<sub>g∈G</sub>ρ(g)Pρ(g<sup>−1</sup>); teorema Maschke menyatakan bahwa setiap subrepresentasi memiliki komplemen invariant jika karakteristik k tidak membagi |G|.</p>
+<p>Misalkan ρ: G → GL(V) representasi, W subrepresentasi, dan P: V → W retraksi linear. Definisikan P̄ = (1/|G|)Σ<sub>g∈G</sub>ρ(g)Pρ(g<sup>−1</sup>); teorema Maschke menyatakan bahwa setiap subrepresentasi memiliki komplemen invarian jika karakteristik k tidak membagi |G|.</p>
 <details>
 <summary><h3>A. Memilih Retraksi Linear</h3></summary>
 <p><strong>Catatan:</strong> Langkah awal ialah membangun retraksi linear P yang identik pada W. P belum harus ekuivarian; perataan pada subbab berikutnya yang menghasilkan sifat tersebut.</p>
@@ -628,15 +628,15 @@
 <h4>Poin bahasan</h4>
 <p>Perluas basis W ke V, lalu tetapkan P identik pada W dan nol pada vektor basis tambahan. Konstruksi itu memberi P|<sub>W</sub> = id<sub>W</sub>, tetapi umumnya belum ekuivarian.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Retraksi linear P: V → W memenuhi P(w) = w untuk setiap w ∈ W. Dalam teorema Maschke, W invariant dan |G| dapat dibalik di k; perataan P didefinisikan sebagai P̄ = (1/|G|)Σ<sub>g∈G</sub>ρ(g)Pρ(g<sup>−1</sup>).</p>
+<p>Retraksi linear P: V → W memenuhi P(w) = w untuk setiap w ∈ W. Dalam teorema Maschke, W invarian dan |G| dapat dibalik di k; perataan P didefinisikan sebagai P̄ = (1/|G|)Σ<sub>g∈G</sub>ρ(g)Pρ(g<sup>−1</sup>).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Pilih basis W dan perluas menjadi basis V. Langkah 2: Kirim setiap vektor basis W ke dirinya sendiri dan setiap vektor tambahan ke nol. Langkah 3: Perluas secara linear; periksa bahwa P|<sub>W</sub> = id<sub>W</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk V = k² dan W = span{(1,1)}, pilih basis V berupa (1,1), (0,1); definisikan P(1,1) = (1,1) dan P(0,1) = 0. Dalam basis standar, P(1,0) = P((1,1)−(0,1)) = (1,1) dan P(0,1) = (0,0), sehingga P = [[1,0],[1,0]], P² = P, dan citranya W, tetapi P belum tentu komutatif dengan aksi grup. Latihan: Tentukan P jika vektor basis tambahan dipilih (1,0) dengan P(1,0) = 0 dan P(1,1) = (1,1). (Kunci: P(0,1) = (1,1), sehingga P = [[0,1],[0,1]].)</p>
 <h4>Batas Cakupan</h4>
-<p>Pemilihan basis dan perluasannya berlaku langsung untuk ruang berdimensi hingga; keberadaan komplemen linear juga berlaku bagi ruang vektor umum dengan menggunakan basis Hamel. Hasil ini belum menjamin komplemen invariant.</p>
+<p>Pemilihan basis dan perluasannya berlaku langsung untuk ruang berdimensi hingga; keberadaan komplemen linear juga berlaku bagi ruang vektor umum dengan menggunakan basis Hamel. Hasil ini belum menjamin komplemen invarian.</p>
 <h4>Keterkaitan</h4>
-<p>Retraksi ini menjadi masukan bagi perataan pada subbab B. Sifat W invariant dan |G| dapat dibalik diperlukan untuk membuktikan sifat-sifat P̄.</p>
+<p>Retraksi ini menjadi masukan bagi perataan pada subbab B. Sifat W invarian dan |G| dapat dibalik diperlukan untuk membuktikan sifat-sifat P̄.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.3–§1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 <details>
@@ -650,11 +650,11 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Konjugat P<sub>g</sub> ialah operator ρ(g)Pρ(g<sup>−1</sup>). Perataan P̄ = (1/|G|)Σ<sub>g∈G</sub>P<sub>g</sub> terdefinisi apabila |G| dapat dibalik di k.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk v ∈ V, P(ρ(g<sup>−1</sup>)v) berada di W. Langkah 2: Karena W invariant, ρ(g) membawa hasil itu kembali ke W; untuk w ∈ W, P<sub>g</sub>(w) = w. Langkah 3: Rata-ratakan, lalu simpulkan Im P̄ ⊆ W dan P̄|<sub>W</sub> = id<sub>W</sub>, sehingga P̄² = P̄.</p>
+<p>Langkah 1: Untuk v ∈ V, P(ρ(g<sup>−1</sup>)v) berada di W. Langkah 2: Karena W invarian, ρ(g) membawa hasil itu kembali ke W; untuk w ∈ W, P<sub>g</sub>(w) = w. Langkah 3: Rata-ratakan, lalu simpulkan Im P̄ ⊆ W dan P̄|<sub>W</sub> = id<sub>W</sub>, sehingga P̄² = P̄.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk C₂ yang menukar koordinat pada k², ambil W = span{(1,1)} dan P = [[1,0],[1,0]]. Jika S = [[0,1],[1,0]], maka SPS = [[0,1],[0,1]] dan P̄ = (P + SPS)/2 = [[1,1],[1,1]]/2; citranya W dan P̄ bertindak identik pada W. Latihan: Tunjukkan P̄(1,1) = (1,1). (Kunci: P̄(1,1) = (1,1), sebab jumlah kedua koordinat dibagi dua.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen memerlukan W invariant, P retraction, dan |G| dapat dibalik di k. Identitas P̄² = P̄ merupakan akibat dari citra P̄ yang berada di W dan pembatasannya sebagai identitas, bukan asumsi terpisah.</p>
+<p>Argumen memerlukan W invarian, P retraksi, dan |G| dapat dibalik di k. Identitas P̄² = P̄ merupakan akibat dari citra P̄ yang berada di W dan pembatasannya sebagai identitas, bukan asumsi terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menyediakan retraksi linear yang dirata-ratakan di sini. Sifat-sifat P̄ yang telah dibuktikan dipakai untuk menghitung invariansi terhadap aksi grup pada subbab C.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.3–§1.4; James &amp; Liebeck (2001) Bab 8.</p>
@@ -676,15 +676,15 @@
 <h4>Batas Cakupan</h4>
 <p>Grup harus terhingga agar jumlah konjugat yang digunakan terdefinisi sebagai jumlah berhingga. Pembagian dengan |G| mensyaratkan |G| dapat dibalik di k.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab B membuktikan bahwa P̄ merupakan retraksi, sedangkan subbab ini membuktikan ekuivariansi. Kedua sifat tersebut menghasilkan komplemen invariant melalui kernel pada subbab D.</p>
+<p>Subbab B membuktikan bahwa P̄ merupakan retraksi, sedangkan subbab ini membuktikan ekuivariansi. Kedua sifat tersebut menghasilkan komplemen invarian melalui kernel pada subbab D.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.3–§1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 <details>
 <summary><h3>D. Komplemen Invariant dari Kernel</h3></summary>
-<p><strong>Catatan:</strong> Kernel retraksi ekuivarian invariant terhadap G. Setiap v ∈ V terurai sebagai jumlah unsur W dan unsur kernel, sehingga V merupakan jumlah langsung kedua subrepresentasi.</p>
+<p><strong>Catatan:</strong> Kernel retraksi ekuivarian invarian terhadap G. Setiap v ∈ V terurai sebagai jumlah unsur W dan unsur kernel, sehingga V merupakan jumlah langsung kedua subrepresentasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa U = ker P̄ invariant dan bahwa V = W ⊕ U. Ini menyelesaikan konstruksi komplemen invariant bagi W.</p>
+<p>Pembaca dapat membuktikan bahwa U = ker P̄ invarian dan bahwa V = W ⊕ U. Ini menyelesaikan konstruksi komplemen invarian bagi W.</p>
 <h4>Poin bahasan</h4>
 <p>Ekuivariansi memastikan bahwa aksi grup mempertahankan kernel. Sifat retraksi memastikan bahwa irisannya dengan W nol dan setiap vektor memiliki uraian yang diperlukan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -701,22 +701,22 @@
 </details>
 <details>
 <summary><h3>E. Kegagalan Pembagian Modular</h3></summary>
-<p><strong>Catatan:</strong> Jika karakteristik medan membagi orde grup, rata-rata mungkin tidak terdefinisi dan subrepresentasi dapat tidak memiliki komplemen invariant. Contoh berikut menunjukkan kegagalan itu untuk C₂ di atas F₂.</p>
+<p><strong>Catatan:</strong> Jika karakteristik medan membagi orde grup, rata-rata mungkin tidak terdefinisi dan subrepresentasi dapat tidak memiliki komplemen invarian. Contoh berikut menunjukkan kegagalan itu untuk C₂ di atas F₂.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memeriksa representasi konkret yang tidak semisederhana ketika karakteristik membagi orde grup. Contoh ini membatasi kesimpulan teorema Maschke, bukan menyangkalnya dalam syarat yang berlaku.</p>
 <h4>Poin bahasan</h4>
-<p>Ambil G = C₂, k = F₂, dan J = [[1,1],[0,1]]. Garis span{e₁} invariant, tetapi tidak memiliki komplemen invariant; di F₂, satu-satunya nilai eigen J adalah 1.</p>
+<p>Ambil G = C₂, k = F₂, dan J = [[1,1],[0,1]]. Garis span{e₁} invarian, tetapi tidak memiliki komplemen invarian; di F₂, satu-satunya nilai eigen J adalah 1.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Representasi ditentukan oleh J, dengan J² = I sehingga J merepresentasikan unsur berorde dua. Untuk v = (x,y), diperoleh (J − I)v = (y,0), maka ruang vektor tetapnya tepat span{e₁}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung J² = I dan (J − I)(x,y) = (y,0); jadi vektor tetap hanya kelipatan e₁. Langkah 2: Komplemen invariant bagi span{e₁} harus berupa garis invariant yang berbeda, tetapi setiap garis invariant harus memiliki vektor tetap karena J bertindak sebagai identitas pada garis satu dimensi di F₂. Langkah 3: Tidak ada garis tetap lain, sehingga komplemen invariant tidak ada; selain itu, |C₂| = 0 di F₂ dan 1/|C₂| tidak terdefinisi.</p>
+<p>Langkah 1: Hitung J² = I dan (J − I)(x,y) = (y,0); jadi vektor tetap hanya kelipatan e₁. Langkah 2: Komplemen invarian bagi span{e₁} harus berupa garis invarian yang berbeda, tetapi setiap garis invarian harus memiliki vektor tetap karena J bertindak sebagai identitas pada garis satu dimensi di F₂. Langkah 3: Tidak ada garis tetap lain, sehingga komplemen invarian tidak ada; selain itu, |C₂| = 0 di F₂ dan 1/|C₂| tidak terdefinisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Garis di F₂² dibangkitkan oleh (1,0), (0,1), atau (1,1). Matriks J mempertahankan span{(1,0)} saja: J(0,1) = (1,1) dan J(1,1) = (0,1), sehingga tidak ada komplemen invariant bagi span{e₁}. Latihan: Tentukan bayangan J dari ketiga vektor pembangkit itu dan simpulkan garis mana yang invariant. (Kunci: J(1,0) = (1,0), J(0,1) = (1,1), J(1,1) = (0,1); hanya garis span{(1,0)} invariant.)</p>
+<p>Contoh: Garis di F₂² dibangkitkan oleh (1,0), (0,1), atau (1,1). Matriks J mempertahankan span{(1,0)} saja: J(0,1) = (1,1) dan J(1,1) = (0,1), sehingga tidak ada komplemen invarian bagi span{e₁}. Latihan: Tentukan bayangan J dari ketiga vektor pembangkit itu dan simpulkan garis mana yang invarian. (Kunci: J(1,0) = (1,0), J(0,1) = (1,1), J(1,1) = (0,1); hanya garis span{(1,0)} invarian.)</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh ini khusus untuk C₂ di atas F₂, dengan karakteristik 2 membagi orde grup. Perataan tidak dapat dilakukan karena pembagian dengan 2 tidak tersedia di medan tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab A–D membangun komplemen invariant dengan asumsi orde grup dapat dibalik; contoh ini memperlihatkan perlunya asumsi itu. Subbab berikutnya dapat beralih ke pemilihan subruang invariant minimal tanpa menganggap contoh ini sebagai teorema umum.</p>
+<p>Subbab A–D membangun komplemen invarian dengan asumsi orde grup dapat dibalik; contoh ini memperlihatkan perlunya asumsi itu. Subbab berikutnya dapat beralih ke pemilihan subruang invarian minimal tanpa menganggap contoh ini sebagai teorema umum.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.3–§1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 </details>
@@ -726,54 +726,54 @@
 
 <details>
 <summary><h3>A. Memilih submodul minimal</h3></summary>
-<p><strong>Catatan:</strong> Dimensi hingga menjamin adanya subruang invariant taknol yang berdimensi sekecil mungkin; minimalitasnya langsung memberi ketaktereduksian.</p>
+<p><strong>Catatan:</strong> Dimensi hingga menjamin adanya subruang invarian taknol yang berdimensi sekecil mungkin; minimalitasnya langsung memberi ketaktereduksian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memilih subruang invariant taknol berdimensi minimum dan membuktikan bahwa subruang tersebut tak tereduksi.</p>
+<p>Memilih subruang invarian taknol berdimensi minimum dan membuktikan bahwa subruang tersebut tak tereduksi.</p>
 <h4>Poin bahasan</h4>
-<p>• Memilih subruang invariant taknol. • Memakai dimensi positif minimum. • Menyimpulkan ketaktereduksian tanpa menganggap pilihan subruang itu unik.</p>
+<p>• Memilih subruang invarian taknol. • Memakai dimensi positif minimum. • Menyimpulkan ketaktereduksian tanpa menganggap pilihan subruang itu unik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan G grup terhingga, k medan dengan karakteristik tidak membagi |G|, dan V representasi berdimensi hingga. Subruang S invariant jika gS ⊆ S untuk setiap g dalam G; representasi tak tereduksi adalah representasi taknol tanpa subruang invariant sejati taknol.</p>
+<p>Misalkan G grup terhingga, k medan dengan karakteristik tidak membagi |G|, dan V representasi berdimensi hingga. Subruang S invarian jika gS ⊆ S untuk setiap g dalam G; representasi tak tereduksi adalah representasi taknol tanpa subruang invarian sejati taknol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Dari semua subruang invariant taknol di V, pilih S yang dimensinya minimum; pilihan ini ada karena V berdimensi hingga. Langkah 2: Andaikan terdapat U invariant dengan 0 ⊊ U ⊊ S; maka dimensi U positif dan lebih kecil daripada dimensi S. Langkah 3: Pertentangan dengan minimalitas menunjukkan bahwa S tak tereduksi.</p>
+<p>Langkah 1: Dari semua subruang invarian taknol di V, pilih S yang dimensinya minimum; pilihan ini ada karena V berdimensi hingga. Langkah 2: Andaikan terdapat U invarian dengan 0 ⊊ U ⊊ S; maka dimensi U positif dan lebih kecil daripada dimensi S. Langkah 3: Pertentangan dengan minimalitas menunjukkan bahwa S tak tereduksi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk representasi trivial pada ℂ², setiap garis invariant; pilih S = ℂ(1,0), berdimensi 1, sehingga tak memiliki subruang sejati taknol. Representasi nol adalah jumlah langsung kosong, bukan representasi tak tereduksi. Latihan: Tentukan subruang tak tereduksi minimum pada ℂ³ dengan aksi trivial. (Kunci: setiap garis, misalnya ℂ(1,0,0), berdimensi 1 dan tak tereduksi.)</p>
+<p>Contoh: Untuk representasi trivial pada ℂ², setiap garis invarian; pilih S = ℂ(1,0), berdimensi 1, sehingga tak memiliki subruang sejati taknol. Representasi nol adalah jumlah langsung kosong, bukan representasi tak tereduksi. Latihan: Tentukan subruang tak tereduksi minimum pada ℂ³ dengan aksi trivial. (Kunci: setiap garis, misalnya ℂ(1,0,0), berdimensi 1 dan tak tereduksi.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen memilih S berlaku bagi representasi berdimensi hingga, tetapi belum membuktikan bahwa S memiliki komplemen invariant. Keberadaan komplemen dalam bab ini memerlukan teorema Maschke dan asumsi karakteristik yang dinyatakan.</p>
+<p>Argumen memilih S berlaku bagi representasi berdimensi hingga, tetapi belum membuktikan bahwa S memiliki komplemen invarian. Keberadaan komplemen dalam bab ini memerlukan teorema Maschke dan asumsi karakteristik yang dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Bekal untuk subbab B: subrepresentasi tak tereduksi S yang dipilih dapat dipisahkan dari V dengan komplemen invariant. Jangan menyimpulkan bahwa pilihan S atau komplemennya kanonik; yang dibuktikan ialah keberadaan.</p>
+<p>Bekal untuk subbab B: subrepresentasi tak tereduksi S yang dipilih dapat dipisahkan dari V dengan komplemen invarian. Jangan menyimpulkan bahwa pilihan S atau komplemennya kanonik; yang dibuktikan ialah keberadaan.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
 <summary><h3>B. Induksi dekomposisi</h3></summary>
-<p><strong>Catatan:</strong> Teorema Maschke menyediakan komplemen invariant bagi subrepresentasi, lalu induksi pada dimensi menghasilkan dekomposisi hingga menjadi representasi tak tereduksi.</p>
+<p><strong>Catatan:</strong> Teorema Maschke menyediakan komplemen invarian bagi subrepresentasi, lalu induksi pada dimensi menghasilkan dekomposisi hingga menjadi representasi tak tereduksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menggunakan komplemen Maschke dan induksi dimensi untuk menguraikan setiap representasi berdimensi hingga sebagai jumlah langsung representasi tak tereduksi.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengambil komplemen invariant. • Mengurangi dimensi pada setiap tahap. • Mengakhiri proses pada representasi nol.</p>
+<p>• Mengambil komplemen invarian. • Mengurangi dimensi pada setiap tahap. • Mengakhiri proses pada representasi nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Maschke menyatakan bahwa, jika G terhingga dan karakteristik k tidak membagi |G|, setiap subrepresentasi W dari V mempunyai komplemen invariant U, sehingga V = W ⊕ U. Semua pemetaan dan dekomposisi yang digunakan menghormati aksi G.</p>
+<p>Teorema Maschke menyatakan bahwa, jika G terhingga dan karakteristik k tidak membagi |G|, setiap subrepresentasi W dari V mempunyai komplemen invarian U, sehingga V = W ⊕ U. Semua pemetaan dan dekomposisi yang digunakan menghormati aksi G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Jika V taknol, gunakan subbab A untuk memilih subrepresentasi tak tereduksi S. Langkah 2: Terapkan teorema Maschke untuk memperoleh V = S ⊕ U dengan U invariant. Langkah 3: Karena dimensi U lebih kecil daripada dimensi V, induksi menguraikan U menjadi jumlah langsung hingga representasi tak tereduksi; kasus dasar V = 0 adalah jumlah langsung kosong.</p>
+<p>Langkah 1: Jika V taknol, gunakan subbab A untuk memilih subrepresentasi tak tereduksi S. Langkah 2: Terapkan teorema Maschke untuk memperoleh V = S ⊕ U dengan U invarian. Langkah 3: Karena dimensi U lebih kecil daripada dimensi V, induksi menguraikan U menjadi jumlah langsung hingga representasi tak tereduksi; kasus dasar V = 0 adalah jumlah langsung kosong.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk aksi permutasi S₃ pada ℂ³, garis diagonal D = ℂ(1,1,1) invariant dan bidang W = {(x,y,z): x+y+z=0} invariant. Karena 3 taknol di ℂ, proyeksi ke D ialah (x,y,z) ↦ ((x+y+z)/3)(1,1,1), sehingga ℂ³ = D ⊕ W dengan dimensi 1+2=3. Latihan: Berapa dimensi komplemen W terhadap garis D di atas? (Kunci: 2, sebab dimensi ℂ³ adalah 3 dan dimensi D adalah 1.)</p>
+<p>Contoh: Untuk aksi permutasi S₃ pada ℂ³, garis diagonal D = ℂ(1,1,1) invarian dan bidang W = {(x,y,z): x+y+z=0} invarian. Karena 3 taknol di ℂ, proyeksi ke D ialah (x,y,z) ↦ ((x+y+z)/3)(1,1,1), sehingga ℂ³ = D ⊕ W dengan dimensi 1+2=3. Latihan: Berapa dimensi komplemen W terhadap garis D di atas? (Kunci: 2, sebab dimensi ℂ³ adalah 3 dan dimensi D adalah 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan memerlukan representasi berdimensi hingga serta karakteristik medan yang tidak membagi |G|. Dekomposisi menjadi jumlah langsung tidak berarti setiap pilihan summand tertanam secara kanonik di dalam V.</p>
+<p>Kesimpulan memerlukan representasi berdimensi hingga serta karakteristik medan yang tidak membagi |G|. Dekomposisi menjadi jumlah langsung tidak berarti setiap pilihan suku langsung tertanam secara kanonik di dalam V.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil subbab ini dipakai pada subbab C untuk mengenali kuosien V/W dengan komplemen invariant. Pada subbab D, keberadaan dekomposisi memungkinkan semua summand bertipe sama dikelompokkan bersama.</p>
+<p>Hasil subbab ini dipakai pada subbab C untuk mengenali kuosien V/W dengan komplemen invarian. Pada subbab D, keberadaan dekomposisi memungkinkan semua suku langsung bertipe sama dikelompokkan bersama.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
 <summary><h3>C. Kuosien semisederhana</h3></summary>
-<p><strong>Catatan:</strong> Komplemen invariant mengidentifikasi kuosien dengan subrepresentasi, sehingga sifat keteruraian lengkap turun ke kuosien pada kondisi Maschke.</p>
+<p><strong>Catatan:</strong> Komplemen invarian mengidentifikasi kuosien dengan subrepresentasi, sehingga sifat keteruraian lengkap turun ke kuosien pada kondisi Maschke.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa kuosien V/W ekuivalen dengan komplemen invariant U ketika V = W ⊕ U, lalu menerapkan hasil dekomposisi.</p>
+<p>Membuktikan bahwa kuosien V/W ekuivalen dengan komplemen invarian U ketika V = W ⊕ U, lalu menerapkan hasil dekomposisi.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan dekomposisi invariant. • Membangun pemetaan dari U ke V/W. • Menurunkan keteruraian kuosien.</p>
+<p>• Menggunakan dekomposisi invarian. • Membangun pemetaan dari U ke V/W. • Menurunkan keteruraian kuosien.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk subrepresentasi W ⊆ V, kuosien V/W mempunyai aksi g(v+W) = gv+W. Jika V = W ⊕ U sebagai representasi, pemetaan ekuivarian berarti pemetaan yang menghormati aksi G.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -781,28 +781,28 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada aksi permutasi S₃ di ℂ³, ambil W = ℂ(1,1,1) dan U = {(x,y,z): x+y+z=0}. Maka dimensi ℂ³/W = 2 dan pemetaan u ↦ u+W mengidentifikasi kuosien itu dengan U. Latihan: Jika dimensi V = 5 dan dimensi W = 2, berapa dimensi V/W? (Kunci: 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Identifikasi ini memerlukan komplemen invariant, bukan sekadar komplemen sebagai ruang vektor. Teorema Maschke menjaminnya di bawah asumsi karakteristik yang sesuai, tetapi tidak otomatis berlaku dalam karakteristik modular.</p>
+<p>Identifikasi ini memerlukan komplemen invarian, bukan sekadar komplemen sebagai ruang vektor. Teorema Maschke menjaminnya di bawah asumsi karakteristik yang sesuai, tetapi tidak otomatis berlaku dalam karakteristik modular.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab B menyediakan dekomposisi yang diperlukan untuk mengenali kuosien sebagai komplemen. Subbab D melanjutkan pengelompokan summand tak tereduksi berdasarkan kelas ekuivalensinya.</p>
+<p>Subbab B menyediakan dekomposisi yang diperlukan untuk mengenali kuosien sebagai komplemen. Subbab D melanjutkan pengelompokan suku langsung tak tereduksi berdasarkan kelas ekuivalensinya.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
 <summary><h3>D. Komponen isotipik</h3></summary>
-<p><strong>Catatan:</strong> Dekomposisi menjadi representasi tak tereduksi memungkinkan summand yang saling ekuivalen dikelompokkan menjadi komponen isotipik, walaupun pilihan setiap salinan tidak harus kanonik.</p>
+<p><strong>Catatan:</strong> Dekomposisi menjadi representasi tak tereduksi memungkinkan suku langsung yang saling ekuivalen dikelompokkan menjadi komponen isotipik, walaupun pilihan setiap salinan tidak harus kanonik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengelompokkan semua salinan dari satu jenis representasi tak tereduksi dan membedakan komponen isotipik dari pilihan summand individual.</p>
+<p>Mengelompokkan semua salinan dari satu jenis representasi tak tereduksi dan membedakan komponen isotipik dari pilihan suku langsung individual.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengelompokkan summand yang ekuivalen. • Membentuk jumlah subrepresentasi invariant. • Membedakan komponen yang ditentukan oleh jenis dari basis salinan yang dipilih.</p>
+<p>• Mengelompokkan suku langsung yang ekuivalen. • Membentuk jumlah subrepresentasi invarian. • Membedakan komponen yang ditentukan oleh jenis dari basis salinan yang dipilih.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pilih wakil V₁,…,Vₜ dari kelas ekuivalensi representasi tak tereduksi yang muncul dalam V. Komponen isotipik terkait Vᵢ ialah jumlah semua summand yang ekuivalen dengan Vᵢ; multiplisitasnya adalah banyaknya salinan Vᵢ dalam dekomposisi.</p>
+<p>Pilih wakil V₁,…,Vₜ dari kelas ekuivalensi representasi tak tereduksi yang muncul dalam V. Komponen isotipik terkait Vᵢ ialah jumlah semua suku langsung yang ekuivalen dengan Vᵢ; multiplisitasnya adalah banyaknya salinan Vᵢ dalam dekomposisi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Uraikan V sebagai jumlah langsung hingga representasi tak tereduksi. Langkah 2: Kelompokkan summand berdasarkan kelas ekuivalensinya, bukan berdasarkan bentuk basis yang dipilih. Langkah 3: Jumlahkan summand sejenis untuk memperoleh komponen isotipik; pilihan salinan dapat berubah, sedangkan pengelompokan menurut jenis tetap bermakna.</p>
+<p>Langkah 1: Uraikan V sebagai jumlah langsung hingga representasi tak tereduksi. Langkah 2: Kelompokkan suku langsung berdasarkan kelas ekuivalensinya, bukan berdasarkan bentuk basis yang dipilih. Langkah 3: Jumlahkan suku langsung sejenis untuk memperoleh komponen isotipik; pilihan salinan dapat berubah, sedangkan pengelompokan menurut jenis tetap bermakna.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk aksi trivial pada ℂ², kedua garis ℂ(1,0) dan ℂ(0,1) membawa representasi trivial; seluruh ℂ² adalah satu komponen isotipik dengan multiplisitas 2, meskipun garis-garis itu bukan pemisahan kanonik. Latihan: Berapa komponen isotipik pada jumlah langsung dua salinan representasi trivial yang sama? (Kunci: satu komponen isotipik, dengan multiplisitas 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Jumlah langsung ke representasi tak tereduksi memerlukan hipotesis Maschke. Pernyataan bahwa setiap pemetaan ekuivarian menghormati jenis summand perlu dibaca dengan teorema Schur dan asumsi medan yang relevan; pilihan salinan individual tidak otomatis unik.</p>
+<p>Jumlah langsung ke representasi tak tereduksi memerlukan hipotesis Maschke. Pernyataan bahwa setiap pemetaan ekuivarian menghormati jenis suku langsung perlu dibaca dengan teorema Schur dan asumsi medan yang relevan; pilihan salinan individual tidak otomatis unik.</p>
 <h4>Keterkaitan</h4>
 <p>Komponen isotipik menjadi sasaran proyeksi idempoten pusat dalam pembahasan lanjutan, dan multiplisitasnya dapat dihitung dengan karakter. Jangan menyamakan proyeksi ke komponen isotipik dengan proyeksi ke satu salinan tak tereduksi yang dipilih.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
@@ -817,7 +817,7 @@
 <h4>Poin bahasan</h4>
 <p>• Mengenali gagalnya pemisahan dalam karakteristik modular. • Membedakan representasi grup dari representasi aljabar Lie. • Memeriksa hipotesis sebelum menerapkan teorema.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi tak terurai bukan representasi tak tereduksi: representasi tak terurai tidak dapat ditulis sebagai jumlah langsung dua subrepresentasi taknol, tetapi mungkin memiliki subrepresentasi sejati. Blok Jordan taktrivial memberi contoh tindakan dengan garis invariant tanpa komplemen invariant yang sesuai.</p>
+<p>Representasi tak terurai bukan representasi tak tereduksi: representasi tak terurai tidak dapat ditulis sebagai jumlah langsung dua subrepresentasi taknol, tetapi mungkin memiliki subrepresentasi sejati. Blok Jordan taktrivial memberi contoh tindakan dengan garis invarian tanpa komplemen invarian yang sesuai.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Pertimbangkan representasi berdimensi 3 dari C₃ = ⟨s⟩ atas 𝔽₃ melalui blok Jordan J = [[1,1,0],[0,1,1],[0,0,1]] (sehingga J³ = I mod 3). Langkah 2: Tunjukkan bahwa subruang invarian sejati hanya 𝔽₃e₁ (berdimensi 1) dan 𝔽₃e₁ ⊕ 𝔽₃e₂ (berdimensi 2), sehingga tidak ada pasangan komplemen invarian yang berjumlah langsung menjadi 𝔽₃³. Langkah 3: Periksa bahwa karakteristik 3 membagi |C₃| = 3; hipotesis Maschke gagal, jadi contoh tak terurai ini tidak bertentangan dengan teorema.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -825,7 +825,7 @@
 <h4>Batas Cakupan</h4>
 <p>Contoh C₃ atas 𝔽₃ berdimensi 3 adalah kasus grup terhingga dalam karakteristik yang membagi orde grup. Representasi aljabar Lie memiliki hipotesis dan teori tersendiri; kegagalannya tidak dapat disimpulkan hanya dari contoh grup modular atau dari ketiadaan perataan atas grup terhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Bandingkan kegagalan contoh ini dengan subbab B: di sana komplemen invariant dijamin karena syarat Maschke dipenuhi. Untuk contoh aljabar Lie, gunakan teorema yang memang membahas aljabar Lie dan periksa hipotesisnya secara terpisah.</p>
+<p>Bandingkan kegagalan contoh ini dengan subbab B: di sana komplemen invarian dijamin karena syarat Maschke dipenuhi. Untuk contoh aljabar Lie, gunakan teorema yang memang membahas aljabar Lie dan periksa hipotesisnya secara terpisah.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 </details>
@@ -839,9 +839,9 @@
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa pemetaan ekuivarian tak nol antara dua representasi tak tereduksi berdimensi hingga harus bijektif.</p>
 <h4>Poin bahasan</h4>
-<p>Inti bukti ialah kernel dan citra yang invariant; akibatnya, representasi tak terisomorfik tidak memiliki pemetaan ekuivarian tak nol.</p>
+<p>Inti bukti ialah kernel dan citra yang invarian; akibatnya, representasi tak terisomorfik tidak memiliki pemetaan ekuivarian tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan V dan W representasi kompleks tak tereduksi berdimensi hingga dari grup G, dan T:V→W memenuhi T(gv)=gT(v). Kernel T dan citra T merupakan subruang invariant.</p>
+<p>Misalkan V dan W representasi kompleks tak tereduksi berdimensi hingga dari grup G, dan T:V→W memenuhi T(gv)=gT(v). Kernel T dan citra T merupakan subruang invarian.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Karena T tak nol, kernel T bukan V. Langkah 2: Ketakteruraian V memberi kernel T=0, sedangkan citra T tak nol dan ketakteruraian W memberi citra T=W. Langkah 3: Maka T bijektif, sehingga V dan W ekuivalen.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -859,11 +859,11 @@
 <h4>Tujuan</h4>
 <p>Membuktikan bahwa setiap endomorfisme ekuivarian suatu representasi kompleks tak tereduksi merupakan kelipatan skalar identitas.</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan keberadaan nilai eigen di C dan hasil bahwa pemetaan ekuivarian tak nol antara representasi tak tereduksi bersifat bijektif.</p>
+<p>Gunakan keberadaan nilai eigen di ℂ dan hasil bahwa pemetaan ekuivarian tak nol antara representasi tak tereduksi bersifat bijektif.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk representasi tak tereduksi V, tulis End_G(V) sebagai ruang endomorfisme T yang memenuhi T(gv)=gT(v). Notasi I menyatakan endomorfisme identitas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih nilai eigen λ dari T; nilai itu ada karena V berdimensi hingga atas C. Langkah 2: Pemetaan T−λI ekuivarian dan singular, sebab memiliki vektor eigen tak nol dalam kernelnya. Langkah 3: Jika T−λI tak nol, hasil subbab A membuatnya bijektif; kontradiksi, jadi T=λI dan End_G(V)=CI.</p>
+<p>Langkah 1: Pilih nilai eigen λ dari T; nilai itu ada karena V berdimensi hingga atas ℂ. Langkah 2: Pemetaan T−λI ekuivarian dan singular, sebab memiliki vektor eigen tak nol dalam kernelnya. Langkah 3: Jika T−λI tak nol, hasil subbab A membuatnya bijektif; kontradiksi, jadi T=λI dan End_G(V)=CI.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk representasi trivial satu dimensi, setiap endomorfisme adalah perkalian dengan suatu λ∈C, sehingga End_G(V)=CI. Latihan: Jika T ekuivarian dan memiliki nilai eigen 2, tentukan T pada V tak tereduksi kompleks. (Kunci: T=2I.)</p>
 <h4>Batas Cakupan</h4>
@@ -897,17 +897,17 @@
 <summary><h3>D. Batas pada medan real</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bahwa kesimpulan endomorfisme skalar tidak berlaku begitu saja untuk representasi tak tereduksi atas R.</p>
+<p>Menunjukkan bahwa kesimpulan endomorfisme skalar tidak berlaku begitu saja untuk representasi tak tereduksi atas ℝ.</p>
 <h4>Poin bahasan</h4>
-<p>Contoh rotasi sepertiga putaran pada bidang real tidak memiliki garis invariant, tetapi memiliki endomorfisme komutan yang bukan skalar real.</p>
+<p>Contoh rotasi sepertiga putaran pada bidang real tidak memiliki garis invarian, tetapi memiliki endomorfisme komutan yang bukan skalar real.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Ambil aksi C₃ pada R² yang dibangkitkan rotasi R sebesar 120°. Matriks J menyatakan rotasi 90°, sehingga J²=−I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Polinom minimal R adalah X²+X+1, yang tidak memiliki akar real. Langkah 2: Karena R tidak memiliki garis eigen real, representasi R² tak tereduksi atas R. Langkah 3: R dan J adalah rotasi bidang, maka JR=RJ; J bukan kelipatan real dari I, sehingga kesimpulan skalar gagal.</p>
+<p>Langkah 1: Polinom minimal R adalah X²+X+1, yang tidak memiliki akar real. Langkah 2: Karena R tidak memiliki garis eigen real, representasi R² tak tereduksi atas ℝ. Langkah 3: R dan J adalah rotasi bidang, maka JR=RJ; J bukan kelipatan real dari I, sehingga kesimpulan skalar gagal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada bidang real tersebut, J berkomutasi dengan aksi C₃ tetapi bukan matriks skalar real. Latihan: Apakah J merupakan endomorfisme ekuivarian? (Kunci: Ya, sebab JR=RJ.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini khusus untuk medan R dan grup C₃; ia menunjukkan perlunya asumsi medan tertutup secara aljabar dalam pembuktian subbab B.</p>
+<p>Contoh ini khusus untuk medan ℝ dan grup C₃; ia menunjukkan perlunya asumsi medan tertutup secara aljabar dalam pembuktian subbab B.</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan ini membatasi penggunaan lemma skalar sebelum hasil tersebut diterapkan pada penguraian representasi kompleks.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.2; James &amp; Liebeck (2001) Bab 9.</p>
@@ -927,7 +927,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk tiga salinan representasi trivial C₂, setiap matriks 3×3 berkomutasi dengan aksi, jadi dimensi End_G(V)=9. Latihan: Hitung dimensi aljabar komutan bagi satu salinan trivial dan dua salinan tanda C₂. (Kunci: 1²+2²=5.)</p>
 <h4>Batas Cakupan</h4>
-<p>Penguraian dan rumus berlaku bagi representasi berdimensi hingga atas C; bentuk blok memakai daftar tipe tak tereduksi yang saling tak ekuivalen.</p>
+<p>Penguraian dan rumus berlaku bagi representasi berdimensi hingga atas ℂ; bentuk blok memakai daftar tipe tak tereduksi yang saling tak ekuivalen.</p>
 <h4>Keterkaitan</h4>
 <p>Hasil ini menggabungkan kasus Hom tak ekuivalen dan ekuivalen, serta menghubungkan lemma Schur dengan penguraian representasi menjadi komponen tak tereduksi.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.2; James &amp; Liebeck (2001) Bab 9.</p>
@@ -1006,7 +1006,7 @@
 <h4>Poin bahasan</h4>
 <p>Jejak hasil kali tensor adalah hasil kali jejak. Untuk representasi kompleks grup terhingga, karakter dual diperoleh dengan mengonjugatkan nilai karakter karena matriks aksi memiliki nilai eigen berupa akar satuan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aksi pada V ⊗ W diberikan oleh ρ<sub>V</sub>(g) ⊗ ρ<sub>W</sub>(g), sehingga χ<sub>V⊗W</sub>(g) = χ<sub>V</sub>(g)χ<sub>W</sub>(g). Representasi dual V* bertindak melalui aksi dual, dan χ<sub>V*</sub>(g) = χ<sub>V</sub>(g⁻¹) = overline(χ<sub>V</sub>(g)).</p>
+<p>Aksi pada V ⊗ W diberikan oleh ρ<sub>V</sub>(g) ⊗ ρ<sub>W</sub>(g), sehingga χ<sub>V⊗W</sub>(g) = χ<sub>V</sub>(g)χ<sub>W</sub>(g). Representasi dual V* bertindak melalui aksi dual, dan χ<sub>V*</sub>(g) = χ<sub>V</sub>(g⁻¹) = χ̄<sub>V</sub>(g).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus utama: tr(A ⊗ B) = tr(A)tr(B). Langkah 1: tentukan matriks aksi masing-masing representasi pada g. Langkah 2: kalikan nilai jejak untuk memperoleh karakter tensor. Langkah 3: untuk karakter dual, gunakan g⁻¹ lalu konjugat kompleks.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1160,7 +1160,7 @@
 <h4>Poin bahasan</h4>
 <p>Karakter tak tereduksi yang tidak ekuivalen saling ortogonal; karakter tak tereduksi memiliki norma satu. Hipotesis representasi kompleks berdimensi hingga dan grup berhingga harus tetap dinyatakan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk karakter fungsi kelas χ dan ψ, tetapkan ⟨χ,ψ⟩ = |G|⁻¹ Σ₍g∈G₎ χ(g) overline(ψ(g)). Tuliskan Vᵢ untuk representasi tak tereduksi dan χᵢ untuk karakternya.</p>
+<p>Untuk karakter fungsi kelas χ dan ψ, tetapkan ⟨χ,ψ⟩ = |G|⁻¹ Σ₍g∈G₎ χ(g) ψ̄(g). Tuliskan Vᵢ untuk representasi tak tereduksi dan χᵢ untuk karakternya.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Keortogonalan berbunyi ⟨χᵢ,χⱼ⟩ = δᵢⱼ. Langkah 1: Terapkan lemma Schur pada Hom_G(Vⱼ,Vᵢ), yang dimensinya nol untuk tipe berbeda dan satu untuk tipe sama. Langkah 2: Gunakan rumus jejak untuk menyatakan dimensi itu sebagai hasil kali dalam karakter. Langkah 3: Simpulkan nilai δᵢⱼ.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1236,7 +1236,7 @@
 <h4>Poin bahasan</h4>
 <p>Karakter hasil kali tensor merupakan hasil kali nilai karakter. Multiplisitas komponennya diperoleh melalui hasil kali dalam berbobot ukuran kelas, lalu diperiksa dengan jumlah dimensi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk representasi V dan W, χV⊗W(g) = χV(g)χW(g). Jika kelas konjugasi C memiliki wakil gC, hasil kali dalam dapat dihitung sebagai |G|⁻¹ΣC |C|χV(gC)overline(χᵢ(gC)).</p>
+<p>Untuk representasi V dan W, χV⊗W(g) = χV(g)χW(g). Jika kelas konjugasi C memiliki wakil gC, hasil kali dalam dapat dihitung sebagai |G|⁻¹ΣC |C|χV(gC)χ̄ᵢ(gC).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Kalikan nilai χV dan χW pada setiap kelas. Langkah 2: Ambil hasil kali dalam karakter hasil kali tensor dengan setiap χᵢ untuk memperoleh multiplisitas. Langkah 3: Pastikan jumlah mᵢ dim(Vᵢ) sama dengan dim(V)dim(W).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1266,7 +1266,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Untuk S<sub>3</sub>, yang berorde 6, karakter pada kelas identitas, transposisi, dan siklus tiga adalah (6, 0, 0); setiap unsur selain identitas menggeser seluruh basis. Latihan: Hitung nilai χ<sub>reg</sub> pada identitas dan unsur bukan identitas C<sub>4</sub>. (Kunci: 4 dan 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen ini mengasumsikan G berhingga dan bekerja atas C; matriks aksi merupakan matriks permutasi pada basis grup. Contoh S<sub>3</sub> hanya mengilustrasikan perhitungan umum, bukan menggantikannya.</p>
+<p>Argumen ini mengasumsikan G berhingga dan bekerja atas ℂ; matriks aksi merupakan matriks permutasi pada basis grup. Contoh S<sub>3</sub> hanya mengilustrasikan perhitungan umum, bukan menggantikannya.</p>
 <h4>Keterkaitan</h4>
 <p>Karakter ini menjadi dasar untuk menunjukkan bahwa setiap representasi tak tereduksi muncul dalam representasi reguler dan untuk menghitung multiplisitasnya. Bedakan aksi kiri yang digunakan di sini dari perkalian kanan yang dibahas pada subbab E.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.4; James &amp; Liebeck (2001) Bab 15.</p>
@@ -1298,7 +1298,7 @@
 <h4>Poin bahasan</h4>
 <p>Keortogonalan karakter tak tereduksi membuat multiplisitas sama dengan hasil kali dalam karakter representasi reguler dan karakter V<sub>i</sub>. Karena karakter reguler hanya bernilai tak nol di identitas, perhitungan menyisakan satu suku.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Tulis d<sub>i</sub> = dim V<sub>i</sub> dan χ<sub>i</sub> untuk karakternya. Dengan hasil kali dalam ⟨χ, ψ⟩ = (1/|G|)Σ<sub>g∈G</sub>χ(g)overline{ψ(g)}, multiplisitas m<sub>i</sub> adalah ⟨χ<sub>reg</sub>, χ<sub>i</sub>⟩.</p>
+<p>Tulis d<sub>i</sub> = dim V<sub>i</sub> dan χ<sub>i</sub> untuk karakternya. Dengan hasil kali dalam ⟨χ, ψ⟩ = (1/|G|)Σ<sub>g∈G</sub>χ(g)ψ̄(g), multiplisitas m<sub>i</sub> adalah ⟨χ<sub>reg</sub>, χ<sub>i</sub>⟩.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Masukkan χ<sub>reg</sub>(1) = |G| dan χ<sub>reg</sub>(g) = 0 untuk g ≠ 1 ke hasil kali dalam. Langkah 2: Suku identitas memberi m<sub>i</sub> = (1/|G|)|G|overline{χ<sub>i</sub>(1)}. Langkah 3: Karena χ<sub>i</sub>(1) = d<sub>i</sub> merupakan bilangan bulat positif, diperoleh m<sub>i</sub> = d<sub>i</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1334,11 +1334,11 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengidentifikasi endomorfisme A-linear modul reguler kiri A dengan perkalian kanan. Pembuktian juga menunjukkan mengapa urutan perkalian berbalik dalam aljabar lawan.</p>
 <h4>Poin bahasan</h4>
-<p>Setiap endomorfisme T ditentukan oleh b = T(1), sebab A-linearity memberi T(a) = aT(1). Dengan demikian T adalah perkalian kanan oleh b, dan komposisi dua pemetaan tersebut membalik urutan faktor.</p>
+<p>Setiap endomorfisme T ditentukan oleh b = T(1), sebab kelinearan terhadap A memberi T(a) = aT(1). Dengan demikian T adalah perkalian kanan oleh b, dan komposisi dua pemetaan tersebut membalik urutan faktor.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan A = C[G] dan End<sub>A</sub>(A) adalah aljabar endomorfisme modul reguler kiri. Untuk b ∈ A, definisikan R<sub>b</sub>(a) = ab; aljabar lawan A<sup>op</sup> memiliki perkalian dengan urutan faktor terbalik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil T ∈ End<sub>A</sub>(A) dan tetapkan b = T(1). Langkah 2: Dari A-linearity, T(a) = T(a·1) = aT(1) = ab, sehingga T = R<sub>b</sub>. Langkah 3: Hitung (R<sub>b</sub> ∘ R<sub>c</sub>)(a) = (ac)b = a(cb), jadi R<sub>b</sub> ∘ R<sub>c</sub> = R<sub>cb</sub> dan End<sub>A</sub>(A) ≅ A<sup>op</sup>.</p>
+<p>Langkah 1: Ambil T ∈ End<sub>A</sub>(A) dan tetapkan b = T(1). Langkah 2: Dari kelinearan terhadap A, T(a) = T(a·1) = aT(1) = ab, sehingga T = R<sub>b</sub>. Langkah 3: Hitung (R<sub>b</sub> ∘ R<sub>c</sub>)(a) = (ac)b = a(cb), jadi R<sub>b</sub> ∘ R<sub>c</sub> = R<sub>cb</sub> dan End<sub>A</sub>(A) ≅ A<sup>op</sup>.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Untuk A = C[C<sub>2</sub>] dengan s<sup>2</sup> = 1 dan b = α + βs, perkalian kanan mengirim 1 ke α + βs dan s ke β + αs. Latihan: Hitung R<sub>b</sub> ∘ R<sub>c</sub> pada a dalam aljabar tak harus komutatif. (Kunci: a ↦ a(cb), sehingga komposisinya R<sub>cb</sub>.)</p>
 <h4>Batas Cakupan</h4>
@@ -1416,7 +1416,7 @@
 <h4>Poin bahasan</h4>
 <p>Fungsi kelas bernilai konstan pada kelas konjugasi sehingga ruangnya berdimensi k. Ortogonalitas karakter memberi r vektor bebas linear; dari r = k, vektor-vektor itu menjadi basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi kelas ialah fungsi f:G→ℂ yang memenuhi f(hgh⁻¹) = f(g). Hasil kali dalam karakter dapat ditulis ⟨χ,ψ⟩ = (1/|G|)Σg∈G χ(g) overline{ψ(g)}; karakter tak tereduksi saling ortonormal.</p>
+<p>Fungsi kelas ialah fungsi f:G→ℂ yang memenuhi f(hgh⁻¹) = f(g). Hasil kali dalam karakter dapat ditulis ⟨χ,ψ⟩ = (1/|G|)Σg∈G χ(g) ψ̄(g); karakter tak tereduksi saling ortonormal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Karena fungsi kelas ditentukan oleh satu nilai pada tiap kelas konjugasi, dimensi ruangnya adalah k. Langkah 2: Ortogonalitas karakter tak tereduksi menyatakan ⟨χᵢ,χⱼ⟩ = 1 jika i = j dan 0 jika i ≠ j, sehingga karakter-karakter itu bebas linear. Langkah 3: Karena jumlahnya r = k, karakter-karakter tersebut membentuk basis ruang fungsi kelas.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1437,7 +1437,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk wakil kelas C dan χᵢ, tetapkan UᵢC = √(|C|/|G|)χᵢ(c). Ukuran pemusat C_G(c) memenuhi |C|·|C_G(c)| = |G|.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ada k kelas dan, menurut subbab C, k karakter tak tereduksi, maka U persegi. Langkah 2: Ortogonalitas baris memberi UU* = I; karena U persegi, U*U = I juga. Langkah 3: Kesamaan entri kolom memberi Σᵢ overline{χᵢ(c)}χᵢ(d) = 0 untuk kelas berbeda, dan |C_G(c)| untuk c dan d dalam kelas yang sama.</p>
+<p>Langkah 1: Ada k kelas dan, menurut subbab C, k karakter tak tereduksi, maka U persegi. Langkah 2: Ortogonalitas baris memberi UU* = I; karena U persegi, U*U = I juga. Langkah 3: Kesamaan entri kolom memberi Σᵢ χ̄ᵢ(c)χᵢ(d) = 0 untuk kelas berbeda, dan |C_G(c)| untuk c dan d dalam kelas yang sama.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada S₃, kolom identitas dan transposisi memiliki hasil kali 1·1 + 1·(−1) + 2·0 = 0; norma kuadrat kolom transposisi ialah 1² + (−1)² + 0² = 2 = |C_G((12))|. Latihan: Untuk kelas siklus tiga di S₃, hitung norma kuadrat kolom dari nilai karakter 1, 1, −1. (Kunci: 1² + 1² + (−1)² = 3, sama dengan ukuran pemusat siklus tiga.)</p>
 <h4>Batas Cakupan</h4>
@@ -1462,11 +1462,11 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Grup memenuhi r³=s²=1 dan srs=r⁻¹. D dibentang oleh (1,1,1), sedangkan W adalah kernel jumlah koordinat dan dibentang oleh u,v.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Proyeksikan x ke D dengan p(x)=((x₁+x₂+x₃)/3)(1,1,1). Langkah 2: Karena jumlah koordinat dipertahankan oleh permutasi, W invariant dan C³=D⊕W. Langkah 3: Kurangi karakter D dari karakter permutasi, yaitu (3,1,0)−(1,1,1)=(2,0,−1), untuk kelas identitas, transposisi, dan 3-siklus.</p>
+<p>Langkah 1: Proyeksikan x ke D dengan p(x)=((x₁+x₂+x₃)/3)(1,1,1). Langkah 2: Karena jumlah koordinat dipertahankan oleh permutasi, W invarian dan C³=D⊕W. Langkah 3: Kurangi karakter D dari karakter permutasi, yaitu (3,1,0)−(1,1,1)=(2,0,−1), untuk kelas identitas, transposisi, dan 3-siklus.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: dim W=3−1=2 dan χW=(2,0,−1); akibatnya jejak pada transposisi 0 dan pada 3-siklus −1. Latihan: hitung dimensi W dari pemisahan tersebut. (Kunci: 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan memakai representasi permutasi S₃ atas C dan proyeksi dengan pembagi 3. Contoh karakter ini menjelaskan pemisahan tersebut, bukan klaim bagi semua representasi.</p>
+<p>Pembahasan memakai representasi permutasi S₃ atas ℂ dan proyeksi dengan pembagi 3. Contoh karakter ini menjelaskan pemisahan tersebut, bukan klaim bagi semua representasi.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menyiapkan basis u,v untuk matriks pembangkit pada B dan menjadi dasar pembacaan tabel karakter pada D. Gunakan aksi yang telah ditetapkan agar tidak tertukar konvensi permutasi.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.3–§2.5; James &amp; Liebeck (2001) Bab 16–17.</p>
@@ -1489,7 +1489,7 @@
 <h4>Batas Cakupan</h4>
 <p>Matriks ini memakai basis dan konvensi aksi yang ditetapkan dalam bab. Jika konvensi aksi atau urutan basis diubah, matriks harus dihitung kembali.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil B menjadi masukan bagi pemeriksaan relasi di C. Pemisahan C³=D⊕W pada A menjelaskan ruang tempat matriks ini bekerja.</p>
+<p>Hasil B menjadi masukan bagi pemeriksaan relasi di ℂ. Pemisahan C³=D⊕W pada A menjelaskan ruang tempat matriks ini bekerja.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.3–§2.5; James &amp; Liebeck (2001) Bab 16–17.</p>
 </details>
 
@@ -1588,17 +1588,17 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan teorema dimensi satu dengan memeriksa pemetaan ekuivarian dan menggunakan lemma Schur.</p>
 <h4>Poin bahasan</h4>
-<p>Setiap operator aksi saling komutatif; lemma Schur menjadikannya skalar; setiap garis menjadi subruang invariant, sehingga ketaktereduksian memaksa dimensi satu.</p>
+<p>Setiap operator aksi saling komutatif; lemma Schur menjadikannya skalar; setiap garis menjadi subruang invarian, sehingga ketaktereduksian memaksa dimensi satu.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan G grup abelian berhingga dan V ruang kompleks tak nol dengan representasi ρ tak tereduksi. Untuk setiap g dalam G, ρ(g) adalah operator pada V, sedangkan End<sub>G</sub>(V) menyatakan operator yang ekuivarian terhadap aksi G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk setiap g dan h dalam G, abelianitas memberi ρ(g)ρ(h)=ρ(h)ρ(g), sehingga ρ(g) merupakan pemetaan ekuivarian dari V ke V. Langkah 2: Lemma Schur memberi End<sub>G</sub>(V)=C·I, maka setiap ρ(g) adalah skalar. Langkah 3: Setiap garis dalam V invariant terhadap semua skalar; karena V tak nol dan tak tereduksi, V harus berdimensi satu.</p>
+<p>Langkah 1: Untuk setiap g dan h dalam G, abelianitas memberi ρ(g)ρ(h)=ρ(h)ρ(g), sehingga ρ(g) merupakan pemetaan ekuivarian dari V ke V. Langkah 2: Lemma Schur memberi End<sub>G</sub>(V)=C·I, maka setiap ρ(g) adalah skalar. Langkah 3: Setiap garis dalam V invarian terhadap semua skalar; karena V tak nol dan tak tereduksi, V harus berdimensi satu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C<sub>2</sub>=⟨s⟩, relasi s²=1 mengharuskan representasi satu dimensi memenuhi ρ(s)=1 atau ρ(s)=−1. Latihan: Jelaskan mengapa representasi trivial ⊕ tanda pada C<sub>2</sub> bukan tak tereduksi. (Kunci: Kedua garis komponen invariant, jadi representasi terurai.)</p>
+<p>Contoh: Pada C<sub>2</sub>=⟨s⟩, relasi s²=1 mengharuskan representasi satu dimensi memenuhi ρ(s)=1 atau ρ(s)=−1. Latihan: Jelaskan mengapa representasi trivial ⊕ tanda pada C<sub>2</sub> bukan tak tereduksi. (Kunci: Kedua garis komponen invarian, jadi representasi terurai.)</p>
 <h4>Batas Cakupan</h4>
 <p>Bukti memakai medan kompleks dan ruang tak nol; kesimpulan ini tidak langsung berlaku bagi representasi tak tereduksi real tanpa penyesuaian. Sebagai contoh, dua karakter nonreal C<sub>3</sub> tidak boleh disamakan dengan satu representasi kompleks dua dimensi tak tereduksi.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini menjadi dasar untuk mengklasifikasikan karakter grup siklik dan memahami representasi grup abelian melalui garis-garis invariant.</p>
+<p>Hasil ini menjadi dasar untuk mengklasifikasikan karakter grup siklik dan memahami representasi grup abelian melalui garis-garis invarian.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.1; James &amp; Liebeck (2001) Bab 9, Bab 16.</p>
 </details>
 
@@ -1632,11 +1632,11 @@
 <h4>Poin bahasan</h4>
 <p>Jumlah nilai χ<sub>i</sub>χ̄<sub>j</sub> adalah jumlah pangkat ζ<sup>i−j</sup>; hasilnya nol untuk i≠j dan n untuk i=j; pembagian dengan n menghasilkan δ<sub>ij</sub>.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk fungsi f dan h pada C<sub>n</sub>, gunakan ⟨f,h⟩=(1/n)Σ<sub>a=0</sub><sup>n−1</sup>f(g<sup>a</sup>)conj(h(g<sup>a</sup>)). Tulis q=ζ<sup>i−j</sup>; conj menyatakan konjugat kompleks.</p>
+<p>Untuk fungsi f dan h pada C<sub>n</sub>, gunakan ⟨f,h⟩=(1/n)Σ<sub>a=0</sub><sup>n−1</sup>f(g<sup>a</sup>)h̄(g<sup>a</sup>). Tulis q=ζ<sup>i−j</sup>; garis atas menyatakan konjugat kompleks.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Substitusikan χ<sub>i</sub>(g<sup>a</sup>)χ̄<sub>j</sub>(g<sup>a</sup>)=q<sup>a</sup> ke dalam jumlah. Langkah 2: Jika i≠j modulo n, maka q≠1 dan (1−q)Σ<sub>a=0</sub><sup>n−1</sup>q<sup>a</sup>=1−q<sup>n</sup>=0, sehingga jumlahnya nol. Langkah 3: Jika i=j, setiap suku satu dan jumlahnya n; setelah normalisasi, ⟨χ<sub>i</sub>,χ<sub>j</sub>⟩=δ<sub>ij</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C<sub>4</sub>, jumlah 1+i−1−i=0, sehingga χ<sub>0</sub> dan χ<sub>1</sub> ortogonal setelah dibagi 4. Latihan: Hitung ⟨χ<sub>1</sub>,χ<sub>3</sub>⟩ pada C<sub>4</sub>. (Kunci: Jumlahnya 1−i−1+i=0, maka hasil kali dalamnya nol.)</p>
+<p>Contoh: Pada C<sub>4</sub>, jumlah 1+i−1−i=0, sehingga χ<sub>0</sub> dan χ<sub>1</sub> ortogonal setelah dibagi 4. Latihan: Hitung ⟨χ<sub>1</sub>,χ<sub>3</sub>⟩ pada C<sub>4</sub>. (Kunci: Dengan χ̄<sub>3</sub>(g<sup>a</sup>)=i<sup>a</sup>, jumlah sukunya 1·1 + i·i + (−1)(−1) + (−i)(−i) = 1 − 1 + 1 − 1 = 0, maka hasil kali dalamnya nol.)</p>
 <h4>Batas Cakupan</h4>
 <p>Argumen menggunakan q<sup>n</sup>=1 dan pembagian oleh 1−q hanya ketika q≠1. Normalisasi 1/n penting untuk memperoleh norma satu bagi setiap karakter.</p>
 <h4>Keterkaitan</h4>
@@ -1655,13 +1655,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan G abelian berhingga dan V ruang kompleks berdimensi hingga dengan aksi ρ. Basis eigen bersama berarti setiap vektor basis merupakan vektor eigen bagi ρ(g) untuk setiap g dalam G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan teorema Maschke untuk menguraikan V sebagai jumlah langsung representasi tak tereduksi. Langkah 2: Gunakan hasil subbab A untuk menyimpulkan bahwa setiap komponen adalah garis invariant. Langkah 3: Pilih satu vektor basis tak nol dari setiap garis; relatif terhadap basis gabungan ini, semua ρ(g) berbentuk matriks diagonal.</p>
+<p>Langkah 1: Terapkan teorema Maschke untuk menguraikan V sebagai jumlah langsung representasi tak tereduksi. Langkah 2: Gunakan hasil subbab A untuk menyimpulkan bahwa setiap komponen adalah garis invarian. Langkah 3: Pilih satu vektor basis tak nol dari setiap garis; relatif terhadap basis gabungan ini, semua ρ(g) berbentuk matriks diagonal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C<sub>3</sub>, aksi generator dengan matriks diag(1,ζ,ζ²), ζ=e<sup>2πi/3</sup>, sudah diagonal; setiap pangkatnya juga diagonal pada basis yang sama. Latihan: Jika matriks aksi dalam basis baru ialah P<sup>−1</sup>diag(1,ζ,ζ²)P, sebutkan basis yang mendiagonalkannya. (Kunci: Kolom-kolom P, karena perubahan kembali ke basis awal menghilangkan P dan P<sup>−1</sup>.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan memerlukan grup berhingga, medan kompleks, dan ruang berdimensi hingga. Diagonalisasi serentak berarti satu basis berlaku bagi semua unsur grup, bukan basis berbeda untuk setiap operator.</p>
 <h4>Keterkaitan</h4>
-<p>Penguraian menjadi garis invariant menjelaskan bentuk representasi abelian; operasi pada karakter garis-garis tersebut dibahas melalui dual dan tensor.</p>
+<p>Penguraian menjadi garis invarian menjelaskan bentuk representasi abelian; operasi pada karakter garis-garis tersebut dibahas melalui dual dan tensor.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.1; James &amp; Liebeck (2001) Bab 9, Bab 16.</p>
 </details>
 
@@ -1703,7 +1703,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk H=〈(12)〉≤S₃ dan W trivial berdimensi satu, terdapat tiga koset kiri, sehingga dimensi induksi adalah 3; aksi S₃ pada basis koset memiliki karakter bernilai 3 pada identitas, 1 pada transposisi, dan 0 pada siklus panjang tiga. Latihan: Mengapa aksi kiri mempertahankan relasi? (Kunci: Relasi dipetakan ke agh⊗w=ag⊗hw.)</p>
 <h4>Batas Cakupan</h4>
-<p>Di bab ini G berhingga dan modul berdimensi hingga atas C; konstruksi hasil kali tensor seimbang digunakan dalam pengertian modul biasa.</p>
+<p>Di bab ini G berhingga dan modul berdimensi hingga atas ℂ; konstruksi hasil kali tensor seimbang digunakan dalam pengertian modul biasa.</p>
 <h4>Keterkaitan</h4>
 <p>Konstruksi ini menjadi dasar pemilihan wakil koset dan perhitungan aksi pada subbab berikutnya.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.3, §7.1; James &amp; Liebeck (2001) Bab 21.</p>
@@ -1714,11 +1714,11 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih wakil koset kiri dan memperoleh deskripsi basis serta dimensi representasi terinduksi.</p>
 <h4>Poin bahasan</h4>
-<p>Wakil koset menguraikan C[G] sebagai jumlah langsung modul atas C[H]; setelah dikalikan tensor dengan W, setiap wakil menyumbang satu salinan W.</p>
+<p>Wakil koset menguraikan C[G] sebagai jumlah langsung modul atas ℂ[H]; setelah dikalikan tensor dengan W, setiap wakil menyumbang satu salinan W.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pilih T yang memuat tepat satu wakil untuk setiap koset kiri tH di G. Dengan demikian setiap g∈G ditulis secara tunggal sebagai th, dengan t∈T dan h∈H.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Uraikan C[G]=⊕<sub>t∈T</sub>tC[H] sebagai modul kanan C[H]. Langkah 2: Ambil hasil kali tensor dengan W atas C[H]. Langkah 3: Dapatkan Ind<sub>H</sub><sup>G</sup>W≅⊕<sub>t∈T</sub>(t⊗W), sehingga dimensinya [G:H]dim W.</p>
+<p>Langkah 1: Uraikan C[G]=⊕<sub>t∈T</sub>tC[H] sebagai modul kanan C[H]. Langkah 2: Ambil hasil kali tensor dengan W atas ℂ[H]. Langkah 3: Dapatkan Ind<sub>H</sub><sup>G</sup>W≅⊕<sub>t∈T</sub>(t⊗W), sehingga dimensinya [G:H]dim W.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk H=〈(12)〉≤S₃, indeksnya 3; jika W berdimensi 2, basis koset memberikan enam dimensi pada induksi. Latihan: Hitung dimensi induksi untuk indeks 4 dan dim W=3. (Kunci: 4×3=12.)</p>
 <h4>Batas Cakupan</h4>
@@ -1756,11 +1756,11 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Representasi reguler kiri C[G] memiliki basis unsur g∈G dan aksi a·g=ag. Pada induksi dari subgrup identitas, pemetaan g⊗1↦g mengidentifikasi Ind<sub>{1}</sub><sup>G</sup>C dengan C[G].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan H={1} dan W=C. Langkah 2: Petakan g⊗1 ke unsur basis g di C[G]. Langkah 3: Periksa bahwa aksi kiri mengirim g⊗1 ke ag⊗1, tepat sesuai aksi reguler kiri.</p>
+<p>Langkah 1: Tetapkan H={1} dan W=C. Langkah 2: Petakan g⊗1 ke unsur basis g di ℂ[G]. Langkah 3: Periksa bahwa aksi kiri mengirim g⊗1 ke ag⊗1, tepat sesuai aksi reguler kiri.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk G=C₃=〈r〉, basisnya 1⊗1, r⊗1, r²⊗1; aksi r memutar ketiga basis, sedangkan jejaknya berturut-turut 3, 0, dan 0 pada 1, r, dan r². Latihan: Tuliskan matriks aksi r pada urutan basis tersebut. (Kunci: Matriks siklik yang mengirim basis pertama ke kedua, kedua ke ketiga, dan ketiga ke pertama.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hasil ini berlaku untuk induksi dari subgrup identitas ke G berhingga atas C; dimensinya sama dengan |G|.</p>
+<p>Hasil ini berlaku untuk induksi dari subgrup identitas ke G berhingga atas ℂ; dimensinya sama dengan |G|.</p>
 <h4>Keterkaitan</h4>
 <p>Kasus khusus ini menghubungkan induksi dengan representasi reguler; subbab berikutnya membahas komposisi induksi melalui subgrup antara.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.3, §7.1; James &amp; Liebeck (2001) Bab 21.</p>
@@ -2066,7 +2066,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Subruang tetap adalah Vᴳ = {v ∈ V : ρ(g)v = v untuk semua g ∈ G}. Untuk karakter trivial, e₀ = (1/|G|)Σ₍g∈G₎g dan P₀ = ρ(e₀) = (1/|G|)Σ₍g∈G₎ρ(g).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan P₀ pada v dengan menghitung rata-rata |G| vektor ρ(g)v. Langkah 2: Untuk h ∈ G, ubah indeks g menjadi hg; hasilnya ρ(h)P₀v = P₀v, jadi citra P₀ termuat dalam Vᴳ. Langkah 3: Jika v sudah tetap, setiap suku ρ(g)v sama dengan v, sehingga P₀v = v dan citra P₀ tepat Vᴳ.</p>
+<p>Langkah 1: Substitusikan data representasi trivial (d₀ = 1 dan χ₀(g) = 1 untuk setiap g ∈ G) ke rumus idempoten pusat eᵢ dari B31-19B–19C untuk memperoleh e₀ = (1/|G|)Σ₍g∈G₎ g. Langkah 2: Gunakan sifat bahwa e₀ bertindak sebagai identitas pada komponen isotipik trivial Vᴳ dan sebagai nol pada seluruh komponen tak tereduksi lain Vⱼ (j ≠ 0), sehingga P₀ = ρ(e₀) menjadi proyektor ke Vᴳ. Langkah 3: Untuk bukti langsung melalui pergeseran indeks g ↦ hg, rujuk B31-05E.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk aksi permutasi S₃ pada ℂ³, P₀ = (1/3)J, dengan J matriks 3 × 3 yang seluruh entrinya satu; pada v = (1, 2, 0), diperoleh P₀v = (1, 1, 1), sebab jumlah koordinatnya 3. Latihan: Hitung P₀(2, 2, 2). (Kunci: (2, 2, 2), karena vektor itu tetap oleh setiap permutasi.)</p>
 <h4>Batas Cakupan</h4>
@@ -2111,7 +2111,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Gunakan representasi kompleks berdimensi hingga dan presentasi r³ = 1, s² = 1, srs = r⁻¹. Wakil kelas S₃ ialah 1, s, r, dengan ukuran kelas berturut-turut 1, 3, 2.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pada bidang jumlah koordinat nol di ℂ³, ambil r sebagai putaran siklik tiga koordinat dan s sebagai pertukaran dua koordinat. Langkah 2: Verifikasi R³ = I, S² = I, dan SRS = R⁻¹. Langkah 3: Hitung jejak pada wakil kelas dan hasil kali dalam berbobot.</p>
+<p>Langkah 1: Gunakan basis bidang jumlah koordinat nol dari B31-14B untuk menuliskan matriks aksi standar R = [[0, −1], [1, −1]] dan S = [[−1, 1], [0, 1]]. Langkah 2: Verifikasi langsung R³ = I, S² = I, dan SRS = [[0, 1], [−1, −1]] = R⁻¹. Langkah 3: Hitung jejak pada wakil kelas (I, S, R) serta hasil kali dalam berbobotnya.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk representasi standar, karakter pada 1, s, r adalah (2, 0, −1); hasil kali dalamnya dengan dirinya sendiri ialah (2² + 3·0² + 2·(−1)²)/6 = 1. Latihan: hitung hasil kali dalam karakter tersebut dengan karakter trivial (1, 1, 1). (Kunci: (2 + 0 − 2)/6 = 0.)</p>
 <h4>Batas Cakupan</h4>
@@ -2162,23 +2162,23 @@
 </details>
 <details>
 <summary><h3>D. Berkas ringkasan hipotesis teorema Maschke</h3></summary>
-<p><strong>Catatan:</strong> Contoh atas medan karakteristik dua menunjukkan kegagalan pemisahan sebagai jumlah langsung ketika karakteristik medan membagi orde grup.</p>
+<p><strong>Catatan:</strong> Pengujian syarat keterbalikan |G| pada berbagai karakteristik medan menentukan kapan dekomposisi jumlah langsung berlaku bagi S₃.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan vektor tetap untuk aksi grup siklik berorde dua atas 𝔽₂ dan membuktikan bahwa garis invarian terkait tidak memiliki suplemen invarian.</p>
+<p>Pembaca mampu menguji keberlakuan hipotesis Teorema Maschke pada S₃ atas 𝔽₂, 𝔽₃, 𝔽₅, dan ℂ serta mengenali kegagalan komplemen invarian pada representasi permutasi 𝔽₃³.</p>
 <h4>Poin bahasan</h4>
-<p>Periksa aksi pada ruang dua dimensi; tentukan seluruh vektor tetap; gunakan hasilnya untuk menolak keberadaan komplemen invarian.</p>
+<p>Periksa keterbagian |S₃| = 6 oleh karakteristik medan; analisis subruang tetap L = span{(1,1,1)} pada 𝔽₃³; tentukan kapan rata-rata grup terdefinisi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil G = C₂ dan matriks J = [[1, 1], [0, 1]] atas 𝔽₂. Garis L = ⟨e₁⟩ tetap oleh J, dan karakteristik 𝔽₂ membagi orde G.</p>
+<p>Untuk G = S₃ (|G| = 6 = 2 × 3), syarat Teorema Maschke menuntut char(k) ∤ 6. Pada representasi permutasi V = k³, L = span{(1,1,1)} dan H = {(x₁,x₂,x₃) : x₁+x₂+x₃ = 0} keduanya invarian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Selesaikan J(a, b) = (a, b), yang memberi b = 0. Langkah 2: Maka vektor tetap hanya 0 dan e₁. Langkah 3: Jika ada komplemen invarian berdimensi satu, generatornya harus vektor tetap di luar L, tetapi vektor semacam itu tidak ada.</p>
+<p>Langkah 1: Hitung |S₃| = 6 dan uji apakah 6 ≡ 0 (mod p). Langkah 2: Jika p ∈ {2, 3}, |S₃| tidak dapat dibalik sehingga proyektor perataan (1/6)Σρ(g) gagal terdefinisi. Langkah 3: Pada V = 𝔽₃³, periksa bahwa (1,1,1) ∈ H (karena 1+1+1 = 0 mod 3), sehingga L ⊆ H dan L tidak memiliki komplemen invarian di V.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Karena J(e₂) = e₁ + e₂, garis ⟨e₂⟩ bukan invarian; setiap garis lain yang menjadi calon komplemen juga memerlukan vektor tetap di luar L. Latihan: hitung J(1, 1) di 𝔽₂². (Kunci: (0, 1), sehingga vektor itu bukan vektor tetap.)</p>
+<p>Atas 𝔽₃, V = 𝔽₃³ memiliki dua subrepresentasi sejati L = span{(1,1,1)} berdimensi 1 dan H berdimensi 2 dengan L ⊆ H; komplemen invarian bagi H tidak ada karena satu-satunya garis invarian berdimensi 1 di V hanyalah L itu sendiri. Sebaliknya, atas 𝔽₅ berlaku 6 ≡ 1 (mod 5) dan 𝔽₅³ = L ⊕ H. Latihan: Apakah representasi permutasi S₃ pada 𝔽₅³ terurai penuh? (Kunci: Ya, sebab char(𝔽₅) = 5 tidak membagi |S₃| = 6 dan 6⁻¹ = 1 di 𝔽₅.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini hanya membahas G = C₂ atas 𝔽₂ dan tidak menyatakan bahwa tabel karakter biasa memberi dekomposisi modular. Teorema Maschke menjamin keteruraian apabila karakteristik medan tidak membagi orde grup.</p>
+<p>Ringkasan ini membandingkan syarat Maschke pada S₃ atas medan hingga prima dan ℂ tanpa membangun tabel karakter Brauer modular.</p>
 <h4>Keterkaitan</h4>
-<p>Contoh ini membatasi penggunaan dekomposisi yang dibahas sebelumnya pada kondisi medan yang sesuai; jangan mencampuradukkan kasus modular dengan teori kompleks.</p>
-<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8 (batas Teorema Maschke dan contoh tandingan karakteristik modular).</p>
+<p>Menutup perbandingan hipotesis Maschke dengan merujuk contoh dasar C₂ pada B31-06E dan memperluasnya ke S₃ sebelum analisis induksi pada B31-20E.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8 (batas Teorema Maschke pada karakteristik modular).</p>
 </details>
 <details>
 <summary><h3>E. Peta hubungan representasi</h3></summary>
