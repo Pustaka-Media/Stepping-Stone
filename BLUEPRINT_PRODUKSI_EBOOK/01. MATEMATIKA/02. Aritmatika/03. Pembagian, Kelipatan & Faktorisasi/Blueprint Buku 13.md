@@ -93,7 +93,7 @@
   <h4>Batas Cakupan</h4>
   <p>Metode daftar faktor penuh dibatasi untuk bilangan bulat positif berukuran kecil hingga menengah (≤ 200); bilangan besar dibahas pada Bab 5 dan Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani syarat sisa nol (Subbab 1.B) ke definisi efisiensi pengelompokan di Subbab 1.D, merujuk Kenneth H. Rosen, Elementary Number Theory and Its Applications (Addison-Wesley, 2011), Ch. 2.</p>
+  <p>Menjembatani syarat sisa nol (Subbab 1.B) ke definisi efisiensi pengelompokan di Subbab 1.D, merujuk Kenneth H. Rosen, Elementary Number Theory and Its Applications (Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghentikan pencarian pada pembagi persekutuan pertama yang ditemukan (seperti 2 atau 4) dan mengira itu sudah jawaban maksimal.</p>
 
@@ -250,7 +250,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan dimensi volume fisik botol yang berbeda; diasumsikan satuan unit wadah ekuivalen.</p>
   <h4>Keterkaitan</h4>
-  <p>Membalik perspektif dari jumlah kelompok (Subbab 2.A) ke kapasitas per kelompok, mendasari Bab 3 tentang FPB untuk kelompok terbanyak (Rosen, 2011, Ch. 2.1).</p>
+  <p>Membalik perspektif dari jumlah kelompok (Subbab 2.A) ke kapasitas per kelompok, mendasari Bab 3 tentang FPB untuk kelompok terbanyak (Rosen, 2011, Ch. 3 (§3.3)).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjawab pertanyaan 'berapa jumlah dus yang dibutuhkan?' dengan angka FPB (14), padahal 14 adalah isi per dus dan jumlah dusnya adalah 17.</p>
 
@@ -280,7 +280,7 @@
   <h4>Batas Cakupan</h4>
   <p>Praktis digunakan bila jumlah faktor dari FPB tidak melebihi 12 nilai; untuk FPB dengan banyak faktor gunakan penyaringan batas langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum spektrum solusi Bab 2 dan menjadi acuan cepat saat mengerjakan Bab 3 dan Bab 16 (Kemendikdasmen RI, Modul FPB/KPK) (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Merangkum spektrum solusi Bab 2 dan menjadi acuan cepat saat mengerjakan Bab 3 dan Bab 16 (Kemendikdasmen RI, Modul FPB/KPK) (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa memasukkan k = 1 ke dalam daftar opsi pembagi persekutuan yang valid secara matematis.</p>
 
@@ -433,11 +433,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan panjang tiap baris maksimal c = FPB(a, b); 2) Hitung baris tipe 1 = a/c dan baris tipe 2 = b/c; 3) Jumlah total baris = (a + b)/c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 96 kursi biru dan 72 kursi merah disusun dalam baris-baris sewarna dengan jumlah kursi per baris sama banyak dan maksimal. Panjang baris = FPB(96, 72) = 24 kursi. Banyak baris biru = 4, merah = 3, total 7 baris. Latihan: 112 ubin putih dan 80 ubin abu-abu dipasang per baris sewarna dengan jumlah ubin per baris maksimal. Berapa ubin per baris dan total baris? (Kunci: 16 ubin/baris, total 7 + 5 = 12 baris).</p>
+  <p>Contoh: 112 kursi biru dan 84 kursi merah disusun dalam baris-baris sewarna dengan jumlah kursi per baris sama banyak dan maksimal. Panjang baris = FPB(112, 84) = 28 kursi. Banyak baris biru = 4, merah = 3, total 7 baris. Latihan: 126 ubin putih dan 90 ubin abu-abu dipasang per baris sewarna dengan jumlah ubin per baris maksimal. Berapa ubin per baris dan total baris? (Kunci: 18 ubin/baris, total 7 + 5 = 12 baris).</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada grid satu dimensi per baris; tidak membahas pengubinan bujur sangkar 2D (luas persegi) secara geometris penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan visual dari pembagian diskrit menuju pembagian panjang kontinu pada Bab 4 (Euclid's Elements, terj. Heath, 1956, Book VII Def. 16 &amp; Prop. 2).</p>
+  <p>Menjadi jembatan visual dari pembagian diskrit menuju pembagian panjang kontinu pada Bab 4 (Euclid's Elements, terj. Heath, 1956, Book VII, Prop. 2).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur dua jenis kursi dalam satu baris ketika soal secara eksplisit mensyaratkan baris sewarna.</p>
 
@@ -467,7 +467,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku jika pengali m membagi habis seluruh bilangan yang dibandingkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan efisiensi komputasi untuk Bab 4 (konversi satuan 100 cm = 1 m) dan Bab 5 (FPB dua bilangan besar), merujuk Rosen (2011), Teorema 2.3.</p>
+  <p>Mempersiapkan efisiensi komputasi untuk Bab 4 (konversi satuan 100 cm = 1 m) dan Bab 5 (FPB dua bilangan besar), merujuk Rosen (2011), Ch. 3 (§3.3).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengalikan kembali hasil FPB(a', b') dengan faktor m yang telah dikeluarkan di awal.</p>
 
@@ -691,7 +691,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang teknik menyusun pohon faktor dari awal karena sudah dibahas di Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 12 (Faktorisasi Prima) ke komputasi FPB dan menjadi pembanding terhadap Algoritma Euclid di Subbab 5.C (Rosen, 2011, Ch. 2.2).</p>
+  <p>Menghubungkan Buku 12 (Faktorisasi Prima) ke komputasi FPB dan menjadi pembanding terhadap Algoritma Euclid di Subbab 5.C (Rosen, 2011, Ch. 3 (§3.4)).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil pangkat terbesar (max) yang seharusnya untuk KPK, atau ikut mengalikan prima yang tidak dimiliki kedua bilangan (seperti 7 dan 11).</p>
 
@@ -878,7 +878,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada klasifikasi tiga bilangan; pendalaman sifat bilangan koprima dua bilangan ada di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan kegagalan intuisi 'masing-masing pasangan punya faktor bersama maka ketiganya pasti bisa dibagi rata', merujuk Rosen (2011), §2.1.</p>
+  <p>Menjelaskan kegagalan intuisi 'masing-masing pasangan punya faktor bersama maka ketiganya pasti bisa dibagi rata', merujuk Rosen (2011), Ch. 3 (§3.3).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira karena FPB(12, 18) = 6, maka FPB(12, 18, 25) pasti lebih dari 1.</p>
 
@@ -1005,7 +1005,7 @@
   <h4>Batas Cakupan</h4>
   <p>Memerlukan minimal tiga bilangan jika sisa tidak diketahui; untuk dua bilangan tanpa sisa diketahui, selisih |b - a| sendiri sudah menjadi pembagi terbesar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani Subbab 7.A dengan sifat keterbagian selisih pada kongruensi (Rosen, 2011, Ch. 3.1).</p>
+  <p>Menjembatani Subbab 7.A dengan sifat keterbagian selisih pada kongruensi (Rosen, 2011, Ch. 4 (§4.1)).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung FPB(a, b, c) langsung padahal a, b, c tidak habis dibagi oleh d.</p>
 
@@ -1065,7 +1065,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk sisa seragam tunggal r; sistem dengan sisa berbeda memakai Teorema Sisa Tiongkok di cabang teori bilangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teknik himpunan faktor Bab 2 dengan masalah sisa Bab 7 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Menghubungkan teknik himpunan faktor Bab 2 dengan masalah sisa Bab 7 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Ikut memasukkan faktor yang sama dengan r (seperti 3 pada contoh di atas) ke dalam daftar solusi.</p>
 
@@ -1132,7 +1132,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk a &gt; 0; jika a = 0 maka FPB(0, b) = |b| (dibahas sebagai batas definisi di Bab 18).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyederhanakan perhitungan Bab 5 dan menjadi kasus basis Algoritma Euclid ketika sisa pertama r_1 = 0 (Rosen, 2011, §2.1).</p>
+  <p>Menyederhanakan perhitungan Bab 5 dan menjadi kasus basis Algoritma Euclid ketika sisa pertama r_1 = 0 (Rosen, 2011, Ch. 3 (§3.3)).</p>
   <h4>Kesalahan umum</h4>
   <p>Tetap membuat pohon faktor panjang untuk 45 dan 315 lalu salah mengalikan pangkat prima, padahal 45 langsung membagi 315.</p>
 
@@ -1289,7 +1289,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada koprima dua bilangan; perbedaan koprima keseluruhan vs berpasangan telah dibahas pada Subbab 6.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk langsung Euclid's Elements Book VII Def. 12 &amp; Prop. 1 (Heath, 1956) serta Rosen (2011), §2.1.</p>
+  <p>Merujuk langsung Euclid's Elements Book VII Def. 12 &amp; Prop. 1 (Heath, 1956) serta Rosen (2011), Ch. 3 (§3.3).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 'saling prima' berarti kedua bilangan harus merupakan bilangan prima.</p>
 
@@ -1379,7 +1379,7 @@
   <h4>Batas Cakupan</h4>
   <p>Memerlukan kepastian bahwa p memang prima atau basis pangkat sudah diketahui.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan faktorisasi prima pada Subbab 5.B dan Buku 12 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Terhubung dengan faktorisasi prima pada Subbab 5.B dan Buku 12 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 49 dan 64 memiliki faktor bersama karena keduanya bilangan komposit.</p>
 
@@ -1536,7 +1536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengurangan berulang tanpa pembagian menjadi sangat lambat jika a &gt;&gt; b (mis. 1000 dan 3); gunakan hanya saat a dan b berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan identitas pengurangan Bab 8 dengan algoritma penuh Bab 10.</p>
+  <p>Menggabungkan identitas pengurangan Bab 8 dengan algoritma penuh Bab 10, sejalan dengan metode pengurangan berulang dalam Euclid's Elements, Book VII, Prop. 1–2 (terj. Heath, 1956) dan Knuth, TAOCP Vol. 2 (1997), §4.5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pengurangan berulang terus-menerus pada pasangan timpang seperti 1000 dan 7 sehingga memakan lebih dari seratus langkah.</p>
 
@@ -1566,7 +1566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma Extended Euclidean penuh untuk sistem persamaan Diophantine umum (cakupan cabang Teori Bilangan).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani Algoritma Euclid menuju Identitas Bézout dalam Rosen (2011), §2.1 &amp; §2.5.</p>
+  <p>Menjembatani Algoritma Euclid menuju Identitas Bézout dalam Rosen (2011), Ch. 3 (§3.3–3.4).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba terus-menerus menakar 5 liter dari ember 12 L dan 9 L tanpa menyadari bahwa semua kombinasi 12x + 9y selalu kelipatan 3.</p>
 
@@ -1629,7 +1629,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tanyakan: apakah hasil yang dicari berupa ukuran/jumlah bagian yang membagi bahan (≤ min)? Jika ya → FPB; 2) Apakah hasil berupa waktu bertemu/ukuran gabungan yang memuat keduanya (≥ max)? Jika ya → KPK (rujuk Buku 11).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan dua soal: (1) Lampu menyala tiap 12 dan 18 detik, kapan menyala bersama? Hasil harus ≥ 18 detik → KPK = 36 detik (Buku 11). (2) 12 lampu merah dan 18 lampu biru dipasang merata per tiang terbanyak. Tiang harus ≤ 12 → FPB = 6 tiang. Latihan: Tentukan apakah mencari panjang sisi persegi pengisi lantai 240×180 cm memakai FPB atau KPK, dan jelaskan batas ukurannya! (Kunci: FPB, karena sisi ubin ≤ 180 cm, yaitu 60 cm).</p>
+  <p>Contoh: Bandingkan dua soal: (1) Lampu menyala tiap 12 dan 18 detik, kapan menyala bersama? Hasil harus ≥ 18 detik → KPK = 36 detik (Buku 11). (2) 12 lampu merah dan 18 lampu biru dipasang merata per tiang terbanyak. Tiang harus ≤ 12 → FPB = 6 tiang. Latihan: Tentukan apakah mencari panjang sisi persegi pengisi lantai 320×200 cm memakai FPB atau KPK, dan jelaskan batas ukurannya! (Kunci: FPB, karena sisi ubin ≤ 200 cm, yaitu 40 cm).</p>
   <h4>Batas Cakupan</h4>
   <p>Teknik rinci menghitung jadwal KPK tidak diulang di sini karena merupakan cakupan Buku 11 ('Kelipatan dan KPK dalam Jadwal').</p>
   <h4>Keterkaitan</h4>
@@ -1687,7 +1687,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk sembarang dua bilangan bulat positif a dan b, berlaku FPB(a, b) × KPK(a, b) = a × b.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan hanya ada tepat dua bilangan a dan b; 2) Jika diketahui a, b, dan KPK(a, b), maka FPB(a, b) = (a × b) / KPK(a, b); 3) Untuk menghindari overflow/angka besar, bagi dulu: (a / KPK) atau (a / FPB) × b.</p>
+  <p>1) Pastikan hanya ada tepat dua bilangan a dan b; 2) Jika diketahui a, b, dan KPK(a, b), maka FPB(a, b) = (a × b) / KPK(a, b); 3) Untuk mencari KPK, bagi lebih dulu agar terhindar dari angka besar: (a / FPB(a, b)) × b; untuk mencari FPB dari KPK, sederhanakan a dan KPK terlebih dahulu (atau gunakan (a × b) / KPK(a, b)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Diketahui dua bilangan 48 dan 72 memiliki KPK = 144. Maka FPB(48, 72) = (48 × 72) / 144 = 48 / 2 = 24. Latihan: Jika a = 60, b = 84, dan FPB(60, 84) = 12, hitung KPK(60, 84) dengan identitas ini! (Kunci: (60/12) × 84 = 5 × 84 = 420).</p>
   <h4>Batas Cakupan</h4>
@@ -1749,11 +1749,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pisahkan kalimat soal menjadi Tahap 1 dan Tahap 2; 2) Selesaikan Tahap 1 dan catat hasilnya; 3) Jadikan hasil Tahap 1 bersama data stok lain sebagai input FPB di Tahap 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Toko menerima kiriman roti tiap 4 hari dan susu tiap 6 hari. Pada hari pertemuan pertama keduanya (KPK(4,6) = 12 hari), terkumpul 96 roti dan 72 susu. Keduanya lalu dikemas rata menjadi paket terbanyak: FPB(96, 72) = 24 paket (isi 4 roti dan 3 susu). Latihan: A membeli pak isi 12 pulpen dan pak isi 15 pensil dengan jumlah masing-masing sama paling sedikit (KPK), lalu menyumbangkannya bersama 45 buku dalam paket seragam terbanyak. Berapa paket terbanyaknya? (Kunci: KPK(12,15)=60; FPB(60, 60, 45) = 15 paket).</p>
+  <p>Contoh: Toko menerima kiriman roti tiap 4 hari dan susu tiap 6 hari. Pada hari pertemuan pertama keduanya (KPK(4,6) = 12 hari), terkumpul 108 roti dan 84 susu. Keduanya lalu dikemas rata menjadi paket terbanyak: FPB(108, 84) = 12 paket (isi 9 roti dan 7 susu). Latihan: A membeli pak isi 12 pulpen dan pak isi 15 pensil dengan jumlah masing-masing sama paling sedikit (KPK), lalu menyumbangkannya bersama 45 buku dalam paket seragam terbanyak. Berapa paket terbanyaknya? (Kunci: KPK(12,15)=60; FPB(60, 60, 45) = 15 paket).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk masalah dua tahap yang batas antar-tahapnya eksplisit.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Buku 11 dan Buku 13 dalam satu alur kerja nyata (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Mengintegrasikan Buku 11 dan Buku 13 dalam satu alur kerja nyata (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menggabungkan angka hari (4 dan 6) ke dalam perhitungan FPB barang (96 dan 72).</p>
 
@@ -1974,7 +1974,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung d = FPB(a, b) (gunakan Euclid jika angka besar); 2) Bagi pembilang: p = a / d; 3) Bagi penyebut: q = b / d; 4) Verifikasi FPB(p, q) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sederhanakan 168/252. Karena FPB(168, 252) = 84, bagi keduanya dengan 84: 168/84 = 2 dan 252/84 = 3, sehingga bentuk paling sederhananya adalah 2/3. Latihan: Sederhanakan 221/299 dalam satu langkah memakai Euclid! (Kunci: FPB(221,299) = 13 → 221/13 = 17, 299/13 = 23 → 17/23).</p>
+  <p>Contoh: Sederhanakan 196/294. Karena FPB(196, 294) = 98, bagi keduanya dengan 98: 196/98 = 2 dan 294/98 = 3, sehingga bentuk paling sederhananya adalah 2/3. Latihan: Sederhanakan 221/299 dalam satu langkah memakai Euclid! (Kunci: FPB(221,299) = 13 → 221/13 = 17, 299/13 = 23 → 17/23).</p>
   <h4>Batas Cakupan</h4>
   <p>Operasi penjumlahan, pengurangan, perkalian, dan pembagian pecahan penuh dibahas di rumpun Pecahan (Buku 14–17), bukan di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2038,7 +2038,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rasio dibatasi pada bilangan bulat positif (atau yang telah dikonversi menjadi bulat).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kembali komposisi paket Bab 2–3 dengan notasi rasio/pecahan (Marecek dkk., 2020, §6.1).</p>
+  <p>Menghubungkan kembali komposisi paket Bab 2–3 dengan notasi rasio/pecahan (Marecek dkk., 2020, §5.6).</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi hanya dua suku rasio dan membiarkan suku ketiga tetap besar.</p>
 
@@ -2098,7 +2098,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas FPB pecahan aljabar umum max{q ∈ Q+ : a/q, b/q ∈ Z} secara mendalam agar tetap sesuai level aritmetika.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan mengarahkan pembaca ke teknik taksiran serta pemeriksaan hasil di Bab 14 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Menutup Bab 13 dan mengarahkan pembaca ke teknik taksiran serta pemeriksaan hasil di Bab 14 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung mengambil FPB dari pembilang dan penyebut tanpa menyamakan penyebut terlebih dahulu.</p>
 
@@ -2251,7 +2251,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Baca ulang kalimat tanya terakhir di soal; 2) Cocokkan variabel jawaban (d, a/d, b/d, atau (a+b)/d) dengan pertanyaan; 3) Cek apakah satuan jawaban sesuai permintaan soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Soal menanyakan 'panjang maksimal tiap potongan tali dalam meter' untuk tali 240 cm dan 180 cm. FPB = 60 cm. Jika menjawab '60 meter', itu tidak masuk akal karena lebih panjang dari tali asal! Jawaban wajar dan benar adalah 0,6 meter. Latihan: 90 siswa dan 72 guru dibagi rata ke kelompok terbanyak; seorang siswa menjawab '18 siswa per kelompok'. Mengapa jawaban itu keliru secara konteks? (Kunci: 18 adalah jumlah kelompoknya; isi siswa per kelompok adalah 90/18 = 5 siswa).</p>
+  <p>Contoh: Soal menanyakan 'panjang maksimal tiap potongan tali dalam meter' untuk tali 270 cm dan 150 cm. FPB = 30 cm. Jika menjawab '30 meter', itu tidak masuk akal karena lebih panjang dari tali asal! Jawaban wajar dan benar adalah 0,3 meter. Latihan: 90 siswa dan 72 guru dibagi rata ke kelompok terbanyak; seorang siswa menjawab '18 siswa per kelompok'. Mengapa jawaban itu keliru secara konteks? (Kunci: 18 adalah jumlah kelompoknya; isi siswa per kelompok adalah 90/18 = 5 siswa).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada interpretasi kalimat soal dan dimensi satuan.</p>
   <h4>Keterkaitan</h4>
@@ -2318,7 +2318,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung d = FPB(a, b), x = a/d, y = b/d; 2) Tulis label eksplisit: d = jumlah paket, x = isi A, y = isi B; 3) Pilih angka yang persis ditanyakan oleh kalimat tanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 84 jeruk dan 60 mangga dikemas dalam kantong terbanyak. FPB(84, 60) = 12 kantong, tiap kantong berisi 7 jeruk dan 5 mangga (total 12 buah). Jika soal bertanya 'Berapa banyak jeruk di tiap kantong?', jawaban yang benar adalah 7 (bukan 12!). Latihan: 96 buku dan 72 pensil dibagikan rata ke siswa terbanyak; berapa total alat tulis yang diterima setiap siswa? (Kunci: FPB=24 siswa; tiap siswa menerima 4 + 3 = 7 alat tulis).</p>
+  <p>Contoh: 84 jeruk dan 60 mangga dikemas dalam kantong terbanyak. FPB(84, 60) = 12 kantong, tiap kantong berisi 7 jeruk dan 5 mangga (total 12 buah). Jika soal bertanya 'Berapa banyak jeruk di tiap kantong?', jawaban yang benar adalah 7 (bukan 12!). Latihan: 140 buku dan 105 pensil dibagikan rata ke siswa terbanyak; berapa total alat tulis yang diterima setiap siswa? (Kunci: FPB=35 siswa; tiap siswa menerima 4 + 3 = 7 alat tulis).</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada soal pengelompokan homogen maupun heterogen.</p>
   <h4>Keterkaitan</h4>
@@ -2382,7 +2382,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk seluruh besaran fisis dalam soal cerita aritmetika.</p>
   <h4>Keterkaitan</h4>
-  <p>Menegaskan kembali disiplin konversi Bab 4 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Menegaskan kembali disiplin konversi Bab 4 (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Menggeser koma desimal hanya 1 langkah saat mengubah meter ke sentimeter (mengira 1 m = 10 cm).</p>
 
@@ -2475,7 +2475,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung jarak maksimal s = FPB(p, l); 2) Hitung keliling K = 2(p + l); 3) Untuk loop tertutup, banyak pohon = K / s; 4) Untuk pagar lurus terbuka (ujung ke ujung), banyak tiang = (L / s) + 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kebun berukuran 84 m × 60 m ditanami pohon mangga di sekelilingnya dengan jarak sama dan maksimal (sudut ikut ditanami). Jarak s = FPB(84, 60) = 12 m. Keliling = 2(84+60) = 288 m. Banyak pohon = 288 / 12 = 24 pohon. Latihan: Taman 120 m × 90 m dipasang lampu di sekelilingnya dengan jarak seragam maksimal. Berapa jarak antar-lampu dan total lampunya? (Kunci: jarak 30 m, total 2(120+90)/30 = 14 lampu).</p>
+  <p>Contoh: Kebun berukuran 84 m × 60 m ditanami pohon mangga di sekelilingnya dengan jarak sama dan maksimal (sudut ikut ditanami). Jarak s = FPB(84, 60) = 12 m. Keliling = 2(84+60) = 288 m. Banyak pohon = 288 / 12 = 24 pohon. Latihan: Taman 150 m × 105 m dipasang lampu di sekelilingnya dengan jarak seragam maksimal. Berapa jarak antar-lampu dan total lampunya? (Kunci: jarak 15 m, total 2(150+105)/15 = 34 lampu).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan keempat sudut wajib ditempati titik/pohon.</p>
   <h4>Keterkaitan</h4>
@@ -2569,7 +2569,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk dua bilangan dengan syarat jumlah, selisih, atau hasil kali sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan representasi koprima dari Subbab 1.E dan 9.A untuk penalaran aljabar dasar (Rosen, 2011, Ch. 2).</p>
+  <p>Menggunakan representasi koprima dari Subbab 1.E dan 9.A untuk penalaran aljabar dasar (Rosen, 2011, Ch. 3 (§3.3–3.4)).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mensyaratkan FPB(x, y) = 1, misalnya pada x + y = 8 ikut memasukkan (2, 6) yang akan menghasilkan FPB = 24, bukan 12.</p>
 
@@ -2666,7 +2666,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan lahan berbentuk persegi panjang siku-siku sempurna.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Subbab 4.D dan 16.B ke proyek perancangan ruang (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Menerapkan Subbab 4.D dan 16.B ke proyek perancangan ruang (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung jumlah patok kisi hanya dengan jumlah petak (6) atau lupa menambahkan +1 pada masing-masing dimensi.</p>
 
@@ -2793,7 +2793,7 @@
   <h4>Batas Cakupan</h4>
   <p>Untuk pembagian rata fisik nyata, stok 0 bermakna kategori tersebut tidak ada, sehingga pembagian rata cukup mempertimbangkan kategori yang tersedia.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyempurnakan definisi formal dari Bab 1 dan merujuk Rosen (2011), §2.1 &amp; Niven dkk. (1991), §1.2.</p>
+  <p>Menyempurnakan definisi formal dari Bab 1 dan merujuk Rosen (2011), Ch. 3 (§3.3) &amp; Niven dkk. (1991), §1.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira FPB(0, 36) = 0 karena menyamakannya dengan perkalian 0 × 36 = 0.</p>
 
@@ -2879,7 +2879,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Untuk pecahan a/b, pakai Euclid lalu bagi d; 2) Untuk soal terbalik, nyatakan a = d·x, b = d·y dengan FPB(x, y) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sederhanakan 437/667. Dari Euclid: FPB(667, 437) = 23 → 437/23 = 19, 667/23 = 29 → 19/29. Latihan: Dua bilangan positif memiliki FPB = 14 dan hasil kali 1.176. Tentukan semua pasangan (a, b) dengan a &lt; b! (Kunci: x·y = 1176/196 = 6; pasangan koprima (1,6) dan (2,3) → (14, 84) dan (28, 42)).</p>
+  <p>Contoh: Sederhanakan 403/589. Dari Euclid: 589 = 403×1 + 186; 403 = 186×2 + 31; 186 = 31×6 + 0 → FPB(589, 403) = 31 → 403/31 = 13, 589/31 = 19 → 13/19. Latihan: Dua bilangan positif memiliki FPB = 14 dan hasil kali 1.176. Tentukan semua pasangan (a, b) dengan a &lt; b! (Kunci: x·y = 1176/196 = 6; pasangan koprima (1,6) dan (2,3) → (14, 84) dan (28, 42)).</p>
   <h4>Batas Cakupan</h4>
   <p>Pasangan bilangan dibatasi pada bilangan bulat positif.</p>
   <h4>Keterkaitan</h4>
@@ -2913,7 +2913,7 @@
   <h4>Batas Cakupan</h4>
   <p>Evaluasi berfokus pada ranah FPB dalam pembagian rata.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 14, 15, dan 16 dalam format asesmen autentik (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 2.)</p>
+  <p>Mengintegrasikan Bab 14, 15, dan 16 dalam format asesmen autentik (Rujukan: Rosen, Elementary Number Theory and Its Applications (6th ed., Addison-Wesley, 2011), Ch. 3 (§3.3–3.4).)</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menyatakan 'salah' tanpa menunjukkan langkah mana yang melanggar aturan dan berapa nilai perbaikannya.</p>
 
@@ -2958,8 +2958,8 @@
   <li>Euclid (terj. Heath, T. L.). (1956). <em>The Thirteen Books of Euclid's Elements</em>, Book VII (Prop. 1–3, 30). Dover Publications.</li>
   <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI. (2018). <em>Pembelajaran Faktor Persekutuan Terbesar dan Kelipatan Persekutuan Terkecil di SD</em>. Repositori Kemendikdasmen (15135).</li>
   <li>Knuth, D. E. (1997). <em>The Art of Computer Programming, Volume 2: Seminumerical Algorithms</em> (3rd ed.). Addison-Wesley. (§4.5.2–4.5.3, hlm. 333–356). ISBN 0-201-89684-2.</li>
-  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em>. OpenStax. (§2.4–2.5, §4.1–4.2, §6.1). https://openstax.org/books/prealgebra-2e</li>
+  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em>. OpenStax. (§2.4–2.5, §4.1–4.2, §5.6). https://openstax.org/books/prealgebra-2e</li>
   <li>Niven, I., Zuckerman, H. S., &amp; Montgomery, H. L. (1991). <em>An Introduction to the Theory of Numbers</em> (5th ed.). John Wiley &amp; Sons. (Ch. 1). ISBN 978-0-471-62546-9.</li>
-  <li>Rosen, K. H. (2011). <em>Elementary Number Theory and Its Applications</em> (6th ed.). Addison-Wesley. (Ch. 2, Ch. 3.1).</li>
+  <li>Rosen, K. H. (2011). <em>Elementary Number Theory and Its Applications</em> (6th ed.). Addison-Wesley. (Ch. 3 §3.3–3.4, Ch. 4 §4.1).</li>
 </ul>
 </details>
