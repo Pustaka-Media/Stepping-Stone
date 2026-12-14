@@ -27,7 +27,7 @@
   <h4>Poin bahasan</h4><p>Bentuk baji (cuneiform) Babilonia muncul karena tekanan stylus berujung segitiga pada tanah liat basah; angka Romawi memakai garis lurus (I, V, X) agar mudah dipahat di batu dan kayu; angka Hindu-Arab berkembang luwes di atas kertas dengan pena tinta.</p>
   <h4>Definisi &amp; notasi</h4><p>Klasifikasi media-lambang: (Media keras/pahat &rarr; garis lurus bersudut) vs (Tanah liat/stylus &rarr; tekan-baji berulang) vs (Kertas/tinta &rarr; lengkung kontinu).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi keterbatasan media: (1) Amati bentuk goresan lambang (lurus, baji, lengkung, atau gambar); (2) Cocokkan dengan teknik penulisan (pahat, tekan, lukis); (3) Nilai kecepatan penulisannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Menulis 888 dalam pahatan Romawi (DCCCLXXXVIII = 12 goresan lurus) lebih mudah dipahat pada nisan batu daripada simbol lengkung rumit. Latihan: Jelaskan mengapa tablet tanah liat Mesopotamia mendorong penggunaan dua bentuk baji saja (tegak dan sudut) alih-alih puluhan gambar berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menulis 888 dalam pahatan Romawi (DCCCLXXXVIII = 12 huruf kapital dengan dominasi garis lurus dan sudut) lebih mudah dipahat pada nisan batu daripada simbol lengkung rumit. Latihan: Jelaskan mengapa tablet tanah liat Mesopotamia mendorong penggunaan dua bentuk baji saja (tegak dan sudut) alih-alih puluhan gambar berbeda.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada kaitan ergonomis media tulis dengan bentuk angka; arkeologi epigrafi dan teknik pembuatan papirus berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan motif ekonomi 1.A menuju konvensi simbol di 1.C. Rujukan: Chrisomalis, Numerical Notation: A Comparative History (Cambridge University Press, 2010), Bab 12; Kirk, Contemporary Mathematics (OpenStax, 2023), §4.2.</p>
   </details>
@@ -116,7 +116,7 @@
   <h4>Poin bahasan</h4><p>Latihan terfokus pada kombinasi aditif murni (misalnya 3, 8, 16, 28, 73, 188, 362) memperkuat kebiasaan membaca dari kiri ke kanan sebelum aturan pengurangan masuk.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang latih: setiap digit d &isin; {0, 1, 2, 3, 5, 6, 7, 8} pada posisi ratusan, puluhan, dan satuan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur dua arah: (Ke Romawi) uraikan ke ratusan + puluhan + satuan lalu ganti tiap bagian; (Ke Hindu-Arab) jumlahkan langsung nilai huruf dari kiri ke kanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: CCCLXXVIII = 300 (CCC) + 50 (L) + 20 (XX) + 5 (V) + 3 (III) = 378. Sebaliknya, 261 = 200 + 60 + 1 = CCLXI. Latihan: Ubah MDCCCLXXXVI ke Hindu-Arab dan ubah 328 ke angka Romawi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: CCCLXXVIII = 300 (CCC) + 50 (L) + 20 (XX) + 5 (V) + 3 (III) = 378. Sebaliknya, 261 = 200 + 60 + 1 = CCLXI. Latihan: Ubah CCCLXVII ke Hindu-Arab dan ubah 328 ke angka Romawi.</p>
   <h4>Batas Cakupan</h4><p>Membatasi digit pada {0, 1, 2, 3, 5, 6, 7, 8}; digit 4 dan 9 ditangani di Bab 3.</p>
   <h4>Keterkaitan</h4><p>Menerapkan aturan 2.C pada rentang konkret sebelum verifikasi kesalahan di 2.E. Rujukan: Lippman, Math in Society (OpenTextBookStore, 2020), Bab Historical Counting Systems.</p>
   </details>
@@ -388,7 +388,7 @@
   <h4>Poin bahasan</h4><p>Penjumlahan Romawi tertulis hanya bisa dilakukan dalam 5 tahap manual: ubah subtraktif ke aditif (IV &rarr; IIII), gabungkan huruf dari besar ke kecil, tukar kelompok (IIIII &rarr; V, VV &rarr; X), lalu ubah lagi 4 pengulangan ke bentuk subtraktif.</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan penyederhanaan penjumlahan: IIIII = V, VV = X, XXXXX = L, LL = C, CCCCC = D, DD = M.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur 5 langkah: (1) Bongkar IV/IX/XL/XC/CD/CM menjadi bentuk panjang; (2) Gabung seluruh huruf dan urutkan M&rarr;I; (3) Tukar tiap 5 satuan/2 lima-an ke simbol lebih besar; (4) Jika ada 4 simbol identik, ubah ke bentuk subtraktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung XLVI + XXIX. Bongkar: (XXXXVI) + (XXVIIII) &rarr; Gabung: XXXXXXVVV... tunggu: X(6 kali), V(2 kali), I(5 kali) = XXXXXXVVIIIII &rarr; Tukar IIIII=V (jadi VVV) &rarr; Tukar VV=X (jadi XXXXXXXVI? Tunggu: 46+29=75: XXXXXX [6 X] + VV [2 V] + IIIII [5 I] &rarr; IIIII=V &rarr; XXXXXXVVV &rarr; VV=X &rarr; XXXXXXXV = 7 X + V &rarr; XXXXX=L &rarr; LXXV = 75). Latihan: Hitung XXIV + XIX dan XCIV + XXXVIII memakai metode bongkar-tukar Romawi tanpa mengubah ke desimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung XLVI + XXIX. Bongkar ke bentuk aditif: (XXXXVI) + (XXVIIII) &rarr; Gabung simbol sejenis: XXXXXXVVVIIIII (6 X, 2 V, 5 I) &rarr; Tukar IIIII = V sehingga menjadi XXXXXXVVV &rarr; Tukar VV = X sehingga menjadi XXXXXXXV (7 X, 1 V) &rarr; Tukar XXXXX = L sehingga diperoleh hasil akhir LXXV (= 75). Latihan: Hitung XXIV + XIX dan XCIV + XXXVIII memakai metode bongkar-tukar Romawi tanpa mengubah ke desimal.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada penjumlahan dua bilangan kecil untuk demonstrasi pedagogis; pengurangan/perkalian Romawi tidak dijadikan fokus latihan rutin.</p>
   <h4>Keterkaitan</h4><p>Membuktikan secara konkret kesulitan hitung 6.C sebelum merangkum evaluasi sistem di 6.E. Rujukan: Kirk, Contemporary Mathematics (OpenStax, 2023), §4.2.</p>
   </details>
@@ -646,7 +646,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sistem Attika yang mirip angka Romawi aditif dengan sistem Ionia yang memetakan huruf alfabet Yunani ke nilai 1–9, 10–90, dan 100–900.</p>
   <h4>Poin bahasan</h4><p>Yunani Kuno mula-mula memakai sistem Attika (akrofonik: &Pi;=5 [Pente], &Delta;=10 [Deka], &Eta;=100 [Hekaton], X=1.000 [Chilioi], M=10.000 [Myrioi]), lalu beralih ke sistem Ionia yang sangat ringkas memakai 24 huruf alfabet Yunani ditambah 3 huruf kuno (digamma/stigma=6, koppa=90, sampi=900).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem Ionia (3 kelompok &times; 9 huruf): Satuan (&alpha;=1..&theta;=9), Puluhan (&iota;=10..&koppa;=90), Ratusan (&rho;=100..&sampi;=900).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem Ionia (3 kelompok &times; 9 huruf): Satuan (&alpha;=1..&theta;=9), Puluhan (&iota;=10..&#991;=90), Ratusan (&rho;=100..&#993;=900).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur baca sistem Ionia: (1) Pisahkan huruf ratusan, puluhan, dan satuan (biasanya diberi tanda petik di kanan atas, misal &rho;&nu;&gamma;&prime;); (2) Jumlahkan nilai tiap huruf.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: &rho;&nu;&gamma;&prime; = &rho;(100) + &nu;(50) + &gamma;(3) = 153; &tau;&kappa;&delta;&prime; = 300 + 20 + 4 = 324. Latihan: Jika &phi;=500, &xi;=60, dan &epsilon;=5, tentukan nilai bilangan Ionia &phi;&xi;&epsilon;&prime;, lalu tuliskan 452 dalam sistem Attika (&Delta;, &Eta;, dll.) jika I=1, &Pi;=5, &Delta;=10, &Eta;=100.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada prinsip dasar Attika dan Ionia untuk bilangan hingga 999; notasi ribuan bertanda koma bawah hanya dijelaskan sebagai perluasan.</p>
@@ -657,10 +657,10 @@
   <p><strong>Catatan:</strong> Menganalisis trade-off antara sedikit simbol berulang (Mesir) vs banyak simbol unik (Yunani Ionia).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi mengapa sistem Ionia jauh lebih ringkas daripada sistem Mesir dan Romawi, namun menuntut penghafalan 27 simbol berbeda dan mengganggu pembacaan kata.</p>
-  <h4>Poin bahasan</h4><p>Sistem Ionia menulis bilangan 999 hanya dengan 3 huruf (&sampi;&koppa;&theta;&prime;) dibandingkan 27 gambar Mesir, tetapi mengharuskan pembaca menghafal 27 lambang tanpa pola perulangan dan rentan rancu dengan kata biasa.</p>
+  <h4>Poin bahasan</h4><p>Sistem Ionia menulis bilangan 999 hanya dengan 3 huruf (&#993;&#991;&theta;&prime;) dibandingkan 27 gambar Mesir, tetapi mengharuskan pembaca menghafal 27 lambang tanpa pola perulangan dan rentan rancu dengan kata biasa.</p>
   <h4>Definisi &amp; notasi</h4><p>Perbandingan beban simbol: Mesir = 7 simbol (tulis panjang) vs Ionia = 27 simbol (tulis ringkas, memori tinggi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi trade-off: (1) Bandingkan jumlah karakter untuk menulis 888 dalam Mesir (24 gambar), Romawi (12 huruf: DCCCLXXXVIII), dan Yunani Ionia (3 huruf: &omega;&pi;&eta;&prime;); (2) Analisis hambatan algoritma hitung: pada Ionia, huruf 3 (&gamma;), 30 (&lambda;), dan 300 (&tau;) berbeda total sehingga tidak terlihat keterkaitan kelipatan 10.</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: Jelaskan mengapa pada sistem Ionia, mengetahui 3 + 4 = 7 (&gamma; + &delta; = &zeta;) tidak otomatis membantu menghafal 30 + 40 = 70 (&lambda; + &mu; = &omicron;) tanpa menghafal huruf baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi trade-off: (1) Hitung jumlah karakter yang diperlukan untuk menuliskan suatu bilangan acuan dalam sistem aditif murni (Mesir), semi-subtraktif (Romawi), dan alfabetik (Yunani Ionia); (2) Uji apakah hubungan kelipatan 10 antar-nilai tempat terlihat secara visual pada simbol satuannya, puluhan, dan ratusannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk bilangan 888, Mesir membutuhkan 24 gambar, Romawi 12 huruf (DCCCLXXXVIII), dan Yunani Ionia hanya 3 huruf (&omega;&pi;&eta;&prime;), namun pada Ionia huruf 3 (&gamma;), 30 (&lambda;), dan 300 (&tau;) berbeda total sehingga pola kelipatan 10 hilang. Latihan: Jelaskan mengapa pada sistem Ionia, mengetahui 3 + 4 = 7 (&gamma; + &delta; = &zeta;) tidak otomatis membantu menghafal 30 + 40 = 70 (&lambda; + &mu; = &omicron;) tanpa menghafal huruf baru.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada aspek kognitif dan komputasi antara sistem Mesir dan Yunani.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sistem 10.A–10.C dengan perbandingan lintas peradaban di 10.E. Rujukan: Chrisomalis, Numerical Notation (Cambridge University Press, 2010), Bab 5 &amp; Bab 11.</p>
   </details>
@@ -672,7 +672,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan empat sistem menunjukkan bahwa sistem posisional Hindu-Arab memadukan dua keunggulan sekaligus: hanya memerlukan 10 simbol (lebih sedikit daripada 27 huruf Ionia) dan menulis bilangan besar dengan ringkas (jauh lebih pendek daripada Mesir dan Romawi).</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks 4 kriteria: (1) Jumlah simbol; (2) Aditif vs Posisional; (3) Simbol nol; (4) Panjang penulisan 999.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: (1) Ambil satu bilangan uji (misal 498 dan 999); (2) Tuliskan dalam keempat sistem atau hitung panjang karakternya; (3) Nilai efisiensi dan kemudahan hitungnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 999: Mesir butuh 27 gambar; Romawi butuh 7 huruf (CMXCIX); Yunani Ionia butuh 3 huruf (&sampi;&koppa;&theta;&prime;); Hindu-Arab butuh 3 digit (999) dengan hanya 10 simbol total. Latihan: Lengkapi perbandingan jumlah simbol unik yang harus dihafal dan panjang penulisan bilangan 345 untuk Mesir, Romawi, dan Hindu-Arab.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 999: Mesir butuh 27 gambar; Romawi butuh 7 huruf (CMXCIX); Yunani Ionia butuh 3 huruf (&#993;&#991;&theta;&prime;); Hindu-Arab butuh 3 digit (999) dengan hanya 10 simbol total. Latihan: Lengkapi perbandingan jumlah simbol unik yang harus dihafal dan panjang penulisan bilangan 345 untuk Mesir, Romawi, dan Hindu-Arab.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 10 dan seluruh pembahasan sistem peradaban kuno sebelum masuk ke sistem basis komputer.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menjadi transisi dari sistem kuno ke sistem basis dua modern pada Bab 11. Rujukan: Kirk, Contemporary Mathematics (OpenStax, 2023), §4.1–§4.2.</p>
   </details>
@@ -713,7 +713,7 @@
   <h4>Poin bahasan</h4><p>Dalam konversi biner ke desimal, hanya posisi yang memiliki digit '1' yang menyumbang nilai pangkat 2^k, sedangkan posisi '0' bernilai nol.</p>
   <h4>Definisi &amp; notasi</h4><p>Nilai = &Sigma;(b_i &times; 2^i) untuk i = 0, 1, ..., n&minus;1 dari kanan ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur 3 langkah: (1) Tulis bobot 1, 2, 4, 8, ... tepat di bawah setiap bit dari kanan ke kiri; (2) Pilih hanya bobot yang di atasnya terdapat bit 1; (3) Jumlahkan bobot terpilih tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 101101_2: bobot dari kiri ke kanan [32, 16, 8, 4, 2, 1]. Bit 1 berada di posisi 32, 8, 4, dan 1 &rarr; 32 + 8 + 4 + 1 = 45_10. Latihan: Ubah 11010_2, 100001_2, dan 111111_2 ke bilangan desimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 110101_2: bobot dari kiri ke kanan [32, 16, 8, 4, 2, 1]. Bit 1 berada di posisi 32, 16, 4, dan 1 &rarr; 32 + 16 + 4 + 1 = 53_10. Latihan: Ubah 11010_2, 100001_2, dan 111111_2 ke bilangan desimal.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada bilangan biner bulat hingga 8–10 bit.</p>
   <h4>Keterkaitan</h4><p>Melengkapi konversi dua arah bersama 11.B sebelum alternatif metode pengurangan di 11.D. Rujukan: Kirk, Contemporary Mathematics (OpenStax, 2023), §4.3; Kemendikbudristek, Informatika SMP/MTs Kelas VIII (2021), Bab 2.</p>
   </details>
@@ -831,7 +831,7 @@
   <h4>Poin bahasan</h4><p>Mayoritas bahasa di dunia (termasuk bahasa Austronesia, Indo-Eropa, dan Semit) mengelompokkan bilangan per kelipatan sepuluh karena sepuluh jari tangan merupakan alat hitung alami pertama manusia.</p>
   <h4>Definisi &amp; notasi</h4><p>Desimal (dari bahasa Latin 'decem' = sepuluh); sistem basis 10 memakai 10 digit {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis antropologis: (1) Amati struktur penamaan bilangan 11–19 dan 20–90 dalam bahasa Indonesia ('se-belas', 'dua puluh'); (2) Bandingkan dengan bahasa berjejak basis 20 seperti Prancis ('quatre-vingts' = 4&times;20 untuk 80); (3) Tarik kesimpulan kaitan anatomi dengan pengelompokan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Istilah bahasa Inggris 'digit' berasal dari bahasa Latin 'digitus' yang berarti jari tangan maupun jari kaki. Latihan: Jelaskan mengapa kelompok bilangan di Indonesia menggunakan kata 'puluh', 'ratus', dan 'ribu' (10^1, 10^2, 10^3), serta bandingkan dengan istilah 'lusin' (12) dan 'kodi' (20) dalam perdagangan tradisional.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Istilah bahasa Inggris 'digit' berasal dari bahasa Latin 'digitus' (jari tangan/kaki); secara kuantitatif, 27 = 2&times;10 + 7 mencerminkan pengelompokan basis 10 (dua puluh tujuh), sedangkan bahasa Prancis menyebut 80 sebagai 'quatre-vingts' (4&times;20) sebagai jejak pengelompokan basis 20. Latihan: Jelaskan mengapa kelompok bilangan di Indonesia menggunakan kata 'puluh', 'ratus', dan 'ribu' (10^1, 10^2, 10^3), serta bandingkan dengan istilah 'lusin' (12) dan 'kodi' (20) dalam perdagangan tradisional.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada latar belakang biologis dan linguistik basis 10; studi linguistik komparatif mendalam di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Membuka Bab 13 dan mengantar sejarah penyebaran sistem Hindu-Arab di 13.B. Rujukan: Chrisomalis, Numerical Notation (Cambridge University Press, 2010), Bab 6 &amp; Bab 11.</p>
   </details>
@@ -972,8 +972,8 @@
   <h4>Tujuan</h4><p>Membandingkan jumlah karakter atau simbol yang dibutuhkan sistem Mesir, Romawi, Babilonia, Maya, Biner, Desimal, dan Heksadesimal untuk bilangan yang sama.</p>
   <h4>Poin bahasan</h4><p>Sistem posisional bertumbuh secara logaritmik (panjang simbol naik lambat saat bilangan membesar), sedangkan sistem aditif bertumbuh secara linier terhadap jumlah digitnya (Mesir bisa mencapai 54 simbol untuk 999.999).</p>
   <h4>Definisi &amp; notasi</h4><p>Kepadatan representasi: panjang string basis b untuk N adalah &lfloor;log_b(N)&rfloor; + 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan kuantitatif: (1) Pilih tiga bilangan acuan (misal 48, 399, dan 2.024); (2) Tulis ketiganya dalam Biner, Desimal, Heksadesimal, dan Romawi; (3) Hitung panjang karakternya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk N = 2.024: Biner = 11111101000_2 (11 karakter), Romawi = MMXXIV (6 huruf), Desimal = 2024 (4 digit), Heksadesimal = 7E8_16 (3 karakter), Babilonia = [33, 44]_60 (2 kelompok posisi). Latihan: Tentukan jumlah karakter penulisan bilangan 255 dalam biner, desimal, heksadesimal, dan Romawi (CCLV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan kuantitatif: (1) Pilih tiga bilangan acuan (misal 48, 399, dan 2.026); (2) Tulis ketiganya dalam Biner, Desimal, Heksadesimal, dan Romawi; (3) Hitung panjang karakternya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk N = 2.026: Biner = 11111101010_2 (11 karakter), Romawi = MMXXVI (6 huruf), Desimal = 2026 (4 digit), Heksadesimal = 7EA_16 (3 karakter), Babilonia = [33, 46]_60 (2 kelompok posisi). Latihan: Tentukan jumlah karakter penulisan bilangan 255 dalam biner, desimal, heksadesimal, dan Romawi (CCLV).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada perbandingan panjang representasi bilangan bulat.</p>
   <h4>Keterkaitan</h4><p>Membuka Bab 15 dan menyiapkan perbandingan peran nol lintas peradaban di 15.B. Rujukan: Chrisomalis, Numerical Notation (Cambridge University Press, 2010), Bab 11.</p>
   </details>
@@ -1008,8 +1008,8 @@
   <h4>Tujuan</h4><p>Mengonversi bilangan bulat terpilih ke dalam sistem Romawi, Babilonia, Maya, Biner, Oktal, dan Heksadesimal secara akurat dan konsisten.</p>
   <h4>Poin bahasan</h4><p>Menulis bilangan yang sama (misal 75 atau 425) dalam enam sistem membuktikan bahwa kuantitas matematis bersifat tunggal dan invarian, sementara lambang penulisannya hanyalah konvensi budaya dan teknologi.</p>
   <h4>Definisi &amp; notasi</h4><p>Invariansi kuantitas: N_10 = N_Romawi = N_60 = N_20 = N_2 = N_8 = N_16.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur terjemahan enam wajah: (1) Ambil bilangan acuan N (misal N = 425); (2) Romawi: CDXXV; (3) Babilonia: 425 = 7&times;60 + 5 = [7, 5]_60; (4) Maya: 425 = 1&times;400 + 1&times;20 + 5 = [1, 1, 5]_20; (5) Biner: 110101001_2; (6) Oktal: 651_8; (7) Heksadesimal: 1A9_16.</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: Nyatakan bilangan 199_10 ke dalam lima wajah: Romawi, Babilonia (notasi koma), Maya (notasi tingkat), Biner, dan Heksadesimal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur terjemahan enam wajah: (1) Tentukan bilangan bulat acuan N dalam rentang 1–3.999; (2) Ubah N ke Romawi dengan dekomposisi nilai aditif-subtraktif; (3) Ubah N ke Babilonia dan Maya melalui pembagian berulang dengan basis 60 dan 20; (4) Ubah N ke Biner, Oktal, dan Heksadesimal melalui pembagian berulang basis 2 atau pengelompokan 3-bit dan 4-bit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk N = 425_10: Romawi = CDXXV; Babilonia = 7&times;60 + 5 = [7, 5]_60; Maya = 1&times;400 + 1&times;20 + 5 = [1, 1, 5]_20; Biner = 110101001_2; Oktal = 651_8; Heksadesimal = 1A9_16. Latihan: Nyatakan bilangan 199_10 ke dalam lima wajah: Romawi, Babilonia (notasi koma), Maya (notasi tingkat), Biner, dan Heksadesimal.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan bilangan bulat positif dalam rentang 1–3.999 agar keenam sistem (termasuk Romawi standar) dapat diterapkan bersamaan.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh konversi Bab 2–14 sebelum merumuskan panduan pemilihan sistem di 15.E. Rujukan: Kirk, Contemporary Mathematics (OpenStax, 2023), §4.2–§4.3.</p>
   </details>
@@ -1059,7 +1059,7 @@
   <p><strong>Catatan:</strong> Mendeteksi kesalahan penghilangan nol posisi pada basis 10/2/20/60 dan penempatan salah huruf pengurang Romawi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga integritas digit nol di posisi tengah saat konversi serta memastikan huruf pengurang Romawi hanya mengurangi nilai tempatnya sendiri.</p>
-  <h4>Poin bahasan</h4><p>Penghilangan satu angka nol di tengah mengubah nilai secara drastis (misal 105_2? tidak, 1001_2 = 9 jika nol tengah hilang menjadi 101_2 = 5); pada Romawi, menulis 99 sebagai IC atau 49 sebagai IL merupakan kesalahan lintas skala yang sering terjadi.</p>
+  <h4>Poin bahasan</h4><p>Penghilangan satu angka nol di tengah mengubah nilai secara drastis (misalnya 1001_2 = 9_10; jika nol di tengah dihilangkan menjadi 101_2 = 5_10); pada Romawi, menulis 99 sebagai IC atau 49 sebagai IL merupakan kesalahan lintas skala yang sering terjadi.</p>
   <h4>Definisi &amp; notasi</h4><p>Uji panjang posisi: jika bilangan N &ge; b^k, hasil konversi wajib memiliki minimal (k + 1) posisi termasuk nol tengah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit nol &amp; Romawi: (1) Perkirakan pangkat tertinggi b^k &le; N untuk mengetahui jumlah digit wajib; (2) Pastikan posisi di bawah b^k yang tidak terpakai tetap diisi 0 (pada Babilonia/Maya/Biner/Hex/Oktal); (3) Pada Romawi, pisahkan ribuan-ratusan-puluhan-satuan secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ubah 65_10 ke biner: karena 64 = 2^6 &le; 65 &lt; 128, hasilnya wajib terdiri atas 7 bit (1000001_2); jika tertulis 11_2 karena melompati sisa nol, panjang bit langsung membongkar kesalahan. Latihan: Temukan bagian yang hilang atau salah pada hasil konversi 3605_10 = [1, 5]_60 dan 49_10 = IL.</p>
