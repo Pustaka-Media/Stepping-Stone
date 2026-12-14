@@ -31,11 +31,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kurangkan koordinat ujung dengan koordinat pangkal, lalu tuliskan dalam kurung siku, kemudian periksa tandanya satu per satu, misalnya vektor dari (3, −1, 2) ke (5, 0, −4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: vektor dari (3, −1, 2) ke (5, 0, −4) adalah ⟨2, 1, −6⟩. Latihan: tuliskan vektor dari (0, 4, 1) ke (−2, 4, 7).</p>
+  <p>Contoh: vektor dari (3, −1, 2) ke (5, 0, −4) adalah ⟨2, 1, −6⟩. Latihan: tuliskan vektor dari (0, 4, 1) ke (−2, 4, 7). Kunci: ⟨−2 − 0, 4 − 4, 7 − 1⟩ = ⟨−2, 0, 6⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai vektor berdimensi lebih dari tiga; ruang yang dipakai adalah bidang dan ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan koordinat ruang Buku 15 Bab 2 dan menjadi bahan Bab 2 serta Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 dan §12.3.</p>
+  <p>Subbab ini melanjutkan koordinat ruang Buku 15 Bab 2 dan menjadi bahan Bab 2 serta Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangkan koordinat pangkal dengan ujung, sehingga seluruh tanda komponen terbalik.</p>
 
@@ -52,18 +52,18 @@
   <ul>
     <li>Akar jumlah kuadrat komponen</li>
     <li>Jarak sebagai panjang selisih vektor</li>
-    <li>Contoh ⟨2, 1, −6⟩ berpanjang 41^½</li>
+    <li>Contoh ⟨2, 1, −6⟩ berpanjang √41</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang vektor ‖v‖ adalah akar dari jumlah kuadrat komponennya. Jarak dua titik sama dengan panjang vektor selisih keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kuadratkan setiap komponen, lalu jumlahkan, kemudian tarik akarnya, misalnya pada ⟨2, 1, −6⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ‖⟨2, 1, −6⟩‖ = √(4 + 1 + 36) = √41 ≈ 6,40. Latihan: hitung jarak (1, 2, 2) ke (4, 6, 2).</p>
+  <p>Contoh: ‖⟨2, 1, −6⟩‖ = √(4 + 1 + 36) = √41 ≈ 6,40. Latihan: hitung jarak (1, 2, 2) ke (4, 6, 2). Kunci: ‖⟨4 − 1, 6 − 2, 2 − 2⟩‖ = ‖⟨3, 4, 0⟩‖ = √(9 + 16 + 0) = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ruang berdimensi n; panjang hanya dihitung untuk vektor dua dan tiga komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai rumus jarak Buku 15 Bab 2 dan komponen Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 vektor di ruang.</p>
+  <p>Subbab ini memakai rumus jarak Buku 15 Bab 2 dan komponen Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan komponen tanpa menguadratkannya, sehingga panjangnya bisa lebih kecil dari komponen terbesar.</p>
 
@@ -87,11 +87,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung panjangnya, lalu bagi setiap komponennya, kemudian periksa panjang hasilnya sama dengan satu, misalnya ⟨3, 0, 4⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: vektor satuan searah ⟨3, 0, 4⟩ adalah ⟨0,6; 0; 0,8⟩ karena panjangnya 5. Latihan: bentuk vektor satuan dari ⟨1, −2, 2⟩.</p>
+  <p>Contoh: vektor satuan searah ⟨3, 0, 4⟩ adalah ⟨0,6; 0; 0,8⟩ karena panjangnya 5. Latihan: bentuk vektor satuan dari ⟨1, −2, 2⟩. Kunci: panjang = √(1 + 4 + 4) = 3, sehingga vektor satuannya ⟨1/3, −2/3, 2/3⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas normalisasi vektor nol; vektor nol tidak memiliki arah sehingga tidak dapat dinormalkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan vektor basis Buku 15 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vectors in Space*.</p>
+  <p>Subbab ini memakai Subbab B dan vektor basis Buku 15 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi hanya sebagian komponen, sehingga panjang vektor hasilnya tidak sama dengan satu.</p>
 
@@ -115,11 +115,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan tiap vektor dengan skalarnya, lalu jumlahkan komponen yang sejenis, kemudian periksa arah hasilnya, misalnya 2u − 3v.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk u = ⟨1, 2, 0⟩ dan v = ⟨0, 1, −1⟩ diperoleh 2u − 3v = ⟨2, 1, 3⟩. Latihan: hitung 3u + v untuk vektor yang sama.</p>
+  <p>Contoh: untuk u = ⟨1, 2, 0⟩ dan v = ⟨0, 1, −1⟩ diperoleh 2u − 3v = ⟨2, 1, 3⟩. Latihan: hitung 3u + v untuk vektor yang sama. Kunci: 3⟨1, 2, 0⟩ + ⟨0, 1, −1⟩ = ⟨3, 7, −1⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ruang vektor abstrak; operasi dibatasi pada vektor berkomponen real di bidang dan ruang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan operasi aljabar Buku 01 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 dan §12.3.</p>
+  <p>Subbab ini memakai Subbab A dan operasi aljabar Buku 01 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan komponen silang, misalnya komponen x vektor pertama dengan komponen y vektor kedua.</p>
 
@@ -143,11 +143,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca koefisien setiap basis, lalu susun dalam kurung siku, kemudian periksa urutan komponennya, misalnya konversi dua arah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2i − j + 5k setara dengan ⟨2, −1, 5⟩. Latihan: tuliskan ⟨0, 7, −2⟩ dalam bentuk basis.</p>
+  <p>Contoh: 2i − j + 5k setara dengan ⟨2, −1, 5⟩. Latihan: tuliskan ⟨0, 7, −2⟩ dalam bentuk basis. Kunci: 7j − 2k (komponen i bernilai 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai basis miring; basis yang dipakai selalu ortonormal baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan vektor basis Buku 15 Bab 3. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 vektor di ruang.</p>
+  <p>Subbab ini memakai Subbab A dan vektor basis Buku 15 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan j dan k, sehingga komponen y dan z bertukar tempat.</p>
 
@@ -171,11 +171,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah semua komponennya nol, lalu hentikan penormalan, kemudian tafsirkan hasilnya sebagai tiadanya perpindahan, misalnya selisih titik yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selisih (2, 3, 4) dengan dirinya sendiri adalah vektor nol sehingga tidak dapat dinormalkan. Latihan: periksa apakah ⟨0, 0, 0⟩ sejajar dengan ⟨1, 0, 0⟩.</p>
+  <p>Contoh: selisih (2, 3, 4) dengan dirinya sendiri adalah vektor nol sehingga tidak dapat dinormalkan. Latihan: periksa apakah ⟨0, 0, 0⟩ sejajar dengan ⟨1, 0, 0⟩. Kunci: tidak punya arah tunggal; secara aljabar ⟨0, 0, 0⟩ = 0·⟨1, 0, 0⟩ sering disebut kelipatan nol, tetapi vektor nol tidak dapat mendefinisikan arah sejajar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembagian dengan nol sebagai limit; kasus itu hanya dinyatakan tidak terdefinisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta menutup rangkaian dasar vektor. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vectors in Space*.</p>
+  <p>Subbab ini memakai Subbab B dan C serta menutup rangkaian dasar vektor. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2 (*Vectors*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2 (*Vectors in Three Dimensions*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan vektor satuan vektor nol sebagai ⟨0, 0, 0⟩, padahal hasil itu tidak sah.</p>
 
@@ -208,11 +208,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan komponen yang sejenis, lalu jumlahkan ketiga hasilnya, kemudian periksa tandanya, misalnya ⟨1, 2, 3⟩·⟨4, −1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨1, 2, 3⟩·⟨4, −1, 0⟩ = 4 − 2 + 0 = 2. Latihan: hitung ⟨2, 0, −1⟩·⟨−3, 5, 4⟩.</p>
+  <p>Contoh: ⟨1, 2, 3⟩·⟨4, −1, 0⟩ = 4 − 2 + 0 = 2. Latihan: hitung ⟨2, 0, −1⟩·⟨−3, 5, 4⟩. Kunci: 2(−3) + 0(5) + (−1)(4) = −6 + 0 − 4 = −10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali titik pada ruang berdimensi n; contoh dibatasi tiga komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen Bab 1 dan menjadi bahan Subbab B serta Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 hasil kali titik.</p>
+  <p>Subbab ini memakai komponen Bab 1 dan menjadi bahan Subbab B serta Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 (*The Dot Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 (*The Dot Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasilnya sebagai vektor, padahal hasil kali titik selalu berupa bilangan.</p>
 
@@ -236,11 +236,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titiknya, lalu hitung kedua panjangnya, kemudian bagi dan ambil arkkosinusnya, misalnya ⟨1, 0, 0⟩ dan ⟨0, 1, 1⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sudut ⟨1, 0, 0⟩ dengan ⟨0, 1, 1⟩ adalah 90° karena hasil kali titiknya nol. Latihan: hitung sudut ⟨1, 1, 0⟩ dengan ⟨1, 0, 0⟩.</p>
+  <p>Contoh: sudut ⟨1, 0, 0⟩ dengan ⟨0, 1, 1⟩ adalah 90° karena hasil kali titiknya nol. Latihan: hitung sudut ⟨1, 1, 0⟩ dengan ⟨1, 0, 0⟩. Kunci: cos θ = 1/(√2 · 1) = √2/2, sehingga θ = 45° (π/4 rad).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut berorientasi; sudut yang dipakai selalu sudut terkecil antara dua vektor.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 hasil kali titik dan proyeksi.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 (*The Dot Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 (*The Dot Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dengan hasil kali panjang, sehingga kosinusnya lebih besar dari satu.</p>
 
@@ -264,11 +264,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titiknya, lalu bagi dengan panjang v, kemudian kalikan dengan vektor satuan v untuk bentuk vektornya, misalnya ⟨3, 4⟩ pada ⟨1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyeksi ⟨3, 4⟩ pada ⟨1, 0⟩ bervektor ⟨3, 0⟩ dan proyeksi skalarnya 3. Latihan: hitung proyeksi ⟨2, 5⟩ pada ⟨0, 1⟩.</p>
+  <p>Contoh: proyeksi ⟨3, 4⟩ pada ⟨1, 0⟩ bervektor ⟨3, 0⟩ dan proyeksi skalarnya 3. Latihan: hitung proyeksi ⟨2, 5⟩ pada ⟨0, 1⟩. Kunci: proyeksi skalar = (⟨2, 5⟩·⟨0, 1⟩)/1 = 5; proyeksi vektor = ⟨0, 5⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas proyeksi ortogonal pada bidang lengkung; proyeksi di sini selalu pada garis lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta vektor satuan Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Dot Products*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta vektor satuan Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 (*The Dot Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 (*The Dot Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar peran vektor yang diproyeksikan, sehingga hasilnya bersandar pada arah yang salah.</p>
 
@@ -292,11 +292,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titiknya, lalu tafsirkan nol sebagai tegak lurus, kemudian hitung kerja bila gayanya tetap, misalnya gaya ⟨2, 3, 0⟩ pada perpindahan ⟨4, 0, 1⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gaya ⟨2, 3, 0⟩ newton pada perpindahan ⟨4, 0, 1⟩ meter menghasilkan kerja 8 joule. Latihan: hitung kerja gaya ⟨1, −1, 2⟩ pada perpindahan ⟨3, 1, 0⟩.</p>
+  <p>Contoh: gaya ⟨2, 3, 0⟩ newton pada perpindahan ⟨4, 0, 1⟩ meter menghasilkan kerja 8 joule. Latihan: hitung kerja gaya ⟨1, −1, 2⟩ pada perpindahan ⟨3, 1, 0⟩. Kunci: W = ⟨1, −1, 2⟩·⟨3, 1, 0⟩ = 3 − 1 + 0 = 2 joule.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerja gaya berubah; gaya berubah memerlukan integral garis pada Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir kerja Buku 14 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 hasil kali titik.</p>
+  <p>Subbab ini memakai Subbab A dan tafsir kerja Buku 14 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 (*The Dot Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 (*The Dot Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kerja selalu hasil kali panjang gaya dengan panjang perpindahan, sehingga sudutnya terlewat.</p>
 
@@ -320,11 +320,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titiknya, lalu bandingkan tandanya dengan nol, kemudian simpulkan jenis sudutnya, misalnya sudut 120°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: vektor ⟨1, 0⟩ dengan ⟨−1, √3⟩ membentuk sudut 120° sehingga hasil kali titiknya negatif, yaitu −1. Latihan: tentukan jenis sudut ⟨2, 0⟩ dengan ⟨−1, 1⟩.</p>
+  <p>Contoh: vektor ⟨1, 0⟩ dengan ⟨−1, √3⟩ membentuk sudut 120° sehingga hasil kali titiknya negatif, yaitu −1. Latihan: tentukan jenis sudut ⟨2, 0⟩ dengan ⟨−1, 1⟩. Kunci: ⟨2, 0⟩·⟨−1, 1⟩ = −2 < 0, sehingga sudutnya tumpul (135°).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut lancip dan tumpul pada ruang berdimensi lebih dari tiga; contoh dibatasi bidang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan D serta menutup rangkaian hasil kali titik. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 hasil kali titik dan proyeksi.</p>
+  <p>Subbab ini memakai Subbab B dan D serta menutup rangkaian hasil kali titik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.3 (*The Dot Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.3 (*The Dot Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang tanda negatif karena menganggap hasil kali titik selalu menyatakan panjang.</p>
 
@@ -357,11 +357,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun determinan dengan baris i, j, k, lalu baris komponen u, kemudian baris komponen v, misalnya ⟨1, 2, 3⟩ × ⟨0, 1, 4⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨1, 2, 3⟩ × ⟨0, 1, 4⟩ = ⟨8 − 3, 0 − 4, 1 − 0⟩ = ⟨5, −4, 1⟩. Latihan: hitung ⟨2, 0, 1⟩ × ⟨1, 1, 0⟩.</p>
+  <p>Contoh: ⟨1, 2, 3⟩ × ⟨0, 1, 4⟩ = ⟨8 − 3, 0 − 4, 1 − 0⟩ = ⟨5, −4, 1⟩. Latihan: hitung ⟨2, 0, 1⟩ × ⟨1, 1, 0⟩. Kunci: ⟨0·0 − 1·1, 1·1 − 2·0, 2·1 − 0·1⟩ = ⟨−1, 1, 2⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali vektor pada ruang berdimensi lebih dari tiga; hasilnya hanya terdefinisi di ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai determinan Buku 15 Bab 4 dan hasil kali titik Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 hasil kali vektor.</p>
+  <p>Subbab ini memakai determinan Buku 15 Bab 4 dan hasil kali titik Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 (*The Cross Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 (*The Cross Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan komponen sejenis seperti hasil kali titik, sehingga hasilnya berupa vektor yang salah.</p>
 
@@ -385,11 +385,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung u × v, lalu tukar urutannya, kemudian periksa tandanya, misalnya v × u untuk pasangan pada Subbab A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨0, 1, 4⟩ × ⟨1, 2, 3⟩ = ⟨−5, 4, −1⟩, yaitu negatif hasil Subbab A. Latihan: hitung ⟨1, 1, 0⟩ × ⟨2, 0, 1⟩ dan bandingkan dengan Subbab A.</p>
+  <p>Contoh: ⟨0, 1, 4⟩ × ⟨1, 2, 3⟩ = ⟨−5, 4, −1⟩, yaitu negatif hasil Subbab A. Latihan: hitung ⟨1, 1, 0⟩ × ⟨2, 0, 1⟩ dan bandingkan dengan Subbab A. Kunci: ⟨1, 1, 0⟩ × ⟨2, 0, 1⟩ = ⟨1, −1, −2⟩, tepat negatif dari ⟨−1, 1, 2⟩ pada Subbab A.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas geometri aljabar luar secara umum; sifat yang dipakai hanya pada ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan sifat komutatif yang tidak berlaku di sini. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 hasil kali silang.</p>
+  <p>Subbab ini memakai Subbab A dan sifat komutatif yang tidak berlaku di sini. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 (*The Cross Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 (*The Cross Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasilnya sama saat urutan operan ditukar, sehingga arah normalnya terbalik.</p>
 
@@ -413,11 +413,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali vektornya, lalu hitung panjangnya, kemudian bagi dua bila yang dicari segitiga, misalnya ⟨1, 2, 0⟩ dan ⟨0, 1, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨1, 2, 0⟩ × ⟨0, 1, 2⟩ = ⟨4, −2, 1⟩ berpanjang 4,58 sehingga luas segitiganya 2,29. Latihan: hitung luas paralelogram ⟨2, 1, 0⟩ dan ⟨0, 1, 3⟩.</p>
+  <p>Contoh: ⟨1, 2, 0⟩ × ⟨0, 1, 2⟩ = ⟨4, −2, 1⟩ berpanjang 4,58 sehingga luas segitiganya 2,29. Latihan: hitung luas paralelogram ⟨2, 1, 0⟩ dan ⟨0, 1, 3⟩. Kunci: ⟨2, 1, 0⟩ × ⟨0, 1, 3⟩ = ⟨3, −6, 2⟩; luasnya ‖⟨3, −6, 2⟩‖ = √(9 + 36 + 4) = √49 = 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas bidang lengkung; luas di sini hanya untuk bangun datar bersisi lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Cross Products*.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 (*The Cross Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 (*The Cross Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hasil kali titik sebagai pengganti panjang hasil kali vektor, sehingga luasnya salah satuan.</p>
 
@@ -441,11 +441,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali vektornya, lalu hitung hasil kali titiknya dengan masing-masing operan, kemudian periksa nilainya nol, misalnya ⟨5, −4, 1⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨5, −4, 1⟩·⟨1, 2, 3⟩ = 5 − 8 + 3 = 0 dan ⟨5, −4, 1⟩·⟨0, 1, 4⟩ = 0 − 4 + 4 = 0. Latihan: periksa hasil Subbab A untuk pasangan kedua.</p>
+  <p>Contoh: ⟨5, −4, 1⟩·⟨1, 2, 3⟩ = 5 − 8 + 3 = 0 dan ⟨5, −4, 1⟩·⟨0, 1, 4⟩ = 0 − 4 + 4 = 0. Latihan: periksa hasil Subbab A untuk pasangan kedua. Kunci: ⟨−1, 1, 2⟩·⟨2, 0, 1⟩ = −2 + 0 + 2 = 0 dan ⟨−1, 1, 2⟩·⟨1, 1, 0⟩ = −1 + 1 + 0 = 0 (keduanya tegak lurus).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan arah normal luar dan dalam; arah itu dipilih pada bab permukaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan uji tegak lurus Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 hasil kali vektor.</p>
+  <p>Subbab ini memakai Subbab A dan uji tegak lurus Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 (*The Cross Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 (*The Cross Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang tidak tegak lurus karena tidak memeriksa hasil kali titiknya.</p>
 
@@ -469,11 +469,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah komponennya berkelipatan sama, lalu hitung hasil kali vektornya, kemudian tafsirkan hasil nol sebagai kesejajaran, misalnya ⟨2, 4, 6⟩ dan ⟨1, 2, 3⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨2, 4, 6⟩ × ⟨1, 2, 3⟩ = ⟨0, 0, 0⟩ sehingga keduanya sejajar dan luas paralelogramnya nol. Latihan: periksa kesejajaran ⟨1, 0, 2⟩ dengan ⟨3, 0, 6⟩.</p>
+  <p>Contoh: ⟨2, 4, 6⟩ × ⟨1, 2, 3⟩ = ⟨0, 0, 0⟩ sehingga keduanya sejajar dan luas paralelogramnya nol. Latihan: periksa kesejajaran ⟨1, 0, 2⟩ dengan ⟨3, 0, 6⟩. Kunci: ⟨1, 0, 2⟩ × ⟨3, 0, 6⟩ = ⟨0, 0, 0⟩, sehingga kedua vektor sejajar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hampir sejajar dan galat pembulatan; contoh memakai bilangan bulat yang tepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian hasil kali vektor. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 hasil kali silang.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian hasil kali vektor. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 (*The Cross Product*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.4 (*The Cross Product*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil nol sebagai kesalahan hitung, padahal operannya memang sejajar.</p>
 
@@ -506,11 +506,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan titik pangkalnya, lalu tentukan vektor arahnya, kemudian susun persamaan komponennya, misalnya garis melalui (1, 2, 3) dengan arah ⟨2, −1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis melalui (1, 2, 3) berarah ⟨2, −1, 0⟩ adalah (1 + 2t, 2 − t, 3). Latihan: tuliskan garis melalui (0, 1, 4) berarah ⟨1, 1, −2⟩.</p>
+  <p>Contoh: garis melalui (1, 2, 3) berarah ⟨2, −1, 0⟩ adalah (1 + 2t, 2 − t, 3). Latihan: tuliskan garis melalui (0, 1, 4) berarah ⟨1, 1, −2⟩. Kunci: (t, 1 + t, 4 − 2t) untuk t bilangan real.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas garis di ruang berdimensi lebih dari tiga; contoh dibatasi ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai vektor posisi Bab 1 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 garis dan bidang.</p>
+  <p>Subbab ini memakai vektor posisi Bab 1 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 (*Equations of Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 (*Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai titik sebagai vektor arah, sehingga parameternya tidak bergerak sepanjang garis.</p>
 
@@ -534,11 +534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama selesaikan t pada tiap komponen, lalu samakan, kemudian tuliskan komponen nol sebagai persamaan tetap, misalnya garis pada Subbab A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis (1 + 2t, 2 − t, 3) bersimetris (x − 1)/2 = (y − 2)/(−1) dengan z = 3. Latihan: tuliskan bentuk simetris garis (0, 1 + t, 4 − 2t).</p>
+  <p>Contoh: garis (1 + 2t, 2 − t, 3) bersimetris (x − 1)/2 = (y − 2)/(−1) dengan z = 3. Latihan: tuliskan bentuk simetris garis (0, 1 + t, 4 − 2t). Kunci: x = 0 dengan y − 1 = (z − 4)/(−2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk simetris untuk garis yang arahnya nol pada dua komponen; bentuk itu ditulis sebagai titik tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan pembagian dengan nol Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 persamaan garis dan bidang.</p>
+  <p>Subbab ini memakai Subbab A dan pembagian dengan nol Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 (*Equations of Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 (*Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi dengan komponen arah nol, sehingga muncul bentuk tak terdefinisi.</p>
 
@@ -562,11 +562,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan normalnya, lalu susun persamaan titik normalnya, kemudian sederhanakan menjadi ax + by + cz = d, misalnya bidang melalui (1, 1, 1) dengan normal ⟨2, 3, 1⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang melalui (1, 1, 1) bernormal ⟨2, 3, 1⟩ adalah 2x + 3y + z = 6. Latihan: susun bidang melalui (0, 2, 1) bernormal ⟨1, −1, 4⟩.</p>
+  <p>Contoh: bidang melalui (1, 1, 1) bernormal ⟨2, 3, 1⟩ adalah 2x + 3y + z = 6. Latihan: susun bidang melalui (0, 2, 1) bernormal ⟨1, −1, 4⟩. Kunci: 1(x − 0) − 1(y − 2) + 4(z − 1) = 0, yaitu x − y + 4z = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bidang di ruang berdimensi lebih dari tiga; normal selalu berkomponen tiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan hasil kali vektor Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Lines and Planes*.</p>
+  <p>Subbab ini memakai Subbab A dan hasil kali vektor Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 (*Equations of Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 (*Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai vektor arah garis sebagai normal bidang, sehingga bidangnya tidak tegak lurus garis itu.</p>
 
@@ -590,11 +590,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bentuk dua vektor arahnya, lalu hitung hasil kali vektornya, kemudian susun persamaan bidangnya, misalnya tiga titik pada contoh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (0, 0, 0), (1, 0, 1), (0, 1, 2) memberi normal ⟨−1, −2, 1⟩ dan bidang x + 2y − z = 0. Latihan: susun bidang melalui (1, 0, 0), (0, 1, 0), (0, 0, 1).</p>
+  <p>Contoh: titik (0, 0, 0), (1, 0, 1), (0, 1, 2) memberi normal ⟨−1, −2, 1⟩ dan bidang x + 2y − z = 0. Latihan: susun bidang melalui (1, 0, 0), (0, 1, 0), (0, 0, 1). Kunci: vektor sisi ⟨−1, 1, 0⟩ dan ⟨−1, 0, 1⟩ memberi normal ⟨1, 1, 1⟩ sehingga bidangnya x + y + z = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tiga titik yang hampir segaris dan galat pembulatan; contoh memakai bilangan bulat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Subbab C Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 garis dan bidang.</p>
+  <p>Subbab ini memakai Subbab C dan Subbab C Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 (*Equations of Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 (*Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dua titik sebagai arah, sehingga normalnya menjadi nol dan bidangnya tidak terdefinisi.</p>
 
@@ -618,11 +618,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titik arah garis dengan normal bidang, lalu tentukan posisinya, kemudian substitusikan parameternya untuk titik tembus, misalnya garis pada Subbab A terhadap bidang Subbab C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis (1 + 2t, 2 − t, 3) menembus bidang 2x + 3y + z = 6 pada t = −1/2 sehingga titiknya (0; 2,5; 3). Latihan: tentukan titik tembus garis (t, t, t) pada bidang x + y + z = 3.</p>
+  <p>Contoh: garis (1 + 2t, 2 − t, 3) menembus bidang 2x + 3y + z = 6 pada t = −1/2 sehingga titiknya (0; 2,5; 3). Latihan: tentukan titik tembus garis (t, t, t) pada bidang x + y + z = 3. Kunci: 3t = 3 memberi t = 1, sehingga titik tembusnya (1, 1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut antara garis dan bidang secara rinci; sudutnya dihitung lewat sinus di latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan C serta menutup rangkaian garis dan bidang. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 persamaan garis dan bidang.</p>
+  <p>Subbab ini memakai Subbab A dan C serta menutup rangkaian garis dan bidang. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 (*Equations of Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.5 (*Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil kali titik nol selalu berarti garis terletak pada bidang, padahal dapat pula sejajar.</p>
 
@@ -655,11 +655,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan banyaknya komponen medan, lalu tuliskan fungsi setiap komponennya, kemudian tentukan daerah asalnya, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F(x, y) = ⟨−y, x⟩ memasangkan titik (1, 0) dengan vektor ⟨0, 1⟩. Latihan: tentukan F(0, 2) untuk medan yang sama.</p>
+  <p>Contoh: F(x, y) = ⟨−y, x⟩ memasangkan titik (1, 0) dengan vektor ⟨0, 1⟩. Latihan: tentukan F(0, 2) untuk medan yang sama. Kunci: F(0, 2) = ⟨−2, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan pada lipatan lengkung; daerah asal selalu himpunan bagian bidang atau ruang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan vektor Bab 22 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan vektor.</p>
+  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan vektor Bab 22 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar peran titik dan vektor, sehingga medan dibaca sebagai satu vektor tunggal.</p>
 
@@ -683,11 +683,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih beberapa titik pada kisi, lalu hitung kedua komponennya, kemudian susun tabelnya, misalnya F = ⟨x + y, x − y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x + y, x − y⟩ pada titik (1, 0) memberi ⟨1, 1⟩ dan pada (0, 1) memberi ⟨1, −1⟩. Latihan: lengkapi tabel pada titik (−1, 0) dan (0, −1).</p>
+  <p>Contoh: F = ⟨x + y, x − y⟩ pada titik (1, 0) memberi ⟨1, 1⟩ dan pada (0, 1) memberi ⟨1, −1⟩. Latihan: lengkapi tabel pada titik (−1, 0) dan (0, −1). Kunci: F(−1, 0) = ⟨−1, −1⟩ dan F(0, −1) = ⟨−1, 1⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen yang tidak kontinu; komponen selalu dianggap kontinu pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan fungsi linear Buku 01 Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan vektor.</p>
+  <p>Subbab ini memakai Subbab A dan fungsi linear Buku 01 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung hanya satu komponen lalu menganggap komponen lainnya nol.</p>
 
@@ -711,11 +711,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung besar vektornya, lalu tentukan arahnya, kemudian tafsirkan besaran fisisnya, misalnya medan kecepatan air.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan F = ⟨2x, 0⟩ pada titik (1, 3) menyatakan laju 2 satuan ke arah sumbu x. Latihan: tafsirkan F = ⟨0, −4⟩ pada titik (2, 2).</p>
+  <p>Contoh: medan F = ⟨2x, 0⟩ pada titik (1, 3) menyatakan laju 2 satuan ke arah sumbu x. Latihan: tafsirkan F = ⟨0, −4⟩ pada titik (2, 2). Kunci: laju tetap sebesar 4 satuan mengarah ke sumbu y negatif pada titik (2, 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas satuan fisis secara rinci; satuan mengikuti soal yang dipakai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vector Fields*, bagian definisi.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan besar medan sebagai besar perpindahan, padahal satuannya berbeda.</p>
 
@@ -739,11 +739,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung kedua turunan parsialnya, lalu susun vektornya, kemudian tafsirkan arahnya, misalnya f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² + y² memiliki medan gradien ⟨2x, 2y⟩ yang menjauhi titik asal. Latihan: bentuk medan gradien f = x y.</p>
+  <p>Contoh: f = x² + y² memiliki medan gradien ⟨2x, 2y⟩ yang menjauhi titik asal. Latihan: bentuk medan gradien f = x y. Kunci: ∇f(x, y) = ⟨y, x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hubungan gradien dengan medan konservatif secara rinci; hubungan itu ada pada Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai gradien Buku 17 Bab 2 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan vektor.</p>
+  <p>Subbab ini memakai gradien Buku 17 Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar tanda gradien sehingga arahnya menunjuk penurunan, bukan kenaikan.</p>
 
@@ -767,11 +767,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah pada tiap komponennya, lalu tentukan arah pola berulangnya, kemudian gambar potongannya, misalnya F = ⟨0, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨0, x⟩ berulang pada arah y karena komponennya hanya memuat x. Latihan: periksa pola berulang F = ⟨0, y²⟩.</p>
+  <p>Contoh: F = ⟨0, x⟩ berulang pada arah y karena komponennya hanya memuat x. Latihan: periksa pola berulang F = ⟨0, y²⟩. Kunci: nilai dan panjang ⟨0, y²⟩ tetap di sepanjang setiap garis mendatar y = c (bergantung hanya pada y, tidak bergantung x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan periode spasial; pola berulang di sini hanya akibat ketiadaan satu peubah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta menutup pengantar medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan vektor.</p>
+  <p>Subbab ini memakai Subbab B dan C serta menutup pengantar medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan yang hanya bergantung x selalu seragam, padahal arahnya dapat berubah terhadap x.</p>
 
@@ -804,11 +804,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali besaran fisisnya, lalu tuliskan komponen gayanya, kemudian tafsirkan arahnya pada satu titik, misalnya gaya pegas Hooke.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gaya pegas F = ⟨−k x, 0⟩ pada x = 2 dengan k = 3 memberi gaya −6 satuan ke arah sumbu x. Latihan: tafsirkan gaya itu pada x = −1.</p>
+  <p>Contoh: gaya pegas F = ⟨−k x, 0⟩ pada x = 2 dengan k = 3 memberi gaya −6 satuan ke arah sumbu x. Latihan: tafsirkan gaya itu pada x = −1. Kunci: pada x = −1 dengan k = 3 diperoleh F = ⟨3, 0⟩, yaitu gaya 3 satuan ke arah sumbu x positif (menuju titik asal).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dinamika gerak benda; yang dibahas hanya medannya sebagai objek matematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan vektor Bab 5 dan hukum Hooke Buku 14 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 jenis medan.</p>
+  <p>Subbab ini memakai medan vektor Bab 5 dan hukum Hooke Buku 14 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan arah gaya sebagai arah gerak, padahal gerak juga ditentukan kecepatan awal.</p>
 
@@ -832,11 +832,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa satuannya, lalu baca arah vektornya, kemudian hubungkan dengan pola aliran, misalnya aliran berputar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan kecepatan ⟨−y, x⟩ pada titik (1, 0) mengalir ke arah sumbu y. Latihan: tentukan arah aliran pada titik (0, 1).</p>
+  <p>Contoh: medan kecepatan ⟨−y, x⟩ pada titik (1, 0) mengalir ke arah sumbu y. Latihan: tentukan arah aliran pada titik (0, 1). Kunci: F(0, 1) = ⟨−1, 0⟩, yaitu mengalir ke arah sumbu x negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas persamaan Navier-Stokes; aliran di sini hanya dibaca dari medannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir laju Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 contoh medan.</p>
+  <p>Subbab ini memakai Subbab A dan tafsir laju Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar medan kecepatan dengan medan perpindahan, sehingga satuannya tidak lagi panjang per waktu.</p>
 
@@ -860,11 +860,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari fungsi skalar pembangkitnya, lalu periksa apakah medan itu dapat ditulis sebagai gradien, kemudian uji cirinya, misalnya medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨2x, 2y⟩ adalah gradien f = x² + y² sehingga termasuk medan gradien. Latihan: periksa apakah ⟨y, x⟩ merupakan medan gradien.</p>
+  <p>Contoh: medan ⟨2x, 2y⟩ adalah gradien f = x² + y² sehingga termasuk medan gradien. Latihan: periksa apakah ⟨y, x⟩ merupakan medan gradien. Kunci: ya, karena f(x, y) = x y memenuhi ∇f = ⟨y, x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji konservatif secara rinci; uji itu ada pada Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai gradien Bab 5 dan medan radial Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Kinds of Vector Fields*.</p>
+  <p>Subbab ini memakai gradien Bab 5 dan medan radial Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua medan berbentuk radial sebagai medan gradien tanpa memeriksa bentuk fungsinya.</p>
 
@@ -888,11 +888,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca konteks soalnya, lalu periksa satuannya, kemudian pilih tafsirnya, misalnya satu titik pada tiga medan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada titik (1, 1), medan ⟨1, 1⟩ dapat berarti gaya 1 newton, kecepatan 1 m/s, atau gradien bernilai 1. Latihan: tentukan tafsir medan ⟨−2, 0⟩ pada konteks aliran.</p>
+  <p>Contoh: pada titik (1, 1), medan ⟨1, 1⟩ dapat berarti gaya 1 newton, kecepatan 1 m/s, atau gradien bernilai 1. Latihan: tentukan tafsir medan ⟨−2, 0⟩ pada konteks aliran. Kunci: kecepatan aliran sebesar 2 satuan/detik mengarah ke sumbu x negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan mengikuti konteks soal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menutup rangkaian jenis medan. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 jenis medan.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menutup rangkaian jenis medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memberi tafsir gaya pada medan yang satuannya panjang per waktu, sehingga konteksnya tidak sesuai.</p>
 
@@ -916,11 +916,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa satuannya, lalu tentukan konteksnya, kemudian namai medannya, misalnya ⟨−y, x⟩ pada dua konteks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨−y, x⟩ dapat menjadi medan kecepatan pusaran atau medan gaya sentripetal bergantung satuannya. Latihan: tentukan nama medan ⟨x, 0⟩ pada konteks medan listrik.</p>
+  <p>Contoh: ⟨−y, x⟩ dapat menjadi medan kecepatan pusaran atau medan gaya sentripetal bergantung satuannya. Latihan: tentukan nama medan ⟨x, 0⟩ pada konteks medan listrik. Kunci: medan gaya listrik (atau medan listrik) yang arahnya ke kanan pada x > 0 dan ke kiri pada x < 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan listrik dan magnet secara fisis; contohnya hanya dipakai sebagai konteks penamaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 contoh medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menamai medan hanya dari bentuk aljabarnya tanpa memeriksa satuan dan konteksnya.</p>
 
@@ -953,11 +953,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih kisi dengan jarak tetap, lalu hitung vektor pada tiap titik, kemudian gambar panahnya dengan skala tetap, misalnya F = ⟨x, y⟩ pada kisi 3 × 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y⟩ pada kisi berjarak 1 memberi panah berpanjang 1 pada jarak 1 dari titik asal. Latihan: gambar medan itu pada kisi berjarak 2.</p>
+  <p>Contoh: F = ⟨x, y⟩ pada kisi berjarak 1 memberi panah berpanjang 1 pada jarak 1 dari titik asal. Latihan: gambar medan itu pada kisi berjarak 2. Kunci: pada kisi berjarak 2, titik (±2, 0), (0, ±2) mendapat panah berpanjang 2 dan titik (±2, ±2) mendapat panah radial berpanjang 2√2 ≈ 2,83.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penskalaan panah yang dinormalkan; panjang panah selalu mewakili besar medan sebenarnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen medan Bab 5 dan panjang vektor Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 sketsa medan.</p>
+  <p>Subbab ini memakai komponen medan Bab 5 dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menormalkan semua panah sehingga besar medan yang berbeda tampak sama.</p>
 
@@ -981,11 +981,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih satu titik awal, lalu ikuti arah panahnya, kemudian sambungkan menjadi kurva halus, misalnya medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan radial ⟨x, y⟩ memiliki garis alir berupa garis lurus dari titik asal. Latihan: tentukan bentuk garis alir medan ⟨−y, x⟩.</p>
+  <p>Contoh: medan radial ⟨x, y⟩ memiliki garis alir berupa garis lurus dari titik asal. Latihan: tentukan bentuk garis alir medan ⟨−y, x⟩. Kunci: lingkaran-lingkaran sepusat x² + y² = R² yang ditelusuri berlawanan arah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian persamaan diferensial garis alir; bentuknya dikenali dari pola panah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan kurva parametrik Buku 21 Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 panah medan.</p>
+  <p>Subbab ini memakai Subbab A dan kurva parametrik Buku 21 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggambar garis alir tegak lurus panah, sehingga arahnya tidak sesuai medan.</p>
 
@@ -1009,11 +1009,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik tempat medan lenyap, lalu gambar beberapa lingkaran, kemudian tentukan arah putarnya, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ berputar berlawanan arah jarum jam mengelilingi titik asal. Latihan: tentukan arah putar F = ⟨y, −x⟩.</p>
+  <p>Contoh: F = ⟨−y, x⟩ berputar berlawanan arah jarum jam mengelilingi titik asal. Latihan: tentukan arah putar F = ⟨y, −x⟩. Kunci: berputar searah jarum jam mengelilingi titik asal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas vortisitas secara kuantitatif; besaran itu dihitung dengan curl pada Buku 23.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan medan sirkular Bab 13. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Sketching Vector Fields*.</p>
+  <p>Subbab ini memakai Subbab B dan medan sirkular Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan pusat putaran dari titik yang bukan tempat medan lenyap.</p>
 
@@ -1037,11 +1037,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari besar medan terbesar pada kisi, lalu tentukan skala, kemudian atur jarak kisi, misalnya medan yang besarnya berubah cepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y⟩ pada kisi berjarak 0,5 menghasilkan panah terpanjang 3 satuan sehingga perlu skala 1:3. Latihan: tentukan skala untuk medan ⟨2x, 2y⟩ pada kisi berjarak 1.</p>
+  <p>Contoh: medan ⟨x, y⟩ pada kisi berjarak 0,5 menghasilkan panah terpanjang 3 satuan sehingga perlu skala 1:3. Latihan: tentukan skala untuk medan ⟨2x, 2y⟩ pada kisi berjarak 1. Kunci: pada kisi berjarak 1, panah terpanjang di (±1, ±1) bernilai 2√2 ≈ 2,83 sehingga skala 1:3 menjaga panah di bawah 1 satuan panjang kisi.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gambar berskala logaritma; skala yang dipakai selalu linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan perbandingan Buku 01 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 sketsa medan.</p>
+  <p>Subbab ini memakai Subbab A dan perbandingan Buku 01 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai skala berbeda pada setiap titik, sehingga perbandingan besar medan tidak terbaca.</p>
 
@@ -1065,11 +1065,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa keterangan gambar, lalu hitung besar medan pada dua titik, kemudian bandingkan panjang panahnya, misalnya medan yang kuat di dekat titik asal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨1/x, 0⟩ memiliki besar tak hingga di dekat x = 0 sehingga panahnya harus dipotong. Latihan: periksa gambar medan ⟨1/(1 + r²)⟩ di dekat titik asal.</p>
+  <p>Contoh: medan ⟨1/x, 0⟩ memiliki besar tak hingga di dekat x = 0 sehingga panahnya harus dipotong. Latihan: periksa gambar medan ⟨x/(1 + r²), y/(1 + r²)⟩ dengan r² = x² + y² di dekat titik asal. Kunci: di dekat titik asal (r → 0), besar medan r/(1 + r²) → 0 sehingga panah memendek menuju nol dan tidak meledak (tidak perlu dipotong).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas singularitas medan secara rinci; kasus itu hanya dicatat sebagai batas gambar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian visualisasi. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 panah medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian visualisasi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan besar medan dari panjang panah pada gambar yang dinormalkan.</p>
 
@@ -1102,11 +1102,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda komponen pada tiap kuadran, lalu tentukan arahnya, kemudian gambar beberapa panah wakil, misalnya F = ⟨y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, 0⟩ mengarah ke kanan pada y positif dan ke kiri pada y negatif. Latihan: sketsa medan F = ⟨0, x⟩.</p>
+  <p>Contoh: F = ⟨y, 0⟩ mengarah ke kanan pada y positif dan ke kiri pada y negatif. Latihan: sketsa medan F = ⟨0, x⟩. Kunci: panah tegak ke atas pada x > 0, nol pada sumbu y, dan tegak ke bawah pada x < 0 dengan panjang |x|.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen trigonometri rumit; contoh memakai komponen polinomial sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen medan Bab 5 dan panah medan Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 membaca medan.</p>
+  <p>Subbab ini memakai komponen medan Bab 5 dan panah medan Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca komponen pertama sebagai arah vertikal, sehingga seluruh gambar terputar.</p>
 
@@ -1130,11 +1130,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama amati arah panah pada satu titik, lalu susun komponennya, kemudian uji pada titik kedua, misalnya medan yang menjauhi titik asal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panah yang menjauhi titik asal dengan panjang sebanding jarak memberi F = ⟨x, y⟩. Latihan: susun persamaan bagi medan yang mendekati titik asal.</p>
+  <p>Contoh: panah yang menjauhi titik asal dengan panjang sebanding jarak memberi F = ⟨x, y⟩. Latihan: susun persamaan bagi medan yang mendekati titik asal. Kunci: F(x, y) = ⟨−x, −y⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan kurva dengan banyak parameter; bentuk yang dicari selalu sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir radial Bab 13. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 menerjemahkan medan.</p>
+  <p>Subbab ini memakai Subbab A dan tafsir radial Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan persamaan dari satu titik saja, sehingga tanda pada kuadran lain terlewat.</p>
 
@@ -1158,11 +1158,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih garis atau lingkaran ujinya, lalu hitung medan di beberapa titik, kemudian simpulkan ketergantungannya, misalnya medan yang tetap pada lingkaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ bernilai tetap sepanjang lingkaran berjari-jari tetap. Latihan: periksa F = ⟨x, y⟩ pada lingkaran berjari-jari 2.</p>
+  <p>Contoh: F = ⟨−y, x⟩ bernilai tetap sepanjang lingkaran berjari-jari tetap. Latihan: periksa F = ⟨x, y⟩ pada lingkaran berjari-jari 2. Kunci: pada lingkaran x² + y² = 4, panah mengarah radial keluar dengan panjang konstan √(x² + y²) = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan simetri lipat tinggi; uji dibatasi garis dan lingkaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir radial Bab 5. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Reading Vector Fields*.</p>
+  <p>Subbab ini memakai Subbab A dan tafsir radial Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan seragam dari dua titik pada satu garis uji saja.</p>
 
@@ -1186,11 +1186,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung medan pada sumbu, lalu bandingkan dengan titik di sekitarnya, kemudian simpulkan arah umumnya, misalnya F = ⟨y, x⟩ pada sumbu x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, x⟩ pada sumbu x bernilai ⟨0, x⟩ sehingga panahnya tegak, bukan mendatar. Latihan: periksa medan itu pada sumbu y.</p>
+  <p>Contoh: F = ⟨y, x⟩ pada sumbu x bernilai ⟨0, x⟩ sehingga panahnya tegak, bukan mendatar. Latihan: periksa medan itu pada sumbu y. Kunci: pada sumbu y (x = 0), F(0, y) = ⟨y, 0⟩ sehingga seluruh panahnya mendatar (ke kanan untuk y > 0, ke kiri untuk y < 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang benar-benar lenyap pada seluruh sumbu; contohnya dibatasi pada satu komponen nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 membaca medan.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap arah medan pada sumbu berlaku untuk seluruh kuadran.</p>
 
@@ -1214,11 +1214,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan kedua persamaannya, lalu cari kuadran tempat tandanya berbeda, kemudian uji medan di titik itu, misalnya F = ⟨x, y⟩ dan F = ⟨x, −y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kedua medan itu hanya berbeda pada kuadran dengan y negatif. Latihan: tentukan titik pembeda untuk ⟨x, y⟩ dan ⟨−x, y⟩.</p>
+  <p>Contoh: kedua medan itu hanya berbeda pada kuadran dengan y negatif. Latihan: tentukan titik pembeda untuk ⟨x, y⟩ dan ⟨−x, y⟩. Kunci: titik (1, 1) atau kuadran mana pun dengan x ≠ 0: ⟨x, y⟩ mengarah ke (1, 1) sedangkan ⟨−x, y⟩ mengarah ke (−1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang berbeda hanya pada himpunan ukuran nol; kasus itu tidak muncul pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian membaca medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 menerjemahkan medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian membaca medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji kedua medan hanya pada satu titik, sehingga perbedaannya tidak terlihat.</p>
 
@@ -1251,11 +1251,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jumlahkan komponen pertama, lalu komponen kedua, kemudian susun medan hasilnya, misalnya F = ⟨x, 0⟩ dan G = ⟨0, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, 0⟩ ditambah G = ⟨0, y⟩ memberi ⟨x, y⟩. Latihan: hitung F − G untuk kedua medan itu.</p>
+  <p>Contoh: F = ⟨x, 0⟩ ditambah G = ⟨0, y⟩ memberi ⟨x, y⟩. Latihan: hitung F − G untuk kedua medan itu. Kunci: F − G = ⟨x, −y⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas superposisi fisis yang memerlukan syarat linearitas; operasinya hanya aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai penjumlahan vektor Bab 1 dan komponen medan Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 operasi medan.</p>
+  <p>Subbab ini memakai penjumlahan vektor Bab 1 dan komponen medan Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan komponen silang, sehingga medan hasilnya bukan gabungan kedua sumber.</p>
 
@@ -1279,11 +1279,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung fungsi skalarnya pada tiap titik, lalu kalikan setiap komponennya, kemudian periksa perubahan arahnya, misalnya 2x F untuk F = ⟨1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2x F untuk F = ⟨1, 0⟩ memberi ⟨2x, 0⟩ yang arahnya berbalik pada x negatif. Latihan: hitung (1 + y) F untuk medan yang sama.</p>
+  <p>Contoh: 2x F untuk F = ⟨1, 0⟩ memberi ⟨2x, 0⟩ yang arahnya berbalik pada x negatif. Latihan: hitung (1 + y) F untuk medan yang sama. Kunci: (1 + y)F = ⟨1 + y, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perkalian dua medan secara umum; operasi dibatasi pada fungsi skalar pengali.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan perkalian skalar Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 operasi medan.</p>
+  <p>Subbab ini memakai Subbab A dan perkalian skalar Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan hanya satu komponen, sehingga arah medannya berubah tanpa disadari.</p>
 
@@ -1307,11 +1307,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan komponen sejenisnya, lalu jumlahkan, kemudian periksa titik tempat hasilnya nol, misalnya F = ⟨x, 0⟩ dan G = ⟨0, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, 0⟩ dan G = ⟨0, y⟩ memberi F·G = 0 di seluruh bidang. Latihan: hitung F·G untuk F = ⟨x, y⟩ dan G = ⟨1, 1⟩.</p>
+  <p>Contoh: F = ⟨x, 0⟩ dan G = ⟨0, y⟩ memberi F·G = 0 di seluruh bidang. Latihan: hitung F·G untuk F = ⟨x, y⟩ dan G = ⟨1, 1⟩. Kunci: F·G = x(1) + y(1) = x + y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali dalam berbobot; hasil kali titik memakai bobot satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hasil kali titik Bab 2 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Arithmetic of Vector Fields*.</p>
+  <p>Subbab ini memakai hasil kali titik Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasilnya sebagai medan vektor, sehingga operasi lanjutannya salah.</p>
 
@@ -1335,11 +1335,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali vektornya, lalu periksa ketegaklurusannya, kemudian cari titik tempat hasilnya lenyap, misalnya F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩ memberi F × G = ⟨0, 0, x y⟩. Latihan: hitung G × F dan bandingkan tandanya.</p>
+  <p>Contoh: F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩ memberi F × G = ⟨0, 0, x y⟩. Latihan: hitung G × F dan bandingkan tandanya. Kunci: G × F = ⟨0, 0, −x y⟩, berlawanan tanda dengan F × G = ⟨0, 0, x y⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali vektor pada medan berdimensi lebih dari tiga; contoh dibatasi ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hasil kali vektor Bab 3 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 operasi medan.</p>
+  <p>Subbab ini memakai hasil kali vektor Bab 3 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan operan tanpa membalik tanda hasilnya.</p>
 
@@ -1363,11 +1363,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari wilayah tempat medan lenyap, lalu hitung operasinya di sana, kemudian bandingkan dengan di luar wilayah itu, misalnya F = ⟨x, 0⟩ pada sumbu y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, 0⟩ lenyap pada sumbu y sehingga F·G = 0 di sana untuk medan G apa pun. Latihan: periksa F × G pada sumbu y untuk G = ⟨1, 1, 0⟩.</p>
+  <p>Contoh: F = ⟨x, 0⟩ lenyap pada sumbu y sehingga F·G = 0 di sana untuk medan G apa pun. Latihan: periksa F × G pada sumbu y untuk G = ⟨1, 1, 0⟩. Kunci: pada sumbu y berlaku x = 0 sehingga F = ⟨0, 0, 0⟩ dan F × G = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang lenyap pada himpunan tak terbatas; contoh dibatasi garis dan titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup aritmetika medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 operasi medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup aritmetika medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil operasi selalu lenyap di seluruh wilayah karena lenyap di satu garis.</p>
 
@@ -1400,11 +1400,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah pada setiap komponennya, lalu bandingkan vektor di dua titik, kemudian simpulkan keseragamannya, misalnya F = ⟨2, −1, 3⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2, −1, 3⟩ bernilai sama di (0, 0, 0) dan di (5, −2, 1). Latihan: periksa keseragaman F = ⟨2x, −1, 3⟩.</p>
+  <p>Contoh: F = ⟨2, −1, 3⟩ bernilai sama di (0, 0, 0) dan di (5, −2, 1). Latihan: periksa keseragaman F = ⟨2x, −1, 3⟩. Kunci: tidak seragam karena komponen pertamanya 2x bergantung pada x (misalnya di (0, 0, 0) bernilai ⟨0, −1, 3⟩ sedangkan di (1, 0, 0) bernilai ⟨2, −1, 3⟩).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang hampir seragam dan taksiran galatnya; pemeriksaan bersifat tepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen medan Bab 5 dan konstanta Buku 01 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan tetap.</p>
+  <p>Subbab ini memakai komponen medan Bab 5 dan konstanta Buku 01 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan seragam bila salah satu komponennya saja yang konstan.</p>
 
@@ -1428,11 +1428,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung besar medan di dua titik, lalu bandingkan arahnya, kemudian simpulkan jenis perubahannya, misalnya F = ⟨x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, 0⟩ berarah tetap ke sumbu x, tetapi besarnya berubah dari 1 pada x = 1 menjadi 3 pada x = 3. Latihan: periksa perubahan besar F = ⟨0, y²⟩.</p>
+  <p>Contoh: F = ⟨x, 0⟩ berarah tetap ke sumbu x, tetapi besarnya berubah dari 1 pada x = 1 menjadi 3 pada x = 3. Latihan: periksa perubahan besar F = ⟨0, y²⟩. Kunci: besarnya ‖F‖ = y² selalu tak negatif dan membesar kuadratik saat |y| menjauhi sumbu x (1 pada y = ±1, 9 pada y = ±3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas laju perubahan besar medan secara diferensial; perubahannya dibandingkan antar titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan konstan dan berubah.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap arah yang tetap berarti medan seragam, padahal besarnya dapat berubah.</p>
 
@@ -1456,11 +1456,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda komponen pada tiap kuadran, lalu cari garis tempat tandanya berganti, kemudian gambar arahnya, misalnya F = ⟨y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, 0⟩ mengarah ke kanan pada y positif dan ke kiri pada y negatif sehingga arahnya berbalik di sumbu x. Latihan: cari garis pembalik arah F = ⟨x, 0⟩.</p>
+  <p>Contoh: F = ⟨y, 0⟩ mengarah ke kanan pada y positif dan ke kiri pada y negatif sehingga arahnya berbalik di sumbu x. Latihan: cari garis pembalik arah F = ⟨x, 0⟩. Kunci: sumbu y (garis x = 0): ke kanan untuk x > 0 dan ke kiri untuk x < 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang arahnya berputar kontinu tanpa pembalikan tanda; contohnya memakai komponen polinomial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan pembacaan tanda Bab 8. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Uniform versus Nonuniform Fields*.</p>
+  <p>Subbab ini memakai Subbab B dan pembacaan tanda Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap arah berubah hanya bila besar medan juga berubah.</p>
 
@@ -1484,11 +1484,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih dua titik berbeda, lalu hitung beda vektornya, kemudian simpulkan keseragamannya, misalnya F = ⟨x, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y⟩ pada (1, 0) dan (2, 0) berbedde ⟨1, 0⟩ sehingga tidak seragam. Latihan: periksa F = ⟨0, 3⟩ dengan cara yang sama.</p>
+  <p>Contoh: F = ⟨x, y⟩ pada (1, 0) dan (2, 0) berbeda ⟨1, 0⟩ sehingga tidak seragam. Latihan: periksa F = ⟨0, 3⟩ dengan cara yang sama. Kunci: beda F(x₁, y₁) − F(x₂, y₂) = ⟨0, 3⟩ − ⟨0, 3⟩ = ⟨0, 0⟩ untuk sembarang dua titik, sehingga F seragam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji keseragaman dengan turunan; beda vektor sudah memadai pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan pengurangan vektor Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan tetap.</p>
+  <p>Subbab ini memakai Subbab A dan pengurangan vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji keseragaman hanya pada satu pasangan titik yang kebetulan memberi beda nol.</p>
 
@@ -1512,11 +1512,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih garis atau bidangnya, lalu periksa nilai medan di sepanjangnya, kemudian bandingkan dengan titik di luarnya, misalnya F = ⟨y, 0⟩ pada y = 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, 0⟩ seragam pada garis y = 2 dengan nilai ⟨2, 0⟩, tetapi tidak seragam di seluruh bidang. Latihan: periksa keseragaman F = ⟨0, x⟩ pada garis x = 1.</p>
+  <p>Contoh: F = ⟨y, 0⟩ seragam pada garis y = 2 dengan nilai ⟨2, 0⟩, tetapi tidak seragam di seluruh bidang. Latihan: periksa keseragaman F = ⟨0, x⟩ pada garis x = 1. Kunci: pada garis x = 1 nilainya selalu ⟨0, 1⟩ sehingga seragam sepanjang garis itu, tetapi tidak seragam di seluruh bidang.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas keseragaman pada himpunan yang lebih rumit; contoh dibatasi garis dan bidang koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian keseragaman. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan konstan dan berubah.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian keseragaman. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan seragam menyeluruh dari keseragaman pada satu garis saja.</p>
 
@@ -1549,11 +1549,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan fungsi komponennya, lalu tuliskan dalam bentuk basis, kemudian periksa peubah yang muncul, misalnya ⟨x y, y z, z x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x y, y z, z x⟩ memiliki P = x y, Q = y z, dan R = z x. Latihan: tuliskan komponen medan ⟨z², 0, x − y⟩.</p>
+  <p>Contoh: F = ⟨x y, y z, z x⟩ memiliki P = x y, Q = y z, dan R = z x. Latihan: tuliskan komponen medan ⟨z², 0, x − y⟩. Kunci: P = z², Q = 0, R = x − y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan empat komponen; ruang yang dipakai selalu tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai vektor basis Bab 1 dan medan Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 notasi komponen.</p>
+  <p>Subbab ini memakai vektor basis Bab 1 dan medan Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar nama P, Q, R dengan urutan sumbu, sehingga komponennya bergeser.</p>
 
@@ -1577,11 +1577,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali pola medannya, lalu tuliskan komponennya, kemudian periksa besarnya di satu titik, misalnya medan posisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan posisi r pada titik (1, 2, 2) bernilai ⟨1, 2, 2⟩ dengan besar 3. Latihan: hitung besar medan itu pada (3, 0, 4).</p>
+  <p>Contoh: medan posisi r pada titik (1, 2, 2) bernilai ⟨1, 2, 2⟩ dengan besar 3. Latihan: hitung besar medan itu pada (3, 0, 4). Kunci: ‖⟨3, 0, 4⟩‖ = √(9 + 0 + 16) = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial ternormalkan secara rinci; bentuk itu muncul pada Buku 23 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 komponen medan.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan radial besarnya tetap, padahal besarnya bertambah sepanjang jarak.</p>
 
@@ -1605,11 +1605,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tetapkan z = 0, lalu hilangkan peubah z pada komponen lainnya, kemudian periksa hasilnya, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, z⟩ pada z = 0 menjadi medan bidang ⟨−y, x⟩. Latihan: turunkan medan bidang dari ⟨x z, y, z⟩.</p>
+  <p>Contoh: F = ⟨−y, x, z⟩ pada z = 0 menjadi medan bidang ⟨−y, x⟩. Latihan: turunkan medan bidang dari ⟨x z, y, z⟩. Kunci: pada bidang z = 0 diperoleh ⟨0, y, 0⟩, atau proyeksi dua komponen pertamanya pada z = 0 adalah ⟨0, y⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potongan miring; potongan yang dipakai selalu bidang z tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan bidang Bab 5. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Component Notation*.</p>
+  <p>Subbab ini memakai Subbab A dan medan bidang Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan peubah z tanpa menetapkan komponen ketiga nol, sehingga medannya masih bergantung z.</p>
 
@@ -1633,11 +1633,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih titik uji, lalu hitung komponennya, kemudian bandingkan dengan arah yang diharapkan, misalnya F = ⟨y, −x, z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, −x, z⟩ pada (1, 0, 2) memberi ⟨0, −1, 2⟩ yang berarah ke sumbu y negatif dan ke atas. Latihan: periksa medan itu pada (0, 1, 0).</p>
+  <p>Contoh: F = ⟨y, −x, z⟩ pada (1, 0, 2) memberi ⟨0, −1, 2⟩ yang berarah ke sumbu y negatif dan ke atas. Latihan: periksa medan itu pada (0, 1, 0). Kunci: F(0, 1, 0) = ⟨1, 0, 0⟩, mengarah ke sumbu x positif dengan besar 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan manual pada satu titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan hasil kali vektor Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 notasi komponen.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan hasil kali vektor Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hanya besar medan tanpa memeriksa arahnya, sehingga urutan komponen yang salah lolos.</p>
 
@@ -1661,11 +1661,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik yang membuat penyebut nol, lalu kecualikan titik itu, kemudian periksa daerah asalnya, misalnya F = ⟨1/x, 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨1/x, 0, 0⟩ tidak terdefinisi pada bidang x = 0 sehingga daerah asalnya terbelah dua. Latihan: tentukan daerah asal F = ⟨1/(x² + y²), 0, 0⟩.</p>
+  <p>Contoh: F = ⟨1/x, 0, 0⟩ tidak terdefinisi pada bidang x = 0 sehingga daerah asalnya terbelah dua. Latihan: tentukan daerah asal F = ⟨1/(x² + y²), 0, 0⟩. Kunci: seluruh ruang ℝ³ kecuali sumbu z (garis x = 0 dan y = 0), karena x² + y² = 0 hanya di sumbu z.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas singularitas yang dapat dihapus; titik yang dikecualikan dibiarkan terbuka.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian notasi komponen. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 komponen medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian notasi komponen. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan titik singular, sehingga medan dianggap terdefinisi di seluruh ruang.</p>
 
@@ -1698,11 +1698,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung turunan parsial terhadap x, y, dan z, lalu susun vektornya, kemudian periksa peubahnya, misalnya f = x² y + z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² y + z menghasilkan ∇f = ⟨2x y, x², 1⟩. Latihan: bentuk medan gradien f = x y z.</p>
+  <p>Contoh: f = x² y + z menghasilkan ∇f = ⟨2x y, x², 1⟩. Latihan: bentuk medan gradien f = x y z. Kunci: ∇f(x, y, z) = ⟨y z, x z, x y⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gradien pada koordinat lengkung; bentuknya selalu komponen kartesius.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai gradien Buku 17 Bab 2 dan komponen medan Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 gradien sebagai medan.</p>
+  <p>Subbab ini memakai gradien Buku 17 Bab 2 dan komponen medan Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 (*Directional Derivatives and the Gradient Vector*) & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 (*Directional Derivatives and the Gradient*) & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan terhadap peubah yang salah, sehingga komponen medan tertukar.</p>
 
@@ -1726,11 +1726,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih satu kurva arasnya, lalu hitung gradien pada satu titik di kurva itu, kemudian periksa ketegaklurusannya terhadap garis singgungnya, misalnya f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² + y² pada (1, 1) memberi gradien ⟨2, 2⟩ yang tegak lurus kurva aras x + y = 2. Latihan: tentukan normal kurva aras f = x y di titik (2, 1).</p>
+  <p>Contoh: f = x² + y² pada (1, 1) memberi gradien ⟨2, 2⟩ yang tegak lurus garis singgung x + y = 2 pada kurva aras x² + y² = 2. Latihan: tentukan normal kurva aras f = x y di titik (2, 1). Kunci: ∇f(2, 1) = ⟨1, 2⟩ (tegak lurus kurva aras x y = 2 di titik (2, 1)).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas normal permukaan aras tiga dimensi secara rinci; bentuk itu muncul pada Buku 17 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan garis singgung Buku 16 Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 medan gradien.</p>
+  <p>Subbab ini memakai Subbab A dan garis singgung Buku 16 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 (*Directional Derivatives and the Gradient Vector*) & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 (*Directional Derivatives and the Gradient*) & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai gradien sebagai arah garis singgung, padahal arahnya tegak lurus.</p>
 
@@ -1754,11 +1754,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung gradiennya, lalu tentukan arahnya, kemudian hitung panjangnya sebagai laju, misalnya f = x² + y² pada (1, 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² + y² pada (1, 2) memberi gradien ⟨2, 4⟩ dengan laju kenaikan 4,47 per satuan panjang. Latihan: tentukan arah penurunan terbesar di titik yang sama.</p>
+  <p>Contoh: f = x² + y² pada (1, 2) memberi gradien ⟨2, 4⟩ dengan laju kenaikan 4,47 per satuan panjang. Latihan: tentukan arah penurunan terbesar di titik yang sama. Kunci: −∇f(1, 2) = ⟨−2, −4⟩, dengan vektor satuan arah penurunan terbesar ⟨−1/√5, −2/√5⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas arah turunan berarah pada sudut sembarang; bentuk itu ada pada Buku 17 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Gradient Fields*.</p>
+  <p>Subbab ini memakai Subbab A dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 (*Directional Derivatives and the Gradient Vector*) & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 (*Directional Derivatives and the Gradient*) & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap arah penurunan terbesar tegak lurus gradien, padahal arahnya berlawanan.</p>
 
@@ -1782,11 +1782,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali derajat fungsi pembangkitnya, lalu hitung gradiennya, kemudian periksa pola medannya, misalnya f = 2x + 3y dan f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = 2x + 3y memberi medan tetap ⟨2, 3⟩, sedangkan f = x² + y² memberi medan radial ⟨2x, 2y⟩. Latihan: tentukan pola medan gradien f = x² − y².</p>
+  <p>Contoh: f = 2x + 3y memberi medan tetap ⟨2, 3⟩, sedangkan f = x² + y² memberi medan radial ⟨2x, 2y⟩. Latihan: tentukan pola medan gradien f = x² − y². Kunci: ∇f = ⟨2x, −2y⟩ membentuk medan pelana (hiperbolik): menjauh secara horizontal di sumbu x dan mendekat secara vertikal di sumbu y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi pembangkit berderajat tinggi; contoh dibatasi derajat satu dan dua.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan radial Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 gradien sebagai medan.</p>
+  <p>Subbab ini memakai Subbab A dan medan radial Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 (*Directional Derivatives and the Gradient Vector*) & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 (*Directional Derivatives and the Gradient*) & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap medan berpusat pasti medan gradien tanpa memeriksa fungsinya.</p>
 
@@ -1810,11 +1810,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama anggap medan itu gradien, lalu samakan komponennya dengan turunan parsial, kemudian uji kesamaan turunan silangnya, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ gagal uji karena turunan P terhadap y bernilai −1 sedangkan turunan Q terhadap x bernilai 1. Latihan: uji F = ⟨2x y, x²⟩.</p>
+  <p>Contoh: F = ⟨−y, x⟩ gagal uji karena turunan P terhadap y bernilai −1 sedangkan turunan Q terhadap x bernilai 1. Latihan: uji F = ⟨2x y, x²⟩. Kunci: ∂P/∂y = 2x dan ∂Q/∂x = 2x sama (syarat perlu terpenuhi; pembangkitnya f = x² y).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas uji pada daerah berlubang; syarat daerah terhubung sederhana dibahas pada Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian gradien. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 medan gradien.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian gradien. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.6 (*Directional Derivatives and the Gradient Vector*) & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §4.6 (*Directional Derivatives and the Gradient*) & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima medan sebagai gradien hanya karena komponennya tampak rapi.</p>
 
@@ -1847,11 +1847,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan pusatnya, lalu periksa arah vektor pada dua titik, kemudian gambarkan beberapa panahnya, misalnya F = ⟨x, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y⟩ berpusat di titik asal dan menjauhi titik itu dengan besar sebanding jarak. Latihan: tentukan pusat medan F = ⟨x − 1, y − 2⟩.</p>
+  <p>Contoh: F = ⟨x, y⟩ berpusat di titik asal dan menjauhi titik itu dengan besar sebanding jarak. Latihan: tentukan pusat medan F = ⟨x − 1, y − 2⟩. Kunci: pusatnya di titik (1, 2) karena vektor posisi relatifnya ⟨x − 1, y − 2⟩ bernilai nol di sana.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial yang pusatnya bergeser secara rumit; contoh memakai pergeseran sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan vektor Bab 5 dan panjang vektor Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan berpusat.</p>
+  <p>Subbab ini memakai medan vektor Bab 5 dan panjang vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan pusat dari tempat panah terpanjang, padahal pusat ditentukan dari tempat vektornya lenyap.</p>
 
@@ -1875,11 +1875,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung jaraknya, lalu tentukan vektor satuan radialnya, kemudian kalikan dengan fungsi jaraknya, misalnya F = r r̂.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = r r̂ pada jarak 2 memberi besar 2, sedangkan pada jarak 3 memberi besar 3. Latihan: tuliskan F = r² r̂ dan bandingkan besarnya pada jarak 2 dan 3.</p>
+  <p>Contoh: F = r r̂ pada jarak 2 memberi besar 2, sedangkan pada jarak 3 memberi besar 3. Latihan: tuliskan F = r² r̂ dan bandingkan besarnya pada jarak 2 dan 3. Kunci: F = r² r̂ = r⟨x, y⟩ = ⟨x√(x² + y²), y√(x² + y²)⟩; besarnya 4 pada r = 2 dan 9 pada r = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial dengan fungsi jarak yang tidak monoton; contoh memakai pangkat sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan vektor satuan Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan radial dan berputar.</p>
+  <p>Subbab ini memakai Subbab A dan vektor satuan Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap besar medan radial tetap di semua jarak, sehingga gambarnya tidak sesuai.</p>
 
@@ -1903,11 +1903,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa komponennya pada satu titik, lalu tentukan arah putarnya, kemudian gambar beberapa lingkaran, misalnya F = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ berputar berlawanan arah jarum jam dengan besar sebanding jarak. Latihan: tentukan arah putar F = ⟨y, −x⟩.</p>
+  <p>Contoh: F = ⟨−2y, 2x⟩ berputar berlawanan arah jarum jam dengan besar 2r pada jarak r dari titik asal. Latihan: tentukan arah putar dan besar F = ⟨3y, −3x⟩ pada lingkaran r = 2. Kunci: berputar searah jarum jam dengan besar 3r = 3(2) = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan sirkular yang pusatnya bukan titik asal; contoh memakai pusat di titik asal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai pola berputar Bab 7 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Radial and Rotational Fields*.</p>
+  <p>Subbab ini memakai pola berputar Bab 7 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan arah putar dari satu komponen saja, sehingga arahnya sering terbalik.</p>
 
@@ -1931,11 +1931,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titik kedua medan, lalu periksa nilainya nol, kemudian bandingkan gambarnya, misalnya F = ⟨x, y⟩ dan G = ⟨−y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨x, y⟩·⟨−y, x⟩ = −x y + x y = 0 di seluruh bidang. Latihan: periksa ketegaklurusan ⟨2x, 2y⟩ dengan ⟨−y, x⟩.</p>
+  <p>Contoh: ⟨x, y⟩·⟨−y, x⟩ = −x y + x y = 0 di seluruh bidang. Latihan: periksa ketegaklurusan ⟨2x, 2y⟩ dengan ⟨−y, x⟩. Kunci: ⟨2x, 2y⟩·⟨−y, x⟩ = −2x y + 2x y = 0 di seluruh bidang, sehingga keduanya selalu tegak lurus.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kombinasi linear dua pola; bentuk itu hanya disebut sebagai medan gabungan pada Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan C serta hasil kali titik Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 medan berpusat.</p>
+  <p>Subbab ini memakai Subbab A dan C serta hasil kali titik Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kedua pola sejajar karena panjang panahnya sama pada satu lingkaran.</p>
 
@@ -1959,11 +1959,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan vektor pusatnya, lalu kurangkan dari vektor posisi, kemudian periksa arahnya di satu titik, misalnya F = ⟨x − 2, y + 1⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − 2, y + 1⟩ berpusat di (2, −1). Latihan: tentukan pusat medan sirkular ⟨−(y − 3), x − 1⟩.</p>
+  <p>Contoh: F = ⟨x − 2, y + 1⟩ berpusat di (2, −1). Latihan: tentukan pusat medan sirkular ⟨−(y − 3), x − 1⟩. Kunci: pusatnya di titik (1, 3) karena kedua komponen bernilai nol saat x = 1 dan y = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pergeseran yang disertai rotasi sumbu; contoh hanya memakai pergeseran tegak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian pola medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan radial dan berputar.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian pola medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan tanda pada pergeseran, sehingga pusatnya bergeser ke arah yang berlawanan.</p>
 
@@ -1996,11 +1996,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan pusat massanya, lalu tuliskan arahnya, kemudian hitung besarnya pada satu jarak, misalnya dua massa titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada jarak 2 dari pusat bermassa 8, besar medan gravitasi sebanding 8/4 = 2 satuan. Latihan: hitung perbandingan besar medan pada jarak 1 dan 3.</p>
+  <p>Contoh: pada jarak 2 dari pusat bermassa 8, besar medan gravitasi sebanding 8/4 = 2 satuan. Latihan: hitung perbandingan besar medan pada jarak 1 dan 3. Kunci: perbandingan besar pada r = 1 terhadap r = 3 adalah (1/1²) : (1/3²) = 9 : 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan gravitasi banyak massa secara rinci; penjumlahannya hanya disebut sebagai superposisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan radial Bab 13 dan hukum gravitasi Buku 14 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 penerapan medan.</p>
+  <p>Subbab ini memakai medan radial Bab 13 dan hukum gravitasi Buku 14 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggambar medan gravitasi menjauhi pusat massa, padahal arahnya menuju pusat.</p>
 
@@ -2024,11 +2024,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung medan tiap muatan pada titik yang ditinjau, lalu jumlahkan secara vektor, kemudian periksa arah gabungannya, misalnya dua muatan berlawanan tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada titik tengah dua muatan sama besar berlawanan tanda, kedua medan searah sehingga gabungannya berlipat dua. Latihan: tentukan arah gabungan bila kedua muatan positif.</p>
+  <p>Contoh: pada titik tengah dua muatan sama besar berlawanan tanda, kedua medan searah sehingga gabungannya berlipat dua. Latihan: tentukan arah gabungan bila kedua muatan positif. Kunci: kedua medan saling berlawanan arah dengan besar sama pada titik tengah, sehingga resultannya bernilai nol (⟨0, 0⟩).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potensial listrik; pembahasannya ada pada cabang Fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan penjumlahan medan Bab 9. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 penerapan medan.</p>
+  <p>Subbab ini memakai Subbab A dan penjumlahan medan Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan besar medan tanpa memperhatikan arahnya, sehingga hasil gabungannya terlalu besar.</p>
 
@@ -2052,11 +2052,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan komponen kecepatannya, lalu periksa ketergantungannya pada posisi, kemudian gambar garis alirnya, misalnya aliran di antara dua plat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran ⟨y, 0⟩ di antara plat y = 0 dan y = 1 bergerak paling cepat di dekat plat atas. Latihan: gambarkan garis alir aliran ⟨0, x⟩.</p>
+  <p>Contoh: aliran ⟨y, 0⟩ di antara plat y = 0 dan y = 1 bergerak paling cepat di dekat plat atas. Latihan: gambarkan garis alir aliran ⟨0, x⟩. Kunci: garis-garis alirnya berupa garis lurus vertikal x = c yang mengarah ke atas untuk x > 0 dan ke bawah untuk x < 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kekentalan dan tekanan fluida; model dibatasi pada medan kecepatan yang diberikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan kecepatan Bab 6 dan garis alir Bab 7. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Fields in Physics*.</p>
+  <p>Subbab ini memakai medan kecepatan Bab 6 dan garis alir Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap besar kecepatan tetap pada seluruh penampang aliran, padahal komponennya bergantung posisi.</p>
 
@@ -2080,11 +2080,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan satuan besaran yang dimodelkan, lalu periksa satuan tiap komponennya, kemudian tolak model yang tidak sesuai, misalnya medan gaya dan medan kecepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan gaya harus bersatuan newton pada ketiga komponennya, bukan campuran newton dan meter. Latihan: periksa satuan medan kecepatan ⟨2t, 0⟩.</p>
+  <p>Contoh: medan gaya harus bersatuan newton pada ketiga komponennya, bukan campuran newton dan meter. Latihan: periksa satuan medan kecepatan ⟨2t, 0⟩. Kunci: komponen pertama 2t bersatuan m/s sehingga faktor 2 bersatuan m/s² (percepatan); komponen kedua 0 bersatuan m/s.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas analisis dimensi lanjutan; pemeriksaan dibatasi pada kesamaan satuan komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan tafsir laju Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 penerapan medan.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan tafsir laju Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur satuan pada komponen berbeda, sehingga modelnya tidak bermakna fisis.</p>
 
@@ -2108,11 +2108,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah komponennya memuat t, lalu tentukan jenis medannya, kemudian catat batas cakupannya, misalnya ⟨t x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨t x, 0⟩ berubah besar dan arahnya seiring waktu meskipun titiknya tetap. Latihan: tentukan jenis medan ⟨x, t⟩.</p>
+  <p>Contoh: medan ⟨t x, 0⟩ berubah besar dan arahnya seiring waktu meskipun titiknya tetap. Latihan: tentukan jenis medan ⟨x, t⟩. Kunci: medan non-otonom (bergantung waktu t) sekaligus medan kecepatan/gaya nonseragam yang komponen vertikalnya berubah seragam terhadap waktu.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aliran tak tunak; bentuk itu hanya dikenali tanpa dihitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian penerapan medan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 penerapan medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian penerapan medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus medan tunak pada medan bergantung waktu, sehingga hasilnya tidak berlaku.</p>
 
@@ -2145,11 +2145,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung medan pada satu titik, lalu bandingkan arahnya dengan gambar atau konteks, kemudian tukar kembali komponennya bila perlu, misalnya F = ⟨y, x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨y, x⟩ pada (2, 1) memberi ⟨1, 2⟩, sedangkan penulisan yang benar menurut konteks mungkin ⟨2, 1⟩. Latihan: periksa F = ⟨y, x⟩ pada (3, 0).</p>
+  <p>Contoh: F = ⟨y, x⟩ pada (2, 1) memberi ⟨1, 2⟩, sedangkan penulisan yang benar menurut konteks mungkin ⟨2, 1⟩. Latihan: periksa F = ⟨y, x⟩ pada (3, 0). Kunci: F(3, 0) = ⟨0, 3⟩ (mengarah ke atas sepanjang sumbu y positif, bukan ke kanan).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada komponen ketiga; kesalahan itu dibahas pada bagian berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen medan Bab 11 dan titik uji Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 kekeliruan lazim.</p>
+  <p>Subbab ini memakai komponen medan Bab 11 dan titik uji Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar komponen lalu membetulkannya dengan membalik tanda, sehingga kesalahannya berlipat.</p>
 
@@ -2173,11 +2173,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama substitusikan koordinat titiknya, lalu hitung tiap komponennya, kemudian periksa tidak ada peubah tersisa, misalnya F = ⟨x + y, x − y⟩ pada (2, 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x + y, x − y⟩ pada (2, 3) bernilai ⟨5, −1⟩, bukan ⟨x + y, x − y⟩. Latihan: evaluasi medan itu pada (−1, 4).</p>
+  <p>Contoh: F = ⟨x + y, x − y⟩ pada (2, 3) bernilai ⟨5, −1⟩, bukan ⟨x + y, x − y⟩. Latihan: evaluasi medan itu pada (−1, 4). Kunci: F(−1, 4) = ⟨−1 + 4, −1 − 4⟩ = ⟨3, −5⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas evaluasi medan pada kurva; evaluasi di sini hanya pada satu titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan substitusi Buku 15 Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 pemeriksaan penulisan medan.</p>
+  <p>Subbab ini memakai Subbab A dan substitusi Buku 15 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan hanya satu peubah, sehingga komponen hasilnya masih memuat peubah lain.</p>
 
@@ -2201,11 +2201,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda kurungnya, lalu tentukan objeknya, kemudian tuliskan ulang dengan tanda yang sesuai, misalnya titik dan vektor medan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (1, 2, 3) berbeda dari medan ⟨1, 2, 3⟩ yang bernilai tetap di seluruh ruang. Latihan: perbaiki penulisan medan (x, 0, 0).</p>
+  <p>Contoh: titik (1, 2, 3) berbeda dari medan ⟨1, 2, 3⟩ yang bernilai tetap di seluruh ruang. Latihan: perbaiki penulisan medan (x, 0, 0). Kunci: F(x, y, z) = ⟨x, 0, 0⟩ (memakai kurung siku vektor ⟨...⟩ dan mencantumkan argumen titik).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konvensi notasi cabang lain; notasi yang dipakai mengikuti panduan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan notasi vektor Bab 1. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors with Vector Fields*.</p>
+  <p>Subbab ini memakai Subbab A dan notasi vektor Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan medan dengan tanda titik, sehingga hasil kali titik dan hasil kali vektor sulit dibedakan.</p>
 
@@ -2229,11 +2229,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa penyebut dan akar pada tiap komponen, lalu tentukan titik yang dikecualikan, kemudian tuliskan daerah asalnya, misalnya F = ⟨1/x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨1/x, 0⟩ berdaerah asal seluruh bidang kecuali garis x = 0. Latihan: tentukan daerah asal F = ⟨√(x − 1), 0⟩.</p>
+  <p>Contoh: F = ⟨1/x, 0⟩ berdaerah asal seluruh bidang kecuali garis x = 0. Latihan: tentukan daerah asal F = ⟨√(x − 1), 0⟩. Kunci: {(x, y) ∈ ℝ² | x ≥ 1} (setengah bidang kanan termasuk garis x = 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas daerah asal yang berupa himpunan rumit; contoh dibatasi garis dan setengah bidang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan Subbab E Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 kekeliruan lazim.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan Subbab E Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan terdefinisi di seluruh bidang meskipun ada penyebut yang lenyap.</p>
 
@@ -2257,11 +2257,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa komponennya, lalu periksa tandanya, kemudian uji pada kuadran berbeda, misalnya medan simetris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menukar komponen lalu membalik satu tanda dapat memberi gambar benar di kuadran satu tetapi salah di kuadran tiga. Latihan: uji medan ⟨−y, x⟩ hasil perbaikan pada kuadran dua.</p>
+  <p>Contoh: menukar komponen lalu membalik satu tanda dapat memberi gambar benar di kuadran satu tetapi salah di kuadran tiga. Latihan: uji medan ⟨−y, x⟩ hasil perbaikan pada kuadran dua. Kunci: pada kuadran dua (x < 0, y > 0), −y < 0 dan x < 0 sehingga F(−y, x) mengarah ke kiri-bawah (kuadran tiga), konsisten dengan putaran berlawanan arah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan formal; pemeriksaan dilakukan dengan titik uji pada beberapa kuadran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian kesalahan umum. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 pemeriksaan penulisan medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian kesalahan umum. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan penulisan benar dari satu kuadran saja.</p>
 
@@ -2294,11 +2294,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung panjangnya, lalu hitung sudutnya, kemudian normalkan hasilnya, misalnya u = ⟨2, −1, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: u = ⟨2, −1, 2⟩ berpanjang 3 sehingga vektor satuannya ⟨2/3, −1/3, 2/3⟩. Latihan: hitung sudut u dengan sumbu x.</p>
+  <p>Contoh: u = ⟨2, −1, 2⟩ berpanjang 3 sehingga vektor satuannya ⟨2/3, −1/3, 2/3⟩. Latihan: hitung sudut u dengan sumbu x. Kunci: cos θ = 2/3, sehingga θ = arccos(2/3) ≈ 48,19°.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai vektor berdimensi lebih dari tiga; seluruh latihan dibatasi pada ruang tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 dan Bab 2 serta menjadi pemanasan Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 latihan.</p>
+  <p>Subbab ini memakai Bab 1 dan Bab 2 serta menjadi pemanasan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 (*Vectors*, *Dot Product*, *Cross Product*, *Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 (*Vectors in Three Dimensions* s.d. *Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menormalkan vektor setelah membulatkan komponennya, sehingga panjang hasilnya tidak tepat satu.</p>
 
@@ -2322,11 +2322,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung proyeksinya, lalu kurangkan dari vektor asal, kemudian periksa hasil kali titik sisanya dengan arah proyeksi, misalnya proyeksi ⟨1, 3, 2⟩ pada ⟨0, 1, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyeksi ⟨1, 3, 2⟩ pada ⟨0, 1, 0⟩ adalah ⟨0, 3, 0⟩ dengan sisa ⟨1, 0, 2⟩ yang tegak lurus arahnya. Latihan: proyeksikan ⟨2, 2, 1⟩ pada ⟨1, 0, 0⟩.</p>
+  <p>Contoh: proyeksi ⟨1, 3, 2⟩ pada ⟨0, 1, 0⟩ adalah ⟨0, 3, 0⟩ dengan sisa ⟨1, 0, 2⟩ yang tegak lurus arahnya. Latihan: proyeksikan ⟨2, 2, 1⟩ pada ⟨1, 0, 0⟩. Kunci: proyeksi pada ⟨1, 0, 0⟩ adalah ⟨2, 0, 0⟩ dengan komponen sisa ⟨0, 2, 1⟩ yang tegak lurus ⟨1, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas proyeksi pada bidang miring; proyeksi dibatasi pada satu arah vektor.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 2 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.6 latihan vektor.</p>
+  <p>Subbab ini memakai Subbab C Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 (*Vectors*, *Dot Product*, *Cross Product*, *Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 (*Vectors in Three Dimensions* s.d. *Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap sisa vektor selalu tegak lurus tanpa memeriksa hasil kali titiknya.</p>
 
@@ -2350,11 +2350,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bentuk dua vektor sisinya, lalu hitung hasil kali vektornya, kemudian ambil setengah panjangnya, misalnya segitiga pada bidang xy.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga (0, 0, 0), (2, 0, 0), (0, 3, 0) berluas 3, sesuai rumus setengah alas kali tinggi. Latihan: hitung luas segitiga (1, 0, 0), (0, 1, 0), (0, 0, 1).</p>
+  <p>Contoh: segitiga (0, 0, 0), (2, 0, 0), (0, 3, 0) berluas 3, sesuai rumus setengah alas kali tinggi. Latihan: hitung luas segitiga (1, 0, 0), (0, 1, 0), (0, 0, 1). Kunci: ⟨−1, 1, 0⟩ × ⟨−1, 0, 1⟩ = ⟨1, 1, 1⟩ berpanjang √3, sehingga luas segitiganya √3/2 ≈ 0,866.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas permukaan lengkung; latihan dibatasi bangun bersisi lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 3 dan Subbab B. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Vector Operations*.</p>
+  <p>Subbab ini memakai Subbab C Bab 3 dan Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 (*Vectors*, *Dot Product*, *Cross Product*, *Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 (*Vectors in Three Dimensions* s.d. *Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dua untuk luas segitiga, sehingga hasilnya dua kali lipat.</p>
 
@@ -2378,11 +2378,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun persamaan garisnya, lalu susun bidangnya, kemudian cari titik tembusnya dan periksa, misalnya garis melalui dua titik pada bidang x + y + z = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis dari (0, 0, 1) ke (1, 0, 0) menembus bidang z = 0 di titik (1, 0, 0). Latihan: cari titik tembus garis (t, t, 1 − t) pada bidang z = 0.</p>
+  <p>Contoh: garis dari (0, 0, 1) ke (1, 0, 0) menembus bidang z = 0 di titik (1, 0, 0). Latihan: cari titik tembus garis (t, t, 1 − t) pada bidang z = 0. Kunci: z = 1 − t = 0 memberi t = 1, sehingga titik tembusnya (1, 1, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas jarak garis ke bidang; bentuk itu hanya dipakai sebagai pemeriksaan di latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 serta hasil Subbab C pada latihan proyeksi. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.5 latihan.</p>
+  <p>Subbab ini memakai Bab 4 serta hasil Subbab C pada latihan proyeksi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 (*Vectors*, *Dot Product*, *Cross Product*, *Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 (*Vectors in Three Dimensions* s.d. *Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa titik tembus hanya pada persamaan garis, sehingga kekeliruan pada bidangnya lolos.</p>
 
@@ -2406,11 +2406,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan masukannya, lalu operasinya, kemudian langkah dan hasilnya, dan terakhir pemeriksaannya, misalnya laporan luas segitiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan luas segitiga memuat tiga titik, hasil kali vektor, panjangnya, hasil 3, dan pemeriksaan dengan rumus alas kali tinggi. Latihan: susun laporan untuk latihan proyeksi.</p>
+  <p>Contoh: laporan luas segitiga memuat tiga titik, hasil kali vektor, panjangnya, hasil 3, dan pemeriksaan dengan rumus alas kali tinggi. Latihan: susun laporan untuk latihan proyeksi. Kunci: laporan memuat vektor u = ⟨2, 2, 1⟩, arah v = ⟨1, 0, 0⟩, proyeksi ⟨2, 0, 0⟩, sisa ⟨0, 2, 1⟩, dan uji ⟨2, 0, 0⟩·⟨0, 2, 1⟩ = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan vektor. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.6 latihan vektor.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan vektor. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 (*Vectors*, *Dot Product*, *Cross Product*, *Lines and Planes*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 (*Vectors in Three Dimensions* s.d. *Equations of Lines and Planes in Space*).</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil akhir tanpa menyertakan pemeriksaan, sehingga kekeliruan tanda tidak terlihat.</p>
 
@@ -2443,11 +2443,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih kisi titiknya, lalu hitung komponennya, kemudian susun tabelnya, misalnya F = ⟨x − y, 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − y, 2y⟩ pada (1, 1) bernilai ⟨0, 2⟩ dan pada (−1, −1) bernilai ⟨0, −2⟩. Latihan: lengkapi tabel pada (2, 0) dan (0, 2).</p>
+  <p>Contoh: F = ⟨x − y, 2y⟩ pada (1, 1) bernilai ⟨0, 2⟩ dan pada (−1, −1) bernilai ⟨0, −2⟩. Latihan: lengkapi tabel pada (2, 0) dan (0, 2). Kunci: F(2, 0) = ⟨2, 0⟩ dan F(0, 2) = ⟨−2, 4⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan dengan komponen trigonometri; latihan memakai komponen polinomial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai komponen medan Bab 11 dan tabel nilai Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 latihan medan.</p>
+  <p>Subbab ini memakai komponen medan Bab 11 dan tabel nilai Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengevaluasi hanya komponen pertama, sehingga arah medannya tidak terbaca.</p>
 
@@ -2471,11 +2471,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca arah panahnya, lalu susun komponennya, kemudian uji pada titik kedua, misalnya medan yang menjauhi titik asal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panah yang menjauhi titik asal dengan panjang sebanding jarak memberi F = ⟨x, y⟩. Latihan: susun medan yang menuju titik asal.</p>
+  <p>Contoh: panah yang menjauhi titik asal dengan panjang dua kali jarak memberi F = ⟨2x, 2y⟩. Latihan: susun medan yang mengarah ke kanan dengan besar sama dengan kuadrat jarak vertikal dari sumbu x. Kunci: F(x, y) = ⟨y², 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan medan dengan banyak parameter; bentuk persamaan dibatasi sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 8 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 latihan medan.</p>
+  <p>Subbab ini memakai Subbab B Bab 8 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyusun persamaan dari satu titik, sehingga tanda pada kuadran lain keliru.</p>
 
@@ -2499,11 +2499,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kalikan tiap medan dengan skalarnya, lalu kurangkan komponennya, kemudian periksa pada satu titik, misalnya 2F − G untuk F = ⟨x, 0⟩ dan G = ⟨0, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2F − G untuk F = ⟨x, 0⟩ dan G = ⟨0, y⟩ memberi ⟨2x, −y⟩ yang pada (1, 2) bernilai ⟨2, −2⟩. Latihan: hitung F + 3G pada titik yang sama.</p>
+  <p>Contoh: 2F − G untuk F = ⟨x, 0⟩ dan G = ⟨0, y⟩ memberi ⟨2x, −y⟩ yang pada (1, 2) bernilai ⟨2, −2⟩. Latihan: hitung F + 3G pada titik yang sama. Kunci: F + 3G = ⟨x, 3y⟩; pada (1, 2) nilainya ⟨1, 6⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas operasi medan dengan medan sebagai pengali; perkalian dibatasi pada fungsi skalar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai aritmetika medan Bab 9 dan hasil Subbab A pada evaluasi titik. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Vector Fields*.</p>
+  <p>Subbab ini memakai aritmetika medan Bab 9 dan hasil Subbab A pada evaluasi titik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan hanya satu komponen dengan skalar, sehingga medan hasilnya tidak sejajar aslinya.</p>
 
@@ -2527,11 +2527,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa keseragamannya, lalu tentukan pusatnya bila ada, kemudian namai jenisnya, misalnya tiga medan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨2, 0⟩ seragam, ⟨x, y⟩ radial berpusat di titik asal, dan ⟨−y, x⟩ sirkular berpusat di titik asal. Latihan: tentukan jenis medan ⟨y, 0⟩.</p>
+  <p>Contoh: ⟨2, 0⟩ seragam, ⟨x, y⟩ radial berpusat di titik asal, dan ⟨−y, x⟩ sirkular berpusat di titik asal. Latihan: tentukan jenis medan ⟨y, 0⟩. Kunci: nonseragam dengan arah berbalik di sumbu x (mendatar ke kanan untuk y > 0, ke kiri untuk y < 0), bukan radial dan bukan sirkular.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan gabungan dua pola; bentuk itu hanya disebut pada Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai keseragaman Bab 10 serta pola medan Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 latihan medan.</p>
+  <p>Subbab ini memakai keseragaman Bab 10 serta pola medan Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menamai medan dari gambar panahnya tanpa memeriksa komponennya.</p>
 
@@ -2555,11 +2555,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tebak fungsi pembangkitnya, lalu periksa gradiennya, kemudian bandingkan dengan medan yang diberikan, misalnya F = ⟨2x, 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x, 2y⟩ dibangkitkan oleh f = x² + y² karena gradiennya sama. Latihan: cari pembangkit F = ⟨2x y, x²⟩.</p>
+  <p>Contoh: F = ⟨2x, 2y⟩ dibangkitkan oleh f = x² + y² karena gradiennya sama. Latihan: cari pembangkit F = ⟨2x y, x²⟩. Kunci: f(x, y) = x² y + C (dengan C konstanta sebarang).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat daerah terhubung sederhana; uji dibatasi pada daerah tanpa lubang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan gradien Bab 12 dan hasil Subbab D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 latihan medan.</p>
+  <p>Subbab ini memakai medan gradien Bab 12 dan hasil Subbab D. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan medan gradien hanya karena satu komponennya cocok.</p>
 
@@ -2583,11 +2583,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan medannya, lalu operasinya, kemudian hasil dan pemeriksaannya, misalnya laporan medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan medan radial memuat F = ⟨x, y⟩, operasi penormalan, hasil r̂, dan pemeriksaan panjang satu. Latihan: susun laporan untuk medan sirkular.</p>
+  <p>Contoh: laporan medan radial memuat F = ⟨x, y⟩, operasi penormalan, hasil r̂, dan pemeriksaan panjang satu. Latihan: susun laporan untuk medan sirkular. Kunci: laporan memuat F = ⟨−y, x⟩, besar ‖F‖ = √(x² + y²) = r, vektor satuan θ̂ = ⟨−y/r, x/r⟩, dan uji ‖θ̂‖ = 1 serta ⟨x, y⟩·θ̂ = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada empat bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan medan. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Vector Fields*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan medan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil operasi tanpa menyertakan titik uji pemeriksaannya.</p>
 
@@ -2620,11 +2620,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama daftarkan operasinya, lalu tentukan jenis hasilnya, kemudian cocokkan dengan pemakaiannya, misalnya hasil kali titik dan vektor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil kali titik ⟨1, 2, 0⟩·⟨0, 1, 3⟩ = 2 berupa skalar, sedangkan hasil kali vektornya ⟨6, −3, 1⟩ berupa vektor. Latihan: tentukan jenis hasil penjumlahan dua vektor.</p>
+  <p>Contoh: hasil kali titik ⟨1, 2, 0⟩·⟨0, 1, 3⟩ = 2 berupa skalar, sedangkan hasil kali vektornya ⟨6, −3, 1⟩ berupa vektor. Latihan: tentukan jenis hasil penjumlahan dua vektor. Kunci: berupa vektor (penjumlahan dua vektor menghasilkan vektor berdimensi sama).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah operasi baru; daftar dibatasi pada operasi Bab 1 sampai Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 sampai Bab 3 dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 dan §16.1 tinjauan.</p>
+  <p>Subbab ini memakai Bab 1 sampai Bab 3 dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil kali titik menghasilkan vektor, sehingga langkah normalkannya salah.</p>
 
@@ -2648,11 +2648,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa keseragamannya, lalu periksa pola komponennya, kemudian namai medannya, misalnya empat medan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ⟨3, 0⟩ seragam, ⟨x, y⟩ radial, ⟨−y, x⟩ sirkular, dan ⟨y, 0⟩ nonseragam dengan arah berubah. Latihan: namai medan ⟨0, x²⟩.</p>
+  <p>Contoh: ⟨0, −4⟩ seragam, ⟨−x, −y⟩ radial menuju pusat, ⟨y, −x⟩ sirkular searah jarum jam, dan ⟨x, −y⟩ medan pelana nonseragam. Latihan: klasifikasikan medan ⟨0, x²⟩. Kunci: medan nonseragam searah sumbu y positif (kecuali nol di sumbu y) yang besarnya bergantung kuadrat jarak dari sumbu y.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang merupakan gabungan dua pola; bentuk itu disebut pada Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 10 dan Bab 13 serta Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 dan §6.1 ringkasan.</p>
+  <p>Subbab ini memakai Bab 10 dan Bab 13 serta Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menamai medan hanya dari besarnya, padahal arahnya juga menentukan jenisnya.</p>
 
@@ -2676,11 +2676,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung gradiennya, lalu tentukan peran yang dipakai, kemudian susun jawabannya, misalnya f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gradien f = x² + y² di (1, 1) adalah ⟨2, 2⟩, yang sekaligus normal kurva aras x + y = 2. Latihan: tentukan normal kurva aras f = x y di (2, 1).</p>
+  <p>Contoh: gradien f = x² y di (1, 2) adalah ⟨4, 1⟩, yang tegak lurus kurva aras x² y = 2 di titik itu. Latihan: tentukan normal kurva aras f = x² − y² di (3, 1). Kunci: ∇f(3, 1) = ⟨6, −2⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan aras tiga dimensi; peran normal di sini dibatasi kurva aras bidang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai gradien Bab 12 dan daftar operasi Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vectors and Fields Recap*.</p>
+  <p>Subbab ini memakai gradien Bab 12 dan daftar operasi Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai gradien sebagai arah garis singgung, sehingga normalnya tertukar.</p>
 
@@ -2704,11 +2704,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa komponennya, lalu periksa tandanya, kemudian periksa daerah asalnya, misalnya tiga kesalahan utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menukar komponen medan ⟨y, x⟩ membuat arahnya terputar 90° pada sumbu koordinat. Latihan: sebutkan cara menghindari kesalahan daerah asal.</p>
+  <p>Contoh: menukar komponen medan ⟨y, x⟩ membuat arahnya terputar 90° pada sumbu koordinat. Latihan: sebutkan cara menghindari kesalahan daerah asal. Kunci: selalu periksa penyebut nol, argumen akar genap (≥ 0), dan argumen logaritma (> 0) pada setiap komponen P, Q, R sebelum menggambar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada operator turunan medan; daftarnya ada pada Buku 23.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 15 dan Subbab A sampai C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.4 dan §16.1 tinjauan.</p>
+  <p>Subbab ini memakai Bab 15 dan Subbab A sampai C. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil akhir saja tanpa memeriksa komponen dan daerah asalnya.</p>
 
@@ -2732,11 +2732,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali objeknya, lalu pilih operasinya, kemudian hitung, dan periksa hasilnya, misalnya soal gabungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal luas segitiga diselesaikan lewat empat langkah mulai dari objek tiga titik sampai pemeriksaan luasnya. Latihan: terapkan alur itu pada soal proyeksi.</p>
+  <p>Contoh: soal luas segitiga diselesaikan lewat empat langkah mulai dari objek tiga titik sampai pemeriksaan luasnya. Latihan: terapkan alur itu pada soal proyeksi. Kunci: (1) identifikasi u dan v, (2) hitung u·v dan ‖v‖², (3) bentuk proyeksi (u·v/‖v‖²)v, (4) periksa sisa u − proj_v(u) tegak lurus v.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alur kerja untuk turunan medan; alurnya sedikit berbeda pada Buku 23.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup tinjauan terpadu. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §2.7 dan §6.1 ringkasan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup tinjauan terpadu. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §12.2–§12.5 & §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §2.2–§2.5 & §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat ke perhitungan, sehingga operasi dan pemeriksaannya tidak pernah dipilih sadar.</p>
 
@@ -2769,11 +2769,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bayangkan aliran di sekitar satu titik, lalu tanyakan arah pancarannya, kemudian hubungkan dengan divergensi, misalnya medan radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan radial ⟨x, y⟩ memancar keluar sehingga divergensinya positif, yaitu 2. Latihan: tanyakan arah pancaran medan ⟨−x, −y⟩.</p>
+  <p>Contoh: medan radial ⟨x, y⟩ memancar keluar sehingga divergensinya positif, yaitu 2. Latihan: tanyakan arah pancaran medan ⟨−x, −y⟩. Kunci: medan ⟨−x, −y⟩ mengarah masuk (konvergen) menuju titik asal sehingga divergensinya negatif (−2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menghitung divergensi; perhitungannya ada pada Buku 23 Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan radial Bab 13 dan menyiapkan Buku 23 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 sampai §16.4 peta lanjutan.</p>
+  <p>Subbab ini memakai medan radial Bab 13 dan menyiapkan Buku 23 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1–§16.5 (*Vector Fields* s.d. *Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1–§6.5 (*Vector Fields* s.d. *Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan yang mengarah keluar selalu berdivergensi positif di setiap titik, padahal nilainya dapat berubah.</p>
 
@@ -2797,11 +2797,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bayangkan sebuah kincir kecil di satu titik, lalu tanyakan arah putarnya, kemudian hubungkan dengan curl, misalnya medan sirkular.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan sirkular ⟨−y, x⟩ memutar berlawanan arah jarum jam sehingga curl-nya menunjuk sumbu z positif. Latihan: tanyakan arah putar medan ⟨y, −x⟩.</p>
+  <p>Contoh: medan sirkular ⟨−y, x⟩ memutar berlawanan arah jarum jam sehingga curl-nya menunjuk sumbu z positif. Latihan: tanyakan arah putar medan ⟨y, −x⟩. Kunci: medan ⟨y, −x⟩ memutar searah jarum jam sehingga curl-nya menunjuk sumbu z negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menghitung curl; perhitungannya ada pada Buku 23 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan sirkular Bab 13 dan menyiapkan Buku 23 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 sampai §6.5 peta lanjutan.</p>
+  <p>Subbab ini memakai medan sirkular Bab 13 dan menyiapkan Buku 23 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1–§16.5 (*Vector Fields* s.d. *Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1–§6.5 (*Vector Fields* s.d. *Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan yang panahnya melingkar selalu bercurl besar, padahal besarnya bergantung posisi.</p>
 
@@ -2825,11 +2825,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan lintasannya, lalu bayangkan medan yang bekerja di sepanjangnya, kemudian hubungkan dengan integral garis, misalnya kerja gaya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerja gaya tetap ⟨2, 0⟩ sepanjang ruas dari (0, 0) ke (3, 0) bernilai 6. Latihan: tanyakan kerja gaya ⟨0, 1⟩ sepanjang ruas yang sama.</p>
+  <p>Contoh: kerja gaya tetap ⟨2, 0⟩ sepanjang ruas dari (0, 0) ke (3, 0) bernilai 6. Latihan: tanyakan kerja gaya ⟨0, 1⟩ sepanjang ruas yang sama. Kunci: kerjanya nol karena gaya ⟨0, 1⟩ tegak lurus perpindahan ⟨3, 0⟩ sepanjang sumbu x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menilai integral garis; penilaiannya ada pada Buku 24 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan gaya Bab 6 dan menyiapkan Buku 24. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Where the Course Goes Next*.</p>
+  <p>Subbab ini memakai medan gaya Bab 6 dan menyiapkan Buku 24. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1–§16.5 (*Vector Fields* s.d. *Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1–§6.5 (*Vector Fields* s.d. *Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung kerja sebagai hasil kali besar gaya dengan panjang lintasan meskipun arahnya berbeda.</p>
 
@@ -2853,11 +2853,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan kerja pada dua lintasan berbeda, lalu tanyakan kesamaannya, kemudian hubungkan dengan potensial, misalnya medan gradien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan gradien ⟨2x, 2y⟩ memberi kerja yang sama pada dua lintasan dengan ujung sama. Latihan: bandingkan kerja medan ⟨−y, x⟩ pada dua lintasan.</p>
+  <p>Contoh: medan gradien ⟨2x, 2y⟩ memberi kerja yang sama pada dua lintasan dengan ujung sama. Latihan: bandingkan kerja medan ⟨−y, x⟩ pada dua lintasan. Kunci: pada segmen lurus dari (0, 0) ke (1, 1) kerja ⟨−y, x⟩ bernilai 0, sedangkan sepanjang busur (1, 0) lalu (1, 1) bernilai 1; hasilnya bergantung lintasan sehingga bukan konservatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potensial pada medan dengan titik singular; bentuknya ada pada Buku 25 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai gradien Bab 12 dan menyiapkan Buku 25. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 sampai §16.4 peta lanjutan.</p>
+  <p>Subbab ini memakai gradien Bab 12 dan menyiapkan Buku 25. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1–§16.5 (*Vector Fields* s.d. *Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1–§6.5 (*Vector Fields* s.d. *Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua medan memiliki potensial, sehingga kerja dianggap tidak bergantung lintasan.</p>
 
@@ -2881,11 +2881,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali pertanyaannya, lalu cocokkan dengan bukunya, kemudian buka bab yang sesuai, misalnya empat pertanyaan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pertanyaan penyebaran dijawab Buku 23, putaran di Buku 23, akumulasi di Buku 24, dan potensi di Buku 25. Latihan: tempatkan pertanyaan tentang fluks.</p>
+  <p>Contoh: pertanyaan penyebaran dijawab Buku 23, putaran di Buku 23, akumulasi di Buku 24, dan potensi di Buku 25. Latihan: tempatkan pertanyaan tentang fluks. Kunci: pertanyaan fluks medan vektor menembus permukaan dijawab pada Buku 25 (integral permukaan medan) dan Buku 28 (Teorema Gauss/Divergensi).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas isi rinci setiap buku lanjutan; peta hanya menyebut letaknya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian jembatan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 sampai §6.5 peta lanjutan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian jembatan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1–§16.5 (*Vector Fields* s.d. *Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1–§6.5 (*Vector Fields* s.d. *Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari jawaban pertanyaan putaran pada Buku 24, sehingga pembahasannya tidak sesuai.</p>
 
@@ -2918,11 +2918,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama catat titik dan gayanya, lalu catat lintasannya, kemudian tandai besaran yang dicari, misalnya gaya pegas dua dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kasus memuat gaya ⟨−4, 0⟩ pada titik (2, 0) dan gaya ⟨0, 0⟩ pada titik asal dengan lintasan sepanjang sumbu x. Latihan: catat besaran yang perlu dicari pada kasus itu.</p>
+  <p>Contoh: kasus memuat gaya ⟨−4, 0⟩ pada titik (2, 0) dan gaya ⟨0, 0⟩ pada titik asal dengan lintasan sepanjang sumbu x. Latihan: catat besaran yang perlu dicari pada kasus itu. Kunci: besar dan posisi titik sampel gaya (⟨−4, 0⟩ di (2, 0), ⟨0, 0⟩ di (0, 0)), arah lintasan (sumbu x), serta nilai konstanta pegas k yang perlu diturunkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak benda setelah gaya bekerja; kasus dibatasi pada medannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan gaya Bab 6 dan garis lurus Bab 4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 studi kasus.</p>
+  <p>Subbab ini memakai medan gaya Bab 6 dan garis lurus Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur titik pengamatan dengan vektor gaya, sehingga data kasus tidak terbaca.</p>
 
@@ -2946,11 +2946,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tebak bentuk komponennya, lalu cocokkan dengan data, kemudian sederhanakan modelnya, misalnya model pegas F = ⟨−k x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: data gaya ⟨−4, 0⟩ pada x = 2 memberi k = 2 sehingga modelnya F = ⟨−2x, 0⟩. Latihan: tentukan k bila gaya pada x = 3 adalah −9.</p>
+  <p>Contoh: data gaya ⟨−4, 0⟩ pada x = 2 memberi k = 2 sehingga modelnya F = ⟨−2x, 0⟩. Latihan: tentukan k bila gaya pada x = 3 adalah −9. Kunci: −k(3) = −9 memberi k = 3, sehingga modelnya F = ⟨−3x, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan lebih dari tiga parameter; model dibatasi satu parameter.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan medan radial Bab 13. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 studi kasus medan.</p>
+  <p>Subbab ini memakai Subbab A dan medan radial Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih model berparameter banyak sehingga data tidak cukup untuk menentukannya.</p>
 
@@ -2974,11 +2974,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan arah lintasannya, lalu hitung hasil kali titiknya dengan gaya, kemudian cari titik yang membuatnya nol, misalnya gaya pegas pada sumbu y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gaya ⟨−2x, 0⟩ tegak lurus lintasan sepanjang sumbu y di setiap titiknya sehingga kerjanya nol. Latihan: cari titik tegak lurus gaya itu pada lintasan y = x.</p>
+  <p>Contoh: gaya ⟨−2x, 0⟩ tegak lurus lintasan sepanjang sumbu y di setiap titiknya sehingga kerjanya nol. Latihan: cari titik tegak lurus gaya itu pada lintasan y = x. Kunci: arah lintasan y = x adalah ⟨1, 1⟩, sehingga ⟨−2x, 0⟩·⟨1, 1⟩ = −2x = 0 hanya di titik asal (0, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerja pada lintasan lengkung; kasus dibatasi lintasan lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai uji tegak lurus Bab 2 dan model Subbab B. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Case Study in Field Modeling*.</p>
+  <p>Subbab ini memakai uji tegak lurus Bab 2 dan model Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gaya tegak lurus selalu berarti gaya nol, padahal hasil kali titiknya saja yang nol.</p>
 
@@ -3002,11 +3002,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan satuan parameternya, lalu periksa tanda gaya, kemudian bandingkan dengan data, misalnya satuan k pada model pegas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model F = ⟨−2x, 0⟩ dengan x dalam meter memberi k = 2 newton per meter bersatuan N/m. Latihan: periksa satuan parameter pada model F = ⟨−3x², 0⟩.</p>
+  <p>Contoh: model F = ⟨−2x, 0⟩ dengan x dalam meter memberi k = 2 newton per meter bersatuan N/m. Latihan: periksa satuan parameter pada model F = ⟨−3x², 0⟩. Kunci: agar −3x² bersatuan newton (N) dengan x dalam meter (m), parameter 3 harus bersatuan N/m².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan mengikuti data kasus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan verifikasi dimensi Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 studi kasus.</p>
+  <p>Subbab ini memakai Subbab B dan verifikasi dimensi Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang tanda negatif pada gaya pemulih, sehingga arahnya berbalik.</p>
 
@@ -3030,11 +3030,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan datanya, lalu modelnya, kemudian titik tegak lurusnya, verifikasinya, dan kesimpulannya, misalnya laporan model pegas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan model pegas memuat data ⟨−4, 0⟩ pada x = 2, model ⟨−2x, 0⟩, titik tegak lurus pada sumbu y, dan verifikasi N/m. Latihan: susun laporan untuk model gaya berparameter tiga.</p>
+  <p>Contoh: laporan model pegas memuat data ⟨−4, 0⟩ pada x = 2, model ⟨−2x, 0⟩, titik tegak lurus pada sumbu y, dan verifikasi N/m. Latihan: susun laporan untuk model gaya berparameter tiga. Kunci: laporan memuat tiga data titik uji, sistem persamaan untuk tiga parameter model F, penentuan titik tegak lurus terhadap lintasan, dan pemeriksaan satuan tiap parameter.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup studi kasus. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 studi kasus medan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup studi kasus. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan model tanpa verifikasi satuan, sehingga parameter yang salah tetap lolos.</p>
 
