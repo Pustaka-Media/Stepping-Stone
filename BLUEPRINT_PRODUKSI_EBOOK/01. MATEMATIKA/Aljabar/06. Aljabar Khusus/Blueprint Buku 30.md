@@ -2,2240 +2,2064 @@
 <h2>Daftar Bab Buku 30</h2>
 <details>
 <summary><h2>Bab 1: Aksioma braket dan karakteristik</h2></summary>
-<p><strong>Catatan:</strong> Batas bab ini mencakup aljabar Lie, komutator, turunan, homomorfisme, dan contoh klasik, termasuk representasi dasar. Grup Lie beserta aspek manifolnya dibahas dalam cabang Geometri dan Topologi; teori grup abstrak dibahas dalam Buku 12–16. Alternasi lebih aman digunakan sebagai aksioma daripada antisimetris. Dalam bab ini, k adalah medan, L adalah ruang vektor, dan [−,−] adalah pemetaan bilinear yang memenuhi [x,x]=0 serta identitas Jacobi berupa jumlah siklik yang bernilai nol. Contoh struktural utama menggunakan ℚ atau ℂ, kecuali contoh tandingan pada karakteristik 2.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aljabar Lie, komutator, derivasi, homomorfisme, dan contoh dasar. Grup Lie dan struktur manifold dibahas dalam cabang geometri dan topologi; teori grup abstrak dibahas dalam Buku 12–16. Sifat berganti-tanda digunakan sebagai aksioma, bukan sifat anti-simetris. Sepanjang bab, k adalah medan, L ruang vektor, dan [−,−] pemetaan bilinear berganti-tanda yang memenuhi identitas Jacobi berupa jumlah siklik nol. Contoh utama menggunakan ℚ atau ℂ, kecuali contoh penyangkal terkait karakteristik 2.</p>
 
 <details>
 <summary><h3>A. Braket bilinear</h3></summary>
-<p><strong>Catatan:</strong> Pisahkan kontribusi setiap nilai braket sebelum menggunakan alternasi atau identitas Jacobi. Jika [a,c]=a dan [b,c]=b, bilinearitas memberikan [2a+b,c]=2a+b; koefisien a adalah 2.</p>
-
+<p><strong>Catatan:</strong> Kembangkan tiap nilai braket sebelum memakai sifat berganti-tanda atau Jacobi. Jika [a,c]=a dan [b,c]=b, bilinearitas menentukan [2a+b,c].</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan bilinearitas untuk menghitung [2a+b,c] dari data [a,c]=a dan [b,c]=b, serta menentukan koefisien a hasilnya.</p>
-
+<p>Pembaca mampu mengembangkan braket dengan bilinearitas dan menentukan koefisien vektor basis hasilnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Memeriksa aditivitas dan perkalian skalar pada kedua masukan braket. • Membedakan braket dari perkalian skalar. • Mendefinisikan konstanta struktur.</p>
-
+<p>• Sifat aditif pada kedua masukan; • kesamaan skalar pada kedua masukan; • konstanta struktur dalam suatu basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Braket Lie adalah pemetaan bilinear dan bergantian pada ruang vektor yang memenuhi identitas Jacobi. Karakteristik medan menentukan konsekuensi tanda. Untuk basis {e<sub>i</sub>}, konstanta struktur c<sub>ij</sub><sup>r</sup> ditentukan oleh [e<sub>i</sub>,e<sub>j</sub>]=Σ<sub>r</sub>c<sub>ij</sub><sup>r</sup>e<sub>r</sub>. Bergantian berarti [x,x]=0 untuk setiap x.</p>
-
+<p>Braket Lie ialah pemetaan bilinear berganti-tanda yang memenuhi identitas Jacobi. Untuk basis {e₁, …, eₙ}, konstanta struktur cᵢⱼᵣ ditentukan oleh [eᵢ,eⱼ]=∑ᵣ cᵢⱼᵣeᵣ. Berganti-tanda berarti [x,x]=0 untuk setiap x∈L.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis [2a+b,c]=[2a,c]+[b,c] menggunakan aditivitas pada masukan pertama. Langkah 2: Gunakan kesesuaian braket dengan perkalian skalar untuk memperoleh [2a,c]=2[a,c]. Langkah 3: Substitusikan [a,c]=a dan [b,c]=b, lalu jumlahkan: [2a+b,c]=2a+b; koefisien a ialah 2.</p>
-
+<p>Langkah 1: Uraikan [2a+b,c]=2[a,c]+[b,c] dengan bilinearitas. Langkah 2: Substitusikan [a,c]=a dan [b,c]=b. Langkah 3: Jumlahkan hasil dan baca koefisien a dalam basis yang memuat a dan b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ruang dengan basis a,c dan braket [a,c]=a, bilinearitas memberi [2a,c]=2a. Latihan: Jika [a,c]=2a dan [b,c]=3b, hitung [a+2b,c] dan tentukan koefisien a. (Kunci: [a+2b,c]=2a+6b; koefisien a ialah 2.)</p>
-
+<p>Contoh terhitung: Misalkan [a,c]=a dan [b,c]=b. Langkah 1: [2a+b,c]=2[a,c]+[b,c]. Langkah 2: Substitusi menghasilkan 2a+b. Langkah 3: Koefisien a adalah 2 dan koefisien b adalah 1. Hasil ini berasal dari bilinearitas, bukan identitas Jacobi. Latihan: tentukan [3a,c] untuk data yang sama (Kunci: 3a).</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh menggunakan ruang vektor berdimensi hingga atas ℚ atau ℂ. Bilinearitas saja tidak menjamin bahwa suatu braket memenuhi alternasi dan identitas Jacobi. Pemeriksaan alternasi tidak menggantikan pemeriksaan identitas Jacobi.</p>
-
+<p>Perhitungan ini hanya memakai bilinearitas. Untuk memperoleh aljabar Lie, braket tetap harus memenuhi sifat berganti-tanda dan identitas Jacobi. Contoh utama menggunakan ruang berdimensi hingga atas ℚ atau ℂ.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Distributivitas dan kesesuaian braket dengan perkalian skalar; Pemakai: B30-01B, B30-01C, B30-01D, B30-01E; Orientasi: Gunakan bilinearitas sebelum memeriksa alternasi dan identitas Jacobi; Catatan: ID B30-01A; koefisien dalam perluasan braket dapat dihitung langsung dari konstanta struktur. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.1).</p>
+<p>Alat: definisi ruang vektor dan pemetaan bilinear. Pemakai: subbab B, C, D, dan E. Pengembangan braket saja belum membuktikan bahwa braket mendefinisikan aljabar Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
 
 <details>
-<summary><h3>B. Alternasi menghasilkan sifat antisimetris</h3></summary>
-<p><strong>Catatan:</strong> Kembangkan [x+y,x+y] menggunakan bilinearitas, lalu gunakan alternasi pada suku diagonal. Jika [x,y]=4e dan [y,x]=−4e, koefisien e dalam [x+y,x+y] adalah 4−4=0.</p>
-
+<summary><h3>B. Sifat berganti-tanda menghasilkan sifat anti-simetris</h3></summary>
+<p><strong>Catatan:</strong> Dari [x,x]=0, terapkan sifat berganti-tanda pada x+y dan gunakan bilinearitas untuk menghubungkan [x,y] dengan [y,x]. Argumen ini berlaku juga pada karakteristik 2, saat tanda minus dan plus berimpit.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan hubungan [x,y]=−[y,x] dari aksioma alternasi dan menghitung braket pada jumlah dua vektor.</p>
-
+<p>Pembaca mampu menurunkan [x,y]=−[y,x] dari sifat berganti-tanda dan bilinearitas, tanpa menjadikannya aksioma terpisah.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengembangkan [x+y,x+y]. • Menghapus suku diagonal dengan alternasi. • Menurunkan hubungan antisimetris tanpa menganggapnya sebagai aksioma terpisah.</p>
-
+<p>• Mengembangkan [x+y,x+y]; • menggunakan [x,x]=[y,y]=0; • memahami peran karakteristik medan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Braket bergantian memenuhi [u,u]=0 untuk setiap u. Dengan bilinearitas, [x+y,x+y]=[x,x]+[x,y]+[y,x]+[y,y].</p>
-
+<p>Pemetaan bilinear β berganti-tanda jika β(x,x)=0 untuk semua x. Ekspansi β(x+y,x+y) memuat dua suku silang. Sifat anti-simetris berarti β(x,y)=−β(y,x).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Kembangkan [x+y,x+y] menjadi [x,x]+[x,y]+[y,x]+[y,y]. Langkah 2: Gunakan alternasi sehingga [x,x]=[y,y]=[x+y,x+y]=0. Langkah 3: Simpulkan [x,y]+[y,x]=0, sehingga [y,x]=−[x,y].</p>
-
+<p>Langkah 1: Tulis 0=[x+y,x+y]. Langkah 2: Kembangkan menjadi [x,x]+[x,y]+[y,x]+[y,y]. Langkah 3: Hapus suku diagonal sehingga [x,y]+[y,x]=0, atau [x,y]=−[y,x].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika [x,y]=4e dan [y,x]=−4e, maka [x+y,x+y]=0+4e−4e+0=0. Latihan: Jika [u,v]=3z, tentukan [u+2v,u+2v], dengan [u,u]=[v,v]=0. (Kunci: [u+2v,u+2v] = 2[u,v]+2[v,u] = 6z−6z = 0.)</p>
-
+<p>Contoh terhitung: Ambil [x,y]=4e, [y,x]=−4e, dan [x,x]=[y,y]=0. Langkah 1: Kembangkan [x+y,x+y]=[x,x]+[x,y]+[y,x]+[y,y]. Langkah 2: Substitusi menghasilkan 0+4e−4e+0. Langkah 3: Hasilnya 0e=0, sesuai sifat berganti-tanda. Latihan: jika [x,y]=5e dan [x,x]=[y,y]=0, tentukan [y,x] dan [x+y,x+y] (Kunci: [y,x]=−5e dan [x+y,x+y]=0).</p>
 <h4>Batas Cakupan</h4>
-<p>Penurunan antisimetris berlaku pada setiap medan karena bersumber dari alternasi dan bilinearitas. Dalam karakteristik 2, tanda negatif sama dengan tanda positif; oleh sebab itu, sifat antisimetris tidak dengan sendirinya menjamin alternasi.</p>
-
+<p>Kesimpulan memerlukan bilinearitas dan sifat berganti-tanda, serta berlaku pada semua karakteristik. Sebaliknya, anti-simetri saja tidak selalu menjamin sifat berganti-tanda pada karakteristik 2.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Bilinearitas dan aksioma alternasi dari B30-01A; Pemakai: B30-01C, B30-01D, B30-01E; Orientasi: Gunakan hubungan antisimetris untuk menulis identitas Jacobi dalam bentuk turunan; Catatan: ID B30-01B; pemeriksaan alternasi tetap diperlukan, terutama pada karakteristik 2. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.1).</p>
+<p>Alat: subbab A mengenai bilinearitas. Pemakai: subbab C untuk bentuk Jacobi dan subbab E untuk contoh penyangkal. Jangan menyamakan sifat anti-simetris dengan sifat berganti-tanda tanpa memperhatikan karakteristik.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
 
 <details>
 <summary><h3>C. Identitas Jacobi dalam dua bentuk</h3></summary>
-<p><strong>Catatan:</strong> Identitas Jacobi dapat ditulis sebagai jumlah siklik yang bernilai nol atau sebagai identitas turunan. Pada aljabar Lie sl<sub>2</sub>(ℚ), dengan [h,f]=−2f, [e,f]=h, dan [e,h]=−2e, kedua bentuk memberikan [e,[h,f]]=−2h dan [[e,h],f]+[h,[e,f]]=−2h.</p>
-
+<p><strong>Catatan:</strong> Identitas Jacobi dapat ditulis sebagai jumlah siklik nol atau sebagai pernyataan bahwa ad_x merupakan derivasi. Kedua bentuk setara jika braket anti-simetris; bentuk derivasi berguna untuk menghitung braket bertingkat.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menuliskan identitas Jacobi dalam bentuk jumlah siklik dan bentuk turunan, lalu memeriksa kesetaraannya menggunakan antisimetris.</p>
-
+<p>Pembaca mampu mengenali bentuk siklik Jacobi dan mengubahnya menjadi identitas derivasi dengan tanda yang benar.</p>
 <h4>Poin bahasan</h4>
-<p>• Menyusun jumlah siklik Jacobi. • Menggunakan [z,x]=−[x,z]. • Menurunkan identitas [x,[y,z]]=[[x,y],z]+[y,[x,z]].</p>
-
+<p>• Menyusun jumlah siklik; • menggunakan anti-simetri untuk mengubah urutan masukan; • mengenali ad_x sebagai derivasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Identitas Jacobi ialah [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0. Dengan antisimetris, bentuk ini setara dengan [x,[y,z]]=[[x,y],z]+[y,[x,z]].</p>
-
+<p>Identitas Jacobi ialah [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0 untuk semua x,y,z∈L. Notasi ad_x(y)=[x,y]. Bentuk derivasi yang setara ialah [x,[y,z]]=[[x,y],z]+[y,[x,z]].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis jumlah siklik [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0. Langkah 2: Ganti [z,x] dengan −[x,z] dan [z,[x,y]] dengan −[[x,y],z]. Langkah 3: Susun ulang suku untuk memperoleh [x,[y,z]]=[[x,y],z]+[y,[x,z]], lalu periksa tiap braket dalam contoh.</p>
-
+<p>Langkah 1: Mulai dari jumlah siklik Jacobi. Langkah 2: Ganti [y,[z,x]] dengan −[y,[x,z]] dan [z,[x,y]] dengan −[[x,y],z], memakai anti-simetri. Langkah 3: Susun ulang untuk memperoleh [x,[y,z]]=[[x,y],z]+[y,[x,z]].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam sl<sub>2</sub>(ℚ), [e,[h,f]]=[e,−2f]=−2h, sedangkan [[e,h],f]+[h,[e,f]]=[−2e,f]+[h,h]=−2h+0=−2h. Latihan: Dalam sl<sub>2</sub>(ℚ), hitung [h,[e,f]] dan [[h,e],f]+[e,[h,f]]. (Kunci: [h,[e,f]]=[h,h]=0; ruas kanan [2e,f]+[e,−2f]=2h−2h=0.)</p>
-
+<p>Contoh terhitung: Pada sl₂(ℚ), gunakan [h,e]=2e, [h,f]=−2f, dan [e,f]=h. Periksa bentuk derivasi untuk x=e, y=h, z=f. Langkah 1: [e,[h,f]]=[e,−2f]=−2[e,f]=−2h. Langkah 2: [[e,h],f]=[−2e,f]=−2h. Langkah 3: [h,[e,f]]=[h,h]=0. Ruas kanan −2h+0=−2h, sama dengan ruas kiri. Latihan: hitung [h,[e,f]] (Kunci: 0).</p>
 <h4>Batas Cakupan</h4>
-<p>Kesetaraan dua bentuk menggunakan sifat antisimetris yang diturunkan dari alternasi. Pemeriksaan pada satu contoh tidak membuktikan identitas Jacobi untuk semua vektor; identitas tersebut harus berlaku bagi setiap tiga masukan.</p>
-
+<p>Perubahan bentuk memakai anti-simetri, yang dalam aljabar Lie mengikuti sifat berganti-tanda dan bilinearitas. Pemeriksaan satu pilihan x,y,z bukan bukti Jacobi untuk semua unsur.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Antisimetris dari B30-01B dan bilinearitas dari B30-01A; Pemakai: B30-01D, B30-01E; Orientasi: Terapkan identitas Jacobi pada braket nol dan uji calon braket; Catatan: ID B30-01C; bentuk turunan berguna untuk menguji tindakan braket terhadap braket lain. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.1).</p>
+<p>Alat: subbab A untuk bilinearitas dan subbab B untuk anti-simetri. Pemakai: subbab D untuk aljabar Lie abelian dan subbab E untuk contoh penyangkal. Jacobi harus berlaku untuk setiap tiga unsur.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
 
 <details>
 <summary><h3>D. Aljabar Lie abelian</h3></summary>
-<p><strong>Catatan:</strong> Pada aljabar Lie abelian, setiap braket bernilai nol. Karena itu, [2x+3y,x−y]=0, dan koefisien setiap vektor basis pada hasilnya juga nol.</p>
-
+<p><strong>Catatan:</strong> Aljabar Lie abelian memiliki semua braket bernilai nol. Struktur ini dapat diberikan pada ruang vektor apa pun, termasuk ruang yang memiliki unsur tak nol.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali aljabar Lie abelian, menghitung braketnya, dan membedakannya dari ruang vektor berdimensi nol.</p>
-
+<p>Pembaca mampu menghitung braket pada aljabar Lie abelian dan menjelaskan pemenuhan identitas Jacobi.</p>
 <h4>Poin bahasan</h4>
-<p>• Menetapkan braket identik nol. • Memeriksa identitas Jacobi tanpa pembatasan dimensi. • Membedakan aljabar Lie abelian tak nol dari ruang vektor nol.</p>
-
+<p>• Menetapkan braket identik nol; • membedakan aljabar Lie abelian dari ruang vektor nol; • memeriksa sifat berganti-tanda dan Jacobi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aljabar Lie L disebut abelian jika [u,v]=0 untuk semua u,v∈L. Setiap ruang vektor atas medan k menjadi aljabar Lie abelian dengan braket identik nol, termasuk ruang berdimensi positif.</p>
-
+<p>Ruang vektor L dengan [x,y]=0 untuk semua x,y∈L disebut aljabar Lie abelian. Braket nol memenuhi bilinearitas, sifat berganti-tanda, dan Jacobi karena setiap suku bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Periksa bahwa braket yang ditetapkan bernilai nol untuk setiap pasangan vektor. Langkah 2: Substitusikan braket nol ke dalam alternasi dan identitas Jacobi; semua suku bernilai nol. Langkah 3: Untuk menghitung braket kombinasi linear, gunakan definisi atau kembangkan dengan bilinearitas, lalu nyatakan semua koefisien basisnya sebagai nol.</p>
-
+<p>Langkah 1: Gunakan definisi [u,v]=0 untuk setiap u,v∈L. Langkah 2: Substitusikan kombinasi linear yang diberikan. Langkah 3: Pastikan setiap suku dalam identitas Jacobi bernilai nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℚ<sup>2</sup> dengan braket identik nol, [2x+3y,x−y]=0. Aljabar ini berdimensi dua dan bukan ruang vektor nol. Latihan: Pada aljabar Lie abelian dengan basis p,q, hitung [4p−q,2p+5q] dan sebutkan koefisien p serta q. (Kunci: braketnya 0; koefisien p=0 dan koefisien q=0.)</p>
-
+<p>Contoh terhitung: Ambil L=ℚ² dengan basis x,y dan braket nol. Langkah 1: Gunakan masukan 2x+3y dan x−y. Langkah 2: Menurut definisi, [2x+3y,x−y]=0. Langkah 3: Koefisien x dan y hasilnya masing-masing 0; ketiga suku Jacobi juga nol. L bukan ruang vektor nol karena dimensinya 2. Latihan: hitung [4x−y,2x+5y] (Kunci: 0).</p>
 <h4>Batas Cakupan</h4>
-<p>Braket identik nol memenuhi alternasi dan identitas Jacobi atas medan apa pun. Tidak setiap aljabar Lie berdimensi positif abelian; untuk menentukannya, braket semua pasangan vektor harus bernilai nol.</p>
-
+<p>Contoh ini menjelaskan struktur berbraket nol, bukan seluruh aljabar Lie. Ruang vektor boleh berdimensi berapa pun; periksa aksioma dengan definisi braket.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Alternasi dari B30-01B dan identitas Jacobi dari B30-01C; Pemakai: B30-18C; Orientasi: Gunakan aljabar Lie abelian sebagai contoh dasar sebelum menguji calon braket yang tidak memenuhi Jacobi; Catatan: ID B30-01D; braket identik nol menghasilkan aljabar Lie dalam setiap dimensi. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.1).</p>
+<p>Alat: subbab A mengenai bilinearitas dan subbab C mengenai Jacobi. Pemakai: pembahasan subaljabar, ideal, dan struktur pada bab berikut. Braket nol tidak mengharuskan ruang vektornya nol.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
 
 <details>
-<summary><h3>E. Sertifikat kegagalan braket</h3></summary>
-<p><strong>Catatan:</strong> Braket bilinear dan bergantian belum tentu memenuhi identitas Jacobi. Satu tiga serangkai vektor yang menghasilkan jumlah siklik Jacobi tak nol menjadi sertifikat kegagalan. Untuk [a,b]=a, [b,c]=b, dan [c,a]=c, jumlah siklik pada (a,b,c) adalah a+b+c.</p>
-
+<summary><h3>E. Sertifikat kegagalan identitas Jacobi</h3></summary>
+<p><strong>Catatan:</strong> Operasi bilinear berganti-tanda belum tentu merupakan braket Lie. Satu tiga unsur dengan jumlah siklik tidak nol cukup menjadi saksi kegagalan Jacobi.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menguji calon braket bergantian pada satu tiga serangkai vektor dan menggunakan hasil tak nol untuk membuktikan bahwa calon tersebut bukan braket Lie.</p>
-
+<p>Pembaca mampu memeriksa Jacobi pada tiga unsur dan memakai hasil tak nol sebagai contoh penyangkal.</p>
 <h4>Poin bahasan</h4>
-<p>• Menentukan nilai braket melalui konstanta struktur. • Menghitung jumlah siklik Jacobi pada vektor basis. • Menyajikan hasil tak nol sebagai sertifikat kegagalan.</p>
-
+<p>• Menentukan nilai operasi pada pasangan basis; • menghitung jumlah siklik; • menolak sifat aljabar Lie dengan hasil tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil V=ℚa⊕ℚb⊕ℚc dan tetapkan pemetaan bilinear bergantian β dengan β(a,b)=a, β(b,c)=b, β(c,a)=c. Nilai pasangan terbalik ditentukan oleh β(u,v)=−β(v,u), dan β(u,u)=0. Pemetaan ini adalah calon braket, tetapi belum tentu braket Lie.</p>
-
+<p>Ambil V=ℚa⊕ℚb⊕ℚc dan operasi bilinear berganti-tanda β dengan β(a,b)=a, β(b,c)=b, dan β(c,a)=c. Nilai pasangan terbalik mengikuti anti-simetri dan nilai diagonal nol. Operasi ini belum diasumsikan memenuhi Jacobi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan nilai diagonal nol dan nilai pasangan terbalik memenuhi antisimetris. Langkah 2: Hitung J(a,b,c)=β(a,β(b,c))+β(b,β(c,a))+β(c,β(a,b)) menggunakan data yang diberikan. Langkah 3: Jika J(a,b,c)≠0, nyatakan bahwa identitas Jacobi gagal dan β bukan braket Lie.</p>
-
+<p>Langkah 1: Hitung β(a,β(b,c)), β(b,β(c,a)), dan β(c,β(a,b)) secara terpisah. Langkah 2: Substitusikan nilai pasangan basis. Langkah 3: Jumlahkan; hasil tak nol menunjukkan kegagalan Jacobi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan β(a,b)=a, β(b,c)=b, dan β(c,a)=c, diperoleh J(a,b,c)=β(a,b)+β(b,c)+β(c,a)=a+b+c≠0. Karena a,b,c bebas linear, β bukan braket Lie. Latihan: Pada basis u,v,w atas ℚ, tetapkan β(u,v)=u, β(v,w)=v, β(w,u)=0, lalu perluas secara bilinear dan bergantian. Hitung J(u,v,w) dan tentukan apakah β merupakan braket Lie. (Kunci: J(u,v,w)=β(u,β(v,w))+β(v,β(w,u))+β(w,β(u,v))=β(u,v)+β(v,0)+β(w,u)=u+0+0=u≠0; β bukan braket Lie.)</p>
-
+<p>Contoh terhitung: Periksa Jacobi untuk (a,b,c). Langkah 1: β(b,c)=b, sehingga β(a,β(b,c))=β(a,b)=a. Langkah 2: β(c,a)=c, sehingga β(b,β(c,a))=β(b,c)=b. Langkah 3: β(a,b)=a, sehingga β(c,β(a,b))=β(c,a)=c. Jumlahnya a+b+c, tidak nol karena a,b,c bebas linear. Jadi β bukan braket Lie. Latihan: tetapkan β(u,v)=u, β(v,w)=v, β(w,u)=0 pada basis u,v,w, dengan β bilinear dan berganti-tanda; hitung jumlah Jacobi pada (u,v,w) (Kunci: u, sehingga β bukan braket Lie).</p>
 <h4>Batas Cakupan</h4>
-<p>Satu nilai Jacobi yang tak nol cukup untuk membuktikan kegagalan, tetapi nilai nol pada satu tiga serangkai saja tidak membuktikan identitas Jacobi secara umum. Untuk membuktikannya, identitas harus diperiksa pada semua masukan, atau pada semua tiga serangkai basis melalui multilinearitas.</p>
-
+<p>Satu kegagalan Jacobi menolak struktur aljabar Lie, tetapi satu hasil nol tidak membuktikan Jacobi secara umum. Operasi contoh tetap bilinear dan berganti-tanda; kegagalannya terletak pada Jacobi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Bilinearitas dari B30-01A, alternasi dari B30-01B, dan identitas Jacobi dari B30-01C; Pemakai: Bab berikutnya tentang komutator dari aljabar asosiatif; Orientasi: Gunakan sertifikat kegagalan untuk membedakan calon braket dari braket Lie; Catatan: ID B30-01E; satu jumlah Jacobi tak nol sudah cukup untuk menolak syarat aljabar Lie. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.1).</p>
+<p>Alat: subbab A untuk bilinearitas, B untuk anti-simetri, dan C untuk bentuk siklik Jacobi. Pemakai: latihan pemeriksaan aksioma pada struktur berdimensi lebih tinggi. Gunakan nilai pasangan basis secara konsisten.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 2: Komutator dari aljabar asosiatif</h2></summary>
-<p><strong>Catatan:</strong> Pembatalan kata membuktikan identitas Jacobi secara umum, bukan hanya melalui contoh matriks. Untuk aljabar asosiatif A atas medan k, tetapkan [x, y] = xy − yx. Aljabar matriks M<sub>n</sub>(k), yang juga ditulis gl<sub>n</sub>(k), memakai komutator ini. A tidak harus komutatif, dan braket Lie pada umumnya tidak asosiatif.</p>
+<p><strong>Catatan:</strong> Pembatalan kata membuktikan identitas Jacobi secara umum. Pada aljabar asosiatif A atas medan k, definisikan [x, y] = xy − yx. Pada M<sub>n</sub>(k), komutator menjadikan matriks aljabar Lie. Perkalian A tidak harus komutatif, dan komutator umumnya tidak asosiatif.</p>
 
 <details>
-<summary><h3>A. Komutator bergantian</h3></summary>
-<p><strong>Catatan:</strong> ID B30-02A; Pasangkan kata yang sama dengan mempertahankan tanda dalam xy − yx. Untuk X = 2E<sub>12</sub> + 3E<sub>21</sub>, komutator [X, X] bernilai nol. Secara khusus, entri (1,1) yang berasal dari hasil kali silang adalah 2 × 3 − 3 × 2 = 0.</p>
-
+<summary><h3>A. Komutator berganti-tanda</h3></summary>
+<p><strong>Catatan:</strong> Untuk X = 2E<sub>12</sub> + 3E<sub>21</sub>, hasil kali silang pada X² menghasilkan 6E<sub>11</sub> + 6E<sub>22</sub>. Namun [X, X] = X² − X² = 0.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan [x, x] = 0 dari definisi komutator dan memeriksa hasilnya pada matriks X = 2E<sub>12</sub> + 3E<sub>21</sub>.</p>
-
+<p>Membuktikan komutator suatu unsur dengan dirinya sendiri bernilai nol dan menghitung contoh matriks sederhana.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung xx − xx; • menggunakan sifat distributif untuk menunjukkan kebilinearan; • membedakan sifat bergantian dari sifat antisimetris, termasuk pada karakteristik 2.</p>
-
+<p>• Menghitung xx − xx; • membuktikan kelinearan melalui distributivitas; • memperhatikan karakteristik medan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada aljabar asosiatif A, komutator didefinisikan dengan [x, y] = xy − yx. Sifat distributif perkalian menjadikan komutator bilinear. Kesamaan [x, x] = 0 mengikuti langsung dari definisi, tanpa membatasi karakteristik medan. Notasi E<sub>ij</sub> menyatakan matriks satuan yang hanya memiliki entri 1 pada posisi (i,j).</p>
-
+<p>Komutator didefinisikan sebagai [x, y] = xy − yx. Sifat asosiatif dan distributif perkalian membuktikan identitas Jacobi. Komutator berganti-tanda karena [x, x] = xx − xx = 0. Jika karakteristik medan bukan dua, hal ini sejalan dengan [x, y] = −[y, x].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ganti setiap komutator dengan selisih dua hasil kali menurut [x, y] = xy − yx. Langkah 2: Untuk [X, X], tulis XX − XX dan gunakan sifat distributif jika X dinyatakan sebagai jumlah matriks. Langkah 3: Kelompokkan hasil kali sejenis, lalu periksa entri yang diminta; untuk hasil kali silang pada contoh, hitung 2 × 3 − 3 × 2 = 0.</p>
-
+<p>Langkah 1: Tuliskan [x, y] = xy − yx dan kembangkan hasil kali. Langkah 2: Untuk [x, x], bandingkan xx dan −xx. Langkah 3: Pada X = 2E<sub>12</sub> + 3E<sub>21</sub>, gunakan E<sub>ij</sub>E<sub>kl</sub> = δ<sub>jk</sub>E<sub>il</sub> dan pastikan [X, X] = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk X = 2E<sub>12</sub> + 3E<sub>21</sub>, berlaku [X, X] = XX − XX = 0. Entri (1,1) dari hasil kali silang juga tampak sebagai 2 × 3 − 3 × 2 = 0. Latihan: Tunjukkan bahwa [a x + b y, z] = a[x, z] + b[y, z] untuk a,b di k. (Kunci: Dengan distributivitas, (ax + by)z − z(ax + by) = a(xz − zx) + b(yz − zy).)</p>
-
+<p>Contoh terhitung: Ambil X = 2E<sub>12</sub> + 3E<sub>21</sub>. Perkalian silang dalam X² menghasilkan 6E<sub>11</sub> + 6E<sub>22</sub>. Verifikasi: (1) [X, X] = X² − X²; (2) koefisien E<sub>11</sub> adalah 6 − 6 = 0; (3) koefisien E<sub>22</sub> juga 6 − 6 = 0. Jadi [X, X] = 0. Selain itu, [I, X] = IX − XI = 0. Latihan: Hitung [Y, Y] untuk Y = E<sub>12</sub> + 4E<sub>21</sub>. (Kunci: [Y, Y] = 0 karena Y² − Y² = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada aljabar asosiatif dan komutatornya. Komutator bergantian dan memenuhi identitas Jacobi; sifat-sifat ini tidak menyatakan bahwa perkalian komutator asosiatif. Pembuktian melalui pembatalan kata bergantung pada asosiativitas perkalian.</p>
-
+<p>Pembahasan berlaku pada aljabar asosiatif atas medan k tanpa memerlukan perkalian komutatif. Identitas berganti-tanda saja tidak membuktikan Jacobi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: definisi [x, y] = xy − yx dan sifat distributif; Pemakai: B30-02B, B30-02C, B30-02D, B30-02E; Orientasi: Gunakan pembatalan kata pada subbab berikut untuk membuktikan identitas Jacobi; Catatan: ID B30-02A; pertahankan kedua suku pengurang saat menghitung komutator dan periksa bahwa [x, x] = 0; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2).</p>
-
+<p>Alat: definisi komutator pada pembuka bab. Pemakai: subbab B sampai E. Pengembangan dan pengelompokan suku pada subbab ini digunakan untuk membuktikan Jacobi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
+
 <details>
-<summary><h3>B. Pembatalan Jacobi</h3></summary>
-<p><strong>Catatan:</strong> ID B30-02B; Kembangkan jumlah Jacobi menggunakan [x, y] = xy − yx. Dalam penjumlahan [x,[y,z]] + [y,[z,x]] + [z,[x,y]], setiap kata muncul dengan koefisien total nol. Sebagai contoh, xyz muncul sekali dengan tanda positif dan sekali dengan tanda negatif.</p>
-
+<summary><h3>B. Pembatalan identitas Jacobi</h3></summary>
+<p><strong>Catatan:</strong> Dalam [x, [y, z]] + [y, [z, x]] + [z, [x, y]], setiap kata muncul dengan tanda berlawanan. Pembatalan ini bergantung pada sifat asosiatif perkalian.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengembangkan jumlah Jacobi dan menjelaskan pembatalan setiap kata menggunakan asosiativitas perkalian.</p>
-
+<p>Memeriksa pembatalan koefisien xyz dan memahami pembuktian Jacobi dengan pengelompokan suku.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengembangkan ketiga komutator bersarang; • mengelompokkan dua belas suku menurut urutan huruf; • menggunakan asosiativitas aljabar A.</p>
-
+<p>• Mengembangkan komutator bersarang; • memasangkan suku bertanda berlawanan; • menggunakan sifat asosiatif pada A.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jumlah Jacobi ialah [x,[y,z]] + [y,[z,x]] + [z,[x,y]]. Kata xyz menyatakan hasil kali berurutan x, y, z dalam aljabar asosiatif. Asosiativitas memastikan pengelompokan hasil kali tidak mengubah kata tersebut.</p>
-
+<p>Identitas Jacobi ialah [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0. Kata xyz menyatakan hasil kali berurutan unsur x, y, dan z. Gunakan aturan [u, v] = uv − vu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Kembangkan [x,[y,z]] menjadi xyz − xzy − yzx + zyx. Langkah 2: Kembangkan dua suku siklik lainnya dengan aturan yang sama. Langkah 3: Kelompokkan seluruh suku menurut urutan huruf; untuk xyz, jumlahkan koefisiennya, yaitu 1 − 1 = 0, lalu periksa pembatalan untuk kata lainnya.</p>
-
+<p>Langkah 1: Kembangkan komutator bagian dalam pada ketiga suku. Langkah 2: Kembangkan komutator luar dan catat tanda setiap kata. Langkah 3: Pasangkan kata yang sama; seluruh koefisien menjadi nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ekspansi suku pertama ialah xyz − xzy − yzx + zyx. Setelah dua suku siklik ditambahkan, masing-masing kata dalam jumlah Jacobi memiliki koefisien nol; khusus xyz, koefisiennya 1 − 1 = 0. Latihan: Tentukan koefisien yxz dalam ekspansi jumlah Jacobi tersebut. (Kunci: 0, sebab yxz muncul sekali dengan tanda positif dan sekali dengan tanda negatif.)</p>
-
+<p>Contoh terhitung: Untuk x = a, y = b, z = c, ketiga suku berturut-turut menjadi abc − acb − bca + cba, bca − bac − cab + acb, dan cab − cba − abc + bac. Verifikasi: abc muncul dengan koefisien 1 − 1 = 0; bca dengan −1 + 1 = 0; acb dengan −1 + 1 = 0; cba dengan 1 − 1 = 0; bac dengan −1 + 1 = 0; cab dengan −1 + 1 = 0. Jadi jumlahnya nol. Latihan: Kembangkan jumlah Jacobi untuk p, q, r dan periksa koefisien pqr. (Kunci: Koefisien pqr ialah 1 − 1 = 0; kata lainnya juga saling meniadakan.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembuktian berlaku pada aljabar asosiatif di atas medan apa pun. Pengembangan komutator memakai asosiativitas dan sifat distributif; tidak diperlukan asumsi bahwa x, y, dan z saling komutatif.</p>
-
+<p>Pembuktian berlaku pada aljabar asosiatif. Ketiga suku siklik harus dikembangkan; memeriksa satu kata saja tidak cukup.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-02A, definisi komutator dan asosiativitas; Pemakai: B30-02C; Orientasi: Terapkan rumus perkalian matriks satuan untuk memperoleh komutator matriks secara konkret; Catatan: ID B30-02B; pembatalan kata membuktikan identitas Jacobi, bukan asosiativitas braket; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2).</p>
-
+<p>Alat: subbab A, yaitu aturan xy − yx. Pemakai: subbab C, yang menerapkan komutator pada matriks.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
+
 <details>
 <summary><h3>C. Matriks satuan</h3></summary>
-<p><strong>Catatan:</strong> ID B30-02C; Matriks satuan memenuhi E<sub>ij</sub>E<sub>kl</sub> = δ<sub>jk</sub>E<sub>il</sub>, dengan δ<sub>jk</sub> bernilai 1 jika j = k dan 0 selainnya. Karena itu, [E<sub>12</sub>, E<sub>23</sub>] = E<sub>13</sub>, sehingga koefisien E<sub>13</sub> adalah 1.</p>
-
+<p><strong>Catatan:</strong> Matriks satuan E<sub>ij</sub> bernilai 1 pada posisi (i, j) dan 0 di tempat lain. Perkaliannya memenuhi E<sub>ij</sub>E<sub>kl</sub> = δ<sub>jk</sub>E<sub>il</sub>, dengan δ<sub>jk</sub> = 1 jika j = k dan 0 jika j ≠ k.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung komutator dua matriks satuan menggunakan aturan perkalian E<sub>ij</sub>E<sub>kl</sub> = δ<sub>jk</sub>E<sub>il</sub>.</p>
-
+<p>Menghitung komutator matriks satuan dan menentukan koefisien matriks satuan dalam hasilnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan aturan perkalian matriks satuan; • memperoleh rumus komutator; • memeriksa indeks yang menentukan apakah hasil kali nol.</p>
-
+<p>• Menggunakan aturan perkalian matriks satuan; • menurunkan rumus komutator; • mencocokkan indeks.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>E<sub>ij</sub> ialah matriks yang entri (i,j)-nya 1 dan entri lainnya 0. Simbol δ<sub>jk</sub> adalah delta Kronecker. Dari aturan perkaliannya diperoleh [E<sub>ij</sub>, E<sub>kl</sub>] = δ<sub>jk</sub>E<sub>il</sub> − δ<sub>li</sub>E<sub>kj</sub>.</p>
-
+<p>Untuk matriks satuan E<sub>ij</sub> dan E<sub>kl</sub>, berlaku [E<sub>ij</sub>, E<sub>kl</sub>] = δ<sub>jk</sub>E<sub>il</sub> − δ<sub>li</sub>E<sub>kj</sub>. Rumus ini mengikuti aturan indeks, bukan perkalian komutatif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung E<sub>ij</sub>E<sub>kl</sub> dengan memeriksa apakah j = k. Langkah 2: Hitung E<sub>kl</sub>E<sub>ij</sub> dengan memeriksa apakah l = i. Langkah 3: Kurangkan hasil kedua dari hasil pertama; untuk [E<sub>12</sub>, E<sub>23</sub>], hasilnya E<sub>13</sub> − 0 = E<sub>13</sub>.</p>
-
+<p>Langkah 1: Hitung E<sub>ij</sub>E<sub>kl</sub> dengan memeriksa j = k. Langkah 2: Hitung E<sub>kl</sub>E<sub>ij</sub> dengan memeriksa l = i. Langkah 3: Kurangkan hasil kedua dari hasil pertama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: [E<sub>12</sub>, E<sub>21</sub>] = E<sub>11</sub> − E<sub>22</sub>, sebab kedua hasil kali memenuhi syarat indeks yang sesuai. Latihan: Hitung [E<sub>23</sub>, E<sub>12</sub>]. (Kunci: 0 − E<sub>13</sub> = −E<sub>13</sub>.)</p>
-
+<p>Contoh terhitung: Hitung [E<sub>12</sub>, E<sub>23</sub>]. Verifikasi: (1) E<sub>12</sub>E<sub>23</sub> = E<sub>13</sub>, karena indeks tengah cocok; (2) E<sub>23</sub>E<sub>12</sub> = 0, karena 3 ≠ 1; (3) selisihnya E<sub>13</sub>. Koefisien E<sub>13</sub> adalah 1. Selain itu, [E<sub>12</sub>, E<sub>21</sub>] = E<sub>11</sub> − E<sub>22</sub>. Latihan: Hitung [E<sub>23</sub>, E<sub>32</sub>]. (Kunci: E<sub>22</sub> − E<sub>33</sub>.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan menggunakan matriks persegi berukuran cukup besar agar semua indeks yang muncul sah. Rumus berlaku atas medan apa pun. Identitas Jacobi untuk komutator matriks mengikuti dari asosiativitas perkalian matriks.</p>
-
+<p>Rumus berlaku untuk matriks persegi berukuran sama. Hitung kedua urutan perkalian secara terpisah sebelum mengurangkannya.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-02A, definisi komutator; B30-02B, identitas Jacobi; Pemakai: B30-02D, B30-02E; Orientasi: Gunakan rumus komutator matriks untuk memeriksa sifat jejak dan membandingkan braket dengan perkalian asosiatif; Catatan: ID B30-02C; periksa kedua kondisi indeks sebelum mengurangkan hasil kali; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2).</p>
-
+<p>Alat: subbab A dan B, yaitu definisi komutator dan sifat Lie-nya. Pemakai: subbab D untuk menghitung jejak komutator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2; Erdmann &amp; Wildon (2006) Bab 1.</p>
 </details>
+
 <details>
 <summary><h3>D. Jejak komutator</h3></summary>
-<p><strong>Catatan:</strong> ID B30-02D; Untuk matriks persegi X dan Y, jejak komutator bernilai nol: tr([X,Y]) = tr(XY) − tr(YX) = 0. Pada [2E<sub>12</sub>, 3E<sub>21</sub>], kedua hasil kali menyumbang jejak 6, sehingga selisihnya 2 × 3 − 3 × 2 = 0.</p>
-
+<p><strong>Catatan:</strong> Jejak matriks X ialah tr(X) = ∑<sub>i</sub>X<sub>ii</sub>. Untuk matriks persegi X dan Y, tr(XY) = tr(YX), sehingga jejak [X, Y] = 0.</p>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa jejak komutator dua matriks persegi bernilai nol dan menghitung contoh dengan matriks satuan.</p>
-
+<p>Menghitung jejak komutator dan menjelaskan pembatalan dalam jumlah indeks.</p>
 <h4>Poin bahasan</h4>
-<p>• Menulis tr(XY) sebagai jumlah entri; • menukar indeks penjumlahan; • menyimpulkan tr([X,Y]) = 0.</p>
-
+<p>• Menulis jejak sebagai jumlah unsur diagonal; • menukar indeks; • membuktikan tr([X, Y]) = 0.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jejak matriks X didefinisikan sebagai tr(X) = Σ<sub>i</sub>X<sub>ii</sub>. Untuk X dan Y berukuran sama, tr(XY) = Σ<sub>i,j</sub>X<sub>ij</sub>Y<sub>ji</sub>. Menukar nama indeks i dan j menunjukkan bahwa tr(XY) = tr(YX).</p>
-
+<p>Jika X = (X<sub>ij</sub>) dan Y = (Y<sub>ij</sub>), maka tr(XY) = ∑<sub>i,j</sub>X<sub>ij</sub>Y<sub>ji</sub>. Menukar nama indeks i dan j menghasilkan tr(YX). Karena itu, jejak setiap komutator matriks bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis tr(XY) = Σ<sub>i,j</sub>X<sub>ij</sub>Y<sub>ji</sub>. Langkah 2: Tulis tr(YX) = Σ<sub>i,j</sub>Y<sub>ij</sub>X<sub>ji</sub>, lalu tukar indeks i dan j. Langkah 3: Gunakan kesamaan kedua jumlah untuk memperoleh tr([X,Y]) = tr(XY) − tr(YX) = 0.</p>
-
+<p>Langkah 1: Gunakan [X, Y] = XY − YX. Langkah 2: Tulis tr(XY) dan tr(YX) sebagai jumlah unsur diagonal. Langkah 3: Tukar indeks pada salah satu jumlah dan simpulkan tr([X, Y]) = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk X = 2E<sub>12</sub> dan Y = 3E<sub>21</sub>, XY = 6E<sub>11</sub> dan YX = 6E<sub>22</sub>. Maka tr([X,Y]) = 6 − 6 = 0. Latihan: Hitung jejak [E<sub>12</sub>, E<sub>23</sub>]. (Kunci: [E<sub>12</sub>, E<sub>23</sub>] = E<sub>13</sub>, sehingga jejaknya 0.)</p>
-
+<p>Contoh terhitung: Ambil X = 2E<sub>12</sub> dan Y = 3E<sub>21</sub>. Verifikasi: (1) XY = 6E<sub>11</sub>; (2) YX = 6E<sub>22</sub>; (3) [X, Y] = 6E<sub>11</sub> − 6E<sub>22</sub>, sehingga tr([X, Y]) = 6 − 6 = 0. Matriks berjejak nol tertutup terhadap komutator, tetapi belum tentu terhadap perkalian biasa. Latihan: Hitung jejak [4E<sub>12</sub>, 2E<sub>21</sub>]. (Kunci: Komutatornya 8E<sub>11</sub> − 8E<sub>22</sub>, jadi jejaknya 8 − 8 = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Matriks X dan Y harus persegi berukuran sama agar kedua hasil kali dan jejaknya terdefinisi. Himpunan matriks berjejak nol tertutup terhadap komutator, tetapi pada umumnya tidak tertutup terhadap perkalian matriks biasa.</p>
-
+<p>X dan Y harus persegi berukuran sama. Jejak komutator nol tidak berarti komutatornya selalu matriks nol.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-02A, definisi komutator; B30-02C, perkalian matriks satuan; Pemakai: B30-13A; Orientasi: Gunakan sifat jejak untuk menguji komutator dan membedakan penutupan terhadap braket dari penutupan terhadap perkalian biasa; Catatan: ID B30-02D; pembatalan jejak berasal dari kesamaan tr(XY) dan tr(YX); Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2).</p>
+<p>Alat: subbab C, yaitu aturan perkalian matriks satuan. Pemakai: pembahasan aljabar matriks berjejak nol pada bab berikutnya.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2; Erdmann &amp; Wildon (2006) Bab 1.</p>
+</details>
 
+<details>
+<summary><h3>E. Komutator tidak asosiatif</h3></summary>
+<p><strong>Catatan:</strong> Perkalian matriks bersifat asosiatif, tetapi komutator umumnya tidak. Contoh pada aljabar Lie sl<sub>2</sub>(Q) memperlihatkan perbedaannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung dua susunan komutator bersarang untuk menunjukkan bahwa komutator bukan perkalian asosiatif.</p>
+<h4>Poin bahasan</h4>
+<p>• Menghitung komutator bersarang pada sl<sub>2</sub>; • membandingkan hasil; • membedakan asosiativitas perkalian matriks dan komutator.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Gunakan unsur e, f, h dengan relasi [h, e] = 2e, [e, f] = h, dan [h, h] = 0. Jika komutator asosiatif, maka [[h, e], f] = [h, [e, f]], tetapi contoh ini menunjukkan sebaliknya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Hitung komutator bagian dalam pada [[h, e], f]. Langkah 2: Hitung bagian dalam pada [h, [e, f]]. Langkah 3: Bandingkan hasilnya.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Dalam sl<sub>2</sub>(Q), bandingkan [[h, e], f] dengan [h, [e, f]]. Verifikasi: (1) [h, e] = 2e, sehingga [[h, e], f] = [2e, f] = 2[e, f] = 2h; (2) [e, f] = h, sehingga [h, [e, f]] = [h, h] = 0; (3) selisihnya 2h, yang tidak nol karena h ≠ 0. Jadi komutator tidak asosiatif. Latihan: Hitung [[h, e], f] − [h, [e, f]] untuk relasi yang sama. (Kunci: Hasilnya 2h.)</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh berlaku pada sl<sub>2</sub>(Q), dengan 2 ≠ 0 dan h ≠ 0. Ketidak-asosiatifan komutator tidak bertentangan dengan asosiativitas perkalian matriks.</p>
+<h4>Keterkaitan</h4>
+<p>Alat: subbab A dan C, yaitu definisi komutator dan perhitungan matriks. Pemakai: bab tentang subaljabar dan subaljabar yang dibangkitkan, yang menggunakan komutator sebagai operasi aljabar Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2; Erdmann &amp; Wildon (2006) Bab 1.</p>
+</details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (1972), §1.1–§1.2; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (2006), Bab 1–2.</p>
 </details>
 <details>
-<summary><h3>E. Braket tidak asosiatif</h3></summary>
-<p><strong>Catatan:</strong> ID B30-02E; Braket Lie tidak harus asosiatif. Pada aljabar Lie sl<sub>2</sub>(ℚ) dengan [h,e] = 2e, [e,f] = h, dan [h,h] = 0, diperoleh [[h,e],f] = 2h, sedangkan [h,[e,f]] = 0. Selisihnya 2h, bukan nol.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu membandingkan dua braket bersarang dan menggunakan hasilnya untuk menunjukkan bahwa braket Lie tidak wajib asosiatif.</p>
-
-<h4>Poin bahasan</h4>
-<p>• Menghitung braket bersarang pada sl<sub>2</sub>; • membandingkan urutan pengelompokan; • membedakan identitas Jacobi dari asosiativitas.</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Aljabar Lie sl<sub>2</sub>(ℚ) memiliki basis e, f, h dengan relasi [h,e] = 2e, [h,f] = −2f, dan [e,f] = h. Asosiativitas braket akan menuntut [[x,y],z] = [x,[y,z]] untuk semua x,y,z, tetapi identitas tersebut bukan aksioma aljabar Lie.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan relasi basis untuk menghitung [h,e] dan [e,f]. Langkah 2: Substitusikan hasilnya secara terpisah ke [[h,e],f] dan [h,[e,f]]. Langkah 3: Kurangkan kedua hasil; pada sl<sub>2</sub>(ℚ), koefisien h pada selisihnya ialah 2 × 1 − 0 = 2.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: [[h,e],f] = [2e,f] = 2h, sedangkan [h,[e,f]] = [h,h] = 0. Karena h ≠ 0, kedua pengelompokan tidak sama. Latihan: Hitung [[h,f],e] dan [h,[f,e]] pada sl<sub>2</sub>(ℚ). (Kunci: [[h,f],e] = [−2f,e] = 2h; [h,[f,e]] = [h,−h] = 0.)</p>
-
-<h4>Batas Cakupan</h4>
-<p>Contoh ini berada di atas ℚ, sehingga 2 tidak nol dan h ≠ 0. Hasilnya menunjukkan bahwa braket tidak asosiatif secara umum, bukan bahwa setiap aljabar Lie gagal memenuhi kesamaan tersebut untuk setiap pilihan unsur.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: B30-02A, definisi komutator; B30-02C, komutator matriks; Pemakai: B30-03A; Orientasi: Bedakan sifat-sifat braket Lie dari asosiativitas perkalian yang menghasilkan komutator; Catatan: ID B30-02E; uji asosiativitas dengan menghitung kedua pengelompokan secara terpisah; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2).</p>
-
-</details>
-</details>
-<details>
-<summary><h2>Bab 3: Subaljabar dan subaljabar terbangkit</h2></summary>
-<p><strong>Catatan:</strong> Rentang linear belum tentu tertutup terhadap braket. Subruang S dari aljabar Lie L merupakan subaljabar jika [S, S] ⊆ S. Subaljabar yang dibangkitkan oleh suatu himpunan adalah irisan semua subaljabar yang memuat himpunan tersebut. Subaljabar tidak otomatis merupakan ideal.</p>
-
+<summary><h2>Bab 3: Subaljabar dan subaljabar yang dibangkitkan</h2></summary>
+<p><strong>Catatan:</strong> Rentang linear belum tentu tertutup terhadap braket. Subruang S dari aljabar Lie L disebut subaljabar jika [S,S] ⊆ S. Subaljabar yang dibangkitkan suatu himpunan ialah irisan semua subaljabar yang memuatnya. Subaljabar belum tentu ideal.</p>
 <details>
 <summary><h3>A. Uji ketertutupan pada basis</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03A; periksa setiap braket pasangan vektor basis, lalu pastikan hasilnya berada dalam rentang yang diuji. Dalam aljabar Borel berukuran 2 dengan [h, e] = e, braket tersebut berada dalam rentang h dan e dengan koefisien e sebesar 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menguji apakah rentang suatu basis tertutup terhadap braket dan menentukan koefisien hasil braket pada contoh aljabar Borel berukuran 2.</p>
+<p>Pembaca mampu menguji apakah subruang merupakan subaljabar dengan memeriksa braket pasangan basisnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Bilinearitas braket; • pemeriksaan pasangan basis; • keanggotaan hasil braket dalam rentang.</p>
+<p>Manfaatkan sifat bilinear braket: periksa pasangan basis dan pastikan hasilnya berada dalam rentang yang diuji.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subaljabar Lie adalah subruang linear yang tertutup terhadap braket. Untuk S = rentang(s<sub>1</sub>, …, s<sub>r</sub>), cukup memeriksa [s<sub>i</sub>, s<sub>j</sub>] untuk setiap pasangan basis. Braket harus memenuhi sifat bergantian dan identitas Jacobi.</p>
+<p>Subruang S ⊆ L merupakan subaljabar Lie apabila [x,y] ∈ S untuk setiap x,y ∈ S. Jika S direntang s₁, …, sᵣ, cukup periksa braket pasangan unsur basis karena braket bersifat bilinear. span(h,e) menyatakan rentang linear h dan e.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tuliskan semua pasangan basis tak berulang dan hitung braketnya memakai relasi aljabar yang diberikan. Langkah 2: Nyatakan setiap hasil sebagai kombinasi linear basis S; jika ada hasil yang tak dapat dinyatakan demikian, S bukan subaljabar. Langkah 3: Untuk [h, e] = e, baca langsung koefisien e, yaitu 1, lalu pastikan h dan e memang berada dalam S.</p>
+<p>Langkah 1: Tuliskan basis subruang. Langkah 2: Hitung braket setiap pasangan basis, termasuk pasangan berulang jika perlu. Langkah 3: Nyatakan hasil sebagai kombinasi linear basis; subruang tertutup jika semua hasil berada dalam rentangnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil S = rentang(h, e) dengan [h, e] = e, [h, h] = [e, e] = 0. Semua braket pasangan basis berada dalam S, sehingga S subaljabar; koefisien e pada [h, e] adalah 1. Latihan: Untuk S = rentang(h, e) dan [h, e] = 2e, tentukan koefisien e dan apakah S tertutup. (Kunci: koefisien 2; ya, karena 2e ∈ S.)</p>
+<p>Dalam aljabar Lie Borel berdimensi dua, ambil basis h,e dengan [h,e] = e, [e,h] = −e, dan [h,h] = [e,e] = 0. Uji S = span(h,e). Langkah 1: Pasangan basisnya (h,h), (h,e), (e,h), dan (e,e). Langkah 2: Hasilnya berturut-turut 0, e, −e, dan 0. Langkah 3: Semua hasil merupakan kombinasi h dan e; jadi S tertutup dan merupakan subaljabar. Koefisien e dalam [h,e] adalah 1, dan hasilnya tetap di S. Latihan: Uji span(h) pada aljabar yang sama. (Kunci: [h,h] = 0, maka span(h) tertutup dan merupakan subaljabar.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pemeriksaan berlaku untuk subruang berdimensi hingga dengan braket Lie yang telah memenuhi aksioma. Ketertutupan internal tidak membuktikan bahwa S merupakan ideal.</p>
+<p>Uji ini mengandaikan braket bilinear dan L memenuhi identitas aljabar Lie, termasuk identitas Jacobi. Ketertutupan hanya membuktikan bahwa S subaljabar, bukan ideal.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: definisi subruang dan braket Lie; Pemakai: B30-03B, B30-03C, B30-03D, B30-03E; Orientasi: gunakan uji basis sebelum mengiriskan subaljabar atau membangkitkan subaljabar; Catatan: ID B30-03A; subaljabar harus tertutup terhadap braket internal, tetapi belum tentu ideal; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1–§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: sifat bilinear braket dan basis. Pemakai: subbab B, C, D, dan E. Uji ini menjadi dasar untuk membedakan subaljabar, pembangkitan, jumlah subaljabar, dan ideal.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1–§1.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
-
 <details>
 <summary><h3>B. Irisan subaljabar</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03B; irisan subaljabar dalam aljabar Lie yang sama juga merupakan subaljabar. Pada sl<sub>2</sub>(ℚ), irisan rentang(h, e) dan rentang(h, f) adalah rentang(h), sehingga dimensinya 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan irisan dua subaljabar melalui persamaan koordinat dan memeriksa ketertutupan irisan terhadap braket.</p>
+<p>Pembaca mampu menentukan irisan dua subaljabar dan menjelaskan mengapa irisan itu juga subaljabar.</p>
 <h4>Poin bahasan</h4>
-<p>• Menentukan vektor yang berada di kedua subaljabar; • menghitung dimensi irisan; • membuktikan ketertutupan braket.</p>
+<p>Irisan berisi unsur yang berada di kedua subruang. Periksa keanggotaan dan ketertutupan braket pada keduanya.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk subaljabar S dan T dari L, irisan S ∩ T memuat vektor yang berada sekaligus di S dan T. Jika x, y ∈ S ∩ T, maka [x, y] ∈ S dan [x, y] ∈ T, sehingga [x, y] ∈ S ∩ T.</p>
+<p>Untuk subaljabar S,T ⊆ L, S ∩ T memuat unsur yang berada di S sekaligus T. Jika x,y ∈ S ∩ T, keduanya berada di S dan T. Maka [x,y] berada di keduanya, sehingga [x,y] ∈ S ∩ T.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Nyatakan vektor umum S dan T dalam basis L yang sama. Langkah 2: Samakan koordinat kedua bentuk untuk memperoleh persamaan irisan, lalu hitung banyaknya parameter bebas. Langkah 3: Verifikasi bahwa braket dua vektor dalam irisan tetap berada di S dan T; simpulkan bahwa irisan merupakan subaljabar.</p>
+<p>Langkah 1: Tentukan unsur yang memenuhi syarat keanggotaan pada kedua subruang. Langkah 2: Ambil x,y dalam irisan dan gunakan ketertutupan S serta T. Langkah 3: Hitung basis dan dimensi irisan, lalu simpulkan bahwa irisan merupakan subaljabar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gunakan basis h, e, f untuk sl<sub>2</sub>(ℚ). Vektor dalam rentang(h, e) berbentuk ah + be, sedangkan vektor dalam rentang(h, f) berbentuk ch + df. Kesamaan memaksa b = d = 0 dan a = c, sehingga irisan = rentang(h), berdimensi 1. Latihan: Di ruang dengan basis u, v, w, tentukan irisan rentang(u, v) dan rentang(v, w). (Kunci: rentang(v), berdimensi 1.)</p>
+<p>Dalam sl₂(Q), ambil basis h,e,f dengan [h,e] = 2e, [h,f] = −2f, dan [e,f] = h. Tetapkan S = span(h,e) dan T = span(h,f). Langkah 1: S memuat ah + be, sedangkan T memuat ch + df. Kesamaan unsur mengharuskan b = d = 0 karena h,e,f bebas linear. Langkah 2: S ∩ T = span(h), berdimensi 1. Langkah 3: [h,h] = 0, sehingga irisan tertutup dan merupakan subaljabar. Rumus dimensi memberi dim S + dim T − dim(S + T) = 2 + 2 − 3 = 1. Latihan: Tentukan dimensi span(h,e) ∩ span(e,f). (Kunci: Irisannya span(e), berdimensi 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kedua subaljabar harus berada dalam aljabar Lie yang sama. Rumus dimensi dimensi S ∩ T = dimensi S + dimensi T − dimensi(S + T) dapat digunakan untuk ruang berdimensi hingga.</p>
+<p>Argumen berlaku untuk irisan sejumlah subaljabar dalam aljabar Lie yang sama. Rumus dimensi digunakan pada ruang berdimensi hingga; periksa pula perhitungan basis.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-03A; Pemakai: B30-03C; Orientasi: irisan memberi cara membentuk subaljabar dari subaljabar yang sudah diketahui; Catatan: ID B30-03B; unsur irisan harus memenuhi syarat keanggotaan pada kedua subaljabar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1–§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: uji ketertutupan subbab A. Pemakai: subbab C tentang pembangkitan dan D tentang jumlah. Berbeda dari jumlah, irisan dua subaljabar selalu tertutup terhadap braket.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1–§1.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
-
 <details>
-<summary><h3>C. Pembangkitan dengan kata braket</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03C; untuk membangkitkan subaljabar, mulai dari rentang generator lalu tambahkan braket yang belum berada di dalamnya. Dalam sl<sub>2</sub>(ℚ), generator e dan f menghasilkan h melalui [e, f] = h.</p>
+<summary><h3>C. Pembangkitan dengan kata-kata braket</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membangun subaljabar terkecil yang memuat generator dengan menambahkan hasil braket secara bertahap.</p>
+<p>Pembaca mampu membangun subaljabar terkecil yang memuat himpunan tertentu dengan menambahkan hasil braket yang belum termuat.</p>
 <h4>Poin bahasan</h4>
-<p>• Memulai dari rentang generator; • menambahkan braket secara berulang; • mengenali tahap ketika rentang sudah stabil.</p>
+<p>Mulai dari rentang linear pembangkit, tambahkan hasil braket berulang kali, dan hentikan saat ruang tidak bertambah.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk A ⊆ L, subaljabar yang dibangkitkan A adalah irisan semua subaljabar yang memuat A. Secara bertahap, tetapkan S<sub>0</sub> = rentang(A) dan S<sub>n+1</sub> = S<sub>n</sub> + [S<sub>n</sub>, S<sub>n</sub>], dengan [S<sub>n</sub>, S<sub>n</sub>] berarti rentang semua braket unsur S<sub>n</sub>.</p>
+<p>Subaljabar yang dibangkitkan A ialah irisan semua subaljabar yang memuat A. Prosedur bertahap ditulis S₀ = span(A), Sₙ₊₁ = Sₙ + [Sₙ,Sₙ]. Pada dimensi hingga, tahap stabil merupakan subaljabar yang dibangkitkan A.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Bentuk S<sub>0</sub> dari rentang generator dan pilih basisnya. Langkah 2: Hitung braket setiap pasangan basis, lalu tambahkan hasil yang bebas linear dari basis sebelumnya untuk memperoleh S<sub>1</sub> dan tahap berikutnya. Langkah 3: Hentikan ketika S<sub>n+1</sub> = S<sub>n</sub>; ruang stabil itu tertutup terhadap braket dan merupakan subaljabar terbangkit.</p>
+<p>Langkah 1: Bentuk S₀ dengan merentang semua pembangkit. Langkah 2: Hitung braket unsur yang diperoleh dan tambahkan hasil yang belum berada dalam ruang. Langkah 3: Ulangi hingga tertutup, lalu pastikan hasilnya terkandung dalam setiap subaljabar yang memuat pembangkit.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam sl<sub>2</sub>(ℚ), mulai dari e dan f. Braket [e, f] = h menambah satu arah bebas, sehingga rentang(e, f, h) berdimensi 3 dan sama dengan sl<sub>2</sub>(ℚ). Latihan: Dalam aljabar Heisenberg dengan basis x, y, z dan [x, y] = z, berapa dimensi subaljabar yang dibangkitkan x dan y? (Kunci: 3, karena subaljabarnya rentang(x, y, z).)</p>
+<p>Dalam sl₂(Q), ambil pembangkit e dan f, dengan [e,f] = h, [h,e] = 2e, dan [h,f] = −2f. Langkah 1: S₀ = span(e,f), berdimensi 2. Langkah 2: [e,f] = h menambah unsur bebas linear, sehingga S₁ = span(e,f,h), berdimensi 3. Langkah 3: Braket antarelemen basis S₁ tetap berada di S₁, sesuai relasi tersebut. Jadi subaljabar yang dibangkitkan e dan f adalah seluruh sl₂(Q). Latihan: Dalam aljabar Lie yang sama, tentukan subaljabar yang dibangkitkan h saja. (Kunci: span(h), sebab [h,h] = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Setiap tahap menggunakan rentang hasil braket, bukan hanya daftar braket mentah. Dalam aljabar berdimensi hingga, proses meningkat ini akhirnya stabil.</p>
+<p>Proses bertahap menggunakan aljabar Lie berdimensi hingga agar rangkaian ruang yang bertambah akhirnya stabil. Hasil braket baru tidak selalu bebas linear dari unsur sebelumnya.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-03A, B30-03B; Pemakai: B30-03D; Orientasi: pembangkitan menunjukkan bagaimana braket dapat menambahkan arah di luar rentang awal; Catatan: ID B30-03C; subaljabar terbangkit merupakan subaljabar terkecil yang memuat generator; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1–§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: uji basis pada subbab A dan relasi braket aljabar. Pemakai: subbab D, yang membandingkan jumlah subaljabar dengan subaljabar yang dibangkitkan oleh gabungannya.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1–§1.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
-
 <details>
-<summary><h3>D. Jumlah subaljabar dapat gagal tertutup</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03D; jumlah dua subaljabar belum tentu subaljabar karena braket silang dapat berada di luar jumlah itu. Dalam sl<sub>2</sub>(ℚ), ambil S = ℚe dan T = ℚf. Braket [e, f] = h tidak berada dalam S + T.</p>
+<summary><h3>D. Jumlah subaljabar dapat gagal menjadi subaljabar</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menunjukkan bahwa jumlah dua subaljabar dapat gagal tertutup dengan menghitung braket silang dan menguji keanggotaannya.</p>
+<p>Pembaca mampu menguji ketertutupan jumlah dua subaljabar terhadap braket silang.</p>
 <h4>Poin bahasan</h4>
-<p>• Memeriksa braket antara unsur dua subaljabar; • menguji keanggotaan dalam jumlah; • memberikan contoh penyangkal.</p>
+<p>Jumlah dua subruang merupakan subruang. Agar menjadi subaljabar, braket unsur dari kedua subruang juga harus berada di dalamnya.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jumlah S + T = {s + t : s ∈ S, t ∈ T} adalah subruang. Agar menjadi subaljabar, jumlah itu juga harus tertutup terhadap braket. Braket silang [S, T] tidak otomatis berada dalam S + T.</p>
+<p>Untuk subruang S,T ⊆ L, S + T = {s + t : s ∈ S, t ∈ T}. Jika S dan T subaljabar, braket internal masing-masing berada di S atau T. Namun, [s,t] untuk s ∈ S dan t ∈ T belum tentu berada di S + T.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan S dan T masing-masing tertutup terhadap braket internal. Langkah 2: Hitung [s, t] untuk unsur basis s dari S dan t dari T. Langkah 3: Uji apakah hasilnya merupakan kombinasi linear basis S + T; jika tidak, jumlah tersebut bukan subaljabar.</p>
+<p>Langkah 1: Tentukan basis S + T. Langkah 2: Hitung braket antara unsur basis S dan T. Langkah 3: Uji apakah semua hasil termasuk S + T; satu hasil di luar cukup menyangkal ketertutupan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di sl<sub>2</sub>(ℚ), S = ℚe dan T = ℚf adalah subaljabar satu dimensi karena [e, e] = [f, f] = 0. Namun, S + T = rentang(e, f), sedangkan [e, f] = h dan h bebas linear dari e, f. Jadi S + T bukan subaljabar. Latihan: Di aljabar Heisenberg dengan [x, y] = z, apakah jumlah ℚx dan ℚy merupakan subaljabar? (Kunci: tidak; [x, y] = z tidak berada dalam rentang(x, y).)</p>
+<p>Dalam sl₂(Q), tetapkan S = span(e) dan T = span(f). Keduanya berdimensi 1 dan merupakan subaljabar karena [e,e] = [f,f] = 0. Langkah 1: S + T = span(e,f). Langkah 2: Braket silang [e,f] = h. Langkah 3: h tidak berada di span(e,f), sebab e,f,h bebas linear. Jadi S + T bukan subaljabar. Koefisien h dalam hasil braket adalah 1, bukan 0, sehingga hasil itu di luar jumlah. Latihan: Apakah span(e) + span(h) subaljabar dalam sl₂(Q)? (Kunci: Tidak; [h,e] = 2e berada dalam jumlah, demikian pula [e,h] = −2e. Jadi ya, jumlah tersebut subaljabar.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini menunjukkan kegagalan yang mungkin terjadi, bukan bahwa setiap jumlah subaljabar gagal. Jika braket silang berada dalam S + T, jumlah tersebut tertutup.</p>
+<p>Contoh menunjukkan kemungkinan gagal, bukan kegagalan setiap pasangan. S + T merupakan subaljabar jika semua braket silang berada di dalamnya.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-03A, B30-03C; Pemakai: B30-03E; Orientasi: gunakan braket silang untuk membedakan jumlah sebagai subruang dari jumlah sebagai subaljabar; Catatan: ID B30-03D; dalam contoh sl<sub>2</sub>(ℚ), koefisien h pada [e, f] adalah 1 dan h berada di luar S + T; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1–§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: pembangkitan subaljabar pada subbab C dan uji ketertutupan pada subbab A. Pemakai: subbab E, yang membedakan ketertutupan internal dari syarat ideal.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1–§1.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
-
 <details>
-<summary><h3>E. Subaljabar bukan ideal</h3></summary>
-<p><strong>Catatan:</strong> ID B30-03E; ideal harus memenuhi [L, I] ⊆ I, sedangkan subaljabar hanya mensyaratkan [I, I] ⊆ I. Dalam sl<sub>2</sub>(ℚ), ℚh merupakan subaljabar, tetapi bukan ideal karena [e, h] = −2e tidak berada di ℚh.</p>
+<summary><h3>E. Subaljabar yang bukan ideal</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan syarat subaljabar dan ideal serta menggunakan braket dengan unsur di luar subaljabar sebagai uji kegagalan menjadi ideal.</p>
+<p>Pembaca mampu membedakan syarat subaljabar dan ideal melalui braket dengan unsur di luar subruang.</p>
 <h4>Poin bahasan</h4>
-<p>• Menguji braket internal; • memeriksa braket dengan unsur aljabar Lie di luar subruang; • memberi saksi bahwa syarat ideal gagal.</p>
+<p>Subaljabar tertutup terhadap braket internal. Ideal I harus memenuhi [L,I] ⊆ I, sehingga pengujian melibatkan unsur aljabar Lie di luar I.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subruang I dari L merupakan ideal jika [x, y] ∈ I untuk setiap x ∈ L dan y ∈ I. Syarat ini lebih kuat daripada syarat subaljabar, yang hanya menguji x, y ∈ I. Notasi ℚh berarti rentang h atas medan ℚ.</p>
+<p>Subruang I ⊆ L disebut ideal jika [x,y] ∈ I untuk semua x ∈ L dan y ∈ I. Setiap ideal merupakan subaljabar, tetapi tidak setiap subaljabar merupakan ideal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Periksa apakah braket pasangan unsur basis subruang tetap berada di dalamnya; jika ya, subruang itu subaljabar. Langkah 2: Pilih unsur basis L di luar subruang dan hitung braketnya dengan basis subruang. Langkah 3: Jika satu hasil braket berada di luar subruang, hasil itu menjadi saksi bahwa subruang bukan ideal.</p>
+<p>Langkah 1: Periksa ketertutupan subruang kandidat terhadap braket sesama unsurnya. Langkah 2: Pilih x ∈ L dan y dalam kandidat. Langkah 3: Hitung [x,y]; jika hasilnya di luar subruang, kandidat bukan ideal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di sl<sub>2</sub>(ℚ), S = ℚh tertutup secara internal karena [h, h] = 0. Namun, [e, h] = −2e dan e ∉ S. Koefisien e adalah −2, sehingga S bukan ideal. Latihan: Dalam aljabar Heisenberg dengan basis x, y, z dan [x, y] = z, apakah ℚx merupakan ideal? (Kunci: bukan; [y, x] = −z dan z ∉ ℚx.)</p>
+<p>Dalam sl₂(Q), tetapkan I = span(h). Langkah 1: [h,h] = 0, maka I tertutup dan merupakan subaljabar. Langkah 2: Pilih e ∈ sl₂(Q) dan h ∈ I. Langkah 3: Relasi [e,h] = −2e memberi hasil dengan koefisien e sebesar −2. Karena e tidak berada dalam span(h), [e,h] ∉ I; akibatnya I bukan ideal. Latihan: Apakah span(e) ideal dalam sl₂(Q)? (Kunci: Tidak, sebab [f,e] = −h tidak berada dalam span(e).)</p>
 <h4>Batas Cakupan</h4>
-<p>Satu braket yang keluar dari subruang cukup untuk membuktikan bahwa subruang bukan ideal. Untuk membuktikan bahwa suatu subruang adalah ideal, semua braket [L, I] harus berada di dalam I.</p>
+<p>Contoh ini berlaku atas Q dan memakai relasi baku sl₂(Q). Untuk struktur atau medan lain, periksa kembali relasi dan kebebasan linear sebelum menyimpulkan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-03A; Pemakai: B30-06E; Orientasi: periksa syarat ideal setelah memastikan ketertutupan subaljabar; Catatan: ID B30-03E; ketertutupan internal saja tidak menjamin ketertutupan terhadap tindakan unsur aljabar Lie dari luar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.1–§1.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: uji ketertutupan subaljabar pada subbab A. Pemakai: pembahasan ideal dan operasi ideal. Pemeriksaan braket internal tidak menggantikan syarat [L,I] ⊆ I.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.1–§1.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 4: Ideal dan operasi ideal</h2></summary>
-<p><strong>Catatan:</strong> Ideal I pada aljabar Lie L adalah subruang yang memenuhi [L,I] ⊆ I. Syarat ini harus diperiksa terhadap seluruh unsur L. Pusat Z(L) terdiri atas unsur yang berbraket nol dengan setiap unsur L. Semua rentang dan jumlah dalam bab ini diambil atas medan k.</p>
+<p><strong>Catatan:</strong> Ideal I pada aljabar Lie L adalah subruang dengan [L, I] ⊆ I, yakni syarat yang berlaku untuk setiap unsur L. Pusat Z(L) terdiri atas unsur yang berbraket nol dengan seluruh L. Dimensi dihitung atas medan yang dinyatakan.</p>
 
 <details>
 <summary><h3>A. Kernel sebagai ideal pendahuluan</h3></summary>
-<p><strong>Catatan:</strong> ID B30-04A; Kernel homomorfisme Lie merupakan ideal karena peta mempertahankan braket. Untuk aljabar Borel berdimensi dua dengan basis h,e dan [h,e]=e, peta φ:h↦1, e↦0 ke aljabar Lie berdimensi satu memiliki kernel ke. Dimensi kernel adalah 2 − 1 = 1.</p>
+<p><strong>Catatan:</strong> Kernel homomorfisme aljabar Lie merupakan ideal karena homomorfisme mempertahankan braket.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa kernel homomorfisme Lie adalah ideal dan menghitung dimensinya pada contoh berdimensi hingga.</p>
+<p>Pembaca mampu membuktikan bahwa kernel homomorfisme merupakan ideal dan menghitung dimensinya dalam contoh dua dimensi.</p>
 <h4>Poin bahasan</h4>
-<p>• Menerapkan sifat pemertahanan braket; • memeriksa syarat ideal terhadap seluruh L; • menggunakan teorema dimensi kernel dan citra.</p>
+<p>• Definisi kernel; • pelestarian braket; • syarat ideal [L, I] ⊆ I; • dimensi kernel.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Homomorfisme Lie φ:L → M memenuhi φ([x,y])=[φ(x),φ(y)]. Kernel φ adalah {x ∈ L : φ(x)=0}. Ideal I memenuhi [L,I] ⊆ I. Untuk x ∈ L dan i ∈ ker φ, φ([x,i])=[φ(x),0]=0, sehingga [x,i] ∈ ker φ.</p>
+<p>Misalkan φ: L → M homomorfisme aljabar Lie. Kernel φ ialah ker φ = {x ∈ L: φ(x) = 0}. Untuk x ∈ L dan u ∈ ker φ, berlaku φ([x, u]) = [φ(x), φ(u)] = [φ(x), 0] = 0. Jadi [x, u] ∈ ker φ dan ker φ merupakan ideal L.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan citra φ dari nilai φ pada suatu basis L. Langkah 2: Selesaikan φ(x)=0 untuk menyatakan kernel sebagai subruang. Langkah 3: Periksa [x,i] untuk x pada pembangkit L dan i pada pembangkit kernel, atau gunakan identitas φ([x,i])=0 untuk membuktikan syarat ideal.</p>
+<p>Langkah 1: Tentukan unsur yang dipetakan ke nol. Langkah 2: Ambil x ∈ L dan u ∈ ker φ, lalu hitung φ([x, u]) dengan sifat homomorfisme. Langkah 3: Simpulkan [L, ker φ] ⊆ ker φ; jika dimensinya hingga, gunakan dim L = dim ker φ + dim im φ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil L dengan basis h,e, [h,e]=e, dan M berdimensi satu dengan braket nol. Tetapkan φ(h)=1 dan φ(e)=0. Karena φ([h,e])=φ(e)=0=[1,0], φ adalah homomorfisme. Kernel φ=ke, berdimensi 1, dan [h,e]=e ∈ ke. Latihan: Untuk pemetaan nol ψ:L → M, tentukan kernel dan dimensinya jika dim L=3. (Kunci: ker ψ=L dan dimensinya 3.)</p>
+<p>Contoh: Ambil L berbasis h, e dengan [h, e] = e, serta M = ℚ dengan braket nol. Tetapkan φ(h) = 1 dan φ(e) = 0. Langkah 1: φ(ah + be) = a, sehingga ker φ = ℚe. Langkah 2: [h, e] = e ∈ ℚe dan [e, e] = 0 ∈ ℚe. Langkah 3: Karena h, e membangun L, [L, ker φ] ⊆ ker φ; dim ker φ = 2 − 1 = 1. Latihan: Tentukan kernel peta ψ(h) = 0 dan ψ(e) = 1, jika peta itu homomorfisme ke aljabar berdimensi satu dengan braket nol. (Kunci: Peta itu bukan homomorfisme, sebab ψ([h, e]) = 1, sedangkan [ψ(h), ψ(e)] = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan k dan aljabar Lie berdimensi hingga. Braket diasumsikan memenuhi sifat antisimetris dan identitas Jacobi. Pemeriksaan pada pembangkit sah karena braket bilinear.</p>
+<p>Argumen berlaku untuk homomorfisme aljabar Lie atas medan yang sama. Contoh ini tidak mengklasifikasikan seluruh ideal aljabar tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Sifat pemertahanan braket oleh homomorfisme; Pemakai: B30-04B, B30-04C, B30-04D, B30-04E; Orientasi: Menjadi dasar pemeriksaan ideal dan operasi subruang; Catatan: ID B30-04A; gunakan seluruh pembangkit aljabar saat menguji syarat ideal; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1).</p>
+<p>Alat: definisi homomorfisme dan braket. Pemakai: subbab B dan C. Sifat kernel sebagai ideal menjadi dasar pemahaman operasi pada ideal dan aljabar turunan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>B. Jumlah dan irisan ideal</h3></summary>
-<p><strong>Catatan:</strong> ID B30-04B; Jika I dan J ideal dalam L, maka I+J dan I ∩ J juga ideal. Untuk jumlah subruang berdimensi hingga, dim(I+J)=dim I+dim J−dim(I∩J). Rumus ini menghitung dimensi jumlah, bukan dimensi gabungan sebagai himpunan.</p>
+<p><strong>Catatan:</strong> Jumlah dan irisan dua ideal merupakan ideal. Rumus dimensi jumlah menghindari penghitungan irisan dua kali.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan ketertutupan jumlah dan irisan ideal serta menggunakan rumus dimensi jumlah subruang.</p>
+<p>Pembaca mampu memeriksa sifat ideal untuk jumlah dan irisan serta menghitung dimensi jumlah.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengembangkan [x,i+j] dengan bilinearitas; • membuktikan syarat ideal untuk irisan; • membedakan jumlah ideal dari jumlah subaljabar umum.</p>
+<p>• Penutupan jumlah terhadap braket; • penutupan irisan; • rumus dimensi jumlah subruang; • perbedaan jumlah ideal dan jumlah subaljabar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>I+J={i+j : i ∈ I, j ∈ J}; I∩J memuat unsur yang berada di kedua ideal. Untuk x ∈ L, i ∈ I, dan j ∈ J, [x,i+j]=[x,i]+[x,j]. Untuk u ∈ I∩J, [x,u] berada di I dan J, sehingga berada di irisan.</p>
+<p>Untuk subruang I, J ⊆ L, jumlahnya ialah I + J = {u + v: u ∈ I, v ∈ J}. Jika I dan J ideal, [x, u + v] = [x, u] + [x, v] ∈ I + J untuk x ∈ L. Jika u ∈ I ∩ J, [x, u] berada di I dan J, sehingga berada di I ∩ J. Maka I + J dan I ∩ J merupakan ideal. Untuk ruang berdimensi hingga, dim(I + J) = dim I + dim J − dim(I ∩ J).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Nyatakan unsur jumlah sebagai i+j dan gunakan bilinearitas braket. Langkah 2: Terapkan [L,I] ⊆ I dan [L,J] ⊆ J untuk memperoleh [L,I+J] ⊆ I+J. Langkah 3: Untuk irisan, gunakan keanggotaan u di I dan J; untuk dimensi jumlah, kurangi dimensi irisan dari jumlah dimensi kedua subruang.</p>
+<p>Langkah 1: Nyatakan unsur jumlah sebagai u + v, dengan u ∈ I dan v ∈ J. Langkah 2: Braketi dengan sembarang x ∈ L dan gunakan sifat ideal I serta J. Langkah 3: Hitung dimensi dengan rumus jumlah subruang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam aljabar Borel dengan basis h,e dan [h,e]=e, ambil I=ke dan J=L. Keduanya ideal, I∩J=I, sehingga dim(I+J)=1+2−1=2. Latihan: Di ruang vektor berdimensi empat, dua ideal I dan J masing-masing berdimensi 2 dan memiliki irisan berdimensi 0. Hitung dimensi I+J. (Kunci: 2+2−0=4.)</p>
+<p>Contoh: Misalkan L berbasis h, e dengan [h, e] = e, I = ℚe, dan J = L. Langkah 1: I ideal karena [h, e] = e ∈ I dan [e, e] = 0 ∈ I; J ideal karena [L, L] ⊆ L. Langkah 2: I ∩ J = I, berdimensi 1; dim I = 1 dan dim J = 2. Langkah 3: dim(I + J) = 1 + 2 − 1 = 2, sesuai I + J = L. Latihan: Jika dim I = 2, dim J = 3, dan dim(I ∩ J) = 1, hitung dim(I + J). (Kunci: 2 + 3 − 1 = 4.)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus dimensi berlaku untuk subruang berdimensi hingga. Kesimpulan ketertutupan menggunakan asumsi bahwa I dan J merupakan ideal dari aljabar Lie yang sama.</p>
+<p>Rumus dimensi berlaku untuk ruang berdimensi hingga. Sifat ideal harus diperiksa terhadap semua x ∈ L.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Definisi ideal dan bilinearitas braket dari B30-04A; Pemakai: B30-04C dan pembahasan hasil bagi; Orientasi: Menggabungkan dan membandingkan ideal dalam satu aljabar; Catatan: ID B30-04B; jangan menyimpulkan jumlah dua subaljabar umum tertutup terhadap braket tanpa bukti; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1).</p>
+<p>Alat: definisi ideal pada awal bab. Pemakai: subbab C. Jumlah dan irisan membantu membangun ideal dari ideal yang telah diketahui.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>C. Aljabar turunan sebagai ideal</h3></summary>
-<p><strong>Catatan:</strong> ID B30-04C; Aljabar turunan [L,L] adalah rentang semua braket [x,y] dengan x,y ∈ L. Identitas Jacobi memastikan [L,[L,L]] ⊆ [L,L], sehingga [L,L] merupakan ideal. Pada aljabar Borel dengan [h,e]=e, aljabar turunannya adalah ke dan berdimensi satu.</p>
+<p><strong>Catatan:</strong> Aljabar turunan [L, L] direntang oleh braket [x, y]. Identitas Jacobi memastikan ruang ini merupakan ideal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan aljabar turunan dan membuktikan bahwa aljabar tersebut ideal menggunakan identitas Jacobi.</p>
+<p>Pembaca mampu membuktikan bahwa aljabar turunan merupakan ideal dan menghitungnya untuk aljabar dua dimensi.</p>
 <h4>Poin bahasan</h4>
-<p>• Mendefinisikan [L,L] sebagai rentang braket; • menerapkan Jacobi pada [x,[y,z]]; • menghitung dimensi citra peta braket.</p>
+<p>• Definisi [L, L]; • identitas Jacobi; • penutupan terhadap braket dengan L; • penghitungan ruang hasil.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>[L,L]=span{[x,y] : x,y ∈ L}. Identitas Jacobi memberikan [x,[y,z]]=[[x,y],z]+[y,[x,z]], dengan setiap suku di ruas kanan merupakan braket unsur L. Karena itu, setiap [x,[y,z]] berada di [L,L].</p>
+<p>Aljabar turunan L ialah [L, L] = span{[u, v]: u, v ∈ L}. Untuk x, u, v ∈ L, identitas Jacobi memberikan [x, [u, v]] = [[x, u], v] + [u, [x, v]]. Kedua suku di ruas kanan merupakan braket dua unsur L, sehingga termasuk [L, L]. Dengan linearitas, [L, [L, L]] ⊆ [L, L].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung braket pasangan unsur suatu basis L; braket pasangan lain ditentukan oleh bilinearitas dan antisimetrisitas. Langkah 2: Ambil rentang semua hasil braket untuk memperoleh [L,L]. Langkah 3: Gunakan identitas Jacobi untuk menunjukkan bahwa braket unsur L dengan pembangkit [L,L] tetap berada di [L,L].</p>
+<p>Langkah 1: Hitung braket pasangan unsur basis L. Langkah 2: Ambil rentang linear semua hasilnya untuk menentukan [L, L]. Langkah 3: Gunakan identitas Jacobi untuk memeriksa bahwa braket setiap x ∈ L dengan [L, L] tetap berada di [L, L].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk L dengan basis h,e dan [h,e]=e, satu-satunya braket basis tak nol hingga tanda adalah e. Maka [L,L]=ke dan dimensinya 1. Latihan: Jika L abelian dan berdimensi 3, tentukan [L,L]. (Kunci: [L,L]={0}, berdimensi 0.)</p>
+<p>Contoh: Ambil L berbasis h, e dengan [h, e] = e, [e, h] = −e, dan braket unsur basis dengan dirinya sendiri nol. Langkah 1: Semua braket basis bernilai 0, e, atau −e. Langkah 2: Karena e muncul sebagai [h, e], [L, L] = ℚe dan dim[L, L] = 1. Langkah 3: [h, e] = e ∈ ℚe dan [e, e] = 0 ∈ ℚe, jadi [L, [L, L]] ⊆ [L, L]. Latihan: Jika semua braket dalam L bernilai nol dan dim L = 3, tentukan [L, L] dan dimensinya. (Kunci: [L, L] = {0}, berdimensi 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan menggunakan aljabar Lie dan identitas Jacobi. Tidak dibahas deret turunan berulang maupun klasifikasi aljabar terpecahkan.</p>
+<p>Pembuktian menggunakan identitas Jacobi dan linearitas. Contoh ini tidak menggolongkan semua aljabar Lie yang aljabar turunannya berdimensi satu.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Identitas Jacobi dan definisi ideal; Pemakai: Pembahasan aljabar terpecahkan dan struktur hasil bagi; Orientasi: Menghasilkan ideal kanonis dari semua braket dalam L; Catatan: ID B30-04C; hitung rentang braket setelah memeriksa pasangan basis; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1).</p>
+<p>Alat: identitas Jacobi. Pemakai: pembahasan keterpecahan dan nilpotensi pada bab berikutnya. Aljabar turunan merupakan ukuran dasar ketidakkomutatifan L.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>D. Pusat sebagai ideal</h3></summary>
-<p><strong>Catatan:</strong> ID B30-04D; Pusat Z(L)={z ∈ L : [x,z]=0 untuk setiap x ∈ L} merupakan ideal. Untuk aljabar Heisenberg H dengan basis x,y,z dan [x,y]=z sentral, syarat komutasi memaksa koefisien x dan y nol sehingga Z(H)=ℚz berdimensi 1.</p>
+<p><strong>Catatan:</strong> Pusat adalah ideal yang berbraket nol dengan seluruh aljabar. Pusat berbeda dari pemusat suatu himpunan, yang hanya mensyaratkan braket nol dengan unsur himpunan itu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan pusat dengan menyelesaikan sistem persamaan komutator terhadap pembangkit aljabar.</p>
+<p>Pembaca mampu menentukan pusat aljabar matriks dua kali dua dengan menyelesaikan persamaan komutator.</p>
 <h4>Poin bahasan</h4>
-<p>• Menguji [x,z]=0 pada pembangkit; • membuktikan pusat adalah ideal; • membedakan pusat dari pemusat suatu himpunan.</p>
+<p>• Definisi pusat; • persamaan [x, z] = 0; • kendala pada entri matriks; • perbedaan pusat dan pemusat.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Z(L) adalah himpunan unsur yang braketnya nol dengan semua unsur L. Untuk z ∈ Z(L), x,y ∈ L, berlaku [x,[y,z]]=0, sehingga [y,z]=0; khususnya [L,Z(L)]={0} ⊆ Z(L). Dalam aljabar matriks, braket adalah [A,B]=AB−BA.</p>
+<p>Pusat L ialah Z(L) = {z ∈ L: [x, z] = 0 untuk setiap x ∈ L}. Untuk z ∈ Z(L), [x, z] = 0 ∈ Z(L) bagi setiap x ∈ L. Jadi [L, Z(L)] ⊆ Z(L), sehingga pusat merupakan ideal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis unsur umum z berdasarkan basis L. Langkah 2: Bentuk persamaan [x,z]=0 untuk setiap x pada pembangkit L, lalu selesaikan sistem linearnya. Langkah 3: Nyatakan himpunan solusi sebagai subruang, tentukan dimensinya, dan verifikasi bahwa persamaan berlaku untuk seluruh L.</p>
+<p>Langkah 1: Pilih basis L dan tuliskan unsur umum z dengan koefisien belum diketahui. Langkah 2: Hitung [x, z] untuk setiap unsur basis x dan samakan entri dengan nol. Langkah 3: Selesaikan persamaan linear; ruang solusi adalah Z(L).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam aljabar Heisenberg H dengan basis x,y,z dan [x,y]=z, tulis u=ax+by+cz. Syarat [x,u]=az=0 dan [y,u]=−bz=0 memaksa a=b=0, sehingga u=cz dan Z(H)=ℚz berdimensi 1. Latihan: Tentukan pusat aljabar Lie abelian berdimensi 4. (Kunci: Seluruh aljabar, berdimensi 4.)</p>
+<p>Contoh: Dalam aljabar Lie gl₂(ℚ), braket matriks ialah [A, B] = AB − BA. Tuliskan A = [[a, b], [c, d]]. Langkah 1: Komutator dengan E₁₁ memaksa b = 0 dan c = 0. Langkah 2: Setelah A diagonal, komutator dengan E₁₂ bernilai (a − d)E₁₂, sehingga a = d. Langkah 3: Komutator dengan E₂₁ memberi syarat sama; jadi A = aI, Z(gl₂(ℚ)) = ℚI, berdimensi 1. Verifikasi: aI berkomutasi dengan setiap matriks B karena (aI)B = B(aI). Latihan: Tentukan pusat gl₂(ℚ) jika dimensi ruang matriksnya 4. (Kunci: Z(gl₂(ℚ)) = ℚI, berdimensi 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh dibatasi pada aljabar Heisenberg dan aljabar abelian di atas ℚ. Pemusat suatu unsur tidak selalu merupakan ideal.</p>
+<p>Contoh menggunakan seluruh matriks dua kali dua atas ℚ. Pusat semua aljabar Lie tidak selalu berdimensi satu.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Sistem persamaan linear komutator; Pemakai: B30-07C dan pembahasan pemusat; Orientasi: Menentukan unsur yang berkomutasi dengan seluruh aljabar; Catatan: ID B30-04D; gunakan pembangkit lengkap, bukan hanya satu matriks uji; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1).</p>
+<p>Alat: komutator matriks dan persamaan linear. Pemakai: subbab E. Pusat adalah pemusat seluruh L, sedangkan pemusat dapat memakai himpunan yang lebih kecil.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>E. Pemusat subaljabar</h3></summary>
-<p><strong>Catatan:</strong> ID B30-04E; Untuk S ⊆ L, pemusat C<sub>L</sub>(S)={x ∈ L : [x,s]=0 untuk setiap s ∈ S}. Jika S subaljabar, identitas Jacobi menunjukkan pemusatnya tertutup terhadap braket, sehingga merupakan subaljabar. Pemusat tidak selalu ideal di L.</p>
+<summary><h3>E. Pemusat sebagai subaljabar</h3></summary>
+<p><strong>Catatan:</strong> Pemusat S mengumpulkan unsur L yang berbraket nol dengan semua unsur S. Pemusat merupakan subaljabar, tetapi tidak selalu ideal L.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menghitung pemusat dengan menyelesaikan persamaan komutator dan membedakan subaljabar dari ideal.</p>
+<p>Pembaca mampu menghitung pemusat sebuah unsur pada aljabar Lie dan membedakannya dari ideal.</p>
 <h4>Poin bahasan</h4>
-<p>• Menyatakan syarat komutasi untuk setiap unsur S; • menggunakan Jacobi untuk ketertutupan; • menguji syarat ideal secara terpisah.</p>
+<p>• Definisi pemusat; • persamaan linear untuk menghitungnya; • penutupan sebagai subaljabar; • contoh pemusat yang bukan ideal.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>C<sub>L</sub>(S)={x ∈ L : [x,s]=0 untuk semua s ∈ S}. Untuk S suatu subaljabar dan u,v ∈ C<sub>L</sub>(S), Jacobi memberi [[u,v],s]=[u,[v,s]]−[v,[u,s]]=0. Jadi [u,v] ∈ C<sub>L</sub>(S). Ketertutupan ini sendiri tidak membuktikan [L,C<sub>L</sub>(S)] ⊆ C<sub>L</sub>(S).</p>
+<p>Untuk S ⊆ L, pemusatnya ialah C<sub>L</sub>(S) = {x ∈ L: [x, s] = 0 untuk setiap s ∈ S}. Jika x dan y berada di C<sub>L</sub>(S), identitas Jacobi menunjukkan [[x, y], s] = [x, [y, s]] − [y, [x, s]] = 0. Maka [x, y] juga berada di C<sub>L</sub>(S), sehingga pemusat merupakan subaljabar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih pembangkit S dan tulis unsur umum x ∈ L. Langkah 2: Selesaikan sistem [x,s]=0 untuk setiap pembangkit s, lalu nyatakan solusi sebagai pemusat. Langkah 3: Uji apakah pemusat merupakan ideal dengan memeriksa [y,x] untuk pembangkit y ∈ L dan x pada basis pemusat.</p>
+<p>Langkah 1: Tuliskan unsur umum x ∈ L. Langkah 2: Selesaikan [x, s] = 0 untuk setiap s dalam pembangun S. Langkah 3: Uji apakah pemusat merupakan ideal dengan memeriksa [L, C<sub>L</sub>(S)] ⊆ C<sub>L</sub>(S).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam sl<sub>2</sub>(ℚ) dengan basis e,f,h dan [h,e]=2e, [h,f]=−2f, [e,f]=h, pemusat h terdiri atas x=ae+bf+ch yang memenuhi [x,h]=−2ae+2bf=0. Maka a=b=0 dan C<sub>L</sub>({h})=ℚh. Namun [e,h]=−2e ∉ ℚh, sehingga pemusat ini bukan ideal. Latihan: Di aljabar abelian berdimensi 2, tentukan pemusat himpunan kosong. (Kunci: Seluruh aljabar, berdimensi 2.)</p>
+<p>Contoh: Gunakan aljabar berbasis e, f, h dengan relasi [h, e] = 2e, [h, f] = −2f, [e, f] = h. Tentukan C<sub>L</sub>({h}). Langkah 1: Tuliskan x = ae + bf + ch. Langkah 2: [x, h] = −2ae + 2bf; agar nol, a = 0 dan b = 0. Jadi C<sub>L</sub>({h}) = ℚh, berdimensi 1. Langkah 3: Ruang ini bukan ideal, sebab [e, h] = −2e ∉ ℚh. Latihan: Dalam aljabar yang sama, tentukan C<sub>L</sub>({0}) dan dimensinya jika dim L = 3. (Kunci: C<sub>L</sub>({0}) = L, berdimensi 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ketertutupan pemusat sebagai subaljabar dinyatakan untuk S yang merupakan subaljabar. Tidak diasumsikan bahwa pemusat setiap subaljabar adalah ideal.</p>
+<p>Contoh memakai relasi yang dinyatakan dan medan ℚ. Pemusat merupakan subaljabar, tetapi tidak selalu ideal.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Persamaan komutator dan identitas Jacobi; Pemakai: Kajian subaljabar, pusat, dan tindakan dalam; Orientasi: Memusatkan perhatian pada unsur yang komutatif terhadap S; Catatan: ID B30-04E; bedakan ketertutupan terhadap braket dari syarat ideal terhadap seluruh L; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1).</p>
+<p>Alat: identitas Jacobi dan perhitungan pusat. Pemakai: pembahasan subaljabar, ideal, dan representasi. Jika S = L, pemusatnya adalah pusat Z(L).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), §1.4 dan §2.2; Karin Erdmann &amp; Mark J. Wildon, Introduction to Lie Algebras (2006), Bab 1–2.</p>
 </details>
 <details>
 <summary><h2>Bab 5: Homomorfisme dan isomorfisme</h2></summary>
-<p><strong>Catatan:</strong> Homomorfisme Lie adalah peta linear yang mempertahankan braket, bukan sekadar dimensi. Dalam bab ini, φ:L→M memenuhi φ([x,y])=[φ(x),φ(y]); kernel dan citra dipahami sebagai subruang linear. Identitas dan komposisi peta mengikuti definisi tersebut.</p>
+<p><strong>Catatan:</strong> Homomorfisme aljabar Lie ialah peta linear yang mempertahankan braket: φ([x,y]) = [φ(x),φ(y)] untuk setiap x,y ∈ L. Kesamaan dimensi tidak cukup untuk memastikan suatu peta merupakan homomorfisme. Bab ini membahas pengujian pada basis, citra, kernel, bijektivitas, invers, dan perubahan basis. Semua contoh memakai medan bilangan rasional ℚ.</p>
 
 <details>
-<summary><h3>A. Uji homomorfisme pada basis</h3></summary>
-<p><strong>Catatan:</strong> Setelah linearitas dan citra pembangkit ditetapkan, bandingkan kedua sisi identitas homomorfisme. Misalnya, untuk [h,e]=e dan peta φ(h)=1, φ(e)=0 dari aljabar dua dimensi ke ℚ berbraket nol, kedua sisi φ([h,e])=[φ(h),φ(e)] bernilai nol.</p>
-
+<summary><h3>A. Pengujian homomorfisme pada basis</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Menentukan apakah peta linear yang diberikan pada pembangkit mempertahankan braket, lalu memperluas pemeriksaan itu ke semua pasangan unsur.</p>
-
+<p>Pembaca mampu menguji apakah peta linear mempertahankan braket dengan memeriksa pasangan unsur basis.</p>
 <h4>Poin bahasan</h4>
-<p>• Membandingkan φ([e<sub>i</sub>,e<sub>j</sub>]) dengan [φ(e<sub>i</sub>),φ(e<sub>j</sub>)]. • Menggunakan bilinearitas untuk memperluas hasil dari basis. • Mengenali ketidakcocokan kedua sisi.</p>
-
+<p>Untuk setiap pasangan basis u,v, bandingkan φ([u,v]) dengan [φ(u),φ(v)]. Jika sama untuk semua pasangan basis, linearitas φ dan bilinearitas braket memastikan kesamaan berlaku untuk semua unsur. Periksa pasangan dengan braket tidak nol; pasangan lain harus tetap sesuai definisi operasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Homomorfisme Lie ialah peta linear φ:L→M dengan φ([x,y])=[φ(x),φ(y)] untuk semua x,y∈L. Pemeriksaan pada semua pasangan unsur basis cukup jika linearitas dan bilinearitas berlaku.</p>
-
+<p>Homomorfisme aljabar Lie ialah peta linear φ:L→M dengan φ([x,y]) = [φ(x),φ(y)]. Misalkan L berdimensi dua dengan basis h,e dan [h,e]=e. Aljabar Lie abelian memiliki semua braket nol. Peta ke aljabar abelian belum tentu homomorfisme, sebab braket domain yang tidak nol harus dipetakan ke nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tuliskan braket setiap pasangan unsur basis domain. Langkah 2: Hitung citra braket dan braket kedua citra secara terpisah. Langkah 3: Terima peta sebagai homomorfisme jika kedua hasil sama untuk setiap pasangan basis.</p>
-
+<p>Langkah 1: Tuliskan braket pasangan basis domain dan nilai peta pada setiap unsur basis. Langkah 2: Hitung φ([u,v]) dan [φ(u),φ(v)] secara terpisah. Langkah 3: Peta merupakan homomorfisme jika hasilnya sama untuk semua pasangan basis; perluas kesimpulan dengan linearitas dan bilinearitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil [h,e]=e dan φ(h)=1, φ(e)=0 dengan kodomain ℚ berbraket nol. Maka φ([h,e])=φ(e)=0 dan [φ(h),φ(e)]=[1,0]=0; pemeriksaan pasangan basis ini membuktikan φ homomorfisme. Latihan: Untuk [h,e]=e dan ψ(h)=0, ψ(e)=1 ke ℚ berbraket nol, apakah ψ homomorfisme? (Kunci: Tidak, sebab ψ([h,e])=1, sedangkan [ψ(h),ψ(e)]=0.)</p>
-
+<p>Ambil L dengan [h,e]=e dan peta linear φ:L→ℚ, dengan ℚ abelian. Tetapkan φ(h)=1 dan φ(e)=0. Untuk (h,e), φ([h,e])=φ(e)=0 dan [φ(h),φ(e)]=[1,0]=0. Untuk (h,h) dan (e,e), kedua sisi nol; pasangan terbalik juga cocok karena antisimetri. Jadi φ homomorfisme. Latihan: Jika ψ(h)=1 dan ψ(e)=2 dengan kodomain ℚ abelian, apakah ψ homomorfisme? (Kunci: Tidak; ψ([h,e])=2, sedangkan [ψ(h),ψ(e)]=0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh memakai aljabar berdimensi dua atas ℚ dan kodomain abelian. Pemeriksaan basis mensyaratkan peta linear; pemeriksaan itu sendiri tidak membuktikan linearitas.</p>
-
+<p>Pemeriksaan ini mengandaikan peta linear. Contoh memakai aljabar dua dimensi dan kodomain abelian; algoritme untuk dimensi besar tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Bilinearitas braket dan linearitas peta; Pemakai: B30-05B, B30-05C, B30-05D, B30-05E; Orientasi: Meneruskan pengujian homomorfisme ke citra, kernel, dan perubahan basis; Catatan: ID B30-05A; pemeriksaan pada basis berlaku setelah linearitas dipastikan. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
-
+<p>Pengujian ini menjadi dasar pembuktian bahwa citra homomorfisme tertutup terhadap braket. Setelah sifat homomorfisme dipastikan, kernel dan citra dapat dikaji sebagai subruang berstruktur aljabar Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
 <details>
 <summary><h3>B. Citra sebagai subaljabar</h3></summary>
-<p><strong>Catatan:</strong> Jika φ:L→M homomorfisme, citranya tertutup terhadap braket: [φ(x),φ(y)]=φ([x,y]). Karena itu, citra merupakan subaljabar M. Untuk aljabar H dengan [x,y]=z dan kodomain ℚ² berbraket nol, peta φ(x)=(1,0), φ(y)=(0,1), φ(z)=0 mempunyai citra ℚ² dan kernel ℚz.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa citra homomorfisme Lie tertutup terhadap braket serta menentukan citra dan kernel pada contoh berdimensi hingga.</p>
-
+<p>Pembaca mampu membuktikan citra homomorfisme merupakan subaljabar dan memeriksanya melalui contoh.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengambil dua unsur citra dan menuliskannya sebagai φ(x), φ(y). • Menggunakan sifat homomorfisme untuk memperoleh braketnya sebagai citra. • Menentukan rentang citra dari gambar pembangkit.</p>
-
+<p>Citra peta linear tertutup terhadap kombinasi linear. Jika peta merupakan homomorfisme, braket dua unsur citra merupakan citra dari braket prapetanya. Karena itu citra tertutup terhadap braket.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Citra φ adalah Imφ={φ(x):x∈L}. Subaljabar ialah subruang yang tertutup terhadap braket. Kernel φ adalah kerφ={x∈L:φ(x)=0}.</p>
-
+<p>Untuk φ:L→M, Im φ = {φ(x) : x ∈ L} disebut citra dan ker φ = {x ∈ L : φ(x)=0} disebut kernel. Subaljabar ialah subruang yang tertutup terhadap braket. Misalkan H berbasis x,y,z dengan [x,y]=z dan z berbraket nol dengan x,y,z. Kodomain ℚ² abelian memiliki braket nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan citra setiap unsur basis domain. Langkah 2: Hitung braket dua unsur citra dengan memakai identitas homomorfisme. Langkah 3: Nyatakan citra sebagai rentang gambar basis dan cari unsur domain yang dipetakan ke nol.</p>
-
+<p>Langkah 1: Ambil φ(x) dan φ(y) dalam citra. Langkah 2: Gunakan [φ(x),φ(y)] = φ([x,y]), yang termasuk Im φ. Langkah 3: Gabungkan ketertutupan terhadap braket dan kombinasi linear untuk menyimpulkan Im φ subaljabar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada H dengan basis x,y,z dan [x,y]=z, tetapkan φ(x)=(1,0), φ(y)=(0,1), φ(z)=0 ke ℚ² berbraket nol. Karena φ([x,y])=0=[φ(x),φ(y)], peta ini homomorfisme. Citra ialah ℚ² dan kernel ialah ℚz. Latihan: Untuk peta yang sama, tentukan φ(2x−y+3z). (Kunci: (2,−1).)</p>
-
+<p>Tetapkan φ(x)=(1,0), φ(y)=(0,1), dan φ(z)=(0,0). Untuk [x,y]=z, φ([x,y])=(0,0) dan [(1,0),(0,1)]=(0,0), sebab kodomain abelian. Pasangan lain juga memenuhi syarat karena braketnya nol. Citra memuat (1,0) dan (0,1), sehingga Im φ=ℚ² dan tertutup terhadap braket. Selain itu, φ(ax+by+cz)=(a,b), maka ker φ=ℚz. Latihan: Hitung φ(2x−3y+4z) dan tentukan apakah hasilnya berada dalam citra. (Kunci: (2,−3); ya, karena Im φ=ℚ².)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh menggunakan aljabar H berdimensi tiga dengan satu braket dasar tak nol dan kodomain abelian. Citra homomorfisme tertutup terhadap braket, tetapi belum tentu sama dengan seluruh kodomain.</p>
-
+<p>Contoh memakai aljabar Heisenberg tiga dimensi dan kodomain abelian. Kesimpulan citra sebagai subaljabar berlaku umum, termasuk untuk dimensi tak hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Uji homomorfisme pada basis, B30-05A; Pemakai: B30-05C; Orientasi: Menggunakan citra dan kernel untuk menguji injektivitas serta surjektivitas; Catatan: ID B30-05B; keterutupan citra mengikuti langsung dari sifat homomorfisme. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
-
+<p>Kernel dan citra mengukur kegagalan injektivitas dan surjektivitas. Kernel homomorfisme juga merupakan ideal, sebab braket unsur domain dengan unsur kernel tetap berada dalam kernel.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
 <details>
 <summary><h3>C. Injektif dan surjektif</h3></summary>
-<p><strong>Catatan:</strong> Untuk homomorfisme Lie, injektivitas setara dengan kernel nol. Surjektivitas berarti citra sama dengan kodomain. Kedua sifat ini berbeda: peta dapat surjektif tanpa injektif, atau injektif tanpa surjektif.</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Menguji injektivitas dan surjektivitas dengan menghitung kernel dan citra, serta membedakan homomorfisme dari isomorfisme.</p>
-
+<p>Pembaca mampu membedakan injektivitas, surjektivitas, dan isomorfisme melalui kernel dan citra.</p>
 <h4>Poin bahasan</h4>
-<p>• Kernel nol setara dengan injektivitas. • Citra sama dengan kodomain setara dengan surjektivitas. • Isomorfisme ialah homomorfisme bijektif.</p>
-
+<p>Homomorfisme injektif memiliki kernel nol, sedangkan homomorfisme surjektif memiliki citra seluruh kodomain. Isomorfisme ialah homomorfisme bijektif; kedua aljabar memiliki struktur yang sama hingga penggantian nama unsur.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk φ:L→M, kerφ={x∈L:φ(x)=0} dan Imφ={φ(x):x∈L}. Peta injektif jika kerφ={0}; peta surjektif jika Imφ=M. Dalam dimensi hingga, teorema rank-nullity memberi dimensi L=dim kerφ+dim Imφ.</p>
-
+<p>Peta φ injektif jika φ(x)=φ(y) mengakibatkan x=y, atau setara dengan ker φ={0}. Peta surjektif jika setiap unsur kodomain merupakan φ(x). Untuk ruang berdimensi hingga, rank-nullity menyatakan dim L = dim ker φ + dim Im φ. Sifat ini berlaku bagi peta linear dan tidak menggantikan pemeriksaan syarat homomorfisme.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Selesaikan persamaan φ(x)=0 untuk menentukan kernel. Langkah 2: Tentukan rentang gambar basis untuk memperoleh citra. Langkah 3: Uji apakah kernel nol dan apakah citra sama dengan kodomain.</p>
-
+<p>Langkah 1: Selesaikan φ(x)=0 untuk memperoleh kernel. Langkah 2: Tentukan citra melalui semua nilai φ atau dimensinya. Langkah 3: Injektivitas mengikuti dari kernel nol dan surjektivitas dari citra penuh; keduanya diperlukan untuk isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Peta φ:ℚ²→ℚ berbraket nol, φ(a,b)=a+b, mempunyai kernel ℚ(1,−1) berdimensi satu dan citra ℚ. Jadi φ surjektif, tetapi tidak injektif dan bukan isomorfisme. Latihan: Untuk ψ:ℚ²→ℚ, ψ(a,b)=a, tentukan kernel dan apakah ψ surjektif. (Kunci: kerψ=ℚ(0,1); ψ surjektif, tidak injektif.)</p>
-
+<p>Ambil φ:ℚ²→ℚ, dengan kedua aljabar abelian, dan φ(a,b)=a+b. Peta linear ini homomorfisme karena semua braket bernilai nol. Persamaan a+b=0 memberikan ker φ=ℚ(1,−1), berdimensi satu. Setiap q ∈ ℚ adalah φ(q,0), sehingga Im φ=ℚ dan φ surjektif. Rank-nullity terverifikasi: 2=1+1. Karena kernel tidak nol, φ tidak injektif dan bukan isomorfisme. Latihan: Untuk ψ(a,b)=2a+2b, tentukan kernel dan apakah ψ surjektif. (Kunci: ker ψ=ℚ(1,−1); surjektif, sebab setiap q=ψ(q/2,0).)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh memakai ruang berdimensi hingga atas ℚ dengan braket nol. Perhitungan dimensi menggunakan teorema rank-nullity untuk peta linear.</p>
-
+<p>Contoh berdimensi hingga di atas ℚ. Rank-nullity berlaku untuk peta linear; injektivitas dan surjektivitas saja tidak menjamin braket dipertahankan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Kernel dan citra, B30-05A dan B30-05B; Pemakai: B30-05D; Orientasi: Menyiapkan pembuktian bahwa invers peta bijektif mempertahankan braket; Catatan: ID B30-05C; injektivitas ditentukan oleh kernel, bukan oleh surjektivitas. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
-
+<p>Invers homomorfisme bijektif juga mempertahankan braket. Hal ini menghubungkan kriteria kernel dan citra dengan isomorfisme, yang dibahas berikutnya.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
 <details>
 <summary><h3>D. Invers mempertahankan braket</h3></summary>
-<p><strong>Catatan:</strong> Jika φ:L→M adalah homomorfisme bijektif, inversnya juga homomorfisme. Untuk a=φ(x) dan b=φ(y), berlaku [a,b]=φ([x,y]), sehingga φ<sup>−1</sup>([a,b])=[x,y]=[φ<sup>−1</sup>(a),φ<sup>−1</sup>(b)].</p>
-
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa invers homomorfisme Lie bijektif mempertahankan braket dan mengenali isomorfisme.</p>
-
+<p>Pembaca mampu membuktikan bahwa invers linear homomorfisme bijektif juga merupakan homomorfisme.</p>
 <h4>Poin bahasan</h4>
-<p>• Menuliskan unsur kodomain sebagai citra karena surjektivitas. • Menggunakan sifat homomorfisme. • Menggunakan injektivitas atau invers untuk memperoleh identitas bagi peta invers.</p>
-
+<p>Karena φ bijektif, setiap unsur kodomain merupakan citra. Sifat mempertahankan braket dapat diterapkan pada prapeta unsur tersebut. Jadi, isomorfisme dapat dibalik tanpa kehilangan struktur.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Isomorfisme Lie ialah homomorfisme bijektif. Jika φ:L→M isomorfisme, maka φ<sup>−1</sup>:M→L linear dan mempertahankan braket. Aljabar yang dihubungkan oleh isomorfisme ditulis L≅M.</p>
-
+<p>Misalkan φ:L→M homomorfisme bijektif. Untuk u,v ∈ M, tulis u=φ(x) dan v=φ(y); maka φ⁻¹(u)=x dan φ⁻¹(v)=y. Untuk contoh, ambil L dengan basis h,e dan [h,e]=e, serta φ(h)=h dan φ(e)=2e.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil a,b∈M dan tetapkan x=φ<sup>−1</sup>(a), y=φ<sup>−1</sup>(b). Langkah 2: Gunakan [a,b]=[φ(x),φ(y)]=φ([x,y]). Langkah 3: Terapkan φ<sup>−1</sup> untuk memperoleh φ<sup>−1</sup>([a,b])=[x,y].</p>
-
+<p>Langkah 1: Tulis u=φ(x) dan v=φ(y) menggunakan surjektivitas. Langkah 2: Hitung [u,v]=[φ(x),φ(y)]=φ([x,y]). Langkah 3: Terapkan φ⁻¹ untuk memperoleh φ⁻¹([u,v])=[φ⁻¹(u),φ⁻¹(v)]. Bijektivitas memastikan invers terdefinisi dengan baik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada [h,e]=e, tetapkan φ(h)=h dan φ(e)=2e. Peta ini bijektif dan [φ(h),φ(e)]=[h,2e]=2e=φ([h,e]); inversnya mengirim e ke e/2 dan mempertahankan braket. Latihan: Untuk ψ(h)=h, ψ(e)=5e, hitung [ψ(h),ψ(e)] dan ψ([h,e]). (Kunci: Keduanya 5e.)</p>
-
+<p>Definisikan φ(h)=h dan φ(e)=2e pada aljabar [h,e]=e. Peta ini bijektif karena 2 tidak nol di ℚ; invers mengirim h ke h dan e ke e/2. Diperoleh [φ(h),φ(e)]=[h,2e]=2e=φ([h,e]). Untuk invers, [φ⁻¹(h),φ⁻¹(e)]=[h,e/2]=e/2=φ⁻¹([h,e]). Latihan: Jika ψ(h)=h dan ψ(e)=5e, tentukan ψ⁻¹(e) dan periksa identitas untuk pasangan h,e. (Kunci: ψ⁻¹(e)=e/5; [h,e/5]=e/5=ψ⁻¹([h,e]).)</p>
 <h4>Batas Cakupan</h4>
-<p>Penskalaan contoh dilakukan atas ℚ, sehingga faktor 2 mempunyai invers. Secara umum, peta harus bijektif; invers peta linear bijektif belum tentu mempertahankan braket jika peta asal bukan homomorfisme.</p>
-
+<p>Contoh memakai ℚ agar pembagian dengan 2 dan 5 sah. Penskalaan e dengan faktor λ memiliki invers hanya jika λ ≠ 0.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Injektivitas dan surjektivitas, B30-05C; Pemakai: B30-05E; Orientasi: Menghubungkan isomorfisme dengan perubahan basis dan kesamaan konstanta struktur; Catatan: ID B30-05D; bijektivitas memastikan invers terdefinisi dan identitas braket dapat ditarik kembali. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
-
+<p>Isomorfisme memungkinkan perubahan koordinat tanpa mengubah jenis struktur aljabar Lie. Basis baru dan koefisien braketnya dibahas pada subbab E.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
 <details>
 <summary><h3>E. Perubahan basis dan konstanta struktur</h3></summary>
-<p><strong>Catatan:</strong> Perubahan basis mengubah koefisien braket, tetapi tidak mengubah aljabar yang sama. Untuk [h,e]=e, ambil h′=h dan e′=3e. Maka [h′,e′]=3e=e′, sehingga konstanta struktur relatif terhadap e′ tetap satu.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Menghitung koefisien braket dalam basis baru dan memastikan perubahan basis invertibel.</p>
-
-<h4>Poin bahasan</h4>
-<p>• Menulis braket unsur basis baru menggunakan basis lama. • Mengungkap hasil dalam basis baru. • Memastikan matriks perubahan basis invertibel.</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Jika [u<sub>i</sub>,u<sub>j</sub>]=∑<sub>k</sub>c<sub>ij</sub><sup>k</sup>u<sub>k</sub>, bilangan c<sub>ij</sub><sup>k</sup> disebut konstanta struktur pada basis tersebut. Perubahan basis invertibel mengubah konstanta ini melalui penulisan ulang braket pada basis baru.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Nyatakan unsur basis baru dalam basis lama dan periksa keinvertibelan matriks perubahannya. Langkah 2: Hitung braket pasangan unsur basis baru dengan bilinearitas. Langkah 3: Uraikan hasil sebagai kombinasi linear basis baru untuk membaca konstanta struktur.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk [h,e]=e dan h′=h, e′=3e, diperoleh [h′,e′]=[h,3e]=3e=e′. Jadi koefisien e′ adalah 1. Latihan: Jika h′=2h dan e′=e, tentukan koefisien e′ pada [h′,e′]. (Kunci: 2, sebab [2h,e]=2e=2e′.)</p>
-
-<h4>Batas Cakupan</h4>
-<p>Contoh memakai basis atas ℚ. Matriks perubahan basis harus invertibel; penskalaan dengan faktor nol tidak menghasilkan basis baru. Perubahan basis tidak mengubah identitas Jacobi aljabar.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: Homomorfisme bijektif, B30-05D; Pemakai: B30-13F; Orientasi: Menyiapkan perbandingan aljabar melalui konstanta struktur dan perubahan basis; Catatan: ID B30-05E; koefisien harus diungkap kembali pada basis baru, bukan dibaca langsung dari basis lama. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
-
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Kuosien dan teorema isomorfisme</h2></summary>
-<p><strong>Catatan:</strong> Braket pada kuosien hanya terdefinisi dengan baik jika subruang yang dibagi merupakan ideal. Untuk ideal I ⊆ L, rumusnya [x + I, y + I] = [x, y] + I. Membagi dengan subaljabar yang bukan ideal tidak menjamin braket koset bebas dari pilihan wakil.</p>
-
-<details>
-<summary><h3>A. Kebebasan wakil pada kuosien</h3></summary>
-<p><strong>Catatan:</strong> Pastikan subruang yang dibagi merupakan ideal sebelum memakai rumus braket kuosien. Pada aljabar Borel dua dimensi dengan basis h, e dan [h, e] = 2e, subruang ℚe merupakan ideal. Kuosiennya berdimensi satu dan braketnya nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan mengapa braket koset tidak bergantung pada wakil ketika subruang yang dibagi merupakan ideal.</p>
+<p>Pembaca mampu menghitung koefisien braket dalam basis baru dan membedakannya dari struktur aljabar Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengganti x dengan x + i dan y dengan y + j; • Memeriksa bahwa suku sisa berada dalam I; • Menetapkan braket kuosien secara sah.</p>
+<p>Braket merupakan operasi pada unsur, sedangkan konstanta struktur menyatakan hasilnya relatif terhadap basis. Perubahan basis dapat mengubah koefisien tanpa mengubah aljabarnya. Matriks perubahan harus dapat dibalik agar menghasilkan basis baru.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika I ideal dalam L, tetapkan [x + I, y + I] = [x, y] + I. Untuk i, j ∈ I, selisih braket wakil adalah [i, y] + [x, j] + [i, j]. Setiap suku berada dalam I karena I ideal, sehingga selisih tersebut nol dalam L/I.</p>
+<p>Jika h′=h dan e′=3e, maka e=e′/3. Untuk [h,e]=e, tulis [h′,e′] sebagai kelipatan e′ untuk memperoleh konstanta struktur baru. Tanda aksen menandai basis baru, bukan operasi tambahan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan I ⊆ L merupakan ideal, yakni [L, I] ⊆ I. Langkah 2: Ganti wakil dengan x + i dan y + j, lalu kembangkan braket menggunakan bilinearitas. Langkah 3: Periksa bahwa semua suku tambahan berada dalam I, sehingga kelas braket tidak berubah.</p>
+<p>Langkah 1: Nyatakan basis baru dalam basis lama dan pastikan perubahan dapat dibalik. Langkah 2: Hitung braket basis baru menggunakan linearitas pada setiap masukan. Langkah 3: Tulis hasil sebagai kombinasi basis baru untuk membaca konstanta strukturnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil L dengan basis h, e dan [h, e] = 2e, serta I = ℚe. Karena [h, e] ∈ I, I ideal. Kuosien L/I memiliki basis h + I dan [h + I, h + I] = 0. Latihan: Untuk wakil h + ae dan h + be, dengan a, b ∈ ℚ, hitung braketnya dalam L/I. (Kunci: 0 + I.)</p>
+<p>Ambil h′=h dan e′=3e. Perubahan dapat dibalik karena 3 tidak nol di ℚ, dengan e=e′/3. Maka [h′,e′]=[h,3e]=3[h,e]=3e=e′, sehingga koefisien e′ ialah 1, sama dengan koefisien semula. Antisimetri memberi [e′,h′]=−e′. Jika h″=2h dan e″=e, maka [h″,e″]=[2h,e]=2e=2e″, sehingga koefisien baru 2. Jadi, koefisien dapat berubah ketika h diskalakan. Latihan: Untuk h′=h dan e′=5e, hitung [h′,e′] dalam basis baru. (Kunci: [h′,e′]=5e=e′, sehingga koefisiennya 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Anggap L ruang vektor berdimensi hingga atas ℚ atau ℂ, dengan braket yang memenuhi sifat bergantian dan identitas Jacobi. Sifat ideal diperlukan untuk kebebasan wakil; subruang sembarang tidak cukup.</p>
+<p>Perhitungan memakai basis dua unsur dengan relasi [h,e]=e. Faktor perubahan tidak nol; matriks singular tidak menghasilkan basis baru.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Definisi ideal dan bilinearitas braket; Pemakai: B30-06B, B30-06C, B30-06D, B30-06E; Orientasi: Gunakan kebebasan wakil sebagai dasar untuk menurunkan aksioma kuosien dan teorema isomorfisme; Catatan: ID B30-06A; syarat [L, I] ⊆ I memastikan setiap perubahan wakil hanya menambah unsur I; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
+<p>Perubahan basis merupakan isomorfisme koordinat: struktur yang sama dinyatakan dengan koefisien berbeda. Gagasan ini membantu membandingkan aljabar Lie dan mendukung perhitungan kernel, citra, serta aljabar kuosien.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
+</details>
+
+<p><strong>Sumber:</strong> Humphreys (1972), §1.1 dan §2.2; Erdmann &amp; Wildon (2006), Bab 1–2, pembahasan definisi, contoh, dan homomorfisme aljabar Lie.</p>
+</details>
+<details>
+<summary><h2>Bab 6: Aljabar hasil bagi dan teorema isomorfisme</h2></summary>
+<p><strong>Catatan:</strong> Braket koset biasa hanya terdefinisi dengan baik jika subruang yang dibagi merupakan ideal. Untuk ideal I dalam L, braketnya ialah [x + I, y + I] = [x, y] + I. Bab ini membahas kebebasan memilih wakil, aksioma hasil bagi, teorema isomorfisme, korespondensi ideal, dan kegagalan hasil bagi oleh subaljabar yang bukan ideal.</p>
+
+<details>
+<summary><h3>A. Kebebasan pemilihan wakil</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan kebebasan memilih wakil dalam braket koset ketika subruang yang dibagi merupakan ideal, serta memeriksanya pada contoh.</p>
+<h4>Poin bahasan</h4>
+<p>• Wakil x dan y dapat diganti dengan x + i dan y + j, dengan i, j ∈ I. • Selisih braket berada dalam I. • Syarat ideal menjamin braket hasil bagi terdefinisi dengan baik.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan L aljabar Lie dan I idealnya. Koset x + I terdiri atas unsur x + i untuk i ∈ I. Tetapkan [x + I, y + I] = [x, y] + I. Karena I ideal, [i, y] dan [x, j] berada dalam I; demikian pula [i, j].</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Pilih wakil x + i dan y + j, dengan i, j ∈ I. Langkah 2: Kembangkan [x + i, y + j] = [x, y] + [i, y] + [x, j] + [i, j]. Langkah 3: Ketiga suku tambahan berada dalam I, sehingga kelas braket tetap [x, y] + I.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Ambil aljabar Lie berdimensi dua dengan basis h, e dan [h, e] = e, serta I = ke. Karena [h, e] ∈ I dan [e, e] = 0 ∈ I, I merupakan ideal. Di L/I hanya ada basis h + I. Dengan wakil h dan h, braketnya [h, h] + I = I. Ganti wakilnya dengan h + 2e dan h + 3e. Braket menjadi [h + 2e, h + 3e] = 3e − 2e = e, sehingga kelasnya e + I = I. Latihan: Tunjukkan bahwa penggantian wakil h dengan h + 5e tidak mengubah braket kelas h + I dengan dirinya. (Kunci: [h + 5e, h + 5e] = 0, sehingga kelas braket tetap I.)</p>
+<h4>Batas Cakupan</h4>
+<p>Pembahasan memakai aljabar Lie dan ideal di atas medan yang sama. Subruang saja tidak cukup; syarat ideal harus diperiksa.</p>
+<h4>Keterkaitan</h4>
+<p>Alat: definisi ideal dan sifat bilinear braket. Pemakai: Subbab B, C, D, dan E. Syarat ideal memungkinkan aksioma dan peta aljabar Lie dibahas pada kelas koset.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap setiap subruang dapat menjadi pembagi. Sebelum menghitung braket koset, pastikan braket unsur L dengan unsur I tetap berada dalam I.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1–§2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>B. Aksioma yang turun ke kuosien</h3></summary>
-<p><strong>Catatan:</strong> Pemetaan kuosien q: L → L/I, dengan q(x) = x + I, mempertahankan braket. Jika H adalah aljabar Heisenberg dengan basis x, y, z dan [x, y] = z, maka pusatnya ℚz merupakan ideal. Kuosien H/ℚz berdimensi dua dan abelian.</p>
+<summary><h3>B. Turunnya aksioma aljabar Lie</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan bagaimana braket pada kuosien memenuhi aksioma aljabar Lie dan menghitung dimensi kuosien Heisenberg oleh pusatnya.</p>
+<p>Pembaca mampu memeriksa sifat berganti-tanda dan identitas Jacobi pada L/I, serta menghitung dimensi hasil bagi aljabar Heisenberg.</p>
 <h4>Poin bahasan</h4>
-<p>• Menetapkan q sebagai pemetaan linear; • Menurunkan sifat bergantian dan identitas Jacobi; • Menghitung dimensi kuosien.</p>
+<p>• Pemetaan alami q: L → L/I mempertahankan penjumlahan dan perkalian skalar. • Braket hasil bagi diturunkan dari braket L. • Sifat berganti-tanda dan identitas Jacobi diwarisi melalui q.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk ideal I, q: L → L/I ditentukan oleh q(x) = x + I. Braket kuosien memenuhi [q(x), q(y)] = q([x, y]). Kebebasan wakil menjamin rumus ini terdefinisi dengan baik. Sifat bergantian dan identitas Jacobi mengikuti dari sifat yang sama di L.</p>
+<p>Pemetaan q mengirim x ke x + I. Untuk x, y ∈ L berlaku [q(x), q(y)] = q([x, y]). Karena I ideal, braket koset terdefinisi dengan baik. Sifat bilinear, sifat berganti-tanda, dan identitas Jacobi pada L berlaku pula pada L/I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Verifikasi bahwa I merupakan ideal dan tetapkan braket kelas melalui q([x, y]). Langkah 2: Gunakan bahwa q linear dan mempertahankan braket untuk mewariskan sifat bergantian serta identitas Jacobi. Langkah 3: Hitung dimensi dengan rumus dim(L/I) = dim L − dim I.</p>
+<p>Langkah 1: Pastikan I ideal agar q([x, y]) sesuai dengan braket koset. Langkah 2: Terapkan q pada [x, x] = 0 untuk memperoleh sifat berganti-tanda. Langkah 3: Terapkan q pada identitas Jacobi di L untuk memperoleh identitas Jacobi bagi tiga koset.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk H = ⟨x, y, z⟩ dengan [x, y] = z dan pusat ℚz, diperoleh dim(H/ℚz) = 3 − 1 = 2. Karena [x + ℚz, y + ℚz] = z + ℚz = 0, kuosien ini abelian. Latihan: Jika dim L = 5 dan dim I = 2, dengan I ideal, tentukan dim(L/I). (Kunci: 5 − 2 = 3.)</p>
+<p>Misalkan H berbasis x, y, z dengan [x, y] = z dan [x, z] = [y, z] = 0. Pusat I = kz merupakan ideal. Dimensi H/I ialah 3 − 1 = 2, dengan basis x + I dan y + I. Braket kedua kelas itu ialah [x, y] + I = z + I = I, unsur nol. Ganti x dengan x + 4z dan y dengan y − 2z. Karena z terpusat, braket tetap z dan kelasnya tetap I. Latihan: Tentukan dimensi hasil bagi jika dimensi H adalah 3 dan dimensi pusat yang dibagi adalah 1. (Kunci: 3 − 1 = 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup aljabar Lie berdimensi hingga dan idealnya. Dimensi kuosien dihitung dengan teorema dimensi ruang vektor; rumus braket memerlukan I ideal.</p>
+<p>Contoh memakai aljabar Heisenberg berdimensi tiga dan hasil bagi oleh pusatnya. Tidak dibahas klasifikasi aljabar Lie berdimensi dua.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-06A dan pemetaan kuosien q; Pemakai: B30-06C, B30-06D; Orientasi: Gunakan sifat q untuk membuktikan teorema isomorfisme pertama; Catatan: ID B30-06B; pusat adalah ideal, sehingga H/ℚz memiliki braket yang sah; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
+<p>Alat: Subbab A untuk memastikan braket bebas dari pilihan wakil. Pemakai: Subbab C dan D, yang menggunakan pemetaan hasil bagi dan ideal di atas I. Aksioma hasil bagi berlaku karena dapat diperiksa melalui q.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan identitas Jacobi dari satu perhitungan. Identitas itu berlaku untuk semua tiga unsur karena diturunkan dari identitas Jacobi di L.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1–§2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>C. Teorema isomorfisme pertama untuk aljabar Lie</h3></summary>
-<p><strong>Catatan:</strong> Untuk homomorfisme φ: L → M, kernel φ merupakan ideal dan citra φ merupakan subaljabar. Pemetaan x + ker φ ↦ φ(x) terdefinisi dengan baik dan menghasilkan isomorfisme L/ker φ ≅ im φ.</p>
+<summary><h3>C. Teorema isomorfisme pertama</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menerapkan teorema isomorfisme pertama pada homomorfisme dari aljabar Borel dua dimensi ke ℚ.</p>
+<p>Pembaca mampu membangun isomorfisme L/ker φ dengan citra φ untuk homomorfisme aljabar Lie φ serta memeriksanya pada contoh berdimensi dua.</p>
 <h4>Poin bahasan</h4>
-<p>• Membentuk pemetaan dari kelas koset; • Membuktikan pemetaan bijektif; • Memeriksa bahwa pemetaan mempertahankan braket.</p>
+<p>• Inti homomorfisme merupakan ideal. • Kelas x + ker φ dipetakan dengan baik ke φ(x). • Pemetaan tersebut bijektif dan mempertahankan braket.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk homomorfisme φ: L → M, definisikan φ̄: L/ker φ → im φ melalui φ̄(x + ker φ) = φ(x). Jika dua wakil berbeda sebesar unsur ker φ, nilainya sama. Kernel φ ideal karena [a, k] dipetakan ke [φ(a), 0] = 0.</p>
+<p>Jika φ: L → M homomorfisme aljabar Lie, ker φ = {x ∈ L: φ(x) = 0} merupakan ideal L. Teorema isomorfisme pertama menyatakan bahwa φ̄: L/ker φ → Im φ, dengan φ̄(x + ker φ) = φ(x), merupakan isomorfisme aljabar Lie.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan ker φ dan im φ, lalu pastikan φ mempertahankan braket. Langkah 2: Bentuk φ̄(x + ker φ) = φ(x) dan buktikan bahwa definisinya bebas wakil. Langkah 3: Gunakan ker φ untuk menunjukkan injektivitas dan definisi im φ untuk menunjukkan surjektivitas.</p>
+<p>Langkah 1: Tentukan ker φ dan pastikan wakil berbeda dalam satu koset memiliki citra sama. Langkah 2: Buktikan φ̄ surjektif ke Im φ dan injektif menggunakan definisi ker φ. Langkah 3: Periksa φ̄([x + ker φ, y + ker φ]) = [φ(x), φ(y)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar Borel dengan [h, e] = 2e, tetapkan φ(h) = 1 dan φ(e) = 0 ke aljabar abelian ℚ. Karena φ([h, e]) = 0 = [1, 0], φ homomorfisme; ker φ = ℚe dan im φ = ℚ. Maka Borel/ℚe ≅ ℚ. Latihan: Untuk φ: ℚ² → ℚ, φ(a, b) = a, tentukan kernel dan dimensi citranya. (Kunci: ker φ = {(0, b): b ∈ ℚ}; dim im φ = 1.)</p>
+<p>Ambil L berbasis h, e dengan [h, e] = e. Definisikan φ: L → k melalui φ(h) = 1 dan φ(e) = 0, dengan braket di k sama dengan nol. Pada pasangan basis, φ([h, e]) = 0 = [φ(h), φ(e)]; pasangan lain juga memenuhi syarat. Maka ker φ = ke dan Im φ = k. Dimensi L/ker φ ialah 2 − 1 = 1, sama dengan dimensi Im φ. Pemetaan φ̄ mengirim h + ke ke 1, sehingga merupakan isomorfisme. Latihan: Tentukan φ̄(e + ker φ). (Kunci: φ̄(e + ker φ) = φ(e) = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Teorema berlaku bagi homomorfisme aljabar Lie. Isomorfisme yang diperoleh menghubungkan kuosien oleh kernel dengan citra, bukan selalu seluruh kodomain.</p>
+<p>Teorema berlaku untuk homomorfisme aljabar Lie, bukan sembarang pemetaan linear. Pemetaan harus mempertahankan braket. Medan k pada contoh dipandang sebagai aljabar Lie abelian.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-06A dan B30-06B; Pemakai: B30-06D; Orientasi: Gunakan korespondensi melalui citra dan prapeta untuk menghubungkan ideal di L dengan ideal di L/I; Catatan: ID B30-06C; kernel homomorfisme selalu ideal dan menjadi subruang pembagi dalam teorema; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
+<p>Alat: Subbab A dan B tentang ideal dan braket hasil bagi. Pemakai: Subbab D tentang hubungan ideal di hasil bagi dengan ideal di aljabar asal. Teorema ini mengidentifikasi hasil bagi oleh inti dengan citra peta.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap kesamaan dimensi saja membuktikan isomorfisme. Isomorfisme contoh dibuktikan melalui pemetaan yang terdefinisi dengan baik, bijektif, dan mempertahankan braket.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1–§2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>D. Korespondensi ideal</h3></summary>
-<p><strong>Catatan:</strong> Jika I ideal dalam L, ideal di L/I berkorespondensi satu-satu dengan ideal J di L yang memuat I. Korespondensi tersebut menggunakan citra J/I dan prapeta ideal kuosien.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan korespondensi ideal dan menghitung ideal yang bersesuaian pada kuosien aljabar Borel oleh ℚe.</p>
+<p>Pembaca mampu menjelaskan korespondensi ideal di L/I dengan ideal di L yang memuat I, serta menghitung banyak ideal terkait dalam contoh hasil bagi berdimensi satu.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengambil prapeta ideal kuosien; • Mengambil citra ideal yang memuat I; • Memeriksa bahwa kedua operasi saling membalik.</p>
+<p>• Ideal J/I di L/I berasal dari ideal J di L yang memuat I. • Pemetaan citra dan prabayang saling membalik. • Syarat memuat I diperlukan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk ideal I ⊆ L, pemetaan J ↦ J/I menghubungkan ideal J di L yang memuat I dengan ideal di L/I. Arah baliknya mengambil prapeta melalui q: L → L/I. Karena q mempertahankan braket, citra dan prapeta tersebut tetap ideal dalam konteks yang sesuai.</p>
+<p>Untuk ideal I dalam L, ideal di L/I berkorespondensi satu-satu dengan ideal J di L yang memenuhi I ⊆ J ⊆ L. Pemetaan J ↦ J/I dipasangkan dengan prabayang melalui q: L → L/I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan ideal I ⊆ L dan pemetaan kuosien q. Langkah 2: Untuk ideal J ⊇ I, bentuk J/I; untuk ideal K ⊆ L/I, bentuk q<sup>−1</sup>(K). Langkah 3: Periksa q<sup>−1</sup>(J/I) = J dan q(q<sup>−1</sup>(K)) = K.</p>
+<p>Langkah 1: Ambil ideal J di L dengan I ⊆ J, lalu bentuk J/I. Langkah 2: Gunakan sifat ideal J untuk memastikan braket unsur L/I dengan unsur J/I berada dalam J/I. Langkah 3: Ambil prabayang ideal di L/I dan pastikan diperoleh kembali J.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar Borel dengan [h, e] = 2e, ambil I = ℚe. Kuosien L/I berdimensi satu, sehingga idealnya hanya 0 dan L/I. Keduanya bersesuaian dengan ℚe dan L, jadi terdapat dua ideal L yang memuat I. Latihan: Jika L/I berdimensi satu dan abelian, berapa ideal L yang memuat I melalui korespondensi ini? (Kunci: 2.)</p>
+<p>Gunakan L berbasis h, e dengan [h, e] = e, serta I = ke. Hasil bagi L/I berdimensi satu dan abelian, berbasis h + I. Subruangnya hanya subruang nol dan seluruh L/I; keduanya ideal. Ideal bersesuaian di L ialah J = ke dan J = L. Jadi ada 2 ideal yang memuat I, sesuai dengan 2 ideal di L/I. Memang, ke/I = I/I adalah ideal nol, sedangkan L/I adalah ideal seluruh aljabar. Latihan: Jika hasil bagi berdimensi satu memiliki braket nol, berapa banyak idealnya? (Kunci: Dua, yaitu ideal nol dan seluruh aljabar.)</p>
 <h4>Batas Cakupan</h4>
-<p>Korespondensi ini hanya mencakup ideal L yang memuat I. Ideal L yang tidak memuat I tidak termasuk dalam korespondensi tersebut.</p>
+<p>Korespondensi hanya mencakup ideal J yang memuat I. Ideal L yang tidak memuat I tidak dipasangkan melalui aturan J ↦ J/I.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-06A, B30-06B, dan B30-06C; Pemakai: Analisis ideal dalam aljabar kuosien; Orientasi: Gunakan prapeta untuk menguji apakah suatu subruang pembagi merupakan ideal; Catatan: ID B30-06D; pada aljabar Borel, dua ideal yang memuat ℚe ialah ℚe dan L; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
+<p>Alat: Subbab A untuk definisi ideal hasil bagi dan Subbab B untuk pemetaan q. Pemakai: Subbab E tentang kegagalan hasil bagi oleh subruang bukan ideal. Korespondensi mengubah pertanyaan tentang ideal hasil bagi menjadi pertanyaan tentang ideal di aljabar asal.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung semua ideal L tanpa memeriksa I ⊆ J. Korespondensi hanya mencakup ideal yang memuat ideal yang dibagi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1–§2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>E. Mengapa ℚh bukan ideal pembagi</h3></summary>
-<p><strong>Catatan:</strong> Dalam sl₂, ambil basis e, h, f dengan [e, h] = −2e. Subruang ℚh bukan ideal karena [e, h] ∉ ℚh. Karena itu, rumus braket kuosien oleh ℚh tidak bebas dari pilihan wakil.</p>
+<summary><h3>E. Mengapa hasil bagi oleh kh gagal</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan melalui dua wakil yang setara bahwa rumus braket kuosien gagal ketika subruang pembagi bukan ideal.</p>
+<p>Pembaca mampu menunjukkan bahwa subaljabar satu dimensi kh di sl(2, k) bukan ideal dan membuktikan melalui perubahan wakil bahwa braket hasil bagi tidak terdefinisi dengan baik.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengganti wakil h + ℚh dengan ℚh; • Menghitung perubahan braket; • Menyimpulkan bahwa rumus tidak terdefinisi dengan baik.</p>
+<p>• Subaljabar belum tentu ideal. • Braket unsur sl(2, k) dengan h dapat keluar dari kh. • Wakil berbeda bagi koset yang sama dapat menghasilkan kelas braket berbeda.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam sl₂, tetapkan S = ℚh. Karena [e, h] = −2e dan e ∉ S, berlaku [sl₂, S] ⊄ S. Jadi S bukan ideal. Rumus calon [x + S, y + S] = [x, y] + S memerlukan pemeriksaan kebebasan wakil.</p>
+<p>Gunakan relasi [h, e] = 2e, [h, f] = −2f, dan [e, f] = h pada sl(2, k), dengan karakteristik medan bukan 2. Subruang S = kh merupakan subaljabar, tetapi bukan ideal karena [e, h] = −2e tidak berada dalam kh. Karena itu, braket koset pada sl(2, k)/S tidak dapat ditetapkan dengan rumus biasa.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih dua wakil yang berbeda sebesar unsur S, misalnya h dan 0 untuk kelas nol. Langkah 2: Bandingkan [e, h] + S dengan [e, 0] + S. Langkah 3: Jika hasilnya berbeda, simpulkan bahwa rumus braket kuosien tidak terdefinisi dengan baik.</p>
+<p>Langkah 1: Uji syarat ideal dengan menghitung [e, h] dan membandingkannya dengan S. Langkah 2: Gunakan h + S = 0 + S, sehingga h dan 0 mewakili koset sama. Langkah 3: Hitung braket memakai kedua wakil; kelas berbeda menunjukkan rumus tidak terdefinisi dengan baik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kelas h + S sama dengan S. Namun [e, h] + S = −2e + S, sedangkan [e, 0] + S = S. Kedua kelas berbeda karena e ∉ S; maka braket calon bergantung pada wakil. Latihan: Untuk [f, h] = 2f, apakah ℚh merupakan ideal di sl₂? (Kunci: Tidak, sebab 2f ∉ ℚh.)</p>
+<p>Pada sl(2, k)/kh, h + kh = kh adalah koset nol. Jika braket kelas e + kh dengan kelas h + kh dihitung memakai e dan h, hasilnya [e, h] + kh = −2e + kh. Karena e tidak berada dalam kh dan 2 ≠ 0, kelas ini bukan nol. Namun, memakai wakil 0 untuk kelas h + kh menghasilkan [e, 0] + kh = kh. Hasilnya berbeda, sehingga operasi tidak terdefinisi dengan baik. Latihan: Ulangi pemeriksaan dengan [f, h] = 2f. (Kunci: Wakil h memberi 2f + kh, sedangkan wakil 0 memberi kh; hasil berbeda, jadi rumus tetap gagal.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh menggunakan relasi standar sl₂ atas ℚ atau ℂ. Kesimpulannya ialah bahwa rumus kuosien biasa gagal untuk ℚh; hal itu tidak meniadakan kemungkinan adanya konstruksi lain dengan definisi berbeda.</p>
+<p>Argumen memakai relasi standar sl(2, k) dan syarat 2 ≠ 0. Kesimpulannya ialah rumus braket biasa gagal pada hasil bagi oleh kh, bukan bahwa struktur lain tidak mungkin diberikan secara terpisah.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-03E dan B30-06A; Pemakai: Pemeriksaan syarat ideal sebelum membentuk aljabar kuosien; Orientasi: Gunakan ketergantungan pada wakil sebagai uji langsung bahwa subruang bukan ideal; Catatan: ID B30-06E; perubahan wakil h menjadi 0 mengubah hasil braket modulo ℚh; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2).</p>
+<p>Alat: Subbab A tentang kebebasan memilih wakil. Hubungan dengan Subbab B: aksioma hasil bagi baru dapat dibahas setelah braket terdefinisi dengan baik. Contoh ini menunjukkan pentingnya syarat ideal.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira kh dapat digunakan karena merupakan subaljabar. Syarat hasil bagi aljabar Lie ialah ideal, bukan sekadar subaljabar.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.1–§2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 7: Peta adjoin dan pusat</h2></summary>
-<p><strong>Catatan:</strong> Identitas Jacobi menjadikan peta adjoin representasi internal pertama. Definisi bab: ad<sub>x</sub>: L → L, y ↦ [x,y]; End(L) dilengkapi komutator operator. Kernel adjoin sama dengan pusat, sehingga representasi adjoin setia tepat ketika Z(L) = 0. Kesetiaan tidak berlaku otomatis. ID B30-07A.</p>
+<summary><h2>Bab 7: Peta Adjoin dan Pusat</h2></summary>
+<p><strong>Catatan:</strong> Identitas Jacobi menjadikan peta adjoin representasi internal aljabar Lie. Untuk aljabar Lie L, ad<sub>x</sub>: L → L diberikan oleh ad<sub>x</sub>(y) = [x,y]. Braket pada End(L) adalah komutator operator. Peta adjoin setia tepat ketika Z(L) = 0.</p>
 
 <details>
-<summary><h3>A. Kelinearan peta adjoin</h3></summary>
-<p><strong>Catatan:</strong> Bedakan kernel adjoin dari pusat dengan menguji [x,y] = 0 untuk setiap y ∈ L. Untuk relasi [h,e] = 2e pada sl₂, koefisien e dalam ad<sub>h</sub>(e) adalah 2. ID B30-07A.</p>
+<summary><h3>A. Kelinearan Peta Adjoin</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan koefisien e dalam ad<sub>h</sub>(e) dan memeriksa kelinearan peta x ↦ ad<sub>x</sub>.</p>
+<p>Pembaca mampu menghitung koefisien e pada ad<sub>h</sub>(e) untuk relasi [h,e] = 2e dalam sl<sub>2</sub>.</p>
 <h4>Poin bahasan</h4>
-<p>• Memeriksa ad<sub>ax+by</sub> = a ad<sub>x</sub> + b ad<sub>y</sub>; • menyusun matriks operator dari braket; • mengenali domain dan kodomain.</p>
+<p>Memeriksa ad<sub>ax+by</sub> = a ad<sub>x</sub> + b ad<sub>y</sub>, menyusun matriks operator dari braket, serta mengenali domain dan kodomain peta adjoin.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Peta adjoin mengirim x ∈ L ke operator ad<sub>x</sub>: L → L dengan ad<sub>x</sub>(y) = [x,y]. Identitas Jacobi memberikan [ad<sub>x</sub>, ad<sub>y</sub>] = ad<sub>[x,y]</sub>, dengan komutator operator [S,T] = S ∘ T − T ∘ S.</p>
+<p>Untuk setiap x ∈ L, ad<sub>x</sub>: L → L mengirim y ke [x,y]. Peta x ↦ ad<sub>x</sub> linear karena braket linear pada tiap peubah. Jika basis L dipilih, ad<sub>x</sub> dapat dinyatakan sebagai matriks. Identitas Jacobi menghubungkan peta adjoin dengan braket operator.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan basis L dan gunakan ad<sub>x</sub>(y) = [x,y] pada setiap vektor basis y. Langkah 2: Susun hasil sebagai kolom matriks operator ad<sub>x</sub>. Langkah 3: Untuk [h,e] = 2e, baca langsung koefisien e: 2 × 1 = 2.</p>
+<p>Langkah 1: Tuliskan ad<sub>x</sub>(y) = [x,y] dan gunakan kelinearan braket. Langkah 2: Untuk x = ah + bk, bentuk ad<sub>x</sub> = a ad<sub>h</sub> + b ad<sub>k</sub>. Langkah 3: Masukkan relasi braket, lalu baca koefisien pada basis terpilih.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada sl₂ dengan basis (e,f,h) dan relasi [h,e] = 2e, [h,f] = −2f, [h,h] = 0, matriks ad<sub>h</sub> ialah diag(2,−2,0). Maka koefisien e dalam ad<sub>h</sub>(e) = 2e adalah 2. Latihan: Jika [h,e] = 3e, tentukan koefisien e dalam ad<sub>h</sub>(e). (Kunci: 3.)</p>
+<p>Contoh: Jika [h,e] = 2e, maka ad<sub>h</sub>(e) = [h,e] = 2e. Koefisien e ialah 2, sebab 2 × 1 = 2. Pada basis (e,f,h) dengan relasi sl<sub>2</sub> biasa, nilai diagonal ad<sub>h</sub> ialah 2, −2, 0. Latihan: Jika [h,e] = 3e, tentukan koefisien e pada ad<sub>h</sub>(e). (Kunci: 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan dasar adalah ℚ atau ℂ, dan ruang vektor berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Kernel adjoin sama dengan pusat, bukan selalu nol.</p>
+<p>Anggap L ruang vektor atas Q atau C dengan braket aljabar Lie, yakni berganti-tanda dan memenuhi identitas Jacobi. Kelinearan tidak berarti kernel adjoin selalu nol.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Definisi braket dan identitas Jacobi; Pemakai: B30-07B, B30-07C, B30-07D, B30-07E; Orientasi: Kelinearan menetapkan cara membentuk operator adjoin sebelum sifat homomorfismenya diperiksa; Catatan: ID B30-07A; gunakan relasi braket pada basis dan jangan menyimpulkan bahwa kernel adjoin selalu nol; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1–§2.2).</p>
-</details>
-
-<details>
-<summary><h3>B. Homomorfisme adjoin</h3></summary>
-<p><strong>Catatan:</strong> Peta adjoin memenuhi [ad<sub>x</sub>, ad<sub>y</sub>] = ad<sub>[x,y]</sub>. Untuk sl₂, [e,f] = h dan ad<sub>h</sub>(e) = 2e, sehingga [ad<sub>e</sub>,ad<sub>f</sub>](e) = 2e. ID B30-07B.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Membuktikan bahwa peta adjoin ad: L → End(L) menghormati braket dan menghitung komutator operator pada contoh.</p>
-<h4>Poin bahasan</h4>
-<p>• Menggunakan identitas Jacobi dalam bentuk aturan derivasi; • memperoleh [ad<sub>x</sub>,ad<sub>y</sub>] = ad<sub>[x,y]</sub>; • memeriksa identitas pada basis.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>End(L) adalah ruang operator linear L → L, dengan braket komutator [S,T] = S ∘ T − T ∘ S. Peta ad: L → End(L), x ↦ ad<sub>x</sub>, adalah homomorfisme aljabar Lie karena identitas Jacobi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis [ad<sub>x</sub>,ad<sub>y</sub>](z) = [x,[y,z]] − [y,[x,z]]. Langkah 2: Terapkan identitas Jacobi untuk menyederhanakan hasil menjadi [[x,y],z]. Langkah 3: Kenali hasil itu sebagai ad<sub>[x,y]</sub>(z), lalu periksa pada basis yang dipilih.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada sl₂ dengan [e,f] = h dan [h,e] = 2e, identitas homomorfisme memberi [ad<sub>e</sub>,ad<sub>f</sub>](e) = ad<sub>h</sub>(e) = 2e. Latihan: Jika [x,y] = z dan [z,w] = −4w, tentukan [ad<sub>x</sub>,ad<sub>y</sub>](w). (Kunci: −4w.)</p>
-<h4>Batas Cakupan</h4>
-<p>Hasil berlaku bagi aljabar Lie yang memenuhi identitas Jacobi. Komutator di End(L) menggunakan komposisi operator; urutan komposisi tidak boleh ditukar. Tidak dibahas homomorfisme ke aljabar operator lain.</p>
-<h4>Keterkaitan</h4>
-<p>Alat: B30-07A dan identitas Jacobi; Pemakai: B30-07C; Orientasi: Sifat homomorfisme menghubungkan braket di L dengan komutator operator dan mengantar kajian kernel; Catatan: ID B30-07B; uji persamaan pada setiap vektor basis untuk memastikan kesamaan operator; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1–§2.2).</p>
+<p>Alat: definisi braket dan kelinearan. Pemakai: subbab B, C, D, dan E. Orientasi: Subbab B membuktikan hubungan adjoin dengan komutator melalui identitas Jacobi. Kernel adjoin akan diidentifikasi dengan pusat melalui syarat [x,y] = 0 untuk semua y.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>C. Kernel peta adjoin</h3></summary>
-<p><strong>Catatan:</strong> Unsur x berada dalam ker(ad) tepat ketika [x,y] = 0 untuk semua y ∈ L, yakni tepat ketika x ∈ Z(L). Untuk aljabar Heisenberg H berdimensi 3 dengan pusat ℚz, dimensi citra ad ialah 3 − 1 = 2. ID B30-07C.</p>
+<summary><h3>B. Homomorfisme Adjoin</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghubungkan kernel peta adjoin dengan pusat dan menerapkan teorema dimensi untuk menghitung dimensi citra.</p>
+<p>Pembaca mampu memverifikasi [ad<sub>x</sub>, ad<sub>y</sub>] = ad<sub>[x,y]</sub> dan menghitung nilainya pada contoh sl<sub>2</sub>.</p>
 <h4>Poin bahasan</h4>
-<p>• Menulis ad<sub>x</sub> = 0 jika dan hanya jika [x,L] = 0; • memperoleh ker(ad) = Z(L); • memakai teorema dimensi untuk homomorfisme.</p>
+<p>Menggunakan identitas Jacobi sebagai aturan derivasi, membentuk komutator operator, dan menguji kesamaan operator pada basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ker(ad) = {x ∈ L : ad<sub>x</sub> = 0} dan Z(L) = {x ∈ L : [x,y] = 0 untuk semua y ∈ L}. Karena ad<sub>x</sub>(y) = [x,y], kedua himpunan tersebut sama. Akibatnya L/Z(L) ≅ ad(L).</p>
+<p>Komutator operator A dan B ialah [A,B] = AB − BA. Peta ad: L → End(L), x ↦ ad<sub>x</sub>, merupakan homomorfisme aljabar Lie karena [ad<sub>x</sub>, ad<sub>y</sub>] = ad<sub>[x,y]</sub> berdasarkan identitas Jacobi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan unsur x yang memenuhi [x,y] = 0 untuk setiap vektor basis y. Langkah 2: Nyatakan himpunan semua x tersebut sebagai Z(L) = ker(ad). Langkah 3: Gunakan dim ad(L) = dim L − dim Z(L).</p>
+<p>Langkah 1: Terapkan kedua operator pada z ∈ L. Langkah 2: Hitung ad<sub>x</sub>(ad<sub>y</sub>(z)) − ad<sub>y</sub>(ad<sub>x</sub>(z)). Langkah 3: Gunakan Jacobi untuk menyamakan hasil dengan [[x,y],z] = ad<sub>[x,y]</sub>(z).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk H = ⟨x,y,z⟩ dengan [x,y] = z dan braket lain ditentukan oleh sifat antisimetris atau bernilai nol, Z(H) = ℚz. Maka dim ad(H) = 3 − 1 = 2. Latihan: Jika dim L = 6 dan dim Z(L) = 2, tentukan dim ad(L). (Kunci: 4.)</p>
+<p>Contoh: Dalam sl<sub>2</sub>, [e,f] = h dan [h,e] = 2e. Maka [ad<sub>e</sub>, ad<sub>f</sub>](e) = ad<sub>e</sub>([f,e]) − ad<sub>f</sub>([e,e]) = ad<sub>e</sub>(−h) − 0 = −[e,h] = [h,e] = 2e. Hasil ini sesuai dengan ad<sub>[e,f]</sub>(e) = ad<sub>h</sub>(e) = 2e. Pada aljabar Heisenberg dengan [x,y] = z dan z pusat, [ad<sub>x</sub>, ad<sub>y</sub>] = ad<sub>z</sub> = 0. Latihan: Jika [h,e] = 2e dan [e,f] = h, hitung [ad<sub>e</sub>, ad<sub>f</sub>](e). (Kunci: 2e.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan menggunakan dimensi hingga dan teorema dimensi homomorfisme. Penentuan pusat tetap memerlukan pengujian terhadap seluruh basis, bukan hanya satu unsur.</p>
+<p>Kesamaan operator harus berlaku pada setiap z ∈ L; pemeriksaan pada satu unsur saja tidak cukup. Contoh Heisenberg hanya memeriksa rumus, bukan menyatakan semua aljabar Lie memiliki relasi tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-04D, B30-07A, B30-07B; Pemakai: B30-07D, B30-07E; Orientasi: Kernel adjoin memungkinkan pusat dihitung melalui persamaan komutator dan citra dihitung melalui selisih dimensi; Catatan: ID B30-07C; pastikan setiap persamaan [x,y] = 0 berlaku untuk semua y ∈ L; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1–§2.2).</p>
+<p>Alat: kelinearan peta adjoin pada subbab A dan identitas Jacobi. Pemakai: subbab C. Orientasi: Rumus homomorfisme memungkinkan kernel peta adjoin ditafsirkan sebagai ideal dan dibandingkan dengan pusat.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>D. Pusat gl<sub>n</sub></h3></summary>
-<p><strong>Catatan:</strong> Pusat gl<sub>n</sub>(ℚ) terdiri atas matriks skalar. Untuk X = [[a,b],[c,d]] yang komutatif dengan semua E<sub>ij</sub>, persamaan komutator memaksa b = c = 0 dan a = d. Jadi pusat berdimensi 1. ID B30-07D.</p>
+<summary><h3>C. Kernel Peta Adjoin</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan pusat gl₂ dengan menyelesaikan persamaan [X,E<sub>ij</sub>] = 0 untuk semua matriks satuan E<sub>ij</sub>.</p>
+<p>Pembaca mampu membuktikan ker ad = Z(L) dan menghitung dimensi citra peta adjoin pada contoh berdimensi tiga.</p>
 <h4>Poin bahasan</h4>
-<p>• Menguji komutator dengan matriks diagonal; • memaksa unsur di luar diagonal bernilai nol; • memakai matriks satuan untuk menyamakan unsur diagonal.</p>
+<p>Menerjemahkan ad<sub>x</sub> = 0 menjadi syarat braket, mengenali pusat, dan menggunakan teorema isomorfisme untuk menentukan dimensi citra.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>gl<sub>n</sub>(ℚ) adalah aljabar Lie matriks n × n dengan braket [X,Y] = XY − YX. Pusat Z(gl<sub>n</sub>) memuat matriks yang komutatif dengan setiap matriks dalam gl<sub>n</sub>. E<sub>ij</sub> memiliki 1 pada posisi (i,j) dan 0 di tempat lain.</p>
+<p>Pusat L ialah Z(L) = {x ∈ L : [x,y] = 0 untuk setiap y ∈ L}. Kernel peta ad ialah ker(ad) = {x ∈ L : ad<sub>x</sub> = 0}. Karena ad<sub>x</sub>(y) = [x,y], kedua himpunan sama. Teorema isomorfisme memberi L/Z(L) ≅ ad(L).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis X = [[a,b],[c,d]] dan hitung [X,E<sub>11</sub>], [X,E<sub>22</sub>]. Langkah 2: Samakan entri komutator dengan nol untuk memperoleh b = c = 0. Langkah 3: Gunakan [X,E<sub>12</sub>] = 0 untuk memperoleh a = d; maka X = aI.</p>
+<p>Langkah 1: Ubah ad<sub>x</sub> = 0 menjadi [x,y] = 0 untuk setiap y ∈ L. Langkah 2: Kenali semua x yang memenuhi syarat itu sebagai Z(L). Langkah 3: Jika L berdimensi hingga, gunakan dim ad(L) = dim L − dim Z(L).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk X = [[a,b],[c,d]], persamaan [X,E<sub>11</sub>] = 0 memberi b = c = 0. Sesudah itu, [X,E<sub>12</sub>] = 0 memberi a − d = 0. Maka Z(gl₂(ℚ)) = ℚI dan dimensinya 1. Latihan: Tentukan dimensi pusat gl₃(ℚ). (Kunci: 1.)</p>
+<p>Contoh: Aljabar Heisenberg H memiliki basis x, y, z, relasi [x,y] = z, dan z pusat. Untuk ax + by + cz, braket dengan x ialah −b z dan dengan y ialah a z. Keduanya nol tepat ketika a = b = 0, sedangkan c bebas. Jadi Z(H) = Qz berdimensi 1. Karena dim H = 3, dim ad(H) = 3 − 1 = 2. Verifikasi: ad<sub>x</sub>(y) = z dan ad<sub>y</sub>(x) = −z; kernel berdimensi 1, sehingga citra berdimensi 2. Latihan: Jika dim L = 5 dan dim Z(L) = 2, tentukan dim ad(L). (Kunci: 5 − 2 = 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh dan perhitungan eksplisit dibatasi pada gl₂; hasil pusat matriks skalar berlaku pada gl<sub>n</sub> atas medan yang dibahas. Tidak dibahas aljabar Lie khusus sl<sub>n</sub>.</p>
+<p>Rumus dimensi memerlukan L berdimensi hingga. Kesamaan ker ad = Z(L) langsung dari definisi dan tidak mensyaratkan kernel nol. Isomorfisme L/Z(L) ≅ ad(L) ialah isomorfisme aljabar Lie.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-07A dan B30-07C; Pemakai: Kajian pusat dan kernel peta adjoin; Orientasi: Sistem persamaan komutator memberikan cara konkret menemukan pusat aljabar matriks; Catatan: ID B30-07D; periksa komutator dengan matriks satuan dan pastikan semua syarat dipenuhi; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1–§2.2).</p>
+<p>Alat: homomorfisme adjoin pada subbab B. Pemakai: subbab D dan E. Orientasi: Untuk menentukan pusat aljabar matriks, periksa [X,Y] = 0 terhadap matriks dasar yang membentang aljabar.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>E. Kasus peta adjoin nol</h3></summary>
-<p><strong>Catatan:</strong> Jika L abelian, semua braket bernilai nol, sehingga ad<sub>x</sub> = 0 untuk setiap x ∈ L. Untuk L = ℚ³, citra peta adjoin berdimensi 0 dan kernel berdimensi 3. Peta adjoin tidak setia. ID B30-07E.</p>
+<summary><h3>D. Pusat Aljabar Matriks gl<sub>n</sub></h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan peta adjoin, kernel, dan citranya pada aljabar Lie abelian tak nol.</p>
+<p>Pembaca mampu menentukan pusat gl<sub>2</sub> dengan menyelesaikan syarat komutasi terhadap semua matriks dasar.</p>
 <h4>Poin bahasan</h4>
-<p>• Memilih aljabar abelian tak nol; • menunjukkan setiap operator adjoin bernilai nol; • menjelaskan mengapa representasi adjoin tidak setia.</p>
+<p>Menggunakan matriks satuan E<sub>ij</sub>, memperoleh syarat unsur di luar diagonal bernilai nol, dan menyamakan unsur diagonal.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aljabar Lie L disebut abelian jika [x,y] = 0 untuk semua x,y ∈ L. Karena ad<sub>x</sub>(y) = [x,y], setiap ad<sub>x</sub> adalah operator nol. Dengan demikian ker(ad) = L dan ad(L) = {0}.</p>
+<p>gl<sub>2</sub>(Q) ialah ruang matriks 2 × 2 dengan braket [X,Y] = XY − YX. Matriks E<sub>ij</sub> bernilai 1 pada posisi (i,j) dan 0 di tempat lain. Karena matriks ini membentang gl<sub>2</sub>, X berada di pusat tepat ketika [X,E<sub>ij</sub>] = 0 untuk semua i,j ∈ {1,2}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Catat bahwa semua braket pasangan vektor basis bernilai nol. Langkah 2: Gunakan ad<sub>x</sub>(y) = [x,y] untuk setiap x,y ∈ L. Langkah 3: Simpulkan ad(L) = {0}, peringkat ad = 0, dan ker(ad) = L.</p>
+<p>Langkah 1: Ambil X = [[a,b],[c,d]]; syarat [X,E<sub>11</sub>] = 0 memaksa b = c = 0. Langkah 2: Untuk X diagonal, [X,E<sub>12</sub>] = 0 memberi a − d = 0. Langkah 3: Simpulkan X = aI dan periksa bahwa skalar I komutatif dengan setiap matriks.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada L = ℚ³ dengan semua braket nol, ad<sub>x</sub> = 0 untuk setiap x. Maka dim ad(L) = 0 dan dim ker(ad) = 3. Latihan: Jika L abelian berdimensi 5, tentukan dimensi citra dan kernel peta adjoin. (Kunci: dim ad(L) = 0 dan dim ker(ad) = 5.)</p>
+<p>Contoh: Untuk X = [[a,b],[c,d]], [X,E<sub>11</sub>] = [[0,−b],[c,0]], sehingga b = c = 0. Selanjutnya, jika X = [[a,0],[0,d]], maka [X,E<sub>12</sub>] = [[0,a−d],[0,0]], sehingga a = d. Jadi X = aI dan Z(gl<sub>2</sub>(Q)) = QI berdimensi 1. Verifikasi: [aI,Y] = aY − Ya = 0 untuk setiap Y. Latihan: Tentukan pusat gl<sub>2</sub>(Q) jika X komutatif dengan E<sub>11</sub>, E<sub>12</sub>, E<sub>21</sub>, dan E<sub>22</sub>. (Kunci: QI.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan bergantung pada sifat abelian, bukan sekadar pada dimensi positif. Pada aljabar Lie tak abelian, sebagian operator adjoin dapat bernilai tak nol. Representasi lain dapat setia meskipun representasi adjoin tidak setia.</p>
+<p>Perhitungan ini berlaku untuk gl<sub>2</sub>(Q), bukan otomatis untuk setiap subaljabar matriks. Pemeriksaan E<sub>11</sub> dan E<sub>12</sub> memberi syarat perlu; syarat cukup berlaku karena E<sub>ij</sub> membentang gl<sub>2</sub> dan matriks skalar komutatif dengan semua matriks.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-07A dan B30-07C; Pemakai: B30-14B; Orientasi: Kasus abelian memperlihatkan bahwa pusat dapat sama dengan seluruh aljabar dan peta adjoin dapat gagal setia; Catatan: ID B30-07E; bedakan kernel peta adjoin dari kernel representasi lain; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.1–§2.2).</p>
+<p>Alat: definisi pusat dan kernel peta adjoin pada subbab C. Pemakai: subbab E. Orientasi: Pusat besar menghasilkan kernel adjoin besar; aljabar abelian menunjukkan keadaan ekstrem.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
+
+<details>
+<summary><h3>E. Kasus Peta Adjoin Nol</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan peta adjoin pada aljabar Lie abelian dan menjelaskan mengapa peta itu tidak setia.</p>
+<h4>Poin bahasan</h4>
+<p>Menggunakan aljabar abelian tak nol, menghitung kernel dan citra, serta membedakan representasi adjoin dari representasi setia lainnya.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Aljabar Lie L disebut abelian jika [x,y] = 0 untuk setiap x,y ∈ L. Maka setiap ad<sub>x</sub> adalah operator nol. Citra peta adjoin nol dan kernelnya seluruh L, sehingga peta itu tidak setia jika L ≠ 0.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Nyatakan semua braket pada L bernilai nol. Langkah 2: Untuk setiap x dan y, hitung ad<sub>x</sub>(y) = [x,y] = 0. Langkah 3: Simpulkan ad(L) = {0}, ker(ad) = L, dan peringkat peta adjoin 0.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Ambil L = Q³ dengan basis u, v, w dan semua braket basis nol. Untuk x = 2u − v + 3w, ad<sub>x</sub>(u) = ad<sub>x</sub>(v) = ad<sub>x</sub>(w) = 0. Matriks ad<sub>x</sub> ialah matriks nol 3 × 3, berperingkat 0; citra peta adjoin berdimensi 0 dan kernel berdimensi 3. Verifikasi: setiap braket nol karena L abelian. Latihan: Untuk aljabar Lie abelian Q⁴, tentukan dimensi ker(ad) dan peringkat peta adjoin. (Kunci: 4 dan 0.)</p>
+<h4>Batas Cakupan</h4>
+<p>Kesimpulan ini berlaku bagi aljabar Lie abelian, bukan semua representasi aljabar abelian. Representasi lain dapat setia; peta adjoin pada aljabar abelian tak nol tidak setia.</p>
+<h4>Keterkaitan</h4>
+<p>Alat: hubungan ker ad = Z(L) pada subbab C. Pemakai: pembahasan selanjutnya mengenai derivasi dan representasi. Pada aljabar abelian, Z(L) = L, sehingga rumus kernel menjelaskan mengapa peta adjoin nol dan tidak setia.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §2.2; Erdmann &amp; Wildon (2006) Bab 2.</p>
+</details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (1972), §1.1–§1.2; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (2006), Bab 1–2.</p>
 </details>
 <details>
 <summary><h2>Bab 8: Derivasi Lie sebagai aljabar</h2></summary>
-<p><strong>Catatan:</strong> Aturan Leibniz untuk braket merupakan identitas aljabar, bukan aturan turunan kalkulus. Derivasi adalah pemetaan linear D yang memenuhi D([x,y]) = [Dx,y] + [x,Dy]. Himpunan derivasi ditulis Der(L), sedangkan ad(L) adalah himpunan derivasi dalam. Tidak setiap derivasi harus merupakan derivasi dalam.</p>
+<p><strong>Catatan:</strong> Untuk aljabar Lie L, derivasi ialah pemetaan linear D: L → L yang memenuhi D([x,y]) = [D(x),y] + [x,D(y)]. Ruang derivasi ditulis Der(L). Derivasi dalam berbentuk ad<sub>x</sub>(y) = [x,y]; tidak semua derivasi harus berbentuk demikian.</p>
 
 <details>
-<summary><h3>A. Uji derivasi pada basis</h3></summary>
-<p><strong>Catatan:</strong> Uji syarat derivasi pada pasangan vektor basis, lalu gunakan bilinearitas untuk memperluas hasil. Untuk [x,y] = z, D(x) = x, dan D(y) = 2y, ruas kanan aturan derivasi adalah 3z. Agar syarat berlaku, harus pula D(z) = 3z.</p>
+<summary><h3>A. Menguji derivasi pada basis</h3></summary>
+<p><strong>Catatan:</strong> Identitas derivasi bersifat bilinear. Pada aljabar berdimensi hingga, cukup mengujinya untuk setiap pasangan unsur basis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan syarat koefisien D pada basis agar memenuhi aturan derivasi.</p>
+<p>Menguji syarat derivasi pada pasangan basis dan menghitung koefisien dengan tepat.</p>
 <h4>Poin bahasan</h4>
-<p>• Substitusi relasi braket basis. • Persamaan linear untuk entri D. • Perluasan dengan bilinearitas.</p>
+<p>Gunakan relasi braket dan bilinearitas untuk menyusun persamaan linear bagi koefisien pemetaan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk aljabar Lie L, derivasi ialah pemetaan linear D: L → L dengan D([u,v]) = [D(u),v] + [u,D(v)] untuk semua u,v ∈ L. Jika basisnya x,y,z, maka nilai D pada ketiga vektor basis menentukan D sepenuhnya. Identitas perlu diperiksa pada pasangan basis; pasangan lain mengikuti bilinearitas.</p>
+<p>Misalkan L berbasis x,y,z dengan [x,y] = z; braket lainnya mengikuti anti-simetri atau bernilai nol. Pemetaan linear D ditentukan oleh D(x), D(y), dan D(z). Pada pasangan x,y, syaratnya ialah D([x,y]) = [D(x),y] + [x,D(y)].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung D([x,y]) memakai nilai D pada vektor hasil braket. Langkah 2: Hitung [D(x),y] + [x,D(y)] memakai tabel braket. Langkah 3: Samakan koefisien basis pada kedua ruas dan ulangi untuk setiap pasangan basis.</p>
+<p>Langkah 1: Hitung [x,y], lalu terapkan D. Langkah 2: Hitung [D(x),y] dan [x,D(y)] dari relasi basis. Langkah 3: Samakan hasil dan periksa pasangan basis lain. Jika semua persamaan terpenuhi, D adalah derivasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar dengan [x,y] = z dan braket pasangan basis lain nol, tetapkan D(x) = x, D(y) = 2y, D(z) = 3z. Maka D([x,y]) = 3z dan [D(x),y] + [x,D(y)] = [x,y] + 2[x,y] = 3z. Untuk pasangan (x,z) dan (y,z), kedua ruas nol. Jadi D adalah derivasi. Latihan: Jika D(x) = x, D(y) = 2y, dan D(z) = cz, nilai c apa yang memenuhi syarat pada (x,y)? (Kunci: c = 3.)</p>
+<p>Pada aljabar Heisenberg, [x,y] = z dan braket dengan z bernilai nol. Ambil D(x) = x, D(y) = 2y, D(z) = 3z. Untuk x,y, D([x,y]) = 3z, sedangkan [x,y] + [x,2y] = z + 2z = 3z. Untuk x,z dan y,z, kedua sisi nol karena z sentral. Jadi D derivasi pada semua unsur, berdasarkan bilinearitas. Latihan: Jika D(x) = 2x, D(y) = 3y, dan D(z) = 5z, uji pasangan x,y. (Kunci: D([x,y]) = 5z dan [2x,y] + [x,3y] = 2z + 3z = 5z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Anggap ruang vektor berdimensi hingga atas ℚ atau ℂ dan gunakan braket yang memenuhi antisimetri, identitas Jacobi, serta bilinearitas. Uji basis tidak menggantikan pemeriksaan bahwa tabel braket memang mendefinisikan aljabar Lie.</p>
+<p>Pemeriksaan memakai relasi braket aljabar Lie yang memenuhi identitas Jacobi. Contoh ini tidak membuktikan bahwa setiap derivasi merupakan derivasi dalam.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: tabel braket dan bilinearitas; Pemakai: B30-08B, B30-08C, B30-08D, B30-08E; Orientasi: Syarat derivasi menjadi dasar untuk menguji komutator dan derivasi dalam; Catatan: ID B30-08A; persamaan pada pasangan basis menentukan koefisien D; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: relasi braket dan bilinearitas. Pemakai: subbab B untuk komutator derivasi dan C untuk derivasi dalam. Uji basis menjadi dasar pemeriksaan sifat komutator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.3; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>B. Komutator dua derivasi</h3></summary>
-<p><strong>Catatan:</strong> Untuk D,E ∈ Der(L), komutator operatornya ialah [D,E] = D∘E − E∘D. Identitas ini kembali memenuhi aturan derivasi, sehingga Der(L) tertutup terhadap komutator dan merupakan subaljabar Lie dari End(L).</p>
+<p><strong>Catatan:</strong> Komutator operator linear ialah [D,E] = D∘E − E∘D. Jika D dan E derivasi, komutatornya juga derivasi. Identitas Leibniz menguraikan komposisi, lalu suku campuran saling meniadakan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung komutator dua operator dan memahami mengapa komutator derivasi tetap merupakan derivasi.</p>
+<p>Menghitung komutator dua matriks dan menjelaskan mengapa komutator derivasi tetap derivasi.</p>
 <h4>Poin bahasan</h4>
-<p>• Mengembangkan D(E([x,y])) dan E(D([x,y])). • Membatalkan suku campuran. • Menyimpulkan ketertutupan Der(L).</p>
+<p>Kembangkan D(E([x,y])) dan E(D([x,y])), lalu batalkan suku campuran.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>End(L) adalah ruang operator linear dari L ke L. Untuk D,E ∈ End(L), komutatornya [D,E] = D∘E − E∘D. Jika D dan E derivasi, terapkan masing-masing pada aturan braket; suku yang memuat D(x), E(y), E(x), dan D(y) muncul pada kedua komposisi dan saling menghapus setelah pengurangan.</p>
+<p>Der(L), dengan penjumlahan, perkalian skalar, dan braket [D,E] = D∘E − E∘D, merupakan subaljabar Lie dari End(L), ruang operator linear pada L.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis D(E([x,y])) dengan aturan derivasi untuk E, lalu untuk D. Langkah 2: Tulis E(D([x,y])) dengan urutan sebaliknya. Langkah 3: Kurangkan hasilnya; suku campuran terhapus dan tersisa [[D,E](x),y] + [x,[D,E](y)].</p>
+<p>Langkah 1: Tulis [D,E]([x,y]) = D(E([x,y])) − E(D([x,y])). Langkah 2: Terapkan identitas derivasi pada D dan E. Langkah 3: Batalkan suku campuran dan cocokkan hasil dengan [[D,E](x),y] + [x,[D,E](y)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ruang vektor ℚ² dengan braket nol, semua operator linear adalah derivasi. Ambil D = E<sub>12</sub> dan E = E<sub>21</sub>, dengan E<sub>ij</sub> matriks satuan. Maka [D,E] = E<sub>11</sub> − E<sub>22</sub>; entri (1,1)-nya adalah 1. Latihan: Untuk D = E<sub>11</sub> dan E = E<sub>12</sub> pada ℚ² berbraket nol, tentukan [D,E]. (Kunci: E<sub>12</sub>.)</p>
+<p>Pada aljabar Lie abelian Q², semua operator linear merupakan derivasi. Ambil E<sub>12</sub> = ((0,1),(0,0)) dan E<sub>21</sub> = ((0,0),(1,0)). Hasil E<sub>12</sub>E<sub>21</sub> ialah ((1,0),(0,0)), sedangkan E<sub>21</sub>E<sub>12</sub> ialah ((0,0),(0,1)). Maka [E<sub>12</sub>,E<sub>21</sub>] = ((1,0),(0,−1)) = E<sub>11</sub> − E<sub>22</sub>. Entri baris pertama, kolom pertama bernilai 1×1 − 0×0 = 1. Latihan: Hitung [E<sub>21</sub>,E<sub>12</sub>] dan entri tersebut. (Kunci: E<sub>22</sub> − E<sub>11</sub>, dengan entri itu −1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembuktian berlaku untuk aljabar Lie dan komposisi operator linear. Contoh ruang berbraket nol hanya menunjukkan perhitungan komutator; alasan ketertutupan umum berasal dari pembatalan suku pada Langkah 3.</p>
+<p>Kesimpulan berlaku jika D dan E derivasi. Contoh matriks memakai aljabar abelian agar semua operator memenuhi syarat.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-08A dan komposisi operator; Pemakai: B30-08D; Orientasi: Hasil ini menempatkan Der(L) sebagai aljabar Lie dan menyiapkan kajian derivasi dalam; Catatan: ID B30-08B; komutator dihitung sebagai D∘E − E∘D; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: definisi derivasi dari subbab A. Pemakai: subbab D untuk komutator dengan derivasi dalam. Hasil ini menunjukkan Der(L) tertutup terhadap komutator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.3; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>C. Derivasi dalam</h3></summary>
-<p><strong>Catatan:</strong> Untuk x ∈ L, definisikan ad<sub>x</sub>(y) = [x,y]. Identitas Jacobi menjamin bahwa ad<sub>x</sub> merupakan derivasi. Dengan demikian, setiap unsur ad(L) adalah derivasi, tetapi kesamaan ad(L) = Der(L) tidak berlaku secara umum.</p>
+<summary><h3>C. Derivasi dalam merupakan derivasi</h3></summary>
+<p><strong>Catatan:</strong> Untuk x ∈ L, definisikan ad<sub>x</sub>(y) = [x,y]. Identitas Jacobi menunjukkan bahwa ad<sub>x</sub> adalah derivasi, sehingga x ↦ ad<sub>x</sub> memetakan L ke Der(L).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa pemetaan ad<sub>x</sub> memenuhi aturan derivasi dan menghitung nilainya pada contoh.</p>
+<p>Membuktikan dengan identitas Jacobi bahwa ad<sub>x</sub> derivasi dan menghitung nilainya pada contoh berdimensi tiga.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan identitas Jacobi. • Membedakan vektor x dari operator ad<sub>x</sub>. • Memahami citra ad(L).</p>
+<p>Gunakan Jacobi, bedakan unsur x dari operator ad<sub>x</sub>, dan hitung citra unsur basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap x ∈ L, ad<sub>x</sub>: L → L memetakan y ↦ [x,y]. Himpunan ad(L) = {ad<sub>x</sub> : x ∈ L} disebut aljabar derivasi dalam. Identitas Jacobi dalam bentuk [x,[u,v]] = [[x,u],v] + [u,[x,v]] tepat menyatakan aturan derivasi bagi ad<sub>x</sub>.</p>
+<p>Derivasi dalam ialah derivasi berbentuk ad<sub>x</sub>. Identitas Jacobi dalam bentuk [x,[y,z]] = [[x,y],z] + [y,[x,z]] tepat merupakan identitas derivasi untuk ad<sub>x</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan x,u,v ∈ L dan tulis ad<sub>x</sub>([u,v]) = [x,[u,v]]. Langkah 2: Terapkan identitas Jacobi untuk mengubahnya menjadi [[x,u],v] + [u,[x,v]]. Langkah 3: Kenali kedua suku itu sebagai [ad<sub>x</sub>(u),v] + [u,ad<sub>x</sub>(v)].</p>
+<p>Langkah 1: Tetapkan x dan definisikan ad<sub>x</sub>(y) = [x,y]. Langkah 2: Terapkan Jacobi pada [x,[y,z]]. Langkah 3: Kenali hasilnya sebagai [ad<sub>x</sub>(y),z] + [y,ad<sub>x</sub>(z)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar Heisenberg dengan basis x,y,z, braket [x,y] = z dan braket lain antarsatuan basis nol, ad<sub>x</sub>(y) = z. Selain itu ad<sub>x</sub>(x) = ad<sub>x</sub>(z) = 0. Untuk pasangan (y,z), kedua ruas aturan derivasi bernilai nol. Latihan: Pada aljabar yang sama, hitung ad<sub>y</sub>(x). (Kunci: −z, sebab [y,x] = −[x,y].)</p>
+<p>Pada aljabar Heisenberg, [x,y] = z dan braket lainnya nol kecuali yang dipaksa anti-simetri. Diperoleh ad<sub>x</sub>(y) = z, dengan koefisien z sebesar 1, serta ad<sub>x</sub>(x) = ad<sub>x</sub>(z) = 0. Untuk pasangan y,y, sisi kiri ad<sub>x</sub>([y,y]) = 0; sisi kanan [z,y] + [y,z] = 0. Latihan: Hitung ad<sub>y</sub>(x) dan ad<sub>y</sub>(z). (Kunci: ad<sub>y</sub>(x) = −z dan ad<sub>y</sub>(z) = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan memakai identitas Jacobi dan berlaku bagi setiap aljabar Lie. Pemetaan x ↦ ad<sub>x</sub> dapat memiliki kernel, yaitu pusat L; karena itu, unsur x yang berbeda belum tentu menentukan operator berbeda.</p>
+<p>Bukti berlaku bagi semua aljabar Lie karena menggunakan Jacobi, bukan bentuk khusus aljabar Heisenberg. Tidak semua derivasi harus berasal dari unsur L.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Identitas Jacobi dan B30-08A; Pemakai: B30-08D dan B30-08E; Orientasi: Derivasi dalam menjadi bagian khusus dari Der(L), yang dapat dibandingkan dengan derivasi luar; Catatan: ID B30-08C; ad<sub>x</sub> ialah operator yang ditentukan oleh braket dengan x; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: identitas Jacobi dan relasi braket. Pemakai: subbab D untuk komutator derivasi dalam. Pemetaan x ↦ ad<sub>x</sub> dapat memiliki inti dan belum tentu mencakup seluruh Der(L).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.3; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
-<summary><h3>D. Derivasi dalam sebagai ideal di Der(L)</h3></summary>
-<p><strong>Catatan:</strong> Untuk D ∈ Der(L) dan x ∈ L, berlaku [D,ad<sub>x</sub>] = ad<sub>D(x)</sub>. Karena ruas kanan merupakan derivasi dalam, ad(L) adalah ideal di Der(L). Braket operator di sini adalah komutator, bukan braket pada L.</p>
+<summary><h3>D. Komutator dengan derivasi dalam</h3></summary>
+<p><strong>Catatan:</strong> Untuk D ∈ Der(L), berlaku [D,ad<sub>x</sub>] = ad<sub>D(x)</sub>. Karena hasil komutator ini derivasi dalam, ad(L) merupakan ideal di Der(L).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung komutator derivasi dengan derivasi dalam serta mengenali ketertutupan ad(L) terhadap tindakan Der(L).</p>
+<p>Membuktikan rumus komutator dan memeriksanya pada aljabar Heisenberg.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan aturan derivasi untuk D. • Menghitung komutator operator. • Menyimpulkan sifat ideal.</p>
+<p>Hitung komutator pada suatu unsur, gunakan identitas derivasi, lalu kenali ad dari D(x).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Suatu subaljabar I dari aljabar Lie G disebut ideal jika [G,I] ⊆ I. Pada Der(L), braket adalah komutator operator. Untuk D ∈ Der(L), x,y ∈ L, komutator bekerja sebagai [D,ad<sub>x</sub>](y) = D([x,y]) − [x,D(y)].</p>
+<p>[D,ad<sub>x</sub>](y) = D(ad<sub>x</sub>(y)) − ad<sub>x</sub>(D(y)). Ideal ad(L) = {ad<sub>x</sub> : x ∈ L} stabil terhadap komutator dengan setiap unsur Der(L).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ganti D([x,y]) dengan [D(x),y] + [x,D(y)]. Langkah 2: Kurangi [x,D(y)]; hasilnya [D(x),y]. Langkah 3: Kenali hasil tersebut sebagai ad<sub>D(x)</sub>(y), sehingga [D,ad<sub>x</sub>] = ad<sub>D(x)</sub> ∈ ad(L).</p>
+<p>Langkah 1: Evaluasi pada y, sehingga diperoleh D([x,y]) − [x,D(y)]. Langkah 2: Ganti D([x,y]) dengan [D(x),y] + [x,D(y)]. Langkah 3: Batalkan [x,D(y)] dan simpulkan hasilnya [D(x),y] = ad<sub>D(x)</sub>(y).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar Heisenberg [x,y] = z, ambil D(x) = x, D(y) = y, D(z) = 2z. Pemetaan ini derivasi: pada pasangan (x,y), kedua ruas bernilai 2z, sedangkan pasangan lain memberi nol. Maka [D,ad<sub>x</sub>](y) = D(z) − [x,D(y)] = 2z − z = z = ad<sub>x</sub>(y). Latihan: Untuk derivasi yang sama, hitung [D,ad<sub>y</sub>](x). (Kunci: −z = ad<sub>y</sub>(x).)</p>
+<p>Pada aljabar Heisenberg, tetapkan D(x) = x, D(y) = y, D(z) = 2z. Untuk x,y, D([x,y]) = 2z dan [D(x),y] + [x,D(y)] = z + z = 2z, sehingga D derivasi. Selanjutnya, [D,ad<sub>x</sub>](y) = D([x,y]) − [x,D(y)] = 2z − z = z. Rumus umum memberi ad<sub>D(x)</sub>(y) = [x,y] = z. Latihan: Hitung [D,ad<sub>y</sub>](x). (Kunci: D([y,x]) − [y,D(x)] = −2z − (−z) = −z, sama dengan ad<sub>D(y)</sub>(x) = −z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus mengandaikan D derivasi dan identitas komutator yang telah didefinisikan. Contoh memakai aljabar Heisenberg dengan tabel braket yang dinyatakan; hasil tidak menyatakan bahwa semua derivasi merupakan derivasi dalam.</p>
+<p>D harus derivasi agar identitas Leibniz berlaku. Rumus membuktikan ad(L) ideal di Der(L), bukan bahwa keduanya sama.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-08B dan B30-08C; Pemakai: B30-08E; Orientasi: Sifat ideal memungkinkan perbandingan Der(L) dengan subaljabar derivasi dalam; Catatan: ID B30-08D; pengurangan suku [x,D(y)] menghasilkan ad<sub>D(x)</sub>(y); Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: komutator operator, identitas derivasi, dan derivasi dalam. Pemakai: subbab E untuk membedakan derivasi dalam dan luar. Kestabilan ad(L) menjadi dasar kuosien Der(L)/ad(L).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.3; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 
 <details>
 <summary><h3>E. Contoh derivasi luar</h3></summary>
-<p><strong>Catatan:</strong> Derivasi disebut luar jika tidak termasuk ad(L). Pada aljabar Lie abelian tak nol, semua ad<sub>x</sub> bernilai nol, sedangkan identitas pada ruang tersebut adalah derivasi tak nol. Jadi identitas merupakan contoh derivasi luar.</p>
+<p><strong>Catatan:</strong> Derivasi luar bukan derivasi dalam. Pada aljabar Lie abelian berdimensi satu, semua operator linear derivasi, tetapi semua derivasi dalam bernilai nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan derivasi luar dari derivasi dalam melalui contoh berdimensi satu.</p>
+<p>Memberikan contoh derivasi luar dengan membandingkannya terhadap semua derivasi dalam.</p>
 <h4>Poin bahasan</h4>
-<p>• Memakai aljabar abelian. • Menentukan semua derivasi dalam. • Memeriksa bahwa identitas adalah derivasi tak nol.</p>
+<p>Gunakan braket nol untuk memeriksa identitas derivasi, hitung setiap ad<sub>x</sub>, lalu pilih operator tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Derivasi dalam adalah operator berbentuk ad<sub>x</sub> untuk suatu x ∈ L. Derivasi luar adalah unsur Der(L) yang tidak berada dalam ad(L). Jika braket L nol, setiap operator linear memenuhi aturan derivasi, sebab kedua ruas aturan itu nol. Pada saat yang sama, ad(L) = {0}.</p>
+<p>L disebut abelian jika [u,v] = 0 untuk semua u,v. Derivasi luar ialah anggota Der(L) yang tidak termasuk ad(L). Operator id memenuhi id(u) = u.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan semua braket L bernilai nol. Langkah 2: Gunakan definisi untuk menunjukkan setiap operator linear merupakan derivasi. Langkah 3: Bandingkan operator tak nol dengan ad(L) = {0}; operator itu derivasi luar.</p>
+<p>Langkah 1: Periksa identitas derivasi memakai braket nol. Langkah 2: Hitung ad<sub>x</sub> untuk x ∈ L. Langkah 3: Jika operator pilihan tidak termasuk ad(L), operator itu derivasi luar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil L = ℚe dengan [e,e] = 0 dan D(e) = e. Untuk u,v ∈ L, semua braket nol, sehingga D([u,v]) = 0 = [D(u),v] + [u,D(v)]. Namun ad<sub>ae</sub> = 0 untuk setiap a ∈ ℚ, sedangkan D ≠ 0. Jadi D derivasi luar. Latihan: Pada L = ℚe dengan braket nol, apakah T(e) = 4e derivasi dalam atau luar? (Kunci: Luar, sebab T derivasi tak nol dan ad(L) = {0}.)</p>
+<p>Ambil L = Qe dengan [e,e] = 0 dan D = id. Untuk u = ae dan v = be, D([u,v]) = D(0) = 0, sedangkan [D(u),v] + [u,D(v)] = [ae,be] + [ae,be] = 0 + 0 = 0. Jadi D derivasi. Untuk x = ce, ad<sub>x</sub>(u) = [ce,ae] = 0; maka ad(L) hanya memuat operator nol. Karena D(e) = e ≠ 0, D bukan derivasi dalam dan merupakan derivasi luar. Latihan: Pada L = Qe, apakah T(e) = 3e derivasi dalam? (Kunci: T derivasi karena braket nol, tetapi bukan derivasi dalam karena setiap ad<sub>x</sub> = 0 dan T tidak nol.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh mensyaratkan L tak nol dan menggunakan medan ℚ. Operator nol bukan derivasi luar, sebab ia termasuk ad(L), yaitu ad<sub>0</sub>. Kesimpulan ini khusus untuk contoh abelian tersebut, bukan klasifikasi umum Der(L).</p>
+<p>Contoh ini menunjukkan bahwa derivasi luar dapat muncul, bukan bahwa semua aljabar Lie memilikinya. Operator nol bukan derivasi luar karena sama dengan ad<sub>0</sub>.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-08A dan B30-08C; Pemakai: Kajian struktur Der(L) dan kuosien Der(L)/ad(L); Orientasi: Contoh menunjukkan bahwa derivasi dalam dapat menjadi subaljabar sejati dari semua derivasi; Catatan: ID B30-08E; identitas pada ruang berbraket nol tak nol merupakan derivasi luar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.3).</p>
+<p>Alat: definisi derivasi, aljabar abelian, dan derivasi dalam. Pemakai: pembahasan ideal ad(L) dan kuosien Der(L)/ad(L). Contoh ini menunjukkan bahwa ad(L) dapat merupakan subruang sejati Der(L).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.3; Erdmann &amp; Wildon (2006) Bab 2.</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 9: Deret turunan</h2></summary>
-<p><strong>Catatan:</strong> Keterpecahan diukur melalui deret turunan, bukan deret pusat bawah. Definisikan L<sup>(0)</sup> = L dan L<sup>(r+1)</sup> = [L<sup>(r)</sup>, L<sup>(r)</sup>], dengan braket subruang berarti rentang semua braket unsur-unsurnya. Panjang deret turunan adalah indeks tahap nol pertama.</p>
+<summary><h2>Bab 9: Seri turunan</h2></summary>
+<p><strong>Catatan:</strong> Kesolvabelan diukur dengan seri turunan, bukan deret pusat bawah. Definisikan L<sup>(0)</sup> = L dan L<sup>(r+1)</sup> = [L<sup>(r)</sup>, L<sup>(r)</sup>], dengan kurung siku menyatakan ruang yang dibangkitkan oleh semua braket terkait. Aljabar Lie solvabel jika serinya akhirnya nol. Panjang seri adalah indeks tahap nol pertama; aljabar abelian tak nol memiliki panjang 1.</p>
 
 <details>
-<summary><h3>A. Deret turunan menurun</h3></summary>
-<p><strong>Catatan:</strong> Tulis L′ dan L″ secara berurutan agar deret turunan tidak tertukar dengan deret pusat bawah. Untuk aljabar Lie Borel dua dimensi, L′ = ℚe dan L″ = 0; panjang deret turunannya adalah 2.</p>
+<summary><h3>A. Seri turunan menurun</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan panjang deret turunan dan menjelaskan mengapa setiap tahapnya termuat dalam tahap sebelumnya.</p>
+<p>Pembaca mampu menentukan seri turunan, menjelaskan sifat menurunnya, serta menghitung panjangnya untuk aljabar abelian dan aljabar Borel dua dimensi.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung tahap turunan berulang; • membuktikan deret menurun; • membedakan contoh terpecahkan dan tidak terpecahkan.</p>
+<p>• Membentuk tahap seri dengan mengambil braket semua pasangan pada tahap sebelumnya. • Membuktikan setiap tahap terkandung dalam tahap sebelumnya. • Membedakan seri turunan dari deret pusat bawah.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Deret turunan didefinisikan dengan L<sup>(0)</sup> = L dan L<sup>(r+1)</sup> = [L<sup>(r)</sup>, L<sup>(r)</sup>]. Aljabar Lie disebut terpecahkan jika salah satu tahap deret ini sama dengan nol. Karena L<sup>(r)</sup> adalah subaljabar, setiap braket dua unsurnya berada di L<sup>(r)</sup>; akibatnya L<sup>(r+1)</sup> ⊆ L<sup>(r)</sup>.</p>
+<p>Untuk aljabar Lie L, tetapkan L<sup>(0)</sup> = L dan L<sup>(r+1)</sup> = [L<sup>(r)</sup>, L<sup>(r)</sup>]. Notasi L′ dan L″ berturut-turut berarti L<sup>(1)</sup> dan L<sup>(2)</sup>. Karena setiap braket unsur L<sup>(r)</sup> berada di L<sup>(r)</sup>, berlaku L<sup>(r+1)</sup> ⊆ L<sup>(r)</sup>. Panjangnya adalah indeks tahap nol pertama, bukan banyaknya suku tak nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung L′ = [L,L] dengan mengambil rentang semua braket pasangan basis. Langkah 2: Hitung L″ = [L′,L′], lalu ulangi sampai tahap nol atau tahap berulang. Langkah 3: Jika tahap nol pertama adalah L<sup>(m)</sup>, catat panjangnya sebagai m.</p>
+<p>Langkah 1: Tentukan basis dan tabel braket L, lalu hitung L′ = [L,L]. Langkah 2: Hitung L″ = [L′,L′] dan ulangi hingga diperoleh nol atau tahap berulang. Langkah 3: Jika L<sup>(r)</sup> pertama kali nol, panjangnya r; periksa juga inklusi setiap tahap.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika L abelian dan tidak nol, semua braketnya nol, sehingga L′ = 0 dan panjangnya 1. Untuk Borel dua dimensi dengan [h,e] = e, diperoleh L′ = ℚe dan L″ = 0, sehingga panjangnya 2. Sebaliknya, pada sl₂(ℚ) dengan [h,e] = 2e, [h,f] = −2f, dan [e,f] = h, setiap unsur basis berada di [L,L]. Jadi L′ = L dan deret tidak mencapai nol. Latihan: Tentukan panjang deret turunan untuk aljabar abelian berdimensi tiga. (Kunci: 1.)</p>
+<p>Contoh terhitung: Misalkan L berbasis h,e dengan [h,e] = e, [e,h] = −e, dan [h,h] = [e,e] = 0. Semua braket berada di ⟨e⟩ dan e tercapai sebagai [h,e], sehingga L′ = ⟨e⟩. Karena [e,e] = 0, L″ = 0. Jadi L″ ⊆ L′ ⊆ L dan panjang seri L adalah 2. Sebagai pembanding, jika L berdimensi 2 dan semua braketnya nol, L′ = 0 dan panjangnya 1. Latihan: Hitung seri turunan aljabar berdimensi satu dengan semua braket nol. (Kunci: L′ = 0; panjang seri turunan adalah 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan yang digunakan adalah ℚ atau ℂ, dan ruang vektor berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Deret turunan berbeda dari deret pusat bawah.</p>
+<p>Bagian ini menggunakan aljabar Lie berdimensi hingga atas ℚ atau ℂ, dengan antisimetrisitas dan identitas Jacobi. Antisimetrisitas saja tidak menggantikan identitas Jacobi. Deret pusat bawah merupakan konstruksi berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Definisi subaljabar dan braket; Pemakai: B30-09B, B30-09C, B30-09D, B30-09E; Orientasi: Menetapkan cara menghitung tahap dan panjang deret turunan; Catatan: ID B30-09A; hasil ini menjadi dasar untuk contoh Borel, pewarisan keterpecahan, perluasan, dan contoh sempurna; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.1).</p>
+<p>Alat: definisi braket dan ruang yang dibangkitkan dari bab sebelumnya. Pemakai: subbab B–E. Subbab B menghitung contoh dua dimensi; C dan D membahas subaljabar, kuosien, dan perluasan; E memberi contoh seri yang tidak mencapai nol.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
 <summary><h3>B. Aljabar Borel dua dimensi</h3></summary>
-<p><strong>Catatan:</strong> Untuk basis h,e dengan [h,e] = e, rentang semua braket adalah ℚe. Karena e tidak nol, dimensi L′ adalah 1. Braket dalam ℚe sendiri nol, sehingga L″ = 0.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung deret turunan aljabar Lie dua dimensi yang diberikan oleh [h,e] = e.</p>
+<p>Pembaca mampu memperoleh turunan pertama dan kedua aljabar Borel dua dimensi dari tabel braket, lalu menentukan dimensi dan panjang serinya.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan basis h,e; • menentukan L′ dan L″; • menghitung panjang deret.</p>
+<p>• Menggunakan basis h,e dengan [h,e] = e. • Menentukan ruang yang dibangkitkan oleh semua braket. • Memeriksa bahwa turunan pertama abelian.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil L = rentang(h,e) dengan [h,e] = e, [h,h] = [e,e] = 0, dan [e,h] = −e. Dengan demikian, L′ = [L,L] adalah rentang braket semua pasangan unsur basis.</p>
+<p>Ambil L = ⟨h,e⟩ dengan [h,e] = e, [e,h] = −e, dan [h,h] = [e,e] = 0. Model matriksnya h = diag(1,0) dan e = E<sub>12</sub> atas ℚ atau ℂ. Turunan pertama L′ = [L,L] dibangkitkan oleh semua braket; ⟨e⟩ menyatakan semua kelipatan skalar e.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung braket pasangan basis; satu-satunya braket yang menghasilkan unsur bukan nol adalah [h,e] = e. Langkah 2: Ambil rentangnya untuk memperoleh L′ = ℚe. Langkah 3: Hitung [e,e] = 0, lalu simpulkan L″ = 0 dan panjang deret 2.</p>
+<p>Langkah 1: Hitung braket pasangan basis berbeda: [h,e] = e dan [e,h] = −e. Langkah 2: Ruang yang dibangkitkan hasilnya adalah L′ = ⟨e⟩, dengan dim L′ = 1. Langkah 3: Karena [L′,L′] = [⟨e⟩,⟨e⟩] = 0, panjang seri L adalah 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil h = diag(1,0) dan e = E<sub>12</sub> dalam matriks 2 × 2. Komutator matriks [h,e] = he − eh sama dengan e, sehingga L′ = ℚe dan dimensi L′ = 1. Latihan: Untuk aljabar dengan basis h,e dan [h,e] = 3e di atas ℚ, tentukan L′ dan panjang deret turunannya. (Kunci: L′ = ℚe, L″ = 0, panjang 2.)</p>
+<p>Contoh terhitung: Untuk h = ((1,0),(0,0)) dan e = ((0,1),(0,0)), perkalian matriks memberi he = e dan eh = 0, sehingga [h,e] = he − eh = e. Selain itu [e,h] = −e dan braket basis dengan dirinya sendiri nol. Maka L′ = ⟨e⟩ berdimensi 1. Selanjutnya [e,e] = ee − ee = 0, jadi L″ = 0 dan seri L adalah L → ⟨e⟩ → 0, dengan panjang 2. Latihan: Jika [h,e] = 3e atas ℚ dan braket pasangan basis lain ditentukan oleh antisimetrisitas, tentukan L′ dan L″. (Kunci: L′ = ⟨e⟩, karena 3 tidak nol di ℚ; L″ = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan berlaku untuk aljabar Lie berdimensi dua dengan relasi yang dinyatakan. Skalar bukan nol pada relasi [h,e] = ce tidak mengubah rentang L′ di atas ℚ atau ℂ.</p>
+<p>Perhitungan ini bergantung pada relasi [h,e] = e dan medan berkarakteristik nol. Tidak semua aljabar Lie dua dimensi memiliki tabel braket ini; klasifikasinya di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-09A; Pemakai: B30-09C; Orientasi: Memberi contoh konkret aljabar terpecahkan yang dapat dipakai untuk menguji pewarisan keterpecahan; Catatan: ID B30-09B; hasil bergantung pada relasi [h,e] = e dan tidak menyatakan klasifikasi semua aljabar dua dimensi; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.1).</p>
+<p>Alat: definisi seri turunan pada subbab A. Pemakai: subbab C menggunakan L′ untuk membahas subaljabar dan kuosien. Contoh ini menunjukkan bahwa satu braket tak nol menghasilkan turunan pertama berdimensi satu yang abelian.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>C. Subaljabar dan kuosien terpecahkan</h3></summary>
-<p><strong>Catatan:</strong> Subaljabar dari aljabar terpecahkan juga terpecahkan. Citra homomorfisme, termasuk kuosien oleh ideal, juga terpecahkan. Untuk subaljabar S = ℚe pada contoh Borel, S abelian, sehingga S′ = 0.</p>
+<summary><h3>C. Subaljabar dan kuosien solvabel</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan hubungan deret turunan dengan inklusi subaljabar dan homomorfisme surjektif.</p>
+<p>Pembaca mampu menentukan pengaruh seri turunan pada subaljabar dan kuosien, serta memeriksa kesolvabelan tanpa menarik kesimpulan yang tidak terbukti.</p>
 <h4>Poin bahasan</h4>
-<p>• Membandingkan tahap turunan subaljabar dengan tahap aljabar induk; • memetakan tahap turunan melalui homomorfisme; • menyimpulkan keterpecahan.</p>
+<p>• Membandingkan turunan subaljabar dengan turunan aljabar yang memuatnya. • Menghitung turunan kuosien melalui pemetaan hasil bagi. • Menyimpulkan kesolvabelan jika seri mencapai nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk subaljabar S ⊆ L, berlaku S<sup>(r)</sup> ⊆ L<sup>(r)</sup> untuk setiap r. Jika q: L → L/I adalah homomorfisme kuosien, maka q(L<sup>(r)</sup>) = (L/I)<sup>(r)</sup>. Karena itu, tahap nol pada L memberi tahap nol pada S dan pada L/I.</p>
+<p>Jika S ⊆ L adalah subaljabar, maka S<sup>(r)</sup> ⊆ L<sup>(r)</sup> untuk setiap r, berdasarkan definisi braket. Jika I ideal L, pemetaan q: L → L/I memenuhi q([x,y]) = [q(x),q(y)]. Karena itu q(L<sup>(r)</sup>) = (L/I)<sup>(r)</sup>. Ideal diperlukan agar L/I menjadi aljabar Lie.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk subaljabar S, gunakan induksi pada r dan sifat bahwa braket unsur S juga merupakan braket unsur L. Langkah 2: Untuk homomorfisme q, gunakan q([x,y]) = [q(x),q(y)] pada setiap tahap. Langkah 3: Jika L<sup>(m)</sup> = 0, simpulkan S<sup>(m)</sup> = 0 dan (L/I)<sup>(m)</sup> = 0.</p>
+<p>Langkah 1: Pastikan S tertutup terhadap braket atau I merupakan ideal sebelum membentuk L/I. Langkah 2: Hitung turunan menurut definisi; bandingkan S<sup>(r)</sup> dengan L<sup>(r)</sup>, atau gunakan q([x,y]) = [q(x),q(y)] untuk kuosien. Langkah 3: Jika seri mencapai nol, objek itu solvabel. Untuk menyimpulkan kesolvabelan L dari kuosiennya, periksa kernel dan syarat tambahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam aljabar Borel dengan [h,e] = e, S = ℚe adalah subaljabar abelian. Maka S′ = [S,S] = 0; hasil ini mengikuti langsung dari [e,e] = 0. Latihan: Jika L<sup>(3)</sup> = 0 dan S ⊆ L adalah subaljabar, apa yang dapat disimpulkan tentang S<sup>(3)</sup>? (Kunci: S<sup>(3)</sup> ⊆ L<sup>(3)</sup> = 0, sehingga S terpecahkan.)</p>
+<p>Contoh terhitung: Ambil L = ⟨h,e⟩ dengan [h,e] = e seperti pada subbab B, dan S = ⟨e⟩. Karena [e,e] = 0, S′ = 0 dan dimensi S′ adalah 0. Ambil ideal I = ⟨e⟩; idealitas mengikuti dari [h,e] = e ∈ I dan [e,e] = 0. Dalam L/I, kelas h menjadi basis dan [h+I,h+I] = 0, sehingga (L/I)′ = 0. Karena L′ = I, q(L′) = 0, sesuai dengan turunan pertama kuosien. S dan L/I abelian dan masing-masing memiliki panjang 1. Latihan: Untuk S = ⟨e⟩ pada contoh ini, hitung S′ dan panjang serinya. (Kunci: S′ = 0; panjangnya 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pernyataan untuk kuosien mengandaikan I ideal, sehingga L/I merupakan aljabar Lie dan pemetaan kuosien merupakan homomorfisme. Arah sebaliknya tidak berlaku otomatis: keterpecahan subaljabar atau kuosien saja tidak membuktikan L terpecahkan.</p>
+<p>Inklusi turunan subaljabar dan kesamaan citra turunan kuosien berlaku seperti dinyatakan. Kesolvabelan kuosien saja tidak digunakan untuk menyimpulkan kesolvabelan L tanpa memeriksa kernel dan hipotesis terkait.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-09A, B30-09B; Pemakai: B30-09D; Orientasi: Memakai kompatibilitas braket dengan inklusi dan pemetaan kuosien; Catatan: ID B30-09C; ketercakupan tahap turunan memberi bukti pewarisan, bukan klasifikasi aljabar Lie; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.1).</p>
+<p>Alat: seri turunan pada subbab A dan aljabar Borel pada subbab B. Pemakai: subbab D memakai ideal dan kuosien untuk memperkirakan panjang seri turunan perluasan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>D. Perluasan aljabar terpecahkan</h3></summary>
-<p><strong>Catatan:</strong> Jika I adalah ideal terpecahkan dan L/I terpecahkan, maka L terpecahkan. Jika panjang I adalah a dan panjang L/I adalah b, panjang L paling banyak a + b. Khusus I abelian dan L/I berpanjang 2, batasnya adalah 3.</p>
+<summary><h3>D. Perluasan aljabar solvabel</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa keterpecahan ideal dan kuosiennya menjamin keterpecahan aljabar Lie, serta menghitung batas panjangnya.</p>
+<p>Pembaca mampu membuktikan batas panjang seri turunan perluasan jika ideal dan kuosiennya solvabel.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan surjektivitas pemetaan kuosien; • menempatkan tahap turunan di dalam I; • meneruskan penghitungan di dalam I.</p>
+<p>• Menggunakan ideal I dan pemetaan q: L → L/I. • Menempatkan turunan L dalam I setelah seri kuosien nol. • Menambahkan batas panjang seri I.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan I ideal dalam L, panjang deret turunan I adalah a, dan panjang deret turunan L/I adalah b. Pemetaan kuosien q: L → L/I memenuhi q(L<sup>(r)</sup>) = (L/I)<sup>(r)</sup>.</p>
+<p>Misalkan I ideal L, panjang seri turunan I adalah a, dan panjang seri L/I adalah b. Karena q(L<sup>(b)</sup>) = (L/I)<sup>(b)</sup> = 0, maka L<sup>(b)</sup> ⊆ I. Turunan berulang memberi L<sup>(b+a)</sup> ⊆ I<sup>(a)</sup> = 0. Jadi L solvabel dan panjangnya paling banyak a+b.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Karena (L/I)<sup>(b)</sup> = 0, gunakan kesamaan citra tahap turunan untuk memperoleh q(L<sup>(b)</sup>) = 0, jadi L<sup>(b)</sup> ⊆ I. Langkah 2: Turunkan b tahap lagi; dari L<sup>(b)</sup> ⊆ I diperoleh L<sup>(b+r)</sup> ⊆ I<sup>(r)</sup>. Langkah 3: Karena I<sup>(a)</sup> = 0, simpulkan L<sup>(a+b)</sup> = 0.</p>
+<p>Langkah 1: Tentukan b sehingga (L/I)<sup>(b)</sup> = 0. Dari q(L<sup>(b)</sup>) = (L/I)<sup>(b)</sup>, diperoleh L<sup>(b)</sup> ⊆ I. Langkah 2: Terapkan berulang inklusi L<sup>(b+r)</sup> ⊆ I<sup>(r)</sup> untuk r = 0, 1, ..., a. Langkah 3: Karena I<sup>(a)</sup> = 0, L<sup>(a+b)</sup> = 0 dan panjang L paling banyak a+b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika I abelian, a = 1. Jika L/I memiliki panjang 2, maka L′ ⊆ I, sehingga L″ ⊆ [I,I] = 0. Jadi panjang L paling banyak 3, meskipun dalam kasus ini tahap kedua sudah nol dan panjang sebenarnya paling banyak 2 menurut indeks tahap nol. Latihan: Jika panjang I paling banyak 2 dan panjang L/I paling banyak 3, berikan batas panjang L. (Kunci: paling banyak 5.)</p>
+<p>Contoh terhitung: Untuk L pada subbab B, ambil I = ⟨e⟩. I abelian, jadi a = 1. Kuosien L/I berdimensi satu dan abelian, jadi b = 1. Langsung diperoleh L′ = ⟨e⟩ = I dan L″ = 0. Batas a+b = 1+1 = 2 tercapai. Verifikasi argumen umum: (L/I)′ = 0 memberikan L′ ⊆ I, dan I′ = 0 memberikan L″ ⊆ I′ = 0. Latihan: Jika I abelian dan L/I memiliki panjang 2, berapa batas atas panjang L menurut teorema ini? (Kunci: Paling banyak 1+2 = 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>I harus merupakan ideal agar kuosien L/I terdefinisi sebagai aljabar Lie. Batas a + b adalah batas atas; panjang sebenarnya dapat lebih kecil, seperti pada contoh I abelian.</p>
+<p>I harus ideal agar L/I terdefinisi sebagai aljabar Lie. Angka a dan b adalah indeks tahap nol pertama seperti pada subbab A. Hasil ini memberikan batas atas, bukan kepastian panjang L sama dengan a+b.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-09A, B30-09C; Pemakai: B30-09E; Orientasi: Menggabungkan keterpecahan kuosien dengan deret turunan di dalam ideal; Catatan: ID B30-09D; jumlah panjang merupakan batas atas, bukan selalu nilai tepat; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.1).</p>
+<p>Alat: sifat pemetaan kuosien pada subbab C. Hasil ini dapat menguji kesolvabelan melalui ideal dan kuosien. Subbab E membandingkannya dengan keadaan ketika turunan pertama sama dengan aljabar asal.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>E. Sempurna tetapi tidak terpecahkan</h3></summary>
-<p><strong>Catatan:</strong> Aljabar Lie sempurna memenuhi [L,L] = L. Jika L tidak nol, deret turunannya tetap sama dengan L dan tidak mencapai nol. Contoh di atas ℚ adalah sl₂(ℚ), dengan basis h,e,f dan relasi [h,e] = 2e, [h,f] = −2f, [e,f] = h.</p>
+<summary><h3>E. Aljabar sempurna yang tidak solvabel</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memeriksa bahwa sl₂(ℚ) sempurna dan menyimpulkan bahwa aljabar tersebut tidak terpecahkan.</p>
+<p>Pembaca mampu menunjukkan dari braket basis bahwa sl<sub>2</sub>(ℚ) sama dengan turunan pertamanya dan karena itu tidak solvabel.</p>
 <h4>Poin bahasan</h4>
-<p>• Menunjukkan setiap unsur basis berada dalam [L,L]; • mengenali deret turunan konstan; • membedakan keterpecahan dari sifat sempurna.</p>
+<p>• Mengenali aljabar sempurna melalui [L,L] = L. • Menunjukkan seri turunannya tetap. • Membedakan kesempurnaan dari kesolvabelan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aljabar Lie L disebut sempurna jika [L,L] = L. Untuk sl₂(ℚ), gunakan relasi [h,e] = 2e, [h,f] = −2f, dan [e,f] = h. Karena 2 dapat dibagi di ℚ, e = [h,e]/2 dan f = −[h,f]/2.</p>
+<p>Aljabar Lie sempurna jika [L,L] = L. Untuk sl<sub>2</sub>(ℚ), gunakan basis h,e,f dengan [h,e] = 2e, [h,f] = −2f, [e,f] = h; braket lain ditentukan oleh antisimetrisitas atau bernilai nol. Karena ℚ berkarakteristik nol, pembagian dengan 2 diperbolehkan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Periksa apakah setiap unsur basis dapat ditulis sebagai braket atau kelipatan braket. Langkah 2: Dari relasi, dapatkan e,f,h ∈ [L,L], sehingga [L,L] = L. Langkah 3: Gunakan induksi untuk memperoleh L<sup>(r)</sup> = L bagi setiap r; karena L ≠ 0, deret tidak mencapai nol.</p>
+<p>Langkah 1: Masukkan braket basis ke dalam [L,L]. Langkah 2: Tulis e = [h,e]/2, f = −[h,f]/2, dan h = [e,f], sehingga semua vektor basis berada dalam [L,L]. Langkah 3: Simpulkan [L,L] = L dan, berulang kali, L<sup>(r)</sup> = L untuk setiap r; serinya tidak mencapai nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam sl₂(ℚ), e = [h,e]/2, f = −[h,f]/2, dan h = [e,f]. Maka rentang semua braket memuat basis h,e,f, sehingga [L,L] = L dan L tidak terpecahkan. Latihan: Jika L ≠ 0 memenuhi [L,L] = L, tentukan apakah deret turunannya mencapai nol. (Kunci: Tidak; induksi memberi L<sup>(r)</sup> = L untuk setiap r.)</p>
+<p>Contoh terhitung: Dari [h,e] = 2e diperoleh e = (1/2)[h,e]; dari [h,f] = −2f diperoleh f = −(1/2)[h,f]; dan [e,f] = h. Ketiga basis berada dalam [L,L], sehingga dimensinya paling sedikit 3. Karena dim L = 3 dan [L,L] ⊆ L, maka [L,L] = L. Jadi L′ = L dan L″ = [L,L] = L; induksi memberi L<sup>(r)</sup> = L untuk semua r. Karena L tidak nol, serinya tidak pernah nol dan L tidak solvabel. Latihan: Pada aljabar berbasis h,e,f dengan relasi tersebut, tentukan dimensi [L,L]. (Kunci: Dimensi [L,L] = 3 dan [L,L] = L.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh sl₂ menggunakan medan ℚ yang berkarakteristik nol. Argumen pembagian dengan 2 tidak berlaku di medan berkarakteristik 2. Kesimpulan bahwa aljabar sempurna tidak terpecahkan mensyaratkan aljabar tersebut tidak nol.</p>
+<p>Kesimpulan berlaku untuk sl<sub>2</sub>(ℚ) dengan relasi tersebut. Pembagian dengan 2 memerlukan medan berkarakteristik bukan 2. Aljabar nol dikecualikan dari pernyataan bahwa aljabar sempurna tidak solvabel: aljabar nol memenuhi [L,L] = L = 0 dan serinya sudah nol.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-09A; Pemakai: B30-14D; Orientasi: Menyediakan contoh aljabar yang deret turunannya tidak pernah mencapai nol; Catatan: ID B30-09E; sifat sempurna berbeda dari keterpecahan dan menjadi pembanding bagi deret pusat bawah; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.1).</p>
+<p>Alat: definisi seri turunan pada subbab A. Subbab D memberi kondisi kesolvabelan, sedangkan contoh ini menunjukkan kegagalannya ketika setiap turunan sama dengan seluruh aljabar. Deret pusat bawah tetap merupakan konstruksi berbeda.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 10: Deret pusat bawah dan nilpotensi</h2></summary>
-<p><strong>Catatan:</strong> Semua braket diambil dengan L. Deret pusat bawah membedakan nilpotensi dari keterpecahan. Definisikan γ<sub>1</sub> = L dan γ<sub>r+1</sub> = [L, γ<sub>r</sub>]. Aljabar bernilai kelas c jika γ<sub>c+1</sub> = 0 dan γ<sub>c</sub> ≠ 0. Aljabar nol secara konvensi berkelas 0.</p>
+<summary><h2>Bab 10: Deret Pusat Bawah dan Nilpotensi</h2></summary>
+<p><strong>Catatan:</strong> Deret pusat bawah dibentuk dengan mengambil braket terhadap seluruh aljabar Lie L: γ₁ = L dan γᵣ₊₁ = [L, γᵣ]. Kelas nilpotensi c berarti γ꜀ ≠ 0 dan γ꜀₊₁ = 0. Aljabar Lie nol diberi kelas 0. Deret ini membedakan nilpotensi dari keterpecahan.</p>
 
 <details>
-<summary><h3>A. Ideal deret pusat bawah</h3></summary>
-<p><strong>Catatan:</strong> Untuk menentukan kelas, tunjukkan tahap terakhir yang tidak nol dan tahap sesudahnya yang nol. Pada aljabar matriks segitiga atas ketat 3 × 3, [E<sub>12</sub>, E<sub>23</sub>] = E<sub>13</sub> dan γ<sub>2</sub> = ℚE<sub>13</sub>, γ<sub>3</sub> = 0, sehingga kelasnya 2.</p>
+<summary><h3>A. Ideal dalam Deret Pusat Bawah</h3></summary>
+<p><strong>Catatan:</strong> Kelas nilpotensi ditentukan dengan mencari tahap terakhir yang tidak nol. Pada matriks segitiga atas ketat berukuran 3 × 3, [E₁₂, E₂₃] = E₁₃ dan E₁₃ sentral; maka γ₂ = ℚE₁₃, γ₃ = 0, dan kelasnya 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan kelas nilpotensi dari deret pusat bawah dan membuktikan bahwa setiap γ<sub>r</sub> merupakan ideal.</p>
+<p>Pembaca mampu menghitung kelas nilpotensi dari deret pusat bawah dan memeriksa bahwa setiap tahap merupakan ideal.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung braket subruang; • menggunakan identitas Jacobi untuk membuktikan γ<sub>r</sub> ideal; • menghentikan perhitungan saat tahap bernilai nol.</p>
+<p>• Memakai identitas Jacobi pada braket subruang. • Membuktikan setiap γᵣ ideal. • Menghentikan perhitungan saat tahap menjadi nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Deret pusat bawah ditentukan secara berulang oleh γ<sub>1</sub> = L dan γ<sub>r+1</sub> = [L, γ<sub>r</sub>], dengan [U,V] rentang semua [u,v] untuk u ∈ U dan v ∈ V. Aljabar nilpoten jika γ<sub>r</sub> = 0 untuk suatu r.</p>
+<p>Deret pusat bawah ialah γ₁ = L dan γᵣ₊₁ = [L, γᵣ], yakni rentang braket [x, y] untuk x ∈ L dan y ∈ γᵣ. Aljabar Lie nilpoten jika γᵣ = 0 untuk suatu r berhingga. Dengan induksi pada r, identitas Jacobi menunjukkan [L, γᵣ] merupakan ideal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan γ<sub>1</sub> = L dan pilih basisnya. Langkah 2: Hitung semua braket [u,v] untuk u dalam basis L dan v dalam basis γ<sub>r</sub>, lalu ambil rentangnya sebagai γ<sub>r+1</sub>. Langkah 3: Cari c dengan γ<sub>c</sub> ≠ 0 dan γ<sub>c+1</sub> = 0; kelasnya c.</p>
+<p>Langkah 1: Tetapkan γ₁ = L dan hitung braket semua pasangan unsur basis untuk memperoleh γ₂. Langkah 2: Ulangi γᵣ₊₁ = [L, γᵣ] dan sederhanakan dengan relasi braket. Langkah 3: Jika γ꜀ ≠ 0 dan γ꜀₊₁ = 0, kelasnya c; gunakan Jacobi untuk memeriksa keidealan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk aljabar dengan basis E<sub>12</sub>, E<sub>23</sub>, E<sub>13</sub> dan satu-satunya braket basis tak nol [E<sub>12</sub>, E<sub>23</sub>] = E<sub>13</sub>, diperoleh γ<sub>2</sub> = ℚE<sub>13</sub> dan γ<sub>3</sub> = 0. Jadi kelasnya 2. Latihan: Jika semua braket di L bernilai nol dan L ≠ 0, tentukan kelasnya. (Kunci: γ<sub>2</sub> = 0, γ<sub>1</sub> ≠ 0, sehingga kelasnya 1.)</p>
+<p>Contoh terhitung: Ambil basis E₁₂, E₂₃, E₁₃ dengan [E₁₂, E₂₃] = E₁₃, braket sebaliknya −E₁₃, dan braket basis lain nol. γ₁ berdimensi 3. Semua braket merentang γ₂ = ℚE₁₃, berdimensi 1. Karena [E₁₂, E₁₃] = [E₂₃, E₁₃] = 0, γ₃ = 0; kelasnya 2. Latihan: Tentukan kelas aljabar Lie abelian berdimensi 2. (Kunci: γ₂ = 0, sehingga kelasnya 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan yang digunakan ialah ℚ atau ℂ dan ruang vektor berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Keterpecahan saja tidak menjamin nilpotensi.</p>
+<p>Medan dasar adalah ℚ atau ℂ dan ruang vektor berdimensi hingga. Braket memenuhi sifat berganti-tanda serta identitas Jacobi. Keterpecahan tidak dengan sendirinya menyatakan nilpotensi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Definisi braket dan ideal; Pemakai: B30-10B, B30-10C, B30-10D, B30-10E; Orientasi: Menyediakan perhitungan dasar deret pusat bawah; Catatan: ID B30-10A; bedakan nilpotensi dari keterpecahan. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.2).</p>
+<p>Alat: definisi braket dan ideal dari bab sebelumnya. Pemakai: Subbab B sampai E. Orientasi: Subbab B memakai berakhirnya deret pusat bawah untuk membuktikan bahwa nilpotensi mengakibatkan keterpecahan. Bedakan γᵣ = 0 dari keterpecahan saja.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.2–§3.3; Erdmann &amp; Wildon (2006) Bab 3–4.</p>
 </details>
 
 <details>
-<summary><h3>B. Nilpoten mengakibatkan terpecahkan</h3></summary>
-<p><strong>Catatan:</strong> Jika deret pusat bawah berakhir, deret turunan juga berakhir. Untuk aljabar Heisenberg H dengan [x,y] = z dan z sentral, γ<sub>2</sub> = ℚz serta γ<sub>3</sub> = 0. Peta braket Λ²H → H memiliki citra ℚz dan peringkat 1.</p>
+<summary><h3>B. Nilpotensi Mengakibatkan Keterpecahan</h3></summary>
+<p><strong>Catatan:</strong> Setiap tahap deret turunan terkandung dalam tahap deret pusat bawah yang bersesuaian. Pada aljabar Heisenberg, ideal turunannya berdimensi 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa aljabar Lie nilpoten adalah terpecahkan dan menghitung citra peta braket pada contoh H.</p>
+<p>Pembaca mampu menghitung deret aljabar Heisenberg dan menjelaskan mengapa deret pusat bawah yang berakhir mengakibatkan deret turunan berakhir.</p>
 <h4>Poin bahasan</h4>
-<p>• Membuktikan L<sup>(r)</sup> ⊆ γ<sub>r+1</sub> dengan induksi; • menggunakan berakhirnya deret pusat bawah; • tidak memerlukan batas kelas optimal.</p>
+<p>• Membuktikan L⁽ʳ⁾ ⊆ γᵣ₊₁ dengan induksi. • Memakai berakhirnya deret pusat bawah. • Menyimpulkan keterpecahan tanpa mengklaim batas terkecil.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Deret turunan didefinisikan oleh L<sup>(0)</sup> = L dan L<sup>(r+1)</sup> = [L<sup>(r)</sup>, L<sup>(r)</sup>]. Aljabar terpecahkan jika deret ini akhirnya bernilai nol. Hubungan yang digunakan ialah L<sup>(r)</sup> ⊆ γ<sub>r+1</sub>.</p>
+<p>Deret turunan ialah L⁽⁰⁾ = L dan L⁽ʳ⁺¹⁾ = [L⁽ʳ⁾, L⁽ʳ⁾]. Dengan induksi dan definisi kedua deret, diperoleh L⁽ʳ⁾ ⊆ γᵣ₊₁. Jadi, jika γ꜀₊₁ = 0, deret turunan juga mencapai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan L<sup>(0)</sup> = γ<sub>1</sub>. Langkah 2: Jika L<sup>(r)</sup> ⊆ γ<sub>r+1</sub>, maka [L<sup>(r)</sup>,L<sup>(r)</sup>] ⊆ [L,γ<sub>r+1</sub>] = γ<sub>r+2</sub>. Langkah 3: Induksi memberi inklusi untuk semua r; jika γ<sub>c+1</sub> = 0, maka L<sup>(c)</sup> = 0.</p>
+<p>Langkah 1: Hitung γ₂ = [L, L] dan tahap pusat bawah selanjutnya hingga nol. Langkah 2: Gunakan inklusi L⁽ʳ⁾ ⊆ γᵣ₊₁, yang dibuktikan dengan induksi dari definisi kedua deret. Langkah 3: Jika γ꜀₊₁ = 0, maka L⁽ᶜ⁾ = 0 dan L terpecah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada H dengan basis x,y,z dan [x,y] = z, braket lain antarbasis nol. Peta Λ²H → H mengirim x ∧ y ke z serta x ∧ z dan y ∧ z ke nol. Matriksnya memiliki satu entri tak nol, jadi peringkatnya 1 dan dim H′ = 1. Latihan: Jika γ<sub>4</sub> = 0, berikan batas tahap deret turunan yang pasti nol dari inklusi di atas. (Kunci: L<sup>(3)</sup> ⊆ γ<sub>4</sub> = 0.)</p>
+<p>Contoh terhitung: Pada H dengan basis x, y, z, [x, y] = z, dan semua braket dengan z nol. γ₁ = H berdimensi 3, γ₂ = ℚz berdimensi 1, γ₃ = 0. Deret turunan H⁽¹⁾ = ℚz dan H⁽²⁾ = 0. Jadi H nilpoten kelas 2 dan terpecah. Peta braket dari ruang kuadrat berganti-tanda H ke H bercitra ℚz, sehingga peringkatnya 1. Latihan: Jika [a, b] = 0 pada aljabar berbasis a, b, tentukan dimensi L⁽¹⁾. (Kunci: L⁽¹⁾ = 0, sehingga dimensinya 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembuktian memakai definisi deret pusat bawah dan deret turunan pada aljabar Lie. Hasil ini menyatakan implikasi dari nilpoten ke terpecahkan, bukan kebalikannya.</p>
+<p>Argumen memakai definisi kedua deret dan sifat braket aljabar Lie. Kesimpulannya hanya nilpotensi mengakibatkan keterpecahan; kebalikannya tidak selalu berlaku.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-10A; Pemakai: B30-10C, B30-10E; Orientasi: Menghubungkan deret pusat bawah dengan deret turunan; Catatan: ID B30-10B; keterpecahan tidak mengakibatkan nilpotensi. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.2).</p>
+<p>Alat: Subbab A. Pemakai: Subbab C dan E. Orientasi: Subbab C menunjukkan aljabar terpecah belum tentu nilpoten. Inklusi L⁽ʳ⁾ ⊆ γᵣ₊₁ tidak berarti kedua deret selalu sama.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.2–§3.3; Erdmann &amp; Wildon (2006) Bab 3–4.</p>
 </details>
 
 <details>
-<summary><h3>C. Terpecahkan tetapi tidak nilpoten</h3></summary>
-<p><strong>Catatan:</strong> Contoh pembeda ialah aljabar Borel 2 dimensi dengan [h,e] = e. Deret pusat bawah memenuhi γ<sub>2</sub> = ℚe dan γ<sub>r</sub> = ℚe untuk setiap r ≥ 2, sehingga tidak berakhir. Namun deret turunannya berakhir setelah satu tahap.</p>
+<summary><h3>C. Keterpecahan Tidak Mengakibatkan Nilpotensi</h3></summary>
+<p><strong>Catatan:</strong> Contoh tandingan berdimensi 2 memiliki basis h, e dan [h, e] = e. Deret pusat bawahnya tidak berakhir, tetapi deret turunannya berakhir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan dengan perhitungan bahwa aljabar terpecahkan belum tentu nilpoten.</p>
+<p>Pembaca mampu membedakan keterpecahan dan nilpotensi dengan menghitung kedua deret pada contoh berdimensi 2.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan [h,e] = e; • menghitung γ<sub>2</sub> dan tahap selanjutnya; • membandingkan deret pusat bawah dengan deret turunan.</p>
+<p>• Memakai [h, e] = e. • Menentukan γᵣ = ℚe untuk r ≥ 2. • Memeriksa bahwa deret turunan berakhir.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil basis h,e dengan [h,e] = e dan [h,h] = [e,e] = 0. Deret pusat bawah ialah γ<sub>1</sub> = L, γ<sub>r+1</sub> = [L,γ<sub>r</sub>]. Deret turunan didefinisikan seperti pada B30-10B.</p>
+<p>Relasi lain pada basis ialah [h, h] = [e, e] = 0 dan [e, h] = −e. Tahap kedua deret pusat bawah terus berulang sebagai ℚe. Deret turunan berakhir karena ℚe abelian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung γ<sub>2</sub> = [L,L] = ℚe. Langkah 2: Gunakan [h,e] = e untuk memperoleh γ<sub>r+1</sub> = [L,ℚe] = ℚe bagi setiap r ≥ 2. Langkah 3: Hitung L′ = ℚe dan L″ = [ℚe,ℚe] = 0; simpulkan bahwa L terpecahkan tetapi tidak nilpoten.</p>
+<p>Langkah 1: Hitung γ₂ = [L, L] = ℚe. Langkah 2: Karena [h, e] = e, γ₃ = [L, ℚe] = ℚe; induksi memberi γᵣ = ℚe untuk r ≥ 2. Langkah 3: L⁽¹⁾ = ℚe dan L⁽²⁾ = [ℚe, ℚe] = 0. Jadi L terpecah tetapi tidak nilpoten.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar tersebut, γ<sub>4</sub> = ℚe, jadi koefisien e dalam [h,e] tetap 1 pada setiap tahap. Sementara itu, L″ = 0. Latihan: Tentukan γ<sub>5</sub> dan L‴. (Kunci: γ<sub>5</sub> = ℚe dan L‴ = 0.)</p>
+<p>Contoh terhitung: Ambil [h, e] = 1e. γ₁ = ℚh + ℚe; γ₂ = ℚe karena hanya [h, e] dan braket sebaliknya yang tidak nol. Selanjutnya γ₃ = ℚe karena [h, e] tetap e, demikian pula γ₄ = ℚe. Tidak ada tahap nol. Namun, L⁽¹⁾ = ℚe dan L⁽²⁾ = 0, sehingga L terpecah. Latihan: Jika [h, e] = 2e, hitung γ₂ dan γ₃. (Kunci: γ₂ = ℚe dan γ₃ = ℚe, sebab 2e membangkitkan ℚe.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini menunjukkan kegagalan implikasi terbalik dari B30-10B. Kesimpulannya khusus bagi aljabar yang braketnya ditentukan di atas; tidak ada klaim klasifikasi umum.</p>
+<p>Contoh ini memerlukan koefisien tak nol dalam medan dasar dan menyangkal pernyataan umum bahwa aljabar terpecah pasti nilpoten. Contoh ini bukan klasifikasi semua aljabar Lie berdimensi 2.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-10A, B30-10B; Pemakai: B30-19B; Orientasi: Menyediakan contoh terpecahkan yang bukan nilpoten; Catatan: ID B30-10C; jangan menyimpulkan nilpotensi dari keterpecahan. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.2).</p>
+<p>Alat: Subbab A dan B. Pemakai: Subbab D. Orientasi: Subbab D memakai tahap terakhir yang tidak nol untuk menemukan unsur pusat. γ₄ = ℚe menegaskan bahwa deret pusat bawah tidak berakhir.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.2–§3.3; Erdmann &amp; Wildon (2006) Bab 3–4.</p>
 </details>
 
 <details>
-<summary><h3>D. Pusat aljabar nilpoten</h3></summary>
-<p><strong>Catatan:</strong> Jika L nilpoten tak nol dan γ<sub>c</sub> ialah tahap terakhir yang tak nol, maka [L,γ<sub>c</sub>] = γ<sub>c+1</sub> = 0. Jadi γ<sub>c</sub> terkandung dalam pusat L dan pusat L tak nol.</p>
+<summary><h3>D. Pusat Aljabar Lie Nilpoten</h3></summary>
+<p><strong>Catatan:</strong> Tahap terakhir yang tidak nol dalam deret pusat bawah berada di pusat. Pada aljabar Heisenberg, pusat dapat dihitung dengan meminta braket terhadap setiap unsur basis bernilai nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan pusat tak nol bagi aljabar nilpoten tak nol serta menghitung pusat aljabar Heisenberg.</p>
+<p>Pembaca mampu menghitung pusat aljabar Heisenberg dan menjelaskan mengapa aljabar Lie nilpoten tak nol memiliki pusat tak nol.</p>
 <h4>Poin bahasan</h4>
-<p>• Memilih γ<sub>c</sub> terakhir yang tak nol; • memakai [L,γ<sub>c</sub>] = 0; • mengenali γ<sub>c</sub> sebagai subruang pusat.</p>
+<p>• Memilih γ꜀ terakhir yang tidak nol. • Memakai [L, γ꜀] = 0. • Menyimpulkan γ꜀ ⊆ Z(L).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pusat Z(L) = {v ∈ L : [v,x] = 0 untuk setiap x ∈ L}. Jika γ<sub>c</sub> ≠ 0 dan γ<sub>c+1</sub> = 0, definisi deret pusat bawah memberi [L,γ<sub>c</sub>] = 0.</p>
+<p>Pusat Z(L) memuat unsur v ∈ L yang memenuhi [v, x] = 0 untuk setiap x ∈ L. Jika γ꜀ ≠ 0 dan γ꜀₊₁ = 0, maka [L, γ꜀] = 0. Karena itu γ꜀ ⊆ Z(L) dan pusat tidak nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Cari c terbesar sehingga γ<sub>c</sub> ≠ 0. Langkah 2: Dari γ<sub>c+1</sub> = [L,γ<sub>c</sub>] = 0, simpulkan setiap unsur γ<sub>c</sub> berbraket nol dengan semua unsur L. Langkah 3: Maka 0 ≠ γ<sub>c</sub> ⊆ Z(L).</p>
+<p>Langkah 1: Cari γ꜀ terakhir yang tidak nol. Langkah 2: Gunakan γ꜀₊₁ = [L, γ꜀] = 0 untuk menyimpulkan semua unsurnya berbraket nol dengan L. Langkah 3: Untuk menghitung pusat langsung, tulis v sebagai kombinasi basis, hitung [v, x] bagi setiap unsur basis x, lalu samakan koefisiennya dengan nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada H dengan [x,y] = z dan z sentral, unsur v = ax + by + cz memenuhi [v,x] = −bz dan [v,y] = az. Karena z ≠ 0, v sentral tepat ketika a = b = 0. Maka Z(H) = ℚz dan dimensinya 1. Latihan: Jika γ<sub>c</sub> ≠ 0 dan γ<sub>c+1</sub> = 0, apa yang dapat disimpulkan tentang Z(L)? (Kunci: γ<sub>c</sub> ⊆ Z(L), sehingga Z(L) ≠ 0.)</p>
+<p>Contoh terhitung: Pada H dengan [x, y] = z dan z sentral, ambil v = ax + by + cz. Diperoleh [v, x] = −bz dan [v, y] = az. Karena z tak nol, syarat kedua braket nol memaksa b = 0 dan a = 0, sedangkan c bebas. Jadi Z(H) = ℚz berdimensi 1; γ₃ = ℚz juga berada di pusat. Latihan: Tentukan pusat aljabar abelian berbasis u, v. (Kunci: Z(L) = L dan dimensinya 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan pusat tak nol memerlukan nilpotensi dan L ≠ 0. Aljabar nol dikecualikan dari pernyataan tersebut karena pusatnya juga nol.</p>
+<p>Pusat tidak nol bagi aljabar Lie nilpoten tak nol dengan deret pusat bawah berhingga. Pusat contoh dihitung dari relasi braket, bukan ditebak dari bentuk basis.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-10A; Pemakai: B30-19B; Orientasi: Menggunakan tahap terakhir deret pusat bawah untuk menemukan unsur sentral; Catatan: ID B30-10D; pusat diperoleh dari γ<sub>c</sub>, bukan dari keterpecahan saja. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.2).</p>
+<p>Alat: Subbab A. Pemakai: Subbab E dan pembahasan Heisenberg. Orientasi: Subbab E memperlihatkan unsur pusat yang dihasilkan braket matriks. Pusat merupakan subruang dan ideal aljabar Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.2–§3.3; Erdmann &amp; Wildon (2006) Bab 3–4.</p>
 </details>
 
 <details>
-<summary><h3>E. Aljabar segitiga atas ketat</h3></summary>
-<p><strong>Catatan:</strong> Pada aljabar matriks segitiga atas ketat n × n, komutator matriks satuan memenuhi [E<sub>ij</sub>, E<sub>kl</sub>] = δ<sub>jk</sub>E<sub>il</sub> − δ<sub>li</sub>E<sub>kj</sub>. Setiap braket tak nol menaikkan jarak indeks; aljabar ini nilpoten dengan kelas n − 1 untuk n ≥ 2.</p>
+<summary><h3>E. Aljabar Matriks Segitiga Atas Ketat</h3></summary>
+<p><strong>Catatan:</strong> Perkalian matriks satuan memenuhi EᵢⱼEₖₗ = δⱼₖEᵢₗ, sehingga komutator menaikkan jarak indeks. Untuk ukuran 3 × 3, [E₁₂, E₂₃] = E₁₃ dan E₁₃ sentral.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung deret pusat bawah aljabar segitiga atas ketat dan menjelaskan batas kelas nilpotensinya.</p>
+<p>Pembaca mampu menghitung braket matriks basis, menyusun deret pusat bawah, dan menentukan kelas nilpotensi pada contoh 3 × 3.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan hasil kali matriks satuan; • melacak jarak indeks; • memperoleh kelas n − 1.</p>
+<p>• Memakai aturan perkalian matriks satuan. • Memahami kenaikan jarak indeks oleh komutator. • Menghubungkan ukuran matriks dengan batas kelas nilpotensi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>U<sub>n</sub> adalah aljabar matriks segitiga atas ketat n × n dengan braket komutator [A,B] = AB − BA. Matriks E<sub>ij</sub> memiliki 1 pada posisi (i,j) dan 0 di tempat lain, dengan i &lt; j.</p>
+<p>Aljabar matriks segitiga atas ketat berukuran n berbasis Eᵢⱼ untuk i &lt; j, dengan [A, B] = AB − BA. Aturan perkaliannya memberi [Eᵢⱼ, Eₖₗ] = δⱼₖEᵢₗ − δₗᵢEₖⱼ. Suku dengan indeks yang tidak memenuhi syarat bernilai nol. Rantai indeks yang memanjang membuat deret akhirnya lenyap.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan E<sub>ij</sub>E<sub>kl</sub> = δ<sub>jk</sub>E<sub>il</sub> untuk menghitung braket basis. Langkah 2: Kelompokkan E<sub>ij</sub> menurut jarak j − i; braket dengan U<sub>n</sub> menaikkan jarak sekurang-kurangnya satu. Langkah 3: Setelah n − 1 tahap, jarak yang mungkin habis, sedangkan E<sub>1n</sub> muncul pada tahap n − 1; kelasnya n − 1.</p>
+<p>Langkah 1: Hitung kedua hasil kali dengan EᵢⱼEₖₗ = δⱼₖEᵢₗ. Langkah 2: Kurangkan hasil kali kedua dari yang pertama dan tentukan rentang hasilnya. Langkah 3: Ulangi braket dengan aljabar penuh untuk mendapatkan γ₃, γ₄, dan seterusnya hingga nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk n = 3, [E<sub>12</sub>,E<sub>23</sub>] = E<sub>13</sub>, sehingga γ<sub>2</sub> = ℚE<sub>13</sub> dan γ<sub>3</sub> = 0. Kelasnya 2. Latihan: Tentukan kelas U<sub>4</sub>. (Kunci: γ<sub>2</sub> direntang E<sub>13</sub>, E<sub>24</sub>, E<sub>14</sub>; γ<sub>3</sub> = ℚE<sub>14</sub>; γ<sub>4</sub> = 0, sehingga kelasnya 3.)</p>
+<p>Contoh terhitung: Untuk ukuran 3 × 3, basisnya E₁₂, E₁₃, E₂₃. E₁₂E₂₃ = E₁₃, sedangkan E₂₃E₁₂ = 0; maka [E₁₂, E₂₃] = E₁₃ dan γ₂ = ℚE₁₃. Produk E₁₂E₁₃, E₁₃E₁₂, E₂₃E₁₃, dan E₁₃E₂₃ semuanya nol. Jadi E₁₃ sentral, γ₃ = 0, dan kelasnya 2. Secara umum, aljabar matriks segitiga atas ketat berukuran n memiliki kelas n − 1 karena panjang maksimum rantai indeks. Latihan: Hitung [E₁₂, E₂₃] pada ukuran 3 × 3 dan tentukan dimensi subruang yang direntangnya. (Kunci: Hasilnya E₁₃ dan dimensinya 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Ukuran matriks hingga dan n ≥ 2. Braket yang digunakan ialah komutator atas ℚ; klaim kelas n − 1 berlaku bagi seluruh aljabar segitiga atas ketat U<sub>n</sub>.</p>
+<p>Kelas n − 1 berlaku untuk matriks segitiga atas ketat berukuran n ≥ 2 dengan komutator biasa. Contoh terperinci memakai ukuran 3 × 3; klaim umum mengikuti panjang maksimum rantai indeks.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-10A, B30-10B; Pemakai: B30-10D; Orientasi: Memberikan keluarga konkret aljabar nilpoten dan menghitung kelasnya; Catatan: ID B30-10E; kelas ditentukan oleh tahap terakhir yang tak nol. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 4 (§4.2).</p>
+<p>Alat: Subbab A dan D. Pemakai: pembahasan Heisenberg berdimensi rendah. Matriks E₁₂, E₂₃, E₁₃ merealisasikan relasi Heisenberg dengan E₁₃ sebagai unsur pusat. Periksa urutan faktor sebelum menentukan tanda komutator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §3.2–§3.3; Erdmann &amp; Wildon (2006) Bab 3–4.</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 11: Aljabar Heisenberg sebagai contoh lengkap</h2></summary>
-<p><strong>Catatan:</strong> Aljabar Heisenberg memperlihatkan bagaimana satu braket tak nol menentukan pusat, aljabar turunan, ideal, dan derivasi. Dalam bab ini, H memiliki basis x, y, z atas ℚ dengan [x, y] = z dan [x, z] = [y, z] = 0. Braket diperluas secara bilinear dan antisimetris. Batas bahasan: H berdimensi tiga; grup Heisenberg dan manifold tidak dibahas.</p>
+<summary><h2>Bab 11: Aljabar Heisenberg sebagai Contoh Lengkap</h2></summary>
+<p><strong>Catatan:</strong> Satu braket pusat menghasilkan hasil bagi, pusat, dan derivasi yang dapat dihitung. Sepanjang bab, H adalah aljabar Lie atas ℚ dengan basis x, y, z, [x, y] = z, dan [x, z] = [y, z] = 0. Braket lain ditentukan oleh bilinearitas dan sifat berganti-tanda. Cakupan terbatas pada aljabar Lie ini, bukan grup Heisenberg atau manifold.</p>
 
 <details>
-<summary><h3>A. Identitas Jacobi pada aljabar Heisenberg</h3></summary>
-<p><strong>Catatan:</strong> ID B30-11A; gunakan [x, y] = z dan sentralitas z untuk memeriksa identitas Jacobi. Untuk masukan (x, y, x), koefisien z dalam jumlah Jacobi adalah 0.</p>
-
+<summary><h3>A. Identitas Jacobi pada Aljabar Heisenberg</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Menentukan nilai setiap suku Jacobi pada masukan (x, y, x), lalu memastikan jumlahnya nol.</p>
-
+<p>Pembaca mampu memeriksa identitas Jacobi pada H menggunakan [x, y] = z dan sentralitas z.</p>
 <h4>Poin bahasan</h4>
-<p>• Braket [x, y] bernilai z; • braket dengan z bernilai nol; • identitas Jacobi berlaku pada masukan tersebut.</p>
-
+<p>Braket bagian dalam dapat bernilai kelipatan z. Karena z sentral, jumlah siklik identitas Jacobi bernilai nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gunakan J(a, b, c) = [a, [b, c]] + [b, [c, a]] + [c, [a, b]]. Pada H, [x, y] = z dan [z, H] = 0. Antisimetrisitas memberi [y, x] = −z dan [x, x] = 0.</p>
-
+<p>Identitas Jacobi ialah [a, [b, c]] + [b, [c, a]] + [c, [a, b]] = 0 untuk setiap a, b, c ∈ H. Unsur z sentral jika [z, u] = 0 untuk setiap u ∈ H. Sifat berganti-tanda memberi [y, x] = −z dan [x, x] = [y, y] = [z, z] = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung [y, x] = −z dan [x, x] = 0. Langkah 2: Substitusikan ke J(x, y, x), sehingga J = [x, −z] + [y, 0] + [x, z]. Langkah 3: Gunakan [H, z] = 0 untuk memperoleh 0 + 0 + 0 = 0.</p>
-
+<p>Langkah 1: Tentukan braket bagian dalam dari relasi basis, misalnya [y, x] = −z. Langkah 2: Substitusikan hasilnya ke tiga suku siklik. Langkah 3: Gunakan sentralitas z dan pastikan jumlahnya nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: J(x, y, x) = [x, [y, x]] + [y, [x, x]] + [x, [x, y]] = [x, −z] + 0 + [x, z] = 0. Latihan: Hitung J(x, z, y). (Kunci: [x, [z, y]] + [z, [y, x]] + [y, [x, z]] = 0.)</p>
-
+<p>Contoh: Untuk a = x, b = y, c = x, suku-sukunya ialah [x, [y, x]] = [x, −z] = 0, [y, [x, x]] = [y, 0] = 0, dan [x, [x, y]] = [x, z] = 0. Jumlahnya 0 + 0 + 0 = 0. Trilinearitas dan fakta bahwa x, y, z membentuk basis memungkinkan pemeriksaan pada unsur basis. Latihan: hitung jumlah Jacobi untuk (x, y, z). (Kunci: [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 + 0 + [z, z] = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pemeriksaan di sini memakai relasi H yang dinyatakan. Identitas Jacobi harus diperiksa untuk semua masukan jika belum diketahui bahwa braket mendefinisikan aljabar Lie.</p>
-
+<p>Pemeriksaan menggunakan relasi H; trilinearitas memungkinkan pemeriksaan pada kombinasi basis. Aljabar Lie lain tidak diklasifikasikan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Relasi braket dan sentralitas z; Pemakai: B30-11B, B30-11C, B30-11D, B30-11E; Orientasi: Menetapkan identitas Jacobi sebelum pusat, aljabar turunan, ideal, dan derivasi dihitung; Catatan: ID B30-11A; seluruh perhitungan berlaku pada H dengan braket yang dinyatakan; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Subbab ini menetapkan aturan braket untuk bab ini. Sentralitas z dipakai untuk menghitung pusat, turunan, deret pusat bawah, ideal, dan derivasi. Alat: definisi aljabar Lie dan identitas Jacobi. Pemakai: Subbab B–E.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §3.2; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>B. Pusat dan aljabar turunan H</h3></summary>
-<p><strong>Catatan:</strong> ID B30-11B; untuk v = ax + by + cz, berlaku [v, x] = −bz dan [v, y] = az. Karena a = b = 0 diperlukan agar v komutatif dengan x dan y, pusat H berdimensi satu. Aljabar turunan H juga sama dengan ℚz.</p>
-
+<summary><h3>B. Pusat dan Aljabar Turunan H</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Menentukan pusat dan aljabar turunan H melalui perhitungan koordinat terhadap basis x, y, z.</p>
-
+<p>Pembaca mampu menentukan pusat Z(H), aljabar turunan [H, H], dan dimensi pusat melalui persamaan koordinat.</p>
 <h4>Poin bahasan</h4>
-<p>• Hitung braket v dengan x dan y; • tuntut kedua hasil nol; • bandingkan pusat dengan aljabar turunan.</p>
-
+<p>Untuk v = ax + by + cz, braket dengan x dan y memaksa a = b = 0 agar v sentral. Semua braket H merupakan kelipatan z.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pusat Z(H) = {v ∈ H : [v, H] = 0}. Aljabar turunan [H, H] adalah rentang semua braket [u, w], dengan u, w ∈ H. Tulis v = ax + by + cz untuk a, b, c ∈ ℚ.</p>
-
+<p>Pusat Z(H) = {v ∈ H : [v, u] = 0 untuk setiap u ∈ H}. Aljabar turunan [H, H] ialah subruang yang dibangkitkan semua braket [u, v], dengan a, b, c ∈ ℚ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung [v, x] = −bz dan [v, y] = az. Langkah 2: Karena z ≠ 0, persamaan [v, x] = [v, y] = 0 memberi a = b = 0, sehingga Z(H) = ℚz. Langkah 3: Semua braket merupakan kelipatan z dan [x, y] = z, jadi [H, H] = ℚz serta dimensi Z(H) = 1.</p>
-
+<p>Langkah 1: Tulis v = ax + by + cz. Langkah 2: Hitung [v, x] = −bz dan [v, y] = az; menyamakan keduanya dengan nol memberi b = a = 0. Langkah 3: Dari braket basis diperoleh [H, H] = ℚz, Z(H) = ℚz, dan dimensi pusat 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk v = 2x − 3y + 5z, diperoleh [v, x] = 3z dan [v, y] = 2z, sehingga v bukan anggota Z(H). Latihan: Tentukan Z(H) ∩ span(x + z, y + z). (Kunci: {0}, sebab sebuah kelipatan x + z hanya dapat berada di ℚz jika koefisiennya nol.)</p>
-
+<p>Contoh: Ambil v = 2x − 3y + 5z. Maka [v, x] = 3z dan [v, y] = 2z. Karena z ≠ 0, v bukan unsur pusat. Syarat sentral memberi a = b = 0, sedangkan c bebas. Jadi Z(H) = {cz : c ∈ ℚ} = ℚz dan dimensinya 1. Karena [x, y] = z dan semua braket berada di ℚz, [H, H] = ℚz. Latihan: tentukan apakah w = 4x + 7z sentral, lalu sebutkan [H, H]. (Kunci: [w, y] = 4z ≠ 0, jadi w tidak sentral; [H, H] = ℚz.)</p>
 <h4>Batas Cakupan</h4>
-<p>Koefisien berada di ℚ. Kesamaan Z(H) = [H, H] berlaku untuk H ini, bukan untuk setiap aljabar Lie.</p>
-
+<p>Kesamaan Z(H) = [H, H] berlaku untuk H dengan relasi ini. Argumen memakai z ≠ 0 karena z unsur basis.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-11A dan relasi braket H; Pemakai: B30-11C, B30-11D, B30-11E; Orientasi: Hasil pusat dan aljabar turunan menjadi masukan untuk seri pusat bawah dan pemeriksaan ideal; Catatan: ID B30-11B; Z(H) = [H, H] = ℚz; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Subbab A menyediakan aturan braket. Subbab C memakai [H, H] sebagai suku kedua deret pusat bawah, sedangkan Subbab D menguji ideal dengan braket yang sama. Alat: Subbab A. Pemakai: Subbab C–E.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §3.2; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>C. Kenilpotenan H</h3></summary>
-<p><strong>Catatan:</strong> ID B30-11C; seri pusat bawah H dimulai dengan γ<sub>1</sub>(H) = H dan γ<sub>2</sub>(H) = [H, H] = ℚz. Karena z sentral, γ<sub>3</sub>(H) = [H, ℚz] = 0. Dengan demikian, H nilpoten dengan kelas nilpotensi 2.</p>
-
+<summary><h3>C. Nilpotensi Aljabar Heisenberg</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Menghitung dua tahap pertama seri pusat bawah dan menentukan kelas nilpotensi H.</p>
-
+<p>Pembaca mampu menghitung deret pusat bawah H dan menentukan kelas nilpotensinya.</p>
 <h4>Poin bahasan</h4>
-<p>• γ<sub>2</sub>(H) = ℚz; • γ<sub>3</sub>(H) = 0; • γ<sub>2</sub>(H) tidak nol, sehingga kelasnya tepat 2.</p>
-
+<p>Deret dimulai dengan γ₁(H) = H dan γ₂(H) = [H, H]. Karena braket dengan z bernilai nol, suku berikutnya lenyap.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Seri pusat bawah ditentukan oleh γ<sub>1</sub>(H) = H dan γ<sub>i+1</sub>(H) = [H, γ<sub>i</sub>(H)]. Kelas nilpotensi adalah bilangan c terkecil dengan γ<sub>c+1</sub>(H) = 0, jika γ<sub>c</sub>(H) ≠ 0.</p>
-
+<p>Deret pusat bawah didefinisikan oleh γ₁(H) = H dan γᵢ₊₁(H) = [H, γᵢ(H)]. Aljabar nilpoten jika deret mencapai subruang nol. Kelas nilpotensi ialah indeks terakhir dengan suku tidak nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung γ<sub>2</sub>(H) = [H, H] = ℚz, sebab [x, y] = z dan semua braket merupakan kelipatan z. Langkah 2: Hitung γ<sub>3</sub>(H) = [H, ℚz] = 0 karena z sentral. Langkah 3: Periksa γ<sub>2</sub>(H) ≠ 0; maka kelas nilpotensi H adalah 2.</p>
-
+<p>Langkah 1: Hitung γ₂(H) = [H, H] = ℚz. Langkah 2: Hitung γ₃(H) = [H, ℚz] = 0 karena z sentral. Langkah 3: Karena γ₂(H) ≠ 0 dan γ₃(H) = 0, H nilpoten dengan kelas 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: γ<sub>2</sub>(H) memuat z = [x, y], sehingga tidak nol; sentralitas z kemudian memberi γ<sub>3</sub>(H) = 0. Latihan: Untuk K = span(x, z), hitung [H, K]. (Kunci: [H, K] = ℚz, karena [y, x] = −z dan semua braket dengan z nol.)</p>
-
+<p>Contoh: [x, y] = z menunjukkan z ∈ γ₂(H). Semua braket basis bernilai 0 atau ±z, sehingga γ₂(H) = ℚz. Karena [x, z] = [y, z] = [z, z] = 0, γ₃(H) = 0. Unsur basis z tidak nol, jadi deret berhenti pada suku ketiga dan kelas nilpotensinya 2. Deret tak nolnya terdiri atas H dan ℚz. Latihan: jika γ₁(H) = H dan γ₂(H) = ℚz, hitung γ₃(H) dan kelas nilpotensi H. (Kunci: γ₃(H) = [H, ℚz] = 0; kelas nilpotensi H adalah 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Karena z adalah vektor basis, z ≠ 0. Konvensi kelas untuk aljabar nol tidak diperlukan dalam contoh ini.</p>
-
+<p>Kesimpulan bergantung pada z ≠ 0 dan relasi braket H. Kelas nol tidak dibahas; H bukan aljabar nol.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-11A dan B30-11B; Pemakai: B30-11D serta pembahasan kenilpotenan selanjutnya; Orientasi: Seri pusat bawah memperlihatkan bahwa braket berulang dengan H akhirnya lenyap; Catatan: ID B30-11C; γ<sub>2</sub>(H) = ℚz ≠ 0 dan γ<sub>3</sub>(H) = 0; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Subbab B menghitung γ₂(H) = [H, H] = ℚz. Sentralitas z dari Subbab A menyebabkan γ₃(H) = 0. Alat: Subbab A dan B. Pemakai: Subbab D serta pembahasan aljabar nilpoten.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §3.2; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>D. Ideal pada aljabar Heisenberg</h3></summary>
-<p><strong>Catatan:</strong> ID B30-11D; subruang I = ℚx + ℚz merupakan ideal H. Braket dengan x dan z tetap berada di I, termasuk [y, x] = −z. Dimensi I adalah dua, sedangkan kuosien H/I berdimensi satu.</p>
-
+<summary><h3>D. Ideal pada Aljabar Heisenberg</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Memeriksa syarat ideal untuk I = span(x, z) dan menentukan dimensi kuosiennya.</p>
-
+<p>Pembaca mampu menguji apakah I = ℚx + ℚz merupakan ideal dan menghitung dimensi hasil baginya.</p>
 <h4>Poin bahasan</h4>
-<p>• Uji braket dengan setiap vektor basis H; • pastikan hasil berada di I; • hitung dimensi kuosien.</p>
-
+<p>I ideal jika [H, I] ⊆ I. Pemeriksaan mencakup braket unsur basis H dengan unsur basis I. Hasil bagi H/I dibangkitkan oleh kelas y.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subruang I ⊆ H adalah ideal jika [H, I] ⊆ I. Di sini I = span(x, z), dengan x dan z bebas linear. Kuosien H/I memiliki kelas-kelas vektor modulo I.</p>
-
+<p>Subruang I ⊆ H disebut ideal jika [u, v] ∈ I untuk setiap u ∈ H dan v ∈ I. H/I ialah ruang vektor kelas unsur H modulo I; braket hasil bagi diturunkan dari H karena I ideal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Periksa [x, x] = 0, [y, x] = −z, dan [z, x] = 0; semua hasil berada di I. Langkah 2: Periksa [x, z] = [y, z] = [z, z] = 0; maka [H, I] ⊆ I. Langkah 3: Karena dimensi H = 3 dan dimensi I = 2, diperoleh dimensi H/I = 1.</p>
-
+<p>Langkah 1: Gunakan basis I, yaitu x dan z, serta basis H, yaitu x, y, z. Langkah 2: Periksa [x, x] = 0, [y, x] = −z, [z, x] = 0; semua braket dengan z juga nol, sehingga hasilnya berada di I. Langkah 3: I ideal, dim I = 2, dan dim(H/I) = 3 − 2 = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: I = span(x, z) adalah ideal, tetapi J = span(x + y) bukan ideal: [y, x + y] = −z ∉ J. Latihan: Apakah L = span(y, z) ideal H? (Kunci: Ya. Braket [x, y] = z berada di L, dan semua braket dengan z bernilai nol.)</p>
-
+<p>Contoh: Untuk u = 2x + 3y + z ∈ H dan v = 4x + 5z ∈ I, bilinearitas memberi [u, v] = [2x + 3y + z, 4x + 5z] = 12[y, x] = −12z. Karena −12z ∈ I, hasil ini sesuai dengan pemeriksaan basis yang membuktikan [H, I] ⊆ I. Basis x, z memberi dim I = 2; H/I dibangkitkan oleh y + I, jadi dimensinya 1. Latihan: untuk I = ℚx + ℚz, hitung [y, x] dan dimensi H/I. (Kunci: [y, x] = −z ∈ I dan dim(H/I) = 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pemeriksaan ideal menggunakan semua vektor basis H dan bilinearitas. Dimensi kuosien dihitung hanya setelah I terbukti sebagai ideal.</p>
-
+<p>Ideal dan hasil bagi yang dibahas berada di H atas ℚ. Pemeriksaan ideal memakai seluruh basis H.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-11A, B30-11B, dan B30-11C; Pemakai: pembahasan ideal dan kuosien; Orientasi: Contoh ini menghubungkan relasi braket dengan syarat tertutup terhadap tindakan H; Catatan: ID B30-11D; I = span(x, z) dan H/I berdimensi satu; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Relasi Subbab A dan pusat pada Subbab B membuat pemeriksaan ideal langsung: braket tak nol hanya berupa kelipatan z. Hasil bagi satu dimensi bersifat abelian. Alat: Subbab A dan B. Pemakai: pembahasan homomorfisme dan hasil bagi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §3.2; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>E. Derivasi diagonal pada H</h3></summary>
-<p><strong>Catatan:</strong> ID B30-11E; peta diagonal D yang memenuhi D(x) = x, D(y) = 2y, dan D(z) = 3z merupakan derivasi. Syarat derivasi pada [x, y] menetapkan koefisien z sebagai jumlah koefisien pada x dan y.</p>
-
+<summary><h3>E. Derivasi Diagonal pada Aljabar Heisenberg</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Memeriksa identitas derivasi untuk peta diagonal yang diberikan dan memperoleh syarat umum pada koefisiennya.</p>
-
+<p>Pembaca mampu memeriksa syarat derivasi bagi peta diagonal pada basis x, y, z.</p>
 <h4>Poin bahasan</h4>
-<p>• Gunakan D([u, v]) = [D(u), v] + [u, D(v)]; • uji pasangan basis; • tentukan hubungan koefisien.</p>
-
+<p>Derivasi D memenuhi D([u, v]) = [D(u), v] + [u, D(v)]. Relasi [x, y] = z menentukan D(z) dari D(x) dan D(y).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Operator linear D: H → H disebut derivasi jika memenuhi identitas Leibniz untuk semua u, v ∈ H. Untuk peta diagonal, tulis D(x) = ax, D(y) = by, dan D(z) = cz, dengan a, b, c ∈ ℚ.</p>
-
+<p>Pertimbangkan peta linear diagonal D(x) = ax, D(y) = by, dan D(z) = cz, dengan a, b, c ∈ ℚ. Peta itu derivasi jika aturan Leibniz berlaku untuk semua pasangan H. Karena bilinear, pemeriksaan cukup pada pasangan basis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan identitas derivasi pada [x, y] = z, sehingga cz = [ax, y] + [x, by] = (a + b)z. Langkah 2: Karena z ≠ 0, simpulkan c = a + b. Langkah 3: Periksa pasangan (x, z), (y, z), dan pasangan basis berulang; kedua ruas bernilai nol.</p>
-
+<p>Langkah 1: Terapkan aturan derivasi pada [x, y] = z, sehingga D(z) = [D(x), y] + [x, D(y)]. Langkah 2: Substitusi D(x) = ax dan D(y) = by memberi cz = (a + b)z, jadi c = a + b. Langkah 3: Periksa pasangan basis lain; karena braketnya nol atau melibatkan z, persamaan berlaku saat c = a + b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk a = 1 dan b = 2, syaratnya c = 3; jadi D(x) = x, D(y) = 2y, D(z) = 3z memenuhi identitas derivasi. Latihan: Jika D(x) = 2x dan D(y) = −y, tentukan D(z) agar D menjadi derivasi diagonal. (Kunci: D(z) = z.)</p>
-
+<p>Contoh: Tetapkan D(x) = x, D(y) = 2y, dan D(z) = 3z. Untuk x, y, ruas kiri D([x, y]) = D(z) = 3z, sedangkan ruas kanan [D(x), y] + [x, D(y)] = [x, y] + [x, 2y] = z + 2z = 3z. Untuk x, z, kedua ruas nol karena [x, z] = [x, 3z] = 0; demikian pula untuk y, z. Pasangan basis yang sama juga memberi nol. Maka D derivasi. Latihan: jika D(x) = 2x dan D(y) = 5y, tentukan D(z) agar peta diagonal menjadi derivasi. (Kunci: D(z) = 7z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hasil syarat c = a + b berlaku untuk operator diagonal dalam basis x, y, z. Klasifikasi semua derivasi, termasuk yang tidak diagonal, tidak dibahas.</p>
-
+<p>Subbab ini menguji peta diagonal pada basis yang ditentukan, bukan mengklasifikasikan semua derivasi H, termasuk yang tidak diagonal.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-11A dan relasi [x, y] = z; Pemakai: pembahasan derivasi dan automorfisme aljabar Lie; Orientasi: Identitas Leibniz menerjemahkan relasi braket menjadi kendala pada peta linear; Catatan: ID B30-11E; derivasi diagonal tepat jika c = a + b; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §3.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Syarat derivasi diperoleh dari [x, y] = z. Sentralitas z menyederhanakan pemeriksaan pasangan basis lainnya. Alat: Subbab A dan B. Pemakai: kajian derivasi dan automorfisme aljabar Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §3.2; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (1972), §1.1, §1.4, dan §2.1; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (2006), Bab 1–4.</p>
 </details>
 <details>
-<summary><h2>Bab 12: Automorfisme Heisenberg secara aljabar</h2></summary>
-<p><strong>Catatan:</strong> Aksi pada kuosien menentukan skala pusat, tetapi masih memungkinkan pergeseran pusat. Dalam bab ini, H memiliki basis x, y, z dengan [x, y] = z. Untuk A = ((a, b), (c, d)), tetapkan φ(x) = ax + cy + pz dan φ(y) = bx + dy + qz. Pembahasan ini terbatas pada uraian aljabar, bukan kajian grup Lie atau lipatan.</p>
+<summary><h2>Bab 12: Automorfisme aljabar Heisenberg</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas automorfisme aljabar Heisenberg melalui aksi pada pusat, hasil bagi, dan pergeseran pusat. Ambil medan rasional ℚ dan aljabar H berbasis x, y, z, dengan [x, y] = z serta [x, z] = [y, z] = 0. Pusatnya Z(H) = ℚz. Automorfisme mempertahankan pusat; skala pada pusat sama dengan determinan aksi pada H/Z(H). Cakupan bab ini terbatas pada aljabar, bukan grup Lie atau lipatan.</p>
 
 <details>
 <summary><h3>A. Citra pusat automorfisme</h3></summary>
-<p><strong>Catatan:</strong> ID B30-12A; cocokkan skala pusat dengan determinan aksi pada kuosien Heisenberg. Untuk φ(x) = 2x, φ(y) = y, dan φ(z) = 2z, faktor skala pada pusat ℚz adalah 2 × 1 = 2.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu menentukan faktor skala automorfisme pada pusat ℚz dari data φ(x) = 2x, φ(y) = y, dan φ(z) = 2z.</p>
-
-<h4>Poin bahasan</h4>
-<p>• Pusat Z(H) = ℚz merupakan subruang karakteristik; • jika φ(z) = λz, maka λ ≠ 0; • gunakan pelestarian braket pembangkit.</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Automorfisme Heisenberg ialah pemetaan linear bijektif yang mempertahankan [x, y] = z. Aksi pada H/Z(H) dan aksi pada pusat saling terikat oleh pelestarian braket. Simbol φ menyatakan automorfisme H.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis citra x, y, dan z, lalu hitung [φ(x), φ(y)]. Langkah 2: Gunakan [x, y] = z sehingga φ([x, y]) = φ(z), dan samakan kedua hasil. Langkah 3: Untuk data ini, [2x, y] = 2z, jadi faktor skala pusatnya 2.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan φ(x) = 2x, φ(y) = y, dan φ(z) = 2z, diperoleh [φ(x), φ(y)] = [2x, y] = 2z = φ(z). Pemetaan ini bijektif karena faktor skalanya pada basis x, y, z tidak nol. Latihan: Jika φ(x) = 3x, φ(y) = 2y, tentukan φ(z) yang diwajibkan oleh pelestarian braket (Kunci: φ(z) = 6z).</p>
-
-<h4>Batas Cakupan</h4>
-<p>Pemetaan harus bijektif. Pelestarian pusat sebagai himpunan mengikuti dari sifat automorfisme, bukan dari linearitas saja. Skala pusat harus sama dengan determinan aksi pada kuosien.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: belum ada; Pemakai: B30-12B, B30-12C, B30-12D, B30-12E; Orientasi: Menyiapkan penentuan skala pusat melalui determinan aksi pada kuosien; Catatan: ID B30-12A; perhitungan [2x, y] = 2z menunjukkan kesesuaian skala pusat dengan determinan pada kuosien; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
-
-</details>
-<details>
-<summary><h3>B. Skala pusat dari determinan</h3></summary>
-<p><strong>Catatan:</strong> ID B30-12B; aksi pada kuosien dengan matriks A menentukan skala pusat det(A). Untuk φ(x) = x + y dan φ(y) = 2x + 3y, koefisien z pada [φ(x), φ(y)] ialah 1 × 3 − 1 × 2 = 1.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu menghitung koefisien z pada [φ(x), φ(y)] dan menghubungkannya dengan determinan matriks aksi pada kuosien.</p>
-
-<h4>Poin bahasan</h4>
-<p>• [φ(x), φ(y)] = (ad − bc)z; • bandingkan hasilnya dengan φ([x, y]); • skala pusat wajib sama dengan det(A).</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Tuliskan φ(x) = ax + cy + pz dan φ(y) = bx + dy + qz. Matriks aksi pada H/Z(H), dalam basis x + Z(H), y + Z(H), adalah A = ((a, b), (c, d)).</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Abaikan suku pusat pz dan qz karena z komutatif dengan semua unsur. Langkah 2: Kembangkan braket, sehingga [ax + cy, bx + dy] = (ad − bc)z. Langkah 3: Samakan dengan φ(z); pada data soal, koefisiennya 1 × 3 − 1 × 2 = 1.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk φ(x) = x + y dan φ(y) = 2x + 3y, diperoleh [x + y, 2x + 3y] = 3z − 2z = z. Karena [x, y] = z, pelestarian braket mensyaratkan φ(z) = z. Latihan: Untuk φ(x) = 2x + y dan φ(y) = x + 2y, tentukan faktor skala pusat (Kunci: det(A) = 2 × 2 − 1 × 1 = 3, jadi φ(z) = 3z).</p>
-
-<h4>Batas Cakupan</h4>
-<p>Matriks A berukuran 2 × 2 dengan entri di ℚ. Penambahan komponen pusat pada citra x dan y tidak mengubah perhitungan braket. Automorfisme memerlukan det(A) ≠ 0.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: B30-12A; Pemakai: B30-12C, B30-12D, B30-12E; Orientasi: Menetapkan hubungan determinan aksi pada kuosien dengan skala pusat; Catatan: ID B30-12B; contoh menghasilkan det(A) = 1 dan skala pusat 1; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
-
-</details>
-<details>
-<summary><h3>C. Kebebasan pergeseran pusat</h3></summary>
-<p><strong>Catatan:</strong> ID B30-12C; suku pusat pada citra x dan y tidak mengubah braket keduanya. Untuk φ(x) = x + 5z, φ(y) = y − 2z, dan φ(z) = z, koefisien z pada [φ(x), φ(y)] adalah 1.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu memeriksa bahwa pergeseran pusat pada citra pembangkit tidak mengubah braket dan dapat menentukan apakah pemetaan tersebut bijektif.</p>
-
-<h4>Poin bahasan</h4>
-<p>• Tambahkan pz dan qz pada citra x dan y; • braket dengan z bernilai nol; • tentukan kebalikan pemetaan melalui pembatalan pergeseran.</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Pergeseran pusat adalah penambahan suku pz atau qz pada citra pembangkit, dengan p, q ∈ ℚ. Karena z berada di pusat, [z, x] = [z, y] = 0.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Substitusikan citra pembangkit ke dalam [φ(x), φ(y)]. Langkah 2: Hapus suku braket yang memuat z karena z pusat. Langkah 3: Periksa apakah hasilnya sama dengan φ(z), lalu uji kebalikan pemetaan; untuk data ini braketnya z dan pergeseran dibatalkan oleh −5z dan +2z.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pemetaan x ↦ x + 5z, y ↦ y − 2z, z ↦ z memenuhi [x + 5z, y − 2z] = [x, y] = z. Pemetaan ini bijektif; kebalikannya mengirim x ↦ x − 5z dan y ↦ y + 2z. Latihan: Jika x ↦ x + 3z, y ↦ y + 4z, z ↦ z, hitung [φ(x), φ(y)] (Kunci: [x + 3z, y + 4z] = [x, y] = z).</p>
-
-<h4>Batas Cakupan</h4>
-<p>Pada keluarga ini, aksi pada H/Z(H) adalah identitas. Pembatalan pergeseran yang dijelaskan berlaku untuk matriks aksi identitas, bukan rumus umum bagi setiap matriks A.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: B30-12A, B30-12B; Pemakai: B30-12D, B30-12E; Orientasi: Memisahkan pengaruh komponen pusat dari aksi pada kuosien; Catatan: ID B30-12C; sifat [z, x] = [z, y] = 0 menjelaskan kebebasan memilih pergeseran; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
-
-</details>
-<details>
-<summary><h3>D. Matriks lengkap automorfisme</h3></summary>
-<p><strong>Catatan:</strong> ID B30-12D; matriks aksi pada kuosien menentukan faktor skala pusat. Jika A = diag(2, 3), maka φ(z) = det(A)z = 6z. Matriks penuh juga memuat pergeseran pusat p dan q.</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu menyusun matriks penuh automorfisme dari aksi pada kuosien dan pergeseran pusat, serta menghitung determinannya.</p>
-
-<h4>Poin bahasan</h4>
-<p>• Kolom matriks memuat citra x, y, z; • skala citra z adalah det(A); • determinan matriks penuh adalah (det(A))².</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk φ(x) = ax + cy + pz dan φ(y) = bx + dy + qz, matriks dalam basis x, y, z ialah M = ((a, b, 0), (c, d, 0), (p, q, ad − bc)). Baris merepresentasikan koefisien x, y, z.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Bentuk A = ((a, b), (c, d)) dari bagian x dan y pada citra pembangkit. Langkah 2: Tetapkan φ(z) = (ad − bc)z agar braket terpelihara. Langkah 3: Hitung det(M) = (ad − bc)²; pemetaan merupakan automorfisme tepat ketika det(A) ≠ 0.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk A = diag(2, 3) dan p = q = 0, matriks penuh adalah diag(2, 3, 6). Determinannya 2 × 3 × 6 = 36 = (det(A))². Latihan: Jika A = ((1, 1), (0, 2)) dan p = q = 0, tentukan skala pusat dan determinan matriks penuh (Kunci: det(A) = 2, φ(z) = 2z, det(M) = 4).</p>
-
-<h4>Batas Cakupan</h4>
-<p>Entri A, p, dan q berada di ℚ. Syarat automorfisme adalah det(A) ≠ 0. Nilai p dan q bebas karena tidak mengubah determinan matriks penuh.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: B30-12A, B30-12B, B30-12C; Pemakai: B30-12E; Orientasi: Merangkum syarat pelestarian braket dan kebijektifan dalam satu matriks; Catatan: ID B30-12D; bentuk segitiga blok memberi det(M) = (det(A))²; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
-
-</details>
-<details>
-<summary><h3>E. Aksi kuosien tidak setia</h3></summary>
-<p><strong>Catatan:</strong> ID B30-12E; aksi pada kuosien dapat menjadi identitas meskipun automorfisme pada H bukan identitas. Untuk φ(x) = x + z, φ(y) = y, dan φ(z) = z, kelas φ(x) pada H/Z(H) adalah x + Z(H).</p>
-
-<p><strong>Brief:</strong></p>
-
-<h4>Tujuan</h4>
-<p>Pembaca mampu membedakan automorfisme H dari pemetaan yang diinduksinya pada kuosien H/Z(H).</p>
-
-<h4>Poin bahasan</h4>
-<p>• Pilih pergeseran pusat tak nol; • hitung kelas citra pembangkit pada kuosien; • bedakan identitas pada kuosien dari identitas pada H.</p>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan π: H → H/Z(H) adalah pemetaan kuosien. Karena z ∈ Z(H), berlaku π(x + z) = x + Z(H). Aksi pada kuosien disebut setia jika hanya automorfisme identitas yang bertindak sebagai identitas.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan π pada citra setiap pembangkit. Langkah 2: Bandingkan kelas hasilnya dengan kelas pembangkit semula. Langkah 3: Periksa pemetaan pada H; di sini x + z ≠ x, sehingga aksinya pada H bukan identitas, walaupun aksi kuosiennya identitas.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk φ(x) = x + z, φ(y) = y, dan φ(z) = z, diperoleh π(φ(x)) = x + Z(H) serta π(φ(y)) = y + Z(H). Jadi pemetaan terinduksi adalah identitas, tetapi φ bukan identitas pada H. Latihan: Jika φ(x) = x + 4z, φ(y) = y, dan φ(z) = z, tentukan aksi terinduksi pada H/Z(H) (Kunci: identitas, sebab 4z ∈ Z(H)).</p>
-
-<h4>Batas Cakupan</h4>
-<p>Perbandingan ini membahas automorfisme aljabar H dan aksi terinduksinya pada kuosien, bukan representasi adjoin H. Pergeseran pusat tidak terlihat setelah pemetaan ke kuosien.</p>
-
-<h4>Keterkaitan</h4>
-<p>Alat: B30-12A, B30-12B, B30-12C, B30-12D; Pemakai: kajian selanjutnya tentang aljabar Lie; Orientasi: Menunjukkan informasi yang hilang saat beralih dari H ke kuosiennya; Catatan: ID B30-12E; setiap pergeseran oleh unsur pusat lenyap di H/Z(H); Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.3); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 2 (§2.2) dan Bab 3 (§3.2).</p>
-
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: sl₂ dan perubahan karakteristik</h2></summary>
-<p><strong>Catatan:</strong> Tiga relasi menentukan contoh utama. Medan dasar untuk hasil karakteristik nol adalah ℚ atau ℂ. Definisikan e = E<sub>12</sub>, f = E<sub>21</sub>, dan h = diag(1, −1); ketiganya membentang sl<sub>2</sub>. Argumen yang membagi dengan 2 mensyaratkan karakteristik bukan 2.</p>
-
-<details>
-<summary><h3>A. Tabel sl<sub>2</sub></h3></summary>
-<p><strong>Catatan:</strong> ID B30-13A; relasi [h,e] = 2e, [h,f] = −2f, dan [e,f] = h memberi koefisien e pada [h,e] sebesar 2.</p>
+<p><strong>Catatan:</strong> Karena Z(H) = ℚz, automorfisme mengirim z ke kelipatan tak nol z. Braket [x, y] menentukan kelipatan tersebut. Misalnya, jika x dikirim ke 2x dan y ke y, maka z dikirim ke 2z.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan koefisien e dalam [h,e] dan memeriksa relasi dasar sl<sub>2</sub>(ℚ).</p>
+<p>Menentukan citra z dari citra x dan y serta menjelaskan mengapa automorfisme mempertahankan pusat.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung tiga komutator basis. • Memeriksa komutator berlawanan urutan. • Memastikan hasil tetap berada dalam ruang matriks berjejak nol.</p>
+<p>• Z(H) = ℚz adalah ideal karakteristik. • Citra z berbentuk λz, dengan λ ≠ 0. • Persamaan [φ(x), φ(y)] = φ([x, y]) menentukan λ.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>sl<sub>2</sub>(k) ialah ruang matriks 2 × 2 berjejak nol atas medan k, dengan braket [x,y] = xy − yx. Gunakan e = E<sub>12</sub>, f = E<sub>21</sub>, h = E<sub>11</sub> − E<sub>22</sub>.</p>
+<p>Automorfisme φ adalah pemetaan linear bijektif yang mempertahankan braket. Tuliskan φ(x) = ax + cy + pz dan φ(y) = bx + dy + qz. Matriks aksi pada H/Z(H), dengan basis x + Z(H), y + Z(H), adalah A = [[a, b], [c, d]]. Nilai p dan q adalah komponen pusat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung he − eh, hf − fh, dan ef − fe. Langkah 2: Tulis hasil masing-masing dalam basis (e,f,h). Langkah 3: Cocokkan hasil dengan 2e, −2f, dan h; jangan membagi dengan 2 jika karakteristik medan adalah 2.</p>
+<p>Langkah 1: Komponen pz dan qz tidak menyumbang pada [φ(x), φ(y)] karena z berada di pusat. Langkah 2: Hitung [φ(x), φ(y)] = (ad − bc)z. Langkah 3: Samakan dengan φ([x, y]) = φ(z), sehingga φ(z) = (ad − bc)z. Untuk automorfisme, ad − bc ≠ 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: h e = e dan e h = −e, sehingga [h,e] = e − (−e) = 2e. Latihan: Hitung [h,f] dari matriks basis tersebut. (Kunci: [h,f] = −2f.)</p>
+<p>Contoh: Tetapkan φ(x) = 2x dan φ(y) = y. Verifikasi: [φ(x), φ(y)] = [2x, y] = 2[x, y] = 2z, sehingga φ(z) = 2z. Matriks hasil bagi [[2, 0], [0, 1]] berdeterminan 2 × 1 = 2, sesuai dengan skala pusat. Determinan tak nol memastikan aksi hasil bagi dapat dibalik. Latihan: Jika φ(x) = 3x dan φ(y) = 2y, tentukan φ(z). (Kunci: φ(z) = 6z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan k = ℚ atau ℂ untuk relasi dan argumen karakteristik nol. Identitas komutator berlaku lebih luas, tetapi kesimpulan yang memakai pembagian dengan 2 tidak berlaku pada karakteristik 2.</p>
+<p>Kesimpulan ini memakai sifat automorfisme yang mempertahankan braket dan bijektif. Pemetaan linear yang tidak bijektif belum tentu mempertahankan pusat secara surjektif. Medan ℚ memungkinkan pembagian dengan faktor tak nol.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-02D; Pemakai: B30-13B, B30-13C, B30-13D, B30-13E, B30-13F; Orientasi: Relasi ini menjadi dasar untuk pusat, ideal, dan pembahasan perubahan karakteristik; Catatan: Koefisien 2 pada [h,e] penting ketika membagi dengan 2; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Alat: Definisi pusat dan braket H. Pemakai: Subbab B membuktikan skala pusat melalui determinan, C membahas pergeseran pusat, dan D memeriksa automorfisme lengkap. Orientasi: Gunakan φ(z) = (ad − bc)z pada pemeriksaan di subbab D.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.3; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>B. Pusat sl<sub>2</sub></h3></summary>
-<p><strong>Catatan:</strong> ID B30-13B; di atas ℚ, unsur v = ae + bf + ch yang komutatif dengan e, f, dan h harus bernilai nol. Jadi dimensi pusat sl<sub>2</sub>(ℚ) adalah 0.</p>
+<summary><h3>B. Skala pusat ditentukan oleh determinan</h3></summary>
+<p><strong>Catatan:</strong> Determinan aksi dua dimensi pada hasil bagi menentukan skala pusat. Perhitungan braket membuktikan hubungan tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan pusat sl<sub>2</sub>(ℚ) dengan menguji komutasi unsur umum terhadap basis.</p>
+<p>Menghitung koefisien z pada [φ(x), φ(y)] dan menghubungkannya dengan determinan aksi pada H/Z(H).</p>
 <h4>Poin bahasan</h4>
-<p>• Menulis unsur umum v. • Menggunakan [v,h] untuk menentukan a dan b. • Menggunakan [v,e] untuk menentukan c.</p>
+<p>• Braket dua kombinasi linear. • Determinan ad − bc. • Persamaan [φ(x), φ(y)] = φ([x, y]).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pusat Z(g) adalah himpunan unsur yang berkomutasi dengan setiap unsur g. Ambil v = ae + bf + ch, dengan a,b,c ∈ ℚ.</p>
+<p>Gunakan φ(x) = ax + cy + pz dan φ(y) = bx + dy + qz. Matriks A = [[a, b], [c, d]] memiliki kolom dari citra x dan y pada hasil bagi, serta determinan ad − bc.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung [v,h] = −2ae + 2bf dan samakan koefisiennya dengan nol. Langkah 2: Karena ℚ berkarakteristik nol, simpulkan a = b = 0. Langkah 3: Hitung [v,e] = −ch; simpulkan c = 0.</p>
+<p>Langkah 1: Kembangkan braket dengan sifat bilinear dan fakta bahwa z berada di pusat. Langkah 2: Gunakan [x, y] = z dan [y, x] = −z, sehingga [φ(x), φ(y)] = (ad − bc)z. Langkah 3: Samakan dengan φ(z). Jadi skala pusat sama dengan det(A), yang tak nol untuk automorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika [v,h] = 0, maka −2a = 0 dan 2b = 0; jadi a = b = 0. Syarat [v,e] = 0 kemudian memaksa c = 0. Latihan: Tentukan pusat untuk v = ae + bf + ch jika [v,h] = 0 dan [v,f] = 0. (Kunci: a = b = c = 0, sehingga Z(sl<sub>2</sub>(ℚ)) = {0}.)</p>
+<p>Contoh: Ambil φ(x) = x + y dan φ(y) = 2x + 3y. Verifikasi: [x + y, 2x + 3y] = 2[x, x] + 3[x, y] + 2[y, x] + 3[y, y]. Karena [x, x] dan [y, y] nol, hasilnya 3z − 2z = z. Matriks hasil bagi [[1, 2], [1, 3]] berdeterminan 1 × 3 − 2 × 1 = 1, maka φ(z) = z. Latihan: Untuk φ(x) = 2x + y dan φ(y) = x + 2y, tentukan determinan dan φ(z). (Kunci: determinan 3 dan φ(z) = 3z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan berlaku untuk sl<sub>2</sub>(ℚ) atau sl<sub>2</sub>(ℂ). Pada karakteristik 2, koefisien 2 lenyap sehingga pembuktian ini tidak berlaku.</p>
+<p>Komponen pz dan qz tidak memengaruhi braket karena [z, u] = 0 untuk setiap u ∈ H. Rumus tetap berlaku jika determinan nol, tetapi pemetaan itu bukan automorfisme.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13A; Pemakai: B30-13C, B30-13E, B30-13F; Orientasi: Perhitungan pusat menjadi pembanding bagi ideal dan contoh karakteristik 2; Catatan: Kesimpulan bahwa pusatnya nol bergantung pada karakteristik nol; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Alat: Subbab A, yang menetapkan citra pusat melalui braket. Pemakai: Subbab C membahas pergeseran dan D menggabungkan matriks hasil bagi dengan skala pusat. Orientasi: Periksa pergeseran, lalu terapkan rumus determinan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.3; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>C. Ideal sl<sub>2</sub></h3></summary>
-<p><strong>Catatan:</strong> ID B30-13C; sl<sub>2</sub>(ℚ) tidak memiliki ideal tak nol sejati. Proyeksi polinomial terhadap ruang eigen ad<sub>h</sub>, disusul relasi komutator, menunjukkan bahwa ideal tak nol memuat seluruh basis.</p>
+<summary><h3>C. Pergeseran pusat yang bebas</h3></summary>
+<p><strong>Catatan:</strong> Komponen pusat pada citra x dan y dapat dipilih bebas karena braket dengan z bernilai nol. Namun, citra z tetap ditentukan oleh determinan aksi pada hasil bagi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan mengapa setiap ideal tak nol sl<sub>2</sub>(ℚ) sama dengan sl<sub>2</sub>(ℚ).</p>
+<p>Memeriksa bahwa pergeseran pusat tidak mengubah braket dan menentukan invers untuk contoh sederhana.</p>
 <h4>Poin bahasan</h4>
-<p>• Nilai eigen ad<sub>h</sub> adalah 2, −2, dan 0. • Proyeksi polinomial memisahkan komponen basis. • Komutator membangkitkan seluruh basis.</p>
+<p>• Citra x dan y dapat memuat pz dan qz. • Braket dengan z bernilai nol. • Pergeseran tidak mengubah aksi pada H/Z(H).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ideal I ⊆ g memenuhi [g,I] ⊆ I. Untuk sl<sub>2</sub>(ℚ), ad<sub>h</sub>(x) = [h,x], dengan nilai eigen pada e,f,h masing-masing 2, −2,0.</p>
+<p>Pergeseran pusat menambahkan kelipatan z pada citra pembangkit, misalnya φ(x) = x + pz dan φ(y) = y + qz. Jika φ(z) = z, aksi pada hasil bagi adalah identitas dan determinannya 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil x ≠ 0 dalam ideal I dan uraikan x = ae + bf + ch. Langkah 2: Terapkan polinomial dalam ad<sub>h</sub> yang memisahkan nilai eigen 2, −2, dan 0; karena nilai-nilai ini berbeda di ℚ, I memuat setidaknya satu komponen basis tak nol. Langkah 3: Gunakan [e,f] = h, [h,e] = 2e, dan [h,f] = −2f untuk memperoleh e, f, h di dalam I.</p>
+<p>Langkah 1: Substitusikan citra x dan y ke [φ(x), φ(y)]. Langkah 2: Hilangkan suku yang memuat braket dengan z karena nilainya nol. Langkah 3: Pastikan hasilnya sama dengan φ(z); untuk aksi hasil bagi identitas, hasilnya z.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika e ∈ I, maka [f,e] = −h ∈ I; kemudian [f,h] = 2f ∈ I. Karena 2 dapat dibagi di ℚ, f ∈ I, sehingga I = sl<sub>2</sub>(ℚ). Latihan: Jika h ∈ I, tunjukkan bahwa e,f ∈ I. (Kunci: [e,h] = −2e dan [f,h] = 2f; pembagian dengan 2 memberi e,f ∈ I.)</p>
+<p>Contoh: Tetapkan φ(x) = x + 5z, φ(y) = y − 2z, dan φ(z) = z. Verifikasi: [x + 5z, y − 2z] = [x, y] − 2[x, z] + 5[z, y] − 10[z, z] = z, karena tiga suku terakhir nol. Inversnya mengirim x ke x − 5z, y ke y + 2z, dan z ke z. Latihan: Periksa φ(x) = x + 3z, φ(y) = y + z, φ(z) = z. (Kunci: [x + 3z, y + z] = z; invers mengirim x ke x − 3z dan y ke y − z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen pemisahan nilai eigen dan pembagian dengan 2 menggunakan karakteristik nol. Bukti ini tidak menggolongkan ideal pada medan berkarakteristik positif.</p>
+<p>Kebebasan p dan q berlaku karena keduanya merupakan kelipatan unsur pusat. Untuk matriks hasil bagi umum, skala pusat tidak bebas, tetapi harus sama dengan determinannya.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13A, B30-13B; Pemakai: B30-13E, B30-13F; Orientasi: Hasil ini menunjukkan kesederhanaan sl<sub>2</sub> pada karakteristik nol dan batas penerapannya; Catatan: Proyeksi polinomial memerlukan nilai eigen yang berbeda di medan dasar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Alat: Subbab A dan B, khususnya rumus skala pusat. Pemakai: Subbab D menggabungkan pergeseran dengan aksi hasil bagi umum. Orientasi: Tempatkan p dan q pada komponen pusat citra x dan y dalam matriks penuh.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.3; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>D. Ruang berjejak nol bukan subaljabar asosiatif</h3></summary>
-<p><strong>Catatan:</strong> ID B30-13D; sl<sub>2</sub>(ℚ) tertutup terhadap braket komutator, tetapi tidak terhadap perkalian matriks. Untuk h = diag(1,−1), diperoleh h² = I<sub>2</sub> dengan jejak 2.</p>
+<summary><h3>D. Bentuk matriks lengkap automorfisme</h3></summary>
+<p><strong>Catatan:</strong> Pilih matriks hasil bagi invertibel A dan pergeseran pusat p, q; citra z harus det(A)z. Matriks penuh memperlihatkan syarat bijektivitas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan ketertutupan terhadap braket Lie dari ketertutupan terhadap perkalian matriks.</p>
+<p>Menulis matriks penuh automorfisme dan memeriksa determinan serta pelestarian braket pada contoh numerik.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung h². • Menghitung jejak hasil. • Menyimpulkan bahwa hasil kali tidak selalu berada di sl<sub>2</sub>.</p>
+<p>• Kolom matriks menyatakan citra x, y, z. • Determinan matriks penuh adalah (det A)². • Pergeseran tidak mengubah syarat invertibilitas.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>sl<sub>2</sub>(ℚ) adalah ruang matriks berjejak nol, dengan braket [x,y] = xy − yx. I<sub>2</sub> menyatakan matriks identitas berukuran dua.</p>
+<p>Dalam urutan basis x, y, z, matriks penuh ialah M = [[a, b, 0], [c, d, 0], [p, q, ad − bc]]. Kolomnya menyatakan φ(x), φ(y), dan φ(z).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Kuadratkan h = diag(1,−1) secara entri. Langkah 2: Dapatkan h² = diag(1,1) = I<sub>2</sub>. Langkah 3: Hitung tr(h²) = 1 + 1 = 2, sehingga h² ∉ sl<sub>2</sub>(ℚ).</p>
+<p>Langkah 1: Bentuk A = [[a, b], [c, d]] dari koefisien x dan y pada citra pembangkit. Langkah 2: Tetapkan φ(z) = (ad − bc)z agar braket dipertahankan. Langkah 3: Hitung det(M) = (ad − bc)²; M invertibel tepat ketika det(A) ≠ 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: h berada di sl<sub>2</sub>(ℚ), sebab tr(h) = 1 − 1 = 0, tetapi h² = I<sub>2</sub> tidak berada di sl<sub>2</sub>(ℚ), sebab tr(I<sub>2</sub>) = 2. Latihan: Hitung tr(e²) untuk e = E<sub>12</sub>. (Kunci: e² = 0, sehingga tr(e²) = 0.)</p>
+<p>Contoh: Ambil A = [[2, 0], [0, 3]] dan p = q = 0. Maka φ(x) = 2x, φ(y) = 3y, dan φ(z) = 6z. Verifikasi: [2x, 3y] = 2 × 3[x, y] = 6z = φ(z). Matriks penuh diag(2, 3, 6) berdeterminan 2 × 3 × 6 = 36 = (2 × 3)², sehingga pemetaan bijektif. Latihan: Ambil A = [[1, 1], [0, 2]] dan p = q = 0. Tentukan φ(z) dan determinan matriks penuh. (Kunci: det(A) = 2, φ(z) = 2z, dan det(M) = 4.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh ini membedakan subaljabar Lie dari subaljabar asosiatif. Ketertutupan terhadap braket tidak menyiratkan ketertutupan terhadap perkalian matriks.</p>
+<p>Matriks menggunakan basis x, y, z dan medan ℚ. Automorfisme mensyaratkan det(A) ≠ 0. Nilai p dan q boleh berupa bilangan rasional apa pun dan tidak mengubah determinan penuh.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13A; Pemakai: B30-14C; Orientasi: Contoh ini menguji operasi matriks yang berbeda dari braket Lie; Catatan: Jejak kuadrat h sama dengan 2 di ℚ; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Alat: Rumus determinan pada subbab B dan pergeseran pada subbab C. Pemakai: Subbab E membedakan automorfisme H dari aksi pada hasil bagi. Orientasi: Gunakan matriks penuh untuk menguji bijektivitas, lalu proyeksikan ke H/Z(H).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.3; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>E. Perbandingan karakteristik 2</h3></summary>
-<p><strong>Catatan:</strong> ID B30-13E; di medan 𝔽<sub>2</sub>, matriks I<sub>2</sub> berjejak nol karena 1 + 1 = 0. Matriks ini komutatif dengan semua matriks, sehingga pusat tidak nol dan kesederhanaan gagal.</p>
+<summary><h3>E. Aksi pada hasil bagi tidak menentukan automorfisme sepenuhnya</h3></summary>
+<p><strong>Catatan:</strong> Dua automorfisme dapat memiliki aksi sama pada H/Z(H), tetapi berbeda pada H karena pergeseran pusat. Jadi, aksi hasil bagi tidak mencatat seluruh informasi automorfisme.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan secara konkret mengapa kesimpulan karakteristik nol tidak dapat dipindahkan begitu saja ke karakteristik 2.</p>
+<p>Menunjukkan bahwa pergeseran pusat dapat menghasilkan automorfisme bukan identitas yang bertindak sebagai identitas pada H/Z(H).</p>
 <h4>Poin bahasan</h4>
-<p>• Syarat jejak nol berubah. • I<sub>2</sub> menjadi unsur sl<sub>2</sub>(𝔽<sub>2</sub>). • I<sub>2</sub> berada di pusat dan membentuk ideal sejati.</p>
+<p>• Proyeksi menghapus komponen pusat. • Pergeseran x sebesar z tidak mengubah kelas x + Z(H). • Automorfisme pada H dapat berbeda meskipun aksi hasil baginya sama.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>𝔽<sub>2</sub> ialah medan dengan 1 + 1 = 0. sl<sub>2</sub>(𝔽<sub>2</sub>) terdiri atas matriks 2 × 2 berjejak nol dengan braket xy − yx.</p>
+<p>Tuliskan π: H → H/Z(H) untuk pemetaan hasil bagi. Kelas x + Z(H) dan y + Z(H) menjadi basis. Pemetaan terinduksi φ̄ memenuhi φ̄(u + Z(H)) = φ(u) + Z(H).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung tr(I<sub>2</sub>) = 1 + 1 = 0 di 𝔽<sub>2</sub>. Langkah 2: Untuk setiap x, hitung [I<sub>2</sub>,x] = I<sub>2</sub>x − xI<sub>2</sub> = 0. Langkah 3: Pastikan I<sub>2</sub> ≠ 0; maka pusat dan ideal yang direntangnya tidak nol, tetapi bukan seluruh sl<sub>2</sub>(𝔽<sub>2</sub>).</p>
+<p>Langkah 1: Hitung citra pembangkit di H dan pastikan braket dipertahankan. Langkah 2: Proyeksikan citra ke H/Z(H), sehingga kelipatan z terhapus. Langkah 3: Bandingkan pemetaan pada H dengan pemetaan terinduksi; aksi sama pada hasil bagi tidak berarti φ identitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: e = E<sub>12</sub> dan f = E<sub>21</sub> berjejak nol, sedangkan [e,f] = diag(1,−1) = I<sub>2</sub> di 𝔽<sub>2</sub>. Latihan: Hitung dimensi ruang matriks berjejak nol berukuran 2 × 2 di 𝔽<sub>2</sub>. (Kunci: Matriksnya berbentuk [[a,b],[c,a]], dengan a,b,c ∈ 𝔽<sub>2</sub>; dimensinya 3.)</p>
+<p>Contoh: Tetapkan φ(x) = x + z, φ(y) = y, dan φ(z) = z. Verifikasi: [x + z, y] = [x, y] + [z, y] = z = φ(z), sehingga braket dipertahankan. Inversnya mengirim x ke x − z, y ke y, dan z ke z, sehingga φ bijektif. Pada hasil bagi, φ̄(x + Z(H)) = x + Z(H) dan φ̄(y + Z(H)) = y + Z(H). Jadi φ̄ identitas, sedangkan φ bukan identitas pada H. Latihan: Untuk ψ(x) = x + 4z, ψ(y) = y, ψ(z) = z, tentukan aksi pada hasil bagi dan apakah ψ identitas pada H. (Kunci: Aksi hasil bagi identitas; ψ bukan identitas pada H.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh dibatasi pada 𝔽<sub>2</sub>. Relasi [h,e] = 2e dan argumen yang membagi dengan 2 tidak dapat digunakan seperti pada karakteristik nol.</p>
+<p>Pembahasan membandingkan automorfisme H dengan pemetaan terinduksi pada hasil bagi pusat, bukan representasi adjoin. Informasi pergeseran pusat hilang saat citra diproyeksikan ke H/Z(H).</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13A, B30-13B, B30-13C; Pemakai: B30-17E; Orientasi: Contoh ini menandai kegagalan kesimpulan kesederhanaan saat karakteristik berubah; Catatan: I<sub>2</sub> tidak nol, berjejak nol, dan berada di pusat; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Alat: Subbab C dan D tentang pergeseran pusat dan matriks penuh. Pemakai: Pembahasan automorfisme dan hasil bagi dapat memakai contoh ini untuk membedakan aksi pada aljabar dari aksi terinduksi. Orientasi: Catat matriks hasil bagi beserta parameter pergeseran pusat agar automorfisme terurai lengkap.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.3; Erdmann &amp; Wildon (2006) Bab 3.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Aljabar Lie sl₂ dan perubahan karakteristik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas relasi dasar sl₂ dan perbedaan karakteristik nol dengan karakteristik dua. Pada subbab A–D, medan k adalah ℚ atau ℂ, e = E₁₂, f = E₂₁, h = diag(1, −1), dan [x,y] = xy − yx. Relasinya [h,e] = 2e, [h,f] = −2f, dan [e,f] = h. Ruang sl₂(k) dibangkitkan oleh e, f, h. Pembagian dengan 2 hanya sah jika karakteristik bukan dua.</p>
+
+<details>
+<summary><h3>A. Tabel aljabar Lie sl₂</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung braket pada basis e, f, h, menyusun tabelnya, dan memeriksa penutupan di sl₂(k).</p>
+<h4>Poin bahasan</h4>
+<p>Relasi dasar, braket diagonal, anti-simetri, dan penutupan. Tabel mencatat braket pasangan basis, bukan perkalian asosiatif.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>sl₂(k) ialah ruang matriks dua kali dua berjejak nol dengan braket komutator. Basisnya e = [[0,1],[0,0]], f = [[0,0],[1,0]], h = [[1,0],[0,−1]]. Berlaku [x,x] = 0 dan [y,x] = −[x,y].</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Perkalian matriks memberi [h,e] = 2e, [h,f] = −2f, dan [e,f] = h. Langkah 2: Gunakan anti-simetri untuk pasangan terbalik, misalnya [e,h] = −2e dan [f,e] = −h; pasangan diagonal bernilai nol. Langkah 3: Jejak e, f, dan h nol, sehingga setiap hasil braket tetap di sl₂(k).</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Dengan h = diag(1,−1) dan e = E₁₂, he = E₁₂, sedangkan eh = −E₁₂. Jadi [h,e] = he − eh = E₁₂ − (−E₁₂) = 2E₁₂ = 2e. Selain itu, [h,f] = −2f dan [e,f] = ef − fe = E₁₁ − E₂₂ = h. Latihan: Hitung [f,h] dan [h,h]. (Kunci: [f,h] = 2f dan [h,h] = 0.)</p>
+<h4>Batas Cakupan</h4>
+<p>Medan di sini ℚ atau ℂ. Braket komutator matriks memenuhi aksioma aljabar Lie; pembagian dengan 2 tidak dapat langsung diterapkan dalam karakteristik dua.</p>
+<h4>Keterkaitan</h4>
+<p>Relasi ini digunakan untuk menentukan pusat dan ideal pada subbab B dan C, serta membedakan subaljabar Lie dari subaljabar asosiatif pada subbab D.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>F. Berkas uji koefisien struktur sl<sub>2</sub></h3></summary>
-<p><strong>Catatan:</strong> ID B30-13F; tabel komutator memberi ad<sub>h</sub>(e) = [h,e] = 2e. Matriks operator harus dibaca dengan basis berurutan (e,f,h).</p>
+<summary><h3>B. Pusat aljabar Lie sl₂</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyusun matriks operator ad<sub>e</sub>, ad<sub>f</sub>, dan ad<sub>h</sub>, lalu memeriksa hubungan komutatornya.</p>
+<p>Menentukan pusat Z(sl₂(k)), yaitu unsur yang berbraket nol dengan seluruh aljabar Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• Menyusun kolom dari citra setiap vektor basis. • Menghitung komutator operator. • Membandingkan hasil dengan ad<sub>h</sub>.</p>
+<p>Nyatakan unsur umum pada basis, uji braket dengan h dan e, lalu tentukan pusat. Argumen memakai 2 ≠ 0.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>ad<sub>x</sub>(y) = [x,y]. Gunakan basis (e,f,h) pada sl<sub>2</sub>(ℚ) dan konvensi bahwa citra vektor basis menjadi kolom matriks.</p>
+<p>Z(sl₂(k)) = {v ∈ sl₂(k) : [v,x] = 0 untuk semua x ∈ sl₂(k)}. Tuliskan v = ae + bf + ch, dengan a, b, c ∈ k. Karena e, f, h basis, v = 0 tepat jika semua koefisiennya nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung citra e,f,h di bawah setiap ad<sub>x</sub> memakai tiga relasi dasar. Langkah 2: Susun citra itu sebagai kolom dalam urutan basis (e,f,h). Langkah 3: Kalikan matriks untuk memeriksa [ad<sub>e</sub>,ad<sub>f</sub>] = ad<sub>e</sub>ad<sub>f</sub> − ad<sub>f</sub>ad<sub>e</sub> = ad<sub>h</sub>.</p>
+<p>Langkah 1: Syarat [v,h] = 0 memberi −2ae + 2bf = 0, sehingga a = b = 0 karena basis bebas dan 2 ≠ 0. Langkah 2: Dengan demikian [v,e] = [ch,e] = −2ce = 0, maka c = 0. Langkah 3: Jadi Z(sl₂(k)) = {0} dan dimensinya 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: ad<sub>h</sub> = diag(2,−2,0). Untuk ad<sub>e</sub>, citra (e,f,h) adalah (0,h,−2e), sehingga matriksnya [[0,0,−2],[0,0,0],[0,1,0]]. Latihan: Tuliskan matriks ad<sub>f</sub> dalam basis yang sama. (Kunci: Citra (e,f,h) adalah (−h,0,2f), sehingga matriksnya [[0,0,0],[0,0,2],[−1,0,0]].)</p>
+<p>Contoh terhitung: Untuk v = 3e + 2f + h di sl₂(ℚ), [v,h] = −6e + 4f ≠ 0, sehingga v bukan unsur pusat. Secara umum, [v,h] memaksa a = b = 0, lalu [ch,e] memaksa c = 0. Latihan: Apakah v = 5h berada di pusat sl₂(ℚ)? (Kunci: Tidak; [5h,e] = 10e ≠ 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan memakai ℚ dan basis berurutan (e,f,h). Perubahan urutan basis mengubah matriks representasi operator, tetapi tidak mengubah hubungan komutatornya.</p>
+<p>Hasil ini berlaku dalam karakteristik nol. Dalam karakteristik dua, pembatalan faktor 2 tidak sah dan pusat dapat berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-05E, B30-13A, B30-13B, B30-13C; Pemakai: Bab representasi Lie dasar; Orientasi: Matriks ad menjadi contoh representasi melalui komutator; Catatan: Koefisien dan tanda mengikuti urutan basis (e,f,h); Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1.2, §2.1) dan Bab II (§7.1); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1 (§1.2) dan Bab 3 (§3.3).</p>
+<p>Relasi subbab A menjadi dasar perhitungan. Penentuan pusat juga menjadi pemeriksaan awal untuk memahami representasi adjoint dan ideal pada subbab C.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
+
+<details>
+<summary><h3>C. Ideal aljabar Lie sl₂</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menjelaskan bahwa sl₂(k) sederhana untuk k = ℚ atau ℂ, yaitu hanya memiliki ideal {0} dan sl₂(k).</p>
+<h4>Poin bahasan</h4>
+<p>Ideal tertutup terhadap braket dengan semua unsur aljabar Lie. Tindakan ad_h memisahkan komponen e, f, h, lalu braket basis menghasilkan arah lainnya.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Subruang I ⊆ sl₂(k) disebut ideal jika [x,y] ∈ I untuk x ∈ sl₂(k) dan y ∈ I. Operator ad_h(x) = [h,x] memiliki nilai eigen 2, −2, dan 0 pada e, f, h.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Ambil ideal tak nol I dan x = ae + bf + ch tak nol di dalamnya. Polinomial proyeksi pada ad_h memisahkan komponen dengan nilai eigen 2, −2, atau 0; pembagian yang diperlukan sah dalam karakteristik nol. Langkah 2: Salah satu komponen tak nol ae, bf, atau ch berada di I, sehingga I memuat e, f, atau h setelah dikalikan skalar bukan nol. Langkah 3: Jika e ∈ I, maka [f,e] = −h dan [f,h] = 2f berada di I. Jika f ∈ I, gunakan [e,f] = h dan [e,h] = −2e. Jika h ∈ I, braket dengan e dan f menghasilkan e dan f. Jadi I = sl₂(k).</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Jika I memuat e, maka [f,e] = −h ∈ I, sehingga h ∈ I. Selanjutnya [f,h] = 2f ∈ I; karena 2 dapat dibalik di ℚ, f ∈ I. Maka I memuat e, f, h, jadi dim I = 3 dan I = sl₂(ℚ). Jika unsur awalnya f atau h, gunakan relasi pada langkah 3. Latihan: Jika I memuat h, unsur basis apa yang diperoleh dari [h,e] dan [h,f]? (Kunci: I memuat 2e dan −2f, sehingga e dan f berada di I.)</p>
+<h4>Batas Cakupan</h4>
+<p>Bukti memakai pemisahan nilai eigen dan pembagian dengan 2. Kesimpulan ini tidak berlaku otomatis untuk semua medan, khususnya medan berkarakteristik dua.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A memberi tabel braket dan subbab B membahas pusat. Kesederhanaan menyangkut ideal, bukan penutupan terhadap perkalian matriks biasa.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
+</details>
+
+<details>
+<summary><h3>D. Matriks berjejak nol bukan subaljabar asosiatif</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Membedakan penutupan terhadap braket Lie dari penutupan terhadap perkalian matriks.</p>
+<h4>Poin bahasan</h4>
+<p>Matriks berjejak nol tertutup terhadap komutator, tetapi belum tentu terhadap perkalian. Kuadrat h memberi contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jejak tr(A) ialah jumlah unsur diagonal A. Subaljabar Lie tertutup terhadap braket, sedangkan subaljabar asosiatif harus tertutup terhadap perkalian matriks.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: h = diag(1,−1) berjejak 1 + (−1) = 0, sehingga h ∈ sl₂(ℚ). Langkah 2: h² = diag(1,1) = I₂. Langkah 3: tr(h²) = tr(I₂) = 2 ≠ 0, sehingga h² tidak berada di sl₂(ℚ). Maka sl₂(ℚ) bukan subaljabar asosiatif matriks.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Untuk A = h, tr(A) = 0, tetapi A² = I₂ dan tr(A²) = 2. Sebaliknya, [h,e] = 2e tetap berjejak nol. Jadi penutupan terhadap braket tidak mengharuskan penutupan terhadap kuadrat atau perkalian biasa. Latihan: Hitung tr(f) dan tr(f²), dengan f = E₂₁. (Kunci: tr(f) = 0; f² = 0, sehingga tr(f²) = 0.)</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini berlaku untuk matriks dua kali dua di atas ℚ atau ℂ. Ini menunjukkan kegagalan penutupan asosiatif, bukan kegagalan aksioma aljabar Lie.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A memakai komutator sebagai braket. Contoh ini menegaskan bahwa komutator dan perkalian matriks harus dibedakan saat menyebut subaljabar.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
+</details>
+
+<details>
+<summary><h3>E. Perbandingan karakteristik dua</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menunjukkan bahwa relasi dan kesimpulan karakteristik nol dapat berubah dalam karakteristik dua.</p>
+<h4>Poin bahasan</h4>
+<p>Dalam karakteristik dua, 1 = −1, matriks satuan berjejak nol, dan koefisien 2 menjadi nol. Akibatnya, pusat dapat tak nol.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan 𝔽₂ medan dengan unsur 0 dan 1 serta 1 + 1 = 0. sl₂(𝔽₂) ialah ruang matriks dua kali dua berjejak nol dengan braket komutator. Di sini tr(I₂) = 1 + 1 = 0.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: tr(I₂) = 0, sehingga I₂ ∈ sl₂(𝔽₂). Langkah 2: Untuk setiap matriks X, [I₂,X] = I₂X − XI₂ = X − X = 0. Langkah 3: I₂ bukan matriks nol dan berkomutasi dengan semua X, sehingga pusat sl₂(𝔽₂) tak nol dan aljabar ini tidak sederhana.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Untuk X = E₁₂, I₂E₁₂ = E₁₂ dan E₁₂I₂ = E₁₂, maka [I₂,E₁₂] = 0. Demikian pula [I₂,E₂₁] = 0; I₂ juga berkomutasi dengan semua matriks diagonal. Jadi I₂ unsur pusat tak nol, berbeda dari hasil subbab B. Latihan: Hitung [I₂,E₂₁] di 𝔽₂. (Kunci: [I₂,E₂₁] = E₂₁ − E₂₁ = 0.)</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh ini hanya membahas aljabar matriks di atas 𝔽₂. Hasil karakteristik nol tidak terbantahkan; contoh ini menunjukkan perlunya memeriksa medan sebelum membagi dengan 2.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab B memakai 2 ≠ 0 untuk menentukan pusat, sedangkan subbab C membagi dengan 2 dalam argumen ideal. Kedua langkah itu tidak dapat langsung diterapkan dalam karakteristik dua.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
+</details>
+
+<details>
+<summary><h3>F. Berkas ringkasan koefisien struktur sl₂</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menyatukan relasi dasar dalam bentuk operator adjoint dan mencocokkan koefisiennya dengan tabel braket.</p>
+<h4>Poin bahasan</h4>
+<p>Matriks ad_e, ad_f, dan ad_h pada basis (e,f,h), serta hubungan komutator operator dengan braket asal. Kolom matriks menyatakan hasil operator pada unsur basis.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk x ∈ sl₂(k), ad_x(y) = [x,y]. Matriks operator memakai urutan kolom (e,f,h). Komutator operator ialah [S,T] = ST − TS.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: ad_h(e) = 2e, ad_h(f) = −2f, ad_h(h) = 0, sehingga matriksnya diag(2,−2,0). Langkah 2: Kolom ad_e berasal dari [e,e] = 0, [e,f] = h, dan [e,h] = −2e, sehingga berturut-turut 0, h, −2e. Langkah 3: Periksa [ad_e,ad_f] = ad_h pada basis. Pada h, ad_e(ad_f(h)) − ad_f(ad_e(h)) = ad_e(2f) − ad_f(−2e) = 2h − 2h = 0, sama dengan ad_h(h). Periksa pula unsur basis lainnya.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Kolom ketiga ad_e ialah koordinat [e,h] = −2e, yaitu (−2,0,0). Kolom pertama ad_h ialah koordinat [h,e] = 2e, yaitu (2,0,0). Dengan urutan basis (e,f,h), [h,f] = −2f memberi kolom kedua ad_h sebesar (0,−2,0). Latihan: Tuliskan koordinat ad_h(f) pada basis (e,f,h). (Kunci: (0,−2,0).)</p>
+<h4>Batas Cakupan</h4>
+<p>Matriks operator memakai basis (e,f,h) dan medan berkarakteristik nol. Perubahan urutan basis mengubah tampilan matriks, bukan operatornya.</p>
+<h4>Keterkaitan</h4>
+<p>Ringkasan ini merangkum subbab A dan menyiapkan pembahasan representasi aljabar Lie. Identitas komutator operator perlu diperiksa konsisten pada ketiga unsur basis.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.2, §7.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
+</details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (Springer GTM 9, 1972), §1.1–§1.2 untuk definisi dan aljabar Lie matriks, §2.1 untuk ideal, §2.3 untuk automorfisme, serta §6.1 untuk modul; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (Springer, 2006), Bab 1–2 untuk braket matriks, subaljabar, ideal, dan homomorfisme, serta Bab 3–4 untuk aljabar Lie berdimensi rendah, sl₂, dan aljabar nilpoten.</p>
 </details>
 <details>
-<summary><h2>Bab 14: Representasi Lie dasar</h2></summary>
-<p><strong>Catatan:</strong> Representasi Lie adalah pemetaan linear ρ:L→gl(V) yang memenuhi ρ([x,y])=ρ(x)ρ(y)−ρ(y)ρ(x). Syarat ini menjaga braket sebagai komutator operator, bukan perkalian asosiatif. Bab ini membahas aksi pada ruang vektor, representasi trivial dan natural, aksi satu dimensi, serta pemeta yang menghormati aksi.</p>
+<summary><h2>Bab 14: Representasi dasar aljabar Lie</h2></summary>
+<p><strong>Catatan:</strong> Representasi aljabar Lie mempertahankan braket, bukan perkalian asosiatif pada pembangkit. Representasi ialah peta linear ρ:L→End(V) dengan ρ([x,y])=ρ(x)ρ(y)−ρ(y)ρ(x). Bab ini membahas aksi pada vektor, representasi trivial dan alami, aksi satu dimensi, serta peta yang mempertahankan aksi. Ruang vektor berdimensi hingga atas bilangan rasional digunakan, kecuali dinyatakan lain.</p>
 
 <details>
 <summary><h3>A. Aksi pada vektor</h3></summary>
-<p><strong>Catatan:</strong> ID B30-14A; untuk ρ(h)=diag(1,−1) dan ρ(e)=E<sub>12</sub> pada ℚ², komutator [ρ(h),ρ(e)]=2E<sub>12</sub>. Koefisien E<sub>12</sub> bernilai 2.</p>
+<p><strong>Catatan:</strong> Bandingkan [ρ(h),ρ(e)] dengan ρ([h,e]). Untuk ρ(h)=diag(1,−1) dan ρ(e)=E₁₂ pada ruang dua dimensi, komutatornya 2E₁₂. Ini menguji syarat representasi, bukan sekadar aksi pada satu vektor.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan komutator operator dari matriks yang diberikan dan menghubungkannya dengan aksi Lie pada vektor.</p>
+<p>Pembaca mampu menghitung komutator operator dan menghubungkannya dengan braket aljabar Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• Menulis x·v=ρ(x)v. • Menurunkan [x,y]·v=x·(y·v)−y·(x·v). • Memeriksa bahwa pemetaan mempertahankan braket.</p>
+<p>• Menulis x·v=ρ(x)v. • Menurunkan [x,y]·v=x·(y·v)−y·(x·v). • Memeriksa bahwa aksi mempertahankan braket.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi ρ:L→End(V) ialah pemetaan linear dengan ρ([x,y])=[ρ(x),ρ(y)]. Di sini End(V) menyatakan operator linear pada V, dan x·v=ρ(x)(v).</p>
+<p>Representasi aljabar Lie ialah homomorfisme ρ:L→End(V), dengan End(V) aljabar operator linear pada V dan [A,B]=AB−BA. Aksi ditulis x·v=ρ(x)v. Maka ρ([x,y])v=ρ(x)ρ(y)v−ρ(y)ρ(x)v untuk setiap x,y∈L dan v∈V.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tetapkan matriks A=ρ(h)=diag(1,−1) dan B=ρ(e)=E<sub>12</sub>. Langkah 2: Hitung AB=E<sub>12</sub> dan BA=−E<sub>12</sub>. Langkah 3: Kurangkan, sehingga [A,B]=AB−BA=2E<sub>12</sub>, lalu bandingkan dengan ρ([h,e]).</p>
+<p>Langkah 1: Tulis ρ(x) dan ρ(y) pada basis yang sama. Langkah 2: Hitung ρ(x)ρ(y)−ρ(y)ρ(x), lalu bandingkan dengan ρ([x,y]). Langkah 3: Kesamaan untuk semua pembangkit dan relasi yang diperiksa memastikan syarat representasi pada relasi tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari matriks di atas, [A,B]=2E<sub>12</sub>, sehingga koefisien E<sub>12</sub> adalah 2. Latihan: Jika A=diag(1,−1) dan C=E<sub>21</sub>, hitung [A,C]. (Kunci: −2E<sub>21</sub>.)</p>
+<p>Ambil h=diag(1,−1) dan e=E₁₂=((0,1),(0,0)). Perkalian he menghasilkan E₁₂ karena entri kanan atasnya 1×1=1. Perkalian eh menghasilkan −E₁₂ karena entri itu 1×(−1)=−1. Jadi [h,e]=he−eh=E₁₂−(−E₁₂)=2E₁₂. Jika [h,e]=2e, maka ρ([h,e])=2E₁₂, sama dengan [ρ(h),ρ(e)]. Latihan: Tuliskan rumus aksi [x,y]·v. (Kunci: [x,y]·v=x·(y·v)−y·(x·v).)</p>
 <h4>Batas Cakupan</h4>
-<p>Ambil medan ℚ atau ℂ dan ruang vektor berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Operator ρ(x) tidak diwajibkan dapat dibalik.</p>
+<p>Contoh memakai matriks dua kali dua atas bilangan rasional. Pemeriksaan beberapa pembangkit hanya menguji relasi yang ditampilkan; aljabar lain memerlukan pemeriksaan semua relasinya. Operator representasi tidak harus dapat dibalik.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-07E; Pemakai: B30-14B, B30-14C, B30-14D, B30-14E; Orientasi: Dasar untuk memeriksa aksi dan komutator operator; Catatan: ID B30-14A; gunakan identitas representasi untuk menguji relasi pada subbab berikutnya; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.1–§6.2).</p>
+<p>Alat: Perkalian matriks dan braket komutator. Pemakai: Subbab B–E. Orientasi: Operator representasi tidak harus dapat dibalik, termasuk dalam representasi trivial, alami, dan peta yang mempertahankan aksi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2, §6.1; Erdmann &amp; Wildon (2006) Bab 5–6.</p>
 </details>
 
 <details>
 <summary><h3>B. Representasi trivial</h3></summary>
-<p><strong>Catatan:</strong> ID B30-14B; representasi trivial mengirim setiap x∈L ke operator nol. Pada V=ℚ², jejak ρ(x)=0, dan setiap subruang V tetap.</p>
+<p><strong>Catatan:</strong> Representasi trivial mengirim setiap unsur aljabar Lie ke operator nol. Dimensi ruang vektor dapat positif; yang nol adalah aksinya, bukan ruangnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mengenali representasi trivial dan memeriksa bahwa pemetaan tersebut memenuhi relasi Lie.</p>
+<p>Pembaca mampu mengenali representasi trivial dan memeriksa syarat homomorfisme braketnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Semua unsur dipetakan ke operator nol. • Komutatornya nol. • Setiap subruang bersifat invarian.</p>
+<p>• Mengirim semua x∈L ke operator nol. • Memeriksa relasi braket. • Mengenali bahwa setiap subruang tetap invariant.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada ruang vektor V, representasi trivial ditetapkan oleh ρ(x)=0 untuk setiap x∈L. Maka ρ([x,y])=0=[ρ(x),ρ(y)].</p>
+<p>Pada ruang vektor V, representasi trivial didefinisikan oleh ρ(x)=0 untuk setiap x∈L. Kedua ruas syarat representasi bernilai nol: ρ([x,y])=0 dan [ρ(x),ρ(y)]=[0,0]=0. Subruang U⊆V invariant jika ρ(x)u∈U untuk setiap x∈L dan u∈U.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil sembarang x,y∈L dan tetapkan ρ(x)=ρ(y)=0. Langkah 2: Hitung [ρ(x),ρ(y)]=0·0−0·0=0. Langkah 3: Bandingkan dengan ρ([x,y])=0; untuk V=ℚ², hitung tr(ρ(x))=0+0=0.</p>
+<p>Langkah 1: Tetapkan ruang V, misalnya ruang bilangan rasional berdimensi dua. Langkah 2: Definisikan ρ(x) sebagai matriks nol untuk setiap x. Langkah 3: Pastikan kedua sisi identitas braket nol dan setiap subruang invariant.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada V=ℚ², ρ(x)=0 untuk semua x. Kedua vektor basis dan setiap garis melalui titik asal invarian; jejak tiap operator adalah 0. Latihan: Tentukan dimensi kernel ρ jika ρ:L→End(ℚ²) trivial. (Kunci: dimensi kernel sebagai pemetaan linear adalah dimensi L.)</p>
+<p>Ambil V=ℚ² dan ρ(x)=((0,0),(0,0)). Jejak operator ini 0+0=0. Untuk x,y∈L, kedua hasil kali ρ(x)ρ(y) dan ρ(y)ρ(x) nol, sehingga komutator dan ρ([x,y]) juga nol. Garis U yang dibentang oleh (1,0) invariant karena ρ(x)(1,0)=(0,0)∈U. Garis yang dibentang oleh (0,1) juga invariant. Latihan: Hitung jejak operator nol pada ℚ². (Kunci: 0+0=0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan tentang semua subruang invarian berlaku untuk aksi trivial. Representasi umum dapat memiliki subruang yang tidak invarian. Tidak disyaratkan bahwa dimensi V positif.</p>
+<p>Semua subruang invariant pada aksi trivial. Untuk aksi tidak trivial, invariansi diperiksa dengan menerapkan setiap operator pada unsur subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-07E, B30-14A; Pemakai: B30-14E; Orientasi: Contoh dasar untuk menguji aksi dan pemetaan yang menghormati aksi; Catatan: ID B30-14B; semua operator nol, sehingga setiap subruang dipertahankan; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.1–§6.2).</p>
+<p>Alat: Definisi representasi pada Subbab A. Pemakai: Subbab D dan E. Orientasi: Representasi trivial menjadi pembanding bagi representasi alami dan menunjukkan bahwa ruang berdimensi positif dapat memiliki aksi nol.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2, §6.1; Erdmann &amp; Wildon (2006) Bab 5–6.</p>
 </details>
 
 <details>
-<summary><h3>C. Representasi alami sl<sub>2</sub></h3></summary>
-<p><strong>Catatan:</strong> ID B30-14C; representasi natural sl₂ pada ℚ² memakai matriks jejak nol. Dengan e=E<sub>12</sub>, f=E<sub>21</sub>, dan h=diag(1,−1), berlaku [h,e]=2e, [h,f]=−2f, [e,f]=h.</p>
+<summary><h3>C. Representasi alami sl₂</h3></summary>
+<p><strong>Catatan:</strong> Aljabar Lie sl₂ memiliki pembangkit e, f, h dengan relasi [h,e]=2e, [h,f]=−2f, dan [e,f]=h. Representasi alami bekerja pada ruang kolom berdimensi dua menggunakan matriks pembangkit tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung aksi pembangkit sl₂ pada basis standar dan memeriksa relasi Lie-nya.</p>
+<p>Pembaca mampu menghitung aksi pembangkit pada vektor basis dan memeriksa relasi representasi alami.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan matriks 2×2. • Menguji tiga relasi pembangkit. • Menghitung aksi e dan f pada basis.</p>
+<p>• Menggunakan matriks dua kali dua. • Menguji tiga relasi pembangkit. • Menghitung aksi e dan f pada basis standar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>sl₂(ℚ) adalah aljabar Lie matriks 2×2 berjejak nol. Representasi natural mengirim setiap matriks ke operator yang sama pada ℚ². Untuk basis u₁=(1,0), u₂=(0,1), e(u₂)=u₁ dan f(u₁)=u₂.</p>
+<p>Gunakan e=E₁₂=((0,1),(0,0)), f=E₂₁=((0,0),(1,0)), dan h=diag(1,−1). Pada basis v₁=(1,0), v₂=(0,1), aksi alami ialah perkalian matriks pada kolom. sl₂ menyatakan aljabar Lie matriks jejak nol dua kali dua.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tuliskan e=E<sub>12</sub>, f=E<sub>21</sub>, h=diag(1,−1). Langkah 2: Hitung [h,e]=2E<sub>12</sub>, [h,f]=−2E<sub>21</sub>, dan [e,f]=diag(1,−1). Langkah 3: Cocokkan hasil dengan 2e, −2f, dan h; hitung aksi matriks pada u₁,u₂.</p>
+<p>Langkah 1: Terapkan setiap matriks pembangkit pada v₁ dan v₂. Langkah 2: Hitung [h,e], [h,f], dan [e,f]. Langkah 3: Bandingkan hasilnya dengan 2e, −2f, dan h untuk memastikan ketiga relasi dipenuhi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: e(u₂)=E<sub>12</sub>(0,1)=(1,0)=u₁, sedangkan e(u₁)=0. Latihan: Hitung f(u₂) dan h(u₂). (Kunci: f(u₂)=0 dan h(u₂)=−u₂.)</p>
+<p>Untuk v₂=(0,1), diperoleh ev₂=(1,0)=v₁ karena entri pertama hasil perkalian 0×0+1×1=1. Selanjutnya, fv₁=v₂ dan hv₁=v₁, hv₂=−v₂. Dari perkalian matriks, he=E₁₂ dan eh=−E₁₂, sehingga [h,e]=2E₁₂=2e. Demikian pula [h,f]=−2f dan [e,f]=diag(1,−1)=h. Jadi aksi pada basis memenuhi ketiga relasi. Latihan: Hitung fv₁. (Kunci: fv₁=(0,1)=v₂.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan berlaku pada ℚ² untuk aljabar sl₂(ℚ). Representasi ini setia karena pemetaan matriks ke operator pada ruang yang sama injektif. Hasil tidak mencakup klasifikasi representasi berdimensi lebih tinggi.</p>
+<p>Contoh memakai representasi matriks alami pada ruang berdimensi dua atas bilangan rasional. Perhitungan ini tidak mengklasifikasikan representasi berdimensi lebih tinggi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13D, B30-14A; Pemakai: B30-14D, B30-14E; Orientasi: Contoh konkret untuk menguji relasi dan aksi; Catatan: ID B30-14C; matriks pembangkit memenuhi relasi sl₂ dan bertindak pada basis standar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.1–§6.2).</p>
+<p>Alat: Syarat mempertahankan braket pada Subbab A dan pembanding pada Subbab B. Pemakai: Subbab D dan E. Orientasi: Relasi pembangkit contoh ini digunakan untuk membahas aksi satu dimensi dan peta yang mempertahankan aksi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2, §6.1; Erdmann &amp; Wildon (2006) Bab 5–6.</p>
 </details>
 
 <details>
-<summary><h3>D. Aksi Lie satu dimensi</h3></summary>
-<p><strong>Catatan:</strong> ID B30-14D; pada ruang berdimensi satu, operator merupakan skalar sehingga semua komutatornya nol. Untuk sl₂(ℚ), relasi [h,e]=2e memaksa ρ(e)=0; relasi [h,f]=−2f dan [e,f]=h kemudian memaksa ρ(f)=ρ(h)=0.</p>
+<summary><h3>D. Aksi satu dimensi aljabar Lie</h3></summary>
+<p><strong>Catatan:</strong> Pada ruang berdimensi satu, semua operator berupa perkalian skalar sehingga komutatornya nol. Maka representasi satu dimensi mengirim braket ke nol. Untuk sl₂, e, f, dan h harus bertindak sebagai nol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan mengapa setiap representasi satu dimensi sl₂(ℚ) adalah trivial.</p>
+<p>Pembaca mampu membuktikan bahwa setiap representasi satu dimensi sl₂ atas bilangan rasional bersifat trivial.</p>
 <h4>Poin bahasan</h4>
-<p>• Komutator skalar bernilai nol. • Aksi lenyap pada aljabar turunan. • sl₂ sama dengan aljabar turunannya.</p>
+<p>• Komutator skalar bernilai nol. • Aksi mematikan braket. • Menggunakan relasi sl₂ dan pembagian oleh 2.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk ruang satu dimensi, End(V) dapat diidentifikasi dengan ℚ. Representasi ρ:L→ℚ harus memenuhi ρ([x,y])=0, sebab perkalian skalar komutatif.</p>
+<p>Untuk V berdimensi satu, End(V) dapat diidentifikasi dengan ℚ. Jika ρ:L→ℚ adalah representasi, [ρ(x),ρ(y)]=0, sehingga ρ([x,y])=0. Aljabar turunan [L,L] ialah subruang yang dibangkitkan semua braket [x,y].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan ρ pada [h,e]=2e dan gunakan komutativitas skalar, sehingga 0=2ρ(e). Langkah 2: Karena 2≠0 di ℚ, simpulkan ρ(e)=0; dari [h,f]=−2f diperoleh ρ(f)=0. Langkah 3: Gunakan [e,f]=h untuk memperoleh ρ(h)=0.</p>
+<p>Langkah 1: Tulis ρ([x,y])=[ρ(x),ρ(y)]. Langkah 2: Karena komutator skalar nol, ρ mematikan setiap braket. Langkah 3: Gunakan relasi pembangkit dan bagi dengan 2 jika diperlukan; medan tidak boleh berkarakteristik 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika ρ:sl₂(ℚ)→ℚ, maka ρ([h,e])=0=2ρ(e), sehingga ρ(e)=0; dua relasi lain memberi ρ(f)=ρ(h)=0. Latihan: Untuk aljabar Lie abelian L, apakah setiap pemetaan linear ρ:L→ℚ memenuhi syarat representasi? (Kunci: Ya, semua braket di L dan semua komutator skalar bernilai nol.)</p>
+<p>Misalkan ρ representasi satu dimensi sl₂ atas ℚ. Karena [h,e]=2e, diperoleh ρ(2e)=ρ([h,e])=[ρ(h),ρ(e)]=0. Jadi 2ρ(e)=0 dan ρ(e)=0. Dari [h,f]=−2f diperoleh ρ(f)=0. Dari [e,f]=h diperoleh ρ(h)=0. Maka ketiga pembangkit bertindak sebagai nol. Latihan: Jika 2a=0 di ℚ, tentukan a. (Kunci: a=0, dengan membagi kedua sisi oleh 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen memakai medan ℚ, khususnya 2≠0, serta relasi pembangkit sl₂. Untuk medan berkarakteristik 2, kesimpulan tidak mengikuti langkah tersebut.</p>
+<p>Pembagian oleh 2 memerlukan medan berkarakteristik bukan 2. Kesimpulan tentang sl₂ mengikuti relasi pembangkitnya dan tidak otomatis berlaku untuk setiap aljabar Lie.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-09E, B30-14A, B30-14C; Pemakai: B30-14E; Orientasi: Menghubungkan relasi Lie dengan batasan dimensi representasi; Catatan: ID B30-14D; pembagian oleh 2 sah di ℚ dan ketiga pembangkit dipetakan ke nol; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.1–§6.2).</p>
+<p>Alat: Relasi sl₂ pada Subbab C. Pemakai: Subbab E. Orientasi: Komutativitas operator skalar membedakan aksi satu dimensi dari aksi alami berdimensi dua.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2, §6.1; Erdmann &amp; Wildon (2006) Bab 5–6.</p>
 </details>
 
 <details>
-<summary><h3>E. Pemetaan penghubung Lie</h3></summary>
-<p><strong>Catatan:</strong> ID B30-14E; pemetaan penghubung T:V→W antara representasi ρ dan σ memenuhi Tρ(x)=σ(x)T untuk setiap x∈L. Untuk representasi natural sl₂ pada ℚ², pemetaan yang komutatif dengan h,e,f hanya berupa kelipatan identitas.</p>
+<summary><h3>E. Peta yang mempertahankan aksi aljabar Lie</h3></summary>
+<p><strong>Catatan:</strong> Peta linear T:V→W mempertahankan aksi jika Tρ(x)=σ(x)T untuk setiap x∈L. Jika ruang dan aksinya sama, syaratnya Tρ(x)=ρ(x)T. Peta ini juga disebut pemeta antarrepresentasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan semua pemetaan linear T:ℚ²→ℚ² yang memenuhi Tρ(x)=ρ(x)T untuk x=h,e,f.</p>
+<p>Pembaca mampu menyusun persamaan komutasi dan menentukan semua peta yang mempertahankan aksi alami sl₂ pada ℚ².</p>
 <h4>Poin bahasan</h4>
-<p>• Menyusun syarat komutasi dengan pembangkit. • Menyelesaikan persamaan pada entri matriks. • Mengaitkan kernel dan citra dengan subruang invarian.</p>
+<p>• Memaksakan Tρ(x)=σ(x)T. • Memeriksa pengaruh peta pada subruang dan hasil peta. • Menyelesaikan persamaan linear untuk entri matriks T.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemetaan penghubung antara dua representasi memenuhi Tρ(x)=σ(x)T. Jika kedua representasi sama, syaratnya [T,ρ(x)]=0. Kernel dan citra pemetaan penghubung merupakan subruang invarian.</p>
+<p>Untuk representasi ρ pada V dan σ pada W, T:V→W mempertahankan aksi jika T(ρ(x)v)=σ(x)T(v) untuk semua x∈L dan v∈V. Jika U⊆V invariant, pembatasan aksi pada U juga representasi. Kernel dan citra T invariant karena Tρ(x)=σ(x)T.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis T=[[a,b],[c,d]] dan gunakan h=diag(1,−1); syarat Th=hT memberi b=c=0. Langkah 2: Dengan T=diag(a,d), gunakan Te=eT untuk memperoleh a=d. Langkah 3: Verifikasi Tf=fT; hasilnya T=aI, sehingga ruang pemetaan penghubung berdimensi 1.</p>
+<p>Langkah 1: Tulis T sebagai matriks umum dengan entri tak diketahui. Langkah 2: Bentuk Tρ(x)=ρ(x)T untuk setiap pembangkit yang diperlukan. Langkah 3: Selesaikan persamaan entri dan hitung dimensi ruang solusi dari jumlah variabel dikurangi peringkat persamaan bebas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: T=aI memenuhi Th=hT, Te=eT, dan Tf=fT untuk setiap a∈ℚ; semua pemetaan yang memenuhi ketiga syarat itu berbentuk demikian. Latihan: Tentukan semua matriks T yang memenuhi Th=hT saja. (Kunci: T=diag(a,d), dengan a,d∈ℚ; ruang solusinya berdimensi 2.)</p>
+<p>Ambil T=((a,b),(c,d)) pada representasi alami sl₂. Syarat Th=hT memberi b=0 dan c=0, sebab entri luar diagonal pada kedua sisi berlawanan tanda. Jadi T=diag(a,d). Syarat Te=eT memberi d=a: entri kanan atas Te bernilai a, sedangkan eT bernilai d. Maka T=aI; syarat dengan f juga terpenuhi. Dari empat variabel awal, persamaan independen memberi b=0, c=0, dan d=a, sehingga dimensi ruang solusi 4−3=1. Latihan: Berikan satu peta tak nol yang mempertahankan aksi alami tersebut. (Kunci: Identitas I, atau sebarang kelipatan skalar aI.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan menggunakan representasi natural pada ℚ² dan syarat komutasi dengan tiga pembangkit. Kesimpulan bahwa setiap pemetaan penghubung adalah skalar tidak berlaku otomatis untuk pasangan representasi lain.</p>
+<p>Perhitungan memakai aksi alami sl₂ pada ℚ² dan peta dari ruang itu ke dirinya sendiri. Dimensi satu ialah dimensi ruang peta yang mempertahankan aksi, bukan dimensi ℚ².</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-14A, B30-14B, B30-14C, B30-14D; Pemakai: Kajian subrepresentasi dan pemetaan antarrepresentasi; Orientasi: Menerapkan aksi Lie untuk membatasi bentuk pemetaan linear; Catatan: ID B30-14E; penyelesaian persamaan memberi T=aI dan dimensi ruang solusi 1; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.1–§6.2).</p>
+<p>Alat: Subbab A tentang representasi, B tentang aksi trivial, dan C tentang aksi alami. Pemakai: Pembahasan subrepresentasi, kuosien, dan ruang dual. Orientasi: Kernel dan citra peta yang mempertahankan aksi merupakan subruang invariant untuk membangun representasi turunan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §2.2, §6.1; Erdmann &amp; Wildon (2006) Bab 5–6.</p>
 </details>
+
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (Springer GTM 9, 1972), §2.2 untuk homomorfisme dan representasi serta §6.1 dan §7.1 untuk modul, bobot, dan vektor maksimal sl₂; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (Springer, 2006), Bab 1–2 untuk definisi, matriks, dan homomorfisme, serta Bab 5–6 untuk representasi dan modul sl₂.</p>
 </details>
 <details>
-<summary><h2>Bab 15: Subrepresentasi, kuosien, dan dual Lie</h2></summary>
-<p><strong>Catatan:</strong> Invariansi dan tanda minus memastikan representasi dual mempertahankan braket. Subruang W invarian jika ρ(x)W ⊆ W untuk setiap x ∈ L; aksi dual didefinisikan oleh ρ*(x)φ = −φ ∘ ρ(x). Batas bab: tanda minus pada aksi dual bukan invers grup untuk setiap x.</p>
+<summary><h2>Bab 15: Subrepresentasi, representasi hasil bagi, dan representasi dual aljabar Lie</h2></summary>
+<p><strong>Catatan:</strong> Subruang invariant memungkinkan aksi aljabar Lie diturunkan ke ruang hasil bagi. Pada ruang dual, tanda negatif memastikan kurung Lie tetap dipertahankan. Bab ini membahas subrepresentasi, ruang hasil bagi, jumlah langsung, representasi dual, serta sifat tak teruraikan dan tak tereduksi.</p>
 
 <details>
-<summary><h3>A. Subrepresentasi invarian</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15A; Uji setiap operator pada seluruh basis subruang calon, bukan hanya satu vektor. Dalam modul adjoint sl₂, jika [f,e] = −h dan W = ℚe, aksi f pada e menghasilkan −h, yang tidak berada di W.</p>
-
+<summary><h3>A. Subrepresentasi invariant</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menguji apakah subruang merupakan subrepresentasi dan menentukan koefisien h yang muncul dari aksi f pada e.</p>
-
+<p>Pembaca mampu menguji subrepresentasi dengan memeriksa aksi pada basis subruang.</p>
 <h4>Poin bahasan</h4>
-<p>• menguji generator L pada basis W; • menggunakan kelinieran untuk semua x ∈ L; • membedakan invariansi dari penutupan terhadap satu operator.</p>
-
+<p>Menguji operator aksi pada basis, memperluas pemeriksaan dengan kelinieran, dan membedakan subruang invariant dari yang bukan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk representasi ρ: L → End(V), subruang W ⊆ V adalah subrepresentasi jika ρ(x)W ⊆ W untuk setiap x ∈ L. Cukup menguji basis L pada basis W karena aksi bersifat linear.</p>
-
+<p>Representasi ρ dari aljabar Lie L pada V memenuhi ρ([x,y]) = ρ(x)ρ(y) − ρ(y)ρ(x). Subruang W ⊆ V invariant jika ρ(x)w ∈ W untuk setiap x ∈ L dan w ∈ W. Dengan aksi terbatas, W menjadi subrepresentasi. Cukup uji unsur basis L pada unsur basis W, lalu gunakan kelinieran.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih basis L dan basis W, lalu hitung aksi setiap unsur basis L pada setiap unsur basis W. Langkah 2: Periksa apakah semua hasil berada di W. Langkah 3: Untuk [f,e] = −h dan W = ℚe, hitung ρ(f)e = [f,e] = −h; koefisien h adalah −1 dan hasilnya di luar W.</p>
-
+<p>Langkah 1: Tentukan basis L dan basis calon subruang W. Langkah 2: Hitung ρ(x)w untuk setiap pasangan unsur basis. Langkah 3: Periksa apakah hasilnya kombinasi linear basis W; jika tidak, W bukan invariant.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada representasi adjoint sl₂, ambil W = ℚe. Karena ρ(f)e = −h dan h bukan kelipatan e, W tidak invarian. Latihan: Untuk W = ℚh, gunakan [e,h] = −2e. Apakah W invarian terhadap e? (Kunci: Tidak, sebab ρ(e)h = −2e ∉ ℚh.)</p>
-
+<p>Contoh: Pada representasi adjoint sl₂, ambil basis e, f, h dengan [f,e] = −h dan W = ℚe. Karena ρ(f)e = [f,e] = −h, sedangkan −h bukan kelipatan e, W tidak invariant. Verifikasi: basis W hanya memuat e, sementara hasil aksi f memiliki koefisien h sebesar −1. Latihan: Untuk W = ℚh pada representasi adjoint yang sama, tentukan apakah W invariant. (Kunci: Tidak, sebab [e,h] = −2e tidak berada di ℚh.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan dasarnya adalah ℚ atau ℂ dan ruang vektornya berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Aksi pada kelas kuosien hanya terdefinisi jika subruang yang dibagi merupakan subrepresentasi.</p>
-
+<p>Pemeriksaan mengasumsikan ρ telah memenuhi identitas kurung Lie. Contoh menggunakan sl₂ atas ℚ dan tidak menyatakan bahwa semua subruang satu dimensi bukan invariant.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Pengujian invariansi dengan basis; Pemakai: B30-15B, B30-15C, B30-15D, B30-15E; Orientasi: Menetapkan syarat agar aksi pada kuosien terdefinisi; Catatan: ID B30-15A; invariansi diperiksa terhadap semua operator aksi. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.1–§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.2–§6.3).</p>
+<p>Invariansi diperlukan agar aksi pada kelas koset terdefinisi. Gagasan ini digunakan pada Subbab B dan membantu memahami jumlah langsung serta keteruraian pada Subbab C dan E.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>B. Representasi kuosien</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15B; Aksi kuosien harus bebas dari pilihan wakil. Untuk H berdimensi 3 dan subrepresentasi ℚz berdimensi 1, dimensi H/ℚz adalah 3 − 1 = 2.</p>
-
+<summary><h3>B. Representasi hasil bagi</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu membentuk aksi pada kuosien dan menghitung dimensinya dengan memastikan subruang yang dibagi invarian.</p>
-
+<p>Pembaca mampu membentuk aksi pada V/W dan menghitung dimensinya untuk contoh berdimensi hingga.</p>
 <h4>Poin bahasan</h4>
-<p>• mendefinisikan aksi x·(v + W) = ρ(x)v + W; • menggunakan invariansi W; • memeriksa hubungan braket pada kelas kuosien.</p>
-
+<p>Menetapkan aksi pada kelas koset, memeriksa ketidakbergantungan pada wakil, dan menggunakan rumus dimensi hasil bagi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika W ⊆ V merupakan subrepresentasi, peta q: V → V/W mengirim v ke v + W. Aksi kuosien diberikan oleh x·(v + W) = ρ(x)v + W. Invariansi W menjamin definisi ini tidak bergantung pada wakil v.</p>
-
+<p>Misalkan W ⊆ V invariant dalam representasi ρ. Definisikan x·(v + W) = ρ(x)v + W. Jika wakil diganti dengan v + w, dengan w ∈ W, hasil berubah sebesar ρ(x)w ∈ W sehingga kelasnya tetap. Pemetaan hasil bagi q: V → V/W mengirim v ke v + W.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan ρ(x)W ⊆ W untuk setiap x ∈ L. Langkah 2: Tetapkan x·(v + W) = ρ(x)v + W dan periksa bahwa penggantian v dengan v + w, w ∈ W, tidak mengubah kelas hasil. Langkah 3: Jika dimensi H = 3 dan dimensi ℚz = 1, hitung dimensi H/ℚz = 3 − 1 = 2.</p>
-
+<p>Langkah 1: Pastikan W invariant terhadap setiap unsur L. Langkah 2: Tetapkan x·(v + W) = ρ(x)v + W dan uji ketidakbergantungan pada wakil. Langkah 3: Jika V berdimensi hingga, hitung dimensi V/W = dimensi V − dimensi W.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Misalkan H memiliki basis x,y,z dan braket nol. Subruang ℚz invarian, sehingga H/ℚz memiliki basis x + ℚz, y + ℚz dan berdimensi 2. Latihan: Untuk ruang berabstraksi H dengan dimensi 5 dan subrepresentasi W berdimensi 2, tentukan dimensi H/W. (Kunci: 5 − 2 = 3.)</p>
-
+<p>Contoh: Ambil aljabar Heisenberg H dengan basis x, y, z, kurung [x,y] = z, dan kurung pasangan basis lain nol. Pusat W = ℚz merupakan ideal, sehingga invariant dalam representasi adjoint. H/W berbasis kelas x + W dan y + W. Verifikasi: dimensi H/W = 3 − 1 = 2; selain itu [x + W,y + W] = z + W = W, kelas nol, sehingga kurung terdefinisi pada hasil bagi. Latihan: Jika dimensi V = 5 dan dimensi W = 2, tentukan dimensi V/W. (Kunci: 5 − 2 = 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada kuosien ruang vektor oleh subrepresentasi dan aksi Lie yang terinduksi. Tanpa invariansi, rumus aksi kelas kuosien tidak terdefinisi dengan baik.</p>
-
+<p>Aksi hasil bagi memerlukan W invariant; tanpanya, pergantian wakil dapat mengubah kelas hasil. Rumus dimensi berlaku untuk ruang berdimensi hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-15A; Pemakai: B30-15C, B30-15D; Orientasi: Menggunakan subrepresentasi untuk membentuk aksi kuosien; Catatan: ID B30-15B; rumus aksi pada kelas kuosien bergantung pada invariansi subruang. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.1–§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.2–§6.3).</p>
+<p>Subbab A memberikan uji invariansi yang diperlukan. Hasil bagi mengidentifikasi subruang sebagai nol, sedangkan jumlah langsung pada Subbab C memisahkan komponen representasi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>C. Aksi Lie pada jumlah langsung</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15C; Aksi pada jumlah langsung bekerja terpisah di setiap komponen. Jumlah langsung ruang trivial berdimensi 1 dan representasi alami sl₂ berdimensi 2 berdimensi 1 + 2 = 3.</p>
-
+<summary><h3>C. Aksi aljabar Lie pada jumlah langsung</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu membentuk representasi jumlah langsung, menuliskan aksi per komponen, dan menghitung dimensinya.</p>
-
+<p>Pembaca mampu membentuk jumlah langsung dua representasi dan memeriksa dimensinya serta hubungan kurungnya.</p>
 <h4>Poin bahasan</h4>
-<p>• membentuk matriks blok diagonal; • memeriksa braket pada setiap blok; • mengenali setiap komponen sebagai subrepresentasi.</p>
-
+<p>Menggabungkan ruang representasi, membentuk aksi blok diagonal, dan memeriksa hubungan kurung pada tiap komponen.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk representasi ρ pada V dan σ pada W, aksi jumlah langsung pada V ⊕ W didefinisikan oleh (ρ ⊕ σ)(x)(v,w) = (ρ(x)v, σ(x)w). Dalam basis gabungan, matriks aksinya berbentuk blok diagonal.</p>
-
+<p>Jika ρ: L → End(V) dan σ: L → End(U) adalah representasi, V ⊕ U menjadi representasi dengan (ρ ⊕ σ)(x)(v,u) = (ρ(x)v, σ(x)u). Matriks aksinya berbentuk blok diagonal dalam basis gabungan. Kurung Lie bekerja terpisah pada kedua komponen.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih basis pada kedua ruang dan bentuk basis gabungan V ⊕ W. Langkah 2: Untuk setiap x ∈ L, susun matriks aksi dengan blok ρ(x) dan σ(x), lalu verifikasi hubungan braket pada tiap blok. Langkah 3: Jumlahkan dimensi komponen; untuk ℚ ⊕ ℚ², diperoleh 1 + 2 = 3.</p>
-
+<p>Langkah 1: Pilih basis tiap ruang dan gabungkan menjadi basis V ⊕ U. Langkah 2: Bentuk matriks aksi dengan blok ρ(x) dan σ(x), serta blok luar nol. Langkah 3: Hitung komutator blok untuk memeriksa [ρ ⊕ σ]([x,y]) = [(ρ ⊕ σ)(x),(ρ ⊕ σ)(y)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil sl₂ bertindak trivial pada ℚ dan secara alami pada ℚ². Pada ℚ ⊕ ℚ², matriks aksi setiap x berbentuk diag(0, ρ<sub>nat</sub>(x)); dimensinya 3. Latihan: Jika dimensi V = 2 dan dimensi W = 4, tentukan dimensi V ⊕ W. (Kunci: 2 + 4 = 6.)</p>
-
+<p>Contoh: Ambil representasi trivial berdimensi satu dan representasi alami sl₂ pada ℚ². Jumlah langsung berdimensi 1 + 2 = 3. Untuk e = [[0,1],[0,0]] pada representasi alami, matriks aksinya pada jumlah langsung adalah [[0,0,0],[0,0,1],[0,0,0]], dengan blok pertama dari aksi trivial. Verifikasi: aksi pada (a,v) adalah (0,ev), sehingga dimensi ruang gabungan tiga. Latihan: Jika dimensi dua representasi masing-masing 2 dan 4, berapa dimensi jumlah langsungnya? (Kunci: 2 + 4 = 6.)</p>
 <h4>Batas Cakupan</h4>
-<p>Jumlah langsung yang dibahas memiliki dua komponen dan aksi pada setiap komponen sudah merupakan representasi. Pembahasan tidak mengasumsikan bahwa setiap representasi dapat diuraikan sebagai jumlah langsung.</p>
-
+<p>Uraian membahas jumlah langsung dua representasi. Bentuk matriks bergantung pada basis, tetapi sifat representasinya tidak.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-15A; Pemakai: B30-15D, B30-15E; Orientasi: Menggabungkan representasi dengan aksi per komponen; Catatan: ID B30-15C; setiap blok harus memenuhi hubungan braket Lie. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.1–§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.2–§6.3).</p>
+<p>Jumlah langsung memperlihatkan penguraian menjadi subrepresentasi invariant. Subbab E membedakan penguraian ini dari sifat tak teruraikan. Subbab D membangun aksi pada ruang fungsi linear dari V ke medan skalar.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>D. Tanda pada dual Lie</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15D; Aksi dual memakai tanda minus: ρ*(x)φ = −φ ∘ ρ(x). Pada ρ(h) = diag(1,−1), matriks dual adalah −ρ(h)ᵀ = diag(−1,1), sehingga koefisien φ₁ pada h·φ₁ adalah −1.</p>
-
+<summary><h3>D. Tanda negatif pada representasi dual</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung aksi dual dan memahami alasan tanda minus diperlukan agar ρ* merupakan representasi Lie.</p>
-
+<p>Pembaca mampu mendefinisikan aksi dual dan menjelaskan peran tanda negatif dalam mempertahankan hubungan kurung Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• mengubah aksi pada ruang dual menjadi matriks −ρ(x)ᵀ; • menghitung komutator matriks dual; • memverifikasi hubungan braket.</p>
-
+<p>Mendefinisikan aksi pada fungsi linear, menuliskannya sebagai matriks transpos negatif, dan memeriksa identitas kurung dengan komutator.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ruang dual V* berisi fungsional linear φ: V → k. Aksi dual didefinisikan dengan (ρ*(x)φ)(v) = −φ(ρ(x)v). Dalam basis dual, matriks aksi ialah −ρ(x)ᵀ.</p>
-
+<p>Ruang dual V* terdiri atas fungsi linear φ: V → k, dengan k medan skalar. Untuk representasi ρ pada V, definisikan ρ*(x)φ = −φ ∘ ρ(x). Dalam basis V dan basis dual yang bersesuaian, matriks ρ*(x) adalah −ρ(x)ᵀ. Tanda negatif diperlukan karena transpos membalik urutan perkalian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Bentuk matriks A = ρ(x) pada V. Langkah 2: Hitung matriks dual −Aᵀ dan terapkan pada basis dual. Langkah 3: Verifikasi [ρ*(x), ρ*(y)] = ρ*([x,y]); tanda minus mengimbangi pembalikan urutan akibat transpose.</p>
-
+<p>Langkah 1: Tulis A = ρ(x) dalam basis V. Langkah 2: Bentuk matriks dual −Aᵀ dan terapkan pada basis dual. Langkah 3: Untuk x dan y, hitung komutator matriks dual; gunakan (AB)ᵀ = BᵀAᵀ untuk memastikan hasilnya ρ*([x,y]).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika ρ(h) = diag(1,−1), maka ρ*(h) = diag(−1,1). Jadi h·φ₁ = −φ₁. Latihan: Jika ρ(h) = diag(2,0), tentukan matriks aksi dual. (Kunci: −ρ(h)ᵀ = diag(−2,0).)</p>
-
+<p>Contoh: Ambil V = ℚ² dan ρ(h) = diag(1,−1). Pada basis dual φ₁, φ₂, matriks aksi dual adalah −ρ(h)ᵀ = diag(−1,1). Verifikasi: karena φ₁(v₁) = 1, (ρ*(h)φ₁)(v₁) = −φ₁(ρ(h)v₁) = −1, sehingga ρ*(h)φ₁ = −φ₁. Komutator dual memenuhi [−Aᵀ,−Bᵀ] = −[A,B]ᵀ, sesuai definisi pada [x,y]. Latihan: Jika ρ(h) = diag(2,0), tentukan matriks aksi dualnya. (Kunci: diag(−2,0).)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus matriks berlaku pada basis berhingga dan basis dual yang bersesuaian. Aksi dual menggunakan transpose dan tanda minus, bukan invers matriks. Sifat representasi diperoleh dari hubungan braket.</p>
-
+<p>Rumus matriks menggunakan basis berdimensi hingga, sedangkan definisi melalui komposisi tetap berlaku tanpa basis. Tanda negatif merupakan bagian definisi aksi aljabar Lie dual, bukan invers grup.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-15A, B30-15B; Pemakai: B30-15E; Orientasi: Memindahkan aksi Lie ke ruang dual; Catatan: ID B30-15D; tanda minus diperlukan karena transpose membalik urutan perkalian matriks. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.1–§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.2–§6.3).</p>
+<p>Definisi representasi menjamin identitas kurung pada aksi dual. Subbab A membahas subruang invariant, sedangkan Subbab E membedakan representasi tak tereduksi dan tak teruraikan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>E. Tak tereduksi dan tak teruraikan</h3></summary>
-<p><strong>Catatan:</strong> ID B30-15E; Untuk L = ℚx dengan ρ(x) = J₂ = [[0,1],[0,0]], garis ℚe₁ invarian karena J₂e₁ = 0. Modul ini tereduksi, tetapi tak teruraikan sebagai jumlah langsung dua subrepresentasi tak nol.</p>
-
+<summary><h3>E. Representasi tak tereduksi dan tak teruraikan</h3></summary>
 <p><strong>Brief:</strong></p>
-
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan representasi tak tereduksi dari representasi tak teruraikan dan menguji invariansi pada contoh matriks Jordan.</p>
-
+<p>Pembaca mampu membedakan representasi tak tereduksi dari yang tak teruraikan dan menguji keduanya pada contoh sederhana.</p>
 <h4>Poin bahasan</h4>
-<p>• tak tereduksi berarti tidak memiliki subrepresentasi sejati tak nol; • tak teruraikan berarti tidak dapat dipecah sebagai jumlah langsung subrepresentasi tak nol; • membedakan kedua sifat melalui aksi Jordan.</p>
-
+<p>Mengenali subruang invariant sejati, memeriksa penguraian sebagai jumlah langsung, dan menggunakan operator nilpoten untuk contoh tak teruraikan tetapi tereduksi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi disebut tak tereduksi jika subrepresentasi yang dimilikinya hanya 0 dan V. Representasi disebut tak teruraikan jika tidak dapat ditulis sebagai jumlah langsung dua subrepresentasi tak nol. Sifat tak teruraikan tidak mengharuskan representasi tak tereduksi.</p>
-
+<p>Representasi tak tereduksi tidak memiliki subruang invariant selain nol dan seluruh ruang. Representasi tak teruraikan tidak dapat ditulis sebagai jumlah langsung dua subrepresentasi tak nol. Pada ruang berdimensi hingga, tak tereduksi mengakibatkan tak teruraikan, tetapi kebalikannya tidak selalu benar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk calon W, hitung ρ(x) pada setiap vektor basis W. Langkah 2: Pastikan hasilnya berada di W untuk setiap x dalam basis L. Langkah 3: Cari subrepresentasi sejati tak nol untuk menguji ketaktereduksian, lalu uji apakah ada komplemen invarian untuk menguji keteruraian.</p>
-
+<p>Langkah 1: Daftarkan subruang calon dan uji invariansinya terhadap operator aksi. Langkah 2: Jika ada subruang invariant sejati tak nol, representasi tereduksi. Langkah 3: Uji apakah ada dua subrepresentasi invariant tak nol yang jumlah langsungnya seluruh ruang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℚ² dengan ρ(x) = J₂, subruang ℚe₁ invarian karena J₂e₁ = 0, sehingga representasi tereduksi. Garis invarian lain yang mungkin menjadi komplemen harus dibangkitkan v = ae₁ + be₂ dengan b ≠ 0, tetapi J₂v = be₁ tidak searah dengan v. Maka tidak ada komplemen invarian dan representasi tak teruraikan. Latihan: Untuk aksi nol pada ℚ², apakah representasi tak tereduksi? (Kunci: Tidak; setiap garis merupakan subrepresentasi sejati tak nol.)</p>
-
+<p>Contoh: Ambil aljabar Lie satu dimensi L = ℚx dengan ρ(x) = J₂ = [[0,1],[0,0]] pada V = ℚ². Subruang W = ℚe₁ invariant karena J₂e₁ = 0, jadi representasi tereduksi. Untuk menunjukkan bahwa representasi tak teruraikan, misalkan garis invariant dibangkitkan v = ae₁ + be₂. Jika b ≠ 0, J₂v = be₁ harus berada di ℚv, sehingga v searah dengan e₁, bertentangan dengan b ≠ 0. Jadi satu-satunya garis invariant ialah ℚe₁; garis ini tidak memiliki pasangan garis invariant yang melengkapi V. Latihan: Untuk aksi nol pada ℚ², apakah representasi tak tereduksi dan tak teruraikan? (Kunci: Tidak tak tereduksi karena setiap garis invariant; tidak tak teruraikan karena ℚ² = ℚe₁ ⊕ ℚe₂ sebagai jumlah langsung subrepresentasi.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh memakai satu operator nilpoten pada ruang berdimensi dua. Kesimpulan tentang tak teruraikan dibuktikan dengan meniadakan semua garis invarian yang dapat menjadi komplemen bagi ℚe₁.</p>
-
+<p>Contoh memakai medan ℚ dan ruang berdimensi dua. Pada dimensi lebih tinggi, semua dimensi subruang sejati perlu diperiksa untuk membuktikan ketaktereduksian.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-15A, B30-15B, B30-15C; Pemakai: B31-07E; Orientasi: Menguji struktur internal representasi dan kemungkinan pemecahan; Catatan: ID B30-15E; tak tereduksi dan tak teruraikan merupakan sifat yang berbeda. Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.1–§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.2–§6.3).</p>
+<p>Uji invariansi Subbab A membantu menentukan ketereduksian. Jumlah langsung pada Subbab C memberi bentuk penguraian yang dilarang bagi representasi tak teruraikan. Hasil bagi dan dual pada Subbab B dan D menyediakan representasi lain untuk dianalisis.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (Springer GTM 9, 1972), §2.2 tentang homomorfisme dan representasi serta §6.1 tentang modul; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (Springer, 2006), Bab 1–2 tentang subaljabar, ideal, homomorfisme, dan representasi, serta Bab 5–6 tentang representasi dan modul sl₂.</p>
 </details>
 <details>
-<summary><h2>Bab 16: Tensor dan Hom representasi Lie</h2></summary>
-<p><strong>Catatan:</strong> Aksi Lie pada tensor menjumlahkan aksi di setiap faktor, berbeda dari aksi tensor pada grup. Definisi bab: ρ<sub>V⊗W</sub>(x)=ρ<sub>V</sub>(x)⊗I+I⊗ρ<sub>W</sub>(x), sedangkan x·T=σ(x)T−Tρ(x) pada Hom(V,W). Aljabar tensor dari Buku 29 menjadi bekal dan tidak dibangun ulang.</p>
+<summary><h2>Bab 16: Tensor dan ruang pemetaan representasi Lie</h2></summary>
+<p><strong>Catatan:</strong> Aksi Lie pada hasil kali tensor merupakan jumlah aksi pada setiap faktor, bukan hasil kalinya. Untuk representasi ρ pada V dan σ pada W, rumusnya ρ<sub>V⊗W</sub>(x) = ρ(x)⊗I + I⊗σ(x). Pada Hom(V,W), aksinya x·T = σ(x)T − Tρ(x). Bab ini membahas perhitungan dan pemeriksaan rumus tersebut, bukan teori umum aljabar tensor.</p>
 
 <details>
 <summary><h3>A. Aksi Lie diagonal pada tensor</h3></summary>
-<p><strong>Catatan:</strong> Jumlahkan aksi pada setiap faktor tensor dan pertahankan urutan faktor. Jika h(e<sub>1</sub>)=e<sub>1</sub>, maka aksi T<sub>h</sub>=h⊗I+I⊗h pada e<sub>1</sub>⊗e<sub>1</sub> menghasilkan 2e<sub>1</sub>⊗e<sub>1</sub>.</p>
+<p><strong>Catatan:</strong> Terapkan x pada setiap faktor tensor, lalu jumlahkan hasilnya dengan urutan faktor tetap. Jika h(e<sub>1</sub>) = e<sub>1</sub>, aksi h pada e<sub>1</sub>⊗e<sub>1</sub> memberi dua sumbangan bernilai satu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan nilai eigen aksi Lie diagonal pada tensor murni dengan menjumlahkan nilai eigen faktor.</p>
+<p>Pembaca mampu menghitung aksi diagonal dan nilai eigennya pada tensor murni, serta menjelaskan penjumlahan kedua sumbangan.</p>
 <h4>Poin bahasan</h4>
-<p>• Menerapkan x pada tiap faktor; • memeriksa bahwa definisi turun ke tensor; • menuliskan operator jumlah.</p>
+<p>• Aksi pada setiap faktor; • perluasan bilinear; • operator jumlah dan nilai eigen tensor.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aksi diagonal pada V⊗W didefinisikan oleh ρ<sub>V⊗W</sub>(x)=ρ<sub>V</sub>(x)⊗I+I⊗ρ<sub>W</sub>(x). Pada v⊗w, hasilnya ρ<sub>V</sub>(x)v⊗w+v⊗ρ<sub>W</sub>(x)w.</p>
+<p>Misalkan ρ: 𝔤 → End(V) dan σ: 𝔤 → End(W) representasi. Aksi diagonal pada V⊗W ialah ρ<sub>V⊗W</sub>(x) = ρ(x)⊗I<sub>W</sub> + I<sub>V</sub>⊗σ(x). Pada v⊗w, hasilnya ρ(x)v⊗w + v⊗σ(x)w. I menyatakan operator identitas pada faktor terkait.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis aksi x pada setiap faktor, dengan faktor lain tetap. Langkah 2: Jumlahkan hasilnya dan gunakan linearitas pada kombinasi tensor. Langkah 3: Untuk tensor eigen, jumlahkan nilai eigen faktor untuk memperoleh nilai eigen tensor.</p>
+<p>Langkah 1: Tentukan aksi x pada v dan w secara terpisah. Langkah 2: Bentuk ρ(x)v⊗w dan v⊗σ(x)w tanpa mengubah urutan faktor. Langkah 3: Jumlahkan; jika keduanya kelipatan v⊗w, jumlah koefisiennya adalah nilai eigen.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika h(e<sub>1</sub>)=e<sub>1</sub>, maka T<sub>h</sub>(e<sub>1</sub>⊗e<sub>1</sub>)=e<sub>1</sub>⊗e<sub>1</sub>+e<sub>1</sub>⊗e<sub>1</sub>=2e<sub>1</sub>⊗e<sub>1</sub>. Latihan: Jika h(v)=3v dan h(w)=−2w, tentukan nilai eigen pada v⊗w. (Kunci: 1.)</p>
+<p>Ambil h(e<sub>1</sub>) = e<sub>1</sub> dan tensor e<sub>1</sub>⊗e<sub>1</sub>. Langkah 1: Faktor pertama memberi h(e<sub>1</sub>)⊗e<sub>1</sub> = e<sub>1</sub>⊗e<sub>1</sub>. Langkah 2: Faktor kedua memberi e<sub>1</sub>⊗h(e<sub>1</sub>) = e<sub>1</sub>⊗e<sub>1</sub>. Langkah 3: Jumlahnya 1(e<sub>1</sub>⊗e<sub>1</sub>) + 1(e<sub>1</sub>⊗e<sub>1</sub>) = 2(e<sub>1</sub>⊗e<sub>1</sub>), sehingga nilai eigennya 2. Latihan: Jika h(v) = 3v dan h(w) = −2w, hitung nilai eigen pada v⊗w. (Kunci: 3 + (−2) = 1.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan ℚ atau ℂ dan ruang vektor berdimensi hingga. Braket harus memenuhi sifat bergantian dan identitas Jacobi. Aksi yang dibahas adalah jumlah operator pada faktor.</p>
+<p>Kedua faktor harus menjadi ruang representasi aljabar Lie yang sama, dan ρ serta σ harus mempertahankan kurung Lie. Pembahasan memakai ruang tensor biasa, bukan teori umum aljabar tensor.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: Aljabar tensor dan representasi Lie; Pemakai: B30-16B, B30-16C, B30-16D, B30-16E; Orientasi: Menurunkan sifat braket dan aksi pada konstruksi tensor; Catatan: ID B30-16A; setiap faktor menyumbang satu suku pada aksi diagonal; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.3).</p>
+<p>Alat: definisi representasi dan hasil kali tensor. Pemakai: subbab B, C, D, dan E. Aksi jumlah menjadi dasar pemeriksaan kurung operator dan aksi pada ruang pemetaan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>B. Braket aksi tensor</h3></summary>
-<p><strong>Catatan:</strong> Braket dua operator aksi tensor adalah aksi tensor dari braket aljabar Lie. Untuk [h,e]=2e, diperoleh [T<sub>h</sub>,T<sub>e</sub>]=T<sub>[h,e]</sub>=2T<sub>e</sub>.</p>
+<summary><h3>B. Kurung aksi tensor</h3></summary>
+<p><strong>Catatan:</strong> Aksi diagonal mempertahankan kurung Lie: [ρ<sub>V⊗W</sub>(x),ρ<sub>V⊗W</sub>(y)] = ρ<sub>V⊗W</sub>([x,y]). Suku silang dalam pengembangan kurung saling meniadakan karena operator pada faktor berbeda komutatif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa aksi diagonal pada tensor mempertahankan braket Lie.</p>
+<p>Pembaca mampu mengembangkan kurung dua operator aksi tensor dan memeriksa koefisiennya pada contoh sl(2).</p>
 <h4>Poin bahasan</h4>
-<p>• Mengembangkan braket jumlah operator; • membatalkan suku silang; • memperoleh aksi [x,y].</p>
+<p>• Pengembangan kurung jumlah operator; • komutasi operator pada faktor berbeda; • kesesuaian aksi dengan kurung aljabar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk x dalam aljabar Lie, T<sub>x</sub>=ρ(x)⊗I+I⊗ρ(x). Braket operator ialah [A,B]=AB−BA.</p>
+<p>Kurung operator ialah [A,B] = AB − BA. Tuliskan T<sub>x</sub> = ρ(x)⊗I + I⊗σ(x). Karena operator bekerja pada faktor berbeda, [ρ(x)⊗I,I⊗σ(y)] = 0. Maka kurung T<sub>x</sub> dan T<sub>y</sub> menjadi jumlah kurung pada setiap faktor.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Masukkan bentuk jumlah untuk T<sub>x</sub> dan T<sub>y</sub> ke [T<sub>x</sub>,T<sub>y</sub>]. Langkah 2: Gunakan komutasi operator pada faktor berbeda untuk membatalkan suku silang. Langkah 3: Gabungkan braket pada faktor yang sama; hasilnya T<sub>[x,y]</sub>.</p>
+<p>Langkah 1: Nyatakan T<sub>x</sub> dan T<sub>y</sub> sebagai jumlah operator pada kedua faktor. Langkah 2: Kembangkan [A+B,C+D] menjadi empat kurung dan hilangkan dua suku silang yang nol. Langkah 3: Gunakan sifat representasi pada tiap faktor untuk memperoleh T<sub>[x,y]</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika [h,e]=2e, maka [T<sub>h</sub>,T<sub>e</sub>]=T<sub>2e</sub>=2T<sub>e</sub>. Latihan: Untuk [h,f]=−2f, tentukan [T<sub>h</sub>,T<sub>f</sub>]. (Kunci: −2T<sub>f</sub>.)</p>
+<p>Dalam sl(2), misalkan [h,e] = 2e dan T<sub>x</sub> = ρ(x)⊗I + I⊗ρ(x). Langkah 1: Kurung faktor pertama ialah [ρ(h),ρ(e)]⊗I = ρ(2e)⊗I. Langkah 2: Kurung faktor kedua ialah I⊗[ρ(h),ρ(e)] = I⊗ρ(2e). Langkah 3: Suku silang nol, sehingga [T<sub>h</sub>,T<sub>e</sub>] = 2ρ(e)⊗I + 2I⊗ρ(e) = 2T<sub>e</sub>. Koefisien T<sub>e</sub> ialah 2. Latihan: Jika [x,y] = 3y, tentukan [T<sub>x</sub>,T<sub>y</sub>]. (Kunci: 3T<sub>y</sub>.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan berlaku untuk aksi diagonal Lie pada hasil kali tensor. Aksi grup pada tensor memakai perkalian operator dan tidak boleh disamakan dengan rumus jumlah ini.</p>
+<p>Argumen memerlukan aksi representasi pada kedua faktor serta komutasi operator pada faktor berbeda. Hasil kali ρ(x)⊗σ(x) umumnya bukan aksi Lie linear terhadap x.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-16A; Pemakai: B30-16C, B30-16D, B30-16E; Orientasi: Memakai aksi diagonal untuk membuktikan keserasian braket; Catatan: ID B30-16B; suku silang saling meniadakan karena operator bekerja pada faktor berbeda; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.3).</p>
+<p>Alat: subbab A dan sifat homomorfisme representasi. Pemakai: subbab C, D, dan E. Pemeriksaan kurung memastikan aksi diagonal mendefinisikan representasi Lie.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>C. Hom sebagai tensor dual</h3></summary>
-<p><strong>Catatan:</strong> Terdapat kesesuaian V*⊗W≅Hom(V,W). Aksi pada Hom ialah x·T=σ(x)T−Tρ(x); peta yang tetap terhadap aksi Lie memenuhi σ(x)T=Tρ(x).</p>
+<summary><h3>C. Ruang pemetaan sebagai tensor dengan dual</h3></summary>
+<p><strong>Catatan:</strong> Jika dimensinya hingga, Hom(V,W) dapat dikenali dengan V*⊗W. Aksi pada T membandingkan aksi sasaran dan sumber: x·T = σ(x)T − Tρ(x). Pemetaan invarian menyela kedua aksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan peta antarrepresentasi yang tetap terhadap aksi Lie dengan menyelesaikan persamaan komutasi.</p>
+<p>Pembaca mampu menentukan pemetaan yang menyela aksi pada modul alami dua dimensi dan menghitung dimensi ruang pemetaan invarian.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan V*⊗W≅Hom(V,W); • menurunkan aksi σ(x)T−Tρ(x); • mencari peta penghubung.</p>
+<p>• Identifikasi V*⊗W dengan Hom(V,W); • aksi pada pemetaan; • penyelesaian persamaan komutasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk representasi ρ pada V dan σ pada W, aksi x pada T∈Hom(V,W) didefinisikan oleh x·T=σ(x)∘T−T∘ρ(x). Peta penghubung memenuhi x·T=0 untuk semua x.</p>
+<p>Untuk representasi ρ pada V dan σ pada W, tetapkan (x·T)(v) = σ(x)T(v) − T(ρ(x)v). Pemetaan T invarian jika σ(x)T = Tρ(x) untuk setiap x. Jika V = W dan ρ = σ, T harus komutatif dengan semua ρ(x).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis matriks umum T dan matriks generator pada V serta W. Langkah 2: Bentuk persamaan σ(x)T−Tρ(x)=0 untuk setiap generator. Langkah 3: Selesaikan sistem linear dan hitung dimensi ruang solusinya.</p>
+<p>Langkah 1: Tulis matriks tak diketahui T = [[a,b],[c,d]]. Langkah 2: Bentuk persamaan ρ(x)T − Tρ(x) = 0 untuk pembangkit x. Langkah 3: Selesaikan persamaan linear dan hitung dimensi ruang solusi dengan memperhitungkan hubungan antarkendala.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ambil V=ℚ (representasi trivial ρ(x)=0) dan W=ℚ² (representasi alami sl<sub>2</sub>(ℚ) dengan σ(h)=diag(1,−1), σ(e)=E<sub>12</sub>, σ(f)=E<sub>21</sub>). Untuk T=[[p],[q]]∈Hom(ℚ,ℚ²), syarat x·T=σ(x)T−Tρ(x)=σ(x)T=0 memberi σ(h)T=[p,−q]<sup>T</sup>=0, sehingga p=q=0 dan dimensi ruang pemetaan penghubung adalah 0. Latihan: Jika syarat hanya σ(h)T=0 untuk T=[[p],[q]] dengan h=diag(1,−1), berapakah dimensi ruang solusinya? (Kunci: p=q=0, sehingga dimensi ruang solusinya 0.)</p>
+<p>Ambil representasi alami sl(2) pada Q² dengan h = [[1,0],[0,−1]] dan e = [[0,1],[0,0]]. Langkah 1: Dari hT = Th diperoleh [[a,b],[−c,−d]] = [[a,−b],[c,−d]], sehingga b = 0 dan c = 0. Langkah 2: Kini T = [[a,0],[0,d]]. Dari eT = Te diperoleh [[0,d],[0,0]] = [[0,a],[0,0]], sehingga d = a. Langkah 3: T = aI; semua solusi merupakan kelipatan identitas, jadi dimensinya 1. Latihan: Tentukan pemetaan yang komutatif dengan h dan e pada representasi ini. (Kunci: T = aI, dengan a sembarang skalar.)</p>
 <h4>Batas Cakupan</h4>
-<p>Identifikasi V*⊗W dengan Hom(V,W) berlaku pada ruang vektor berdimensi hingga. Contoh menggunakan representasi alami sl<sub>2</sub>(ℚ), bukan klaim bagi semua representasi.</p>
+<p>Identifikasi V*⊗W dengan Hom(V,W) berlaku di dimensi hingga. Contoh membahas pemetaan yang menyela pada representasi alami sl(2), bukan klasifikasi umum modul.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B29-08B, B30-16A, B30-16B; Pemakai: B30-16D, B30-16E; Orientasi: Menerapkan aksi tensor pada peta antarrepresentasi; Catatan: ID B30-16C; peta penghubung tepat merupakan unsur Hom yang tetap terhadap aksi; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.3).</p>
+<p>Alat: subbab A dan B serta aljabar linear pada ruang pemetaan. Pemakai: subbab D. Pemetaan invarian menguji hubungan yang kompatibel dengan aksi Lie antara dua representasi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>D. Invarian simetris dan eksterior</h3></summary>
-<p><strong>Catatan:</strong> Aksi pada tensor turun ke pangkat simetris dan pangkat luar karena mempertahankan relasi pembentuk kuosien. Untuk representasi alami sl<sub>2</sub>, e<sub>1</sub>∧e<sub>2</sub> membangkitkan Λ²ℚ² dan h bertindak dengan nilai eigen 1+(−1)=0.</p>
+<summary><h3>D. Invarian simetris dan berganti-tanda</h3></summary>
+<p><strong>Catatan:</strong> Aksi tensor turun ke pangkat simetris dan berganti-tanda karena mempertahankan relasi yang membentuk ruang hasil bagi. Pada pangkat berganti-tanda tertinggi ruang dua dimensi, aksi matriks bekerja melalui jejaknya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan aksi terinduksi pada pangkat luar dan mengenali invarian yang dihasilkan.</p>
+<p>Pembaca mampu menghitung aksi pada pangkat berganti-tanda kedua ruang alami sl(2) dan memeriksanya melalui jejak.</p>
 <h4>Poin bahasan</h4>
-<p>• Mempertahankan relasi tensor; • turun ke pangkat simetris dan luar; • menghitung nilai eigen pada tensor terantisimetri.</p>
+<p>• Pangkat simetris dan berganti-tanda; • relasi pada hasil bagi tensor; • perhitungan aksi dan jejak.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>S<sup>r</sup>V adalah pangkat simetris dan Λ<sup>r</sup>V pangkat luar. Aksi Lie pada keduanya diperoleh dari aksi diagonal pada V⊗r setelah mengambil kuosien relasi simetris atau bergantian.</p>
+<p>Pangkat simetris mengidentifikasi v⊗w dengan w⊗v. Pangkat berganti-tanda memakai relasi v⊗v = 0 dan v⊗w = −w⊗v; unsur sederhana ditulis v∧w. Aksi Lie pada tensor menginduksi aksi pada kedua ruang karena mempertahankan relasi tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan aksi diagonal pada tensor wakil. Langkah 2: Gunakan relasi simetris atau luar untuk menulis hasil dalam bentuk baku. Langkah 3: Untuk tensor eigen, jumlahkan nilai eigen faktor dan periksa apakah hasilnya nol.</p>
+<p>Langkah 1: Gunakan x·(v∧w) = ρ(x)v∧w + v∧ρ(x)w. Langkah 2: Substitusikan aksi x pada setiap vektor dasar. Langkah 3: Sederhanakan dengan v∧w = −w∧v, lalu bandingkan koefisien.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ℚ² dengan h(e<sub>1</sub>)=e<sub>1</sub> dan h(e<sub>2</sub>)=−e<sub>2</sub>, diperoleh h(e<sub>1</sub>∧e<sub>2</sub>)=e<sub>1</sub>∧e<sub>2</sub>−e<sub>1</sub>∧e<sub>2</sub>=0. Latihan: Jika h bertindak dengan nilai eigen 2 dan 3 pada u dan v, tentukan nilai eigen pada u∧v. (Kunci: 5.)</p>
+<p>Ambil ruang alami Q² dengan h(e<sub>1</sub>) = e<sub>1</sub> dan h(e<sub>2</sub>) = −e<sub>2</sub>. Langkah 1: Faktor pertama memberi h(e<sub>1</sub>)∧e<sub>2</sub> = e<sub>1</sub>∧e<sub>2</sub>. Langkah 2: Faktor kedua memberi e<sub>1</sub>∧h(e<sub>2</sub>) = −e<sub>1</sub>∧e<sub>2</sub>. Langkah 3: Jumlahnya nol, sama dengan jejak h, yaitu 1 + (−1) = 0. Latihan: Jika x = diag(2,−2), hitung x·(e<sub>1</sub>∧e<sub>2</sub>). (Kunci: (2 + (−2))(e<sub>1</sub>∧e<sub>2</sub>) = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Bahasan mencakup aksi terinduksi pada pangkat simetris dan luar. Tidak dibahas klasifikasi lengkap invarian untuk representasi umum.</p>
+<p>Contoh dibatasi pada pangkat berganti-tanda kedua ruang dua dimensi dan aksi turunan dari representasi tensor. Klasifikasi umum invarian pada pangkat berderajat lebih tinggi tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B29-13D, B30-16A, B30-16B; Pemakai: B30-17A; Orientasi: Menggunakan hasil tensor untuk membentuk kuosien simetris dan luar; Catatan: ID B30-16D; pada pangkat luar, aksi dihitung dengan menjumlahkan kontribusi faktor; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.3).</p>
+<p>Alat: subbab A dan B serta relasi pangkat tensor. Pemakai: subbab E. Contoh menunjukkan aksi Lie turun dari tensor ke ruang yang dibentuk melalui relasi simetri.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>E. Perbedaan tensor grup dan Lie</h3></summary>
-<p><strong>Catatan:</strong> Aksi tensor grup memakai ρ(g)⊗σ(g), sedangkan aksi Lie diagonal memakai ρ(x)⊗I+I⊗σ(x). Rumus pertama berupa perkalian aksi; rumus kedua berupa jumlah dan linear terhadap x.</p>
+<summary><h3>E. Perbedaan aksi tensor grup dan Lie</h3></summary>
+<p><strong>Catatan:</strong> Aksi tensor Lie menjumlahkan operator pada tiap faktor. Aksi tensor grup menerapkan unsur grup pada setiap faktor melalui hasil kali operator. Rumus keduanya berkaitan, tetapi tidak dapat dipertukarkan begitu saja.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan rumus aksi tensor grup dari aksi Lie pada tensor serta menghitung contoh sederhana.</p>
+<p>Pembaca mampu membedakan aksi tensor Lie dan grup melalui perhitungan pada basis dua dimensi.</p>
 <h4>Poin bahasan</h4>
-<p>• Membandingkan perkalian operator dengan jumlah operator; • menguji linearitas; • menghindari penyamaan kedua aksi.</p>
+<p>• Jumlah operator pada aksi Lie; • hasil kali operator pada aksi grup; • linearitas terhadap unsur aljabar Lie.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk elemen grup g, aksi tensor ialah ρ(g)⊗σ(g). Untuk elemen aljabar Lie x, aksi diagonal ialah ρ(x)⊗I+I⊗σ(x). Keduanya mempunyai aturan komposisi yang berbeda.</p>
+<p>Untuk aljabar Lie, aksi pada V⊗W ialah ρ(x)⊗I + I⊗σ(x). Untuk unsur grup g, aksi tensor ialah ρ(g)⊗σ(g). Rumus grup memakai operator yang ditentukan g, sedangkan rumus Lie linear terhadap x. Karena itu, ρ(x)⊗σ(x) umumnya bukan aksi Lie.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan masukan berupa elemen grup atau aljabar Lie. Langkah 2: Pilih rumus aksi yang sesuai dengan jenis masukan. Langkah 3: Terapkan operator pada tensor murni dan bandingkan hasilnya tanpa mengubah perkalian menjadi jumlah.</p>
+<p>Langkah 1: Pilih x dan vektor pada tiap faktor. Langkah 2: Hitung jumlah ρ(x)v⊗w + v⊗σ(x)w. Langkah 3: Bandingkan dengan penerapan hasil kali operator untuk melihat perbedaan kedua rumus.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk h=diag(1,−1) dengan h(e<sub>1</sub>)=e<sub>1</sub>, aksi Lie diagonal memberi h·(e<sub>1</sub>⊗e<sub>1</sub>)=h(e<sub>1</sub>)⊗e<sub>1</sub>+e<sub>1</sub>⊗h(e<sub>1</sub>)=2e<sub>1</sub>⊗e<sub>1</sub>; sebaliknya, aksi grup g=diag(2,1/2) memberi g·(e<sub>1</sub>⊗e<sub>1</sub>)=g(e<sub>1</sub>)⊗g(e<sub>1</sub>)=4e<sub>1</sub>⊗e<sub>1</sub>. Latihan: Jika h(v)=2v dan h(w)=−w, tentukan nilai eigen aksi Lie diagonal pada v⊗w. (Kunci: 2+(−1)=1.)</p>
+<p>Ambil h = diag(1,−1) pada Q² dan tensor e<sub>1</sub>⊗e<sub>1</sub>. Langkah 1: Faktor pertama pada aksi Lie memberi e<sub>1</sub>⊗e<sub>1</sub>. Langkah 2: Faktor kedua juga memberi e<sub>1</sub>⊗e<sub>1</sub>. Langkah 3: Jumlahnya 2(e<sub>1</sub>⊗e<sub>1</sub>). Sebagai pembanding, h⊗h memberi 1(e<sub>1</sub>⊗e<sub>1</sub>), bukan aksi Lie diagonal. Latihan: Hitung aksi Lie diagonal h pada e<sub>1</sub>⊗e<sub>2</sub>. (Kunci: 1(e<sub>1</sub>⊗e<sub>2</sub>) − 1(e<sub>1</sub>⊗e<sub>2</sub>) = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perbandingan ini tidak menurunkan representasi Lie dari representasi grup melalui diferensiasi. Hal tersebut memerlukan kerangka tambahan dan berada di luar cakupan subbab.</p>
+<p>Subbab ini membandingkan rumus aksi, bukan membangun teori grup Lie atau menurunkan aksi grup melalui diferensiasi. Aksi tensor grup hanya menjadi pembanding.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-16A, B30-16B, B30-16C; Pemakai: B30-17A; Orientasi: Menerapkan rumus tensor secara tepat menurut jenis struktur; Catatan: ID B30-16E; aksi Lie berupa jumlah operator pada faktor, bukan perkalian aksi grup; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§6.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 6 (§6.3).</p>
+<p>Alat: subbab A dan definisi representasi grup. Pemakai: tidak ada; subbab ini menutup bab. Saat membentuk aksi tensor aljabar Lie, pertahankan jumlah operator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §6.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 </details>
 <details>
-<summary><h2>Bab 17: Model polinomial sl₂</h2></summary>
-<p><strong>Catatan:</strong> Turunan formal menghasilkan keluarga representasi tak teruraikan yang dapat dibuktikan langsung. Medan dasar ialah ℂ. Untuk m ≥ 0, P<sub>m</sub> adalah ruang polinomial homogen berderajat m dalam x dan y. Operator e = x∂<sub>y</sub>, f = y∂<sub>x</sub>, dan h = x∂<sub>x</sub> − y∂<sub>y</sub> membentuk aksi sl<sub>2</sub>. Cakupan bab ini terbatas pada turunan formal aljabar, tanpa integrasi ke grup Lie atau klasifikasi semua representasi tak teruraikan.</p>
+<summary><h2>Bab 17: Model Polinomial sl(2, ℂ)</h2></summary>
+<p><strong>Catatan:</strong> Turunan formal menghasilkan representasi tak tereduksi yang dapat dibuktikan langsung. Misalkan ℂ medan kompleks dan P<sub>m</sub> ruang polinomial homogen berderajat m dalam x dan y, dengan m bilangan bulat tak negatif. Tetapkan e = x∂<sub>y</sub>, f = y∂<sub>x</sub>, dan h = x∂<sub>x</sub> − y∂<sub>y</sub>. Bab ini membahas turunan formal, bukan integrasi ke grup Lie atau klasifikasi semua representasi tak tereduksi.</p>
 
 <details>
 <summary><h3>A. Turunan formal pada polinomial</h3></summary>
-<p><strong>Catatan:</strong> Turunkan pangkat monomial satu per satu agar koefisien penaik atau penurun tidak hilang. Untuk f = y∂<sub>x</sub> dan x²y, diperoleh f(x²y) = 2xy². Jadi koefisien xy² adalah 2. ID B30-17A;</p>
+<p><strong>Catatan:</strong> Turunkan monomial dengan cermat agar koefisien tidak terlewat. Untuk f = y∂<sub>x</sub>, koefisien xy² pada f(x²y) adalah 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan aksi operator turunan formal pada monomial dan membuktikan aturan Leibniz.</p>
+<p>Menentukan koefisien xy² pada f(x²y), dengan f = y∂<sub>x</sub>.</p>
 <h4>Poin bahasan</h4>
-<p>• Menetapkan ∂<sub>x</sub>(x<sup>a</sup>y<sup>b</sup>) = a x<sup>a−1</sup>y<sup>b</sup>. • Membuktikan aturan Leibniz pada monomial. • Memperluas operator secara linear.</p>
+<p>• Menentukan turunan formal ∂<sub>x</sub>(x<sup>a</sup>y<sup>b</sup>) = a x<sup>a−1</sup>y<sup>b</sup>. • Membuktikan kaidah Leibniz pada monomial. • Memperluas operator secara linear ke polinomial.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Eksponen a dan b ialah bilangan bulat tak negatif. Turunan formal ditentukan pada monomial oleh rumus ∂<sub>x</sub>(x<sup>a</sup>y<sup>b</sup>) = a x<sup>a−1</sup>y<sup>b</sup>, dengan turunan bernilai nol jika a = 0. Definisi ∂<sub>y</sub> serupa.</p>
+<p>Pada P<sub>m</sub>, ∂<sub>x</sub>(x<sup>a</sup>y<sup>b</sup>) = a x<sup>a−1</sup>y<sup>b</sup> dan ∂<sub>y</sub>(x<sup>a</sup>y<sup>b</sup>) = b x<sup>a</sup>y<sup>b−1</sup>. Jika pangkat variabel yang diturunkan nol, hasilnya nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan aturan turunan formal pada setiap faktor monomial. Langkah 2: Kalikan hasil ∂<sub>x</sub> dengan y untuk memperoleh f, atau hasil ∂<sub>y</sub> dengan x untuk memperoleh e. Langkah 3: Catat pangkat dan koefisien hasilnya, lalu perluas ke polinomial dengan linearitas.</p>
+<p>Langkah 1: Hitung ∂<sub>y</sub>(x<sup>a</sup>y<sup>b</sup>) = b x<sup>a</sup>y<sup>b−1</sup>. Langkah 2: Kalikan dengan x untuk memperoleh e(x<sup>a</sup>y<sup>b</sup>) = b x<sup>a+1</sup>y<sup>b−1</sup>; kalikan ∂<sub>x</sub> dengan y untuk memperoleh f(x<sup>a</sup>y<sup>b</sup>) = a x<sup>a−1</sup>y<sup>b+1</sup>. Langkah 3: Periksa pangkat dan koefisien, lalu gunakan linearitas pada jumlah monomial.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: ∂<sub>x</sub>(x²y) = 2xy, sehingga f(x²y) = 2xy²; derajat total tetap 3. Selain itu, e(x²y) = x³. Latihan: hitung ∂<sub>y</sub>(x³y²) dan periksa aturan Leibniz pada (xy)(x²y). (Kunci: 2x³y; ∂<sub>y</sub>((xy)(x²y)) = x(x²y) + (xy)x² = x³y + x³y = 2x³y.)</p>
+<p>Contoh: f(x²y) = y∂<sub>x</sub>(x²y) = y(2xy) = 2xy². Jadi, koefisien xy² adalah 2 dan derajat total tetap 3. Untuk u = x dan v = y², f(uv) = f(xy²) = y³, sedangkan f(u)v + uf(v) = y·y² + x·0 = y³, sesuai kaidah Leibniz. Latihan: Hitung e(x²y) dan periksa derajat totalnya. (Kunci: e(x²y) = x³; derajatnya tetap 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Koefisien berada di ℂ dan eksponen merupakan bilangan bulat tak negatif. Tidak digunakan limit analitik.</p>
+<p>Koefisien berada di ℂ dan eksponen bilangan bulat tak negatif. Perhitungan bersifat aljabar formal, tanpa limit analitik.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-16D; Pemakai: B30-17B, B30-17C, B30-17D; Orientasi: Gunakan aturan turunan formal untuk menghitung aksi operator pada basis monomial; Catatan: ID B30-17A; koefisien berasal dari pangkat yang diturunkan; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§7.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 7 (§7.1–§7.2).</p>
+<p>Alat: Tidak ada, karena subbab ini merupakan pembuka. Pemakai: Subbab B, C, dan D. Rumus turunan dan linearitas digunakan untuk menghitung bobot serta aksi e dan f pada basis monomial.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §7.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
 <summary><h3>B. Basis dan bobot</h3></summary>
-<p><strong>Catatan:</strong> Gunakan v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup>, untuk 0 ≤ i ≤ m. Operator h memberi h(v<sub>i</sub>) = (m−2i)v<sub>i</sub>. Pada P<sub>3</sub>, bobot v<sub>2</sub> ialah 3 − 2·2 = −1. ID B30-17B;</p>
+<p><strong>Catatan:</strong> Pada P<sub>3</sub>, v<sub>i</sub> = x<sup>3−i</sup>y<sup>i</sup>; bobot h pada v<sub>2</sub> adalah 3 − 2 × 2 = −1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan bobot setiap vektor basis bagi operator h dan mengenali nilai bobot pada suatu indeks.</p>
+<p>Menentukan bobot h pada v<sub>2</sub> di P<sub>3</sub> dan menyusun semua bobot basisnya.</p>
 <h4>Poin bahasan</h4>
-<p>• Menetapkan basis monomial P<sub>m</sub>. • Menghitung h(v<sub>i</sub>) = (m−2i)v<sub>i</sub>. • Mengidentifikasi nilai eigen h.</p>
+<p>• Menggunakan v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup> untuk 0 ≤ i ≤ m. • Membuktikan h(v<sub>i</sub>) = (m − 2i)v<sub>i</sub>. • Membedakan bobot basis monomial.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ruang P<sub>m</sub> mempunyai basis v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup>, dengan i = 0, 1, …, m. Bobot vektor eigen h ialah skalar λ yang memenuhi h(v<sub>i</sub>) = λv<sub>i</sub>.</p>
+<p>Basis P<sub>m</sub> ialah v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup>, untuk i = 0, 1, …, m. Operator h = x∂<sub>x</sub> − y∂<sub>y</sub> mengalikan v<sub>i</sub> dengan m − 2i; skalar ini disebut bobot v<sub>i</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis v<sub>i</sub> sebagai x<sup>m−i</sup>y<sup>i</sup>. Langkah 2: Hitung x∂<sub>x</sub>(v<sub>i</sub>) = (m−i)v<sub>i</sub> dan y∂<sub>y</sub>(v<sub>i</sub>) = iv<sub>i</sub>. Langkah 3: Kurangkan hasil kedua dari hasil pertama untuk memperoleh bobot m−2i.</p>
+<p>Langkah 1: Terapkan x∂<sub>x</sub> pada v<sub>i</sub> untuk memperoleh (m − i)v<sub>i</sub>. Langkah 2: Terapkan y∂<sub>y</sub> untuk memperoleh iv<sub>i</sub>, lalu kurangkan hasilnya. Langkah 3: Catat h(v<sub>i</sub>) = (m − 2i)v<sub>i</sub> dan masukkan m serta i yang diminta.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada P<sub>3</sub>, bobot v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>, v<sub>3</sub> berturut-turut 3, 1, −1, −3. Latihan: Tentukan bobot v<sub>2</sub> dalam P<sub>5</sub>. (Kunci: 5 − 2·2 = 1.)</p>
+<p>Contoh: Di P<sub>3</sub>, basisnya v<sub>0</sub> = x³, v<sub>1</sub> = x²y, v<sub>2</sub> = xy², dan v<sub>3</sub> = y³. Untuk i = 0, 1, 2, 3, rumus m − 2i menghasilkan bobot 3, 1, −1, −3. Jadi, h(v<sub>2</sub>) = (3 − 4)v<sub>2</sub> = −v<sub>2</sub>, sehingga bobotnya −1. Latihan: Tentukan bobot v<sub>1</sub> di P<sub>4</sub>. (Kunci: 4 − 2 × 1 = 2.)</p>
 <h4>Batas Cakupan</h4>
-<p>Medan koefisien ialah ℂ dan m bilangan bulat tak negatif. Nilai bobot yang berbeda di ℂ tidak mengalami penyamaan melalui reduksi karakteristik.</p>
+<p>Medan koefisien ℂ dan m bilangan bulat tak negatif. Bobot merupakan nilai eigen h pada basis monomial.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-17A; Pemakai: B30-17C, B30-17D, B30-17E; Orientasi: Bobot menjadi dasar untuk menelaah aksi penaik dan penurun serta keteruraian; Catatan: ID B30-17B; rumus bobot diperoleh dengan menerapkan h pada monomial; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§7.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 7 (§7.1–§7.2).</p>
+<p>Alat: Subbab A untuk turunan formal. Pemakai: Subbab C, D, dan E. Bobot menjelaskan aksi h; aksi e dan f berikutnya mengubah indeks basis dengan koefisien hasil turunan.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §7.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
 <summary><h3>C. Operator penaik dan penurun</h3></summary>
-<p><strong>Catatan:</strong> Operator e menaikkan bobot, sedangkan f menurunkannya. Pada v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup>, berlaku e(v<sub>i</sub>) = i v<sub>i−1</sub> dan f(v<sub>i</sub>) = (m−i)v<sub>i+1</sub>. Untuk P<sub>3</sub>, e(v<sub>2</sub>) = 2v<sub>1</sub>. ID B30-17C;</p>
+<p><strong>Catatan:</strong> Turunkan monomial sebelum mengubah indeks. Di P<sub>3</sub>, e(v<sub>2</sub>) = 2v<sub>1</sub> dan f(v<sub>1</sub>) = 2v<sub>2</sub>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung aksi e dan f pada basis monomial, termasuk perilakunya di ujung rantai.</p>
+<p>Menghitung koefisien aksi e dan f pada basis P<sub>m</sub>, termasuk koefisien v<sub>1</sub> pada e(v<sub>2</sub>) di P<sub>3</sub>.</p>
 <h4>Poin bahasan</h4>
-<p>• Menurunkan rumus e(v<sub>i</sub>) = i v<sub>i−1</sub>. • Menurunkan rumus f(v<sub>i</sub>) = (m−i)v<sub>i+1</sub>. • Mengenali aksi nol pada kedua ujung.</p>
+<p>• Membuktikan e(v<sub>i</sub>) = i v<sub>i−1</sub>. • Membuktikan f(v<sub>i</sub>) = (m − i)v<sub>i+1</sub>. • Menetapkan hasil nol pada ujung rantai basis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Operator e = x∂<sub>y</sub> dan f = y∂<sub>x</sub> bekerja pada P<sub>m</sub>. Tetapkan v<sub>−1</sub> = v<sub>m+1</sub> = 0 untuk menyatakan ujung rantai secara seragam.</p>
+<p>Operator e = x∂<sub>y</sub> memetakan v<sub>i</sub> ke kelipatan v<sub>i−1</sub> dan menaikkan bobot. Operator f = y∂<sub>x</sub> memetakan v<sub>i</sub> ke kelipatan v<sub>i+1</sub> dan menurunkan bobot. Hasil di luar rentang 0 ≤ i ≤ m ditetapkan nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Turunkan y<sup>i</sup> terhadap y, lalu kalikan dengan x untuk menghitung e(v<sub>i</sub>). Langkah 2: Turunkan x<sup>m−i</sup> terhadap x, lalu kalikan dengan y untuk menghitung f(v<sub>i</sub>). Langkah 3: Masukkan i = 0 atau i = m untuk memeriksa aksi nol di ujung.</p>
+<p>Langkah 1: Tulis v<sub>i</sub> = x<sup>m−i</sup>y<sup>i</sup> dan hitung ∂<sub>y</sub>(v<sub>i</sub>) = i x<sup>m−i</sup>y<sup>i−1</sup>. Langkah 2: Kalikan dengan x, sehingga e(v<sub>i</sub>) = i v<sub>i−1</sub>; hitung pula ∂<sub>x</sub>(v<sub>i</sub>) = (m − i)x<sup>m−i−1</sup>y<sup>i</sup>. Langkah 3: Kalikan turunan terakhir dengan y untuk memperoleh f(v<sub>i</sub>) = (m − i)v<sub>i+1</sub>, lalu periksa indeks ujung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada P<sub>3</sub>, e(v<sub>2</sub>) = 2x²y = 2v<sub>1</sub> dan f(v<sub>1</sub>) = 2xy² = 2v<sub>2</sub>. Juga, e(v<sub>0</sub>) = 0 dan f(v<sub>3</sub>) = 0. Latihan: Hitung e(v<sub>3</sub>) dan f(v<sub>0</sub>) pada P<sub>4</sub>. (Kunci: e(v<sub>3</sub>) = 3v<sub>2</sub>; f(v<sub>0</sub>) = 4v<sub>1</sub>.)</p>
+<p>Contoh: Di P<sub>3</sub>, v<sub>2</sub> = xy² dan v<sub>1</sub> = x²y. Karena ∂<sub>y</sub>(xy²) = 2xy, diperoleh e(v<sub>2</sub>) = 2x²y = 2v<sub>1</sub>; koefisien v<sub>1</sub> adalah 2. Sebagai pemeriksaan, ∂<sub>x</sub>(x²y) = 2xy, sehingga f(v<sub>1</sub>) = 2xy² = 2v<sub>2</sub>. Pada ujung, e(v<sub>0</sub>) = 0 dan f(v<sub>3</sub>) = 0. Latihan: Hitung f(v<sub>2</sub>) di P<sub>3</sub>. (Kunci: f(xy²) = y³ = v<sub>3</sub>.)</p>
 <h4>Batas Cakupan</h4>
-<p>Untuk m ≥ 0, semua koefisien berada di ℂ. Koefisien pada posisi interior tidak nol, sehingga aksi dapat ditelusuri sepanjang rantai basis.</p>
+<p>Indeks memenuhi 0 ≤ i ≤ m dan koefisien berada di ℂ. Koefisien pada bagian dalam rantai merupakan bilangan bulat positif.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-17A, B30-17B; Pemakai: B30-17D, B30-17E; Orientasi: Gunakan rumus aksi pada basis untuk memeriksa komutator dan memperoleh bukti ketakteruraian; Catatan: ID B30-17C; koefisien i dan m−i berasal langsung dari turunan pangkat monomial; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§7.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 7 (§7.1–§7.2).</p>
+<p>Alat: Subbab A dan B. Pemakai: Subbab D dan E. Rumus aksi e dan f melengkapi rumus bobot dan menunjukkan bahwa aksi berulang dapat menjangkau vektor di dalam rantai.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §7.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>D. Relasi operator pada polinomial</h3></summary>
-<p><strong>Catatan:</strong> Komutator [A,B] didefinisikan sebagai A∘B − B∘A. Pada P<sub>m</sub>, operator H, E, F yang mewakili h, e, f memenuhi [H,E] = 2E, [H,F] = −2F, dan [E,F] = H. ID B30-17D;</p>
+<summary><h3>D. Relasi operator polinomial</h3></summary>
+<p><strong>Catatan:</strong> Komutator ialah [A, B] = AB − BA. Pada P<sub>1</sub>, [h, e] = 2e, sehingga koefisien e adalah 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa relasi komutator sl<sub>2</sub> pada operator turunan formal dan memahami bahwa P<sub>m</sub> tertutup terhadap aksi tersebut.</p>
+<p>Memeriksa relasi komutator e, f, dan h pada P<sub>m</sub> serta melalui contoh matriks P<sub>1</sub>.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung tiga komutator pada monomial. • Menggunakan relasi [h,e] = 2e, [h,f] = −2f, [e,f] = h. • Memastikan operator mempertahankan P<sub>m</sub>.</p>
+<p>• Menggunakan tiga rumus aksi pada basis v<sub>i</sub>. • Membuktikan [h, e] = 2e, [h, f] = −2f, dan [e, f] = h. • Memeriksa ketertutupan P<sub>m</sub> terhadap ketiga operator.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gunakan E = e, F = f, H = h sebagai operator pada P<sub>m</sub>. Komposisi operator dibaca dari kanan ke kiri. Setiap operator mengubah eksponen dengan jumlah yang mempertahankan derajat total.</p>
+<p>Komutator A dan B ialah [A, B] = AB − BA. Matriks operator ditulis menurut urutan basis v<sub>0</sub>, …, v<sub>m</sub>. Relasi komutator menyatakan bahwa e, f, dan h memberikan aksi aljabar Lie sl(2, ℂ).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan kedua operator dalam setiap komutator pada monomial x<sup>a</sup>y<sup>b</sup>. Langkah 2: Kurangkan hasil dengan urutan komposisi yang ditetapkan. Langkah 3: Bandingkan hasilnya dengan 2e, −2f, atau h pada monomial yang sama.</p>
+<p>Langkah 1: Terapkan [h, e] pada v<sub>i</sub> menggunakan bobot m − 2i dan e(v<sub>i</sub>) = i v<sub>i−1</sub>. Langkah 2: Terapkan [h, f</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada P<sub>1</sub> dengan basis (x,y), E = [[0,1],[0,0]], F = [[0,0],[1,0]], dan H = diag(1,−1). Perkalian memberi EF − FE = H, HE − EH = 2E, dan HF − FH = −2F. Latihan: Pada P<sub>2</sub>, hitung [h,f](x²). (Kunci: h(f(x²)) − f(h(x²)) = h(2xy) − f(2x²) = 0 − 4xy = −2f(x²).)</p>
+<p>Contoh: Di P<sub>1</sub>, gunakan v<sub>0</sub> = x dan v<sub>1</sub> = y. Matriksnya E = [[0, 1], [0, 0]], F = [[0, 0], [1, 0]], dan H = diag(1, −1). Langkah pertama, EF = [[1, 0], [0, 0]] dan FE = [[0, 0], [0, 1]]. Langkah kedua, EF − FE = diag(1, −1) = H, sehingga [e, f] = h. Langkah ketiga, HE − EH = 2E dan HF − FH = −2F; ketiga relasi terpenuhi. Latihan: Tentukan [h, e] pada v<sub>1</sub> di P<sub>1</sub>. (Kunci: [h, e](v<sub>1</sub>) = 2e(v<sub>1</sub>) = 2v<sub>0</sub>.)</p>
 <h4>Batas Cakupan</h4>
-<p>Dimensi P<sub>m</sub> adalah m+1. Matriks operator bergantung pada urutan basis, yang harus tetap saat perkalian dilakukan.</p>
+<p>P<sub>m</sub> berdimensi m + 1 atas ℂ. Perkalian matriks mengikuti urutan basis tetap; komutator juga dapat diperiksa langsung pada basis.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-17A, B30-17B, B30-17C; Pemakai: B30-17E; Orientasi: Relasi komutator menjadi dasar untuk menelaah subruang invarian; Catatan: ID B30-17D; ketiga relasi diperiksa pada basis dan berlaku pada seluruh P<sub>m</sub> karena linearitas; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§7.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 7 (§7.1–§7.2).</p>
+<p>Alat: Subbab A, B, dan C. Pemakai: Subbab E. Relasi komutator memastikan operator turunan memberikan representasi sl(2, ℂ), yang selanjutnya diuji ketaktereduksiannya.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §7.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
 <details>
-<summary><h3>E. Ketakteruraian P<sub>m</sub></h3></summary>
-<p><strong>Catatan:</strong> Untuk membuktikan P<sub>m</sub> tak teruraikan, ambil subruang tak nol W yang invarian terhadap sl<sub>2</sub>. Proyeksi polinomial dalam h memilih komponen bobot dari suatu vektor di W. Aksi berulang e dan f kemudian menghasilkan seluruh basis. ID B30-17E;</p>
+<summary><h3>E. Ketaktereduksian P<sub>m</sub></h3></summary>
+<p><strong>Catatan:</strong> Untuk membuktikan ketaktereduksian, ambil vektor bukan nol dalam subruang invariant, pisahkan komponen bobotnya, lalu gunakan e dan f. Contoh hitung: jika H(v<sub>0</sub>) = 2v<sub>0</sub>, maka H(H + 2I)v<sub>0</sub> ÷ 8 = v<sub>0</sub>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan bahwa P<sub>m</sub> tidak mempunyai subruang invarian sejati yang tak nol.</p>
+<p>Menjelaskan bahwa P<sub>m</sub> tidak memiliki subruang invariant sejati tak nol di bawah aksi e, f, dan h.</p>
 <h4>Poin bahasan</h4>
-<p>• Memisahkan komponen bobot dengan polinomial dalam h. • Menggunakan koefisien tak nol pada aksi e dan f. • Menghasilkan seluruh basis dari satu vektor basis.</p>
+<p>• Memilih komponen bobot dalam subruang invariant. • Memisahkan bobot berbeda dengan polinomial operator. • Menghasilkan semua vektor basis melalui e dan f dengan koefisien tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subruang W ⊆ P<sub>m</sub> invarian jika h(W), e(W), f(W) ⊆ W. Bobot m, m−2, …, −m saling berbeda di ℂ. Proyeksi pada setiap ruang bobot dapat dibentuk sebagai polinomial dalam h.</p>
+<p>Subruang W ⊆ P<sub>m</sub> invariant jika e(W), f(W), dan h(W) termuat dalam W. Representasi tak tereduksi hanya memiliki subruang invariant {0} dan P<sub>m</sub>. Di atas ℂ, polinomial dalam h dapat memilih komponen berbobot tertentu karena bobot-bobotnya berbeda.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ambil vektor tak nol di W dan gunakan polinomial dalam h untuk memperoleh komponen bobot tak nol yang berada di W. Langkah 2: Karena setiap ruang bobot berdimensi satu, komponen itu merupakan kelipatan suatu v<sub>i</sub>. Langkah 3: Terapkan e berulang kali untuk mencapai v<sub>0</sub>, lalu f berulang kali untuk memperoleh semua v<sub>j</sub>; koefisien yang muncul tidak nol.</p>
+<p>Langkah 1: Ambil subruang invariant W tak nol dan w ∈ W, w ≠ 0; uraikan w dalam basis berbobot v<sub>0</sub>, …, v<sub>m</sub>. Langkah 2: Karena m − 2i berbeda untuk setiap indeks i, gunakan polinomial dalam h untuk mengambil komponen bukan nol; suatu v<sub>i</sub> pun berada di W. Langkah 3: Terapkan e berulang untuk memperoleh kelipatan bukan nol v<sub>0</sub>, lalu f berulang untuk memperoleh semua v<sub>j</sub>. Maka W = P<sub>m</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada P<sub>2</sub>, proyeksi pada bobot 2 ialah p<sub>0</sub>(H) = H(H+2I)/8. Operator ini mengirim v<sub>0</sub>+v<sub>1</sub>+v<sub>2</sub> ke v<sub>0</sub>, sebab nilai bobotnya 2, 0, −2. Selanjutnya, Fv<sub>0</sub> = 2v<sub>1</sub> dan F²v<sub>0</sub> = 2v<sub>2</sub>. Latihan: Hitung proyeksi pada bobot −2 untuk v<sub>0</sub>+v<sub>1</sub>+v<sub>2</sub> di P<sub>2</sub>. (Kunci: hasilnya v<sub>2</sub>.)</p>
+<p>Contoh: Di P<sub>2</sub>, v<sub>0</sub> = x², v<sub>1</sub> = xy, v<sub>2</sub> = y² memiliki bobot 2, 0, −2. Untuk memisahkan v<sub>0</sub> dari w = v<sub>0</sub> + v<sub>1</sub> + v<sub>2</sub>, gunakan q(H) = H(H + 2I) ÷ 8. Langkah pertama, H bernilai 2, 0, dan −2 pada ketiga basis tersebut. Langkah kedua, q(2) = 2(2 + 2) ÷ 8 = 1, sedangkan q(0) = 0 dan q(−2) = 0. Langkah ketiga, q(H)w = v<sub>0</sub>; kemudian f(v<sub>0</sub>) = 2v<sub>1</sub> dan f(v<sub>1</sub>) = v<sub>2</sub>, sehingga semua basis diperoleh. Latihan: Hitung q(H)v<sub>2</sub> pada P<sub>2</sub> dengan q(H) = H(H + 2I) ÷ 8. (Kunci: q(−2)v<sub>2</sub> = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen berlaku untuk m ≥ 0 di ℂ. Pemisahan bobot memerlukan nilai eigen berbeda; koefisien aksi interior harus tidak nol.</p>
+<p>Kesimpulan berlaku atas ℂ untuk m bilangan bulat tak negatif. Pemisahan memakai bobot berbeda, sedangkan pembangkitan memakai koefisien tak nol pada bagian dalam rantai.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-13E, B30-17B, B30-17C, B30-17D; Pemakai: Bab tentang klasifikasi representasi tak teruraikan; Orientasi: Gabungkan bobot, aksi penaik dan penurun, serta relasi komutator untuk membuktikan ketakteruraian; Catatan: ID B30-17E; satu vektor bobot menghasilkan seluruh basis melalui aksi f; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab II (§7.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 7 (§7.1–§7.2).</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 18: Ekstensi sentral elementer</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan syarat untuk suku pusat identitas Jacobi dari definisi ekstensi, bukan dari teori kohomologi umum. Untuk aljabar Lie L atas medan k dan pemetaan bergantian ψ:L×L→k, tetapkan L<sub>ψ</sub>=L⊕kz dengan [(x,a),(y,b)]=([x,y],ψ(x,y)). Cakupan bab tidak meliputi pembangunan H² maupun klasifikasi ekstensi Lie.</p>
-
-<details>
-<summary><h3>A. Syarat Jacobi untuk komponen pusat</h3></summary>
-<p><strong>Catatan:</strong> ID B30-18A; periksa komponen pusat identitas Jacobi pada setiap tiga unsur yang relevan. Untuk L=ℚ³ abelian dengan basis u,v,w dan ψ(u,v)=1, ψ(u,w)=ψ(v,w)=0, jumlah siklik komponen pusat pada u,v,w adalah 0+0+0=0.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menurunkan syarat Jacobi untuk ψ dan mengujinya pada basis u,v,w pada contoh tersebut.</p>
-<h4>Poin bahasan</h4>
-<p>Hitung jumlah siklik ψ([x,y],z)+ψ([y,z],x)+ψ([z,x],y); uji komponen L secara terpisah; bedakan syarat Jacobi dari alternasi braket.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam L<sub>ψ</sub>, unsur z=(0,1) komutatif dengan semua unsur. Karena ψ bergantian, braket antisimetris. Identitas Jacobi pada L tetap harus berlaku, sedangkan komponen pusatnya memberi syarat tambahan pada ψ.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis tiga braket siklik dan pisahkan komponen L serta komponen k z. Langkah 2: Untuk komponen pusat, substitusikan ψ([x,y],z), ψ([y,z],x), dan ψ([z,x],y). Langkah 3: Uji pada basis; untuk L abelian, semua braket di dalam L nol sehingga jumlah pusatnya nol.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada data di Catatan, [u,v]=z, sedangkan [v,w]=[w,u]=0. Karena z pusat, jumlah Jacobi pada u,v,w bernilai 0+0+0=0. Latihan: Untuk L=ℚ³ abelian dan ψ(u,v)=2, ψ(u,w)=ψ(v,w)=0, hitung jumlah pusat pada u,v,w. (Kunci: 0+0+0=0.)</p>
-<h4>Batas Cakupan</h4>
-<p>Gunakan medan k=ℚ atau ℂ dan ruang vektor berdimensi hingga. Bab ini memeriksa identitas Jacobi langsung; tidak membangun teori kohomologi.</p>
-<h4>Keterkaitan</h4>
-<p>Alat: definisi braket L<sub>ψ</sub>; Pemakai: B30-18B, B30-18C, B30-18D, B30-18E; Orientasi: syarat komponen pusat menjadi pemeriksaan awal untuk konstruksi dan perubahan pemisahan; Catatan: ID B30-18A; pastikan komponen L dan pusat sama-sama memenuhi Jacobi; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Alat: Subbab B untuk bobot, C untuk aksi penaik dan penurun, serta D untuk relasi aljabar Lie. Hasil ini memberikan contoh representasi tak tereduksi sl(2, ℂ): satu vektor basis dalam subruang invariant menghasilkan seluruh basis melalui aksi operator.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §7.1; Erdmann &amp; Wildon (2006) Bab 6.</p>
 </details>
 
+<p><strong>Sumber:</strong> James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (Springer GTM 9, 1972), §2.2 dan §7.1; Karin Erdmann dan Mark J. Wildon, <em>Introduction to Lie Algebras</em> (Springer, 2006), Bab 2 dan Bab 6.</p>
+</details>
 <details>
-<summary><h3>B. Ekstensi pusat</h3></summary>
-<p><strong>Catatan:</strong> ID B30-18B; pada proyeksi p:H→ℚ² dari aljabar Heisenberg, kernel adalah ℚz dan z komutatif dengan seluruh H. Karena dimensi H=3 dan dimensi citra p=2, dimensi kernel ialah 3−2=1.</p>
+<summary><h2>Bab 18: Perluasan sentral elementer</h2></summary>
+<p><strong>Catatan:</strong> Syarat siklus diperoleh dari identitas Jacobi, bukan diasumsikan dari teori kohomologi umum. Sepanjang bab ini, ψ:L×L→k berganti-tanda dan L<sub>ψ</sub>=L⊕kz, dengan [(x,a),(y,b)]=([x,y],ψ(x,y)). Unsur z=(0,1) sentral. Ruang dasar k adalah ℚ atau ℂ. Bab ini tidak membangun H² atau mengklasifikasikan semua perluasan Lie.</p>
+
+<details>
+<summary><h3>A. Syarat Jacobi untuk perluasan sentral</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa bahwa kernel proyeksi merupakan garis pusat dan menghitung dimensinya.</p>
+<p>Pembaca mampu memperoleh dan memeriksa syarat Jacobi untuk komponen sentral.</p>
 <h4>Poin bahasan</h4>
-<p>Periksa p sebagai homomorfisme; buktikan z komutatif dengan semua unsur; gunakan teorema dimensi kernel dan citra.</p>
+<p>Menjumlahkan komponen sentral secara siklis, memakai sifat berganti-tanda ψ, dan memeriksa komponen di L.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk L<sub>ψ</sub>→L, proyeksi p(x,a)=x adalah homomorfisme jika braket ditetapkan seperti dalam catatan bab. Kernel-nya kz, yang terletak di pusat L<sub>ψ</sub> karena ψ(0,x)=0 dan [0,x]=0.</p>
+<p>Perluasan sentral menambahkan ruang satu dimensi kz yang komutatif dengan semua unsur. Braket ditentukan oleh braket L dan fungsi ψ. Fungsi berganti-tanda memenuhi ψ(x,x)=0 dan ψ(x,y)=−ψ(y,x). Agar L<sub>ψ</sub> menjadi aljabar Lie, kedua komponen Jacobi harus bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan p pada braket dan pastikan p([(x,a),(y,b)])=[p(x,a),p(y,b)]. Langkah 2: Tentukan kernel dengan menyelesaikan p(x,a)=0, lalu periksa braketnya dengan unsur umum. Langkah 3: Hitung dimensi kernel sebagai dimensi H dikurangi dimensi citra p.</p>
+<p>Langkah 1: Tulis Jacobi untuk (x,0), (y,0), dan (z,0). Komponen di L ialah [[x,y],z]+[[y,z],x]+[[z,x],y].<br>Langkah 2: Komponen sentralnya ialah ψ([x,y],z)+ψ([y,z],x)+ψ([z,x],y).<br>Langkah 3: Pastikan kedua komponen bernilai nol untuk semua x,y,z. Syarat sentral wajib dipenuhi ψ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada aljabar Heisenberg dengan basis x,y,z dan [x,y]=z, proyeksi ke ℚ² mengirim x,y ke basis dan z ke 0. Kernel ℚz berdimensi 3−2=1 serta berada di pusat. Latihan: Jika dimensi H=5 dan p:H→L surjektif dengan dimensi L=3, tentukan dimensi kernel. (Kunci: 5−3=2.)</p>
+<p>Ambil L=ℚ³ berbasis u,v,w dengan braket nol, dan tetapkan ψ(u,v)=1, ψ(u,w)=ψ(v,w)=0. Untuk u,v,w, suku sentral Jacobi ialah ψ([u,v],w)+ψ([v,w],u)+ψ([w,u],v)=ψ(0,w)+ψ(0,u)+ψ(0,v)=0+0+0=0. Komponen di L juga 0+0+0=0. Karena identitas trilinear, pemeriksaan pada basis cukup. Latihan: hitung suku sentral Jacobi untuk u,v,w jika ψ(u,v)=2 dan dua nilai pasangan lain nol. (Kunci: 0, sebab semua braket di L nol.)</p>
 <h4>Batas Cakupan</h4>
-<p>Kesimpulan berlaku untuk proyeksi ekstensi yang didefinisikan di bab ini. Dimensi kernel tidak dengan sendirinya menentukan seluruh pusat H, yang dapat lebih besar.</p>
+<p>Pemeriksaan mengandaikan L memenuhi Jacobi dan ψ berganti-tanda. Contoh tidak membahas klasifikasi ψ atau kohomologi.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-11D, B30-18A; Pemakai: B30-18C, B30-18D, B30-18E; Orientasi: identifikasi kernel pusat mendasari contoh Heisenberg dan pembahasan pemisahan; Catatan: ID B30-18B; bedakan kernel proyeksi dari seluruh pusat aljabar; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Alat: definisi aljabar Lie dan identitas Jacobi. Pemakai: subbab B sampai E. ψ menentukan komponen sentral, tetapi syarat Jacobi tetap harus diperiksa.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §2.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>C. Aljabar Heisenberg dari ekstensi</h3></summary>
-<p><strong>Catatan:</strong> ID B30-18C; ambil L=k² abelian dan ψ((a,b),(c,d))=ad−bc. Pemetaan ini bergantian dan memenuhi syarat pusat Jacobi karena semua braket di L nol. Pada pasangan basis (1,0),(0,1), nilainya 1·1−0·0=1.</p>
+<summary><h3>B. Perluasan sentral</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membentuk aljabar Heisenberg tiga dimensi dari ekstensi pusat L<sub>ψ</sub>.</p>
+<p>Pembaca mampu memeriksa kernel sentral dan menghitung dimensi perluasan Heisenberg.</p>
 <h4>Poin bahasan</h4>
-<p>Gunakan L=k² abelian; evaluasi ψ pada basis; angkat basis ke L<sub>ψ</sub> dan tentukan braketnya.</p>
+<p>Memeriksa bahwa z komutatif dengan semua unsur, menentukan proyeksi ke L, dan menghitung dimensi kernel.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dengan x=((1,0),0), y=((0,1),0), dan z=(0,1) pada komponen pusat, diperoleh [x,y]=z. Semua braket dengan z nol. Maka L<sub>ψ</sub> berdimensi tiga dan tidak abelian.</p>
+<p>Untuk p:L<sub>ψ</sub>→L, p(x,a)=x, kernel dijana z=(0,1). Karena [z,(x,a)]=(0,0), kernel sentral. Perluasan sentral berarti p surjektif dan kernelnya terkandung dalam pusat L<sub>ψ</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Verifikasi bahwa ψ bergantian dan bilinear. Langkah 2: Hitung ψ pada pasangan basis dan gunakan definisi braket ekstensi. Langkah 3: Periksa braket dengan z; simpulkan bahwa basis terangkat menghasilkan relasi Heisenberg.</p>
+<p>Langkah 1: p(x,a)=x menunjukkan p surjektif, dan ker p={(0,a):a∈k}=kz.<br>Langkah 2: Rumus braket memberi [z,(x,a)]=(0,ψ(0,x))=(0,0).<br>Langkah 3: Gunakan dim L<sub>ψ</sub>=dim L+dim ker p dan pastikan kernel yang dihitung sentral.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk k=ℚ, ψ((a,b),(c,d))=ad−bc memberi [x,y]=z dan [x,z]=[y,z]=0. Citra ke ℚ² abelian, tetapi ekstensi tidak abelian. Latihan: Ganti ψ dengan 3(ad−bc). Berapa nilai [x,y] untuk basis terangkat yang sama? (Kunci: 3z.)</p>
+<p>Misalkan H berbasis x,y,z dengan [x,y]=z dan [x,z]=[y,z]=0. Proyeksi p:H→ℚ² mengirim x ke (1,0), y ke (0,1), dan z ke (0,0). Proyeksi surjektif, kernelnya ℚz berdimensi 1, sehingga dim H=dim ℚ²+dim ℚz=2+1=3. Unsur z sentral karena kedua braket yang melibatkannya nol. Latihan: jika ruang hasil berdimensi 3 dan kernel sentral berdimensi 1, hitung dimensi perluasan. (Kunci: 3+1=4.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan hanya membangun contoh berdimensi tiga. Tidak dibahas klasifikasi semua ekstensi pusat dari ruang abelian atau teori kohomologi yang lebih umum.</p>
+<p>Dimensi dihitung untuk ruang berdimensi hingga. Pusat H dapat lebih besar daripada kernel p.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-01D, B30-18A, B30-18B; Pemakai: B30-18D, B30-18E; Orientasi: contoh ini menyediakan braket tak abelian untuk menguji perubahan pemisahan; Catatan: ID B30-18C; komponen pusat tak nol menghasilkan [x,y]=z; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Alat: subbab A dan rumus dimensi kernel. Pemakai: subbab C membangun contoh Heisenberg. Perluasan sentral memerlukan proyeksi surjektif dan kernel sentral.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §2.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>D. Mengganti pemisahan</h3></summary>
-<p><strong>Catatan:</strong> ID B30-18D; untuk pemetaan linear λ:L→k, perubahan pemisahan berbentuk T(x,a)=(x,a+λ(x)). Perbandingan braket menunjukkan bahwa fungsi yang mendefinisikan ekstensi berubah sebesar suku yang ditentukan oleh λ([x,y]); jika L abelian, suku itu nol.</p>
+<summary><h3>C. Aljabar Heisenberg dari perluasan</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menghitung pengaruh perubahan pemisahan pada braket ekstensi, khususnya saat L abelian.</p>
+<p>Pembaca mampu membangun aljabar Heisenberg tiga dimensi dari fungsi berganti-tanda pada ruang abelian.</p>
 <h4>Poin bahasan</h4>
-<p>Bandingkan citra T atas braket dengan braket citra; gunakan linearitas λ; simpulkan bahwa pemisahan baru tidak mengubah ψ pada dasar abelian.</p>
+<p>Menggunakan L=k² abelian, menghitung ψ, mengangkat basis, dan memperoleh satu braket tak nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemetaan T mempertahankan proyeksi ke L dan menggeser komponen pusat sebesar λ(x). Dengan konvensi T:L<sub>ψ</sub>→L<sub>ψ′</sub>, syarat mempertahankan braket memberi hubungan antara ψ′−ψ dan λ([x,y]), dengan tanda mengikuti arah pemetaan yang dipilih.</p>
+<p>Pada L=k², tetapkan ψ((a,b),(c,d))=ad−bc. Pertukaran pasangan mengubah tandanya. Karena braket L nol, braket L<sub>ψ</sub>=L⊕kz ditentukan oleh ψ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung T([(x,0),(y,0)]<sub>ψ</sub>). Langkah 2: Hitung [T(x,0),T(y,0)]<sub>ψ′</sub> dan samakan komponen pusat. Langkah 3: Substitusikan [x,y]=0 jika L abelian; perubahan pusat yang berasal dari λ([x,y]) lenyap.</p>
+<p>Langkah 1: Ambil e₁=(1,0), e₂=(0,1). Maka ψ(e₁,e₂)=1·1−0·0=1.<br>Langkah 2: Angkat menjadi x=(e₁,0), y=(e₂,0). Maka [x,y]=(0,1)=z.<br>Langkah 3: [x,z]=[y,z]=0 karena ψ dengan masukan 0 bernilai nol. Setiap braket dalam Jacobi merupakan kelipatan z, yang sentral, sehingga jumlahnya nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada L=ℚ² abelian, [x,y]=0 untuk semua x,y, sehingga λ([x,y])=λ(0)=0; perubahan pemisahan tidak menghapus ψ yang tak nol. Latihan: Jika [x,y]=2y dan λ(y)=3, hitung λ([x,y]). (Kunci: λ(2y)=6.)</p>
+<p>Untuk v=(2,3), w=(1,4), ψ(v,w)=2·4−3·1=8−3=5, sehingga braket unsur angkatnya 5z. Pada basis, ψ(e₁,e₂)=1 memberi [x,y]=z, sedangkan [x,z]=[y,z]=0. Ruang ini berdimensi 3 dan tidak abelian. Latihan: hitung ψ((1,2),(3,5)) dan braket angkatannya. (Kunci: 1·5−2·3=−1, sehingga braketnya −z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan membandingkan pemisahan yang mempertahankan proyeksi dan pusat. Tidak mengklasifikasikan seluruh pemetaan ekuivalensi ekstensi; perhatikan konvensi arah T saat menentukan tanda.</p>
+<p>Contoh memakai ruang dasar abelian berdimensi dua, bukan bentuk umum Heisenberg atau klasifikasi perluasan ruang abelian.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-18A, B30-18B; Pemakai: B30-18E; Orientasi: perubahan pemisahan membedakan pemisahan linear dari pemisahan sebagai homomorfisme Lie; Catatan: ID B30-18D; pada dasar abelian, λ([x,y]) selalu nol; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
+<p>Alat: syarat Jacobi pada subbab A dan proyeksi berkernel sentral pada subbab B. Pemakai: subbab D membahas perubahan pengangkatan. Perluasan ruang vektor dapat menghasilkan aljabar Lie tak abelian.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §2.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>E. Ekstensi terbelah trivial</h3></summary>
-<p><strong>Catatan:</strong> ID B30-18E; jika ψ=0, braket pada L⊕kz adalah ([x,y],0), sehingga ekstensi merupakan jumlah langsung aljabar Lie L⊕kz. Untuk L=ℚ², dimensi ekstensi ialah 2+1=3. Pemetaan s(x)=(x,0) merupakan pemisahan yang juga homomorfisme Lie.</p>
+<summary><h3>D. Perubahan pemisahan</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenali ekstensi terbelah trivial dan membedakan pemisahan linear dari pemisahan Lie.</p>
+<p>Pembaca mampu menghitung perubahan komponen sentral akibat perubahan pemisahan oleh pemetaan linear.</p>
 <h4>Poin bahasan</h4>
-<p>Tetapkan ψ=0; periksa braket jumlah langsung; uji s(x)=(x,0) terhadap braket; bandingkan dengan contoh Heisenberg.</p>
+<p>Menggunakan λ:L→k, membandingkan braket, dan menafsirkan hasil pada dasar abelian.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk ψ=0, proyeksi p(x,a)=x memiliki pemisahan s:L→L⊕kz, dengan p∘s identitas. Karena s([x,y])=[s(x),s(y)], pemisahan ini adalah homomorfisme Lie. Komponen kz merupakan aljabar Lie abelian dan komutatif dengan L.</p>
+<p>Pemisahan linear memilih wakil bagi setiap unsur L. Ubah pemisahan dengan T(x,a)=(x,a+λ(x)). Dengan konvensi tanda ini, T mempertahankan braket tepat ketika ψ′(x,y)−ψ(x,y)=λ([x,y]).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Substitusikan ψ=0 ke dalam rumus braket ekstensi. Langkah 2: Hitung dimensi dengan menjumlahkan dimensi L dan kz. Langkah 3: Uji s([x,y])=[s(x),s(y)] untuk memastikan pemisahan Lie.</p>
+<p>Langkah 1: T([ (x,0),(y,0) ]<sub>ψ</sub>)=([x,y],ψ(x,y)+λ([x,y])).<br>Langkah 2: [T(x,0),T(y,0)]<sub>ψ′</sub>=([x,y],ψ′(x,y)), karena λ(x)z dan λ(y)z sentral.<br>Langkah 3: Samakan hasilnya. Syaratnya ψ′(x,y)−ψ(x,y)=λ([x,y]).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk L=ℚ² abelian, L⊕ℚz berdimensi 3 dan seluruh braketnya nol; s(x)=(x,0) merupakan homomorfisme Lie. Latihan: Jika dimensi L=4 dan pusat tambahan berdimensi 1, tentukan dimensi jumlah langsung. (Kunci: 4+1=5.)</p>
+<p>Ambil L=ℚ² abelian, x=(1,0), y=(0,1), dan λ(a,b)=2a−b. Karena [x,y]=0, λ([x,y])=λ(0,0)=0, sehingga ψ′(x,y)=ψ(x,y). Jika ψ(x,y)=3, maka ψ′(x,y)=3. Pada dasar abelian, perubahan pemisahan tidak menghilangkan komponen sentral tak nol. Latihan: untuk dasar abelian dan ψ(x,y)=−2, hitung ψ′(x,y). (Kunci: tetap −2, karena λ([x,y])=λ(0)=0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Hasil ini berlaku untuk ψ=0. Tidak semua ekstensi yang terbelah sebagai ruang vektor terbelah sebagai aljabar Lie; syarat homomorfisme pada pemisahan tetap harus diperiksa.</p>
+<p>T hanya mempertahankan unsur dasar dan mengubah koordinat sentral. Pada dasar tak abelian, hitung λ([x,y]) sebelum menyimpulkan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-18A, B30-18B, B30-18C, B30-18D; Pemakai: tidak ada subbab lanjutan dalam bab ini; Orientasi: penutup bab dengan membedakan jumlah langsung trivial dari ekstensi Heisenberg; Catatan: ID B30-18E; pemisahan Lie berlaku karena ψ=0; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§2.1–§2.2); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 3 (§3.2).</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 19: Berkas uji Lie dan pemilik hasil</h2></summary>
-<p><strong>Catatan:</strong> Berkas uji harus menyatakan braket, identitas Jacobi, peta, dan batas medan secara eksplisit. Medan dasar dalam bab ini adalah ℚ atau ℂ. Struktur konstanta, ideal, dan representasi dicantumkan sesuai kebutuhan tiap contoh. Kesimpulan hanya berlaku di bawah hipotesis yang tertulis. Bab ini tidak membahas teorema Engel, teorema Lie, teorema PBW, klasifikasi melalui bentuk Killing, ataupun lipatan Lie.</p>
-
-<details>
-<summary><h3>A. Berkas uji tiga dimensi</h3></summary>
-<p><strong>Catatan:</strong> ID B30-19A; Batasi kesimpulan pada data yang dinyatakan. Untuk aljabar Lie H dengan basis x, y, z, braket [x,y] = z, dan z sentral, pusat Z(H) = ℚz berdimensi 1.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menentukan pusat Z(H) dan memeriksa dimensi pusat dari tabel braket aljabar H yang diberikan.</p>
-<h4>Poin bahasan</h4>
-<p>• Menuliskan tabel braket aljabar Heisenberg. • Memeriksa sifat bergantian dan identitas Jacobi. • Menghitung pusat dan kuosien.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Berkas uji Lie merangkum data braket, peta, dan hipotesis untuk satu contoh. Berkas uji tidak membuktikan klaim bagi semua medan. Gunakan basis terurut x, y, z pada H, dengan [x,y] = z dan braket yang melibatkan z bernilai nol.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Susun matriks koefisien [a x + b y + c z, x], [a x + b y + c z, y], dan [a x + b y + c z, z]. Langkah 2: Samakan ketiganya dengan nol; diperoleh a = b = 0, sedangkan c bebas. Langkah 3: Simpulkan Z(H) = ℚz dan dimensi Z(H) = 1.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Karena [x,y] = z ≠ 0, unsur x dan y tidak berada di pusat. Karena z sentral, Z(H) = ℚz, sehingga dimensinya 1. Latihan: Tentukan dimensi H/Z(H). (Kunci: dimensi H/Z(H) = 3 − 1 = 2.)</p>
-<h4>Batas Cakupan</h4>
-<p>Anggap ruang vektor berdimensi hingga atas ℚ atau ℂ. Braket harus bergantian dan memenuhi identitas Jacobi; sifat antisimetris saja tidak cukup. Contoh ini bukan klasifikasi semua aljabar Lie tiga dimensi.</p>
-<h4>Keterkaitan</h4>
-<p>Alat: B30-11C; Pemakai: B30-19B, B30-19C, B30-19D, B30-19E; Orientasi: Gunakan pemeriksaan tabel braket dan batas kesimpulan untuk membedakan perhitungan contoh dari klasifikasi umum; Catatan: ID B30-19A; pusat H adalah ℚz dan berdimensi 1; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1–§3) dan Bab II (§6–§7); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1–4, 6–7.</p>
+<p>Alat: rumus braket subbab A dan contoh C. Pemakai: subbab E membedakan pemisahan linear dan pemisahan yang mempertahankan braket. Periksa tanda berdasarkan definisi T.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §2.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
 
 <details>
-<summary><h3>B. Berkas uji dua deret</h3></summary>
-<p><strong>Catatan:</strong> ID B30-19B; Batasi kesimpulan pada data yang dinyatakan. Untuk Borel2, diberikan L′ = ℚe dan L″ = 0; deret turunan berhenti setelah dua tahap, sehingga panjangnya 2.</p>
+<summary><h3>E. Perluasan terbelah yang sepele</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung panjang deret turunan Borel2 serta membedakan keterpecahan dari kenilpotenan melalui dua deret.</p>
+<p>Pembaca mampu mengenali perluasan dengan ψ=0 dan membedakan pemisahan linear dari pemisahan aljabar Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• Membandingkan Borel2 dan H. • Menghitung deret turunan dan deret pusat bawah. • Menjelaskan perbedaan aljabar terpecahkan dan nilpoten.</p>
+<p>Menetapkan ψ=0, memeriksa hasil kali langsung, menghitung dimensi, dan membandingkannya dengan perluasan Heisenberg.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Deret turunan ditentukan oleh L<sup>(0)</sup> = L dan L<sup>(i+1)</sup> = [L<sup>(i)</sup>, L<sup>(i)</sup>]. Deret pusat bawah ditentukan oleh γ<sub>1</sub>(L) = L dan γ<sub>i+1</sub>(L) = [L, γ<sub>i</sub>(L)]. Notasi lokal: Borel2 dan H.</p>
+<p>Jika ψ=0, [(x,a),(y,b)]=([x,y],0). Ruang ini adalah jumlah langsung L dan aljabar abelian kz. Pemetaan s(x)=(x,0) mempertahankan braket; pemisahan linear lain belum tentu demikian.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Mulai dari L<sup>(0)</sup> = Borel2, lalu gunakan L′ = ℚe dan L″ = 0. Langkah 2: Hitung derajat nonnol berturut-turut: Borel2, ℚe; terdapat dua suku nonnol. Langkah 3: Catat panjang deret turunan sebagai 2 dan jangan simpulkan kenilpotenan tanpa memeriksa deret pusat bawah.</p>
+<p>Langkah 1: Substitusikan ψ=0, sehingga komponen sentral braket nol.<br>Langkah 2: s([x,y])=([x,y],0)=[s(x),s(y]), jadi s mempertahankan braket.<br>Langkah 3: Jumlahkan dimensi kedua komponen dan bandingkan dengan perluasan yang ψ-nya tak nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Data L′ = ℚe dan L″ = 0 memberikan deret turunan Borel2 ⊃ ℚe ⊃ 0. Untuk H, [H,H] = ℚz dan [H,ℚz] = 0, sehingga deret pusat bawahnya berhenti. Latihan: Jika aljabar K memenuhi K′ ≠ 0 dan K″ = 0, berapa panjang deret turunannya? (Kunci: 2, karena K dan K′ adalah dua suku nonnol.)</p>
+<p>Ambil L=ℚ² abelian dan ψ=0. Maka dimensi L⊕ℚz ialah 2+1=3. Untuk x=(1,0), y=(0,1), [s(x),s(y)]=(0,0)=s([x,y]), sehingga s mempertahankan braket. Sebaliknya, pada contoh Heisenberg subbab C, [x,y]=z≠0, sedangkan [e₁,e₂]=0 di ℚ². Karena itu, tidak ada pemisahan yang mempertahankan braket jika e₁ dan e₂ diangkat ke unsur yang braketnya z. Latihan: jika L berdimensi 4 dan pusat tambahan berdimensi 1 dengan ψ=0, hitung dimensi perluasan. (Kunci: 4+1=5.)</p>
 <h4>Batas Cakupan</h4>
-<p>Perbandingan hanya berlaku untuk data Borel2 dan H yang dinyatakan. Panjang deret turunan yang berhingga menunjukkan keterpecahan, tetapi tidak dengan sendirinya menunjukkan kenilpotenan. Klaim umum memerlukan bukti tambahan.</p>
+<p>Kesimpulan berlaku untuk ψ=0 dalam bentuk perluasan bab ini. Kriteria umum keterbelahan dan klasifikasi perluasan tak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-10C, B30-19A; Pemakai: B30-19E; Orientasi: Gunakan perhitungan dua deret untuk membedakan sifat keterpecahan dan kenilpotenan pada contoh yang datanya diketahui; Catatan: ID B30-19B; panjang deret turunan Borel2 adalah 2; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1–§3) dan Bab II (§6–§7); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1–4, 6–7.</p>
+<p>Alat: braket pada subbab A, proyeksi pada B, dan contoh Heisenberg pada C. Subbab D membahas perubahan pemisahan. Pemisahan ruang vektor belum tentu mempertahankan braket.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1.4, §2.1; Erdmann &amp; Wildon (2006) Bab 3.</p>
 </details>
-
+</details>
 <details>
-<summary><h3>C. Berkas uji representasi polinomial</h3></summary>
-<p><strong>Catatan:</strong> ID B30-19C; Untuk aksi sl<sub>2</sub> pada P<sub>2</sub> = rentang{x<sup>2</sup>, xy, y<sup>2</sup>}, ketiga polinomial tersebut bebas linear. Karena itu, dimensi P<sub>2</sub> adalah 3. Klaim sifat modul dibatasi pada medan dan aksi yang dinyatakan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menentukan dimensi P<sub>2</sub> serta memeriksa aksi sl<sub>2</sub> pada ruang polinomial homogen derajat dua.</p>
-<h4>Poin bahasan</h4>
-<p>• Menuliskan aksi unsur e, f, h untuk m = 2. • Memeriksa relasi braket. • Menghitung dimensi dari basis.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>P<sub>2</sub> adalah ruang polinomial homogen derajat dua dalam x dan y, dengan basis x<sup>2</sup>, xy, y<sup>2</sup>. Untuk aksi standar, e = x∂/∂y, f = y∂/∂x, dan h = x∂/∂x − y∂/∂y.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Terapkan e, f, dan h pada setiap unsur basis menggunakan aturan turunan polinomial. Langkah 2: Catat hasil dalam basis x<sup>2</sup>, xy, y<sup>2</sup> dan periksa [h,e] = 2e, [h,f] = −2f, [e,f] = h. Langkah 3: Hitung tiga unsur basis bebas linear, sehingga dimensi P<sub>2</sub> = 3.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: e(x<sup>2</sup>) = 0, e(xy) = x<sup>2</sup>, dan e(y<sup>2</sup>) = 2xy. Latihan: Hitung f(x<sup>2</sup>) untuk aksi yang didefinisikan di atas. (Kunci: f(x<sup>2</sup>) = y∂(x<sup>2</sup>)/∂x = 2xy.)</p>
-<h4>Batas Cakupan</h4>
-<p>Perhitungan menggunakan aksi standar pada polinomial homogen derajat dua. Pernyataan tentang ketaktereduksian memerlukan pembuktian tersendiri dan tidak boleh diperluas ke medan sembarang hanya dari hitungan dimensi.</p>
-<h4>Keterkaitan</h4>
-<p>Alat: B30-19A; Pemakai: B30-19E; Orientasi: Gunakan basis eksplisit untuk memeriksa aksi dan relasi representasi sebelum menarik kesimpulan tentang modul; Catatan: ID B30-19C; dimensi P<sub>2</sub> adalah 3; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1–§3) dan Bab II (§6–§7); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1–4, 6–7.</p>
-</details>
-
+<summary><h2>Bab 19: Berkas ringkasan Lie dan peta pemilik hasil</h2></summary>
+<p><strong>Catatan:</strong> Sertifikat bab ini menyatakan kurung Lie, identitas Jacobi, peta, dan batas medan. Medan yang digunakan ialah ℚ atau ℂ. Konstanta struktur, ideal, dan representasi dinyatakan secara eksplisit. Bab ini tidak membahas teorema Engel, teorema Lie, teorema Poincaré–Birkhoff–Witt, klasifikasi melalui bentuk Killing, atau lipatan Lie.</p>
 <details>
-<summary><h3>D. Berkas uji derivasi luar</h3></summary>
-<p><strong>Catatan:</strong> ID B30-19D; Pada H dengan [x,y] = z dan D = diag(1,1,2) relatif terhadap basis x, y, z, koefisien z pada D([x,y]) adalah 2. Pemeriksaan derivasi harus dilakukan pada semua pasangan basis.</p>
+<summary><h3>A. Berkas ringkasan berdimensi tiga</h3></summary>
+<p><strong>Catatan:</strong> Kesimpulan dibatasi pada data dan hipotesis berikut. Aljabar Heisenberg H berbasis x, y, z dengan [x,y] = z dan z sentral. Karena hanya z yang komutatif dengan seluruh H, pusat Z(H) = ℚz berdimensi 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa aturan derivasi bagi D dan mengidentifikasi mengapa D bukan derivasi dalam pada H.</p>
+<p>Menentukan dimensi Z(H) dari kurung dan basis, serta memahami bahwa hasil ini bukan klasifikasi semua aljabar Lie.</p>
 <h4>Poin bahasan</h4>
-<p>• Menentukan aksi D pada basis H. • Memeriksa aturan Leibniz untuk braket. • Membandingkan derivasi dalam dengan aksi pada pusat.</p>
+<p>Periksa tabel kurung Heisenberg dan identitas Jacobi, lalu tentukan pusat dan kuosien H/Z(H).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemetaan linear D adalah derivasi jika D([u,v]) = [D(u),v] + [u,D(v)] untuk semua u dan v. Derivasi dalam berbentuk ad(a), dengan ad(a)(u) = [a,u].</p>
+<p>Berkas ringkasan Lie menghimpun kurung, peta, dan hipotesis suatu contoh tanpa memperluas kesimpulan ke medan lain. Untuk H, [x,y] = z dan [x,z] = [y,z] = 0. Kurung berganti-tanda, sehingga [y,x] = −z dan kurung setiap vektor basis dengan dirinya sendiri nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan Dx = x, Dy = y, dan Dz = 2z. Langkah 2: Untuk pasangan x,y, bandingkan D([x,y]) = D(z) = 2z dengan [Dx,y] + [x,Dy] = [x,y] + [x,y] = 2z. Langkah 3: Periksa pasangan lain dengan braket nol; kedua ruas bernilai nol, sehingga D merupakan derivasi.</p>
+<p>Langkah 1: Tabel kurung basis hanya memiliki [x,y] = z, selain perubahan tanda. Langkah 2: Untuk v = ax + by + cz, diperoleh [v,x] = −bz dan [v,y] = az. Langkah 3: Agar v berada di pusat, a = b = 0; jadi Z(H) = ℚz dan dimensinya 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pasangan x,y, kedua ruas aturan derivasi sama dengan 2z. Namun, setiap derivasi dalam ad(a) memetakan z ke [a,z] = 0 karena z sentral. Karena Dz = 2z ≠ 0, D bukan derivasi dalam. Latihan: Apakah D dapat menjadi derivasi dalam jika Dz ≠ 0 sementara z tetap sentral? (Kunci: Tidak, sebab ad(a)(z) = [a,z] = 0 untuk setiap a.)</p>
+<p>Contoh terhitung: Jika v = 2x + 3y + 5z, maka [v,x] = −3z dan [v,y] = 2z, sehingga v bukan anggota pusat. Untuk v = 5z, kedua kurung itu dan [5z,z] nol. Maka semua vektor pusat adalah kelipatan z dan dimensi Z(H) = 1. Identitas Jacobi berlaku karena setiap kurung merupakan kelipatan z yang sentral, sehingga semua sukunya nol. Latihan: Apakah 4x − 2y + 7z berada di pusat? (Kunci: Tidak; kurungnya dengan x ialah 2z dan dengan y ialah 4z.)</p>
 <h4>Batas Cakupan</h4>
-<p>Argumen memakai struktur H, pusat ℚz, dan medan berkarakteristik nol. Kesimpulan tentang D tidak otomatis berlaku untuk derivasi lain atau aljabar Lie lain.</p>
+<p>Medan ialah ℚ atau ℂ dan ruang berdimensi hingga. Kurung harus berganti-tanda dan memenuhi Jacobi; anti-simetris saja tidak cukup. H bukan klasifikasi semua aljabar Lie.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-08E, B30-11E, B30-19A; Pemakai: B30-19E; Orientasi: Gunakan aturan derivasi dan perilaku pemetaan pada pusat untuk membedakan derivasi dalam dari derivasi lain; Catatan: ID B30-19D; D memenuhi aturan derivasi, tetapi bukan derivasi dalam; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1–§3) dan Bab II (§6–§7); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1–4, 6–7.</p>
+<p>Prasyaratnya definisi aljabar Lie dan kurung matriks. Subbab berikut membedakan deret turunan dari deret pusat bawah melalui H dan aljabar Borel berdimensi dua. Kesimpulan tentang pusat tidak berlaku pada struktur lain tanpa bukti.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1–§4, §6–§7; Erdmann &amp; Wildon (2006) Bab 1–6.</p>
 </details>
-
+<details>
+<summary><h3>B. Berkas ringkasan dua deret</h3></summary>
+<p><strong>Catatan:</strong> Pada aljabar Borel berdimensi dua B, dengan basis h, e dan [h,e] = e, berlaku B′ = ℚe dan B″ = 0. Panjang deret turunannya 2, yakni B, B′, lalu 0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung dan membandingkan deret turunan serta deret pusat bawah, lalu membedakan keterpecahan dari nilpotensi pada contoh ini.</p>
+<h4>Poin bahasan</h4>
+<p>Bandingkan B dan H, hitung kedua deret, dan jelaskan mengapa keterpecahan tidak selalu berarti nilpotensi.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Deret turunan: L⁽⁰⁾ = L dan L⁽ⁱ⁺¹⁾ = [L⁽ⁱ⁾, L⁽ⁱ⁾]. Deret pusat bawah: γ₁(L) = L dan γᵢ₊₁(L) = [L, γᵢ(L)]. Aljabar terpecahkan jika deret turunannya mencapai nol, dan nilpoten jika deret pusat bawahnya mencapai nol.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Untuk B, B′ = [B,B] = ℚe. Langkah 2: B″ = [ℚe,ℚe] = 0; deret turunannya berakhir setelah dua perubahan. Langkah 3: γ₂(B) = ℚe dan γ₃(B) = [B,ℚe] = ℚe, sehingga deret pusat bawah tidak mencapai nol.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Dimensi deret turunan B ialah 2, 1, 0, sedangkan dimensi deret pusat bawahnya 2, 1, 1, … karena [h,e] = e. Jadi B terpecahkan, tetapi tidak nilpoten. Untuk H pada subbab A, kedua deret berdimensi 3, 1, 0 karena [H,H] = ℚz dan [H,ℚz] = 0. Kedua deret memberi informasi berbeda. Latihan: Tentukan dimensi B′ dan B″, lalu simpulkan apakah B nilpoten. (Kunci: Dimensinya 1 dan 0; B tidak nilpoten karena γᵢ(B) = ℚe untuk setiap i ≥ 2.)</p>
+<h4>Batas Cakupan</h4>
+<p>Kesimpulan hanya berlaku untuk kurung B dan H yang dinyatakan. Kriteria umum keterpecahan atau nilpotensi tidak dibahas; contoh berdimensi dua bukan pembuktian bagi aljabar lain.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A menyediakan H sebagai pembanding. Sebelum membahas representasi, catat terpisah sifat aljabar yang mendasari aksi dan dimensi ruang yang dikenai aksi.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1–§4, §6–§7; Erdmann &amp; Wildon (2006) Bab 1–6.</p>
+</details>
+<details>
+<summary><h3>C. Berkas ringkasan representasi polinomial</h3></summary>
+<p><strong>Catatan:</strong> Untuk aksi sl(2,ℂ) pada polinomial homogen berderajat dua, gunakan P₂ = rentang{x², xy, y²}, berdimensi 3. Ketakteruraian yang disebut di sini hanya merujuk pada aksi berikut di atas ℂ.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menentukan dimensi P₂ dengan menghitung monomial basis dan memeriksa relasi operator pada contoh.</p>
+<h4>Poin bahasan</h4>
+<p>Tuliskan aksi e, f, h pada derajat dua, periksa relasinya, hitung dimensi, dan kenali peran bobot.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Ambil e = x∂/∂y, f = y∂/∂x, dan h = x∂/∂x − y∂/∂y. Operator bekerja pada polinomial. Basis P₂ ialah x², xy, y². Relasinya [h,e] = 2e, [h,f] = −2f, dan [e,f] = h.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Terapkan e, f, h pada setiap vektor basis dengan aturan turunan polinomial. Langkah 2: Periksa relasi, misalnya [h,e](x²) = 0 = 2e(x²), lalu periksa pada xy dan y² serta dua relasi lainnya. Langkah 3: Ketiga vektor basis bebas linear, jadi dimensi P₂ = 1 + 1 + 1 = 3.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: e(x²) = 0, e(xy) = x², e(y²) = 2xy; f(x²) = 2xy, f(xy) = y², f(y²) = 0; h(x²) = 2x², h(xy) = 0, h(y²) = −2y². Matriks e pada basis tersebut memiliki kolom (0,0,0), (1,0,0), (0,2,0), sehingga e³ = 0. Karena x², xy, y² bebas linear dan merentang P₂, dimensinya tepat 3. Latihan: Hitung e(3xy + 2y²). (Kunci: 3x² + 4xy.)</p>
+<h4>Batas Cakupan</h4>
+<p>Pembahasan terbatas pada polinomial homogen berderajat dua, aksi yang ditetapkan, dan medan ℂ. Ini tidak menyatakan bahwa setiap representasi tiga dimensi serupa atau hasilnya berlaku pada setiap medan.</p>
+<h4>Keterkaitan</h4>
+<p>Representasi merupakan homomorfisme aljabar Lie ke aljabar operator linear. Subbab D beralih ke derivasi aljabar Heisenberg; bedakan kedua jenis peta berdasarkan domain dan syaratnya.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1–§4, §6–§7; Erdmann &amp; Wildon (2006) Bab 1–6.</p>
+</details>
+<details>
+<summary><h3>D. Berkas ringkasan derivasi luar</h3></summary>
+<p><strong>Catatan:</strong> Pada H dengan [x,y] = z, tetapkan D(x) = x, D(y) = y, dan D(z) = 2z. Peta ini merupakan derivasi: koefisien z pada D([x,y]) ialah 2, sesuai aturan Leibniz.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Memeriksa aturan derivasi pada [x,y] dan menunjukkan bahwa D bukan derivasi dalam.</p>
+<h4>Poin bahasan</h4>
+<p>Tetapkan D pada basis H, periksa aturan Leibniz, lalu bandingkan derivasi dengan derivasi dalam melalui tindakan pada pusat.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Peta linear D merupakan derivasi jika D([u,v]) = [D(u),v] + [u,D(v)] untuk semua u, v. Derivasi dalam ialah ad(a)(u) = [a,u] untuk suatu a dalam H. Karena z sentral, setiap derivasi dalam bernilai nol pada z.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Untuk x,y, D([x,y]) = D(z) = 2z. Langkah 2: [D(x),y] + [x,D(y)] = [x,y] + [x,y] = 2z. Langkah 3: Untuk pasangan basis lain, kurung yang melibatkan z bernilai nol pada kedua ruas. Dengan linearitas, aturan berlaku untuk semua pasangan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh terhitung: Pada x,y kedua ruas Leibniz bernilai 2z. Pada x,z, ruas kiri D([x,z]) = 0 dan ruas kanan [x,z] + [x,2z] = 0; hasil untuk y,z juga nol. Maka D derivasi. Namun D(z) = 2z ≠ 0, sedangkan ad(a)(z) = [a,z] = 0; jadi D bukan derivasi dalam. Latihan: Jika E(x) = x, E(y) = 0, E(z) = z, apakah E derivasi? (Kunci: Ya. Untuk [x,y], kedua ruas bernilai z; pasangan basis lain memenuhi aturan karena kurung dengan z dan kurung vektor dengan dirinya sendiri nol. Karena E(z) ≠ 0, E bukan derivasi dalam.)</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan menggunakan H dengan basis dan kurung yang tercantum di atas ℚ atau ℂ. Kesimpulan tentang derivasi dalam bergantung pada sentralitas z, bukan klaim tentang semua derivasi aljabar Lie.</p>
+<h4>Keterkaitan</h4>
+<p>Contoh ini menerapkan definisi derivasi dan ideal pusat. Koefisien 2 pada D(z) berasal dari aturan yang ditetapkan. Bedakan pemeriksaan Leibniz dari pemeriksaan apakah derivasi berbentuk ad(a).</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1–§4, §6–§7; Erdmann &amp; Wildon (2006) Bab 1–6.</p>
+</details>
 <details>
 <summary><h3>E. Peta pemilik hasil Lie</h3></summary>
-<p><strong>Catatan:</strong> ID B30-19E; Untuk aljabar Lie abelian berdimensi satu dengan basis t, pemetaan ρ(t) = diag(1,0) pada ℚ<sup>2</sup> menentukan aksi linear. Jejak ρ(t) adalah 1. Aksi aljabar Lie tidak sama dengan representasi grup.</p>
+<p><strong>Catatan:</strong> Peta ini membatasi pemakaian contoh, bukan menggolongkan semua hasil teori Lie. Untuk aljabar Lie satu dimensi berbasis t dengan kurung nol, ρ(t) = diag(1,0) pada ℚ² berjejak 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung jejak operator ρ(t) dan menjelaskan syarat agar ρ menjadi representasi aljabar Lie.</p>
+<p>Memeriksa syarat representasi aljabar Lie satu dimensi dan menghitung jejak operator yang diberikan.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan perhitungan aljabar linear. • Membedakan modul aljabar Lie dari representasi grup. • Membatasi penggunaan istilah diferensial.</p>
+<p>Periksa peta dengan aljabar linear, bedakan modul aljabar Lie dari representasi grup, dan batasi pembahasan turunan pada data yang tersedia.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi aljabar Lie ρ: L → End(V) adalah pemetaan linear yang memenuhi ρ([u,v]) = ρ(u)∘ρ(v) − ρ(v)∘ρ(u). Untuk aljabar abelian, syarat ini mengharuskan operator citra saling komutatif.</p>
+<p>Representasi aljabar Lie ialah homomorfisme ρ dari L ke operator linear dengan ρ([u,v]) = [ρ(u),ρ(v)]. Untuk aljabar satu dimensi ℚt dengan [t,t] = 0, setiap operator ρ(t) memenuhi syarat karena [ρ(t),ρ(t)] = 0. Jejak matriks ialah jumlah entri diagonalnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tulis matriks ρ(t) = diag(1,0) pada basis standar ℚ<sup>2</sup>. Langkah 2: Jumlahkan unsur diagonal, yaitu 1 + 0. Langkah 3: Peroleh tr(ρ(t)) = 1 dan periksa syarat braket pada pasangan basis aljabar.</p>
+<p>Langkah 1: Karena kurung sumber nol, periksa syarat homomorfisme pada pasangan basis t,t. Langkah 2: [ρ(t),ρ(t)] = 0 = ρ([t,t]). Langkah 3: Untuk ρ(t) = diag(1,0), tr(ρ(t)) = 1 + 0 = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Karena aljabar Lie berdimensi satu ini abelian, [t,t] = 0. Komutator matriks ρ(t) dengan dirinya sendiri juga nol, sehingga syarat representasi terpenuhi; jejaknya 1. Latihan: Hitung jejak matriks diag(2,−1) yang ditetapkan sebagai citra t. (Kunci: 2 + (−1) = 1.)</p>
+<p>Contoh terhitung: Ambil A = ρ(t) = ((1,0),(0,0)). Kedua hasil perkalian AA dalam urutan sama, sehingga [A,A] = AA − AA = 0. Karena [t,t] = 0, syarat representasi terpenuhi. Jejak A = 1 + 0 = 1 dan determinannya 1 × 0 = 0. Ini representasi aljabar Lie; tanpa data tambahan, tidak dapat disimpulkan adanya representasi grup. Latihan: Untuk ρ(t) = diag(2,3), hitung jejak dan periksa syarat representasi. (Kunci: Jejak 5; syarat terpenuhi karena [ρ(t),ρ(t)] = 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh hanya menetapkan representasi aljabar Lie pada ruang vektor ℚ<sup>2</sup>. Representasi grup hingga dan aksi lipatan memerlukan kerangka serta hipotesis tersendiri; keduanya tidak disimpulkan dari matriks ini.</p>
+<p>Contoh terbatas pada aljabar Lie satu dimensi berkuruang nol dan operator pada ℚ². Representasi grup, lipatan, dan pengintegrasian representasi tidak dibahas karena memerlukan struktur serta hipotesis tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Alat: B30-19A, B30-19B, B30-19C, B30-19D; Pemakai: pembahasan lanjutan tentang representasi aljabar Lie; Orientasi: Gunakan syarat komutator untuk memeriksa representasi dan pisahkan hasil aljabar Lie dari hasil tentang grup; Catatan: ID B30-19E; jejak ρ(t) adalah 1 dan aljabarnya abelian; Sumber: J. E. Humphreys, Introduction to Lie Algebras and Representation Theory (1972), Bab I (§1–§3) dan Bab II (§6–§7); K. Erdmann &amp; M. J. Wildon, Introduction to Lie Algebras (2006), Bab 1–4, 6–7.</p>
+<p>Subbab A–D memberi contoh pusat, deret, modul, dan derivasi. Peta ini memastikan klaim terikat pada data yang diperiksa; tidak ada contoh yang dengan sendirinya mengklasifikasikan hasil umum.</p>
+<p><strong>Sumber:</strong> Humphreys (1972) §1–§4, §6–§7; Erdmann &amp; Wildon (2006) Bab 1–6.</p>
 </details>
 </details>
