@@ -285,14 +285,14 @@
   <ul>
     <li>Syarat jumlah turunan nol</li>
     <li>Contoh medan tak termampatkan</li>
-    <li>Contoh F = ⟨−y, x, 0⟩</li>
+    <li>Contoh F = ⟨y z, x z, x y⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan berdivergensi nol memiliki jumlah turunan komponennya nol di seluruh titik. Medan seperti itu disebut tak termampatkan dan menjadi contoh penting pada aliran fluida.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung divergensinya, lalu periksa hasilnya nol, kemudian tafsirkan sifat tak termampatkannya, misalnya F = ⟨−y, x, 0⟩.</p>
+  <p>Pertama hitung divergensinya, lalu periksa hasilnya nol, kemudian tafsirkan sifat tak termampatkannya, misalnya F = ⟨y z, x z, x y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi 0 + 0 + 0 = 0 sehingga tak termampatkan. Latihan: periksa F = ⟨−y, x, z⟩. Kunci: div F = 0 + 0 + 1 = 1 ≠ 0, sehingga bukan medan berdivergensi nol.</p>
+  <p>Contoh: F = ⟨y z, x z, x y⟩ berdivergensi 0 + 0 + 0 = 0 sehingga tak termampatkan. Latihan: periksa F = ⟨y z, x z, x y + z⟩. Kunci: div F = 0 + 0 + 1 = 1 ≠ 0, sehingga bukan medan berdivergensi nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti fisis tak termampatkan; sifat itu hanya dibaca dari nilai divergensinya.</p>
   <h4>Keterkaitan</h4>
@@ -735,7 +735,7 @@
     <li>Contoh g(r) = r²</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan radial terskala berbentuk g(r) r dengan g fungsi jarak. Divergensinya memuat suku g dikali tiga ditambah suku turunan g dikali jarak.</p>
+  <p>Medan radial terskala berbentuk g(r) r⃗ dengan g fungsi jarak. Divergensinya memuat suku g dikali tiga ditambah suku turunan g dikali jarak.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu turunkan dengan aturan hasil kali, kemudian sederhanakan hasilnya, misalnya g(r) = r².</p>
   <h4>Contoh &amp; latihan</h4>
@@ -797,14 +797,14 @@
   <ul>
     <li>curl F = ∇ × F</li>
     <li>Determinan tiga baris dengan baris turunan</li>
-    <li>Contoh F = ⟨−y, x, 0⟩</li>
+    <li>Contoh F = ⟨y², x z, x y⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Curl medan F adalah hasil kali vektor operator nabla dengan medan itu. Baris kedua determinan berisi operator turunan, bukan bilangan biasa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun determinan dengan baris i, j, k, lalu baris turunan, kemudian baris komponen medan, misalnya F = ⟨−y, x, 0⟩.</p>
+  <p>Pertama susun determinan dengan baris i, j, k, lalu baris turunan, kemudian baris komponen medan, misalnya F = ⟨y², x z, x y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl ⟨−y, x, 0⟩ = ⟨0, 0, 2⟩ karena turunan silangnya menghasilkan 2. Latihan: hitung curl ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1 − 0, 0 − 0, 0 − 0⟩ = ⟨1, 0, 0⟩.</p>
+  <p>Contoh: curl ⟨y², x z, x y⟩ = ⟨x − x, 0 − y, z − 2y⟩ = ⟨0, −y, z − 2y⟩. Latihan: hitung curl ⟨0, 0, x y⟩. Kunci: curl ⟨0, 0, x y⟩ = ⟨x − 0, 0 − y, 0 − 0⟩ = ⟨x, −y, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas definisi curl melalui sirkulasi kecil; definisi operator dipakai sebagai titik tolak.</p>
   <h4>Keterkaitan</h4>
@@ -909,14 +909,14 @@
   <ul>
     <li>Curl dengan dua komponen nol</li>
     <li>Sumbu putar yang sejajar sumbu koordinat</li>
-    <li>Contoh F = ⟨0, x, 0⟩</li>
+    <li>Contoh F = ⟨z², 0, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian medan memiliki curl dengan hanya satu komponen bukan nol. Keadaan itu menandakan sumbu putarnya sejajar sumbu koordinat yang sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu periksa komponen yang bukan nol, kemudian tentukan sumbu putarnya, misalnya F = ⟨0, x, 0⟩.</p>
+  <p>Pertama hitung curl-nya, lalu periksa komponen yang bukan nol, kemudian tentukan sumbu putarnya, misalnya F = ⟨z², 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨0, x, 0⟩ memiliki curl ⟨0, 0, 1⟩ sehingga sumbu putarnya sejajar sumbu z. Latihan: tentukan sumbu putar F = ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1, 0, 0⟩, sehingga sumbu putarnya sejajar sumbu x.</p>
+  <p>Contoh: F = ⟨z², 0, 0⟩ memiliki curl ⟨0, 2z, 0⟩ sehingga sumbu putarnya sejajar sumbu y (untuk z ≠ 0). Latihan: tentukan sumbu putar F = ⟨0, z², 0⟩ untuk z ≠ 0. Kunci: curl ⟨0, z², 0⟩ = ⟨−2z, 0, 0⟩, sehingga sumbu putarnya sejajar sumbu x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sumbu putar miring; contoh memakai medan dengan curl sejajar sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
@@ -1151,14 +1151,14 @@
   <ul>
     <li>Medan radial dengan fungsi jarak</li>
     <li>Curl nol karena simetri</li>
-    <li>Contoh F = ⟨x, y, 0⟩</li>
+    <li>Contoh F = (x² + y²)⟨x, y, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan berpusat yang komponennya sebanding jarak memiliki curl nol karena tidak ada beda kecepatan yang memutar kincir. Simetri radial menghapus seluruh suku putaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tuliskan komponennya, lalu hitung curl-nya, kemudian periksa hasilnya nol, misalnya F = ⟨x, y, 0⟩.</p>
+  <p>Pertama tuliskan komponennya, lalu hitung curl-nya, kemudian periksa hasilnya nol, misalnya F = (x² + y²)⟨x, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, y, 0⟩ memiliki curl nol sehingga tidak ada putaran lokal. Latihan: hitung curl F = ⟨2x, 2y, 0⟩. Kunci: curl ⟨2x, 2y, 0⟩ = ⟨0, 0, 0⟩.</p>
+  <p>Contoh: F = ⟨x(x² + y²), y(x² + y²), 0⟩ memiliki Q_x − P_y = 2xy − 2xy = 0 sehingga curl-nya ⟨0, 0, 0⟩. Latihan: hitung curl F = ⟨x³, y³, z³⟩. Kunci: seluruh turunan silangnya nol sehingga curl ⟨x³, y³, z³⟩ = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan radial yang bercurl bukan nol pada pusatnya; titik pusat dikecualikan.</p>
   <h4>Keterkaitan</h4>
@@ -1249,9 +1249,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Curl bersifat linear sehingga berlaku pada penjumlahan medan dan perkalian konstanta. Sifat itu memungkinkan perhitungan per suku tanpa menggabungkan medan lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pecah medannya, lalu hitung curl tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩.</p>
+  <p>Pertama pecah medannya, lalu hitung curl tiap suku, kemudian jumlahkan hasilnya, misalnya F = ⟨0, x², 0⟩ dan G = ⟨0, 0, y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl F + curl G untuk F = ⟨x, 0, 0⟩ dan G = ⟨0, y, 0⟩ adalah ⟨0, 0, 0⟩ + ⟨0, 0, 0⟩ = 0. Latihan: hitung curl(2F − 3G) untuk medan yang sama. Kunci: curl(2F − 3G) = 2⟨0, 0, 0⟩ − 3⟨0, 0, 0⟩ = ⟨0, 0, 0⟩.</p>
+  <p>Contoh: curl F + curl G untuk F = ⟨0, x², 0⟩ (bercurl ⟨0, 0, 2x⟩) dan G = ⟨0, 0, y⟩ (bercurl ⟨1, 0, 0⟩) adalah ⟨1, 0, 2x⟩. Latihan: hitung curl(2F − 3G) untuk medan yang sama. Kunci: curl(2F − 3G) = 2⟨0, 0, 2x⟩ − 3⟨1, 0, 0⟩ = ⟨−3, 0, 4x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas curl hasil kali dua medan vektor; bentuk itu hanya disebut sebagai aturan tambahan.</p>
   <h4>Keterkaitan</h4>
@@ -1300,14 +1300,14 @@
   <ul>
     <li>Pergeseran yang tidak mengubah curl</li>
     <li>Penskalaan yang melipatgandakan curl</li>
-    <li>Contoh F = ⟨x − 2, y + 1, 0⟩</li>
+    <li>Contoh F = ⟨−(y − 1), x + 2, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pergeseran peubah tidak mengubah curl, sedangkan penskalaan komponen melipatgandakan nilainya sesuai faktor skala. Kedua sifat itu dipakai untuk menyederhanakan perhitungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tuliskan medan tergeser atau terskalanya, lalu hitung curl-nya, kemudian bandingkan dengan medan asalnya, misalnya F = ⟨x − 2, y + 1, 0⟩.</p>
+  <p>Pertama tuliskan medan tergeser atau terskalanya, lalu hitung curl-nya, kemudian bandingkan dengan medan asalnya, misalnya F = ⟨−(y − 1), x + 2, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x − 2, y + 1, 0⟩ bercurl nol, sama dengan medan ⟨x, y, 0⟩. Latihan: hitung curl medan ⟨2x, 2y, 0⟩ yang komponennya diskalakan dua. Kunci: curl ⟨2x, 2y, 0⟩ = 2⟨0, 0, 0⟩ = ⟨0, 0, 0⟩.</p>
+  <p>Contoh: F = ⟨−(y − 1), x + 2, 0⟩ bercurl ⟨0, 0, 2⟩, sama dengan medan asal ⟨−y, x, 0⟩. Latihan: hitung curl medan G = ⟨0, 2x², 0⟩ yang komponennya diskalakan dua dari ⟨0, x², 0⟩. Kunci: curl ⟨0, 2x², 0⟩ = 2⟨0, 0, 2x⟩ = ⟨0, 0, 4x⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penskalaan peubah bebas; contoh memakai penskalaan nilai komponen.</p>
   <h4>Keterkaitan</h4>
@@ -1356,14 +1356,14 @@
   <ul>
     <li>Titik dengan turunan yang tidak ada</li>
     <li>Medan dengan komponen bernilai mutlak</li>
-    <li>Contoh F = ⟨|x|, 0, 0⟩</li>
+    <li>Contoh F = ⟨0, |x|, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan curl memerlukan komponen yang dapat diturunkan. Pada medan dengan komponen bernilai mutlak, turunannya tidak ada di titik sudut sehingga curl tidak terdefinisi di sana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa kehalusan komponennya, lalu cari titik sudutnya, kemudian tentukan daerah berlakunya aturan, misalnya F = ⟨|x|, 0, 0⟩.</p>
+  <p>Pertama periksa kehalusan komponennya, lalu cari titik sudutnya, kemudian tentukan daerah berlakunya aturan, misalnya F = ⟨0, |x|, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨|x|, 0, 0⟩ tidak memiliki turunan di x = 0 sehingga curl hanya terdefinisi untuk x bukan nol. Latihan: periksa F = ⟨|y|, 0, 0⟩. Kunci: P = |y| tidak terdiferensialkan di y = 0, sehingga curl ⟨|y|, 0, 0⟩ hanya terdefinisi untuk y ≠ 0 (bernilai ⟨0, 0, −1⟩ untuk y > 0 dan ⟨0, 0, 1⟩ untuk y < 0).</p>
+  <p>Contoh: F = ⟨0, |x|, 0⟩ memerlukan turunan Q_x = ∂|x|/∂x yang tidak ada di x = 0, sehingga curl-nya hanya terdefinisi untuk x ≠ 0 (bernilai ⟨0, 0, 1⟩ untuk x > 0 dan ⟨0, 0, −1⟩ untuk x < 0). Latihan: periksa F = ⟨0, 0, |y|⟩. Kunci: R = |y| tidak memiliki turunan R_y di y = 0, sehingga curl ⟨0, 0, |y|⟩ hanya terdefinisi untuk y ≠ 0 (bernilai ⟨1, 0, 0⟩ untuk y > 0 dan ⟨−1, 0, 0⟩ untuk y < 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas turunan lemah; medan yang dipakai selalu halus kecuali pada contoh batas ini.</p>
   <h4>Keterkaitan</h4>
@@ -1398,7 +1398,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Identitas menyatakan bahwa divergensi dari curl setiap medan halus selalu nol. Syaratnya komponen medan memiliki turunan parsial kedua yang kontinu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨y z, x z, x y⟩.</p>
+  <p>Pertama hitung curl-nya, lalu hitung divergensi hasil itu, kemudian periksa hasilnya nol, misalnya F = ⟨x y, y z, z x⟩.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: F = ⟨x y, y z, z x⟩ memiliki curl ⟨−y, −z, −x⟩ yang berdivergensi nol. Latihan: periksa identitas itu pada F = ⟨z², x², y²⟩. Kunci: curl F = ⟨2y, 2z, 2x⟩ dan div(curl F) = 0 + 0 + 0 = 0.</p>
   <h4>Batas Cakupan</h4>
@@ -1633,7 +1633,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan gabungan operatornya, lalu hitung hasilnya, kemudian periksa jenis dan nilainya, misalnya f = x y z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl grad f untuk f = x y z adalah vektor nol, sedangkan Laplasian fungsi itu bernilai 0 juga karena seluruh sukunya turunan campuran. Latihan: hitung Laplasian f = x² + y² + z². Kunci: ∇²f = 2 + 2 + 2 = 6.</p>
+  <p>Contoh: curl grad f untuk f = x y z adalah vektor nol, sedangkan Laplasian fungsi itu bernilai 0 juga karena turunan kedua murninya f_xx = f_yy = f_zz = 0. Latihan: hitung Laplasian f = x² + y² + z². Kunci: ∇²f = 2 + 2 + 2 = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas operator orde tiga; pembahasan dibatasi pada orde dua.</p>
   <h4>Keterkaitan</h4>
@@ -1875,7 +1875,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu periksa ketergantungannya pada jarak, kemudian bandingkan dua medan, misalnya F = ⟨2x, 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x, 2y⟩ berdivergensi 4 sehingga menyebar dua kali lebih kuat daripada medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨2x, 2y, 2z⟩. Kunci: div F = 2 + 2 + 2 = 6.</p>
+  <p>Contoh: F = ⟨2x, 2y⟩ berdivergensi 4 sehingga menyebar dua kali lebih kuat daripada medan ⟨x, y⟩. Latihan: hitung divergensi F = ⟨4x, 4y, 4z⟩. Kunci: div F = 4 + 4 + 4 = 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebaran pada medan yang tidak bersimetri radial; bentuk itu diuji pada latihan.</p>
   <h4>Keterkaitan</h4>
@@ -1931,7 +1931,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensi modelnya, lalu bandingkan dengan sifat aliran yang diamati, kemudian putuskan kesesuaiannya, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi nol sehingga sesuai untuk aliran tertutup. Latihan: periksa model F = ⟨x, −y, 0⟩. Kunci: div F = 1 + (−1) + 0 = 0, sehingga cocok untuk model aliran tak termampatkan.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ berdivergensi nol sehingga sesuai untuk aliran tertutup. Latihan: periksa model F = ⟨−y + 2, x − 1, 0⟩. Kunci: div F = 0 + 0 + 0 = 0, sehingga cocok untuk model aliran tak termampatkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan model dengan data lapangan; contoh memakai data yang sudah disederhanakan.</p>
   <h4>Keterkaitan</h4>
@@ -2052,7 +2052,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl medannya, lalu periksa hasilnya nol, kemudian jelaskan gerak partikelnya, misalnya aliran radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran radial ⟨x, y, 0⟩ bersifat irrotasional sehingga partikelnya tidak berputar pada dirinya. Latihan: periksa aliran ⟨2x, 2y, 0⟩. Kunci: curl ⟨2x, 2y, 0⟩ = ⟨0, 0, 0⟩, sehingga aliran irrotasional.</p>
+  <p>Contoh: aliran F = ⟨3x², 3y², 0⟩ memiliki curl ⟨0, 0, 0⟩ sehingga partikelnya tidak berputar pada dirinya. Latihan: periksa aliran hiperbolik F = ⟨y, x, 0⟩. Kunci: curl ⟨y, x, 0⟩ = ⟨0, 0, 1 − 1⟩ = ⟨0, 0, 0⟩, sehingga aliran irrotasional.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potensial kecepatan; pembahasannya ada pada cabang Mekanika Fluida.</p>
   <h4>Keterkaitan</h4>
@@ -2222,14 +2222,14 @@
   <ul>
     <li>Curl menghasilkan tiga komponen</li>
     <li>Divergensi menghasilkan satu nilai</li>
-    <li>Contoh F = ⟨0, x, 0⟩</li>
+    <li>Contoh F = ⟨2z, 0, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Curl selalu menghasilkan vektor dengan tiga komponen, sedangkan divergensi menghasilkan satu nilai skalar. Kekeliruan jenis hasil membuat operasi berikutnya tidak dapat dijalankan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa operatornya, lalu tentukan jenis hasilnya, kemudian lengkapi komponen yang hilang, misalnya F = ⟨0, x, 0⟩.</p>
+  <p>Pertama periksa operatornya, lalu tentukan jenis hasilnya, kemudian lengkapi komponen yang hilang, misalnya F = ⟨2z, 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl F = ⟨0, x, 0⟩ adalah ⟨0, 0, 1⟩, bukan 1. Latihan: lengkapi penulisan curl medan ⟨0, 0, y⟩. Kunci: curl ⟨0, 0, y⟩ = ⟨1, 0, 0⟩ (ditulis lengkap sebagai vektor tiga komponen).</p>
+  <p>Contoh: curl F = ⟨2z, 0, 0⟩ adalah ⟨0, 2, 0⟩, bukan 2. Latihan: lengkapi penulisan curl medan ⟨0, 3z, 0⟩. Kunci: curl ⟨0, 3z, 0⟩ = ⟨−3, 0, 0⟩ (ditulis lengkap sebagai vektor tiga komponen).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi curl pada ruang dua dimensi; bentuk bidang selalu ditulis dengan komponen z.</p>
   <h4>Keterkaitan</h4>
@@ -2341,16 +2341,16 @@
   <p>Pembaca mampu membandingkan pola medan, lalu menebak divergensinya sebelum menghitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pola seragam, radial, sirkular</li>
-    <li>Penebakan sebelum hitung</li>
-    <li>Contoh tiga medan berbeda</li>
+    <li>Pola campuran berdimensi berbeda</li>
+    <li>Penebakan koefisien tak bulat</li>
+    <li>Contoh medan campuran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan ini meminta penebakan divergensi berdasarkan pola sebelum menghitung. Tebakan yang tepat mempercepat pemeriksaan hasil.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali polanya, lalu tebak divergensinya, kemudian hitung untuk memastikan, misalnya tiga medan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan seragam ⟨3, −2, 1⟩ berdivergensi 0, radial ⟨x, y, z⟩ bernilai 3, dan sirkular ⟨−y, x, 0⟩ bernilai 0. Latihan: tebak divergensi medan ⟨4x, 4y, 0⟩. Kunci: tebakan pola radial bidang berskala 4 memberi div F = 4 × 2 = 8 (tepat).</p>
+  <p>Contoh: medan campuran ⟨0,5x, −0,5y, z⟩ berdivergensi 0,5 − 0,5 + 1 = 1 dan medan ⟨−2y, 2x, 3z⟩ berdivergensi 0 + 0 + 3 = 3. Latihan: tebak divergensi medan ⟨−y, x + 2z, 4z⟩ sebelum menghitung. Kunci: suku silang −y dan x menyumbang 0 sedangkan komponen z menyumbang 4, sehingga tebakan div F = 0 + 0 + 4 = 4 (tepat).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pola gabungan; bentuk itu diperiksa pada Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -2548,14 +2548,14 @@
   <ul>
     <li>Penyusunan komponen sederhana</li>
     <li>Pemeriksaan dengan perhitungan curl</li>
-    <li>Contoh curl tetap ⟨0, 0, 2⟩</li>
+    <li>Contoh curl tetap ⟨0, 2, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan ini meminta penyusunan medan yang curl-nya diketahui. Medan hasil susunan diperiksa dengan menghitung curl-nya kembali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pilih bentuk komponennya, lalu sesuaikan selisih turunannya, kemudian periksa hasilnya, misalnya curl tetap ⟨0, 0, 2⟩.</p>
+  <p>Pertama pilih bentuk komponennya, lalu sesuaikan selisih turunannya, kemudian periksa hasilnya, misalnya curl tetap ⟨0, 2, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩ memiliki curl ⟨0, 0, 2⟩ sehingga cocok untuk permintaan itu. Latihan: susun medan bercurl tetap ⟨0, 0, −4⟩. Kunci: contoh sederhana adalah F = ⟨2y, −2x, 0⟩ (atau ⟨0, −4x, 0⟩) yang bercurl ⟨0, 0, −4⟩.</p>
+  <p>Contoh: medan ⟨z, 0, −x⟩ memiliki curl ⟨0, 1 − (−1), 0⟩ = ⟨0, 2, 0⟩ sehingga cocok untuk permintaan itu. Latihan: susun medan bercurl tetap ⟨0, 0, −4⟩. Kunci: contoh sederhana adalah F = ⟨2y, −2x, 0⟩ (atau ⟨0, −4x, 0⟩) yang bercurl ⟨0, 0, −4⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketunggalan medan; banyak medan memiliki curl yang sama.</p>
   <h4>Keterkaitan</h4>
@@ -2790,14 +2790,14 @@
   <ul>
     <li>Acuan nilai divergensi dan curl</li>
     <li>Perbandingan hasil dengan acuan</li>
-    <li>Contoh acuan 4 dan 2</li>
+    <li>Contoh acuan div 4 dan curl ⟨0, 0, 2⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Acuan analitik kasus berupa nilai divergensi dan curl yang sudah diketahui dari pola bakunya. Perbandingan hasil dengan acuan itu menjadi verifikasi utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama catat nilai acuannya, lalu bandingkan hasil hitung, kemudian tandai selisihnya, misalnya acuan 4 dan 2.</p>
+  <p>Pertama catat nilai acuannya, lalu bandingkan hasil hitung, kemudian tandai selisihnya, misalnya acuan div 4 dan curl ⟨0, 0, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil divergensi 4 dan curl 2 pada model kasus sesuai acuan pola 2r dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩. Kunci: untuk F = ⟨−y, x⟩, div F = 0 dan curl F = ⟨0, 0, 2⟩, cocok dengan acuan putaran tegar tanpa pancaran.</p>
+  <p>Contoh: hasil divergensi 4 dan curl ⟨0, 0, 2⟩ pada model kasus sesuai acuan pola 2r dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩. Kunci: untuk F = ⟨−y, x⟩, div F = 0 dan curl F = ⟨0, 0, 2⟩, cocok dengan acuan putaran tegar tanpa pancaran.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas acuan untuk model tak linear; kasus memakai acuan pola baku.</p>
   <h4>Keterkaitan</h4>
@@ -2825,7 +2825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca tanda divergensinya, lalu arah curl-nya, kemudian simpulkan sifat alirannya, misalnya aliran berpilin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: divergensi positif 4 dan curl 2 menandakan aliran yang memancar sekaligus berpilin. Latihan: tafsirkan model dengan divergensi 0 dan curl −3. Kunci: divergensi 0 menandakan aliran tak termampatkan (tanpa sumber/serapan bersih) dan curl −3 menandakan putaran lokal searah jarum jam.</p>
+  <p>Contoh: divergensi positif 4 dan curl ⟨0, 0, 2⟩ menandakan aliran yang memancar sekaligus berpilin. Latihan: tafsirkan model dengan divergensi 0 dan curl ⟨0, 0, −3⟩. Kunci: divergensi 0 menandakan aliran tak termampatkan (tanpa sumber/serapan bersih) dan komponen z curl −3 menandakan putaran lokal searah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dinamika fluida lanjutan; tafsiran dibatasi pada kedua operator itu.</p>
   <h4>Keterkaitan</h4>
@@ -2853,7 +2853,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan modelnya, lalu hasil kedua operator, kemudian verifikasinya, dan terakhir tafsirannya, misalnya laporan model gabungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan memuat F = ⟨2x − y, x + 2y⟩, divergensi 4, curl 2, verifikasi acuan, dan tafsiran aliran berpilin. Latihan: susun laporan untuk model F = ⟨3x, 3y⟩. Kunci: model F = ⟨3x, 3y⟩; div F = 6, curl F = ⟨0, 0, 0⟩; verifikasi: cocok dengan acuan pola radial 3⟨x, y⟩ (3 × 2 = 6); tafsiran: aliran memancar murni keluar merata tanpa putaran lokal.</p>
+  <p>Contoh: laporan memuat F = ⟨2x − y, x + 2y⟩, divergensi 4, curl ⟨0, 0, 2⟩, verifikasi acuan, dan tafsiran aliran berpilin. Latihan: susun laporan untuk model F = ⟨3x, 3y⟩. Kunci: model F = ⟨3x, 3y⟩; div F = 6, curl F = ⟨0, 0, 0⟩; verifikasi: cocok dengan acuan pola radial 3⟨x, y⟩ (3 × 2 = 6); tafsiran: aliran memancar murni keluar merata tanpa putaran lokal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
