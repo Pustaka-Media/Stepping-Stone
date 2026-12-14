@@ -2,3090 +2,2918 @@
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Keterbagian dan Sisa" menguraikan rangkaian bab berikut: arti keterbagian; pembagian bersisa; keterbagian oleh dua dan lima; keterbagian oleh sepuluh dan seratus; keterbagian oleh tiga; keterbagian oleh sembilan; keterbagian oleh empat dan delapan; keterbagian oleh enam dan dua belas — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi yang sama — Buku 11 ("Kelipatan dan KPK dalam Jadwal"); Buku 12 ("Faktor dan Faktorisasi Prima") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku <em>Keterbagian dan Sisa</em> membahas secara khusus relasi habis dibagi ($a \mid b$), Algoritma Pembagian bilangan bulat ($a = bq + r$ dengan $0 \le r &lt; b$), aturan uji keterbagian untuk pembagi $2$ hingga $15$ serta pangkat $2$ dan $5$, pengenalan aritmetika sisa (kekongruenan modulo $m$), siklus sisa pangkat, serta penerapannya pada waktu, kalender, pengemasan, dan digit periksa. Pembahasan kelipatan persekutuan terkecil (KPK) dan penjadwalan berkala diserahkan ke Buku 11 (<em>Kelipatan dan KPK dalam Jadwal</em>), sedangkan faktorisasi prima, FPB, dan sifat bilangan prima dibahas tuntas pada Buku 12 (<em>Faktor dan Faktorisasi Prima</em>).</p>
 
 <details>
-<summary><h2>Bab 1: Arti keterbagian</h2></summary>
+<summary><h2>Bab 1: Pengertian Keterbagian Bilangan Bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui habis dibagi tanpa sisa; Sisa nol; Contoh dan bukan contoh; Menulis pernyataan keterbagian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun fondasi formal mengenai arti satu bilangan bulat membagi bilangan bulat lain tanpa sisa, lengkap dengan notasi standar dan sifat-sifat dasarnya.</p>
 
   <details>
-  <summary><h3>A. Habis dibagi tanpa sisa</h3></summary>
+  <summary><h3>A. Definisi habis dibagi dan notasi a | b</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada makna formal relasi keterbagian dan pembacaan notasi $a \mid b$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat habis dibagi tanpa sisa secara berurutan dan tidak melompat langkah.</p>
+  <p>Memahami definisi tepat $a \mid b$ dan membedakan peran pembagi dengan bilangan yang dibagi.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti keterbagian yang menjadi perhatian di sini ialah habis dibagi tanpa sisa</li>
-    <li>Keterampilan menyelesaikan soal "hitung 17÷2" sampai memperoleh kunci hasil bagi 8 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pengertian bilangan bulat $b$ habis dibagi oleh $a \ne 0$; bentuk ekuivalen $b = ak$ untuk suatu bilangan bulat $k$; empat cara membaca $a \mid b$ ($a$ membagi $b$, $a$ pembagi $b$, $b$ kelipatan $a$, $b$ habis dibagi $a$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk bilangan bulat a dan b yang tidak nol, b membagi a bila a = bk untuk suatu bilangan bulat k; pada pembagian bersisa, sisa nol menandai keterbagian.</p>
+  <p>Notasi $a \mid b$ berarti $a$ membagi $b$ ($a, b \in \mathbb{Z}, a \ne 0$). Garis tegak $\mid$ adalah pernyataan relasi (benar atau salah), bukan tanda operasi pembagian $b / a$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur habis dibagi tanpa sisa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 2 terdekat tanpa melebihi 15 ialah 2×7 = 14; sesudah itu sisa = 15 − 14 = 1, lebih kecil dari pembagi 2; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Uji keterbagian dilakukan dengan mencari bilangan bulat $k$ sehingga $b = ak$. Syarat mutlak: $a \ne 0$ karena pembagian dengan nol tidak terdefinisi.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 18 = 3×6 + 0, maka 18 habis dibagi 3 dan sisanya 0. Latihan: Apakah 20 habis dibagi 4? Kunci: ya; 20 = 4×5 + 0.</p>
+  <p>Contoh: $7 \mid 84$ bernilai benar karena $84 = 7 \times 12$ dan $12 \in \mathbb{Z}$. Sebaliknya, $0 \mid 5$ tidak terdefinisi, sedangkan $5 \mid 0$ benar karena $0 = 5 \times 0$. Latihan: Nyatakan benar atau salah beserta nilai $k$: (1) $9 \mid 108$, (2) $13 \mid 0$, (3) $-6 \mid 42$. Kunci: (1) Benar, $k=12$; (2) Benar, $k=0$; (3) Benar, $k=-7$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas habis dibagi tanpa sisa; kelanjutannya pada "Sisa nol" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada definisi dasar relasi keterbagian pada himpunan bilangan bulat $\mathbb{Z}$; belum membahas hasil bagi bersisa maupun pecahan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Sisa nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menjadi landasan langsung bagi Subbab 1.B tentang kasus tak habis dibagi dan dirujuk dalam Burton, *Elementary Number Theory* (2011), Bab 2 (§2.1).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Sisa nol</h3></summary>
+  <summary><h3>B. Pembagian tak habis dibagi dan notasi garis miring</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kasus ketika tidak ada bilangan bulat $k$ yang memenuhi $b = ak$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat sisa nol secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengidentifikasi dan menuliskan pernyataan bahwa suatu bilangan bulat tidak membagi bilangan bulat lainnya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti keterbagian yang menjadi perhatian di sini ialah sisa nol</li>
-    <li>Keterampilan menyelesaikan soal "hitung 38÷4" sampai memperoleh kunci hasil bagi 9 sisa 2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Penggunaan notasi $a \nmid b$; pembuktian bahwa $b$ terletak di antara dua kelipatan berurutan $ak$ dan $a(k+1)$; perbedaan antara hasil desimal dan pernyataan tak habis dibagi.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada sisa nol: Ilustrasinya, 45 = 5×9 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>Notasi $a \nmid b$ dibaca '$a$ tidak membagi $b$'. Secara formal, tidak ada $k \in \mathbb{Z}$ sedemikian sehingga $b = ak$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan sisa nol berjalan runtut: diawali kelipatan 4 terdekat tanpa melebihi 34 ialah 4×8 = 32; diteruskan sisa = 34 − 32 = 2, lebih kecil dari pembagi 4; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Untuk membuktikan $a \nmid b$ (dengan $a > 0$), temukan bilangan bulat $k$ sehingga $ak < b < a(k+1)$. Karena tidak ada bilangan bulat di antara $k$ dan $k+1$, maka $a \nmid b$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 17 = 5×3 + 2 sehingga sisanya 2, sedangkan 15 = 5×3 + 0 bersisa nol. Latihan: Tentukan sisa 22 dibagi 5. Kunci: 2, sebab 22 = 5×4 + 2.</p>
+  <p>Contoh: $8 \nmid 50$ karena $8 \times 6 = 48 < 50 < 56 = 8 \times 7$. Latihan: Tunjukkan bahwa $11 \nmid 95$ dan $4 \nmid (-15)$ dengan mengapit kedua bilangan di antara dua kelipatan berurutan. Kunci: $11 \times 8 = 88 < 95 < 99 = 11 \times 9$; $4 \times (-4) = -16 < -15 < -12 = 4 \times (-3)$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas sisa nol; kelanjutannya pada "Contoh dan bukan contoh" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membuktikan ketidakterbagian tanpa menghitung nilai sisa eksak; perhitungan sisa dibahas pada Bab 2.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Habis dibagi tanpa sisa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh dan bukan contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Melanjutkan Subbab 1.A dan menjadi jembatan menuju Bab 2 tentang Algoritma Pembagian serta Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh dan bukan contoh</h3></summary>
+  <summary><h3>C. Sifat refleksif, transitif, dan pembagi satu serta nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada sifat struktural relasi keterbagian pada himpunan bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh dan bukan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menerapkan sifat refleksif, transitif, serta perilaku khusus bilangan $1$, $-1$, dan $0$ dalam relasi keterbagian.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian keterbagian dipertajam dengan meletakkan contoh bersisa nol di samping bukan contoh yang bersisa</li>
-    <li>Keterampilan menggolongkan 30 terhadap pembagi 7 berdasarkan sisanya, bukan kedekatan bilangannya</li>
-    <li>Kebiasaan menuliskan bentuk a = b×q + r sebelum memutuskan suatu bilangan contoh atau bukan</li>
-  </ul>
+  <p>Bukti $a \mid a$ untuk $a \ne 0$; sifat transitif (jika $a \mid b$ dan $b \mid c$, maka $a \mid c$); identitas $\pm 1 \mid b$ untuk semua $b$; kasus batas $a \mid b$ dan $b \mid a$ yang berimplikasi $a = \pm b$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh dan bukan contoh mempertajam arti keterbagian: contoh memperlihatkan pembagian bersisa nol, bukan contoh memperlihatkan sisa yang tidak nol. Berdampingan, keduanya menunjukkan bahwa sisa adalah penentu satu-satunya.</p>
+  <p>Refleksif: $a \mid a$ ($a \ne 0$). Transitif: $(a \mid b \land b \mid c) \implies a \mid c$. Sifat besar: jika $a \mid b$ dan $b \ne 0$, maka $|a| \le |b|$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua bilangan yang berdekatan, bagi keduanya dengan pembagi yang sama, tulis sisa masing-masing, dan golongkan sebagai contoh atau bukan contoh berdasarkan sisa itu.</p>
+  <p>Pembuktian transitivitas: tulis $b = ak_1$ dan $c = bk_2$, lalu substitusi menjadi $c = (ak_1)k_2 = a(k_1k_2)$. Karena $k_1k_2 \in \mathbb{Z}$, maka $a \mid c$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: terhadap pembagi 6, bilangan 24 adalah contoh karena 24 = 6×4 + 0, sedangkan 25 bukan contoh karena 25 = 6×4 + 1 bersisa 1. Latihan: golongkan 30 terhadap pembagi 7. Kunci: bukan contoh, sebab 30 = 7×4 + 2.</p>
+  <p>Contoh: Diketahui $3 \mid 15$ ($15 = 3 \times 5$) dan $15 \mid 90$ ($90 = 15 \times 6$), maka $3 \mid 90$ dengan $k = 5 \times 6 = 30$. Latihan: Buktikan bahwa jika $a \mid b$ dan $b \ne 0$, maka $|a| \le |b|$. Kunci: $b = ak$ dengan $k \ne 0$ berarti $|k| \ge 1$, sehingga $|b| = |a|\cdot|k| \ge |a|$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh dan bukan contoh; kelanjutannya pada "Menulis pernyataan keterbagian" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas sifat keterbagian satu-jalur dan rantai pembagi tanpa memasuki pohon faktorisasi prima (yang menjadi cakupan Buku 12).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Sisa nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis pernyataan keterbagian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dan bukan contoh ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 3×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Memperluas Subbab 1.A dan mempersiapkan penurunan aturan uji keterbagian komposit pada Bab 8; sejalan dengan Burton (2011), Teorema 2.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis pernyataan keterbagian</h3></summary>
+  <summary><h3>D. Sifat kombinasi linear keterbagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada keterbagian jumlah, selisih, dan kelipatan bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis pernyataan keterbagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menggunakan sifat kombinasi linear untuk menyimpulkan keterbagian tanpa melakukan pembagian langsung.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok arti keterbagian ditinjau khusus lewat menulis pernyataan keterbagian</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Jika $a \mid b$ dan $a \mid c$, maka $a \mid (b + c)$ dan $a \mid (b - c)$; bentuk umum kombinasi linear $a \mid (bx + cy)$ untuk sembarang $x, y \in \mathbb{Z}$; pemecahan bilangan menjadi dua bagian untuk menguji keterbagian.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis pernyataan keterbagian, pengertian pokok arti keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 42 = 6×7 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>Kombinasi linear: $(a \mid b \land a \mid c) \implies a \mid (bx + cy)$ untuk setiap $x, y \in \mathbb{Z}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis pernyataan keterbagian berjalan runtut: diawali 35 = 5×7 + 0, sisa pembagiannya nol, jadi 35 habis dibagi 5; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Tulis $b = ak_1$ dan $c = ak_2$. Maka $bx + cy = ak_1x + ak_2y = a(k_1x + k_2y)$. Jika $a \mid (b+c)$ dan $a \mid b$, otomatis $a \mid c$ karena $c = (b+c) - b$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 35 habis dibagi 5. Pengerjaan: 35 = 5×7 + 0, sisa pembagiannya nol, jadi 35 habis dibagi 5. Latihan: apakah 36 habis dibagi 5? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Tanpa membagi $7.028$ secara penuh, pecah $7.028 = 7.000 + 28$. Karena $7 \mid 7.000$ dan $7 \mid 28$, maka $7 \mid 7.028$. Latihan: Diketahui $17 \mid 1.734$ tidak? Pecah $1.734 = 1.700 + 34$ dan simpulkan. Kunci: $17 \mid 1.700$ ($17 \times 100$) dan $17 \mid 34$ ($17 \times 2$), jadi $17 \mid 1.734$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis pernyataan keterbagian; pokok "Memeriksa dengan perkalian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya menguji keterbagian melalui dekomposisi penjumlahan/pengurangan yang jelas; belum membahas metode pemotongan digit sistematis (Bab 7).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh dan bukan contoh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menulis pernyataan keterbagian ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Karena itu hasil pengerjaan 5×7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Sangat krusial untuk pembuktian aturan keterbagian pada Bab 3 hingga Bab 7 serta dirujuk dalam Sukirman (2010), Sifat Keterbagian.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dengan perkalian</h3></summary>
+  <summary><h3>E. Pernyataan keterbagian pada bilangan positif dan negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada konsistensi tanda positif dan negatif dalam relasi $a \mid b$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa dengan perkalian sebagai bekal menguasai arti keterbagian.</p>
+  <p>Menentukan kebenaran pernyataan keterbagian yang melibatkan bilangan bulat negatif pada pembagi maupun yang dibagi.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama arti keterbagian dibedah dari sisi memeriksa dengan perkalian</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Kesetaraan empat pernyataan: $a \mid b \iff (-a) \mid b \iff a \mid (-b) \iff (-a) \mid (-b)$; makna himpunan pembagi bulat versus pembagi positif.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Tekanan subbab ini ada pada memeriksa dengan perkalian: Ilustrasinya, 27 = 3×9 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 15 = 3×5 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata memeriksa dengan perkalian dalam bab ini. Satu gambaran yang hanya dibahas di sini: 24 = 3×8 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata memeriksa dengan perkalian dalam bab ini.</p>
+  <p>Jika $b = ak$, maka $-b = a(-k) = (-a)k$ dan $b = (-a)(-k)$, dengan $-k \in \mathbb{Z}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa dengan perkalian dapat dibaca dari contoh: pertama 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Untuk menguji $a \mid b$ ketika ada tanda negatif, uji terlebih dahulu $|a| \mid |b|$. Jika benar, maka keempat variasi tandanya juga bernilai benar.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 25 habis dibagi 5. Pengerjaan: 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5. Latihan: apakah 26 habis dibagi 5? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 3, agar ketepatan langkah pembaca teruji. Di perpustakaan kecil, Nina menjumpai persoalan berikut: periksa apakah 9 habis dibagi 3. Pengerjaan: 9 = 3×3 + 0, sisa pembagiannya nol, jadi 9 habis dibagi 3. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Karena $6 \mid 42$ ($42 = 6 \times 7$), maka $-6 \mid 42$ ($k=-7$), $6 \mid -42$ ($k=-7$), dan $-6 \mid -42$ ($k=7$) semuanya benar. Latihan: Tentukan apakah $-12 \mid -96$ dan $9 \mid -115$ benar atau salah. Kunci: $-12 \mid -96$ benar ($k=8$); $9 \mid -115$ salah karena $9 \nmid 115$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan perkalian; kelanjutannya pada "penerapan Habis dibagi tanpa sisa pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada relasi habis dibagi ($r = 0$). Penentuan sisa untuk bilangan negatif dibahas secara khusus pada Subbab 2.C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis pernyataan keterbagian", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Habis dibagi tanpa sisa pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Habis dibagi tanpa sisa pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Habis dibagi tanpa sisa pada soal sehari-hari sebagai bekal menguasai arti keterbagian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti keterbagian yang menjadi perhatian di sini ialah penerapan Habis dibagi tanpa sisa pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "hitung 25÷4" sampai memperoleh kunci hasil bagi 6 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Habis dibagi tanpa sisa pada soal sehari-hari: Ilustrasinya, 25 = 5×5 + 0 menunjukkan keterbagian tanpa sisa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Habis dibagi tanpa sisa pada soal sehari-hari dapat dibaca dari contoh: pertama kelipatan 4 terdekat tanpa melebihi 21 ialah 4×5 = 20; berikutnya sisa = 21 − 20 = 1, lebih kecil dari pembagi 4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 21 ialah 4×5 = 20; sisa = 21 − 20 = 1, lebih kecil dari pembagi 4. Latihan: hitung 25÷4. Kunci: hasil bagi 6 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Habis dibagi tanpa sisa pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembagian bersisa".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian bersisa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Habis dibagi tanpa sisa pada soal sehari-hari adalah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 21÷4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menutup Bab 1 dengan memperluas wawasan dari bilangan cacah ke seluruh $\mathbb{Z}$, sesuai Kemendikbudristek, *Matematika SMP/MTs Kelas VII* (2022), Bab 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pembagian bersisa</h2></summary>
+<summary><h2>Bab 2: Algoritma Pembagian dan Makna Sisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui hasil bagi; Sisa pembagian; Syarat besar sisa; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian bersisa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan Teorema Algoritma Pembagian sebagai landasan formal pembagian bersisa dan pengelompokan bilangan bulat berdasarkan sisanya.</p>
 
   <details>
-  <summary><h3>A. Hasil bagi</h3></summary>
+  <summary><h3>A. Teorema Algoritma Pembagian a = bq + r</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pernyataan teorema dan syarat mutlak rentang sisa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup hasil bagi sebagai bekal menguasai pembagian bersisa.</p>
+  <p>Menjelaskan komponen teorema Algoritma Pembagian serta syarat batas sisa $0 \le r < b$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembagian bersisa yang menjadi perhatian di sini ialah hasil bagi</li>
-    <li>Keterampilan menyelesaikan soal "hitung 26÷5" sampai memperoleh kunci hasil bagi 5 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Bunyi Teorema Algoritma Pembagian untuk $a \in \mathbb{Z}$ dan $b \in \mathbb{Z}^+$; peran dividen ($a$), pembagi ($b$), hasil bagi ($q$), dan sisa ($r$); alasan syarat $0 \le r < b$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Pada subbab ini tekanan diberikan pada hasil bagi: Ilustrasinya, 19÷2 memberi hasil bagi 9 dan menyisakan 1.</p>
+  <p>$a = bq + r$ dengan $q, r \in \mathbb{Z}$ dan $0 \le r < b$ (untuk $b > 0$). Jika $r = 0$, maka $b \mid a$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada hasil bagi dapat dibaca dari contoh: pertama kelipatan 5 terdekat tanpa melebihi 21 ialah 5×4 = 20; berikutnya sisa = 21 − 20 = 1, lebih kecil dari pembagi 5; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pastikan pembagi $b > 0$. Cari kelipatan terbesar dari $b$ yang tidak melebihi $a$, nyatakan sebagai $bq$, lalu hitung sisa $r = a - bq$ dan cek apakah $0 \le r < b$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷5 bersisa. Pengerjaan: kelipatan 5 terdekat tanpa melebihi 21 ialah 5×4 = 20; sisa = 21 − 20 = 1, lebih kecil dari pembagi 5. Latihan: hitung 26÷5. Kunci: hasil bagi 5 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Untuk $a = 89$ dan $b = 12$, kelipatan terbesar $12$ yang $\le 89$ adalah $12 \times 7 = 84$, sehingga $89 = 12(7) + 5$, dengan $q = 7$ dan $r = 5$ ($0 \le 5 < 12$). Latihan: Nyatakan $a = 157$ dengan $b = 15$ dalam bentuk $bq + r$. Kunci: $157 = 15(10) + 7$, $q = 10, r = 7$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya hasil bagi. Materi "Sisa pembagian" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membatasi pembagi $b$ pada bilangan bulat positif ($b > 0$); kasus $b < 0$ disederhanakan ke bentuk $|b|$ sesuai konvensi standar.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Sisa pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Mengisi celah pembagian tak habis pada Subbab 1.B dan merujuk langsung pada Burton (2011), Teorema 2.1 (*The Division Algorithm*).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Sisa pembagian</h3></summary>
+  <summary><h3>B. Penentuan hasil bagi q dan sisa r secara prosedural</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada teknik menghitung $q$ dan $r$ menggunakan pembagian bersusun maupun fungsi lantai.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat sisa pembagian secara berurutan dan tidak melompat langkah.</p>
+  <p>Menghitung pasangan $(q, r)$ secara akurat baik dengan pembagian bersusun maupun pendekatan pembulatan ke bawah.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembagian bersisa yang menjadi perhatian di sini ialah sisa pembagian</li>
-    <li>Keterampilan menyelesaikan soal "hitung 31÷3" sampai memperoleh kunci hasil bagi 10 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kaitan $q = \lfloor a / b \rfloor$ untuk $b > 0$; prosedur pembagian bersusun (porogapit) hingga langkah berhenti pada sisa; interpretasi hasil kalkulator desimal untuk mencari sisa.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Tekanan subbab ini ada pada sisa pembagian: Ilustrasinya, 19÷6 memberi hasil bagi 3 dan menyisakan 1. Satu gambaran yang hanya dibahas di sini: 31÷6 memberi hasil bagi 5 dan menyisakan 1. Dari gambaran itu pembaca melihat wujud nyata sisa pembagian dalam bab ini.</p>
+  <p>$q = \lfloor a / b \rfloor$ dan $r = a - b \lfloor a / b \rfloor$. Pada kalkulator, jika $a / b = q,\text{desimal}$, maka $r = a - b \cdot q$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada sisa pembagian dapat dibaca dari contoh: pertama kelipatan 3 terdekat tanpa melebihi 28 ialah 3×9 = 27; berikutnya sisa = 28 − 27 = 1, lebih kecil dari pembagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah dari kalkulator: (1) bagi $a$ dengan $b$, ambil bagian bulat $q$ (untuk $a \ge 0$); (2) kalikan $b \times q$; (3) kurangkan dari $a$ untuk memperoleh $r$. Jangan mengalikan pecahan desimal yang sudah terpotong secara sembarangan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 28÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 28 ialah 3×9 = 27; sisa = 28 − 27 = 1, lebih kecil dari pembagi 3. Latihan: hitung 31÷3. Kunci: hasil bagi 10 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Menghitung $q$ dan $r$ untuk $1.000 \div 23$. Pembagian menghasilkan $43{,}478\dots$, maka $q = 43$, $23 \times 43 = 989$, dan $r = 1.000 - 989 = 11$. Latihan: Cari $q$ dan $r$ dari $2.549 \div 37$. Kunci: $37 \times 68 = 2.516$, jadi $q = 68$ dan $r = 33$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada sisa pembagian; pokok "Syarat besar sisa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak membahas pembulatan desimal atau hasil bagi pecahan; fokus murni pada $(q, r)$ bilangan bulat.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Hasil bagi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Syarat besar sisa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Melanjutkan Subbab 2.A dan selaras dengan Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5 (*Divide Whole Numbers*).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Syarat besar sisa</h3></summary>
+  <summary><h3>C. Pembagian bilangan bulat negatif oleh pembagi positif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan baku sisa non-negatif ketika dividen $a < 0$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa syarat besar sisa dengan tepat, sebagai bagian dari penguasaan pembagian bersisa.</p>
+  <p>Menentukan $(q, r)$ untuk dividen negatif tanpa melanggar syarat $0 \le r < b$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembagian bersisa yang menjadi perhatian di sini ialah syarat besar sisa</li>
-    <li>Keterampilan menyelesaikan soal "hitung 25÷6" sampai memperoleh kunci hasil bagi 4 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kesalahan umum membual sisa negatif ($-17 = 5(-3) - 2$); penyesuaian $q$ menjadi $\lfloor a/b \rfloor$ yang lebih kecil secara aljabar agar $r \ge 0$; rumus balik $r_{\text{positif}} = b - |r_{\text{negatif}}|$ saat $r_{\text{negatif}} < 0$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Tekanan subbab ini ada pada syarat besar sisa: Ilustrasinya, 11÷2 memberi hasil bagi 5 dan menyisakan 1.</p>
+  <p>Untuk $a < 0$ dan $b > 0$, tetap berlaku $a = bq + r$ dengan $0 \le r < b$. Contoh: $\lfloor -17 / 5 \rfloor = -4$, bukan $-3$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur syarat besar sisa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 6 terdekat tanpa melebihi 19 ialah 6×3 = 18; sesudah itu sisa = 19 − 18 = 1, lebih kecil dari pembagi 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah aman: (1) temukan kelipatan $b$ yang tepat berada di sebelah kiri $a$ pada garis bilangan; (2) pilih kelipatan itu sebagai $bq$; (3) hitung $r = a - bq$ yang pasti berada di $[0, b-1]$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 19÷6 bersisa. Pengerjaan: kelipatan 6 terdekat tanpa melebihi 19 ialah 6×3 = 18; sisa = 19 − 18 = 1, lebih kecil dari pembagi 6. Latihan: hitung 25÷6. Kunci: hasil bagi 4 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Untuk $a = -37$ dan $b = 6$, kelipatan $6$ di bawah $-37$ adalah $-42 = 6(-7)$, sehingga $-37 = 6(-7) + 5$ ($q = -7, r = 5$). Latihan: Tentukan $(q, r)$ untuk $a = -50, b = 8$ dan $a = -24, b = 6$. Kunci: $-50 = 8(-7) + 6$ ($q=-7, r=6$); $-24 = 6(-4) + 0$ ($q=-4, r=0$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya syarat besar sisa. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membatasi pembagi $b > 0$; tidak membahas konvensi sisa negatif pada bahasa pemrograman tertentu secara mendalam.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Sisa pembagian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Mengatasi kerancuan pembagian negatif dari Subbab 1.E dan menjadi syarat mutlak sebelum Bab 9 (Aritmetika Sisa). Rujukan utama: Burton, *Elementary Number Theory* (2011), §2.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Keunikan pasangan (q, r) dan pengelompokan kelas sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada sifat tunggalnya hasil bagi dan sisa serta implikasinya mempartisi $\mathbb{Z}$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Membuktikan keunikan $(q, r)$ dan mengelompokkan seluruh bilangan bulat berdasarkan sisanya terhadap pembagi $b$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembagian bersisa dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 44÷5" sampai memperoleh kunci hasil bagi 8 sisa 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Bukti keunikan: jika $a = bq_1 + r_1 = bq_2 + r_2$, maka $q_1 = q_2$ dan $r_1 = r_2$; partisi $\mathbb{Z}$ menjadi tepat $b$ kelas sisa; bentuk parametrik $2k, 2k+1$ atau $3k, 3k+1, 3k+2$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok pembagian bersisa perlu ditegaskan lebih dulu. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Ilustrasinya, 31÷6 memberi hasil bagi 5 dan menyisakan 1.</p>
+  <p>Setiap $a \in \mathbb{Z}$ hanya masuk ke tepat satu bentuk $bq + r$ untuk $r \in \{0, 1, \dots, b-1\}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: kelipatan 5 terdekat tanpa melebihi 39 ialah 5×7 = 35; dilanjutkan sisa = 39 − 35 = 4, lebih kecil dari pembagi 5; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk membuktikan sifat seluruh bilangan bulat (misal bilangan kuadrat), nyatakan $n = bq + r$ sesuai $b$ yang dipilih, lalu uji masing-masing dari $b$ kasus sisa secara terpisah.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 39÷5 bersisa. Pengerjaan: kelipatan 5 terdekat tanpa melebihi 39 ialah 5×7 = 35; sisa = 39 − 35 = 4, lebih kecil dari pembagi 5. Latihan: hitung 44÷5. Kunci: hasil bagi 8 sisa 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Setiap bilangan bulat berbentuk $3k$, $3k+1$, atau $3k+2$. Jika dikuadratkan, $(3k)^2 = 9k^2$ (sisa 0 bagi 3), $(3k+1)^2 = 3(3k^2+2k)+1$ (sisa 1), $(3k+2)^2 = 3(3k^2+4k+1)+1$ (sisa 1). Jadi bilangan kuadrat tidak pernah bersisa 2 jika dibagi 3. Latihan: Tunjukkan bahwa $n(n+1)$ selalu habis dibagi 2 dengan menguji kasus $n=2k$ dan $n=2k+1$. Kunci: Jika $n=2k$, $2k(2k+1)$ kelipatan 2; jika $n=2k+1$, $(2k+1)(2k+2) = 2(2k+1)(k+1)$ kelipatan 2.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Cerita sisa barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pengenalan kelas sisa masih berbentuk partisi himpunan; aljabar penuh kekongruenan dibahas pada Bab 9.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Syarat besar sisa" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Cerita sisa barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Memperluas Subbab 2.A dan menjadi landasan pembuktian paritas serta sisa kuadrat, merujuk Burton (2011), §2.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Cerita sisa barang</h3></summary>
+  <summary><h3>E. Pemeriksaan hasil pembagian bersisa dengan rumus balik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada verifikasi mandiri agar tidak ada kesalahan hitung pada $(q, r)$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu cerita sisa barang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memeriksa kebenaran hasil pembagian bersisa melalui dua syarat uji sekaligus.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembagian bersisa yang menjadi perhatian di sini ialah cerita sisa barang</li>
-    <li>Keterampilan menyelesaikan soal "hitung 11÷2" sampai memperoleh kunci hasil bagi 5 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
+  <p>Dua syarat mutlak kebenaran: (1) $bq + r = a$ secara eksak; (2) $0 \le r < b$; identifikasi jenis kesalahan dari pelanggaran syarat pertama (salah kali/kurang) atau syarat kedua (hasil bagi $q$ kekecilan/kebesaran).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Tekanan subbab ini ada pada cerita sisa barang: Ilustrasinya, 28÷3 memberi hasil bagi 9 dan menyisakan 1.</p>
+  <p>Validitas $(q, r) \iff (a = bq + r) \land (0 \le r < b)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita sisa barang, langkah yang dilatih ialah: kelipatan 2 terdekat tanpa melebihi 9 ialah 2×4 = 8; dilanjutkan sisa = 9 − 8 = 1, lebih kecil dari pembagi 2; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Lakukan uji dua tahap setelah membagi: cek apakah $r < b$. Jika $r \ge b$, tambah $q$ dengan $\lfloor r/b \rfloor$. Lalu kalikan $bq + r$ dan cocokkan dengan $a$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 9÷2 bersisa. Pengerjaan: kelipatan 2 terdekat tanpa melebihi 9 ialah 2×4 = 8; sisa = 9 − 8 = 1, lebih kecil dari pembagi 2. Latihan: hitung 11÷2. Kunci: hasil bagi 5 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Seorang siswa menulis $145 \div 11$ memberi $q = 12, r = 13$. Cek syarat (1): $11(12) + 13 = 145$ (cocok), tetapi cek syarat (2): $13 \not< 11$ (gagal!). Perbaikan: $13 = 11(1) + 2$, sehingga $q = 13, r = 2$. Latihan: Periksa dan perbaiki hasil $213 \div 14 \rightarrow q = 16, r = -11$. Kunci: $r < 0$ melanggar syarat kedua; perbaikan $q = 15, r = 3$ ($14 \times 15 + 3 = 213$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada cerita sisa barang; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh dua dan lima".</p>
+  <p>Terbatas pada verifikasi aritmetika dasar $a = bq + r$; kesalahan konseptual lanjutan dikumpulkan pada Bab 14.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh dua dan lima". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cerita sisa barang ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Obatnya, pengerjaan 9÷2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Keterbagian oleh dua dan lima</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui melihat angka terakhir; Bilangan genap; Kelipatan lima; Menguji bilangan besar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh dua dan lima sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Melihat angka terakhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu melihat angka terakhir sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh dua dan lima ditinjau khusus lewat melihat angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "uji 1161 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Uji dua dan lima cukup membaca angka terakhir, tanpa membagi seluruh bilangan. Tekanan subbab ini ada pada melihat angka terakhir: Ilustrasinya, 780 berakhiran 0 sehingga lolos uji sepuluh dan dua. Satu gambaran yang hanya dibahas di sini: 1260 berakhiran 0 sehingga lolos uji sepuluh dan dua. Dari gambaran itu pembaca melihat wujud nyata melihat angka terakhir dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur melihat angka terakhir mengikuti alur pengerjaan contohnya sendiri: mula-mula angka terakhirnya 8; sesudah itu genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 1158 habis dibagi 2 dan 5. Pengerjaan: angka terakhirnya 8; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Latihan: uji 1161 terhadap 2 dan 5. Kunci: tidak habis dibagi 2, tidak habis dibagi 5. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Maya di dapur rumah menghadapi keadaan ini: uji apakah 1038 habis dibagi 2 dan 5. Pengerjaan: angka terakhirnya 8; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Keadaan keseharian semacam itu sengaja dipilih agar melihat angka terakhir terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada melihat angka terakhir; pokok "Bilangan genap" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Bilangan genap". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bilangan genap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat bilangan genap secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh dua dan lima dibedah dari sisi bilangan genap</li>
-    <li>Keterampilan menyelesaikan soal "uji 1159 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan genap adalah bilangan yang habis dibagi 2, dikenali dari angka terakhir 0, 2, 4, 6, atau 8. Bilangan yang angka terakhirnya 1, 3, 5, 7, atau 9 adalah bilangan ganjil dan bersisa 1 bila dibagi 2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca angka terakhir bilangan, cocokkan dengan daftar 0, 2, 4, 6, 8, lalu putuskan genap atau ganjil. Bila ragu, bagi dua langsung dan periksa sisanya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tentukan golongan 2.416 dan 3.075. Pengerjaan: 2.416 berakhir 6 sehingga genap; 3.075 berakhir 5 sehingga ganjil. Latihan: tentukan golongan 5.208. Kunci: genap, karena berakhir 8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas bilangan genap; kelanjutannya pada "Kelipatan lima" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Melihat angka terakhir" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kelipatan lima". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kelipatan lima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu kelipatan lima sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh dua dan lima yang menjadi perhatian di sini ialah kelipatan lima</li>
-    <li>Keterampilan menyelesaikan soal "uji 1051 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji dua dan lima cukup membaca angka terakhir, tanpa membagi seluruh bilangan. Pada subbab kelipatan lima, pengertian bab keterbagian oleh dua dan lima itu dipakai dalam keadaan khusus: 660 berakhiran 0 sehingga lolos uji sepuluh dan dua. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kelipatan lima dapat dibaca dari contoh: pertama angka terakhirnya 8; berikutnya genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: Nina berada di dapur rumah dan menjumpai persoalan uji apakah 996 habis dibagi 2 dan 5. Ia menanganinya selangkah demi selangkah: angka terakhirnya 6; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Sesudah berhasil, ia berlatih sendiri dengan soal uji 999 terhadap 2 dan 5. Jawaban yang benar: tidak habis dibagi 2, tidak habis dibagi 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada kelipatan lima; pokok "Menguji bilangan besar" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Bilangan genap" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menguji bilangan besar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menguji bilangan besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji bilangan besar secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh dua dan lima dibedah dari sisi menguji bilangan besar</li>
-    <li>Keterampilan menyelesaikan soal "uji 879 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menguji bilangan besar terhadap 2 dan 5 tetap hanya membaca angka terakhirnya, sebesar apa pun bilangan itu. Angka terakhir 0 membuat bilangan habis dibagi 2 dan 5 sekaligus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tutup seluruh angka selain satuan, baca angka terakhirnya, lalu terapkan uji dua (genap) dan uji lima (0 atau 5). Periksa satu hasil dengan pembagian bersusun pendek.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 48.250 terhadap 2 dan 5. Pengerjaan: angka terakhirnya 0, jadi habis dibagi 2 dan juga habis dibagi 5. Latihan: uji 48.255 terhadap 2 dan 5. Kunci: habis dibagi 5 saja, sebab berakhir 5 dan ganjil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menguji bilangan besar; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Kelipatan lima", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menguji bilangan besar ialah memeriksa angka puluhan untuk uji dua, padahal penentunya angka terakhir. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh dua dan lima dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 839 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil uji keterbagian berarti membuktikan kesimpulan uji cepat dengan pembagian langsung pada satu contoh. Uji memberi dugaan cepat; pembagian memberi kepastian, dan keduanya harus sepakat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil kesimpulan uji yang sudah diperoleh, lakukan pembagian langsung bilangan itu terhadap pembaginya, dan bandingkan sisa yang muncul dengan kesimpulan uji.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa kesimpulan bahwa 1.234 habis dibagi 2 tetapi tidak habis dibagi 5. Pengerjaan: 1.234÷2 = 617 tanpa sisa; 1.234÷5 = 246 sisa 4; sesuai dengan kesimpulan uji angka terakhir 4. Latihan: periksa 2.340 terhadap 2 dan 5. Kunci: habis keduanya, 2.340÷2 = 1.170 dan 2.340÷5 = 468.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Melihat angka terakhir pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji bilangan besar" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Melihat angka terakhir pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab memeriksa hasil adalah memeriksa angka puluhan untuk uji dua, padahal penentunya angka terakhir. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Melihat angka terakhir pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Melihat angka terakhir pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan keterbagian oleh dua dan lima.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh dua dan lima yang menjadi perhatian di sini ialah penerapan Melihat angka terakhir pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uji 539 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Melihat angka terakhir pada soal sehari-hari, pengertian pokok keterbagian oleh dua dan lima perlu ditegaskan lebih dulu. Bilangan habis dibagi 2 bila angka terakhirnya genap, dan habis dibagi 5 bila angka terakhirnya 0 atau 5. Ilustrasinya, 440 berakhiran 0 sehingga lolos uji sepuluh dan dua. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 590 berakhiran 0 sehingga lolos uji sepuluh dan dua, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas penerapan Melihat angka terakhir pada soal sehari-hari tampak ketika 1130 berakhiran 0 sehingga lolos uji sepuluh dan dua. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Melihat angka terakhir pada soal sehari-hari berjalan runtut: diawali angka terakhirnya 6; diteruskan genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 536 habis dibagi 2 dan 5. Pengerjaan: angka terakhirnya 6; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Latihan: uji 539 terhadap 2 dan 5. Kunci: tidak habis dibagi 2, tidak habis dibagi 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: uji apakah 786 habis dibagi 2 dan 5. Pengerjaan: angka terakhirnya 6; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Keadaan tambahan ini memperlihatkan bahwa penerapan Melihat angka terakhir pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Melihat angka terakhir pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Melihat angka terakhir" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Melihat angka terakhir". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Melihat angka terakhir pada soal sehari-hari adalah memeriksa angka puluhan untuk uji dua, padahal penentunya angka terakhir. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Melihat angka terakhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Melihat angka terakhir secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh dua dan lima dibedah dari sisi pemeriksaan hasil pekerjaan tentang Melihat angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "uji 999 terhadap 2 dan 5" sampai memperoleh kunci tidak habis dibagi 2, tidak habis dibagi 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian keterbagian oleh dua dan lima, subbab pemeriksaan hasil pekerjaan tentang Melihat angka terakhir bertumpu pada pengertian berikut. Uji dua dan lima cukup membaca angka terakhir, tanpa membagi seluruh bilangan. Wujudnya terlihat ketika 1170 berakhiran 0 sehingga lolos uji sepuluh dan dua; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Melihat angka terakhir berjalan runtut: diawali angka terakhirnya 6; diteruskan genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di taman dekat rumah menghadapi soal uji apakah 576 habis dibagi 2 dan 5. Penyelesaiannya berjalan sebagai berikut: angka terakhirnya 6; genap sehingga habis dibagi 2, dan tidak berakhir 0 atau 5 sehingga tidak habis dibagi 5. Soal latihan yang sejajar dengannya ialah uji 579 terhadap 2 dan 5. Kunci: tidak habis dibagi 2, tidak habis dibagi 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Melihat angka terakhir; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh sepuluh dan seratus".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Melihat angka terakhir pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh sepuluh dan seratus". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Melihat angka terakhir ialah memeriksa angka puluhan untuk uji dua, padahal penentunya angka terakhir. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menutup Bab 2 dengan kendali mutu perhitungan sebelum masuk ke aturan uji keterbagian cepat pada Bab 3. Rujukan utama: Burton, *Elementary Number Theory* (2011), §2.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Keterbagian oleh sepuluh dan seratus</h2></summary>
+<summary><h2>Bab 3: Keterbagian oleh 2, 5, dan 10</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui angka nol di belakang; Menguji bilangan; Contoh penerapan; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh sepuluh dan seratus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas tiga uji keterbagian paling mendasar yang hanya bergantung pada digit satuan dalam sistem desimal.</p>
 
   <details>
-  <summary><h3>A. Angka nol di belakang</h3></summary>
+  <summary><h3>A. Uji digit satuan untuk pembagi 2 (paritas genap-ganjil)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada syarat digit satuan untuk keterbagian oleh 2.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil angka nol di belakang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan secara instan apakah sebarang bilangan bulat habis dibagi 2 dan mengklasifikasikan paritasnya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sepuluh dan seratus yang menjadi perhatian di sini ialah angka nol di belakang</li>
-    <li>Keterampilan menyelesaikan soal "uji 690 terhadap 100" sampai memperoleh kunci tidak habis dibagi 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Himpunan digit satuan bilangan genap $\{0, 2, 4, 6, 8\}$ dan ganjil $\{1, 3, 5, 7, 9\}$; paritas bilangan negatif (misal $-14$ tetap genap); ketidakbergantungan pada digit di sebelah kiri satuan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nol di belakang bilangan menandai kelipatan sepuluh, seratus, dan seterusnya. Tekanan subbab ini ada pada angka nol di belakang: Ilustrasinya, 1230 berakhiran 0 sehingga lolos uji sepuluh dan dua.</p>
+  <p>$2 \mid n \iff d_0 \in \{0, 2, 4, 6, 8\}$, dengan $d_0$ adalah digit satuan dari $n$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk angka nol di belakang, langkah yang dilatih ialah: angka terakhir 590 ialah 0 sehingga habis dibagi 10; dilanjutkan dua angka terakhirnya 90 bukan 00 sehingga tidak habis dibagi 100; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Abaikan seluruh digit kecuali digit paling kanan ($d_0$). Periksa apakah $d_0$ habis dibagi 2. Untuk bilangan negatif, uji nilai mutlaknya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 590 terhadap 10 dan 100. Pengerjaan: angka terakhir 590 ialah 0 sehingga habis dibagi 10; dua angka terakhirnya 90 bukan 00 sehingga tidak habis dibagi 100. Latihan: uji 690 terhadap 100. Kunci: tidak habis dibagi 100. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Pada bilangan $9.876.542$, digit satuannya $2$, sehingga $2 \mid 9.876.542$. Pada $-3.005$, satuannya $5$, sehingga $2 \nmid -3.005$. Latihan: Tentukan mana yang habis dibagi 2: $418$, $1.999$, $-200$, $77.774$. Kunci: $418, -200, 77.774$ habis dibagi 2; $1.999$ tidak.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya angka nol di belakang. Materi "Menguji bilangan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya menguji pembagi 2 pada representasi basis 10; uji paritas pada basis lain (seperti biner) dibahas di Buku 09.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menguji bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menerapkan konsep Bab 1 dan selaras dengan Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 (*Divisibility Tests*).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menguji bilangan</h3></summary>
+  <summary><h3>B. Uji digit satuan untuk pembagi 5</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada syarat digit satuan $0$ atau $5$ untuk keterbagian oleh 5.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menguji bilangan sebagai bekal menguasai keterbagian oleh sepuluh dan seratus.</p>
+  <p>Menguji keterbagian bilangan bulat oleh 5 dalam satu kali lihat pada digit terakhir.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sepuluh dan seratus yang menjadi perhatian di sini ialah menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 860 terhadap 100" sampai memperoleh kunci tidak habis dibagi 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Syarat $d_0 \in \{0, 5\}$; alasan mengapa kelipatan 5 selalu berakhiran 0 atau 5; hubungan himpunan kelipatan 10 sebagai himpunan bagian dari kelipatan 5.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan habis dibagi 10 bila angka terakhirnya 0, dan habis dibagi 100 bila dua angka terakhirnya 00. Tekanan subbab ini ada pada menguji bilangan: Ilustrasinya, 1280 berakhiran 0 sehingga lolos uji sepuluh dan dua.</p>
+  <p>$5 \mid n \iff d_0 = 0 \text{ atau } d_0 = 5$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menguji bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula angka terakhir 760 ialah 0 sehingga habis dibagi 10; sesudah itu dua angka terakhirnya 60 bukan 00 sehingga tidak habis dibagi 100; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Periksa digit paling kanan ($d_0$). Jika bernilai $0$ atau $5$, bilangan habis dibagi 5; jika bernilai lain, bilangan tidak habis dibagi 5.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 760 terhadap 10 dan 100. Pengerjaan: angka terakhir 760 ialah 0 sehingga habis dibagi 10; dua angka terakhirnya 60 bukan 00 sehingga tidak habis dibagi 100. Latihan: uji 860 terhadap 100. Kunci: tidak habis dibagi 100. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: $64.235$ berakhiran $5$, maka $5 \mid 64.235$. Bilangan $55.552$ meski banyak angka 5 di depan, berakhiran $2$, sehingga $5 \nmid 55.552$. Latihan: Berapakah digit satuan agar $8.43\square$ habis dibagi 5? Kunci: $0$ atau $5$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menguji bilangan; kelanjutannya pada "Contoh penerapan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada pembagi 5; pembagi $25$ dan $125$ yang membutuhkan lebih dari satu digit dibahas pada Bab 4.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Angka nol di belakang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh penerapan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji bilangan karena mengira bilangan berakhiran 5 habis dibagi 10. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Melanjutkan Subbab 3.A dan mempersiapkan kombinasi syarat $2$ dan $5$ pada Subbab 3.C. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh penerapan</h3></summary>
+  <summary><h3>C. Uji akhiran nol untuk pembagi 10</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada syarat keterbagian oleh 10 sebagai irisan uji 2 dan 5.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh penerapan sebagai bekal menguasai keterbagian oleh sepuluh dan seratus.</p>
+  <p>Menentukan keterbagian oleh 10 dan memahami hubungannya dengan uji 2 dan uji 5.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh sepuluh dan seratus ditinjau khusus lewat contoh penerapan</li>
-    <li>Keterampilan menyelesaikan soal "uji 950 terhadap 100" sampai memperoleh kunci tidak habis dibagi 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <p>Syarat $d_0 = 0$; bukti bahwa $10 \mid n \iff (2 \mid n \land 5 \mid n)$; perluasan pola akhiran nol pada kelipatan 100 dan 1.000.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nol di belakang bilangan menandai kelipatan sepuluh, seratus, dan seterusnya. Pada subbab ini tekanan diberikan pada contoh penerapan: Ilustrasinya, 1190 berakhiran 0 sehingga lolos uji sepuluh dan dua.</p>
+  <p>$10 \mid n \iff d_0 = 0$. Lebih umum, $10^k \mid n \iff$ $k$ digit terakhir dari $n$ semuanya $0$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh penerapan, langkah yang dilatih ialah: angka terakhir 850 ialah 0 sehingga habis dibagi 10; dilanjutkan dua angka terakhirnya 50 bukan 00 sehingga tidak habis dibagi 100; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Periksa apakah digit satuan tepat $0$. Jika ya, bilangan otomatis habis dibagi 2, 5, dan 10 sekaligus.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 850 terhadap 10 dan 100. Pengerjaan: angka terakhir 850 ialah 0 sehingga habis dibagi 10; dua angka terakhirnya 50 bukan 00 sehingga tidak habis dibagi 100. Latihan: uji 950 terhadap 100. Kunci: tidak habis dibagi 100. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: $4.320$ berakhiran $0$, sehingga habis dibagi $10$, $5$, dan $2$. Sebaliknya $4.325$ habis dibagi $5$ tetapi tidak habis dibagi $10$. Latihan: Sebutkan semua bilangan di antara $192$ dan $225$ yang habis dibagi $10$. Kunci: $200, 210, 220$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh penerapan; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada basis 10; penghitungan jumlah nol di akhir hasil faktorial ($n!$) tidak dibahas di sini (ranah Buku 12).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menguji bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh penerapan ialah mengira bilangan berakhiran 5 habis dibagi 10. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menggabungkan Subbab 3.A dan 3.B serta merujuk pada OpenStax *Prealgebra 2e* (2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
+  <summary><h3>D. Pembuktian aljabar berbasis penguraian 10k + d0</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada alasan matematis di balik aturan digit satuan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa kesalahan lazim dengan tepat, sebagai bagian dari penguasaan keterbagian oleh sepuluh dan seratus.</p>
+  <p>Membuktikan mengapa uji 2, 5, dan 10 cukup memeriksa digit satuan saja.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh sepuluh dan seratus ditinjau khusus lewat kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "uji 930 terhadap 100" sampai memperoleh kunci tidak habis dibagi 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
+  <p>Representasi sebarang bilangan bulat non-negatif $n = 10k + d_0$ dengan $0 \le d_0 \le 9$; penerapan sifat kombinasi linear (Subbab 1.D) karena $2 \mid 10$, $5 \mid 10$, dan $10 \mid 10$; alasan mengapa aturan digit satuan gagal untuk pembagi 3 atau 7.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 10 bila angka terakhirnya 0, dan habis dibagi 100 bila dua angka terakhirnya 00. Pada subbab ini tekanan diberikan pada kesalahan lazim: Ilustrasinya, 780 berakhiran 0 sehingga lolos uji sepuluh dan dua.</p>
+  <p>$n = 10k + d_0$. Untuk $p \in \{2, 5, 10\}$, karena $p \mid 10k$, maka $p \mid n \iff p \mid d_0$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kesalahan lazim mengikuti alur pengerjaan contohnya sendiri: mula-mula angka terakhir 830 ialah 0 sehingga habis dibagi 10; sesudah itu dua angka terakhirnya 30 bukan 00 sehingga tidak habis dibagi 100; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Tulis bilangan $n$ dengan memisahkan digit satuan: $n = 10 \times (\text{digit sisa}) + d_0$. Gunakan fakta bahwa $10$ kelipatan $2$, $5$, dan $10$ untuk menyimpulkan keterbagian hanya ditentukan oleh $d_0$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 830 terhadap 10 dan 100. Pengerjaan: angka terakhir 830 ialah 0 sehingga habis dibagi 10; dua angka terakhirnya 30 bukan 00 sehingga tidak habis dibagi 100. Latihan: uji 930 terhadap 100. Kunci: tidak habis dibagi 100. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: $4.738 = 10(473) + 8$. Karena $2 \mid 10(473)$, maka keterbagian $4.738$ oleh 2 bergantung penuh pada $8$. Namun untuk pembagi 3, $3 \nmid 10$, sehingga $3 \mid 10(473) + 8$ tidak dapat diputuskan dari $8$ saja. Latihan: Tunjukkan dengan bentuk $10k + d_0$ bahwa jika $5 \mid n$, maka $d_0 \in \{0, 5\}$. Kunci: $5 \mid (10k + d_0)$ dan $5 \mid 10k$ memaksa $5 \mid d_0$; satu-satunya digit $0 \le d_0 \le 9$ yang habis dibagi 5 ialah $0$ dan $5$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas kesalahan lazim; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Pembuktian dikhususkan untuk $10^1$; generalisasi ke $10^2$ dan $10^3$ dilanjutkan pada Bab 4.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh penerapan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menghubungkan Subbab 1.D dengan Bab 3 dan menjadi model pembuktian bagi seluruh uji keterbagian pada Bab 4–6. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Sisa pembagian langsung dari digit terakhir untuk 2, 5, dan 10</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada membaca nilai sisa $r$ secara instan tanpa membagi seluruh bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan sisa pembagian bilangan bulat positif terhadap $2$, $5$, dan $10$ langsung dari digit satuannya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sepuluh dan seratus yang menjadi perhatian di sini ialah memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 1240 terhadap 100" sampai memperoleh kunci tidak habis dibagi 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Sisa bagi 2: $0$ untuk genap, $1$ untuk ganjil; sisa bagi 5: $d_0$ jika $d_0 < 5$, dan $d_0 - 5$ jika $d_0 \ge 5$; sisa bagi 10: tepat sama dengan $d_0$; kewaspadaan untuk bilangan negatif.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nol di belakang bilangan menandai kelipatan sepuluh, seratus, dan seterusnya. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 1060 berakhiran 0 sehingga lolos uji sepuluh dan dua.</p>
+  <p>Untuk $n \ge 0$: $n \bmod 10 = d_0$; $n \bmod 5 = d_0 \bmod 5$; $n \bmod 2 = d_0 \bmod 2$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama angka terakhir 1140 ialah 0 sehingga habis dibagi 10; berikutnya dua angka terakhirnya 40 bukan 00 sehingga tidak habis dibagi 100; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Ambil $d_0$. Untuk pembagi 10, $r = d_0$. Untuk pembagi 5, jika $d_0 \ge 5$ kurangi $5$. Untuk bilangan negatif $-n$, hitung sisa positifnya terlebih dahulu ($r_+$), lalu jika $r_+ > 0$ gunakan $b - r_+$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 1140 terhadap 10 dan 100. Pengerjaan: angka terakhir 1140 ialah 0 sehingga habis dibagi 10; dua angka terakhirnya 40 bukan 00 sehingga tidak habis dibagi 100. Latihan: uji 1240 terhadap 100. Kunci: tidak habis dibagi 100. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Bilangan $84.217$ memiliki $d_0 = 7$. Sisa dibagi 10 adalah $7$; sisa dibagi 5 adalah $7 - 5 = 2$; sisa dibagi 2 adalah $1$. Untuk $-84.217$ dibagi 5: sisa positifnya $2$, maka sisa resminya $5 - 2 = 3$ (cek: $-84.217 = 5(-16.844) + 3$). Latihan: Tentukan sisa pembagian $99.348$ oleh $2$, $5$, dan $10$. Kunci: oleh 2 sisa $0$, oleh 5 sisa $3$, oleh 10 sisa $8$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh tiga".</p>
+  <p>Belum menggunakan notasi kekongruenan formal $\equiv$ (diperkenalkan pada Bab 9).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh tiga". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Keterbagian oleh tiga</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menjumlah angka; Menguji bilangan; Contoh bertingkat; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh tiga sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menjumlah angka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menjumlah angka secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh tiga ditinjau khusus lewat menjumlah angka</li>
-    <li>Keterampilan menyelesaikan soal "uji 142 terhadap 3" sampai memperoleh kunci jumlah angkanya 7, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Aturan tiga membaca jumlah angka, bukan angka terakhirnya. Pada subbab ini tekanan diberikan pada menjumlah angka: Ilustrasinya, jumlah angka 384 ialah 15 yang habis dibagi 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjumlah angka, langkah yang dilatih ialah: jumlah angkanya 6; dilanjutkan 6÷3 = 2 tanpa sisa, jadi 141 habis dibagi 3; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 141 habis dibagi 3. Pengerjaan: jumlah angkanya 6; 6÷3 = 2 tanpa sisa, jadi 141 habis dibagi 3. Latihan: uji 142 terhadap 3. Kunci: jumlah angkanya 7, tidak habis dibagi 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menjumlah angka. Materi "Menguji bilangan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menjumlah angka karena memakai angka terakhir untuk uji tiga, padahal yang dijumlahkan seluruh angkanya. Pada pengerjaan 6÷3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menguji bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh tiga ditinjau khusus lewat menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 316 terhadap 3" sampai memperoleh kunci jumlah angkanya 10, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Aturan tiga membaca jumlah angka, bukan angka terakhirnya. Pada subbab ini tekanan diberikan pada menguji bilangan: Ilustrasinya, jumlah angka 378 ialah 18 yang habis dibagi 3. Sisi khas menguji bilangan tampak ketika jumlah angka 225 ialah 9 yang habis dibagi 3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menguji bilangan dapat dibaca dari contoh: pertama jumlah angkanya 9; berikutnya 9÷3 = 3 tanpa sisa, jadi 315 habis dibagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 315 habis dibagi 3. Pengerjaan: jumlah angkanya 9; 9÷3 = 3 tanpa sisa, jadi 315 habis dibagi 3. Latihan: uji 316 terhadap 3. Kunci: jumlah angkanya 10, tidak habis dibagi 3. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji bilangan. Materi "Contoh bertingkat" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjumlah angka" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji bilangan ialah memakai angka terakhir untuk uji tiga, padahal yang dijumlahkan seluruh angkanya. Obatnya, pengerjaan 9÷3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh bertingkat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh tiga yang menjadi perhatian di sini ialah contoh bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "uji 208 terhadap 3" sampai memperoleh kunci jumlah angkanya 10, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Aturan tiga membaca jumlah angka, bukan angka terakhirnya. Tekanan subbab ini ada pada contoh bertingkat: Ilustrasinya, jumlah angka 285 ialah 15 yang habis dibagi 3. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu jumlah angka 327 ialah 12 yang habis dibagi 3; keadaan tersebut menjadi ciri contoh bertingkat pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh bertingkat dapat dibaca dari contoh: pertama jumlah angkanya 9; berikutnya 9÷3 = 3 tanpa sisa, jadi 207 habis dibagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 207 habis dibagi 3. Pengerjaan: jumlah angkanya 9; 9÷3 = 3 tanpa sisa, jadi 207 habis dibagi 3. Latihan: uji 208 terhadap 3. Kunci: jumlah angkanya 10, tidak habis dibagi 3. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh bertingkat; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kesalahan lazim". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh bertingkat ialah memakai angka terakhir untuk uji tiga, padahal yang dijumlahkan seluruh angkanya. Obatnya, pengerjaan 9÷3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu kesalahan lazim sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh tiga dibedah dari sisi kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "uji 346 terhadap 3" sampai memperoleh kunci jumlah angkanya 13, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 3 bila jumlah seluruh angkanya habis dibagi 3. Dalam subbab ini pengertian tersebut difokuskan pada kesalahan lazim: Ilustrasinya, jumlah angka 291 ialah 12 yang habis dibagi 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesalahan lazim, langkah yang dilatih ialah: jumlah angkanya 12; dilanjutkan 12÷3 = 4 tanpa sisa, jadi 345 habis dibagi 3; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 345 habis dibagi 3. Pengerjaan: jumlah angkanya 12; 12÷3 = 4 tanpa sisa, jadi 345 habis dibagi 3. Latihan: uji 346 terhadap 3. Kunci: jumlah angkanya 13, tidak habis dibagi 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya kesalahan lazim. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh bertingkat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh tiga ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 163 terhadap 3" sampai memperoleh kunci jumlah angkanya 10, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Aturan tiga membaca jumlah angka, bukan angka terakhirnya. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, jumlah angka 207 ialah 9 yang habis dibagi 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula jumlah angkanya 9; sesudah itu 9÷3 = 3 tanpa sisa, jadi 162 habis dibagi 3; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 162 habis dibagi 3. Pengerjaan: jumlah angkanya 9; 9÷3 = 3 tanpa sisa, jadi 162 habis dibagi 3. Latihan: uji 163 terhadap 3. Kunci: jumlah angkanya 10, tidak habis dibagi 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Menjumlah angka pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menjumlah angka pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menjumlah angka pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Menjumlah angka pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh tiga yang menjadi perhatian di sini ialah penerapan Menjumlah angka pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uji 160 terhadap 3" sampai memperoleh kunci jumlah angkanya 7, tidak habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Aturan tiga membaca jumlah angka, bukan angka terakhirnya. Tekanan subbab ini ada pada penerapan Menjumlah angka pada soal sehari-hari: Ilustrasinya, jumlah angka 195 ialah 15 yang habis dibagi 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menjumlah angka pada soal sehari-hari berjalan runtut: diawali jumlah angkanya 15; diteruskan 15÷3 = 5 tanpa sisa, jadi 159 habis dibagi 3; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 159 habis dibagi 3. Pengerjaan: jumlah angkanya 15; 15÷3 = 5 tanpa sisa, jadi 159 habis dibagi 3. Latihan: uji 160 terhadap 3. Kunci: jumlah angkanya 7, tidak habis dibagi 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menjumlah angka pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh sembilan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh sembilan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menjumlah angka pada soal sehari-hari adalah memakai angka terakhir untuk uji tiga, padahal yang dijumlahkan seluruh angkanya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 15÷3 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menutup Bab 3 dengan memperluas hasil ya/tidak menjadi nilai sisa eksak, meneruskan Subbab 2.C dan 3.D. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Keterbagian oleh sembilan</h2></summary>
+<summary><h2>Bab 4: Keterbagian oleh Pangkat Dua (4, 8, 16) dan Pangkat Lima (25, 125)</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menjumlah angka; Beda dengan aturan tiga; Menguji bilangan; Contoh penerapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh sembilan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas prinsip pembuktian $10^k$ menjadi uji blok $k$ digit terakhir untuk pembagi berbentuk $2^k$ dan $5^k$.</p>
 
   <details>
-  <summary><h3>A. Menjumlah angka</h3></summary>
+  <summary><h3>A. Uji dua digit terakhir untuk pembagi 4 (100 = 4 x 25)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan dua digit terakhir untuk pembagi 4.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menjumlah angka dengan tepat, sebagai bagian dari penguasaan keterbagian oleh sembilan.</p>
+  <p>Menguji keterbagian bilangan besar oleh 4 cukup dengan memeriksa bilangan dua digit paling kanan.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh sembilan dibedah dari sisi menjumlah angka</li>
-    <li>Keterampilan menyelesaikan soal "uji 415 terhadap 9" sampai memperoleh kunci jumlah angkanya 10, tidak habis dibagi 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Penguraian $n = 100k + (10d_1 + d_0)$; fakta $4 \mid 100$ karena $100 = 4 \times 25$; kasus khusus bilangan berakhiran `00`; cara cepat menguji dua digit terakhir (genapkan puluhan atau bagi dua dua kali).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 9 bila jumlah seluruh angkanya habis dibagi 9. Pada subbab ini tekanan diberikan pada menjumlah angka: Ilustrasinya, jumlah angka 792 ialah 18 yang habis dibagi 9.</p>
+  <p>$4 \mid n \iff 4 \mid (10d_1 + d_0)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menjumlah angka dapat dibaca dari contoh: pertama jumlah angkanya 9; berikutnya 9÷9 = 1 tanpa sisa, jadi 414 habis dibagi 9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pisahkan dua digit paling kanan. Jika dua digit itu `00` atau habis dibagi 4, maka seluruh bilangan habis dibagi 4. Tip cepat: bagi dua digit itu dengan 2; jika hasilnya masih genap, maka habis dibagi 4.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 414 habis dibagi 9. Pengerjaan: jumlah angkanya 9; 9÷9 = 1 tanpa sisa, jadi 414 habis dibagi 9. Latihan: uji 415 terhadap 9. Kunci: jumlah angkanya 10, tidak habis dibagi 9. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Uji $915.736$. Dua digit terakhirnya $36$; karena $36 \div 2 = 18$ (genap), maka $4 \mid 36$, sehingga $4 \mid 915.736$. Uji $42.514$: $14 \div 2 = 7$ (ganjil), maka $4 \nmid 42.514$. Latihan: Isilah $\square$ dengan semua digit yang mungkin agar $7.3\square 2$ habis dibagi 4. Kunci: dua digit akhir $\square 2$ habis dibagi 4 untuk $\square \in \{1, 3, 5, 7, 9\}$ ($12, 32, 52, 72, 92$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menjumlah angka. Materi "Beda dengan aturan tiga" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pembagi 4; kombinasi 4 dengan 3 untuk uji 12 dibahas pada Bab 8.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Beda dengan aturan tiga". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah angka ialah berhenti pada jumlah angka yang habis dibagi 3 lalu menyimpulkan habis dibagi 9. Obatnya, pengerjaan 9÷9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Memperluas penguraian desimal dari Subbab 3.D dan selaras dengan OpenStax *Prealgebra 2e* (2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Beda dengan aturan tiga</h3></summary>
+  <summary><h3>B. Uji tiga digit terakhir untuk pembagi 8 (1.000 = 8 x 125)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan tiga digit terakhir untuk pembagi 8 dan trik pengujiannya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu beda dengan aturan tiga sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menentukan keterbagian oleh 8 menggunakan tiga digit terakhir secara akurat dan cepat.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sembilan yang menjadi perhatian di sini ialah beda dengan aturan tiga</li>
-    <li>Keterampilan menyelesaikan soal "uji 388 terhadap 9" sampai memperoleh kunci jumlah angkanya 19, tidak habis dibagi 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Penguraian $n = 1.000k + (100d_2 + 10d_1 + d_0)$ dengan $8 \mid 1.000$; kasus khusus `000`; trik pengurangan 200 atau uji paritas ratusan ($d_2$ genap $\implies 8 \mid 10d_1+d_0$; $d_2$ ganjil $\implies 8 \mid 10d_1+d_0+4$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 9 bila jumlah seluruh angkanya habis dibagi 9. Pada subbab ini tekanan diberikan pada beda dengan aturan tiga: Ilustrasinya, jumlah angka 1125 ialah 9 yang habis dibagi 9.</p>
+  <p>$8 \mid n \iff 8 \mid (100d_2 + 10d_1 + d_0)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan beda dengan aturan tiga berjalan runtut: diawali jumlah angkanya 18; diteruskan 18÷9 = 2 tanpa sisa, jadi 387 habis dibagi 9; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Ambil tiga digit terakhir $XYZ$. Jika $X$ genap (karena $200$ habis dibagi 8), cukup uji apakah $8 \mid YZ$. Jika $X$ ganjil (karena $100 \equiv 4 \pmod 8$), uji apakah $8 \mid (YZ + 4)$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 387 habis dibagi 9. Pengerjaan: jumlah angkanya 18; 18÷9 = 2 tanpa sisa, jadi 387 habis dibagi 9. Latihan: uji 388 terhadap 9. Kunci: jumlah angkanya 19, tidak habis dibagi 9. Angka 3 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Uji $5.847.312$. Tiga digit terakhir $312$. Ratusannya $3$ (ganjil), lalu $12 + 4 = 16$, yang habis dibagi $8$. Jadi $8 \mid 5.847.312$ (cek: $312 = 8 \times 39$). Latihan: Uji apakah $99.648$ dan $12.536$ habis dibagi 8. Kunci: $648$ ($6$ genap, $8 \mid 48$) $\rightarrow$ ya; $536$ ($5$ ganjil, $36+4=40$, $8 \mid 40$) $\rightarrow$ ya.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya beda dengan aturan tiga. Materi "Menguji bilangan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Tidak membahas uji $8$ dengan pembagian berulang jika cara langsung sudah lebih cepat.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjumlah angka", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menguji bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Melanjutkan Subbab 4.A dan merujuk pada Burton (2011), §4.3 (*Special Divisibility Tests*).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menguji bilangan</h3></summary>
+  <summary><h3>C. Perluasan ke pembagi 16 (empat digit terakhir)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pola umum uji pangkat dua $2^k$ dalam sistem desimal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menguji bilangan sebagai bekal menguasai keterbagian oleh sembilan.</p>
+  <p>Merumuskan dan menerapkan uji keterbagian untuk pembagi $16$ ($2^4$) serta memahami pola umumnya hingga $2^k$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sembilan yang menjadi perhatian di sini ialah menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 793 terhadap 9" sampai memperoleh kunci jumlah angkanya 19, tidak habis dibagi 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Fakta $2^k \mid 10^k$ karena $10^k = 2^k \cdot 5^k$; mengapa $16 \nmid 1.000$ ($1.000 = 16 \times 62 + 8$) tetapi $16 \mid 10.000$ ($10.000 = 16 \times 625$); uji empat digit terakhir untuk $16$ dan aturan paritas ribuan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 9 bila jumlah seluruh angkanya habis dibagi 9. Dalam subbab ini pengertian tersebut difokuskan pada menguji bilangan: Ilustrasinya, jumlah angka 981 ialah 18 yang habis dibagi 9.</p>
+  <p>$2^k \mid n \iff 2^k \mid (n \bmod 10^k)$. Untuk $k=4$: $16 \mid n \iff 16 \mid (1000d_3 + 100d_2 + 10d_1 + d_0)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menguji bilangan dapat dibaca dari contoh: pertama jumlah angkanya 18; berikutnya 18÷9 = 2 tanpa sisa, jadi 792 habis dibagi 9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Untuk pembagi 16, ambil empat digit terakhir. Jika digit ribuan ($d_3$) genap, uji 3 digit sisanya terhadap 16; jika $d_3$ ganjil, uji (3 digit sisa $+ 8$) terhadap 16 (karena $1.000 \equiv 8 \pmod{16}$).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 792 habis dibagi 9. Pengerjaan: jumlah angkanya 18; 18÷9 = 2 tanpa sisa, jadi 792 habis dibagi 9. Latihan: uji 793 terhadap 9. Kunci: jumlah angkanya 19, tidak habis dibagi 9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Uji $384.528$ terhadap 16. Empat digit akhir $4.528$. Karena $4$ genap, uji $528$: $528 = 480 + 48 = 16 \times 33$, habis! Jadi $16 \mid 384.528$. Latihan: Tentukan apakah $91.320$ habis dibagi 16. Kunci: empat digit akhir $1.320$; $1$ ganjil, $320 + 8 = 328$; $328 = 16 \times 20 + 8$, tidak habis dibagi 16.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menguji bilangan; pokok "Contoh penerapan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Membatasi penerapan praktis hingga $k=4$ ($16$); untuk $k \ge 5$ uji blok digit menjadi sepanjang pembagian biasa.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Beda dengan aturan tiga" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Contoh penerapan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji bilangan ialah berhenti pada jumlah angka yang habis dibagi 3 lalu menyimpulkan habis dibagi 9. Obatnya, pengerjaan 18÷9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menyempurnakan hierarki $2, 4, 8, 16$ dari Subbab 3.A, 4.A, dan 4.B. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh penerapan</h3></summary>
+  <summary><h3>D. Uji dua dan tiga digit terakhir untuk pembagi 25 dan 125</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada simetri pangkat lima ($5^k$) terhadap pangkat dua ($2^k$).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh penerapan dengan tepat, sebagai bagian dari penguasaan keterbagian oleh sembilan.</p>
+  <p>Menguji keterbagian oleh $25$ dan $125$ secara cepat menggunakan blok dua dan tiga digit terakhir.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh sembilan yang menjadi perhatian di sini ialah contoh penerapan</li>
-    <li>Keterampilan menyelesaikan soal "uji 1144 terhadap 9" sampai memperoleh kunci jumlah angkanya 10, tidak habis dibagi 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <p>Fakta $25 \mid 100$ dan $125 \mid 1.000$; daftar kelipatan dua digit dari $25$ (`00, 25, 50, 75`); daftar kelipatan tiga digit dari $125$ (`000, 125, 250, 375, 500, 625, 750, 875`).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan sembilan mirip aturan tiga, tetapi jumlah angkanya harus habis dibagi 9. Pada subbab ini tekanan diberikan pada contoh penerapan: Ilustrasinya, jumlah angka 1143 ialah 9 yang habis dibagi 9.</p>
+  <p>$25 \mid n \iff$ dua digit akhir $\in \{00, 25, 50, 75\}$. $125 \mid n \iff$ tiga digit akhir kelipatan $125$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh penerapan mengikuti alur pengerjaan contohnya sendiri: mula-mula jumlah angkanya 9; sesudah itu 9÷9 = 1 tanpa sisa, jadi 1143 habis dibagi 9; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Untuk pembagi 25, cukup cocokkan dua digit terakhir dengan empat pola baku. Untuk pembagi 125, cocokkan tiga digit terakhir dengan delapan pola kelipatan 125.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 1143 habis dibagi 9. Pengerjaan: jumlah angkanya 9; 9÷9 = 1 tanpa sisa, jadi 1143 habis dibagi 9. Latihan: uji 1144 terhadap 9. Kunci: jumlah angkanya 10, tidak habis dibagi 9. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: $74.875$ berakhiran $75$ (habis dibagi 25) dan $875 = 125 \times 7$ (habis dibagi 125). Sebaliknya $9.350$ habis dibagi $25$ karena berakhiran $50$, tetapi tidak habis dibagi $125$ karena $350$ bukan anggota daftar kelipatan 125. Latihan: Tentukan digit terkecil agar $4.6\square 5$ habis dibagi $125$. Kunci: dari daftar $125, 375, 625, 875$, hanya $625$ yang cocok dengan pola $6\square 5$, jadi $\square = 2$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh penerapan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Membatasi pembahasan hingga $5^3 = 125$; tidak membahas konversi desimal ke pecahan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menguji bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab contoh penerapan adalah berhenti pada jumlah angka yang habis dibagi 3 lalu menyimpulkan habis dibagi 9. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9÷9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menunjukkan simetri langsung $5^k$ dengan $2^k$ pada Subbab 4.A–4.C. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Perolehan sisa pembagian terhadap 4, 8, dan 25 dari blok digit akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada menghitung sisa eksak $n \bmod 4$, $n \bmod 8$, dan $n \bmod 25$ tanpa membagi bilangan penuh.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menghitung sisa pembagian bilangan bulat positif terhadap $4$, $8$, dan $25$ hanya dari blok digit akhirnya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh sembilan dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 838 terhadap 9" sampai memperoleh kunci jumlah angkanya 19, tidak habis dibagi 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Kesetaraan sisa $n$ dengan sisa blok digit akhir; penghitungan sisa bagi 25 dari selisih terhadap `00, 25, 50, 75`; penghitungan sisa bagi 8 menggunakan $100 \equiv 4 \pmod 8$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Aturan sembilan mirip aturan tiga, tetapi jumlah angkanya harus habis dibagi 9. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, jumlah angka 945 ialah 18 yang habis dibagi 9.</p>
+  <p>Untuk $n \ge 0$: $n \bmod 4 = (10d_1+d_0) \bmod 4$; $n \bmod 25 = (10d_1+d_0) \bmod 25$; $n \bmod 8 = (100d_2+10d_1+d_0) \bmod 8$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: jumlah angkanya 18; dilanjutkan 18÷9 = 2 tanpa sisa, jadi 837 habis dibagi 9; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Ambil 2 digit akhir untuk pembagi 4 atau 25 (3 digit akhir untuk 8), lalu bagi blok kecil itu untuk memperoleh sisa asli seluruh bilangan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah 837 habis dibagi 9. Pengerjaan: jumlah angkanya 18; 18÷9 = 2 tanpa sisa, jadi 837 habis dibagi 9. Latihan: uji 838 terhadap 9. Kunci: jumlah angkanya 19, tidak habis dibagi 9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Cari sisa $987.654.371$ dibagi $25$ dan dibagi $4$. Dua digit akhir adalah $71$. Dibagi $25$: $71 = 50 + 21$, sisa $21$. Dibagi $4$: $71 = 4(17) + 3$, sisa $3$. Latihan: Tentukan sisa $55.319$ dibagi $8$ hanya dari 3 digit terakhir. Kunci: $319$: $3$ ganjil $\rightarrow$ setara dengan $19 + 4 = 23 \pmod 8$, dan $23 = 8(2) + 7$, jadi sisanya $7$ (cek: $319 = 8 \times 39 + 7$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh empat dan delapan".</p>
+  <p>Terbatas pada bilangan non-negatif; penyesuaian tanda negatif mengikuti prosedur Subbab 2.C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh penerapan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh empat dan delapan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Keterbagian oleh empat dan delapan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui dua angka terakhir; Tiga angka terakhir; Alasan aturan berlaku; Menguji bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh empat dan delapan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua angka terakhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup dua angka terakhir sebagai bekal menguasai keterbagian oleh empat dan delapan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh empat dan delapan yang menjadi perhatian di sini ialah dua angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "uji 938 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 38, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4, dan habis dibagi 8 bila tiga angka terakhirnya habis dibagi 8. Dalam subbab ini pengertian tersebut difokuskan pada dua angka terakhir: Ilustrasinya, dua angka terakhir 1320 ialah 20 yang habis dibagi 4.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan dua angka terakhir berjalan runtut: diawali dua angka terakhirnya 36; diteruskan 36÷4 = 9 tanpa sisa, jadi 936 habis dibagi 4; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 936 terhadap 4. Pengerjaan: dua angka terakhirnya 36; 36÷4 = 9 tanpa sisa, jadi 936 habis dibagi 4. Latihan: uji 938 terhadap 4. Kunci: dua angka terakhirnya 38, tidak habis dibagi 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas dua angka terakhir; kelanjutannya pada "Tiga angka terakhir" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Tiga angka terakhir". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dua angka terakhir ialah menguji empat dari angka terakhir saja, bukan dua angka terakhir. Obatnya, pengerjaan 36÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menutup Bab 4 sebagai pasangan lanjutan dari Subbab 3.E sebelum beralih ke aturan jumlah digit pada Bab 5. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Tiga angka terakhir</h3></summary>
+  <summary><h3>F. Keterbagian oleh 32 dan pangkat dua lebih tinggi: batas kepraktisan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada batas kapan uji blok digit terakhir tidak lagi lebih cepat daripada pembagian biasa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa tiga angka terakhir dengan tepat, sebagai bagian dari penguasaan keterbagian oleh empat dan delapan.</p>
+  <p>Menentukan keterbagian oleh $32$ ($2^5$) serta mengevaluasi batas kepraktisan aturan $2^k$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh empat dan delapan ditinjau khusus lewat tiga angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "uji 990 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 90, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Aturan lima digit terakhir untuk $32$ ($10^5 = 32 	imes 3.125$); perbandingan panjang bilangan antara mengambil 5 digit akhir dengan membagi langsung atau mereduksi bertahap.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji empat dan delapan membaca potongan belakang bilangan: dua angka untuk empat, tiga angka untuk delapan. Pada subbab ini tekanan diberikan pada tiga angka terakhir: Ilustrasinya, dua angka terakhir 808 ialah 08 yang habis dibagi 4.</p>
+  <p>$32 \mid n \iff 32 \mid (n mod 10^5)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur tiga angka terakhir mengikuti alur pengerjaan contohnya sendiri: mula-mula dua angka terakhirnya 88; sesudah itu 88÷4 = 22 tanpa sisa, jadi 988 habis dibagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Jika bilangan memiliki $\ge 6$ digit, ambil lima digit terakhir lalu uji dengan $32$ (misal menguji apakah $16$ membagi separuh dari 5 digit itu setelah dibagi 2). Jika bilangan hanya $4$–$5$ digit, langsung bagi dengan $32$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 988 terhadap 4. Pengerjaan: dua angka terakhirnya 88; 88÷4 = 22 tanpa sisa, jadi 988 habis dibagi 4. Latihan: uji 990 terhadap 4. Kunci: dua angka terakhirnya 90, tidak habis dibagi 4. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Uji $7.100.032$ terhadap $32$. Lima digit terakhir adalah $00032 = 32$, yang langsung habis dibagi $32$. Sebaliknya untuk $84.512$, seluruhnya 5 digit sehingga langsung dibagi $32$: $84.512 = 32 	imes 2.641$. Latihan: Berapa digit terakhir yang harus diperiksa untuk menguji keterbagian oleh $64$? Kunci: $6$ digit terakhir ($2^6 = 64 \mid 10^6$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas tiga angka terakhir; kelanjutannya pada "Alasan aturan berlaku" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membatasi bahasan pangkat dua hingga $32$ dan $64$ sebagai penutup spektrum $2^k$.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Dua angka terakhir" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Alasan aturan berlaku". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Alasan aturan berlaku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup alasan aturan berlaku sebagai bekal menguasai keterbagian oleh empat dan delapan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh empat dan delapan dibedah dari sisi alasan aturan berlaku</li>
-    <li>Keterampilan menyelesaikan soal "uji 1046 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 46, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4, dan habis dibagi 8 bila tiga angka terakhirnya habis dibagi 8. Pada subbab ini tekanan diberikan pada alasan aturan berlaku: Ilustrasinya, dua angka terakhir 1236 ialah 36 yang habis dibagi 4.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk alasan aturan berlaku, langkah yang dilatih ialah: dua angka terakhirnya 44; dilanjutkan 44÷4 = 11 tanpa sisa, jadi 1044 habis dibagi 4; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 1044 terhadap 4. Pengerjaan: dua angka terakhirnya 44; 44÷4 = 11 tanpa sisa, jadi 1044 habis dibagi 4. Latihan: uji 1046 terhadap 4. Kunci: dua angka terakhirnya 46, tidak habis dibagi 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya alasan aturan berlaku. Materi "Menguji bilangan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Tiga angka terakhir" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menguji bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab alasan aturan berlaku adalah menguji empat dari angka terakhir saja, bukan dua angka terakhir. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 44÷4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menguji bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji bilangan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh empat dan delapan dibedah dari sisi menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 930 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 30, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4, dan habis dibagi 8 bila tiga angka terakhirnya habis dibagi 8. Pada subbab ini tekanan diberikan pada menguji bilangan: Ilustrasinya, dua angka terakhir 1340 ialah 40 yang habis dibagi 4.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menguji bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula dua angka terakhirnya 28; sesudah itu 28÷4 = 7 tanpa sisa, jadi 928 habis dibagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 928 terhadap 4. Pengerjaan: dua angka terakhirnya 28; 28÷4 = 7 tanpa sisa, jadi 928 habis dibagi 4. Latihan: uji 930 terhadap 4. Kunci: dua angka terakhirnya 30, tidak habis dibagi 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji bilangan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Alasan aturan berlaku" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji bilangan karena menguji empat dari angka terakhir saja, bukan dua angka terakhir. Pada pengerjaan 28÷4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan keterbagian oleh empat dan delapan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh empat dan delapan ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 1014 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 14, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Uji empat dan delapan membaca potongan belakang bilangan: dua angka untuk empat, tiga angka untuk delapan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, dua angka terakhir 624 ialah 24 yang habis dibagi 4. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: dua angka terakhir 664 ialah 64 yang habis dibagi 4, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama dua angka terakhirnya 12; berikutnya 12÷4 = 3 tanpa sisa, jadi 1012 habis dibagi 4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 1012 terhadap 4. Pengerjaan: dua angka terakhirnya 12; 12÷4 = 3 tanpa sisa, jadi 1012 habis dibagi 4. Latihan: uji 1014 terhadap 4. Kunci: dua angka terakhirnya 14, tidak habis dibagi 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Dua angka terakhir pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menguji bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Dua angka terakhir pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Dua angka terakhir pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Dua angka terakhir pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh empat dan delapan yang menjadi perhatian di sini ialah penerapan Dua angka terakhir pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uji 702 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 02, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4, dan habis dibagi 8 bila tiga angka terakhirnya habis dibagi 8. Tekanan subbab ini ada pada penerapan Dua angka terakhir pada soal sehari-hari: Ilustrasinya, dua angka terakhir 880 ialah 80 yang habis dibagi 4.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Dua angka terakhir pada soal sehari-hari dapat dibaca dari contoh: pertama dua angka terakhirnya 00; berikutnya 0÷4 = 0 tanpa sisa, jadi 700 habis dibagi 4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 700 terhadap 4. Pengerjaan: dua angka terakhirnya 00; 0÷4 = 0 tanpa sisa, jadi 700 habis dibagi 4. Latihan: uji 702 terhadap 4. Kunci: dua angka terakhirnya 02, tidak habis dibagi 4. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Dua angka terakhir pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Dua angka terakhir" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Dua angka terakhir". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Dua angka terakhir pada soal sehari-hari adalah menguji empat dari angka terakhir saja, bukan dua angka terakhir. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 0÷4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Dua angka terakhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Dua angka terakhir secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh empat dan delapan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Dua angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "uji 1198 terhadap 4" sampai memperoleh kunci dua angka terakhirnya 98, tidak habis dibagi 4</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4, dan habis dibagi 8 bila tiga angka terakhirnya habis dibagi 8. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Dua angka terakhir: Ilustrasinya, dua angka terakhir 1048 ialah 48 yang habis dibagi 4.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Dua angka terakhir mengikuti alur pengerjaan contohnya sendiri: mula-mula dua angka terakhirnya 96; sesudah itu 96÷4 = 24 tanpa sisa, jadi 1196 habis dibagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 1196 terhadap 4. Pengerjaan: dua angka terakhirnya 96; 96÷4 = 24 tanpa sisa, jadi 1196 habis dibagi 4. Latihan: uji 1198 terhadap 4. Kunci: dua angka terakhirnya 98, tidak habis dibagi 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Dua angka terakhir; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh enam dan dua belas".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Dua angka terakhir pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh enam dan dua belas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menutup Bab 4 setelah Subbab 4.E dan merujuk pada Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Keterbagian oleh enam dan dua belas</h2></summary>
+<summary><h2>Bab 5: Keterbagian oleh 3 dan 9</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui gabungan dua aturan; Menguji bilangan; Contoh bertingkat; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh enam dan dua belas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aturan jumlah digit untuk pembagi 3 dan 9 beserta pembuktian aljabarnya dan teknik percepatan buang sembilan.</p>
 
   <details>
-  <summary><h3>A. Gabungan dua aturan</h3></summary>
+  <summary><h3>A. Uji jumlah digit untuk pembagi 3</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan menjumlahkan seluruh digit untuk menguji keterbagian oleh 3.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup gabungan dua aturan sebagai bekal menguasai keterbagian oleh enam dan dua belas.</p>
+  <p>Menguji apakah sebarang bilangan bulat habis dibagi 3 dengan menjumlahkan digit-digitnya secara berulang.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh enam dan dua belas ditinjau khusus lewat gabungan dua aturan</li>
-    <li>Keterampilan menyelesaikan soal "uji 648 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 18 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Aturan jumlah digit $S(n) = \sum d_i$; penerapan berulang jika $S(n)$ masih lebih dari satu digit; alasan urutan digit tidak memengaruhi keterbagian oleh 3.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 6 bila habis dibagi 2 dan 3 sekaligus; habis dibagi 12 bila habis dibagi 3 dan 4 sekaligus. Dalam subbab ini pengertian tersebut difokuskan pada gabungan dua aturan: Ilustrasinya, 378 genap dan jumlah angkanya habis dibagi 3. Satu gambaran yang hanya dibahas di sini: 438 genap dan jumlah angkanya habis dibagi 3. Dari gambaran itu pembaca melihat wujud nyata gabungan dua aturan dalam bab ini.</p>
+  <p>$3 \mid n \iff 3 \mid (d_k + d_{k-1} + \dots + d_1 + d_0)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk gabungan dua aturan, langkah yang dilatih ialah: 642 genap sehingga habis dibagi 2; dilanjutkan jumlah angkanya 12 habis dibagi 3; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Jumlahkan semua digit bilangan. Jika hasilnya masih besar, jumlahkan lagi digit-digitnya hingga tersisa 1 digit (akar digital). Jika hasil akhir adalah $3, 6,$ atau $9$ (atau $0$ untuk $n=0$), maka $3 \mid n$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 642 terhadap 6. Pengerjaan: 642 genap sehingga habis dibagi 2; jumlah angkanya 12 habis dibagi 3; kedua uji lolos, jadi 642 habis dibagi 6. Latihan: uji 648 terhadap 6. Kunci: habis dibagi 6, sebab genap dan jumlah angkanya 18 habis dibagi 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari taman dekat rumah yang melibatkan Dedi: uji 462 terhadap 6. Pengerjaan: 462 genap sehingga habis dibagi 2; jumlah angkanya 12 habis dibagi 3; kedua uji lolos, jadi 462 habis dibagi 6. Keadaan tambahan ini memperlihatkan bahwa gabungan dua aturan bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Uji $574.812$. Jumlah digit: $5+7+4+8+1+2 = 27 \rightarrow 2+7 = 9$. Karena $3 \mid 9$, maka $3 \mid 574.812$. Permutasi angkanya seperti $124.578$ juga otomatis habis dibagi 3. Latihan: Tentukan semua nilai digit $x$ agar $4x72$ habis dibagi 3. Kunci: $4+7+2 = 13$; agar $13+x$ kelipatan 3, maka $x \in \{2, 5, 8\}$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada gabungan dua aturan; pokok "Menguji bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada pembagi 3; tidak membahas penentuan apakah bilangan merupakan kuadrat atau kubik.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Beralih dari pendekatan digit akhir (Bab 3–4) ke pendekatan global seluruh digit, merujuk OpenStax *Prealgebra 2e* (2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menguji bilangan</h3></summary>
+  <summary><h3>B. Uji jumlah digit untuk pembagi 9</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan jumlah digit untuk pembagi 9 dan perbedaannya dengan pembagi 3.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji bilangan secara berurutan dan tidak melompat langkah.</p>
+  <p>Membedakan syarat keterbagian oleh 9 dari syarat keterbagian oleh 3 serta menguji bilangan besar dengan cepat.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh enam dan dua belas dibedah dari sisi menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 480 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 12 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Syarat $9 \mid S(n)$; implikasi satu arah: setiap kelipatan 9 pasti kelipatan 3, tetapi kelipatan 3 belum tentu kelipatan 9; pengujian akar digital bernilai 9.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan gabungan memeriksa dua uji sederhana sekaligus sebelum menyimpulkan. Dalam subbab ini pengertian tersebut difokuskan pada menguji bilangan: Ilustrasinya, 270 genap dan jumlah angkanya habis dibagi 3. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 708 genap dan jumlah angkanya habis dibagi 3, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas menguji bilangan tampak ketika 282 genap dan jumlah angkanya habis dibagi 3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas menguji bilangan tampak ketika 498 genap dan jumlah angkanya habis dibagi 3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>$9 \mid n \iff 9 \mid (d_k + d_{k-1} + \dots + d_1 + d_0)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menguji bilangan dapat dibaca dari contoh: pertama 474 genap sehingga habis dibagi 2; berikutnya jumlah angkanya 15 habis dibagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Hitung jumlah semua digit. Jika jumlahnya habis dibagi 9, maka bilangan asli habis dibagi 9. Jika jumlahnya hanya kelipatan 3 seperti $6, 12, 15$, bilangan hanya habis dibagi 3 tetapi tidak habis dibagi 9.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 474 terhadap 6. Pengerjaan: 474 genap sehingga habis dibagi 2; jumlah angkanya 15 habis dibagi 3; kedua uji lolos, jadi 474 habis dibagi 6. Latihan: uji 480 terhadap 6. Kunci: habis dibagi 6, sebab genap dan jumlah angkanya 12 habis dibagi 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Fajar di halaman sekolah: uji 708 terhadap 6. Pengerjaan: 708 genap sehingga habis dibagi 2; jumlah angkanya 15 habis dibagi 3; kedua uji lolos, jadi 708 habis dibagi 6. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menguji bilangan tanpa bantuan lambang contoh utama. Satu lagi keadaan dari taman dekat rumah yang melibatkan Eko: uji 708 terhadap 6. Pengerjaan: 708 genap sehingga habis dibagi 2; jumlah angkanya 15 habis dibagi 3; kedua uji lolos, jadi 708 habis dibagi 6. Keadaan tambahan ini memperlihatkan bahwa menguji bilangan bekerja juga di luar soal bersimbol. Di warung ibu, Putri menjumpai persoalan berikut: uji 330 terhadap 6. Pengerjaan: 330 genap sehingga habis dibagi 2; jumlah angkanya 6 habis dibagi 3; kedua uji lolos, jadi 330 habis dibagi 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Pada $78.345$, jumlah digit $7+8+3+4+5 = 27$; karena $9 \mid 27$, maka $9 \mid 78.345$. Pada $78.342$, jumlah digit $24$, jadi habis dibagi 3 tetapi tidak habis dibagi 9. Latihan: Cari digit $y$ agar $93.y54$ habis dibagi 9. Kunci: $9+3+5+4 = 21$, kelipatan 9 terdekat di atasnya adalah $27$, sehingga $y = 6$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji bilangan. Materi "Contoh bertingkat" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Belum membahas teknik pencoretan angka 9 (Subbab 5.D) maupun uji gabungan dengan pembagi genap (Bab 8).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Gabungan dua aturan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Contoh bertingkat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji bilangan ialah menyimpulkan habis dibagi 6 hanya dari genapnya, tanpa menguji tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Melanjutkan Subbab 5.A dan selaras dengan Burton (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh bertingkat</h3></summary>
+  <summary><h3>C. Pembuktian berbasis identitas pangkat sepuluh kurang satu</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pembuktian aljabar mengapa aturan jumlah digit hanya berlaku bagi 3 dan 9 dalam basis 10.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh bertingkat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Membuktikan kebenaran uji 3 dan 9 menggunakan penguraian nilai tempat $10^k = (10^k - 1) + 1$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh enam dan dua belas yang menjadi perhatian di sini ialah contoh bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "uji 408 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 12 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Fakta $10^k - 1 = 99\dots 9$ ($k$ buah angka 9) selalu habis dibagi 9 dan 3; pemecahan $n = \sum d_i 10^i = \sum d_i (10^i - 1) + \sum d_i$; alasan mengapa aturan jumlah digit salah jika diterapkan untuk pembagi 6 atau 7.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan habis dibagi 6 bila habis dibagi 2 dan 3 sekaligus; habis dibagi 12 bila habis dibagi 3 dan 4 sekaligus. Dalam subbab ini pengertian tersebut difokuskan pada contoh bertingkat: Ilustrasinya, 528 genap dan jumlah angkanya habis dibagi 3. Sisi khas contoh bertingkat tampak ketika 330 genap dan jumlah angkanya habis dibagi 3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas contoh bertingkat tampak ketika 630 genap dan jumlah angkanya habis dibagi 3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 582 genap dan jumlah angkanya habis dibagi 3. Keadaan itu dipakai untuk menunjukkan maksud contoh bertingkat secara khusus.</p>
+  <p>$n = \sum_{i=0}^{m} d_i(10^i - 1) + \sum_{i=0}^{m} d_i$. Karena $9 \mid (10^i - 1)$ dan $3 \mid (10^i - 1)$, bagian pertama selalu habis dibagi 9 dan 3.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh bertingkat dapat dibaca dari contoh: pertama 402 genap sehingga habis dibagi 2; berikutnya jumlah angkanya 6 habis dibagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Tulis contoh 3 digit $\overline{abc} = 100a + 10b + c = (99a + 9b) + (a + b + c)$. Karena $9 \mid (99a + 9b)$ (dan $3$ juga membagi bagian itu), keterbagian $\overline{abc}$ oleh 9 atau 3 identik dengan keterbagian $(a + b + c)$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 402 terhadap 6. Pengerjaan: 402 genap sehingga habis dibagi 2; jumlah angkanya 6 habis dibagi 3; kedua uji lolos, jadi 402 habis dibagi 6. Latihan: uji 408 terhadap 6. Kunci: habis dibagi 6, sebab genap dan jumlah angkanya 12 habis dibagi 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Lala di perpustakaan kecil: uji 450 terhadap 6. Pengerjaan: 450 genap sehingga habis dibagi 2; jumlah angkanya 9 habis dibagi 3; kedua uji lolos, jadi 450 habis dibagi 6. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh bertingkat tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Putri di perpustakaan kecil menghadapi keadaan ini: uji 588 terhadap 6. Pengerjaan: 588 genap sehingga habis dibagi 2; jumlah angkanya 21 habis dibagi 3; kedua uji lolos, jadi 588 habis dibagi 6. Keadaan keseharian semacam itu sengaja dipilih agar contoh bertingkat terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Tuti di pasar pagi menghadapi keadaan ini: uji 570 terhadap 6. Pengerjaan: 570 genap sehingga habis dibagi 2; jumlah angkanya 12 habis dibagi 3; kedua uji lolos, jadi 570 habis dibagi 6. Keadaan keseharian semacam itu sengaja dipilih agar contoh bertingkat terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: $459 = 4(99+1) + 5(9+1) + 9 = (4\times 99 + 5\times 9) + (4+5+9)$. Bagian depan kelipatan 9, bagian belakang $18$ juga kelipatan 9, maka $9 \mid 459$. Latihan: Jelaskan menggunakan bentuk $10a + b = 9a + (a+b)$ mengapa jumlah digit yang habis dibagi 6 tidak menjamin bilangan habis dibagi 6. Kunci: $6 \nmid 9a$ untuk $a=1$, contoh $15$ ($1+5=6$) tidak habis dibagi 6.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh bertingkat; pokok "Kesalahan lazim" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembuktian dibatasi pada basis 10; analogi pada basis $b$ (aturan $b-1$) dibahas ringkas di Buku 09 dan tidak diulang panjang lebar di sini.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh bertingkat ialah menyimpulkan habis dibagi 6 hanya dari genapnya, tanpa menguji tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menerapkan sifat kombinasi linear dari Subbab 1.D dan membuktikan Subbab 5.A–5.B secara tuntas. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
+  <summary><h3>D. Teknik buang sembilan (casting out nines) untuk percepatan uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada teknik mencoret digit atau pasangan digit berjumlah 9 agar penjumlahan sangat ringkas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai keterbagian oleh enam dan dua belas.</p>
+  <p>Menerapkan teknik buang sembilan untuk menguji keterbagian oleh 9 dan 3 pada bilangan sangat panjang.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh enam dan dua belas ditinjau khusus lewat kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "uji 414 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 9 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
+  <p>Prinsip bahwa membuang angka $9$ atau kelompok digit berjumlah $9$ tidak mengubah sisa pembagian terhadap 9 maupun 3; penerapan pada bilangan belasan digit.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan lazim pada uji gabungan ialah menyimpulkan habis dibagi 12 hanya dari habis dibagi 6. Syarat 12 lebih ketat: bilangan harus habis dibagi 3 dan 4 sekaligus; bilangan yang hanya memenuhi syarat 6 dapat gagal pada uji 4.</p>
+  <p>Jika $d_i + d_j = 9$ (atau $d_k = 9$), membuang pasangan tersebut menggeser jumlah digit sebesar $-9$, sehingga sisa terhadap $9$ dan $3$ tetap invarian.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan kedua syarat 3 dan 4 secara terpisah, tandai hasil tiap uji, dan simpulkan habis dibagi 12 hanya bila keduanya lolos. Bila satu gagal, sebutkan syarat yang gagal itu dalam kesimpulan.</p>
+  <p>Pindai digit dari kiri ke kanan: coret setiap angka $9$, angka $0$, serta pasangan atau tiga angka yang jumlahnya tepat $9$ (seperti $1+8$, $2+7$, $3+6$, $4+5$, $2+3+4$). Jumlahkan hanya digit yang tersisa.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rani menyimpulkan 18 habis dibagi 12 karena 18 habis dibagi 6. Pemeriksaan: 18 genap dan jumlah angkanya 9 habis dibagi 3, jadi benar habis dibagi 6; tetapi dua angka terakhir 18÷4 bersisa 2, jadi 18 tidak habis dibagi 12. Latihan: uji 42 terhadap 12. Kunci: tidak habis, sebab 42 tidak habis dibagi 4.</p>
+  <p>Contoh: Uji $9.817.263.458$ terhadap 9. Coret `9`; coret `8+1`; coret `7+2`; coret `6+3`; coret `4+5`. Hanya tersisa `8`! Jadi bilangan tidak habis dibagi 9 (dan juga tidak habis dibagi 3 karena $3 \nmid 8$). Latihan: Gunakan buang sembilan untuk menguji $395.462.718$ terhadap 3 dan 9. Kunci: coret `9`, `3+6`, `5+4`, `2+7`, `1+8`, sisa $0$ $\rightarrow$ habis dibagi 9 dan 3.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Teknik coret terbatas pada uji 3 dan 9; penerapan buang sembilan untuk mengecek hasil perkalian dibahas pada Subbab 13.E.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh bertingkat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kesalahan lazim karena menyimpulkan habis dibagi 6 hanya dari genapnya, tanpa menguji tiga. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Menyederhanakan perhitungan Subbab 5.A–5.B dan mempersiapkan perhitungan sisa pada Subbab 5.E. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Penentuan sisa pembagian terhadap 3 dan 9 dari jumlah digit</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada menghitung sisa eksak $n \bmod 3$ dan $n \bmod 9$ menggunakan jumlah digit dan buang sembilan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan keterbagian oleh enam dan dua belas.</p>
+  <p>Menentukan sisa pembagian bilangan bulat positif terhadap 3 dan 9 tanpa melakukan pembagian bersusun.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian oleh enam dan dua belas ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 648 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 18 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Invariansi sisa: $n$ dan $S(n)$ memiliki sisa yang persis sama saat dibagi 3 maupun 9; kasus bilangan sangat besar atau bilangan berpangkat digit; konsekuensi bahwa selisih bilangan dan jumlah digitnya selalu kelipatan 9.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil uji gabungan dilakukan dengan pembagian langsung terhadap bilangan gabungan itu, misalnya membagi dengan 12 untuk memeriksa klaim habis dibagi 12. Sisa nol membenarkan seluruh rangkaian uji yang mendahuluinya.</p>
+  <p>Untuk $n \ge 0$: $n \bmod 9 = S(n) \bmod 9$ dan $n \bmod 3 = S(n) \bmod 3$. Selain itu, $9 \mid (n - S(n))$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil klaim hasil uji, lakukan pembagian langsung satu kali terhadap pembagi gabungan, dan bandingkan sisanya dengan klaim; bila bersisa, cari uji syarat mana yang sebenarnya gagal.</p>
+  <p>Gunakan teknik buang sembilan hingga tersisa jumlah kecil $s < 9$. Untuk pembagi 9, sisa adalah $s$ (atau $0$ jika tersisa 9). Untuk pembagi 3, ambil $s \bmod 3$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa klaim bahwa 96 habis dibagi 12. Pengerjaan: 96÷12 = 8 tanpa sisa, dan syaratnya juga cocok: jumlah angka 15 habis dibagi 3 dan 96 habis dibagi 4. Latihan: periksa klaim 84 habis dibagi 12. Kunci: benar, 84÷12 = 7.</p>
+  <p>Contoh: Cari sisa $8.917.243$ dibagi $9$ dan $3$. Buang sembilan: coret `9`, `8+1`, `7+2`, tersisa $4+3 = 7$. Maka dibagi 9 sisanya $7$, dan dibagi 3 sisanya $7 \bmod 3 = 1$. Latihan: Bilangan $A$ terdiri dari angka $5$ yang ditulis berurutan sebanyak $100$ kali ($555\dots 5$). Tentukan sisanya jika dibagi $9$ dan $3$. Kunci: $S(A) = 100 \times 5 = 500$; $S(500) = 5+0+0 = 5$. Sisa bagi 9 adalah $5$, sisa bagi 3 adalah $2$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Gabungan dua aturan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pembagi 3 dan 9; penghitungan sisa pangkat umum dibahas pada Bab 10.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Gabungan dua aturan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Gabungan dua aturan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Gabungan dua aturan pada soal sehari-hari sebagai bekal menguasai keterbagian oleh enam dan dua belas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh enam dan dua belas dibedah dari sisi penerapan Gabungan dua aturan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uji 270 terhadap 6" sampai memperoleh kunci habis dibagi 6, sebab genap dan jumlah angkanya 9 habis dibagi 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian keterbagian oleh enam dan dua belas, subbab penerapan Gabungan dua aturan pada soal sehari-hari bertumpu pada pengertian berikut. Aturan gabungan memeriksa dua uji sederhana sekaligus sebelum menyimpulkan. Wujudnya terlihat ketika 402 genap dan jumlah angkanya habis dibagi 3; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Gabungan dua aturan pada soal sehari-hari dapat dibaca dari contoh: pertama 264 genap sehingga habis dibagi 2; berikutnya jumlah angkanya 12 habis dibagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di kelas seusai pelajaran, Maya diminta menyelesaikan persoalan uji 768 terhadap 6. Cara ia menyelesaikannya tertulis runtut: 768 genap sehingga habis dibagi 2; jumlah angkanya 21 habis dibagi 3; kedua uji lolos, jadi 768 habis dibagi 6. Sebagai latihan mandiri ia kemudian mengerjakan uji 774 terhadap 6. Kunci: habis dibagi 6, sebab genap dan jumlah angkanya 18 habis dibagi 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Gabungan dua aturan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian oleh tujuh dan sebelas".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian oleh tujuh dan sebelas". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Gabungan dua aturan pada soal sehari-hari ialah menyimpulkan habis dibagi 6 hanya dari genapnya, tanpa menguji tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menutup Bab 5 dengan menghubungkan bukti Subbab 5.C dan teknik Subbab 5.D untuk mencari sisa eksak. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterbagian oleh tujuh dan sebelas</h2></summary>
+<summary><h2>Bab 6: Keterbagian oleh 11</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui aturan selisih bergantian; Aturan tujuh; Menguji bilangan; Contoh bertingkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian oleh tujuh dan sebelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aturan selisih selang-seling untuk pembagi 11, penanganan selisih negatif, pembuktiannya, serta metode blok dua digit.</p>
 
   <details>
-  <summary><h3>A. Aturan selisih bergantian</h3></summary>
+  <summary><h3>A. Uji selisih jumlah digit posisi ganjil dan genap</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada prosedur dasar penjumlahan digit posisi ganjil dan genap secara terpisah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa aturan selisih bergantian dengan tepat, sebagai bagian dari penguasaan keterbagian oleh tujuh dan sebelas.</p>
+  <p>Menguji apakah suatu bilangan bulat habis dibagi 11 menggunakan selisih jumlah digit selang-seling.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh tujuh dan sebelas yang menjadi perhatian di sini ialah aturan selisih bergantian</li>
-    <li>Keterampilan menyelesaikan soal "uji 649 terhadap 11" sampai memperoleh kunci habis dibagi 11, hasilnya 59</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pengelompokan digit dari kanan: posisi ganjil ($d_0, d_2, d_4, \dots$) dan posisi genap ($d_1, d_3, d_5, \dots$); perhitungan jumlah masing-masing kelompok ($G_1$ dan $G_2$) dan selisihnya $|G_1 - G_2|$; syarat selisih habis dibagi 11 (termasuk $0$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan selisih bergantian memeriksa keterbagian oleh 11: jumlahkan angka pada tempat ganjil dari kanan, kurangkan jumlah angka pada tempat genap; bila hasilnya 0 atau kelipatan 11, bilangan itu habis dibagi 11.</p>
+  <p>$11 \mid n \iff 11 \mid (d_0 - d_1 + d_2 - d_3 + \dots)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis angka dari kanan, tandai tempat ganjil dan genap bergantian, jumlahkan tiap kelompok, lalu kurangkan. Periksa kesimpulan dengan pembagian langsung oleh 11.</p>
+  <p>Tandai digit dari paling kanan sebagai posisi 1, 2, 3, dst. Jumlahkan digit di posisi ganjil ($G_{\text{ganjil}}$) dan posisi genap ($G_{\text{genap}}$). Hitung $G_{\text{ganjil}} - G_{\text{genap}}$. Jika hasilnya $0$ atau kelipatan 11 (seperti $\pm 11, \pm 22$), maka $11 \mid n$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 352 terhadap 11. Pengerjaan: dari kanan, tempat ganjil 2 + 3 = 5 dan tempat genap 5; selisihnya 5 − 5 = 0, jadi 352 habis dibagi 11, dibuktikan 352÷11 = 32. Latihan: uji 418 terhadap 11. Kunci: habis, sebab 8 − 1 + 4 = 11 dan 418÷11 = 38.</p>
+  <p>Contoh: Uji $918.082$. Dari kanan: posisi ganjil $2 + 0 + 1 = 3$; posisi genap $8 + 8 + 9 = 25$. Selisih: $3 - 25 = -22$. Karena $11 \mid -22$, maka $11 \mid 918.082$ ($918.082 = 11 \times 83.462$). Latihan: Tentukan nilai digit $a$ agar $74a.529$ habis dibagi 11. Kunci: dari kanan, posisi ganjil $9+5+4 = 18$, posisi genap $2+a+7 = 9+a$. Selisih $18 - (9+a) = 9 - a$. Agar kelipatan 11, $9 - a = 0 \implies a = 9$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya aturan selisih bergantian. Materi "Aturan tujuh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada aturan selisih selang-seling; kasus selisih yang digunakan untuk menentukan sisa non-nol dirinci pada Subbab 6.B dan 6.E.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Aturan tujuh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Melanjutkan deret uji keterbagian setelah Bab 5 dan merujuk pada Burton (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Aturan tujuh</h3></summary>
+  <summary><h3>B. Penanganan selisih negatif atau nol pada uji 11</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kejelasan arah pengurangan dan arti selisih $0$ maupun negatif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa aturan tujuh dengan tepat, sebagai bagian dari penguasaan keterbagian oleh tujuh dan sebelas.</p>
+  <p>Menghindari kesalahan tanda saat menentukan keterbagian oleh 11 ketika jumlah posisi genap lebih besar daripada posisi ganjil.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian oleh tujuh dan sebelas yang menjadi perhatian di sini ialah aturan tujuh</li>
-    <li>Keterampilan menyelesaikan soal "uji 704 terhadap 11" sampai memperoleh kunci habis dibagi 11, hasilnya 64</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Mengapa nol selalu habis dibagi 11 ($0 = 11 \times 0$); kapan arah pengurangan boleh dibalik (hanya untuk uji ya/tidak) dan kapan tidak boleh dibalik (saat mencari sisa asli).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan tujuh memeriksa keterbagian oleh 7 dengan mengulang langkah: ambil angka terakhir, kalikan dua, kurangkan dari bilangan sisanya; bila hasil akhirnya kelipatan 7, bilangan awal habis dibagi 7.</p>
+  <p>Untuk uji habis dibagi ($r=0$), $11 \mid (G_{\text{ganjil}} - G_{\text{genap}}) \iff 11 \mid |G_{\text{ganjil}} - G_{\text{genap}}|$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan angka terakhir, gandakan, kurangkan dari bagian depan bilangan, dan ulangi pada hasil yang lebih kecil sampai mudah dikenali kelipatan tujuhnya. Akhiri dengan pembagian langsung sebagai bukti.</p>
+  <p>Jika hanya ingin menjawab ya/tidak habis dibagi 11, kurangkan jumlah yang lebih kecil dari yang lebih besar, lalu cek apakah $0, 11, 22, \dots$. Namun jika ingin mencari sisa pembagian, wajib mempertahankan urutan $G_{\text{ganjil}} - G_{\text{genap}}$ (dari kanan).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 294 terhadap 7. Pengerjaan: angka terakhir 4 digandakan menjadi 8; 29 − 8 = 21, dan 21 adalah kelipatan 7, jadi 294 habis dibagi 7, dibuktikan 294÷7 = 42. Latihan: uji 371 terhadap 7. Kunci: habis, sebab 37 − 2 = 35 dan 371÷7 = 53.</p>
+  <p>Contoh: Pada $2.838$, dari kanan $G_{\text{ganjil}} = 8 + 8 = 16$ dan $G_{\text{genap}} = 3 + 2 = 5$, selisih $11$ (habis). Pada $3.828$, $G_{\text{ganjil}} = 8 + 8 = 16$ dan $G_{\text{genap}} = 2 + 3 = 5$, selisih $11$. Pada $1.320$, $G_{\text{ganjil}} = 0 + 3 = 3$ dan $G_{\text{genap}} = 2 + 1 = 3$, selisih $0$, sehingga $11 \mid 1.320$. Latihan: Periksa $49.379$: berapa selisihnya dan apakah habis dibagi 11? Kunci: dari kanan $(9+3+4) - (7+9) = 16 - 16 = 0$, habis dibagi 11.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada aturan tujuh; pokok "Menguji bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Penanganan sisa non-nol yang bernilai negatif pada selisih dituntaskan pada Subbab 6.E.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Aturan selisih bergantian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menguji bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menjelaskan sumber kesalahan paling sering dari Subbab 6.A. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menguji bilangan</h3></summary>
+  <summary><h3>C. Pembuktian berbasis identitas pangkat sepuluh selang-seling</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada bukti aljabar tanda positif-negatif bergantian pada pembagi 11.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Membuktikan aturan uji 11 menggunakan pola $10^k - (-1)^k$ yang selalu habis dibagi 11.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh tujuh dan sebelas dibedah dari sisi menguji bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uji 957 terhadap 11" sampai memperoleh kunci habis dibagi 11, hasilnya 87</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Identitas $10^1 + 1 = 11$, $10^2 - 1 = 99 = 11 \times 9$, $10^3 + 1 = 1.001 = 11 \times 91$, $10^4 - 1 = 9.999 = 11 \times 909$; penguraian $n = \sum d_i (10^i - (-1)^i) + \sum (-1)^i d_i$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Untuk 11, selisih bergantian angka dari kanan menentukan keterbagian. Tekanan subbab ini ada pada menguji bilangan: Ilustrasinya, 913÷11 = 83 tanpa sisa.</p>
+  <p>$10^i \equiv (-1)^i \pmod{11}$, sehingga $11 \mid (10^i - (-1)^i)$ untuk setiap $i \ge 0$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji bilangan, langkah yang dilatih ialah: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; dilanjutkan hasilnya kelipatan 11 atau nol, jadi 946 habis dibagi 11, dibuktikan 946÷11 = 86; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk bilangan 4 digit $\overline{abcd}$, tulis $1000a + 100b + 10c + d = (1001a + 99b + 11c) + (d - c + b - a)$. Karena $11$ membagi $1001$, $99$, dan $11$, keterbagian $\overline{abcd}$ oleh 11 sama persis dengan keterbagian $(d - c + b - a)$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 946 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; hasilnya kelipatan 11 atau nol, jadi 946 habis dibagi 11, dibuktikan 946÷11 = 86. Latihan: uji 957 terhadap 11. Kunci: habis dibagi 11, hasilnya 87. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: $5.291 = 5(1.001 - 1) + 2(99 + 1) + 9(11 - 1) + 1 = (5\times 1001 + 2\times 99 + 9\times 11) + (1 - 9 + 2 - 5)$. Suku depan kelipatan 11; suku belakang $-11$ kelipatan 11, jadi $11 \mid 5.291$. Latihan: Buktikan mengapa pola $d - c + b - a$ menghasilkan tanda minus pada digit puluhan ($c$) dan ribuan ($a$). Kunci: karena $10 = 11 - 1$ dan $1.000 = 1.001 - 1$, keduanya menyisakan koefisien $-1$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji bilangan. Materi "Contoh bertingkat" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Masih memakai notasi penguraian aljabar biasa sebelum notasi modulo formal didalami di Bab 9.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Aturan tujuh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menguji bilangan ialah memakai aturan angka terakhir untuk tujuh yang sebenarnya tidak berlaku. Karena itu hasil pengerjaan 946÷11 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Menjadi padanan aljabar bagi Subbab 5.C dan menjelaskan mengapa arah penandaan posisi dimulai dari kanan ($d_0$ bertanda $+$). Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh bertingkat</h3></summary>
+  <summary><h3>D. Metode pemotongan dua digit dari kanan (blok 100 = 99 + 1)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada alternatif cepat uji 11 dengan memotong dan menjumlahkan dua digit sekaligus.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh bertingkat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menguji keterbagian oleh 11 pada bilangan panjang dengan memecahnya menjadi blok-blok dua digit dari kanan.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh tujuh dan sebelas dibedah dari sisi contoh bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "uji 616 terhadap 11" sampai memperoleh kunci habis dibagi 11, hasilnya 56</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Fakta $100 = 99 + 1 = 11(9) + 1$, sehingga setiap pergeseran $100$ mempertahankan sisa terhadap 11; pengelompokan bilangan menjadi pasangan dua digit dari kanan lalu dijumlahkan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh bertingkat, pengertian pokok keterbagian oleh tujuh dan sebelas perlu ditegaskan lebih dulu. Keterbagian oleh 7 dan 11 diperiksa dengan pembagian langsung atau aturan selisih bergantian untuk 11. Ilustrasinya, 473÷11 = 43 tanpa sisa. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 517÷11 = 47 tanpa sisa, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas contoh bertingkat tampak ketika 1078÷11 = 98 tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>$n = \sum_{j=0}^{m} B_j \cdot 100^j$, di mana $11 \mid (100^j - 1)$, sehingga $n \equiv \sum_{j=0}^{m} B_j \pmod{11}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh bertingkat dapat dibaca dari contoh: pertama dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; berikutnya hasilnya kelipatan 11 atau nol, jadi 605 habis dibagi 11, dibuktikan 605÷11 = 55; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Bagi bilangan menjadi blok dua digit dari kanan ke kiri (blok paling kiri boleh 1 atau 2 digit). Jumlahkan seluruh blok itu. Jika hasilnya kelipatan 11, bilangan asli habis dibagi 11.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 605 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; hasilnya kelipatan 11 atau nol, jadi 605 habis dibagi 11, dibuktikan 605÷11 = 55. Latihan: uji 616 terhadap 11. Kunci: habis dibagi 11, hasilnya 56. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Putri di kelas seusai pelajaran: uji 1012 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 0; hasilnya kelipatan 11 atau nol, jadi 1012 habis dibagi 11, dibuktikan 1012÷11 = 92. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh bertingkat tanpa bantuan lambang contoh utama. Satu lagi keadaan dari lapangan kampung yang melibatkan Rina: uji 825 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; hasilnya kelipatan 11 atau nol, jadi 825 habis dibagi 11, dibuktikan 825÷11 = 75. Keadaan tambahan ini memperlihatkan bahwa contoh bertingkat bekerja juga di luar soal bersimbol. Satu lagi keadaan dari taman dekat rumah yang melibatkan Andi: uji 495 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 0; hasilnya kelipatan 11 atau nol, jadi 495 habis dibagi 11, dibuktikan 495÷11 = 45. Keadaan tambahan ini memperlihatkan bahwa contoh bertingkat bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Uji $31.427.858$. Blok dari kanan: $58 + 78 + 42 + 31 = 209$. Ulangi pada $209$: blok $09 + 2 = 11$. Karena $11 \mid 11$, maka $11 \mid 31.427.858$. Latihan: Uji $6.483.719$ menggunakan metode blok dua digit. Kunci: $19 + 37 + 48 + 6 = 110$, lalu $10 + 1 = 11$, jadi habis dibagi 11.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh bertingkat. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pembagi 11 dan 99 (dibahas di Subbab 13.D); pembagi 7 dan 13 memakai blok tiga digit (Bab 7).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menguji bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Memberikan alat cek silang bagi Subbab 6.A dan menjadi jembatan ke metode blok tiga digit pada Subbab 7.C. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Penentuan sisa pembagian terhadap 11 secara tepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aturan tanda agar sisa pembagian terhadap 11 tidak terbalik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan keterbagian oleh tujuh dan sebelas.</p>
+  <p>Menghitung sisa pembagian eksak ($0 \le r < 11$) untuk sebarang bilangan bulat positif terhadap pembagi 11.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian oleh tujuh dan sebelas dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uji 418 terhadap 11" sampai memperoleh kunci habis dibagi 11, hasilnya 38</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Kewajiban memulai penjumlahan positif dari digit satuan ($d_0$); rumus $S_{\text{alt}} = (d_0 + d_2 + \dots) - (d_1 + d_3 + \dots)$; konversi jika $S_{\text{alt}} < 0$ atau $S_{\text{alt}} \ge 11$ melalui Algoritma Pembagian.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian oleh 7 dan 11 diperiksa dengan pembagian langsung atau aturan selisih bergantian untuk 11. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 1045÷11 = 95 tanpa sisa. Pembeda nyatanya terletak pada keadaan berikut: 605÷11 = 55 tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus.</p>
+  <p>$n \bmod 11 = (G_{\text{ganjil dari kanan}} - G_{\text{genap dari kanan}}) \bmod 11$ dengan $0 \le r < 11$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; berikutnya hasilnya kelipatan 11 atau nol, jadi 407 habis dibagi 11, dibuktikan 407÷11 = 37; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Hitung $S_{\text{alt}} = G_{\text{ganjil}} - G_{\text{genap}}$ (wajib posisi satuan bertanda $+$). Atau lebih aman lagi, gunakan penjumlahan blok dua digit dari kanan (Subbab 6.D) yang semuanya bertanda positif, lalu bagi hasil akhirnya dengan 11.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 407 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; hasilnya kelipatan 11 atau nol, jadi 407 habis dibagi 11, dibuktikan 407÷11 = 37. Latihan: uji 418 terhadap 11. Kunci: habis dibagi 11, hasilnya 38. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Bagas di perpustakaan kecil menghadapi keadaan ini: uji 968 terhadap 11 dengan selisih bergantian. Pengerjaan: dari kanan, jumlah angka pada tempat ganjil dikurangi jumlah pada tempat genap memberi 11; hasilnya kelipatan 11 atau nol, jadi 968 habis dibagi 11, dibuktikan 968÷11 = 88. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: Cari sisa $5.432$ dibagi $11$. Cara 1 (selang-seling dari kanan): $(2 + 4) - (3 + 5) = 6 - 8 = -2$. Sesuaikan ke rentang $[0, 10]$: $-2 + 11 = 9$. Cara 2 (blok dua digit): $32 + 54 = 86$, dan $86 = 11(7) + 9$, sisa $9$! Keduanya konsisten. Latihan: Tentukan sisa $91.825$ dibagi $11$. Kunci: blok dua digit $25 + 18 + 9 = 52$; $52 = 11(4) + 8$, jadi sisanya $8$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian untuk hitung cepat".</p>
+  <p>Terbatas pada bilangan non-negatif; untuk bilangan negatif ikuti langkah Subbab 2.C setelah mendapat sisa bagian positifnya.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian untuk hitung cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menutup Bab 6 dengan prosedur antibalik tanda yang sangat berguna pada uji digit periksa ISBN-10 di Subbab 12.C. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3.</p>
+
+  </details>
+
+</details>
+<details>
+<summary><h2>Bab 7: Keterbagian oleh 7, 13, dan Uji Blok Ribuan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas metode pemotongan digit satuan serta pemanfaatan sifat istimewa $1.001 = 7 \times 11 \times 13$ untuk menguji pembagi 7 dan 13.</p>
+
+  <details>
+  <summary><h3>A. Metode pemotongan digit satuan untuk pembagi 7 (a - 2b)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada algoritma pemangkasan berulang dengan pengurangan dua kali digit satuan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji keterbagian bilangan oleh 7 melalui pemotongan bertahap digit paling kanan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan $n = 10a + b$; pembuktian bahwa $7 \mid (10a + b) \iff 7 \mid (a - 2b)$ karena $10a + b = 10(a - 2b) + 21b$; pengulangan langkah hingga tersisa satu atau dua digit; penanganan nilai negatif seperti $-7$ atau $-14$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$7 \mid (10a + b) \iff 7 \mid (a - 2b)$, dengan $b = d_0$ (digit satuan) dan $a$ adalah bilangan dari digit tersisa.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan digit satuan $b$, kalikan $2b$, lalu kurangkan dari sisa digit depan ($a - 2b$). Ulangi hingga mudah dikenali sebagai kelipatan 7 (termasuk $0, -7, -14$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $3.458$ terhadap 7. Langkah 1: $345 - 2(8) = 329$. Langkah 2: $32 - 2(9) = 14$. Karena $7 \mid 14$, maka $7 \mid 3.458$ ($3.458 = 7 \times 494$). Latihan: Gunakan metode $a - 2b$ untuk menguji $2.583$ dan $1.094$. Kunci: $258 - 6 = 252 \rightarrow 25 - 4 = 21$ (habis dibagi 7); $109 - 8 = 101 \rightarrow 10 - 2 = 8$ (tidak habis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji status habis dibagi 7; nilai akhir $a - 2b$ bukan sisa pembagian asli terhadap 7 (dijelaskan pada Subbab 7.E).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi padanan uji 7 bagi Bab 6 dan merujuk pada Burton, *Elementary Number Theory* (2011), §4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Metode pemotongan digit satuan untuk pembagi 13 (a + 4b)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada algoritma pemangkasan berulang dengan penjumlahan empat kali digit satuan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji keterbagian bilangan bulat oleh 13 dengan metode $a + 4b$ dan memahami bukti aljabarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan $n = 10a + b$; pembuktian bahwa $13 \mid (10a + b) \iff 13 \mid (a + 4b)$ dari $4(10a + b) = 39a + (a + 4b)$; alternatif pengurangan $a - 9b$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$13 \mid (10a + b) \iff 13 \mid (a + 4b)$, karena $13 \mid 39a$ dan $\gcd(4, 13) = 1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Potong digit satuan $b$, kalikan $4b$, lalu jumlahkan dengan sisa digit di depannya ($a + 4b$). Ulangi hingga mendapat bilangan kecil seperti $13, 26, 39, 52$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $2.847$ terhadap 13. Langkah 1: $284 + 4(7) = 312$. Langkah 2: $31 + 4(2) = 39$. Karena $13 \mid 39$, maka $13 \mid 2.847$ ($2.847 = 13 \times 219$). Latihan: Uji $4.953$ dan $1.825$ dengan aturan $a + 4b$. Kunci: $495 + 12 = 507 \rightarrow 50 + 28 = 78 = 13 \times 6$ (habis); $182 + 20 = 202 \rightarrow 20 + 8 = 28$ (tidak habis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pengujian ya/tidak untuk pembagi 13; tidak digunakan langsung untuk mencari sisa tanpa transformasi balik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 7.A dengan pola koefisien pemotongan yang simetris. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Metode selisih blok tiga digit untuk 7, 11, dan 13</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pemanfaatan identitas $1.001 = 7 \times 11 \times 13$ pada bilangan besar.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyederhanakan uji keterbagian oleh 7, 11, dan 13 sekaligus pada bilangan ratusan ribu hingga miliaran.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengelompokan blok 3 digit dari kanan: $n = B_0 + B_1 \cdot 10^3 + B_2 \cdot 10^6 + \dots$; fakta $1.000 \equiv -1 \pmod{1.001}$; penjumlahan selang-seling blok 3 digit ($B_0 - B_1 + B_2 - \dots$).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$n \equiv B_0 - B_1 + B_2 - B_3 + \dots \pmod{1.001}$, dan karena $1.001 = 7 \times 11 \times 13$, sisa terhadap 7, 11, dan 13 ikut terpelihara.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah bilangan menjadi kelompok 3 digit dari kanan. Hitung $(B_0 + B_2 + \dots) - (B_1 + B_3 + \dots)$. Uji hasil selisih kecil tersebut terhadap 7, 11, dan 13.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $24.681.307$. Blok dari kanan: $307$, $681$, $24$. Selisih selang-seling: $(307 + 24) - 681 = 331 - 681 = -350$. Karena $7 \mid (-350)$ ($-350 = 7 \times -50$), $11 \nmid (-350)$, dan $13 \nmid (-350)$, maka $24.681.307$ habis dibagi 7 tetapi tidak habis dibagi 11 maupun 13. Latihan: Gunakan blok 3 digit untuk menguji $8.008.013$ terhadap 7, 11, dan 13. Kunci: $(013 + 8) - 008 = 13$, jadi hanya habis dibagi 13.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Efektif untuk bilangan dengan $\ge 4$ digit; untuk bilangan 3 digit langsung dibagi atau diuji dengan Subbab 7.A–7.B.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan gagasan blok dari Subbab 6.D dengan kebutuhan uji 7 dan 13 sekaligus. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemilihan strategi uji 7 dan 13 sesuai panjang bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada efisiensi memilih algoritma antara pemotongan satuan, blok tiga digit, atau pembagian langsung.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih metode uji keterbagian paling ringkas dan minim risiko salah hitung berdasarkan panjang digit bilangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan jumlah langkah: bilangan $\le 3$ digit (pembagian langsung atau $a-2b$ satu kali), $4$–$5$ digit (pemotongan $a-2b$ atau blok 3 digit), $\ge 6$ digit (blok 3 digit $1.001$ jauh lebih cepat); pengurangan kelipatan jelas terlebih dahulu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi langkah: untuk $d$ digit, metode $a-2b$ butuh $d-2$ langkah; metode blok 3 digit langsung mereduksi $d$ digit menjadi $\le 3$ digit dalam satu penjumlahan selang-seling.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika bilangan memiliki 6 digit atau lebih, selalu dahulukan blok 3 digit (Subbab 7.C) hingga tersisa maksimal 3 digit, baru gunakan $a-2b$ atau $a+4b$ atau bagi langsung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menguji $100.000.007$ terhadap 7. Dengan $a-2b$ butuh 8 langkah berulang; dengan blok 3 digit: $007 - 000 + 100 = 107$. Lalu $10 - 2(7) = -4$, langsung tahu tidak habis dibagi 7 (hanya 2 langkah!). Latihan: Pilih metode tercepat untuk menguji $49.147.028$ terhadap 7. Kunci: blok 3 digit $(028 + 49) - 147 = 77 - 147 = -70$, langsung terlihat habis dibagi 7.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pembagi 7 dan 13; strategi gabungan seluruh pembagi dibahas lengkap pada Bab 13.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Subbab 7.A, 7.B, dan 7.C sebelum membahas jebakan sisa pada Subbab 7.E. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kehati-hatian menentukan sisa saat memakai metode pemotongan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada alasan mengapa metode $a-2b$ dan $a+4b$ tidak mempertahankan nilai sisa asli.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mencegah kekeliruan membaca sisa dari metode pemotongan satuan dan mengetahui cara aman mencari sisa bagi 7 atau 13.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Faktor pengali tersembunyi ($10 \equiv -2^{-1} \pmod 7$ dan $4 \times 10 \equiv 1 \pmod{13}$) yang mengubah sisa non-nol; kontras dengan metode blok $1.001$ yang benar-benar mempertahankan sisa terhadap 7, 11, dan 13.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $n = 10a + b$, maka $a - 2b \equiv (-2)(10a + b) \pmod 7$, sehingga $n \bmod 7 \ne (a - 2b) \bmod 7$ saat sisa $\ne 0$. Sebaliknya, $(B_0 - B_1 + B_2 - \dots) \bmod 7 = n \bmod 7$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan pernah memakai $a - 2b$ atau $a + 4b$ untuk mencari sisa non-nol! Gunakan metode blok 3 digit (Subbab 7.C) untuk mereduksi ke bilangan kecil $S$, lalu bagi $S$ dengan 7 atau 13 (dengan memperhatikan tanda jika $S < 0$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $23$: $2 - 2(3) = -4$, padahal $23 = 7(3) + 2$ (sisa asli $2$, bukan $-4 \equiv 3$). Jika memakai blok 3 digit untuk $14.023$ dibagi 7: $023 - 014 = 9$, dan $9 = 7(1) + 2$, sisa asli tepat $2$! Latihan: Tentukan sisa $5.018$ dibagi 13 menggunakan blok 3 digit. Kunci: $018 - 005 = 13 \rightarrow$ sisa $0$; untuk $5.020$: $020 - 005 = 15 \rightarrow$ sisa $2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada perbandingan pelestarian sisa metode pemotongan vs blok 3 digit; invers modulo formal dibahas di buku teori bilangan lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan menjadi rujukan utama bagi kesalahan lazim pada Subbab 14.E. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Keterbagian untuk hitung cepat</h2></summary>
+<summary><h2>Bab 8: Keterbagian oleh Bilangan Komposit Saling Prima (6, 12, 15, 18, 36, 45)</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyederhanakan pembagian; Membagi bertahap; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian untuk hitung cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menggabungkan dua uji keterbagian dasar untuk menguji pembagi komposit yang faktornya saling prima (koprima).</p>
 
   <details>
-  <summary><h3>A. Menyederhanakan pembagian</h3></summary>
+  <summary><h3>A. Prinsip syarat ganda pada pembagi komposit koprima</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada syarat $\gcd(p, q) = 1$ agar uji gabungan sahih.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyederhanakan pembagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menjelaskan kapan dua syarat keterbagian boleh digabung untuk menguji keterbagian oleh hasil kalinya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti keterbagian untuk hitung cepat yang menjadi perhatian di sini ialah menyederhanakan pembagian</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Teorema keterbagian bersama: jika $p \mid n$, $q \mid n$, dan $\gcd(p, q) = 1$, maka $(pq) \mid n$; konsep dua bilangan tidak punya pembagi persekutuan selain 1 (saling prima / koprima).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyederhanakan pembagian berarti membagi pembilang dan penyebut (bilangan yang dibagi dan pembagi) dengan bilangan yang sama agar pembagiannya menjadi lebih kecil dan mudah, tanpa mengubah hasil bagi.</p>
+  <p>Jika $\gcd(p, q) = 1$, maka $(pq) \mid n \iff (p \mid n \land q \mid n)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari pembagi bersama yang membagi habis keduanya, bagi keduanya, dan ulangi sampai pembagi menjadi kecil; kerjakan pembagian akhir dan periksa dengan perkalian.</p>
+  <p>Pecah pembagi komposit $m$ menjadi dua faktor $p \times q$ yang tidak memiliki faktor persekutuan lebih dari 1 dan masing-masing sudah memiliki aturan uji cepat (dari Bab 3–7). Uji kedua syarat secara terpisah.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 480÷24 dengan menyederhanakan. Pengerjaan: bagi keduanya dengan 8 menjadi 60÷3; hasilnya 20, diperiksa 24×20 = 480. Latihan: hitung 360÷15 dengan cara yang sama. Kunci: 24, dari 72÷3 sesudah dibagi 5.</p>
+  <p>Contoh: Untuk menguji pembagi $30$, pecah menjadi $30 = 3 \times 10$ (keduanya koprima, $\gcd(3, 10) = 1$). Jadi $30 \mid n$ cukup diuji dengan: digit terakhir $0$ dan jumlah digit kelipatan 3. Latihan: Pilih pasangan faktor koprima terbaik untuk menguji pembagi $72$ dan $55$. Kunci: $72 = 8 \times 9$ ($\gcd(8,9)=1$); $55 = 5 \times 11$ ($\gcd(5,11)=1$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyederhanakan pembagian; pokok "Membagi bertahap" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan koprima hanya dipakai sebagai syarat sahnya uji pembagi gabungan; algoritma Euklides untuk FPB dibahas penuh di Buku 12.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membagi bertahap". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyederhanakan pembagian karena menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Pada pengerjaan 2×4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Menjadi dasar seluruh subbab dalam Bab 8 dan merujuk Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Membagi bertahap</h3></summary>
+  <summary><h3>B. Uji keterbagian oleh 6 (syarat 2 dan 3) dan 12 (syarat 3 dan 4)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada dua pembagi komposit yang paling sering dijumpai: 6 dan 12.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membagi bertahap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menguji keterbagian bilangan oleh 6 dan 12 dengan memeriksa dua syarat sekaligus.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian untuk hitung cepat ditinjau khusus lewat membagi bertahap</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Uji 6: genap ($2 \mid n$) dan jumlah digit kelipatan 3 ($3 \mid n$); uji 12: jumlah digit kelipatan 3 ($3 \mid n$) dan dua digit terakhir kelipatan 4 ($4 \mid n$); alasan memilih $(3,4)$ bukan $(2,6)$ untuk pembagi 12.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membagi bertahap, pengertian pokok keterbagian untuk hitung cepat perlu ditegaskan lebih dulu. Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Ilustrasinya, 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa. Sisi khas membagi bertahap tampak ketika 30 = 6×5 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 10 = 2×5 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri membagi bertahap pada bab ini. Satu gambaran yang hanya dibahas di sini: 40 = 5×8 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata membagi bertahap dalam bab ini.</p>
+  <p>$6 \mid n \iff (2 \mid n \land 3 \mid n)$; $12 \mid n \iff (3 \mid n \land 4 \mid n)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membagi bertahap mengikuti alur pengerjaan contohnya sendiri: mula-mula 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Untuk uji 6, cek digit satuan genap dulu baru jumlahkan digit. Untuk uji 12, cek dua digit terakhir habis dibagi 4 dulu baru cek jumlah digit habis dibagi 3.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 18 habis dibagi 2. Pengerjaan: 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2. Latihan: apakah 19 habis dibagi 2? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di halaman sekolah, Tuti menjumpai persoalan berikut: periksa apakah 9 habis dibagi 3. Pengerjaan: 9 = 3×3 + 0, sisa pembagiannya nol, jadi 9 habis dibagi 3. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari taman dekat rumah yang melibatkan Lala: periksa apakah 8 habis dibagi 2. Pengerjaan: 8 = 2×4 + 0, sisa pembagiannya nol, jadi 8 habis dibagi 2. Keadaan tambahan ini memperlihatkan bahwa membagi bertahap bekerja juga di luar soal bersimbol. Satu lagi keadaan dari pasar pagi yang melibatkan Bima: periksa apakah 24 habis dibagi 3. Pengerjaan: 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3. Keadaan tambahan ini memperlihatkan bahwa membagi bertahap bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Uji $4.356$ terhadap 6 dan 12. Dua digit akhir $56$ habis dibagi 4 (dan genap); jumlah digit $4+3+5+6 = 18$ habis dibagi 3. Karena memenuhi syarat 3 dan 4, maka $4.356$ habis dibagi 12 sekaligus habis dibagi 6. Bandingkan dengan $4.350$: habis dibagi 6 ($0$ genap, jumlah $12$), tetapi tidak habis dibagi 12 ($4 \nmid 50$). Latihan: Uji apakah $71.436$ habis dibagi 12. Kunci: $4 \mid 36$ dan $3 \mid (7+1+4+3+6=21)$, jadi ya.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membagi bertahap; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada pembagi 6 dan 12; kombinasi dengan pembagi 5 atau 9 dibahas pada Subbab 8.C.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyederhanakan pembagian", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membagi bertahap adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2×9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menerapkan Subbab 3.A, 4.A, dan 5.A secara terpadu, selaras dengan OpenStax *Prealgebra 2e* (2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh</h3></summary>
+  <summary><h3>C. Uji keterbagian oleh 15, 18, 36, dan 45</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada perluasan uji syarat ganda ke pembagi 15, 18, 36, dan 45.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menentukan pasangan faktor koprima yang tepat dan menguji keterbagian oleh 15, 18, 36, dan 45.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pasangan pengali atau pembagi bersama yang membuat pembagian 840÷35 menyusut menjadi 120÷5</li>
-    <li>Keterampilan mengubah pembagi 25 menjadi 100 dengan mengali kedua bilangan dengan 4</li>
-    <li>Kebiasaan memeriksa hasil bagi cepat dengan perkalian balik terhadap bilangan asal</li>
-  </ul>
+  <p>Pasangan koprima: $15 = 3 \times 5$; $18 = 2 \times 9$; $36 = 4 \times 9$; $45 = 5 \times 9$; penekanan bahwa pada uji 18, 36, dan 45 syarat jumlah digit harus habis dibagi 9 (bukan sekadar 3).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pada hitung cepat pembagian menampilkan sepasang pengali yang mengubah pembagi menjadi bilangan yang sangat mudah dibagi, misalnya 25 menjadi 100 dengan mengali 4, atau menyusutkan keduanya dengan pembagi bersama. Hasil bagi tidak berubah selama kedua bilangan diperlakukan sama.</p>
+  <p>$15 \mid n \iff 3\mid n \land 5\mid n$; $18 \mid n \iff 2\mid n \land 9\mid n$; $36 \mid n \iff 4\mid n \land 9\mid n$; $45 \mid n \iff 5\mid n \land 9\mid n$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah kedua bilangan dapat dibagi pembagi bersama yang sama atau pembagi dapat dijadikan puluhan/ratusan dengan pengali kecil; lakukan perubahan itu, bagi hasil sederhananya, dan periksa dengan perkalian.</p>
+  <p>Selalu uji syarat digit akhir/blok akhir terlebih dahulu (pembagi $2, 4,$ atau $5$) karena membatasi kandidat secara langsung, lalu lanjutkan dengan syarat jumlah digit ($3$ atau $9$).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 840÷35 secara cepat. Pengerjaan: bagi kedua bilangan dengan 7 menjadi 120÷5 = 24; pemeriksaan 35×24 = 840. Latihan: hitung 975÷25 dengan mengubah pembagi menjadi 100. Kunci: 39.</p>
+  <p>Contoh: Uji $83.160$ terhadap 36 dan 45. Dua digit akhir $60$: $4 \mid 60$ dan $5 \mid 60$. Jumlah digit $8+3+1+6+0 = 18$: $9 \mid 18$. Jadi $83.160$ habis dibagi 36 maupun 45! Latihan: Manakah dari $24.135$ dan $24.165$ yang habis dibagi 45? Kunci: keduanya berakhiran 5; jumlah digit $24.135 = 15$ (gagal bagi 9), jumlah digit $24.165 = 18$ (habis dibagi 9) $\rightarrow$ hanya $24.165$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada penentuan habis dibagi; mencari sisa pembagian terhadap bilangan komposit seperti 36 tidak bisa langsung dari sisa komponennya tanpa Teorema Sisa Tiongkok.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membagi bertahap" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas hitung cepat ini ialah mengubah pembagi 25 menjadi 100 tetapi lupa mengali bilangan yang dibagi, sehingga hasil menyusut empat kali. Pada 975÷25, kedua bilangan wajib dikali 4 menjadi 3.900÷100 sebelum dibagi.</p>
-  
-  
+  <p>Melanjutkan Subbab 8.B dan menjadi modal utama untuk soal digit hilang pada Subbab 8.E. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Bahaya memecah pembagi menjadi faktor tidak saling prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada contoh tandingan mengapa pasangan faktor non-koprima menghasilkan kesimpulan salah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Menghindari jebakan memecah pembagi komposit menjadi dua faktor yang masih berbagi faktor persekutuan.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian untuk hitung cepat dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Contoh tandingan $12$ dipecah $2 \times 6$ (bilangan $18$ habis dibagi 2 dan 6 tetapi tidak habis dibagi 12); contoh $24$ dipecah $4 \times 6$ (bilangan $36$ habis dibagi 4 dan 6 tetapi tidak habis dibagi 24) vs pasangan sahih $3 \times 8$; akar masalah pada kelipatan persekutuan terkecil.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 8 = 2×4 + 0 menunjukkan keterbagian tanpa sisa. Pembeda nyatanya terletak pada keadaan berikut: 30 = 5×6 + 0 menunjukkan keterbagian tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 8 = 2×4 + 0 menunjukkan keterbagian tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus.</p>
+  <p>Jika $\gcd(p, q) = d > 1$, maka $(p \mid n \land q \mid n)$ hanya menjamin $\operatorname{KPK}(p, q) \mid n$, di mana $\operatorname{KPK}(p, q) = pq/d < pq$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama 45 = 5×9 + 0, sisa pembagiannya nol, jadi 45 habis dibagi 5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Sebelum memecah pembagi $m = p \times q$, selalu periksa apakah $p$ dan $q$ masih bisa dibagi bilangan yang sama selain 1. Jika ya (seperti 4 dan 6 sama-sama genap), tolak pasangan itu dan cari pasangan yang saling prima (seperti 3 dan 8).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 45 habis dibagi 5. Pengerjaan: 45 = 5×9 + 0, sisa pembagiannya nol, jadi 45 habis dibagi 5. Latihan: apakah 46 habis dibagi 5? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Dedi di kelas seusai pelajaran menghadapi keadaan ini: periksa apakah 12 habis dibagi 3. Pengerjaan: 12 = 3×4 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 3. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari halaman sekolah yang melibatkan Maya: periksa apakah 12 habis dibagi 2. Pengerjaan: 12 = 2×6 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 2. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Menguji $24 \mid 108$. Jika keliru memakai $4$ dan $6$: $4 \mid 108$ ($108 = 4 \times 27$) dan $6 \mid 108$ ($108 = 6 \times 18$), padahal $24 \nmid 108$ ($108 = 24 \times 4 + 12$)! Uji yang sahih memakai $3$ dan $8$: $8 \nmid 108$, langsung ketahuan gagal. Latihan: Jelaskan mengapa uji $18$ tidak boleh dipecah menjadi $3$ dan $6$, dan berikan bilangan contoh tandingan. Kunci: $\gcd(3, 6) = 3 > 1$; bilangan $12$ habis dibagi 3 dan 6 tetapi tidak habis dibagi 18.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membahas KPK hanya sebatas contoh tandingan untuk mencegah kekeliruan pemecahan faktor; studi KPK lengkap dibahas di Buku 11.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menjelaskan syarat $\gcd(p, q) = 1$ dari Subbab 8.A dan menjadi rujukan langsung bagi Subbab 14.D. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menentukan digit hilang (missing digit) menggunakan syarat ganda</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada strategi sistematis mencari satu atau dua digit yang belum diketahui.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menentukan semua nilai digit hilang pada bilangan bercelah agar memenuhi syarat keterbagian komposit.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keterbagian untuk hitung cepat ditinjau khusus lewat menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
+  <p>Urutan penyempitan kandidat: kunci digit posisi satuan/puluhan terlebih dahulu (dari syarat 2, 4, 5, 8, atau 10), baru hitung digit lainnya dengan syarat jumlah digit (3 atau 9) atau selang-seling (11).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 32 = 4×8 + 0 menunjukkan keterbagian tanpa sisa. Sisi khas menulis kesimpulan tampak ketika 16 = 2×8 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Untuk bilangan $\overline{a73b}$ habis dibagi $m = p \times q$, tentukan himpunan kandidat $b$ dari pembagi lokal ($2, 4, 5$), lalu substitusi ke pembagi global ($3, 9, 11$) untuk mencari $a$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: 10 = 2×5 + 0, sisa pembagiannya nol, jadi 10 habis dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Langkah 1: Terapkan uji digit akhir untuk membatasi digit paling kanan ke 1–5 kemungkinan saja. Langkah 2: Uji setiap kemungkinan ke dalam rumus jumlah digit atau uji 11 untuk menemukan pasangan digit yang tersisa (ingat $0 \le d \le 9$, dan digit terdepan $\ne 0$).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 10 habis dibagi 2. Pengerjaan: 10 = 2×5 + 0, sisa pembagiannya nol, jadi 10 habis dibagi 2. Latihan: apakah 11 habis dibagi 2? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Andi di perpustakaan kecil menghadapi keadaan ini: periksa apakah 27 habis dibagi 3. Pengerjaan: 27 = 3×9 + 0, sisa pembagiannya nol, jadi 27 habis dibagi 3. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: Tentukan semua pasangan $(a, b)$ agar bilangan 5 digit $\overline{a574b}$ habis dibagi $36$ ($4 \times 9$). Langkah 1: syarat $4 \mid \overline{4b}$ memaksa $b \in \{0, 4, 8\}$. Langkah 2: syarat $9 \mid (a + 5 + 7 + 4 + b) = a + 16 + b$ dengan $1 \le a \le 9$: jika $b=0 \implies a=2$; jika $b=4 \implies a+20 \implies a=7$; jika $b=8 \implies a+24 \implies a=3$. Jadi ada 3 solusi: $25.740, 75.744, 35.748$. Latihan: Cari $(x, y)$ agar $\overline{6x45y}$ habis dibagi $45$. Kunci: $5 \mid y \implies y \in \{0, 5\}$; untuk $y=0$, $6+x+4+5+0 = 15+x \implies x=3$; untuk $y=5$, $20+x \implies x=7$. Solusi: $(3,0)$ dan $(7,5)$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Menyederhanakan pembagian pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membatasi jumlah digit hilang maksimal 2 digit; sistem persamaan modular multivariabel dibahas di aljabar bilangan lanjutan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menyederhanakan pembagian pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menutup Bab 8 sebagai aplikasi langsung kombinasi uji lokal dan global dari Bab 3–6. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menyederhanakan pembagian pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Uji keterbagian oleh 24, 30, dan 72 sebagai kombinasi koprima</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pembagi komposit yang lebih besar ($24, 30, 72$) dengan memilih faktor koprima yang optimal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Menyederhanakan pembagian pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan keterbagian untuk hitung cepat.</p>
+  <p>Menerapkan prinsip syarat ganda pada pembagi $24 = 3	imes 8$, $30 = 3	imes 10$, dan $72 = 8	imes 9$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian untuk hitung cepat dibedah dari sisi penerapan Menyederhanakan pembagian pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <p>Pemilihan faktor $(3, 8)$ untuk $24$, $(3, 10)$ untuk $30$, dan $(8, 9)$ untuk $72$; urutan uji dari syarat digit/blok akhir ke jumlah digit.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menyederhanakan pembagian pada soal sehari-hari: Ilustrasinya, 24 = 6×4 + 0 menunjukkan keterbagian tanpa sisa. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 16 = 2×8 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri penerapan Menyederhanakan pembagian pada soal sehari-hari pada bab ini.</p>
+  <p>$24 \mid n \iff (3 \mid n \land 8 \mid n)$; $30 \mid n \iff (3 \mid n \land 10 \mid n)$; $72 \mid n \iff (8 \mid n \land 9 \mid n)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Menyederhanakan pembagian pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 54 = 6×9 + 0, sisa pembagiannya nol, jadi 54 habis dibagi 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Untuk uji 24 dan 72, periksa 3 digit terakhir terhadap 8 terlebih dahulu; untuk uji 30, cek digit satuan $0$ terlebih dahulu. Baru lanjutkan dengan uji jumlah digit (3 atau 9).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 54 habis dibagi 6. Pengerjaan: 54 = 6×9 + 0, sisa pembagiannya nol, jadi 54 habis dibagi 6. Latihan: apakah 55 habis dibagi 6? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Uji $51.480$ terhadap $24, 30,$ dan $72$. Akhir `0` dan jumlah digit $5+1+4+8+0=18$ ($3\mid 18$ dan $9\mid 18$) $	o$ lolos $30$. Tiga digit akhir `480` ($8\mid 480$ karena $480=8	imes 60$) $	o$ lolos $24$ dan $72$ juga! Latihan: Uji apakah $14.328$ habis dibagi $72$. Kunci: akhir `328` ($3$ ganjil, $28+4=32$, $8\mid 32$) dan $1+4+3+2+8=18$ ($9\mid 18$) $	o$ ya, habis dibagi $72$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Menyederhanakan pembagian pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pembagi komposit dua faktor koprima hingga $72$.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menyederhanakan pembagian pada soal sehari-hari karena menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Pada pengerjaan 6×9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keterbagian untuk hitung cepat dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian: Ilustrasinya, 12 = 2×6 + 0 menunjukkan keterbagian tanpa sisa. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 16 = 4×4 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian, langkah yang dilatih ialah: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 14 habis dibagi 2. Pengerjaan: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2. Latihan: apakah 15 habis dibagi 2? Kunci: tidak, sisanya 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Joko: periksa apakah 12 habis dibagi 2. Pengerjaan: 12 = 2×6 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 2. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian; sambungan materinya diteruskan pada bab berikutnya, "Sisa dalam kehidupan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Menyederhanakan pembagian pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Sisa dalam kehidupan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab pemeriksaan hasil pekerjaan tentang Menyederhanakan pembagian adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2×7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menutup Bab 8 dengan perluasan praktis dari Subbab 8.C–8.E, selaras dengan Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Sisa dalam kehidupan</h2></summary>
+<summary><h2>Bab 9: Aritmetika Sisa dan Kekongruenan Dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui sisa barang; Pembagian rata; Sisa uang; Memutuskan pembulatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sisa dalam kehidupan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan bahasa kekongruenan modulo $m$ untuk menyederhanakan perhitungan sisa pada operasi penjumlahan, pengurangan, perkalian, dan perpangkatan.</p>
 
   <details>
-  <summary><h3>A. Sisa barang</h3></summary>
+  <summary><h3>A. Pengertian sisa yang sama dan notasi a kongruen b mod m</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada definisi formal kekongruenan dua bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup sisa barang sebagai bekal menguasai sisa dalam kehidupan.</p>
+  <p>Memahami arti $a \equiv b \pmod m$ baik melalui kesamaan sisa maupun melalui selisih yang habis dibagi $m$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok sisa dalam kehidupan ditinjau khusus lewat sisa barang</li>
-    <li>Keterampilan menyelesaikan soal "hitung 36÷5" sampai memperoleh kunci hasil bagi 7 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Dua definisi ekuivalen: (1) $a$ dan $b$ memiliki sisa sama saat dibagi $m > 0$; (2) $m \mid (a - b)$; pembacaan tanda $\equiv$ dan arti modulus $m$; sifat refleksif, simetris, dan transitif kekongruenan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Tekanan subbab ini ada pada sisa barang: Ilustrasinya, 11÷2 memberi hasil bagi 5 dan menyisakan 1.</p>
+  <p>$a \equiv b \pmod m \iff m \mid (a - b)$, dengan $m \in \mathbb{Z}^+$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada sisa barang dapat dibaca dari contoh: pertama kelipatan 5 terdekat tanpa melebihi 31 ialah 5×6 = 30; berikutnya sisa = 31 − 30 = 1, lebih kecil dari pembagi 5; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Untuk memeriksa $a \equiv b \pmod m$, hitung selisih $a - b$ dan uji apakah $m \mid (a - b)$. Jika ya, keduanya kongruen modulo $m$; jika tidak, tulis $a \not\equiv b \pmod m$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 31÷5 bersisa. Pengerjaan: kelipatan 5 terdekat tanpa melebihi 31 ialah 5×6 = 30; sisa = 31 − 30 = 1, lebih kecil dari pembagi 5. Latihan: hitung 36÷5. Kunci: hasil bagi 7 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: $47 \equiv 12 \pmod 7$ bernilai benar karena $47 - 12 = 35$ dan $7 \mid 35$ (keduanya bersisa $5$ jika dibagi 7). Demikian pula $-3 \equiv 11 \pmod 7$ benar karena $-3 - 11 = -14$ habis dibagi 7. Latihan: Tentukan nilai $m > 1$ yang membuat $53 \equiv 17 \pmod m$ benar. Kunci: $53 - 17 = 36$, maka semua pembagi positif dari $36$ yang $> 1$ ($2, 3, 4, 6, 9, 12, 18, 36$) memenuhi.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas sisa barang; kelanjutannya pada "Pembagian rata" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada definisi dan verifikasi kekongruenan; tidak membahas persamaan kongruensi linear $ax \equiv b \pmod m$ dan invers modulo.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Pembagian rata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sisa barang ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Obatnya, pengerjaan 31÷5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menformalkan gagasan kelas sisa dari Subbab 2.D dan merujuk langsung pada Burton (2011), Bab 4 (§4.1–§4.2).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pembagian rata</h3></summary>
+  <summary><h3>B. Himpunan residu terkecil {0, 1, ..., m - 1}</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada sistem perwakilan tunggal sisa non-negatif untuk setiap bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pembagian rata tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mereduksi sebarang bilangan bulat (positif atau negatif) ke residu non-negatif terkecilnya modulo $m$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama sisa dalam kehidupan dibedah dari sisi pembagian rata</li>
-    <li>Keterampilan menyelesaikan soal "hitung 31÷3" sampai memperoleh kunci hasil bagi 10 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Definisi himpunan residu terkecil $\{0, 1, 2, \dots, m-1\}$; setiap bilangan bulat kongruen dengan tepat satu anggota himpunan ini; pergeseran berulang $+m$ atau $-m$ pada garis bilangan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Pada subbab ini tekanan diberikan pada pembagian rata: Ilustrasinya, 13÷2 memberi hasil bagi 6 dan menyisakan 1. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 37÷4 memberi hasil bagi 9 dan menyisakan 1; keadaan tersebut menjadi ciri pembagian rata pada bab ini.</p>
+  <p>Untuk setiap $a \in \mathbb{Z}$, terdapat tepat satu $r \in \{0, 1, \dots, m-1\}$ sehingga $a \equiv r \pmod m$, yakni sisa $r$ dari Algoritma Pembagian.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pembagian rata berjalan runtut: diawali kelipatan 3 terdekat tanpa melebihi 28 ialah 3×9 = 27; diteruskan sisa = 28 − 27 = 1, lebih kecil dari pembagi 3; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Untuk bilangan positif besar, kurangi kelipatan $m$ terdekat di bawahnya. Untuk bilangan negatif kecil, tambahkan kelipatan $m$ secukupnya hingga masuk ke rentang $0 \le r < m$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 28÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 28 ialah 3×9 = 27; sisa = 28 − 27 = 1, lebih kecil dari pembagi 3. Latihan: hitung 31÷3. Kunci: hasil bagi 10 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Dalam modulo $9$, residu terkecil dari $50$ adalah $5$ ($50 = 9(5) + 5$), sedangkan residu terkecil dari $-20$ adalah $7$ (karena $-20 + 3(9) = 7$). Latihan: Tentukan residu terkecil dari $100$, $-1$, dan $-45$ dalam modulo $11$. Kunci: $100 \equiv 1$; $-1 \equiv 10$; $-45 + 55 = 10 \implies -45 \equiv 10$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pembagian rata; pokok "Sisa uang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak membahas himpunan residu tereduksi ($\phi(m)$) atau residu simetris secara mendalam.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Sisa barang", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Sisa uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menghubungkan Subbab 2.C (sisa bilangan negatif) dengan bahasa modulo dari Subbab 9.A. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sisa uang</h3></summary>
+  <summary><h3>C. Sifat penjumlahan dan pengurangan pada aritmetika sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kekekalan kekongruenan terhadap operasi tambah dan kurang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup sisa uang sebagai bekal menguasai sisa dalam kehidupan.</p>
+  <p>Menghitung sisa hasil penjumlahan dan pengurangan bilangan besar tanpa menjumlahkan atau mengurangkan bilangan aslinya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti sisa dalam kehidupan yang menjadi perhatian di sini ialah sisa uang</li>
-    <li>Keterampilan menyelesaikan soal "hitung 17÷4" sampai memperoleh kunci hasil bagi 4 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Teorema: jika $a \equiv b \pmod m$ dan $c \equiv d \pmod m$, maka $a + c \equiv b + d \pmod m$ dan $a - c \equiv b - d \pmod m$; bukti singkat menggunakan sifat kombinasi linear.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Pada subbab ini tekanan diberikan pada sisa uang: Ilustrasinya, 13÷3 memberi hasil bagi 4 dan menyisakan 1.</p>
+  <p>$(a \pm c) \bmod m = ((a \bmod m) \pm (c \bmod m)) \bmod m$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan sisa uang berjalan runtut: diawali kelipatan 4 terdekat tanpa melebihi 13 ialah 4×3 = 12; diteruskan sisa = 13 − 12 = 1, lebih kecil dari pembagi 4; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Ganti setiap suku dengan residu terkecilnya (atau residu negatif yang dekat dengan nol agar lebih ringan), lakukan penjumlahan atau pengurangan pada angka kecil itu, lalu reduksi kembali ke rentang $[0, m-1]$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 13÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 13 ialah 4×3 = 12; sisa = 13 − 12 = 1, lebih kecil dari pembagi 4. Latihan: hitung 17÷4. Kunci: hasil bagi 4 sisa 1. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Cari sisa $(9.004 + 6.005 - 3.007)$ dibagi $9$. Residu masing-masing modulo $9$: $4 + 5 - 7 = 2$. Jadi sisa seluruhnya tepat $2$. Latihan: Tentukan residu terkecil dari $(1.235 - 879 + 412) \bmod 5$. Kunci: gunakan digit satuan $\rightarrow (0 - 4 + 2) = -2 \equiv 3 \pmod 5$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya sisa uang. Materi "Memutuskan pembulatan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Hanya melibatkan penjumlahan dan pengurangan terhingga; deret tak hingga tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pembagian rata" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memutuskan pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menerapkan Subbab 9.A–9.B dan mempersiapkan sifat perkalian pada Subbab 9.D. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memutuskan pembulatan</h3></summary>
+  <summary><h3>D. Sifat perkalian pada aritmetika sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kekekalan kekongruenan terhadap perkalian dan perpangkatan bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memutuskan pembulatan dengan tepat, sebagai bagian dari penguasaan sisa dalam kehidupan.</p>
+  <p>Menghitung sisa hasil perkalian dan pangkat kecil bilangan besar menggunakan sifat perkalian kekongruenan.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama sisa dalam kehidupan dibedah dari sisi memutuskan pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 29÷3" sampai memperoleh kunci hasil bagi 9 sisa 2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Teorema: jika $a \equiv b \pmod m$ dan $c \equiv d \pmod m$, maka $ac \equiv bd \pmod m$; akibat langsung untuk pangkat: $a^k \equiv b^k \pmod m$ ($k \in \mathbb{Z}^+$); peringatan bahwa pembagian kedua ruas tidak selalu sah ($ac \equiv bc \not\implies a \equiv b$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memutuskan pembulatan, pengertian pokok sisa dalam kehidupan perlu ditegaskan lebih dulu. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Ilustrasinya, 15÷2 memberi hasil bagi 7 dan menyisakan 1.</p>
+  <p>$(a \cdot c) \bmod m = ((a \bmod m) \cdot (c \bmod m)) \bmod m$, dan $a^k \equiv (a \bmod m)^k \pmod m$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memutuskan pembulatan dapat dibaca dari contoh: pertama kelipatan 3 terdekat tanpa melebihi 26 ialah 3×8 = 24; berikutnya sisa = 26 − 24 = 2, lebih kecil dari pembagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Reduksi setiap faktor ke residu terkecil (atau residu negatif kecil seperti $-1, -2$) terlebih dahulu sebelum dikalikan. Jangan pernah mencoret faktor bersama kedua ruas tanpa memeriksa $\gcd$ dengan $m$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 26÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 26 ialah 3×8 = 24; sisa = 26 − 24 = 2, lebih kecil dari pembagi 3. Latihan: hitung 29÷3. Kunci: hasil bagi 9 sisa 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Cari sisa $73 \times 88$ dibagi $9$. $73 \equiv 1 \pmod 9$ dan $88 \equiv 7 \equiv -2 \pmod 9$. Maka $73 \times 88 \equiv 1 \times 7 = 7 \pmod 9$ (cek: $73 \times 88 = 6.424$, $6+4+2+4=16 \equiv 7$). Contoh peringatan pencoretan: $2 \times 3 \equiv 2 \times 6 \pmod 6$ (keduanya $0$), tetapi $3 \not\equiv 6 \pmod 6$. Latihan: Cari sisa $1.003 \times 2.006$ dibagi $5$. Kunci: $3 \times 1 = 3$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memutuskan pembulatan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Aturan pencoretan umum dengan faktor $\gcd(c, m)$ diuraikan di teori bilangan lanjutan; di sini cukup penekanan bahwa pencoretan umum tidak aman.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Sisa uang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memutuskan pembulatan karena menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Pada pengerjaan 26÷3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Melanjutkan Subbab 9.C dan merujuk pada Burton (2011), Teorema 4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Reduksi bilangan besar sebelum dikalikan atau dipangkatkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada strategi praktis memilih residu terkecil atau residu negatif ($-1, -2$) agar hitungan sangat ringan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan sisa dalam kehidupan.</p>
+  <p>Menyederhanakan perhitungan sisa dari perkalian berantai dan pangkat menengah secara cepat dan akurat.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti sisa dalam kehidupan yang menjadi perhatian di sini ialah menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 16÷3" sampai memperoleh kunci hasil bagi 5 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
+  <p>Kapan memakai residu negatif (misal $m-1 \equiv -1 \pmod m$); pemecahan pangkat menggunakan sifat eksponen $(a^k)^q \cdot a^r$; reduksi bertahap pada hasil antara.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 29÷4 memberi hasil bagi 7 dan menyisakan 1. Catatan pembeda subbab ini: 25÷4 memberi hasil bagi 6 dan menyisakan 1; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
+  <p>Jika $a \equiv -1 \pmod m$, maka $a^n \equiv (-1)^n \pmod m$ ($1$ jika $n$ genap, $m-1$ jika $n$ ganjil).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 3 terdekat tanpa melebihi 13 ialah 3×4 = 12; sesudah itu sisa = 13 − 12 = 1, lebih kecil dari pembagi 3; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah 1: Reduksi basis ke angka terkecil yang dekat dengan $0$ (boleh $-1$ atau $-2$). Langkah 2: Cari pangkat kecil dari basis yang menghasilkan $1$ atau $-1$ modulo $m$. Langkah 3: Pecah eksponen besar memakai Algoritma Pembagian terhadap pangkat penolong tersebut.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 13÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 13 ialah 3×4 = 12; sisa = 13 − 12 = 1, lebih kecil dari pembagi 3. Latihan: hitung 16÷3. Kunci: hasil bagi 5 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji. Di taman dekat rumah, Putri menjumpai persoalan berikut: hitung 11÷2 bersisa. Pengerjaan: kelipatan 2 terdekat tanpa melebihi 11 ialah 2×5 = 10; sisa = 11 − 10 = 1, lebih kecil dari pembagi 2. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Tentukan sisa $99^{2025}$ dibagi $10$ dan dibagi $5$. Karena $99 \equiv -1 \pmod{10}$, maka $99^{2025} \equiv (-1)^{2025} = -1 \equiv 9 \pmod{10}$. Dibagi $5$: $99 \equiv -1 \pmod 5 \implies (-1)^{2025} = -1 \equiv 4 \pmod 5$. Contoh lain: $2^{10} \bmod 7$: karena $2^3 = 8 \equiv 1 \pmod 7$, maka $2^{10} = (2^3)^3 \cdot 2^1 \equiv 1^3 \cdot 2 = 2 \pmod 7$. Latihan: Hitung $31^{40} \bmod 8$ dan $15^{25} \bmod 7$. Kunci: $31 \equiv -1 \pmod 8 \implies (-1)^{40} = 1$; $15 \equiv 1 \pmod 7 \implies 1^{25} = 1$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Sisa yang sama".</p>
+  <p>Belum membahas Teorema Kecil Fermat atau Teorema Euler secara formal; teknik siklus periodik dibahas penuh pada Bab 10.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memutuskan pembulatan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sisa yang sama". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Sisa yang sama</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui bilangan bersisa sama; Mencari bilangan; Contoh; Memakai tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sisa yang sama sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bilangan bersisa sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil bilangan bersisa sama tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok sisa yang sama ditinjau khusus lewat bilangan bersisa sama</li>
-    <li>Keterampilan menyelesaikan soal "hitung 16÷3" sampai memperoleh kunci hasil bagi 5 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Tekanan subbab ini ada pada bilangan bersisa sama: Ilustrasinya, 37÷4 memberi hasil bagi 9 dan menyisakan 1. Sisi khas bilangan bersisa sama tampak ketika 17÷4 memberi hasil bagi 4 dan menyisakan 1. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan bilangan bersisa sama berjalan runtut: diawali kelipatan 3 terdekat tanpa melebihi 13 ialah 3×4 = 12; diteruskan sisa = 13 − 12 = 1, lebih kecil dari pembagi 3; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 13÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 13 ialah 3×4 = 12; sisa = 13 − 12 = 1, lebih kecil dari pembagi 3. Latihan: hitung 16÷3. Kunci: hasil bagi 5 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 5, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Joko di warung ibu menghadapi keadaan ini: hitung 53÷6 bersisa. Pengerjaan: kelipatan 6 terdekat tanpa melebihi 53 ialah 6×8 = 48; sisa = 53 − 48 = 5, lebih kecil dari pembagi 6. Keadaan keseharian semacam itu sengaja dipilih agar bilangan bersisa sama terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas bilangan bersisa sama; kelanjutannya pada "Mencari bilangan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Mencari bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencari bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mencari bilangan dengan tepat, sebagai bagian dari penguasaan sisa yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti sisa yang sama yang menjadi perhatian di sini ialah mencari bilangan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 13÷2" sampai memperoleh kunci hasil bagi 6 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Pada subbab ini tekanan diberikan pada mencari bilangan: Ilustrasinya, 25÷6 memberi hasil bagi 4 dan menyisakan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mencari bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 2 terdekat tanpa melebihi 11 ialah 2×5 = 10; sesudah itu sisa = 11 − 10 = 1, lebih kecil dari pembagi 2; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 11÷2 bersisa. Pengerjaan: kelipatan 2 terdekat tanpa melebihi 11 ialah 2×5 = 10; sisa = 11 − 10 = 1, lebih kecil dari pembagi 2. Latihan: hitung 13÷2. Kunci: hasil bagi 6 sisa 1. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mencari bilangan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Bilangan bersisa sama" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok sisa yang sama ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "hitung 17÷4" sampai memperoleh kunci hasil bagi 4 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok sisa yang sama perlu ditegaskan lebih dulu. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Ilustrasinya, 37÷6 memberi hasil bagi 6 dan menyisakan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 4 terdekat tanpa melebihi 13 ialah 4×3 = 12; sesudah itu sisa = 13 − 12 = 1, lebih kecil dari pembagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 13÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 13 ialah 4×3 = 12; sisa = 13 − 12 = 1, lebih kecil dari pembagi 4. Latihan: hitung 17÷4. Kunci: hasil bagi 4 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Memakai tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mencari bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memakai tabel". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memakai tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memakai tabel sebagai bekal menguasai sisa yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok sisa yang sama ditinjau khusus lewat memakai tabel</li>
-    <li>Keterampilan menyelesaikan soal "hitung 33÷4" sampai memperoleh kunci hasil bagi 8 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Dalam subbab ini pengertian tersebut difokuskan pada memakai tabel: Ilustrasinya, 21÷4 memberi hasil bagi 5 dan menyisakan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memakai tabel dapat dibaca dari contoh: pertama kelipatan 4 terdekat tanpa melebihi 29 ialah 4×7 = 28; berikutnya sisa = 29 − 28 = 1, lebih kecil dari pembagi 4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 29÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 29 ialah 4×7 = 28; sisa = 29 − 28 = 1, lebih kecil dari pembagi 4. Latihan: hitung 33÷4. Kunci: hasil bagi 8 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memakai tabel. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memakai tabel ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Obatnya, pengerjaan 29÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok sisa yang sama ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "hitung 28÷3" sampai memperoleh kunci hasil bagi 9 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 26÷5 memberi hasil bagi 5 dan menyisakan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelipatan 3 terdekat tanpa melebihi 25 ialah 3×8 = 24; berikutnya sisa = 25 − 24 = 1, lebih kecil dari pembagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 25÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 25 ialah 3×8 = 24; sisa = 25 − 24 = 1, lebih kecil dari pembagi 3. Latihan: hitung 28÷3. Kunci: hasil bagi 9 sisa 1. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Bilangan bersisa sama pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memakai tabel" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Bilangan bersisa sama pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Bilangan bersisa sama pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Bilangan bersisa sama pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti sisa yang sama yang menjadi perhatian di sini ialah penerapan Bilangan bersisa sama pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "hitung 29÷4" sampai memperoleh kunci hasil bagi 7 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Bilangan bersisa sama pada soal sehari-hari: Ilustrasinya, 36÷5 memberi hasil bagi 7 dan menyisakan 1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Bilangan bersisa sama pada soal sehari-hari, langkah yang dilatih ialah: kelipatan 4 terdekat tanpa melebihi 25 ialah 4×6 = 24; dilanjutkan sisa = 25 − 24 = 1, lebih kecil dari pembagi 4; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 25÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 25 ialah 4×6 = 24; sisa = 25 − 24 = 1, lebih kecil dari pembagi 4. Latihan: hitung 29÷4. Kunci: hasil bagi 7 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Bilangan bersisa sama pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pola sisa berulang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pola sisa berulang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Bilangan bersisa sama pada soal sehari-hari ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang satu. Obatnya, pengerjaan 25÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menutup Bab 9 dengan jembatan langsung menuju siklus sisa pangkat pada Bab 10. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.2.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pola sisa berulang</h2></summary>
+<summary><h2>Bab 10: Siklus Sisa Berulang dan Digit Satuan Pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengamati pola; Menemukan siklus; Memprediksi sisa; Memeriksa prediksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola sisa berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji pola berulang (periodik) dari sisa pembagian barisan pangkat $a^n$ serta aplikasinya pada penentuan digit satuan bilangan berpangkat besar.</p>
 
   <details>
-  <summary><h3>A. Mengamati pola</h3></summary>
+  <summary><h3>A. Menemukan periode siklus sisa pangkat a^n mod m</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pengamatan pola berulang saat $n = 1, 2, 3, \dots$ direduksi modulo $m$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengamati pola dengan tepat, sebagai bagian dari penguasaan pola sisa berulang.</p>
+  <p>Mengidentifikasi panjang periode siklus sisa dari $a^n \bmod m$ dan menggunakannya untuk eksponen besar.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pola sisa berulang ditinjau khusus lewat mengamati pola</li>
-    <li>Keterampilan menyelesaikan soal "hitung 19÷2" sampai memperoleh kunci hasil bagi 9 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Daftar nilai $a^1, a^2, a^3, \dots \pmod m$ hingga muncul pengulangan pertama; panjang periode $T$; penggunaan sisa pembagian eksponen $n \bmod T$ untuk menunjuk posisi dalam siklus; kasus siklus yang memiliki pra-periode sebelum berulang (jika $\gcd(a,m)>1$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Dalam subbab ini pengertian tersebut difokuskan pada mengamati pola: Ilustrasinya, 9÷2 memberi hasil bagi 4 dan menyisakan 1.</p>
+  <p>Jika siklus berulang penuh sejak $n=1$ dengan periode $T$, maka $a^n \equiv a^r \pmod m$ di mana $r = n \bmod T$ (dengan $r=0$ dipetakan ke suku ke-$T$).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengamati pola, langkah yang dilatih ialah: kelipatan 2 terdekat tanpa melebihi 17 ialah 2×8 = 16; dilanjutkan sisa = 17 − 16 = 1, lebih kecil dari pembagi 2; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Hitung $a^1, a^2, a^3, \dots \pmod m$ (cukup kalikan sisa sebelumnya dengan $a$ lalu mod $m$) sampai sisa kembali ke nilai awal. Catat panjang periode $T$, bagi eksponen $n$ dengan $T$, dan cocokkan sisanya ke tabel siklus.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 17÷2 bersisa. Pengerjaan: kelipatan 2 terdekat tanpa melebihi 17 ialah 2×8 = 16; sisa = 17 − 16 = 1, lebih kecil dari pembagi 2. Latihan: hitung 19÷2. Kunci: hasil bagi 9 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Cari $3^{100} \bmod 5$. Daftar sisa $3^n \bmod 5$: $n=1 \to 3$; $n=2 \to 9 \equiv 4$; $n=3 \to 4\times 3 = 12 \equiv 2$; $n=4 \to 2\times 3 = 6 \equiv 1$; $n=5 \to 1\times 3 = 3$ (kembali ke awal!). Periode $T = 4$. Karena $100 = 4(25) + 0$, ambil suku ke-4 dalam siklus, yaitu $1$. Jadi $3^{100} \equiv 1 \pmod 5$. Latihan: Tentukan periode dan nilai $2^{50} \bmod 5$. Kunci: siklus $2, 4, 3, 1$ ($T=4$); $50 \equiv 2 \pmod 4 \implies$ suku ke-2 = $4$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengamati pola. Materi "Menemukan siklus" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Tidak menurunkan panjang periode melalui fungsi $\phi(m)$ atau orde grup formal; fokus pada penemuan empiris siklus yang langsung teruji.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menemukan siklus". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Melanjutkan Subbab 9.E dan menjadi inti teknik dari seluruh Bab 10. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.2 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menemukan siklus</h3></summary>
+  <summary><h3>B. Pola digit satuan pangkat bilangan bulat (modulo 10)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada penentuan digit terakhir bilangan berpangkat besar dengan modulo 10.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menemukan siklus secara berurutan dan tidak melompat langkah.</p>
+  <p>Menentukan digit satuan dari $a^n$ untuk sembarang basis bulat positif dan eksponen besar.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pola sisa berulang yang menjadi perhatian di sini ialah menemukan siklus</li>
-    <li>Keterampilan menyelesaikan soal "hitung 19÷3" sampai memperoleh kunci hasil bagi 6 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Ketergantungan digit satuan $a^n$ hanya pada digit satuan $a$ (Subbab 3.E & 9.D); panjang periode tiap digit satuan $0..9$: periode 1 ($0, 1, 5, 6$), periode 2 ($4, 9$), periode 4 ($2, 3, 7, 8$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menemukan siklus, pengertian pokok pola sisa berulang perlu ditegaskan lebih dulu. Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Ilustrasinya, 21÷4 memberi hasil bagi 5 dan menyisakan 1.</p>
+  <p>Digit satuan $a^n$ sama dengan $(d_0)^n \bmod 10$. Untuk digit $2, 3, 7, 8$, siklus berulang setiap $T = 4$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menemukan siklus dapat dibaca dari contoh: pertama kelipatan 3 terdekat tanpa melebihi 16 ialah 3×5 = 15; berikutnya sisa = 16 − 15 = 1, lebih kecil dari pembagi 3; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Ambil hanya digit satuan basis $d_0$. Jika $d_0 \in \{0, 1, 5, 6\}$, digit satuan tetap $d_0$ untuk $n \ge 1$. Jika $d_0 \in \{4, 9\}$, cek ganjil/genap $n$. Jika $d_0 \in \{2, 3, 7, 8\}$, bagi $n$ dengan 4 dan petakan sisa $1, 2, 3, 0$ ke pangkat $1, 2, 3, 4$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷3 bersisa. Pengerjaan: kelipatan 3 terdekat tanpa melebihi 16 ialah 3×5 = 15; sisa = 16 − 15 = 1, lebih kecil dari pembagi 3. Latihan: hitung 19÷3. Kunci: hasil bagi 6 sisa 1. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Tentukan digit satuan dari $2.027^{2026} + 1.994^{99}$. Suku 1: digit satuan $7$, eksponen $2026 = 4(506) + 2 \implies 7^2 = 49 \to 9$. Suku 2: digit satuan $4$, eksponen $99$ (ganjil) $\implies 4^1 = 4$. Jumlah digit satuan: $9 + 4 = 13 \to 3$. Latihan: Tentukan digit satuan dari $18^{75}$. Kunci: $8^1\to 8, 8^2\to 4, 8^3\to 2, 8^4\to 6$; $75 = 4(18) + 3 \implies$ digit satuan $2$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menemukan siklus; kelanjutannya pada "Memprediksi sisa" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada satu digit terakhir (modulo 10); dua digit terakhir (modulo 100) tidak dibahas mendetail agar cakupan tetap terfokus.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengamati pola", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memprediksi sisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menerapkan Subbab 10.A pada kasus khusus $m = 10$ dan merujuk pada Kemendikbudristek (2022) serta pengayaan olimpiade dasar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memprediksi sisa</h3></summary>
+  <summary><h3>C. Sisa pembagian pangkat besar terhadap 3, 4, 7, dan 9</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pola siklus sisa terhadap pembagi prima dan komposit kecil lainnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memprediksi sisa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan sisa pembagian $a^n$ terhadap $3$, $4$, $7$, dan $9$ dengan analisis siklus dan reduksi basis.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pola sisa berulang ditinjau khusus lewat memprediksi sisa</li>
-    <li>Keterampilan menyelesaikan soal "hitung 21÷4" sampai memperoleh kunci hasil bagi 5 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kasus pembagi 3 dan 4 (periode maksimal 2); kasus pembagi 7 (periode maksimal 6, sering 2 atau 3); kasus pembagi 9 (hati-hati jika $3 \mid a$ karena untuk $n \ge 2$, $a^n \equiv 0 \pmod 9$!).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Tekanan subbab ini ada pada memprediksi sisa: Ilustrasinya, 55÷6 memberi hasil bagi 9 dan menyisakan 1. Catatan pembeda subbab ini: 31÷5 memberi hasil bagi 6 dan menyisakan 1; gambaran itu menegaskan sisi memprediksi sisa yang tidak ditekankan subbab lain.</p>
+  <p>Jika $3 \mid a$ dan $n \ge 2$, maka $9 \mid a^n$ (sisa $0$), meski $a^1 \not\equiv 0 \pmod 9$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memprediksi sisa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 4 terdekat tanpa melebihi 17 ialah 4×4 = 16; sesudah itu sisa = 17 − 16 = 1, lebih kecil dari pembagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah 1: Reduksi basis $a$ modulo $m$ terlebih dahulu. Langkah 2: Jika basis baru dan $m$ berbagi faktor (misal $a \equiv 3 \pmod 9$), hitung langsung $n=1, 2$ hingga menjadi $0$. Jika tidak, cari periode siklus $T$ hingga sisa kembali ke $1$ (atau berulang).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 17÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 17 ialah 4×4 = 16; sisa = 17 − 16 = 1, lebih kecil dari pembagi 4. Latihan: hitung 21÷4. Kunci: hasil bagi 5 sisa 1. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Cari sisa $5^{2025}$ dibagi $7$. Basis $5 \bmod 7$: $5^1 \equiv 5$, $5^2 = 25 \equiv 4$, $5^3 \equiv 20 \equiv 6 \equiv -1$, maka $5^6 \equiv 1$ ($T=6$). Bagi eksponen: $2025 = 6(337) + 3$, sehingga $5^{2025} \equiv 5^3 \equiv 6 \pmod 7$. Latihan: Cari sisa $12^{50}$ dibagi $9$ dan $7^{101}$ dibagi $4$. Kunci: $12 = 3 \times 4 \implies 12^{50}$ mengandung $3^{50}$ yang habis dibagi $9$, sisa $0$; $7 \equiv -1 \pmod 4 \implies (-1)^{101} = -1 \equiv 3 \pmod 4$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memprediksi sisa; pokok "Memeriksa prediksi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak menggunakan Teorema Kecil Fermat secara eksplisit sebagai rumus hafalan tanpa memeriksa siklus terlebih dahulu.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menemukan siklus", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa prediksi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Memperluas Subbab 10.A–10.B ke modulus yang paling sering keluar dalam soal kompetisi dan pengujian logika. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.2 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa prediksi</h3></summary>
+  <summary><h3>D. Siklus sisa pada barisan kelipatan dan deret aritmetika</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pola sisa yang muncul pada barisan linier $a, 2a, 3a, \dots$ dan penjumlahannya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa prediksi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menemukan siklus sisa pada barisan aritmetika dan memanfaatkannya untuk menghitung sisa jumlah banyak suku.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pola sisa berulang yang menjadi perhatian di sini ialah memeriksa prediksi</li>
-    <li>Keterampilan menyelesaikan soal "hitung 37÷4" sampai memperoleh kunci hasil bagi 9 sisa 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Siklus sisa barisan kelipatan $ka \bmod m$; sifat simetri bahwa jumlah satu siklus penuh sering kali kelipatan $m$ (atau mudah dihitung); penghitungan sisa jumlah $N$ suku pertama.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa prediksi, pengertian pokok pola sisa berulang perlu ditegaskan lebih dulu. Pembagian bersisa menulis a = b×q + r dengan hasil bagi q dan sisa r yang selalu lebih kecil daripada pembagi b. Ilustrasinya, 21÷5 memberi hasil bagi 4 dan menyisakan 1.</p>
+  <p>Jika barisan $u_1, u_2, \dots$ memiliki sisa periodik dengan periode $T$ modulo $m$, maka $\sum_{i=1}^{N} u_i \equiv \lfloor N/T \rfloor \cdot S_{\text{siklus}} + S_{\text{sisa}} \pmod m$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa prediksi mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 4 terdekat tanpa melebihi 33 ialah 4×8 = 32; sesudah itu sisa = 33 − 32 = 1, lebih kecil dari pembagi 4; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Tulis sisa tiap suku hingga mulai berulang setelah $T$ suku. Jumlahkan sisa dalam satu periode ($S_{\text{siklus}}$), kalikan dengan banyaknya periode penuh $\lfloor N/T \rfloor$, lalu tambahkan sisa suku-suku terakhir dan reduksi modulo $m$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 33÷4 bersisa. Pengerjaan: kelipatan 4 terdekat tanpa melebihi 33 ialah 4×8 = 32; sisa = 33 − 32 = 1, lebih kecil dari pembagi 4. Latihan: hitung 37÷4. Kunci: hasil bagi 9 sisa 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Cari sisa penjumlahan $1^2 + 2^2 + 3^2 + \dots + 100^2$ jika dibagi $4$. Sisa $k^2 \bmod 4$ membentuk siklus panjang $T=4$: $(1, 0, 1, 0)$, jumlah satu siklus = $2$. Dari $1$ sampai $100$ terdapat $25$ siklus penuh, sehingga total sisa $\equiv 25 \times 2 = 50 \equiv 2 \pmod 4$. Latihan: Cari sisa jumlah $1^3 + 2^3 + \dots + 40^3$ dibagi $4$. Kunci: siklus $k^3 \bmod 4$ adalah $(1, 0, 3, 0)$ dengan jumlah $4 \equiv 0 \pmod 4$; ada 10 siklus penuh, jadi sisa total $0$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa prediksi; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada barisan berperiode kecil yang dapat didaftar manual; deret polinomial tingkat tinggi tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memprediksi sisa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menggabungkan Subbab 9.C dan 10.A dalam konteks penjumlahan berulang. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.2 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menghindari jebakan indeks awal pada penghitungan siklus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada dua kesalahan fatal: keliru memetakan sisa pembagian $0$ dan mengabaikan pra-periode siklus.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
+  <p>Memastikan pemetaan indeks eksponen atau urutan suku ke dalam tabel siklus selalu tepat tanpa geser satu langkah.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pola sisa berulang yang menjadi perhatian di sini ialah menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "hitung 33÷5" sampai memperoleh kunci hasil bagi 6 sisa 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
+  <p>Dua jebakan klasik: (1) saat $n \bmod T = 0$, memetakan ke indeks ke-0 (yang tidak ada) atau ke-1, padahal harus ke suku ke-$T$; (2) siklus yang baru mulai berulang pada suku ke-2 (misal $2^n \bmod 12$: $2, 4, 8, 4, 8, \dots$, pra-periode panjang 1).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisa adalah yang tertinggal sesudah pembagian sebanyak mungkin dilakukan; sisa tidak pernah mencapai pembagi. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 7÷2 memberi hasil bagi 3 dan menyisakan 1.</p>
+  <p>Jika siklus berulang mulai indeks $s$ dengan periode $T$, untuk $n \ge s$ gunakan indeks $s + ((n - s) \bmod T)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali kelipatan 5 terdekat tanpa melebihi 28 ialah 5×5 = 25; diteruskan sisa = 28 − 25 = 3, lebih kecil dari pembagi 5; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Selalu uji rumus pemetaanmu pada nilai kecil yang bisa dihitung manual (misal $n=4$ atau $n=5$) sebelum menerapkannya pada $n = 2025$. Jika ada pra-periode (suku pertama tidak muncul lagi), pisahkan suku pra-periode lalu hitung $(n - s) \bmod T$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 28÷5 bersisa. Pengerjaan: kelipatan 5 terdekat tanpa melebihi 28 ialah 5×5 = 25; sisa = 28 − 25 = 3, lebih kecil dari pembagi 5. Latihan: hitung 33÷5. Kunci: hasil bagi 6 sisa 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Hitung $2^{10} \bmod 12$. Daftar: $n=1\to 2$; $n=2\to 4$; $n=3\to 8$; $n=4\to 4$; $n=5\to 8$. Angka $2$ tidak pernah muncul lagi! Siklus $\{4, 8\}$ ($T=2$) baru mulai di $n=2$. Untuk $n=10$ (genap $\ge 2$), $2^{10} \equiv 4 \pmod{12}$ (cek: $1.024 = 12 \times 85 + 4$). Jika keliru memakai siklus sejak $n=1$, akan mendapat hasil salah $8$. Latihan: Tentukan sisa $6^{15} \bmod 12$. Kunci: $n=1 \to 6$, $n=2 \to 36 \equiv 0$, $n \ge 2 \to 0$ (pra-periode panjang 1), jadi $6^{15} \equiv 0 \pmod{12}$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Menguji keterbagian bilangan besar".</p>
+  <p>Fokus pada ketepatan indeks siklus diskret; bukti umum pra-periode pada semigrup modulo tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa prediksi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji keterbagian bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Menguji keterbagian bilangan besar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menggabungkan aturan; Langkah bertahap; Contoh; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji keterbagian bilangan besar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menggabungkan aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menggabungkan aturan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji keterbagian bilangan besar ditinjau khusus lewat menggabungkan aturan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Pada subbab ini tekanan diberikan pada menggabungkan aturan: Ilustrasinya, 20 = 5×4 + 0 menunjukkan keterbagian tanpa sisa. Sisi khas menggabungkan aturan tampak ketika 12 = 2×6 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 = 6×4 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri menggabungkan aturan pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menggabungkan aturan berjalan runtut: diawali 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 24 habis dibagi 3. Pengerjaan: 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3. Latihan: apakah 25 habis dibagi 3? Kunci: tidak, sisanya 1. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di kelas seusai pelajaran, Bima menjumpai persoalan berikut: periksa apakah 24 habis dibagi 6. Pengerjaan: 24 = 6×4 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari halaman sekolah yang melibatkan Sinta: periksa apakah 40 habis dibagi 5. Pengerjaan: 40 = 5×8 + 0, sisa pembagiannya nol, jadi 40 habis dibagi 5. Keadaan tambahan ini memperlihatkan bahwa menggabungkan aturan bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menggabungkan aturan; pokok "Langkah bertahap" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Langkah bertahap". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Langkah bertahap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat langkah bertahap secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian bilangan besar dibedah dari sisi langkah bertahap</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Dalam subbab ini pengertian tersebut difokuskan pada langkah bertahap: Ilustrasinya, 12 = 2×6 + 0 menunjukkan keterbagian tanpa sisa. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 = 6×3 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri langkah bertahap pada bab ini. Catatan pembeda subbab ini: 24 = 6×4 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi langkah bertahap yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 30 = 5×6 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata langkah bertahap dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada langkah bertahap dapat dibaca dari contoh: pertama 24 = 4×6 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 24 habis dibagi 4. Pengerjaan: 24 = 4×6 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 4. Latihan: apakah 25 habis dibagi 4? Kunci: tidak, sisanya 1. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di warung ibu: periksa apakah 15 habis dibagi 5. Pengerjaan: 15 = 5×3 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 5. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang langkah bertahap tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: periksa apakah 15 habis dibagi 3. Pengerjaan: 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang langkah bertahap tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada langkah bertahap; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menggabungkan aturan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada langkah bertahap ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 4×6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian bilangan besar dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh menggabungkan aturan berarti menjalankan beberapa uji keterbagian pada satu bilangan besar secara berurutan dan merangkum bilangan-bilangan yang membaginya. Tiap uji memakai cirinya sendiri: angka terakhir, jumlah angka, atau potongan belakang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan uji yang akan dipakai, kerjakan satu per satu sambil menandai lolos atau gagal, dan rangkum hasilnya; periksa satu kesimpulan dengan pembagian langsung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji 1.008 terhadap 6, 7, 8, dan 9. Pengerjaan: genap dan jumlah angka 9 habis dibagi 3, jadi habis dibagi 6; 1.008÷7 = 144 tepat; tiga angka terakhir 008÷8 = 1, jadi habis dibagi 8; jumlah angka 9 habis dibagi 9, jadi habis dibagi 9. Latihan: uji 720 terhadap 6 dan 8. Kunci: habis keduanya, 720÷6 = 120 dan 720÷8 = 90.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Langkah bertahap", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil kesalahan lazim tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian bilangan besar dibedah dari sisi kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Dalam subbab ini pengertian tersebut difokuskan pada kesalahan lazim: Ilustrasinya, 24 = 4×6 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 12 = 3×4 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata kesalahan lazim dalam bab ini. Sisi khas kesalahan lazim tampak ketika 20 = 5×4 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: 9 = 3×3 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi kesalahan lazim yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesalahan lazim, langkah yang dilatih ialah: 8 = 2×4 + 0, sisa pembagiannya nol, jadi 8 habis dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 8 habis dibagi 2. Pengerjaan: 8 = 2×4 + 0, sisa pembagiannya nol, jadi 8 habis dibagi 2. Latihan: apakah 9 habis dibagi 2? Kunci: tidak, sisanya 1. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Nina di warung ibu: periksa apakah 6 habis dibagi 2. Pengerjaan: 6 = 2×3 + 0, sisa pembagiannya nol, jadi 6 habis dibagi 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang kesalahan lazim tanpa bantuan lambang contoh utama. Di dapur rumah, Andi menjumpai persoalan berikut: periksa apakah 25 habis dibagi 5. Pengerjaan: 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai menguji keterbagian bilangan besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian bilangan besar dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 12 = 3×4 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 16 = 4×4 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini. Satu gambaran yang hanya dibahas di sini: 18 = 6×3 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini. Satu gambaran yang hanya dibahas di sini: 12 = 4×3 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 8 = 2×4 + 0, sisa pembagiannya nol, jadi 8 habis dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 8 habis dibagi 2. Pengerjaan: 8 = 2×4 + 0, sisa pembagiannya nol, jadi 8 habis dibagi 2. Latihan: apakah 9 habis dibagi 2? Kunci: tidak, sisanya 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal. Di lapangan kampung, Tuti menjumpai persoalan berikut: periksa apakah 36 habis dibagi 6. Pengerjaan: 36 = 6×6 + 0, sisa pembagiannya nol, jadi 36 habis dibagi 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: periksa apakah 12 habis dibagi 3. Pengerjaan: 12 = 3×4 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 3. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menggabungkan aturan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menggabungkan aturan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menggabungkan aturan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Menggabungkan aturan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan menguji keterbagian bilangan besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji keterbagian bilangan besar yang menjadi perhatian di sini ialah penerapan Menggabungkan aturan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Tekanan subbab ini ada pada penerapan Menggabungkan aturan pada soal sehari-hari: Ilustrasinya, 27 = 3×9 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 42 = 6×7 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata penerapan Menggabungkan aturan pada soal sehari-hari dalam bab ini. Catatan pembeda subbab ini: 16 = 2×8 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi penerapan Menggabungkan aturan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Menggabungkan aturan pada soal sehari-hari dapat dibaca dari contoh: pertama 21 = 3×7 + 0, sisa pembagiannya nol, jadi 21 habis dibagi 3; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 21 habis dibagi 3. Pengerjaan: 21 = 3×7 + 0, sisa pembagiannya nol, jadi 21 habis dibagi 3. Latihan: apakah 22 habis dibagi 3? Kunci: tidak, sisanya 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Sinta di lapangan kampung menghadapi keadaan ini: periksa apakah 9 habis dibagi 3. Pengerjaan: 9 = 3×3 + 0, sisa pembagiannya nol, jadi 9 habis dibagi 3. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Menggabungkan aturan pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Menggabungkan aturan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menggabungkan aturan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menggabungkan aturan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menggabungkan aturan pada soal sehari-hari adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menggabungkan aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Menggabungkan aturan sebagai bekal menguasai menguji keterbagian bilangan besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji keterbagian bilangan besar ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Menggabungkan aturan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Menggabungkan aturan: Ilustrasinya, 24 = 4×6 + 0 menunjukkan keterbagian tanpa sisa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menggabungkan aturan mengikuti alur pengerjaan contohnya sendiri: mula-mula 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 24 habis dibagi 3. Pengerjaan: 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3. Latihan: apakah 25 habis dibagi 3? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 8 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menggabungkan aturan; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim keterbagian".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Menggabungkan aturan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim keterbagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menutup Bab 10 sekaligus menyiapkan ketelitian indeks untuk perhitungan waktu dan kalender di Bab 11. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.2 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kesalahan lazim keterbagian</h2></summary>
+<summary><h2>Bab 11: Sisa Pembagian dalam Siklus Waktu dan Kalender</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui salah memakai aturan; Salah menjumlah angka; Salah melihat angka terakhir; Memeriksa ulang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan aritmetika modulo $7$, $12$, dan $24$ pada perhitungan jam, hari dalam seminggu, bulan, dan tahun kabisat.</p>
 
   <details>
-  <summary><h3>A. Salah memakai aturan</h3></summary>
+  <summary><h3>A. Aritmetika jam 12-an dan 24-an (modulo 12 dan 24)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada permodelan putaran jarum jam dengan sisa pembagian 12 dan 24.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa salah memakai aturan dengan tepat, sebagai bagian dari penguasaan kesalahan lazim keterbagian.</p>
+  <p>Menghitung jam pada masa depan maupun masa lalu secara tepat dalam sistem 12 jam dan 24 jam.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim keterbagian dibedah dari sisi salah memakai aturan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pemetaan bilangan $0$ ke pukul $12.00$ pada jam 12-an (atau $00.00$ pada sistem 24 jam); penjumlahan dan pengurangan selisih jam $t$ menggunakan $t \bmod 12$ dan $t \bmod 24$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah memakai aturan, pengertian pokok kesalahan lazim keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 54 = 6×9 + 0 menunjukkan keterbagian tanpa sisa. Catatan pembeda subbab ini: 28 = 4×7 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi salah memakai aturan yang tidak ditekankan subbab lain.</p>
+  <p>Jam 24-an: $J_{\text{baru}} = (J_{\text{awal}} + \Delta t) \bmod 24$. Jam 12-an: jika hasil modulo $12$ bernilai $0$, tampilkan sebagai pukul $12$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah memakai aturan berjalan runtut: diawali 12 = 2×6 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 2; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Bagi selisih jam $\Delta t$ dengan $24$ (atau $12$) untuk membuang putaran hari/setengah-hari penuh. Tambahkan sisanya ke jam awal (untuk masa depan) atau kurangkan (untuk masa lalu). Pada sistem 12 jam, perhatikan pergantian pagi/malam (AM/PM) jika ditanyakan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 12 habis dibagi 2. Pengerjaan: 12 = 2×6 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 2. Latihan: apakah 13 habis dibagi 2? Kunci: tidak, sisanya 1. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Sekarang pukul $15.00$ (format 24 jam). Pukul berapakah $100$ jam lagi? Karena $100 = 24(4) + 4$, cukup tambah $4$ jam: $15 + 4 = 19.00$ (4 hari 4 jam lagi). Pada jam dinding 12-an, $100$ jam setelah pukul $3$: $100 = 12(8) + 4 \implies 3 + 4 = 7$. Latihan: Jika sekarang pukul $09.00$, pukul berapakah $75$ jam yang lalu dalam format 24 jam? Kunci: $75 = 24(3) + 3$; $9 - 3 = 6$, jadi pukul $06.00$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah memakai aturan. Materi "Salah menjumlah angka" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membatasi pembahasan pada satuan jam bulat; konversi zona waktu internasional tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Salah menjumlah angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menunjukkan aplikasi paling akrab dari Bab 9 sebelum beralih ke kalender mingguan pada Subbab 11.B. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah menjumlah angka</h3></summary>
+  <summary><h3>B. Perhitungan hari dalam seminggu (modulo 7)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pemodelan tujuh nama hari dengan himpunan residu modulo 7.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah menjumlah angka sebagai bekal menguasai kesalahan lazim keterbagian.</p>
+  <p>Menentukan nama hari setelah atau sebelum sejumlah hari tertentu menggunakan sisa pembagian terhadap 7.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim keterbagian yang menjadi perhatian di sini ialah salah menjumlah angka</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pengkodean hari (misal Minggu $=0$, Senin $=1$, ..., Sabtu $=6$, atau hari acuan $= 0$); alasan $7$ hari kembali ke hari yang sama; penentuan hari untuk selisih puluhan hingga ratusan hari.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Pada subbab salah menjumlah angka, pengertian bab kesalahan lazim keterbagian itu dipakai dalam keadaan khusus: 18 = 3×6 + 0 menunjukkan keterbagian tanpa sisa. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
+  <p>$	ext{Hari}_{\text{baru}} = (\text{Hari}_{\text{awal}} + \Delta d) \bmod 7$, di mana $\Delta d > 0$ untuk masa depan dan $\Delta d < 0$ untuk masa lalu.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah menjumlah angka berjalan runtut: diawali 18 = 6×3 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 6; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Tetapkan hari awal sebagai $0$ (atau gunakan kode $0$–$6$). Hitung sisa $\Delta d \bmod 7$. Geser maju sebanyak $r$ hari jika ke depan, atau mundur sebanyak $r$ hari jika ke belakang.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: Tuti berada di dapur rumah dan menjumpai persoalan periksa apakah 20 habis dibagi 4. Ia menanganinya selangkah demi selangkah: 20 = 4×5 + 0, sisa pembagiannya nol, jadi 20 habis dibagi 4. Sesudah berhasil, ia berlatih sendiri dengan soal apakah 21 habis dibagi 4? Jawaban yang benar: tidak, sisanya 1.</p>
+  <p>Contoh: Hari ini adalah Selasa. Hari apakah $100$ hari lagi? Karena $100 = 7(14) + 2$, kita geser maju $2$ hari dari Selasa: Rabu ($+1$), Kamis ($+2$). Jadi $100$ hari lagi adalah hari Kamis. Latihan: Jika 17 Agustus jatuh pada hari Jumat, hari apakah $50$ hari setelahnya? Kunci: $50 = 7(7) + 1$, geser $+1$ hari dari Jumat $\rightarrow$ Sabtu.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada salah menjumlah angka; pokok "Salah melihat angka terakhir" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Belum melibatkan perubahan panjang bulan atau tahun kabisat; fokus pada selisih hari langsung $\Delta d$.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah memakai aturan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah melihat angka terakhir". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menjumlah angka ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 6×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Melanjutkan Subbab 11.A dan sejalan dengan Marecek dkk. serta konteks kalender dalam OpenStax. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah melihat angka terakhir</h3></summary>
+  <summary><h3>C. Pergeseran hari antarbulan dan tahun kabisat</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada sisa pembagian jumlah hari tiap bulan ($28, 29, 30, 31$) dan tahun ($365, 366$) terhadap 7.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah melihat angka terakhir sebagai bekal menguasai kesalahan lazim keterbagian.</p>
+  <p>Menghitung pergeseran hari dari satu tanggal ke tanggal yang sama pada bulan atau tahun berikutnya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim keterbagian yang menjadi perhatian di sini ialah salah melihat angka terakhir</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Tabel pergeseran modulo 7 per bulan: 28 hari ($+0$), 29 hari ($+1$), 30 hari ($+2$), 31 hari ($+3$); aturan tahun kabisat (habis dibagi 4, kecuali kelipatan 100 yang tidak habis dibagi 400); pergeseran 1 tahun biasa ($365 \equiv 1 \pmod 7$) dan 1 tahun kabisat ($366 \equiv 2 \pmod 7$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Tekanan salah melihat angka terakhir menjadi jelas lewat keadaan ini: 16 = 4×4 + 0 menunjukkan keterbagian tanpa sisa. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab kesalahan lazim keterbagian.</p>
+  <p>Pergeseran tahun biasa $= +1$ hari; pergeseran melintasi 29 Februari tahun kabisat $= +2$ hari.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada salah melihat angka terakhir dapat dibaca dari contoh: pertama 45 = 5×9 + 0, sisa pembagiannya nol, jadi 45 habis dibagi 5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Untuk melompat antarbulan pada tanggal sama, tambahkan $+2$ (untuk bulan 30 hari) atau $+3$ (untuk bulan 31 hari). Untuk melompat antartahun pada tanggal sama, tambahkan $+1$ setiap tahun biasa dan $+2$ jika intervalnya melewati tanggal 29 Februari pada tahun kabisat.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di lapangan kampung, Rudi diminta menyelesaikan persoalan periksa apakah 30 habis dibagi 6. Cara ia menyelesaikannya tertulis runtut: 30 = 6×5 + 0, sisa pembagiannya nol, jadi 30 habis dibagi 6. Sebagai latihan mandiri ia kemudian mengerjakan apakah 31 habis dibagi 6? Kunci: tidak, sisanya 1.</p>
+  <p>Contoh: Jika 1 Maret 2025 hari Sabtu, hari apakah 1 Juni 2025? Maret (31 hari $\to +3$), April (30 hari $\to +2$), Mei (31 hari $\to +3$). Total pergeseran: $3 + 2 + 3 = 8 \equiv 1 \pmod 7$. Jadi 1 Juni 2025 adalah hari Minggu. Contoh kabisat: 1 Maret 2024 adalah Jumat; karena 2025 bukan kabisat, 1 Maret 2025 bergeser $+1 \to$ Sabtu. Latihan: Periksa apakah tahun 2100 dan 2400 merupakan tahun kabisat memakai aturan keterbagian Bab 4. Kunci: $2100$ habis dibagi 100 tetapi $400 \nmid 2100$ (bukan kabisat); $400 \mid 2400$ (kabisat).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah melihat angka terakhir; kelanjutannya pada "Memeriksa ulang" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada kalender Gregorian modern; konversi kalender Julian atau Hijriah tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah menjumlah angka" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa ulang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menghubungkan aturan keterbagian 4, 100, dan 400 (Bab 3–4) dengan aritmetika modulo 7. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa ulang</h3></summary>
+  <summary><h3>D. Penentuan hari pada tanggal berjarak ratusan hingga ribuan hari</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada penggabungan pergeseran bulan dan tahun untuk rentang waktu panjang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa ulang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan hari pada tanggal tertentu yang berjarak beberapa tahun dari tanggal acuan secara sistematis.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim keterbagian yang menjadi perhatian di sini ialah memeriksa ulang</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Penghitungan jumlah tahun biasa dan jumlah kejadian 29 Februari dalam selang; penjumlahan pergeseran hari antartahun dan antarbulan sebelum direduksi modulo 7; pengecekan batas kabisat.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Pada subbab ini tekanan diberikan pada memeriksa ulang: Ilustrasinya, 40 = 5×8 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>$\Delta_{\text{total}} \equiv (\text{jumlah tahun} + \text{jumlah 29 Feb yang terlewati} + \Delta_{\text{bulan-tanggal}}) \pmod 7$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa ulang, langkah yang dilatih ialah: 30 = 5×6 + 0, sisa pembagiannya nol, jadi 30 habis dibagi 5; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Langkah 1: Hitung pergeseran dari tahun awal ke tanggal dan bulan yang sama di tahun tujuan dengan rumus $(\Delta\text{tahun} + \text{jumlah kabisat terlewati})$. Langkah 2: Hitung selisih hari antarbulan/tanggal pada tahun tujuan. Langkah 3: Jumlahkan dan ambil modulo 7.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 30 habis dibagi 5. Pengerjaan: 30 = 5×6 + 0, sisa pembagiannya nol, jadi 30 habis dibagi 5. Latihan: apakah 31 habis dibagi 5? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Diketahui 10 November 2024 adalah hari Minggu. Hari apakah 10 November 2030? Selisih $6$ tahun ($2025..2030$); tahun kabisat yang terlewati hanya $2028$ (1 kali 29 Feb). Jadi total pergeseran $= 6 + 1 = 7 \equiv 0 \pmod 7$. Hari 10 November 2030 tetap Minggu! Latihan: Jika 1 Januari 2024 hari Senin, hari apakah 1 Januari 2029? Kunci: 5 tahun ($2024..2028$) melewati dua 29 Feb ($2024$ dan $2028$), jadi geser $5 + 2 = 7 \equiv 0 \pmod 7 \to$ tetap Senin.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa ulang; pokok "Latihan bertingkat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Tidak menurunkan rumus Zeller lengkap dari nol; menggunakan metode pergeseran relatif dari tanggal acuan yang diketahui.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah melihat angka terakhir" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Mengintegrasikan Subbab 11.B dan 11.C menjadi prosedur yang dapat diandalkan untuk rentang tahunan. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
+  <summary><h3>E. Verifikasi mundur (backward modulo) untuk tanggal lampau</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada perhitungan mundur ke masa lalu tanpa terbalik arah geseran hari.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa latihan bertingkat dengan tepat, sebagai bagian dari penguasaan kesalahan lazim keterbagian.</p>
+  <p>Menentukan hari pada masa lampau dan memverifikasi hasilnya dengan menghitung maju kembali.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim keterbagian ditinjau khusus lewat latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pengurangan modulo 7: mundur $r$ hari identik dengan maju $(7 - r)$ hari; kehati-hatian saat melewati 29 Februari dalam arah mundur (29 Feb dihitung hanya jika interval tanggal benar-benar melintasinya).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Latihan bertingkat keterbagian menyusun soal dari uji satu aturan menuju gabungan beberapa aturan. Pembaca naik tingkat hanya sesudah kunci tingkat sebelumnya benar, sehingga letak kelemahan aturan tertentu terlihat.</p>
+  <p>Mundur $\Delta d$ hari ($r = \Delta d \bmod 7$) $\iff$ menggeser indeks hari sebesar $-r \equiv +(7 - r) \pmod 7$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan tingkat pertama (satu aturan), periksa kuncinya, lanjutkan ke tingkat gabungan, dan catat aturan yang jawabannya keliru untuk diulang tersendiri.</p>
+  <p>Hitung sisa $r = \Delta d \bmod 7$. Geser mundur $r$ langkah (atau maju $7 - r$ langkah). Setelah mendapat hari lampau, lakukan uji balik dengan maju $\Delta d$ hari untuk memastikan kembali ke hari awal.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bertingkat: tingkat satu, uji 123 terhadap 3: jumlah angka 6, habis; tingkat dua, uji 729 terhadap 9: jumlah angka 18, habis dibagi 9. Latihan: uji 456 terhadap 3 dan terhadap 4. Kunci: habis dibagi 3 (jumlah 15) dan habis dibagi 4 (56÷4 = 14), jadi juga habis dibagi 12.</p>
+  <p>Contoh: Jika 15 Agustus 2025 adalah Jumat, hari apakah $200$ hari sebelumnya? $200 = 7(28) + 4$, sisa $r = 4$. Mundur 4 hari dari Jumat (atau maju $7 - 4 = 3$ hari): Sabtu, Minggu, Senin. Jadi $200$ hari sebelumnya adalah hari Senin. Uji balik: Senin $+ 4$ hari = Jumat (cocok!). Latihan: Jika 1 Maret 2024 adalah Jumat, hari apakah 1 Maret 2020? Kunci: mundur 4 tahun melewati satu 29 Feb (yaitu 29 Feb 2024, sedangkan 29 Feb 2020 sebelum 1 Maret 2020 tidak terlewati); geser mundur $4 + 1 = 5$ hari dari Jumat (setara maju 2 hari) $\rightarrow$ Minggu.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada latihan bertingkat; pokok "penerapan Salah memakai aturan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Terbatas pada arah mundur dalam kalender Gregorian.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa ulang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Salah memakai aturan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat latihan bertingkat karena menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Pada pengerjaan 4×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Salah memakai aturan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Salah memakai aturan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim keterbagian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim keterbagian ditinjau khusus lewat penerapan Salah memakai aturan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Pada subbab penerapan Salah memakai aturan pada soal sehari-hari, pengertian bab kesalahan lazim keterbagian itu dipakai dalam keadaan khusus: 24 = 4×6 + 0 menunjukkan keterbagian tanpa sisa. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Salah memakai aturan pada soal sehari-hari dapat dibaca dari contoh: pertama 48 = 6×8 + 0, sisa pembagiannya nol, jadi 48 habis dibagi 6; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di warung ibu, Rudi diminta menyelesaikan persoalan periksa apakah 12 habis dibagi 3. Cara ia menyelesaikannya tertulis runtut: 12 = 3×4 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 3. Sebagai latihan mandiri ia kemudian mengerjakan apakah 13 habis dibagi 3? Kunci: tidak, sisanya 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Salah memakai aturan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita keterbagian".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita keterbagian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Salah memakai aturan pada soal sehari-hari ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 6×8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menutup Bab 11 dengan kendali verifikasi dua arah sebelum beralih ke aplikasi logistik dan kode periksa di Bab 12. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal cerita keterbagian</h2></summary>
+<summary><h2>Bab 12: Sisa Pembagian dalam Pengemasan, Distribusi, dan Kode Periksa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui memilih aturan yang dipakai; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan persoalan nyata terkait pengemasan wadah, pembagian logistik, antrean berkala, serta deteksi kesalahan angka lewat digit periksa.</p>
 
   <details>
-  <summary><h3>A. Memilih aturan yang dipakai</h3></summary>
+  <summary><h3>A. Masalah pengemasan penuh versus wadah tambahan (ceiling vs sisa)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada membedakan kapan sisa $r$ dibuang (wadah penuh) dan kapan sisa $r > 0$ memaksa penambahan 1 wadah ekstra.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memilih aturan yang dipakai sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menafsirkan hasil bagi $q$ dan sisa $r$ secara tepat dalam konteks kapasitas wadah atau kotak.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita keterbagian yang menjadi perhatian di sini ialah memilih aturan yang dipakai</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kasus wadah penuh: jawabannya adalah $q = \lfloor a/b \rfloor$ dan $r$ unit tersisa di luar wadah; kasus mengangkut semua barang: jawabannya $q$ jika $r = 0$, dan $q + 1$ jika $r > 0$ (fungsi atap $\lceil a/b \rceil$); makna $b - r$ sebagai kekurangan barang untuk memenuhi wadah terakhir.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Memilih aturan yang dipakai dimulai dari membaca pembagi pada soal: pembagi 2, 5, 10 dibaca dari angka terakhir; 3 dan 9 dari jumlah angka; 4 dan 8 dari potongan belakang; pembagi lain dikerjakan dengan pembagian langsung.</p>
+  <p>Total barang $a = bq + r$ ($0 \le r < b$). Wadah penuh $= q$. Wadah agar semua termuat $= q + [r > 0]$. Kekurangan wadah terakhir (jika $r > 0$) $= b - r$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lingkari pembagi pada soal, cocokkan dengan daftar ciri tiap aturan, jalankan uji yang terpilih, dan bila pembagi tidak punya aturan cepat, beralihlah ke pembagian langsung tanpa memaksakan aturan.</p>
+  <p>Hitung $(q, r)$ dari $a \div b$. Baca pertanyaan soal dengan teliti: apakah menanyakan banyak kotak yang terisi penuh ($q$), minimal kotak untuk memuat seluruh barang ($q+1$ bila $r > 0$), atau tambahan barang agar kotak terakhir penuh ($b - r$).</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aturan apa yang dipakai untuk menguji 5.376 terhadap 8? Pengerjaan: pembagi 8 memakai tiga angka terakhir; 376÷8 = 47 tanpa sisa, jadi 5.376 habis dibagi 8. Latihan: pilih aturan untuk menguji 4.321 terhadap 3 dan jalankan. Kunci: jumlah angka 4 + 3 + 2 + 1 = 10, tidak habis dibagi 3.</p>
+  <p>Contoh: Sebuah toko memiliki $148$ botol madu untuk dikemas dalam dus berisi $12$ botol. Karena $148 = 12(12) + 4$: (a) ada $12$ dus penuh; (b) butuh $13$ dus agar semua botol masuk; (c) butuh $12 - 4 = 8$ botol lagi agar dus ke-13 penuh. Latihan: Sebanyak $230$ siswa naik bus berkapasitas $45$ orang. Berapa minimal bus yang harus disewa dan berapa kursi kosong di bus terakhir? Kunci: $230 = 45(5) + 5$; minimal $6$ bus, bus ke-6 terisi $5$ orang sehingga ada $45 - 5 = 40$ kursi kosong.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memilih aturan yang dipakai. Materi "Menyusun langkah" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membatasi pada satu jenis ukuran wadah seragam; optimasi kombinasi banyak ukuran wadah tidak dibahas di sini.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menyusun langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Mengontekstualisasikan Teorema Algoritma Pembagian (Bab 2) ke soal cerita pengemasan. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun langkah</h3></summary>
+  <summary><h3>B. Pembagian adil dan alokasi sisa distribusi logistik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada cara mendistribusikan sisa $r$ secara merata kepada $r$ penerima pertama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun langkah secara berurutan dan tidak melompat langkah.</p>
+  <p>Merancang skema pembagian barang yang paling mendekati merata ketika $b \nmid a$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama soal cerita keterbagian dibedah dari sisi menyusun langkah</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Skema alokasi rata plus satu: dari $b$ kelompok, tepat $r$ kelompok menerima $q + 1$ unit dan $(b - r)$ kelompok menerima $q$ unit; verifikasi total $r(q+1) + (b-r)q = bq + r = a$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Pada subbab ini tekanan diberikan pada menyusun langkah: Ilustrasinya, 14 = 2×7 + 0 menunjukkan keterbagian tanpa sisa. Pembeda nyatanya terletak pada keadaan berikut: 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud menyusun langkah secara khusus. Sisi khas menyusun langkah tampak ketika 28 = 4×7 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>$a = r(q + 1) + (b - r)q$, dengan $q = \lfloor a/b \rfloor$ dan $r = a \bmod b$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun langkah mengikuti alur pengerjaan contohnya sendiri: mula-mula 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Bagi $a$ dengan $b$ untuk memperoleh $q$ dan $r$. Berikan $q + 1$ unit kepada $r$ penerima, dan berikan $q$ unit kepada $(b - r)$ penerima sisanya.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 18 habis dibagi 2. Pengerjaan: 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2. Latihan: apakah 19 habis dibagi 2? Kunci: tidak, sisanya 1. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Rudi menjumpai persoalan berikut: periksa apakah 32 habis dibagi 4. Pengerjaan: 32 = 4×8 + 0, sisa pembagiannya nol, jadi 32 habis dibagi 4. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Fajar di pasar pagi: periksa apakah 28 habis dibagi 4. Pengerjaan: 28 = 4×7 + 0, sisa pembagiannya nol, jadi 28 habis dibagi 4. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyusun langkah tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Putri di warung ibu: periksa apakah 6 habis dibagi 2. Pengerjaan: 6 = 2×3 + 0, sisa pembagiannya nol, jadi 6 habis dibagi 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyusun langkah tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Membagi $100$ buku catatan kepada $7$ kelas seadil mungkin. $100 = 7(14) + 2$, jadi $q = 14$ dan $r = 2$. Maka $2$ kelas mendapat $15$ buku dan $5$ kelas mendapat $14$ buku (cek: $2\times 15 + 5\times 14 = 30 + 70 = 100$). Latihan: Sebanyak $53$ petugas dibagi ke $6$ pos jaga. Berapa pos yang berisi 9 orang dan berapa yang berisi 8 orang? Kunci: $53 = 6(8) + 5$, jadi $5$ pos berisi $9$ orang dan $1$ pos berisi $8$ orang.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membatasi pada pembagian objek diskret identik tanpa bobot prioritas berbeda.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih aturan yang dipakai" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyusun langkah ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Karena itu hasil pengerjaan 2×9 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Melanjutkan Subbab 12.A dengan fokus pemerataan sisa di antara penerima. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Digit periksa (check digit) sederhana berbasis modulo 10 dan modulo 11</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada mekanisme penjumlahan berbobot dan modulo 10 atau 11 untuk memvalidasi nomor identifikasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memeriksa keabsahan nomor identifikasi (seperti ISBN-10 atau kode produk sederhana) serta menghitung digit periksanya.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita keterbagian ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Konsep digit periksa (*check digit*); aturan ISBN-10 berbobot $(10, 9, \dots, 1)$ modulo 11 (dengan simbol `X` mewakili nilai $10$); aturan kode produk sederhana berbasis modulo 10 (seperti EAN/UPC dasar dengan bobot $1$ dan $3$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 12 = 2×6 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>Validitas ISBN-10 ($d_1 d_2 \dots d_{10}$): $\sum_{i=1}^{10} (11 - i)d_i \equiv 0 \pmod{11}$, atau setara $\sum_{i=1}^{10} i \cdot d_i \equiv 0 \pmod{11}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali 16 = 4×4 + 0, sisa pembagiannya nol, jadi 16 habis dibagi 4; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Kalikan setiap digit dengan bobot posisinya, jumlahkan seluruh hasil kali, lalu uji apakah jumlah total habis dibagi $11$ (untuk ISBN-10) atau $10$ (untuk kode EAN/UPC). Untuk mencari digit periksa yang hilang, hitung sisa jumlah 9 digit awal lalu tentukan nilai penggenapnya agar total kelipatan modulus.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 16 habis dibagi 4. Pengerjaan: 16 = 4×4 + 0, sisa pembagiannya nol, jadi 16 habis dibagi 4. Latihan: apakah 17 habis dibagi 4? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Uji ISBN-10 `0-306-40615-2`. Jumlah $\sum i \cdot d_i = 1(0)+2(3)+3(0)+4(6)+5(4)+6(0)+7(6)+8(1)+9(5)+10(2) = 0+6+0+24+20+0+42+8+45+20 = 165$. Karena $165 = 11 \times 15$, sisanya $0$, sehingga ISBN tersebut sah! Latihan: Tentukan digit periksa $x$ pada kode 4 digit berbobot $(1, 3, 1, 1)$ modulo 10 untuk `4-2-7-x`. Kunci: $1(4)+3(2)+1(7)+1(x) = 17 + x \equiv 0 \pmod{10} \implies x = 3$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas skema check digit aritmetika modular linear; algoritma non-linear seperti Verhoeff tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun langkah", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 4×4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menerapkan Bab 6 (keterbagian 11) dan Bab 9 (aritmetika sisa) pada sistem validasi data nyata. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis kesimpulan</h3></summary>
+  <summary><h3>D. Deteksi kesalahan ketik satu digit melalui sisa pembagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada analisis matematis mengapa satu kesalahan ketik hampir selalu mengubah sisa pembagian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Membuktikan mengapa skema digit periksa modulo 10 atau 11 pasti mendeteksi kesalahan perubahan satu digit.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita keterbagian ditinjau khusus lewat menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
+  <p>Perubahan satu digit $d_k \to d_k'$ menggeser jumlah berbobot sebesar $w_k (d_k' - d_k)$; syarat deteksi mutlak yaitu $m \nmid w_k(d_k' - d_k)$ untuk $1 \le |d_k' - d_k| \le 9$; alasan modulo 11 unggul dalam mendeteksi salah ketik dan tertukarnya dua digit bersebelahan.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 32 = 4×8 + 0 menunjukkan keterbagian tanpa sisa. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 40 = 5×8 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 21 = 3×7 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini. Catatan pembeda subbab ini: 28 = 4×7 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
+  <p>Jika $w_k$ koprima dengan $m$ dan $0 < |\Delta d| < m$, maka $w_k \Delta d \not\equiv 0 \pmod m$, sehingga kesalahan pasti terdeteksi.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Untuk menguji apakah skema mendeteksi salah ketik di posisi $k$, periksa apakah bobot $w_k$ saling prima dengan $m$ dan selisih digit $|\Delta d|$ selalu kurang dari $m$. Untuk penukaran dua digit bersebelahan ($d_k$ dan $d_{k+1}$), periksa selisih bobot $(w_k - w_{k+1})$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 25 habis dibagi 5. Pengerjaan: 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5. Latihan: apakah 26 habis dibagi 5? Kunci: tidak, sisanya 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal. Di lapangan kampung, Bima menjumpai persoalan berikut: periksa apakah 35 habis dibagi 5. Pengerjaan: 35 = 5×7 + 0, sisa pembagiannya nol, jadi 35 habis dibagi 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di dapur rumah, Joko menjumpai persoalan berikut: periksa apakah 14 habis dibagi 2. Pengerjaan: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Pada ISBN-10 (modulo 11), jika digit ke-4 (`6`) salah ketik menjadi `9`, jumlah $\sum i \cdot d_i$ bergeser sebesar $4(9 - 6) = +12 \equiv 1 \not\equiv 0 \pmod{11}$, pasti gagal uji! Sebaliknya, pada kode modulo 10 berbobot $w_k = 2$, perubahan digit sebesar $\Delta d = 5$ menghasilkan geseran $2 \times 5 = 10 \equiv 0 \pmod{10}$ (lolos tak terdeteksi!). Latihan: Pada kode berbobot $(1, 3, 1, 3)$ mod 10, apakah tertukarnya digit ke-1 dan ke-2 ($5$ dan $0$) terdeteksi? Kunci: geseran $(3-1)(5-0) = 10 \equiv 0 \pmod{10}$, tidak terdeteksi karena $|\Delta w| = 2$ dan $\Delta d = 5$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "Menyusun soal serupa" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada analisis kesalahan satu digit dan transposisi bersebelahan; koreksi kesalahan otomatis (ECC) tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menyusun soal serupa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Memperdalam Subbab 12.C dengan analisis keandalan matematis berbasis keterbagian. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun soal serupa</h3></summary>
+  <summary><h3>E. Pemodelan antrean berputar dan giliran berkala dengan sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada siklus giliran tetap ($N$ anggota) untuk menentukan pemegang giliran ke-$K$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun soal serupa sebagai bekal menguasai soal cerita keterbagian.</p>
+  <p>Menentukan posisi atau pemegang giliran pada urutan ke-$K$ dalam sistem berputar tanpa menghitung satu per satu.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita keterbagian yang menjadi perhatian di sini ialah menyusun soal serupa</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pemetaan urutan ke-$K$ ke indeks $1..N$ menggunakan $((K - 1) \bmod N) + 1$; pembedaan indeks berbasis 1 dan indeks berbasis 0; penentuan berapa kali seseorang mendapat giliran hingga urutan ke-$K$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian soal cerita keterbagian, subbab menyusun soal serupa bertumpu pada pengertian berikut. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Wujudnya terlihat ketika 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
+  <p>Pemegang giliran ke-$K$ dalam siklus $N$ pihak bernomor $1..N$ adalah pihak nomor $((K - 1) \bmod N) + 1$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun soal serupa, langkah yang dilatih ialah: 9 = 3×3 + 0, sisa pembagiannya nol, jadi 9 habis dibagi 3; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Gunakan rumus $((K - 1) \bmod N) + 1$ untuk menghindari hasil $0$ pada kelipatan $N$. Untuk menghitung banyaknya giliran pihak ke-$i$ dalam $K$ putaran, bagi $K = Nq + r$; tiap pihak mendapat $q$ kali, dan $r$ pihak pertama mendapat tambahan 1 kali.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Putri di taman dekat rumah menghadapi soal periksa apakah 36 habis dibagi 6. Penyelesaiannya berjalan sebagai berikut: 36 = 6×6 + 0, sisa pembagiannya nol, jadi 36 habis dibagi 6. Soal latihan yang sejajar dengannya ialah apakah 37 habis dibagi 6? Kunci: tidak, sisanya 1.</p>
+  <p>Contoh: Lima petugas (1: Andi, 2: Budi, 3: Citra, 4: Dodi, 5: Eka) berjaga bergiliran. Siapakah petugas piket ke-78? Hitung $((78 - 1) \bmod 5) + 1 = (77 \bmod 5) + 1 = 2 + 1 = 3$ (Citra). Selain itu, dari 78 giliran ($78 = 5(15) + 3$), Andi, Budi, dan Citra bertugas $16$ kali, sedangkan Dodi dan Eka $15$ kali. Latihan: Dalam permainan lingkaran beranggotakan 8 orang bernomor $1..8$, siapakah yang mendapat kartu ke-100? Kunci: $((100 - 1) \bmod 8) + 1 = (99 \bmod 8) + 1 = 3 + 1 = 4$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun soal serupa; sambungan materinya diteruskan pada bab berikutnya, "Proyek uji keterbagian".</p>
+  <p>Terbatas pada satu siklus putaran tunggal; sinkronisasi dua siklus berbeda periode merupakan bahasan KPK pada Buku 11.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek uji keterbagian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menyusun soal serupa adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×3 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menutup Bab 12 dan menegaskan batas cakupan dengan Buku 11 (*Kelipatan dan KPK dalam Jadwal*). Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5.</p>
+
+  </details>
+
+</details>
+<details>
+<summary><h2>Bab 13: Strategi Kombinasi Uji Keterbagian untuk Bilangan Besar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun alur kerja terstruktur untuk menguji keterbagian dan memeriksa hasil hitung bilangan puluhan digit tanpa kalkulator.</p>
+
+  <details>
+  <summary><h3>A. Urutan pemangkasan cepat dari digit akhir ke blok ribuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada menyusun hierarki uji dari yang berbiaya hitung terendah ke tertinggi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih urutan pengujian yang paling efisien saat harus memeriksa satu bilangan besar terhadap banyak pembagi sekaligus.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tahap 1: uji digit terakhir ($2, 5, 10$); Tahap 2: uji blok 2–3 digit terakhir ($4, 8, 25, 125$); Tahap 3: uji buang sembilan ($3, 9$); Tahap 4: uji blok 2 digit ($11$); Tahap 5: uji blok 3 digit selang-seling ($7, 11, 13$); Tahap 6: kombinasi komposit ($6, 12, 15, 18, 36, 45$).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya uji meningkat dari $O(1)$ digit ($2, 5, 10$) $\rightarrow$ $O(1)$ blok ($4, 8, 25$) $\rightarrow$ $O(\text{digit})$ penjumlahan ($3, 9, 11$) $\rightarrow$ $O(\text{blok})$ selang-seling ($7, 13$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu uji pembagi yang paling cepat menggugurkan kandidat terlebih dahulu. Misalnya, jika sebuah bilangan ganjil, langsung coret seluruh kelipatan genap ($2, 4, 6, 8, 12, 18, 36$) tanpa perlu menghitung jumlah digit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $7.438.215$ terhadap himpunan $\{2, 3, 4, 5, 6, 8, 9, 10, 11, 12\}$. Digit akhir `5` langsung menggugurkan semua pembagi genap dan $10$, sekaligus meloloskan $5$. Buang sembilan: `7+2`, `4+5`, tersisa `3+8+1 = 12` $\implies$ lolos $3$, gugur $9$. Blok 2 digit dari kanan untuk $11$: $15 + 82 + 43 + 7 = 147 	o 47 + 1 = 48$ (gugur $11$). Kesimpulan dalam 15 detik: hanya habis dibagi $3$ dan $5$ (serta $15$). Latihan: Gunakan urutan cepat untuk menentukan pembagi dari $\{2..12\}$ yang membagi $12.345.672$. Kunci: akhir `72` $\to$ lolos $2, 4$; tiga digit akhir `672` ($6$ genap, $8\mid 72$) $\to$ lolos $8$; buang sembilan `1+8` tidak ada, `2+7`, `3+6`, `4+5`, sisa `1+2 = 3` $\to$ lolos $3$ (dan $6, 12$), gugur $9$; blok 3 digit untuk 7 & 11: $(672+12)-345 = 339$ (gugur $7, 11$). Jadi pembaginya: $2, 3, 4, 6, 8, 12$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada pembagi $2$ hingga $15$ dan pangkat $2, 5$; uji pembagi prima besar seperti $17$ atau $19$ tidak dibahas rutin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh aturan Bab 3–8 menjadi alur kerja tunggal. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji keterbagian bilangan puluhan digit tanpa kalkulator</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada reduksi berjenjang untuk bilangan yang melampaui kapasitas layar kalkulator standar.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji keterbagian bilangan berdigit sangat panjang ($12$–$30$ digit) secara bertahap dan bebas salah tulis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Teknik reduksi dua tahap: gunakan buang sembilan berpasangan untuk $3, 9$; gunakan blok 3 digit berpasangan untuk $7, 11, 13$; pemanfaatan pola angka berulang (repdigit seperti $777\dots 7$).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap blok 6 digit kembar (misal $ABCABC = ABC \times 1.001$) otomatis habis dibagi $7, 11,$ dan $13$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk bilangan puluhan digit, kelompokkan dari kanan menjadi blok 3 digit, pasang-pasangkan blok yang berdekatan untuk mengurangkan terlebih dahulu jika nilainya mirip, lalu jumlahkan sisanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $123.123.456.456.000.014$ terhadap 7 dan 11. Pasangan $123.123$ saling meniadakan ($123 - 123 = 0$), pasangan $456.456$ saling meniadakan ($456 - 456 = 0$), tersisa $014 - 000 = 14$. Langsung terlihat habis dibagi 7 dan tidak habis dibagi 11! Latihan: Tentukan apakah bilangan 18 digit `888.888.888.888.888.888` habis dibagi $7, 9, 11, 13$. Kunci: ada 6 blok `888` yang berpasangan genap $\to$ selisih blok 3 digit = $0$, habis dibagi $7, 11, 13$; jumlah digit $18 \times 8 = 144$, $9 \mid 144$, jadi habis dibagi $9$ juga.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada bilangan yang dapat diuraikan secara manual; penggunaan skrip Python/BigInt berada di ranah Ilmu Komputer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 13.A ke skala bilangan sangat besar dan merujuk pada sifat $1.001$ di Subbab 7.C. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemecahan bilangan menjadi kelipatan pembagi ditambah sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada strategi dekomposisi mental $N = A + B$ ketika aturan baku tidak hafal atau kurang praktis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memecah bilangan secara fleksibel menjadi komponen kelipatan pembagi yang mudah dikenali.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penerapan ulang sifat kombinasi linear (Subbab 1.D) dalam bentuk taktik hitung cepat; pengurangan kelipatan puluhan/ratusan terdekat (misal memecah untuk pembagi $17, 19, 23$); reduksi berulang terhadap sisa.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$N = M + S$ dengan $m \mid M \implies N \equiv S \pmod m$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari kelipatan jelas dari pembagi $m$ yang mendekati bagian depan $N$ (seperti $100m, 10m$, atau $20m$), kurangkan dari $N$, lalu uji atau pecah lagi sisa $S$ hingga berada di bawah $m$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji apakah $17 \mid 5.287$. Pecah: $5.287 = 5.100 + 187$ (karena $17 \times 3 = 51$). Lalu $187 = 170 + 17$. Semua komponen habis dibagi $17$, maka $17 \mid 5.287$ ($5.287 = 17 \times 311$). Latihan: Pecah $7.619$ untuk mencari sisanya jika dibagi $19$. Kunci: $7.619 = 7.600 + 19$ ($19 \times 4 = 76$), sehingga habis dibagi $19$ (sisa $0$, hasil bagi $401$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bergantung pada kejelian memilih kelipatan awal; cocok sebagai cadangan ketika aturan khusus tidak tersedia.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali Subbab 1.D dengan aritmetika sisa Bab 9. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penentuan sisa gabungan untuk pembagi pangkat sepuluh, 99, dan 999</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada perluasan aturan jumlah digit dan blok untuk pembagi $99$ ($10^2 - 1$) dan $999$ ($10^3 - 1$).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji keterbagian dan menghitung sisa pembagian terhadap $99$ dan $999$ dengan penjumlahan blok 2 atau 3 digit.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Fakta $100 \equiv 1 \pmod{99}$ dan $1.000 \equiv 1 \pmod{999}$; penjumlahan seluruh blok 2 digit dari kanan untuk $99$ dan seluruh blok 3 digit dari kanan untuk $999$; kontras dengan uji 11/101 yang memakai tanda selang-seling.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$n \equiv \sum_{j} B_{2,j} \pmod{99}$ dan $n \equiv \sum_{j} B_{3,j} \pmod{999}$, di mana seluruh blok dijumlahkan bertanda positif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk pembagi $99$: potong bilangan menjadi blok 2 digit dari kanan, jumlahkan semuanya. Jika hasil $\ge 99$, ulangi pemotongan 2 digit atau kurangi $99$. Untuk $999$, lakukan hal sama dengan blok 3 digit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Cari sisa $12.345.678$ dibagi $99$. Blok 2 digit dari kanan: $78 + 56 + 34 + 12 = 180$. Ulangi pada $180$: blok $80 + 1 = 81$. Jadi sisa pembagian $12.345.678$ oleh $99$ adalah $81$! Uji $999$ pada $12.345.678$: blok 3 digit $678 + 345 + 012 = 1.035$; ulangi $035 + 1 = 36$, sisa $36$. Latihan: Apakah $45.549.900$ habis dibagi $99$? Kunci: $00 + 99 + 54 + 45 = 198 = 2 \times 99$, jadi habis dibagi $99$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada bentuk $10^k - 1$; bentuk $10^k + 1$ seperti $101$ hanya disinggung perbedaannya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas metode blok 2 digit pada Subbab 6.D dan metode blok 3 digit pada Subbab 7.C. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengecekan silang hasil perkalian besar dengan modulo 9 dan modulo 11</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada aplikasi klasik buang sembilan (*casting out nines*) dan buang sebelas untuk memverifikasi hasil hitung.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendeteksi kesalahan perhitungan pada perkalian atau penjumlahan bilangan besar menggunakan cek silang modulo 9 dan modulo 11.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Prinsip bahwa jika $A \times B = C$, maka $(A \bmod 9)(B \bmod 9) \equiv C \bmod 9$ dan $(A \bmod 11)(B \bmod 11) \equiv C \bmod 11$; mengapa modulo 9 saja tidak menangkap kesalahan transposisi digit ($47 \to 74$) sedangkan modulo 11 menangkapnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Validitas hasil $C = A \times B$ mensyaratkan $C \equiv (A \bmod m)(B \bmod m) \pmod m$ untuk $m = 9$ dan $m = 11$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung residu $A, B,$ dan $C$ dalam modulo $9$ menggunakan buang sembilan. Jika $(A \bmod 9)(B \bmod 9) \not\equiv C \bmod 9$, hasil $C$ pasti salah. Untuk verifikasi lebih kuat terhadap tertukarnya angka, lakukan cek kedua dengan modulo $11$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seseorang menghitung $487 \times 632 = 307.884$. Cek mod 9: $487 \to 4+8+7=19 \to 1$; $632 \to 6+3+2=11 \to 2$. Hasil kali mod 9 seharusnya $1 \times 2 = 2$. Cek $307.884$: $3+0+7+8+8+4 = 30 \to 3 \ne 2$! Pasti salah (hasil benar ialah $307.784$, jumlah digit $29 \to 2$). Latihan: Cek apakah $234 \times 567 = 132.678$ lolos uji mod 9 dan mod 11. Kunci: mod 9: $0 \times 0 = 0$ dan $1+3+2+6+7+8=27 \equiv 0$ (lolos); mod 11: $234 \equiv 3$, $567 \equiv 6$, $3\times 6=18\equiv 7$, dan $132.678 \to (8+6+3)-(7+2+1) = 7$ (lolos kedua uji, hasil benar).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Lolos uji mod 9 dan mod 11 hanya bukti perlu, bukan bukti mutlak 100% jika terjadi dua kesalahan yang kebetulan saling meniadakan kelipatan 99.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dengan menggabungkan Subbab 5.D, 6.E, dan 9.D sebagai alat verifikasi hitung praktis. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.3 & Sukirman, *Teori Bilangan* (UT, 2010), Modul 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Cek silang penjumlahan dan pengurangan besar dengan buang sembilan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada penerapan buang sembilan dan modulo 11 untuk memvalidasi operasi tambah-kurang panjang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kebenaran hasil penjumlahan dan pengurangan banyak bilangan besar secara cepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sifat $(A \pm B) mod 9 = ((A mod 9) \pm (B mod 9)) mod 9$; deteksi kesalahan penjumlahan kolom atau peminjaman (*borrowing*) pada pengurangan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $S = A_1 + A_2 + \dots + A_k$, wajib berlaku $\sum (A_i mod 9) \equiv S mod 9$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung residu mod 9 tiap suku penjumlahan memakai buang sembilan, jumlahkan residu-residu kecil itu, dan bandingkan mod 9-nya dengan mod 9 hasil akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Cek apakah $4.582 + 3.917 + 2.645 = 11.144$. Mod 9 tiap suku: $4.582 	o 1$; $3.917 	o 2$; $2.645 	o 8$. Jumlah residu: $1 + 2 + 8 = 11 \equiv 2 \pmod 9$. Cek hasil $11.144$: $1+1+1+4+4 = 11 \equiv 2 \pmod 9$ (konsisten!). Latihan: Cek apakah $9.432 - 5.876 = 3.656$ benar dengan mod 9. Kunci: $9.432 \equiv 0$, $5.876 \equiv 8$; $0 - 8 \equiv 1 \pmod 9$, sedangkan $3.656 	o 3+6+5+6 = 20 \equiv 2 
+e 1$, pasti salah (hasil benar $3.556$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai pemeriksa cepat, bukan pengganti perhitungan ulang jika ditemukan ketidakcocokan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 sebagai pasangan penjumlahan dari Subbab 13.E dan merujuk Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §1.5 & §2.4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Proyek uji keterbagian</h2></summary>
+<summary><h2>Bab 14: Kesalahan Lazim dalam Keterbagian dan Penentuan Sisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyusun tabel uji; Mengumpulkan data; Mencari pola; Menyajikan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek uji keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan lima miskonsepsi paling sering terjadi saat mengerjakan soal keterbagian dan pembagian bersisa lengkap dengan contoh tandingannya.</p>
 
   <details>
-  <summary><h3>A. Menyusun tabel uji</h3></summary>
+  <summary><h3>A. Salah paham arah notasi a | b versus b | a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kekeliruan membaca garis tegak $a \mid b$ seolah-olah pecahan $a / b$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun tabel uji sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menghilangkan kebiasaan tertukar antara pembagi dan bilangan yang dibagi saat membaca dan menulis notasi keterbagian.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek uji keterbagian dibedah dari sisi menyusun tabel uji</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
+  <p>Perbedaan mendasar antara relasi $a \mid b$ ($a$ di kiri membagi $b$ di kanan) dengan operasi pembagian $a / b$ atau $a \div b$; kalimat bahasa Indonesia 'membagi' vs 'habis dibagi'.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Tekanan subbab ini ada pada menyusun tabel uji: Ilustrasinya, 54 = 6×9 + 0 menunjukkan keterbagian tanpa sisa. Catatan pembeda subbab ini: 18 = 3×6 + 0 menunjukkan keterbagian tanpa sisa; gambaran itu menegaskan sisi menyusun tabel uji yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 42 = 6×7 + 0 menunjukkan keterbagian tanpa sisa, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>$3 \mid 12$ berarti '$3$ membagi $12$' atau '$12$ habis dibagi $3$' (BENAR), sedangkan $12 \mid 3$ berarti '$12$ membagi $3$' (SALAH).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun tabel uji berjalan runtut: diawali 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Setiap melihat tanda $x \mid y$, ucapkan dalam hati '$x$ adalah pembagi dari $y$' atau cek apakah $y / x$ menghasilkan bilangan bulat. Jangan pernah menyamakan $x \mid y$ dengan $x \div y$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 15 habis dibagi 3. Pengerjaan: 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3. Latihan: apakah 16 habis dibagi 3? Kunci: tidak, sisanya 1. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari halaman sekolah yang melibatkan Maya: periksa apakah 21 habis dibagi 3. Pengerjaan: 21 = 3×7 + 0, sisa pembagiannya nol, jadi 21 habis dibagi 3. Keadaan tambahan ini memperlihatkan bahwa menyusun tabel uji bekerja juga di luar soal bersimbol. Di lapangan kampung, Sinta menjumpai persoalan berikut: periksa apakah 16 habis dibagi 4. Pengerjaan: 16 = 4×4 + 0, sisa pembagiannya nol, jadi 16 habis dibagi 4. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Banyak pelajar menulis $24 \mid 6 = 4$ karena mengira tanda $\mid$ berarti bagi. Penulisan yang benar adalah $6 \mid 24$ (tanpa tanda `= 4`), sedangkan operasi pembagiannya ditulis $24 \div 6 = 4$. Latihan: Koreksi pernyataan berikut agar benar secara notasi: (1) $45 \mid 9 = 5$, (2) '$4$ habis dibagi $20$'. Kunci: (1) $9 \mid 45$ (atau $45 \div 9 = 5$); (2) seharusnya '$4$ membagi $20$' atau '$20$ habis dibagi $4$'.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun tabel uji; pokok "Mengumpulkan data" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada notasi dan tata bahasa matematis; tidak membahas notasi himpunan atau logika predikat.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengumpulkan data". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menyusun tabel uji adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menguatkan kembali Subbab 1.A setelah seluruh materi inti dipelajari. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengumpulkan data</h3></summary>
+  <summary><h3>B. Keliru memakai uji jumlah digit selain untuk 3 dan 9</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada generalisasi keliru bahwa aturan jumlah digit berlaku bagi pembagi lain seperti 6, 7, atau 4.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengumpulkan data sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengidentifikasi alasan dan contoh tandingan mengapa uji jumlah digit gagal total selain untuk 3 dan 9.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek uji keterbagian dibedah dari sisi mengumpulkan data</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Penyebab miskonsepsi: siswa mengira $k \mid n \iff k \mid S(n)$ berlaku universal; contoh tandingan untuk $k = 2, 4, 6, 7, 11$; kaitan kembali dengan syarat $k \mid (10^i - 1)$ yang hanya dipenuhi $k \in \{1, 3, 9\}$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengumpulkan data proyek uji keterbagian berarti menguji sederetan bilangan dengan aturan yang sama dan mencatat hasilnya dalam tabel. Data yang terkumpul menjadi bahan mencari pola pada subbab berikutnya.</p>
+  <p>Untuk pembagi $m > 1$, $m \mid (10 - 1) = 9$ hanya dipenuhi oleh $m = 3$ dan $m = 9$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan rentang bilangan dan aturan uji, uji satu per satu sambil mengisi tabel hasil, dan tandai bilangan yang lolos uji untuk dihitung dan dibandingkan.</p>
+  <p>Jika ragu apakah suatu pembagi memakai jumlah digit, uji dengan angka kecil $10$ dan $1$: apakah $10$ dan $1$ bersisa sama saat dibagi $m$? Jika tidak (misal $10 \bmod 6 = 4 \ne 1$), aturan jumlah digit pasti salah.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari bilangan 11 sampai 20, uji yang habis dibagi 3. Pengerjaan data: 12 (jumlah 3), 15 (jumlah 6), 18 (jumlah 9) lolos; terkumpul tiga bilangan. Latihan: dari 21 sampai 30, bilangan apa saja yang habis dibagi 4? Kunci: 24 dan 28.</p>
+  <p>Contoh: Menguji $6 \mid 24$ dengan jumlah digit $2+4 = 6$ kebetulan tampak benar, tetapi pada $15$ ($1+5 = 6$) gagal karena $6 \nmid 15$, dan pada $42$ ($4+2=6$) berhasil, sedangkan pada $48$ ($4+8=12$) berhasil tetapi pada $39$ ($3+9=12$) gagal! Jadi jumlah digit tidak valid untuk $6$. Latihan: Berikan satu bilangan tandingan yang menunjukkan aturan jumlah digit gagal untuk pembagi $4$ dan pembagi $7$. Kunci: untuk $4$, bilangan $13$ ($1+3=4$, tetapi $4 \nmid 13$); untuk $7$, bilangan $16$ ($1+6=7$, tetapi $7 \nmid 16$).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengumpulkan data; kelanjutannya pada "Mencari pola" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada basis 10; untuk basis $b$ syaratnya adalah $m \mid (b-1)$.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun tabel uji", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Mencari pola". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menghubungkan bukti Subbab 5.C sebagai penangkal miskonsepsi umum. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mencari pola</h3></summary>
+  <summary><h3>C. Menyamakan sisa pembagian negatif dengan nilai positif tanpa penyesuaian</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kesalahan menulis $-23 \div 5$ bersisa $-3$ atau menganggap sisanya langsung $3$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mencari pola sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memperbaiki kesalahan penentuan sisa pembagian untuk bilangan bulat negatif.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek uji keterbagian dibedah dari sisi mencari pola</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kesalahan ganda yang sering terjadi: (1) membiarkan sisa negatif ($-3$) dalam format Algoritma Pembagian; (2) langsung membuang tanda minus ($-23 \bmod 5 = 3$) padahal $5(-4) + 3 = -17 \ne -23$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian proyek uji keterbagian, subbab mencari pola bertumpu pada pengertian berikut. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Wujudnya terlihat ketika 12 = 2×6 + 0 menunjukkan keterbagian tanpa sisa; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
+  <p>Jika $n = bq + r$ dengan $0 < r < b$, maka $-n = b(-q - 1) + (b - r)$, sehingga $(-n) \bmod b = b - r \ne r$ (kecuali $b = 2$ atau $r = 0$).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mencari pola dapat dibaca dari contoh: pertama 25 = 5×5 + 0, sisa pembagiannya nol, jadi 25 habis dibagi 5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Jangan pernah langsung membuang tanda minus atau menyalin sisa positifnya! Hitung sisa positif $r_+ = |n| \bmod b$. Jika $r_+ = 0$, sisanya $0$. Jika $r_+ > 0$, sisa untuk $-n$ adalah $b - r_+$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di pasar pagi, Tuti diminta menyelesaikan persoalan periksa apakah 9 habis dibagi 3. Cara ia menyelesaikannya tertulis runtut: 9 = 3×3 + 0, sisa pembagiannya nol, jadi 9 habis dibagi 3. Sebagai latihan mandiri ia kemudian mengerjakan apakah 10 habis dibagi 3? Kunci: tidak, sisanya 1.</p>
+  <p>Contoh: Karena $23 = 5(4) + 3$ ($r_+ = 3$), maka untuk $-23$ dibagi $5$, sisanya bukan $3$ dan bukan $-3$, melainkan $5 - 3 = 2$ (cek: $-23 = 5(-5) + 2$, $0 \le 2 < 5$). Latihan: Tentukan sisa pembagian $-100$ oleh $7$ dan $-42$ oleh $7$. Kunci: $100 = 7(14) + 2$, maka $-100$ bersisa $7 - 2 = 5$; $-42$ habis dibagi $7$, sisanya $0$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mencari pola; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Mengikuti standar tunggal Teorema Algoritma Pembagian $0 \le r < b$; tidak membahas konvensi operator `%` pada C/Java yang mempertahankan tanda dividen.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengumpulkan data" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menegaskan kembali prosedur Subbab 2.C dan 9.B dalam bentuk diagnosis kesalahan. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyajikan hasil</h3></summary>
+  <summary><h3>D. Memecah pembagi komposit menjadi faktor yang tidak saling prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kegagalan uji komposit ketika dua syarat faktor berbagi pembagi bersama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyajikan hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Mengenali dan memperbaiki pemecahan pembagi komposit yang tidak sahih dalam soal uji keterbagian.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek uji keterbagian dibedah dari sisi menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Daftar pasangan jebakan yang sering dipakai pemula: $12 \to (2, 6)$, $18 \to (3, 6)$, $24 \to (4, 6)$, $36 \to (6, 6)$, $40 \to (4, 10)$; pengganti yang sahih untuk masing-masingnya.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, 9 = 3×3 + 0 menunjukkan keterbagian tanpa sisa. Pembeda nyatanya terletak pada keadaan berikut: 24 = 6×4 + 0 menunjukkan keterbagian tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud menyajikan hasil secara khusus. Satu gambaran yang hanya dibahas di sini: 18 = 6×3 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata menyajikan hasil dalam bab ini.</p>
+  <p>Pasangan $(p, q)$ hanya sahih untuk menguji $pq$ jika $\gcd(p, q) = 1$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyajikan hasil berjalan runtut: diawali 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Setiap kali memecah pembagi komposit $m = p \times q$, cek cepat $\gcd(p, q)$. Jika keduanya sama-sama genap atau sama-sama kelipatan 3 atau 5, pasangan itu gugur dan harus diganti dengan faktor berpangkat prima yang berbeda.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 24 habis dibagi 3. Pengerjaan: 24 = 3×8 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 3. Latihan: apakah 25 habis dibagi 3? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: periksa apakah 27 habis dibagi 3. Pengerjaan: 27 = 3×9 + 0, sisa pembagiannya nol, jadi 27 habis dibagi 3. Keadaan keseharian semacam itu sengaja dipilih agar menyajikan hasil terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari dapur rumah yang melibatkan Lala: periksa apakah 20 habis dibagi 4. Pengerjaan: 20 = 4×5 + 0, sisa pembagiannya nol, jadi 20 habis dibagi 4. Keadaan tambahan ini memperlihatkan bahwa menyajikan hasil bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Seseorang menguji $40 \mid 140$ dengan memecah $40 = 4 \times 10$: $4 \mid 140$ dan $10 \mid 140$, lalu menyimpulkan $40 \mid 140$ — padahal $140 = 40(3) + 20$ (SALAH!). Pemecahan yang sahih adalah $40 = 5 \times 8$ ($\gcd(5,8)=1$); $8 \nmid 140$, sehingga langsung ketahuan tidak habis dibagi 40. Latihan: Temukan kesalahan pada uji $36 = 6 \times 6$ dan berikan pengganti yang sahih. Kunci: $\gcd(6,6) = 6 > 1$, contoh tandingan $42$ tidak habis dibagi 36 (bahkan $6$ saja hanya menjamin kelipatan 6, bukan 36); pengganti sahih adalah $4 \times 9$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Menilai temuan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Membahas faktor koprima hanya untuk dua faktor; perluasan ke tiga faktor koprima berpasangan (misal $30 = 2\times 3\times 5$) mengikuti prinsip sama.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mencari pola" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menilai temuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menjadi pendalaman kasus nyata dari Subbab 8.D. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menilai temuan</h3></summary>
+  <summary><h3>E. Menganggap hasil uji pemotongan 7 atau 13 sebagai sisa asli</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada kesalahan membaca nilai akhir $a - 2b$ atau $a + 4b$ sebagai sisa pembagian terhadap 7 atau 13.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menilai temuan dengan tepat, sebagai bagian dari penguasaan proyek uji keterbagian.</p>
+  <p>Menghindari penafsiran nilai residu pemotongan sebagai sisa pembagian asli saat bilangan tidak habis dibagi.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek uji keterbagian yang menjadi perhatian di sini ialah menilai temuan</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Perbedaan sifat antara metode yang mempertahankan sisa ($S(n) \bmod 9$, blok 2 digit $\bmod 11$, blok 3 digit $\bmod 7, 11, 13$) dengan metode pemotongan yang hanya mempertahankan kondisi $= 0$ ($a - 2b$ untuk 7, $a + 4b$ untuk 13).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menilai temuan, pengertian pokok proyek uji keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 25 = 5×5 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata menilai temuan dalam bab ini.</p>
+  <p>Jika $7 \nmid n$, umumnya $(a - 2b) \bmod 7 \ne n \bmod 7$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai temuan, langkah yang dilatih ialah: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Gunakan aturan tegas: metode $a - 2b$ dan $a + 4b$ HANYA untuk menjawab pertanyaan 'habis dibagi atau tidak?'. Untuk mencari sisa pembagian non-nol oleh 7 atau 13, selalu gunakan reduksi blok 3 digit (Subbab 7.C) atau pembagian langsung.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 14 habis dibagi 2. Pengerjaan: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2. Latihan: apakah 15 habis dibagi 2? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 7 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Menguji $100$ terhadap 7 dengan $a - 2b$: $10 - 2(0) = 10 \equiv 3 \pmod 7$, lalu seorang siswa mengklaim sisa $100 \div 7$ adalah $3$ — padahal $100 = 7(14) + 2$ (sisa asli $2$!). Latihan: Tunjukkan nilai $a + 4b$ untuk $30$ terhadap 13 dan bandingkan dengan sisa asli $30 \div 13$. Kunci: $a + 4b = 3 + 4(0) = 3$, padahal $30 = 13(2) + 4$, sisa aslinya $4$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menilai temuan. Materi "penerapan Menyusun tabel uji pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada perbandingan metode pemotongan satuan vs metode pelestari sisa.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyajikan hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun tabel uji pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyusun tabel uji pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Menyusun tabel uji pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan proyek uji keterbagian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek uji keterbagian ditinjau khusus lewat penerapan Menyusun tabel uji pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Menyusun tabel uji pada soal sehari-hari, pengertian pokok proyek uji keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 35 = 5×7 + 0 menunjukkan keterbagian tanpa sisa. Satu gambaran yang hanya dibahas di sini: 10 = 2×5 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata penerapan Menyusun tabel uji pada soal sehari-hari dalam bab ini. Satu gambaran yang hanya dibahas di sini: 32 = 4×8 + 0 menunjukkan keterbagian tanpa sisa. Dari gambaran itu pembaca melihat wujud nyata penerapan Menyusun tabel uji pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menyusun tabel uji pada soal sehari-hari berjalan runtut: diawali 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 15 habis dibagi 3. Pengerjaan: 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3. Latihan: apakah 16 habis dibagi 3? Kunci: tidak, sisanya 1. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Sinta di halaman sekolah menghadapi keadaan ini: periksa apakah 45 habis dibagi 5. Pengerjaan: 45 = 5×9 + 0, sisa pembagiannya nol, jadi 45 habis dibagi 5. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Menyusun tabel uji pada soal sehari-hari terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari pasar pagi yang melibatkan Joko: periksa apakah 24 habis dibagi 6. Pengerjaan: 24 = 6×4 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 6. Keadaan tambahan ini memperlihatkan bahwa penerapan Menyusun tabel uji pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menyusun tabel uji pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji keterbagian".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menilai temuan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji keterbagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menyusun tabel uji pada soal sehari-hari adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menutup Bab 14 dengan mempertegas peringatan pada Subbab 7.E. Rujukan utama: Sukirman, *Teori Bilangan* (UT, 2010), Modul 1 & Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menguji keterbagian</h2></summary>
+<summary><h2>Bab 15: Soal Cerita Keterbagian dan Pembagian Bersisa</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Keterbagian dan Sisa" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penerjemahan soal narasi ke dalam model $N = mq + r$, kendala digit bertingkat, serta eliminasi kandidat secara sistematis.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Menerjemahkan kalimat kendala sisa ke persamaan N = mq + r</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada mengubah kalimat sehari-hari menjadi model matematika yang tepat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menuliskan persamaan atau kekongruenan dari narasi soal cerita pembagian bersisa secara akurat.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian dibedah dari sisi soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
-  </ul>
+  <p>Padanan istilah narasi: 'bersisa $r$' ($N = mq + r$), 'kurang $k$ agar pas' ($N = mq - k \equiv m - k \pmod m$), 'habis dibagikan' ($r = 0$), serta kendala batas rentang nilai $N$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, 36 = 6×6 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>'Dibagi $m$ kurang $k$' $\iff N \equiv -k \equiv m - k \pmod m$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 24 = 6×4 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Baca setiap syarat satu per satu, tulis menjadi daftar persamaan $N \equiv r_i \pmod{m_i}$, perhatikan batas rentang (misal 'antara 100 dan 150'), lalu pilih syarat dengan modulus terbesar untuk mulai mendaftar kandidat.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 24 habis dibagi 6. Pengerjaan: 24 = 6×4 + 0, sisa pembagiannya nol, jadi 24 habis dibagi 6. Latihan: apakah 25 habis dibagi 6? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: 'Sebuah kotak berisi kelereng di antara 60 dan 90 butir. Jika dibagi kepada 7 anak kurang 2 butir agar setiap anak mendapat jumlah sama, dan jika dibagi kepada 5 anak bersisa 3.' Terjemahan: $60 < N < 90$; $N \equiv -2 \equiv 5 \pmod 7$; $N \equiv 3 \pmod 5$. Daftar kelipatan $7$ tambah $5$ di rentang $(60, 90)$: $68, 75, 82, 89$. Yang bersisa 3 dibagi 5 (berakhiran 3 atau 8) adalah $68$! Latihan: Terjemahkan dan selesaikan: bilangan dua digit yang jika dibagi 9 bersisa 4 dan jika dibagi 5 bersisa 1. Kunci: $N \equiv 4 \pmod 9$ dan $N \equiv 1 \pmod 5$; daftar sisa 4 bagi 9 berakhir 1 atau 6: $31$ dan $76$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada 2 hingga 3 kendala sederhana yang dapat diselesaikan lewat pencacahan kandidat terpandu.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Soal campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab soal cepat adalah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6×4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Mengaplikasikan Bab 2 dan Bab 9 ke pemodelan kalimat verbal. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal campuran</h3></summary>
+  <summary><h3>B. Soal tebak bilangan dari syarat keterbagian bertingkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada soal teka-teki penentuan bilangan multi-digit dengan beberapa syarat keterbagian sekaligus.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal campuran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menyelesaikan soal tebak bilangan dengan menggabungkan uji digit akhir, jumlah digit, dan posisi angka.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian dibedah dari sisi soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Pemanfaatan sifat digit berbeda, syarat terkecil/terbesar, serta pemangkasan ruang pencarian menggunakan syarat paling ketat terlebih dahulu.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Pada subbab ini tekanan diberikan pada soal campuran: Ilustrasinya, 25 = 5×5 + 0 menunjukkan keterbagian tanpa sisa. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 12 = 4×3 + 0 menunjukkan keterbagian tanpa sisa, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Untuk optimasi (bilangan terbesar/terkecil), tetapkan digit paling kiri sebesar/sekecil mungkin sebelum menyesuaikan digit kanan untuk memenuhi sisa syarat.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal campuran dapat dibaca dari contoh: pertama 12 = 3×4 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 3; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Susun slot digit (misal `_ _ _ _`). Kunci terlebih dahulu digit dengan syarat paling sempit (seperti $10, 5, 4, 8$). Kemudian atur digit tersisa dari kiri ke kanan sesuai apakah soal meminta nilai terbesar atau terkecil.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 12 habis dibagi 3. Pengerjaan: 12 = 3×4 + 0, sisa pembagiannya nol, jadi 12 habis dibagi 3. Latihan: apakah 13 habis dibagi 3? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 2, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Bagas di dapur rumah menghadapi keadaan ini: periksa apakah 32 habis dibagi 4. Pengerjaan: 32 = 4×8 + 0, sisa pembagiannya nol, jadi 32 habis dibagi 4. Keadaan keseharian semacam itu sengaja dipilih agar soal campuran terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: Cari bilangan 4 digit **terbesar** dengan semua digit berbeda yang habis dibagi $36$ ($4 \times 9$). Mulai dari kiri dengan digit terbesar: `9 8 _ _`. Syarat $9$: $9 + 8 + c + d = 17 + c + d$ harus kelipatan 9 ($18, 27,$ atau $36$). Syarat $4$: $\overline{cd}$ habis dibagi 4 dan tidak memakai 9 atau 8. Untuk $c+d = 10$ (agar total $27$), kandidat terbesar $\overline{cd}$ kelipatan 4 adalah `73` (gagal), `64` ($6+4=10, 4\mid 64$, tidak pakai 9/8!). Bagaimana jika $c+d = 19$? Maksimal $7+6=13 < 19$. Jadi jawabannya $9.864$! Latihan: Cari bilangan 4 digit **terkecil** dengan semua digit berbeda yang habis dibagi $15$. Kunci: mulai kiri `1 0 _ _`; agar kelipatan 5, akhir `0` (sudah dipakai!) jadi harus `5` $\to$ `1 0 c 5`; jumlah digit $6+c$ kelipatan 3 terkecil dengan $c \notin \{0, 1, 5\}$ adalah $c=3$ $\to 1.035$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal campuran; kelanjutannya pada "Soal cerita" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membatasi pada 3–5 digit tanpa melibatkan permutasi kombinatorik rumit.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Memperluas teknik Subbab 8.E dengan kendala tambahan seperti digit unik dan optimasi nilai. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <summary><h3>C. Masalah pengelompokan barang dengan sisa tetap</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada soal di mana barang dikelompokkan dalam beberapa ukuran berbeda namun selalu meninggalkan sisa yang sama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan banyak barang yang memenuhi dua atau tiga cara pengelompokan bersisa sama.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji keterbagian ditinjau khusus lewat soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
+  <p>Pengamatan bahwa jika $N$ bersisa sama $r$ saat dibagi $a$ maupun $b$, maka $N - r$ habis dibagi oleh $a$ dan $b$ sekaligus; pencarian $N - r$ melalui kelipatan persekutuan sederhana pada rentang terbatas, lalu menambahkan $r$ kembali.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, 35 = 5×7 + 0 menunjukkan keterbagian tanpa sisa. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 27 = 3×9 + 0 menunjukkan keterbagian tanpa sisa, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas soal cerita tampak ketika 45 = 5×9 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 24 = 4×6 + 0 menunjukkan keterbagian tanpa sisa. Keadaan itu dipakai untuk menunjukkan maksud soal cerita secara khusus.</p>
+  <p>$N \equiv r \pmod a \land N \equiv r \pmod b \iff a \mid (N - r) \land b \mid (N - r)$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal cerita berjalan runtut: diawali 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Kurangi $r$ dari $N$ secara simbolis ($M = N - r$). Cari bilangan $M$ di dalam rentang yang habis dibagi oleh semua ukuran kelompok (cukup daftar kelipatan pembagi terbesar dan cek yang lain), lalu tambahkan $r$ kembali untuk memperoleh $N = M + r$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 14 habis dibagi 2. Pengerjaan: 14 = 2×7 + 0, sisa pembagiannya nol, jadi 14 habis dibagi 2. Latihan: apakah 15 habis dibagi 2? Kunci: tidak, sisanya 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Di taman dekat rumah, Dedi menjumpai persoalan berikut: periksa apakah 30 habis dibagi 6. Pengerjaan: 30 = 6×5 + 0, sisa pembagiannya nol, jadi 30 habis dibagi 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari dapur rumah yang melibatkan Maya: periksa apakah 30 habis dibagi 5. Pengerjaan: 30 = 5×6 + 0, sisa pembagiannya nol, jadi 30 habis dibagi 5. Keadaan tambahan ini memperlihatkan bahwa soal cerita bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Sejumlah buah jeruk (antara $100$ dan $150$ buah) jika dimasukkan ke kantong isi 4 selalu bersisa 3, dan jika dimasukkan ke kantong isi 6 juga selalu bersisa 3. Berapa banyak jeruk yang mungkin? Misalkan $M = N - 3$ ($97 < M < 147$). Maka $4 \mid M$ dan $6 \mid M$. Kelipatan 6 di rentang tersebut yang habis dibagi 4 adalah kelipatan 12: $108, 120, 132, 144$. Tambahkan $3$: $N \in \{111, 123, 135, 147\}$. Latihan: Bilangan di bawah 100 yang bersisa 1 jika dibagi 5 dan bersisa 1 jika dibagi 9 adalah... Kunci: $N - 1$ habis dibagi 5 dan 9 ($45$ atau $90$), maka $N = 46$ atau $N = 91$ (atau $1$ jika $M=0$ diperbolehkan).</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya menggunakan daftar kelipatan sederhana di rentang terbatas; teori KPK penuh dan rumus umum berada di Buku 11.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Mengaplikasikan sifat kombinasi linear selisih $N - r$ dari Bab 1 dan 9 tanpa mengambil alih materi KPK di Buku 11. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
+  <summary><h3>D. Soal perbandingan dua skema pembagian berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada situasi dua jenis pembagi dengan sisa yang berbeda (termasuk satu bersisa $r_1$ dan satu bersisa $r_2$).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa jawaban sebagai bekal menguasai menguji keterbagian.</p>
+  <p>Menemukan bilangan yang memenuhi dua syarat sisa berbeda melalui pencarian terstruktur.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji keterbagian yang menjadi perhatian di sini ialah memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Bentuk $N = m_1 q_1 + r_1 = m_2 q_2 + r_2$; teknik mencari dari modulus terbesar $m_1$ lalu menguji sisa terhadap $m_2$; kasus khusus selisih tetap $m_1 - r_1 = m_2 - r_2 = k$.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 30 = 5×6 + 0 menunjukkan keterbagian tanpa sisa. Sisi khas memeriksa jawaban tampak ketika 15 = 5×3 + 0 menunjukkan keterbagian tanpa sisa. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Jika $N = m_1 q_1 + r_1$, uji nilai $q_1 = 0, 1, 2, \dots$ hingga $m_1 q_1 + r_1 \equiv r_2 \pmod{m_2}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa jawaban mengikuti alur pengerjaan contohnya sendiri: mula-mula 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Selalu mulai dari pembagi terbesar ($m_1$) agar daftar kandidat paling sedikit. Hitung $r_1, m_1 + r_1, 2m_1 + r_1, \dots$ dan cek satu per satu sisanya ketika dibagi $m_2$ sampai ketemu sisa $r_2$.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 18 habis dibagi 2. Pengerjaan: 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2. Latihan: apakah 19 habis dibagi 2? Kunci: tidak, sisanya 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sinta di taman dekat rumah: periksa apakah 15 habis dibagi 3. Pengerjaan: 15 = 3×5 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 3. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa jawaban tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Cari bilangan positif terkecil yang jika dibagi 8 bersisa 5, dan jika dibagi 5 bersisa 2. Mulai dari pembagi terbesar ($8$): daftar bersisa 5 adalah $5, 13, 21, 29, 37, \dots$. Uji bagi 5: $5$ (sisa 0), $13$ (sisa 3), $21$ (sisa 1), $29$ (sisa 4), $37$ (sisa 2 — cocok!). Cara jeli lain: perhatikan $8 - 5 = 3$ dan $5 - 2 = 3$, jadi $N + 3$ habis dibagi 8 dan 5 ($N + 3 = 40 \implies N = 37$). Latihan: Cari bilangan positif terkecil yang bersisa 3 jika dibagi 7 dan bersisa 1 jika dibagi 4. Kunci: daftar sisa 3 bagi 7: $3, 10, 17$; $17 \bmod 4 = 1$ $\rightarrow$ jawabannya $17$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pencarian sistematis untuk modulus kecil; Teorema Sisa Tiongkok (*Chinese Remainder Theorem*) aljabar penuh tidak dibahas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memeriksa jawaban karena menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Pada pengerjaan 2×9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Melanjutkan Subbab 15.C untuk kasus sisa tak sama. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
+  <summary><h3>E. Strategi uji kandidat dan eliminasi sistematis</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada disiplin menyelesaikan soal pilihan ganda maupun isian dengan membuang kandidat yang melanggar satu syarat saja.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjelaskan strategi sebagai bekal menguasai menguji keterbagian.</p>
+  <p>Mengeliminasi opsi atau kandidat secara cepat menggunakan aturan keterbagian sebelum menghitung panjang.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian dibedah dari sisi menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
+  <p>Prinsip 'satu gagal = gugur'; urutan tes eliminasi dari yang termurah ($2, 5, 10 \to 4, 25 \to 3, 9 \to 11 \to 7$); pengecekan ulang jawaban akhir terhadap seluruh syarat awal soal.</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji keterbagian perlu ditegaskan lebih dulu. Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Ilustrasinya, 48 = 6×8 + 0 menunjukkan keterbagian tanpa sisa.</p>
+  <p>Untuk $k$ syarat $S_1, S_2, \dots, S_k$, sebuah kandidat sah hanya jika $\bigwedge_{i=1}^{k} S_i = \text{benar}$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menjelaskan strategi dapat dibaca dari contoh: pertama 42 = 6×7 + 0, sisa pembagiannya nol, jadi 42 habis dibagi 6; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada soal dengan kandidat terbatas, jangan uji satu kandidat sampai selesai semua syarat; uji satu syarat termudah untuk seluruh kandidat sekaligus guna mencoret mayoritas kandidat dalam satu sapuan.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 42 habis dibagi 6. Pengerjaan: 42 = 6×7 + 0, sisa pembagiannya nol, jadi 42 habis dibagi 6. Latihan: apakah 43 habis dibagi 6? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Dari bilangan $4.158$, $4.284$, $4.365$, dan $4.536$, manakah yang habis dibagi $7, 8,$ dan $9$? Sapuan 1 (syarat 8, genap): $4.365$ ganjil (gugur), $4.158$ (akhir 158, 1 ganjil $\to 58+4=62$, $8\nmid 62$, gugur), $4.284$ (2 genap, $8\nmid 84$, gugur!). Hanya tersisa $4.536$ ($5$ ganjil, $36+4=40$, $8\mid 40$). Cek cepat syarat 9 ($4+5+3+6=18$) dan syarat 7 ($453-12=441 \to 44-2=42$), semuanya lulus! Latihan: Eliminasi kandidat berikut untuk syarat habis dibagi $12$ dan $11$: $1.584$, $2.376$, $3.168$, $4.224$. Kunci: uji $4$ dan $3$ dulu (semuanya lolos!), lalu uji $11$: $1584$ ($9-9=0$), $2376$ ($9-9=0$), $3168$ ($9-9=0$), $4224$ ($6-6=0$) $\to$ keempatnya memang kelipatan $132 = 12 \times 11$!</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Menekankan ketelitian verifikasi akhir agar tidak terhenti sebelum semua syarat diperiksa.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  
+  <p>Menutup Bab 15 dengan menggabungkan alur Subbab 13.A ke dalam konteks pemecahan soal. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §4.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Proyek Eksplorasi Pola Keterbagian dan Tabel Sisa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini berisi lima kegiatan proyek terstruktur untuk mengeksplorasi pola keterbagian, palindrom, tabel modulo, dan rancangan kode periksa.</p>
+
+  <details>
+  <summary><h3>A. Menyusun peta uji keterbagian 2 hingga 15 pada satu lembar kerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada merangkum aturan, contoh uji, dan cara mencari sisa untuk pembagi $2$ sampai $15$ dalam format referensi ringkas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun tabel referensi mandiri yang membedakan aturan ya/tidak dengan aturan pelestari sisa untuk pembagi $2$ hingga $15$.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kolom wajib peta uji: pembagi ($2..15$), jenis aturan (digit akhir, blok akhir, jumlah digit, selang-seling, pemotongan, atau komposit koprima), syarat lulus, serta status 'apakah langsung memberi sisa?'.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Klasifikasi biner: Pelestari Sisa ($2, 3, 4, 5, 8, 9, 10, 11_{\text{blok}}, \text{blok-}1001$) vs Non-Pelestari Sisa Langsung ($7_{a-2b}, 13_{a+4b}$, komposit).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat tabel 14 baris untuk pembagi $2$ s.d. $15$ (kecuali $14 = 2\times 7$). Isi setiap baris dengan rumus singkat dan satu contoh angka terhitung beserta verifikasinya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh isian baris pembagi 11: Aturan = selisih digit ganjil-genap dari kanan atau jumlah blok 2 digit; Contoh = $3.828$ ($16-5=11$, habis); Pelestari sisa = Ya (jika arah kanan ke kiri dijaga atau memakai blok 2 digit). Latihan proyek: Lengkapi baris untuk pembagi $14$ dan $15$ pada lembar kerja. Kunci: $14 = 2\times 7$ (genap dan lulus uji 7); $15 = 3\times 5$ (akhir 0 atau 5 dan jumlah digit kelipatan 3).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Proyek berbentuk tabel terstruktur tanpa memerlukan perangkat lunak khusus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum Bab 3–8 dalam satu produk referensi untuk mendukung evaluasi Bab 17–18. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <summary><h3>B. Investigasi bilangan palindrom dan keterbagiannya oleh 11</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada membuktikan sifat menakjubkan bilangan palindrom berdigit genap terhadap pembagi 11.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Soal cepat pada soal sehari-hari sebagai bekal menguasai menguji keterbagian.</p>
+  <p>Menyelidiki dan membuktikan mengapa setiap bilangan palindrom dengan banyak digit genap pasti habis dibagi 11.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji keterbagian yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <p>Definisi bilangan palindrom ($1221, 456654$); pembuktian pada palindrom 4 digit $\overline{abba}$ dan 6 digit $\overline{abccba}$ bahwa setiap digit muncul tepat sekali di posisi ganjil dan sekali di posisi genap sehingga selisihnya selalu $0$; kasus palindrom berdigit ganjil (misal $121$ vs $131$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Soal cepat pada soal sehari-hari, pengertian pokok menguji keterbagian perlu ditegaskan lebih dulu. Bilangan a habis dibagi b (b tidak nol) bila pembagian a oleh b bersisa nol, yakni a = b×k untuk suatu bilangan bulat k. Ilustrasinya, 36 = 6×6 + 0 menunjukkan keterbagian tanpa sisa. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 9 = 3×3 + 0 menunjukkan keterbagian tanpa sisa; keadaan tersebut menjadi ciri penerapan Soal cepat pada soal sehari-hari pada bab ini.</p>
+  <p>Untuk palindrom $2k$ digit ($d_1 d_2 \dots d_k d_k \dots d_2 d_1$), $G_{\text{ganjil}} = G_{\text{genap}} = \sum_{i=1}^{k} d_i$, sehingga $G_{\text{ganjil}} - G_{\text{genap}} = 0$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Soal cepat pada soal sehari-hari berjalan runtut: diawali 15 = 5×3 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 5; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Ambil 5 contoh palindrom 4 digit dan 6 digit, hitung selisih posisi ganjil-genapnya, lalu bandingkan dengan 5 contoh palindrom 3 digit dan 5 digit untuk melihat mana yang habis dibagi 11 dan mana yang tidak.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa apakah 15 habis dibagi 5. Pengerjaan: 15 = 5×3 + 0, sisa pembagiannya nol, jadi 15 habis dibagi 5. Latihan: apakah 16 habis dibagi 5? Kunci: tidak, sisanya 1. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Andi di taman dekat rumah: periksa apakah 32 habis dibagi 4. Pengerjaan: 32 = 4×8 + 0, sisa pembagiannya nol, jadi 32 habis dibagi 4. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Soal cepat pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Palindrom 4 digit $4.774$: $(4+7) - (7+4) = 0 \implies 11 \mid 4.774$ ($4.774 = 11 \times 434$). Palindrom 3 digit $373$: $(3+3) - 7 = -1 \implies 11 \nmid 373$. Namun $363$: $(3+3)-6 = 0 \implies 11 \mid 363$. Latihan investigasi: Tentukan syarat agar palindrom 3 digit $\overline{aba}$ habis dibagi 11. Kunci: $2a - b \equiv 0 \pmod{11}$, contoh $121, 242, 363, 484, 616, 737, 858, 979$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membatasi eksplorasi pada palindrom desimal dan pembagi 11.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Obatnya, pengerjaan 5×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menguji pemahaman bukti Subbab 6.A–6.C melalui objek matematika yang menarik. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>C. Eksplorasi tabel perkalian modulo m (penjumlahan & perkalian sisa)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada menyusun matriks operasi pada himpunan residu $\{0, 1, \dots, m-1\}$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengamati pola keteraturan, simetri, dan kemunculan angka $0$ pada tabel penjumlahan dan perkalian modulo $m$.</p>
+
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji keterbagian dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <p>Penyusunan tabel penjumlahan modulo 5 dan perkalian modulo 5 serta modulo 6; pengamatan baris tanpa angka $0$ (pada $m = 5$) dibandingkan baris yang menghasilkan $0$ dari dua faktor bukan nol (misal $2 \times 3 \equiv 0 \pmod 6$).</p>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Keterbagian diperiksa dari sisa pembagian: sisa nol berarti habis, sisa lain berarti tidak habis. Tekanan pemeriksaan hasil pekerjaan tentang Soal cepat menjadi jelas lewat keadaan ini: 20 = 4×5 + 0 menunjukkan keterbagian tanpa sisa. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab menguji keterbagian.</p>
+  <p>Entri baris $i$ kolom $j$ pada tabel perkalian modulo $m$ adalah $(i \cdot j) \bmod m$.</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Soal cepat dapat dibaca dari contoh: pertama 36 = 6×6 + 0, sisa pembagiannya nol, jadi 36 habis dibagi 6; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Buat kisi berukuran $m \times m$ untuk $m = 5$ dan $m = 6$. Isi setiap sel dengan sisa perkalian $(i \cdot j) \bmod m$. Tandai sel bernilai $0$ dan sel bernilai $1$ untuk membandingkan perilaku modulus prima vs komposit.</p>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di taman dekat rumah, Andi diminta menyelesaikan persoalan periksa apakah 18 habis dibagi 2. Cara ia menyelesaikannya tertulis runtut: 18 = 2×9 + 0, sisa pembagiannya nol, jadi 18 habis dibagi 2. Sebagai latihan mandiri ia kemudian mengerjakan apakah 19 habis dibagi 2? Kunci: tidak, sisanya 1.</p>
+  <p>Contoh (tabel mod 6, baris 2): $2\times 1=2, 2\times 2=4, 2\times 3=0, 2\times 4=2, 2\times 5=4$. Terlihat angka $0$ muncul saat $2\times 3$, dan angka $1$ tidak pernah muncul di baris 2! Pada mod 5, setiap baris $1..4$ memuat semua angka $1, 2, 3, 4$ tepat satu kali. Latihan proyek: Susun tabel perkalian modulo $4$ untuk $\{1, 2, 3\}$ dan temukan pasangan bukan nol yang hasil kalinya $0$. Kunci: $2 \times 2 \equiv 0 \pmod 4$; hanya baris $1$ dan $3$ yang memuat angka $1$.</p>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Eksplorasi bersifat visual-aritmetis pada $m \le 8$; struktur aljabar gelanggang $\mathbb{Z}/m\mathbb{Z}$ tidak diperkenalkan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat pemeriksaan hasil pekerjaan tentang Soal cepat karena menyatakan bilangan habis dibagi hanya karena hasilnya tampak bulat tanpa memeriksa sisa. Pada pengerjaan 6×6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Memperdalam intuisi sifat perkalian dan peringatan pencoretan dari Subbab 9.D. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Uji keandalan kode periksa pada nomor identifikasi buatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada merancang dan menguji nomor kartu siswa/anggota 6 digit yang dilindungi oleh 1 digit periksa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang skema bobot sederhana modulo 10 atau 11 serta menguji ketahanannya terhadap kesalahan ketik.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penetapan 5 digit data + 1 digit periksa ($d_6$); pemilihan vektor bobot $(w_1, \dots, w_6)$; simulasi dua jenis kesalahan (ubah 1 digit dan tukar 2 digit bersebelahan) untuk mengecek tingkat deteksi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kode sahih memenuhi $\sum_{i=1}^{6} w_i d_i \equiv 0 \pmod m$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih modulus $m = 11$ (atau $10$) dan bobot berbeda $(1, 2, 3, 4, 5, 1)$. Hitung $d_6$ dari 5 digit tanggal lahir atau nomor acak. Uji dengan mengubah satu digit sembarang dan menukar posisi dua digit berurutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nomor data `2 4 1 0 5` dengan bobot $(1, 2, 3, 4, 5, 1)$ mod 11: $1(2)+2(4)+3(1)+4(0)+5(5) = 2+8+3+0+25 = 38 \equiv 5 \pmod{11}$. Agar total $\equiv 0 \pmod{11}$, pilih $d_6 = 11 - 5 = 6$, sehingga kode lengkap `241056`. Jika diketik salah menjadi `241506` (tukar posisi 4 dan 5), jumlah baru menjadi $2+8+3+20+0+6 = 39 \equiv 6 \not\equiv 0 \pmod{11}$ (terdeteksi!). Latihan proyek: Hitung $d_6$ untuk data `1 3 2 1 4` dengan skema bobot $(1, 2, 3, 4, 5, 1)$ mod 11. Kunci: $1+6+6+4+20 = 37 \equiv 4 \pmod{11} \implies d_6 = 7$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Skema buatan dibatasi 6 digit; bila sisa menghasilkan $d_6 = 10$ pada mod 11, gunakan huruf `X` atau ubah satu digit awal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Subbab 12.C–12.D dalam bentuk eksperimen mandiri. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Rubrik pemeriksaan mandiri akurasi langkah dan verifikasi sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada daftar periksa standar mutu sebelum menyerahkan jawaban proyek maupun ujian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelengkapan pembuktian, kebenaran rentang sisa, serta kesesuaian rumus balik pada seluruh pekerjaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Lima butir kendali mutu: (1) syarat $0 \le r < b$ terpenuhi; (2) uji balik $bq + r = a$ cocok; (3) arah notasi $a \mid b$ tepat; (4) pasangan faktor komposit benar-benar koprima; (5) metode pemotongan 7/13 tidak dipakai sebagai sisa non-nol.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist validasi 5 poin dengan ambang batas nol kesalahan hitung sebelum pekerjaan dinyatakan tuntas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan kelima pemeriksaan pada hasil Subbab 16.A–16.D sebelum melanjutkan ke latihan bertingkat di Bab 17.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh audit mandiri: Saat memeriksa jawaban proyek $N = -43$ dibagi $6$, cek butir (1) $r = 5 \in [0, 5]$ (lulus) dan cek butir (2) $6(-8) + 5 = -48 + 5 = -43$ (lulus). Latihan: Gunakan rubrik 5 poin untuk mengoreksi klaim '$12$ membagi $30$ bersisa $6$ karena $30 = 12(2) + 6$'. Kunci: butir (1) dan (2) benar ($0 \le 6 < 12$, $24+6=30$), tetapi kata 'membagi' pada butir (3) salah — seharusnya '$30$ dibagi $12$ bersisa $6$'.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai alat kendali mutu internal buku, bukan teori bilangan baru.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian proyek Bab 16 dan menyiapkan standar ketelitian untuk Bab 17–18. Rujukan utama: Burton, *Elementary Number Theory* (2011), §4.1–§4.3.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Latihan Bertingkat Keterbagian dan Aritmetika Sisa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyajikan kumpulan soal latihan bertingkat dari level dasar hingga penalaran untuk memantapkan penguasaan seluruh materi Buku 10.</p>
+
+  <details>
+  <summary><h3>A. Latihan dasar: identifikasi habis dibagi, q, dan r</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada soal dasar notasi $a \mid b$ dan Algoritma Pembagian pada bilangan positif maupun negatif.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih ketepatan membaca relasi keterbagian serta menghitung pasangan $(q, r)$ tanpa keliru tanda.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal penentuan nilai kebenaran $a \mid b$ dan $a \nmid b$; soal penulisan $a = bq + r$ untuk $a > 0$ dan $a < 0$; soal verifikasi kesalahan hasil bagi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menguji penerapan langsung $a = bq + r$ dengan $0 \le r < b$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan seluruh butir secara tertulis dengan menuliskan nilai $k$ (untuk habis dibagi) atau pasangan $(q, r)$ lengkap beserta cek balik $bq + r = a$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & Latihan (Paket Dasar): (1) Tentukan benar/salah: $8 \mid 0$, $0 \mid 8$, $-9 \mid 117$. (2) Cari $(q, r)$ dari $349 \div 14$ dan $-65 \div 9$. (3) Tunjukkan dengan sifat kombinasi linear bahwa jika $13 \mid 2.600$ dan $13 \mid 65$, maka $13 \mid 2.665$. Kunci tersedia di Subbab 17.E.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tingkat kesulitan dasar (Bab 1–2); belum menggabungkan aturan uji cepat atau pangkat besar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan Bab 1 dan Bab 2 secara menyeluruh. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §2.1, §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Latihan menengah: uji 2 sampai 13 dan digit hilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada penerapan cepat aturan keterbagian untuk bilangan besar dan soal digit hilang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kecepatan dan ketelitian penggunaan uji keterbagian $2$–$13$, $25$, $125$, serta pembagi komposit koprima.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal uji multi-pembagi pada bilangan 6–9 digit; soal mencari satu atau dua digit hilang agar habis dibagi $12, 18, 36, 45,$ atau $11$; soal sisa langsung dari digit atau blok akhir.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menggabungkan aturan lokal ($2, 4, 5, 8, 25$) dengan aturan global ($3, 9, 11$) dan blok $1.001$ ($7, 13$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan langkah uji dari syarat digit akhir ke syarat jumlah digit atau blok 3 digit. Untuk soal digit hilang, tulis seluruh solusi yang memenuhi $0 \le d \le 9$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & Latihan (Paket Menengah): (1) Uji $84.726.135$ terhadap $3, 5, 9, 11$. (2) Tentukan semua pasangan $(a, b)$ agar bilangan 5 digit $\overline{7a42b}$ habis dibagi $36$. (3) Gunakan blok 3 digit untuk menguji $15.029.014$ terhadap $7, 11,$ dan $13$. Kunci tersedia di Subbab 17.E.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada uji keterbagian dan digit hilang tanpa soal narasi panjang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan Bab 3–8 dan Subbab 13.A. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §2.1, §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Latihan terapan: kalender, jam, dan pengemasan bersisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada soal kontekstual waktu, kalender, pengemasan, pembagian adil, dan digit periksa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kemampuan menerjemahkan masalah dunia nyata ke dalam model sisa pembagian yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal jam 12/24; soal pergeseran hari dan tahun kabisat; soal kotak penuh vs kotak tambahan; soal pembagian adil dan pengecekan ISBN-10.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menggunakan modulo $7, 10, 11, 12, 24$ sesuai konteks masalah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan modulus konteks terlebih dahulu, catat apakah soal meminta sisa $r$, hasil bagi $q$, atau $q + 1$, lalu verifikasi hasil dengan kondisi awal soal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & Latihan (Paket Terapan): (1) Jika 20 Mei 2026 hari Rabu, hari apakah 20 Mei 2029? (2) Sebuah gudang menyimpan $1.000$ kue untuk dimasukkan ke kotak isi $24$. Berapa kotak penuh, berapa sisa kue, dan berapa kotak minimal agar semua kue termuat? (3) Tentukan apakah ISBN-10 `0-13-110362-8` sahih. Kunci tersedia di Subbab 17.E.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Soal cerita berfokus pada satu hingga dua tahap model modulo.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan Bab 11, Bab 12, dan Bab 15. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §2.1, §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan penalaran: sisa pangkat besar dan kekongruenan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada soal penalaran aritmetika sisa, siklus pangkat, dan pembuktian sifat keterbagian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih pemecahan masalah tingkat penalaran menggunakan reduksi modulo dan pola siklus sisa.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal penentuan digit satuan dan sisa pangkat besar; soal jumlah deret berpangkat modulo $m$; soal pembuktian paritas/kelas sisa ($n^2 \bmod 4$, $n^3 \bmod 9$); soal syarat sisa kembar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menggabungkan sifat perkalian kekongruenan, residu negatif ($-1$), dan identifikasi periode siklus $T$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Reduksi basis terlebih dahulu, temukan periode siklus dengan mendaftar $3$–$6$ suku awal, dan cek kemungkinan pra-periode sebelum menghitung eksponen besar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & Latihan (Paket Penalaran): (1) Tentukan digit satuan dari $3^{2025} + 7^{2026}$. (2) Hitung sisa pembagian $2^{100}$ oleh $7$ dan $9^{99}$ oleh $10$. (3) Cari bilangan bulat positif terkecil $N$ yang bersisa 2 jika dibagi 3, bersisa 3 jika dibagi 4, dan bersisa 4 jika dibagi 5. Kunci tersedia di Subbab 17.E.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memerlukan Teorema Euler atau CRT umum yang belum diajarkan di buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan Bab 9, Bab 10, dan Subbab 15.C–15.D. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §2.1, §4.1–§4.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kunci jawaban ringkas dengan verifikasi langkah</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada penyediaan kunci jawaban lengkap untuk seluruh paket latihan di Subbab 17.A–17.D.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memungkinkan pembaca melakukan koreksi mandiri tidak hanya pada hasil akhir, tetapi juga pada langkah antara.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kunci jawaban terverifikasi untuk seluruh 12 butir latihan dari paket dasar, menengah, terapan, dan penalaran beserta langkah singkatnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kunci memuat perhitungan inti dan pengecekan syarat batas $0 \le r < b$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan jawabanmu dengan kunci di bawah ini. Jika ada angka yang berbeda, telusuri langkah antara untuk mengetahui apakah kesalahan terjadi pada aturan uji, pengurangan negatif, atau pemetaan indeks siklus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kunci 17.A: (1) $8\mid 0$ Benar ($k=0$), $0\mid 8$ Salah (tak terdefinisi), $-9\mid 117$ Benar ($k=-13$); (2) $349=14(24)+13$, $-65=9(-8)+7$; (3) $2.665=2.600+65=13(200+5)$. Kunci 17.B: (1) habis dibagi $3$ dan $5$, tidak habis dibagi $9$ ($S=36$? cek: $8+4+7+2+6+1+3+5 = 36$, ternyata habis dibagi $9$ dan $3$!), blok $11$: $35+61+72+84=252 \to 52+2=54$ (tidak habis dibagi $11$); (2) $b\in\{0,4,8\} \to (5,0), (1,4), (6,8)$; (3) $(014+15)-029 = 0$ (habis dibagi $7, 11,$ dan $13$). Kunci 17.C: (1) 3 tahun melewati 29 Feb 2028 $\to +4$ hari dari Rabu = Minggu; (2) $1.000=24(41)+16 \to 41$ penuh, sisa $16$, butuh $42$ kotak; (3) $\sum i d_i = 1(0)+2(1)+3(3)+4(1)+5(1)+6(0)+7(3)+8(6)+9(2)+10(8) = 0+2+9+4+5+0+21+48+18+80 = 187 = 11\times 17$ (sahih!). Kunci 17.D: (1) $3^1+7^2 \to 3+9=12 \to 2$; (2) $2^{100}=(2^3)^{33}\cdot 2 \equiv 2 \pmod 7$, $9^{99}\equiv (-1)^{99}\equiv 9 \pmod{10}$; (3) $N+1$ kelipatan $3, 4, 5 \to N+1=60 \implies N=59$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kunci mencakup seluruh soal pada Subbab 17.A–17.D; soal evaluasi akhir Bab 18 memiliki panduan diagnostik terpisah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dengan umpan balik langsung bagi pembelajar mandiri. Rujukan utama: Marecek dkk., *Prealgebra 2e* (OpenStax, 2020), §2.4 & Burton (2011), §2.1, §4.1–§4.3.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Evaluasi Akhir Keterbagian dan Sisa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini berisi ujian komprehensif empat bagian untuk menilai kesiapan pembaca sebelum melangkah ke Buku 11 tentang kelipatan dan KPK.</p>
+
+  <details>
+  <summary><h3>A. Uji pemahaman konseptual dan sifat keterbagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada asesmen pemahaman definisi, sifat transitif/linear, dan pencegahan miskonsepsi notasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur ketepatan konseptual pembaca mengenai arti $a \mid b$, keunikan sisa, dan batas aturan jumlah digit.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Butir evaluasi konseptual: membedakan $a \mid b$ vs $a / b$; membuktikan atau menyangkal pernyataan keterbagian umum; menguji pemahaman syarat koprima pada pembagi komposit.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penilaian berbasis alasan matematis dan contoh tandingan yang tepat, bukan sekadar tebakan benar/salah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan soal evaluasi bagian A tanpa melihat catatan: (1) Jika $a \mid b$ dan $a \mid c$, apakah $a^2 \mid bc$? (2) Mengapa $6 \mid n$ tidak dapat diuji hanya dengan menjumlahkan digit? (3) Berikan contoh tandingan untuk 'jika $4 \mid n$ dan $6 \mid n$, maka $24 \mid n$'.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & kunci evaluasi: (1) Ya, $b=ak_1, c=ak_2 \implies bc = a^2(k_1k_2)$. (2) Karena $6 \nmid 9$, sehingga $10a+b = 9a + (a+b)$ tidak menjamin $6 \mid 9a$ (contoh $15$). (3) $n = 12$ atau $n = 36$: habis dibagi $4$ dan $6$, tetapi $24 \nmid 36$. Latihan tambahan: Nyatakan mengapa $n^2$ tidak pernah bersisa 2 atau 3 jika dibagi 4. Kunci: $(2k)^2 = 4k^2 \equiv 0$, $(2k+1)^2 = 4(k^2+k)+1 \equiv 1 \pmod 4$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menguji konsep inti Bab 1, Bab 2, Bab 8, dan Bab 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian pertama dari empat komponen evaluasi akhir Buku 10. Rujukan utama: Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1 & Burton (2011), Bab 2 & Bab 4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji kecepatan dan ketepatan aturan keterbagian 2 hingga 15</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada asesmen keterampilan menguji bilangan besar terhadap berbagai pembagi dalam waktu singkat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur kelancaran penerapan seluruh uji keterbagian $2$ hingga $15$ serta penentuan sisa langsung dari blok digit.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Paket soal uji cepat pada bilangan 6–10 digit; penentuan sisa bagi $4, 8, 9, 11, 25$ tanpa membagi penuh; eliminasi pembagi yang tidak memenuhi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target akurasi 100% dengan strategi urutan pemangkasan Subbab 13.A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan soal uji kecepatan berikut dalam batas waktu mandiri 5 menit: (1) Uji $96.408$ terhadap $2, 3, 4, 6, 8, 9, 12, 18, 36$. (2) Tentukan sisa $517.429$ dibagi $4$, $9$, dan $25$. (3) Tentukan apakah $21.021.035$ habis dibagi $7$ dan $13$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & kunci evaluasi: (1) $96.408$: akhir `408` ($4$ genap, $8\mid 08$) $\to$ lolos $2, 4, 8$; jumlah digit $9+6+4+0+8 = 27$ $\to$ lolos $3, 9$; jadi lolos SEMUA ($2, 3, 4, 6, 8, 9, 12, 18, 36$)! (2) Bagi 4: `29` $\to$ sisa 1; bagi 9: buang sembilan `5+4`, `7+2`, tersisa `1+9` $\to$ sisa 1; bagi 25: `29` $\to$ sisa 4. (3) Blok 3 digit: $(035+21)-021 = 35$, habis dibagi 7 tetapi tidak habis dibagi 13.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menguji keterampilan operasional Bab 3–8 dan Bab 13.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian kedua evaluasi akhir untuk memastikan kelancaran prosedur. Rujukan utama: Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1 & Burton (2011), Bab 2 & Bab 4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji pembagian bersisa dan aritmetika sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada asesmen perhitungan sisa bilangan negatif, operasi modulo, dan siklus sisa pangkat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur ketepatan menghitung sisa melalui kekongruenan modulo $m$ dan pola periodik pangkat besar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penentuan $(q, r)$ bilangan negatif; reduksi penjumlahan dan perkalian modulo $m$; penentuan digit satuan dan sisa pangkat besar; verifikasi perkalian dengan cek silang mod 9 dan mod 11.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh hasil akhir harus dinyatakan sebagai residu terkecil $0 \le r < m$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan paket berikut: (1) Hitung $(q, r)$ untuk $-130 \div 11$. (2) Cari residu terkecil $(79 \times 83 - 45) \bmod 8$. (3) Tentukan sisa $4^{2025}$ dibagi $7$ dan digit satuan $13^{98}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & kunci evaluasi: (1) $-130 = 11(-12) + 2$, jadi $q=-12, r=2$. (2) $79\equiv -1$, $83\equiv 3$, $45\equiv 5 \pmod 8 \implies (-1)(3) - 5 = -8 \equiv 0 \pmod 8$. (3) $4^1\equiv 4, 4^2\equiv 2, 4^3\equiv 1 \pmod 7$ ($T=3$); $2025 = 3(675) + 0 \implies 4^{2025} \equiv 1 \pmod 7$. Untuk $13^{98}$ mod 10: siklus $3, 9, 7, 1$ ($T=4$); $98 = 4(24) + 2 \implies$ digit satuan $9$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menguji penguasaan Bab 2, Bab 9, Bab 10, dan Subbab 13.E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian ketiga evaluasi akhir yang menguji ketangguhan aritmetika modular dasar. Rujukan utama: Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1 & Burton (2011), Bab 2 & Bab 4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Uji pemecahan masalah terapan dan digit hilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada asesmen soal cerita multi-syarat, kalender, pengemasan, dan penentuan digit hilang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur kemampuan mengintegrasikan berbagai aturan keterbagian dan sisa ke dalam pemecahan masalah kompleks.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal digit hilang dengan syarat gabungan; soal tanggal dan tahun kabisat; soal pengemasan dan pembagian bersisa sama; soal pengecekan digit periksa.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyelesaian wajib mencantumkan seluruh kandidat yang memenuhi syarat batas soal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan tiga soal terapan berikut secara lengkap: (1) Tentukan semua digit $(x, y)$ agar $\overline{5x38y}$ habis dibagi $45$. (2) Jika 1 Januari 2028 hari Sabtu, hari apakah 1 Maret 2028? (3) Cari bilangan bulat positif terkecil $> 50$ yang bersisa 3 jika dibagi 4 maupun jika dibagi 9.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh & kunci evaluasi: (1) $5\mid y \implies y\in\{0,5\}$. Jika $y=0$: $5+x+3+8+0 = 16+x \implies x=2$ ($52.380$). Jika $y=5$: $21+x \implies x=6$ ($56.385$). (2) Januari (31 hari $\to +3$), Februari 2028 (kabisat, 29 hari $\to +1$). Total $+4$ hari dari Sabtu $\to$ Rabu! (3) $N - 3$ habis dibagi 4 dan 9 (kelipatan 36). Nilai $> 50$: $36\times 2 + 3 = 75$ (cek: $75=4(18)+3$ dan $75=9(8)+3$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menguji penguasaan Bab 11, Bab 12, dan Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian keempat sekaligus penutup asesmen substantif Buku 10. Rujukan utama: Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1 & Burton (2011), Bab 2 & Bab 4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Panduan diagnostik hasil evaluasi dan jembatan ke Buku 11</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus pada pemetaan kelemahan berdasarkan skor per bagian serta pengarahan transisi ke buku berikutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membantu pembaca mendiagnosis bab yang perlu diulang dan memahami kesiapannya memasuki Buku 11.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan skor tiap bagian (A–D) ke bab rujukan untuk pengulangan tertarget; ringkasan kompetensi prasyarat yang telah dikuasai (kelipatan sebagai dasar KPK, pembagian bersisa, dan uji keterbagian); jembatan konseptual menuju Buku 11 (*Kelipatan dan KPK dalam Jadwal*) dan Buku 12 (*Faktor dan Faktorisasi Prima*).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ambang kesiapan lanjut: minimal 80% benar pada setiap bagian A–D sebelum melangkah ke Buku 11.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan setiap kekeliruan pada Subbab 18.A–18.D dengan peta berikut: salah di bagian A $\to$ ulangi Bab 1, 8, 14; salah di bagian B $\to$ ulangi Bab 3–7; salah di bagian C $\to$ ulangi Bab 2, 9, 10; salah di bagian D $\to$ ulangi Bab 11, 12, 15.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh tindak lanjut diagnostik: Jika pembaca masih keliru menghitung pergeseran hari melewati 29 Februari pada soal 18.D(2), pembaca dianjurkan mengulang Subbab 11.C–11.D terlebih dahulu sebelum mempelajari sinkronisasi jadwal multi-siklus pada Buku 11. Sebaliknya, jika seluruh bagian A–D tuntas di atas 80%, pembaca siap mempelajari kelipatan persekutuan terkecil (KPK) pada Buku 11 (*Kelipatan dan KPK dalam Jadwal*).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai penutup evaluatif Buku 10; materi KPK dan faktorisasi prima tidak dimulai di sini melainkan diserahkan sepenuhnya kepada Buku 11 dan Buku 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 18 bab Buku 10 (*Keterbagian dan Sisa*) dan menjadi jembatan resmi menuju Buku 11. Rujukan utama: Dicky Susanto dkk., *Matematika SMP/MTs Kelas VII* (Kemendikbudristek, 2022), Bab 1 & Burton (2011), Bab 2 & Bab 4.</p>
 
   </details>
 
