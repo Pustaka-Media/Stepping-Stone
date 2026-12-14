@@ -830,7 +830,7 @@
 <p>Kasus kelas VII IPS di SMP Indonesia: paket 10 butir memiliki bobot indikator I1:I2 = 3:2, sehingga alokasinya 6 dan 4; matriks I1 (C2=2, C3=3, C4=1) dan I2 (C2=2, C3=1, C4=1) menghasilkan kunci sebaran kognitif C2=4, C3=4, C4=2.</p>
 <p>Latihan: untuk paket 12 butir dengan bobot indikator A:B = 2:1, tentukan alokasi; kunci singkat: A=8 butir dan B=4 butir.</p>
 <h4>Batas Cakupan</h4>
-<p>Penulisan stem dan pilihan jawaban dibahas pada subbab “Menulis butir sesuai indikator dan tingkat kognitif”, sedangkan pemeriksaan akhir cakupan dan waktu pada subbab “Memeriksa cakupan, urutan, dan waktu pengerjaan”.</p>
+<p>Bobot awal TP/indikator dan proporsi jumlah butir ditetapkan pada Bab 2.D. Subbab ini menerjemahkan bobot tersebut menjadi matriks tingkat kognitif (C2–C4), format respons, dan spesifikasi paket bank butir; penulisan butir berada pada 6.B dan pemeriksaan akhir cakupan/waktu pada 6.E.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan pembelajaran dan indikator yang telah ditetapkan; spesifikasi ini menjadi acuan penulisan butir pada subbab B dan audit paket pada subbab E.</p>
 <p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
@@ -1388,17 +1388,25 @@
 <p><strong>Catatan subbab:</strong> Laporan digunakan untuk menemukan kebutuhan belajar dan menentukan langkah berikutnya, bukan mengubah kuis formatif menjadi dasar tunggal nilai akhir; landasan: Black &amp; Wiliam (1998), Sadler (1989), dan Hattie &amp; Timperley (2007).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Guru dapat memeriksa kelengkapan ekspor, menghitung proporsi jawaban benar dan respons kosong, lalu merumuskan tindak lanjut berdasarkan pola jawaban.</p>
+<p>Guru dapat memverifikasi integritas ekspor CSV dengan memeriksa jumlah baris, keunikan ID, kolom wajib, format nilai, dan kecocokan daftar peserta sebelum laporan digunakan untuk interpretasi pembelajaran.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Periksa jumlah baris, butir, respons kosong, dan kesesuaian kunci sebelum menafsirkan data.</li>
-<li>Gunakan sebaran pilihan untuk mengenali kemungkinan miskonsepsi, bukan hanya skor total.</li>
-<li>Batasi kolom identitas yang diekspor dan jangan menyebarkan berkas respons tanpa kebutuhan pembelajaran.</li>
+<li>Jumlah baris dan jumlah ID unik harus diperiksa terpisah; satu baris tidak selalu mewakili satu peserta unik.</li>
+<li>Kolom wajib mencakup ID yang sesuai, kode butir, respons, nilai, dan waktu bila platform menyediakannya.</li>
+<li>Periksa ID ganda, ID yang hilang, kolom kosong yang tidak diharapkan, pemisah desimal, serta nilai yang berubah menjadi teks.</li>
+<li>Batasi kolom identitas pada kebutuhan kerja; ekspor mentah tidak dibagikan tanpa alasan dan izin yang sesuai.</li>
+<li>Setelah integritas ekspor lulus, rekonsiliasi jawaban sah dan respons kosong mengikuti Bab 8.C sebelum laporan ditafsirkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pemeriksaan ekspor digital menilai integritas berkas: jumlah baris, keunikan ID, kolom wajib, format nilai, dan kesesuaian dengan daftar peserta. Rekonsiliasi jawaban sah dan respons kosong serta perhitungan kelengkapan mengikuti prosedur utama pada Bab 8.C.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Ekspor kolom yang diperlukan; cocokkan jumlah respons dengan peserta dan kunci; hitung proporsi benar serta kosong per butir; periksa pilihan salah yang dominan; konfirmasikan tafsir dengan pekerjaan atau penjelasan siswa sebelum menentukan tindak lanjut.</p>
+<ul>
+<li>Catat <em>N<sub>baris</sub></em> sebagai jumlah baris data dan <em>N<sub>unik</sub></em> sebagai jumlah ID peserta yang berbeda. Perbedaan keduanya menunjukkan kemungkinan duplikasi.</li>
+<li>Cocokkan himpunan ID unik pada ekspor dengan daftar peserta yang seharusnya mengikuti kuis; catat ID yang hilang atau muncul di luar daftar.</li>
+<li>Periksa nama dan tipe kolom wajib, format nilai, kode butir, serta penanda waktu. Pastikan ekspor tidak mengubah angka menjadi teks atau menghilangkan nilai.</li>
+<li>Jika ditemukan duplikasi atau ID hilang, tahan interpretasi laporan dan minta ekspor ulang atau koreksi yang dapat ditelusuri.</li>
+<li>Setelah berkas dinyatakan utuh, lanjutkan rekonsiliasi respons sah/kosong menurut Bab 8.C; subbab ini tidak menghitung proporsi jawaban benar per butir.</li>
+</ul>
 <h4>Contoh &amp; latihan</h4><p><strong>Kasus:</strong> Ekspor CSV dari platform kuis diharapkan memuat 30 ID siswa. Berkas berisi 30 baris, tetapi hanya 29 ID unik karena satu ID tercatat dua kali dan satu siswa tidak muncul pada daftar ekspor. Pemeriksaan jumlah menunjukkan 30 baris bukan berarti 30 rekaman unik; guru menahan interpretasi laporan, mencocokkan ID dengan daftar peserta, lalu meminta ekspor ulang. Prosedur rekonsiliasi respons sah dan kosong mengikuti Bab 8.C.</p>
 <p><strong>Latihan:</strong> Daftar peserta memuat 25 ID, sedangkan CSV memiliki 25 baris tetapi hanya 24 ID unik karena satu duplikasi. <strong>Kunci:</strong> terdapat satu ID duplikat dan satu ID peserta belum terwakili; ekspor belum layak dianalisis sebelum rekaman diperbaiki. Respons kosong tetap dicatat menurut prosedur Bab 8.C.</p>
 <h4>Batas Cakupan</h4>
@@ -1910,9 +1918,9 @@
   </details>
 <details><summary><h3>F. Menyusun pertanyaan diagnostik lisan untuk menguji dugaan</h3></summary><p><strong>Catatan subbab:</strong> Wawancara lisan singkat menelusuri cara siswa sampai pada suatu jawaban melalui pertanyaan netral, jeda, dan pencatatan ucapan. Hasil wawancara memperjelas dugaan sementara, tetapi tidak cukup untuk mengonfirmasi dugaan secara mandiri; triangulasi beberapa tugas atau representasi dibahas pada Bab 12.D.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><ul><li>Guru dapat menyusun sedikitnya dua pertanyaan netral dan dua pertanyaan tindak lanjut untuk menguji satu dugaan tentang proses berpikir siswa.</li><li>Kinerja wawancara yang memadai tampak ketika guru memberi jeda setelah pertanyaan, mencatat sekurang-kurangnya satu kutipan siswa secara verbatim, serta memisahkan kutipan sebagai bukti dari tafsiran guru.</li><li>Hasil wawancara memperjelas atau merevisi dugaan sementara dan tidak menetapkan diagnosis hanya dari satu jawaban.</li></ul><h4>Poin bahasan</h4><ul><li>Merumuskan dugaan awal secara spesifik dan dapat diuji melalui ucapan siswa, misalnya dugaan bahwa siswa menyamakan uap air dengan udara.</li><li>Menggunakan pertanyaan netral yang tidak memuat jawaban yang diharapkan, tidak menyalahkan siswa, dan tidak mengarahkan siswa untuk menyetujui dugaan guru.</li><li>Memilih tindak lanjut berdasarkan kata-kata siswa: meminta penjelasan istilah, alasan, atau urutan pikiran; memberi jeda sebelum mengulang atau mengubah pertanyaan.</li><li>Mencatat konteks, pertanyaan, jeda, dan kata-kata siswa; pisahkan catatan langsung dari tafsiran sementara serta keputusan tindak lanjut.</li></ul><h4>Definisi &amp; notasi</h4><ul><li><strong>Dugaan awal:</strong> penjelasan sementara guru tentang cara berpikir yang mungkin menghasilkan jawaban siswa; rumuskan sebagai kemungkinan, bukan kesimpulan.</li><li><strong>Pertanyaan netral:</strong> pertanyaan terbuka yang meminta siswa menjelaskan pengamatan atau pikirannya tanpa menyisipkan jawaban benar maupun penilaian.</li><li><strong>Pertanyaan tindak lanjut:</strong> pertanyaan lanjutan yang berangkat dari ucapan siswa untuk memperjelas arti kata, alasan, atau hubungan yang ia maksud.</li><li><strong>Jeda:</strong> waktu hening setelah pertanyaan agar siswa dapat menyusun jawaban; jadikan jeda empat sampai lima detik sebagai pilihan praktik dalam contoh, bukan angka baku untuk semua situasi.</li><li><strong>Catatan verbatim:</strong> rekaman tertulis kata-kata siswa sedekat mungkin dengan ucapan aslinya. Bedakan dengan <em>tafsiran</em>, yaitu dugaan guru tentang makna ucapan tersebut.</li><li>Gunakan penanda kerja sederhana: <strong>Q</strong> untuk pertanyaan guru, <strong>S</strong> untuk ucapan siswa, <strong>J</strong> untuk jeda, dan <strong>T</strong> untuk tafsiran sementara.</li></ul><h4>Rumus &amp; prosedur</h4><p>Tidak diperlukan rumus skor. Sajikan prosedur wawancara sebagai urutan tindakan yang ringkas dan dapat diulang.</p><ul><li><strong>1. Tetapkan fokus.</strong> Tuliskan satu dugaan yang hendak diuji dan bukti ucapan atau jawaban yang memunculkannya.</li><li><strong>2. Siapkan pembuka netral.</strong> Ajukan pertanyaan tentang situasi yang sama-sama diketahui, tanpa menyebut jawaban yang benar.</li><li><strong>3. Ajukan pertanyaan inti.</strong> Minta siswa menjelaskan apa yang ia pikirkan atau bagaimana ia menafsirkan situasi.</li><li><strong>4. Beri jeda.</strong> Tunggu sebelum memberi petunjuk, mengulang pertanyaan, atau mengisi keheningan. Catat bila siswa meminta pertanyaan diulang.</li><li><strong>5. Tindak lanjuti ucapan siswa.</strong> Gunakan pertanyaan seperti “Apa yang kamu maksud dengan kata itu?” atau “Apa yang membuatmu berpikir demikian?” Hindari mengubahnya menjadi pertanyaan yang membocorkan jawaban.</li><li><strong>6. Tutup dan pisahkan catatan.</strong> Catat ucapan siswa secara verbatim, lalu tulis tafsiran sementara pada bagian terpisah. Tandai dugaan sebagai belum teruji atau perlu direvisi; jangan mengajarkan jawabannya di tengah wawancara diagnostik.</li></ul><h4>Contoh &amp; latihan</h4>
 <p><strong>Kasus terhitung:</strong> Pada pelajaran IPS kelas VII, siswa membaca peta berskala 1 : 100.000. Jarak dua kota pada peta adalah 4 cm, sehingga jarak sebenarnya 4 × 100.000 = 400.000 cm = 4 km. Seorang siswa menjawab “4 km” tetapi mengatakan angka itu diperoleh karena angka 4 pada peta sama dengan 4 km. Guru menelusuri proses berpikir dengan pertanyaan netral: “Apa arti angka 1 dan 100.000 pada skala?” dan “Bagaimana kamu mengubah sentimeter menjadi kilometer?” Siswa menjawab, “Saya belum mengalikan dengan penyebut skala.” Kutipan dicatat terpisah dari tafsiran guru; dugaan sementara ialah siswa mengetahui satuan akhir tetapi belum memahami faktor skala.</p>
-<p><strong>Skrip wawancara singkat:</strong> Guru: “Ceritakan langkahmu dari jarak pada peta sampai jarak sebenarnya.” Siswa: “Saya melihat 4 cm, lalu menulis 4 km.” Guru: “Informasi apa pada legenda skala yang perlu digunakan?” Siswa: “Satu sentimeter mewakili seratus ribu sentimeter.” Guru: “Bagaimana kamu mengubah hasil itu menjadi kilometer?” Jeda diberikan sebelum siswa menjawab. Catatan wawancara memisahkan ucapan siswa dari dugaan guru.</p>
-<p><strong>Latihan:</strong> Pada peta berskala 1 : 250.000, jarak dua lokasi adalah 3 cm. Hitung jarak sebenarnya dan tulis satu pertanyaan netral untuk menelusuri langkah siswa yang menjawab 3 km.</p>
-<p><strong>Kunci:</strong> 3 × 250.000 = 750.000 cm = 7.500 m = 7,5 km. Pertanyaan netral: “Tunjukkan bagaimana angka skala dan jarak pada peta kamu gunakan untuk memperoleh jarak sebenarnya.” Jawaban 3 km perlu ditelusuri; guru tidak langsung memberi label miskonsepsi hanya dari satu respons.</p>
+<p><strong>Skrip wawancara singkat:</strong> [Q] Guru: “Ceritakan langkahmu dari jarak pada peta sampai jarak sebenarnya.” [S] Siswa: “Saya melihat 4 cm, lalu menulis 4 km.” [J] (jeda empat detik). [Q] Guru: “Informasi apa pada legenda skala yang perlu digunakan?” [S] Siswa: “Satu sentimeter mewakili seratus ribu sentimeter.” [Q] Guru: “Bagaimana kamu mengubah hasil itu menjadi kilometer?” [J] (jeda empat detik). [T] Tafsiran sementara: siswa dapat menyebut satuan akhir tetapi belum menghubungkan jarak peta dengan faktor skala; dugaan ini masih perlu diuji dengan tugas lain.</p>
+<p><strong>Latihan:</strong> Pada peta berskala 1 : 250.000, jarak dua lokasi adalah 2,5 cm. Seorang siswa menjawab 2,5 km dan menyatakan bahwa angka pada peta langsung menunjukkan jarak sebenarnya. Susun satu pertanyaan netral [Q], catat kemungkinan ucapan siswa [S], beri jeda [J], dan tulis tafsiran sementara [T]. Hitung jarak sebenarnya.</p>
+<p><strong>Kunci:</strong> Jarak sebenarnya = 2,5 × 250.000 = 625.000 cm = 6.250 m = 6,25 km. Contoh pertanyaan netral: [Q] “Bagaimana angka skala digunakan untuk mengubah jarak pada peta?” [S] kemungkinan ucapan: “Saya belum mengalikan 2,5 dengan 250.000.” [J] guru memberi waktu berpikir sebelum pertanyaan berikutnya. [T] dugaan sementara: siswa belum menerapkan faktor skala; dugaan tidak dianggap terkonfirmasi hanya dari satu jawaban.</p>
 <h4>Batas Cakupan</h4><p>Cakupan subbab ini adalah wawancara singkat yang menelusuri proses berpikir melalui pertanyaan, jeda, dan pencatatan ucapan. Konfirmasi dugaan dengan membandingkan hasil dari beberapa tugas atau representasi dibahas pada Bab 12.D. Wawancara tidak menggantikan pengumpulan bukti yang lebih luas dan tidak mencakup intervensi atau remediasi setelah diagnosis.</p><h4>Keterkaitan</h4><p><strong>Prasyarat:</strong> landasan kuis formatif dan penggunaan respons siswa sebagai bukti dalam Bab 12. <strong>Lanjutan:</strong> dugaan yang diperjelas lewat wawancara menjadi bahan untuk triangulasi beberapa tugas atau representasi pada Bab 12.D. Wawancara menelusuri makna dan proses berpikir di balik ucapan siswa, sedangkan triangulasi menguji dugaan melalui bukti dari beberapa tugas atau representasi.</p>
 <p><strong>Sumber:</strong> Black &amp; Wiliam (2009); Sadler (1989); AERA, APA, &amp; NCME (2014).</p></details>
 </details>
@@ -2050,7 +2058,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Kasus:</strong> Pada kelas 20 siswa, 11 memenuhi kriteria menjelaskan hubungan sebab-akibat sebelum tindak lanjut dan 16 memenuhinya pada tugas sebanding sesudahnya; proporsi naik dari 55% menjadi 80%, atau 25 poin persentase, sehingga guru mencatat perbaikan sambil tetap memeriksa siswa yang belum memenuhi kriteria. <strong>Latihan:</strong> Dari 24 siswa, 12 memenuhi kriteria sebelum intervensi dan 18 sesudahnya; <strong>kunci:</strong> proporsi naik dari 50% menjadi 75%, atau 25 poin persentase, dan guru menelaah kembali kebutuhan 6 siswa yang belum memenuhi kriteria.</p>
 <h4>Batas Cakupan</h4>
-<p>Perancangan kegiatan dan alokasi waktunya dibahas pada subbab D; pemilihan jenis tindak lanjut yang akan diuji kembali dibahas pada subbab A.</p>
+<p>Perancangan kegiatan dan alokasi waktunya dibahas pada subbab D; pemilihan jenis tindak lanjut yang akan diuji kembali dibahas pada subbab A. Bab 13.E membatasi pemeriksaan pada cek cepat dalam satu unit, satu kelas, dan satu tujuan setelah intervensi langsung. Evaluasi dampak lintas siklus serta moderasi praktik tim guru dibahas pada Bab 17.D.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kriteria keberhasilan dan tindak lanjut yang telah ditetapkan pada subbab A–D; gunakan hasil pemantauan untuk memperbarui keputusan pada siklus kuis formatif berikutnya. Penekanan pada bukti dan standar interpretasi sejalan dengan Sadler (1989) serta AERA, APA, &amp; NCME (2014).</p>
 </details>
@@ -2366,9 +2374,9 @@
 <p><strong>Kasus:</strong> Di kelas V SD di Bandung, 24 siswa menjawab 3/4 + 1/2; 9 memilih 5/4, 10 memilih 4/6, dan 5 memilih 4/8. Kunci 5/4, sehingga <em>p</em> = 9/24 = 37,5%; pilihan 4/6 menandakan penjumlahan pembilang dan penyebut, maka guru memakai pecahan senilai 3/4 + 2/4 dengan gambar sebelum memberi soal baru.</p>
 <p><strong>Latihan:</strong> Untuk 2/3 + 1/6, seorang siswa memilih 3/9; apa kunci dan miskonsepsi yang perlu diperiksa? <strong>Kunci:</strong> 5/6; pilihan 3/9 menunjukkan kemungkinan menjumlahkan pembilang dan penyebut langsung.</p>
 <h4>Batas Cakupan</h4>
-<p>Inferensi dan bukti dalam teks dibahas pada subbab B, sedangkan penyesuaian moda kuis dibahas pada subbab E; bagian ini berfokus pada diagnosis konsep dan operasi pecahan. Hasil kuis digunakan untuk tindak lanjut pembelajaran, bukan keputusan rapor.</p>
+<p>Inferensi dan bukti dalam teks dibahas pada subbab B, sedangkan keselarasan bukti lintas mata pelajaran dibahas pada subbab E; jalur cadangan saat konektivitas terbatas berada pada Bab 9.C; bagian ini berfokus pada diagnosis konsep dan operasi pecahan. Hasil kuis digunakan untuk tindak lanjut pembelajaran, bukan keputusan rapor.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya adalah pengenalan pembilang, penyebut, dan pecahan senilai; lanjutkan dengan tindak lanjut terarah pada konsep yang belum dikuasai, lalu gunakan prinsip akses pada subbab E bila siswa memerlukan moda kuis berbeda.</p>
+<p>Prasyaratnya adalah pengenalan pembilang, penyebut, dan pecahan senilai; lanjutkan dengan tindak lanjut terarah pada konsep yang belum dikuasai, lalu untuk keselarasan bukti lintas mata pelajaran, rujuk subbab E; kebutuhan perangkat atau konektivitas ditangani melalui jalur cadangan Bab 9.C.</p>
 <p><strong>Sumber:</strong> Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>B. Memeriksa inferensi dan bukti dalam membaca</h3></summary>
@@ -2392,7 +2400,7 @@
 <h4>Batas Cakupan</h4>
 <p>Diagnosis operasi pecahan menjadi fokus subbab A, sedangkan pemeriksaan pemahaman konsep sains dibahas pada subbab C; bagian ini membatasi diri pada inferensi serta bukti dalam bacaan. Pembahasan tidak menilai kemampuan menulis teks panjang.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya adalah membedakan informasi tersurat dan gagasan utama; lanjutkan dengan meminta siswa memperbaiki inferensi menggunakan bukti, dan gunakan prinsip penyesuaian moda pada subbab E bila akses bacaan digital tidak merata.</p>
+<p>Prasyaratnya adalah membedakan informasi tersurat dan gagasan utama; lanjutkan dengan meminta siswa memperbaiki inferensi menggunakan bukti, dan akses bacaan digital yang tidak merata ditangani melalui jalur cadangan Bab 9.C; subbab E membahas pemetaan bukti lintas mata pelajaran.</p>
 <p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 
 <details><summary><h3>C. Menggunakan kuis konsep untuk pembelajaran sains</h3></summary>
@@ -2417,7 +2425,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kesalahan pecahan dibahas pada subbab A dan penalaran berbasis teks pada subbab B; subbab ini berfokus pada konsep sains dan pilihan aktivitas untuk memeriksanya. Perancangan demonstrasi yang berisiko bukan cakupan kuis konsep ini.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya adalah siswa mengenal pengamatan dan faktor yang perlu dikendalikan; lanjutkan dengan membandingkan respons awal dan jawaban pada konteks baru, serta gunakan subbab E untuk menjaga akses kuis bagi siswa dengan konektivitas terbatas.</p>
+<p>Prasyaratnya adalah siswa mengenal pengamatan dan faktor yang perlu dikendalikan; lanjutkan dengan membandingkan respons awal dan jawaban pada konteks baru, serta konektivitas terbatas ditangani pada Bab 9.C; subbab E membahas keselarasan bukti lintas mata pelajaran.</p>
 <p><strong>Sumber:</strong> Black &amp; Wiliam (2009); AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>D. Menilai langkah kerja pada pembelajaran vokasi</h3></summary>
@@ -2441,23 +2449,29 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini memeriksa pengetahuan tentang urutan kerja, bukan menilai seluruh kompetensi praktik; pemahaman konsep sains dibahas pada subbab C. Penilaian performa langsung perlu menggunakan pengamatan praktik sesuai tujuan pembelajaran.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya adalah siswa sudah mengenal fungsi alat dan aturan keselamatan untuk prosedur yang dipelajari; lanjutkan dengan demonstrasi serta praktik teramati, dan gunakan subbab E bila format kuis harus disesuaikan dengan perangkat atau koneksi siswa.</p>
+<p>Prasyaratnya adalah siswa sudah mengenal fungsi alat dan aturan keselamatan untuk prosedur yang dipelajari; lanjutkan dengan demonstrasi serta praktik teramati, dan perangkat atau koneksi siswa dibahas pada Bab 9.C; subbab E membahas keselarasan bukti lintas mata pelajaran.</p>
 <p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014).</p></details>
 
 <details><summary><h3>E. Menyesuaikan bukti kuis bagi kelas heterogen lintas mata pelajaran</h3></summary>
 <p><strong>Catatan subbab:</strong> Kelas heterogen memperlihatkan variasi pengetahuan awal, bahasa, pengalaman, dan cara siswa menunjukkan pemahaman. Penyesuaian format perlu mempertahankan konstruk dan kriteria yang sama; bukti dari mata pelajaran berbeda tidak otomatis dapat dibandingkan hanya karena memakai format yang serupa (AERA, APA, &amp; NCME, 2014; OECD, 2025).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Guru dapat menyiapkan dua moda pelaksanaan yang mengukur tujuan sama, mencatat respons seluruh siswa, dan menentukan tindak lanjut tanpa menyimpulkan perbedaan kemampuan hanya dari moda yang digunakan.</p>
+<p>Guru dapat memetakan tujuan dan konstruk pada beberapa mata pelajaran, memilih bukti yang sesuai untuk tiap tujuan, serta menyajikan capaian per tujuan tanpa membuat peringkat kemampuan umum antarmata pelajaran.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sederhanakan instruksi dan sediakan tata letak yang mudah dibaca tanpa mengubah tuntutan berpikir.</li>
-<li>Siapkan versi cetak atau moda luring bila koneksi tidak stabil.</li>
-<li>Catat moda dan kelengkapan respons agar data dapat ditafsirkan secara hati-hati.</li>
-<li>Gunakan hasil kuis untuk menentukan dukungan belajar, bukan untuk membandingkan siswa berdasarkan akses perangkat.</li>
+<li>Heterogenitas kelas mencakup variasi pengetahuan awal, bahasa, pengalaman, dan cara siswa mengungkapkan pemahaman.</li>
+<li>Setiap mata pelajaran memerlukan bukti yang sesuai dengan konstruknya: grafik untuk membaca data, teks untuk inferensi, atau diagram untuk menjelaskan hubungan sebab-akibat.</li>
+<li>Kriteria keberhasilan ditetapkan untuk setiap tujuan; kriteria tidak harus identik lintas mata pelajaran, tetapi harus jelas dan dapat diperiksa.</li>
+<li>Ringkasan capaian disajikan per tujuan, bukan digabung menjadi satu skor yang membandingkan mata pelajaran.</li>
+<li>Penyesuaian bukti tidak boleh menurunkan tuntutan konstruk atau mengubah kompetensi yang hendak ditunjukkan siswa.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kesetaraan moda berarti setiap versi memberi kesempatan yang sebanding untuk menunjukkan kompetensi yang sama, bukan berarti tampilannya harus identik. Catat <em>R</em> sebagai jumlah siswa yang merespons dan <em>p</em> sebagai proporsi jawaban tepat pada satu butir.</p>
+<ul>
+<li><strong>Konstruk:</strong> kemampuan atau pemahaman yang hendak diperiksa pada tujuan tertentu.</li>
+<li><strong>Bukti representatif:</strong> respons, produk, atau penjelasan yang benar-benar menunjukkan konstruk tersebut.</li>
+<li><strong>Profil capaian per tujuan:</strong> ringkasan siswa yang memenuhi kriteria pada satu tujuan; nilainya ditafsirkan di dalam konteks tujuan itu.</li>
+<li><strong>Heterogenitas:</strong> variasi kesiapan dan pengalaman siswa yang perlu dipertimbangkan ketika guru memilih representasi dan dukungan pembelajaran, tanpa membuat klaim kemampuan lintas mata pelajaran.</li>
+</ul>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Petakan tujuan pembelajaran dan konstruk pada setiap mata pelajaran; tulis bukti yang benar-benar menunjukkan kompetensi tersebut.</li>
@@ -2619,7 +2633,7 @@
 <p><strong>Kasus ilustratif:</strong> Dari 24 siswa kelas VIII, 9 menjawab benar tentang perbandingan pada kuis awal; setelah pembahasan dengan contoh konkret, 17 menjawab benar pada tugas paralel. <strong>Kunci:</strong> Selisihnya 17 − 9 = 8 siswa; catat sebagai sinyal perbaikan, periksa siapa yang masih keliru, dan jangan mengatribusikan seluruh perubahan kepada satu tindak lanjut tanpa bukti tambahan.</p>
 <p><strong>Latihan:</strong> Pada tugas paralel, 11 dari 20 siswa menjawab benar sebelum tindak lanjut dan 15 sesudahnya. <strong>Kunci:</strong> Selisihnya 15 − 11 = 4; periksa respons empat siswa lainnya dan tentukan apakah perlu penjelasan atau latihan berbeda.</p>
 <h4>Batas Cakupan</h4>
-<p>Teknik menganalisis distribusi jawaban dan pola kesalahan dibahas pada Bab 11; penyusunan umpan balik rinci berada pada Bab 10 dan Bab 14, sedangkan keputusan pengajaran ulang berdasarkan bukti berada pada Bab 13.</p>
+<p>Teknik menganalisis distribusi jawaban dan pola kesalahan dibahas pada Bab 11; penyusunan umpan balik rinci berada pada Bab 10 dan Bab 14, sedangkan keputusan pengajaran ulang berdasarkan bukti berada pada Bab 13. Subbab ini mengevaluasi tren tindak lanjut lintas unit/siklus dan mendukung moderasi serta perbaikan praktik tim guru; cek cepat satu unit di satu kelas berada pada Bab 13.E.</p>
 <h4>Keterkaitan</h4>
 <p>Evaluasi memerlukan analisis hasil kuis dan bukti bahwa tindak lanjut telah diberikan sebagai prasyarat; temuannya dicatat dalam log keputusan pada Subbab E dan menjadi masukan untuk peninjauan butir pada Subbab A.</p>
 <p><strong>Sumber:</strong> Black &amp; Wiliam (1998); EEF (2021); Hattie &amp; Timperley (2007).</p></details>
