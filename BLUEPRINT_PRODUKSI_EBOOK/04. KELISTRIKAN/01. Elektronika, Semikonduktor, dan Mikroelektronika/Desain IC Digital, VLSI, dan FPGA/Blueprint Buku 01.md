@@ -349,7 +349,7 @@
   <p>1) Cari dua suku yang mengandung variabel x dan komplemennya x'. 2) Kalikan sisa literal dari kedua suku itu (misal y dan z menghasilkan yz). 3) Jika yz muncul dalam ekspresi, hapus yz karena xy + x'z + yz = xy + x'z + (x + x')yz = xy(1 + z) + x'z(1 + y) = xy + x'z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Sederhanakan F = A'C' + ABC + AC'. Uji fungsi lain G = AB + A'C + BC + BCD. Suku BC adalah konsensus dari AB dan A'C, dan BCD terserap oleh BC. Maka G = AB + A'C + BC = AB + A'C (turun dari 9 literal menjadi 4 literal). Latihan: Sederhanakan H = W'X + WY + XY + YZ dengan teorema konsensus dan penyerapan.</p>
+  <p>Contoh terhitung: Uji fungsi G = AB + A'C + BC + BCD. Suku BC adalah konsensus dari AB dan A'C, dan BCD terserap oleh BC. Maka G = AB + A'C + BC = AB + A'C (turun dari 9 literal menjadi 4 literal). Latihan: Sederhanakan H = W'X + WY + XY + YZ dengan teorema konsensus dan penyerapan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas eliminasi suku konsensus untuk minimisasi ukuran ekspresi; pertimbangan keandalan transien untuk mempertahankan suku konsensus dibahas di Bab 16.</p>
@@ -1169,7 +1169,7 @@
     <li>Definisi metrik biaya G (jumlah gerbang tingkat pertama dan kedua) serta metrik GI (total masukan seluruh gerbang, dengan atau tanpa penghitungan inverter).</li>
     <li>Kasus ketika jumlah 0 jauh lebih sedikit daripada jumlah 1 cenderung menghasilkan POS yang lebih hemat daripada SOP, dan sebaliknya.</li>
     <li>Peran jumlah literal tunggal sebagai perkiraan awal luas rangkaian sebelum tahap technology mapping.</li>
-    <li>Rujukan utama: Brown &amp; Vranesic (2014), Digital Logic with Verilog Design (3rd ed.), Subbab 2.8 dan 4.1.</li>
+    <li>Rujukan utama: Brown &amp; Vranesic (2014), Fundamentals of Digital Logic with Verilog Design (3rd ed.), Subbab 2.8 dan 4.1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1795,14 +1795,14 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jumlah maksimum Implikant Prima pada fungsi Boolean n-variabel tumbuh hampir sebesar O(3^n / n) — batas Chandra-Markowsky.</li>
+    <li>Jumlah maksimum Implikant Prima pada fungsi Boolean n-variabel memiliki batas bawah konstruksi simetris Ω(3^n / n) dan batas atas teoritis O(3^n / sqrt(n)) menurut Chandra &amp; Markowsky (1978).</li>
     <li>Fungsi pembangkit PI terbanyak adalah fungsi simetris bernilai 1 pada bobot Hamming di sekitar n/2.</li>
     <li>Implementasi praktis memakai operasi bitwise integer (mask dan value) untuk mempercepat pengecekan jarak Hamming 1 dengan (v1 ^ v2) &amp; ((v1 ^ v2) - 1) == 0.</li>
     <li>Rujukan utama: Chandra, A. K., &amp; Markowsky, G. (1978), Discrete Mathematics, Vol. 24, No. 1, pp. 7–11; Brayton et al. (1984), Bab 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas atas jumlah PI untuk n variabel, g(n), memenuhi g(n) ~ C · 3^n / sqrt(n) (Chandra &amp; Markowsky, 1978); operasi bitwise uji pangkat-dua adalah (d != 0) and ((d &amp; (d - 1)) == 0).</p>
+  <p>Batas atas teoritis jumlah PI untuk n variabel, g(n), memenuhi g(n) = O(3^n / sqrt(n)) (tepatnya C(n, floor(2n/3)) * 2^floor(2n/3), Chandra &amp; Markowsky, 1978), sedangkan batas bawah konstruksi simetris tertentu adalah Ω(3^n / n); operasi bitwise uji pangkat-dua adalah (d != 0) and ((d &amp; (d - 1)) == 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji dua kubus berkode pasangan bit integer (val_1, mask_1) dan (val_2, mask_2). 2) Syarat penggabungan: mask_1 == mask_2 dan d = (val_1 ^ val_2) memenuhi d != 0 serta (d &amp; (d - 1)) == 0. 3) Kubus baru memiliki mask_baru = mask_1 | d dan val_baru = val_1 &amp; ~d.</p>
@@ -3041,7 +3041,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
     <li>Keterbatasan model aljabar ideal: asumsi x + x' = 1 dan x · x' = 0 berlaku statis, tetapi saat x berubah dari 1 ke 0 terdapat jeda tunda Δt pada inverter sehingga sesaat x = 0 dan x' = 0 (atau x = 1 dan x' = 1).</li>
     <li>Definisi hazard statis-1 (static-1 hazard): keluaran yang seharusnya tetap bernilai 1 mengalami denyut jatuh sesaat ke 0 (1 -&gt; 0 -&gt; 1) saat satu masukan berubah.</li>
     <li>Definisi hazard statis-0 (static-0 hazard): keluaran yang seharusnya tetap bernilai 0 mengalami denyut naik sesaat ke 1 (0 -&gt; 1 -&gt; 0) saat satu masukan berubah.</li>
-    <li>Rujukan utama: Huffman, D. A. (1957), Journal of the Franklin Institute, Vol. 263, No. 3; Mano &amp; Ciletti (2018), Subbab 9.8.</li>
+    <li>Rujukan utama: Huffman, D. A. (1957), Journal of the ACM, Vol. 4, No. 1, pp. 47–62; Mano &amp; Ciletti (2018), Subbab 9.8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3276,7 +3276,7 @@ Latihan: Tuliskan berkas `.pla` untuk konverter BCD ke Excess-3 (4 input, 4 outp
     <li>Dekoder n-to-2^n aktif-HIGH menghasilkan seluruh 2^n minterm m_0..m_{2^n-1} secara paralel; versi aktif-LOW (NAND) menghasilkan komplemen minterm.</li>
     <li>Fungsi Enable (E): mengubah dekoder 2-to-4 menjadi Demultiplexer 1-to-4 dengan memperlakukan pin E sebagai jalur data masukan.</li>
     <li>Konstruksi hierarkis: membangun dekoder 4-to-16 memakai empat dekoder 2-to-4 (atau dua 3-to-8) ditambah satu dekoder pemilih Enable.</li>
-    <li>Rujukan utama: Mano &amp; Ciletti (2018), Digital Design (6th ed.), Subbab 4.9; Brown &amp; Vranesic (2014), Subbab 4.1.</li>
+    <li>Rujukan utama: Mano &amp; Ciletti (2018), Digital Design (6th ed.), Subbab 4.9; Brown &amp; Vranesic (2014), Subbab 6.2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
