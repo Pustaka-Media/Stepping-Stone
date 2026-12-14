@@ -60,7 +60,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Homogenkan persamaan Weierstrass dengan mengganti x = X/Z dan y = Y/Z lalu kalikan Z³: Y²Z ≡ X³ + aXZ² + bZ³. 2) Substitusi Z = 0 menghasilkan X³ ≡ 0 ⇒ X = 0. 3) Karena (0 : 0 : 0) tidak sah di ℙ², satu-satunya titik dengan Z = 0 adalah (0 : 1 : 0) = O.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada E/𝔽₁₇: y² ≡ x³ + 2x + 2 (mod 17), titik (0, 0) memberi 0² = 0 dan 0³ + 2(0) + 2 = 2 ≠ 0, sehingga (0, 0) bukan titik kurva dan bukan O. Titik O direpresentasikan secara projektif sebagai (0 : 1 : 0), bukan pasangan afin mana pun. Latihan: tunjukkan bahwa pada E₂/𝔽₁₇: y² ≡ x³ + x (mod 17), titik (0, 0) justru merupakan titik afin berorde 2 dan tetap berbeda dari O. Kunci: 0² ≡ 0³ + 0 (mod 17), sedangkan Z = 0 tetap memberi O = (0 : 1 : 0).</p>
+  <p>Pada E/𝔽₁₇: y² ≡ x³ + 2x + 2 (mod 17), titik (0, 0) memberi 0² = 0 dan 0³ + 2(0) + 2 = 2 ≠ 0, sehingga (0, 0) bukan titik kurva dan bukan O. Titik O direpresentasikan secara projektif sebagai (0 : 1 : 0), bukan pasangan afin mana pun. Latihan: tunjukkan bahwa pada E₀/𝔽₁₇: y² ≡ x³ + x (mod 17), titik (0, 0) justru merupakan titik afin berorde 2 dan tetap berbeda dari O. Kunci: 0² ≡ 0³ + 0 (mod 17), sedangkan Z = 0 tetap memberi O = (0 : 1 : 0).</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem koordinat Jacobian atau Lopez-Dahab secara rinci; fokus hanya pada peran O dalam melengkapi himpunan titik afin.</p>
 <h4>Keterkaitan</h4>
@@ -294,8 +294,8 @@
   <p>Prasyarat: B36-03C; Lanjutan: B36-05C (doubling titik dengan y = 0) dan B36-08D (kofaktor grup). Sumber: Washington (2008), Bab 3.</p>
 </details>
 <details>
-<summary><h3>E. Identitas bukan koordinat affine</h3></summary>
-<p><strong>Catatan:</strong> B36-03E — Identitas bukan koordinat affine: Konsekuensi implementasi fakta bahwa O tidak memiliki pasangan (x, y) afin dan kebutuhan tipe data/sentinel terpisah.</p>
+<summary><h3>E. Identitas bukan koordinat afin</h3></summary>
+<p><strong>Catatan:</strong> B36-03E — Identitas bukan koordinat afin: Konsekuensi implementasi fakta bahwa O tidak memiliki pasangan (x, y) afin dan kebutuhan tipe data/sentinel terpisah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Merancang representasi titik yang aman agar identitas O tidak pernah tertukar dengan titik afin mana pun saat serialisasi maupun aritmetika.</p>
@@ -614,7 +614,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan kurva toy untuk memvalidasi kebenaran rumus dan implementasi kode terhadap kasus tepi (O, y=0, invers). 2) Rujuk teorema umum (Hasse, Cayley-Bacharach, Lagrange) untuk klaim yang berlaku pada kurva produksi.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Meskipun seluruh 19³ = 6.859 kombinasi tripel pada E/𝔽₁₇ memenuhi asosiatif dan setiap elemen tak nol menghasilkan seluruh grup berorde prima 19, hasil itu tidak membenarkan klaim bahwa semua kurva atas 𝔽_p selalu siklik (contoh tandingan: E₃/𝔽₁₇: y² ≡ x³ − x (mod 17) punya tiga titik berorde 2 — (0, 0), (1, 0), dan (16, 0) — yang semuanya memiliki titik setengahnya sehingga E₃(𝔽₁₇) ≅ ℤ₄ × ℤ₄ (bukan grup siklik ℤ₁₆). Latihan: jelaskan mengapa E₂/𝔽₁₇ berorde 18 bukan merupakan grup siklik atau ya? Kunci: faktorisasi 18 = 2 × 9 hanya memiliki 1 titik berorde 2 yaitu (11, 0), sehingga E₂(𝔽₁₇) ≅ ℤ₁₈ tetap siklik (berbeda dengan kurva yang punya 3 titik berorde 2).</p>
+  <p>Meskipun seluruh 19³ = 6.859 kombinasi tripel pada E/𝔽₁₇ memenuhi asosiatif dan setiap elemen tak nol menghasilkan seluruh grup berorde prima 19, hasil itu tidak membenarkan klaim bahwa semua kurva atas 𝔽_p selalu siklik (contoh tandingan: E₃/𝔽₁₇: y² ≡ x³ − x (mod 17) punya tiga titik berorde 2 — (0, 0), (1, 0), dan (16, 0) — yang semuanya memiliki titik setengahnya sehingga E₃(𝔽₁₇) ≅ ℤ₄ × ℤ₄ (bukan grup siklik ℤ₁₆). Latihan: selidiki apakah E₂/𝔽₁₇: y² ≡ x³ + x + 1 (mod 17) berorde 18 merupakan grup siklik ℤ₁₈ atau non-siklik ℤ₆ × ℤ₃. Kunci: Selain hanya memiliki 1 titik berorde 2 yaitu (11, 0) (sehingga komponen 2-Sylow adalah ℤ₂), uji titik P = (0, 1) ∈ E₂(𝔽₁₇) menghasilkan 6P = (10, 12) ≠ O dan 9P = (11, 0) ≠ O. Karena kelipatan pembagi sejati 6 dan 9 tidak menghasilkan O, maka ord(P) = 18, terbukti E₂(𝔽₁₇) ≅ ℤ₁₈ siklik (hanya memiliki 2 titik berorde 3, bukan 8).</p>
 <h4>Batas Cakupan</h4>
   <p>Menutup pembahasan hukum grup dasar sebelum memasuki algoritma perkalian skalar di Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -965,11 +965,11 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas skema pertukaran kunci asimetris lain seperti RSA-KEM atau Kyber.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-10A; Lanjutan: B36-10C (pembuktian kesamaan shared point). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-10A; Lanjutan: B36-10C (pembuktian kesamaan titik bersama). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.1.2 (pembentukan kunci publik); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
-<summary><h3>C. Kesamaan shared point</h3></summary>
-<p><strong>Catatan:</strong> B36-10C — Kesamaan shared point: Pembuktian dan verifikasi komputasi bahwa kedua pihak memperoleh titik rahasia bersama yang identik: aB = bA = (ab mod n)G.</p>
+<summary><h3>C. Kesamaan titik bersama</h3></summary>
+<p><strong>Catatan:</strong> B36-10C — Kesamaan titik bersama: Pembuktian dan verifikasi komputasi bahwa kedua pihak memperoleh titik rahasia bersama yang identik: aB = bA = (ab mod n)G.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Menghitung titik rahasia bersama S dari kedua sisi protokol ECDH dan membuktikan kesamaannya melalui sifat distributivitas skalar.</p>
@@ -984,7 +984,7 @@
 <h4>Batas Cakupan</h4>
   <p>Protokol X25519 (RFC 7748) hanya mengembalikan koordinat u bersama (tanpa v), bukan titik lengkap (x, y); bagian ini memodelkan titik penuh (x, y) pada Weierstrass pendek.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-10B dan B36-07D; Lanjutan: B36-10D (kewajiban skalar segar). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-10B dan B36-07D; Lanjutan: B36-10D (kewajiban skalar segar). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.7.1.2 (ECDH primitif) &amp; Bagian 6.1.2; Hankerson et al. (2004), Bagian 4.5.</p>
 <h4>Kesalahan umum</h4>
   <p>Menggunakan seluruh titik S = (x_S, y_S) atau langsung x_S sebagai kunci enkripsi AES tanpa KDF.</p>
 </details>
@@ -1005,7 +1005,7 @@
 <h4>Batas Cakupan</h4>
   <p>Skenario ECDH semi-statis (di mana server memiliki kunci statis B terautentikasi sertifikat dan klien mengirim kunci efemeral A) dianalisis perbedaannya di Bab 12.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-10C; Lanjutan: B36-10E (batas autentikasi pada ECDH murni). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-10C; Lanjutan: B36-10E (batas autentikasi pada ECDH murni). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.1.2 (pemilihan kunci efemeral baru); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
 <summary><h3>E. Batas autentikasi</h3></summary>
@@ -1029,7 +1029,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 11: Shared secret dan KDF</h2></summary>
+<summary><h2>Bab 11: Rahasia bersama dan KDF</h2></summary>
 <p><strong>Catatan:</strong> Titik bersama S = abG (atau koordinat x_S) hasil ECDH adalah entropi mentah yang tidak terdistribusi seragam sebagai bit acak, sehingga harus diproses melalui Key Derivation Function (KDF) dengan pemisahan konteks sebelum dipakai sebagai kunci simetris. Batas bab: merujuk prinsip rekayasa NIST SP 800-56C / HKDF; implementasi KDF tidak dieksekusi pada contoh toy F₁₇. Rujukan: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8; Hankerson et al. (2004), Bagian 4.5.</p>
 <details>
 <summary><h3>A. Keluaran pertukaran kunci</h3></summary>
@@ -1063,7 +1063,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Fase Extract: PRK ← HMAC(salt, Z). 2) Fase Expand: K_1 || K_2 || ... ← HKDF-Expand(PRK, info, L). 3) Pisahkan K_enc dan K_mac dari keluaran berurutan, lalu hapus Z dan PRK.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Dari contoh B36-11A (Z = 16 pada E/𝔽₁₇), Z hanya memuat ~4,17 bit entropi (log₂ 18) dan tidak seragam. Pada implementasi nyata dengan P-256, Z berukuran 32 byte (~128 bit keamanan klasik), lalu HKDF-SHA256 mengubah Z menjadi K_enc (128/256-bit untuk AES-GCM) dan K_mac yang tampak acak seragam. Latihan: mengapa dua arah lalu lintas TLS (client-to-server dan server-to-client) harus mengambil irisan kunci berbeda dari fase Expand, bukan memakai satu kunci yang sama? Kunci: memakai kunci dan nonce yang sama pada kedua arah di AES-GCM/ChaCha20 akan menghancurkan kerahasiaan (nonce reuse).</p>
+  <p>Dari contoh B36-11A (Z = x_S = 16 pada E/𝔽₁₇), Z hanya memiliki 9 nilai yang mungkin (atau 18 titik penuh S) sehingga entropinya maksimal log₂ 9 ≈ 3,17 bit (≈ 4,17 bit bila mengambil titik penuh) dan distribusinya tidak seragam. Pada implementasi nyata dengan P-256, Z berukuran 32 byte (~128 bit keamanan klasik), lalu HKDF-SHA256 mengubah Z menjadi K_enc (128/256-bit untuk AES-GCM) dan K_mac yang tampak acak seragam. Latihan: mengapa dua arah lalu lintas TLS (client-to-server dan server-to-client) harus mengambil irisan kunci berbeda dari fase Expand, bukan memakai satu kunci yang sama? Kunci: memakai kunci dan nonce yang sama pada kedua arah di AES-GCM/ChaCha20 akan menghancurkan kerahasiaan (nonce reuse).</p>
 <h4>Batas Cakupan</h4>
   <p>Blueprint ini menjelaskan peran arsitektural KDF tanpa mengimplementasikan primitif SHA-256 atau HMAC secara penuh.</p>
 <h4>Keterkaitan</h4>
@@ -1167,7 +1167,7 @@
 <h4>Batas Cakupan</h4>
   <p>Manajemen pencabutan sertifikat (CRL/OCSP) dan kepercayaan CA berada di luar cakupan blueprint matematika ini.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-12A; Lanjutan: B36-12C (serangan Man-in-the-Middle bila binding absen). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
+  <p>Prasyarat: B36-12A; Lanjutan: B36-12C (serangan Man-in-the-Middle bila binding absen). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6.2.2 (skema dengan jaminan kepemilikan); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
 <summary><h3>C. MITM sebagai batas model</h3></summary>
@@ -1186,7 +1186,7 @@
 <h4>Batas Cakupan</h4>
   <p>Analisis MITM dibatasi pada level primitif pertukaran kunci; mitigasi tingkat aplikasi (mis. TOFU, Certificate Pinning) dirujuk ke keamanan jaringan.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-12B; Lanjutan: B36-12D (perbandingan kunci efemeral vs statis). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
+  <p>Prasyarat: B36-12B; Lanjutan: B36-12D (perbandingan kunci efemeral vs statis). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2 (validasi dan pengikatan kunci); Hankerson et al. (2004), Bagian 4.6.</p>
 <h4>Kesalahan umum</h4>
   <p>Menganggap kriptografi kurva elips secara otomatis kebal terhadap penyadapan aktif hanya karena ECDLP sulit.</p>
 </details>
@@ -1207,7 +1207,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas mode MQV atau HMQV secara mendetail.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-12C; Lanjutan: B36-12E (syarat klaim forward secrecy). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6.</p>
+  <p>Prasyarat: B36-12C; Lanjutan: B36-12E (syarat klaim forward secrecy). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6.1 (skema C(2e, 0s) vs C(0e, 2s)); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
 <summary><h3>E. Syarat klaim forward secrecy</h3></summary>
@@ -1226,7 +1226,7 @@
 <h4>Batas Cakupan</h4>
   <p>PFS melindungi dari kompromi kunci jangka panjang secara klasik; terhadap musuh kuantum di masa depan yang merekam ciphertext hari ini, ECDHE tetap tidak kebal.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-12D; Lanjutan: B36-13A (model tanda tangan digital ECDSA). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6; Hankerson et al. (2004), Bagian 4.5–4.6.</p>
+  <p>Prasyarat: B36-12D; Lanjutan: B36-13A (model tanda tangan digital ECDSA). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 6.1.2 (penghapusan kunci efemeral dan forward secrecy); Hankerson et al. (2004), Bagian 4.5–4.6.</p>
 </details>
 </details>
 
@@ -1630,7 +1630,7 @@
 <h4>Batas Cakupan</h4>
   <p>Pengecualian teoretis tertentu dalam literatur (seperti pembuktian keamanan gabungan pada protokol khusus) berada di luar praktik standar umum.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16B; Lanjutan: B36-16D (cakupan dokumentasi standar nonce dan key usage). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-16B; Lanjutan: B36-16D (cakupan dokumentasi standar nonce dan key usage). Sumber: Pornin (2013), RFC 6979 Bagian 3.6 (domain separation &amp; key usage); NIST FIPS 186-5 (2023), Bagian 6.4.</p>
 </details>
 <details>
 <summary><h3>D. Cakupan dokumentasi</h3></summary>
@@ -1649,7 +1649,7 @@
 <h4>Batas Cakupan</h4>
   <p>Standar industri spesifik seperti SEC 1/SEC 2 atau IETF COSE/JOSE hanya disebut sejauh keterkaitannya dengan primitif inti.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16C; Lanjutan: B36-16E (batas rekomendasi produksi). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-16C; Lanjutan: B36-16E (batas rekomendasi produksi). Sumber: NIST SP 800-186 (2023), Bagian 3; NIST FIPS 186-5 (2023), Bagian 6–7; Pornin (2013), RFC 6979 Bagian 3.6.</p>
 </details>
 <details>
 <summary><h3>E. Batas rekomendasi produksi</h3></summary>
@@ -1668,7 +1668,7 @@
 <h4>Batas Cakupan</h4>
   <p>Analisis teknik mitigasi side-channel tingkat perangkat keras (masking, blinding skalar) dirujuk ke literatur rekayasa kriptografi.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16D; Lanjutan: B36-17A (validasi titik dan subgrup). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-16D; Lanjutan: B36-17A (validasi titik dan subgrup). Sumber: NIST FIPS 186-5 (2023), Bagian 6.3–6.4 (ketahanan serangan kanal samping); Pornin (2013), RFC 6979 Bagian 3.4.</p>
 </details>
 </details>
 
@@ -1878,6 +1878,7 @@
   <li>Washington, L. C. (2008). <em>Elliptic Curves: Number Theory and Cryptography</em> (2nd ed.). Chapman &amp; Hall/CRC Press. ISBN 978-1-4200-7146-7.</li>
   <li>Silverman, J. H. (2009). <em>The Arithmetic of Elliptic Curves</em> (2nd ed.). Springer. ISBN 978-0-387-09493-9.</li>
   <li>National Institute of Standards and Technology (NIST). (2023). <em>FIPS 186-5: Digital Signature Standard (DSS)</em>.</li>
+  <li>National Institute of Standards and Technology (NIST). (2023). <em>SP 800-186: Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters</em>. DOI: 10.6028/NIST.SP.800-186.</li>
   <li>National Institute of Standards and Technology (NIST). (2018). <em>SP 800-56A Rev. 3: Recommendation for Pair-Wise Key-Establishment Schemes Using Discrete Logarithm Cryptography</em>. DOI: 10.6028/NIST.SP.800-56Ar3.</li>
   <li>Pornin, T. (2013). <em>RFC 6979: Deterministic Usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)</em>. IETF.</li>
   <li>Langley, A., Hamburg, M., &amp; Turner, S. (2016). <em>RFC 7748: Elliptic Curves for Security</em>. IRTF CFRG. DOI: 10.17487/RFC7748.</li>
