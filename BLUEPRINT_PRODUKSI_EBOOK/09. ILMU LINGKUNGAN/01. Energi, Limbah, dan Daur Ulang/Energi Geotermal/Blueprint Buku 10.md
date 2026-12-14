@@ -12,7 +12,7 @@
 <details>
 <summary><h3>A. Anatomi Unit Pembangkit Panas Bumi dari Kepala Sumur ke Switchyard</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas anatomi unit pembangkit panas bumi dari kepala sumur ke switchyard pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas anatomi unit pembangkit panas bumi dari kepala sumur ke switchyard pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -45,7 +45,7 @@
 <details>
 <summary><h3>B. Klasifikasi PLTP Berdasarkan Fase Fluida dan Tekanan Operasi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas klasifikasi pltp berdasarkan fase fluida dan tekanan operasi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas klasifikasi pltp berdasarkan fase fluida dan tekanan operasi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -78,7 +78,7 @@
 <details>
 <summary><h3>C. Peran PLTP sebagai Pembangkit Beban Dasar dalam Sistem Kelistrikan</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas peran pltp sebagai pembangkit beban dasar dalam sistem kelistrikan pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas peran pltp sebagai pembangkit beban dasar dalam sistem kelistrikan pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -92,10 +92,10 @@
 <p>AF (%): Availability Factor; CF (%): Capacity Factor; H (kWs/kVA): konstanta inersia generator-turbin; R (%): droop governor.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Evaluasi rasio beban dasar: AF = (T_operasi + T_standby) / 8.760 * 100%; CF = E_aktual / (P_rated * 8.760) * 100%.</p>
+<p>(1) Tetapkan rasio beban minimum-terhadap-maksimum harian unit (umumnya >= 85% pada baseload); (2) Evaluasi konstanta inersia H = E_kinetik / S_rated terhadap respons frekuensi sistem; (3) Batasi gradien perubahan beban (ramp rate) sesuai batas stres termal rotor.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Unit PLTP beroperasi 8.120 jam/tahun dengan keluaran rata-rata 52,0 MW pada rating 55,0 MW. AF = 8.120 / 8.760 * 100% = 92,69% dan CF = (52,0 * 8.120) / (55,0 * 8.760) * 100% = 87,64%. Latihan: hitung jam pemeliharaan maksimal agar AF tetap di atas 94%.</p>
+<p>Unit PLTP 55,0 MW (S = 64,71 MVA) memiliki energi kinetik putar E_kinetik = 226,5 MJ sehingga konstanta inersia H = 226,5 / 64,71 = 3,50 detik. Pada operasi beban dasar dengan variasi beban harian antara 52,0 MW dan 55,0 MW, rasio beban minimum-terhadap-maksimum adalah 52,0 / 55,0 = 94,55%. Latihan: hitung energi kinetik yang dilepaskan selama 0,5 detik pertama saat frekuensi turun (metrik AF/CF dibahas di 14E).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas profil operasi sistem tenaga listrik; tidak membahas tarif PPA dan regulasi panas bumi.</p>
@@ -111,7 +111,7 @@
 <details>
 <summary><h3>D. Batas Baterai Lapangan Uap (Steamfield) dan Pabrik Pembangkit (Power Plant)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas batas baterai lapangan uap (steamfield) dan pabrik pembangkit (power plant) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas batas baterai lapangan uap (steamfield) dan pabrik pembangkit (power plant) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -144,7 +144,7 @@
 <details>
 <summary><h3>E. Standar Rekayasa, Kode Uji Kinerja, dan Keselamatan Instalasi PLTP</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas standar rekayasa, kode uji kinerja, dan keselamatan instalasi pltp pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas standar rekayasa, kode uji kinerja, dan keselamatan instalasi pltp pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -158,10 +158,10 @@
 <p>ASME PTC: Performance Test Code; HEI: Heat Exchange Institute; CTI ATC-105: Cooling Technology Institute Acceptance Test Code.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Prosedur uji terima mengoreksi daya ukur terhadap kurva koreksi tekanan kondensor, suhu bola basah desain, dan kadar NCG aktual sesuai kontrak EPC.</p>
+<p>(1) Verifikasi deviasi kondisi uji terhadap batas kode; (2) Ukur daya listrik terminal, vakum kondensor, dan T_wb secara serentak; (3) Koreksi hasil uji ke kondisi desain menggunakan kurva pabrikan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada uji CTI ATC-105, menara pendingin diuji dalam batas deviasi suhu bola basah +/- 8,5 derajat C, range +/- 20%, dan laju aliran sirkulasi +/- 10% dari titik desain untuk menghitung persentase kapabilitas termal menara. Latihan: periksa apakah uji dengan deviasi aliran 12% sah menurut kode.</p>
+<p>Uji CTI ATC-105 mencatat T_wb uji = 26,5 derajat C (desain 22,0 derajat C; deviasi +4,5 derajat C <= 8,5 derajat C), aliran sirkulasi 3.520 kg/s (desain 3.350 kg/s; deviasi +170 / 3.350 = +5,07% <= 10%), dan Range 9,2 derajat C (desain 10,0 derajat C; deviasi -8,0% <= 20%), sehingga seluruh parameter sah untuk evaluasi kapabilitas. Latihan: periksa apakah uji dengan deviasi aliran 12% sah menurut kode.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas kode rekayasa peralatan dan pengujian fisik; tidak membahas audit perizinan lingkungan AMDAL.</p>
@@ -177,7 +177,7 @@
 <details>
 <summary><h3>F. Peta Alur Materi dan Keterkaitan Lintas Bab Buku 10</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 1 (Kerangka PLTP, Posisi dalam Sistem Tenaga, dan Batas Cakupan), membahas peta alur materi dan keterkaitan lintas bab buku 10 pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas peta alur materi dan keterkaitan lintas bab buku 10 pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -191,10 +191,10 @@
 <p>Notasi konsisten: p (bar abs), T (derajat C), h (kJ/kg), s (kJ/kg.K), m_dot (kg/s), W_dot (MW atau kW), Q_dot (kW atau MWth).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Ikuti urutan neraca massa dan energi berantai: massa uap dari Bab 2–3 menentukan daya turbin Bab 4–5, beban kalor kondensor Bab 7, laju ekstraksi NCG Bab 8, serta kebutuhan sirkulasi Bab 9.</p>
+<p>(1) Tetapkan laju dan entalpi uap dari Bab 2–3; (2) Hitung daya bruto turbin di Bab 4–5 dan beban kondensor di Bab 7; (3) Hitung beban vakum NCG Bab 8 dan pendinginan Bab 9; (4) Kurangkan total beban parasit Bab 14.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sebagai ilustrasi integrasi: penurunan tekanan kondensor dari 0,14 bar ke 0,10 bar menaikkan daya turbin 4,5% (Bab 5), namun menuntut peningkatan kapasitas LRVP (Bab 8) dan aliran air pendingin (Bab 9). Latihan: telusuri dampak kenaikan NCG sebesar 0,5% terhadap ketiga sub-sistem tersebut.</p>
+<p>Sebagai ilustrasi integrasi: penurunan tekanan kondensor dari 0,14 bar ke 0,10 bar menaikkan daya turbin 55,0 MW sebesar 4,5% (+2,475 MW bruto, Bab 5), namun menaikkan daya LRVP sebesar 0,12 MW (Bab 8) dan daya CWP/kipas sebesar 0,35 MW (Bab 9), menghasilkan kenaikan daya neto +2,005 MW. Latihan: telusuri dampak kenaikan NCG sebesar 0,5% terhadap ketiga sub-sistem tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Hanya memetakan struktur Buku 10; materi Buku 07–09 dan Buku 11 dirujuk sebatas antarmuka.</p>
@@ -217,7 +217,7 @@
 <details>
 <summary><h3>A. Konfigurasi Jaringan Pipa Kepala Sumur ke Stasiun Separator</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas konfigurasi jaringan pipa kepala sumur ke stasiun separator pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas konfigurasi jaringan pipa kepala sumur ke stasiun separator pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -250,7 +250,7 @@
 <details>
 <summary><h3>B. Hidrodinamika Aliran Dua-Fasa dan Pengendalian Slugging di Pipa</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas hidrodinamika aliran dua-fasa dan pengendalian slugging di pipa pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas hidrodinamika aliran dua-fasa dan pengendalian slugging di pipa pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -283,7 +283,7 @@
 <details>
 <summary><h3>C. Desain Kompensasi Ekspansi Termal, Penyangga Pipa, dan Water Hammer</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas desain kompensasi ekspansi termal, penyangga pipa, dan water hammer pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas desain kompensasi ekspansi termal, penyangga pipa, dan water hammer pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -316,7 +316,7 @@
 <details>
 <summary><h3>D. Isolasi Termal Pipa Uap dan Pengendalian Kehilangan Panas serta Kondensasi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas isolasi termal pipa uap dan pengendalian kehilangan panas serta kondensasi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas isolasi termal pipa uap dan pengendalian kehilangan panas serta kondensasi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -349,7 +349,7 @@
 <details>
 <summary><h3>E. Peralatan Kepala Sumur, Silencer (Rock Muffler), dan Katup Pelepas Darurat</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas peralatan kepala sumur, silencer (rock muffler), dan katup pelepas darurat pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 2 (Sistem Pengumpulan Uap (Steam Gathering System), Pipa Dua-Fasa, dan Kepala Sumur), membahas peralatan kepala sumur, silencer (rock muffler), dan katup pelepas darurat pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -366,7 +366,7 @@
 <p>Tetapkan tekanan set SRV <= MAWP jalur pipa (umumnya 10–15% di atas tekanan operasi normal) dengan kapasitas buang minimal 100% aliran penuh klaster.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Header bertekanan operasi 8,5 bar g memiliki MAWP 11,0 bar g. Katup kontrol bypass membuka bertahap pada 9,2 bar g, sedangkan SRV mekanis diset pada 10,8 bar g agar tidak terjadi lifting prematur. Latihan: tentukan diameter orifice aliran kritis jika kapasitas buang 60 kg/s pada 10,8 bar g.</p>
+<p>Header bertekanan operasi 8,5 bar g memiliki MAWP 11,0 bar g. Katup kontrol bypass diset membuka pada 9,2 bar g (+8,24% di atas operasi), sedangkan SRV mekanis diset pada P_set = 10,8 bar g (+27,06% di atas operasi dan 98,18% dari MAWP) agar tidak terjadi lifting prematur. Latihan: tentukan diameter orifice aliran kritis jika kapasitas buang 60 kg/s pada 10,8 bar g.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas perangkat kepala sumur di atas master valve dan peredam bising; tidak membahas uji sumur (well testing) eksplorasi.</p>
@@ -389,7 +389,7 @@
 <details>
 <summary><h3>A. Prinsip Kerja dan Dimensi Separator Siklon Vertikal Webre</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas prinsip kerja dan dimensi separator siklon vertikal webre pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas prinsip kerja dan dimensi separator siklon vertikal webre pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -422,7 +422,7 @@
 <details>
 <summary><h3>B. Flasher Tekanan Rendah pada Konfigurasi Double-Flash dan Pengendalian Level</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas flasher tekanan rendah pada konfigurasi double-flash dan pengendalian level pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas flasher tekanan rendah pada konfigurasi double-flash dan pengendalian level pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -455,7 +455,7 @@
 <details>
 <summary><h3>C. Scrubber, Demister (Wire Mesh / Vane Pack), dan Pemurnian Uap</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas scrubber, demister (wire mesh / vane pack), dan pemurnian uap pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas scrubber, demister (wire mesh / vane pack), dan pemurnian uap pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -488,7 +488,7 @@
 <details>
 <summary><h3>D. Perangkap Uap (Steam Trap) dan Sistem Drainase Kondensat Jalur Uap</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas perangkap uap (steam trap) dan sistem drainase kondensat jalur uap pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas perangkap uap (steam trap) dan sistem drainase kondensat jalur uap pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -521,7 +521,7 @@
 <details>
 <summary><h3>E. Kolam Penampungan Brine (Brine Pond), Pompa Reinjeksi, dan Keselamatan Tekanan</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas kolam penampungan brine (brine pond), pompa reinjeksi, dan keselamatan tekanan pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 3 (Separator Siklon, Flasher, dan Pengendali Mutu Uap (Scrubber & Demister)), membahas kolam penampungan brine (brine pond), pompa reinjeksi, dan keselamatan tekanan pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -561,7 +561,7 @@
 <details>
 <summary><h3>A. Karakteristik Khusus Turbin Uap Panas Bumi Dibandingkan Turbin Fosil</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 4 (Turbin Uap Panas Bumi: Konfigurasi Single-Flash, Double-Flash, Dry Steam, dan Backpressure), membahas karakteristik khusus turbin uap panas bumi dibandingkan turbin fosil pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas karakteristik khusus turbin uap panas bumi dibandingkan turbin fosil pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -594,7 +594,7 @@
 <details>
 <summary><h3>B. Konfigurasi Turbin Single-Flash dan Dry Steam</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 4 (Turbin Uap Panas Bumi: Konfigurasi Single-Flash, Double-Flash, Dry Steam, dan Backpressure), membahas konfigurasi turbin single-flash dan dry steam pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas konfigurasi turbin single-flash dan dry steam pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -627,7 +627,7 @@
 <details>
 <summary><h3>C. Konfigurasi Turbin Double-Flash (Dual-Admission / Dual-Pressure)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 4 (Turbin Uap Panas Bumi: Konfigurasi Single-Flash, Double-Flash, Dry Steam, dan Backpressure), membahas konfigurasi turbin double-flash (dual-admission / dual-pressure) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas konfigurasi turbin double-flash (dual-admission / dual-pressure) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -660,7 +660,7 @@
 <details>
 <summary><h3>D. Turbin Backpressure (Non-Condensing / Wellhead Unit)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 4 (Turbin Uap Panas Bumi: Konfigurasi Single-Flash, Double-Flash, Dry Steam, dan Backpressure), membahas turbin backpressure (non-condensing / wellhead unit) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas turbin backpressure (non-condensing / wellhead unit) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -693,7 +693,7 @@
 <details>
 <summary><h3>E. Sistem Pelumasan, Segel Labirin (Gland Seal), dan Bantalan Turbin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 4 (Turbin Uap Panas Bumi: Konfigurasi Single-Flash, Double-Flash, Dry Steam, dan Backpressure), membahas sistem pelumasan, segel labirin (gland seal), dan bantalan turbin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas sistem pelumasan, segel labirin (gland seal), dan bantalan turbin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -707,10 +707,10 @@
 <p>p_gland (bar g): tekanan header uap perapat (~0,15–0,25 bar g); T_bearing_max (derajat C): batas alarm suhu logam bantalan (umumnya 105–115 derajat C).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kendalikan tekanan header gland steam secara otomatis oleh regulator agar selisih tekanan positif terjaga pada sisi atmosfer maupun sisi vakum kondensor selama start-up hingga beban penuh.</p>
+<p>(1) Jalankan pompa oli bantu sebelum turning gear; (2) Jaga tekanan header gland steam 0,15–0,25 bar g selama start-up dan beban penuh; (3) Pastikan pompa oli darurat DC aktif otomatis bila tekanan header < 1,2 bar g.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika pompa oli utama mengalami kegagalan dan tekanan header oli turun di bawah 1,2 bar g, Auxiliary Oil Pump AC aktif seketika; bila daya AC padam (blackout), DC Emergency Oil Pump bertenaga baterai 110 V DC otomatis berjalan selama coast-down rotor (~25 menit) agar bantalan tidak rusak. Latihan: hitung volume tangki penampungan oli minimal untuk waktu tinggal 5 menit pada aliran 250 L/menit.</p>
+<p>Bila pompa oli utama gagal (< 1,2 bar g) dan terjadi blackout, DC Emergency Oil Pump berjalan selama coast-down 25 menit. Untuk laju sirkulasi oli 250 L/menit dan waktu tinggal minimum 5 menit, volume kerja tangki oli minimal adalah 250 * 5 = 1.250 L (dengan ruang kosong 20%, kapasitas total tangki dipilih 1.500 L). Latihan: hitung total volume oli yang dipompa selama 25 menit coast-down.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas subsistem mekanis bantalan dan perapat poros; tidak membahas pelumasan gearbox ORC (Bab 10).</p>
@@ -733,7 +733,7 @@
 <details>
 <summary><h3>A. Segitiga Kecepatan, Derajat Reaksi, dan Kerja Spesifik Tingkat Turbin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas segitiga kecepatan, derajat reaksi, dan kerja spesifik tingkat turbin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas segitiga kecepatan, derajat reaksi, dan kerja spesifik tingkat turbin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -766,7 +766,7 @@
 <details>
 <summary><h3>B. Aturan Baumann dan Penurunan Efisiensi Akibat Kebasahan Uap (Wetness Loss)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas aturan baumann dan penurunan efisiensi akibat kebasahan uap (wetness loss) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas aturan baumann dan penurunan efisiensi akibat kebasahan uap (wetness loss) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -799,7 +799,7 @@
 <details>
 <summary><h3>C. Erosi Tetesan Air (Water Droplet Erosion), Perisai Stellite, dan Drainase Antar-Tingkat</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas erosi tetesan air (water droplet erosion), perisai stellite, dan drainase antar-tingkat pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas erosi tetesan air (water droplet erosion), perisai stellite, dan drainase antar-tingkat pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -832,7 +832,7 @@
 <details>
 <summary><h3>D. Kebocoran Ujung Sudu (Tip Leakage), Rugi Celah, dan Rugi Buang (Leaving Loss)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas kebocoran ujung sudu (tip leakage), rugi celah, dan rugi buang (leaving loss) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas kebocoran ujung sudu (tip leakage), rugi celah, dan rugi buang (leaving loss) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -865,7 +865,7 @@
 <details>
 <summary><h3>E. Kurva Kinerja Off-Design dan Koreksi Tekanan Masuk serta Tekanan Kondensor</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas kurva kinerja off-design dan koreksi tekanan masuk serta tekanan kondensor pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 5 (Aerodinamika Sudu, Aturan Baumann (Kebasahan), dan Efisiensi Turbin), membahas kurva kinerja off-design dan koreksi tekanan masuk serta tekanan kondensor pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -905,7 +905,7 @@
 <details>
 <summary><h3>A. Katup Penghenti Utama (MSV / ESV) dan Katup Pengatur (Governor Valve)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas katup penghenti utama (msv / esv) dan katup pengatur (governor valve) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas katup penghenti utama (msv / esv) dan katup pengatur (governor valve) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -922,7 +922,7 @@
 <p>Uji langkah katup (valve stroke test) berkala pada ESV dilakukan parsial (partial stroke) saat unit beroperasi untuk memastikan batang katup tidak macet oleh kerak silika atau besi sulfida.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada header bertekanan 8,5 bar abs, rugi tekan GCV saat terbuka penuh dijaga 0,35 bar (tekanan masuk mangkuk nosel = 8,15 bar abs). Bila pengendapan kerak mempersempit celah dudukan katup dan menaikkan rugi tekan menjadi 0,90 bar, penurunan tekanan efektif akan memangkas daya turbin sekitar 3–4%. Latihan: hitung selisih entalpi tersedia jika tekanan mangkuk turun 0,55 bar.</p>
+<p>Pada header bertekanan 8,5 bar abs, rugi tekan GCV saat terbuka penuh dijaga 0,35 bar (tekanan masuk mangkuk nosel = 8,15 bar abs). Bila kerak menaikkan rugi tekan menjadi 0,90 bar (+0,55 bar), tekanan mangkuk turun ke 7,60 bar abs dan menurunkan dh_is dari 520,0 ke 506,0 kJ/kg (-14,0 kJ/kg); pada aliran 100 kg/s dan eta_t = 0,83, daya turbin turun sebesar 100 * 14,0 * 0,83 / 1.000 = 1,16 MW (2,69% dari 43,16 MW). Latihan: hitung selisih entalpi tersedia jika tekanan mangkuk turun 0,55 bar.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada katup mekanikal-hidrolik di flens masuk turbin; tidak membahas katup sumur di lapangan.</p>
@@ -938,7 +938,7 @@
 <details>
 <summary><h3>B. Digital Electro-Hydraulic (DEH) Control dan Mode Kendali Tekanan vs Beban</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas digital electro-hydraulic (deh) control dan mode kendali tekanan vs beban pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas digital electro-hydraulic (deh) control dan mode kendali tekanan vs beban pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -971,7 +971,7 @@
 <details>
 <summary><h3>C. Proteksi Overspeed Mekanis-Elektronik dan Uji Lepas Beban (Load Rejection)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas proteksi overspeed mekanis-elektronik dan uji lepas beban (load rejection) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas proteksi overspeed mekanis-elektronik dan uji lepas beban (load rejection) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1004,7 +1004,7 @@
 <details>
 <summary><h3>D. Sistem Bypass Uap dan Pengendalian Tekanan Header Saat Trip Turbin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas sistem bypass uap dan pengendalian tekanan header saat trip turbin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas sistem bypass uap dan pengendalian tekanan header saat trip turbin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1021,7 +1021,7 @@
 <p>Kapasitas gabungan katup bypass harus mampu melewatkan 100% aliran uap nominal pada kenaikan tekanan header maksimal +10%.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Header berkapasitas 100 kg/s mengalami trip turbin mendadak. Dalam 3 detik, dua katup bypass paralel masing-masing berkapasitas 55 kg/s membuka penuh ke rock muffler sehingga tekanan header hanya memuncak sementara dari 8,5 bar g ke 9,1 bar g tanpa memicu lifting SRV mekanis. Latihan: hitung total aliran ke rock muffler jika hanya 1 katup bypass yang bekerja.</p>
+<p>Header berkapasitas 100 kg/s mengalami trip turbin mendadak. Dalam 3 detik, dua katup bypass paralel membuka penuh dengan kapasitas total 2 * 55,0 = 110,0 kg/s (margin +10,0% terhadap aliran nominal 100 kg/s), sehingga tekanan header memuncak sementara dari 8,5 ke 9,1 bar g (+7,06%) tanpa menyentuh setelan SRV 10,8 bar g. Latihan: hitung total aliran ke rock muffler jika hanya 1 katup bypass yang bekerja.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas pengendalian tekanan header uap saat transien; tidak membahas desain struktur rock muffler (Bab 2).</p>
@@ -1037,7 +1037,7 @@
 <details>
 <summary><h3>E. Pemantauan Getaran Poros, Eksentrisitas, dan Ekspansi Diferensial Rotor</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas pemantauan getaran poros, eksentrisitas, dan ekspansi diferensial rotor pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 6 (Sistem Kendali Turbin, Katup Pengatur (Governor), dan Proteksi Overspeed), membahas pemantauan getaran poros, eksentrisitas, dan ekspansi diferensial rotor pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1054,7 +1054,7 @@
 <p>Terapkan logika trip otomatis (umumnya 2-out-of-2 atau 2-out-of-3 pada sensor redundan) bila getaran poros melampaui batas trip (misalnya > 125–150 mikrometer pp pada 3.000 rpm).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Turbin 3.000 rpm memiliki batas alarm getaran 75 mikrometer pp dan trip 125 mikrometer pp. Jika deposit silika menempel tidak merata pada sudu tingkat awal dan menggeser pusat massa rotor sehingga getaran naik dari 32 ke 82 mikrometer pp dalam 2 minggu, sistem memicu alarm untuk penjadwalan pencucian uap (steam washing) atau pembersihan. Latihan: identifikasi parameter fasa untuk membedakan unbalance dari misalignment.</p>
+<p>Turbin 3.000 rpm memiliki batas alarm getaran 75 mikrometer pp dan trip 125 mikrometer pp. Jika deposit silika menempel tidak merata pada sudu tingkat awal dan menggeser pusat massa rotor sehingga getaran naik dari 32 mikrometer pp (25,6% dari batas trip) menjadi 82 mikrometer pp (65,6% dari batas trip), melewati ambang alarm 75 mikrometer pp (60,0%) dan memicu jadwal pencucian uap. Latihan: identifikasi parameter fasa untuk membedakan unbalance dari misalignment.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas instrumentasi proteksi mekanis turbin; tidak membahas SCADA tingkat gardu induk (Bab 15).</p>
@@ -1077,7 +1077,7 @@
 <details>
 <summary><h3>A. Kondensor Kontak Langsung (Barometric Spray & Tray Condenser)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor kontak langsung (barometric spray & tray condenser) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor kontak langsung (barometric spray & tray condenser) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1110,7 +1110,7 @@
 <details>
 <summary><h3>B. Kondensor Permukaan (Shell-and-Tube) dan Perhitungan LMTD</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor permukaan (shell-and-tube) dan perhitungan lmtd pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor permukaan (shell-and-tube) dan perhitungan lmtd pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1143,7 +1143,7 @@
 <details>
 <summary><h3>C. Kondensor Berpendingin Udara (Air-Cooled Condenser / ACC) untuk Wilayah Kering</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor berpendingin udara (air-cooled condenser / acc) untuk wilayah kering pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas kondensor berpendingin udara (air-cooled condenser / acc) untuk wilayah kering pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1160,7 +1160,7 @@
 <p>Tekanan kondensasi mengikuti T_db + ITD; pada siang hari terik, kenaikan T_db sebesar 10 K langsung menggeser tekanan balik turbin ke atas dan menurunkan daya keluaran.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sebuah ACC pada unit ORC dirancang dengan ITD = 22 K pada suhu bola kering 25 derajat C (T_kond = 47 derajat C). Saat suhu siang hari melonjak ke 34 derajat C, suhu kondensasi naik ke 56 derajat C yang menaikkan tekanan buang turbin dan memangkas daya neto unit sebesar 12–16%. Latihan: bandingkan daya kipas ACC terhadap daya kipas menara pendingin basah untuk beban kalor yang sama.</p>
+<p>Sebuah ACC pada unit ORC dirancang dengan ITD = 22 K pada suhu bola kering 25 derajat C (T_kond = 47 derajat C). Saat suhu siang hari melonjak ke 34 derajat C, suhu kondensasi naik ke 56 derajat C (329,15 K vs 320,15 K). Untuk suhu sumber panas masuk turbin 145 derajat C (418,15 K), efisiensi Carnot turun dari (418,15 - 320,15) / 418,15 = 23,44% menjadi (418,15 - 329,15) / 418,15 = 21,28% (turun relatif 9,2%); ditambah kenaikan daya kipas ACC, daya neto unit turun 13,5%. Latihan: bandingkan daya kipas ACC terhadap daya kipas menara pendingin basah untuk beban kalor yang sama.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas prinsip kondensor udara pada PLTP uap maupun biner; tidak membahas desain menara pendingin basah (Bab 9).</p>
@@ -1176,7 +1176,7 @@
 <details>
 <summary><h3>D. Dampak Konsentrasi NCG Terhadap Penurunan Tekanan Parsial Uap dan Performa Kondensor</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas dampak konsentrasi ncg terhadap penurunan tekanan parsial uap dan performa kondensor pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas dampak konsentrasi ncg terhadap penurunan tekanan parsial uap dan performa kondensor pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1209,7 +1209,7 @@
 <details>
 <summary><h3>E. Hotwell, Pompa Kondensat (Condensate Pump), dan Kendali Level Kondensor</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas hotwell, pompa kondensat (condensate pump), dan kendali level kondensor pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 7 (Kondensor Kontak Langsung (Direct-Contact) dan Kondensor Permukaan), membahas hotwell, pompa kondensat (condensate pump), dan kendali level kondensor pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1249,7 +1249,7 @@
 <details>
 <summary><h3>A. Komposisi NCG Panas Bumi, Kebocoran Udara (Air In-Leakage), dan Beban Isap Vakum</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas komposisi ncg panas bumi, kebocoran udara (air in-leakage), dan beban isap vakum pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas komposisi ncg panas bumi, kebocoran udara (air in-leakage), dan beban isap vakum pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1282,7 +1282,7 @@
 <details>
 <summary><h3>B. Steam Jet Ejector (SJE) Dua Tahap dan Intercondenser / Aftercondenser</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas steam jet ejector (sje) dua tahap dan intercondenser / aftercondenser pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas steam jet ejector (sje) dua tahap dan intercondenser / aftercondenser pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1315,7 +1315,7 @@
 <details>
 <summary><h3>C. Liquid-Ring Vacuum Pump (LRVP) dan Mekanisme Kompresi Isotermal</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas liquid-ring vacuum pump (lrvp) dan mekanisme kompresi isotermal pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas liquid-ring vacuum pump (lrvp) dan mekanisme kompresi isotermal pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1348,7 +1348,7 @@
 <details>
 <summary><h3>D. Sistem Hibrida SJE + LRVP dan Kriteria Optimasi Konsumsi Uap vs Listrik</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas sistem hibrida sje + lrvp dan kriteria optimasi konsumsi uap vs listrik pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas sistem hibrida sje + lrvp dan kriteria optimasi konsumsi uap vs listrik pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1365,7 +1365,7 @@
 <p>Bandingkan penalti daya total: Delta_P_hibrida = P_eq_SJE_tahap1 + P_LRVP_tahap2 terhadap Delta_P_full_SJE.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada kadar NCG 1,5% (1,50 kg/s), sistem full SJE 2 tahap mengonsumsi 10,50 kg/s uap motif (kehilangan daya turbin ~4,4 MW). Sistem hibrida (SJE tahap 1 butuh 3,5 kg/s uap = ~1,47 MW, ditambah LRVP tahap 2 butuh 0,25 MW listrik) hanya mengorbankan 1,72 MW ekuivalen—menghemat 2,68 MW daya jual neto. Latihan: tentukan teknologi yang lebih menguntungkan jika kadar NCG turun drastis menjadi 0,2%.</p>
+<p>Pada kadar NCG 1,5% (1,50 kg/s), sistem full SJE 2 tahap mengonsumsi 10,50 kg/s uap motif (kehilangan daya turbin ~4,4 MW). Sistem hibrida (SJE tahap 1 butuh 3,5 kg/s uap = ~1,47 MW, ditambah LRVP tahap 2 butuh 0,165 MW listrik sesuai 8C) hanya mengorbankan 1,47 + 0,165 = 1,635 MW ekuivalen—menghemat 2,765 MW daya jual neto. Latihan: tentukan teknologi yang lebih menguntungkan jika kadar NCG turun drastis menjadi 0,2%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas optimasi termodinamika-energi sistem ekstraksi NCG; tidak membahas perhitungan finansial IRR.</p>
@@ -1381,7 +1381,7 @@
 <details>
 <summary><h3>E. Penyaluran Gas Buang NCG ke Menara Pendingin vs Sistem Abasi H2S</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas penyaluran gas buang ncg ke menara pendingin vs sistem abasi h2s pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 8 (Sistem Ekstraksi Gas Non-Kondensabel (NCG): Steam Jet Ejector dan Liquid-Ring Vacuum Pump), membahas penyaluran gas buang ncg ke menara pendingin vs sistem abasi h2s pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1421,7 +1421,7 @@
 <details>
 <summary><h3>A. Konfigurasi Induced-Draft Counterflow vs Crossflow pada PLTP</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas konfigurasi induced-draft counterflow vs crossflow pada pltp pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas konfigurasi induced-draft counterflow vs crossflow pada pltp pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1454,7 +1454,7 @@
 <details>
 <summary><h3>B. Range, Approach, Suhu Bola Basah (Wet-Bulb), dan Efisiensi Menara Pendingin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas range, approach, suhu bola basah (wet-bulb), dan efisiensi menara pendingin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas range, approach, suhu bola basah (wet-bulb), dan efisiensi menara pendingin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1487,7 +1487,7 @@
 <details>
 <summary><h3>C. Persamaan Merkel, Karakteristik Fill (KaV/L), dan Uji Kinerja CTI ATC-105</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas persamaan merkel, karakteristik fill (kav/l), dan uji kinerja cti atc-105 pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas persamaan merkel, karakteristik fill (kav/l), dan uji kinerja cti atc-105 pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1520,7 +1520,7 @@
 <details>
 <summary><h3>D. Neraca Air: Evaporasi, Drift Loss, Blowdown, dan Cycles of Concentration (CoC)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas neraca air: evaporasi, drift loss, blowdown, dan cycles of concentration (coc) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas neraca air: evaporasi, drift loss, blowdown, dan cycles of concentration (coc) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1537,7 +1537,7 @@
 <p>Hitung evaporasi: E_evap ~ 0,00153 * Range (derajat C) * m_cw; blowdown: B_blow = E_evap / (CoC - 1) (jika drift diabaikan); total air pengisi M_makeup = E_evap + B_blow.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan aliran sirkulasi m_cw = 3.349,28 kg/s dan Range = 10,0 derajat C, laju penguapan E_evap = 0,00153 * 10,0 * 3.349,28 = 51,24 kg/s. Untuk menjaga CoC = 4,0, laju blowdown B_blow = 51,24 / (4,0 - 1) = 17,08 kg/s, sehingga total make-up = 51,24 + 17,08 = 68,33 kg/s. Karena kondensat dari turbin 100 kg/s melebihi 68,33 kg/s, kelebihan ~31,67 kg/s dikirim ke sumur reinjeksi. Latihan: hitung perubahan laju blowdown jika CoC diturunkan ke 3,0.</p>
+<p>Dengan aliran sirkulasi m_cw = 3.349,28 kg/s dan Range = 10,0 derajat C, laju penguapan E_evap = 0,00153 * 10,0 * 3.349,28 = 51,24 kg/s. Untuk menjaga CoC = 4,0, laju blowdown B_blow = 51,24 / (4,0 - 1) = 17,08 kg/s, sehingga total make-up = 51,24 + 17,08 = 68,33 kg/s. Rasio kehilangan evaporasi terhadap sirkulasi adalah 51,24 / 3.349,28 = 1,53%, dan kebutuhan make-up internal menara 68,33 kg/s dipasok penuh oleh kondensat turbin (penyaluran surplus ke reinjeksi dibahas pada Bab 17D). Latihan: hitung perubahan laju blowdown jika CoC diturunkan ke 3,0.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas neraca massa air menara pendingin; tidak membahas kimia silika brine di separator (Bab 11).</p>
@@ -1553,7 +1553,7 @@
 <details>
 <summary><h3>E. Circulating Water Pump (CWP), Kolam Air Dingin, dan Pengendalian Resirkulasi Angin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas circulating water pump (cwp), kolam air dingin, dan pengendalian resirkulasi angin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 9 (Menara Pendingin (Induced-Draft Wet Cooling Tower) dan Psikrometri Pendinginan), membahas circulating water pump (cwp), kolam air dingin, dan pengendalian resirkulasi angin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1593,7 +1593,7 @@
 <details>
 <summary><h3>A. Arsitektur Siklus Biner ORC: Preheater, Vaporizer, dan Recuperator</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas arsitektur siklus biner orc: preheater, vaporizer, dan recuperator pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas arsitektur siklus biner orc: preheater, vaporizer, dan recuperator pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1604,13 +1604,13 @@
 <ul><li>Susunan preheater (pemanasan cair), vaporizer/evaporator (penguapan fluida organik), dan recuperator internal untuk memanfaatkan panas sisa buangan turbin organik.</li><li>Keunggulan sistem loop tertutup (closed-loop): tidak ada pelepasan NCG/H2S ke atmosfer selama operasi normal dan brine tetap bertekanan di atas titik didih.</li><li>Penerapan unit ORC sebagai bottoming cycle pada brine buangan separator flash (seperti di Sarulla dan Sorik Marapi).</li></ul>
 
 <h4>Definisi & notasi</h4>
-<p>Q_in (kW): kalor terserap dari brine; T_pinch (derajat C): beda suhu minimum di vaporizer (pinch point, umumnya 5–8 K); eta_ORC (%): efisiensi termal neto ORC.</p>
+<p>Q_in (kW): kalor terserap dari brine; T_pinch (derajat C): beda suhu minimum di vaporizer (pinch point, umumnya 5–8 K); eta_ORC_bruto (%): efisiensi siklus bruto ORC; eta_ORC_neto (%): efisiensi termal neto ORC.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Hitung kalor masuk dan daya neto ORC: Q_in = m_brine * c_p_brine * (T_b_in - T_b_out); W_neto = Q_in * eta_ORC - W_pompa_umpan.</p>
+<p>Hitung bertahap: (1) Q_in = m_brine * c_p_brine * (T_b_in - T_b_out); (2) W_bruto = Q_in * eta_ORC_bruto; (3) W_neto = W_bruto - W_pompa_umpan; (4) eta_ORC_neto = (W_neto / Q_in) * 100%.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Brine bersuhu T_b_in = 165,0 derajat C dengan laju m_brine = 180,0 kg/s (c_p = 4,22 kJ/kg.K) didinginkan hingga T_b_out = 95,0 derajat C dalam preheater-vaporizer ORC. Kalor terserap Q_in = 180,0 * 4,22 * 70,0 = 53.172,0 kW. Dengan efisiensi siklus bruto 12,5%, daya turbin bruto = 6.646,5 kW; dikurangi daya pompa umpan 480,0 kW, daya neto ORC mencapai 6.166,5 kW (6,17 MW). Latihan: hitung kenaikan daya jika suhu keluar brine diturunkan ke 85,0 derajat C dan cek batas silika.</p>
+<p>Brine bersuhu T_b_in = 165,0 derajat C dengan laju m_brine = 180,0 kg/s (c_p = 4,22 kJ/kg.K) didinginkan hingga T_b_out = 95,0 derajat C dalam preheater-vaporizer ORC. Kalor terserap Q_in = 180,0 * 4,22 * 70,0 = 53.172,0 kW. Dengan eta_ORC_bruto = 12,5%, daya turbin bruto W_bruto = 53.172,0 * 0,125 = 6.646,5 kW; dikurangi daya pompa umpan 480,0 kW, diperoleh W_neto = 6.166,5 kW (6,17 MW) sehingga eta_ORC_neto = (6.166,5 / 53.172,0) * 100% = 11,60%. Latihan: hitung kenaikan daya jika suhu keluar brine diturunkan ke 85,0 derajat C dan cek batas silika.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perancangan komponen permukaan ORC; tidak membahas termodinamika teoretis umum siklus Rankine (Buku 08).</p>
@@ -1626,7 +1626,7 @@
 <details>
 <summary><h3>B. Pemilihan Fluida Kerja Organik (n-Pentana, Isopentana, R245fa, dan HFO)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas pemilihan fluida kerja organik (n-pentana, isopentana, r245fa, dan hfo) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas pemilihan fluida kerja organik (n-pentana, isopentana, r245fa, dan hfo) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1643,7 +1643,7 @@
 <p>Pilih fluida kerja dengan T_crit sedikit di atas suhu sumber panas untuk pendekatan kurva pemanasan yang rapat (minim rugi eksergi), sambil menjaga tekanan kondensor > 1,05 bar abs agar udara luar tidak bocor masuk.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Isopentana (T_crit = 187,2 derajat C, p_vap pada 45 derajat C = 1,78 bar abs) selalu menjaga sisi kondensor di atas tekanan atmosfer sehingga meniadakan kebutuhan pompa vakum NCG, namun membutuhkan sistem proteksi ledakan Zone 1 karena termasuk fluida mudah terbakar (LEL 1,4% vol). Latihan: bandingkan tekanan kondensor R245fa pada 45 derajat C dengan isopentana.</p>
+<p>Isopentana (T_crit = 187,2 derajat C, P_crit = 33,8 bar abs) beroperasi pada P_evap = 16,0 bar abs (47,3% dari P_crit) dan p_cond = 1,78 bar abs pada 45 derajat C, menghasilkan rasio tekanan ekspansi 16,0 / 1,78 = 8,99 serta menjaga sisi kondensor positif di atas atmosfer, namun membutuhkan sistem proteksi ledakan Zone 1 karena termasuk fluida mudah terbakar (LEL 1,4% vol). Latihan: bandingkan tekanan kondensor R245fa pada 45 derajat C dengan isopentana.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas seleksi fluida kerja dan aspek keselamatan peralatan ORC; tidak membahas manajemen limbah B3.</p>
@@ -1659,7 +1659,7 @@
 <details>
 <summary><h3>C. Turbin Organik (Radial Inflow vs Aksial), Segel Mekanis, dan Gearbox</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas turbin organik (radial inflow vs aksial), segel mekanis, dan gearbox pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas turbin organik (radial inflow vs aksial), segel mekanis, dan gearbox pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1692,7 +1692,7 @@
 <details>
 <summary><h3>D. Pompa Umpan Fluida Organik (Feed Pump) dan Back Work Ratio (BWR)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas pompa umpan fluida organik (feed pump) dan back work ratio (bwr) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas pompa umpan fluida organik (feed pump) dan back work ratio (bwr) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1725,7 +1725,7 @@
 <details>
 <summary><h3>E. Penukar Kalor Brine-to-Organik: Desain Tabung, Pembersihan, dan Bypass</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas penukar kalor brine-to-organik: desain tabung, pembersihan, dan bypass pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 10 (Pembangkit Siklus Biner (ORC): Penukar Kalor, Fluida Kerja, Turbin Organik, dan Pompa Umpan), membahas penukar kalor brine-to-organik: desain tabung, pembersihan, dan bypass pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1765,7 +1765,7 @@
 <details>
 <summary><h3>A. Pengkerakan Silika Amorf, Silica Saturation Index (SSI), dan Titik Jenuh Brine</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas pengkerakan silika amorf, silica saturation index (ssi), dan titik jenuh brine pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas pengkerakan silika amorf, silica saturation index (ssi), dan titik jenuh brine pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1798,7 +1798,7 @@
 <details>
 <summary><h3>B. Pengendapan Kalsit (CaCO3) di Katup Kontrol dan Metode Injeksi Inhibitor</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas pengendapan kalsit (caco3) di katup kontrol dan metode injeksi inhibitor pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas pengendapan kalsit (caco3) di katup kontrol dan metode injeksi inhibitor pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1831,7 +1831,7 @@
 <details>
 <summary><h3>C. Kerak Sulfida Logam Berat (PbS, ZnS, FeS) dan Erosi Partikel Padat</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas kerak sulfida logam berat (pbs, zns, fes) dan erosi partikel padat pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas kerak sulfida logam berat (pbs, zns, fes) dan erosi partikel padat pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1848,7 +1848,7 @@
 <p>Pantau tren kenaikan beda tekan steam strainer sebelum katup ESV; bila melampaui 0,25–0,35 bar, jadwalkan pembersihan saringan untuk mencegah keruntuhan kasa akibat tekanan diferensial.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sebuah unit mengalami kenaikan beda tekan strainer masuk turbin dari 0,05 bar menjadi 0,32 bar dalam 4 bulan setelah perbaikan pipa uap. Inspeksi menemukan serpihan kerak FeS tertahan di kasa, menyelamatkan nosel tingkat pertama dari hantaman partikel keras berkecepatan >300 m/s. Latihan: sebutkan dampak jika kasa strainer robek akibat beda tekan ekstrem.</p>
+<p>Sebuah unit mengalami kenaikan beda tekan strainer dari 0,05 bar menjadi 0,32 bar (melonjak +540% atau mencapai 3,76% dari tekanan header 8,5 bar abs) dalam 4 bulan setelah perbaikan pipa uap. Inspeksi menemukan serpihan kerak FeS tertahan di kasa, menyelamatkan nosel tingkat pertama dari hantaman partikel keras berkecepatan >300 m/s. Latihan: sebutkan dampak jika kasa strainer robek akibat beda tekan ekstrem.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penanganan kerak sulfida dan partikel padat di permukaan; tidak membahas erosi tetesan air (Bab 5).</p>
@@ -1864,7 +1864,7 @@
 <details>
 <summary><h3>D. Korosi Asam (H2S, CO2, HCl), Sulfide Stress Cracking, dan Seleksi Material</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas korosi asam (h2s, co2, hcl), sulfide stress cracking, dan seleksi material pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas korosi asam (h2s, co2, hcl), sulfide stress cracking, dan seleksi material pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1897,7 +1897,7 @@
 <details>
 <summary><h3>E. Sistem Injeksi Soda Kaustik (NaOH) untuk Netralisasi Uap Asam Klorida</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas sistem injeksi soda kaustik (naoh) untuk netralisasi uap asam klorida pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 11 (Penanggulangan Pengkerakan (Scaling: Silika, Kalsit, Sulfida) dan Korosi Material PLTP), membahas sistem injeksi soda kaustik (naoh) untuk netralisasi uap asam klorida pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1937,7 +1937,7 @@
 <details>
 <summary><h3>A. Konstruksi Generator Sinkron PLTP, Pendinginan Udara-Air (TEWAC), dan Proteksi H2S</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 12 (Generator Sinkron, Sistem Eksitasi, Transformator Step-Up, dan Switchgear), membahas konstruksi generator sinkron pltp, pendinginan udara-air (tewac), dan proteksi h2s pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas konstruksi generator sinkron pltp, pendinginan udara-air (tewac), dan proteksi h2s pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1970,7 +1970,7 @@
 <details>
 <summary><h3>B. Sistem Eksitasi Brushless vs Statik dan Automatic Voltage Regulator (AVR)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 12 (Generator Sinkron, Sistem Eksitasi, Transformator Step-Up, dan Switchgear), membahas sistem eksitasi brushless vs statik dan automatic voltage regulator (avr) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas sistem eksitasi brushless vs statik dan automatic voltage regulator (avr) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1987,7 +1987,7 @@
 <p>Pengaturan tegangan mengikuti kurva kapabilitas: Q_max dibatasi oleh pemanasan rotor (I_f_max) di sisi lagging dan pemanasan inti ujung stator di sisi leading.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Saat tegangan busbar 150 kV turun 3% akibat gangguan eksternal, AVR segera menaikkan arus eksitasi untuk menyuntikkan daya reaktif tambahan (hingga batas +39,5 MVAR pada generator 64,71 MVA) guna menopang profil tegangan sistem. Latihan: jelaskan mengapa eksiter brushless lebih unggul daripada sistem slip-ring di area uap H2S.</p>
+<p>Saat tegangan busbar 150 kV turun 3% akibat gangguan eksternal, AVR segera menaikkan arus eksitasi untuk menyuntikkan daya reaktif tambahan (hingga batas rating Q_rating = sqrt(64,71^2 - 55,0^2) = +34,09 MVAR pada beban penuh P = 55,0 MW, cos phi = 0,85) guna menopang profil tegangan sistem. Latihan: jelaskan mengapa eksiter brushless lebih unggul daripada sistem slip-ring di area uap H2S.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas sistem eksitasi dan AVR generator; tidak membahas kendali frekuensi governor turbin (Bab 6).</p>
@@ -2003,7 +2003,7 @@
 <details>
 <summary><h3>C. Transformator Step-Up Utama (GSU) dan Transformator Pemakaian Sendiri (UAT)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 12 (Generator Sinkron, Sistem Eksitasi, Transformator Step-Up, dan Switchgear), membahas transformator step-up utama (gsu) dan transformator pemakaian sendiri (uat) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas transformator step-up utama (gsu) dan transformator pemakaian sendiri (uat) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2036,7 +2036,7 @@
 <details>
 <summary><h3>D. Switchgear Tegangan Menengah, Generator Circuit Breaker (GCB), dan Sistem DC</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 12 (Generator Sinkron, Sistem Eksitasi, Transformator Step-Up, dan Switchgear), membahas switchgear tegangan menengah, generator circuit breaker (gcb), dan sistem dc pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas switchgear tegangan menengah, generator circuit breaker (gcb), dan sistem dc pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2069,7 +2069,7 @@
 <details>
 <summary><h3>E. Relai Proteksi Generator-Transformator dan Sistem Pentanahan</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 12 (Generator Sinkron, Sistem Eksitasi, Transformator Step-Up, dan Switchgear), membahas relai proteksi generator-transformator dan sistem pentanahan pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas relai proteksi generator-transformator dan sistem pentanahan pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2086,7 +2086,7 @@
 <p>Setel relai reverse power (32R) pada ambang ~0,5–2% daya nominal (dengan tunda waktu 5–10 detik) untuk memicu trip pemutus tenaga ketika pasokan uap terhenti.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Generator 55 MW (S = 64,71 MVA) ditanahkan melalui skema High-Resistance Grounding yang membatasi arus gangguan tanah satu fasa pada terminal 11,8 kV hingga maksimum 10 A, mencegah kerusakan laminasi inti besi stator yang mahal diperbaiki. Relai 32R diset pada -0,5 MW (daya balik) dengan tunda 5 detik sebagai pengaman akhir urutan trip turbin. Latihan: mengapa gangguan tanah stator pada generator harus dibatasi arusnya sekecil mungkin?</p>
+<p>Generator 55 MW (S = 64,71 MVA) ditanahkan melalui skema High-Resistance Grounding yang membatasi arus gangguan tanah satu fasa pada terminal 11,8 kV hingga maksimum 10 A, mencegah kerusakan laminasi inti besi stator yang mahal diperbaiki. Rentang setelan relai 32R (0,5–2,0% dari P_nom = 55,0 MW) adalah -0,275 MW hingga -1,10 MW; dipilih ambang trip -0,55 MW (-1,0% rating) dengan tunda waktu 5 detik sebagai pengaman akhir urutan trip turbin. Latihan: mengapa gangguan tanah stator pada generator harus dibatasi arusnya sekecil mungkin?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada proteksi elektrikal generator dan trafo unit; tidak membahas proteksi jarak saluran transmisi (Bab 13).</p>
@@ -2109,7 +2109,7 @@
 <details>
 <summary><h3>A. Syarat dan Prosedur Sinkronisasi Generator PLTP ke Jaringan Transmisi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 13 (Sinkronisasi Jaringan Listrik, Kualitas Daya, dan Skema Koneksi PLN serta IPP), membahas syarat dan prosedur sinkronisasi generator pltp ke jaringan transmisi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas syarat dan prosedur sinkronisasi generator pltp ke jaringan transmisi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2142,7 +2142,7 @@
 <details>
 <summary><h3>B. Konfigurasi Gardu Induk (Switchyard) dan Saluran Evakuasi Daya (SUTT 150 kV / 275 kV)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 13 (Sinkronisasi Jaringan Listrik, Kualitas Daya, dan Skema Koneksi PLN serta IPP), membahas konfigurasi gardu induk (switchyard) dan saluran evakuasi daya (sutt 150 kv / 275 kv) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas konfigurasi gardu induk (switchyard) dan saluran evakuasi daya (sutt 150 kv / 275 kv) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2175,7 +2175,7 @@
 <details>
 <summary><h3>C. Kepatuhan Grid Code PLN: Ride-Through Gangguan (LVRT), Pengaturan Tegangan, dan Frekuensi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 13 (Sinkronisasi Jaringan Listrik, Kualitas Daya, dan Skema Koneksi PLN serta IPP), membahas kepatuhan grid code pln: ride-through gangguan (lvrt), pengaturan tegangan, dan frekuensi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas kepatuhan grid code pln: ride-through gangguan (lvrt), pengaturan tegangan, dan frekuensi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2189,7 +2189,7 @@
 <p>LVRT: Low Voltage Ride-Through; f_min, f_max (Hz): batas frekuensi operasi; Q_support (MVAR): kontribusi daya reaktif.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pastikan relai under-voltage motor bantu (CWP/LRVP) memiliki tunda waktu lebih lama daripada kurva LVRT agar pembangkit tidak trip hanya karena penurunan tegangan sesaat di transmisi.</p>
+<p>(1) Koordinasikan kurva tunda waktu relai under-voltage motor bantu di atas kurva LVRT Grid Code; (2) Pasang DC latching pada kontaktor motor esensial; (3) Verifikasi stabilitas respons AVR dan governor terhadap kedip tegangan.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Saat terjadi hubung singkat 1 fasa di saluran 150 kV sejauh 40 km selama 150 ms, tegangan bus turun sementara menjadi 40% nominal. Jika kontaktor motor CWP tidak dilengkapi under-voltage ride-through (atau DC latching), motor akan lepas dan memaksa turbin trip meski gangguan transmisi sudah pulih dalam 150 ms. Latihan: sebutkan dua langkah proteksi agar motor bantu tetap bertahan melewati kedip tegangan 200 ms.</p>
@@ -2208,7 +2208,7 @@
 <details>
 <summary><h3>D. Titik Transaksi Energi (Metering PPA), Kualitas Daya, dan Penalti Daya Reaktif</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 13 (Sinkronisasi Jaringan Listrik, Kualitas Daya, dan Skema Koneksi PLN serta IPP), membahas titik transaksi energi (metering ppa), kualitas daya, dan penalti daya reaktif pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas titik transaksi energi (metering ppa), kualitas daya, dan penalti daya reaktif pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2241,7 +2241,7 @@
 <details>
 <summary><h3>E. Operasi Islanding dan Pemulihan Sistem (Black-Start) pada Klaster PLTP Terisolasi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 13 (Sinkronisasi Jaringan Listrik, Kualitas Daya, dan Skema Koneksi PLN serta IPP), membahas operasi islanding dan pemulihan sistem (black-start) pada klaster pltp terisolasi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas operasi islanding dan pemulihan sistem (black-start) pada klaster pltp terisolasi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2281,7 +2281,7 @@
 <details>
 <summary><h3>A. Pemetaan Komponen Beban Parasit pada Unit Dry Steam, Flash, dan ORC</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas pemetaan komponen beban parasit pada unit dry steam, flash, dan orc pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas pemetaan komponen beban parasit pada unit dry steam, flash, dan orc pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2314,7 +2314,7 @@
 <details>
 <summary><h3>B. Sensitivitas Beban Parasit terhadap Kadar NCG dan Suhu Bola Basah</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas sensitivitas beban parasit terhadap kadar ncg dan suhu bola basah pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas sensitivitas beban parasit terhadap kadar ncg dan suhu bola basah pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2347,7 +2347,7 @@
 <details>
 <summary><h3>C. Teknologi Penghematan Daya Bantu: VFD pada Kipas Menara, CWP, dan Pompa Reinjeksi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas teknologi penghematan daya bantu: vfd pada kipas menara, cwp, dan pompa reinjeksi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas teknologi penghematan daya bantu: vfd pada kipas menara, cwp, dan pompa reinjeksi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2380,7 +2380,7 @@
 <details>
 <summary><h3>D. Neraca Energi Menyeluruh, Efisiensi Termal Bruto/Neto, dan Efisiensi Eksergi PLTP</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas neraca energi menyeluruh, efisiensi termal bruto/neto, dan efisiensi eksergi pltp pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas neraca energi menyeluruh, efisiensi termal bruto/neto, dan efisiensi eksergi pltp pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2413,7 +2413,7 @@
 <details>
 <summary><h3>E. Faktor Kapasitas, Faktor Ketersediaan, dan Analisis Kehilangan Produksi (Lost Generation)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas faktor kapasitas, faktor ketersediaan, dan analisis kehilangan produksi (lost generation) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 14 (Beban Parasit (Parasitic Load), Neraca Daya Neto, dan Faktor Kapasitas PLTP), membahas faktor kapasitas, faktor ketersediaan, dan analisis kehilangan produksi (lost generation) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2453,7 +2453,7 @@
 <details>
 <summary><h3>A. Arsitektur Distributed Control System (DCS) dan Jaringan SCADA Lapangan Uap</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 15 (Sistem Instrumentasi, SCADA, DCS, dan Otomasi Keselamatan PLTP), membahas arsitektur distributed control system (dcs) dan jaringan scada lapangan uap pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas arsitektur distributed control system (dcs) dan jaringan scada lapangan uap pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2467,10 +2467,10 @@
 <p>RTU: Remote Terminal Unit; HMI: Human-Machine Interface; Scan_time (ms): siklus pembacaan loop kontrol (umumnya 50–250 ms untuk DCS, 5–20 ms untuk DEH).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pisahkan secara fisik atau VLAN terenkripsi antara jaringan kendali proses (OT/DCS) dengan jaringan korporat (IT) menggunakan DMZ dan firewall industri.</p>
+<p>(1) Pisahkan jaringan OT/DCS dari jaringan IT korporat melalui DMZ dan firewall industri; (2) Gunakan topologi serat optik cincin ganda untuk RTU sumur; (3) Pisahkan sinyal trip keras (hardwired) dari jaringan SCADA.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sebuah lapangan PLTP memiliki 5 klaster sumur berjarak 1–3 km dari CCR. Setiap pad dilengkapi RTU yang membaca tekanan kepala sumur, posisi katup motorik (MOV), dan level separator lokal, lalu mengirimkannya via kabel serat optik single-mode cincin ganda ke server SCADA di CCR dengan waktu tunda < 100 ms. Latihan: mengapa sinyal trip ESV turbin tidak boleh melewati jaringan SCADA nirkabel?</p>
+<p>Sebuah lapangan PLTP memiliki 5 klaster sumur berjarak 1–3 km dari CCR. Setiap pad dilengkapi RTU yang membaca tekanan kepala sumur, posisi katup motorik (MOV), dan level separator lokal, lalu mengirimkan 40 tag x 2 byte per pad setiap 0,1 detik via serat optik cincin ganda ke server SCADA (laju data 5 * 40 * 2 / 0,1 = 4.000 byte/s atau 32 kbps, hanya 0,032% dari kapasitas link 100 Mbps) dengan tunda < 100 ms. Latihan: mengapa sinyal trip ESV turbin tidak boleh melewati jaringan SCADA nirkabel?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada arsitektur otomasi OT/DCS/SCADA PLTP; tidak membahas perangkat lunak bisnis ERP.</p>
@@ -2486,7 +2486,7 @@
 <details>
 <summary><h3>B. Instrumentasi Proses Kritis: Laju Alir Uap-Brine, Tekanan, Level, dan Suhu</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 15 (Sistem Instrumentasi, SCADA, DCS, dan Otomasi Keselamatan PLTP), membahas instrumentasi proses kritis: laju alir uap-brine, tekanan, level, dan suhu pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas instrumentasi proses kritis: laju alir uap-brine, tekanan, level, dan suhu pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2519,7 +2519,7 @@
 <details>
 <summary><h3>C. Safety Instrumented System (SIS), Voting Logic (2oo3), dan Batas SIL</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 15 (Sistem Instrumentasi, SCADA, DCS, dan Otomasi Keselamatan PLTP), membahas safety instrumented system (sis), voting logic (2oo3), dan batas sil pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas safety instrumented system (sis), voting logic (2oo3), dan batas sil pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2533,10 +2533,10 @@
 <p>SIL: Safety Integrity Level; PFDavg: Probability of Failure on Demand average; 2oo3: voting 2 dari 3 pemancar aktif.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada voting 2oo3, satu sensor yang rusak (palsu) hanya membunyikan alarm diagnostik tanpa mematikan pembangkit, sementara dua sensor melampaui batas langsung memicu trip aman.</p>
+<p>(1) Pisahkan arsitektur perangkat keras SIS dari DCS; (2) Terapkan voting 2oo3 pada pemancar kritis; (3) Hitung probabilitas trip palsu P_spur(2oo3) = 3 * p_s^2 untuk verifikasi keandalan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Separator utama dilengkapi 3 pemancar level independen dalam konfigurasi 2oo3 yang terhubung ke SIS berperingkat SIL-2. Jika salah satu pemancar tersumbat kerak dan membaca level 95% palsu, unit tetap beroperasi normal sambil memicu alarm deviasi; jika 2 dari 3 pemancar benar-benar membaca > 85%, SIS langsung menutup katup uap dan membuka katup buang darurat. Latihan: bandingkan ketersediaan (availability) logika 1oo2 dengan 2oo3.</p>
+<p>Separator utama dilengkapi 3 pemancar level independen dalam konfigurasi 2oo3 yang terhubung ke SIS berperingkat SIL-2. Jika salah satu pemancar tersumbat kerak dan membaca level 95% palsu, unit tetap beroperasi normal sambil memicu alarm deviasi; jika 2 dari 3 pemancar benar-benar membaca > 85%, SIS langsung menutup katup uap dan membuka katup buang darurat; jika probabilitas kesalahan per sensor p_s = 0,01/tahun, peluang trip palsu 2oo3 hanya 3 * 0,01^2 = 0,0003/tahun (turun 98,5% dibanding 1oo2 = 0,02/tahun). Latihan: bandingkan ketersediaan (availability) logika 1oo2 dengan 2oo3.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas desain sistem keselamatan terinstrumentasi (SIS); tidak membahas skema proteksi relai listrik (Bab 12).</p>
@@ -2552,7 +2552,7 @@
 <details>
 <summary><h3>D. Sistem Deteksi Gas Beracun (H2S) dan Kebakaran Khusus Area PLTP</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 15 (Sistem Instrumentasi, SCADA, DCS, dan Otomasi Keselamatan PLTP), membahas sistem deteksi gas beracun (h2s) dan kebakaran khusus area pltp pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas sistem deteksi gas beracun (h2s) dan kebakaran khusus area pltp pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2569,7 +2569,7 @@
 <p>Lakukan uji bump-test dan kalibrasi gas standar pada seluruh detektor tetap setiap 30–90 hari karena racun kimia dapat menurunkan sensitivitas sel elektrokimia.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Di dalam ruang pompa bawah tanah kondensor yang berventilasi buruk, kebocoran kecil segel pompa memicu kenaikan H2S dari 0 ke 12 ppm dalam 4 menit. Detektor lantai bawah menyalakan lampu strobo amber dan kipas exhaust darurat 100% secara otomatis sebelum kadar mencapai ambang bahaya 50 ppm. Latihan: mengapa detektor H2S wajib dipasang pada ketinggian 30–50 cm di atas lantai, bukan di langit-langit?</p>
+<p>Di dalam ruang pompa bawah tanah kondensor yang berventilasi buruk, kebocoran kecil segel pompa memicu kenaikan H2S dari 0 ke 12 ppm dalam 4 menit (laju 12 / 4 = 3,0 ppm/menit, menyisakan waktu (50 - 12) / 3,0 = 12,67 menit sebelum mencapai 50 ppm). Detektor lantai bawah menyalakan lampu strobo amber dan kipas exhaust 100% secara otomatis. Latihan: mengapa detektor H2S wajib dipasang pada ketinggian 30–50 cm di atas lantai, bukan di langit-langit?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas sistem instrumentasi deteksi bahaya gas dan kebakaran di area pabrik; tidak membahas prosedur K3 tanggap darurat medis.</p>
@@ -2585,7 +2585,7 @@
 <details>
 <summary><h3>E. Manajemen Alarm, Historian Data, dan Pemeliharaan Prediktif Berbasis Kondisi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 15 (Sistem Instrumentasi, SCADA, DCS, dan Otomasi Keselamatan PLTP), membahas manajemen alarm, historian data, dan pemeliharaan prediktif berbasis kondisi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas manajemen alarm, historian data, dan pemeliharaan prediktif berbasis kondisi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2602,7 +2602,7 @@
 <p>Bandingkan tren deviasi aktual terhadap garis dasar bersih (baseline pasca-overhaul) setiap minggu untuk menjadwalkan pembersihan tanpa menunggu gangguan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Rekaman Historian menunjukkan TTD kondensor permukaan merangkak naik dari 3,0 K menjadi 6,5 K selama 5 bulan sementara aliran air pendingin tetap sama, sedangkan kadar NCG stabil. Tren ini memastikan terjadinya fouling biologis/kerak di sisi dalam tabung kondensor sehingga pembersihan bola karet (online tube cleaning) atau pembersihan saat jadwal pemeliharaan singkat dapat segera disiapkan. Latihan: identifikasi parameter historian untuk membedakan fouling tabung kondensor dari kegagalan ejektor NCG.</p>
+<p>Rekaman Historian menunjukkan TTD kondensor permukaan merangkak naik dari 3,0 K menjadi 6,5 K (+3,5 K atau +116,7%) selama 5 bulan sementara aliran air pendingin dan kadar NCG tetap stabil, memicu penurunan daya ~0,8 MW. Tren ini memastikan terjadinya fouling biologis/kerak di sisi dalam tabung kondensor sehingga pembersihan bola karet (online tube cleaning) atau pembersihan saat jadwal pemeliharaan singkat dapat segera disiapkan. Latihan: identifikasi parameter historian untuk membedakan fouling tabung kondensor dari kegagalan ejektor NCG.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas manajemen alarm dan analitik data operasi PLTP; tidak membahas perangkat lunak akuntansi aset.</p>
@@ -2625,7 +2625,7 @@
 <details>
 <summary><h3>A. Persiapan Pra-Start, Purging, dan Pemanasan Bertahap (Warm-Up) Jalur Uap</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 16 (Operasi Harian PLTP: Start-Up, Load Following, Trip, dan Shutdown), membahas persiapan pra-start, purging, dan pemanasan bertahap (warm-up) jalur uap pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas persiapan pra-start, purging, dan pemanasan bertahap (warm-up) jalur uap pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2639,7 +2639,7 @@
 <p>dT/dt_max (derajat C/menit): batas laju pemanasan logam casing turbin; p_vac_start (bar abs): tekanan vakum minimum sebelum rolling turbin.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Jangan pernah membuka katup masuk turbin sebelum seluruh kondensat di hulu ESV bersih dan suhu casing serta header seimbang di atas titik jenuh setempat.</p>
+<p>(1) Jalankan sistem pelumasan, turning gear (2–5 rpm), dan pompa CWP; (2) Buka drainase jalur uap dan panaskan header via bypass (<= 2,5 derajat C/menit); (3) Masukkan gland steam dan tarik vakum kondensor hingga < 0,25 bar abs.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Pipa uap sepanjang 300 m dipanaskan dari 25 derajat C ke 175 derajat C dengan batas laju pemanasan maksimum 2,5 derajat C/menit. Waktu warm-up minimal yang diperlukan sebelum katup utama dibuka penuh adalah (175 - 25) / 2,5 = 60,0 menit. Latihan: jelaskan mengapa turning gear wajib berputar saat gland steam pertama kali dimasukkan ke segel labirin.</p>
@@ -2658,7 +2658,7 @@
 <details>
 <summary><h3>B. Rolling Turbin, Heat Soaking, Sinkronisasi, dan Pembebanan Bertahap (Ramping)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 16 (Operasi Harian PLTP: Start-Up, Load Following, Trip, dan Shutdown), membahas rolling turbin, heat soaking, sinkronisasi, dan pembebanan bertahap (ramping) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas rolling turbin, heat soaking, sinkronisasi, dan pembebanan bertahap (ramping) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2691,7 +2691,7 @@
 <details>
 <summary><h3>C. Operasi Beban Parsial (Load Following) dan Koordinasi Lapangan Uap</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 16 (Operasi Harian PLTP: Start-Up, Load Following, Trip, dan Shutdown), membahas operasi beban parsial (load following) dan koordinasi lapangan uap pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas operasi beban parsial (load following) dan koordinasi lapangan uap pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2724,7 +2724,7 @@
 <details>
 <summary><h3>D. Penanganan Gangguan Trip Mendadak (Forced Outage) dan Coast-Down Aman</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 16 (Operasi Harian PLTP: Start-Up, Load Following, Trip, dan Shutdown), membahas penanganan gangguan trip mendadak (forced outage) dan coast-down aman pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas penanganan gangguan trip mendadak (forced outage) dan coast-down aman pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2738,10 +2738,10 @@
 <p>t_coastdown (menit): waktu rotor melambat dari 3.000 rpm ke 0 rpm (umumnya 20–35 menit tanpa pemecahan vakum, atau 10–15 menit bila vacuum breaker dibuka).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Dilarang keras melakukan reset trip dan restart sebelum First-Out Alarm terbaca dan penyebab fisik gangguan (misalnya kebocoran uap, gangguan oli, atau trip proteksi listrik) dinyatakan aman.</p>
+<p>(1) Verifikasi penutupan penuh ESV (< 0,25 s) dan pembukaan bypass rock muffler; (2) Pantau kurva coast-down serta kerja pompa oli darurat DC hingga turning gear masuk; (3) Analisis First-Out Alarm/SOE sebelum mengizinkan reset.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Saat unit 55 MW mengalami trip akibat gangguan getaran bantalan #2 (135 mikrometer pp), operator langsung membuka katup pemecah vakum (vacuum breaker) sehingga hambatan angin di kondensor mempercepat coast-down dari 28 menit menjadi 13 menit, mencegah kerusakan lebih lanjut saat rotor melintasi kecepatan kritis turun. Latihan: mengapa pompa oli DC wajib menyala selama seluruh durasi coast-down?</p>
+<p>Saat unit 55 MW mengalami trip akibat gangguan getaran bantalan #2 (135 mikrometer pp), operator langsung membuka katup pemecah vakum (vacuum breaker) sehingga hambatan angin di kondensor mempercepat coast-down dari 28 menjadi 13 menit (pengurangan waktu 53,6%, laju perlambatan rata-rata meningkat dari 3.000 / 28 = 107,1 rpm/menit menjadi 230,8 rpm/menit) agar rotor cepat melewati zona kritis turun. Latihan: mengapa pompa oli DC wajib menyala selama seluruh durasi coast-down?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas respons operasional saat trip unit; tidak membahas investigasi kegagalan metalurgi jangka panjang.</p>
@@ -2757,7 +2757,7 @@
 <details>
 <summary><h3>E. Prosedur Planned Shutdown dan Pengawetan (Lay-Up) Selama Pemeliharaan</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 16 (Operasi Harian PLTP: Start-Up, Load Following, Trip, dan Shutdown), membahas prosedur planned shutdown dan pengawetan (lay-up) selama pemeliharaan pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas prosedur planned shutdown dan pengawetan (lay-up) selama pemeliharaan pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2771,10 +2771,10 @@
 <p>RH_layup (%): kelembaban relatif udara pengawet di dalam selubung turbin selama berhenti (dijaga < 40%); LOTO: Lock-Out Tag-Out.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Segera alirkan udara kering (RH < 40%) ke dalam selubung turbin dan kondensor setelah unit dingin dan dikeringkan bila unit berhenti lebih dari 48–72 jam.</p>
+<p>(1) Turunkan beban ke minimum, lepas sinkronisasi, dan tutup ESV; (2) Putar rotor pada turning gear hingga suhu casing < 100 derajat C; (3) Keringkan dan alirkan udara dehumidifier (RH < 40%) serta pasang LOTO.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Selama penghentian terencana 21 hari untuk overhaul, pengembunan uap sisa bercampur residu H2S di lingkungan tropis lembab (RH 85%) dapat memicu korosi pitting parah pada poros rotor baja dalam 1 minggu. Dengan meniupkan udara ber-dehumidifier hingga RH < 35%, permukaan logam tetap kering dan bebas karat sepanjang overhaul. Latihan: sebutkan empat titik isolasi LOTO wajib sebelum membuka manhole separator.</p>
+<p>Selama penghentian terencana 21 hari untuk overhaul, pengembunan uap sisa bercampur residu H2S di lingkungan tropis lembab (RH 85%) dapat memicu korosi pitting parah pada poros rotor baja dalam 1 minggu. Dengan meniupkan udara dehumidifier menurunkan kelembaban dari 85% ke 35% (-50 poin%), permukaan logam tetap kering sepanjang 21 hari overhaul (4 titik LOTO wajib: katup uap masuk, katup brine keluar, pemutus motor pompa, dan katup drainase). Latihan: sebutkan empat titik isolasi LOTO wajib sebelum membuka manhole separator.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas prosedur penghentian terencana dan pengawetan mesin; tidak membahas tahapan pekerjaan bongkar-pasang overhaul (Bab 17).</p>
@@ -2797,7 +2797,7 @@
 <details>
 <summary><h3>A. Strategi Pemeliharaan Preventif, Minor Inspection, dan Major Overhaul Turbin</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 17 (Pemeliharaan Terjadwal, Overhaul Turbin, dan Manajemen Lingkungan Operasional), membahas strategi pemeliharaan preventif, minor inspection, dan major overhaul turbin pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas strategi pemeliharaan preventif, minor inspection, dan major overhaul turbin pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2830,7 +2830,7 @@
 <details>
 <summary><h3>B. Pembersihan Kondensor, Menara Pendingin, dan Bejana Separator Saat Turnaround</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 17 (Pemeliharaan Terjadwal, Overhaul Turbin, dan Manajemen Lingkungan Operasional), membahas pembersihan kondensor, menara pendingin, dan bejana separator saat turnaround pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas pembersihan kondensor, menara pendingin, dan bejana separator saat turnaround pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2863,7 +2863,7 @@
 <details>
 <summary><h3>C. Teknologi Abasi Gas H2S Operasional (Stretford, LO-CAT, dan Bio-Desulfurisasi)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 17 (Pemeliharaan Terjadwal, Overhaul Turbin, dan Manajemen Lingkungan Operasional), membahas teknologi abasi gas h2s operasional (stretford, lo-cat, dan bio-desulfurisasi) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas teknologi abasi gas h2s operasional (stretford, lo-cat, dan bio-desulfurisasi) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2896,7 +2896,7 @@
 <details>
 <summary><h3>D. Neraca Reinjeksi Kondensat Berlebih dan Pengendalian Kualitas Air Limbah</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 17 (Pemeliharaan Terjadwal, Overhaul Turbin, dan Manajemen Lingkungan Operasional), membahas neraca reinjeksi kondensat berlebih dan pengendalian kualitas air limbah pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas neraca reinjeksi kondensat berlebih dan pengendalian kualitas air limbah pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2910,10 +2910,10 @@
 <p>m_kond_tot (kg/s): total uap terkondensasi; E_evap (kg/s): evaporasi menara; m_reinj_kond (kg/s): laju kondensat menuju sumur reinjeksi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Hitung surplus reinjeksi: m_reinj_kond = m_kond_tot - E_evap - D_drift; persentase reinjeksi = (m_reinj_kond / m_kond_tot) * 100%.</p>
+<p>(1) Gabungkan aliran excess condensate dan blowdown menara: m_reinj_kond = m_kond_tot - E_evap - D_drift; (2) Hitung fraksi reinjeksi terhadap aliran uap total; (3) Terapkan filtrasi mekanis hingga partikel < 10 mikrometer sebelum pompa injeksi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada unit 55 MW dengan total aliran uap 110,0 kg/s, kondensat terkumpul mencapai 110,0 kg/s. Menara pendingin menguapkan E_evap = 74,0 kg/s (sekitar 67,3%). Sisa air sebesar m_reinj_kond = 110,0 - 74,0 = 36,0 kg/s (32,73% dari aliran uap) dipompa ke sumur reinjeksi kondensat setelah disaring hingga ukuran partikel < 10–25 mikrometer. Latihan: bagaimana perubahan musim hujan (suhu bola basah lebih rendah) memengaruhi rasio evaporasi vs reinjeksi?</p>
+<p>Pada unit 55 MW dengan aliran uap 110,0 kg/s, evaporasi menara mencapai E_evap = 74,0 kg/s (67,27%), menyisakan aliran gabungan excess condensate dan blowdown m_reinj_kond = 110,0 - 74,0 = 36,0 kg/s (32,73%). Jika sumur juga menerima brine separator 180,0 kg/s, total beban injeksi mencapai 216,0 kg/s; aliran kondensat disaring hingga TSS < 10 mikrometer dengan pompa berkapasitas 130 m3/jam. Latihan: bagaimana perubahan musim hujan (suhu bola basah lebih rendah) memengaruhi rasio evaporasi vs reinjeksi?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas pengelolaan fisik kondensat dan blowdown permukaan; tidak membahas desain hidrogeologi sumur injeksi.</p>
@@ -2929,7 +2929,7 @@
 <details>
 <summary><h3>E. Pemantauan Kebisingan, Stabilitas Lereng Area Pabrik, dan Keberlanjutan Aset</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 17 (Pemeliharaan Terjadwal, Overhaul Turbin, dan Manajemen Lingkungan Operasional), membahas pemantauan kebisingan, stabilitas lereng area pabrik, dan keberlanjutan aset pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Membahas pemantauan kebisingan, stabilitas lereng area pabrik, dan keberlanjutan aset pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2969,7 +2969,7 @@
 <details>
 <summary><h3>A. Lapangan Uap Kering (Dry Steam) Jawa Barat: Kamojang dan Darajat</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas lapangan uap kering (dry steam) jawa barat: kamojang dan darajat pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas lapangan uap kering (dry steam) jawa barat: kamojang dan darajat pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -2983,7 +2983,7 @@
 <p>Dry Steam Field: lapangan dominasi uap; NCG_Kamojang (~1,7% massa uap); P_Darajat_U3 (120 MW single-cylinder/double-flow).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Bandingkan kebutuhan uap spesifik unit dry steam (~6,8–7,4 kg/s per MW pada tekanan masuk 6–7 bar abs) dengan tekanan kondensor lokal di dataran tinggi Garut (~1.500 m mdpl).</p>
+<p>(1) Hitung kebutuhan uap spesifik unit dry steam (~6,8–7,4 kg/s per MW pada 6–7 bar abs); (2) Koreksi tekanan kondensor terhadap ketinggian lokasi (~1.500 m mdpl); (3) Evaluasi keandalan pasokan uap kering terhadap kadar NCG.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Pada total kapasitas terpasang 8 lapangan utama Indonesia (Salak 377 MW + Sarulla 330 MW + Darajat 270 MW + Kamojang 235 MW + Wayang Windu 227 MW + Ulubelu 220 MW + Sorik Marapi 200 MW + Lahendong 120,5 MW), jumlah kapasitas 8 klaster besar ini mencapai 1.979,5 MW. Kamojang (235 MW) dan Darajat (270 MW) sendiri menyumbang 505 MW murni dari teknologi dry steam. Latihan: hitung porsi persentase armada dry steam terhadap 1.979,5 MW tersebut.</p>
@@ -3002,7 +3002,7 @@
 <details>
 <summary><h3>B. Lapangan Dominasi Air Kapasitas Besar di Jawa: Gunung Salak, Wayang Windu, Dieng, dan Patuha</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas lapangan dominasi air kapasitas besar di jawa: gunung salak, wayang windu, dieng, dan patuha pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas lapangan dominasi air kapasitas besar di jawa: gunung salak, wayang windu, dieng, dan patuha pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3016,7 +3016,7 @@
 <p>Salak (377 MW); Wayang Windu (227 MW); Dieng (60 MW); Patuha (55 MW); Scaling_index: SSI > 1 pada brine Dieng.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Evaluasi pemilihan konfigurasi turbin unit tunggal >110 MW (Wayang Windu) yang menekan biaya spesifik per MW namun menuntut keandalan jalur uap dan gardu induk 150 kV ganda.</p>
+<p>(1) Bandingkan kapasitas unit tunggal besar (>110 MW) vs blok modular 55 MW; (2) Evaluasi risiko kerak silika-sulfida terhadap tekanan flasher; (3) Verifikasi keandalan jalur evakuasi 150 kV.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Jika sebuah unit 110 MW di Wayang Windu beroperasi dengan faktor kapasitas 93%, produksi energinya mencapai 110 * 8.760 * 0,93 = 896.148 MWh/tahun—setara dua unit 55 MW namun dengan satu rangkaian menara pendingin dan sistem GSU terpusat. Sebaliknya, di Dieng, pengendalian suhu flasher dan pembersihan berkala kerak silika-sulfida menjadi kunci menjaga ketersediaan di atas 85–90%. Latihan: jelaskan trade-off antara membangun 1x110 MW vs 2x55 MW terhadap keandalan sistem Jawa-Bali.</p>
@@ -3035,7 +3035,7 @@
 <details>
 <summary><h3>C. Klaster PLTP Sumatra: Ulubelu, Sarulla (Hybrid Flash-ORC), Muara Laboh, dan Sorik Marapi</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas klaster pltp sumatra: ulubelu, sarulla (hybrid flash-orc), muara laboh, dan sorik marapi pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas klaster pltp sumatra: ulubelu, sarulla (hybrid flash-orc), muara laboh, dan sorik marapi pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3049,10 +3049,10 @@
 <p>GCCU: Geothermal Combined Cycle Unit (Flash + ORC); Sarulla (3x110 MW = 330 MW); Ulubelu (4x55 MW = 220 MW).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada skema GCCU Sarulla, uap tekanan tinggi menggerakkan turbin backpressure uap, lalu panas laten uap buang serta panas sensibel brine dimanfaatkan oleh unit ORC tertutup sehingga menaikkan pemanfaatan eksergi dan menghilangkan masalah emisi NCG bebas.</p>
+<p>(1) Ekspansikan uap HP pada turbin backpressure; (2) Alirkan uap buang dan brine panas ke vaporizer-preheater ORC tertutup; (3) Injeksikan 100% kondensat dan brine sisa kembali ke reservoir.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Di Sarulla, setiap blok 110 MW menggabungkan turbin uap dan beberapa unit bottoming ORC secara terintegrasi, mengekstrak energi hingga suhu brine mendekati batas aman silika sebelum reinjeksi penuh 100% tanpa menara pendingin berlebih. Sementara di Ulubelu, standardisasi 4 unit identik x 55 MW mempermudah penyediaan suku cadang rotor dan pompa antar-unit. Latihan: sebutkan dua keuntungan teknis standardisasi blok 55 MW dibanding desain unit berbeda-beda.</p>
+<p>Di Sarulla (3 x 110 MW = 330 MW), setiap blok 110 MW memadukan ~55 MW turbin uap (50%) dengan ~55 MW unit bottoming ORC (50%, atau ~165 MW porsi ORC dari 330 MW total), mengekstrak energi hingga suhu brine mendekati batas aman silika sebelum reinjeksi penuh 100%. Sementara di Ulubelu, standardisasi 4 unit identik x 55 MW mempermudah penyediaan suku cadang rotor dan pompa antar-unit. Latihan: sebutkan dua keuntungan teknis standardisasi blok 55 MW dibanding desain unit berbeda-beda.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Membahas konfigurasi teknis pembangkit Sumatra; tidak membahas struktur konsorsium pemegang saham.</p>
@@ -3068,7 +3068,7 @@
 <details>
 <summary><h3>D. PLTP Kawasan Timur Indonesia: Lahendong dan Pembangkit Skala Kecil (Ulumbu, Sokoria, Mataloko)</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas pltp kawasan timur indonesia: lahendong dan pembangkit skala kecil (ulumbu, sokoria, mataloko) pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas pltp kawasan timur indonesia: lahendong dan pembangkit skala kecil (ulumbu, sokoria, mataloko) pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3082,7 +3082,7 @@
 <p>Lahendong (120,5 MW); Ulumbu (10 MW); Sokoria (5 MW); Mataloko (2,5 MW); Isolated Grid: jaringan kelistrikan pulau kecil.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada jaringan kecil berkapasitas total < 100 MW, satu unit PLTP 20 MW menyumbang >20% pasokan sehingga trip mendadak unit tersebut dapat memicu pelepasan beban otomatis (Under-Frequency Load Shedding / UFLS) di PLN.</p>
+<p>(1) Hitung rasio kontingensi N-1 unit PLTP terbesar terhadap beban sistem terisolasi; (2) Koordinasikan droop governor dengan UFLS PLN; (3) Terapkan material tahan korosi asam pada fluida pH rendah.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Di sistem Flores yang dipasok PLTP Ulumbu (10 MW) bersama PLTD lokal, kehilangan 1 unit PLTP 2,5 MW secara mendadak saat beban malam 35 MW langsung memicu defisit daya 7,1%, sehingga PLTD dan skema UFLS harus merespons dalam hitungan detik agar sistem tidak padam total. Latihan: jelaskan mengapa unit ORC modular atau wellhead kecil sangat cocok untuk pulau terpencil di Indonesia Timur.</p>
@@ -3101,7 +3101,7 @@
 <details>
 <summary><h3>E. Sintesis Pelajaran Rekayasa Armada PLTP Indonesia dan Jembatan ke Buku 11</h3></summary>
 
-<p><em>Konteks bab:</em> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas sintesis pelajaran rekayasa armada pltp indonesia dan jembatan ke buku 11 pada sistem permukaan PLTP.</p>
+<p><strong>Catatan:</strong> Bagian dari Bab 18 (Studi Kasus PLTP PLN dan IPP di Indonesia (Kamojang, Salak, Darajat, Wayang Windu, Ulubelu, Sarulla, Lahendong, Dieng, Muara Laboh)), membahas sintesis pelajaran rekayasa armada pltp indonesia dan jembatan ke buku 11 pada sistem permukaan PLTP.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3115,7 +3115,7 @@
 <p>Brine Heat Recovery: pemanfaatan panas sisa brine eksisting dengan ORC; Life Extension: perpanjangan umur aset >25 tahun.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Audit berkala terhadap neraca energi, SSI reinjeksi, dan beban parasit setiap unit menjadi dasar rekomendasi proyek retrofitting bottoming ORC tanpa perlu mengebor sumur produksi baru.</p>
+<p>(1) Audit neraca energi, beban parasit, dan suhu brine keluar separator; (2) Cek batas SSI reinjeksi terhadap penurunan suhu; (3) Rancang integrasi bottoming ORC atau wellhead modular.</p>
 
 <h4>Contoh & latihan</h4>
 <p>Penambahan unit bottoming ORC berkapasitas 6–10 MW pada brine buangan bersuhu 160 derajat C di sebuah PLTP single-flash eksisting 55 MW mampu menambah kapasitas pembangkit 11–18% dengan jejak lingkungan tambahan yang minimal karena memanfaatkan sumur dan jalur reinjeksi yang sudah ada. Latihan: rangkum tiga prioritas audit teknis sebelum memutuskan pemasangan bottoming ORC di PLTP lama.</p>
