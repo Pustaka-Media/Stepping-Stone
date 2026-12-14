@@ -65,21 +65,48 @@ def get_diff_range() -> tuple[str, str]:
     return "HEAD~1", "HEAD"
 
 
+def is_allowed_target(raw_path: str) -> bool:
+    """Hanya menerima blueprint Markdown di Bidang 11 Pendidikan atau 12 Psikologi."""
+    candidate = Path(raw_path)
+    if candidate.is_absolute() or candidate.suffix.lower() != ".md":
+        return False
+    try:
+        resolved = candidate.resolve(strict=True)
+        relative = resolved.relative_to(Path.cwd().resolve())
+    except (OSError, ValueError):
+        return False
+    parts = relative.parts
+    return (
+        len(parts) >= 3
+        and parts[0] == "BLUEPRINT_PRODUKSI_EBOOK"
+        and parts[1] in {"11. PENDIDIKAN", "12. PSIKOLOGI"}
+        and resolved.is_file()
+    )
+
+
 def find_target_files() -> list[str]:
     manual = os.environ.get("INPUT_FILE_PATH", "").strip()
     if manual:
-        return [manual]
+        if not is_allowed_target(manual):
+            raise ValueError(
+                "Target manual ditolak. Auditor hanya menerima berkas .md "
+                "di BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/ atau "
+                "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/."
+            )
+        return [Path(manual).as_posix()]
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        raise ValueError("workflow_dispatch wajib menyertakan input file_path yang valid.")
+
     base_ref, head_ref = get_diff_range()
     rc, out = run_cmd(["git", "diff", "--name-only", base_ref, head_ref])
-    if rc == 0 and out:
-        return [
-            f.strip()
-            for f in out.splitlines()
-            if f.strip().startswith("BLUEPRINT_PRODUKSI_EBOOK/")
-            and f.strip().endswith(".md")
-            and Path(f.strip()).exists()
-        ]
-    return []
+    if rc != 0:
+        raise RuntimeError(f"Gagal menentukan berkas berubah ({base_ref}..{head_ref}): {out}")
+    targets = []
+    for line in out.splitlines():
+        candidate = line.strip()
+        if candidate and is_allowed_target(candidate):
+            targets.append(Path(candidate).as_posix())
+    return sorted(set(targets))
 
 
 def build_generation_config(model_id: str, use_thinking: bool) -> dict:
@@ -161,22 +188,43 @@ def main() -> int:
         return 1
     models = resolve_models()
     print(f"Urutan rotasi key ({len(keys)} key, mulai dari {keys[0][0]}), prioritas model: {models}")
-    targets = find_target_files()
+    try:
+        targets = find_target_files()
+    except (OSError, RuntimeError, ValueError) as exc:
+        print(f"ERROR validasi target Auditor: {exc}", file=sys.stderr)
+        return 1
     if not targets:
-        print("Tidak ada berkas BLUEPRINT_PRODUKSI_EBOOK/*.md yang berubah untuk diaudit.")
-        return 0
-    panduan = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md").read_text(encoding="utf-8", errors="replace")
+        print(
+            "ERROR: Tidak ada target Bidang 11/12 yang valid untuk diaudit. "
+            "Eksekusi ditolak agar kondisi kosong tidak dianggap LULUS.",
+            file=sys.stderr,
+        )
+        return 1
+    panduan_path = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md")
+    if not panduan_path.is_file():
+        print(f"ERROR: Panduan audit tidak ditemukan: {panduan_path}", file=sys.stderr)
+        return 1
+    panduan = panduan_path.read_text(encoding="utf-8", errors="replace")
     reports: list[str] = []
-    for idx, target in enumerate(targets[:3]):
+    audit_failed = False
+    for idx, target in enumerate(targets):
         file_keys = keys[idx % len(keys):] + keys[:idx % len(keys)]
         rc_py, audit_py_out = run_cmd([
             "python3", ".github/workflows/audit_blueprint.py", target,
             "--gerbang", "--config", ".github/workflows/audit_rules.json",
         ])
         base_ref, head_ref = get_diff_range()
-        _, diff_out = run_cmd(["git", "diff", base_ref, head_ref, "--", target])
+        diff_rc, diff_out = run_cmd(["git", "diff", base_ref, head_ref, "--", target])
+        if diff_rc != 0:
+            raise RuntimeError(f"Gagal membaca diff untuk {target}: {diff_out}")
+        if rc_py != 0:
+            audit_failed = True
+            print(f"[GAGAL] Audit mesin menolak {target} (exit {rc_py}).", file=sys.stderr)
+        if not audit_py_out.strip():
+            audit_failed = True
+            audit_py_out = "ERROR: audit_blueprint.py tidak menghasilkan laporan."
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
-        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 220.000 karakter dan terpotong.]" if len(full_text) > 220000 else ""
+        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 400.000 karakter dan terpotong.]" if len(full_text) > 400000 else ""
         prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
 
@@ -193,12 +241,12 @@ Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objekt
 
 ### 3. Perubahan Terbaru (`git diff`)
 ```diff
-{diff_out[:45000]}
+{diff_out[:100000]}
 ```
 
 ### 4. Isi Lengkap Berkas Target
 ```markdown
-{full_text[:220000]}
+{full_text[:400000]}
 ```{trunc_note}
 
 ### Tugas Audit Wajib (Tiga Lensa + Kepatuhan Panduan)
@@ -218,6 +266,20 @@ Lalu sajikan:
 2. Daftar temuan spesifik per subbab (jika ada, sertakan kode subbab + cacat + saran perbaikan konkret).
 3. Catatan verifikasi sumber utama."""
         review, used_key, used_model = call_gemini(prompt, file_keys, models)
+        first_line = review.splitlines()[0].strip() if review.splitlines() else ""
+        valid_pass = "PUTUSAN AUDIT: LULUS (SIAP PRODUKSI)"
+        valid_revise = "PUTUSAN AUDIT: PERLU REVISI"
+        if first_line not in {valid_pass, valid_revise}:
+            audit_failed = True
+            review = (
+                "PUTUSAN AUDIT: PERLU REVISI\n\n"
+                "ERROR VALIDASI OUTPUT: Auditor AI tidak mengawali laporan dengan "
+                "putusan yang diwajibkan. Respons asli disertakan untuk pemeriksaan.\n\n"
+                + (review or "[Respons AI kosong]")
+            )
+            print(f"[GAGAL] Format putusan AI tidak valid untuk {target}.", file=sys.stderr)
+        elif first_line == valid_revise:
+            audit_failed = True
         section = (
             f"## Audit AI (`{used_model}` · `{used_key}`) — `{target}`\n\n"
             f"<details><summary>Hasil audit_blueprint.py (exit {rc_py})</summary>\n\n"
@@ -235,6 +297,14 @@ Lalu sajikan:
         with open(summary_path, "a", encoding="utf-8") as fh:
             fh.write(final_report + "\n")
     print(final_report)
+    if audit_failed:
+        print(
+            "AUDIT GAGAL: setidaknya satu target ditolak oleh audit mesin/AI "
+            "atau menghasilkan keluaran yang tidak valid.",
+            file=sys.stderr,
+        )
+        return 1
+    print(f"AUDIT LULUS: {len(targets)} berkas Bidang 11/12 telah diaudit dan seluruh putusan AI LULUS.")
     return 0
 
 
