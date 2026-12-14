@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 06</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Bilangan Bulat dan Garis Bilangan" membahas secara sistematis himpunan bilangan bulat (&Zopf;), konstruksi garis bilangan satu dimensi, relasi urutan dan pengurutan, lawan serta nilai mutlak, keempat operasi aritmetika bertanda (+, &minus;, &times;, &divide;), urutan operasi bertanda, persamaan nilai mutlak sederhana, jarak dua bilangan, serta penerapan terstruktur pada suhu, ketinggian, utang-tabungan, diagnosis kesalahan lazim, dan soal cerita integratif dalam 18 bab. Buku lain dalam rumpun <em>02. Sistem Bilangan &amp; Penulisan</em> &mdash; Buku 07 ("Membaca dan Menulis Bilangan Besar"), Buku 08 ("Bilangan Negatif dalam Kehidupan"), dan Buku 09 ("Romawi, Babilonia, dan Cara Lain Menulis Bilangan") &mdash; membahas cakupannya masing-masing dan tidak diulang di sini. Pembahasan pecahan, desimal, dan aljabar simbolik lanjut berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Bilangan Bulat dan Garis Bilangan" membahas secara sistematis himpunan bilangan bulat (&Zopf;), konstruksi garis bilangan satu dimensi, relasi urutan dan pengurutan, lawan serta nilai mutlak, keempat operasi aritmetika bertanda (+, &minus;, &times;, &divide;), urutan operasi bertanda, persamaan nilai mutlak sederhana, jarak dua bilangan, serta penerapan terstruktur pada suhu, ketinggian, utang-tabungan, diagnosis kesalahan lazim, dan soal cerita integratif dalam 18 bab. Buku lain dalam rumpun <em>02. Sistem Bilangan &amp; Penulisan</em> &mdash; Buku 07 ("Membaca dan Menulis Bilangan Besar"), Buku 08 ("Bilangan Negatif dalam Kehidupan"), dan Buku 09 ("Romawi, Babilonia, dan Cara Lain Menulis Bilangan") &mdash; membahas cakupannya masing-masing dan tidak diulang di sini. Secara khusus, Bab 14&ndash;15 di buku ini membatasi konteks suhu, elevasi, dan saldo pada latihan penerapan operasi aritmetika bilangan bulat dasar, sedangkan pendalaman konteks kehidupan nyata lainnya (seperti penanggalan SM/M, skor olahraga, lintang/bujur, serta studi kasus literasi bilangan negatif) menjadi cakupan Buku 08. Pembahasan pecahan, desimal, dan aljabar simbolik lanjut berada di luar cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti Bilangan Bulat</h2></summary>
@@ -163,11 +163,11 @@
   <details>
   <summary><h3>D. Membandingkan Hasil Ekspresi Sederhana dan Nilai Lawan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyederhanakan bentuk lawan atau nilai mutlak sederhana terlebih dahulu sebelum menetapkan tanda ketaksamaan.</p>
-  <h4>Poin bahasan</h4><p>Ekspresi seperti −(−a) atau nilai mutlak sederhana harus dievaluasi nilainya sebelum dibandingkan dengan bilangan lain.</p>
+  <h4>Tujuan</h4><p>Menyederhanakan bentuk lawan atau tanda ganda terlebih dahulu sebelum menetapkan tanda ketaksamaan.</p>
+  <h4>Poin bahasan</h4><p>Ekspresi lawan bertingkat seperti −(−a) dan −(+a) harus dievaluasi nilainya terlebih dahulu sebelum dibandingkan dengan bilangan lain.</p>
   <h4>Definisi &amp; notasi</h4><p>Evaluasi ruas kiri dan ruas kanan menjadi bentuk bulat tunggal p dan q, lalu terapkan relasi trikotomi p &lt; q, p = q, atau p &gt; q.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur dua tahap: (1) Sederhanakan tanda ganda atau operasi tunggal pada masing-masing ruas; (2) Bandingkan kedua bilangan bulat hasil penyederhanaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan −(−8) dengan −10. Ruas kiri −(−8) = 8, sedangkan ruas kanan −10; karena 8 &gt; −10, maka −(−8) &gt; −10. Bandingkan −(+15) dan −15: keduanya bernilai −15 sehingga sama (=). Latihan: Bandingkan −(−12) dengan −(−(−12)), serta −9 dengan −|−11|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan −(−8) dengan −10. Ruas kiri −(−8) = 8, sedangkan ruas kanan −10; karena 8 &gt; −10, maka −(−8) &gt; −10. Bandingkan −(+15) dan −15: keduanya bernilai −15 sehingga sama (=). Latihan: Bandingkan −(−12) dengan −(−(−12)), serta −9 dengan −(+11).</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada tanda ganda dan ekspresi satu langkah; perbandingan hasil operasi campuran dibahas di Bab 11.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan materi lawan dari 1.C dengan simbol ketaksamaan 3.B dan menyiapkan aplikasi kontekstual di 3.E. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1.</p>
   </details>
@@ -216,7 +216,7 @@
   <h4>Poin bahasan</h4><p>Dalam daftar terurut non-turun (a₁ ≤ a₂ ≤ ... ≤ aₙ), bilangan bernilai sama ditempatkan berdampingan setelah seluruh ekspresi tanda disederhanakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Sederhanakan setiap entri (misal −(−5) = 5, −(+5) = −5) sebelum melakukan pengelompokan Z⁻, 0, dan Z⁺.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) Evaluasi setiap entri ke bentuk bilangan bulat baku; (2) Gunakan metode pemisahan tanda (4.A atau 4.B); (3) Pertahankan seluruh elemen duplikat pada posisi bersebelahan dan kembalikan ke bentuk penulisan awal jika diminta.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Urutkan naik {−(−4), −7, −(+4), 0, 4, −1}. Nilai bakunya adalah {4, −7, −4, 0, 4, −1}. Urutan naik: −7, −(+4), −1, 0, 4, −(−4). Latihan: Urutkan turun {−|−8|, −(−8), −8, 0, −(+3)}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Urutkan naik {−(−4), −7, −(+4), 0, 4, −1}. Nilai bakunya adalah {4, −7, −4, 0, 4, −1}. Urutan naik: −7, −(+4), −1, 0, 4, −(−4). Latihan: Urutkan turun {−(−(−8)), −(−8), −8, 0, −(+3)}.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup ekspresi penjumlahan/perkalian bertanda; evaluasi operasi hitung dilakukan di Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan keterampilan penyederhanaan tanda 3.D dengan teknik pengurutan 4.A–4.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.1.</p>
   </details>
@@ -806,7 +806,7 @@
   <h4>Definisi &amp; notasi</h4><p>T_akhir = T_awal + Σ(ΔT_naik) − Σ(ΔT_turun).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung suhu: (1) Catat suhu awal bertanda; (2) Tambahkan kenaikan dan kurangkan penurunan secara berurutan atau kelompokkan; (3) Baca hasil akhir beserta tanda (+) atau (−) terhadap 0°C.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Daging dikeluarkan dari freezer bersuhu −16°C. Tiap 10 menit suhunya naik 3°C. Setelah 50 menit (5 interval), total kenaikan = 5 × 3 = +15°C, sehingga suhu daging menjadi −16 + 15 = −1°C (masih di bawah titik beku). Latihan: Suhu puncak gunung pada pagi hari −3°C, siang hari naik 11°C, lalu malam hari turun 14°C; tentukan suhu malam hari.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada skala Celcius bilangan bulat; konversi antarskala (Fahrenheit/Kelvin) berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada skala Celcius bilangan bulat untuk latihan operasi aritmetika dasar; konversi antarskala (Fahrenheit/Kelvin) serta konteks kehidupan nyata lanjutan dibahas terpisah di Buku 08.</p>
   <h4>Keterkaitan</h4><p>Menerapkan garis vertikal Bab 2 dan operasi campuran Bab 8 pada termometer untuk 14.B. Rujukan: Kemendikbudristek, Matematika SMP/MTs Kelas VII (2022), Bab 1.</p>
   </details>
   <details>
@@ -866,7 +866,7 @@
   <h4>Definisi &amp; notasi</h4><p>Saldo bersih = Total aset/pemasukan (+) + Total utang/pengeluaran (−).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pencatatan: (1) Tetapkan saldo awal bertanda (+ untuk surplus, − untuk utang); (2) Ubah setiap setoran menjadi +k dan setiap penarikan/tagihan menjadi −k; (3) Jumlahkan untuk memperoleh saldo akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saldo rekening awal Rp250.000 (+250 dalam ribuan), lalu terjadi penarikan otomatis tagihan Rp320.000 (−320). Saldo bersih = 250 + (−320) = −70 (defisit Rp70.000). Latihan: Jika saldo awal tercatat −Rp150.000 lalu disetor Rp400.000, berapakah saldo akhirnya?</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas pencatatan integer sederhana; perhitungan bunga persentase dan cicilan dibahas pada cabang Matematika Keuangan.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas pencatatan integer sederhana untuk latihan operasi dasar Bab 15; studi kasus literasi keuangan lanjutan menjadi cakupan Buku 08, sedangkan bunga persentase dan cicilan dibahas di Matematika Keuangan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan konsep bilangan bertanda Bab 1 dan penjumlahan Bab 6 ke literasi keuangan dasar untuk 15.B. Rujukan: Marecek et al., Prealgebra 2e (OpenStax, 2020), §3.2.</p>
   </details>
   <details>
