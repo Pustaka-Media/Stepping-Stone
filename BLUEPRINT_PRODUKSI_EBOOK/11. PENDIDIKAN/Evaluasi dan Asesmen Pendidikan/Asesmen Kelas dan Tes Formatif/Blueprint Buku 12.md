@@ -8,28 +8,27 @@
 <li>3. Memilih format kuis sesuai konstruk dan konteks kelas (5 subbab)</li>
 <li>4. Merancang butir pilihan ganda yang diagnostik (6 subbab)</li>
 <li>5. Merancang respons terbuka dan tugas kinerja singkat (5 subbab)</li>
-<li>6. Menyusun paket kuis dan bank butir yang terkelola (5 subbab)</li>
-<li>7. Menjaga validitas, keadilan, dan aksesibilitas kuis (6 subbab)</li>
-<li>8. Menyelenggarakan kuis formatif dalam pembelajaran (5 subbab)</li>
-<li>9. Memilih teknologi kuis digital secara bertanggung jawab (6 subbab)</li>
-<li>10. Mengolah hasil kuis menjadi umpan balik yang dapat ditindaklanjuti (5 subbab)</li>
+<li>6. Menyusun paket kuis dan bank butir yang terkelola (6 subbab)</li>
+<li>7. Menjaga validitas, keadilan, dan aksesibilitas kuis (5 subbab)</li>
+<li>8. Menyelenggarakan kuis formatif dalam pembelajaran (6 subbab)</li>
+<li>9. Memilih teknologi kuis digital secara bertanggung jawab (5 subbab)</li>
+<li>10. Mengolah hasil kuis menjadi umpan balik yang dapat ditindaklanjuti (6 subbab)</li>
 <li>11. Menganalisis butir dan pola respons secara proporsional (5 subbab)</li>
-<li>12. Mendiagnosis miskonsepsi dari pola jawaban murid (5 subbab)</li>
-<li>13. Memilih tindak lanjut instruksional berdasarkan bukti (6 subbab)</li>
-<li>14. Mengembangkan umpan balik, refleksi, dan regulasi diri murid (5 subbab)</li>
+<li>12. Mendiagnosis miskonsepsi dari pola jawaban murid (6 subbab)</li>
+<li>13. Memilih tindak lanjut instruksional berdasarkan bukti (5 subbab)</li>
+<li>14. Mengembangkan umpan balik, refleksi, dan regulasi diri murid (6 subbab)</li>
 <li>15. Menggunakan latihan pengambilan kembali dan pengulangan berjarak (5 subbab)</li>
 <li>16. Menerapkan kuis formatif pada konteks mata pelajaran (6 subbab)</li>
 <li>17. Menjamin mutu, etika, dan keberlanjutan praktik kuis (5 subbab)</li>
-<li>18. Proyek akhir: merancang dan menjalankan siklus kuis formatif (5 subbab)</li></ul>
+<li>18. Proyek akhir: merancang dan menjalankan siklus kuis formatif (6 subbab)</li></ul>
 
 <details><summary><h2>Bab 1: Kuis formatif sebagai siklus bukti dan tindak lanjut</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memosisikan kuis formatif sebagai cara mengumpulkan dan menafsirkan bukti untuk menentukan langkah belajar berikutnya. Kuis bukan penilaian sumatif, dan skor bukan tujuan akhir: nilai guna kuis tampak pada tindakan guru dan murid setelah hasilnya diperiksa.</p>
 
 <details><summary><h3>A. Batas konseptual kuis formatif</h3></summary>
-<p><strong>Catatan:</strong> Kuis disebut formatif bukan karena bentuknya singkat, melainkan karena bukti yang dihasilkannya dipakai untuk memperbaiki pembelajaran yang masih berlangsung. Guru perlu menghubungkan setiap pertanyaan dengan tujuan belajar dan kemungkinan tindak lanjut.</p>
-
+<p><strong>Catatan subbab:</strong> Kuis disebut formatif bukan karena bentuknya singkat, melainkan karena bukti yang dihasilkannya dipakai untuk memperbaiki pembelajaran yang masih berlangsung. Guru perlu menghubungkan setiap pertanyaan dengan tujuan belajar dan kemungkinan tindak lanjut.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Setelah mempelajari subbab ini, guru dapat menjelaskan perbedaan fungsi kuis formatif dan sumatif, lalu menilai sebuah contoh kuis dengan menyebutkan tujuan, bukti yang dikumpulkan, dan tindakan lanjutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -50,14 +49,12 @@
 <p>Subbab ini tidak membahas urutan rinci pengumpulan hingga penggunaan bukti; hal itu dibahas pada Bab 1, subbab B, “Siklus tujuan-bukti-interpretasi-tindakan”. Penentuan waktu kuis dibahas pada Bab 1, subbab C, “Kuis awal, sela, dan penutup pelajaran”, sedangkan konsekuensi penggunaan skor dibahas pada Bab 1, subbab D, “Risiko tinggi versus risiko rendah”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah guru telah memiliki tujuan pembelajaran yang hendak dicapai. Batas konseptual ini menjadi dasar untuk menyusun siklus kerja pada subbab berikutnya, “Siklus tujuan-bukti-interpretasi-tindakan” (Black &amp; Wiliam, 1998, 2009; Sadler, 1989).</p>
-<p><strong>Sumber:</strong> Black & Wiliam (1998; 2009); Anggraena et al. (2025); OECD (2025).</p>
 </details>
 
 <details><summary><h3>B. Siklus tujuan-bukti-interpretasi-tindakan</h3></summary>
-<p><strong>Catatan:</strong> Kuis formatif bekerja sebagai siklus: tujuan menentukan bukti yang dicari, bukti ditafsirkan terhadap tujuan, lalu interpretasi mengarahkan tindakan dan pemeriksaan ulang. Tanpa mata rantai tindakan, hasil kuis hanya menjadi catatan skor.</p>
-
+<p><strong>Catatan subbab:</strong> Kuis formatif bekerja sebagai siklus: tujuan menentukan bukti yang dicari, bukti ditafsirkan terhadap tujuan, lalu interpretasi mengarahkan tindakan dan pemeriksaan ulang. Tanpa mata rantai tindakan, hasil kuis hanya menjadi catatan skor.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyusun satu siklus formatif untuk satu tujuan pembelajaran dengan merumuskan bukti yang dicari, cara menafsirkan hasil, tindakan yang dipilih, dan cara memeriksa dampaknya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -79,14 +76,12 @@
 <p>Subbab ini tidak membahas secara rinci batas antara penggunaan formatif dan sumatif; lihat Bab 1, subbab A, “Batas konseptual kuis formatif”. Pilihan waktu pengambilan bukti dibahas pada Bab 1, subbab C, “Kuis awal, sela, dan penutup pelajaran”, sementara pembagian peran saat menafsirkan bukti dibahas pada Bab 1, subbab E, “Peran guru, murid, dan bukti belajar”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pemahaman bahwa kuis bernilai formatif karena tindak lanjutnya, sebagaimana dijelaskan pada subbab A. Siklus ini menjadi kerangka untuk memilih kapan bukti dikumpulkan pada subbab C (Black &amp; Wiliam, 2009; Anggraena et al., 2025).</p>
-<p><strong>Sumber:</strong> Black & Wiliam (1998; 2009); Anggraena et al. (2025); OECD (2025).</p>
 </details>
 
 <details><summary><h3>C. Kuis awal, sela, dan penutup pelajaran</h3></summary>
-<p><strong>Catatan:</strong> Waktu kuis menentukan jenis keputusan yang mungkin diambil. Bukti awal membantu guru mengenali pengetahuan prasyarat, bukti sela membantu menyesuaikan pengajaran saat pelajaran berlangsung, dan bukti penutup membantu merencanakan tindak lanjut setelah pelajaran.</p>
-
+<p><strong>Catatan subbab:</strong> Waktu kuis menentukan jenis keputusan yang mungkin diambil. Bukti awal membantu guru mengenali pengetahuan prasyarat, bukti sela membantu menyesuaikan pengajaran saat pelajaran berlangsung, dan bukti penutup membantu merencanakan tindak lanjut setelah pelajaran.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat memilih waktu kuis yang sesuai dengan keputusan pembelajaran yang hendak dibuat serta menyebutkan tindakan yang mungkin diambil dari bukti pada awal, sela, dan penutup pelajaran.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -108,14 +103,12 @@
 <p>Subbab ini tidak mengklasifikasikan konsekuensi nilai atau keputusan berdasarkan skor; hal tersebut dibahas pada Bab 1, subbab D, “Risiko tinggi versus risiko rendah”. Rancangan hubungan antara tujuan, bukti, interpretasi, dan tindakan dibahas pada Bab 1, subbab B, “Siklus tujuan-bukti-interpretasi-tindakan”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah siklus pada subbab B, khususnya keputusan yang perlu didukung bukti. Pemilihan waktu kuis juga perlu mempertimbangkan besar konsekuensi penggunaan hasil, yang dibahas pada subbab D (OECD, 2025; EEF, 2021).</p>
-<p><strong>Sumber:</strong> Black & Wiliam (1998; 2009); Anggraena et al. (2025); OECD (2025).</p>
 </details>
 
 <details><summary><h3>D. Risiko tinggi versus risiko rendah</h3></summary>
-<p><strong>Catatan:</strong> Risiko ditentukan oleh konsekuensi keputusan yang dikaitkan dengan hasil, bukan hanya oleh jumlah butir atau lamanya kuis. Kuis harian yang dipakai untuk merencanakan latihan berbeda dari kuis yang menentukan nilai akhir, kenaikan kelas, atau akses murid pada kesempatan belajar.</p>
-
+<p><strong>Catatan subbab:</strong> Risiko ditentukan oleh konsekuensi keputusan yang dikaitkan dengan hasil, bukan hanya oleh jumlah butir atau lamanya kuis. Kuis harian yang dipakai untuk merencanakan latihan berbeda dari kuis yang menentukan nilai akhir, kenaikan kelas, atau akses murid pada kesempatan belajar.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat mengklasifikasikan penggunaan kuis berdasarkan konsekuensinya, menjelaskan mengapa satu kuis singkat tidak layak menjadi dasar tunggal keputusan berisiko tinggi, dan mengusulkan penggunaan bukti yang lebih proporsional.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -137,14 +130,12 @@
 <p>Subbab ini tidak menetapkan kebijakan nilai, kelulusan, atau kenaikan kelas, dan tidak menggantikan panduan penilaian yang berlaku. Waktu pengumpulan bukti dibahas pada Bab 1, subbab C, “Kuis awal, sela, dan penutup pelajaran”; pembagian tanggung jawab dalam penggunaan bukti dibahas pada Bab 1, subbab E, “Peran guru, murid, dan bukti belajar”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengetahui kapan kuis diberikan, sebagaimana dibahas pada subbab C, dan memahami bahwa skor hanya salah satu bentuk bukti, sebagaimana dijelaskan pada subbab A. Pertimbangan risiko membantu guru menentukan cara berbagi tanggung jawab dan menggunakan hasil bersama murid pada subbab E (Black &amp; Wiliam, 1998; EEF, 2021).</p>
-<p><strong>Sumber:</strong> Black & Wiliam (1998; 2009); Anggraena et al. (2025); OECD (2025).</p>
 </details>
 
 <details><summary><h3>E. Peran guru, murid, dan bukti belajar</h3></summary>
-<p><strong>Catatan:</strong> Bukti kuis menjadi berguna ketika guru dan murid sama-sama memahami apa yang sedang dipelajari dan apa langkah berikutnya. Guru bertanggung jawab merancang pertanyaan serta menafsirkan bukti dengan hati-hati; murid menggunakan umpan balik untuk mengenali kemajuan dan mencoba strategi yang lebih tepat.</p>
-
+<p><strong>Catatan subbab:</strong> Bukti kuis menjadi berguna ketika guru dan murid sama-sama memahami apa yang sedang dipelajari dan apa langkah berikutnya. Guru bertanggung jawab merancang pertanyaan serta menafsirkan bukti dengan hati-hati; murid menggunakan umpan balik untuk mengenali kemajuan dan mencoba strategi yang lebih tepat.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat merancang satu tindak lanjut yang melibatkan peran guru dan murid, serta menggunakan respons kuis untuk menyatakan kemampuan yang sudah tampak dan langkah belajar yang perlu dilakukan berikutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -166,7 +157,6 @@
 <p>Subbab ini tidak menguraikan seluruh siklus penentuan tujuan dan interpretasi kelas; lihat Bab 1, subbab B, “Siklus tujuan-bukti-interpretasi-tindakan”. Pemilihan waktu pengumpulan respons dibahas pada Bab 1, subbab C, “Kuis awal, sela, dan penutup pelajaran”, sedangkan konsekuensi penggunaan skor dibahas pada Bab 1, subbab D, “Risiko tinggi versus risiko rendah”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah guru telah mempertimbangkan risiko penggunaan hasil pada subbab D dan memiliki kriteria yang dapat dipahami murid. Peran bersama ini melengkapi siklus pada subbab B: bukti ditafsirkan, ditindaklanjuti, lalu diperiksa kembali melalui respons murid dan umpan balik yang terarah (Sadler, 1989; Hattie &amp; Timperley, 2007; EEF, 2021).</p>
-<p><strong>Sumber:</strong> Black & Wiliam (1998; 2009); Anggraena et al. (2025); OECD (2025).</p>
 </details>
 </details>
 
@@ -174,10 +164,10 @@
 <p><strong>Catatan:</strong> Bab ini memandu guru mengubah tujuan pembelajaran menjadi bukti yang dapat dikumpulkan melalui kuis formatif. Hasil kuis digunakan untuk menyesuaikan pembelajaran, bukan untuk menentukan rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Membaca CP, TP, dan alur tujuan pembelajaran</h3></summary>
-<p><strong>Catatan:</strong> Gunakan dokumen kurikulum dan perencanaan satuan pendidikan yang berlaku; contoh di bawah merupakan ilustrasi, bukan kutipan CP resmi. Rujukan: Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</p>
+<p><strong>Catatan subbab:</strong> Gunakan dokumen kurikulum dan perencanaan satuan pendidikan yang berlaku; contoh di bawah merupakan ilustrasi, bukan kutipan CP resmi. Rujukan: Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Setelah membaca dokumen CP, TP, dan alur tujuan pembelajaran (ATP), guru dapat memilih satu TP sasaran serta mencatat materi dan bukti belajar yang selaras dengannya.</p>
 
 <h4>Poin bahasan</h4>
@@ -202,14 +192,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Gunakan keputusan pemilihan kuis dari Bab 1 sebagai prasyarat, lalu teruskan TP sasaran ke subbab B untuk merumuskan bukti dan kriteria keberhasilan.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>B. Merumuskan hasil teramati dan kriteria keberhasilan</h3></summary>
-<p><strong>Catatan:</strong> Nyatakan apa yang akan dilakukan peserta didik dan bukti minimum yang menunjukkan kemajuan; kriteria harus sesuai dengan tujuan, bukan dianggap sebagai ambang universal. Rujukan: Sadler (1989), Hattie &amp; Timperley (2007), dan EEF (2021).</p>
+<p><strong>Catatan subbab:</strong> Nyatakan apa yang akan dilakukan peserta didik dan bukti minimum yang menunjukkan kemajuan; kriteria harus sesuai dengan tujuan, bukan dianggap sebagai ambang universal. Rujukan: Sadler (1989), Hattie &amp; Timperley (2007), dan EEF (2021).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menulis hasil belajar sebagai tindakan yang dapat diamati dan menetapkan kriteria keberhasilan yang bisa diperiksa pada respons kuis.</p>
 
 <h4>Poin bahasan</h4>
@@ -234,14 +223,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Gunakan TP yang dipilih pada subbab A sebagai prasyarat, lalu bawa hasil teramati dan kriteria ini ke subbab C untuk memetakan konsep serta ke subbab D untuk menyusun kisi-kisi.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>C. Memetakan konsep, miskonsepsi, dan prasyarat</h3></summary>
-<p><strong>Catatan:</strong> Peta ini membantu memilih bukti yang dapat membedakan pemahaman dari pola kesalahan; satu jawaban salah saja tidak cukup untuk menetapkan miskonsepsi. Rujukan: Black &amp; Wiliam (1998) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Peta ini membantu memilih bukti yang dapat membedakan pemahaman dari pola kesalahan; satu jawaban salah saja tidak cukup untuk menetapkan miskonsepsi. Rujukan: Black &amp; Wiliam (1998) dan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyusun peta singkat konsep, prasyarat, dan kemungkinan miskonsepsi untuk satu TP, lalu menentukan respons kuis yang dapat memeriksa hubungan tersebut.</p>
 
 <h4>Poin bahasan</h4>
@@ -266,14 +254,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Gunakan hasil teramati dan kriteria dari subbab B sebagai prasyarat; peta konsep ini menjadi dasar sebaran materi dalam subbab D dan analisis respons di Bab 5.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>D. Menyusun kisi-kisi kuis yang proporsional</h3></summary>
-<p><strong>Catatan:</strong> Kisi-kisi menjaga keterwakilan TP dan materi dalam batas waktu kuis; pembagian butir perlu ditinjau kembali agar tidak sekadar mengikuti hitungan bobot. Rujukan: Haladyna, Downing, &amp; Rodriguez (2002) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Kisi-kisi menjaga keterwakilan TP dan materi dalam batas waktu kuis; pembagian butir perlu ditinjau kembali agar tidak sekadar mengikuti hitungan bobot. Rujukan: Haladyna, Downing, &amp; Rodriguez (2002) dan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat membuat kisi-kisi yang menyebut TP, bukti atau materi, tuntutan respons, dan jumlah butir, lalu memeriksa cakupan serta keseimbangannya.</p>
 
 <h4>Poin bahasan</h4>
@@ -298,14 +285,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Peta konsep dan kemungkinan miskonsepsi pada subbab C menjadi prasyarat alokasi; kisi-kisi yang selesai diteruskan ke Bab 3 untuk penulisan butir dan Bab 4 untuk administrasi.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>E. Menetapkan keputusan instruksional sebelum kuis</h3></summary>
-<p><strong>Catatan:</strong> Tentukan terlebih dahulu bagaimana bukti kuis akan mengubah langkah mengajar, termasuk dukungan bagi peserta didik yang belum mencapai kriteria; jangan mengubah hasil kuis formatif menjadi penentu rapor atau kelulusan. Rujukan: Black &amp; Wiliam (2009), Shute (2008), dan OECD (2025).</p>
+<p><strong>Catatan subbab:</strong> Tentukan terlebih dahulu bagaimana bukti kuis akan mengubah langkah mengajar, termasuk dukungan bagi peserta didik yang belum mencapai kriteria; jangan mengubah hasil kuis formatif menjadi penentu rapor atau kelulusan. Rujukan: Black &amp; Wiliam (2009), Shute (2008), dan OECD (2025).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menuliskan aturan keputusan sebelum kuis yang menghubungkan hasil terhadap kriteria dengan tindakan pembelajaran berikutnya.</p>
 
 <h4>Poin bahasan</h4>
@@ -330,31 +316,52 @@
 
 <h4>Keterkaitan</h4>
 <p>Kriteria pada subbab B dan kisi-kisi pada subbab D menjadi prasyarat; keputusan ini memandu administrasi di Bab 4 serta analisis dan tindak lanjut di Bab 5.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
-</details>
-<details><summary><h3>F. Menetapkan ambang keputusan berbasis kriteria, bukan angka universal</h3></summary>
-<p><strong>Catatan subbab:</strong> Ambang keputusan adalah aturan untuk menafsirkan bukti kuis berdasarkan tujuan pembelajaran dan kriteria yang ditetapkan, bukan batas nilai yang berlaku untuk semua kelas.</p>
-<p><strong>Brief:</strong> Rumuskan kriteria keberhasilan sebelum kuis digunakan, tentukan bukti minimum untuk menyatakan tujuan tercapai, lalu tetapkan tindak lanjut yang sesuai dengan hasilnya.</p>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
+<details><summary><h3>F. Memeriksa keterukuran indikator sebelum kuis</h3></summary>
+<p><strong>Catatan subbab:</strong> Subbab ini membantu guru mengaudit apakah indikator sudah menyebutkan bukti belajar yang dapat diamati sebelum butir kuis disusun. Contoh dan angka di bawah merupakan ilustrasi rancangan, bukan laporan hasil penelitian.</p>
+<p><strong>Brief:</strong></p>
+
 <h4>Tujuan</h4>
-<p>Membantu guru menetapkan keputusan yang selaras dengan tujuan pembelajaran dan bukti yang dikumpulkan. Dengan begitu, hasil kuis digunakan untuk menentukan langkah belajar berikutnya, bukan sekadar dibandingkan dengan angka umum.</p>
+<ul>
+<li>Memeriksa apakah indikator menyatakan perilaku atau hasil belajar yang dapat diamati, materi yang dinilai, kondisi pengerjaan, dan kriteria keberhasilan.</li>
+<li>Memastikan setiap indikator memiliki bukti yang dapat diminta melalui kuis, tanpa menganggap keterukuran redaksi sebagai bukti bahwa kuis sudah valid atau adil.</li>
+</ul>
+
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uraikan tujuan pembelajaran menjadi kriteria yang dapat diamati pada jawaban siswa.</li>
-<li>Tentukan sebelum kuis kriteria mana yang wajib terpenuhi dan bukti apa yang menunjukkan ketercapaian.</li>
-<li>Sesuaikan keputusan dan tindak lanjut dengan pola bukti, bukan hanya skor total.</li>
+<li>Ganti kata yang sulit diamati secara langsung, seperti “memahami” atau “mengetahui”, dengan tindakan yang dapat diperiksa, misalnya “menghitung”, “mengelompokkan”, atau “menjelaskan dengan alasan”.</li>
+<li>Periksa keselarasan antara indikator dan bukti yang direncanakan: isi soal harus mewakili materi dan proses berpikir yang diminta indikator, bukan sekadar memuat kata yang sama. Mutu penulisan butir tetap perlu ditelaah tersendiri (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</li>
+<li>Tetapkan kriteria keberhasilan sebelum kuis. Kriteria harus sesuai dengan tujuan pembelajaran dan bukti yang mungkin dikumpulkan; jangan menetapkan ambang setelah melihat jawaban siswa.</li>
 </ul>
+
 <h4>Definisi &amp; notasi</h4>
-<p>Ambang berbasis kriteria ialah aturan lokal untuk memutuskan apakah bukti siswa cukup memenuhi tujuan tertentu; misalkan <em>k</em><sub>i</sub> bernilai 1 jika kriteria ke-<em>i</em> terpenuhi dan 0 jika belum, sedangkan <em>K</em> = Σ<em>k</em><sub>i</sub> menyatakan jumlah kriteria yang terpenuhi.</p>
+<p><strong>Indikator terukur</strong> adalah pernyataan yang memungkinkan guru mengenali bukti belajar melalui jawaban atau tindakan siswa dalam kondisi yang dinyatakan. Untuk audit sederhana, gunakan empat unsur: <em>O</em> = tindakan yang dapat diamati; <em>M</em> = materi atau kemampuan yang dituju; <em>S</em> = situasi atau kondisi pengerjaan; dan <em>B</em> = batas keberhasilan.</p>
+<p>Tandai setiap unsur dengan 1 jika tertulis jelas dan 0 jika belum jelas. Unsur yang tidak relevan untuk suatu indikator boleh dijelaskan alasannya, bukan diisi sekadar agar skor tampak lengkap. Notasi ini adalah daftar periksa praktis, bukan skala baku atau ukuran validitas.</p>
+
 <h4>Rumus &amp; prosedur</h4>
-<p>Tetapkan tujuan, turunkan kriteria teramati, tandai kriteria yang wajib, lalu rumuskan aturan keputusan: lanjut jika jumlah kriteria terpenuhi mencapai batas yang ditetapkan dan semua kriteria wajib terpenuhi; selain itu, berikan tindak lanjut yang sesuai. Batas tersebut harus dibenarkan oleh tujuan dan mutu bukti, bukan dianggap sebagai angka universal.</p>
+<p>Untuk indikator yang memerlukan keempat unsur, hitung kelengkapan redaksi dengan rumus: <em>K = (O + M + S + B) / 4 × 100%</em>. Untuk cakupan indikator dalam rancangan kuis, gunakan: <em>C = jumlah indikator yang memiliki setidaknya satu butir selaras / jumlah seluruh indikator × 100%</em>. Kedua angka hanya membantu menemukan bagian yang perlu ditinjau; nilai 100% tidak membuktikan bahwa kuis bermutu.</p>
+<ul>
+<li>Tandai O, M, S, dan B pada setiap indikator; lingkari kata yang maknanya belum dapat dibuktikan melalui jawaban atau tindakan siswa.</li>
+<li>Rumuskan atau perjelas indikator, lalu petakan setiap butir yang direncanakan ke indikator tersebut. Tinjau juga apakah tingkat tuntutan soal sesuai dengan tindakan dalam indikator.</li>
+<li>Revisi indikator atau rancangan butir jika ada unsur yang kabur, indikator tanpa bukti, atau butir yang mengukur materi lain. Prinsip asesmen formatif menempatkan bukti belajar sebagai dasar untuk menentukan langkah berikutnya, bukan sekadar menghasilkan skor (Black &amp; Wiliam, 2009; Sadler, 1989).</li>
+</ul>
+
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas V, kuis pecahan dinilai dengan empat kriteria berbobot sama, masing-masing 2 poin; guru menetapkan aturan lokal bahwa minimal 3 dari 4 kriteria harus terpenuhi, termasuk kriteria wajib berupa penjelasan penyebut sama. Siswa memenuhi kriteria 1, 2, dan penjelasan wajib, tetapi belum memenuhi kriteria 3: skornya 6/8 dan keputusannya lanjut ke latihan berikutnya karena memenuhi aturan kriteria.</p>
-<p>Latihan: siswa lain memenuhi tiga kriteria, tetapi belum memenuhi kriteria wajib berupa penjelasan; apa keputusannya? Kunci: berikan tindak lanjut pada penjelasan penyebut sama karena kriteria wajib belum terpenuhi, meskipun tiga kriteria lainnya tercapai.</p>
+<p>Di sebuah kelas V SD negeri di Kabupaten Sleman, guru merencanakan kuis tentang konversi satuan panjang untuk 32 siswa. Redaksi awal, “Siswa memahami satuan panjang,” belum menunjukkan tindakan, kondisi, atau kriteria yang dapat diperiksa. Guru memperbaikinya menjadi: “Diberi 4 soal konversi dalam konteks benda di sekolah, siswa mengubah ukuran antara meter dan sentimeter dengan benar pada sedikitnya 3 soal.” Pada indikator ini, O = mengubah ukuran; M = meter dan sentimeter; S = 4 soal dalam konteks benda di sekolah; B = sedikitnya 3 benar. Maka <em>K = (1 + 1 + 1 + 1) / 4 × 100% = 100%</em>.</p>
+<p>Guru merencanakan empat butir: pita 250 cm menjadi meter (2,5 m); papan 3 m 40 cm menjadi sentimeter (340 cm); tali 4,2 m menjadi sentimeter (420 cm); dan lorong 675 cm menjadi meter dan sentimeter (6 m 75 cm). Keempat butir dipetakan ke satu indikator, sehingga <em>C = 1/1 × 100% = 100%</em>. Ini hanya menunjukkan indikator telah terwakili dalam rancangan; guru masih perlu menelaah ketepatan kunci, kejelasan bahasa, dan kesesuaian tuntutan soal sebelum kuis digunakan.</p>
+<ul>
+<li><strong>Latihan:</strong> Di kelas IV, indikator awal berbunyi “Siswa memahami pecahan”. Guru akan memberi lima gambar dengan bagian yang diarsir dan menetapkan keberhasilan jika sedikitnya empat jawaban benar. Tulis indikator yang lebih terukur. Jika seorang siswa menjawab benar 4 dari 5 gambar, apakah ia memenuhi kriteria?</li>
+<li><strong>Kunci:</strong> Contoh jawaban: “Diberi lima gambar yang menunjukkan bagian sama besar, siswa menuliskan pecahan yang mewakili bagian diarsir dengan benar pada sedikitnya empat gambar.” Siswa tersebut memenuhi kriteria karena memperoleh 4 dari 5 jawaban benar, tepat pada batas yang ditetapkan.</li>
+</ul>
+
 <h4>Batas Cakupan</h4>
-<p>Subbab F dalam Bab 2 membahas keputusan formatif dari bukti kuis untuk tujuan yang sedang dipelajari, bukan penetapan standar nilai rapor atau kelulusan. Contoh angka di sini hanya aturan lokal untuk tujuan tersebut, bukan patokan bagi kelas atau mata pelajaran lain.</p>
+<ul>
+<li>Subbab F melengkapi, bukan mengulang, Subbab A–E: fokusnya adalah audit keterukuran dan pemetaan indikator ke bukti sebelum kuis. Pembahasan tentang penetapan tujuan, pemilihan bentuk kuis, penyusunan butir secara lengkap, atau penafsiran skor tetap mengikuti subbab yang secara khusus membahas hal-hal tersebut.</li>
+<li>Subbab ini tidak menetapkan ambang keberhasilan universal, menguji validitas instrumen secara menyeluruh, atau membahas tindakan pembelajaran setelah hasil kuis diperoleh. Peninjauan mutu butir, bukti validitas, keadilan, dan tindak lanjut memerlukan pembahasan tersendiri.</li>
+</ul>
+
 <h4>Keterkaitan</h4>
-<p>Dalam Bab 2 buku <em>Kuis Formatif: Memilih dan Menindaklanjuti</em>, subbab F menghubungkan bukti dari kuis dengan keputusan tentang ketercapaian tujuan. Ambang menunjukkan siapa yang memerlukan tindak lanjut; pilihan tindak lanjut tetap perlu disesuaikan dengan kriteria yang belum terpenuhi.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); Sadler (1989).</p>
+<p>Prasyaratnya ialah tujuan dan fokus pembelajaran yang telah ditetapkan pada bagian Bab 2 sebelumnya; guru menggunakan fokus itu untuk menilai apakah indikator cukup spesifik, bukan menggantinya dengan tujuan baru. Setelah indikator lolos audit, lanjutkan ke subbab Bab 2 tentang pemilihan atau penyusunan kuis untuk merancang butir yang selaras, lalu ke subbab tentang penggunaan hasil untuk menentukan tindak lanjut. Kerangka pembelajaran dan asesmen dapat dirujuk pada Anggraena et al. (2025) dan OECD (2025); prinsip penggunaan bukti serta umpan balik formatif pada Black &amp; Wiliam (2009), Sadler (1989), Hattie &amp; Timperley (2007), EEF (2021), dan Shute (2008); penulisan butir pada Haladyna et al. (2002); standar asesmen pada AERA, APA, &amp; NCME (2014); serta strategi belajar pada Dunlosky et al. (2013). Rujukan tersebut memberi landasan untuk menimbang keselarasan indikator, bukti, dan tindak lanjut, bukan hasil penelitian yang diklaim oleh contoh di subbab ini.</p>
 </details>
 </details>
 
@@ -364,10 +371,10 @@
 
 <details>
 <summary><h3>A. Pilihan ganda, jawaban singkat, benar-salah, dan menjodohkan</h3></summary>
-<p><strong>Catatan:</strong> Format dipilih agar jawaban murid memberi bukti yang dapat ditafsirkan sesuai tujuan belajar. Pedoman penulisan butir merujuk Haladyna, Downing, &amp; Rodriguez (2002) serta AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Format dipilih agar jawaban murid memberi bukti yang dapat ditafsirkan sesuai tujuan belajar. Pedoman penulisan butir merujuk Haladyna, Downing, &amp; Rodriguez (2002) serta AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Pembaca dapat memilih satu dari empat format untuk mengukur sasaran belajar tertentu dan menetapkan kunci atau aturan skornya.</p>
 
 <h4>Poin bahasan</h4>
@@ -392,15 +399,14 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah sasaran belajar dan bukti yang ingin diperiksa; lanjutkan dengan mencocokkan format terhadap proses berpikir pada subbab B, lalu rencanakan administrasi pada subbab C atau D dan beban pada subbab E.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Haladyna, Downing, & Rodriguez (2002).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>B. Memilih format berdasarkan proses berpikir</h3></summary>
-<p><strong>Catatan:</strong> Format tidak otomatis menentukan tingkat proses berpikir: pilihan ganda dapat meminta penerapan, sementara jawaban singkat dapat hanya meminta ingatan. Pertimbangan ini sejalan dengan Black &amp; Wiliam (1998) dan prinsip belajar melalui pengambilan kembali informasi oleh Roediger &amp; Karpicke (2006).</p>
+<p><strong>Catatan subbab:</strong> Format tidak otomatis menentukan tingkat proses berpikir: pilihan ganda dapat meminta penerapan, sementara jawaban singkat dapat hanya meminta ingatan. Pertimbangan ini sejalan dengan Black &amp; Wiliam (1998) dan prinsip belajar melalui pengambilan kembali informasi oleh Roediger &amp; Karpicke (2006).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Pembaca dapat membedakan bukti untuk mengingat, menjelaskan, menerapkan, dan memberi alasan, lalu memilih tugas yang meminta proses yang dituju.</p>
 
 <h4>Poin bahasan</h4>
@@ -425,15 +431,14 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah sasaran belajar yang menyatakan apa yang perlu dipikirkan atau dilakukan murid; lanjutkan dengan memilih bentuk tugas pada subbab A, lalu tentukan cara seluruh kelas merespons pada subbab C atau D.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Haladyna, Downing, & Rodriguez (2002).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>C. Kuis lisan dan respons seluruh kelas</h3></summary>
-<p><strong>Catatan:</strong> Respons serentak membantu guru melihat pemahaman lebih luas daripada bertanya hanya kepada sukarelawan, tetapi tetap perlu memberi waktu berpikir dan akses respons yang setara. Pertimbangan ini sejalan dengan Anggraena et al. (2025) dan OECD (2025).</p>
+<p><strong>Catatan subbab:</strong> Respons serentak membantu guru melihat pemahaman lebih luas daripada bertanya hanya kepada sukarelawan, tetapi tetap perlu memberi waktu berpikir dan akses respons yang setara. Pertimbangan ini sejalan dengan Anggraena et al. (2025) dan OECD (2025).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Pembaca dapat merancang satu cara respons lisan atau serentak yang memungkinkan guru memeriksa bukti belajar dari seluruh murid yang hadir.</p>
 
 <h4>Poin bahasan</h4>
@@ -458,15 +463,14 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah sasaran dan bentuk respons yang dipilih pada subbab A atau B; lanjutkan dengan memilih media yang tersedia pada subbab D serta mengatur jumlah butir dan durasi pada subbab E.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Haladyna, Downing, & Rodriguez (2002).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>D. Kuis digital, kertas, dan cara berbiaya rendah</h3></summary>
-<p><strong>Catatan:</strong> Pilihan media perlu mempertimbangkan tujuan kuis, akses murid, kelancaran pelaksanaan, dan cara guru akan membaca respons. Rancangan yang peka konteks kelas selaras dengan Anggraena et al. (2025) dan prinsip penggunaan asesmen yang layak dalam AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Pilihan media perlu mempertimbangkan tujuan kuis, akses murid, kelancaran pelaksanaan, dan cara guru akan membaca respons. Rancangan yang peka konteks kelas selaras dengan Anggraena et al. (2025) dan prinsip penggunaan asesmen yang layak dalam AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Pembaca dapat memilih cara digital, kertas, atau berbiaya rendah serta membedakan jawaban yang salah dari respons yang tidak terkumpul.</p>
 
 <h4>Poin bahasan</h4>
@@ -491,15 +495,14 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah sasaran dan format yang ditentukan pada subbab A dan B; lanjutkan dengan memastikan cara respons serentak atau alternatif pada subbab C serta menguji beban pelaksanaan pada subbab E.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Haladyna, Downing, & Rodriguez (2002).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>E. Menentukan jumlah butir, durasi, dan beban murid</h3></summary>
-<p><strong>Catatan:</strong> Jumlah butir dan durasi disesuaikan dengan bukti yang dibutuhkan, keterbacaan tugas, serta kondisi murid; tidak ada angka universal yang tepat untuk semua kuis formatif. Perencanaan ini berkaitan dengan mutu umpan balik dan penggunaannya untuk pembelajaran (EEF, 2021; Shute, 2008).</p>
+<p><strong>Catatan subbab:</strong> Jumlah butir dan durasi disesuaikan dengan bukti yang dibutuhkan, keterbacaan tugas, serta kondisi murid; tidak ada angka universal yang tepat untuk semua kuis formatif. Perencanaan ini berkaitan dengan mutu umpan balik dan penggunaannya untuk pembelajaran (EEF, 2021; Shute, 2008).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Pembaca dapat menetapkan rancangan awal jumlah butir dan durasi, lalu menggunakan data penyelesaian kelas untuk memperbaiki beban kuis.</p>
 
 <h4>Poin bahasan</h4>
@@ -524,17 +527,16 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah format dan media yang dipilih pada subbab A dan D; lanjutkan dengan mengadministrasikan kuis melalui cara yang sesuai pada subbab C atau D, lalu gunakan respons yang terkumpul untuk menyesuaikan pembelajaran.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Haladyna, Downing, & Rodriguez (2002).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 </details>
 
 <details><summary><h2>Bab 4: Merancang butir pilihan ganda yang diagnostik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memandu penyusunan butir yang mengungkap pemahaman dan kemungkinan miskonsepsi, bukan sekadar menghasilkan skor. Kuis formatif digunakan untuk menyesuaikan pembelajaran, bukan untuk menentukan rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Menulis pokok soal yang fokus dan mandiri</h3></summary>
-<p><strong>Catatan:</strong> Pokok soal menyatakan satu tugas yang jelas dan memuat informasi yang diperlukan agar siswa dapat menjawab tanpa menebak maksud penulis.</p>
+<p><strong>Catatan subbab:</strong> Pokok soal menyatakan satu tugas yang jelas dan memuat informasi yang diperlukan agar siswa dapat menjawab tanpa menebak maksud penulis.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menyunting satu pokok soal agar mengukur satu sasaran belajar dan dapat dipahami tanpa bergantung pada opsi.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -553,13 +555,12 @@
 <p>Penetapan kompetensi dan pemilihan format dibahas pada bab pemilihan kuis, subbab mencocokkan tujuan dengan bukti belajar. Analisis pola jawaban dan tindak lanjut pembelajaran dibahas pada bab analisis respons dan bab tindak lanjut.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah sasaran belajar dan bukti keberhasilan yang sudah ditetapkan pada tahap perencanaan kuis. Pokok soal yang fokus menjadi dasar untuk menyusun distraktor pada subbab B dan menelaah butir pada subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
 </details>
 
 <details><summary><h3>B. Menyusun opsi dan distraktor berbasis miskonsepsi</h3></summary>
-<p><strong>Catatan:</strong> Opsi yang dirancang dengan sengaja membantu guru melihat strategi keliru yang mungkin mendasari jawaban, tanpa menganggap satu pilihan salah sebagai bukti pasti tentang pemikiran siswa.</p>
+<p><strong>Catatan subbab:</strong> Opsi yang dirancang dengan sengaja membantu guru melihat strategi keliru yang mungkin mendasari jawaban, tanpa menganggap satu pilihan salah sebagai bukti pasti tentang pemikiran siswa.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menyusun satu kunci dan sekurang-kurangnya dua distraktor yang masing-masing berhubungan dengan kesalahan atau miskonsepsi yang masuk akal.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -578,13 +579,12 @@
 <p>Penetapan tujuan dan bentuk kuis berada pada bab pemilihan kuis; penafsiran pola pilihan siswa setelah kuis berada pada bab analisis respons. Subbab ini tidak menetapkan kesimpulan tentang pemahaman siswa hanya dari satu distraktor yang dipilih.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah sasaran belajar serta contoh kesalahan yang ditemukan dari pekerjaan atau diskusi siswa. Sesudah opsi disusun, periksa petunjuk dan ambiguitas pada subbab C, lalu telaah respons pada subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
 </details>
 
 <details><summary><h3>C. Menghindari petunjuk jawaban dan ambiguitas</h3></summary>
-<p><strong>Catatan:</strong> Butir yang baik tidak memberi keuntungan kepada siswa melalui ciri bentuk opsi dan tidak membuka lebih dari satu penafsiran yang wajar.</p>
+<p><strong>Catatan subbab:</strong> Butir yang baik tidak memberi keuntungan kepada siswa melalui ciri bentuk opsi dan tidak membuka lebih dari satu penafsiran yang wajar.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menemukan dan memperbaiki sedikitnya dua petunjuk jawaban atau sumber ambiguitas dalam satu butir pilihan ganda.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -603,13 +603,12 @@
 <p>Pemilihan media, tata letak, dan tata cara penyampaian kuis dibahas pada bab administrasi kuis, bukan pada penyuntingan bahasa butir di sini. Penafsiran pola respons untuk merencanakan pengajaran dibahas pada bab analisis dan tindak lanjut.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pokok soal serta opsi awal yang sudah disusun pada subbab A dan B. Setelah petunjuk dan ambiguitas diperiksa, subbab D membantu menilai apakah konteks juga menambahkan tuntutan yang tidak relevan.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
 </details>
 
 <details><summary><h3>D. Menggunakan konteks lokal tanpa mengukur hal yang tidak relevan</h3></summary>
-<p><strong>Catatan:</strong> Konteks dekat dengan kehidupan siswa dapat membuat tugas lebih bermakna, tetapi tidak boleh menjadikan pengetahuan atau pengalaman di luar sasaran sebagai syarat untuk menjawab.</p>
+<p><strong>Catatan subbab:</strong> Konteks dekat dengan kehidupan siswa dapat membuat tugas lebih bermakna, tetapi tidak boleh menjadikan pengetahuan atau pengalaman di luar sasaran sebagai syarat untuk menjawab.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menilai satu konteks butir dan menghapus unsur yang menambah tuntutan bahasa, pengetahuan, atau pengalaman yang tidak diperlukan oleh sasaran belajar.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -628,13 +627,12 @@
 <p>Pemilihan tujuan dan format kuis dibahas pada bab perencanaan, subbab mencocokkan bukti dengan sasaran belajar. Akses perangkat, keterbacaan media, dan kondisi pelaksanaan dibahas pada bab administrasi kuis.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah sasaran belajar dan karakteristik bahasa siswa yang dipertimbangkan saat merencanakan kuis. Setelah konteks dipilih, uji kemungkinan petunjuk atau tafsir ganda pada subbab C dan bawa butir ke telaah pada subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
 </details>
 
 <details><summary><h3>E. Menelaah dan merevisi butir pilihan ganda</h3></summary>
-<p><strong>Catatan:</strong> Penelaahan menggabungkan pemeriksaan kesesuaian isi, bahasa, kunci, dan respons siswa; temuan dipakai untuk merevisi butir dan merencanakan tindak lanjut belajar.</p>
+<p><strong>Catatan subbab:</strong> Penelaahan menggabungkan pemeriksaan kesesuaian isi, bahasa, kunci, dan respons siswa; temuan dipakai untuk merevisi butir dan merencanakan tindak lanjut belajar.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menggunakan daftar periksa dan data respons sederhana untuk mengusulkan revisi yang terkait dengan masalah butir, tanpa menganggap satu pola pilihan sebagai diagnosis pasti.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -653,31 +651,45 @@
 <p>Penghitungan dan interpretasi analisis respons yang lebih luas dibahas pada bab analisis hasil kuis; penyusunan umpan balik dan kegiatan perbaikan dibahas pada bab tindak lanjut. Subbab ini berfokus pada keputusan revisi butir, bukan penetapan nilai rapor atau kelulusan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah butir yang telah disusun pada subbab A–D dan sasaran belajar dari perencanaan kuis. Hasil telaah diteruskan ke bab administrasi untuk penggunaan yang sesuai, lalu ke bab analisis respons dan tindak lanjut pembelajaran.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
 </details>
-<details><summary><h3>F. Melakukan telaah sejawat dan uji coba kognitif sebelum kuis</h3></summary>
-<p><strong>Catatan subbab:</strong> Telaah sejawat dan uji coba kognitif membantu menemukan masalah pada butir sebelum kuis digunakan, tetapi tidak dengan sendirinya membuktikan validitas kuis.</p>
-<p><strong>Brief:</strong> Minta sejawat menelaah keselarasan, kejelasan, dan potensi bias setiap butir; lalu uji pemahaman calon peserta didik melalui pertanyaan tentang cara mereka menafsirkan dan menjawab butir.</p>
+<details><summary><h3>F. Menguji butir melalui telaah sejawat dan uji coba terbatas</h3></summary>
+<p><strong>Catatan subbab:</strong> Subbab ini membahas pemeriksaan draf butir oleh sejawat dan pengumpulan bukti awal melalui uji coba terbatas. Angka uji coba membantu guru menemukan hal yang perlu diperiksa, tetapi bukan bukti tunggal bahwa suatu butir sudah valid atau layak digunakan dalam semua konteks.</p>
+<p><strong>Brief:</strong></p>
+
 <h4>Tujuan</h4>
-<p>Menemukan ketidakselarasan, ambiguitas, atau hambatan pemahaman sebelum kuis diberikan. Hasil telaah menjadi dasar revisi, bukan pengganti penilaian profesional guru.</p>
+<p>Guru mampu merencanakan telaah sejawat, mengujicobakan butir dalam kondisi pembelajaran yang wajar, lalu menggunakan tanggapan siswa dan ringkasan respons untuk memutuskan apakah butir dipertahankan, direvisi, atau tidak digunakan.</p>
+<p>Pemeriksaan diarahkan pada keselarasan dengan tujuan belajar, kejelasan bahasa dan kunci, kewajaran pilihan jawaban, keterjangkauan bagi siswa, serta potensi bias. Penilaian mutu perlu mempertimbangkan tujuan dan konteks penggunaan, sejalan dengan panduan penulisan butir dan standar asesmen (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</p>
+
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sejawat memeriksa kesesuaian butir dengan tujuan belajar dan materi yang diajarkan.</li>
-<li>Penelaah memeriksa kejelasan bahasa, ketepatan kunci, serta kewajaran pengecoh.</li>
-<li>Uji coba kognitif menelusuri bagaimana peserta didik memahami pertanyaan dan memilih jawaban.</li>
+<li>Mintalah sejawat menelaah butir secara mandiri sebelum berdiskusi. Gunakan kriteria yang sama: apakah butir mengukur tujuan yang ditetapkan, hanya memiliki satu jawaban terbaik, menggunakan bahasa yang dipahami siswa, dan tidak memuat petunjuk tak sengaja atau konteks yang tidak relevan.</li>
+<li>Dalam uji coba terbatas, catat jawaban setiap pilihan, pertanyaan atau kebingungan siswa, serta waktu pengerjaan. Sampaikan bahwa uji coba bertujuan memperbaiki butir, bukan memberi nilai; hindari mencatat identitas siswa dalam berkas analisis yang dibagikan.</li>
+<li>Gabungkan temuan kualitatif dan kuantitatif. Pilihan jawaban yang jarang dipilih atau pola respons yang tidak diharapkan menjadi alasan untuk memeriksa kembali butir, bukan alasan otomatis untuk menghapusnya. Catat bukti, keputusan, dan alasan revisi agar prosesnya dapat ditelusuri.</li>
 </ul>
+
 <h4>Definisi &amp; notasi</h4>
-<p>Telaah sejawat adalah pemeriksaan butir oleh rekan yang memahami tujuan pembelajaran dan materi; uji coba kognitif adalah penelusuran proses pemahaman calon peserta didik melalui penjelasan lisan atau pertanyaan tindak lanjut. Notasi <em>N</em> menyatakan jumlah penilaian yang dibandingkan dan <em>A</em> jumlah penilaian yang disepakati.</p>
+<p><strong>Uji coba terbatas</strong> adalah penggunaan awal butir pada kelompok siswa yang sesuai dengan sasaran pembelajaran untuk menemukan masalah praktis dan memperoleh gambaran respons. <strong>Telaah sejawat</strong> adalah pemeriksaan terstruktur oleh guru atau rekan yang memahami tujuan belajar, materi, dan karakteristik siswa; hasilnya merupakan masukan profesional, bukan jaminan mutu.</p>
+<p>Untuk butir pilihan ganda, <em>p</em> adalah proporsi siswa yang menjawab benar: banyaknya jawaban benar dibagi banyaknya respons sah. Nilai <em>p</em> yang lebih tinggi berarti butir lebih banyak dijawab benar dalam kelompok tersebut. Indeks pembeda sederhana, <em>D</em>, adalah proporsi benar pada kelompok skor tinggi dikurangi proporsi benar pada kelompok skor rendah. Tetapkan cara membentuk kelompok sebelum analisis, dan bila memungkinkan tentukan kelompok berdasarkan skor total yang tidak memasukkan butir yang sedang diperiksa. Kedua angka ini hanya deskripsi respons kelompok uji coba; hasil dari kelompok kecil dapat berubah dan tidak cukup untuk menyimpulkan mutu butir secara umum.</p>
+
 <h4>Rumus &amp; prosedur</h4>
-<p>Persentase kesepakatan sederhana = <em>A</em> ÷ <em>N</em> × 100%; angka ini membantu merangkum kesepakatan, tetapi bukan bukti tunggal mutu atau validitas. Minta sejawat menilai butir secara mandiri, bahas perbedaan, uji beberapa butir kepada calon peserta didik dengan pertanyaan seperti “Apa maksud pertanyaan ini?”, lalu catat dan revisi masalah yang ditemukan.</p>
+<p>Gunakan rumus <em>p = C/N</em>, dengan <em>C</em> jumlah respons benar dan <em>N</em> jumlah respons sah. Untuk kelompok atas dan bawah yang berukuran sama, gunakan <em>D = (C<sub>atas</sub>/n<sub>atas</sub>) − (C<sub>bawah</sub>/n<sub>bawah</sub>)</em>. Nilai <em>D</em> negatif menandakan bahwa kelompok bawah lebih banyak menjawab benar pada butir itu; periksa kemungkinan salah kunci, salah skor, ambiguitas, atau ketidaksesuaian materi sebelum menarik kesimpulan.</p>
+<ul>
+<li>Pastikan butir, kunci, tujuan belajar, dan kriteria telaah selaras; minta dua atau lebih sejawat menandai masalah secara terpisah, lalu sepakati revisi dan alasannya.</li>
+<li>Ujicobakan versi revisi kepada kelompok kecil yang mewakili sasaran kelas. Berikan petunjuk dan waktu yang wajar, kumpulkan respons tanpa memberi petunjuk jawaban, lalu catat komentar atau hambatan pengerjaan.</li>
+<li>Periksa respons per pilihan, hitung <em>p</em> dan, bila jumlah serta susunan peserta memungkinkan, <em>D</em>. Putuskan untuk mempertahankan sementara, merevisi dan menguji ulang, atau tidak menggunakan butir; jangan menetapkan ambang universal tanpa mempertimbangkan tujuan, isi, dan ukuran kelompok.</li>
+</ul>
+
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas VIII SMP di Yogyakarta, dua guru menelaah 10 butir dan sepakat pada 8 penilaian, sehingga kesepakatan sederhana ialah 8 ÷ 10 × 100% = 80%; dalam uji coba kepada 6 siswa, 2 siswa salah memahami istilah “pola bilangan”, sehingga istilah itu perlu diperjelas. Jawaban tindak lanjut: revisi istilah tersebut, lalu uji kembali butir yang telah diperbaiki.</p>
-<p><strong>Latihan:</strong> Dua penelaah membandingkan 12 penilaian dan sepakat pada 9; berapa persentase kesepakatannya? <strong>Kunci:</strong> 9 ÷ 12 × 100% = 75%.</p>
+<p><strong>Contoh ilustratif:</strong> Tiga guru menelaah butir kelas VIII SMP tentang perbandingan senilai. Mereka menyarankan agar kondisi harga per buku tetap dinyatakan jelas. Setelah direvisi, butir berbunyi: “Empat buku tulis berharga Rp12.000. Jika harga setiap buku sama, berapa harga 7 buku?” Kunci: Rp21.000. Dalam uji coba pada 30 siswa, 21 menjawab benar, sehingga <em>p = 21/30 = 0,70</em>. Dari 8 siswa dengan skor total tertinggi, 7 benar; dari 8 siswa dengan skor total terendah, 3 benar. Maka <em>D = 7/8 − 3/8 = 0,50</em>. Sembilan jawaban salah tersebar pada tiga pengecoh masing-masing 4, 3, dan 2 siswa. Hasil ini mendukung keputusan untuk mempertahankan butir sementara, sambil menelaah pengecoh dan mengujinya kembali; hasil satu kelas bukan bukti final bahwa butir bebas masalah.</p>
+<p><strong>Latihan baru:</strong> Pada uji coba butir lain di kelas VII SMP, 16 dari 24 siswa menjawab benar. Kelompok atas dan bawah masing-masing terdiri atas 6 siswa; yang menjawab benar berturut-turut 5 dan 2 siswa. Hitung <em>p</em> dan <em>D</em>, lalu tentukan langkah yang wajar. <strong>Kunci:</strong> <em>p = 16/24 ≈ 0,67</em>; <em>D = 5/6 − 2/6 = 0,50</em>. Butir dapat dipertahankan sementara, tetapi guru tetap memeriksa isi, kunci, dan pilihan jawaban serta tidak menggeneralisasi hasil dari kelompok kecil ini.</p>
+
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas pemeriksaan butir sebelum kuis digunakan, bukan analisis hasil untuk menentukan tindak lanjut pembelajaran; pembahasan tindak lanjut ditempatkan pada Bab 5.</p>
+<p>Subbab F menggunakan tujuan belajar dan draf butir yang telah disiapkan pada subbab A–E, khususnya bagian yang membahas penetapan tujuan atau kriteria dan penyusunan butir. F tidak mengulang cara merumuskan tujuan, membuat kisi-kisi, atau memilih format kuis; fokusnya ialah menelaah dan mengumpulkan bukti awal atas butir yang sudah dirancang.</p>
+<p>F juga tidak menetapkan validitas, reliabilitas, atau tingkat kesulitan populasi berdasarkan satu uji coba kecil. Penetapan nilai siswa, diagnosis kebutuhan tiap individu, dan pemilihan tindak lanjut pembelajaran tetap memerlukan pertimbangan serta pembahasan tersendiri; respons kelompok uji coba bukan pengganti keputusan tersebut.</p>
+
 <h4>Keterkaitan</h4>
-<p>Langkah ini menindaklanjuti penyusunan butir pada Bab 4 subbab E dan menyiapkan kuis yang lebih jelas untuk digunakan. Catatan dari telaah dan uji coba dapat membantu guru menafsirkan respons serta memilih tindak lanjut pada Bab 5.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
+<p>Prasyaratnya adalah sasaran belajar, kriteria keberhasilan, dan draf butir dari subbab A–E. Setelah penelaahan dan uji coba, guru merevisi butir sebelum memasukkannya ke kuis; bukti respons kemudian dapat dibaca bersama pendekatan asesmen formatif dan umpan balik (Anggraena et al., 2025; Black &amp; Wiliam, 2009; OECD, 2025; EEF, 2021; Sadler, 1989; Hattie &amp; Timperley, 2007; Shute, 2008).</p>
+<p>Untuk pemakaian lanjutan, hubungkan butir yang telah diperbaiki dengan subbab Bab 4 tentang memilih dan menindaklanjuti hasil kuis, bukan dengan menganggap statistik uji coba sebagai tindak lanjut itu sendiri. Jika kuis digunakan sebagai latihan mengingat kembali, pembahasan manfaat teknik belajar tersebut berada pada ranah berbeda dari pengujian mutu butir (Dunlosky et al., 2013).</p>
 </details>
 </details>
 
@@ -685,9 +697,9 @@
 <p><strong>Catatan:</strong> Blueprint ini memusatkan rancangan pada bukti belajar yang dapat ditindaklanjuti melalui kuis formatif, bukan pada penentuan rapor atau kelulusan; rancangan perlu selaras dengan tujuan belajar dan memberi informasi yang berguna bagi guru serta peserta didik (Anggraena et al., 2025; Black &amp; Wiliam, 2009).</p>
 
 <details><summary><h3>A. Menyusun prompt respons terbuka yang terarah</h3></summary>
-<p><strong>Catatan:</strong> Prompt membatasi tugas secukupnya agar peserta didik menunjukkan bukti yang dituju tanpa diarahkan ke jawaban tertentu (Black &amp; Wiliam, 2009).</p>
+<p><strong>Catatan subbab:</strong> Prompt membatasi tugas secukupnya agar peserta didik menunjukkan bukti yang dituju tanpa diarahkan ke jawaban tertentu (Black &amp; Wiliam, 2009).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menulis satu prompt yang menyebut tindakan, konteks, dan bukti jawaban yang perlu ditampilkan peserta didik.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -705,13 +717,12 @@
 <p>Pemilihan tujuan dan format kuis dibahas di Bab 2, sedangkan penulisan butir tertutup dibahas di Bab 3; subbab ini hanya merancang prompt terbuka.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan tujuan belajar yang telah dipilih di Bab 2 sebagai prasyarat, lalu teruskan prompt terancang ini ke rubrik analitik pada subbab B.</p>
-<p><strong>Sumber:</strong> Sadler (1989); Hattie & Timperley (2007); Shute (2008).</p>
-</details>
+<p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 
 <details><summary><h3>B. Membuat rubrik analitik dan kriteria teramati</h3></summary>
-<p><strong>Catatan:</strong> Rubrik analitik memisahkan aspek mutu respons agar penilaian merujuk pada bukti yang tampak, bukan kesan umum (Sadler, 1989; AERA, APA, &amp; NCME, 2014).</p>
+<p><strong>Catatan subbab:</strong> Rubrik analitik memisahkan aspek mutu respons agar penilaian merujuk pada bukti yang tampak, bukan kesan umum (Sadler, 1989; AERA, APA, &amp; NCME, 2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat membuat rubrik dengan sedikitnya tiga kriteria teramati, rentang skor yang konsisten, dan deskripsi untuk tiap tingkat kinerja.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -729,13 +740,12 @@
 <p>Pengadministrasian dan pencatatan kuis dibahas di Bab 6; subbab ini tidak menetapkan prosedur administrasi atau mengubah skor kuis formatif menjadi dasar rapor.</p>
 <h4>Keterkaitan</h4>
 <p>Prompt pada subbab A menjadi prasyarat penentuan kriteria, sedangkan deskripsi rubrik ini digunakan untuk menyusun kunci dan variasi jawaban pada subbab C.</p>
-<p><strong>Sumber:</strong> Sadler (1989); Hattie & Timperley (2007); Shute (2008).</p>
-</details>
+<p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 
 <details><summary><h3>C. Menentukan kunci, variasi jawaban, dan bukti penalaran</h3></summary>
-<p><strong>Catatan:</strong> Kunci respons terbuka perlu membedakan inti jawaban yang benar dari variasi ungkapan atau cara bernalar yang tetap didukung bukti tugas (AERA, APA, &amp; NCME, 2014; Sadler, 1989).</p>
+<p><strong>Catatan subbab:</strong> Kunci respons terbuka perlu membedakan inti jawaban yang benar dari variasi ungkapan atau cara bernalar yang tetap didukung bukti tugas (AERA, APA, &amp; NCME, 2014; Sadler, 1989).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyusun kunci yang mencantumkan jawaban inti, variasi yang dapat diterima, dan bukti penalaran untuk pemberian skor.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -753,13 +763,12 @@
 <p>Analisis pola hasil dan tindak lanjut pembelajaran dibahas di Bab 7; subbab ini hanya menetapkan jawaban yang dapat diterima dan bukti penalarannya.</p>
 <h4>Keterkaitan</h4>
 <p>Rubrik pada subbab B menjadi prasyarat untuk menghubungkan variasi jawaban dengan skor, sedangkan peta kunci ini menjadi dasar pertanyaan alasan pada subbab D.</p>
-<p><strong>Sumber:</strong> Sadler (1989); Hattie & Timperley (2007); Shute (2008).</p>
-</details>
+<p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 
 <details><summary><h3>D. Menggunakan pertanyaan alasan untuk membuka proses berpikir</h3></summary>
-<p><strong>Catatan:</strong> Pertanyaan alasan yang netral membantu guru memperoleh bukti tentang cara peserta didik sampai pada jawaban, bukan sekadar jawaban akhir (Black &amp; Wiliam, 1998; Hattie &amp; Timperley, 2007).</p>
+<p><strong>Catatan subbab:</strong> Pertanyaan alasan yang netral membantu guru memperoleh bukti tentang cara peserta didik sampai pada jawaban, bukan sekadar jawaban akhir (Black &amp; Wiliam, 1998; Hattie &amp; Timperley, 2007).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyiapkan satu pertanyaan tindak lanjut yang meminta langkah atau bukti tanpa membocorkan strategi yang seharusnya dipilih.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -777,13 +786,12 @@
 <p>Pemberian umpan balik dan pemilihan tindak lanjut berdasarkan pola kelas dibahas di Bab 7; subbab ini berfokus pada penggalian bukti proses melalui pertanyaan.</p>
 <h4>Keterkaitan</h4>
 <p>Kunci dan bukti penalaran pada subbab C menjadi acuan untuk memilih pertanyaan, sedangkan respons yang terkumpul dapat dipakai sebagai contoh kalibrasi pada subbab E.</p>
-<p><strong>Sumber:</strong> Sadler (1989); Hattie & Timperley (2007); Shute (2008).</p>
-</details>
+<p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 
 <details><summary><h3>E. Mengalibrasi penilaian dengan contoh respons</h3></summary>
-<p><strong>Catatan:</strong> Kalibrasi membantu penilai menerapkan kriteria secara konsisten dengan membandingkan skor terhadap bukti dalam contoh respons, bukan terhadap dugaan tentang kemampuan peserta didik (AERA, APA, &amp; NCME, 2014; Sadler, 1989).</p>
+<p><strong>Catatan subbab:</strong> Kalibrasi membantu penilai menerapkan kriteria secara konsisten dengan membandingkan skor terhadap bukti dalam contoh respons, bukan terhadap dugaan tentang kemampuan peserta didik (AERA, APA, &amp; NCME, 2014; Sadler, 1989).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyepakati skor contoh dengan merujuk pada setiap kriteria rubrik dan mencatat alasan perbedaan penilaian.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -801,8 +809,7 @@
 <p>Analisis agregat hasil kuis dibahas di Bab 7, sedangkan administrasi pencatatan dibahas di Bab 6; kalibrasi ini bukan prosedur untuk menetapkan nilai rapor atau kelulusan.</p>
 <h4>Keterkaitan</h4>
 <p>Rubrik pada subbab B dan kunci pada subbab C menjadi prasyarat pemilihan contoh respons; hasil kalibrasi dapat mendukung analisis pola dan tindak lanjut di Bab 7.</p>
-<p><strong>Sumber:</strong> Sadler (1989); Hattie & Timperley (2007); Shute (2008).</p>
-</details>
+<p><strong>Sumber:</strong> Sadler (1989); Hattie &amp; Timperley (2007).</p></details>
 </details>
 
 <details>
@@ -811,9 +818,9 @@
 
 <details>
 <summary><h3>A. Menerjemahkan kisi-kisi menjadi paket kuis</h3></summary>
-<p><strong>Catatan:</strong> Kisi-kisi menghubungkan indikator pembelajaran dengan jumlah dan tuntutan butir dalam satu paket; penyusunan ini selaras dengan Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</p>
+<p><strong>Catatan subbab:</strong> Kisi-kisi menghubungkan indikator pembelajaran dengan jumlah dan tuntutan butir dalam satu paket; penyusunan ini selaras dengan Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Menghasilkan spesifikasi paket yang mencantumkan indikator, jumlah butir, tingkat kognitif, format respons, dan alokasi waktu untuk setiap bagian.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -833,14 +840,13 @@
 <p>Penulisan stem dan pilihan jawaban dibahas pada subbab “Menulis butir sesuai indikator dan tingkat kognitif”, sedangkan pemeriksaan akhir cakupan dan waktu pada subbab “Memeriksa cakupan, urutan, dan waktu pengerjaan”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan pembelajaran dan indikator yang telah ditetapkan; spesifikasi ini menjadi acuan penulisan butir pada subbab B dan audit paket pada subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>B. Menulis butir sesuai indikator dan tingkat kognitif</h3></summary>
-<p><strong>Catatan:</strong> Butir perlu meminta proses berpikir yang dinyatakan indikator, bukan sekadar memakai kata kerja yang tampak menantang; rujuk Haladyna, Downing, &amp; Rodriguez (2002) serta Shute (2008).</p>
+<p><strong>Catatan subbab:</strong> Butir perlu meminta proses berpikir yang dinyatakan indikator, bukan sekadar memakai kata kerja yang tampak menantang; rujuk Haladyna, Downing, &amp; Rodriguez (2002) serta Shute (2008).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Menulis draf butir yang memiliki indikator, tuntutan kognitif, kunci, dan alasan jawaban yang dapat diperiksa kesesuaiannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -860,14 +866,13 @@
 <p>Penetapan jumlah dan sebaran butir mengikuti subbab “Menerjemahkan kisi-kisi menjadi paket kuis”; pengarsipan atribut butir dibahas pada subbab “Menyimpan bank butir beserta metadata”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah spesifikasi indikator dan tingkat kognitif dari subbab A; draf yang lolos telaah diteruskan ke bank pada subbab C dan dapat dipilih untuk bentuk paralel pada subbab D.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>C. Menyimpan bank butir beserta metadata</h3></summary>
-<p><strong>Catatan:</strong> Bank yang terkelola menyimpan butir beserta informasi untuk menemukan, menelaah, dan memperbaruinya; tata kelola ini sejalan dengan AERA, APA, &amp; NCME (2014) dan Haladyna, Downing, &amp; Rodriguez (2002).</p>
+<p><strong>Catatan subbab:</strong> Bank yang terkelola menyimpan butir beserta informasi untuk menemukan, menelaah, dan memperbaruinya; tata kelola ini sejalan dengan AERA, APA, &amp; NCME (2014) dan Haladyna, Downing, &amp; Rodriguez (2002).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Menyusun rekaman bank yang memungkinkan guru menelusuri indikator, kunci, versi, dan status telaah setiap butir.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -888,14 +893,13 @@
 <p>Mutu isi draf dibahas pada subbab “Menulis butir sesuai indikator dan tingkat kognitif”; pemilihan dan rotasi butir dari bank dibahas pada subbab “Menyusun bentuk kuis paralel dan rotasi butir”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah draf butir yang ditelaah dari subbab B; rekaman bank yang lengkap menjadi sumber pemilihan butir pada subbab D dan memudahkan penelusuran saat audit subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>D. Menyusun bentuk kuis paralel dan rotasi butir</h3></summary>
-<p><strong>Catatan:</strong> Bentuk paralel disusun agar cakupan dan tuntutan tugas sejalan, tanpa menganggap kesamaan kisi-kisi saja membuktikan kesetaraan skor; perancangan dan dokumentasinya merujuk AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Bentuk paralel disusun agar cakupan dan tuntutan tugas sejalan, tanpa menganggap kesamaan kisi-kisi saja membuktikan kesetaraan skor; perancangan dan dokumentasinya merujuk AERA, APA, &amp; NCME (2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Menyusun beberapa bentuk kuis dengan spesifikasi indikator yang sepadan serta aturan rotasi yang dapat dilaksanakan dan dicatat.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -916,14 +920,13 @@
 <p>Spesifikasi awal paket ditetapkan pada subbab “Menerjemahkan kisi-kisi menjadi paket kuis”; pemeriksaan akhir cakupan dan waktu antarbentuk dilakukan pada subbab “Memeriksa cakupan, urutan, dan waktu pengerjaan”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kisi-kisi subbab A dan butir bermetadata lengkap dari subbab C; bentuk yang telah dicocokkan diteruskan ke pemeriksaan kesiapan administrasi pada subbab E.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>E. Memeriksa cakupan, urutan, dan waktu pengerjaan</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan akhir memastikan isi paket sesuai spesifikasi dan dapat dikerjakan dalam waktu kelas; panduan ini sejalan dengan Anggraena et al. (2025) dan OECD (2025) tentang asesmen formatif dalam pembelajaran.</p>
+<p><strong>Catatan subbab:</strong> Pemeriksaan akhir memastikan isi paket sesuai spesifikasi dan dapat dikerjakan dalam waktu kelas; panduan ini sejalan dengan Anggraena et al. (2025) dan OECD (2025) tentang asesmen formatif dalam pembelajaran.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Memastikan setiap indikator terwakili sesuai kisi-kisi dan total perkiraan waktu tidak melampaui alokasi kelas yang ditetapkan.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -943,7 +946,52 @@
 <p>Penetapan alokasi indikator dilakukan pada subbab “Menerjemahkan kisi-kisi menjadi paket kuis”, sedangkan pencocokan spesifikasi antar-bentuk dilakukan pada subbab “Menyusun bentuk kuis paralel dan rotasi butir”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kisi-kisi, butir, dan bentuk kuis yang disusun pada subbab A–D; hasil audit menjadi dasar menyiapkan administrasi kuis dan meneruskan respons siswa ke analisis serta tindak lanjut pembelajaran.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
+<p><strong>Sumber:</strong> Haladyna et al. (2002); AERA, APA, &amp; NCME (2014).</p></details>
+<details><summary><h3>F. Mengendalikan versi, akses, dan keamanan bank butir</h3></summary>
+<p><strong>Catatan subbab:</strong> Subbab ini membahas pengelolaan bank butir sebagai aset pembelajaran: bagaimana perubahan dicatat, siapa yang boleh melihat atau mengubah butir, dan bagaimana isi serta data terkait dijaga. Pengamanan harus mendukung penggunaan asesmen formatif oleh guru, bukan menghambatnya.</p>
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<ul>
+<li>Menjaga agar guru menggunakan butir yang sudah ditelaah, memiliki versi yang jelas, dan sesuai dengan tujuan pembelajaran. Pengelolaan ini mendukung penggunaan asesmen untuk memperbaiki pembelajaran, sebagaimana dibahas dalam Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</li>
+<li>Mengurangi risiko perubahan tanpa jejak, kebocoran kunci, akses berlebihan, serta penggunaan butir yang sudah tidak sesuai. Catatan perubahan juga membantu guru menafsirkan hasil dan memberi tindak lanjut yang tepat (Sadler, 1989; Hattie &amp; Timperley, 2007; EEF, 2021; Shute, 2008).</li>
+</ul>
+
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setiap butir memiliki ID tetap, versi, status, kompetensi atau tujuan pembelajaran, kunci atau rubrik, tanggal telaah, dan riwayat perubahan. Status minimum: draf, ditelaah, disetujui, dan ditarik. Pedoman penulisan butir dan standar asesmen mendukung dokumentasi mutu serta pengendalian penggunaan instrumen (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</li>
+<li>Terapkan akses berbasis peran: pengelola mengatur bank, penyusun mengedit draf, penelaah memeriksa, dan guru pengguna mengambil butir yang disetujui. Gunakan akun individu, batasi akses kunci sesuai kebutuhan, simpan bank di ruang penyimpanan sekolah yang terlindungi, dan pisahkan bank butir dari identitas serta hasil siswa. Tata kelola data digital yang bertanggung jawab juga relevan dalam konteks ini (OECD, 2025).</li>
+</ul>
+
+<h4>Definisi &amp; notasi</h4>
+<ul>
+<li><strong>Versi butir</strong> adalah penanda revisi yang terhubung ke satu ID tetap, misalnya IPAS8-ENERGI-017 v1.2.0. Sebagai konvensi lokal, angka pertama berubah jika konstruk, kunci, atau penskoran berubah; angka kedua jika redaksi atau pengecoh berubah secara bermakna tanpa mengubah konstruk; angka ketiga untuk koreksi teknis yang tidak mengubah makna.</li>
+<li><strong>Jejak audit</strong> mencatat siapa melakukan perubahan atau mengakses berkas, kapan tindakan terjadi, dan apa tindakannya. Riwayat versi menjaga keterlacakan, sedangkan penarikan butir mencegah versi lama dipakai kembali tanpa sengaja. Keduanya melengkapi—bukan menggantikan—penelaahan validitas, keadilan, dan keamanan asesmen (AERA, APA, &amp; NCME, 2014).</li>
+</ul>
+
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Gunakan indikator operasional: <strong>kelengkapan metadata (%) = jumlah butir aktif dengan metadata lengkap ÷ jumlah seluruh butir aktif × 100%</strong>. Indikator ini memeriksa kelengkapan administrasi, bukan mengukur validitas butir atau tingkat keamanan bank.</li>
+<li>Prosedur: tetapkan ID dan status; catat perubahan serta alasan; naikkan nomor versi menurut dampaknya; minta penelaah memeriksa perubahan kunci atau isi; terbitkan hanya versi yang disetujui; batasi akses dengan akun individu; tinjau daftar akses secara berkala; dan simpan log serta cadangan terlindungi. Jika kunci atau berkas diduga bocor, tahan butir terkait, selidiki jejak akses, lalu tentukan apakah perlu menarik, mengganti, atau menilai ulang hasil.</li>
+</ul>
+
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh dan penyelesaian:</strong> Sebuah SMP negeri di Kabupaten Sleman memiliki 36 butir aktif; 34 di antaranya memiliki ID, tujuan, versi, kunci, status, dan tanggal telaah. Kelengkapan metadata = 34 ÷ 36 × 100% = <strong>94,4%</strong>. Dua butir tanpa metadata lengkap ditahan dari kuis sampai dilengkapi. Pada satu butir yang sudah digunakan oleh 96 siswa, guru menemukan kunci jawaban keliru. Karena koreksi mengubah penskoran, butir lama ditarik dan diperbaiki sebagai versi mayor, misalnya v2.0.0. Guru memeriksa dampaknya pada 96 respons dan mencatat keputusan penskoran ulang.</li>
+<li><strong>Latihan baru:</strong> Bank sekolah memiliki 40 butir aktif, 38 dengan metadata lengkap. Seorang guru yang sudah pindah masih tercatat memiliki akses; pada butir lain hanya tanda baca yang diperbaiki tanpa mengubah makna. <strong>Kunci:</strong> kelengkapan = 38 ÷ 40 × 100% = <strong>95%</strong>; lengkapi atau tahan dua butir yang belum lengkap, cabut akses mantan guru dan periksa log akses, lalu catat koreksi tanda baca sebagai kenaikan versi patch menurut konvensi lokal.</li>
+</ul>
+
+<h4>Batas Cakupan</h4>
+<ul>
+<li>Subbab F mengatur kontrol setelah butir dipilih atau disusun: pencatatan versi, hak akses, penyimpanan, penarikan, dan penanganan dugaan kebocoran. Pemilihan tujuan atau bentuk kuis, penyusunan butir, dan penelaahan mutu tetap dibahas pada subbab 6.A–6.D; F tidak menggantikan keputusan pedagogis atau telaah isi di sana.</li>
+<li>Interpretasi jawaban siswa, pemberian umpan balik, dan tindak lanjut pembelajaran tetap berada pada subbab 6.E. F hanya memastikan guru dapat mengambil versi yang tepat dan menelusuri riwayatnya; subbab ini juga tidak menetapkan masa retensi data atau ambang kebocoran universal, yang perlu mengikuti kebijakan sekolah.</li>
+</ul>
+
+<h4>Keterkaitan</h4>
+<ul>
+<li><strong>Prasyarat:</strong> subbab 6.A–6.D menyediakan tujuan, rancangan, dan butir yang telah dipilih atau ditelaah. F memerlukan informasi tersebut sebagai metadata agar versi dan status butir tidak terlepas dari maksud asesmennya. Praktik menguji ingatan perlu tetap diarahkan pada tujuan belajar, bukan sekadar memperbanyak butir (Dunlosky et al., 2013).</li>
+<li><strong>Lanjutan:</strong> guru menggunakan butir yang disetujui untuk menjalankan kuis dan membawa hasilnya ke subbab 6.E untuk umpan balik serta tindak lanjut. Riwayat perubahan membantu membedakan revisi teknis dari perubahan yang dapat memengaruhi interpretasi hasil; prinsip ini sejalan dengan pembahasan asesmen dan umpan balik oleh Black &amp; Wiliam (2009), Sadler (1989), Hattie &amp; Timperley (2007), EEF (2021), dan Shute (2008).</li>
+</ul>
 </details>
 </details>
 
@@ -951,10 +999,10 @@
 <p><strong>Catatan:</strong> Bab ini memandu pemeriksaan mutu kuis formatif agar bukti belajar yang dikumpulkan relevan, dapat diakses, dan ditindaklanjuti dengan menjaga martabat murid. Kuis formatif digunakan untuk memperbaiki pembelajaran, bukan sebagai penentu rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Menilai kesesuaian bukti dengan tujuan pembelajaran</h3></summary>
-<p><strong>Catatan:</strong> Kesesuaian diperiksa pada hubungan antara tujuan, butir, dan bukti jawaban; jumlah jawaban benar saja tidak membuktikan validitas. Selaras dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Kesesuaian diperiksa pada hubungan antara tujuan, butir, dan bukti jawaban; jumlah jawaban benar saja tidak membuktikan validitas. Selaras dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat mengaudit kisi-kisi dan kuis 8–12 butir, menandai bukti yang tidak sesuai tujuan, lalu mengusulkan revisi yang dapat ditelusuri ke tujuan pembelajaran.</p>
 
 <h4>Poin bahasan</h4>
@@ -978,14 +1026,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan pembelajaran dan kisi-kisi dari proses perancangan kuis; hasil audit diteruskan ke pemeriksaan keadilan pada subbab B dan analisis respons untuk menentukan tindak lanjut belajar.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
 </details>
 
 <details><summary><h3>B. Mendeteksi bias bahasa, budaya, dan konteks</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan mencari tuntutan bahasa atau pengalaman yang tidak diperlukan oleh tujuan, tanpa menyimpulkan bias hanya dari perbedaan skor kelompok. Gunakan telaah butir dan uji pemahaman; rujukan relevan ialah AERA, APA, &amp; NCME (2014) serta Haladyna, Downing, &amp; Rodriguez (2002).</p>
+<p><strong>Catatan subbab:</strong> Pemeriksaan mencari tuntutan bahasa atau pengalaman yang tidak diperlukan oleh tujuan, tanpa menyimpulkan bias hanya dari perbedaan skor kelompok. Gunakan telaah butir dan uji pemahaman; rujukan relevan ialah AERA, APA, &amp; NCME (2014) serta Haladyna, Downing, &amp; Rodriguez (2002).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menandai sekurang-kurangnya dua kemungkinan penghalang yang tidak terkait konstruk dalam sebuah butir dan menentukan cara memeriksanya sebelum revisi.</p>
 
 <h4>Poin bahasan</h4>
@@ -1010,14 +1057,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah peta tujuan dan butir dari subbab A; temuan penghalang bahasa atau konteks menjadi masukan bagi pemilihan akomodasi pada subbab C dan revisi butir sebelum administrasi ulang.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>C. Memberikan akomodasi tanpa mengubah konstruk</h3></summary>
-<p><strong>Catatan:</strong> Akomodasi mengurangi hambatan akses, tetapi tidak memberi petunjuk jawaban atau mengganti kemampuan yang hendak diperiksa. Prinsip ini sejalan dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Akomodasi mengurangi hambatan akses, tetapi tidak memberi petunjuk jawaban atau mengganti kemampuan yang hendak diperiksa. Prinsip ini sejalan dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat memilih akomodasi untuk kebutuhan murid dan menjelaskan apakah akomodasi itu mempertahankan konstruk yang diukur oleh kuis.</p>
 
 <h4>Poin bahasan</h4>
@@ -1041,14 +1087,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah identifikasi tujuan dan hambatan akses murid; keputusan akomodasi diteruskan ke pengaturan tampilan dan keterbacaan pada subbab D serta dicatat saat kuis diadministrasikan.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>D. Mengelola keterbacaan dan beban kognitif</h3></summary>
-<p><strong>Catatan:</strong> Keterbacaan dijaga agar murid dapat memahami instruksi dan menunjukkan kemampuan yang dituju, bukan tersandung oleh teks yang tidak diperlukan. Haladyna, Downing, &amp; Rodriguez (2002) relevan untuk penelaahan penulisan butir.</p>
+<p><strong>Catatan subbab:</strong> Keterbacaan dijaga agar murid dapat memahami instruksi dan menunjukkan kemampuan yang dituju, bukan tersandung oleh teks yang tidak diperlukan. Haladyna, Downing, &amp; Rodriguez (2002) relevan untuk penelaahan penulisan butir.</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menemukan teks atau instruksi yang menambah beban tanpa mendukung tujuan dan merevisi bagian tersebut dengan tetap mempertahankan tuntutan berpikir.</p>
 
 <h4>Poin bahasan</h4>
@@ -1072,14 +1117,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah keputusan tentang konstruk dan akomodasi pada subbab C; hasil uji keterbacaan digunakan saat administrasi kuis dan ditinjau bersama pola respons untuk menentukan tindak lanjut belajar.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>E. Melindungi data dan martabat murid</h3></summary>
-<p><strong>Catatan:</strong> Respons kuis dipakai untuk membantu pembelajaran, sehingga pengumpulan, akses, dan penyampaiannya perlu menjaga privasi serta menghindari pelabelan murid. Anggraena et al. (2025), AERA, APA, &amp; NCME (2014), dan Hattie &amp; Timperley (2007) menjadi rujukan untuk penggunaan bukti dan umpan balik.</p>
+<p><strong>Catatan subbab:</strong> Respons kuis dipakai untuk membantu pembelajaran, sehingga pengumpulan, akses, dan penyampaiannya perlu menjaga privasi serta menghindari pelabelan murid. Anggraena et al. (2025), AERA, APA, &amp; NCME (2014), dan Hattie &amp; Timperley (2007) menjadi rujukan untuk penggunaan bukti dan umpan balik.</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menyusun cara pencatatan dan penyampaian hasil kuis yang membatasi data pada kebutuhan tindak lanjut serta memberi umpan balik yang spesifik dan tidak merendahkan.</p>
 
 <h4>Poin bahasan</h4>
@@ -1104,46 +1148,16 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah hasil kuis yang telah diperiksa kesesuaiannya pada subbab A dan keterbacaannya pada subbab D; langkah lanjutnya ialah menggunakan pola respons untuk memberi umpan balik dan merancang tindak lanjut pembelajaran tanpa menjadikan kuis sebagai penentu rapor atau kelulusan.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
-<details><summary><h3>F. Memeriksa keadilan hasil dan dampak yang tidak diinginkan</h3></summary>
-<p><strong>Catatan subbab:</strong> Perbedaan hasil antarkelompok merupakan tanda untuk diperiksa, bukan bukti langsung bahwa kuis tidak adil; telaah juga kesempatan belajar, akses, dan kemungkinan akibat tindak lanjut.</p>
-<p><strong>Brief:</strong> Bandingkan hasil secara proporsional, telusuri penyebab yang mungkin, lalu sesuaikan kuis atau tindak lanjut berdasarkan bukti yang tersedia.</p>
-<h4>Tujuan</h4>
-<p>Guru dapat menemukan perbedaan hasil yang perlu ditelaah dan memeriksa apakah kuis atau tindak lanjutnya menimbulkan hambatan maupun dampak yang tidak diinginkan.</p>
-
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bandingkan proporsi pencapaian antarkelompok, bukan hanya jumlah siswa.</li>
-<li>Telaah butir, bahasa, konteks, dan kesempatan belajar yang mungkin memengaruhi hasil.</li>
-<li>Periksa apakah tindak lanjut memberi dukungan yang setara tanpa memberi label merugikan.</li>
-</ul>
-
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk kelompok <em>g</em>, <em>n<sub>g</sub></em> adalah jumlah siswa dan <em>t<sub>g</sub></em> jumlah siswa yang mencapai kriteria; <em>p<sub>g</sub></em> menyatakan proporsi pencapaian kelompok tersebut.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Hitung <em>p<sub>g</sub> = t<sub>g</sub>/n<sub>g</sub> × 100%</em> dan selisih dalam poin persentase; bila tampak perbedaan, periksa bukti pada butir serta pengalaman belajar, lalu tentukan tindak lanjut dan pantau dampaknya.</p>
-
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: di kelas Indonesia, 12 dari 20 siswi dan 16 dari 20 siswa mencapai kriteria; hasilnya 60% dan 80%, berselisih 20 poin persentase, sehingga guru menelaah butir dan kesempatan belajar sebelum menyimpulkan penyebab. Latihan: Kelompok A mencapai kriteria 8 dari 16 siswa dan kelompok B 15 dari 20 siswa; kunci: 50% dan 75%, berselisih 25 poin persentase—perlu ditelaah, tetapi belum membuktikan ketidakadilan.</p>
-
-<h4>Batas Cakupan</h4>
-<p>Pemeriksaan ini merupakan penapisan hasil kelas, bukan bukti tunggal tentang bias atau pengganti evaluasi validitas; gunakan bersama pembahasan kuis dan tindak lanjut pada Bab 7, Subbab A–E.</p>
-
-<h4>Keterkaitan</h4>
-<p>Hubungkan temuan dengan keputusan tindak lanjut pada Bab 7, Subbab E, lalu periksa kembali dampaknya pada hasil kuis berikutnya.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 </details>
 
 <details><summary><h2>Bab 8: Menyelenggarakan kuis formatif dalam pembelajaran</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memetakan langkah penyelenggaraan kuis sebagai cara memperoleh bukti belajar untuk memperbaiki pembelajaran, bukan sebagai penentu rapor atau kelulusan. Rancangan mengutamakan kejelasan, akses yang adil, pencatatan bukti, dan tindak lanjut.</p>
 
 <details><summary><h3>A. Menyiapkan aturan dan iklim aman sebelum kuis</h3></summary>
-<p><strong>Catatan:</strong> Aturan yang transparan dan suasana aman membantu siswa menunjukkan pemahaman tanpa takut dipermalukan; kuis digunakan untuk menentukan langkah belajar berikutnya (Anggraena et al., 2025; Black &amp; Wiliam, 2009).</p>
+<p><strong>Catatan subbab:</strong> Aturan yang transparan dan suasana aman membantu siswa menunjukkan pemahaman tanpa takut dipermalukan; kuis digunakan untuk menentukan langkah belajar berikutnya (Anggraena et al., 2025; Black &amp; Wiliam, 2009).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Sebelum kuis dimulai, guru dapat menyampaikan tujuan formatif, aturan penggunaan bantuan, cara meminta klarifikasi, dan perlindungan privasi dalam waktu paling lama dua menit.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1161,13 +1175,12 @@
 <p>Rincian penyampaian instruksi dan pembagian waktu dibahas pada subbab B; langkah menghadapi gangguan tak terduga dibahas pada subbab E.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan pembelajaran dan bukti pemahaman yang telah dipilih saat merancang kuis; langkah berikutnya ialah menyampaikan instruksi dan waktu sesuai subbab B.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Education Endowment Foundation (2021).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>B. Menyampaikan instruksi dan mengatur waktu</h3></summary>
-<p><strong>Catatan:</strong> Instruksi yang ringkas dan waktu yang terlihat membantu siswa memahami tugas serta menggunakan waktu secara terarah; butir soal tetap harus sesuai dengan tujuan kuis (Haladyna, Downing, &amp; Rodriguez, 2002; AERA, APA, &amp; NCME, 2014).</p>
+<p><strong>Catatan subbab:</strong> Instruksi yang ringkas dan waktu yang terlihat membantu siswa memahami tugas serta menggunakan waktu secara terarah; butir soal tetap harus sesuai dengan tujuan kuis (Haladyna, Downing, &amp; Rodriguez, 2002; AERA, APA, &amp; NCME, 2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menjelaskan cara menjawab, batas waktu, dan cara menyerahkan kuis sebelum mulai, lalu membagi waktu sehingga tersedia kesempatan mengerjakan dan memeriksa respons.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1185,13 +1198,12 @@
 <p>Penetapan aturan dan iklim aman sebelum instruksi berada pada subbab A; pencatatan respons yang terkumpul berada pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah aturan kuis yang telah disepakati pada subbab A; sesudah instruksi dan waktu jelas, kumpulkan respons serta catat bagian yang kosong sesuai subbab C.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Education Endowment Foundation (2021).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>C. Mengumpulkan respons dan mencatat jawaban kosong</h3></summary>
-<p><strong>Catatan:</strong> Respons yang terkumpul perlu dicatat dengan cara yang membedakan jawaban salah dari tidak adanya jawaban, agar bukti belajar tidak disalahartikan (Black &amp; Wiliam, 1998; AERA, APA, &amp; NCME, 2014).</p>
+<p><strong>Catatan subbab:</strong> Respons yang terkumpul perlu dicatat dengan cara yang membedakan jawaban salah dari tidak adanya jawaban, agar bukti belajar tidak disalahartikan (Black &amp; Wiliam, 1998; AERA, APA, &amp; NCME, 2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat merekonsiliasi jumlah lembar atau kiriman digital dan mencatat jumlah jawaban kosong per siswa maupun per soal tanpa langsung menganggapnya sebagai jawaban salah.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1209,13 +1221,12 @@
 <p>Cara menjaga integritas dan memeriksa respons yang diragukan dibahas pada subbab D; prosedur ketika pengumpulan terganggu dibahas pada subbab E.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah instruksi penyerahan dan batas waktu yang jelas pada subbab B; catatan respons dan kekosongan menjadi bahan untuk analisis pola jawaban serta penentuan tindak lanjut belajar.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Education Endowment Foundation (2021).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>D. Menjaga integritas tanpa mengubah kuis menjadi hukuman</h3></summary>
-<p><strong>Catatan:</strong> Integritas berarti menjaga agar respons cukup mencerminkan pemahaman siswa, dengan tindakan yang proporsional dan tidak menjadikan kuis formatif sebagai ancaman atau sanksi (Anggraena et al., 2025; AERA, APA, &amp; NCME, 2014).</p>
+<p><strong>Catatan subbab:</strong> Integritas berarti menjaga agar respons cukup mencerminkan pemahaman siswa, dengan tindakan yang proporsional dan tidak menjadikan kuis formatif sebagai ancaman atau sanksi (Anggraena et al., 2025; AERA, APA, &amp; NCME, 2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menerapkan sekurang-kurangnya dua pengaturan pencegahan dan memverifikasi respons yang diragukan secara netral sebelum menggunakannya untuk menentukan tindak lanjut.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1233,13 +1244,12 @@
 <p>Penyiapan aturan pencegahan sebelum kuis berada pada subbab A; respons terhadap gangguan lingkungan atau kelas yang lebih luas berada pada subbab E.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pencatatan respons yang rapi pada subbab C agar bagian yang diragukan dapat ditelusuri; setelah verifikasi, gunakan bukti yang cukup untuk menentukan umpan balik atau kegiatan belajar berikutnya.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Education Endowment Foundation (2021).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
 
 <details><summary><h3>E. Menangani gangguan kelas dan kondisi tidak ideal</h3></summary>
-<p><strong>Catatan:</strong> Ketika kondisi belajar berubah, guru perlu menjaga keselamatan, mencatat keadaan kuis, dan memilih kelanjutan yang adil agar bukti yang diperoleh tetap dapat digunakan secara wajar (OECD, 2025; EEF, 2021).</p>
+<p><strong>Catatan subbab:</strong> Ketika kondisi belajar berubah, guru perlu menjaga keselamatan, mencatat keadaan kuis, dan memilih kelanjutan yang adil agar bukti yang diperoleh tetap dapat digunakan secara wajar (OECD, 2025; EEF, 2021).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menghentikan atau menyesuaikan kuis saat terjadi gangguan, mencatat waktu dan respons yang terdampak, lalu menetapkan cara melanjutkan atau memeriksa pemahaman secara setara.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1257,8 +1267,8 @@
 <p>Pengaturan waktu dalam kondisi normal dibahas pada subbab B; cara merekonsiliasi respons dan menandai jawaban kosong setelah gangguan dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah aturan dan akses yang telah disiapkan pada subbab A serta alokasi waktu pada subbab B; setelah gangguan, catat respons terdampak melalui prosedur subbab C sebelum menafsirkan hasil untuk tindak lanjut.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Education Endowment Foundation (2021).</p>
-</details>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); Black &amp; Wiliam (2009).</p></details>
+<details><summary><h3>F. Menyesuaikan administrasi kuis dengan kebutuhan kelas</h3></summary><p><strong>Catatan subbab:</strong> Subbab ini membahas pengaturan pelaksanaan kuis agar dapat diakses, tertib, dan adil bagi kelas yang beragam. Fokusnya pada cara kuis diberikan, bukan pada pemilihan tujuan atau penafsiran hasilnya.</p><p><strong>Brief:</strong> Guru menyesuaikan waktu, media, instruksi, ruang, dan pengaturan akses dengan kebutuhan kelas sambil menjaga agar tuntutan belajar dan kriteria penilaian tetap setara.</p><h4>Tujuan</h4><ul><li>Merancang administrasi kuis yang mengurangi hambatan yang tidak berkaitan dengan kompetensi yang diukur, misalnya instruksi yang sulit dibaca atau kendala perangkat.</li><li>Menjaga konsistensi pelaksanaan, mendokumentasikan penyesuaian, dan memastikan setiap siswa memahami cara mengikuti kuis.</li></ul><h4>Poin bahasan</h4><ul><li>Sebelum kuis: periksa jumlah peserta, ruang, kondisi perangkat atau cetakan, keterbacaan, kebutuhan akses, waktu yang tersedia, dan rencana bagi siswa yang tidak hadir.</li><li>Saat kuis: sampaikan instruksi dengan jelas, cek pemahaman prosedur tanpa membocorkan jawaban, siapkan bantuan teknis, dan terapkan aturan waktu secara konsisten.</li><li>Penyesuaian dapat berupa format huruf besar, pembacaan instruksi, tempat minim gangguan, atau waktu tambahan sesuai kebutuhan dan aturan sekolah. Catat penyesuaian secara ringkas; jangan mengubah kompetensi yang diukur atau memberi petunjuk isi jawaban.</li></ul><h4>Definisi &amp; notasi</h4><ul><li><strong>Administrasi kuis</strong> ialah pengaturan teknis dan prosedural sebelum, selama, dan segera setelah kuis, seperti waktu, media, instruksi, ruang, distribusi, serta pengumpulan jawaban.</li><li>Gunakan notasi <em>T</em> untuk total waktu operasional, <em>I</em> untuk instruksi, <em>n</em> untuk jumlah butir, <em>t</em> untuk perkiraan waktu menjawab per butir, <em>R</em> untuk pemeriksaan akhir, dan <em>C</em> untuk pembagian/pengumpulan.</li></ul><h4>Rumus &amp; prosedur</h4><ul><li>Perkiraan awal waktu: <em>T = I + (n × t) + R + C</em>. Angka ini alat perencanaan, bukan standar universal; sesuaikan dengan uji coba singkat, kompleksitas butir, dan kebutuhan akses.</li><li>Prosedur: tetapkan tujuan dan format kuis; periksa hambatan administrasi; hitung waktu serta bahan; siapkan penyesuaian tanpa mengubah konstruk; sampaikan instruksi; catat kendala dan penyesuaian setelah pelaksanaan.</li></ul><h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh dan penyelesaian:</strong> Guru kelas VII di SMP negeri dengan 32 siswa menyiapkan kuis 10 butir. Perkiraan instruksi 3 menit, waktu menjawab 1,5 menit per butir, pemeriksaan akhir 3 menit, dan pembagian/pengumpulan 2 menit. Maka <em>T = 3 + (10 × 1,5) + 3 + 2 = 23 menit</em>; guru menyediakan slot 25 menit sebagai pembulatan operasional. Ia menyiapkan 32 lembar biasa, 1 versi huruf besar untuk siswa yang memerlukannya, dan 2 lembar cadangan. Bila rencana dukungan seorang siswa menetapkan tambahan 5 menit, tambahan itu dijadwalkan dan diawasi tanpa mengubah butir atau kriteria penskoran.</li><li><strong>Latihan baru:</strong> Kelas VIII berisi 28 siswa akan mengerjakan 12 butir. Perkiraan instruksi 3 menit, 1,25 menit per butir, pemeriksaan 2 menit, dan pembagian/pengumpulan 3 menit. Berapa waktu operasional yang perlu dijadwalkan jika dibulatkan ke atas ke kelipatan 5 menit? Berapa lembar perlu disiapkan jika ditambah 2 lembar cadangan?</li><li><strong>Kunci:</strong> <em>T = 3 + (12 × 1,25) + 2 + 3 = 23 menit</em>, sehingga jadwalkan 25 menit. Siapkan <em>28 + 2 = 30</em> lembar. Jika ada penyesuaian akses yang diperlukan, sediakan dalam format yang sesuai dan rencanakan pengawasannya; jangan mengubah kompetensi yang diukur.</li></ul><h4>Batas Cakupan</h4><p>Subbab F membatasi diri pada pelaksanaan dan pengaturan akses kuis. Pembahasan di Subbab A–E tentang pemilihan kuis, penyusunan butir atau kriteria, pembacaan hasil, dan keputusan tindak lanjut tetap menjadi rujukan untuk hal-hal tersebut; F tidak menetapkan ulang isi maupun keputusan itu.</p><p>Penyesuaian waktu atau media bukan alasan untuk mengubah tingkat tuntutan belajar, kunci, atau standar penskoran. Jika perubahan administrasi berpotensi mengubah apa yang diukur, guru perlu meninjau kembali kesesuaian instrumen, bukan sekadar menganggapnya sebagai pengaturan teknis.</p><h4>Keterkaitan</h4><ul><li><strong>Prasyarat:</strong> tujuan pembelajaran, kompetensi yang hendak diukur, format kuis, butir, dan aturan penskoran yang telah dibahas pada subbab A–E yang relevan. Informasi itu diperlukan agar penyesuaian administrasi tidak mengubah sasaran kuis.</li><li><strong>Lanjutan:</strong> setelah kuis, respons siswa dapat dianalisis dan digunakan untuk memberi umpan balik atau menentukan tindak lanjut pada subbab Bab 8 yang membahas hasil dan tindak lanjut. Landasan nama-tahun yang relevan mencakup Anggraena et al. (2025) dan OECD (2025) untuk konteks asesmen; AERA, APA, &amp; NCME (2014) untuk mutu dan keadilan asesmen; serta Haladyna et al. (2002) untuk penulisan butir.</li><li>Untuk menempatkan administrasi dalam siklus formatif dan tindak lanjut, rujuk Black &amp; Wiliam (2009), Sadler (1989), Hattie &amp; Timperley (2007), Shute (2008), EEF (2021), dan Dunlosky et al. (2013). Rujukan tersebut membantu menghubungkan kuis dengan penggunaan bukti belajar dan umpan balik, bukan membenarkan perubahan sembarang pada prosedur atau isi kuis.</li></ul></details>
 </details>
 
 <details>
@@ -1267,9 +1277,9 @@
 
 <details>
 <summary><h3>A. Menetapkan kriteria pemilihan platform</h3></summary>
-<p><strong>Catatan:</strong> Gunakan kriteria yang disepakati sebelum mencoba platform agar keputusan tidak semata-mata mengikuti popularitas atau efek permainan; landasan: Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Gunakan kriteria yang disepakati sebelum mencoba platform agar keputusan tidak semata-mata mengikuti popularitas atau efek permainan; landasan: Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menetapkan sekurang-kurangnya empat kriteria dan memilih platform yang lolos syarat wajib serta memperoleh skor tertimbang tertinggi dalam uji coba kelas.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1287,14 +1297,13 @@
 <p>Perumusan tujuan, kisi-kisi, dan mutu butir dibahas pada bab perancangan kuis; subbab ini hanya menggunakan kecocokan terhadap tujuan sebagai kriteria pemilihan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan belajar dan bentuk respons yang sudah ditetapkan pada bab perancangan kuis; hasil matriks menjadi dasar perbandingan use-case pada subbab B dan uji administrasi.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> OECD (2025); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>B. Membandingkan use-case Kahoot, Blooket, dan Quizizz</h3></summary>
-<p><strong>Catatan:</strong> Bandingkan pola penggunaan yang dibutuhkan, bukan menganggap fitur atau paket tiap produk selalu sama; verifikasi ketersediaan fitur pada akun yang benar-benar akan dipakai. Landasan pedagogis: Black &amp; Wiliam (2009) dan OECD (2025).</p>
+<p><strong>Catatan subbab:</strong> Bandingkan pola penggunaan yang dibutuhkan, bukan menganggap fitur atau paket tiap produk selalu sama; verifikasi ketersediaan fitur pada akun yang benar-benar akan dipakai. Landasan pedagogis: Black &amp; Wiliam (2009) dan OECD (2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat mencocokkan satu skenario kuis dengan platform yang paling sesuai melalui uji coba singkat, lalu menyebutkan satu keterbatasan dan satu rencana cadangannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1312,14 +1321,13 @@
 <p>Rincian pengembangan butir dan diskusi miskonsepsi ditempatkan pada bab perancangan kuis serta bab tindak lanjut pembelajaran; subbab ini membatasi diri pada kecocokan pola penggunaan platform.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah matriks kriteria subbab A; kebutuhan perangkat yang ditemukan di sini menjadi masukan bagi rancangan alternatif akses pada subbab C dan pemeriksaan laporan pada subbab D.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> OECD (2025); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>C. Merancang alternatif untuk koneksi dan perangkat terbatas</h3></summary>
-<p><strong>Catatan:</strong> Rancang pilihan luring atau berbagi perangkat tanpa menghilangkan kesempatan setiap siswa menunjukkan pemahaman; hal ini sejalan dengan perhatian pada akses dan umpan balik dalam Anggraena et al. (2025) serta EEF (2021).</p>
+<p><strong>Catatan subbab:</strong> Rancang pilihan luring atau berbagi perangkat tanpa menghilangkan kesempatan setiap siswa menunjukkan pemahaman; hal ini sejalan dengan perhatian pada akses dan umpan balik dalam Anggraena et al. (2025) serta EEF (2021).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyiapkan jalur digital dan jalur cadangan yang memuat butir setara, mencatat respons individual, dan dapat dijalankan tanpa koneksi stabil.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1337,14 +1345,13 @@
 <p>Perancangan butir yang setara dan strategi pengajaran ulang dibahas pada bab perancangan kuis dan bab tindak lanjut; subbab ini hanya mengatur jalur pengumpulan respons saat akses terbatas.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pilihan use-case pada subbab B dan daftar butir yang sama; catatan respons dari jalur cadangan diteruskan ke prosedur pemeriksaan laporan pada subbab D.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> OECD (2025); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>D. Memanfaatkan laporan respons dan ekspor data</h3></summary>
-<p><strong>Catatan:</strong> Laporan digunakan untuk menemukan kebutuhan belajar dan menentukan langkah berikutnya, bukan mengubah kuis formatif menjadi dasar tunggal nilai akhir; landasan: Black &amp; Wiliam (1998), Sadler (1989), dan Hattie &amp; Timperley (2007).</p>
+<p><strong>Catatan subbab:</strong> Laporan digunakan untuk menemukan kebutuhan belajar dan menentukan langkah berikutnya, bukan mengubah kuis formatif menjadi dasar tunggal nilai akhir; landasan: Black &amp; Wiliam (1998), Sadler (1989), dan Hattie &amp; Timperley (2007).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat memeriksa kelengkapan ekspor, menghitung proporsi jawaban benar dan respons kosong, lalu merumuskan tindak lanjut berdasarkan pola jawaban.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1362,14 +1369,13 @@
 <p>Analisis mendalam mutu butir dan pemberian umpan balik individual ditempatkan pada bab analisis kuis serta bab tindak lanjut; subbab ini membatasi diri pada pemeriksaan ekspor dan pembacaan awal laporan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah administrasi kuis yang konsisten, termasuk jalur cadangan pada subbab C; temuan pola jawaban diteruskan ke bab tindak lanjut untuk menentukan umpan balik atau pengajaran ulang.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> OECD (2025); AERA, APA, &amp; NCME (2014).</p></details>
 
 <details>
 <summary><h3>E. Memeriksa akun, privasi, aksesibilitas, dan biaya</h3></summary>
-<p><strong>Catatan:</strong> Keputusan akhir harus melewati pemeriksaan keamanan data, akses bagi siswa, dan biaya nyata; gunakan prinsip kelayakan serta keadilan asesmen dari AERA, APA, &amp; NCME (2014) dan panduan pembelajaran dari Anggraena et al. (2025).</p>
+<p><strong>Catatan subbab:</strong> Keputusan akhir harus melewati pemeriksaan keamanan data, akses bagi siswa, dan biaya nyata; gunakan prinsip kelayakan serta keadilan asesmen dari AERA, APA, &amp; NCME (2014) dan panduan pembelajaran dari Anggraena et al. (2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Sebelum peluncuran, guru dapat menyelesaikan daftar periksa akun, data, aksesibilitas, dan total biaya serta menunda penggunaan jika ada syarat penting yang belum terpenuhi.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1387,40 +1393,18 @@
 <p>Penyesuaian isi dan bahasa butir bagi kebutuhan belajar dibahas pada bab perancangan kuis; subbab ini menilai akses terhadap platform dan tidak menggantikan pemeriksaan mutu butir.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah hasil perbandingan platform pada subbab B dan rancangan jalur cadangan pada subbab C; setelah pemeriksaan lulus, administrasikan kuis dan teruskan laporan yang sudah dibatasi datanya ke bab tindak lanjut.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
-<details><summary><h3>F. Menguji platform melalui simulasi kelas sebelum penggunaan</h3></summary>
-<p><strong>Catatan subbab:</strong> Uji platform dalam kondisi yang menyerupai kelas nyata sebelum dipakai untuk kuis formatif, lalu gunakan temuannya untuk memperbaiki alur dan dukungan bagi peserta didik.</p>
-<p><strong>Brief:</strong> Simulasikan seluruh proses, mulai dari masuk ke platform hingga membaca hasil dan umpan balik; catat kendala, tetapkan kriteria kesiapan sebelum uji, dan ulangi simulasi setelah perbaikan.</p>
-<h4>Tujuan</h4>
-<p>Memastikan platform dapat diakses, dipahami, dan menghasilkan skor serta umpan balik yang berfungsi sesuai tujuan kuis formatif. Hasil simulasi menjadi dasar perbaikan, bukan bukti tunggal bahwa asesmen telah valid.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Peragakan alur peserta didik dari masuk hingga mengirim jawaban.</li>
-<li>Amati kendala akses, kejelasan instruksi, tampilan soal, penskoran, dan umpan balik.</li>
-<li>Bandingkan hasil dengan kriteria kesiapan yang ditetapkan sebelumnya, lalu perbaiki dan uji ulang.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Simulasi kelas adalah uji coba terencana dengan kondisi dan perangkat yang mendekati penggunaan sebenarnya. Notasi <em>N</em> menyatakan jumlah peserta yang diundang dan <em>n</em> jumlah peserta yang menyelesaikan kuis.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Tingkat penyelesaian = (<em>n</em> ÷ <em>N</em>) × 100%; tetapkan ambang keberhasilan sebelum simulasi, bukan setelah melihat hasil. Jalankan kuis, catat kendala dan kesalahan skor, bandingkan temuan dengan ambang, lalu perbaiki dan ulangi uji.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Di kelas VII SMP di Bandung, 32 peserta didik diundang dan 28 menyelesaikan kuis, sehingga tingkat penyelesaian = 28 ÷ 32 × 100% = 87,5%; jika ambang yang disepakati sekolah adalah 95%, platform belum siap dan kendala akses atau alur perlu diperbaiki sebelum uji ulang. <strong>Latihan:</strong> Dari 24 peserta didik, 22 menyelesaikan kuis; hitung tingkat penyelesaian dan putuskan apakah memenuhi ambang 95%—<strong>kunci:</strong> 22 ÷ 24 × 100% = 91,7%, belum memenuhi ambang, sehingga perlu perbaikan dan simulasi ulang.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membahas kesiapan operasional dalam simulasi, bukan pembuktian validitas menyeluruh atau dasar tunggal untuk keputusan berisiko tinggi. Hasilnya perlu ditafsirkan bersama bukti dan pertimbangan yang relevan (AERA, APA, &amp; NCME, 2014).</p>
-<h4>Keterkaitan</h4>
-<p>Gunakan kriteria pemilihan platform yang dibahas pada Bab 9 subbab A–E sebagai acuan simulasi. Bawa temuan dan keputusan perbaikan ke Bab 8 sebelum penggunaan rutin, lalu dokumentasikan tindak lanjut pada Bab 13.</p>
-<p><strong>Sumber:</strong> OECD (2025); AERA, APA, & NCME (2014); Anggraena et al. (2025).</p>
-</details>
+<p><strong>Sumber:</strong> OECD (2025); AERA, APA, &amp; NCME (2014).</p></details>
 </details>
 
 <details><summary><h2>Bab 10: Mengolah hasil kuis menjadi umpan balik yang dapat ditindaklanjuti</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengarahkan guru mengubah respons kuis menjadi keputusan belajar dan langkah perbaikan yang bisa dilakukan murid; kuis formatif digunakan untuk mendukung pembelajaran, bukan untuk menentukan rapor atau kelulusan. Alur ini sejalan dengan Anggraena et al. (2025) dan Black &amp; Wiliam (1998).</p>
 
 <details><summary><h3>A. Membedakan skor, bukti, dan interpretasi</h3></summary>
+<p><strong>Catatan subbab:</strong> Brief ini memusatkan penulisan pada “A. Membedakan skor, bukti, dan interpretasi”; contoh dan latihan harus memperlihatkan keputusan atau prosedur khusus topik ini tanpa mengambil alih bahasan subbab tetangga.</p>
+
 <p><em>Catatan subbab.</em> Skor merangkum hasil, bukti menunjukkan apa yang dikerjakan murid, sedangkan interpretasi merupakan dugaan yang perlu ditautkan pada tujuan belajar dan diperiksa sebelum menjadi keputusan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Setelah menelaah satu kuis, guru dapat menuliskan skor, bukti respons, dan interpretasi sementara secara terpisah untuk setiap murid yang memerlukan tindak lanjut.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1439,13 +1423,14 @@
 <p>Analisis tingkat kesukaran dan daya pembeda ditempatkan pada bab analisis kualitas butir; subbab ini memakai hasil analisis tersebut, bukan mengulang perhitungannya.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan hasil administrasi dan penskoran kuis sebagai prasyarat; lanjutkan dari bukti yang telah diperiksa ke subbab B untuk merancang pesan umpan balik.</p>
-<p><strong>Sumber:</strong> Hattie & Timperley (2007); Shute (2008); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>B. Menyusun umpan balik feed up, feedback, dan feed forward</h3></summary>
+<p><strong>Catatan subbab:</strong> Brief ini memusatkan penulisan pada “B. Menyusun umpan balik feed up, feedback, dan feed forward”; contoh dan latihan harus memperlihatkan keputusan atau prosedur khusus topik ini tanpa mengambil alih bahasan subbab tetangga.</p>
+
 <p><em>Catatan subbab.</em> Pesan umpan balik perlu menghubungkan tujuan yang dituju, posisi murid saat ini, dan tindakan berikutnya; hindari komentar yang hanya memuji atau menyebut skor.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menulis satu pesan yang memuat tujuan, bukti capaian atau kesenjangan, serta satu langkah berikutnya yang dapat dilakukan murid.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1464,13 +1449,14 @@
 <p>Perumusan tujuan belajar dan kriteria keberhasilan dibahas pada bab perencanaan pembelajaran; subbab ini menggunakannya untuk menyusun pesan, bukan merumuskan ulang tujuan kurikulum.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pembedaan bukti dan interpretasi pada subbab A; rancangan pesan ini menjadi dasar pengaturan waktu dan kekhususan pada subbab C.</p>
-<p><strong>Sumber:</strong> Hattie & Timperley (2007); Shute (2008); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>C. Menentukan waktu dan tingkat kekhususan umpan balik</h3></summary>
+<p><strong>Catatan subbab:</strong> Brief ini memusatkan penulisan pada “C. Menentukan waktu dan tingkat kekhususan umpan balik”; contoh dan latihan harus memperlihatkan keputusan atau prosedur khusus topik ini tanpa mengambil alih bahasan subbab tetangga.</p>
+
 <p><em>Catatan subbab.</em> Pilih waktu agar murid masih dapat memakai umpan balik pada kegiatan belajar berikutnya, dan sesuaikan kekhususan pesan dengan jenis kesalahan serta bukti yang tersedia.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Untuk satu hasil kuis, guru dapat menetapkan kapan umpan balik diberikan, kepada siapa, dan seberapa rinci pesannya berdasarkan peluang murid untuk menindaklanjutinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1489,13 +1475,14 @@
 <p>Prosedur pelaksanaan kuis dan pengaturan waktu pengerjaan berada pada bab administrasi kuis; subbab ini hanya menetapkan waktu pemberian umpan balik setelah respons terkumpul.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan struktur pesan dari subbab B sebagai prasyarat; pilihan waktu dan rincian pesan membantu menentukan apakah umpan balik lebih tepat diberikan secara individu atau kepada kelas pada subbab D.</p>
-<p><strong>Sumber:</strong> Hattie & Timperley (2007); Shute (2008); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>D. Memberikan umpan balik individu dan seluruh kelas</h3></summary>
+<p><strong>Catatan subbab:</strong> Brief ini memusatkan penulisan pada “D. Memberikan umpan balik individu dan seluruh kelas”; contoh dan latihan harus memperlihatkan keputusan atau prosedur khusus topik ini tanpa mengambil alih bahasan subbab tetangga.</p>
+
 <p><em>Catatan subbab.</em> Umpan balik kelas menanggapi pola bersama, sedangkan umpan balik individu menanggapi kebutuhan khusus; keduanya dapat dipakai tanpa menampilkan peringkat atau mempermalukan murid.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat memilih sasaran umpan balik dengan mengelompokkan pola respons kelas dan mengidentifikasi kebutuhan yang tidak tertangani oleh penjelasan bersama.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1514,13 +1501,14 @@
 <p>Analisis pola bukti merujuk pada subbab A, sedangkan teknik mengatur waktu dan rincian pesan berada pada subbab C; bagian ini berfokus pada pemilihan sasaran individu atau kelas.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah pola respons yang telah dipilah pada subbab A; setelah pesan diberikan, lanjutkan ke subbab E untuk memastikan murid benar-benar menggunakannya.</p>
-<p><strong>Sumber:</strong> Hattie & Timperley (2007); Shute (2008); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>E. Memastikan murid menggunakan umpan balik</h3></summary>
+<p><strong>Catatan subbab:</strong> Brief ini memusatkan penulisan pada “E. Memastikan murid menggunakan umpan balik”; contoh dan latihan harus memperlihatkan keputusan atau prosedur khusus topik ini tanpa mengambil alih bahasan subbab tetangga.</p>
+
 <p><em>Catatan subbab.</em> Umpan balik baru mendukung pembelajaran jika murid memahaminya, menggunakannya untuk memperbaiki pekerjaan, dan mendapat kesempatan memeriksa hasil perbaikan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat merancang satu siklus tindak lanjut yang membuat murid membaca umpan balik, memperbaiki respons, mencoba soal serupa, dan menunjukkan bukti kemajuan.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1539,18 +1527,18 @@
 <p>Perencanaan remediasi atau pengayaan sebagai rangkaian pembelajaran dibahas pada bab tindak lanjut pembelajaran; subbab ini menetapkan cara mengecek penggunaan umpan balik sebelum keputusan lanjutan dibuat.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan sasaran dan pesan individu atau kelas dari subbab D sebagai prasyarat; hasil pengecekan di sini menjadi bukti untuk merancang siklus kuis formatif dan tindak lanjut pembelajaran berikutnya.</p>
-<p><strong>Sumber:</strong> Hattie & Timperley (2007); Shute (2008); Education Endowment Foundation (2021).</p>
 </details>
+<details><summary><h3>F. Menyusun umpan balik kelas dari pola respons bersama</h3></summary><p><strong>Catatan subbab:</strong> Subbab ini membahas cara mengubah sebaran jawaban satu kelas menjadi umpan balik dan langkah mengajar berikutnya. Fokusnya adalah pola bersama, bukan penilaian atau umpan balik individual.</p><p><strong>Brief:</strong> Guru merangkum respons kuis secara agregat, menafsirkan pola dengan hati-hati, lalu menyampaikan umpan balik yang menjelaskan hal yang sudah dipahami kelas, bagian yang masih perlu diperjelas, dan tindakan belajar berikutnya.</p><h4>Tujuan</h4><ul><li>Menggunakan pola jawaban benar, pilihan pengecoh, dan respons kosong sebagai bukti untuk menentukan fokus pengajaran berikutnya.</li><li>Menyampaikan umpan balik kelas yang konkret, tidak menyalahkan atau memberi label kepada siswa, serta diikuti pemeriksaan singkat untuk melihat apakah pemahaman membaik.</li></ul><h4>Poin bahasan</h4><ul><li>Mulailah dari tujuan belajar dan mutu butir: pastikan kunci serta pengecoh memang sesuai dengan konsep yang ingin diperiksa. Pilihan pengecoh dapat memberi petunjuk tentang kesulitan bersama, tetapi tidak membuktikan penyebabnya tanpa pemeriksaan lebih lanjut.</li><li>Rangkum jumlah dan proporsi untuk setiap pilihan, termasuk respons kosong. Sampaikan pola yang penting secara jelas; jangan memajang nama siswa atau mengubah ringkasan kelas menjadi peringkat individu.</li><li>Rangkai umpan balik dengan urutan pola yang terlihat, makna sementara, tindakan belajar, dan cara memeriksa hasilnya. Hindari ambang angka yang dianggap berlaku universal; pertimbangkan tujuan, jumlah siswa, dan pentingnya konsep.</li></ul><h4>Definisi &amp; notasi</h4><p><strong>Pola respons bersama</strong> adalah sebaran pilihan jawaban seluruh siswa yang mengerjakan butir yang sama. Untuk satu butir, <em>N</em> menyatakan jumlah siswa yang mengerjakan, <em>n</em><sub>k</sub> jumlah siswa yang memilih kategori jawaban ke-<em>k</em>, dan kategori dapat mencakup jawaban benar, tiap pengecoh, serta respons kosong. Tafsir pola merupakan hipotesis untuk menentukan pemeriksaan atau pengajaran berikutnya, bukan diagnosis pasti atas pemahaman setiap siswa.</p><h4>Rumus &amp; prosedur</h4><ul><li>Hitung proporsi kategori: <strong>p<sub>k</sub> = (n<sub>k</sub> / N) × 100%</strong>. Gunakan penyebut yang konsisten dan nyatakan apakah respons kosong termasuk; dalam subbab ini, respons kosong dihitung sebagai kategori tersendiri dalam <em>N</em>.</li><li>Periksa kunci, redaksi, dan pengecoh; susun tabel jumlah serta persentase; lalu tandai pola yang paling relevan dengan tujuan belajar. Jika pilihan pengecoh dominan atau respons kosong banyak, periksa kemungkinan masalah konsep maupun masalah pada butir sebelum menyimpulkan.</li><li>Sampaikan ringkasan tanpa identitas, jelaskan konsep dengan contoh atau representasi yang tepat, lalu berikan satu pertanyaan cek singkat. Gunakan hasil cek tersebut untuk menentukan apakah kelas siap melanjutkan atau perlu penjelasan tambahan.</li></ul><h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terselesaikan:</strong> Di kelas VIII SMP negeri di Bandung, 32 siswa menjawab kuis IPA: “Mengapa sendok logam yang dicelupkan ke dalam sup panas ikut menjadi panas?” Pilihan A, “kalor merambat melalui sendok”, adalah kunci dan dipilih 18 siswa; B, “cairan panas bergerak di dalam sendok”, dipilih 8; C, “hanya radiasi yang memanaskan sendok”, dipilih 4; 2 siswa tidak menjawab. Persentasenya berturut-turut 18/32 = 56,25%, 8/32 = 25%, 4/32 = 12,5%, dan 2/32 = 6,25%. Umpan balik kelas dapat berbunyi: “Sebanyak 18 dari 32 siswa memilih penjelasan rambatan kalor melalui sendok. Seperempat kelas memilih gerak cairan di dalam sendok; mari bedakan perpindahan kalor melalui benda padat dari perpindahan kalor karena gerak cairan.” Guru kemudian membandingkan diagram sederhana konduksi dan konveksi, lalu memberi satu butir cek baru. Pola pilihan B menjadi petunjuk untuk diperiksa, bukan bukti bahwa semua pemilih B memiliki pemahaman yang sama.</li><li><strong>Latihan baru:</strong> Di kelas V SD di Yogyakarta, 28 siswa menjawab soal pecahan. Sebanyak 15 memilih jawaban benar, 9 memilih pengecoh yang menunjukkan bahwa penyebut ikut dijumlahkan, 3 memilih pengecoh lain, dan 1 tidak menjawab. Hitung persentase tiap kategori dan tulis fokus umpan balik kelas yang sesuai.</li><li><strong>Kunci latihan:</strong> Jawaban benar 15/28 = 53,6%; pengecoh penyebut 9/28 = 32,1%; pengecoh lain 3/28 = 10,7%; kosong 1/28 = 3,6% (pembulatan satu angka desimal). Umpan balik yang sesuai: “Lebih dari separuh kelas memilih hasil yang benar, tetapi 9 siswa menjumlahkan penyebut. Kita akan membandingkan model gambar pecahan dengan aturan penjumlahan, lalu mencoba satu soal baru.”</li></ul><h4>Batas Cakupan</h4><ul><li>Subbab F terbatas pada ringkasan respons tingkat kelas dan penyusunan umpan balik bersama. Pemilihan tujuan, bentuk, dan butir kuis tetap mengikuti subbab A–E yang membahas pemilihan atau penyusunan kuis; F tidak menggantikan pembahasan tersebut.</li><li>F tidak membahas diagnosis, nilai, atau umpan balik untuk siswa tertentu, dan tidak merancang program remedial atau pengayaan individual. Untuk keputusan individual, rujuk subbab A–E yang membahas pembacaan respons atau tindak lanjut siswa; gunakan pola kelas hanya sebagai dasar untuk langkah pembelajaran bersama.</li></ul><h4>Keterkaitan</h4><ul><li><strong>Prasyarat:</strong> Gunakan tujuan belajar, butir, kunci, dan cara membaca hasil yang dijelaskan dalam subbab A–E. Sebelum menafsirkan pola, pastikan butir cukup jelas dan sejalan dengan tujuan; pedoman penulisan butir dan standar penggunaan hasil penilaian relevan untuk pemeriksaan ini (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</li><li><strong>Lanjutan:</strong> Umpan balik kelas menjadi penghubung dari bukti kuis menuju pengajaran berikutnya dan cek pemahaman baru. Hubungan antara bukti, umpan balik, dan langkah untuk menutup kesenjangan belajar dibahas oleh Black &amp; Wiliam (2009), Sadler (1989), Hattie &amp; Timperley (2007), Shute (2008), dan EEF (2021). Penyesuaian dengan panduan asesmen Indonesia serta konteks kebijakan pendidikan dapat merujuk Anggraena et al. (2025) dan OECD (2025); kuis cek singkat juga dapat dipertautkan dengan pembahasan teknik belajar Dunlosky et al. (2013).</li></ul></details>
 </details>
 
 <details><summary><h2>Bab 11: Menganalisis butir dan pola respons secara proporsional</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menggunakan bukti dari kuis formatif untuk memahami kebutuhan belajar dan menentukan langkah pembelajaran berikutnya. Proporsi dan pola respons bersifat deskriptif untuk kelas yang diperiksa, bukan dasar penetapan rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Menghitung proporsi jawaban benar dan indeks kesukaran</h3></summary>
-<p><strong>Catatan:</strong> Indeks kesukaran dibaca sebagai proporsi peserta yang menjawab benar pada kuis dan kelas tertentu; nilai lebih tinggi berarti butir lebih mudah bagi kelompok itu. Gunakan hasilnya untuk meninjau kesesuaian butir dengan tujuan belajar, sejalan dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Indeks kesukaran dibaca sebagai proporsi peserta yang menjawab benar pada kuis dan kelas tertentu; nilai lebih tinggi berarti butir lebih mudah bagi kelompok itu. Gunakan hasilnya untuk meninjau kesesuaian butir dengan tujuan belajar, sejalan dengan Anggraena et al. (2025) dan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menghitung proporsi jawaban benar untuk sedikitnya tiga butir dari rekap respons dan melaporkan jumlah respons yang menjadi penyebut.</p>
 
 <h4>Poin bahasan</h4>
@@ -1575,14 +1563,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kunci jawaban dan rekap respons per butir dari pelaksanaan kuis; hasil p menjadi masukan untuk pemeriksaan daya pembeda pada subbab B dan pola pengecoh pada subbab C.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>B. Membaca daya pembeda secara sederhana</h3></summary>
-<p><strong>Catatan:</strong> Selisih proporsi benar antara kelompok respons atas dan bawah dapat menjadi tanda awal apakah butir membedakan pola penguasaan pada kelas tersebut. Gunakan pembacaan sederhana ini sebagai bahan pemeriksaan, bukan bukti tunggal mutu butir, dengan kehati-hatian yang sejalan dengan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Selisih proporsi benar antara kelompok respons atas dan bawah dapat menjadi tanda awal apakah butir membedakan pola penguasaan pada kelas tersebut. Gunakan pembacaan sederhana ini sebagai bahan pemeriksaan, bukan bukti tunggal mutu butir, dengan kehati-hatian yang sejalan dengan AERA, APA, &amp; NCME (2014).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menghitung selisih proporsi benar kelompok atas dan bawah serta menyebutkan satu tindak pemeriksaan yang sesuai dengan hasilnya.</p>
 
 <h4>Poin bahasan</h4>
@@ -1607,14 +1594,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah rekap per peserta dan per butir untuk menghitung p pada subbab A; selisih kelompok dapat ditindaklanjuti dengan menelaah opsi pada subbab C dan mencocokkan hasil dengan tujuan kuis.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>C. Menganalisis fungsi distraktor dan pola salah</h3></summary>
-<p><strong>Catatan:</strong> Frekuensi pilihan salah membantu guru menemukan respons yang perlu diperiksa dan dugaan miskonsepsi yang layak ditanyakan lebih lanjut; pilihan saja tidak membuktikan alasan murid. Telaah opsi dan kesesuaiannya dengan butir merujuk pada Haladyna, Downing, &amp; Rodriguez (2002) serta prinsip penggunaan bukti formatif dari Black &amp; Wiliam (2009).</p>
+<p><strong>Catatan subbab:</strong> Frekuensi pilihan salah membantu guru menemukan respons yang perlu diperiksa dan dugaan miskonsepsi yang layak ditanyakan lebih lanjut; pilihan saja tidak membuktikan alasan murid. Telaah opsi dan kesesuaiannya dengan butir merujuk pada Haladyna, Downing, &amp; Rodriguez (2002) serta prinsip penggunaan bukti formatif dari Black &amp; Wiliam (2009).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat merekap frekuensi setiap opsi pada satu butir pilihan ganda dan merumuskan satu dugaan pola salah yang akan diperiksa melalui bukti tambahan.</p>
 
 <h4>Poin bahasan</h4>
@@ -1639,14 +1625,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kunci dan rekap pilihan per opsi, serta proporsi benar pada subbab A untuk memberi konteks; pola yang ditemukan dapat memandu pertanyaan terbuka pada subbab D atau penelaahan ulang butir.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>D. Menganalisis respons terbuka dengan rubrik</h3></summary>
-<p><strong>Catatan:</strong> Rubrik memberi dasar yang konsisten untuk mengelompokkan kualitas respons terbuka dan menemukan aspek pemahaman yang belum tampak. Analisis ini menghubungkan kriteria keberhasilan dengan umpan balik yang dapat digunakan murid, sejalan dengan Sadler (1989), EEF (2021), dan Hattie &amp; Timperley (2007).</p>
+<p><strong>Catatan subbab:</strong> Rubrik memberi dasar yang konsisten untuk mengelompokkan kualitas respons terbuka dan menemukan aspek pemahaman yang belum tampak. Analisis ini menghubungkan kriteria keberhasilan dengan umpan balik yang dapat digunakan murid, sejalan dengan Sadler (1989), EEF (2021), dan Hattie &amp; Timperley (2007).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat menerapkan rubrik pada respons terbuka, merekap banyak respons di setiap tingkat, dan menyatakan kebutuhan belajar yang didukung oleh hasil tersebut.</p>
 
 <h4>Poin bahasan</h4>
@@ -1671,14 +1656,13 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah respons terbuka yang terkumpul dan kriteria rubrik yang dapat diterapkan secara konsisten; hasil rekap menjadi bukti untuk menafsirkan kebutuhan kelas pada subbab E dan menyiapkan umpan balik yang terarah.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 
 <details><summary><h3>E. Menafsirkan statistik kelas kecil secara hati-hati</h3></summary>
-<p><strong>Catatan:</strong> Pada kelas kecil, jumlah respons dan perubahan beberapa jawaban dapat sangat memengaruhi persentase; laporkan hitungan mentah bersama proporsinya dan batasi kesimpulan pada konteks kelas. Penafsiran ini mendukung keputusan pembelajaran, bukan generalisasi atau penentuan rapor dan kelulusan, selaras dengan OECD (2025) serta Black &amp; Wiliam (1998).</p>
+<p><strong>Catatan subbab:</strong> Pada kelas kecil, jumlah respons dan perubahan beberapa jawaban dapat sangat memengaruhi persentase; laporkan hitungan mentah bersama proporsinya dan batasi kesimpulan pada konteks kelas. Penafsiran ini mendukung keputusan pembelajaran, bukan generalisasi atau penentuan rapor dan kelulusan, selaras dengan OECD (2025) serta Black &amp; Wiliam (1998).</p>
 
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Peserta dapat melaporkan jumlah dan proporsi respons pada kelas kecil, menyebutkan satu batas penafsirannya, dan mengusulkan pemeriksaan pembelajaran berikutnya.</p>
 
 <h4>Poin bahasan</h4>
@@ -1703,8 +1687,7 @@
 
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah hasil per butir dari subbab A sampai D, termasuk catatan respons kosong; lanjutkan ke bab tindak lanjut untuk memilih umpan balik, dukungan belajar, atau pemeriksaan ulang yang sesuai dengan bukti kelas.</p>
-<p><strong>Sumber:</strong> Haladyna, Downing, & Rodriguez (2002); AERA, APA, & NCME (2014).</p>
-</details>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Haladyna et al. (2002).</p></details>
 </details>
 
 <details>
@@ -1713,10 +1696,10 @@
 
   <details>
     <summary><h3>A. Membedakan miskonsepsi, kekeliruan prosedural, dan kelalaian</h3></summary>
-    <p><strong>Catatan:</strong> Kategori ini merupakan dugaan kerja yang membantu guru memilih pertanyaan lanjutan, bukan label permanen bagi murid.</p>
+    <p><strong>Catatan subbab:</strong> Kategori ini merupakan dugaan kerja yang membantu guru memilih pertanyaan lanjutan, bukan label permanen bagi murid.</p>
 
     <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
     <p>Mengidentifikasi apakah jawaban keliru lebih mungkin berasal dari pemahaman konsep, pelaksanaan langkah, atau kejadian sesaat sebelum menentukan tindak lanjut.</p>
 
     <h4>Poin bahasan</h4>
@@ -1741,15 +1724,14 @@
 
     <h4>Keterkaitan</h4>
     <p>Gunakan pembedaan M, P, dan L ini sebagai dasar membaca pilihan jawaban pada Bab 12 subbab B, “Menyusun peta miskonsepsi dari distraktor”.</p>
-  <p><strong>Sumber:</strong> Black & Wiliam (2009); Sadler (1989); Anggraena et al. (2025).</p>
-</details>
+  </details>
 
   <details>
     <summary><h3>B. Menyusun peta miskonsepsi dari distraktor</h3></summary>
-    <p><strong>Catatan:</strong> Distraktor yang dirancang dengan baik mewakili kemungkinan cara berpikir, sedangkan pilihan yang dipilih murid tetap perlu ditafsirkan bersama alasan dan bukti lain.</p>
+    <p><strong>Catatan subbab:</strong> Distraktor yang dirancang dengan baik mewakili kemungkinan cara berpikir, sedangkan pilihan yang dipilih murid tetap perlu ditafsirkan bersama alasan dan bukti lain.</p>
 
     <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
     <p>Menghubungkan setiap distraktor dengan dugaan penalaran yang masuk akal agar guru dapat memilih pertanyaan tindak lanjut yang tepat.</p>
 
     <h4>Poin bahasan</h4>
@@ -1774,15 +1756,14 @@
 
     <h4>Keterkaitan</h4>
     <p>Gunakan pembedaan jenis kesalahan pada Bab 12 subbab A, “Membedakan miskonsepsi, kekeliruan prosedural, dan kelalaian”, saat menafsirkan alasan di balik setiap opsi.</p>
-  <p><strong>Sumber:</strong> Black & Wiliam (2009); Sadler (1989); Anggraena et al. (2025).</p>
-</details>
+  </details>
 
   <details>
     <summary><h3>C. Mengelompokkan kebutuhan belajar tanpa memberi label tetap</h3></summary>
-    <p><strong>Catatan:</strong> Pengelompokan ditujukan untuk memilih dukungan yang relevan saat ini, dapat berubah setelah belajar, dan harus menjaga martabat serta kesempatan belajar setiap murid (Anggraena et al., 2025).</p>
+    <p><strong>Catatan subbab:</strong> Pengelompokan ditujukan untuk memilih dukungan yang relevan saat ini, dapat berubah setelah belajar, dan harus menjaga martabat serta kesempatan belajar setiap murid (Anggraena et al., 2025).</p>
 
     <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
     <p>Mengubah pola respons menjadi kelompok tindak lanjut sementara yang fleksibel, spesifik pada tujuan belajar, dan mudah ditinjau ulang.</p>
 
     <h4>Poin bahasan</h4>
@@ -1807,15 +1788,14 @@
 
     <h4>Keterkaitan</h4>
     <p>Dasarkan kebutuhan kelompok pada peta opsi di Bab 12 subbab B, “Menyusun peta miskonsepsi dari distraktor”, dan revisi kelompok setelah analisis respons pada Bab 12 subbab E, “Menganalisis kasus kelas dengan data respons”.</p>
-  <p><strong>Sumber:</strong> Black & Wiliam (2009); Sadler (1989); Anggraena et al. (2025).</p>
-</details>
+  </details>
 
   <details>
     <summary><h3>D. Mengonfirmasi dugaan dengan bukti tambahan</h3></summary>
-    <p><strong>Catatan:</strong> Konfirmasi merupakan proses mengumpulkan bukti yang sejalan atau bertentangan dengan dugaan, bukan mencari pembenaran untuk satu tafsir awal (Sadler, 1989; AERA/APA/NCME, 2014).</p>
+    <p><strong>Catatan subbab:</strong> Konfirmasi merupakan proses mengumpulkan bukti yang sejalan atau bertentangan dengan dugaan, bukan mencari pembenaran untuk satu tafsir awal (Sadler, 1989; AERA/APA/NCME, 2014).</p>
 
     <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
     <p>Menguji apakah pola jawaban mencerminkan pemahaman yang keliru, kesalahan langkah, atau faktor lain sebelum memilih umpan balik dan pengajaran ulang.</p>
 
     <h4>Poin bahasan</h4>
@@ -1840,15 +1820,14 @@
 
     <h4>Keterkaitan</h4>
     <p>Gunakan hasil konfirmasi untuk memperbarui kelompok pada Bab 12 subbab C, “Mengelompokkan kebutuhan belajar tanpa memberi label tetap”, dan untuk menafsirkan data kelas pada Bab 12 subbab E, “Menganalisis kasus kelas dengan data respons”.</p>
-  <p><strong>Sumber:</strong> Black & Wiliam (2009); Sadler (1989); Anggraena et al. (2025).</p>
-</details>
+  </details>
 
   <details>
     <summary><h3>E. Menganalisis kasus kelas dengan data respons</h3></summary>
-    <p><strong>Catatan:</strong> Analisis kelas mengubah data respons menjadi pertanyaan tindak lanjut yang terarah; ringkasan kelas tidak boleh menggantikan pemeriksaan kebutuhan individu atau pertimbangan mutu butir (Black &amp; Wiliam, 1998; OECD, 2025).</p>
+    <p><strong>Catatan subbab:</strong> Analisis kelas mengubah data respons menjadi pertanyaan tindak lanjut yang terarah; ringkasan kelas tidak boleh menggantikan pemeriksaan kebutuhan individu atau pertimbangan mutu butir (Black &amp; Wiliam, 1998; OECD, 2025).</p>
 
     <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
     <p>Membaca distribusi opsi dan pola kesalahan untuk menentukan apakah guru perlu meninjau butir, mengajar ulang konsep, memberi latihan prosedural, atau mengumpulkan bukti tambahan.</p>
 
     <h4>Poin bahasan</h4>
@@ -1873,7 +1852,42 @@
 
     <h4>Keterkaitan</h4>
     <p>Gunakan distribusi respons untuk memperbarui peta opsi pada Bab 12 subbab B, “Menyusun peta miskonsepsi dari distraktor”, dan menentukan kelompok tindak lanjut sementara pada Bab 12 subbab C, “Mengelompokkan kebutuhan belajar tanpa memberi label tetap”.</p>
-  <p><strong>Sumber:</strong> Black & Wiliam (2009); Sadler (1989); Anggraena et al. (2025).</p>
+  </details>
+<details><summary><h3>F. Mengonfirmasi dugaan miskonsepsi melalui pertanyaan tindak lanjut</h3></summary>
+<p><strong>Catatan subbab:</strong> Respons keliru pada kuis merupakan petunjuk, bukan bukti cukup untuk menetapkan miskonsepsi. Subbab ini membahas cara menguji dugaan dengan pertanyaan tindak lanjut yang netral, terarah, dan meminta alasan atau representasi lain.</p>
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Guru menggunakan pertanyaan tindak lanjut untuk membedakan miskonsepsi yang menetap dari kekeliruan hitung, salah baca, atau tebakan. Bukti yang diperoleh membantu guru menyesuaikan pengajaran, bukan sekadar memberi label kepada murid. Pendekatan ini sejalan dengan asesmen formatif yang menghubungkan bukti belajar dengan langkah pengajaran berikutnya (Anggraena et al., 2025; Black &amp; Wiliam, 2009; OECD, 2025).</p>
+
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mulai dari pola jawaban yang menimbulkan dugaan, lalu nyatakan dugaan secara spesifik, misalnya “murid menjumlahkan penyebut saat menjumlahkan pecahan”, bukan “murid lemah matematika”.</li>
+<li>Ajukan pertanyaan terbuka yang meminta murid menjelaskan atau menunjukkan cara berpikirnya. Hindari membocorkan aturan yang sedang diuji; satu jawaban tindak lanjut saja belum cukup untuk memastikan miskonsepsi.</li>
+<li>Berikan umpan balik yang membantu murid memahami tujuan, posisi saat ini, dan langkah berikutnya, tanpa mengubah pertanyaan konfirmasi menjadi ceramah (Sadler, 1989; Hattie &amp; Timperley, 2007; Shute, 2008; EEF, 2021).</li>
+</ul>
+
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Pertanyaan tindak lanjut</strong> adalah pertanyaan singkat setelah respons awal yang dirancang untuk memperoleh bukti tambahan tentang penalaran murid. <strong>Dugaan miskonsepsi</strong> adalah penjelasan sementara atas pola respons; dugaan ini harus tetap terbuka terhadap penjelasan alternatif, seperti kekeliruan prosedur atau salah menyalin.</p>
+<p>Untuk pencatatan kelas, guru dapat memakai notasi kerja sederhana: <em>J</em> = jawaban awal, <em>Q</em> = pertanyaan tindak lanjut, dan <em>B</em> = bukti dalam penjelasan atau representasi murid. Notasi ini alat dokumentasi, bukan skor baku atau rumus psikometrik; interpretasi perlu didukung bukti yang memadai (AERA, APA, &amp; NCME, 2014).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<ul>
+<li>Rumuskan dugaan dari respons awal dan tentukan bukti yang dapat membedakannya dari kemungkinan lain. Contoh: jika murid menulis 3/7 untuk 2/3 + 1/4, uji apakah ia benar-benar menganggap penyebut dapat dijumlahkan.</li>
+<li>Susun satu pertanyaan netral yang meminta alasan, gambar, atau penyelesaian dengan representasi berbeda. Beri waktu untuk menjawab dan jangan mengoreksi di tengah proses.</li>
+<li>Bandingkan <em>J</em> dan <em>B</em>: penalaran keliru yang konsisten memperkuat dugaan; penalaran benar pada pertanyaan tindak lanjut dapat menunjukkan kekeliruan sesaat. Bila bukti bercampur, catat “belum terkonfirmasi” dan kumpulkan bukti lagi. Jangan menetapkan diagnosis dari satu butir; mutu butir dan interpretasi respons perlu dijaga (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</li>
+</ul>
+
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh terselesaikan:</strong> Dalam tugas kelas VII untuk mencampur cat poster, murid diminta menghitung jumlah 2/3 liter cat biru dan 1/4 liter cat kuning. Pada kuis ia menjawab 3/7. Guru bertanya, “Gambarkan kedua volume dengan satuan bagian yang sama. Berapa jumlahnya, dan bagaimana kamu tahu?” Jawaban yang diharapkan: 2/3 = 8/12 dan 1/4 = 3/12, sehingga jumlahnya 11/12 liter. Jika murid dapat menjelaskan bahwa bagian harus berukuran sama tetapi jawaban awalnya salah, kekeliruan hitung atau respons sesaat masih mungkin. Jika ia tetap menjumlahkan pembilang dan penyebut serta menyatakan penyebut boleh dijumlahkan langsung, dugaan miskonsepsi lebih kuat; guru tetap mencatatnya sebagai dugaan terkonfirmasi berdasarkan bukti yang tersedia, bukan label permanen.</p>
+<p><strong>Latihan baru:</strong> Pada kuis pecahan, seorang murid menulis 3/5 + 1/2 = 4/7. Tuliskan satu pertanyaan tindak lanjut netral dan kunci bukti yang diharapkan. <strong>Kunci:</strong> “Tunjukkan 3/5 dan 1/2 pada gambar atau garis bilangan yang sama; jelaskan cara menentukan jumlahnya.” Bukti pemahaman: 3/5 = 6/10 dan 1/2 = 5/10, jadi jumlahnya 11/10 atau 1 1/10. Jika murid tetap menjumlahkan penyebut setelah diminta menunjukkan satuan yang sama, dugaan miskonsepsi mendapat dukungan. Pertanyaan yang meminta murid mengambil kembali dan menjelaskan pengetahuan juga dapat berfungsi sebagai latihan mengingat, tetapi tujuan utamanya di sini tetap mengumpulkan bukti diagnostik (Dunlosky et al., 2013).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Subbab F memakai hasil kuis atau dugaan awal dari subbab A–E sebagai titik berangkat; F tidak mengulang pembahasan pemilihan kuis, penyusunan seluruh butir, atau prosedur umum menindaklanjuti hasil yang menjadi cakupan subbab-subbab tersebut. Fokusnya hanya pada pertanyaan tambahan untuk menguji dugaan miskonsepsi dan cara membaca buktinya.</p>
+<p>Jangan menyimpulkan miskonsepsi dari satu jawaban salah, menganggap semua murid dengan jawaban sama memiliki alasan yang sama, atau memberi umpan balik yang mengarahkan murid ke jawaban sebelum bukti diperoleh. Jika bukti tidak konsisten, tandai sebagai belum pasti dan gunakan pertanyaan atau pengamatan lain.</p>
+
+<h4>Keterkaitan</h4>
+<p><strong>Prasyarat:</strong> gunakan respons dan interpretasi awal dari subbab A–E, terutama bagian yang membahas pembacaan bukti kuis dan penentuan tindak lanjut. <strong>Lanjutan:</strong> sampaikan dugaan, bukti jawaban, dan tingkat kepastiannya ke bagian yang menetapkan respons pengajaran; bila dugaan didukung, pilih bantuan yang sesuai dengan konsep yang belum dipahami, bukan sekadar mengulang kuis yang sama.</p>
 </details>
 </details>
 
@@ -1881,9 +1895,9 @@
 <p><strong>Catatan:</strong> Bab ini mengubah bukti dari kuis formatif menjadi keputusan pengajaran yang dapat ditindaklanjuti, lalu memeriksa apakah pemahaman membaik. Kuis formatif digunakan untuk mendukung pembelajaran, bukan untuk menentukan rapor atau kelulusan; tetapkan kriteria keputusan sesuai tujuan dan konteks kelas.</p>
 
 <details><summary><h3>A. Memutuskan pengajaran ulang, latihan, atau pengayaan</h3></summary>
-<p><strong>Catatan:</strong> Pilih tindak lanjut dari pola jawaban dan jenis kesulitan, bukan dari skor total saja; kriteria lokal membantu menjaga keputusan tetap selaras dengan tujuan kuis.</p>
+<p><strong>Catatan subbab:</strong> Pilih tindak lanjut dari pola jawaban dan jenis kesulitan, bukan dari skor total saja; kriteria lokal membantu menjaga keputusan tetap selaras dengan tujuan kuis.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Setelah menelaah respons satu kelas, guru dapat mengelompokkan kebutuhan menjadi pengajaran ulang, latihan terarah, atau pengayaan serta menyebutkan bukti yang mendasari setiap pilihan.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1905,13 +1919,12 @@
 <p>Subbab ini menetapkan jenis tindak lanjut berdasarkan bukti; cara membentuk kelompok dibahas pada subbab B, sedangkan penyesuaian dukungan tanpa mengubah tujuan dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah tujuan kuis dan pola respons yang sudah dianalisis; lanjutkan ke subbab B untuk mengatur kelompok sementara. Kerangka keputusan ini selaras dengan Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>B. Membentuk kelompok fleksibel berbasis kebutuhan</h3></summary>
-<p><strong>Catatan:</strong> Kelompok bersifat sementara dan dibentuk menurut kebutuhan belajar yang tampak pada bukti, bukan sebagai label kemampuan tetap.</p>
+<p><strong>Catatan subbab:</strong> Kelompok bersifat sementara dan dibentuk menurut kebutuhan belajar yang tampak pada bukti, bukan sebagai label kemampuan tetap.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menyusun kelompok berdasarkan pola kesalahan atau tingkat dukungan yang diperlukan, lalu menetapkan bukti yang akan digunakan untuk mengubah atau membubarkan kelompok.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1933,13 +1946,12 @@
 <p>Pemilihan antara pengajaran ulang, latihan, dan pengayaan dirinci pada subbab A; cara menyesuaikan dukungan sambil mempertahankan tujuan belajar dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan keputusan tindak lanjut dari subbab A sebagai prasyarat, lalu lanjutkan ke subbab C untuk menyiapkan dukungan yang cocok bagi kebutuhan tiap kelompok. Pertimbangan ini sejalan dengan Black &amp; Wiliam (1998) dan OECD (2025).</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>C. Mendiferensiasi tindak lanjut tanpa menurunkan tujuan</h3></summary>
-<p><strong>Catatan:</strong> Penyesuaian dapat mengubah jalan menuju belajar—seperti representasi, petunjuk, atau tempo—tetapi tetap mempertahankan kompetensi yang hendak dicapai dan diperiksa.</p>
+<p><strong>Catatan subbab:</strong> Penyesuaian dapat mengubah jalan menuju belajar—seperti representasi, petunjuk, atau tempo—tetapi tetap mempertahankan kompetensi yang hendak dicapai dan diperiksa.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat merancang sekurang-kurangnya dua bentuk dukungan berbeda untuk kebutuhan yang berlainan sambil menjaga tujuan belajar dan kriteria keberhasilan tetap sama.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1961,13 +1973,12 @@
 <p>Pembentukan kelompok sementara dibahas pada subbab B; alokasi waktu dan urutan kegiatan untuk menjalankan tindak lanjut dirinci pada subbab D.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kebutuhan kelompok yang dikenali pada subbab B; setelah dukungan dirancang, gunakan subbab D untuk menyusun kegiatan dalam durasi yang tersedia. Prinsip umpan balik dan dukungan ini terkait dengan EEF (2021) serta Hattie &amp; Timperley (2007).</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>D. Menyusun rencana tindak lanjut 10, 20, dan 30 menit</h3></summary>
-<p><strong>Catatan:</strong> Rencana waktu berikut merupakan kerangka kerja yang dapat disesuaikan, bukan pembagian menit baku; setiap sesi tetap perlu menyisakan waktu untuk memeriksa pemahaman.</p>
+<p><strong>Catatan subbab:</strong> Rencana waktu berikut merupakan kerangka kerja yang dapat disesuaikan, bukan pembagian menit baku; setiap sesi tetap perlu menyisakan waktu untuk memeriksa pemahaman.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat menulis rencana tindak lanjut 10, 20, atau 30 menit dengan kegiatan, durasi, dan bukti keluar yang jumlah waktunya sesuai dengan durasi sesi.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -1989,13 +2000,12 @@
 <p>Pemilihan jenis tindak lanjut dan penyesuaian dukungan dibahas pada subbab A dan C; pemantauan hasil intervensi dibahas pada subbab E.</p>
 <h4>Keterkaitan</h4>
 <p>Gunakan rancangan diferensiasi dari subbab C sebagai dasar memilih kegiatan, lalu teruskan hasil pemeriksaan sesi ke subbab E untuk menilai perubahan pemahaman. Kerangka ini mendukung praktik pembelajaran dan asesmen yang dijelaskan Anggraena et al. (2025) serta OECD (2025).</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
 </details>
 
 <details><summary><h3>E. Memantau apakah intervensi memperbaiki pemahaman</h3></summary>
-<p><strong>Catatan:</strong> Pantau perubahan pada tujuan yang sama dengan tugas yang sebanding; hasil pemeriksaan singkat memberi dasar untuk menyesuaikan pengajaran, bukan menetapkan nilai rapor atau kelulusan.</p>
+<p><strong>Catatan subbab:</strong> Pantau perubahan pada tujuan yang sama dengan tugas yang sebanding; hasil pemeriksaan singkat memberi dasar untuk menyesuaikan pengajaran, bukan menetapkan nilai rapor atau kelulusan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
+<h4>Tujuan</h4>
 <p>Guru dapat membandingkan bukti sebelum dan sesudah intervensi, menghitung perubahan jumlah atau proporsi siswa yang memenuhi kriteria, dan menentukan tindak lanjut bila kesulitan masih tampak.</p>
 <h4>Poin bahasan</h4>
 <ul>
@@ -2017,722 +2027,712 @@
 <p>Perancangan kegiatan dan alokasi waktunya dibahas pada subbab D; pemilihan jenis tindak lanjut yang akan diuji kembali dibahas pada subbab A.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah kriteria keberhasilan dan tindak lanjut yang telah ditetapkan pada subbab A–D; gunakan hasil pemantauan untuk memperbarui keputusan pada siklus kuis formatif berikutnya. Penekanan pada bukti dan standar interpretasi sejalan dengan Sadler (1989) serta AERA, APA, &amp; NCME (2014).</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
-</details>
-<details><summary><h3>F. Menyusun matriks keputusan untuk pola respons yang berbeda</h3></summary>
-<p><strong>Catatan subbab:</strong> Matriks keputusan membantu guru mengubah pola jawaban kuis menjadi tindak lanjut yang terarah; ambang angka di bawah ini bersifat contoh dan perlu disesuaikan dengan tujuan serta tingkat kesulitan kuis.</p>
-<p><strong>Brief:</strong> Kelompokkan respons berdasarkan ketepatan dan pola kesalahan, lalu pilih umpan balik, latihan, atau pengayaan yang paling sesuai. Gunakan hasilnya untuk menentukan langkah belajar berikutnya, bukan sebagai pengganti penilaian profesional guru.</p>
-<h4>Tujuan</h4>
-<p>Menggunakan bukti dari kuis formatif untuk memilih tindak lanjut yang berbeda sesuai kebutuhan belajar siswa. Keputusan dibuat dengan memperhatikan jumlah jawaban benar sekaligus jenis kesalahan yang muncul.</p>
-
-<h4>Poin bahasan</h4>
-<ul>
-<li>Menghitung ketepatan dari respons yang dapat dinilai.</li>
-<li>Mengenali kesalahan bersama maupun kesalahan yang tersebar.</li>
-<li>Menentukan umpan balik, pengajaran ulang, latihan, atau pengayaan.</li>
-</ul>
-
-<h4>Definisi &amp; notasi</h4>
-<p><em>n</em> adalah jumlah respons valid, <em>c</em> jumlah jawaban benar, dan <em>p</em> persentase jawaban benar; “kesalahan bersama” berarti kesalahan konsep yang sama muncul pada sedikitnya 20% siswa, sebagai ambang ilustratif.</p>
-
-<h4>Rumus &amp; prosedur</h4>
-<p>Hitung <em>p = (c ÷ n) × 100%</em>, identifikasi pola kesalahan, lalu gunakan matriks berikut; jika ada kesalahan bersama, dahulukan penanganan miskonsepsi itu, dan tinjau respons kosong secara terpisah.</p>
-<table>
-<thead><tr><th>Pola respons</th><th>Tindak lanjut yang disarankan</th></tr></thead>
-<tbody>
-<tr><td>Kesalahan bersama muncul pada ≥20% siswa</td><td>Ajarkan kembali konsep yang keliru kepada kelompok terkait, lalu cek pemahaman.</td></tr>
-<tr><td><em>p</em> &lt; 50% tanpa satu kesalahan bersama</td><td>Modelkan kembali strategi atau konsep, kemudian beri latihan terbimbing.</td></tr>
-<tr><td><em>p</em> = 50–79% tanpa kesalahan bersama</td><td>Berikan umpan balik spesifik dan latihan singkat sesuai kebutuhan.</td></tr>
-<tr><td><em>p</em> ≥ 80% dan tidak ada kesalahan bersama</td><td>Berikan pengayaan dan lakukan pemeriksaan pemahaman lanjutan.</td></tr>
-</tbody>
-</table>
-
-<h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Di kelas V, 18 dari 24 siswa menjawab benar soal pecahan senilai (<em>p</em> = 75%), sedangkan 6 siswa keliru karena menjumlahkan penyebut; karena kesalahan itu muncul pada 25% siswa, guru mengajarkan kembali konsep tersebut kepada 6 siswa dan memberi tugas penerapan lanjutan kepada siswa lainnya.</p>
-<p><strong>Latihan:</strong> Dari 20 siswa, 17 menjawab benar dan 3 jawaban salah menunjukkan kesalahan yang berbeda-beda; tindak lanjut apa yang dipilih? <strong>Kunci:</strong> <em>p</em> = 85% dan tidak ada kesalahan bersama, sehingga guru dapat memberi pengayaan disertai pemeriksaan pemahaman singkat.</p>
-
-<h4>Batas Cakupan</h4>
-<p>Matriks ini membahas tindak lanjut kuis formatif dalam Bab 13, bukan penetapan nilai rapor atau keputusan asesmen sumatif. Ambang persentase hanya panduan awal, bukan standar universal untuk semua kuis dan kelas.</p>
-
-<h4>Keterkaitan</h4>
-<p>Subbab F di Bab 13 ini meneruskan proses memilih kuis menjadi keputusan tindak lanjut berdasarkan respons siswa. Pilihan umpan balik perlu menyampaikan tujuan belajar, posisi siswa saat ini, dan langkah berikutnya agar siswa dapat memperbaiki pemahamannya.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025); Education Endowment Foundation (2021).</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 14: Mengembangkan umpan balik, refleksi, dan regulasi diri murid</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan cara memakai hasil kuis formatif untuk membantu murid mengenali kemajuan dan menentukan langkah belajar berikutnya; kuis formatif bukan alat penentu rapor atau kelulusan.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan cara memakai hasil kuis formatif untuk membantu murid memahami kemajuan, menentukan langkah belajar, dan menindaklanjuti umpan balik. Kuis formatif digunakan untuk memperbaiki pembelajaran, bukan untuk menentukan rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Membedakan umpan balik dari pujian dan nilai</h3></summary>
-<p><strong>Catatan:</strong> Rancang umpan balik yang menunjukkan hubungan antara bukti jawaban, kriteria belajar, dan tindakan perbaikan; pijakan sumber: Sadler (1989), Hattie &amp; Timperley (2007), dan Black &amp; Wiliam (2009).</p>
+<p><strong>Catatan subbab:</strong> Arahkan respons guru pada bukti pekerjaan dan langkah belajar berikutnya, bukan sekadar penilaian umum atas murid. Rujukan: Hattie &amp; Timperley (2007); EEF (2021).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Setelah menelaah satu kuis, guru dapat menulis umpan balik spesifik untuk sekurang-kurangnya dua pola kesalahan tanpa menggantinya dengan pujian umum atau angka nilai.</p>
+<h4>Tujuan</h4>
+<p>Setelah kuis, guru dapat menulis satu umpan balik yang menyebutkan capaian terhadap tujuan belajar, kesenjangan yang tampak, dan tindakan berikutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Umpan balik menunjuk kesenjangan antara jawaban dan kriteria keberhasilan.</li>
-<li>Pujian umum menilai pribadi, sedangkan nilai merangkum capaian dengan angka atau kategori.</li>
-<li>Umpan balik yang dapat ditindaklanjuti menyebut bagian yang perlu diperiksa dan langkah berikutnya.</li>
+<li>Umpan balik menjelaskan hubungan jawaban dengan tujuan belajar.</li>
+<li>Pujian umum seperti “hebat” tidak menunjukkan cara memperbaiki pekerjaan.</li>
+<li>Nilai atau skor merangkum hasil, tetapi tidak dengan sendirinya memberi arahan belajar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Umpan balik adalah informasi tentang mutu pekerjaan terhadap kriteria, sedangkan <em>p</em> menyatakan jumlah jawaban benar dan <em>n</em> jumlah butir yang diperiksa.</p>
+<p>Umpan balik formatif adalah informasi berbasis bukti tentang posisi pekerjaan murid terhadap tujuan serta langkah untuk mengurangi kesenjangan; skor menyatakan jumlah atau proporsi jawaban benar, sedangkan pujian menyatakan apresiasi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Catat kriteria per butir; kelompokkan respons benar dan pola keliru; tulis bukti yang terlihat, koreksi yang perlu dibuat, lalu satu tindakan berikutnya; gunakan <em>p/n</em> untuk merangkum data, bukan sebagai pengganti komentar.</p>
+<p>1) Cocokkan jawaban dengan tujuan kuis; 2) tunjuk bukti yang sudah tepat; 3) sebutkan satu kesenjangan spesifik; 4) berikan satu tindakan yang dapat dicoba dan kesempatan untuk mengeceknya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus ilustratif: di kelas VII, 18 dari 30 murid tepat menentukan variabel bebas dan 12 memilih variabel terikat; kuncinya ialah memberi umpan balik “pilih faktor yang sengaja diubah, lalu cocokkan dengan tujuan percobaan”, bukan sekadar memuji 18 murid yang benar.</p>
-<p>Latihan: dari 25 murid, 15 membedakan klaim dan bukti dengan tepat; kunci singkat: catat 15/25 sebagai ringkasan, lalu arahkan 10 murid lainnya untuk menandai kalimat klaim dan bukti secara terpisah.</p>
+<p><strong>Kasus:</strong> Di kelas VIII SMP, Sinta menjawab benar 3 dari 5 soal perbandingan dan keliru pada 2 soal yang membandingkan pecahan; guru menyampaikan, “Kamu sudah benar pada 3 soal, tetapi pada 2 soal ini penyebutnya belum disamakan; ubah 2/3 dan 3/5 ke penyebut yang sama, lalu bandingkan,” sehingga arahan terkait langsung dengan kesalahannya.</p>
+<p><strong>Latihan:</strong> Murid kelas VII menjawab benar 7 dari 10 soal membaca diagram, tetapi melewatkan satuan pada tiga jawaban; <strong>kunci:</strong> minta murid menuliskan satuan pada tiap jawaban yang salah lalu memeriksa kembali diagram, bukan hanya menyebut “nilai 7/10”.</p>
 <h4>Batas Cakupan</h4>
-<p>Prosedur penilaian diri dan antarteman dibahas pada subbab “Menggunakan penilaian diri dan antarteman dengan panduan”, sedangkan penggunaan umpan balik untuk revisi dibahas pada subbab “Melatih murid menanggapi umpan balik dengan revisi”.</p>
+<p>Analisis pola benar-salah per butir dibahas pada bab analisis hasil kuis; cara murid menggunakan umpan balik untuk merevisi pekerjaan dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah rekap pola jawaban dari bagian analisis kuis pada bab sebelumnya; lanjutkan dengan panduan penilaian diri dan antarteman serta latihan revisi pada subbab D.</p>
-<p><strong>Sumber:</strong> Nicol & Macfarlane-Dick (2006); Hattie & Timperley (2007).</p>
-</details>
+<p>Gunakan tujuan dan bukti dari bab perancangan serta analisis kuis sebagai prasyarat; lanjutkan dengan subbab B agar murid belajar mengenali bukti yang sama.</p>
+<p><strong>Sumber:</strong> Hattie &amp; Timperley (2007); EEF (2021); Nicol &amp; Macfarlane-Dick (2006).</p></details>
 
 <details><summary><h3>B. Menggunakan penilaian diri dan antarteman dengan panduan</h3></summary>
-<p><strong>Catatan:</strong> Penilaian diri dan antarteman perlu memakai kriteria yang dipahami murid serta prosedur yang aman dan terarah; pijakan sumber: Black &amp; Wiliam (1998), EEF (2021), dan Anggraena et al. (2025).</p>
+<p><strong>Catatan subbab:</strong> Penilaian diri dan antarteman menjadi latihan membaca kriteria serta bukti, bukan penetapan nilai oleh murid. Rujukan: Anggraena et al. (2025); AERA, APA, &amp; NCME (2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Murid dapat memeriksa pekerjaan dengan daftar kriteria dan memberikan satu komentar berbasis bukti yang disertai saran perbaikan.</p>
+<h4>Tujuan</h4>
+<p>Murid dapat memakai panduan tiga kriteria untuk menilai satu pekerjaan, menunjukkan bukti bagi penilaiannya, dan menyebutkan satu langkah perbaikan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gunakan kriteria yang sama untuk pemeriksaan diri dan pekerjaan teman.</li>
-<li>Latihkan cara menunjuk bukti pada pekerjaan sebelum memberi saran.</li>
-<li>Guru memeriksa konsistensi penilaian dan menangani komentar yang tidak santun.</li>
+<li>Gunakan kriteria yang sudah dipahami dan terkait dengan tujuan tugas.</li>
+<li>Minta penilai menunjuk bagian pekerjaan sebagai bukti, bukan menilai pribadi teman.</li>
+<li>Bahas perbedaan penilaian dengan kembali ke kriteria, bukan dengan merata-ratakan skor.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Penilaian diri ialah pemeriksaan pekerjaan sendiri terhadap kriteria, sedangkan penilaian antarteman ialah pemeriksaan pekerjaan teman dengan kriteria yang sama; <em>k</em> menyatakan jumlah kriteria terpenuhi.</p>
+<p>Penilaian diri adalah pemeriksaan pekerjaan sendiri terhadap kriteria, sedangkan penilaian antarteman adalah pemeriksaan pekerjaan teman dengan kriteria yang sama; tiap kriteria dapat ditandai 1 bila tampak dan 0 bila belum tampak.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tampilkan paling banyak beberapa kriteria yang sedang dilatihkan; contohkan pemeriksaan satu jawaban; minta murid menandai bukti dan mencatat <em>k</em>; pasangkan murid untuk bertukar satu komentar berbasis kriteria; verifikasi sampel komentar sebelum tindak lanjut.</p>
+<p>1) Bacakan dan contohkan tiap kriteria; 2) minta murid menandai bukti pada pekerjaan; 3) isi tanda 1 atau 0 secara mandiri; 4) bandingkan penilaian diri dan teman; 5) sepakati perbaikan dengan merujuk bukti.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus ilustratif: di kelas V, 20 pasangan menilai paragraf dengan tiga kriteria dan 15 pasangan tepat menemukan klaim serta bukti; kuncinya ialah mencatat 15/20 pasangan berhasil, lalu mencontohkan kembali cara menunjukkan bukti kepada lima pasangan yang belum tepat.</p>
-<p>Latihan: 18 dari 24 murid menandai dua ciri teks prosedur dengan benar; kunci singkat: murid memeriksa kedua ciri pada daftar yang sama dan guru mengulas enam lembar yang masih menunjukkan salah satu ciri.</p>
+<p><strong>Kasus:</strong> Di kelas VII SMP, paragraf Raka dinilai dengan tiga kriteria—klaim, bukti, dan penjelasan hubungan bukti—dan ia memberi nilai 3/3 sementara temannya memberi 2/3; pemeriksaan teks menunjukkan klaim dan bukti ada tetapi hubungan keduanya belum dijelaskan, jadi kunci penilaian adalah 2/3 disertai tugas menambahkan kalimat penghubung, bukan merata-ratakan skor.</p>
+<p><strong>Latihan:</strong> Dalam tugas ringkasan kelas V, ada tiga kriteria: gagasan utama, dua informasi pendukung, dan kalimat sendiri; sebuah ringkasan memuat gagasan utama dan kalimat sendiri, tetapi hanya satu informasi pendukung; <strong>kunci:</strong> tandai 1, 0, 1 atau 2/3, lalu tambahkan satu informasi pendukung dari bacaan.</p>
 <h4>Batas Cakupan</h4>
-<p>Perumusan komentar guru dibahas pada subbab “Membedakan umpan balik dari pujian dan nilai”, sedangkan penyusunan sasaran perbaikan murid dibahas pada subbab “Membantu murid menetapkan sasaran perbaikan”.</p>
+<p>Perancangan kriteria dan rubrik tugas dibahas pada bab perancangan instrumen; penetapan nilai rapor bukan fungsi penilaian diri atau antarteman dalam kuis formatif.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kriteria keberhasilan yang telah ditetapkan saat merancang kuis; hasil pemeriksaan diri dan antarteman menjadi masukan untuk sasaran pada subbab C dan revisi pada subbab D.</p>
-<p><strong>Sumber:</strong> Nicol & Macfarlane-Dick (2006); Hattie & Timperley (2007).</p>
-</details>
+<p>Subbab A menjadi prasyarat karena murid perlu membedakan bukti dari pujian atau skor; hasil refleksi ini dapat dipakai untuk menetapkan sasaran pada subbab C.</p>
+<p><strong>Sumber:</strong> Hattie &amp; Timperley (2007); EEF (2021); Nicol &amp; Macfarlane-Dick (2006).</p></details>
 
 <details><summary><h3>C. Membantu murid menetapkan sasaran perbaikan</h3></summary>
-<p><strong>Catatan:</strong> Sasaran perbaikan harus bertolak dari bukti kuis dan disertai tindakan yang dapat dipantau; pijakan sumber: Sadler (1989), Dunlosky et al. (2013), dan OECD (2025).</p>
+<p><strong>Catatan subbab:</strong> Sasaran perbaikan mengubah informasi hasil kuis menjadi fokus belajar yang terbatas, terukur, dan memiliki waktu pemeriksaan. Rujukan: Sadler (1989); EEF (2021).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Murid dapat menetapkan satu sasaran terukur berdasarkan hasil kuis dan menyebutkan tindakan serta waktu untuk memeriksa kemajuannya.</p>
+<h4>Tujuan</h4>
+<p>Murid dapat menetapkan satu sasaran belajar dengan kemampuan yang dituju, ukuran keberhasilan, strategi latihan, dan waktu pemeriksaan berikutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mulai dari capaian pada kompetensi tertentu, bukan perbandingan dengan teman.</li>
-<li>Pilih sasaran yang menunjukkan kemajuan dan masih terkait dengan kriteria kuis.</li>
-<li>Hubungkan sasaran dengan latihan atau strategi belajar yang akan dilakukan.</li>
+<li>Pilih sasaran dari pola jawaban, bukan dari satu kesalahan yang belum diperiksa.</li>
+<li>Nyatakan ukuran keberhasilan dan kapan kemajuan akan dicek.</li>
+<li>Pasangkan sasaran dengan strategi yang dapat dilakukan murid.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sasaran perbaikan ialah capaian berikutnya yang spesifik dan dapat diperiksa; <em>b</em> menyatakan hasil awal, <em>t</em> target, dan <em>g = t − b</em> selisih yang perlu dicapai.</p>
+<p>Sasaran perbaikan adalah pernyataan tentang kemampuan spesifik yang hendak ditingkatkan dan bukti yang akan menunjukkan kemajuan; ukuran dapat berupa jumlah jawaban benar pada kuis tindak lanjut yang sejenis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih satu kompetensi dari hasil kuis; catat <em>b</em> dan bentuk tugas berikutnya; tetapkan <em>t</em> yang realistis; hitung <em>g</em>; pilih latihan terjadwal; periksa ulang dengan tugas sejenis dan catat hasilnya.</p>
+<p>1) Kelompokkan kesalahan kuis menurut kemampuan; 2) pilih satu kemampuan prioritas; 3) tetapkan ukuran dan tanggal cek; 4) pilih latihan yang sesuai; 5) catat hasil kuis tindak lanjut dan putuskan apakah sasaran perlu dilanjutkan atau diubah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus ilustratif: di kelas V, Nisa menjawab benar 5 dari 8 soal perbandingan pecahan; kuncinya ialah menetapkan target minimal 7/8 pada kuis sejenis berikutnya (<em>g = 2</em>) dan berlatih membandingkan pecahan dengan garis bilangan sebelum pemeriksaan ulang.</p>
-<p>Latihan: Bima memperoleh 6/10 pada soal ide pokok dan menargetkan 8/10; kunci singkat: <em>g = 2</em>, dengan tindakan menandai kalimat utama pada dua bacaan sebelum kuis pemeriksaan.</p>
+<p><strong>Kasus:</strong> Di kelas VI SD, Dini menjawab benar 6 dari 10 soal menemukan gagasan utama; ia menetapkan sasaran menjawab benar sedikitnya 4 dari 5 soal sejenis pada kuis pekan depan dan berlatih menandai kalimat yang paling mewakili tiap paragraf pada tiga bacaan pendek, sehingga keberhasilannya dapat diperiksa dengan hasil kuis berikutnya.</p>
+<p><strong>Latihan:</strong> Murid kelas VIII menjawab benar 8 dari 12 soal inferensi dan kuis tindak lanjut berlangsung pekan depan; <strong>kunci:</strong> sasaran yang dapat diperiksa ialah benar sedikitnya 4 dari 5 soal inferensi sejenis, dengan latihan menautkan petunjuk teks dan simpulan pada dua bacaan.</p>
 <h4>Batas Cakupan</h4>
-<p>Cara memberikan penilaian diri dan antarteman dibahas pada subbab B, sedangkan tindak lanjut berupa revisi jawaban dibahas pada subbab D.</p>
+<p>Pemilihan kompetensi dan penyusunan butir kuis dibahas pada bab perancangan kuis; subbab ini hanya menggunakan hasil kuis untuk menentukan fokus perbaikan murid.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah bukti kuis dan refleksi berpandu pada subbab B; sasaran yang telah disepakati diteruskan menjadi tindakan revisi pada subbab D.</p>
-<p><strong>Sumber:</strong> Nicol & Macfarlane-Dick (2006); Hattie & Timperley (2007).</p>
-</details>
+<p>Gunakan pola hasil dari bab analisis kuis dan refleksi berpandu pada subbab B; sasaran yang telah ditetapkan menjadi dasar revisi pekerjaan pada subbab D.</p>
+<p><strong>Sumber:</strong> Hattie &amp; Timperley (2007); EEF (2021); Nicol &amp; Macfarlane-Dick (2006).</p></details>
 
 <details><summary><h3>D. Melatih murid menanggapi umpan balik dengan revisi</h3></summary>
-<p><strong>Catatan:</strong> Umpan balik baru berguna bagi belajar ketika murid memahami dan menggunakannya untuk memperbaiki pekerjaan; pijakan sumber: EEF (2021), Shute (2008), dan Sadler (1989).</p>
+<p><strong>Catatan subbab:</strong> Murid perlu berlatih mengubah umpan balik menjadi perbaikan nyata dan memeriksa apakah pemahamannya berubah. Rujukan: Shute (2008); Sadler (1989).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Murid dapat memperbaiki sekurang-kurangnya satu jawaban dengan merujuk kriteria dan menjelaskan perubahan yang dibuat.</p>
+<h4>Tujuan</h4>
+<p>Murid dapat menandai kesalahan pada satu jawaban, merevisinya dengan alasan yang sesuai, dan mengerjakan satu soal baru untuk memeriksa pemahaman.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sediakan waktu khusus agar murid membaca, memaknai, dan menerapkan umpan balik.</li>
-<li>Minta murid menunjukkan bagian jawaban yang direvisi dan alasan perubahannya.</li>
-<li>Gunakan pemeriksaan berikutnya untuk melihat apakah kesalahan serupa berkurang.</li>
+<li>Revisi harus menjawab kesenjangan yang ditunjuk umpan balik.</li>
+<li>Murid perlu menjelaskan alasan perubahan, bukan sekadar menyalin jawaban benar.</li>
+<li>Soal baru yang sejenis membantu memeriksa penerapan pemahaman.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Revisi ialah perubahan pada jawaban atau strategi berdasarkan umpan balik dan kriteria; <em>r</em> menyatakan jumlah respons yang diperbaiki dari sejumlah respons yang perlu ditinjau.</p>
+<p>Revisi adalah perubahan pada jawaban atau strategi berdasarkan umpan balik; pemeriksaan ulang menggunakan soal sejenis untuk melihat apakah murid dapat menerapkan pemahaman tanpa menyalin contoh.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Kembalikan kuis beserta komentar terkait kriteria; minta murid menandai bagian yang perlu direvisi; beri waktu untuk memperbaiki dan menuliskan alasan; periksa perubahan; gunakan satu soal sejenis sebagai pemeriksaan lanjutan.</p>
+<p>1) Baca umpan balik dan tandai bagian yang dimaksud; 2) tulis alasan kesalahan; 3) revisi jawaban; 4) kerjakan soal baru sejenis tanpa melihat jawaban; 5) bandingkan hasilnya dengan tujuan belajar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus ilustratif: di kelas VIII, Rafi menjawab benar 3 dari 5 soal tentang variabel percobaan dan keliru pada dua butir; setelah menandai faktor yang diubah sesuai umpan balik, ia memperbaiki dua respons dan menjawab benar 4 dari 5 soal pada tiket keluar sejenis.</p>
-<p>Latihan: Sari menjawab benar 4 dari 6 soal tanda baca dan menerima petunjuk untuk memeriksa batas antarkalimat; kunci singkat: ia merevisi dua bagian yang keliru, menjelaskan tanda yang dipilih, lalu mencoba satu soal sejenis.</p>
+<p><strong>Kasus:</strong> Di kelas V SD, Bima menjawab benar 4 dari 6 soal perubahan wujud dan menulis bahwa air yang menguap “hilang”; setelah umpan balik bahwa air berubah menjadi uap, ia merevisi jawabannya menjadi “air berubah menjadi uap air” dan menjawab benar 1 soal tindak lanjut tentang genangan yang mengering, sehingga revisi dan pemeriksaan mendukung pemahaman yang lebih tepat.</p>
+<p><strong>Latihan:</strong> Murid kelas IV menjawab benar 3 dari 5 soal pecahan senilai dan menulis bahwa 1/2 tidak sama dengan 2/4; <strong>kunci:</strong> revisi dengan menunjukkan bahwa pembilang dan penyebut 1/2 dikalikan 2 menjadi 2/4, lalu uji dengan soal sejenis seperti 2/3 dan 4/6.</p>
 <h4>Batas Cakupan</h4>
-<p>Perumusan sasaran sebelum revisi dibahas pada subbab “Membantu murid menetapkan sasaran perbaikan”, sedangkan pelaporan kemajuan kepada keluarga dibahas pada subbab E.</p>
+<p>Penjelasan konsep mata pelajaran secara menyeluruh berada pada kegiatan pengajaran terkait; subbab ini berfokus pada rutinitas murid menggunakan umpan balik dan menguji revisinya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah sasaran perbaikan pada subbab C dan umpan balik yang merujuk kriteria pada subbab A; bukti revisi menjadi bahan komunikasi kemajuan pada subbab E.</p>
-<p><strong>Sumber:</strong> Nicol & Macfarlane-Dick (2006); Hattie & Timperley (2007).</p>
-</details>
+<p>Sasaran terukur dari subbab C memberi arah revisi; bukti revisi dan soal tindak lanjut dapat diringkas kepada keluarga melalui subbab E.</p>
+<p><strong>Sumber:</strong> Hattie &amp; Timperley (2007); EEF (2021); Nicol &amp; Macfarlane-Dick (2006).</p></details>
 
 <details><summary><h3>E. Mengomunikasikan kemajuan secara konstruktif kepada keluarga</h3></summary>
-<p><strong>Catatan:</strong> Komunikasi kemajuan perlu menyampaikan bukti, langkah yang sudah dilakukan, dan dukungan berikutnya tanpa memberi label pada murid; pijakan sumber: Anggraena et al. (2025), OECD (2025), dan AERA, APA, &amp; NCME (2014).</p>
+<p><strong>Catatan subbab:</strong> Komunikasi kepada keluarga menjelaskan bukti belajar dan langkah dukungan berikutnya dengan bahasa yang jelas, tanpa mengubah kuis formatif menjadi dasar tunggal nilai rapor. Rujukan: Anggraena et al. (2025); OECD (2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat menyusun pesan kemajuan yang menyebut capaian pada kriteria, satu langkah berikutnya, dan bentuk dukungan keluarga yang realistis.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat menyusun pesan kemajuan yang memuat kemampuan yang sedang dipelajari, bukti dari beberapa kuis, kemajuan yang tampak, dan langkah dukungan yang realistis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Laporkan bukti belajar pada kompetensi tertentu, bukan penilaian terhadap karakter murid.</li>
-<li>Jelaskan tindakan tindak lanjut di kelas dengan bahasa yang mudah dipahami.</li>
-<li>Ajak keluarga mendukung rutinitas belajar tanpa menjadikan kuis formatif sebagai penentu rapor atau kelulusan.</li>
+<li>Laporkan pola kemajuan pada tujuan belajar yang sama, bukan hanya satu skor.</li>
+<li>Gunakan bahasa yang menggambarkan pekerjaan dan strategi, bukan memberi cap pada murid.</li>
+<li>Jelaskan satu langkah dukungan yang dapat dilakukan di sekolah dan, bila sesuai, di rumah.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Komunikasi kemajuan ialah pertukaran informasi tentang bukti belajar dan tindak lanjut; <em>x₁</em> dan <em>x₂</em> menyatakan hasil pada dua pemeriksaan yang mengukur kriteria sejenis.</p>
+<p>Komunikasi kemajuan adalah ringkasan bukti belajar dan tindak lanjut yang disampaikan kepada keluarga; skor kuis berfungsi sebagai salah satu bukti formatif, bukan penentu tunggal rapor atau kelulusan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih bukti yang relevan dan jaga kerahasiaan; jelaskan capaian serta perubahan dari pemeriksaan sebelumnya; sampaikan langkah kelas berikutnya; ajukan satu bentuk dukungan yang dapat dilakukan keluarga; sepakati waktu untuk meninjau kemajuan.</p>
+<p>1) Pilih tujuan belajar yang relevan; 2) rangkum hasil kuis sejenis dan contoh kesalahan atau keberhasilan; 3) jelaskan perubahan dari waktu ke waktu; 4) tulis satu langkah tindak lanjut; 5) sampaikan dengan menjaga kerahasiaan data murid lain.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus ilustratif: di kelas IV, Dita meningkat dari 4/6 menjadi 5/6 pada dua kuis sejenis tentang ide pokok; kunci pesan: “Dita sudah menemukan ide pokok pada lima dari enam soal; di kelas ia akan berlatih memilih kalimat pendukung, dan keluarga dapat mengajaknya menyebutkan gagasan utama setelah membaca satu paragraf.”</p>
-<p>Latihan: Arman meningkat dari 3/5 menjadi 4/5 pada soal operasi pecahan; kunci singkat: sampaikan perubahan tersebut, sebutkan bahwa ia akan berlatih menyamakan penyebut pada soal berikutnya, dan ajak keluarga memberi waktu untuk latihan singkat.</p>
+<p><strong>Kasus:</strong> Di kelas V SD, tiga kuis sejenis tentang membandingkan pecahan menghasilkan 2/5, 3/5, lalu 4/5 jawaban benar untuk seorang murid; guru menyampaikan kepada keluarganya bahwa kemajuan tampak pada pengenalan pecahan, tetapi penyamaan penyebut masih perlu dilatih, dan menyarankan satu sesi singkat membahas dua contoh sebelum kuis berikutnya.</p>
+<p><strong>Latihan:</strong> Pada tiga kuis sejenis membaca diagram, seorang murid memperoleh 3/6, 4/6, lalu 4/6; <strong>kunci:</strong> sampaikan bahwa ia menunjukkan kemajuan dari kuis pertama tetapi belum bertambah pada kuis terakhir, lalu usulkan latihan membaca judul, skala, dan satuan sebelum menjawab.</p>
 <h4>Batas Cakupan</h4>
-<p>Perancangan sasaran belajar individual dibahas pada subbab C, sedangkan cara murid memperbaiki pekerjaan berdasarkan umpan balik dibahas pada subbab D.</p>
+<p>Pelaporan sumatif dan penetapan nilai rapor dibahas pada bab pelaporan hasil belajar; subbab ini membatasi komunikasi pada bukti kuis formatif dan tindak lanjut pembelajaran.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah bukti kemajuan dan revisi dari subbab D; komunikasi ini diteruskan ke siklus kuis berikutnya dengan meninjau kembali kriteria yang masih perlu dilatihkan.</p>
-<p><strong>Sumber:</strong> Nicol & Macfarlane-Dick (2006); Hattie & Timperley (2007).</p>
+<p>Gunakan hasil kuis dan catatan revisi dari subbab D sebagai bukti komunikasi; keluarga dapat mendukung sasaran pada subbab C tanpa mengambil alih penilaian atau pekerjaan murid.</p>
+<p><strong>Sumber:</strong> Hattie &amp; Timperley (2007); EEF (2021); Nicol &amp; Macfarlane-Dick (2006).</p></details>
+<details><summary><h3>F. Menggunakan jurnal refleksi untuk memantau perbaikan murid</h3></summary>
+<p><strong>Catatan subbab:</strong> Jurnal refleksi membantu guru dan murid melihat perubahan pemahaman dari waktu ke waktu. Jurnal melengkapi—bukan menggantikan—bukti dari kuis, pekerjaan murid, dan pengamatan guru.</p>
+<p><strong>Brief:</strong> Subbab ini membahas cara mencatat refleksi singkat, menghubungkannya dengan bukti belajar, membandingkan perkembangan pada tujuan yang sama, dan menentukan langkah belajar berikutnya tanpa menganggap jurnal sebagai ukuran tunggal kemampuan murid.</p>
+
+<h4>Tujuan</h4>
+<p>Guru dapat menggunakan jurnal untuk memantau apa yang mulai dikuasai murid, bagian yang masih membingungkan, strategi yang dicoba, dan tindak lanjut yang disepakati. Pemantauan ini menempatkan bukti belajar dalam siklus asesmen formatif dan perbaikan pembelajaran (Anggraena et al., 2025; Black &amp; Wiliam, 2009; OECD, 2025).</p>
+<p>Murid belajar membandingkan pekerjaannya dengan tujuan dan kriteria keberhasilan, lalu menetapkan langkah berikutnya. Refleksi diarahkan pada proses belajar, bukan pada pemberian label seperti “pintar” atau “lemah” (Sadler, 1989).</p>
+
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gunakan entri singkat dan teratur: tujuan belajar, bukti yang dikerjakan, refleksi murid, umpan balik guru, serta langkah berikutnya. Pertanyaan pemantik dapat berupa “Apa yang sudah bisa saya lakukan?”, “Bukti apa yang menunjukkan itu?”, dan “Apa yang akan saya coba berikutnya?”</li>
+<li>Hubungkan pernyataan murid dengan bukti konkret—misalnya jawaban kuis atau satu contoh pekerjaan—dan tinjau kembali pada kesempatan berikutnya. Umpan balik sebaiknya menjelaskan tujuan, posisi murid saat ini, dan langkah yang dapat dilakukan (Hattie &amp; Timperley, 2007; Shute, 2008; EEF, 2021).</li>
+<li>Jaga agar jurnal tidak menjadi beban atau alat menghukum. Jangan menilai kejujuran maupun emosi murid dengan skor; gunakan bahasa yang aman, waktu pengisian yang singkat, dan akses yang sesuai kebutuhan murid.</li>
+</ul>
+
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Jurnal refleksi belajar</strong> adalah catatan berkala tentang tujuan, bukti belajar, pemaknaan murid atas bukti tersebut, dan rencana tindak lanjut. Catatan dapat ditulis, ditabelkan, atau disampaikan secara lisan lalu dicatat guru; yang penting, entri terkait dengan tujuan belajar yang jelas.</p>
+<p>Gunakan notasi <em>S</em><sub>1</sub> dan <em>S</em><sub>2</sub> untuk skor pada dua waktu, <em>N</em> untuk jumlah butir, serta <em>P</em><sub>1</sub> dan <em>P</em><sub>2</sub> untuk persentase skor. Refleksi murid adalah informasi kontekstual, bukan skor kemampuan tersendiri; tafsirkan bersama bukti belajar dan pertimbangkan kesesuaian serta keadilan asesmen (AERA, APA, &amp; NCME, 2014).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk kuis dengan jumlah butir yang sama dan tujuan sebanding, hitung <em>P</em> = (skor benar ÷ jumlah butir) × 100%. Perubahan dalam poin persentase adalah Δpp = <em>P</em><sub>2</sub> − <em>P</em><sub>1</sub>. Laporkan juga perubahan jumlah jawaban benar agar angka mudah ditafsirkan; perubahan ini menunjukkan perkembangan skor, bukan dengan sendirinya membuktikan penyebabnya.</p>
+<p>Tetapkan tujuan dan kriteria; catat bukti awal; minta murid menulis refleksi singkat; berikan umpan balik dan sepakati satu tindakan; lalu periksa lagi dengan tugas yang sebanding. Jika bentuk atau tingkat kesulitan kuis berbeda, jangan menyimpulkan perkembangan hanya dari selisih skor mentah. Mutu butir kuis perlu diperhatikan pada tahap penyusunan asesmen, bukan diselesaikan oleh jurnal (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh ilustratif:</strong> Di kelas V sebuah SD di Bandung, tujuan belajar pecahan senilai diperiksa dengan kuis lima butir. Pada 3 Februari, Rani menjawab benar 2 dari 5 butir: 2 ÷ 5 × 100% = 40%. Dalam jurnal ia menulis, “Saya belum paham mengapa 1/2 sama dengan 2/4,” dan menunjuk satu soal yang salah. Setelah berlatih menggunakan gambar pecahan dan menerima umpan balik, ia menjawab benar 4 dari 5 butir pada kuis sebanding tanggal 10 Februari: 4 ÷ 5 × 100% = 80%. Perubahannya +2 jawaban benar atau +40 poin persentase. Jurnal berikutnya mencatat bahwa Rani dapat menjelaskan kesetaraan dengan gambar; guru lalu memeriksa penerapan konsep pada soal cerita. Angka ini contoh kelas, bukan hasil penelitian.</p>
+<p><strong>Latihan dan kunci:</strong> Di kelas VII SMP di Semarang, Dimas mendapat 3/6 pada kuis siklus air, lalu 5/6 pada kuis sebanding seminggu kemudian. Ia menulis bahwa penguapan dan kondensasi masih tertukar. Hitung perubahan poin persentase dan tentukan tindak lanjut. <strong>Kunci:</strong> skor berubah dari 50% menjadi sekitar 83,3%, sehingga Δpp ≈ +33,3. Tindak lanjut yang sesuai ialah meminta Dimas membuat diagram berlabel untuk membedakan penguapan dan kondensasi, lalu memeriksa pemahamannya dengan soal singkat baru.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Subbab F berfokus pada pencatatan refleksi dan pemantauan perkembangan lintas waktu. Subbab ini tidak mengulang pemilihan atau penyusunan butir kuis maupun keputusan tindak lanjut yang dibahas pada subbab A–E; skor dan keputusan dari bagian tersebut dapat menjadi masukan untuk entri jurnal.</p>
+<p>Jurnal tidak digunakan sendiri untuk menetapkan nilai akhir, mendiagnosis kesulitan, atau menyatakan bahwa satu tindakan pasti menyebabkan kenaikan skor. Cocokkan refleksi dengan pekerjaan dan hasil asesmen, serta tindak lanjuti perbedaan di antara bukti-bukti itu.</p>
+
+<h4>Keterkaitan</h4>
+<p><strong>Prasyarat:</strong> gunakan tujuan pembelajaran, kriteria keberhasilan, dan bukti kuis yang sudah dibahas pada subbab A–E Bab 14. Tanpa tujuan yang sama atau sebanding, perubahan ant entri sulit ditafsirkan secara bermakna.</p>
+<p><strong>Lanjutan:</strong> ringkasan jurnal dapat menjadi bahan untuk merencanakan pengajaran atau latihan berikutnya dan meninjau kembali perkembangan murid pada siklus kuis formatif berikutnya. Bila relevan dengan tujuan, murid dapat menetapkan latihan pengambilan kembali informasi dan latihan berjarak sebagai langkah belajar (Dunlosky et al., 2013).</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Menggunakan latihan pengambilan kembali dan pengulangan berjarak</h2></summary>
-<p><strong>Catatan:</strong> Blueprint ini membantu guru memakai kuis formatif untuk mendukung retensi dan menentukan tindak lanjut pembelajaran, bukan untuk menetapkan rapor atau kelulusan.</p>
+<p><strong>Catatan:</strong> Blueprint ini membantu guru menggunakan kuis formatif untuk memperkuat dan memeriksa pembelajaran, lalu menentukan tindak lanjut. Hasil kuis menjadi informasi bagi pembelajaran, bukan alat penentu rapor atau kelulusan.</p>
 
 <details>
 <summary><h3>A. Membedakan retrieval practice dari membaca ulang</h3></summary>
-<p><strong>Catatan:</strong> Tekankan bahwa latihan pengambilan kembali meminta siswa mengeluarkan informasi dari ingatan sebelum memeriksa sumber, sedangkan membaca ulang memberi paparan ulang terhadap materi.</p>
+<p><strong>Catatan subbab:</strong> Fokusnya ialah mengenali kapan siswa sungguh mengambil kembali pengetahuan dari ingatan, bukan sekadar melihatnya lagi.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat mengklasifikasikan sedikitnya empat dari lima kegiatan belajar sebagai pengambilan kembali atau membaca ulang, serta menjelaskan perbedaan bukti belajar yang dihasilkan.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat membedakan kedua kegiatan tersebut dan merancang satu kuis singkat tanpa bahan untuk memeriksa satu tujuan belajar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengambilan kembali dimulai dengan upaya menjawab tanpa melihat catatan.</li>
-<li>Membaca ulang menambah paparan, tetapi tidak mengharuskan siswa mengingat sebelum melihat jawaban.</li>
-<li>Skor kuis menunjukkan respons pada saat itu, bukan bukti tunggal tentang retensi jangka panjang.</li>
+<li>Retrieval practice meminta siswa menghasilkan jawaban dari ingatan sebelum melihat sumber.</li>
+<li>Membaca ulang memberi paparan kembali pada informasi, tetapi belum tentu meminta siswa mengingatnya.</li>
+<li>Jawaban kuis memberi petunjuk tentang kesenjangan belajar untuk ditindaklanjuti.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Latihan pengambilan kembali (<em>retrieval practice</em>) adalah upaya mengingat informasi tanpa melihat sumber; untuk kuis, proporsi benar dapat dicatat sebagai R = jumlah jawaban benar ÷ jumlah butir. (Roediger &amp; Karpicke, 2006; Dunlosky et al., 2013.)</p>
+<p>Retrieval practice adalah latihan mengambil kembali pengetahuan dari ingatan; membaca ulang adalah meninjau kembali materi yang tersedia. Jika <em>c</em> dari <em>n</em> siswa memenuhi kriteria jawaban, proporsi kelas yang memenuhi kriteria ialah <em>c/n</em>, bukan bukti tunggal retensi jangka panjang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tetapkan tujuan belajar; tutup buku atau catatan; berikan pertanyaan yang meminta siswa mengingat; minta siswa mencatat jawaban sebelum membuka sumber; cocokkan dengan kunci dan minta mereka memperbaiki kekeliruan.</p>
+<p>Pilih satu tujuan belajar → tutup buku dan catatan → berikan 3–5 pertanyaan yang meminta siswa menjawab dari ingatan → kumpulkan jawaban → cocokkan dengan kriteria → bahas kesalahan yang paling sering muncul.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Di kelas V, 24 siswa menjawab enam pertanyaan IPA tanpa membuka catatan dan menghasilkan 96 jawaban benar dari 144, sehingga R = 96 ÷ 144 = 66,7%; kegiatan menjawab tertutup adalah pengambilan kembali, sedangkan membaca catatan selama delapan menit sesudahnya adalah membaca ulang.</p>
-<p><strong>Latihan:</strong> Di kelas VI, 20 siswa melihat lima kartu istilah, mencoba menyebutkan artinya sebelum membalik kartu, dan memberi 78 jawaban benar dari 100; <strong>kunci:</strong> kegiatan itu pengambilan kembali dan proporsi benarnya 78%.</p>
+<p><strong>Kasus:</strong> Di kelas VIII, 30 siswa mengerjakan empat pertanyaan IPA tanpa catatan; 24 siswa menjawab sedikitnya tiga dengan benar. <strong>Kunci:</strong> 24/30 = 80% memenuhi kriteria dan 6 siswa perlu ditindaklanjuti; kegiatan ini merupakan latihan pengambilan kembali karena jawaban dibuat tanpa melihat materi.</p>
+<p><strong>Latihan:</strong> Di kelas V, 25 siswa menjawab tiga pertanyaan IPS tanpa buku; 20 siswa menjawab sedikitnya dua dengan benar. <strong>Kunci singkat:</strong> 20/25 = 80% memenuhi kriteria; periksa jawaban lima siswa lainnya untuk menemukan konsep yang perlu diperjelas.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak membahas penyusunan kisi-kisi dan validitas butir; topik tersebut ditempatkan pada bab perancangan kuis formatif.</p>
+<p>Subbab ini membedakan cara berlatih, bukan menetapkan jarak antar-kuis; pengaturan jadwal dibahas pada subbab <em>Menyusun jadwal latihan berjarak</em>.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah tujuan belajar dan butir kuis yang selaras; lanjutkan ke Subbab B untuk menjadwalkan kesempatan pengambilan kembali. (Dunlosky et al., 2013.)</p>
-<p><strong>Sumber:</strong> Roediger & Karpicke (2006); Dunlosky et al. (2013); Karpicke & Blunt (2011).</p>
+<p>Prasyaratnya ialah tujuan belajar yang jelas; hasil latihan ini menjadi dasar untuk menyusun jadwal pada subbab berikutnya. Rujukan: Roediger &amp; Karpicke (2006) dan Dunlosky et al. (2013).</p>
 </details>
 
 <details>
 <summary><h3>B. Menyusun jadwal latihan berjarak</h3></summary>
-<p><strong>Catatan:</strong> Jadwal berjarak menempatkan latihan pada beberapa kesempatan yang dipisahkan waktu; contoh interval berikut merupakan keputusan pengajaran yang perlu disesuaikan, bukan aturan universal.</p>
+<p><strong>Catatan subbab:</strong> Jadwal ditetapkan untuk memberi kesempatan mengingat kembali materi pada beberapa waktu, lalu disesuaikan dengan bukti belajar kelas.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat menyusun kalender sedikitnya tiga kesempatan kuis untuk satu tujuan belajar, mencatat hasil tiap kesempatan, dan menetapkan kapan materi perlu muncul kembali.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat menyusun sekurangnya tiga waktu latihan ulang untuk satu tujuan belajar dan menentukan kapan perlu memberi dukungan tambahan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jadwalkan latihan ulang setelah kesempatan belajar awal, bukan hanya dalam satu sesi.</li>
-<li>Gunakan hasil respons untuk menentukan apakah interval berikutnya dipertahankan atau diperpendek.</li>
-<li>Catat tanggal, tujuan, jumlah butir, dan pola kesalahan agar jadwal dapat ditindaklanjuti.</li>
+<li>Latihan berjarak memisahkan kesempatan mengingat kembali, bukan menumpuk semua latihan dalam satu sesi.</li>
+<li>Jarak waktu merupakan rancangan yang dapat disesuaikan dengan kalender kelas dan hasil kuis.</li>
+<li>Kesalahan yang berulang menjadi alasan untuk memberi pengajaran atau latihan tambahan sebelum pemeriksaan berikutnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pengulangan berjarak menyebarkan latihan pada beberapa waktu, bukan memusatkannya sekaligus; T berikutnya = T terakhir + Δ, dengan Δ sebagai jarak yang dipilih guru. (Dunlosky et al., 2013.)</p>
+<p>Latihan berjarak adalah latihan kembali setelah jeda; <em>t</em> menandai waktu sejak pembelajaran awal dan <em>p</em> menandai proporsi jawaban yang memenuhi kriteria pada pemeriksaan itu. Nilai <em>p</em> membantu membaca kebutuhan kelas, bukan menetapkan jadwal universal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan tanggal latihan awal; pilih tanggal ulang dan tulis Δ; pada tiap tanggal gunakan pertanyaan yang memeriksa tujuan sama; tinjau pola benar-salah; pertahankan atau pendekkan Δ berikutnya sesuai kebutuhan kelas.</p>
+<p>Tetapkan tanggal belajar awal dan tanggal pemeriksaan → pilih tiga waktu latihan yang muat dalam kalender, misalnya hari ke-2, ke-5, dan ke-10 → siapkan pertanyaan sejenis dengan bentuk yang bervariasi → catat proporsi benar pada tiap waktu → tambahkan dukungan atau ubah waktu berikutnya bila miskonsepsi masih tampak.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Kelas VII berisi 30 siswa memulai kuis kosakata pada 6 Agustus; guru menjadwalkan pengambilan kembali pada 8 dan 12 Agustus, lalu 19 Agustus setelah hasil 18/30 siswa benar pada 8 Agustus dan 24/30 pada 12 Agustus; <strong>kunci:</strong> intervalnya 2, 4, dan 7 hari, dengan kesempatan 19 Agustus tetap dicatat sebagai pemeriksaan berikutnya, bukan jaminan retensi.</p>
-<p><strong>Latihan:</strong> Kuis awal kelas berlangsung 3 September dan guru memilih interval 2, 4, lalu 7 hari; <strong>kunci:</strong> jadwalkan 5, 9, dan 16 September, kemudian tinjau hasil sebelum menetapkan interval lanjutan.</p>
+<p><strong>Kasus:</strong> Di kelas VII, 24 siswa mengerjakan kuis kosakata pada hari ke-2 dan hari ke-6; 18 siswa memenuhi kriteria pada pemeriksaan pertama dan 13 pada pemeriksaan kedua. <strong>Kunci:</strong> Proporsinya turun dari 18/24 = 75% menjadi 13/24 ≈ 54%; guru meninjau kosakata yang paling banyak keliru, lalu menjadwalkan latihan pengambilan kembali berikutnya setelah dukungan itu.</p>
+<p><strong>Latihan:</strong> Dari 20 siswa kelas IV, 16 memenuhi kriteria kuis pecahan pada hari ke-3 dan 12 pada hari ke-8. <strong>Kunci singkat:</strong> Hasilnya 80% lalu 60%; jadwalkan penguatan konsep yang belum dikuasai sebelum pemeriksaan berikutnya.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak merinci pengaturan ruang, waktu pengerjaan, atau aksesibilitas saat kuis berlangsung; topik administrasi kuis dibahas pada bab pengadministrasian kuis formatif.</p>
+<p>Subbab ini membahas waktu latihan, bukan perbedaan retrieval practice dengan membaca ulang yang dijelaskan pada subbab <em>Membedakan retrieval practice dari membaca ulang</em>, ataupun pengukuran retensi setelah jeda yang dibahas pada subbab terakhir.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pembedaan antara pengambilan kembali dan membaca ulang pada Subbab A; lanjutkan ke Subbab C untuk memilih susunan materi pada tiap kesempatan. (Roediger &amp; Karpicke, 2006; Dunlosky et al., 2013.)</p>
-<p><strong>Sumber:</strong> Roediger & Karpicke (2006); Dunlosky et al. (2013); Karpicke & Blunt (2011).</p>
+<p>Prasyaratnya ialah tujuan belajar dan bentuk pemeriksaan yang sesuai; jadwal ini dapat dipakai untuk mengatur kuis kumulatif pada subbab <em>Menggabungkan latihan kumulatif dan interleaving</em>. Rujukan: Dunlosky et al. (2013) dan Anggraena et al. (2025).</p>
 </details>
 
 <details>
 <summary><h3>C. Menggabungkan latihan kumulatif dan interleaving</h3></summary>
-<p><strong>Catatan:</strong> Kuis kumulatif membawa kembali materi terdahulu, sedangkan <em>interleaving</em> menyelang-nyelingkan jenis materi atau strategi dalam satu rangkaian latihan.</p>
+<p><strong>Catatan subbab:</strong> Kuis dapat memuat materi terdahulu bersama materi baru serta menyelang-nyeling jenis soal agar siswa perlu mengenali konsep yang digunakan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat merancang kuis yang memuat sedikitnya tiga tujuan belajar, mengulang materi terdahulu, dan mencampur urutan butir tanpa menghilangkan keterwakilan tiap tujuan.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat merancang satu kuis yang mencakup sedikitnya tiga tujuan belajar dan memeriksa hasilnya per tujuan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tentukan tujuan yang sudah dan sedang dipelajari sebelum memilih butir.</li>
-<li>Atur jumlah butir per tujuan agar cakupan kuis tetap terlihat.</li>
-<li>Campurkan urutan topik dan tinjau hasil per topik, bukan hanya skor total.</li>
+<li>Latihan kumulatif membawa kembali tujuan belajar yang telah dipelajari sebelumnya.</li>
+<li>Interleaving mencampur jenis atau konsep soal yang relevan, bukan mengelompokkan semua soal sejenis berturut-turut.</li>
+<li>Label tujuan pada kunci jawaban membantu guru menemukan bagian yang memerlukan tindak lanjut.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Latihan kumulatif mencakup kembali tujuan terdahulu, sedangkan interleaving mencampur jenis soal atau strategi alih-alih mengelompokkan semua soal sejenis; keduanya memerlukan kisi-kisi ringkas agar cakupan terpantau. (Dunlosky et al., 2013.)</p>
+<p>Latihan kumulatif mencakup materi dari beberapa tahap pembelajaran, sedangkan interleaving menyelang-nyeling jenis tugas. Untuk setiap tujuan <em>j</em>, catat <em>c<sub>j</sub>/m<sub>j</sub></em>, yakni jumlah jawaban benar dibagi jumlah kesempatan menjawab pada tujuan itu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih tiga tujuan dari materi lama dan baru; tetapkan jumlah butir untuk setiap tujuan; susun urutan campuran sambil memeriksa jumlahnya; setelah kuis, hitung jawaban benar per tujuan dan pilih topik yang memerlukan latihan ulang.</p>
+<p>Pilih tiga tujuan yang telah diajarkan → tulis dua soal untuk tiap tujuan → beri kode tujuan pada setiap soal → campur urutannya → siapkan kunci per tujuan → hitung proporsi benar untuk tiap kode → rencanakan penguatan pada tujuan dengan hasil paling lemah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Guru kelas VIII menyusun 12 butir tentang pecahan, desimal, dan persen dengan empat butir per topik dalam urutan pecahan–desimal–persen–desimal–persen–pecahan–persen–pecahan–desimal–pecahan–desimal–persen; hasil seorang siswa ialah 3/4, 2/4, dan 4/4; <strong>kunci:</strong> kuis berisi empat butir tiap topik dan urutannya berselang-seling, sementara desimal menjadi sasaran latihan lanjutan siswa itu.</p>
-<p><strong>Latihan:</strong> Untuk kuis kelas VI, guru menyiapkan sembilan butir—tiga tentang ide pokok, tiga tentang kosakata, dan tiga tentang simpulan—serta ingin mencampur urutannya; <strong>kunci:</strong> pastikan setiap tujuan tetap berjumlah tiga butir, lalu periksa hasil per tujuan, bukan hanya skor 9 butir.</p>
+<p><strong>Kasus:</strong> Dalam kuis campuran enam soal kelas VII, 18 siswa menjawab dua soal perbandingan dengan total 30/36 benar, dua soal pecahan 21/36 benar, dan dua soal persen 25/36 benar. <strong>Kunci:</strong> Hasil per tujuan ialah sekitar 83%, 58%, dan 69%; pecahan menjadi prioritas penguatan, sementara soal tetap memeriksa ketiga tujuan.</p>
+<p><strong>Latihan:</strong> Pada kuis tiga jenis soal kelas VI, 20 siswa memperoleh 31/40 benar untuk desimal, 24/40 untuk persen, dan 28/40 untuk rasio. <strong>Kunci singkat:</strong> Persen terendah, yaitu 60%; tinjau kesalahan pada tujuan itu sebelum latihan campuran berikutnya.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak menentukan tujuan kurikulum atau keterwakilan kompetensi dalam kisi-kisi; hal itu dibahas pada bab pemilihan tujuan dan perancangan kuis.</p>
+<p>Subbab ini mengatur cakupan dan urutan jenis soal, bukan jarak antar-sesi yang dibahas pada subbab <em>Menyusun jadwal latihan berjarak</em> atau cara menjaga kuis tetap berisiko rendah pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah daftar tujuan dan butir yang telah dipetakan serta jadwal pada Subbab B; lanjutkan ke Subbab D untuk mengadministrasikan kuis tanpa menjadikannya ancaman bagi siswa. (Dunlosky et al., 2013; Black &amp; Wiliam, 2009.)</p>
-<p><strong>Sumber:</strong> Roediger & Karpicke (2006); Dunlosky et al. (2013); Karpicke & Blunt (2011).</p>
+<p>Prasyaratnya ialah tujuan yang telah diajarkan dan dapat dibedakan dalam kunci; jadwal pengulangan mengikuti subbab <em>Menyusun jadwal latihan berjarak</em>, sedangkan pelaksanaan dan respons siswa terkait dengan subbab <em>Menjaga kuis tetap berisiko rendah dan mendukung motivasi</em>. Rujukan: Dunlosky et al. (2013).</p>
 </details>
 
 <details>
 <summary><h3>D. Menjaga kuis tetap berisiko rendah dan mendukung motivasi</h3></summary>
-<p><strong>Catatan:</strong> Kuis berisiko rendah digunakan untuk mengetahui kebutuhan belajar dan memberi arah latihan berikutnya, bukan untuk menentukan rapor atau kelulusan.</p>
+<p><strong>Catatan subbab:</strong> Kuis digunakan untuk memberi informasi dan kesempatan belajar, bukan untuk memberi konsekuensi nilai rapor atau menentukan kelulusan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat menjelaskan tujuan kuis sebelum pelaksanaan, menjaga hasil individual tetap untuk pembelajaran, dan merancang satu tindak lanjut berdasarkan pola respons kelas.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat menyampaikan fungsi kuis sebelum pelaksanaan dan merancang satu tindak lanjut yang memberi siswa kesempatan memperbaiki pemahaman.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sampaikan bahwa kuis merupakan pemeriksaan pemahaman dan tidak menentukan rapor atau kelulusan.</li>
-<li>Gunakan kesalahan sebagai informasi untuk memilih penjelasan atau latihan berikutnya.</li>
-<li>Berikan umpan balik yang menjelaskan langkah selanjutnya, bukan sekadar memberi label pada siswa.</li>
+<li>Jelaskan bahwa jawaban digunakan untuk mengetahui kebutuhan belajar, bukan menentukan rapor atau kelulusan.</li>
+<li>Berikan umpan balik yang menunjukkan kesenjangan dan langkah perbaikan yang bisa dilakukan.</li>
+<li>Sediakan kesempatan mencoba kembali setelah siswa mendapat dukungan yang sesuai.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kuis berisiko rendah membatasi konsekuensi skor bagi siswa dan mengarahkan hasil pada perbaikan pembelajaran; umpan balik formatif perlu membantu siswa mengetahui langkah berikutnya. (Black &amp; Wiliam, 1998; Shute, 2008; Anggraena et al., 2025.)</p>
+<p>Kuis berisiko rendah memberi informasi formatif tanpa menjadikan hasilnya penentu rapor atau kelulusan. Umpan balik formatif mengarahkan siswa pada langkah berikutnya, bukan sekadar memberi label benar atau salah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jelaskan tujuan dan penggunaan hasil sebelum kuis; kumpulkan respons; hitung pola jawaban per butir; sampaikan satu umpan balik yang dapat dilakukan; rencanakan latihan atau penjelasan ulang tanpa mengonversi skor menjadi nilai rapor.</p>
+<p>Sampaikan tujuan dan penggunaan hasil kuis → berikan kuis singkat → kelompokkan pola kesalahan tanpa mempermalukan siswa → berikan umpan balik yang merujuk pada tujuan belajar → sediakan latihan atau penjelasan singkat → periksa kembali pemahaman dengan soal sejenis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Di kelas VII dengan 32 siswa, kuis delapan butir tentang membaca grafik menunjukkan 21 siswa keliru pada butir 4; <strong>kunci:</strong> guru membahas kembali cara membaca skala grafik dan memberi satu soal latihan sejenis, serta menggunakan hasil untuk tindak lanjut, bukan peringkat atau nilai rapor.</p>
-<p><strong>Latihan:</strong> Di kelas V, 28 siswa mengerjakan kuis enam butir dan 19 keliru menafsirkan legenda peta; <strong>kunci:</strong> ajarkan kembali cara menggunakan legenda, lalu periksa pemahaman dengan butir baru tanpa mengubah skor menjadi nilai rapor.</p>
+<p><strong>Kasus:</strong> Di kelas VIII dengan 32 siswa, 9 siswa keliru menjelaskan perubahan wujud pada satu soal; guru menyatakan hasil hanya untuk menentukan materi penguatan, lalu memberi umpan balik dan pertanyaan paralel. <strong>Kunci:</strong> 9/32 ≈ 28% menunjukkan kelompok yang memerlukan penjelasan ulang; hasil tersebut dipakai untuk tindak lanjut, bukan nilai rapor atau kelulusan.</p>
+<p><strong>Latihan:</strong> Dalam kuis kelas III, 5 dari 25 siswa salah mengurutkan bilangan; guru memberi contoh ulang dan satu soal baru tanpa mencatatnya sebagai nilai rapor. <strong>Kunci singkat:</strong> 5/25 = 20% memerlukan penguatan; periksa kembali jawaban soal baru setelah penjelasan.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak merinci teknik umpan balik individual atau konferensi siswa; mekanisme tersebut dibahas pada bab umpan balik dan tindak lanjut kuis formatif.</p>
+<p>Subbab ini membahas suasana dan penggunaan hasil kuis, bukan merancang cakupan campuran yang dibahas pada subbab <em>Menggabungkan latihan kumulatif dan interleaving</em> atau menilai retensi setelah jeda pada subbab terakhir.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah jadwal pada Subbab B dan komposisi kuis pada Subbab C; lanjutkan ke Subbab E untuk memeriksa apakah pemahaman bertahan setelah jeda. (Hattie &amp; Timperley, 2007; EEF, 2021; OECD, 2025.)</p>
-<p><strong>Sumber:</strong> Roediger & Karpicke (2006); Dunlosky et al. (2013); Karpicke & Blunt (2011).</p>
+<p>Prasyaratnya ialah tujuan belajar yang jelas dan komunikasi penggunaan hasil kuis; pemeriksaan retensi pada subbab <em>Memeriksa retensi setelah jeda</em> tetap perlu dilakukan dengan pendekatan yang mendukung siswa. Rujukan: Black &amp; Wiliam (1998), Shute (2008), dan Anggraena et al. (2025).</p>
 </details>
 
 <details>
 <summary><h3>E. Memeriksa retensi setelah jeda</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan setelah jeda memberi informasi tentang materi yang masih dapat diingat, tetapi selisih skor perlu ditafsirkan dengan melihat kesesuaian butir dan kesempatan belajar siswa.</p>
+<p><strong>Catatan subbab:</strong> Pemeriksaan tertunda memberi informasi apakah siswa masih dapat menggunakan pengetahuan setelah tidak langsung berlatih kembali.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat membandingkan hasil segera dan hasil tertunda pada tujuan yang sama, menghitung perubahan dalam poin persentase, dan menetapkan satu tindak lanjut berdasarkan pola kesalahan.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat membandingkan hasil kuis awal dan pemeriksaan tertunda pada tujuan yang sama, lalu menentukan tindak lanjut berdasarkan pola jawaban.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gunakan tujuan yang sama dan butir yang sebanding pada pemeriksaan segera dan tertunda.</li>
-<li>Catat jarak waktu, jumlah respons, dan hasil per tujuan.</li>
-<li>Tafsirkan selisih sebagai petunjuk tindak lanjut, bukan sebagai bukti tunggal penyebab lupa.</li>
+<li>Jadwalkan pemeriksaan setelah jeda yang telah ditentukan dalam rancangan latihan.</li>
+<li>Gunakan tujuan dan tingkat kesulitan yang sebanding, dengan soal yang tidak harus sama persis.</li>
+<li>Tafsirkan hasil sebagai informasi untuk langkah belajar berikutnya, bukan keputusan rapor atau kelulusan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Proporsi benar tertunda = jawaban benar setelah jeda ÷ seluruh respons tertunda × 100%; perubahan = persentase tertunda − persentase segera, dinyatakan dalam poin persentase. (Roediger &amp; Karpicke, 2006; AERA, APA, &amp; NCME, 2014.)</p>
+<p>Retensi di sini berarti kemampuan siswa menunjukkan kembali pemahaman setelah jeda. Jika <em>p<sub>awal</sub></em> dan <em>p<sub>jeda</sub></em> adalah proporsi siswa yang memenuhi kriteria pada dua pemeriksaan, selisihnya ialah <em>p<sub>jeda</sub> − p<sub>awal</sub></em> dalam poin persentase.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Catat hasil kuis segera per tujuan; tetapkan tanggal pemeriksaan tertunda; gunakan butir sebanding tanpa catatan; hitung persentase benar pada kedua waktu dan selisihnya; periksa tujuan dengan penurunan atau pola kesalahan sebelum memilih tindak lanjut.</p>
+<p>Tentukan tujuan dan kriteria keberhasilan → catat hasil kuis awal → tetapkan waktu pemeriksaan tertunda sesuai jadwal → buat soal baru dengan cakupan serta kesulitan sebanding → hitung proporsi yang memenuhi kriteria pada kedua waktu → bandingkan selisih dan tinjau kesalahan → tentukan penguatan atau latihan berikutnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Di kelas VIII, 25 siswa menjawab empat butir segera setelah pelajaran dengan 82 jawaban benar dari 100, lalu mengerjakan butir sebanding sepuluh hari kemudian dengan 64 jawaban benar dari 100; <strong>kunci:</strong> hasil berubah dari 82% menjadi 64%, yakni turun 18 poin persentase, sehingga guru meninjau tujuan yang paling banyak salah sebelum merancang latihan ulang.</p>
-<p><strong>Latihan:</strong> Dua puluh siswa menjawab lima butir segera dengan 75/100 jawaban benar dan pada pemeriksaan tujuh hari kemudian memperoleh 58/100; <strong>kunci:</strong> perubahan dari 75% ke 58% adalah penurunan 17 poin persentase dan perlu ditelaah per tujuan.</p>
+<p><strong>Kasus:</strong> Dari 32 siswa kelas V, 29 memenuhi kriteria kuis IPA pada akhir pelajaran dan 25 memenuhi kriteria pada pemeriksaan tujuh hari kemudian. <strong>Kunci:</strong> Proporsi berubah dari 29/32 ≈ 91% menjadi 25/32 ≈ 78%, turun sekitar 13 poin persentase; guru menelaah jawaban yang berubah dan merencanakan latihan lanjutan tanpa menjadikan hasil sebagai nilai rapor.</p>
+<p><strong>Latihan:</strong> Dari 24 siswa kelas IX, 18 memenuhi kriteria pada kuis awal dan 15 pada pemeriksaan tertunda dengan soal sebanding. <strong>Kunci singkat:</strong> Proporsinya 75% dan 62,5%, turun 12,5 poin persentase; periksa konsep yang masih keliru dan tentukan latihan penguatan.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak membahas diagnosis mutu setiap butir atau pemilihan intervensi remedial secara terperinci; topik tersebut dibahas pada bab analisis hasil dan tindak lanjut kuis formatif.</p>
+<p>Subbab ini membahas pembacaan hasil setelah jeda, bukan cara memilih jarak latihan yang dibahas pada subbab <em>Menyusun jadwal latihan berjarak</em> atau penyampaian tujuan kuis yang dibahas pada subbab sebelumnya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah jadwal jeda pada Subbab B dan kuis kumulatif pada Subbab C; hasilnya menjadi masukan bagi bab analisis respons serta perencanaan tindak lanjut pembelajaran. (Dunlosky et al., 2013; Black &amp; Wiliam, 2009.)</p>
-<p><strong>Sumber:</strong> Roediger & Karpicke (2006); Dunlosky et al. (2013); Karpicke & Blunt (2011).</p>
+<p>Prasyaratnya ialah jadwal pemeriksaan pada subbab <em>Menyusun jadwal latihan berjarak</em> dan kriteria keberhasilan yang sama untuk perbandingan; temuan hasil digunakan untuk merancang latihan kumulatif atau tindak lanjut berisiko rendah pada subbab terkait. Rujukan: Roediger &amp; Karpicke (2006), Dunlosky et al. (2013), dan AERA, APA, &amp; NCME (2014).</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 16: Menerapkan kuis formatif pada konteks mata pelajaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan cara memilih, merancang, mengadministrasikan, membaca hasil, dan menindaklanjuti kuis formatif pada konteks mata pelajaran. Kuis digunakan untuk memperbaiki pembelajaran, bukan untuk menentukan nilai rapor atau kelulusan.</p>
+<p><strong>Catatan:</strong> Blueprint ini memetakan cara menggunakan kuis untuk membaca pemahaman, memberi umpan balik, dan menentukan tindak lanjut pembelajaran dalam konteks mata pelajaran. Kuis formatif mendukung perbaikan belajar, bukan penentu nilai rapor atau kelulusan; selaras dengan Anggraena et al. (2025) dan Black &amp; Wiliam (1998).</p>
 
 <details><summary><h3>A. Mendiagnosis miskonsepsi pecahan dalam matematika</h3></summary>
-<p><strong>Catatan:</strong> Gunakan respons terhadap soal pecahan untuk membedakan kesalahan prosedur dari miskonsepsi, lalu pilih tindak lanjut yang sesuai; rujukan: Black &amp; Wiliam (1998) dan Haladyna, Downing, &amp; Rodriguez (2002).</p>
+<p><strong>Catatan subbab:</strong> Gunakan jawaban dan alasan siswa untuk membedakan kesalahan hitung sesaat dari miskonsepsi tentang pecahan senilai atau operasi pecahan. Rancang distraktor yang mewakili prosedur keliru, bukan sekadar jawaban sembarang (Haladyna, Downing, &amp; Rodriguez, 2002).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Setelah kuis empat butir, guru dapat mengelompokkan sedikitnya dua pola kesalahan pecahan secara tepat dan menentukan satu tindak lanjut untuk tiap pola.</p>
+<h4>Tujuan</h4>
+<p>Setelah satu kuis singkat, guru dapat mengelompokkan jawaban siswa ke dalam kategori benar dan sedikitnya dua pola miskonsepsi, lalu menetapkan tindak lanjut untuk tiap pola.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pilih butir yang menampakkan strategi siswa, bukan hanya jawaban akhir.</li>
-<li>Bedakan kesalahan menyamakan penyebut dari kesalahan operasi hitung.</li>
-<li>Gunakan pola respons untuk menentukan contoh, model visual, atau latihan berikutnya.</li>
+<li>Gunakan soal yang menampakkan cara berpikir, misalnya operasi pecahan dengan penyebut berbeda.</li>
+<li>Petakan setiap distraktor pada satu kesalahan yang dapat dikenali.</li>
+<li>Gunakan hasil untuk memilih penjelasan atau latihan lanjutan, bukan untuk menetapkan nilai rapor.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pola miskonsepsi adalah kelompok respons salah yang menunjukkan aturan berpikir serupa; nyatakan frekuensi sebagai <em>n/N</em>, dengan <em>n</em> jumlah siswa pada pola tersebut dan <em>N</em> jumlah siswa yang menjawab.</p>
+<p>Miskonsepsi adalah pemahaman yang keliru tetapi berpola; misalnya, siswa menganggap pembilang dan penyebut dapat dijumlahkan langsung. Untuk satu butir, <em>p</em> = jumlah jawaban benar ÷ jumlah jawaban yang dianalisis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Berikan 3–4 butir dengan jenis kesalahan yang dapat dibedakan, catat jawaban per butir, hitung <em>n/N × 100%</em> untuk tiap pola, lalu cocokkan pola dominan dengan tindak lanjut spesifik seperti membangun penyebut sama menggunakan gambar.</p>
+<p>Tulis satu butir dan distraktor yang mewakili kesalahan; setelah kuis, hitung frekuensi tiap opsi dan <em>p</em>, lalu tanyakan alasan pada beberapa siswa untuk memeriksa tafsiran. Pilih model visual atau latihan setara sesuai pola dominan, kemudian berikan satu butir tindak lanjut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas VII dengan 20 siswa, pada soal 1/2 + 1/3 sebanyak 8 siswa menjawab 5/6, 7 menjawab 2/5, dan 5 menjawab 2/6; kuncinya 5/6, sehingga 40% benar, 35% menjumlahkan pembilang dan penyebut, dan 25% memakai penyebut yang tidak setara, yang perlu ditindaklanjuti dengan model pecahan senilai.</p>
-<p>Latihan: dari 16 siswa, 10 menjawab 2/3 + 1/6 = 5/6, 4 menjawab 3/9, dan 2 tidak menjawab; kunci: masing-masing 62,5%, 25%, dan 12,5%, dengan kelompok 3/9 perlu latihan menyamakan penyebut.</p>
+<p><strong>Kasus:</strong> Di kelas V SD di Bandung, 24 siswa menjawab 3/4 + 1/2; 9 memilih 5/4, 10 memilih 4/6, dan 5 memilih 4/8. Kunci 5/4, sehingga <em>p</em> = 9/24 = 37,5%; pilihan 4/6 menandakan penjumlahan pembilang dan penyebut, maka guru memakai pecahan senilai 3/4 + 2/4 dengan gambar sebelum memberi soal baru.</p>
+<p><strong>Latihan:</strong> Untuk 2/3 + 1/6, seorang siswa memilih 3/9; apa kunci dan miskonsepsi yang perlu diperiksa? <strong>Kunci:</strong> 5/6; pilihan 3/9 menunjukkan kemungkinan menjumlahkan pembilang dan penyebut langsung.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membatasi diri pada diagnosis pecahan; pemeriksaan inferensi dan bukti teks ada di subbab B, sedangkan penyesuaian moda kuis untuk konektivitas rendah ada di subbab E.</p>
+<p>Inferensi dan bukti dalam teks dibahas pada subbab B, sedangkan penyesuaian moda kuis dibahas pada subbab E; bagian ini berfokus pada diagnosis konsep dan operasi pecahan. Hasil kuis digunakan untuk tindak lanjut pembelajaran, bukan keputusan rapor.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pemahaman pecahan senilai dan operasi dasar dari pembelajaran reguler; hasil diagnosis menjadi dasar pemilihan latihan ulang, dengan format alternatif bila diperlukan seperti dibahas di subbab E.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
-</details>
+<p>Prasyaratnya adalah pengenalan pembilang, penyebut, dan pecahan senilai; lanjutkan dengan tindak lanjut terarah pada konsep yang belum dikuasai, lalu gunakan prinsip akses pada subbab E bila siswa memerlukan moda kuis berbeda.</p>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025).</p></details>
 
 <details><summary><h3>B. Memeriksa inferensi dan bukti dalam membaca</h3></summary>
-<p><strong>Catatan:</strong> Kuis membaca perlu menguji apakah siswa menarik inferensi yang didukung teks, bukan sekadar memilih pernyataan yang terdengar masuk akal; rujukan: Black &amp; Wiliam (2009) dan Haladyna, Downing, &amp; Rodriguez (2002).</p>
+<p><strong>Catatan subbab:</strong> Kuis membaca perlu memisahkan kesimpulan yang didukung teks dari dugaan yang terasa masuk akal tetapi tidak memiliki bukti tekstual. Prinsip umpan balik yang menunjukkan kesenjangan dan arah perbaikan sejalan dengan Sadler (1989) dan Hattie &amp; Timperley (2007).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat mengidentifikasi proporsi siswa yang mencampuradukkan informasi tersurat, inferensi, dan klaim sebab-akibat dari satu kuis singkat berbasis teks.</p>
+<h4>Tujuan</h4>
+<p>Dalam satu kegiatan, siswa dapat memilih inferensi yang didukung teks dan menunjuk sekurang-kurangnya satu bukti relevan untuk membenarkannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pastikan setiap jawaban dapat ditautkan pada bukti tertentu dalam teks.</li>
-<li>Rancang pengecoh yang mewakili inferensi berlebihan atau salah membaca data.</li>
-<li>Tindak lanjuti dengan meminta siswa menunjukkan bukti dan menjelaskan batas kesimpulannya.</li>
+<li>Susun teks pendek dengan informasi yang cukup untuk satu inferensi terarah.</li>
+<li>Rancang opsi yang membedakan bukti, inferensi wajar, dan klaim sebab-akibat yang tidak didukung.</li>
+<li>Minta siswa menunjukkan bagian teks yang menjadi dasar jawaban.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Inferensi ialah kesimpulan yang dibangun dari informasi teks, sedangkan bukti ialah rincian teks yang mendukungnya; tandai setiap respons dengan kategori <em>T</em> (tersurat), <em>I</em> (inferensi didukung), atau <em>L</em> (inferensi melampaui bukti).</p>
+<p>Inferensi adalah kesimpulan yang ditarik dari petunjuk teks, bukan pengulangan kalimat secara persis. Catat <em>B</em> sebagai jawaban yang memilih bukti memadai dan <em>T</em> sebagai jawaban yang memilih teks tanpa dukungan memadai.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih teks pendek, tandai dua bukti kunci, susun satu pertanyaan inferensi dan tiga opsi yang mewakili T, I, serta L, lalu hitung frekuensi tiap kategori dan minta siswa pada kategori L menandai bukti yang mereka gunakan.</p>
+<p>Tentukan satu klaim yang dapat diuji dari teks, siapkan opsi inferensi, lalu minta siswa memilih bukti pendukung; hitung proporsi jawaban tepat sebagai jumlah jawaban tepat ÷ jumlah respons. Kelompokkan kesalahan antara bukti yang tidak relevan dan klaim berlebihan, kemudian beri umpan balik dengan menunjuk kalimat teks.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam teks kelas VIII tertulis perpustakaan memperpanjang jam buka pada Maret, jumlah pengunjung naik dari 40 pada Februari menjadi 55 pada April, dan pada April ada kampanye membaca; dari 24 siswa, 15 menyimpulkan perpanjangan jam pasti menyebabkan kenaikan, 6 menyatakan pengunjung bertambah tetapi penyebabnya belum pasti, dan 3 menyatakan pengunjung turun, sehingga kunci kategori ialah 62,5% L, 25% I yang didukung, dan 12,5% salah membaca data.</p>
-<p>Latihan: dari 18 siswa, 12 menyimpulkan bahwa seluruh siswa sekolah naik bus karena 12 dari 20 responden survei memilih bus, sedangkan 6 membatasi kesimpulan pada sampel; kunci: 66,7% menggeneralisasi berlebihan dan 33,3% membaca bukti secara tepat.</p>
+<p><strong>Kasus:</strong> Dalam bacaan untuk kelas VIII di Yogyakarta tertulis bahwa ruang baca buka sampai pukul 16.00 dan kunjungan pada tiga hari hujan turun dari 40 menjadi 25. Dari 30 siswa, 18 menyimpulkan bahwa kunjungan tercatat lebih rendah pada tiga hari hujan, 8 menyatakan hujan pasti menyebabkan penurunan, dan 4 menyatakan perpustakaan tutup; kunci 18 jawaban pertama, sehingga ketepatan ialah 18/30 = 60% dan guru membahas batas klaim sebab-akibat.</p>
+<p><strong>Latihan:</strong> Teks menyebut bahwa 12 dari 20 siswa memilih berjalan kaki ke sekolah, tanpa menyebut alasannya; manakah inferensi yang didukung: “mayoritas berjalan kaki” atau “mereka berjalan kaki karena jarak dekat”? <strong>Kunci:</strong> Hanya “mayoritas berjalan kaki” didukung oleh data.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak membahas diagnosis operasi pecahan pada subbab A atau pemahaman konsep sains pada subbab C; fokusnya ialah hubungan antara klaim, bukti teks, dan batas inferensi.</p>
+<p>Diagnosis operasi pecahan menjadi fokus subbab A, sedangkan pemeriksaan pemahaman konsep sains dibahas pada subbab C; bagian ini membatasi diri pada inferensi serta bukti dalam bacaan. Pembahasan tidak menilai kemampuan menulis teks panjang.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kemampuan menemukan informasi tersurat dan gagasan utama; lanjutkan dengan latihan memakai teks baru agar guru dapat memeriksa apakah siswa mentransfer cara menguji klaim dan bukti.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
-</details>
+<p>Prasyaratnya adalah membedakan informasi tersurat dan gagasan utama; lanjutkan dengan meminta siswa memperbaiki inferensi menggunakan bukti, dan gunakan prinsip penyesuaian moda pada subbab E bila akses bacaan digital tidak merata.</p>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025).</p></details>
 
 <details><summary><h3>C. Menggunakan kuis konsep untuk pembelajaran sains</h3></summary>
-<p><strong>Catatan:</strong> Butir konsep sains sebaiknya mengungkap alasan di balik pilihan siswa, sehingga umpan balik dapat menargetkan gagasan yang keliru; rujukan: Roediger &amp; Karpicke (2006) dan Shute (2008).</p>
+<p><strong>Catatan subbab:</strong> Kuis konsep singkat dapat mengungkap model mental siswa sebelum dan sesudah pembahasan, terutama bila opsi salah mewakili penjelasan yang berbeda. Pemakaian tes untuk memperkuat pembelajaran perlu disertai interpretasi respons dan tindak lanjut (Roediger &amp; Karpicke, 2006; Dunlosky et al., 2013).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat mengenali miskonsepsi konsep sains yang paling sering muncul pada satu topik dan merancang satu pertanyaan lanjutan untuk memeriksa perubahan pemahaman.</p>
+<h4>Tujuan</h4>
+<p>Guru dapat mengidentifikasi konsep sains yang paling banyak disalahpahami dan memilih satu aktivitas tindak lanjut berdasarkan jawaban siswa pada kuis konsep.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gunakan pertanyaan konsep yang meminta prediksi atau penjelasan singkat.</li>
-<li>Susun opsi salah berdasarkan alasan yang mungkin dipakai siswa.</li>
-<li>Berikan umpan balik yang menghubungkan jawaban dengan bukti atau model sains.</li>
+<li>Pilih satu konsep dan situasi yang dapat dipahami tanpa beban membaca yang berlebihan.</li>
+<li>Gunakan distraktor untuk membedakan penjelasan ilmiah dari gagasan alternatif.</li>
+<li>Bandingkan respons awal dan tindak lanjut sebagai petunjuk perubahan pemahaman, bukan bukti tunggal penguasaan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kuis konsep menguji pemahaman hubungan atau prinsip, bukan hafalan istilah saja; catat jawaban benar sebagai <em>B</em> dan tiap jenis miskonsepsi sebagai <em>M₁, M₂, …</em> untuk menelusuri perubahan pola.</p>
+<p>Kuis konsep meminta siswa menerapkan gagasan ilmiah pada situasi tertentu, bukan sekadar mengingat istilah. Gunakan <em>n</em> untuk jumlah respons dan <em>p</em> untuk proporsi jawaban tepat, yaitu jawaban tepat ÷ <em>n</em>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan satu tujuan konsep, buat satu pertanyaan prediksi dengan pengecoh beralasan, minta siswa memilih dan menuliskan alasan, hitung <em>n/N</em> per kategori, lalu berikan demonstrasi atau penjelasan singkat sebelum mengajukan butir cek baru.</p>
+<p>Tetapkan konsep, tulis satu situasi dan satu jawaban ilmiah beserta distraktor bermakna; kumpulkan respons individu sebelum diskusi. Hitung <em>p</em> dan frekuensi distraktor, bahas alasan, lalu berikan butir baru yang menguji konsep sama dalam konteks berbeda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas VII, guru menunjukkan bola dan perahu dari jumlah plastisin yang sama di air; dari 30 siswa, 21 memilih “perahu mengapung karena bahannya menjadi lebih ringan”, 6 memilih bahwa bentuk perahu memindahkan lebih banyak air dan membuat massa jenis rata-ratanya cukup rendah, serta 3 memilih bahwa plastisin berubah menjadi bahan lain, sehingga kunci konsepnya ialah pilihan kedua dan 70% perlu klarifikasi tentang bentuk, air yang dipindahkan, serta massa jenis rata-rata.</p>
-<p>Latihan: pada pertanyaan mengapa sendok logam terasa lebih dingin daripada sendok kayu yang berada di ruangan sama, 9 dari 15 siswa menjawab suhu logam pasti lebih rendah dan 6 menjawab logam menghantarkan panas dari tangan lebih cepat; kunci: 60% menunjukkan miskonsepsi suhu dan 40% memahami perpindahan panas.</p>
+<p><strong>Kasus:</strong> Dalam kuis kelas VII di Makassar, siswa membandingkan air dengan volume sama pada piring lebar dan gelas, dengan suhu serta kondisi lain sama; dari 28 siswa, 17 memilih piring lebar lebih cepat kehilangan air, 7 menyatakan air harus mendidih agar menguap, dan 4 memilih gelas. Kunci piring lebar karena permukaan air yang terpapar lebih luas; <em>p</em> = 17/28 ≈ 60,7%, sehingga guru melakukan demonstrasi terkontrol dan menguji ulang konsep.</p>
+<p><strong>Latihan:</strong> Dua piring berisi air dengan volume dan suhu sama, tetapi satu berada dalam aliran udara; mana yang diperkirakan lebih cepat menguap? <strong>Kunci:</strong> Piring dalam aliran udara, dengan asumsi faktor lain tetap sama.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membatasi fokus pada kuis konsep sains; penilaian bukti dalam teks berada di subbab B, sedangkan penilaian urutan kerja keterampilan berada di subbab D.</p>
+<p>Kesalahan pecahan dibahas pada subbab A dan penalaran berbasis teks pada subbab B; subbab ini berfokus pada konsep sains dan pilihan aktivitas untuk memeriksanya. Perancangan demonstrasi yang berisiko bukan cakupan kuis konsep ini.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah tujuan pembelajaran konsep dan fenomena yang telah dipelajari; lanjutkan dengan demonstrasi atau tugas pengamatan, lalu gunakan butir cek baru untuk melihat apakah alasan siswa berubah.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
-</details>
+<p>Prasyaratnya adalah siswa mengenal pengamatan dan faktor yang perlu dikendalikan; lanjutkan dengan membandingkan respons awal dan jawaban pada konteks baru, serta gunakan subbab E untuk menjaga akses kuis bagi siswa dengan konektivitas terbatas.</p>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025).</p></details>
 
 <details><summary><h3>D. Menilai langkah kerja pada pembelajaran vokasi</h3></summary>
-<p><strong>Catatan:</strong> Kuis vokasi dapat memeriksa urutan, perhitungan, satuan, dan keputusan kerja tanpa menggantikan pengamatan praktik; rujukan: Sadler (1989) dan EEF (2021).</p>
+<p><strong>Catatan subbab:</strong> Kuis vokasi dapat memeriksa urutan, alasan, dan titik pemeriksaan keselamatan sebelum siswa melakukan praktik. Respons tertulis membantu guru menentukan umpan balik, tetapi tidak menggantikan observasi kompetensi kerja secara langsung (Anggraena et al., 2025; AERA, APA, &amp; NCME, 2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat membedakan siswa yang menguasai hasil dan proses dari siswa yang hanya memperoleh jawaban akhir dengan benar pada satu tugas prosedural.</p>
+<h4>Tujuan</h4>
+<p>Sebelum praktik, siswa dapat menyusun sekurang-kurangnya empat langkah kerja dengan urutan tepat serta mengenali satu langkah yang tidak aman.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uji langkah kritis dan alasan pemilihan prosedur, bukan hafalan urutan semata.</li>
-<li>Gunakan rubrik cek singkat yang memisahkan proses, ketepatan hasil, dan satuan.</li>
-<li>Jadikan hasil kuis petunjuk untuk latihan praktik berikutnya, bukan nilai kelulusan.</li>
+<li>Uji urutan tindakan dan titik pemeriksaan yang sesuai dengan pekerjaan yang dipelajari.</li>
+<li>Pastikan skenario kuis tidak meminta siswa melakukan tindakan berbahaya tanpa pengawasan.</li>
+<li>Gunakan kesalahan urutan untuk menentukan demonstrasi ulang atau latihan terbimbing.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bukti proses ialah respons yang memperlihatkan urutan dan alasan kerja; catat tiap kriteria sebagai 1 (terpenuhi) atau 0 (belum tampak), dan pisahkan skor proses dari ketepatan hasil.</p>
+<p>Butir urutan kerja menilai apakah siswa menempatkan langkah prosedur dalam urutan yang sesuai dengan tujuan dan keselamatan. Catat <em>S</em> sebagai jumlah siswa yang menyusun seluruh langkah dengan benar dari total <em>N</em> siswa.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tulis kondisi awal dan target, identifikasi rasio atau langkah kerja yang relevan, minta siswa menunjukkan perhitungan beserta satuan, lalu tandai tiap kriteria pada rubrik dan kelompokkan kebutuhan latihan berdasarkan kriteria yang belum terpenuhi.</p>
+<p>Pilih prosedur yang sudah diajarkan, pecah menjadi empat langkah, dan acak pilihan urutannya; minta siswa menandai titik pemeriksaan keselamatan. Hitung <em>S/N</em>, identifikasi langkah yang paling sering tertukar, lalu lakukan demonstrasi ulang sebelum praktik dengan pengawasan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas XI Tata Boga, resep 12 porsi memerlukan 600 g tepung, 300 mL susu, dan 4 telur, lalu diminta diskalakan menjadi 18 porsi; dari 16 siswa, 9 menuliskan faktor 18/12 = 1,5 dan memperoleh 900 g, 450 mL, serta 6 telur, 4 mendapat hasil sama tanpa menunjukkan rasio, dan 3 memakai faktor salah, sehingga kunci tindak lanjutnya ialah memberi latihan rasio kepada 3 siswa dan meminta 4 siswa menjelaskan prosedurnya.</p>
-<p>Latihan: resep 8 porsi menggunakan 240 g tepung dan perlu diskalakan menjadi 14 porsi; kunci: faktor 14/8 = 1,75, sehingga tepung menjadi 420 g, dengan langkah rasio dan satuan dicantumkan.</p>
+<p><strong>Kasus:</strong> Pada pembelajaran pengukuran di SMK di Semarang, 20 siswa mengurutkan langkah untuk rangkaian pelatihan DC terisolasi 12 V; kuncinya ialah memeriksa kabel dan alat, memilih mode tegangan DC di atas 12 V, memasang probe paralel, lalu membaca dan melepas probe. Sebanyak 12 siswa menyusun semua langkah benar, 5 keliru memilih mode atau rentang, dan 3 menghubungkan probe sebelum pemeriksaan; skor urutan lengkap ialah 12/20 = 60%, sehingga guru mengulang pemeriksaan alat dan mode dengan pengawasan.</p>
+<p><strong>Latihan:</strong> Urutkan empat tindakan pada konteks yang sama: membaca hasil, memeriksa kabel, memasang probe paralel, dan memilih mode tegangan DC di atas 12 V. <strong>Kunci:</strong> Memeriksa kabel, memilih mode, memasang probe paralel, lalu membaca hasil.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak menguraikan kuis konsep sains pada subbab C atau strategi lintas moda untuk kelas dengan konektivitas rendah pada subbab E; fokusnya ialah bukti langkah kerja vokasi.</p>
+<p>Subbab ini memeriksa pengetahuan tentang urutan kerja, bukan menilai seluruh kompetensi praktik; pemahaman konsep sains dibahas pada subbab C. Penilaian performa langsung perlu menggunakan pengamatan praktik sesuai tujuan pembelajaran.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah siswa telah mempelajari SOP, alat, dan satuan yang dipakai; lanjutkan dengan demonstrasi atau praktik teramati untuk memeriksa apakah umpan balik proses diterapkan dengan benar.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
-</details>
+<p>Prasyaratnya adalah siswa sudah mengenal fungsi alat dan aturan keselamatan untuk prosedur yang dipelajari; lanjutkan dengan demonstrasi serta praktik teramati, dan gunakan subbab E bila format kuis harus disesuaikan dengan perangkat atau koneksi siswa.</p>
+<p><strong>Sumber:</strong> Anggraena et al. (2025); OECD (2025).</p></details>
 
 <details><summary><h3>E. Menyesuaikan kuis pada kelas heterogen dan konektivitas rendah</h3></summary>
-<p><strong>Catatan:</strong> Penyesuaian akses sebaiknya mempertahankan tujuan dan tuntutan berpikir yang sama, sambil memberi guru cara mencatat hasil lintas moda; rujukan: Anggraena et al. (2025) dan OECD (2025).</p>
+<p><strong>Catatan subbab:</strong> Penyesuaian sebaiknya memperluas akses tanpa mengubah kemampuan yang hendak diukur; misalnya, siswa menjawab butir yang sama melalui lembar cetak atau moda digital yang tersedia. Perhatikan validitas interpretasi dan kesetaraan kesempatan merespons (AERA, APA, &amp; NCME, 2014; OECD, 2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat menyelenggarakan kuis dengan moda yang dapat diakses seluruh siswa dan membandingkan kelengkapan serta pola jawaban tanpa menganggap perbedaan moda sebagai penyebab perbedaan kemampuan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Sediakan pilihan daring dan luring dengan butir serta waktu pengerjaan yang setara.</li>
-<li>Periksa kebutuhan akses, keterbacaan, dan cara siswa mengirimkan respons.</li>
-<li>Gunakan pola per butir untuk menentukan tindak lanjut, bukan hanya rerata kelas.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Moda ialah cara siswa menerima dan mengirimkan respons; catat jawaban benar sebagai <em>c</em>, kesempatan menjawab sebagai <em>t</em>, dan moda sebagai <em>m</em> agar kelengkapan serta hasil tiap moda dapat diperiksa.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Periksa akses perangkat sebelum kuis, siapkan versi kertas dengan isi setara, tetapkan batas waktu dan petunjuk yang sama, catat moda serta respons yang kosong, lalu hitung <em>c/t × 100%</em> per moda dan telaah pola kesalahan per butir sebelum memberi tindak lanjut.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Di kelas VI berisi 28 siswa, kuis empat butir dikerjakan daring oleh 18 siswa dengan 48 jawaban benar dari 72 kesempatan dan di kertas oleh 10 siswa dengan 28 dari 40; kuncinya ialah 66,7% daring dan 70% kertas, sehingga hasil yang berdekatan ini tetap perlu diperiksa per butir dan tidak membuktikan bahwa moda menyebabkan perbedaan.</p>
-<p>Latihan: dari 24 siswa, 15 mengerjakan daring dengan 45 jawaban benar dari 60 kesempatan dan 9 memakai kertas dengan 27 dari 36; kunci: keduanya 75%, lalu periksa jawaban kosong dan pola kesalahan sebelum menyimpulkan kebutuhan belajar.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membahas akses dan kesetaraan pelaksanaan, bukan rincian miskonsepsi pecahan pada subbab A atau penilaian langkah praktik vokasi pada subbab D.</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah tujuan, butir, dan kriteria keberhasilan yang sudah ditetapkan sebelum memilih moda; lanjutkan dengan menghubungkan pola respons pada subbab A–D ke umpan balik atau kegiatan belajar berikutnya yang dapat dijangkau siswa.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
-</details>
-<details><summary><h3>F. Menilai proses dan produk pada pembelajaran seni dan olahraga</h3></summary>
-<p><strong>Catatan subbab:</strong> Penilaian yang baik menangkap cara siswa bekerja sekaligus mutu hasil karyanya atau penampilannya.</p>
-<p><strong>Brief:</strong> Tetapkan kriteria yang dapat diamati, kumpulkan bukti selama kegiatan dan pada hasil akhir, lalu gunakan umpan balik untuk membantu siswa menentukan langkah perbaikan.</p>
 <h4>Tujuan</h4>
-<p>Siswa dan guru dapat membedakan bukti proses dari bukti produk serta menggunakan keduanya untuk menilai capaian dan menentukan perbaikan berikutnya.</p>
+<p>Guru dapat menyiapkan dua moda pelaksanaan yang mengukur tujuan sama, mencatat respons seluruh siswa, dan menentukan tindak lanjut tanpa menyimpulkan perbedaan kemampuan hanya dari moda yang digunakan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tetapkan kriteria yang relevan dan dapat diamati, seperti ketekunan berlatih, penggunaan teknik, komposisi, atau ketepatan gerak.</li>
-<li>Kumpulkan bukti proses melalui observasi dan catatan selama kegiatan, bukan hanya dari ingatan setelah kegiatan selesai.</li>
-<li>Nilai produk atau penampilan dengan kriteria yang sama-sama dipahami, lalu berikan umpan balik yang mengarahkan pada langkah perbaikan.</li>
+<li>Sederhanakan instruksi dan sediakan tata letak yang mudah dibaca tanpa mengubah tuntutan berpikir.</li>
+<li>Siapkan versi cetak atau moda luring bila koneksi tidak stabil.</li>
+<li>Catat moda dan kelengkapan respons agar data dapat ditafsirkan secara hati-hati.</li>
+<li>Gunakan hasil kuis untuk menentukan dukungan belajar, bukan untuk membandingkan siswa berdasarkan akses perangkat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Proses</strong> adalah cara siswa merencanakan, berlatih, dan menggunakan teknik; <strong>produk</strong> adalah karya atau penampilan yang dihasilkan. Notasi \(P\) menyatakan skor proses, \(H\) skor hasil, dan \(w_P\) serta \(w_H\) bobot keduanya.</p>
+<p>Kesetaraan moda berarti setiap versi memberi kesempatan yang sebanding untuk menunjukkan kompetensi yang sama, bukan berarti tampilannya harus identik. Catat <em>R</em> sebagai jumlah siswa yang merespons dan <em>p</em> sebagai proporsi jawaban tepat pada satu butir.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan skor gabungan \(N=w_P(P/P_{\max}\times100)+w_H(H/H_{\max}\times100)\), dengan \(w_P+w_H=1\); tetapkan kriteria dan bobot sebelum kegiatan, catat bukti, skor tiap aspek, lalu bahas hasil dan tindak lanjut bersama siswa.</p>
+<p>Tentukan tujuan dan butir inti, lalu siapkan versi cetak atau luring dengan teks, opsi, dan waktu yang sepadan; uji keterbacaan instruksi. Catat moda serta respons, hitung <em>R</em> dan <em>p</em>, tinjau kesalahan isi tanpa menganggap perbedaan antarmoda sebagai penyebab, lalu jadwalkan tindak lanjut yang dapat diakses semua siswa.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Di kelas VII, guru menilai proses membuat kolase bermotif lokal: skor proses 10 dari 12 dan produk 16 dari 20, dengan bobot 60% dan 40%; nilainya \(0{,}6(83{,}3)+0{,}4(80)=82\). Latihan: pada pelajaran olahraga, skor proses passing bola voli 16/20 dan penampilan 21/30 dengan bobot 60% dan 40%; kunci: \(0{,}6(80)+0{,}4(70)=76\).</p>
+<p><strong>Kasus:</strong> Di kelas VI di Nusa Tenggara Timur, 24 siswa mengerjakan kuis empat butir; 18 mengirim jawaban saat tersambung melalui LMS dan 6 memakai lembar cetak karena sinyal lemah. Pada butir kedua, 15 siswa menjawab benar—10 dari moda digital dan 5 dari cetak—sehingga <em>p</em> = 15/24 = 62,5%; guru menelaah kesalahan konsep bersama, tanpa menyimpulkan bahwa salah satu moda lebih baik.</p>
+<p><strong>Latihan:</strong> Dari 20 siswa, 5 memakai lembar cetak dan 15 moda digital; pada butir ketiga, 16 menjawab benar. Berapa proporsi jawaban tepat dan kesimpulan yang aman? <strong>Kunci:</strong> 16/20 = 80%; laporkan proporsi keseluruhan, tetapi jangan menyimpulkan efek moda dari data itu saja.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab F membahas penilaian proses dan produk pada tugas seni serta olahraga, bukan pemilihan tindak lanjut atas hasil kuis yang menjadi cakupan Bab 16, “Kuis Formatif: Memilih dan Menindaklanjuti”.</p>
+<p>Diagnosis pecahan, membaca, sains, dan langkah kerja tetap dibahas pada subbab A–D; bagian ini hanya membahas akses, moda, serta kehati-hatian menafsirkan data. Penyesuaian moda tidak mengubah kuis formatif menjadi alat penentu rapor atau kelulusan.</p>
 <h4>Keterkaitan</h4>
-<p>Gunakan bukti yang dirangkum dalam subbab F untuk memilih tindak lanjut pembelajaran pada Bab 16, “Kuis Formatif: Memilih dan Menindaklanjuti”, misalnya latihan teknik tambahan atau kesempatan merevisi karya.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009).</p>
+<p>Prasyaratnya adalah tujuan, butir, dan kriteria jawaban sudah ditetapkan pada subbab A–D; lanjutkan dengan mengembalikan hasil kepada siswa dalam bentuk umpan balik dan tindak lanjut yang dapat mereka akses, sesuai prinsip Black &amp; Wiliam (2009) dan EEF (2021).</p>
+</details>
+<details><summary><h3>F. Menilai kecocokan kuis untuk tujuan lintas mata pelajaran</h3></summary>
+<p><strong>Catatan subbab:</strong> Kuis bertema sama belum tentu mengukur tujuan lintas mata pelajaran. Subbab ini membantu guru memeriksa apakah setiap tujuan memiliki bukti jawaban yang relevan, mendapat porsi skor yang sepadan, dan tidak tertutupi oleh tuntutan lain—misalnya beban membaca yang tidak menjadi sasaran penilaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Guru mampu menilai keselarasan antara tujuan belajar dari beberapa mata pelajaran, tugas atau butir kuis, dan kriteria penskorannya. Hasil penilaian digunakan untuk memperbaiki rancangan kuis sebelum dipakai sebagai dasar umpan balik formatif.</p>
+<p>Kecocokan bukan ditentukan oleh adanya satu tema bersama, melainkan oleh bukti yang benar-benar dapat menunjukkan pencapaian tiap tujuan. Pemeriksaan ini membantu guru melihat tujuan yang kurang terwakili, skor yang tidak seimbang, atau tuntutan yang mengganggu interpretasi jawaban.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Petakan setiap tujuan ke bukti yang diharapkan dari jawaban siswa dan ke kriteria skor tertentu. Untuk soal terpadu, pisahkan kriteria per mata pelajaran agar satu jawaban tidak otomatis dianggap sebagai bukti bagi semua tujuan.</li>
+<li>Periksa kesesuaian tingkat berpikir, konteks, bahasa, dan bobot skor dengan tujuan. Jika tujuan IPA adalah menjelaskan sebab-akibat, misalnya, soal yang hanya meminta siswa menyalin angka dari tabel belum memberi bukti yang cukup tentang penjelasan ilmiahnya.</li>
+<li>Gunakan peta keselarasan sebagai telaah rancangan, bukan sebagai pengganti pertimbangan guru. Prinsip validitas dan keadilan asesmen serta kaidah penulisan butir menjadi rujukan untuk menelaah bukti dan potensi hambatan (AERA, APA, &amp; NCME, 2014; Haladyna et al., 2002).</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Tujuan lintas mata pelajaran</strong> adalah dua atau lebih tujuan belajar dari disiplin berbeda yang dinilai dalam satu rangkaian kuis. <strong>Bukti langsung</strong> adalah bagian jawaban yang dapat dinilai dengan kriteria yang secara jelas mewakili tujuan tertentu; tema atau konteks yang sama saja bukan bukti.</p>
+<p>Untuk menelaah porsi skor, gunakan <em>j</em> sebagai indeks tujuan, <em>p<sub>j</sub></em> sebagai proporsi poin kuis yang dipetakan ke tujuan <em>j</em>, dan <em>t<sub>j</sub></em> sebagai proporsi yang direncanakan guru. Setiap poin rubrik dialokasikan satu kali. Jika satu butir mengukur beberapa tujuan, pisahkan poinnya menurut kriteria masing-masing.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Indeks selisih porsi dapat dihitung dengan rumus <strong>M = ½ Σ |p<sub>j</sub> − t<sub>j</sub>|</strong>. Proporsi ditulis sebagai desimal; M = 0 berarti pembagian poin sesuai rancangan. Indeks ini adalah alat pemeriksa distribusi, bukan ukuran validitas atau ambang kelulusan.</p>
+<ul>
+<li>Tuliskan tujuan per mata pelajaran dan bukti jawaban yang diperlukan. Petakan setiap butir serta setiap kriteria rubrik ke tujuan yang didukungnya.</li>
+<li>Jumlahkan poin per tujuan untuk memperoleh p<sub>j</sub>, lalu bandingkan dengan t<sub>j</sub>. Selidiki tujuan yang tidak mendapat bukti langsung atau memiliki porsi yang berbeda dari rencana.</li>
+<li>Telaah kembali tuntutan bahasa, konteks, dan tingkat berpikir; revisi butir atau rubrik bila perlu. Setelah itu, pastikan hasil kuis dapat memberi informasi yang berguna untuk umpan balik, bukan sekadar menghasilkan skor gabungan.</li>
+</ul>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh terselesaikan:</strong> Dalam skenario rekaan di SMP Negeri 4 Yogyakarta, kelas VIII mengerjakan kuis tentang hujan dan limpasan air. Data latihan menunjukkan 12 dari 20 hari sebagai hari hujan, sehingga persentasenya 12 ÷ 20 × 100% = 60%. Tiga tujuan direncanakan berbobot Matematika 30%, IPA 40%, dan Bahasa Indonesia 30%. Kuis bernilai 10 poin: soal menghitung persentase bernilai 2 poin Matematika; soal menjelaskan limpasan bernilai 3 poin IPA; dan rekomendasi tertulis bernilai 1 poin untuk ketepatan penggunaan angka (Matematika), 2 poin untuk penjelasan sebab-akibat (IPA), serta 2 poin untuk kejelasan tulisan (Bahasa Indonesia). Porsi aktualnya 3/10, 5/10, dan 2/10, atau 30%, 50%, dan 20%. Maka M = ½ (|0,30−0,30| + |0,50−0,40| + |0,20−0,30|) = 0,10 atau 10%. Kuis memiliki bukti untuk ketiga tujuan, tetapi porsi IPA lebih besar dan porsi Bahasa Indonesia lebih kecil daripada rencana. Guru dapat meninjau apakah satu poin pada rubrik rekomendasi lebih tepat dialihkan dari penjelasan IPA ke kriteria komunikasi. Angka ini adalah data latihan, bukan data hasil sekolah nyata.</li>
+<li><strong>Latihan baru dan kunci:</strong> Kuis lain bernilai 20 poin dengan target Matematika 25%, IPA 50%, dan Bahasa Indonesia 25%. Pemetaan rubrik menghasilkan 4 poin, 12 poin, dan 4 poin. Hitung porsi aktual dan M, lalu tentukan penyesuaian agar sesuai target. <strong>Kunci:</strong> porsi aktual 20%, 60%, dan 20%; M = ½ (|0,20−0,25| + |0,60−0,50| + |0,20−0,25|) = 0,10 atau 10%. Target setara dengan 5, 10, dan 5 poin. Pemetaan dapat diseimbangkan dengan memindahkan 1 poin dari kriteria IPA ke Matematika dan 1 poin dari kriteria IPA ke Bahasa Indonesia, jika perubahan kriteria itu tetap menghasilkan bukti yang sahih untuk tujuan masing-masing.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Subbab F melengkapi, bukan mengulang, subbab A–E dalam Bab 16. Gunakan subbab sebelumnya untuk pembahasan pemilihan dan penggunaan kuis sebagaimana cakupan masing-masing; F khusus menelaah keselarasan lintas mata pelajaran melalui peta tujuan–bukti–skor, termasuk potensi hambatan bahasa atau konteks. F tidak menetapkan bobot universal, menggantikan telaah mutu butir, atau membahas keputusan nilai akhir.</p>
+<h4>Keterkaitan</h4>
+<p><strong>Prasyarat:</strong> pemahaman tentang tujuan kuis formatif dan cara membaca respons siswa dari subbab sebelumnya di Bab 16. <strong>Lanjutan:</strong> gunakan temuan pemetaan untuk memperbaiki butir atau rubrik, lalu pilih umpan balik dan tindak lanjut yang sesuai dengan bukti per tujuan. Gagasan tentang penggunaan bukti dan umpan balik dapat ditautkan dengan Black &amp; Wiliam (2009), Sadler (1989), Hattie &amp; Timperley (2007), Shute (2008), dan EEF (2021).</p>
+<p>Untuk konteks kurikulum dan kompetensi, guru dapat merujuk Anggraena et al. (2025) dan OECD (2025); untuk telaah asesmen, AERA, APA, &amp; NCME (2014) serta Haladyna et al. (2002). Dunlosky et al. (2013) dapat menjadi rujukan saat guru mempertimbangkan apakah aktivitas mengingat kembali memang bagian dari tujuan belajar. Rujukan tersebut membantu membingkai keputusan, tetapi tidak menggantikan pemetaan tujuan dan bukti pada kuis yang sedang ditelaah.</p>
 </details>
 </details>
 
 <details><summary><h2>Bab 17: Menjamin mutu, etika, dan keberlanjutan praktik kuis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum cara meninjau mutu, memoderasi keputusan, melindungi data, mengevaluasi tindak lanjut, dan mencatat pembelajaran profesional; kuis formatif digunakan untuk mengarahkan pembelajaran, bukan untuk menentukan rapor atau kelulusan. Angka dalam contoh hanya ilustrasi, bukan ambang baku.</p>
+<p><strong>Catatan:</strong> Bab ini memandu siklus peninjauan mutu, moderasi, pengelolaan data, evaluasi tindak lanjut, dan dokumentasi agar kuis formatif membantu pembelajaran tanpa menjadi penentu rapor atau kelulusan.</p>
 
 <details><summary><h3>A. Meninjau mutu butir secara berkala</h3></summary>
-<p><strong>Catatan:</strong> Tinjau butir setelah kuis digunakan agar keputusan revisi didasarkan pada respons nyata sekaligus tujuan pembelajaran.</p>
+<p><strong>Catatan subbab:</strong> Tinjau butir setelah digunakan dengan memadukan kesesuaian tujuan, kejelasan bahasa, dan pola respons; angka respons menjadi petunjuk untuk ditelaah, bukan bukti mutu tunggal. Rujukan: Haladyna, Downing, &amp; Rodriguez (2002); Anggraena et al. (2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Sesudah satu siklus kuis, guru dapat menghitung proporsi jawaban benar dan mengusulkan tindakan untuk setiap butir dengan merujuk pada respons siswa serta tujuan yang diukur.</p>
+<h4>Tujuan</h4>
+<p>Setelah setiap siklus kuis, guru menelaah semua butir yang digunakan dan mencatat keputusan mempertahankan, merevisi, atau menggantinya beserta alasannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Periksa kesesuaian butir dengan tujuan dan tingkat berpikir yang direncanakan.</li>
-<li>Tinjau kunci, sebaran pilihan, respons kosong, dan kemungkinan tafsir ganda sebelum menyimpulkan ada masalah.</li>
-<li>Gunakan analisis butir sebagai sinyal untuk ditelaah, bukan sebagai keputusan otomatis; selaras dengan Haladyna, Downing, &amp; Rodriguez (2002).</li>
+<li>Keselarasan butir dengan tujuan pembelajaran dan materi yang telah diajarkan.</li>
+<li>Kejelasan pokok soal, satu kunci yang dapat dipertanggungjawabkan, dan fungsi pengecoh.</li>
+<li>Pola jawaban benar, salah, dan kosong sebagai sinyal untuk penelaahan lanjutan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Proporsi benar, <em>p</em>, ialah jumlah respons benar dibagi jumlah respons valid; frekuensi pilihan pengecoh membantu menunjukkan pola pemahaman atau kekeliruan.</p>
+<p>Proporsi jawaban benar, <em>p</em>, adalah jumlah respons benar dibagi jumlah respons valid; nilai ini menggambarkan respons pada kelas tersebut, bukan mutu butir secara mandiri.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung <em>p</em> = respons benar ÷ respons valid; setelah setiap penggunaan, cek kunci dan data, bandingkan pola pilihan dengan tujuan butir, lalu catat keputusan “pertahankan”, “revisi”, atau “uji lagi” beserta alasannya.</p>
+<p>Cocokkan butir dengan tujuan; periksa bahasa dan kunci; hitung frekuensi tiap opsi dari respons valid; telusuri pola yang tak terduga; lalu catat keputusan dan tanggal peninjauan ulang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus: di kelas VII terdapat 24 respons valid pada butir berkunci C, dengan A=2, B=3, C=18, D=1; kunci: <em>p</em>=18/24=0,75, dan pilihan B yang dipilih 3 siswa perlu ditelaah bersama pekerjaan mereka sebelum butir direvisi. Latihan: dari 20 respons valid, 11 benar dan 9 salah; kunci: <em>p</em>=0,55, lalu periksa pola kesalahan dan kesesuaian butir dengan tujuan, tanpa menganggap angka itu sebagai batas mutu universal.</p>
+<p><strong>Kasus ilustratif:</strong> Di kelas VII, 20 siswa menjawab butir tentang perubahan air menjadi gas: 11 memilih “penguapan”, 7 memilih “evaporasi”, dan 2 memilih “membeku”. <strong>Kunci:</strong> Karena dua opsi pertama dapat menyatakan konsep yang sama, jangan menghukum 7 siswa; terima kedua respons untuk umpan balik saat ini, lalu revisi opsi agar hanya ada satu jawaban yang tepat.</p>
+<p><strong>Latihan:</strong> Dari 16 siswa, 12 memilih akar sebagai bagian tumbuhan yang menyerap air, 3 memilih batang, dan 1 memilih daun. <strong>Kunci:</strong> Catat pola 12/16 dan telaah apakah pengecoh batang mengungkap miskonsepsi; jangan menyimpulkan butir pasti baik hanya dari proporsi benar.</p>
 <h4>Batas Cakupan</h4>
-<p>Penulisan kisi-kisi dan butir dibahas pada bab perancangan kuis, sedangkan interpretasi menyeluruh atas hasil kelas berada pada bab analisis respons.</p>
+<p>Teknik menyusun pokok soal dan pengecoh dibahas pada bab perancangan butir kuis; penghitungan serta interpretasi pola respons dibahas pada bab analisis hasil kuis.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kisi-kisi dan tujuan belajar pada bab perancangan kuis; hasil peninjauan menjadi bahan moderasi bersama komunitas guru pada subbab berikutnya.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Education Endowment Foundation (2021); OECD (2025).</p>
-</details>
+<p>Peninjauan ini memerlukan tujuan pembelajaran dan draf butir sebagai prasyarat; butir yang meragukan dibawa ke moderasi bersama pada Subbab B dan pola responsnya ditindaklanjuti dalam evaluasi Subbab D.</p>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>B. Melakukan moderasi bersama komunitas guru</h3></summary>
-<p><strong>Catatan:</strong> Moderasi menyelaraskan penafsiran bukti dan keputusan tindak lanjut, bukan menyamakan semua kelas atau mengurutkan siswa.</p>
+<p><strong>Catatan subbab:</strong> Moderasi memberi ruang bagi guru untuk membandingkan penilaian secara terbuka, menyepakati tafsir kriteria, dan mencatat perbedaan yang belum terselesaikan. Rujukan: Anggraena et al. (2025); AERA, APA, &amp; NCME (2014).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Dalam satu pertemuan moderasi, guru dapat mengidentifikasi perbedaan penilaian, menyepakati aturan interpretasi yang dapat diterapkan, dan mencatat perubahan yang diperlukan.</p>
+<h4>Tujuan</h4>
+<p>Dalam satu pertemuan moderasi, guru menilai sampel respons secara mandiri, membahas setiap ketidaksepakatan, dan menghasilkan kriteria atau keputusan tindak lanjut yang tercatat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gunakan sampel respons anonim yang mencakup pola benar, keliru, dan belum menjawab.</li>
-<li>Bandingkan penilaian secara mandiri terlebih dahulu, kemudian bahas alasan dan bukti yang mendasarinya.</li>
-<li>Selaraskan moderasi dengan gagasan tentang standar kualitas kerja dalam Sadler (1989) dan prinsip penilaian dalam AERA, APA, &amp; NCME (2014).</li>
+<li>Pemilihan sampel respons yang mewakili variasi jawaban, dengan identitas siswa disamarkan.</li>
+<li>Penilaian awal secara mandiri sebelum membandingkan tafsir.</li>
+<li>Penyelesaian perbedaan dengan merujuk tujuan dan kriteria, bukan hierarki jabatan.</li>
+<li>Pencatatan kesepakatan, pertanyaan terbuka, penanggung jawab, dan jadwal tinjau ulang.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Moderasi ialah telaah kolaboratif atas butir, respons, atau keputusan umpan balik; persentase kesepakatan menunjukkan kesamaan penilaian pada sampel, bukan bukti bahwa keputusan pasti benar.</p>
+<p>Moderasi adalah proses kolegial untuk menelaah konsistensi interpretasi butir, kriteria, atau respons; kesepakatan guru tidak menggantikan pertimbangan pedagogis terhadap kebutuhan siswa.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih sampel respons tanpa identitas, minta tiap guru menilai secara terpisah, hitung kesepakatan = penilaian sama ÷ sampel yang dibandingkan, bahas perbedaan dengan merujuk tujuan, lalu tulis aturan keputusan dan jadwal pemeriksaan penerapannya.</p>
+<p>Pilih sampel anonim; setiap guru menilai sendiri dengan kriteria yang sama; hitung jumlah respons yang mendapat penilaian sama; bahas contoh yang berbeda; perjelas kriteria; lalu nilai ulang sampel dan catat keputusan serta perbedaan tersisa.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus: dua guru menilai 20 respons uraian dan sepakat pada 17 respons; kunci: kesepakatan awal 17/20=85%, lalu telaah tiga perbedaan, perjelas aturan penilaian, dan periksa penerapannya pada respons lain tanpa memakai 85% sebagai ambang universal. Latihan: tiga guru membandingkan 16 respons dan sepakat pada 13; kunci: 13/16=81,25%, bahas tiga perbedaan dan catat aturan yang disepakati sebelum penilaian dilanjutkan.</p>
+<p><strong>Kasus ilustratif:</strong> Tiga guru kelas V menilai 12 jawaban singkat tentang pecahan; pada penilaian awal, 8 dari 12 memperoleh kategori yang sama dari ketiganya, lalu setelah contoh batas kategori dibahas, 11 dari 12 mencapai kesepakatan. <strong>Kunci:</strong> Catat perubahan kesepakatan dari 8/12 menjadi 11/12, simpan kriteria yang diperjelas, dan bahas satu respons yang masih berbeda sebelum menetapkan tindak lanjutnya.</p>
+<p><strong>Latihan:</strong> Dua guru sepakat pada 7 dari 10 respons, lalu setelah rubrik diperjelas sepakat pada 9 dari 10. <strong>Kunci:</strong> Rekam kedua hasil dan alasan perubahan; respons yang masih berbeda perlu dimoderasi, bukan dihapus dari catatan.</p>
 <h4>Batas Cakupan</h4>
-<p>Teknik menyusun butir dan kunci berada pada bab perancangan kuis; subbab ini membatasi diri pada penyelarasan interpretasi dan keputusan bersama.</p>
+<p>Penyusunan rubrik dan teknik penskoran dijelaskan pada bab perancangan instrumen; keseragaman waktu serta instruksi pelaksanaan dibahas pada bab administrasi kuis.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pola respons hasil peninjauan mutu pada subbab A; aturan akses dan penyimpanan sampel moderasi dilanjutkan pada subbab C.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Education Endowment Foundation (2021); OECD (2025).</p>
-</details>
+<p>Moderasi menggunakan hasil peninjauan butir pada Subbab A dan kriteria penskoran yang telah disiapkan; keputusan bersama diteruskan ke dokumentasi profesional pada Subbab E.</p>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>C. Menentukan retensi, akses, dan keamanan data</h3></summary>
-<p><strong>Catatan:</strong> Simpan hanya data yang diperlukan untuk tindak lanjut pembelajaran, dengan akses dan masa penyimpanan yang ditetapkan sesuai kebijakan sekolah.</p>
+<p><strong>Catatan subbab:</strong> Kumpulkan hanya data yang diperlukan untuk umpan balik dan tindak lanjut, batasi akses sesuai peran, serta tetapkan masa simpan dan penghapusan menurut kebijakan sekolah. Rujukan: AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Untuk setiap berkas kuis, guru dapat mencatat data yang dikumpulkan, pihak yang memerlukan akses, masa retensi, serta cara penghapusan atau anonimisasi.</p>
+<h4>Tujuan</h4>
+<p>Untuk setiap kuis, guru mencatat jenis data yang disimpan, siapa yang boleh mengaksesnya, tujuan akses, dan kapan data identitas ditinjau atau dihapus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kurangi pengenal pribadi pada berkas analisis dan pisahkan daftar penghubung identitas bila memang diperlukan.</li>
-<li>Batasi akses berdasarkan tugas pembelajaran, bukan kenyamanan berbagi berkas.</li>
-<li>Tetapkan retensi dan penghapusan mengikuti kebijakan yang berlaku; pertimbangkan prinsip standar penilaian dalam AERA, APA, &amp; NCME (2014) serta Panduan Pembelajaran dan Asesmen BSKAP edisi revisi 2025 oleh Anggraena et al. (2025).</li>
+<li>Pemisahan data teridentifikasi dari ringkasan kelas yang telah dianonimkan.</li>
+<li>Pembatasan akses kepada pihak yang memerlukan data untuk tujuan pembelajaran yang disepakati.</li>
+<li>Penyimpanan pada media yang disetujui sekolah dan perlindungan dari akses yang tidak semestinya.</li>
+<li>Penetapan jadwal retensi dan penghapusan sesuai kebijakan sekolah, bukan perkiraan masa simpan universal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Retensi ialah jangka waktu data disimpan, sedangkan akses berbasis peran memberi izin hanya kepada pihak yang memerlukan data untuk tugas yang ditetapkan.</p>
+<p><em>D<sub>id</sub></em> menandai data yang masih mengidentifikasi siswa, sedangkan <em>D<sub>anon</sub></em> menandai ringkasan yang tidak memuat identitas; keduanya memiliki kebutuhan akses dan retensi yang berbeda.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Inventarisasi kolom data dan tujuan penggunaannya, tetapkan pemilik serta pihak yang berhak mengakses, catat tanggal tinjau atau hapus sesuai kebijakan sekolah, lalu simpan hasil agregat tanpa pengenal jika masih dibutuhkan untuk evaluasi.</p>
+<p>Daftar kolom data dan tujuan pemakaiannya; hapus kolom yang tidak diperlukan; tetapkan pengguna berwenang; simpan pada lokasi terlindungi yang disetujui sekolah; tulis tanggal tinjau atau hapus; lalu verifikasi penghapusan sesuai kebijakan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus: berkas kuis 32 siswa dapat diakses 8 staf meski hanya 2 guru mengajar kelas itu, dan sekolah menetapkan retensi identitas selama 30 hari; kunci: batasi berkas teridentifikasi kepada 2 guru yang berwenang, hapus atau anonimisasi setelah 30 hari sesuai kebijakan, dan simpan ringkasan agregat bila masih diperlukan. Latihan: berkas bernama dari 27 siswa tersimpan selama 5 bulan, padahal kebutuhan remediasi berakhir dalam 10 minggu; kunci: tinjau kewenangan akses, tetapkan masa simpan dan penghapusan menurut kebijakan sekolah, serta jangan terus menyimpan identitas tanpa kebutuhan yang jelas.</p>
+<p><strong>Kasus ilustratif:</strong> Kuis kelas VI melibatkan 32 siswa; lembar kerja berisi nama, jawaban, dan skor, tetapi hanya 5 siswa memerlukan tindak lanjut individual. <strong>Kunci:</strong> Batasi akses ke lembar bernama kepada guru yang menangani tindak lanjut, simpan di lokasi sekolah yang terlindungi, dan tetapkan masa 21 hari hanya sebagai aturan operasional yang disepakati sekolah; setelah itu, hapus identitas bila tidak lagi diperlukan dan simpan ringkasan anonim.</p>
+<p><strong>Latihan:</strong> Data 30 siswa dapat diakses oleh 4 staf, padahal hanya guru kelas dan satu pendamping yang menjalankan tindak lanjut. <strong>Kunci:</strong> Batasi akses kepada dua pihak tersebut sesuai tujuan, lalu tetapkan tanggal tinjau dan penghapusan menurut kebijakan sekolah.</p>
 <h4>Batas Cakupan</h4>
-<p>Langkah teknis pelaksanaan kuis berada pada bab administrasi kuis; subbab ini hanya membahas tata kelola data yang dihasilkan dan dipakai sesudahnya.</p>
+<p>Langkah mengumpulkan jawaban dan mengatur pelaksanaan dibahas pada bab administrasi kuis; ketentuan kelembagaan tentang pengelolaan data dirujuk pada kebijakan sekolah, bukan digantikan oleh bab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kesepakatan tentang sampel dan keputusan moderasi pada subbab B; data yang terlindungi dapat digunakan untuk mengevaluasi dampak tindak lanjut pada subbab D.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Education Endowment Foundation (2021); OECD (2025).</p>
-</details>
+<p>Pengaturan data dimulai saat merancang administrasi kuis dan menentukan kebutuhan umpan balik; ringkasan anonim dapat mendukung evaluasi tindak lanjut pada Subbab D.</p>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>D. Mengevaluasi dampak tindak lanjut terhadap pembelajaran</h3></summary>
-<p><strong>Catatan:</strong> Evaluasi menilai apakah tindak lanjut membantu siswa pada tujuan yang ditargetkan, tanpa menganggap perubahan skor sebagai bukti sebab-akibat dengan sendirinya.</p>
+<p><strong>Catatan subbab:</strong> Evaluasi membandingkan bukti belajar sebelum dan sesudah tindak lanjut untuk memutuskan langkah mengajar berikutnya; perubahan skor saja tidak membuktikan hubungan sebab-akibat. Rujukan: Black &amp; Wiliam (1998); EEF (2021); Hattie &amp; Timperley (2007).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Guru dapat membandingkan bukti sebelum dan sesudah tindak lanjut pada tujuan yang sama, menghitung perubahan, dan menentukan kebutuhan pemeriksaan lanjutan.</p>
+<h4>Tujuan</h4>
+<p>Setelah tindak lanjut, guru membandingkan hasil awal dan bukti belajar berikutnya, mengidentifikasi konsep yang masih sulit, serta memilih satu penyesuaian pembelajaran berdasarkan temuan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gunakan pemeriksaan singkat yang selaras dengan tujuan dan cukup sebanding untuk membaca perubahan.</li>
-<li>Padukan hasil kuis dengan pekerjaan siswa atau pengamatan pembelajaran agar pola kesalahan tetap terlihat.</li>
-<li>Tafsirkan bukti secara hati-hati dan gunakan untuk menyesuaikan pengajaran, selaras dengan Black &amp; Wiliam (1998, 2009), EEF (2021), dan OECD (2025).</li>
+<li>Kesesuaian bukti awal dan bukti lanjutan dengan tujuan belajar yang sama.</li>
+<li>Perbandingan pola kelas dan kebutuhan siswa, bukan sekadar perubahan nilai rata-rata.</li>
+<li>Pemeriksaan apakah tindak lanjut benar-benar diberikan dan dipahami siswa.</li>
+<li>Penggunaan temuan untuk menyesuaikan pengajaran, bukan menetapkan rapor atau kelulusan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perubahan poin persentase ialah proporsi benar sesudah tindak lanjut dikurangi proporsi benar sebelumnya; perubahan itu menunjukkan perkembangan yang teramati, bukan dengan sendirinya membuktikan penyebabnya.</p>
+<p><em>Δ</em> adalah selisih jumlah respons benar pada dua pengukuran yang sebanding; selisih ini merupakan sinyal untuk ditafsirkan bersama bukti lain, bukan ukuran kausal dampak tindak lanjut.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Catat jumlah benar dan jumlah respons valid sebelum serta sesudah tindak lanjut, hitung kedua proporsi dan selisih poin persentasenya, tinjau respons yang masih keliru, lalu putuskan apakah perlu pengajaran ulang, latihan, atau pemeriksaan berikutnya.</p>
+<p>Tentukan konsep sasaran; catat bukti awal; berikan tindak lanjut yang sesuai pola kesalahan; gunakan tugas lanjutan sebanding; hitung selisih respons benar; tinjau pola kesalahan yang tersisa; lalu pilih tindakan pembelajaran berikutnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus: dari 24 siswa, 9 menjawab benar pada pemeriksaan awal tentang gagasan utama dan 16 menjawab benar pada pemeriksaan paralel setelah pengajaran ulang; kunci: proporsi berubah dari 37,5% menjadi 66,7%, naik 29,2 poin persentase atau 7 siswa, tetapi hasil itu belum membuktikan pengajaran ulang sebagai satu-satunya penyebab. Latihan: pada kelas 20 siswa, jawaban benar berubah dari 8 menjadi 14; kunci: naik dari 40% menjadi 70% atau 30 poin persentase, lalu telaah respons yang masih salah sebelum menetapkan langkah berikutnya.</p>
+<p><strong>Kasus ilustratif:</strong> Dari 24 siswa kelas VIII, 9 menjawab benar tentang perbandingan pada kuis awal; setelah pembahasan dengan contoh konkret, 17 menjawab benar pada tugas paralel. <strong>Kunci:</strong> Selisihnya 17 − 9 = 8 siswa; catat sebagai sinyal perbaikan, periksa siapa yang masih keliru, dan jangan mengatribusikan seluruh perubahan kepada satu tindak lanjut tanpa bukti tambahan.</p>
+<p><strong>Latihan:</strong> Pada tugas paralel, 11 dari 20 siswa menjawab benar sebelum tindak lanjut dan 15 sesudahnya. <strong>Kunci:</strong> Selisihnya 15 − 11 = 4; periksa respons empat siswa lainnya dan tentukan apakah perlu penjelasan atau latihan berbeda.</p>
 <h4>Batas Cakupan</h4>
-<p>Rancangan rinci umpan balik dan strategi pengajaran ulang berada pada bab tindak lanjut pembelajaran; subbab ini berfokus pada evaluasi bukti setelah strategi tersebut digunakan.</p>
+<p>Teknik menganalisis distribusi jawaban dan menemukan pola kesalahan dibahas pada bab analisis hasil kuis; penyusunan umpan balik rinci dibahas pada bab tindak lanjut pembelajaran.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah analisis respons dan penetapan tindak lanjut pada bab analisis kuis; hasil evaluasi menjadi bukti yang dicatat untuk pembelajaran profesional pada subbab E.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Education Endowment Foundation (2021); OECD (2025).</p>
-</details>
+<p>Evaluasi memerlukan analisis hasil kuis dan bukti bahwa tindak lanjut telah diberikan sebagai prasyarat; temuannya dicatat dalam log keputusan pada Subbab E dan menjadi masukan untuk peninjauan butir pada Subbab A.</p>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 
 <details><summary><h3>E. Mendokumentasikan keputusan dan pembelajaran profesional</h3></summary>
-<p><strong>Catatan:</strong> Catatan ringkas membuat alasan perubahan kuis dapat ditinjau kembali dan membantu komunitas guru mengenali kebutuhan belajar profesional.</p>
+<p><strong>Catatan subbab:</strong> Dokumentasi ringkas membuat alasan perubahan praktik dapat ditinjau kembali oleh guru dan komunitasnya tanpa menyimpan identitas siswa yang tidak diperlukan. Rujukan: OECD (2025); Anggraena et al. (2025); Black &amp; Wiliam (2009).</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir siklus kuis, guru dapat melengkapi catatan keputusan untuk setiap butir yang ditinjau dengan bukti, tindakan, penanggung jawab, dan tanggal peninjauan ulang.</p>
+<h4>Tujuan</h4>
+<p>Untuk setiap siklus kuis, guru mengisi catatan yang memuat bukti, keputusan, penanggung jawab, dan tanggal tinjau ulang agar keputusan dapat ditindaklanjuti dan dievaluasi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Catat versi butir, sinyal yang ditemukan, alasan keputusan, dan rencana pemeriksaan berikutnya.</li>
-<li>Hindari menyimpan identitas siswa dalam catatan mutu jika ringkasan tanpa identitas sudah memadai.</li>
-<li>Gunakan pola kebutuhan untuk merencanakan diskusi atau pengembangan profesional; rujuk Anggraena et al. (2025) dan Black &amp; Wiliam (2009).</li>
+<li>Pencatatan tujuan kuis, pola respons agregat, dan batas interpretasi bukti.</li>
+<li>Alasan mempertahankan, mengubah, atau menghentikan butir maupun tindak lanjut.</li>
+<li>Pembagian tugas dan tenggat untuk mencoba keputusan yang disepakati.</li>
+<li>Refleksi komunitas guru tentang hasil tindakan dan pertanyaan untuk siklus berikutnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Log keputusan ialah rekam jejak singkat yang menghubungkan bukti respons dengan keputusan atas kuis; catatan pembelajaran profesional merangkum pertanyaan atau kebutuhan yang perlu ditindaklanjuti oleh guru.</p>
+<p>Log keputusan adalah catatan singkat yang menghubungkan bukti belajar dengan keputusan, pelaksana, dan tanggal peninjauan; log ini bukan arsip nilai untuk menentukan rapor atau kelulusan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk tiap butir, catat tanggal, kode dan versi, bukti agregat, keputusan beserta alasan, penanggung jawab, serta tanggal tinjau ulang; pada pertemuan berikutnya, periksa keputusan terdahulu dan tambahkan pembelajaran yang diperoleh.</p>
+<p>Isi tanggal dan tujuan; tulis satu bukti agregat; jelaskan keputusan serta alasannya; tetapkan penanggung jawab dan tenggat; catat hasil pada tanggal tinjau; lalu bawa pertanyaan yang tersisa ke pertemuan komunitas guru.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kasus: tim guru meninjau 12 butir, menandai 4 untuk ditindaklanjuti, merevisi 3, dan menghentikan 1; kunci: log 4 butir itu dengan bukti dan alasan, bedakan keputusan revisi dari penghentian, lalu tetapkan penanggung jawab serta pemeriksaan pada penggunaan berikutnya. Latihan: dari 10 butir, 2 ditandai, 1 direvisi dan 1 ditunda sambil menunggu bukti tambahan; kunci: dokumentasikan alasan berbeda untuk masing-masing keputusan, pihak yang bertanggung jawab, dan tanggal tinjau ulang.</p>
+<p><strong>Kasus ilustratif:</strong> Di kelas VII, 18 siswa mengikuti kuis dan 7 keliru pada konsep yang sama; guru memutuskan mengubah satu butir yang ambigu dan memberikan latihan ulang kepada kelompok yang membutuhkan. <strong>Kunci:</strong> Catat bukti “7 dari 18”, alasan revisi, pelaksana, dan tanggal tinjau; hindari mencantumkan nama siswa dalam log bersama.</p>
+<p><strong>Latihan:</strong> Dalam kelas berisi 25 siswa, 6 masih salah pada tujuan yang sama setelah tindak lanjut. <strong>Kunci:</strong> Catat “6 dari 25”, tentukan siapa yang menyiapkan pendekatan berbeda dan kapan hasilnya ditinjau, lalu bawa hasil anonim ke moderasi berikutnya.</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan statistik respons dibahas pada bab analisis kuis; subbab ini tidak mengulang analisis, melainkan mencatat keputusan dan pembelajaran yang dihasilkan.</p>
+<p>Perencanaan aktivitas umpan balik dan dukungan siswa dibahas pada bab tindak lanjut pembelajaran; log pada subbab ini hanya merekam alasan, keputusan, pelaksanaan, dan hasil tinjau ulangnya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah bukti evaluasi tindak lanjut pada subbab D; catatan keputusan menjadi bahan peninjauan mutu butir pada subbab A dalam siklus kuis berikutnya.</p>
-<p><strong>Sumber:</strong> AERA, APA, & NCME (2014); Education Endowment Foundation (2021); OECD (2025).</p>
-</details>
+<p>Dokumentasi merangkum hasil peninjauan butir, moderasi, pengelolaan data, dan evaluasi pada Subbab A–D; catatan tinjau ulang menjadi prasyarat konkret bagi siklus mutu berikutnya dan moderasi komunitas pada Subbab B.</p>
+<p><strong>Sumber:</strong> AERA, APA, &amp; NCME (2014); Anggraena et al. (2025).</p></details>
 </details>
 
-<details>
-<summary><h2>Bab 18: Proyek akhir: merancang dan menjalankan siklus kuis formatif</h2></summary>
-<p><strong>Catatan:</strong> Blueprint ini memandu satu siklus dari tujuan pembelajaran hingga refleksi, dengan kuis sebagai sumber bukti untuk menyesuaikan pembelajaran—bukan sebagai alat penentu rapor atau kelulusan.</p>
+<details><summary><h2>Bab 18: Proyek akhir: merancang dan menjalankan siklus kuis formatif</h2></summary>
+<p><strong>Catatan:</strong> Proyek ini memandu satu siklus utuh: merencanakan kuis, menelaah butir, mengadministrasikan dan membaca respons, lalu memilih tindak lanjut serta merefleksikan bukti. Kuis formatif digunakan untuk memperbaiki pembelajaran, bukan sebagai alat penentu rapor atau kelulusan.</p>
 
-<details>
-<summary><h3>A. Menyusun rencana kuis dari tujuan pembelajaran</h3></summary>
-<p><strong>Catatan:</strong> Rencana menghubungkan tujuan, bukti belajar, dan keputusan pengajaran; selaraskan dengan panduan pembelajaran dan asesmen (Anggraena et al., 2025) serta gagasan asesmen formatif Sadler (1989).</p>
+<details><summary><h3>A. Menyusun rencana kuis dari tujuan pembelajaran</h3></summary>
+<p><strong>Catatan subbab:</strong> Mulailah dari bukti belajar yang perlu terlihat, bukan dari banyaknya soal yang ingin dibuat. Rencana yang ringkas membantu guru menghubungkan tujuan, butir, waktu, dan keputusan pembelajaran.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir subbab, pembaca dapat menyusun kisi-kisi kuis yang memetakan satu tujuan pembelajaran ke bukti, kriteria keberhasilan, jumlah butir, dan alokasi waktu.</p>
+<h4>Tujuan</h4>
+<p>Susun satu rencana kuis yang menghubungkan tujuan pembelajaran dengan indikator teramati, jumlah butir, waktu, dan aturan tindak lanjut yang tidak berbentuk nilai rapor.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uraikan tujuan menjadi kemampuan dan materi yang dapat diamati.</li>
-<li>Tentukan bukti yang menunjukkan pemahaman, bukan sekadar banyaknya jawaban benar.</li>
-<li>Sesuaikan format, jumlah butir, dan waktu dengan tujuan serta kondisi kelas.</li>
+<li>Uraikan tujuan menjadi tindakan atau jawaban yang dapat diamati.</li>
+<li>Pilih bukti yang menunjukkan pemahaman, bukan sekadar penyelesaian tugas.</li>
+<li>Petakan indikator ke butir dan tetapkan waktu pengerjaan.</li>
+<li>Tentukan keputusan awal yang mungkin diambil dari pola respons.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>T</strong> = tujuan pembelajaran, <strong>E</strong> = bukti yang diamati, <strong>K</strong> = kriteria keberhasilan untuk menentukan langkah belajar, dan <strong>n</strong> = jumlah butir.</p>
+<p><strong>Kisi-kisi kuis</strong> ialah pemetaan tujuan atau indikator ke bukti, butir, dan bobot; tulis <em>nᵢ</em> sebagai jumlah butir untuk indikator ke-i. Pemetaan ini membuat cakupan kuis dapat ditelaah sebelum digunakan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Salin T; 2) tentukan E yang dapat diamati; 3) tetapkan K; 4) petakan tiap butir ke T dan E; 5) hitung n serta alokasi waktu; 6) rencanakan keputusan pengajaran untuk hasil yang memenuhi atau belum memenuhi K.</p>
+<p>Salin tujuan pembelajaran; tandai tindakan dan konsep kunci; rumuskan indikator teramati; alokasikan butir menurut indikator; tetapkan durasi serta keputusan tindak lanjut; lalu periksa apakah setiap butir mengukur indikator yang dituju.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Di kelas V dengan 28 siswa, tujuan kuis adalah membandingkan pecahan berbeda penyebut; rencana 4 butir dan 12 menit mengalokasikan 2 butir perbandingan, 1 garis bilangan, dan 1 penjelasan strategi. <strong>Penyelesaian:</strong> Tetapkan K sebagai minimal 3 dari 4 bukti memadai, termasuk penjelasan strategi; gunakan hasil untuk memilih penguatan, bukan untuk nilai rapor.</p>
-<p><strong>Latihan:</strong> Kelas IV berisi 24 siswa dan perlu kuis 3 butir selama 9 menit untuk memeriksa perkalian 2 angka dengan 1 angka. <strong>Kunci:</strong> Petakan 2 butir pada ketepatan prosedur dan 1 pada penjelasan langkah; alokasikan 3 menit per butir dan tetapkan K sesuai bukti ketepatan serta penjelasan.</p>
+<p><strong>Kasus ilustratif:</strong> Kelas V berisi 32 murid mempelajari perbandingan pecahan berpenyebut sama; guru menetapkan 6 butir, masing-masing 2 untuk merepresentasikan, membandingkan, dan menjelaskan, dengan durasi 12 menit—kunci rencananya ialah ketiga indikator terwakili seimbang dan respons dipakai untuk memilih pengajaran berikutnya.</p>
+<p><strong>Latihan:</strong> Untuk 24 murid dan 3 indikator yang perlu dipantau dalam kuis 9 butir, bagilah butir secara seimbang; <strong>kunci:</strong> 3 butir per indikator, lalu periksa kesesuaian isi setiap butir dengan indikatornya.</p>
 <h4>Batas Cakupan</h4>
-<p>Redaksi dan telaah kualitas setiap butir dibahas di subbab B; cara membaca pola jawaban dibahas di subbab C, sehingga subbab ini berfokus pada pemetaan tujuan dan bukti.</p>
+<p>Kaidah penyusunan dan penelaahan redaksi butir dibahas pada subbab B; pembacaan respons aktual dibahas pada subbab C. Bagian ini membatasi diri pada rencana cakupan dan keputusan sebelum kuis diberikan.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah tujuan pembelajaran unit yang telah ditetapkan; lanjutkan ke subbab B untuk mengubah kisi-kisi menjadi paket butir yang ditelaah.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); OECD (2025).</p>
+<p>Prasyaratnya ialah tujuan pembelajaran yang sudah ditetapkan; hasil kisi-kisi menjadi masukan langsung bagi subbab B untuk menyusun paket butir. Pendekatan penyelarasan dan penggunaan asesmen untuk memperbaiki pembelajaran sejalan dengan Anggraena et al. (2025) dan Black &amp; Wiliam (1998).</p>
 </details>
 
-<details>
-<summary><h3>B. Menyusun dan menelaah paket butir</h3></summary>
-<p><strong>Catatan:</strong> Paket butir perlu selaras dengan kisi-kisi, jelas, dan dapat ditafsirkan sesuai bukti yang dituju; rujukan telaah meliputi Haladyna, Downing, &amp; Rodriguez (2002) serta AERA, APA, &amp; NCME (2014).</p>
+<details><summary><h3>B. Menyusun dan menelaah paket butir</h3></summary>
+<p><strong>Catatan subbab:</strong> Paket butir perlu cukup jelas untuk memunculkan bukti yang direncanakan dan cukup ringkas untuk dibahas setelah kuis. Telaah sebelum penggunaan membantu menemukan ketidakselarasan, ambiguitas, serta kunci atau pedoman penskoran yang belum memadai.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir subbab, pembaca dapat menelaah paket sedikitnya 5 butir dengan memeriksa keselarasan, kejelasan, kunci, dan potensi tafsir ganda, lalu mencatat revisinya.</p>
+<h4>Tujuan</h4>
+<p>Susun paket butir beserta kunci dan pedoman penskoran, lalu catat perbaikan berdasarkan telaah keselarasan, kejelasan, dan kemungkinan tafsir ganda.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Periksa apakah setiap butir mengukur tujuan yang dipetakan.</li>
-<li>Pastikan pokok soal jelas dan hanya memiliki jawaban yang dimaksud.</li>
-<li>Telaah kunci, pengecoh, bahasa, serta aksesibilitas konteks.</li>
+<li>Gunakan bahasa sesuai tingkat baca dan konteks murid.</li>
+<li>Pastikan satu butir menargetkan bukti yang jelas dan relevan.</li>
+<li>Periksa kunci, alternatif jawaban yang dapat diterima, dan pengecoh.</li>
+<li>Telaah potensi bias konteks atau petunjuk tak sengaja terhadap jawaban.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Kisi-kisi</strong> memetakan tujuan ke butir; <strong>kunci</strong> memuat jawaban atau kriteria respons; <strong>pengecoh</strong> ialah opsi salah yang membantu mengungkap pola pemahaman.</p>
+<p><strong>Butir</strong> ialah tugas atau pertanyaan yang memunculkan respons untuk indikator tertentu; <strong>kunci</strong> menetapkan jawaban atau ciri respons yang diterima. Untuk jawaban terbuka, pedoman penskoran menyebut unsur bukti yang dicari, bukan hanya contoh kalimat jawaban.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cocokkan setiap butir dengan kisi-kisi; 2) tandai masalah pada kejelasan, ketepatan kunci, atau bias konteks; 3) minta penelaah lain memeriksa; 4) revisi dan uji kembali kunci serta rubrik sebelum digunakan.</p>
+<p>Ambil satu indikator dari kisi-kisi; tulis butir dan kunci; cocokkan tuntutan butir dengan indikator; minta penelaah memeriksa kejelasan serta kemungkinan jawaban lain; revisi atau singkirkan butir bermasalah; simpan versi final dan pedoman penskorannya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Guru kelas VIII menyusun 6 butir IPA tentang perpindahan kalor: 4 pilihan ganda dan 2 jawaban singkat; telaah menemukan 2 butir bermasalah, satu memakai dua bentuk negasi dan satu meminta dua konsep sekaligus. <strong>Penyelesaian:</strong> Revisi kedua butir agar masing-masing menanyakan satu hal dengan bahasa langsung, lalu cocokkan kembali keenam butir dengan kisi-kisi dan kuncinya.</p>
-<p><strong>Latihan:</strong> Paket kelas VII memiliki 5 butir, tetapi 2 opsi pada satu butir dapat sama-sama benar menurut konteks soal. <strong>Kunci:</strong> Perjelas kondisi pada pokok soal atau ubah opsi agar hanya satu jawaban sesuai kunci; telaah ulang butir tersebut sebelum dipakai.</p>
+<p><strong>Kasus ilustratif:</strong> Guru kelas VII menyusun 4 butir untuk menemukan gagasan utama, tetapi telaah menunjukkan hanya 3 butir sesuai indikator dan 1 butir punya dua pilihan yang sama-sama dapat dibenarkan—kunci perbaikan ialah menulis ulang atau mengganti butir tersebut, kemudian menguji kembali kunci dan keselarasan keempat butir.</p>
+<p><strong>Latihan:</strong> Dari 5 butir, 4 selaras dengan indikator dan 1 memakai istilah yang belum dipelajari; <strong>kunci:</strong> sederhanakan istilah atau ganti butir itu, lalu telaah ulang paket sebelum digunakan.</p>
 <h4>Batas Cakupan</h4>
-<p>Pemetaan tujuan dan kriteria perencanaan ada di subbab A; analisis jawaban siswa setelah kuis ada di subbab C, bukan pada telaah paket ini.</p>
+<p>Penentuan indikator dan sebaran butir berada pada subbab A; analisis pola respons murid berada pada subbab C. Di sini fokusnya ialah mutu paket sebelum administrasi, bukan penghitungan hasil kelas.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kisi-kisi pada subbab A; setelah paket dan kunci ditelaah, lanjutkan ke subbab C untuk administrasi kuis dan pembacaan respons.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); OECD (2025).</p>
+<p>Prasyaratnya ialah kisi-kisi dan indikator dari subbab A; paket yang lolos telaah diteruskan ke subbab C untuk administrasi dan pembacaan respons. Kaidah penulisan butir dan pemeriksaan mutu pengukuran dapat dirujuk pada Haladyna, Downing, &amp; Rodriguez (2002) serta AERA, APA, &amp; NCME (2014).</p>
 </details>
 
-<details>
-<summary><h3>C. Melaksanakan kuis dan membaca hasil</h3></summary>
-<p><strong>Catatan:</strong> Administrasi yang konsisten membantu guru membaca bukti belajar sesuai tujuan; gunakan kerangka asesmen formatif Black &amp; Wiliam (1998) dan pertimbangan penggunaan hasil dalam AERA, APA, &amp; NCME (2014).</p>
+<details><summary><h3>C. Melaksanakan kuis dan membaca hasil</h3></summary>
+<p><strong>Catatan subbab:</strong> Administrasi yang konsisten memberi murid kesempatan yang adil untuk menunjukkan pemahaman. Hasil dibaca sebagai petunjuk untuk menentukan langkah mengajar, bukan sebagai keputusan rapor atau kelulusan.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir subbab, pembaca dapat mencatat respons seluruh siswa, menghitung proporsi jawaban benar per butir, dan mengidentifikasi pola yang perlu ditindaklanjuti tanpa mengubah kuis menjadi penentu rapor atau kelulusan.</p>
+<h4>Tujuan</h4>
+<p>Catat respons murid per indikator, hitung proporsi jawaban benar pada butir terpilih, dan rumuskan satu dugaan tentang kebutuhan belajar yang perlu diperiksa.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sampaikan instruksi, waktu, dan kondisi pengerjaan secara konsisten.</li>
-<li>Catat respons per butir, termasuk jawaban salah atau kosong.</li>
-<li>Baca pola kelas dan pola pengecoh sebagai petunjuk untuk pemeriksaan lanjut.</li>
+<li>Berikan petunjuk, waktu, dan kondisi pengerjaan yang telah direncanakan.</li>
+<li>Gunakan kunci atau pedoman penskoran yang konsisten.</li>
+<li>Periksa hasil per butir dan jenis kesalahan, bukan hanya jumlah benar.</li>
+<li>Gunakan pola respons sebagai petunjuk yang perlu ditafsirkan dengan konteks.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk butir <strong>i</strong>, <strong>pᵢ = (jumlah jawaban benar ÷ jumlah respons yang dinilai) × 100%</strong>; nilai ini merangkum respons kelas dan tidak dengan sendirinya menjelaskan penyebab kesulitan.</p>
+<p>Proporsi jawaban benar suatu butir dapat dihitung sebagai <em>p = jumlah respons benar ÷ jumlah murid yang menjawab</em>. Nilai <em>p</em> merangkum respons pada butir itu, tetapi tidak dengan sendirinya menjelaskan penyebab kesalahan atau tingkat kemampuan setiap murid.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Berikan instruksi dan waktu yang sama; 2) rekap benar, salah, kosong, serta pilihan pengecoh; 3) hitung pᵢ; 4) bandingkan pola dengan tujuan dan K; 5) tandai bukti yang perlu diklarifikasi atau ditindaklanjuti.</p>
+<p>Sampaikan tujuan dan petunjuk; laksanakan kuis sesuai waktu; kumpulkan respons; cocokkan dengan kunci; rekap benar, salah, dan jawaban yang menunjukkan miskonsepsi per butir; hitung <em>p</em>; lalu bandingkan pola respons dengan indikator dan konteks pembelajaran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Pada kuis kelas VI dengan 30 siswa, butir 1 dijawab benar oleh 21 siswa dan butir 2 oleh 12 siswa; pada butir 2, 10 siswa memilih pengecoh C yang mewakili kesalahan menyamakan pembilang saja. <strong>Penyelesaian:</strong> p₁ = 21/30 × 100% = 70% dan p₂ = 12/30 × 100% = 40%; catat pola pada butir 2 sebagai bukti untuk ditelusuri, bukan sebagai kesimpulan tentang kemampuan tiap siswa.</p>
-<p><strong>Latihan:</strong> Dari 25 siswa, 15 menjawab benar pada butir tentang perubahan wujud dan 7 memilih pengecoh A. <strong>Kunci:</strong> p = 15/25 × 100% = 60%; catat 7 respons pada pengecoh A untuk diperiksa maknanya terhadap konsep yang diuji.</p>
+<p><strong>Kasus ilustratif:</strong> Pada kuis IPA kelas VIII dengan 30 murid, jumlah benar untuk tiga butir berturut-turut ialah 24, 18, dan 12, sehingga <em>p</em>-nya 0,80; 0,60; dan 0,40—kunci pembacaan ialah menelaah butir ketiga lebih lanjut dan memeriksa jenis kesalahannya sebelum memilih tindak lanjut, bukan langsung menyimpulkan murid tidak mampu.</p>
+<p><strong>Latihan:</strong> Dari 25 murid, 20 menjawab benar pada satu butir; <strong>kunci:</strong> <em>p = 20 ÷ 25 = 0,80</em>, lalu periksa respons salah untuk mengetahui apakah ada pola miskonsepsi.</p>
 <h4>Batas Cakupan</h4>
-<p>Penelaahan kunci dan mutu butir berada di subbab B; pemilihan kegiatan penguatan dan pemeriksaan keberhasilannya berada di subbab D.</p>
+<p>Penyusunan dan telaah redaksi butir berada pada subbab B; pemilihan intervensi dan bukti keberhasilan berada pada subbab D. Bagian ini membatasi analisis pada pembacaan respons untuk mengenali kebutuhan, bukan penetapan nilai akhir.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah paket dan kunci yang ditelaah pada subbab B; lanjutkan ke subbab D dengan membawa pola respons yang terkait tujuan pembelajaran.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); OECD (2025).</p>
+<p>Prasyaratnya ialah paket dan pedoman penskoran dari subbab B; rekap serta dugaan kebutuhan menjadi masukan untuk subbab D. Penggunaan bukti kelas secara formatif selaras dengan Black &amp; Wiliam (2009) dan Anggraena et al. (2025).</p>
 </details>
 
-<details>
-<summary><h3>D. Menentukan tindak lanjut dan bukti keberhasilannya</h3></summary>
-<p><strong>Catatan:</strong> Tindak lanjut menghubungkan bukti dengan langkah belajar berikutnya dan umpan balik yang dapat digunakan siswa; rujukan relevan meliputi Hattie &amp; Timperley (2007), EEF (2021), dan Shute (2008).</p>
+<details><summary><h3>D. Menentukan tindak lanjut dan bukti keberhasilannya</h3></summary>
+<p><strong>Catatan subbab:</strong> Tindak lanjut harus menanggapi kebutuhan yang tampak pada respons, memberi murid langkah berikutnya yang dapat dilakukan, dan menyediakan kesempatan untuk menunjukkan perkembangan. Bukti keberhasilan dipakai untuk menyesuaikan pengajaran, bukan untuk mengubah kuis menjadi penentu rapor.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir subbab, pembaca dapat memilih tindak lanjut berdasarkan pola respons dan menetapkan bukti serta kriteria untuk memeriksa apakah langkah tersebut membantu siswa mencapai tujuan.</p>
+<h4>Tujuan</h4>
+<p>Rancang satu tindak lanjut yang sesuai dengan pola kesalahan, tetapkan bukti yang akan dikumpulkan sesudahnya, dan nyatakan keputusan jika bukti itu belum menunjukkan pemahaman.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bedakan kebutuhan siswa berdasarkan bukti, bukan dugaan umum.</li>
-<li>Berikan umpan balik yang menunjukkan langkah berikutnya.</li>
-<li>Siapkan pemeriksaan ulang yang selaras dengan tujuan dan kriteria.</li>
+<li>Kelompokkan kebutuhan berdasarkan pola respons, bukan label kemampuan tetap.</li>
+<li>Pilih penjelasan, contoh, latihan, atau pengayaan yang menanggapi kebutuhan tersebut.</li>
+<li>Berikan umpan balik yang menjelaskan langkah berikutnya.</li>
+<li>Gunakan pemeriksaan ulang yang sepadan untuk melihat perubahan pemahaman.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Tindak lanjut</strong> ialah respons pengajaran atas bukti; <strong>bukti keberhasilan</strong> ialah respons berikutnya yang menunjukkan kemajuan terhadap tujuan dengan kriteria yang telah ditetapkan.</p>
+<p><strong>Bukti keberhasilan tindak lanjut</strong> ialah respons atau pekerjaan baru yang menunjukkan indikator sasaran setelah pembelajaran lanjutan. Bukti itu perlu terkait dengan tujuan yang sama, tetapi pemeriksaan ulang tidak harus mengulang butir persis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kelompokkan respons berdasarkan miskonsepsi atau kebutuhan; 2) pilih pengajaran ulang, latihan terarah, atau pengayaan; 3) berikan umpan balik spesifik; 4) tetapkan pemeriksaan ulang dan K; 5) catat siapa yang masih memerlukan dukungan.</p>
+<p>Pilih pola kesalahan dari rekap; tentukan kebutuhan yang dapat diajarkan; berikan umpan balik dan kegiatan singkat; siapkan butir atau tugas sepadan untuk pemeriksaan ulang; bandingkan bukti awal dan lanjutan per indikator; lanjutkan, ubah pendekatan, atau berikan pengayaan sesuai respons.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Dari 20 siswa kelas V, 8 belum dapat menyetarakan pecahan; guru memberi kelompok itu model visual dan latihan terarah, sementara 12 siswa lain mengerjakan soal pengayaan. Pada pemeriksaan ulang 3 butir, 7 dari 8 siswa mencapai K, yaitu 3 jawaban benar. <strong>Penyelesaian:</strong> Catat 7 siswa telah memenuhi K pada pemeriksaan itu dan rencanakan dukungan lanjutan untuk 1 siswa, tanpa menganggap satu pemeriksaan sebagai keputusan rapor.</p>
-<p><strong>Latihan:</strong> Di kelas IV, 6 dari 18 siswa belum memahami nilai tempat; setelah latihan dengan alat peraga, 5 siswa mencapai K pada pemeriksaan ulang. <strong>Kunci:</strong> Catat 5 memenuhi K dan siapkan bantuan terarah serta pemeriksaan berikutnya bagi 1 siswa yang belum.</p>
+<p><strong>Kasus ilustratif:</strong> Dari 24 murid kelas VI, 9 keliru mengubah satuan panjang dan hanya 2 dari 9 menjawab benar pada pemeriksaan awal; setelah contoh konkret dan latihan terarah, 7 dari 9 menjawab benar pada tugas sepadan—kunci tindak lanjutnya ialah mencatat kemajuan 5 murid dan merencanakan bantuan lanjutan bagi 2 murid, tanpa menjadikan hasil itu nilai rapor.</p>
+<p><strong>Latihan:</strong> Dari 12 murid yang perlu latihan membaca diagram, 9 berhasil pada pemeriksaan ulang sepadan; <strong>kunci:</strong> catat 9 yang telah menunjukkan indikator dan rancang dukungan berikutnya untuk 3 murid lainnya.</p>
 <h4>Batas Cakupan</h4>
-<p>Pola respons yang menjadi dasar keputusan dibaca di subbab C; penyusunan catatan refleksi dan perangkat untuk siklus berikutnya dibahas di subbab E.</p>
+<p>Penghitungan dan penafsiran pola respons berada pada subbab C; refleksi siklus serta dokumentasi perangkat berada pada subbab E. Bagian ini fokus pada tindakan belajar dan bukti untuk memutuskan langkah berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pola hasil kuis pada subbab C; lanjutkan ke subbab E dengan membawa catatan tindak lanjut, kriteria, dan bukti pemeriksaan ulang.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); OECD (2025).</p>
+<p>Prasyaratnya ialah dugaan kebutuhan dari subbab C; hasil tindak lanjut menjadi bahan refleksi pada subbab E. Rancangan ini sejalan dengan Sadler (1989), Hattie &amp; Timperley (2007), serta EEF (2021) tentang umpan balik dan penggunaan bukti untuk mendukung belajar.</p>
 </details>
 
-<details>
-<summary><h3>E. Merefleksikan siklus dan menyusun perangkat siap pakai</h3></summary>
-<p><strong>Catatan:</strong> Refleksi merangkum kesesuaian tujuan, bukti, keputusan, dan revisi untuk siklus berikutnya; rujukan meliputi OECD (2025) dan pengembangan teori asesmen formatif oleh Black &amp; Wiliam (2009).</p>
+<details><summary><h3>E. Merefleksikan siklus dan menyusun perangkat siap pakai</h3></summary>
+<p><strong>Catatan subbab:</strong> Refleksi menghubungkan keputusan awal, respons murid, tindak lanjut, dan bukti yang diperoleh. Perangkat akhir harus cukup lengkap untuk digunakan kembali dengan penyesuaian, bukan sekadar kumpulan soal.</p>
 <p><strong>Brief:</strong></p>
-    <h4>Tujuan</h4>
-<p>Pada akhir subbab, pembaca dapat menyusun perangkat satu siklus yang dapat digunakan kembali dan menulis refleksi berbasis bukti yang menyebut satu hal yang berhasil serta satu revisi spesifik.</p>
+<h4>Tujuan</h4>
+<p>Lengkapi catatan refleksi yang memuat satu keputusan yang dipertahankan, satu hal yang direvisi, dan satu bukti yang akan dikumpulkan pada penggunaan berikutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Simpan tujuan, kisi-kisi, butir, kunci, dan instruksi administrasi.</li>
-<li>Hubungkan hasil kuis dengan tindak lanjut dan pemeriksaan ulang.</li>
-<li>Catat revisi untuk penggunaan berikutnya tanpa membuat klaim sebab-akibat yang tidak didukung bukti.</li>
+<li>Bandingkan rencana awal dengan respons yang benar-benar muncul.</li>
+<li>Catat butir yang perlu dipertahankan, diperjelas, atau diganti.</li>
+<li>Periksa apakah tindak lanjut menghasilkan bukti yang relevan dengan tujuan.</li>
+<li>Simpan perangkat agar dapat ditinjau dan disesuaikan sebelum digunakan kembali.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Log siklus</strong> merekam tujuan, bukti, keputusan, tindak lanjut, dan refleksi; perubahan jumlah siswa yang memenuhi K dapat diringkas sebagai <strong>sesudah − sebelum</strong>.</p>
+<p><strong>Perangkat siap pakai</strong> ialah kumpulan rencana, butir, kunci atau pedoman penskoran, petunjuk administrasi, format rekap, dan pilihan tindak lanjut. <strong>Refleksi siklus</strong> mencatat alasan keputusan berdasarkan bukti yang terkumpul, bukan kesan umum semata.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Himpun perangkat dari subbab A–D; 2) rekap jumlah siswa yang memenuhi K sebelum dan sesudah tindak lanjut; 3) catat perubahan serta batas bukti; 4) pilih revisi pada tujuan, butir, administrasi, atau tindak lanjut; 5) simpan versi bertanggal untuk siklus berikutnya.</p>
+<p>Kumpulkan kisi-kisi, paket, kunci, petunjuk, dan rekap; cocokkan rencana dengan respons; catat butir atau indikator yang menimbulkan kesulitan; nilai kecocokan tindak lanjut dengan bukti lanjutan; revisi perangkat dan beri tanggal versi; tetapkan apa yang akan diperiksa pada siklus berikutnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Kasus:</strong> Pada kelas VI dengan 26 siswa, 14 memenuhi K pada pemeriksaan awal dan 20 memenuhi K setelah tindak lanjut. <strong>Penyelesaian:</strong> Perubahan teramati adalah 20 − 14 = 6 siswa; catat bahwa 6 siswa tambahan memenuhi K pada pemeriksaan berikutnya dan 6 siswa masih perlu diperiksa, tanpa menyimpulkan bahwa tindak lanjut saja menyebabkan perubahan.</p>
-<p><strong>Latihan:</strong> Di kelas V dengan 24 siswa, 9 memenuhi K sebelum tindak lanjut dan 15 sesudahnya. <strong>Kunci:</strong> Catat perubahan 6 siswa; dokumentasikan pemeriksaan yang digunakan dan rencanakan langkah bagi 9 siswa yang belum memenuhi K.</p>
+<p><strong>Kasus ilustratif:</strong> Pada kuis pecahan kelas V dengan 30 murid, 27 menjawab butir 1 dengan benar tetapi hanya 12 menjawab butir 3 dengan benar, dan telaah respons menunjukkan redaksi butir 3 ditafsirkan dengan dua cara—kunci refleksinya ialah mempertahankan butir 1, merevisi butir 3, lalu menyimpan rekap dan alasan revisi bersama perangkat.</p>
+<p><strong>Latihan:</strong> Dalam siklus lain, 18 dari 24 murid menunjukkan indikator sasaran setelah tindak lanjut; <strong>kunci:</strong> simpan bukti tersebut, catat kebutuhan 6 murid yang belum menunjukkan indikator, dan tentukan pemeriksaan lanjutan pada siklus berikutnya.</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan dan pembacaan pola per butir berada di subbab C; perancangan umpan balik serta intervensi berada di subbab D, sedangkan subbab ini menggabungkan catatannya untuk siklus berikutnya.</p>
+<p>Rincian pembacaan respons tetap berada pada subbab C dan rancangan intervensi pada subbab D. Bagian ini hanya merangkum pembelajaran dari siklus serta menyiapkan perangkat untuk penggunaan dan peninjauan berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah kisi-kisi, hasil, dan catatan tindak lanjut dari subbab A–D; lanjutannya ialah menggunakan perangkat pada pertemuan atau unit berikut dan merevisi bagian yang belum menghasilkan bukti yang memadai.</p>
-<p><strong>Sumber:</strong> Anggraena et al. (2025); Black & Wiliam (2009); OECD (2025).</p>
+<p>Prasyaratnya ialah rekap hasil dan bukti tindak lanjut dari subbab C dan D; perangkat yang diperbarui kembali menjadi titik awal perencanaan pada subbab A. Refleksi dan penggunaan umpan balik untuk memperbaiki pembelajaran dapat dirujuk pada OECD (2025), Shute (2008), dan Black &amp; Wiliam (2009).</p>
 </details>
+<details><summary><h3>F. Menyiapkan paket dokumen dan refleksi untuk siklus berikutnya</h3></summary><p><strong>Catatan subbab:</strong> Subbab ini memusatkan perhatian pada cara merapikan bukti, keputusan, dan refleksi setelah kuis formatif agar dapat digunakan kembali secara bertanggung jawab pada siklus pembelajaran berikutnya. Paket dokumen bukan sekadar arsip nilai: isinya perlu menunjukkan hubungan antara tujuan belajar, respons murid, tindak lanjut, dan hal yang perlu diperiksa berikutnya.</p><p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Peserta didik—dalam hal ini guru—mampu menyiapkan paket dokumen ringkas yang dapat ditelusuri, menjaga kerahasiaan data, serta menulis refleksi yang berujung pada pertanyaan atau rencana pemeriksaan untuk siklus berikutnya. Refleksi membedakan bukti yang tersedia dari dugaan tentang penyebab hasil.</p><h4>Poin bahasan</h4><ul><li>Satukan identitas kuis dan tujuan pembelajaran, kisi-kisi atau peta butir, instrumen beserta kunci atau rubrik, serta ringkasan hasil kelas.</li><li>Catat keputusan tindak lanjut yang sudah diambil, kelompok atau kebutuhan belajar yang dituju, dan bukti yang akan digunakan untuk memeriksa kemajuan.</li><li>Tulis refleksi berbasis bukti: apa yang tampak pada respons, bagian mana yang belum jelas, dan pertanyaan apa yang perlu diuji pada siklus selanjutnya.</li><li>Beri nama berkas dan tanggal versi secara konsisten; simpan data murid dengan akses terbatas dan gunakan ringkasan anonim saat berbagi.</li></ul><h4>Definisi &amp; notasi</h4><p><strong>Paket dokumen siklus</strong> adalah kumpulan terpilih yang memungkinkan guru atau tim menelusuri rancangan, pelaksanaan, hasil, keputusan, dan rencana pemeriksaan berikutnya. <strong>Refleksi berbasis bukti</strong> menyatakan secara terpisah data yang diamati, interpretasi sementara, dan tindakan atau pertanyaan lanjutan; ini sejalan dengan penggunaan asesmen formatif untuk menjembatani bukti dan langkah belajar berikutnya (Black &amp; Wiliam, 2009; Sadler, 1989).</p><ul><li><strong>N</strong> = jumlah murid yang mengikuti kuis; <strong>M</strong> = jumlah murid yang memenuhi kriteria keberhasilan yang ditetapkan sebelum melihat hasil.</li><li><strong>cᵢ</strong> = jumlah jawaban benar pada butir ke-i; <strong>nᵢ</strong> = jumlah jawaban yang dapat dinilai pada butir tersebut; <strong>pᵢ</strong> = proporsi jawaban benar pada butir itu.</li></ul><h4>Rumus &amp; prosedur</h4><p>Hitung proporsi murid yang mencapai kriteria dengan <strong>persentase ketercapaian = (M ÷ N) × 100%</strong>. Untuk ringkasan butir, gunakan <strong>pᵢ = cᵢ ÷ nᵢ</strong>, lalu kalikan 100% bila ingin menyajikannya sebagai persentase. Angka ini merupakan ringkasan deskriptif kelas, bukan dengan sendirinya bukti bahwa suatu butir atau tindakan menyebabkan hasil tertentu.</p><ul><li>Periksa kelengkapan berkas, tujuan, versi kuis, kunci atau rubrik, dan aturan penskoran.</li><li>Rekap hasil kelas dan respons per butir tanpa mencantumkan identitas murid pada salinan yang dibagikan.</li><li>Tulis keputusan yang telah dilakukan beserta alasannya, lalu tambahkan refleksi: bukti, interpretasi sementara, dan hal yang masih perlu diperiksa.</li><li>Tetapkan satu rencana untuk siklus berikutnya: tujuan yang akan diperiksa, cara mengumpulkan bukti, waktu, dan kriteria keberhasilan. Simpan paket dengan tanggal dan penanggung jawab.</li></ul><h4>Contoh &amp; latihan</h4><p><strong>Contoh terselesaikan:</strong> Guru kelas V di SD negeri di Yogyakarta memberikan kuis pecahan lima butir kepada 24 murid. Kriteria yang ditetapkan sebelum kuis adalah sedikitnya 4 jawaban benar. Sebanyak 16 murid memenuhi kriteria, sehingga ketercapaian kelas = (16 ÷ 24) × 100% = <strong>66,7%</strong>. Pada butir pecahan senilai, 18 dari 24 jawaban benar, jadi p₂ = 18 ÷ 24 = <strong>75%</strong>; pada soal cerita pecahan, 11 dari 24 benar, jadi p₄ = 11 ÷ 24 ≈ <strong>45,8%</strong>.</p><p>Dalam paket, guru menyimpan tujuan kuis, versi soal dan kunci, kriteria 4 dari 5, rekap anonim, serta catatan bahwa soal cerita perlu diperiksa lebih lanjut. Ia tidak menyimpulkan bahwa semua murid yang keliru memiliki penyebab yang sama. Untuk siklus berikutnya, ia merencanakan pembahasan singkat tentang mengubah informasi soal cerita menjadi operasi pecahan, lalu menggunakan soal baru yang sepadan untuk memeriksa pemahaman. Umpan balik dan rencana pemeriksaan sebaiknya menyebut tujuan serta langkah yang dapat dilakukan murid (Hattie &amp; Timperley, 2007; Shute, 2008); mutu soal dan kecocokan penggunaannya juga perlu ditinjau (Haladyna et al., 2002; AERA, APA, &amp; NCME, 2014).</p><p><strong>Latihan baru:</strong> Di kelas VII SMP di Makassar, 30 murid mengikuti kuis IPA empat butir tentang membaca grafik. Kriteria keberhasilan adalah minimal 3 jawaban benar. Sebanyak 21 murid mencapai kriteria, sedangkan pada butir membaca perubahan suhu di grafik, 19 murid menjawab benar. Hitung persentase ketercapaian dan proporsi benar butir tersebut, lalu tentukan dua hal yang patut dicatat dalam paket dokumen.<br><strong>Kunci:</strong> Ketercapaian = (21 ÷ 30) × 100% = <strong>70%</strong>; proporsi benar butir = 19 ÷ 30 × 100% ≈ <strong>63,3%</strong>. Catat kriteria dan rekap anonim, serta tandai butir grafik untuk ditinjau bersama respons murid sebelum menetapkan tindak lanjut. Untuk siklus berikutnya, guru dapat menyiapkan soal grafik baru yang sepadan sebagai pemeriksaan, bukan sekadar mengulang butir yang sama.</p><h4>Batas Cakupan</h4><p>Subbab F tidak mengulang keputusan substantif yang dibahas pada subbab A–E—seperti pemilihan kuis, pembacaan respons, atau penetapan tindak lanjut langsung. Fokus F adalah merangkum dan menata keluaran keputusan tersebut, merefleksikan batas bukti yang tersedia, serta menyiapkan rencana pemeriksaan untuk siklus selanjutnya; F juga tidak membahas penyimpanan identitas atau data pribadi secara rinci di luar prinsip akses terbatas dan anonimisasi.</p><h4>Keterkaitan</h4><p>Prasyarat F ialah keluaran subbab A–E: tujuan dan instrumen yang digunakan, hasil yang telah ditafsirkan, serta tindak lanjut yang dipilih. Paket F menjadi masukan bagi perencanaan kuis dan pembelajaran pada siklus berikutnya, sehingga tim dapat membandingkan bukti baru dengan tujuan yang sama tanpa menganggap satu hasil sebagai kesimpulan menyeluruh. Siklus bukti–tindakan–pemeriksaan ini berkaitan dengan asesmen formatif dan umpan balik (Black &amp; Wiliam, 2009; Sadler, 1989; EEF, 2021).</p><p>Selaraskan format pencatatan dengan pedoman yang benar-benar digunakan sekolah; Anggraena et al. (2025) dan OECD (2025) dapat dicantumkan sebagai rujukan sesuai dokumen dan bagian yang dirujuk, bukan sebagai pengganti ketentuan sekolah. Jika refleksi mengusulkan latihan mengingat kembali secara berkala, catat sebagai pilihan pembelajaran yang perlu dicocokkan dengan tujuan dan kondisi kelas (Dunlosky et al., 2013).</p></details>
 </details>
 
 <p><strong>Daftar pustaka dan sumber kerja:</strong></p>

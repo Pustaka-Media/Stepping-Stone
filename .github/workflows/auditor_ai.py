@@ -224,7 +224,7 @@ def main() -> int:
             audit_failed = True
             audit_py_out = "ERROR: audit_blueprint.py tidak menghasilkan laporan."
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
-        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 220.000 karakter dan terpotong.]" if len(full_text) > 220000 else ""
+        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 400.000 karakter dan terpotong.]" if len(full_text) > 400000 else ""
         prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
 
@@ -241,12 +241,12 @@ Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objekt
 
 ### 3. Perubahan Terbaru (`git diff`)
 ```diff
-{diff_out[:45000]}
+{diff_out[:100000]}
 ```
 
 ### 4. Isi Lengkap Berkas Target
 ```markdown
-{full_text[:220000]}
+{full_text[:400000]}
 ```{trunc_note}
 
 ### Tugas Audit Wajib (Tiga Lensa + Kepatuhan Panduan)
