@@ -153,9 +153,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Λ(B₁) = Λ(B₂) jika dan hanya jika terdapat U ∈ ℤⁿˣⁿ dengan det(U) = ±1 sehingga B₂ = B₁U.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Hitung U = B₁⁻¹B₂. 2. Pastikan semua entri U adalah bilangan bulat. 3. Pastikan |det(U)| = 1 agar U⁻¹ juga beralur bulat.</p>
+<p>1. Hitung U = B₁⁻¹B₂. 2. Pastikan semua entri U adalah bilangan bulat. 3. Pastikan |det(U)| = 1 agar U⁻¹ juga berentri bulat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk B₁ = I₂ dan B₂ = [[1, 1], [1, 2]], U = B₂ beralur bulat dengan det(U) = 2 - 1 = 1, jadi Λ(B₁) = Λ(B₂) = ℤ². Latihan: Apakah B₃ = [[2, 0], [0, 1]] menghasilkan ℤ²? Kunci: Tidak, det(U) = 2 ≠ ±1.</p>
+<p>Contoh: Untuk B₁ = I₂ dan B₂ = [[1, 1], [1, 2]], U = B₂ berentri bulat dengan det(U) = 2 - 1 = 1, jadi Λ(B₁) = Λ(B₂) = ℤ². Latihan: Apakah B₃ = [[2, 0], [0, 1]] menghasilkan ℤ²? Kunci: Tidak, det(U) = 2 ≠ ±1.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada kisi berperingkat penuh di ℝⁿ; reduksi basis algoritmik (LLL/BKZ) tidak diturunkan lengkap di sini.</p>
 <h4>Keterkaitan</h4>
@@ -414,7 +414,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Identifikasi kandidat kombinasi kecil Bz dengan z ∈ ℤⁿ \ {0}. 2. Hitung ||Bz||₂². 3. Tentukan nilai minimum tak nol sebagai λ₁(Λ)².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk Λ dengan basis B = [[2, 1], [0, 2]], vektor (2, 0), (1, 2), (-1, 2) berkuadrat norma 4, 5, 5; tidak ada vektor tak nol dengan norma² &lt; 4, sehingga λ₁(Λ) = 2. Latihan: Tentukan λ₁ untuk kisi B' = [[3, 1], [0, 2]]. Kunci: 2 (dicapai oleh [0, 2]ᵀ dan [1, 2]ᵀ memberi √5 &gt; 2).</p>
+<p>Contoh: Untuk Λ dengan basis B = [[2, 1], [0, 2]], vektor (2, 0), (1, 2), (-1, 2) berkuadrat norma 4, 5, 5; tidak ada vektor tak nol dengan norma² &lt; 4, sehingga λ₁(Λ) = 2. Latihan: Tentukan λ₁ untuk kisi B' = [[3, 1], [0, 2]]. Kunci: √5 (dicapai oleh [1, 2]ᵀ dari z = [0, 1]ᵀ; vektor [0, 2]ᵀ bukan anggota kisi karena 3z₁ + 1 ≠ 0 untuk z₁ ∈ ℤ, sedangkan [3, 0]ᵀ bernorma 3 &gt; √5 dan [-2, 2]ᵀ bernorma √8 &gt; √5).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya membahas SVP eksak pada dimensi kecil sebagai ilustrasi; bukti NP-hardness SVP teracak tidak diturunkan lengkap di sini.</p>
 <h4>Keterkaitan</h4>
@@ -788,7 +788,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Verifikasi x ∈ ℤᵐ dan x ≠ 0. 2. Hitung ||x||₂² dan uji ≤ β². 3. Hitung Ax mod q dan uji = 0. 4. Terbitkan status sah hanya jika semua cek lulus.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Instance q = 7, β = 3, A = [1, 2, 4, 1], x = [1, -1, 0, 1]ᵀ: x ∈ ℤ⁴ \ {0}, ||x||₂² = 3 ≤ 9, Ax = 1 - 2 + 0 + 1 = 0 ≡ 0 (mod 7); maka x adalah saksi sah. Latihan: Uji x' = [2, -1, 0, 0]ᵀ pada instance yang sama. Kunci: ||x'||₂² = 5 ≤ 9, namun Ax' = 2 - 2 = 0 ≡ 0 (mod 7), jadi x' juga saksi sah.</p>
+<p>Contoh: Instance q = 7, β = 3, A = [1, 2, 4, 1], x = [1, -1, 0, 1]ᵀ: x ∈ ℤ⁴ \ {0}, ||x||₂² = 3 ≤ 9, Ax = 1 - 2 + 0 + 1 = 0 ≡ 0 (mod 7); maka x adalah saksi sah. Latihan: Uji x' = [2, -1, 0, 0]ᵀ pada instance yang sama. Kunci: ||x'||₂² = 5 ≤ 9, dan Ax' = 2 - 2 = 0 ≡ 0 (mod 7), jadi x' juga saksi sah.</p>
 <h4>Batas Cakupan</h4>
 <p>Sertifikat hanya memverifikasi satu saksi yang diberikan; tidak membuktikan kekerasan masalah instance tersebut.</p>
 <h4>Keterkaitan</h4>
@@ -1425,7 +1425,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Tetapkan distribusi pembangkitan A (seragam). 2. Tetapkan probabilitas sukses minimum ε yang diasumsikan dimiliki penyerang. 3. Hubungkan ε dengan waktu jalan reduksi polinomial.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika A ∈ ℤ_7^{2×4} dipilih seragam, total matriks yang mungkin adalah 7⁸ = 5.764.801; pemecah rata-rata dengan keunggulan ε = 1/100 harus bekerja pada fraksi tak terabaikan dari ruang ini, bukan hanya pada satu matriks terstruktur. Latihan: Berapa banyak matriks A ∈ ℤ_5^{2×3} yang mungkin jika dipilih seragam? Kunci: 5⁶ = 15.625 matriks.</p>
+<p>Contoh: Jika A ∈ ℤ_7^{2×4} dipilih seragam, total matriks yang mungkin adalah 7⁸ = 5.764.801; pemecah rata-rata dengan keunggulan ε = 1/100 harus bekerja pada fraksi tak terabaikan dari ruang ini, bukan hanya pada satu matriks terstruktur. Latihan: Jika suatu pemecah LWE rata-rata hanya berhasil pada fraksi ε = 1/100 dari seluruh ruang matriks ℤ_7^{2×3}, berapa banyak matriks unik yang berhasil dipecahkannya? Kunci: (1/100) × 7⁶ = 117.649 / 100 ≈ 1.176 matriks.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas struktur distribusi target; mekanisme pemanggilan oracle dibahas pada B37-15C.</p>
 <h4>Keterkaitan</h4>
@@ -2001,7 +2001,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Ambil d_u dan d_v dari Tabel 2 FIPS 203 (misalnya d_u=10, d_v=4 untuk ML-KEM-512/768; d_u=11, d_v=5 untuk ML-KEM-1024). 2. Hitung batas galat kompresi per koefisien: q / 2^{d+1}. 3. Pastikan d_v cukup besar agar c_v tidak mendominasi ambang q/4.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada ML-KEM-768 dengan q = 3329 dan d_v = 4, kompresi v memetakan ℤ_{3329} ke 4 bit ({0, ..., 15}), dengan batas galat maksimum |c_v| ≤ ⌈3329 / 2⁵⌉ = ⌈3329 / 32⌉ ≈ 104, yang masih memberi ruang lebar (sisa ~728) untuk suku galat lain agar di bawah 832,25. Latihan: Hitung batas galat maksimum satu koefisien u pada ML-KEM-768 yang memakai d_u = 10 dan q = 3329. Kunci: ⌊3329 / 2¹¹⌉ = ⌊3329 / 2048⌉ ≈ 2 (tepatnya paling banyak 2).</p>
+<p>Contoh: Pada ML-KEM-768 dengan q = 3329 dan d_v = 4, kompresi v memetakan ℤ_{3329} ke 4 bit ({0, ..., 15}), dengan batas galat maksimum |c_v| ≤ ⌊3329 / 2⁵⌉ = ⌊3329 / 32⌉ = 104, yang masih memberi ruang lebar (sisa ~728) untuk suku galat lain agar di bawah 832,25. Latihan: Hitung batas galat maksimum satu koefisien u pada ML-KEM-768 yang memakai d_u = 10 dan q = 3329. Kunci: ⌊3329 / 2¹¹⌉ = ⌊3329 / 2048⌉ ≈ 2 (tepatnya paling banyak 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup analisis kebenaran dekripsi dan derau sebelum masuk ke bab penutup tentang estimasi keamanan konkret.</p>
 <h4>Keterkaitan</h4>
