@@ -1,6 +1,25 @@
 <h1>Kriptografi Kunci Publik: RSA dan Keamanan Berbasis Faktorisasi</h1>
 
 
+<h2>Identitas dan rancangan buku</h2>
+<ul>
+<li><strong>Bidang:</strong> 01 — Matematika.</li>
+<li><strong>Cabang:</strong> Aljabar.</li>
+<li><strong>Rumpun:</strong> 07. Terapan &amp; Komputasi.</li>
+<li><strong>Objek utama:</strong> sistem kriptografi kunci publik RSA dan hubungan antara inversi fungsi RSA, pemfaktoran bilangan bulat, serta keamanan skema dan implementasinya.</li>
+<li><strong>Sasaran pembaca:</strong> mahasiswa tingkat awal–menengah matematika, ilmu komputer, keamanan informasi, dan pembaca mandiri yang telah menguasai aritmetika modular.</li>
+<li><strong>Prasyarat:</strong> bilangan prima dan komposit, FPB, kongruensi, invers modulo, fungsi, pembuktian dasar, algoritma, dan notasi kompleksitas. Pengetahuan dasar pemrograman membantu, tetapi tidak wajib.</li>
+<li><strong>Tujuan umum:</strong> menjelaskan konstruksi dan pembuktian kebenaran RSA, menilai asumsi keamanan berbasis faktorisasi, membedakan primitif mentah dari skema terstandar, serta mengidentifikasi batas keamanan matematis, implementasi, dan transisi pascakuantum.</li>
+<li><strong>Hasil belajar:</strong> pembaca dapat menghitung dan memeriksa pasangan kunci edukatif; menjelaskan CRT dan invers modular; menguraikan keluarga algoritma faktorisasi; membedakan OAEP dan PSS; menilai serangan klasik dan saluran samping pada tingkat konseptual; serta membaca pedoman NIST tanpa menyamakan status standar dengan jaminan keamanan mutlak.</li>
+<li><strong>Batas cakupan:</strong> fokus pada RSA dua-prima dan skema yang relevan dalam PKCS #1. RSA multi-prima hanya diperkenalkan sebagai varian. Pembahasan implementasi produksi, TLS, PKI, dan PQC bersifat pengantar; buku ini bukan panduan implementasi kriptografi siap produksi.</li>
+<li><strong>Prinsip keselamatan:</strong> semua angka kecil adalah contoh pedagogis dan tidak boleh dipakai untuk melindungi data. Jangan menulis implementasi RSA produksi sendiri berdasarkan contoh buku; gunakan pustaka kriptografi yang diaudit dan konfigurasi standar yang berlaku.</li>
+<li><strong>Status rujukan:</strong> kebijakan dan standar ditinjau hingga 14 Desember 2026. Angka RSA-2048 pada contoh OAEP/PSS dipakai untuk menghitung panjang encoding, bukan sebagai rekomendasi masa perlindungan jangka panjang. Setiap perubahan standar setelah tanggal tersebut harus diverifikasi kembali sebelum penerbitan.</li>
+</ul>
+<p><strong>Catatan editorial:</strong> istilah “aman” selalu harus dikaitkan dengan model ancaman, skema, parameter, implementasi, dan masa perlindungan. Kesulitan faktorisasi tidak dengan sendirinya membuktikan keamanan setiap penggunaan RSA.</p>
+
+
+
+
 
 <h2>Daftar Bab Buku 35</h2>
 
@@ -287,7 +306,7 @@
 <h4>Batas Cakupan</h4>
   <p>Serangan pemfaktoran Fermat untuk p dan q yang terlalu berdekatan (|p − q| kecil) hanya disinggung sebagai motivasi; analisisnya dibahas di buku kriptanalisis.</p>
 <h4>Keterkaitan</h4>
-  <p>Memperkuat syarat Subbab 1.A dan 3.C; berkaitan erat dengan Subbab 18.B (Ketidakidentikan p dan q). Sumber: Hoffstein, Pipher, &amp; Silverman (2014), <i>An Introduction to Mathematical Cryptography</i>, Ed. ke-2, Bab 3; Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3, Bab 7.</p>
+  <p>Memperkuat syarat Subbab 1.A dan 3.C; berkaitan erat dengan Subbab 21.B (Ketidakidentikan p dan q). Sumber: Hoffstein, Pipher, &amp; Silverman (2014), <i>An Introduction to Mathematical Cryptography</i>, Ed. ke-2, Bab 3; Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3, Bab 7.</p>
 </details>
 <details>
 <summary><h3>E. Pemeriksaan faktor modulus</h3></summary>
@@ -306,7 +325,7 @@
 <h4>Batas Cakupan</h4>
   <p>Algoritma uji keprimaan untuk bilangan ratusan bit (seperti Miller–Rabin atau AKS) tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3; hasilnya menjadi input langsung bagi Bab 5 dan Bab 18 (Pemeriksaan kunci). Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Menutup Bab 3; hasilnya menjadi input langsung bagi Bab 5 dan Bab 21 (Pemeriksaan kunci). Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 </details>
 
@@ -447,7 +466,7 @@
 <h4>Contoh &amp; latihan</h4>
   <p>Untuk φ(323) = 288 dan e = 5: langkah 1: 288 = 57×5 + 3 (t = 0 − 57×1 = −57); langkah 2: 5 = 1×3 + 2 (t = 1 − 1×(−57) = 58); langkah 3: 3 = 1×2 + 1 (t = −57 − 1×58 = −115); langkah 4: 2 = 2×1 + 0. Diperoleh d = −115 mod 288 = 173. Latihan: hitung d untuk φ(391) = 352 dan e = 3. Kunci: d = 235.</p>
 <h4>Batas Cakupan</h4>
-  <p>Implementasi waktu-konstan (constant-time) untuk mencegah serangan saluran samping pada perangkat keras tertanam berada di luar cakupan buku ini.</p>
+  <p>Implementasi waktu-konstan, blinding, penanganan kesalahan yang seragam, dan pemeriksaan hasil CRT diperkenalkan pada Bab 20; analisis laboratorium atas kebocoran daya atau elektromagnetik pada perangkat tertentu tetap berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
   <p>Melanjutkan Subbab 5.A dan menerapkan kembali teknik Subbab 2.C; menghasilkan persamaan relasi kunci pada Subbab 5.C. Sumber: Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, Algoritma 8.1; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
@@ -496,11 +515,11 @@
 <p><strong>Catatan:</strong> Subbab ini menetapkan batas ukuran kunci edukatif (toy key) yang aman dipakai untuk latihan berhitung manual namun sama sekali tidak aman untuk perlindungan data nyata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan parameter kunci edukatif (n &lt; 10<sup>4</sup>) dari standar panjang kunci produksi modern (≥ 2048 bit).</p>
+  <p>Pembaca mampu membedakan parameter kunci edukatif (n &lt; 10<sup>4</sup>) dari ukuran modulus produksi yang dinilai menurut kekuatan keamanan klasik, tujuan penggunaan, masa perlindungan data, dan jadwal migrasi.</p>
 <h4>Poin bahasan</h4>
-  <p>• Tujuan pedagogis kunci edukatif; • kerentanan faktorisasi instan pada n kecil; • standar minimal panjang kunci modern (2048–4096 bit).</p>
+  <p>• Tujuan pedagogis kunci edukatif; • kerentanan faktorisasi langsung pada n kecil; • pemetaan ukuran modulus ke kekuatan keamanan klasik (misalnya RSA-2048 sekitar 112 bit dan RSA-3072 sekitar 128 bit pada tabel NIST), serta batas masa pakainya.</p>
 <h4>Definisi &amp; notasi</h4>
-  <p>Kunci edukatif memakai bilangan prima kecil (misalnya dua hingga tiga digit desimal) agar perhitungan perpangkatan dan Euklides dapat diaudit dengan tangan, sedangkan standar produksi menuntut modulus n minimal 2048 bit.</p>
+  <p>Kunci edukatif memakai bilangan prima kecil agar perhitungan dapat diaudit dengan tangan. Ukuran modulus produksi tidak ditentukan oleh satu angka universal: RSA-2048 dipetakan sekitar 112 bit kekuatan klasik dan RSA-3072 sekitar 128 bit pada panduan NIST; NIST IR 8547 (2026) kemudian menetapkan jadwal transisi untuk seluruh RSA yang rentan kuantum.</p>
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan kunci edukatif hanya untuk memverifikasi kebenaran aljabar rumus. 2) Cantumkan penafian eksplisit bahwa kunci contoh dapat difaktorkan dalam milidetik. 3) Jangan pernah memakai modulus kecil pada aplikasi nyata.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1606,7 +1625,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan fungsi Hash pada Sign dan Verify identik (mis. keduanya SHA-256). 2) Pastikan MGF1 memakai hash yang sama dan nilai sLen cocok (mis. 32 oktet). 3) Hindari antarmuka tingkat rendah yang hanya meminta integer mentah tanpa pengodean PSS.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Dalam profil X.509/TLS modern untuk kunci RSA 2048-bit, parameter standar RSASSA-PSS menetapkan Hash = SHA-256, MGF = MGF1(SHA-256), sLen = 32, dan trailerField = 1 (oktet 0xBC). Jika verifikator keliru menyetel sLen = 20 sementara penanda tangan memakai sLen = 32, maka saat verifikasi jumlah nol PS dan letak 0x01 tidak cocok sehingga tanda tangan sah ditolak. Latihan: apa yang terjadi jika penanda tangan memakai SHA-256 untuk mHash tetapi MGF1 memakai SHA-512, sementara verifikator menganggap keduanya SHA-256? Kunci: pembukaan topeng maskedDB gagal menghasilkan pola PS ∥ 0x01 yang valid dan verifikasi ditolak.</p>
+  <p>Dalam profil X.509/TLS modern untuk kunci RSA 2048-bit, parameter standar RSASSA-PSS menetapkan Hash = SHA-256, MGF = MGF1(SHA-256), sLen = 32, dan trailerField = 1 (oktet 0xBC). Pada suatu profil yang disepakati kedua pihak, jika verifikator menyetel sLen = 20 sementara penanda tangan memakai sLen = 32, maka pemeriksaan struktur encoding tidak cocok dan tanda tangan yang benar dapat ditolak. Nilai parameter tidak boleh diasumsikan universal untuk semua profil X.509 atau TLS. Latihan: apa yang terjadi jika penanda tangan memakai SHA-256 untuk mHash tetapi MGF1 memakai SHA-512, sementara verifikator menganggap keduanya SHA-256? Kunci: pembukaan topeng maskedDB gagal menghasilkan pola PS ∥ 0x01 yang valid dan verifikasi ditolak.</p>
 <h4>Batas Cakupan</h4>
   <p>Sintaks ASN.1 spesifik (`RSASSA-PSS-params`) pada Lampiran A.2.3 RFC 8017 tidak ditulis rinci karena fokus buku adalah fondasi matematika dan arsitektur skema.</p>
 <h4>Keterkaitan</h4>
@@ -1649,7 +1668,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan parameter keamanan λ (misalnya 112 bit keamanan setara modulus RSA 2048 bit). 2) Bangkitkan p, q prima acak berukuran λ<sub>p</sub> bit dan hitung n = p × q. 3) Nyatakan asumsi: Pr[A(n) = (p, q)] ≤ negl(λ).</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada tingkat keamanan 112 bit (standar NIST untuk modulus n berukuran 2048 bit), perkiraan kompleksitas algoritma terbaik klasik (General Number Field Sieve) memerlukan sekitar 2<sup>112</sup> operasi dasar, sedangkan pada kunci edukatif n = 1147 (11 bit), pembagian coba selesai dalam paling banyak 11 langkah bilangan prima (2 sampai 31). Latihan: mengapa pemilihan dua prima p, q yang terlalu kecil atau terlalu berdekatan melanggar asumsi kekerasan GenMod? Kunci: pembagian coba maupun metode Fermat dapat memfaktorkan n jauh di bawah kompleksitas eksponensial/sub-eksponensial.</p>
+  <p>Label kekuatan klasik 112 bit yang dipetakan NIST ke RSA-2048 adalah ukuran perbandingan keamanan, bukan klaim bahwa GNFS memerlukan tepat 2<sup>112</sup> operasi. Untuk bilangan besar, kompleksitas heuristik GNFS bersifat subeksponensial dan lazim ditulis L<sub>N</sub>[1/3, (64/9)<sup>1/3</sup>]; model biaya, konstanta, dan ukuran masukan harus disebutkan sebelum membuat estimasi. Sebaliknya, pada kunci edukatif n = 1147 (11 bit), pembagian coba selesai dengan sangat sedikit pembagi kandidat. Latihan: mengapa pemilihan dua prima p, q yang terlalu kecil atau terlalu berdekatan melanggar asumsi kekerasan GenMod? Kunci: pembagian coba maupun metode Fermat dapat memfaktorkan n jauh di bawah kompleksitas eksponensial/sub-eksponensial.</p>
 <h4>Batas Cakupan</h4>
   <p>Dampak komputer kuantum (algoritma Shor dalam waktu polinomial) dicatat sebagai batas model penyerang klasik, bukan diuraikan sirkuit kuantumnya di sini.</p>
 <h4>Keterkaitan</h4>
@@ -1729,12 +1748,220 @@
 <h4>Batas Cakupan</h4>
   <p>Skema berbasis pemfaktoran yang memang memiliki reduksi dua arah langsung ke pemfaktoran (seperti skema Rabin m<sup>2</sup> mod n) disinggung hanya sebagai pembanding teoretis.</p>
 <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17; beralih ke audit praktis struktur kunci dan contoh pada Bab 18 dan Bab 19. Sumber: Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3, Bab 7 &amp; §13.1; Boneh &amp; Shoup (2023), <i>A Graduate Course in Applied Cryptography</i>, Bagian II.</p>
+  <p>Menutup kajian asumsi; berlanjut ke algoritma pemfaktoran (Bab 18), serangan matematis (Bab 19), dan standar/implementasi (Bab 20), lalu audit kunci dan contoh (Bab 21–22). Sumber: Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3, Bab 7 &amp; §13.1; Boneh &amp; Shoup (2023), <i>A Graduate Course in Applied Cryptography</i>, Bagian II.</p>
+</details>
+</details>
+
+
+<details>
+<summary><h2>Bab 18: Algoritma pemfaktoran bilangan bulat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan metode pemfaktoran klasik dan modern yang relevan untuk memahami asumsi keamanan RSA. Fokusnya adalah prinsip matematis, prasyarat, dan batas kinerja; bukan instruksi untuk menyerang sistem nyata.</p>
+<details>
+<summary><h3>A. Pembagian coba dan metode Fermat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan pembagian coba sebagai metode dasar serta identitas selisih dua kuadrat yang menjadi dasar metode Fermat. Kedua metode efektif terutama untuk bilangan kecil atau faktor yang memiliki struktur tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan batas pembagian coba hingga akar kuadrat dan menerapkan identitas N = a² − b² untuk memperoleh faktor pada contoh semiprima kecil.</p>
+<h4>Poin bahasan</h4><p>• Pembagi prima yang perlu diuji hanya sampai ⌊√N⌋; • identitas N = (a − b)(a + b); • pengaruh kedekatan dua faktor terhadap jumlah langkah Fermat; • perbedaan demonstrasi bilangan kecil dan keamanan modulus kriptografis.</p>
+<h4>Definisi &amp; notasi</h4><p>N adalah bilangan komposit yang hendak difaktorkan; a dan b bilangan bulat dengan a² − b² = N. Pembagian coba menguji prima ℓ dengan 2 ≤ ℓ ≤ √N. Metode Fermat mencari a ≥ ⌈√N⌉ sehingga a² − N merupakan kuadrat sempurna b².</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Untuk pembagian coba, uji kandidat prima ℓ secara berurutan hingga ℓ² &gt; N. 2) Untuk Fermat, mulai a = ⌈√N⌉; hitung Δ = a² − N. 3) Jika Δ = b², keluarkan faktor a − b dan a + b; jika bukan kuadrat, naikkan a satu satuan dan ulangi. 4) Verifikasi hasil dengan mengalikan kedua faktor.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N = 8051, √N sekitar 89,73. Metode Fermat mulai dari a = 90 dan memperoleh 90² − 8051 = 49 = 7²; faktor yang dihasilkan ialah 90 − 7 = 83 dan 90 + 7 = 97, sehingga 8051 = 83 × 97. Latihan: gunakan identitas yang sama untuk memeriksa apakah 595 dapat ditulis sebagai selisih dua kuadrat dengan a = 25. Kunci: 25² − 595 = 30 bukan kuadrat sempurna; lanjutkan pencarian a, jangan menyimpulkan tidak dapat difaktorkan hanya dari satu percobaan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas optimasi implementasi pembagian coba atau pembuktian lengkap kompleksitas metode faktorisasi. Metode Fermat tidak efisien secara umum bila faktor-faktor N berjauhan.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar intuitif sebelum Pollard rho dan p − 1 pada Subbab 18.B serta sebelum pembahasan GNFS pada Subbab 18.D. Sumber: Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, Bab 3; Lenstra &amp; Verheul (2000), <i>Selecting Cryptographic Key Sizes</i>.</p>
+</details>
+<details>
+<summary><h3>B. Algoritma Pollard rho dan Pollard p − 1</h3></summary>
+<p><strong>Catatan:</strong> Dua metode ini memanfaatkan sifat siklus pada barisan modulo dan kelicinan faktor prima dikurangi satu. Keberhasilan bergantung pada struktur faktor, bukan semata-mata ukuran N.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ide Pollard rho dari Pollard p − 1 dan menjelaskan mengapa keduanya dapat menemukan faktor nontrivial tanpa menguji seluruh pembagi.</p>
+<h4>Poin bahasan</h4><p>• Barisan iteratif modulo N dan deteksi siklus pada Pollard rho; • FPB selisih dua nilai barisan dengan N; • sifat p − 1 yang hanya memiliki faktor prima kecil pada Pollard p − 1; • parameter batas B dan kemungkinan hasil trivial gcd = 1 atau gcd = N.</p>
+<h4>Definisi &amp; notasi</h4><p>Pollard rho membentuk barisan x<sub>i+1</sub> = f(x<sub>i</sub>) mod N dan memeriksa gcd(|x<sub>i</sub> − x<sub>j</sub>|, N). Pollard p − 1 menggunakan pangkat M yang dibangun dari pangkat prima hingga batas B, lalu menghitung gcd(a<sup>M</sup> − 1, N).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pada rho, pilih fungsi iterasi dan titik awal; perbarui nilai modulo N; hitung FPB selisih terhadap nilai pembanding. 2) Pada p − 1, pilih basis a dan batas B; bentuk M sebagai kelipatan pangkat prima yang diperlukan; hitung g = gcd(a<sup>M</sup> − 1, N). 3) Jika 1 &lt; g &lt; N, g adalah faktor nontrivial; jika g = 1 atau N, ubah parameter atau gunakan metode lain.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N = 299 = 13 × 23, pilih a = 2 dan batas B = 4, sehingga M = lcm(1, 2, 3, 4) = 12. Karena 2<sup>12</sup> mod 299 = 209, diperoleh gcd(209 − 1, 299) = gcd(208, 299) = 13. Contoh ini menunjukkan kondisi ketika 13 − 1 = 12 memiliki faktor-faktor prima kecil. Latihan: jelaskan mengapa hasil gcd = N tidak boleh langsung dilaporkan sebagai faktor. Kunci: gcd = N hanya menunjukkan seluruh N membagi selisih; belum memisahkan faktor nontrivial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan batas B universal atau menjanjikan keberhasilan untuk semua semiprima. Pemilihan parameter dan implementasi algoritma faktorisasi dibahas sebagai objek analisis, bukan sebagai metode untuk mengakses sistem pihak lain.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan konsep FPB pada Bab 2 dan memberi pembanding bagi quadratic sieve serta GNFS. Sumber: Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, Bab 3; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>.</p>
+</details>
+<details>
+<summary><h3>C. Quadratic sieve dan relasi kuadrat</h3></summary>
+<p><strong>Catatan:</strong> Quadratic sieve mencari kongruensi dua kuadrat modulo N melalui pengumpulan relasi yang faktornya berasal dari basis faktor kecil. Kekuatan metode ini berasal dari penggabungan banyak relasi secara aljabar linear modulo dua.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan alur basis faktor, relasi smooth, eliminasi paritas eksponen, dan pemulihan faktor melalui FPB.</p>
+<h4>Poin bahasan</h4><p>• Nilai x² − N dan kelicinan terhadap basis faktor; • vektor paritas eksponen prima; • kombinasi relasi untuk membentuk hasil kali kuadrat; • penyelesaian sistem linear atas F₂; • pemeriksaan gcd dari selisih dan jumlah akar.</p>
+<h4>Definisi &amp; notasi</h4><p>Bilangan disebut B-smooth bila seluruh faktor primanya tidak melebihi B. Basis faktor memuat prima yang dipakai untuk memfaktorkan nilai x² − N. Kombinasi relasi dengan jumlah eksponen genap menghasilkan kongruensi X² ≡ Y² (mod N).</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tetapkan N dan basis faktor. 2) Kumpulkan pasangan (x, x² − N) yang nilai keduanya dapat difaktorkan atas basis tersebut. 3) Catat vektor eksponen modulo dua. 4) Cari kombinasi vektor yang jumlahnya nol di F₂. 5) Bentuk X dan Y sehingga X² ≡ Y² (mod N), lalu hitung gcd(X − Y, N) dan gcd(X + Y, N).</p>
+<h4>Contoh &amp; latihan</h4><p>Sebagai ilustrasi inti kongruensi kuadrat, 2² = 4 dan 9² = 81 ≡ 4 (mod 77). Maka gcd(9 − 2, 77) = 7 dan gcd(9 + 2, 77) = 11, sehingga 77 = 7 × 11. Ini adalah ilustrasi tahap pemulihan faktor, bukan seluruh proses pengumpulan relasi quadratic sieve. Latihan: mengapa satu kongruensi kuadrat dapat menghasilkan gcd trivial? Kunci: jika X ≡ Y atau X ≡ −Y untuk semua faktor prima modulo N, salah satu gcd dapat sama dengan 1 atau N.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan seluruh optimasi large-prime variation atau implementasi sparse linear algebra. Contoh kecil hanya menerangkan mekanisme matematis.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan pembaca memahami metode sieve yang lebih maju pada Subbab 18.D. Sumber: Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, Bab 3; Lenstra &amp; Verheul (2000), <i>Selecting Cryptographic Key Sizes</i>.</p>
+</details>
+<details>
+<summary><h3>D. General Number Field Sieve (GNFS)</h3></summary>
+<p><strong>Catatan:</strong> GNFS merupakan metode klasik umum paling efisien yang diketahui untuk memfaktorkan bilangan bulat sangat besar pada rentang yang relevan bagi modulus RSA. Prosesnya menggabungkan teori bilangan aljabar, pengumpulan relasi, dan aljabar linear berskala besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengurutkan tahap utama GNFS dan menjelaskan mengapa kompleksitasnya subeksponensial, bukan polinomial dalam panjang bit masukan.</p>
+<h4>Poin bahasan</h4><p>• Pemilihan polinomial dan pasangan bilangan; • penyaringan relasi pada sisi rasional dan aljabar; • pengumpulan relasi smooth; • aljabar linear untuk menemukan ketergantungan; • konstruksi kongruensi kuadrat dan pemulihan faktor dengan FPB.</p>
+<h4>Definisi &amp; notasi</h4><p>GNFS adalah General Number Field Sieve. Notasi L<sub>N</sub>[α,c] merangkum keluarga kompleksitas subeksponensial: L<sub>N</sub>[α,c] = exp((c + o(1))(ln N)<sup>α</sup>(ln ln N)<sup>1−α</sup>). Untuk GNFS, bentuk heuristik umumnya memakai α = 1/3 dan c = (64/9)<sup>1/3</sup>.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Pilih polinomial yang cocok dengan representasi N. 2) Lakukan sieve untuk memperoleh pasangan yang normanya smooth pada kedua sisi. 3) Susun vektor eksponen dan selesaikan ketergantungan linear modulo dua. 4) Bentuk dua kuadrat yang kongruen modulo N. 5) Gunakan FPB untuk memperoleh faktor; ulangi dengan relasi berbeda bila hasilnya trivial.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam analisis sebuah modulus RSA besar, peneliti tidak cukup menghitung banyaknya digit N. Mereka harus memperhitungkan parameter GNFS, ukuran basis faktor, jumlah relasi, biaya sieve terdistribusi, dan biaya aljabar linear. Latihan: apakah bentuk L<sub>N</sub>[1/3,c] berarti algoritma GNFS berjalan dalam waktu polinomial terhadap log₂N? Kunci: tidak; eksponen 1/3 pada ln N menunjukkan pertumbuhan subeksponensial, bukan polinomial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyajikan implementasi GNFS, pemilihan polinomial numerik, atau estimasi biaya komputasi terkini untuk sebuah modulus tertentu. Nilai konstanta heuristik bukan prediksi waktu universal.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar penilaian kekuatan keamanan klasik pada Subbab 18.E dan menghubungkan teori pemfaktoran dengan asumsi RSA pada Bab 17. Sumber: Lenstra &amp; Verheul (2000), <i>Selecting Cryptographic Key Sizes</i>; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>.</p>
+</details>
+<details>
+<summary><h3>E. Kompleksitas, catatan faktorisasi, dan estimasi keamanan</h3></summary>
+<p><strong>Catatan:</strong> Ukuran modulus, algoritma terbaik yang diketahui, biaya perangkat keras, dan kekuatan keamanan adalah konsep terkait tetapi tidak identik. Penilaian harus menyebut model komputasi, tanggal, dan asumsi yang digunakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan panjang modulus, kompleksitas algoritma faktorisasi, dan security strength serta menghindari klaim bahwa satu ukuran kunci menjamin keamanan tanpa batas waktu.</p>
+<h4>Poin bahasan</h4><p>• Perbandingan waktu eksponensial, polinomial, dan subeksponensial; • estimasi keamanan klasik untuk ukuran modulus RSA; • pengaruh kemajuan algoritma dan perangkat keras; • perbedaan catatan faktorisasi publik dan kemampuan memecahkan modulus produksi; • keterbatasan model biaya dan proyeksi.</p>
+<h4>Definisi &amp; notasi</h4><p>Security strength adalah estimasi tingkat kesulitan serangan dalam bit menurut model dan panduan tertentu. Ia bukan jumlah operasi literal yang harus dilakukan GNFS. Panjang modulus n diukur dalam bit, sedangkan biaya faktorisasi dipengaruhi struktur bilangan, algoritma, dan sumber daya.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Catat panjang modulus dalam bit. 2) Gunakan tabel kekuatan keamanan dari versi panduan yang relevan. 3) Identifikasi algoritma faktorisasi terbaik yang berlaku untuk kelas bilangan tersebut. 4) Pisahkan estimasi asimtotik, benchmark empiris, dan biaya proyeksi. 5) Cantumkan tanggal serta batas model saat melaporkan hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Panduan NIST SP 800-57 Part 1 Rev. 5 memetakan RSA-2048 sekitar 112 bit dan RSA-3072 sekitar 128 bit kekuatan klasik. Pemetaan ini tidak berarti GNFS harus menjalankan tepat 2<sup>112</sup> atau 2<sup>128</sup> operasi. Latihan: sebuah laporan menyebut “RSA-2048 memiliki keamanan 112 bit, jadi GNFS pasti memerlukan 2<sup>112</sup> operasi.” Apa koreksinya? Kunci: 112 bit adalah estimasi kekuatan keamanan komparatif, bukan hitungan operasi GNFS yang pasti.</p>
+<h4>Batas Cakupan</h4><p>Nilai kekuatan keamanan harus diperiksa kembali pada publikasi resmi terbaru sebelum penerbitan atau penerapan. Subbab ini tidak memberi rekomendasi kunci untuk sistem tertentu.</p>
+<h4>Keterkaitan</h4><p>Menutup rangkaian algoritma faktorisasi dan menjadi prasyarat bagi serangan matematis RSA pada Bab 19 serta jadwal transisi pada Bab 20. Sumber: NIST SP 800-57 Part 1 Rev. 5 (2020); Lenstra &amp; Verheul (2000), <i>Selecting Cryptographic Key Sizes</i>; NIST IR 8547 (2026).</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Pemeriksaan kunci sebagai struktur aljabar</h2></summary>
+<summary><h2>Bab 19: Serangan matematis terhadap RSA dan oracle bantalan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedakan pemfaktoran modulus dari serangan yang mengeksploitasi eksponen, relasi pesan, atau perilaku skema. Serangan dijelaskan sebagai model analitis dan dasar mitigasi, bukan sebagai petunjuk menyerang layanan nyata.</p>
+<details>
+<summary><h3>A. Serangan broadcast pada eksponen publik kecil</h3></summary>
+<p><strong>Catatan:</strong> Serangan broadcast Håstad memperlihatkan bahwa RSA mentah dengan eksponen publik kecil dan pesan representatif yang sama dapat gagal ketika pesan dikirim kepada beberapa penerima tanpa pengodean acak yang aman.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyatakan syarat serangan broadcast dan menjelaskan peran Teorema Sisa Tiongkok serta akar pangkat bulat.</p>
+<h4>Poin bahasan</h4><p>• Penggunaan pesan representatif yang identik; • eksponen publik kecil e; • modulus penerima yang saling relatif prima; • rekonstruksi m<sup>e</sup> melalui CRT; • syarat m<sup>e</sup> lebih kecil daripada hasil kali modulus.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk e penerima, setiap ciphertext mentah c<sub>i</sub> = m<sup>e</sup> mod n<sub>i</sub>. Jika modulus n<sub>i</sub> saling relatif prima dan 0 ≤ m<sup>e</sup> &lt; ∏n<sub>i</sub>, CRT dapat merekonstruksi bilangan bulat m<sup>e</sup> secara utuh.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Identifikasi bahwa pesan representatif yang sama dipakai pada beberapa modulus. 2) Terapkan CRT untuk memperoleh C yang kongruen dengan semua c<sub>i</sub>. 3) Periksa syarat C = m<sup>e</sup> sebagai bilangan bulat tanpa pelipatan modulo. 4) Ambil akar pangkat e bulat dan verifikasi dengan menaikkan kembali hasilnya ke pangkat e.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk e = 3 dan pesan edukatif m = 2, tiga modulus semiprima yang saling relatif prima dapat dipilih sebagai n₁ = 55, n₂ = 391, dan n₃ = 1189. Karena m³ = 8 lebih kecil daripada n₁n₂n₃, ciphertext mentah pada ketiga penerima memuat residu 8; CRT memulihkan 8 dan akar pangkat tiga bulat menghasilkan m = 2. Latihan: apakah argumen ini langsung berlaku bila setiap enkripsi memakai OAEP dengan seed acak yang berbeda? Kunci: tidak; representasi pesan yang dienkripsi tidak lagi identik sehingga syarat utama serangan broadcast gagal.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya menerangkan kelemahan RSA mentah. Serangan tidak boleh digeneralisasi menjadi klaim bahwa semua penggunaan eksponen kecil atau semua skema RSA otomatis dapat dipatahkan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan CRT dari Bab 4 dan mengembangkan kelemahan RSA mentah pada Bab 11–13. Sumber: Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>; Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3.</p>
+</details>
+<details>
+<summary><h3>B. Eksponen privat kecil dan serangan Wiener</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan eksponen privat yang terlalu kecil dapat membuka peluang pemulihan d melalui pendekatan pecahan berlanjut. Batas serangan bergantung pada asumsi tentang faktor p dan q serta bentuk parameter RSA.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa eksponen privat yang terlalu kecil berisiko dan mengidentifikasi peran pecahan berlanjut dalam serangan Wiener.</p>
+<h4>Poin bahasan</h4><p>• Relasi ed ≡ 1 (mod φ(n)); • pendekatan rasional terhadap k/d; • pecahan berlanjut dari e/n; • syarat teoretis Wiener untuk modulus dengan faktor seimbang; • perbedaan nilai d yang sah dan d yang aman.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena ed − 1 = kφ(n), rasio e/n dapat mendekati k/d ketika n dan φ(n) berdekatan relatif terhadap ukurannya. Pecahan berlanjut menghasilkan kandidat konvergen k/d. Pada kondisi klasik Wiener, d yang lebih kecil dari kira-kira n<sup>1/4</sup>/3 dapat dipulihkan dengan asumsi faktor p dan q seimbang.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tuliskan ed − kφ(n) = 1. 2) Hubungkan e/n dengan k/d menggunakan kedekatan φ(n) terhadap n. 3) Bentuk konvergen pecahan berlanjut e/n. 4) Uji kandidat d dengan memeriksa apakah ed − 1 habis dibagi oleh kandidat φ(n), lalu verifikasi faktor yang dihasilkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan suatu rancangan memilih d jauh lebih kecil daripada batas sekitar n<sup>1/4</sup>/3 pada kondisi Wiener. Walaupun gcd(e, φ(n)) = 1 dan ed ≡ 1 (mod φ(n)) benar, kebenaran relasi tersebut tidak menjamin d aman. Latihan: apakah semua kunci RSA dengan d lebih kecil dari n<sup>1/4</sup>/3 pasti dapat dipulihkan? Kunci: tidak; batas Wiener adalah hasil bersyarat dengan asumsi tertentu, bukan klasifikasi universal untuk semua modulus.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan implementasi pemulihan kunci untuk sistem pihak ketiga atau memperluas batas Wiener ke varian serangan yang memiliki syarat berbeda.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan relasi kunci pada Bab 5 dan asumsi keamanan pada Bab 17. Sumber: Wiener (1990), <i>Cryptanalysis of Short RSA Secret Exponents</i>; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>.</p>
+</details>
+<details>
+<summary><h3>C. Modulus bersama, pesan terkait, dan akar kecil</h3></summary>
+<p><strong>Catatan:</strong> Penggunaan ulang modulus atau struktur relasi pesan dapat membuka serangan aljabar yang tidak memerlukan pemfaktoran langsung. Coppersmith mengembangkan metode untuk menemukan akar kecil persamaan polinomial modulo bilangan komposit tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan serangan modulus bersama dari serangan pesan terkait dan menjelaskan mengapa struktur tambahan pada pesan dapat mengurangi keamanan RSA.</p>
+<h4>Poin bahasan</h4><p>• Dua eksponen publik pada modulus yang sama; • identitas Bézout untuk eksponen yang relatif prima; • pesan yang memiliki relasi aljabar; • akar kecil modulo n; • syarat khusus dan batas hasil Coppersmith.</p>
+<h4>Definisi &amp; notasi</h4><p>Serangan modulus bersama mempertimbangkan ciphertext c₁ = m<sup>e₁</sup> mod n dan c₂ = m<sup>e₂</sup> mod n dengan gcd(e₁,e₂) = 1. Identitas u e₁ + v e₂ = 1 dapat menghubungkan ciphertext dengan m jika m merupakan unit modulo n dan invers yang diperlukan tersedia. Metode Coppersmith menargetkan akar kecil dari persamaan polinomial dengan batas yang bergantung pada derajat dan struktur modulus.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Catat apakah modulus n dipakai ulang dan apakah pesan representatif sama. 2) Periksa gcd eksponen dan syarat invers modulo n. 3) Untuk pesan terkait, rumuskan polinomial yang menghubungkan pesan. 4) Nyatakan batas akar kecil dan asumsi metode sebelum menarik kesimpulan. 5) Jangan menyebut serangan berhasil bila syarat matematis belum dibuktikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dua layanan memakai modulus n yang sama untuk pesan m yang sama, tetapi eksponennya e₁ dan e₂ relatif prima, hubungan Bézout dapat memungkinkan pemulihan m pada kondisi unit tertentu. Latihan: apakah dua ciphertext dengan modulus berbeda otomatis memenuhi kondisi serangan modulus bersama? Kunci: tidak; syarat modulus sama merupakan bagian inti model serangan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan seluruh teorema Coppersmith atau membahas semua varian serangan pesan terkait. Setiap klaim harus menyebut asumsi ukuran akar, eksponen, dan struktur pesan.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan sifat aljabar RSA mentah pada Bab 12 dengan model serangan yang lebih khusus. Sumber: Coppersmith (1997), <i>Small Solutions to Polynomial Equations, and Low Exponent RSA Vulnerabilities</i>; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>.</p>
+</details>
+<details>
+<summary><h3>D. Oracle bantalan: Bleichenbacher dan Manger</h3></summary>
+<p><strong>Catatan:</strong> Oracle bantalan muncul ketika perilaku dekripsi mengungkap apakah ciphertext memenuhi format encoding tertentu. Perbedaan pesan kesalahan, waktu respons, atau perilaku protokol dapat menjadi kanal informasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan model oracle bantalan dan membedakan serangan Bleichenbacher pada PKCS #1 v1.5 dari serangan Manger terhadap RSA-OAEP.</p>
+<h4>Poin bahasan</h4><p>• Validasi format encoding setelah dekripsi; • respons valid/tidak valid sebagai oracle; • serangan adaptive chosen-ciphertext; • risiko detail kesalahan dan perilaku berbeda; • alasan implementasi decoding menjadi bagian keamanan skema.</p>
+<h4>Definisi &amp; notasi</h4><p>Oracle bantalan adalah antarmuka yang mengungkap satu bit atau kategori informasi tentang validitas hasil decoding. Dalam serangan adaptif, penyerang memilih ciphertext berikutnya berdasarkan respons sebelumnya. Bleichenbacher meneliti PKCS #1 v1.5; Manger menunjukkan serangan terhadap implementasi OAEP yang membocorkan informasi melalui perilaku decoding.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Definisikan keluaran oracle yang dapat diamati. 2) Identifikasi apakah respons bergantung pada kelas hasil dekripsi. 3) Analisis apakah respons tersebut dapat membatasi rentang plaintext. 4) Mitigasi dengan validasi menyeluruh, respons eksternal yang seragam, dan pustaka yang mengikuti spesifikasi; jangan mengungkap tahap kegagalan decoding.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua pesan kesalahan berbeda—“format bantalan salah” dan “label tidak cocok”—dapat memberi penyerang informasi yang seharusnya tidak tersedia. Latihan: mengapa menyamakan teks pesan kesalahan saja belum tentu cukup? Kunci: waktu respons, kode status, koneksi yang diputus, log yang dapat diamati, atau perilaku retry masih dapat membedakan jalur internal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan urutan kueri atau skrip untuk menyerang endpoint nyata. Pembahasan dibatasi pada model ancaman, sejarah akademik, dan prinsip mitigasi.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan batas implementasi OAEP pada Bab 14 dan prinsip keamanan skema pada Bab 17. Sumber: Moriarty dkk. (2016), <i>RFC 8017</i>, §7 dan §10; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>.</p>
+</details>
+<details>
+<summary><h3>E. Model ancaman dan pertahanan berlapis</h3></summary>
+<p><strong>Catatan:</strong> Serangan RSA tidak dapat dinilai hanya dari ukuran modulus. Model harus menjelaskan akses penyerang, penggunaan ulang kunci, skema encoding, karakteristik pesan, dan informasi samping yang tersedia.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun matriks sederhana yang menghubungkan kondisi serangan RSA dengan kontrol pencegahan atau deteksi yang relevan.</p>
+<h4>Poin bahasan</h4><p>• Serangan matematis terhadap parameter; • serangan terhadap skema dan padding; • serangan terhadap implementasi; • pemisahan kunci menurut fungsi; • penggunaan OAEP/PSS dan pustaka kriptografi yang dipelihara.</p>
+<h4>Definisi &amp; notasi</h4><p>Model ancaman menyatakan aset, kemampuan penyerang, antarmuka yang dapat diamati, asumsi kriptografis, dan dampak. Pertahanan berlapis menggabungkan parameter yang sesuai, skema terstandar, implementasi tahan saluran samping, dan pengelolaan kunci.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan apakah penyerang hanya melihat ciphertext, dapat memilih plaintext/ciphertext, atau dapat mengamati implementasi. 2) Catat apakah modulus atau pesan dipakai ulang. 3) Cocokkan kondisi itu dengan keluarga serangan. 4) Tetapkan mitigasi pada lapisan matematis, skema, implementasi, dan operasional. 5) Uji ulang dengan test vector serta evaluasi keamanan independen.</p>
+<h4>Contoh &amp; latihan</h4><p>RSA mentah deterministik gagal memberikan kerahasiaan semantik; RSAES-OAEP mengatasi kelas kelemahan tersebut bila dipakai sesuai asumsi dan implementasinya tidak membocorkan oracle decoding. Latihan: apakah OAEP dapat memperbaiki kunci privat yang telah bocor? Kunci: tidak; encoding tidak menggantikan kerahasiaan kunci privat atau pengelolaan kunci yang benar.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menyatakan satu kontrol dapat menghapus semua risiko. Penilaian keamanan nyata memerlukan konteks sistem, pustaka, konfigurasi, dan pengujian independen.</p>
+<h4>Keterkaitan</h4><p>Menutup kajian serangan dan menjadi dasar bab implementasi serta manajemen kunci. Sumber: Katz &amp; Lindell (2020), <i>Introduction to Modern Cryptography</i>, Ed. ke-3; Moriarty dkk. (2016), <i>RFC 8017</i>, §10.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Implementasi, manajemen kunci, dan transisi pascakuantum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan matematika RSA dengan standar, praktik implementasi, siklus hidup kunci, dan migrasi dari kriptografi kunci publik yang rentan terhadap algoritma Shor. Standar NIST dibahas sesuai yurisdiksi dan tanggal publikasinya, bukan sebagai hukum universal.</p>
+<details>
+<summary><h3>A. Pembangkitan kunci dan uji keprimaan</h3></summary>
+<p><strong>Catatan:</strong> Kunci RSA yang sah memerlukan faktor prima yang dibangkitkan secara acak dan parameter yang memenuhi ketentuan skema. Keberhasilan uji aritmetika pada bilangan kecil tidak dapat menggantikan prosedur pembangkitan kunci kriptografis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguraikan tahapan pembangkitan pasangan kunci RSA dan menjelaskan fungsi sumber acak kriptografis serta uji keprimaan probabilistik.</p>
+<h4>Poin bahasan</h4><p>• Sumber entropi dan generator bit acak kriptografis; • kandidat prima p dan q yang independen; • uji keprimaan probabilistik seperti Miller–Rabin; • syarat p ≠ q dan ukuran faktor; • pemeriksaan eksponen publik dan relasi privat.</p>
+<h4>Definisi &amp; notasi</h4><p>CSPRNG adalah generator bit yang dirancang untuk menahan prediksi oleh penyerang. Uji Miller–Rabin memberikan hasil probable-prime dengan tingkat kesalahan yang bergantung pada jumlah basis uji dan asumsi pemilihannya. Untuk RSA dua-prima, n = pq dengan p dan q prima berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Gunakan generator acak kriptografis dari modul tepercaya. 2) Bangkitkan kandidat p dan q sesuai ukuran serta batas standar. 3) Jalankan uji keprimaan dan syarat tambahan yang diwajibkan skema. 4) Tolak p = q atau pasangan yang tidak memenuhi syarat eksponen. 5) Hitung n dan parameter privat; lakukan pemeriksaan konsistensi sebelum kunci dipakai.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk demonstrasi, p = 31 dan q = 37 menghasilkan n = 1147, tetapi ukuran ini hanya cocok untuk latihan. Latihan: apakah satu kali hasil probable-prime Miller–Rabin membuktikan prima secara deterministik untuk semua ukuran masukan? Kunci: tidak; jaminan uji probabilistik bergantung pada jumlah dan pemilihan basis, sedangkan standar pembangkitan kunci menentukan prosedur yang diterima.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan kode pembangkit kunci produksi atau parameter uji yang dapat menggantikan persyaratan versi standar terkini. Gunakan implementasi pustaka yang tervalidasi.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan syarat kunci pada Bab 1–5 dengan kontrol operasional dan standar pada Bab 20.E. Sumber: NIST FIPS 186-5 (2023), §5; NIST SP 800-56B Rev. 2 (2019); Moriarty dkk. (2016), <i>RFC 8017</i>, §3.</p>
+</details>
+<details>
+<summary><h3>B. Kunci privat, CRT, dan blinding</h3></summary>
+<p><strong>Catatan:</strong> Representasi CRT dapat mempercepat operasi privat RSA, tetapi implementasinya menambah risiko bila hasil perhitungan antara tidak dilindungi dan tidak diverifikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan representasi kunci privat sederhana (n,d) dari representasi CRT dan menjelaskan alasan penggunaan blinding serta verifikasi hasil.</p>
+<h4>Poin bahasan</h4><p>• Parameter dP, dQ, dan qInv; • reduksi eksponen modulo p − 1 dan q − 1; • penggabungan hasil dengan CRT; • blinding untuk mengurangi kebocoran korelasi masukan-waktu; • pemeriksaan konsistensi hasil operasi privat.</p>
+<h4>Definisi &amp; notasi</h4><p>dP = d mod (p − 1), dQ = d mod (q − 1), dan qInv adalah invers q modulo p pada konvensi RFC 8017. Blinding mengubah masukan operasi privat dengan faktor acak yang dapat dibalik setelah operasi, sehingga masukan yang terlihat oleh operasi eksponensiasi tidak langsung sama dengan masukan asli.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Hitung operasi privat terpisah modulo p dan q. 2) Gabungkan residu menggunakan koefisien CRT yang benar. 3) Terapkan blinding sesuai skema pustaka. 4) Verifikasi hasil operasi privat, misalnya dengan pemeriksaan menggunakan eksponen publik bila sesuai. 5) Lindungi seluruh parameter CRT sebagai rahasia kunci privat.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika implementasi CRT memakai qInv yang salah, hasil dekripsi dapat tidak sama dengan operasi RSA yang benar meskipun p, q, dan d tampak valid. Latihan: apakah parameter dP dan dQ boleh dipublikasikan karena hanya berupa reduksi modulo faktor? Kunci: tidak; parameter CRT merupakan bagian representasi kunci privat dan dapat membantu pemulihan informasi rahasia.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kode blinding atau protokol hardware tertentu. Detail representasi dan langkah validasi harus mengikuti pustaka dan profil standar yang digunakan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan CRT pada Bab 4 ke representasi kunci privat yang dibahas RFC 8017 §3.2 dan NIST SP 800-56B. Sumber: Moriarty dkk. (2016), <i>RFC 8017</i>, §3.2 dan §5.1.2; NIST SP 800-56B Rev. 2 (2019).</p>
+</details>
+<details>
+<summary><h3>C. Saluran samping dan serangan kesalahan</h3></summary>
+<p><strong>Catatan:</strong> Algoritma yang benar secara matematis dapat bocor melalui waktu eksekusi, konsumsi daya, cache, atau respons kesalahan. Implementasi harus melindungi proses komputasi, bukan hanya rumusnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengelompokkan saluran samping dan serangan kesalahan pada RSA serta menyebutkan kontrol mitigasi yang relevan.</p>
+<h4>Poin bahasan</h4><p>• Timing, cache, dan konsumsi daya; • pola cabang dan akses memori yang bergantung pada bit rahasia; • serangan kesalahan pada operasi CRT; • kebocoran melalui respons decoding; • constant-time, blinding, pemeriksaan hasil, dan respons eksternal seragam.</p>
+<h4>Definisi &amp; notasi</h4><p>Saluran samping adalah informasi tidak langsung yang muncul dari pelaksanaan fisik atau perangkat lunak, bukan keluaran matematis resmi. Serangan kesalahan memanfaatkan hasil komputasi yang sengaja atau tidak sengaja terganggu untuk menyimpulkan informasi tentang kunci.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Identifikasi variabel rahasia yang memengaruhi waktu, cabang, cache, atau operasi CRT. 2) Pastikan jalur implementasi tidak bercabang berdasarkan bit privat secara bocor. 3) Gunakan blinding dan pemeriksaan hasil. 4) Samakan perilaku kesalahan yang terlihat dari luar. 5) Uji dengan evaluasi implementasi dan perangkat yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hasil CRT yang salah akibat gangguan perangkat keras dikirim tanpa pemeriksaan, pasangan hasil itu dapat memberi informasi tentang faktor modulus. Latihan: mengapa pembuktian bahwa m<sup>ed</sup> ≡ m (mod n) tidak cukup untuk menyatakan perangkat aman? Kunci: pembuktian hanya menjamin relasi matematis; ia tidak menguji kebocoran waktu, daya, cache, atau kesalahan implementasi.</p>
+<h4>Batas Cakupan</h4><p>Analisis laboratorium, pengukuran daya, elektromagnetik, dan eksploitasi perangkat tertentu berada di luar cakupan. Subbab ini hanya memberi model ancaman dan kontrol pertahanan.</p>
+<h4>Keterkaitan</h4><p>Menutup batas model matematis pada Bab 17 dan memperluas pembahasan oracle pada Bab 19.D. Sumber: Kocher (1996), <i>Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems</i>; Boneh (1999), <i>Twenty Years of Attacks on the RSA Cryptosystem</i>; Moriarty dkk. (2016), <i>RFC 8017</i>, §10.</p>
+</details>
+<details>
+<summary><h3>D. Siklus hidup kunci dan infrastruktur kunci publik</h3></summary>
+<p><strong>Catatan:</strong> Keamanan RSA bergantung pada pembangkitan, penyimpanan, distribusi, penggunaan, rotasi, pencabutan, dan pemusnahan kunci. Sertifikat mengikat kunci publik ke identitas melalui kebijakan dan otoritas kepercayaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tahapan siklus hidup kunci RSA dan menjelaskan peran sertifikat serta validasi rantai kepercayaan.</p>
+<h4>Poin bahasan</h4><p>• Inventaris kunci dan pemilik; • penyimpanan serta pembatasan akses kunci privat; • masa berlaku, rotasi, backup, dan pemulihan; • sertifikat X.509 dan otoritas sertifikat; • pencabutan, penghentian, dan pemusnahan kunci.</p>
+<h4>Definisi &amp; notasi</h4><p>PKI (Public Key Infrastructure) adalah kerangka kebijakan, peran, sertifikat, dan layanan yang mengelola hubungan antara identitas dan kunci publik. Sertifikat tidak membuktikan bahwa suatu algoritma aman; sertifikat menyatakan ikatan identitas-kunci yang ditandatangani otoritas sesuai kebijakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Catat identitas, tujuan, algoritma, ukuran, pemilik, lokasi, dan tanggal kedaluwarsa kunci. 2) Batasi akses privat dan simpan dalam modul yang sesuai risiko. 3) Terbitkan serta validasi sertifikat menurut rantai kepercayaan dan kebijakan. 4) Rotasi atau cabut kunci ketika masa berlaku habis, kompromi terjadi, atau standar berubah. 5) Hancurkan salinan rahasia secara terkendali dan perbarui inventaris.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah tanda tangan PSS dapat benar secara matematis terhadap kunci publik yang disediakan penyerang, tetapi aplikasi tetap harus memeriksa apakah sertifikat kunci itu diterbitkan untuk identitas yang diharapkan dan masih berlaku. Latihan: apakah sertifikat yang valid menjamin kunci privat tidak pernah bocor? Kunci: tidak; sertifikat mengikat identitas dan kunci publik, bukan membuktikan keamanan penyimpanan privat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan kebijakan PKI organisasi, standar profil sertifikat, atau prosedur pemulihan bencana. Persyaratan bergantung pada yurisdiksi, aplikasi, dan kebijakan kepercayaan.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 15–16 tentang tanda tangan dan menghubungkan penggunaan RSA ke standar manajemen kunci. Sumber: NIST SP 800-57 Part 1 Rev. 5 (2020); NIST FIPS 186-5 (2023); Moriarty dkk. (2016), <i>RFC 8017</i>.</p>
+</details>
+<details>
+<summary><h3>E. Standar RSA dan pemisahan tujuan penggunaan</h3></summary>
+<p><strong>Catatan:</strong> RSA digunakan dalam skema dan tujuan yang berbeda. Dokumen standar membedakan tanda tangan, key establishment, encoding, representasi kunci, dan pengelolaan kunci; satu pasangan kunci tidak boleh digunakan lintas tujuan tanpa dasar standar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan RFC 8017, FIPS 186-5, NIST SP 800-56B, dan SP 800-57 ke fungsi RSA yang masing-masing diaturnya.</p>
+<h4>Poin bahasan</h4><p>• RFC 8017: primitif, RSAES-OAEP, RSASSA-PSS, dan format kunci; • FIPS 186-5: pembangkitan dan verifikasi tanda tangan RSA; • SP 800-56B Rev. 2: key establishment berbasis faktorisasi; • SP 800-57: pengelolaan kunci dan kekuatan keamanan; • SP 800-131A: transisi algoritma dan panjang kunci.</p>
+<h4>Definisi &amp; notasi</h4><p>RSAES-OAEP adalah skema enkripsi; RSASSA-PSS adalah skema tanda tangan. FIPS 186-5 mengatur tanda tangan digital dan menyatakan pasangan kunci tanda tangan RSA tidak boleh digunakan untuk tujuan lain seperti key establishment. NIST SP 800-56B mengatur skema key establishment berbasis RSA secara terpisah.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan apakah kebutuhan adalah enkripsi/key transport atau tanda tangan. 2) Pilih skema yang ditetapkan standar untuk tujuan itu. 3) Periksa parameter, kekuatan keamanan, dan profil interoperabilitas. 4) Pisahkan pasangan kunci untuk tujuan yang berbeda. 5) Dokumentasikan versi standar, yurisdiksi, tanggal, dan batas penerapan.</p>
+<h4>Contoh &amp; latihan</h4><p>RSAES-OAEP dan RSASSA-PSS sama-sama memakai primitif RSA tetapi tidak saling menggantikan: OAEP mengodekan pesan untuk enkripsi, sedangkan PSS mengodekan ringkasan untuk tanda tangan. Latihan: bolehkah pasangan kunci yang dibangkitkan untuk tanda tangan RSA menurut FIPS 186-5 digunakan kembali untuk key transport? Kunci: tidak; standar tersebut menetapkan pemisahan tujuan pasangan kunci tanda tangan.</p>
+<h4>Batas Cakupan</h4><p>Ringkasan ini tidak menggantikan teks normatif standar. Status kepatuhan harus diperiksa terhadap versi resmi dan ruang lingkup yurisdiksi masing-masing.</p>
+<h4>Keterkaitan</h4><p>Mengikat Bab 14 dan Bab 16 ke persyaratan key management serta menyiapkan pembahasan transisi pada Subbab 20.F. Sumber: Moriarty dkk. (2016), <i>RFC 8017</i>; NIST FIPS 186-5 (2023); NIST SP 800-56B Rev. 2 (2019); NIST SP 800-57 Part 1 Rev. 5 (2020).</p>
+</details>
+<details>
+<summary><h3>F. Algoritma Shor dan migrasi pascakuantum</h3></summary>
+<p><strong>Catatan:</strong> Algoritma Shor menunjukkan bahwa komputer kuantum berskala kriptografis yang toleran terhadap kesalahan dapat memfaktorkan bilangan besar secara efisien secara asimtotik. NIST telah menerbitkan jadwal transisi dari algoritma kunci publik yang rentan kuantum ke standar pascakuantum.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan ancaman Shor terhadap RSA dan membedakan standar pascakuantum untuk key establishment dan tanda tangan digital.</p>
+<h4>Poin bahasan</h4><p>• Perubahan kompleksitas faktorisasi pada model kuantum; • perbedaan kemampuan teoretis dan kemampuan perangkat aktual; • risiko harvest-now-decrypt-later untuk kerahasiaan jangka panjang; • FIPS 203 ML-KEM untuk key encapsulation; • FIPS 204 ML-DSA dan FIPS 205 SLH-DSA untuk tanda tangan; • inventaris kriptografi, hybrid, dan crypto agility.</p>
+<h4>Definisi &amp; notasi</h4><p>Shor adalah algoritma kuantum yang mengubah faktorisasi menjadi masalah pencarian periode. PQC (post-quantum cryptography) adalah kriptografi yang dirancang untuk bertahan terhadap penyerang kuantum dan klasik. ML-KEM adalah key-encapsulation mechanism; ML-DSA dan SLH-DSA adalah algoritma tanda tangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Inventaris semua penggunaan RSA, termasuk sertifikat, tanda tangan kode, transport kunci, dan arsip terenkripsi. 2) Kelompokkan data menurut masa kerahasiaan dan dampak kompromi. 3) Prioritaskan sistem sensitif serta risiko harvest-now-decrypt-later. 4) Rencanakan migrasi ke standar PQC yang sesuai fungsi, termasuk uji interoperabilitas dan mode hybrid bila profil mengaturnya. 5) Pertahankan crypto agility dan verifikasi jadwal standar resmi sebelum menetapkan tenggat internal.</p>
+<h4>Contoh &amp; latihan</h4><p>NIST IR 8547 final (Oktober 2026) menetapkan bahwa algoritma kunci publik rentan kuantum seperti RSA didepresiasi setelah 2030 dan dilarang dalam standar/pedoman NIST setelah 2035; sistem federal berisiko tinggi memiliki tenggat lebih awal untuk key establishment dan tanda tangan. Ini adalah jadwal NIST/AS, bukan hukum universal bagi semua organisasi. Latihan: standar NIST mana yang menjadi kandidat pengganti untuk key establishment, tanda tangan berbasis kisi, dan tanda tangan berbasis hash? Kunci: FIPS 203 ML-KEM; FIPS 204 ML-DSA; FIPS 205 SLH-DSA.</p>
+<h4>Batas Cakupan</h4><p>Buku ini tidak mengklaim komputer kuantum saat ini telah memfaktorkan RSA-2048 dan tidak mengajarkan implementasi ML-KEM/ML-DSA/SLH-DSA. Jadwal NIST dapat diperbarui; pembaca harus memeriksa versi final yang berlaku dan kebijakan yurisdiksi masing-masing.</p>
+<h4>Keterkaitan</h4><p>Menutup pembahasan keamanan RSA dan menghubungkan asumsi faktorisasi pada Bab 17 dengan audit kunci pada Bab 21–22. Sumber: Moody dkk. (2026), <i>NIST IR 8547: Transition to Post-Quantum Cryptography Standards</i>; NIST FIPS 203, 204, dan 205 (2024); NIST SP 800-56B Rev. 2 (2019).</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 21: Pemeriksaan kunci sebagai struktur aljabar</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyajikan daftar periksa sistematis untuk mengaudit konsistensi faktor modulus, ketidakidentikan prima, totien, validitas invers eksponen, serta batas pemeriksaan kunci edukatif.</p>
 <details>
 <summary><h3>A. Konsistensi faktor n</h3></summary>
@@ -1753,7 +1980,7 @@
 <h4>Batas Cakupan</h4>
   <p>Pada kunci produksi ribuan bit, audit keprimaan memakai uji probabilistik Miller–Rabin atau uji deterministik bersyarat; pada buku ini audit difokuskan pada pemeriksaan struktur aljabar.</p>
 <h4>Keterkaitan</h4>
-  <p>Mengoperasionalkan syarat Bab 1.A dan Bab 3.E menjadi prosedur audit; berlanjut ke Subbab 18.B. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Mengoperasionalkan syarat Bab 1.A dan Bab 3.E menjadi prosedur audit; berlanjut ke Subbab 21.B. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 <details>
 <summary><h3>B. Ketidakidentikan p dan q</h3></summary>
@@ -1772,7 +1999,7 @@
 <h4>Batas Cakupan</h4>
   <p>Batas jarak minimum |p − q| &gt; 2<sup>nlen/2 − 100</sup> sesuai standar FIPS 186-5 dicatat sebagai rujukan kepatuhan standar.</p>
 <h4>Keterkaitan</h4>
-  <p>Menyambung Subbab 3.D dan 18.A; menjadi syarat sebelum memeriksa totien pada Subbab 18.C. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Menyambung Subbab 3.D dan 21.A; menjadi syarat sebelum memeriksa totien pada Subbab 21.C. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 <details>
 <summary><h3>C. Konsistensi totien</h3></summary>
@@ -1785,13 +2012,13 @@
 <h4>Definisi &amp; notasi</h4>
   <p>Nilai totien yang tercatat pada berkas kunci dinyatakan konsisten jika φ = (p − 1)(q − 1); untuk kunci yang memakai eksponen Carmichael, nilai privat d wajib memenuhi e·d ≡ 1 (mod λ(n)) dengan λ(n) = kpk(p − 1, q − 1).</p>
 <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung φ<sub>uji</sub> = (p − 1) × (q − 1) dari faktor yang sudah lolos Subbab 18.A–18.B. 2) Bandingkan dengan φ yang diklaim. 3) Hitung pula λ<sub>uji</sub> = ((p − 1) × (q − 1)) // gcd(p − 1, q − 1) bila audit mendukung format λ.</p>
+  <p>1) Hitung φ<sub>uji</sub> = (p − 1) × (q − 1) dari faktor yang sudah lolos Subbab 21.A–21.B. 2) Bandingkan dengan φ yang diklaim. 3) Hitung pula λ<sub>uji</sub> = ((p − 1) × (q − 1)) // gcd(p − 1, q − 1) bila audit mendukung format λ.</p>
 <h4>Contoh &amp; latihan</h4>
   <p>Pada (p, q) = (23, 31), diperoleh φ<sub>uji</sub> = 22 × 30 = 660 dan λ<sub>uji</sub> = 660 / gcd(22, 30) = 660 / 2 = 330. Jika catatan kunci menuliskan φ = 650, audit langsung menolaknya. Latihan: hitung φ<sub>uji</sub> dan λ<sub>uji</sub> untuk (p, q) = (29, 31). Kunci: φ<sub>uji</sub> = 28 × 30 = 840, gcd(28, 30) = 2, sehingga λ<sub>uji</sub> = 420.</p>
 <h4>Batas Cakupan</h4>
   <p>Format kunci privat PKCS #1 v2.2 (RFC 8017 §3.2) tidak menyimpan φ(n) secara eksplisit, melainkan menyimpan (p, q, d<sub>p</sub>, d<sub>q</sub>, q<sub>inv</sub>); namun nilai φ(n) tetap dipakai untuk mengaudit relasi kunci.</p>
 <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 18.B; hasilnya dipakai untuk menguji validitas e dan d pada Subbab 18.D. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Melanjutkan Subbab 21.B; hasilnya dipakai untuk menguji validitas e dan d pada Subbab 21.D. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 <details>
 <summary><h3>D. Validitas invers e</h3></summary>
@@ -1810,31 +2037,31 @@
 <h4>Batas Cakupan</h4>
   <p>Pemeriksaan serangan kunci lemah spesifik (seperti d terlalu kecil pada serangan Wiener d &lt; n<sup>1/4</sup>/3) dicatat sebagai pemeriksaan tambahan opsional.</p>
 <h4>Keterkaitan</h4>
-  <p>Menuntaskan pemeriksaan struktur aljabar dari Subbab 18.A–18.C; batas pemeriksaan kunci edukatif dirangkum di Subbab 18.E. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Menuntaskan pemeriksaan struktur aljabar dari Subbab 21.A–21.C; batas pemeriksaan kunci edukatif dirangkum di Subbab 21.E. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 <details>
 <summary><h3>E. Batas pemeriksaan toy key</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menegaskan bahwa lolosnya seluruh pemeriksaan struktur aljabar pada Bab 18.A–18.D untuk kunci edukatif (toy key) hanya membuktikan kebenaran aritmetika, bukan kelayakan produksi.</p>
+<p><strong>Catatan:</strong> Subbab ini menegaskan bahwa lolosnya seluruh pemeriksaan struktur aljabar pada Bab 21.A–21.D untuk kunci edukatif (toy key) hanya membuktikan kebenaran aritmetika, bukan kelayakan produksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun laporan status pemeriksaan kunci yang memisahkan 'valid secara aljabar untuk edukasi' dari 'aman untuk produksi'.</p>
 <h4>Poin bahasan</h4>
-  <p>• Perbedaan validitas aljabar vs kekuatan kriptografis; • ambang panjang bit modulus (minimal 2048 bit untuk produksi); • pelabelan wajib kunci edukatif pada materi ajar.</p>
+  <p>• Perbedaan validitas aljabar vs kekuatan kriptografis; • pemetaan ukuran modulus ke kekuatan keamanan klasik dan masa transisi yang berlaku; • pelabelan wajib kunci edukatif pada materi ajar.</p>
 <h4>Definisi &amp; notasi</h4>
-  <p>Pemeriksaan struktur aljabar (n = pq, p ≠ q, gcd(e, φ) = 1, ed ≡ 1 mod φ) bersifat perlu tetapi tidak cukup untuk keamanan produksi; kunci berukuran di bawah 2048 bit tetap tidak aman meski lolos semua cek aljabar.</p>
+  <p>Pemeriksaan struktur aljabar (n = pq, p ≠ q, gcd(e, φ) = 1, ed ≡ 1 mod φ) bersifat perlu tetapi tidak cukup untuk keamanan produksi. Modulus di bawah 2048 bit berada di bawah baseline 112-bit yang dicantumkan NIST SP 800-131A Rev. 2 untuk penggunaan tertentu; modulus yang lebih besar pun tetap harus dinilai menurut skema, masa perlindungan, dan jadwal transisi.</p>
 <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jalankan uji aljabar Subbab 18.A–18.D. 2) Periksa panjang bit n (bit_length(n)). 3) Jika bit_length(n) &lt; 2048, beri label 'SAH SECARA ALJABAR (EDUKATIF SAJA — TIDAK AMAN UNTUK PRODUKSI)'.</p>
+  <p>1) Jalankan uji aljabar Subbab 21.A–21.D. 2) Hitung bit_length(n) dan cocokkan dengan tabel kekuatan keamanan yang berlaku. 3) Jika modulus di bawah baseline 112-bit yang dirujuk NIST SP 800-131A Rev. 2, beri label tidak memenuhi baseline tersebut; jika berada di atasnya, jangan otomatis menyebutnya aman—periksa skema, pengelolaan kunci, masa perlindungan, dan jadwal migrasi.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Kunci (p, q, n, e, d) = (31, 37, 1147, 7, 463) lolos 100% pemeriksaan Subbab 18.A–18.D, namun bit_length(1147) = 11 bit, sehingga statusnya wajib dicatat sebagai kunci edukatif belaka. Latihan: sebuah kunci RSA memiliki p dan q masing-masing 512 bit (n = 1024 bit) dan lolos semua cek aljabar; apakah kunci ini layak untuk sertifikat produksi baru? Kunci: tidak layak, karena standar modern menuntut modulus minimal 2048 bit.</p>
+  <p>Kunci (p, q, n, e, d) = (31, 37, 1147, 7, 463) lolos 100% pemeriksaan Subbab 21.A–21.D, namun bit_length(1147) = 11 bit, sehingga statusnya wajib dicatat sebagai kunci edukatif belaka. Latihan: sebuah kunci RSA memiliki p dan q masing-masing sekitar 512 bit (n sekitar 1024 bit) dan lolos semua cek aljabar; apakah kunci ini layak untuk sertifikat produksi baru? Kunci: tidak; ukurannya berada di bawah baseline 112-bit yang tercantum dalam NIST SP 800-131A Rev. 2. Namun RSA-2048 pun tidak boleh diperlakukan sebagai pilihan jangka panjang tanpa memperhitungkan jadwal transisi NIST IR 8547 (2026).</p>
 <h4>Batas Cakupan</h4>
   <p>Standar transisi panjang kunci oleh badan standardisasi (mis. NIST SP 800-57 atau ENISA) dijadikan rujukan eksternal.</p>
 <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18; seluruh daftar periksa ini diterapkan pada audit contoh menyeluruh di Bab 19. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
+  <p>Menutup Bab 21; seluruh daftar periksa ini diterapkan pada audit contoh menyeluruh di Bab 22. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §3; Menezes, van Oorschot, &amp; Vanstone (1996), <i>Handbook of Applied Cryptography</i>, §8.2.1.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 19: Audit klaim contoh RSA</h2></summary>
+<summary><h2>Bab 22: Audit klaim contoh RSA</h2></summary>
 <p><strong>Catatan:</strong> Bab penutup ini membakukan tata cara pelaporan masukan, verifikasi relasi kunci dan contoh numerik, pengikatan hasil ke teks, pemisahan contoh dari klaim keamanan, serta status verifikasi yang jujur.</p>
 <details>
 <summary><h3>A. Daftar input contoh</h3></summary>
@@ -1851,9 +2078,9 @@
 <h4>Contoh &amp; latihan</h4>
   <p>Daftar masukan lengkap: p = 23, q = 29, n = 667, φ(667) = 616, e = 3, d = 411, dan pesan uji m = 85 (0 ≤ 85 &lt; 667). Tanpa mencantumkan p, q, atau d, pembaca tidak dapat memverifikasi relasi kunci dari awal. Latihan: komponen apa yang kurang bila sebuah buku hanya menulis 'Misal n = 323, e = 5, c = 120, maka m = 12' tanpa menyebut d maupun faktornya? Kunci: eksponen privat d (173) dan/atau faktor (p = 17, q = 19) tidak dicantumkan sehingga klaim tidak dapat diaudit langsung.</p>
 <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya menata kelengkapan masukan; verifikasi hitung relasi kunci dilakukan pada Subbab 19.B.</p>
+  <p>Subbab ini hanya menata kelengkapan masukan; verifikasi hitung relasi kunci dilakukan pada Subbab 22.B.</p>
 <h4>Keterkaitan</h4>
-  <p>Memulai bab penutup audit; melanjutkan hasil Bab 18 ke tingkat contoh teks pada Subbab 19.B. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
+  <p>Memulai bab penutup audit; melanjutkan hasil Bab 21 ke tingkat contoh teks pada Subbab 22.B. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
 <details>
 <summary><h3>B. Pemeriksaan relasi kunci</h3></summary>
@@ -1866,13 +2093,13 @@
 <h4>Definisi &amp; notasi</h4>
   <p>Sebuah contoh numerik dinyatakan valid secara matematis hanya apabila seluruh lima relasi dasar—n = pq, p ≠ q prima, φ = (p − 1)(q − 1), ed ≡ 1 (mod φ), dan D(E(m)) = m—lolos verifikasi eksak.</p>
 <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jalankan pengecekan kunci Subbab 18.A–18.D. 2) Hitung c = m<sup>e</sup> mod n dan catat nilai persisnya. 3) Hitung m' = c<sup>d</sup> mod n dan pastikan m' == m.</p>
+  <p>1) Jalankan pengecekan kunci Subbab 21.A–21.D. 2) Hitung c = m<sup>e</sup> mod n dan catat nilai persisnya. 3) Hitung m' = c<sup>d</sup> mod n dan pastikan m' == m.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Mengaudit daftar masukan Subbab 19.A (p = 23, q = 29, n = 667, φ = 616, e = 3, d = 411, m = 85): (1) 23, 29 prima berbeda; (2) 23×29 = 667; (3) 22×28 = 616; (4) 3×411 = 1233 = 2×616 + 1 ≡ 1 (mod 616); (5) c = 85<sup>3</sup> mod 667 = 485 dan m' = 485<sup>411</sup> mod 667 = 85 == 85. Latihan: audit contoh (n, e, d, m) = (187, 7, 23, 42) dengan klaim c = 15. Kunci: 42<sup>7</sup> mod 187 = 15 dan 15<sup>23</sup> mod 187 = 42, sehingga klaim c = 15 adalah BENAR.</p>
+  <p>Mengaudit daftar masukan Subbab 22.A (p = 23, q = 29, n = 667, φ = 616, e = 3, d = 411, m = 85): (1) 23, 29 prima berbeda; (2) 23×29 = 667; (3) 22×28 = 616; (4) 3×411 = 1233 = 2×616 + 1 ≡ 1 (mod 616); (5) c = 85<sup>3</sup> mod 667 = 485 dan m' = 485<sup>411</sup> mod 667 = 85 == 85. Latihan: audit contoh (n, e, d, m) = (187, 7, 23, 42) dengan klaim c = 15. Kunci: 42<sup>7</sup> mod 187 = 15 dan 15<sup>23</sup> mod 187 = 42, sehingga klaim c = 15 adalah BENAR.</p>
 <h4>Batas Cakupan</h4>
   <p>Verifikasi numerik tidak menguji kekuatan algoritma hash OAEP/PSS pada contoh bilangan kecil yang modulusnya lebih pendek dari keluaran SHA-256.</p>
 <h4>Keterkaitan</h4>
-  <p>Menguji masukan Subbab 19.A; mengikat hasil terverifikasi ke dokumentasi pada Subbab 19.C. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
+  <p>Menguji masukan Subbab 22.A; mengikat hasil terverifikasi ke dokumentasi pada Subbab 22.C. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
 <details>
 <summary><h3>C. Pengikatan hasil ke teks</h3></summary>
@@ -1891,26 +2118,26 @@
 <h4>Batas Cakupan</h4>
   <p>Format visualisasi tata letak buku jadi (tipografi, kotak sorotan) berada di luar cakupan blueprint kerangka ini.</p>
 <h4>Keterkaitan</h4>
-  <p>Menjaga keterlacakan hasil Subbab 19.B; dilanjutkan dengan pemisahan klaim keamanan pada Subbab 19.D. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
+  <p>Menjaga keterlacakan hasil Subbab 22.B; dilanjutkan dengan pemisahan klaim keamanan pada Subbab 22.D. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
 <details>
 <summary><h3>D. Pemisahan contoh dan klaim keamanan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan garis pemisah tegas antara demonstrasi aritmetika contoh RSA (yang memakai bilangan kecil dan fungsi mentah) dengan klaim keamanan skema produksi (OAEP/PSS pada ≥ 2048 bit).</p>
+<p><strong>Catatan:</strong> Subbab ini menetapkan garis pemisah tegas antara demonstrasi aritmetika contoh RSA (yang memakai bilangan kecil dan fungsi mentah) dengan klaim keamanan skema produksi (OAEP untuk enkripsi atau PSS untuk tanda tangan, dengan ukuran modulus, parameter, dan masa pakai yang sesuai panduan mutakhir).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
   <p>Pembaca mampu menyertakan penafian yang tepat pada setiap contoh edukatif agar pembaca buku tidak menyalahartikan contoh yang berjalan benar sebagai sistem yang aman.</p>
 <h4>Poin bahasan</h4>
-  <p>• Perbedaan 'kode/hitungan berjalan benar' vs 'skema aman terhadap serangan'; • syarat tambahan menuju produksi (panjang kunci ≥ 2048 bit, OAEP/PSS, CSPRNG, implementasi waktu-konstan); • audit bahasa naskah terhadap klaim hiperbolik.</p>
+  <p>• Perbedaan 'kode/hitungan berjalan benar' vs 'skema aman terhadap serangan'; • syarat produksi: ukuran modulus sesuai kekuatan keamanan dan masa perlindungan, OAEP/PSS sesuai tujuan, CSPRNG, blinding, implementasi waktu-konstan, dan pengelolaan kunci; • audit bahasa naskah terhadap klaim hiperbolik.</p>
 <h4>Definisi &amp; notasi</h4>
   <p>Keberhasilan sebuah contoh numerik RSA mentah dalam memulihkan m' = m hanya membuktikan kebenaran aljabar (correctness), sama sekali tidak membuktikan keamanan kerahasiaan maupun ketakterpalsuan skema tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa setiap simpulan bab atau kotak contoh: pastikan tidak ada frasa seperti 'data kini aman terenkripsi' pada contoh RSA mentah. 2) Tambahkan catatan eksplisit bahwa contoh hanya menguji primitif matematika. 3) Rujuk Bab 11–16 untuk syarat keamanan produksi.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dengan (n, e, d) = (1147, 7, 463) dan m = 50 menghasilkan c = 50<sup>7</sup> mod 1147 = 69 serta m' = 50 == 50. Meski 100% akurat secara aljabar, sistem ini tidak aman karena: (a) n hanya 11 bit (langsung terfaktor), (b) deterministik (gagal IND-CPA), dan (c) multiplikatif (lunak terhadap CCA). Latihan: sebutkan tiga syarat minimum agar implementasi RSA layak dipertimbangkan untuk produksi. Kunci: (1) modulus ≥ 2048 bit dari prima acak aman, (2) memakai skema terstandar RSAES-OAEP atau RSASSA-PSS, dan (3) implementasi waktu-konstan serta kunci terpisah per fungsi.</p>
+  <p>Contoh dengan (n, e, d) = (1147, 7, 463) dan m = 50 menghasilkan c = 50<sup>7</sup> mod 1147 = 69 serta m' = 50 == 50. Meski 100% akurat secara aljabar, sistem ini tidak aman karena: (a) n hanya 11 bit (langsung terfaktor), (b) deterministik (gagal IND-CPA), dan (c) multiplikatif (lunak terhadap CCA). Latihan: sebutkan tiga syarat minimum agar implementasi RSA layak dipertimbangkan untuk produksi. Kunci: (1) ukuran modulus dan masa pakai sesuai panduan keamanan yang berlaku—bukan sekadar ambang tunggal 2048 bit; (2) RSAES-OAEP untuk enkripsi atau RSASSA-PSS untuk tanda tangan sesuai standar; (3) pembangkitan prima dengan sumber acak kriptografis, perlindungan kunci privat, blinding/implementasi tahan saluran samping, dan pemisahan kunci menurut fungsi.</p>
 <h4>Batas Cakupan</h4>
   <p>Daftar lengkap kerentanan implementasi perangkat keras (seperti serangan timing Kocher atau Bleichenbacher pada server TLS lama) merupakan topik lanjutan.</p>
 <h4>Keterkaitan</h4>
-  <p>Menggabungkan pelajaran Bab 11–18 ke dalam aturan audit akhir; ditutup oleh Subbab 19.E. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
+  <p>Menggabungkan pelajaran Bab 11–18 ke dalam aturan audit akhir; ditutup oleh Subbab 22.E. Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
 <details>
 <summary><h3>E. Status verifikasi yang jujur</h3></summary>
@@ -1919,16 +2146,43 @@
 <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun ringkasan status verifikasi akhir buku secara objektif tanpa melebih-lebihkan jaminan matematis maupun rekayasa.</p>
 <h4>Poin bahasan</h4>
-  <p>• Kategori 1: terverifikasi eksak (identitas aljabar, CRT, algoritma Euklides, seluruh contoh numerik); • Kategori 2: terbukti bersyarat (keamanan OAEP/PSS di bawah RSAP dan ROM); • Kategori 3: di luar cakupan (implementasi saluran samping, PKI, kriptanalisis kuantum).</p>
+  <p>• Kategori 1: terverifikasi eksak (identitas aljabar, CRT, algoritma Euklides, seluruh contoh numerik); • Kategori 2: terbukti bersyarat (keamanan OAEP/PSS di bawah RSAP dan ROM); • Kategori 3: di luar cakupan (analisis laboratorium perangkat tertentu, audit implementasi protokol khusus, dan perancangan internal algoritma PQC).</p>
 <h4>Definisi &amp; notasi</h4>
   <p>Status verifikasi yang jujur mengklasifikasikan setiap klaim dalam buku ke dalam tiga tingkat: (1) terbukti dan terhitung eksak, (2) terbukti bersyarat pada asumsi komputasional terbuka, dan (3) berada di luar batas cakupan buku.</p>
 <h4>Rumus &amp; prosedur</h4>
-  <p>1) Audit seluruh contoh numerik (Bab 1–19) dengan skrip verifikasi eksak dan catat 100% kesesuaiannya. 2) Tandai seluruh klaim keamanan Bab 14, 16, dan 17 dengan asumsi eksplisitnya (Pemfaktoran, RSAP, ROM). 3) Dokumentasikan topik lanjutan yang sengaja tidak dibahas agar pembaca tahu langkah belajar berikutnya.</p>
+  <p>1) Audit seluruh contoh numerik (Bab 1–22) dengan skrip verifikasi eksak dan catat 100% kesesuaiannya. 2) Tandai seluruh klaim keamanan Bab 14, 16, dan 17 dengan asumsi eksplisitnya (Pemfaktoran, RSAP, ROM). 3) Dokumentasikan topik lanjutan yang sengaja tidak dibahas agar pembaca tahu langkah belajar berikutnya.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Rekap audit buku ini: seluruh 19 bab dan 96 subbab mencakup model kunci, bukti unit (Bab 6) dan seluruh residu (Bab 7), eksponensiasi kuadrat-dan-kali (Bab 8), jalur faktorisasi (Bab 10), cacat RSA mentah (Bab 11–12), standar OAEP dan PSS menurut RFC 8017 (Bab 14 &amp; 16), reduksi keamanan (Bab 17), serta daftar periksa audit (Bab 18–19) dengan seluruh contoh numerik diverifikasi eksak. Latihan: klasifikasikan pernyataan berikut ke dalam tiga kategori status verifikasi: (a) 42<sup>7</sup> mod 187 = 15; (b) RSAES-OAEP aman IND-CCA2; (c) serangan analisis daya diferensial pada mikrokontroler. Kunci: (a) terverifikasi eksak; (b) terbukti bersyarat (RSAP + ROM); (c) di luar cakupan buku.</p>
+  <p>Rekap audit buku ini: seluruh 22 bab dan 112 subbab mencakup model dan kebenaran RSA (Bab 1–9), pemfaktoran serta pemulihan kunci (Bab 10 dan 18), kelemahan RSA mentah (Bab 11–13), OAEP dan PSS (Bab 14–16), asumsi keamanan (Bab 17), algoritma faktorisasi (Bab 18), serangan matematis dan oracle (Bab 19), implementasi, pengelolaan kunci, standar, serta transisi pascakuantum (Bab 20), dan pemeriksaan kunci serta audit contoh (Bab 21–22). Setiap contoh numerik yang disebut terverifikasi harus diperiksa ulang secara eksplisit; keberadaan prosedur audit tidak berarti semua angka otomatis tervalidasi. Latihan: klasifikasikan (a) 42<sup>7</sup> mod 187 = 15; (b) jaminan OAEP berdasarkan asumsi dan model pembuktian; (c) klaim keberhasilan serangan daya pada perangkat tertentu tanpa data uji. Kunci: (a) terverifikasi eksak setelah perhitungan; (b) terbukti bersyarat; (c) belum terverifikasi dan di luar cakupan eksperimen buku.</p>
 <h4>Batas Cakupan</h4>
   <p>Penutupan buku ini mengunci seluruh ruang lingkup Blueprint Buku 35 pada Kriptografi Kunci Publik RSA tanpa menyisakan klaim yang tidak berdasar.</p>
 <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Bab 1–19 Buku 35 dan menyambungkan pembaca ke buku lanjutan dalam rumpun Terapan &amp; Komputasi (kriptografi kurva eliptik dan kriptanalisis modern). Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
+  <p>Menutup keseluruhan Bab 1–22 Buku 35 dan menyambungkan pembaca ke buku lanjutan dalam rumpun Terapan &amp; Komputasi (kriptografi kurva eliptik dan kriptanalisis modern). Sumber: Moriarty dkk. (2016), <i>RFC 8017: PKCS #1 v2.2</i>, §5.1–§5.2; Paar &amp; Pelzl (2010), <i>Understanding Cryptography</i>, Bab 7.</p>
 </details>
 </details>
+
+
+<h2>Daftar pustaka dan dokumen rujukan</h2>
+<ol>
+<li>Rivest, R. L., Shamir, A., &amp; Adleman, L. (1978). “A Method for Obtaining Digital Signatures and Public-Key Cryptosystems.” <i>Communications of the ACM</i>, 21(2), 120–126. <a href="https://doi.org/10.1145/359340.359342">https://doi.org/10.1145/359340.359342</a>.</li>
+<li>Moriarty, K., Kaliski, B., Jonsson, J., &amp; Rusch, A. (2016). <i>PKCS #1: RSA Cryptography Specifications Version 2.2</i>. RFC 8017, Internet Engineering Task Force. <a href="https://www.rfc-editor.org/rfc/rfc8017">https://www.rfc-editor.org/rfc/rfc8017</a>.</li>
+<li>Barker, E., Chen, L., Roginsky, A., Vassilev, A., Davis, R., &amp; Simon, S. (2019). <i>Recommendation for Pair-Wise Key Establishment Using Integer Factorization Cryptography</i>. NIST Special Publication 800-56B Revision 2. <a href="https://doi.org/10.6028/NIST.SP.800-56Br2">https://doi.org/10.6028/NIST.SP.800-56Br2</a>.</li>
+<li>National Institute of Standards and Technology. (2023). <i>Digital Signature Standard (DSS)</i>. FIPS 186-5. <a href="https://doi.org/10.6028/NIST.FIPS.186-5">https://doi.org/10.6028/NIST.FIPS.186-5</a>.</li>
+<li>Barker, E. (2020). <i>Recommendation for Key Management: Part 1 – General</i>. NIST Special Publication 800-57 Part 1 Revision 5. <a href="https://doi.org/10.6028/NIST.SP.800-57pt1r5">https://doi.org/10.6028/NIST.SP.800-57pt1r5</a>.</li>
+<li>Barker, E., &amp; Roginsky, A. (2019). <i>Transitioning the Use of Cryptographic Algorithms and Key Lengths</i>. NIST Special Publication 800-131A Revision 2. <a href="https://doi.org/10.6028/NIST.SP.800-131Ar2">https://doi.org/10.6028/NIST.SP.800-131Ar2</a>.</li>
+<li>Moody, D., Perlner, R., Regenscheid, A., Robinson, A., &amp; Cooper, D. (2026). <i>Transition to Post-Quantum Cryptography Standards</i>. NIST Internal Report 8547. <a href="https://doi.org/10.6028/NIST.IR.8547">https://doi.org/10.6028/NIST.IR.8547</a>.</li>
+<li>National Institute of Standards and Technology. (2024). <i>Module-Lattice-Based Key-Encapsulation Mechanism Standard</i>. FIPS 203. <a href="https://csrc.nist.gov/pubs/fips/203/final">https://csrc.nist.gov/pubs/fips/203/final</a>.</li>
+<li>National Institute of Standards and Technology. (2024). <i>Module-Lattice-Based Digital Signature Standard</i>. FIPS 204. <a href="https://csrc.nist.gov/pubs/fips/204/final">https://csrc.nist.gov/pubs/fips/204/final</a>.</li>
+<li>National Institute of Standards and Technology. (2024). <i>Stateless Hash-Based Digital Signature Standard</i>. FIPS 205. <a href="https://csrc.nist.gov/pubs/fips/205/final">https://csrc.nist.gov/pubs/fips/205/final</a>.</li>
+<li>Boneh, D. (1999). <i>Twenty Years of Attacks on the RSA Cryptosystem</i>. Survey manuscript, Stanford Applied Cryptography Group. <a href="https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf">https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf</a>.</li>
+<li>Boneh, D., &amp; Shoup, V. (2023). <i>A Graduate Course in Applied Cryptography</i>. Materi kuliah daring, Stanford University. <a href="https://crypto.stanford.edu/~dabo/cryptobook/">https://crypto.stanford.edu/~dabo/cryptobook/</a>.</li>
+<li>Kocher, P. C. (1996). “Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems.” In <i>Advances in Cryptology—CRYPTO ’96</i>, Lecture Notes in Computer Science 1109, 104–113. <a href="https://doi.org/10.1007/3-540-68697-5_9">https://doi.org/10.1007/3-540-68697-5_9</a>.</li>
+<li>Lenstra, A. K., &amp; Verheul, E. R. (2000). “Selecting Cryptographic Key Sizes.” In <i>Public Key Cryptography</i> (PKC 2000), Lecture Notes in Computer Science 1751. <a href="https://doi.org/10.1007/978-3-540-46588-1_30">https://doi.org/10.1007/978-3-540-46588-1_30</a>.</li>
+<li>Menezes, A. J., van Oorschot, P. C., &amp; Vanstone, S. A. (1996). <i>Handbook of Applied Cryptography</i>. CRC Press. <a href="https://cacr.uwaterloo.ca/hac/">https://cacr.uwaterloo.ca/hac/</a>.</li>
+<li>Katz, J., &amp; Lindell, Y. (2020). <i>Introduction to Modern Cryptography</i> (3rd ed.). CRC Press.</li>
+<li>Paar, C., &amp; Pelzl, J. (2010). <i>Understanding Cryptography: A Textbook for Students and Practitioners</i>. Springer.</li>
+<li>Hoffstein, J., Pipher, J., &amp; Silverman, J. H. (2014). <i>An Introduction to Mathematical Cryptography</i> (2nd ed.). Springer.</li>
+<li>Wiener, M. J. (1990). “Cryptanalysis of Short RSA Secret Exponents.” <i>IEEE Transactions on Information Theory</i>, 36(3), 553–558. <a href="https://doi.org/10.1109/18.54902">https://doi.org/10.1109/18.54902</a>.</li>
+<li>Coppersmith, D. (1997). “Small Solutions to Polynomial Equations, and Low Exponent RSA Vulnerabilities.” <i>Journal of Cryptology</i>, 10, 233–260. <a href="https://doi.org/10.1007/s001459900030">https://doi.org/10.1007/s001459900030</a>.</li>
+</ol>
+<p><strong>Catatan penggunaan sumber:</strong> RFC 8017 adalah spesifikasi teknis IETF yang berstatus Informational; FIPS dan NIST SP adalah standar/pedoman NIST dengan ruang penerapan yang dinyatakan pada dokumen masing-masing. NIST IR 8547 final bertanggal Oktober 2026 dan menjadi rujukan jadwal transisi pascakuantum yang berlaku pada tanggal tinjauan buku ini. Buku teks dan survei akademik digunakan untuk penjelasan teori serta sejarah serangan, bukan untuk menggantikan persyaratan normatif terbaru.</p>
+
